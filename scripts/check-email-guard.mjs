@@ -244,9 +244,21 @@ for (const file of Object.keys(ALLOWED_OPT_OUTS)) {
   // tonight" email, the only trial email about the child's side.
   const TRIAL_KEYS = ['welcome', 'open-their-app', 'day2-stage', 'day3-tour', 'day4-digi', 'trial-ending']
   // Every deliver( call that passes trialKind or 'trial', by its email key.
-  const onClock = [...cron.matchAll(/deliver\(profile\.id, profile\.email!?, '([a-z0-9-]+)'[\s\S]*?\), '[A-Za-z0-9]+', (trialKind|'trial')\)/g)].map(m => m[1])
+  // The lookahead keeps each match inside one deliver( call, so a call that passes a
+  // different kind cannot borrow the next call's trialKind.
+  const onClock = [...cron.matchAll(/deliver\(profile\.id, profile\.email!?, '([a-z0-9-]+)'(?:(?!deliver\()[\s\S])*?\), '[A-Za-z0-9]+', (trialKind|'trial')\)/g)].map(m => m[1])
+  // The day 3 slot holds one of two (28 November 2026, Justin approved the
+  // habit review's "did you try the words?" replacing the tour): a parent with
+  // a worry script gets day3-tried on day 3 and the tour later as a programme
+  // email; a parent without one keeps the tour. Either way six on the clock.
+  const DAY3_SLOT = ['day3-tour', 'day3-tried']
+  const sameSlot = (k) => (DAY3_SLOT.includes(k) ? 'day3-slot' : k)
+  const clockSlots = [...new Set(onClock.map(sameSlot))]
+  const agreedSlots = [...new Set(TRIAL_KEYS.map(sameSlot))]
   check('the trial clock carries exactly the six agreed emails',
-    onClock.length === TRIAL_KEYS.length && TRIAL_KEYS.every(k => onClock.includes(k)), onClock.join(', '))
+    clockSlots.length === agreedSlots.length && agreedSlots.every(k => clockSlots.includes(k)) && onClock.every(k => TRIAL_KEYS.includes(k) || DAY3_SLOT.includes(k)), onClock.join(', '))
+  check('the day 3 tour leaves the trial clock when the question has its slot',
+    /'day3-tour'[\s\S]{0,200}worries\[0\] \? 'programme' : trialKind\)/.test(cron))
   check('trialKind falls back to programme outside the free days',
     /const trialKind: EmailKind = trialClock \? 'trial' : 'programme'/.test(cron))
   check('on the last day trial ending runs before Pass A so a drip cannot take its slot',
