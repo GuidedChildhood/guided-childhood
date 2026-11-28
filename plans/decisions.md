@@ -284,3 +284,8 @@ Justin: "looks like they need to be 16 so wont work for younger", base it on how
 - App pages ask the stage check's worry question under the answer and link up to two scripts; 66 new game pages, 16 guides and /llms-full.txt from a background agent.
 - RSHE mapping already covered all 57 online requirements; six school posts drafted on primary source facts. The parent portal line (RSHE guidance paras 56 to 59) is the lead.
 - Habit review top five saved in plans/2026-11-28-worry-first-and-search-pages-plan.md, for Justin to choose. PR 1740.
+
+## 28 November 2026: the upgrade page answers "why not a chatbot" first
+
+- Justin worried the product becomes a push button on AI. The upgrade page now leads, straight after what the family keeps, with a side by side table (a free chatbot against us, the chatbot given its tick for general advice), moves the eleven row parts list below the price, and adds "Why pay when I can ask a chatbot for free?" to the questions. The schools channel is the other answer: schools pay for evidence, which a chatbot cannot give.
+
