@@ -264,6 +264,11 @@ Justin: "looks like they need to be 16 so wont work for younger", base it on how
 
 - Justin: check every page, top level search. Crawl of 276 sitemap pages: all 200, canonicals, share tags, one h1 and structured data correct everywhere. Fixed what was left: descriptions now end on a whole sentence or clause within 155 characters (lib/seo/meta.ts fitDescription, 115 pages were over), and the two titles over 60. Three descriptions rewritten by hand where no clean cut existed.
 
+## 28 November 2026: lapsed sign ups get a second chance at the founding rate
+
+- No win back email had ever sent (32 lapsed, 0 sent): the win back sat below the weekly programme in the cron and never got the one weekly slot. It now goes first for lapsed parents.
+- Win back 1 asks "what stopped you" in one tap. Win back 2 and 3 offer a free week back, once per family, never a discount (a cut off £7.99 for life would undercut the founders). Plan: plans/2026-11-28-founder-second-chance.md, PR 1742.
+
 
 ## 28 November 2026: search pages, the games batch and sixteen guides
 
@@ -285,3 +290,7 @@ Justin: "looks like they need to be 16 so wont work for younger", base it on how
 - Justin asked to be cited as the answer and named as the service in ChatGPT, Claude, Gemini and Meta AI (Muse), with an agent and a backlink plan. The system is in plans/seo/ai-search-plan.md, the agent is .claude/agents/ai-search-scout.md, and there are 30 questions in content/seo/ai-prompts.json.
 - Baseline: cited on 0 of 30 questions and named on 0. The app pages already answer in the first sentence, so the work is Bing and Brave indexing, trusted links and the brand entity, not rewrites. Google visits are 29 to 37 a day, but only 4 percent reach the stage check.
 - The Monday SEO routine now runs the scout and updates content/seo/link-targets.md with three outreach emails for Justin to send. No bought links, swaps or fake reviews. Meta AI is tagged in PostHog and its crawlers are named in robots. PR 1744.
+## 28 November 2026: the upgrade page answers "why not a chatbot" first
+
+- Justin worried the product becomes a push button on AI. The upgrade page now leads, straight after what the family keeps, with a side by side table (a free chatbot against us, the chatbot given its tick for general advice), moves the eleven row parts list below the price, and adds "Why pay when I can ask a chatbot for free?" to the questions. The schools channel is the other answer: schools pay for evidence, which a chatbot cannot give.
+

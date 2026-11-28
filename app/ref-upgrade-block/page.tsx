@@ -1,5 +1,5 @@
 import WhatYouAreBuying from '@/components/upgrade/WhatYouAreBuying'
-import WhatAChatbotCannot from '@/components/upgrade/WhatAChatbotCannot'
+import ChatbotCompare from '@/components/upgrade/ChatbotCompare'
 import WhatYouKeep from '@/components/upgrade/WhatYouKeep'
 import { EMPTY_KEEP, KEEP_FALLBACK } from '@/lib/paywall/what-you-keep'
 import { REF_KEEP } from '@/app/ref-choose/fixture'
@@ -31,8 +31,10 @@ export default function RefUpgradeBlock() {
         {/* The same fallback sentence the real upgrade page passes. */}
         <WhatYouKeep keep={REF_KEEP} fallback={KEEP_FALLBACK} />
         <WhatYouKeep keep={EMPTY_KEEP} fallback={KEEP_FALLBACK} />
+        {/* In the page's order since 28 November 2026: the chatbot table
+            before the price, the parts list after it. */}
+        <ChatbotCompare />
         <WhatYouAreBuying />
-        <WhatAChatbotCannot />
       </div>
     </main>
   )
