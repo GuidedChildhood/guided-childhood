@@ -308,3 +308,8 @@ Justin: "looks like they need to be 16 so wont work for younger", base it on how
 - Feature 3 of 4. Five situations (saw something explicit, asked for photos, threatened with images, bullied, a stranger). Each sends fixed words first, the same every time: the next ten minutes in order (calm, keep everything, do not confront, do not pay), then up to four UK routes. DiGi adds the words for the child and the next few days; the route books check ins at one and three days.
 - Every route sits once in lib/digi/uk-routes.ts with where it was checked on 28 November. Childline, NSPCC, Internet Matters and police.uk refuse automated fetches and were confirmed indirectly: open them by eye once a term.
 - Typed words reach the same playbook only when the safeguarding check also fires. The chat now links official routes and phone numbers, nothing else. PR 1750.
+
+## 28 November 2026: app check before they download
+
+- Feature 4 of 4. "My child wants Roblox": when a parent asks about an app in our guide as a decision, DiGi gets that guide's sourced facts (unconfirmed ones marked as such), one web search for changes since the guide's check date, and one shape: the real risks at this age, the settings to change first, a stepped pathway (never yes or no), one quoted line for the agreement, and the guide link.
+- Only settings the guide lists; three eval cases, one of them for invented settings. Entry card "Before they download an app". PR 1753.

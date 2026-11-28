@@ -44,6 +44,7 @@ import { raiseConcern } from '@/lib/concerns/raise'
 import { parseImage, parentSignalsSexualImage, userContentWithImage, IMAGE_GATE_REPLY, PHOTO_DEFAULT_MESSAGE, PHOTO_HISTORY_NOTE, PHOTO_UNCHECKED_HISTORY_NOTE, PHOTO_UNCHECKED_NOTE } from '@/lib/digi/image-input'
 import { classifyImage, type GateOutcome } from '@/lib/digi/image-gate'
 import { CHECK_SHAPE, followupForCheck } from '@/lib/digi/screenshot-check'
+import { inferAppCheck, ageInText, appCheckBlock } from '@/lib/digi/app-check'
 import { isIncidentKey, inferIncident, incidentOpener, incidentShape, incidentFollowups, type IncidentKey } from '@/lib/digi/incident'
 
 const anthropic = new Anthropic({
@@ -242,6 +243,9 @@ export async function POST(request: Request) {
   const incident: IncidentKey | null = isIncidentKey(input?.incident)
     ? input.incident
     : hasSafeguardingLanguage(message) ? inferIncident(message) : null
+  // "My child wants Roblox" (lib/digi/app-check.ts): an app in our guide,
+  // asked about as a decision. Never on a bad night or a screenshot.
+  const appCheck = !incident && !image ? inferAppCheck(message) : null
   // One embedding of the message, shared. The family memory search and the
   // expert knowledge search each embedded the same message over HTTP, in
   // series with everything else they did. Now it is started here, once, and
@@ -1049,7 +1053,7 @@ When a parent asks whether or for how long their child should use any device, do
         // goes last so it overrides the lane's format (lib/digi/screenshot-check.ts).
         // A bad night outranks a screenshot check: the parent needs the words
         // for tonight, and the steps are already on their screen.
-        { type: 'text', text: learnedRules + familyContext + (incident ? incidentShape(incident) : image ? CHECK_SHAPE : '') },
+        { type: 'text', text: learnedRules + familyContext + (incident ? incidentShape(incident) : image ? CHECK_SHAPE : appCheck ? appCheckBlock(appCheck, { age: ageInText(message), ageBand: (child?.age_band as string | null) ?? null }) : '') },
       ],
       messages,
       tools: DIGI_TOOLS,

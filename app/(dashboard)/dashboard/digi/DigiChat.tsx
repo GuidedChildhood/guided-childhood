@@ -1395,6 +1395,24 @@ export default function DigiChat({
                   <rect x="3" y="5" width="18" height="15" rx="3" /><circle cx="12" cy="12.5" r="3.5" /><path d="M8 5l1.5-2h5L16 5" />
                 </svg>
               </button>
+              {/* App check before they download (feature C). Starts the
+                  sentence for them; DiGi answers from our own app guide. */}
+              <button
+                type="button"
+                onClick={() => { setInput('My child wants '); requestAnimationFrame(() => { const t = textareaRef.current; if (t) { t.focus(); t.setSelectionRange(t.value.length, t.value.length) } }) }}
+                style={{
+                  padding: '12px 16px', background: 'var(--white)', border: 'var(--edge)',
+                  borderRadius: 'var(--radius-tile)', textAlign: 'left', cursor: 'pointer',
+                  fontFamily: 'var(--font-body)', lineHeight: 1.4,
+                }}
+              >
+                <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', color: 'var(--ink)' }}>
+                  Before they download an app
+                </span>
+                <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', marginTop: 2 }}>
+                  Roblox, TikTok, Discord. The real risks at their age, the settings, and a plan in steps.
+                </span>
+              </button>
               {stagePrompts.slice(0, 1).map((prompt, i) => (
                 <button
                   key={i}
