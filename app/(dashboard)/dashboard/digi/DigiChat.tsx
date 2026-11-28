@@ -59,12 +59,28 @@ async function shrinkPhoto(file: File): Promise<PhotoDraft> {
 // answer reads with the clarity of a coach, the bold phrase carrying the point
 // and the rest of the sentence explaining it. Everything outside the asterisks
 // stays plain. A lone trailing ** while the reply is still streaming is ignored.
+// The only places outside the app a DiGi answer can link to: phone and text
+// lines, and the official UK reporting and advice routes in
+// lib/digi/uk-routes.ts. Everything else renders as plain words.
+const TRUSTED_HOSTS = [
+  'ceop.police.uk', 'childline.org.uk', 'iwf.org.uk', 'reportharmfulcontent.com',
+  'internetmatters.org', 'samaritans.org', 'giveusashout.org', 'nspcc.org.uk',
+  'nationalcrimeagency.gov.uk', 'police.uk', 'gov.uk', 'nhs.uk',
+]
+function isTrustedOutLink(href: string): boolean {
+  if (/^(tel|sms):/.test(href)) return true
+  try {
+    const host = new URL(href).hostname.replace(/^www\./, '')
+    return TRUSTED_HOSTS.some(h => host === h || host.endsWith(`.${h}`))
+  } catch { return false }
+}
+
 function renderInline(text: string): ReactNode[] {
   const nodes: ReactNode[] = []
   // Bold lead ins (**like this**) and internal links DiGi drops in to point at a
   // real script it already has ([Title](/dashboard/...)). The link renders as a
   // tappable chip so a parent can open the exact script from the conversation.
-  const re = /\*\*(.+?)\*\*|\[([^\]]+)\]\((\/[^)\s]+)\)/g
+  const re = /\*\*(.+?)\*\*|\[([^\]]+)\]\((\/[^)\s]+|https:\/\/[^)\s]+|tel:[0-9+]+|sms:[^)\s]+)\)/g
   let last = 0
   let key = 0
   let m: RegExpExecArray | null
@@ -72,12 +88,25 @@ function renderInline(text: string): ReactNode[] {
     if (m.index > last) nodes.push(text.slice(last, m.index))
     if (m[1] !== undefined) {
       nodes.push(<strong key={key++} style={{ fontWeight: 800, color: 'var(--ink)' }}>{m[1]}</strong>)
-    } else {
+    } else if (m[3].startsWith('/')) {
       nodes.push(
         <Link key={key++} href={m[3]} style={{ color: 'var(--terracotta-dark)', fontWeight: 800, textDecoration: 'underline', textUnderlineOffset: '2px' }}>
           {m[2]} →
         </Link>
       )
+    } else if (isTrustedOutLink(m[3])) {
+      // A helpline number or an official reporting route (the image gate,
+      // the bad night playbooks). Opens outside the app.
+      nodes.push(
+        <a key={key++} href={m[3]} target={m[3].startsWith('https:') ? '_blank' : undefined} rel="noopener noreferrer"
+          style={{ color: 'var(--terracotta-dark)', fontWeight: 800, textDecoration: 'underline', textUnderlineOffset: '2px' }}>
+          {m[2]}
+        </a>
+      )
+    } else {
+      // Any other web address stays words. A model can be talked into
+      // writing a link, so only the official routes ever become tappable.
+      nodes.push(m[2])
     }
     last = m.index + m[0].length
   }
