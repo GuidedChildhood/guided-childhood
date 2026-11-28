@@ -279,3 +279,9 @@ Justin: "looks like they need to be 16 so wont work for younger", base it on how
 - App pages ask the stage check's worry question under the answer and link up to two scripts; 66 new game pages, 16 guides and /llms-full.txt from a background agent.
 - RSHE mapping already covered all 57 online requirements; six school posts drafted on primary source facts. The parent portal line (RSHE guidance paras 56 to 59) is the lead.
 - Habit review top five saved in plans/2026-11-28-worry-first-and-search-pages-plan.md, for Justin to choose. PR 1740.
+
+## 28 November 2026: the AI search system and the link strategy
+
+- Justin asked to be cited as the answer and named as the service in ChatGPT, Claude, Gemini and Meta AI (Muse), with an agent and a backlink plan. The system is in plans/seo/ai-search-plan.md, the agent is .claude/agents/ai-search-scout.md, and there are 30 questions in content/seo/ai-prompts.json.
+- Baseline: cited on 0 of 30 questions and named on 0. The app pages already answer in the first sentence, so the work is Bing and Brave indexing, trusted links and the brand entity, not rewrites. Google visits are 29 to 37 a day, but only 4 percent reach the stage check.
+- The Monday SEO routine now runs the scout and updates content/seo/link-targets.md with three outreach emails for Justin to send. No bought links, swaps or fake reviews. Meta AI is tagged in PostHog and its crawlers are named in robots. PR 1744.
