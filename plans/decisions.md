@@ -289,3 +289,10 @@ Justin: "looks like they need to be 16 so wont work for younger", base it on how
 
 - Justin worried the product becomes a push button on AI. The upgrade page now leads, straight after what the family keeps, with a side by side table (a free chatbot against us, the chatbot given its tick for general advice), moves the eleven row parts list below the price, and adds "Why pay when I can ask a chatbot for free?" to the questions. The schools channel is the other answer: schools pay for evidence, which a chatbot cannot give.
 
+
+## 28 November 2026: DiGi reads photos, behind a gate, and the model trial says switch or keep
+
+- Justin: make DiGi a personal online safety adviser. Feature 1 of 4 (plan: plans/2026-11-28-digi-safety-adviser-plan.md). A parent can attach a photo; it goes to the model for one answer and is never stored, the thread keeps one line saying a photo was shared.
+- The image gate runs first, in code: the parent's own words (no model call), then a fail closed classifier. A possible nude or sexual image of a child gets fixed words (do not copy or send it, us included; Report Remove; CEOP; 999) and nothing else is done with it.
+- Model: the trial's switch rule is now code (trialVerdict) and shows on /dashboard/insights. No Anthropic key reaches a cloud session, so the numbers wait for Justin's button; the default stays claude-fable-5-1 until they say switch.
+- Papyrus HOPELINE247 closed in September 2026 (administration). Taken out of DiGi's prompt. Still in KS4 lesson 29 (migrations 315 to 338): needs a curriculum fix. PR 1746.

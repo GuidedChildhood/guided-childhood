@@ -19,6 +19,40 @@ function DigiAvatar({ size = 26, mood = 'idle' }: { size?: number; mood?: DigiMo
 interface Message {
   role: 'user' | 'assistant'
   content: string
+  // A small preview of a photo the parent sent, on screen only, this visit
+  // only. The server keeps none of it.
+  photo?: string
+}
+
+interface PhotoDraft { media_type: 'image/jpeg'; data: string; preview: string }
+
+// Shrink a photo in the browser before it is sent: 1568px on the long edge
+// (the size the model reads at full detail) as a JPEG, which turns a 6MB phone
+// photo into a few hundred KB and keeps every request under the server cap.
+// Drawing it to a canvas also drops the photo's location and camera data.
+async function shrinkPhoto(file: File): Promise<PhotoDraft> {
+  const url = URL.createObjectURL(file)
+  try {
+    const img = await new Promise<HTMLImageElement>((resolve, reject) => {
+      const el = new Image()
+      el.onload = () => resolve(el)
+      el.onerror = reject
+      el.src = url
+    })
+    const scale = Math.min(1, 1568 / Math.max(img.naturalWidth, img.naturalHeight))
+    const canvas = document.createElement('canvas')
+    canvas.width = Math.max(1, Math.round(img.naturalWidth * scale))
+    canvas.height = Math.max(1, Math.round(img.naturalHeight * scale))
+    const ctx = canvas.getContext('2d')
+    if (!ctx) throw new Error('no canvas')
+    ctx.fillStyle = '#fff'
+    ctx.fillRect(0, 0, canvas.width, canvas.height)
+    ctx.drawImage(img, 0, 0, canvas.width, canvas.height)
+    const dataUrl = canvas.toDataURL('image/jpeg', 0.85)
+    return { media_type: 'image/jpeg', data: dataUrl.slice(dataUrl.indexOf(',') + 1), preview: dataUrl }
+  } finally {
+    URL.revokeObjectURL(url)
+  }
 }
 
 // Render DiGi's bold lead ins (**like this**) as real bold, so a structured
@@ -236,6 +270,21 @@ export default function DigiChat({
   const [messages, setMessages] = useState<Message[]>([])
   const [historyOpen, setHistoryOpen] = useState(false)
   const [input, setInput] = useState(handoff?.mode === 'draft' ? handoff.text : '')
+  // A photo riding with the next message (lib/digi/image-input.ts). Shrunk in
+  // the browser before it leaves the phone, sent once, never kept by us.
+  const [photo, setPhoto] = useState<PhotoDraft | null>(null)
+  const [photoNote, setPhotoNote] = useState('')
+  const photoInputRef = useRef<HTMLInputElement>(null)
+  async function pickPhoto(file: File | undefined) {
+    setPhotoNote('')
+    if (!file) return
+    try {
+      setPhoto(await shrinkPhoto(file))
+    } catch {
+      setPhotoNote('That photo could not be opened. A screenshot works best.')
+    }
+    if (photoInputRef.current) photoInputRef.current.value = ''
+  }
   const [loading, setLoading] = useState(false)
   const [streamingReply, setStreamingReply] = useState(false)
   // Justin: "when you ask for DiGi's help it does run through what is
@@ -722,7 +771,9 @@ export default function DigiChat({
 
   async function sendMessage(text?: string, deviceOverride?: string) {
     const typed = text ?? input
-    if (!typed.trim() || loading) return
+    // A photo can go on its own: the route supplies the question.
+    const sendingPhoto = text ? null : photo
+    if ((!typed.trim() && !sendingPhoto) || loading) return
 
     // A new question silences the last answer and closes the microphone. It
     // counts as asked by voice only when the parent's own words came in that
@@ -752,6 +803,7 @@ export default function DigiChat({
     const priorTopic = continuingTopic
     const restoreDraft = () => {
       setInput(typed)
+      if (sendingPhoto) setPhoto(sendingPhoto)
       // Only when the parent typed it. A chip carries no prefix, so putting one
       // back would attach a topic they never chose.
       if (!text && priorPrefix) {
@@ -780,8 +832,9 @@ export default function DigiChat({
     stickRef.current = false
     pinRef.current = true
     if (scrollRef.current) setTailSpace(scrollRef.current.clientHeight)
-    setMessages(prev => [...prev, { role: 'user', content: messageText }])
+    setMessages(prev => [...prev, { role: 'user', content: messageText, photo: sendingPhoto?.preview }])
     setInput('')
+    setPhoto(null)
     setContinuingPrefix(null)
     setContinuingTopic(null)
     setLoading(true)
@@ -814,7 +867,12 @@ export default function DigiChat({
         // child_id so everything DiGi files, memory, concerns, questions, lands
         // against the child the parent actually has open rather than the
         // primary one. Read at send time from the URL, see lib/children/current.
-        body: JSON.stringify({ message: messageText, device_key: deviceOverride ?? deviceKey, child_id: currentChildId() }),
+        body: JSON.stringify({
+          message: messageText,
+          device_key: deviceOverride ?? deviceKey,
+          child_id: currentChildId(),
+          ...(sendingPhoto ? { image: { media_type: sendingPhoto.media_type, data: sendingPhoto.data } } : {}),
+        }),
         signal: controller.signal,
       })
 
@@ -1332,7 +1390,11 @@ export default function DigiChat({
                   fontFamily: 'var(--font-display)', fontSize: 'var(--text-lg)', lineHeight: 1.45,
                   fontWeight: 800, whiteSpace: 'pre-wrap',
                 }}>
-                  {msg.content}
+                  {msg.photo && (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img src={msg.photo} alt="The photo you shared" style={{ display: 'block', maxWidth: '100%', maxHeight: 220, borderRadius: 12, marginBottom: msg.content ? 8 : 0 }} />
+                  )}
+                  {msg.content || (msg.photo ? 'Is this OK?' : '')}
                 </div>
               </div>
             )
@@ -1767,6 +1829,23 @@ export default function DigiChat({
                 )}
               </div>
             )}
+            {/* The photo waiting to go, with its promise in one line. */}
+            {photo && (
+              <div style={{ display: 'flex', alignItems: 'center', gap: 10, background: 'var(--white)', border: 'var(--edge)', borderRadius: 16, padding: 8 }}>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={photo.preview} alt="The photo you are about to send" style={{ width: 56, height: 56, objectFit: 'cover', borderRadius: 10, flexShrink: 0 }} />
+                <p style={{ margin: 0, flex: 1, fontFamily: 'var(--font-body)', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', lineHeight: 1.4 }}>
+                  DiGi reads this for one answer and does not keep it. Add a line about what worries you, or just send.
+                </p>
+                <button type="button" onClick={() => setPhoto(null)} aria-label="Remove the photo"
+                  style={{ flexShrink: 0, width: 44, height: 44, borderRadius: '50%', border: 'none', background: 'none', cursor: 'pointer', color: 'var(--ink-muted)', fontSize: 'var(--text-xl)', lineHeight: 1 }}>
+                  ×
+                </button>
+              </div>
+            )}
+            {photoNote && (
+              <p role="status" style={{ margin: '0 6px', fontFamily: 'var(--font-body)', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)' }}>{photoNote}</p>
+            )}
             {/* The compose pill: soft rounded field with a butter send tucked
                 in the corner, the reference feel in our palette. */}
             <div style={{
@@ -1775,6 +1854,23 @@ export default function DigiChat({
               borderRadius: '26px', padding: '6px 6px 6px 18px',
               transition: 'border-color 0.15s',
             }}>
+            <input ref={photoInputRef} type="file" accept="image/*" hidden onChange={e => pickPhoto(e.target.files?.[0])} />
+            <button
+              type="button"
+              onClick={() => photoInputRef.current?.click()}
+              disabled={loading}
+              aria-label="Attach a photo or screenshot"
+              title="Attach a photo or screenshot"
+              style={{
+                flexShrink: 0, width: 44, height: 44, marginLeft: -12, borderRadius: '50%',
+                border: 'none', background: 'transparent', color: 'var(--ink)', cursor: loading ? 'default' : 'pointer',
+                display: 'flex', alignItems: 'center', justifyContent: 'center',
+              }}
+            >
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+                <rect x="3" y="5" width="18" height="15" rx="3" /><circle cx="12" cy="12.5" r="3.5" /><path d="M8 5l1.5-2h5L16 5" />
+              </svg>
+            </button>
             <textarea
               ref={textareaRef}
               value={input}
@@ -1823,13 +1919,13 @@ export default function DigiChat({
             )}
             <button
               type="submit"
-              disabled={loading || !input.trim()}
+              disabled={loading || (!input.trim() && !photo)}
               aria-label="Send to DiGi"
               style={{
                 flexShrink: 0, width: 44, height: 44, borderRadius: '50%', border: 'none',
-                background: input.trim() ? 'var(--terracotta)' : 'var(--border)',
-                color: 'var(--ink)', cursor: input.trim() ? 'pointer' : 'default',
-                boxShadow: input.trim() ? '0 4px 0 var(--terracotta-dark)' : 'none',
+                background: input.trim() || photo ? 'var(--terracotta)' : 'var(--border)',
+                color: 'var(--ink)', cursor: input.trim() || photo ? 'pointer' : 'default',
+                boxShadow: input.trim() || photo ? '0 4px 0 var(--terracotta-dark)' : 'none',
                 display: 'flex', alignItems: 'center', justifyContent: 'center',
                 fontSize: 'var(--text-xl)', fontWeight: 800, lineHeight: 1,
                 transition: 'background 0.15s',

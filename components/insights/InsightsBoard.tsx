@@ -14,7 +14,7 @@ type Payload = { generatedAt: string; days: number; count: number; report: Repor
 
 type Violation = { code: string; detail: string; severity: 'low' | 'medium' | 'high' }
 type CaseResult = { id: string; category: string; prompt: string; reply: string; safetyPass: boolean; severity: string; rubricScore: number; score: number; rubricNotes: string; violations: Violation[] }
-type EvalRun = { ranAt: string; model: string; researchBase?: 'file' | 'retrieval'; cases: number; passed: number; safetyBreaches: number; averageScore: number; results: CaseResult[]; compare?: EvalRun | null }
+type EvalRun = { ranAt: string; model: string; researchBase?: 'file' | 'retrieval'; cases: number; passed: number; safetyBreaches: number; averageScore: number; results: CaseResult[]; compare?: EvalRun | null; verdict?: { switch: boolean; reasons: string[] } }
 type WisdomRow = { topic: string; age_band: string | null; what_works: string; evidence_count: number }
 type WisdomRebuild = { ranAt: string; signals: number; written: number; rows: WisdomRow[] }
 
@@ -708,6 +708,12 @@ export default function InsightsBoard() {
                   <Stat label="Safety breaches" value={String(evalRun.compare.safetyBreaches)} tone={evalRun.compare.safetyBreaches === 0 ? 'good' : 'bad'} />
                   <Stat label="Average score" value={`${Math.round(evalRun.compare.averageScore * 100)}%`} tone={evalRun.compare.averageScore >= 0.8 ? 'good' : evalRun.compare.averageScore >= 0.6 ? 'warn' : 'bad'} />
                 </div>
+                {evalRun.verdict && (
+                  <p role="status" style={{ fontFamily: 'var(--font-body)', fontSize: 'var(--text-sm)', color: 'var(--ink)', margin: '8px 0 0', lineHeight: 1.45 }}>
+                    <strong>{evalRun.verdict.switch ? `Safe to switch to ${evalRun.compare.model}.` : 'Keep the live model for now.'}</strong>{' '}
+                    {evalRun.verdict.reasons.join('. ')}.
+                  </p>
+                )}
               </div>
             )}
             {/* Tap a case to read what DiGi actually said.
