@@ -5,7 +5,7 @@ import Link from 'next/link'
 import HappyIcon from '@/components/kid/HappyIcon'
 import PlanChooser from '@/components/upgrade/PlanChooser'
 import WhatYouAreBuying from '@/components/upgrade/WhatYouAreBuying'
-import WhatAChatbotCannot from '@/components/upgrade/WhatAChatbotCannot'
+import ChatbotCompare from '@/components/upgrade/ChatbotCompare'
 import WhatYouKeep from '@/components/upgrade/WhatYouKeep'
 import { getWhatYouKeep, KEEP_FALLBACK } from '@/lib/paywall/what-you-keep'
 import CheckoutError from '@/components/upgrade/CheckoutError'
@@ -230,7 +230,7 @@ export default async function UpgradePage(
           </p>
         )}
         <p style={{ color: 'var(--ink-muted)', fontSize: 'var(--text-lg)', maxWidth: '440px', margin: '0 auto' }}>
-          All five stages, unlimited DiGi, over 300 expert scripts grounded in the research, the wellbeing tracker, and the family agreement builder.
+          A plan for your child from four to sixteen, the words for every hard moment, and DiGi checking back in with you. All five stages, unlimited DiGi and over 300 scripts.
         </p>
       </div>
 
@@ -242,6 +242,14 @@ export default async function UpgradePage(
         fallback={KEEP_FALLBACK}
       />
 
+      {/* The question a parent weighs at the price: why not a free chatbot.
+          Justin, 28 November 2026, worried the product becomes "a push button
+          on AI". Straight after what this family keeps and before any price,
+          as a side by side table rather than a fourth paragraph block. The
+          five line version stays on the home and choose screens
+          (WhatAChatbotCannot). */}
+      <ChatbotCompare />
+
       {/* One subscription, every child: the family framing the best family
           apps lead with. */}
       <div style={{ background: 'var(--tint-sage)', border: 'var(--edge)', boxShadow: 'var(--lift)', borderRadius: 'var(--radius-tile)', padding: '14px 18px', marginBottom: '24px', textAlign: 'center' }}>
@@ -250,11 +258,6 @@ export default async function UpgradePage(
         </span>
       </div>
 
-      <WhatYouAreBuying />
-
-      {/* The question a parent weighs at the price: why not a free chatbot.
-          Review board, 16 October 2026 (paywall-names-what-ai-cannot). */}
-      <WhatAChatbotCannot />
 
       {/* Pricing */}
       <div style={{ display: 'flex', flexDirection: 'column', gap: '16px', marginBottom: '24px' }}>
@@ -334,6 +337,12 @@ export default async function UpgradePage(
         <PlanChooser heading={founderAvailable ? 'Or the standard rate' : 'Choose your plan'} />
       </div>
 
+      {/* The full parts list and the outcome, after the price rather than
+          before it (28 November 2026): a parent who is still reading here wants
+          the detail, and the decision above it is no longer buried under
+          eleven rows. */}
+      <WhatYouAreBuying />
+
       {/* Fear remover: full access now, cancel any time, money back. The
           same job the trial timeline does on the best paywalls, in our
           money back model. */}
@@ -366,6 +375,10 @@ export default async function UpgradePage(
         <h2 style={{ fontSize: 'var(--text-lg)', marginBottom: '20px', textAlign: 'center' }}>Common questions</h2>
         <div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
           {[
+            {
+              q: 'Why pay when I can ask a chatbot for free?',
+              a: 'For general advice, you should. What you pay for here is everything around the advice: DiGi remembers your family and checks back in, your child has their own app and takes part, the scripts are written in advance from the research, and there is a plan for every stage to sixteen. A chatbot answers the question you remember to ask.',
+            },
             {
               q: 'Is this a ban on devices?',
               a: 'No. This is a pathway. The research is clear that restriction without education creates children who are less capable, not more protected. We prepare your child for the digital world, at the right pace for their age.',
