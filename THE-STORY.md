@@ -377,9 +377,9 @@ Checked against the code on main, 16 October 2026. The live list is
   to the right roles (`main-green-377-grants`, before 30 October).
 - Count stage checks by source, so each post earns its own number
   (`count-stage-checks-by-source`).
-- Make the choose screen and upgrade page personal (what this family keeps) and
-  name what a free chatbot cannot do (`paywall-ask-is-personal`,
-  `paywall-names-what-ai-cannot`).
+- Done: the choose screen and upgrade page are personal and name what a free
+  chatbot cannot do (PRs 1328, 1329); on 28 November the upgrade page put it in
+  a side by side table before the price (`components/upgrade/ChatbotCompare.tsx`).
 - A second check in and a first visible win inside seven days
   (`first-week-proves-value`).
 - The hint card is not stored, so a parent cannot see it. Either keep a one

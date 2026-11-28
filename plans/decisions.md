@@ -264,6 +264,11 @@ Justin: "looks like they need to be 16 so wont work for younger", base it on how
 
 - Justin: check every page, top level search. Crawl of 276 sitemap pages: all 200, canonicals, share tags, one h1 and structured data correct everywhere. Fixed what was left: descriptions now end on a whole sentence or clause within 155 characters (lib/seo/meta.ts fitDescription, 115 pages were over), and the two titles over 60. Three descriptions rewritten by hand where no clean cut existed.
 
+## 28 November 2026: lapsed sign ups get a second chance at the founding rate
+
+- No win back email had ever sent (32 lapsed, 0 sent): the win back sat below the weekly programme in the cron and never got the one weekly slot. It now goes first for lapsed parents.
+- Win back 1 asks "what stopped you" in one tap. Win back 2 and 3 offer a free week back, once per family, never a discount (a cut off £7.99 for life would undercut the founders). Plan: plans/2026-11-28-founder-second-chance.md, PR 1742.
+
 
 ## 28 November 2026: search pages, the games batch and sixteen guides
 
@@ -279,3 +284,8 @@ Justin: "looks like they need to be 16 so wont work for younger", base it on how
 - App pages ask the stage check's worry question under the answer and link up to two scripts; 66 new game pages, 16 guides and /llms-full.txt from a background agent.
 - RSHE mapping already covered all 57 online requirements; six school posts drafted on primary source facts. The parent portal line (RSHE guidance paras 56 to 59) is the lead.
 - Habit review top five saved in plans/2026-11-28-worry-first-and-search-pages-plan.md, for Justin to choose. PR 1740.
+
+## 28 November 2026: the upgrade page answers "why not a chatbot" first
+
+- Justin worried the product becomes a push button on AI. The upgrade page now leads, straight after what the family keeps, with a side by side table (a free chatbot against us, the chatbot given its tick for general advice), moves the eleven row parts list below the price, and adds "Why pay when I can ask a chatbot for free?" to the questions. The schools channel is the other answer: schools pay for evidence, which a chatbot cannot give.
+
