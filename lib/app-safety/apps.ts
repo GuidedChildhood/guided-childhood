@@ -3034,6 +3034,990 @@ export const APPS: AppEntry[] = [
     ],
     "checked": "2026-11-28"
   },
+  // THE SOCIAL AND AI BATCH (28 November 2026): Facebook, Messenger, X, Reddit,
+  // Telegram, Kick, Yubo, Meta AI and Google Gemini, for the search pages. Each
+  // fact read at the maker's own terms or help pages, pegi.info, or the UK App
+  // Store and Google Play listings (Google Play read with gl=GB). Where a
+  // maker's help pages would not load, the entry says so for Justin to check.
+  // TODO-JP-REVIEW (Facebook): Meta's step by step supervision help page (meta.com/help) would not load for a direct read, so the setup steps follow Meta's UK Family Centre page, which names the steps but not every menu.
+  {
+    "slug": "facebook",
+    "name": "Facebook",
+    "maker": "Meta",
+    "category": "social",
+    "whatItIs": "Meta's social network for posting updates, photos and Reels, joining groups, buying and selling on Marketplace, and messaging friends.",
+    "minAge": {
+      "value": 13,
+      "label": "13",
+      "gapAge": 13,
+      "rule": "Facebook sets its own minimum age at 13",
+      "note": "Meta's terms say no one under 13 can have an account. Users aged 13 to 17 are given a Teen Account automatically, and under 16s need a parent's approval to change its settings.",
+      "sourceName": "Meta Terms of Service, section 3.1, effective 1 January 2025",
+      "sourceUrl": "https://www.facebook.com/terms",
+      "checked": true
+    },
+    "ratings": {
+      "appStore": {
+        "value": "13+",
+        "url": "https://apps.apple.com/gb/app/facebook/id284882215",
+        "checked": true
+      },
+      "googlePlay": {
+        "value": "Parental guidance (PEGI Parental Guidance Recommended)",
+        "url": "https://play.google.com/store/apps/details?id=com.facebook.katana&hl=en_GB&gl=GB",
+        "checked": true
+      },
+      "pegi": {
+        "value": "Parental guidance recommended (an app entry from the Google Play Store, 2017)",
+        "url": "https://pegi.info/search-pegi?q=Facebook",
+        "checked": true
+      }
+    },
+    "risks": [
+      {
+        "title": "A feed with suggested posts",
+        "detail": "The Feed shows posts from people, Pages and groups your child follows, and can also include suggested content from accounts they do not follow. A Following view shows only the accounts they follow, newest first.",
+        "sourceUrl": "https://transparency.meta.com/features/explaining-ranking/fb-feed/"
+      },
+      {
+        "title": "Messages and message requests",
+        "detail": "On a Teen Account only Facebook friends and people they have messaged before can chat with them, but anyone who has their phone number can send a message request.",
+        "sourceUrl": "https://familycenter.meta.com/uk/resources/teen-accounts-facebook-messenger/"
+      },
+      {
+        "title": "Live video",
+        "detail": "Live broadcasting is off by default for everyone under 18, and under 16s need a parent supervising the account to switch it on.",
+        "sourceUrl": "https://familycenter.meta.com/uk/resources/teen-accounts-facebook-messenger/"
+      },
+      {
+        "title": "Groups and Marketplace",
+        "detail": "Facebook includes groups on every kind of interest, and Marketplace for buying and selling second hand things with other people.",
+        "sourceUrl": "https://apps.apple.com/gb/app/facebook/id284882215"
+      },
+      {
+        "title": "Meta AI built in",
+        "detail": "Meta AI answers questions and makes images inside Facebook. Meta says its replies to teens should not include anything that would feel out of place in a film rated for 13 and over.",
+        "sourceUrl": "https://about.fb.com/news/2026/04/helping-parents-understand-conversations-their-teens-are-having-with-ai/"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Family Centre supervision",
+        "what": "Lets you see your teen's friends, who they have blocked and who can message them, and approve changes to their settings while they are under 16.",
+        "sourceUrl": "https://familycenter.meta.com/uk/our-products/facebook-messenger/"
+      },
+      {
+        "name": "Teen Account protections",
+        "what": "Switch on by themselves for 13 to 17 year olds: posts and friends lists are seen by Friends only, and what they see is kept close to content rated for 13 and over.",
+        "sourceUrl": "https://familycenter.meta.com/uk/our-products/facebook-messenger/"
+      },
+      {
+        "name": "Daily limit and scheduled breaks",
+        "what": "Sets a daily limit after which your teen cannot open Facebook, and breaks when it is unavailable.",
+        "sourceUrl": "https://familycenter.meta.com/uk/our-products/facebook-messenger/"
+      },
+      {
+        "name": "Sleep mode",
+        "what": "On by default from 10pm to 7am for teens: notifications are muted overnight and a reminder to close Facebook appears.",
+        "sourceUrl": "https://familycenter.meta.com/uk/our-products/facebook-messenger/"
+      },
+      {
+        "name": "Meta AI topic insights",
+        "what": "Shows the topics your teen asked Meta AI about in the last seven days, without the conversations themselves.",
+        "sourceUrl": "https://about.fb.com/news/2026/04/helping-parents-understand-conversations-their-teens-are-having-with-ai/"
+      }
+    ],
+    "setupSteps": {
+      "sourceUrl": "https://familycenter.meta.com/uk/supervision/",
+      "steps": [
+        "Make sure your teen's Facebook account has their real date of birth, so the Teen Account protections apply.",
+        "Open Family Centre on the web or in the app, and choose Create invitation.",
+        "Choose your teen's Facebook account, and any other Meta accounts they have, and send the invitation. Supervision starts once they accept.",
+        "Set a daily limit and sleep mode times, and check who can message them.",
+        "Look at the dashboard together now and then, and talk about anything that surprises either of you."
+      ]
+    },
+    "underAge": {
+      "text": "",
+      "sourceUrl": ""
+    },
+    "uncertain": [
+      "Meta's step by step supervision help page (meta.com/help) would not load for a direct read, so the setup steps follow Meta's UK Family Centre page, which names the steps but not every menu."
+    ],
+    "similar": [
+      "instagram",
+      "messenger",
+      "threads",
+      "whatsapp"
+    ],
+    "checked": "2026-11-28"
+  },
+  // TODO-JP-REVIEW (Messenger): Messenger Kids, Meta's app for under 13s, is offered in selected countries; whether it is available in the UK was not confirmed, so it is not suggested here.
+  {
+    "slug": "messenger",
+    "name": "Messenger",
+    "maker": "Meta",
+    "category": "messaging",
+    "whatItIs": "Meta's messaging app for texts, voice notes, voice and video calls and group chats, mostly with Facebook friends.",
+    "minAge": {
+      "value": 13,
+      "label": "13",
+      "gapAge": 13,
+      "rule": "Messenger sets its own minimum age at 13",
+      "note": "Messenger is covered by Meta's terms, which say no one under 13 can have an account. Users aged 13 to 17 are given a Teen Account automatically, and under 16s need a parent's approval to change its settings.",
+      "sourceName": "Meta Terms of Service, section 3.1, effective 1 January 2025",
+      "sourceUrl": "https://www.facebook.com/terms",
+      "checked": true
+    },
+    "ratings": {
+      "appStore": {
+        "value": "13+",
+        "url": "https://apps.apple.com/gb/app/messenger/id454638411",
+        "checked": true
+      },
+      "googlePlay": {
+        "value": "Parental guidance (PEGI Parental Guidance Recommended)",
+        "url": "https://play.google.com/store/apps/details?id=com.facebook.orca&hl=en_GB&gl=GB",
+        "checked": true
+      },
+      "pegi": {
+        "value": "none",
+        "url": "https://pegi.info/search-pegi?q=Messenger",
+        "checked": true
+      }
+    },
+    "risks": [
+      {
+        "title": "Who can message them",
+        "detail": "On a Teen Account only Facebook friends and people they have messaged before can chat with them, but anyone who has their phone number can send a message request.",
+        "sourceUrl": "https://familycenter.meta.com/uk/resources/teen-accounts-facebook-messenger/"
+      },
+      {
+        "title": "Group chats and video calls",
+        "detail": "Messenger has group chats, voice and video calls, and group video calls with up to eight people.",
+        "sourceUrl": "https://apps.apple.com/gb/app/messenger/id454638411"
+      },
+      {
+        "title": "Watching together",
+        "detail": "Friends can watch videos, programmes and films together over a video chat.",
+        "sourceUrl": "https://apps.apple.com/gb/app/messenger/id454638411"
+      },
+      {
+        "title": "Meta AI in chats",
+        "detail": "Meta AI, Meta's AI assistant, can be used inside Messenger.",
+        "sourceUrl": "https://apps.apple.com/gb/app/meta-ai/id1558240027"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Family Centre supervision",
+        "what": "Lets you see your teen's friends, who they have chatted with on Messenger in the last 7 days and who can message them, and approve changes to their settings while they are under 16.",
+        "sourceUrl": "https://familycenter.meta.com/uk/our-products/facebook-messenger/"
+      },
+      {
+        "name": "Teen Account message settings",
+        "what": "Only Facebook friends and people your teen has messaged before can chat with them.",
+        "sourceUrl": "https://familycenter.meta.com/uk/resources/teen-accounts-facebook-messenger/"
+      },
+      {
+        "name": "Daily limit and scheduled breaks",
+        "what": "Sets a daily limit after which your teen cannot open the app, and breaks when it is unavailable.",
+        "sourceUrl": "https://familycenter.meta.com/uk/our-products/facebook-messenger/"
+      },
+      {
+        "name": "Sleep mode",
+        "what": "On by default from 10pm to 7am for 13 to 17 year olds, muting notifications overnight.",
+        "sourceUrl": "https://familycenter.meta.com/uk/resources/teen-accounts-facebook-messenger/"
+      },
+      {
+        "name": "Meta AI topic insights",
+        "what": "Shows the topics your teen asked Meta AI about in the last seven days, without the conversations themselves.",
+        "sourceUrl": "https://about.fb.com/news/2026/04/helping-parents-understand-conversations-their-teens-are-having-with-ai/"
+      }
+    ],
+    "setupSteps": {
+      "sourceUrl": "https://familycenter.meta.com/uk/supervision/",
+      "steps": [
+        "Make sure your teen's account has their real date of birth, so the Teen Account protections apply.",
+        "Open Family Centre on the web or in the app, and choose Create invitation.",
+        "Choose your teen's Messenger and Facebook accounts and send the invitation. Supervision starts once they accept.",
+        "Check who can message them, and set sleep mode and a daily limit.",
+        "Agree what they do if a message request arrives from someone they do not know: show you, and it never costs them the phone."
+      ]
+    },
+    "underAge": {
+      "text": "",
+      "sourceUrl": ""
+    },
+    "uncertain": [
+      "Messenger Kids, Meta's app for under 13s, is offered in selected countries; whether it is available in the UK was not confirmed, so it is not suggested here."
+    ],
+    "similar": [
+      "facebook",
+      "whatsapp",
+      "instagram",
+      "snapchat"
+    ],
+    "checked": "2026-11-28"
+  },
+  // TODO-JP-REVIEW (X (Twitter)): X's help pages (help.x.com) would not load for a direct read. Protect your posts, the Direct Message settings and the UK age assurance come from search summaries of those X pages; confirm each at the page before publishing.
+  // TODO-JP-REVIEW (X (Twitter)): pegi.info holds an old app entry under the name Twitter, from the Google Play Store in 2017, rated Parental Guidance Recommended; today's Google Play label for X is PEGI 18.
+  {
+    "slug": "x-twitter",
+    "name": "X (Twitter)",
+    "maker": "X Corp.",
+    "category": "social",
+    "whatItIs": "A social network, formerly Twitter, for short public posts, news, video, live audio and direct messages, with the Grok AI assistant built in.",
+    "minAge": {
+      "value": 13,
+      "label": "13",
+      "gapAge": 13,
+      "rule": "X, formerly Twitter, sets its own minimum age at 13",
+      "note": "X's terms say that wherever you live, you must be at least 13 to use it.",
+      "sourceName": "X Terms of Service for the EU, EFTA States and the UK, effective 9 October 2026",
+      "sourceUrl": "https://x.com/en/tos",
+      "checked": true
+    },
+    "ratings": {
+      "appStore": {
+        "value": "16+",
+        "url": "https://apps.apple.com/gb/app/x/id333903271",
+        "checked": true
+      },
+      "googlePlay": {
+        "value": "PEGI 18",
+        "url": "https://play.google.com/store/apps/details?id=com.twitter.android&hl=en_GB&gl=GB",
+        "checked": true
+      },
+      "pegi": {
+        "value": "Parental guidance recommended (an app entry under the name Twitter, Google Play Store, 2017)",
+        "url": "https://pegi.info/search-pegi?q=Twitter",
+        "checked": false
+      }
+    },
+    "risks": [
+      {
+        "title": "A real time public feed",
+        "detail": "X describes itself as breaking news and conversation, raw and unfiltered, with posts, photos and videos from a global community.",
+        "sourceUrl": "https://apps.apple.com/gb/app/x/id333903271"
+      },
+      {
+        "title": "Going live",
+        "detail": "Users can go live on video, and host live audio discussions in Spaces.",
+        "sourceUrl": "https://apps.apple.com/gb/app/x/id333903271"
+      },
+      {
+        "title": "Direct messages",
+        "detail": "Direct Messages let people chat privately with friends, followers and others. Requests from people your child does not follow wait in a separate folder until accepted.",
+        "sourceUrl": "https://help.x.com/en/using-x/direct-messages"
+      },
+      {
+        "title": "Grok, the AI assistant",
+        "detail": "Grok answers questions, summarises posts and powers the photo and video editing tools in the app.",
+        "sourceUrl": "https://apps.apple.com/gb/app/x/id333903271"
+      },
+      {
+        "title": "Sensitive media and age checks",
+        "detail": "Where the law requires it, as in the UK, X checks or estimates whether a user is 18, and may restrict sensitive media until it can tell.",
+        "sourceUrl": "https://help.x.com/en/rules-and-policies/age-assurance"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Protect your posts",
+        "what": "Only approved followers see your child's posts, new followers have to ask first, and followers cannot repost them.",
+        "sourceUrl": "https://help.x.com/en/safety-and-security/public-and-protected-posts"
+      },
+      {
+        "name": "Direct Message settings",
+        "what": "Choose whether people your child does not follow can send them message requests.",
+        "sourceUrl": "https://help.x.com/en/using-x/direct-messages"
+      },
+      {
+        "name": "Age assurance",
+        "what": "Until X has confirmed a user is 18 or over, sensitive media, including pornography, may be restricted.",
+        "sourceUrl": "https://help.x.com/en/rules-and-policies/age-assurance"
+      }
+    ],
+    "leadControl": "protected posts",
+    "setupSteps": {
+      "sourceUrl": "https://help.x.com/en/safety-and-security/public-and-protected-posts",
+      "steps": [
+        "Make sure the account has your child's real date of birth.",
+        "Tap the profile photo, then Settings and privacy, then Privacy and safety, and under Audience and tagging turn on Protect your posts.",
+        "In Privacy and safety, open Direct Messages and turn off message requests from people they do not follow.",
+        "Scroll the feed together once, and talk about what turned up and why.",
+        "Agree that anything that worries them gets shown to you, and that telling you will never cost them the phone."
+      ]
+    },
+    "underAge": {
+      "text": "",
+      "sourceUrl": ""
+    },
+    "uncertain": [
+      "X's help pages (help.x.com) would not load for a direct read. Protect your posts, the Direct Message settings and the UK age assurance come from search summaries of those X pages; confirm each at the page before publishing.",
+      "pegi.info holds an old app entry under the name Twitter, from the Google Play Store in 2017, rated Parental Guidance Recommended; today's Google Play label for X is PEGI 18."
+    ],
+    "similar": [
+      "threads",
+      "reddit",
+      "instagram",
+      "tiktok"
+    ],
+    "checked": "2026-11-28"
+  },
+  // TODO-JP-REVIEW (Reddit): Reddit's help pages (support.reddithelp.com) would not load for a direct read. The teen privacy defaults, the chat setting and the UK age check come from search summaries of those Reddit pages; confirm each at the page before publishing.
+  {
+    "slug": "reddit",
+    "name": "Reddit",
+    "maker": "Reddit",
+    "category": "social",
+    "whatItIs": "A site and app made of communities, called subreddits, where people post, comment and vote on each other's posts.",
+    "minAge": {
+      "value": 13,
+      "label": "13",
+      "gapAge": 13,
+      "rule": "Reddit sets its own minimum age at 13",
+      "note": "Reddit's user agreement says no one under 13 may use it, that a guardian must agree to the terms for a user under the age of majority, and that viewing mature content needs a user to be at least 18.",
+      "sourceName": "Reddit User Agreement for the EEA, UK and Switzerland, effective 1 July 2026",
+      "sourceUrl": "https://redditinc.com/policies/user-agreement",
+      "checked": true
+    },
+    "ratings": {
+      "appStore": {
+        "value": "18+",
+        "url": "https://apps.apple.com/gb/app/reddit/id1064216828",
+        "checked": true
+      },
+      "googlePlay": {
+        "value": "Parental guidance (PEGI Parental Guidance Recommended)",
+        "url": "https://play.google.com/store/apps/details?id=com.reddit.frontpage&hl=en_GB&gl=GB",
+        "checked": true
+      },
+      "pegi": {
+        "value": "Parental guidance recommended (an app entry from the Google Play Store, 2018)",
+        "url": "https://pegi.info/search-pegi?q=Reddit",
+        "checked": true
+      }
+    },
+    "risks": [
+      {
+        "title": "Communities on every subject",
+        "detail": "Reddit has over 100,000 communities, from news and football to gaming and personal finance.",
+        "sourceUrl": "https://apps.apple.com/gb/app/reddit/id1064216828"
+      },
+      {
+        "title": "Mature content on the same site",
+        "detail": "Reddit's terms set 18 as the age to view mature content. In the UK, Reddit asks for an age check before showing it.",
+        "sourceUrl": "https://support.reddithelp.com/hc/en-us/articles/47163677520276-How-does-age-verification-work-in-the-UK"
+      },
+      {
+        "title": "Votes and karma",
+        "detail": "Upvotes and downvotes decide which posts rise to the top, and karma earned from votes unlocks some communities.",
+        "sourceUrl": "https://apps.apple.com/gb/app/reddit/id1064216828"
+      },
+      {
+        "title": "Chat between users",
+        "detail": "Reddit Chat lets users message each other directly. For under 18s, chat requests start switched to Nobody.",
+        "sourceUrl": "https://support.reddithelp.com/hc/en-us/articles/39411701270036-How-to-use-Reddit-Chat"
+      },
+      {
+        "title": "Reddit Premium",
+        "detail": "A paid monthly or yearly subscription that removes adverts and adds avatar gear and other extras.",
+        "sourceUrl": "https://apps.apple.com/gb/app/reddit/id1064216828"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Teen privacy defaults",
+        "what": "Under 18s start with chat, followers and profile discoverability at their most private, and 13 to 15 year olds cannot change chat or followers themselves.",
+        "sourceUrl": "https://support.reddithelp.com/hc/en-us/articles/50409255286164-Our-Principles-for-Teen-Safety"
+      },
+      {
+        "name": "Chat requests",
+        "what": "Set to Nobody for under 18s by default, so only moderators and Reddit admins can send them chat messages.",
+        "sourceUrl": "https://support.reddithelp.com/hc/en-us/articles/39411701270036-How-to-use-Reddit-Chat"
+      },
+      {
+        "name": "UK age check for mature content",
+        "what": "In the UK, mature content needs an age check through an Apple account or Reddit's partner Persona, by selfie or ID, and no user under 18 can see it.",
+        "sourceUrl": "https://support.reddithelp.com/hc/en-us/articles/47163677520276-How-does-age-verification-work-in-the-UK"
+      }
+    ],
+    "leadControl": "Reddit's teen privacy defaults",
+    "setupSteps": {
+      "sourceUrl": "https://support.reddithelp.com/hc/en-us/articles/50409255286164-Our-Principles-for-Teen-Safety",
+      "steps": [
+        "Make sure the account has your child's real date of birth, so Reddit's teen defaults apply.",
+        "In the settings, check that chat requests are set to Nobody and that followers are off.",
+        "Look through the communities they have joined together, and ask which ones they enjoy and why.",
+        "Agree what they do if a post or a message worries them: show you, with no consequence for telling."
+      ]
+    },
+    "underAge": {
+      "text": "",
+      "sourceUrl": ""
+    },
+    "uncertain": [
+      "Reddit's help pages (support.reddithelp.com) would not load for a direct read. The teen privacy defaults, the chat setting and the UK age check come from search summaries of those Reddit pages; confirm each at the page before publishing."
+    ],
+    "similar": [
+      "discord",
+      "x-twitter",
+      "youtube",
+      "threads"
+    ],
+    "checked": "2026-11-28"
+  },
+  {
+    "slug": "telegram",
+    "name": "Telegram",
+    "maker": "Telegram",
+    "category": "messaging",
+    "whatItIs": "A messaging app for private chats, groups of up to 200,000 people and broadcast channels, with calls, live streams, bots and mini apps.",
+    "minAge": {
+      "value": 18,
+      "label": "18",
+      "gapAge": 18,
+      "rule": "Telegram sets its own minimum age in the UK at 18",
+      "note": "Telegram's terms say users in EU countries, the United Kingdom and Australia must be at least 18 to sign up.",
+      "sourceName": "Telegram Terms of Service",
+      "sourceUrl": "https://telegram.org/tos",
+      "checked": true
+    },
+    "ratings": {
+      "appStore": {
+        "value": "13+",
+        "url": "https://apps.apple.com/gb/app/telegram-messenger/id686449807",
+        "checked": true
+      },
+      "googlePlay": {
+        "value": "Parental guidance (PEGI Parental Guidance Recommended)",
+        "url": "https://play.google.com/store/apps/details?id=org.telegram.messenger&hl=en_GB&gl=GB",
+        "checked": true
+      },
+      "pegi": {
+        "value": "none",
+        "url": "https://pegi.info/search-pegi?q=Telegram",
+        "checked": true
+      }
+    },
+    "risks": [
+      {
+        "title": "Contact from people outside their contacts",
+        "detail": "People can message your child if they know their phone number, share a group with them, or find a public username in search. The first time someone outside their contacts writes, Telegram shows an information page about that person.",
+        "sourceUrl": "https://telegram.org/faq"
+      },
+      {
+        "title": "Very large groups and channels",
+        "detail": "Groups can have up to 200,000 members, and channels broadcast to an unlimited number of subscribers.",
+        "sourceUrl": "https://telegram.org/faq"
+      },
+      {
+        "title": "Live streams",
+        "detail": "Any group or channel can run a live stream with unlimited viewers, and any user can host a Live Story where viewers comment and send Stars.",
+        "sourceUrl": "https://telegram.org/faq"
+      },
+      {
+        "title": "Stars and paid content",
+        "detail": "Telegram Stars are bought with real money and spent on items in bots and mini apps, paid photos and videos, gifts and paid messages.",
+        "sourceUrl": "https://telegram.org/faq"
+      },
+      {
+        "title": "Bots and mini apps from other developers",
+        "detail": "Mini apps are made by outside developers, not by Telegram, and the developer receives the user's name and username when one is opened.",
+        "sourceUrl": "https://telegram.org/faq"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Phone number privacy",
+        "what": "By default the number is only visible to people saved as contacts, and Privacy and Security, then Phone Number, narrows this further.",
+        "sourceUrl": "https://telegram.org/faq"
+      },
+      {
+        "name": "No public username",
+        "what": "Telegram advises against setting a username for anyone not comfortable with strangers finding them in search and messaging them.",
+        "sourceUrl": "https://telegram.org/faq"
+      },
+      {
+        "name": "Block and report",
+        "what": "The information page shown when a stranger writes first lets your child block and report them from the same screen.",
+        "sourceUrl": "https://telegram.org/faq"
+      },
+      {
+        "name": "Gift settings",
+        "what": "Privacy and Security, then Gifts, sets who can send gifts and which appear on the profile.",
+        "sourceUrl": "https://telegram.org/faq"
+      }
+    ],
+    "leadControl": "a private phone number and no public username",
+    "setupSteps": {
+      "sourceUrl": "https://telegram.org/faq",
+      "steps": [
+        "Open Settings, then Privacy and Security, then Phone Number, and choose who can see the number.",
+        "Leave the username empty, so strangers cannot find the account in global search.",
+        "Go through the groups and channels they are in together, and leave any neither of you knows.",
+        "In Privacy and Security, then Gifts, choose who can send gifts, and talk about Stars before any are bought.",
+        "Show them the information page Telegram displays when a stranger writes first, and how to block and report from it."
+      ]
+    },
+    "underAge": {
+      "text": "",
+      "sourceUrl": ""
+    },
+    "uncertain": [],
+    "similar": [
+      "whatsapp",
+      "discord",
+      "messenger",
+      "snapchat"
+    ],
+    "checked": "2026-11-28"
+  },
+  // TODO-JP-REVIEW (Kick): Kick's guide for parents says the age is 16 in Europe; whether Kick applies 16 or 13 in the UK was not confirmed.
+  {
+    "slug": "kick",
+    "name": "Kick",
+    "maker": "Kick",
+    "category": "video",
+    "whatItIs": "A live streaming site and app where creators broadcast games, talk shows and other content in real time while viewers talk to them in chat.",
+    "minAge": {
+      "value": 13,
+      "label": "13",
+      "gapAge": 13,
+      "rule": "Kick sets its own minimum age at 13",
+      "note": "Kick's terms say no one under 13 may use it, and under 18s only with a parent or guardian's supervision and consent.",
+      "sourceName": "KICK Terms of Service, section 1.1, modified 23 March 2026",
+      "sourceUrl": "https://kick.com/terms-of-service",
+      "checked": true
+    },
+    "ratings": {
+      "appStore": {
+        "value": "16+",
+        "url": "https://apps.apple.com/gb/app/kick-live-streaming/id6446202561",
+        "checked": true
+      },
+      "googlePlay": {
+        "value": "Parental guidance (PEGI Parental Guidance Recommended)",
+        "url": "https://play.google.com/store/apps/details?id=com.kick.mobile&hl=en_GB&gl=GB",
+        "checked": true
+      },
+      "pegi": {
+        "value": "none",
+        "url": "https://pegi.info/search-pegi?q=Kick",
+        "checked": true
+      }
+    },
+    "risks": [
+      {
+        "title": "Watching without an account",
+        "detail": "Kick is free to watch on the web and in the app, whether or not someone has registered.",
+        "sourceUrl": "https://help.kick.com/en/articles/8956733-guide-for-parents-and-educators"
+      },
+      {
+        "title": "Live chat",
+        "detail": "Viewers chat with streamers and each other in real time. Kick warns that viewers may ask others to do things for subscriptions, money or as a dare.",
+        "sourceUrl": "https://help.kick.com/en/articles/8956733-guide-for-parents-and-educators"
+      },
+      {
+        "title": "Streams labelled 18+ and gambling",
+        "detail": "Kick's guidelines ask streamers to label streams 18+ where appropriate. Sponsored gambling content is permitted from licensed gambling platforms, and minors may not take part in gambling.",
+        "sourceUrl": "https://kick.com/community-guidelines"
+      },
+      {
+        "title": "Subscriptions and gifts",
+        "detail": "Viewers can buy or gift subscriptions to channels, and exchange KICKs for Gifts that earn streamers money.",
+        "sourceUrl": "https://kick.com/terms-of-service"
+      },
+      {
+        "title": "Recommended streams",
+        "detail": "The home page recommends streams and categories based on what a viewer has watched.",
+        "sourceUrl": "https://help.kick.com/en/articles/15651112-kick-s-recommender-system"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Chat rules and blocked phrases",
+        "what": "Before a teen streams, Kick suggests setting chat rules and adding blocked phrases in the chat filter on their channel.",
+        "sourceUrl": "https://help.kick.com/en/articles/8956733-guide-for-parents-and-educators"
+      },
+      {
+        "name": "Followers only chat",
+        "what": "Only people who have followed the channel for a set time can chat on it.",
+        "sourceUrl": "https://help.kick.com/en/articles/8956733-guide-for-parents-and-educators"
+      },
+      {
+        "name": "No links in chat",
+        "what": "Unticking Allow viewers to post links in the chat stops phishing links appearing on the channel.",
+        "sourceUrl": "https://help.kick.com/en/articles/8956733-guide-for-parents-and-educators"
+      },
+      {
+        "name": "Account closure on request",
+        "what": "A parent of a 13 to 17 year old who does not consent to them using Kick can email Kick for guidance on closing the account.",
+        "sourceUrl": "https://help.kick.com/en/articles/8956733-guide-for-parents-and-educators"
+      },
+      {
+        "name": "Age assurance",
+        "what": "Kick uses k-ID for age checks, and what a viewer can reach depends on the age laws where they live.",
+        "sourceUrl": "https://help.kick.com/en/articles/12947994-age-assurance-faqs"
+      }
+    ],
+    "leadControl": "chat rules and blocked phrases",
+    "setupSteps": {
+      "sourceUrl": "https://help.kick.com/en/articles/8956733-guide-for-parents-and-educators",
+      "steps": [
+        "Ask which streamers they watch and watch one stream together, since Kick works with or without an account.",
+        "If they have an account, check it has their real date of birth: Kick asks for a parent's involvement up to 18.",
+        "If they stream, open the channel's chat settings first: add chat rules and blocked phrases, untick Allow viewers to post links in the chat, and turn on followers only mode.",
+        "Talk about requests to do something for a subscription, money or a dare, and agree they show you any that arrive.",
+        "Agree that no personal details go in a stream or a chat: full name, school, town or other social media handles."
+      ]
+    },
+    "underAge": {
+      "text": "",
+      "sourceUrl": ""
+    },
+    "uncertain": [
+      "Kick's guide for parents says the age is 16 in Europe; whether Kick applies 16 or 13 in the UK was not confirmed."
+    ],
+    "similar": [
+      "twitch",
+      "youtube",
+      "discord"
+    ],
+    "checked": "2026-11-28"
+  },
+  // TODO-JP-REVIEW (Yubo): Yubo's own terms and help pages would not load for a direct read (the site's firewall blocked the connection). The minimum age of 18 comes from Yubo's announcement of 17 November 2025, published through PR Newswire; confirm it in the terms at yubo.live.
+  // TODO-JP-REVIEW (Yubo): Blocking and reporting come from search summaries of Yubo's help and safety pages, which could not be opened.
+  {
+    "slug": "yubo",
+    "name": "Yubo",
+    "maker": "Yubo",
+    "category": "social",
+    "whatItIs": "An app for making new friends by swiping through profiles, chatting and joining group livestreams with people around the world.",
+    "minAge": {
+      "value": 18,
+      "label": "18",
+      "gapAge": 18,
+      "rule": "Yubo sets its own minimum age at 18",
+      "note": "Yubo raised its minimum age to 18 from 1 November 2025, deactivating the accounts of users under 18, and estimates the age of every new user from a selfie at sign up.",
+      "sourceName": "Yubo's announcement, 17 November 2025",
+      "sourceUrl": "https://tools.prnewswire.com/en-us/live/20823/release/20251117EN25430",
+      "checked": true
+    },
+    "ratings": {
+      "appStore": {
+        "value": "18+",
+        "url": "https://apps.apple.com/gb/app/yubo-make-friends-chat-now/id1038653883",
+        "checked": true
+      },
+      "googlePlay": {
+        "value": "PEGI 18",
+        "url": "https://play.google.com/store/apps/details?id=co.yellw.yellowapp&hl=en_GB&gl=GB",
+        "checked": true
+      },
+      "pegi": {
+        "value": "none",
+        "url": "https://pegi.info/search-pegi?q=Yubo",
+        "checked": true
+      }
+    },
+    "risks": [
+      {
+        "title": "Swiping to meet new people",
+        "detail": "Yubo's swipe feature suggests people who are online and share interests, to add as friends.",
+        "sourceUrl": "https://apps.apple.com/gb/app/yubo-make-friends-chat-now/id1038653883"
+      },
+      {
+        "title": "Chat with people worldwide",
+        "detail": "Users chat with people from all over the world, found through interest tags.",
+        "sourceUrl": "https://apps.apple.com/gb/app/yubo-make-friends-chat-now/id1038653883"
+      },
+      {
+        "title": "Group livestreams",
+        "detail": "Users host and join group livestreams.",
+        "sourceUrl": "https://tools.prnewswire.com/en-us/live/20823/release/20251117EN25430"
+      },
+      {
+        "title": "Location",
+        "detail": "Optional geolocation settings let users put people nearby first.",
+        "sourceUrl": "https://tools.prnewswire.com/en-us/live/20823/release/20251117EN25430"
+      },
+      {
+        "title": "Paid packs",
+        "detail": "Yubo is free, with optional weekly, monthly and three month subscriptions called the Power Pack and the Elite Pack.",
+        "sourceUrl": "https://apps.apple.com/gb/app/yubo-make-friends-chat-now/id1038653883"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Blocking and reporting",
+        "what": "A blocked person cannot find the profile, send messages or join that user's Lives, and the shield icon reports a profile or a Live.",
+        "sourceUrl": "https://support.yubo.live/hc/en-us/articles/5304208964370-How-To-Block-a-user-"
+      },
+      {
+        "name": "Age check at sign up",
+        "what": "Every new user's age is estimated from a selfie, with manual ID checks by Yubo's safety specialists where needed.",
+        "sourceUrl": "https://tools.prnewswire.com/en-us/live/20823/release/20251117EN25430"
+      },
+      {
+        "name": "Location setting",
+        "what": "Geolocation is optional, so a user can keep people nearby from being put first.",
+        "sourceUrl": "https://tools.prnewswire.com/en-us/live/20823/release/20251117EN25430"
+      }
+    ],
+    "leadControl": "blocking and reporting",
+    "setupSteps": {
+      "sourceUrl": "https://yubo.live/safety/safety-tools",
+      "steps": [
+        "Ask your child to show you Yubo and what they like about it, before any decision is made.",
+        "Look at the swipe screen and a group livestream together, knowing that Yubo is now built for adults.",
+        "Show them the shield icon for reporting a profile or a Live, and how blocking works.",
+        "Check the location setting together and keep geolocation off.",
+        "Agree that anyone who asks to move the chat to another app, or asks for photos, gets shown to you, and that telling you will never cost them the phone."
+      ]
+    },
+    "underAge": {
+      "text": "",
+      "sourceUrl": ""
+    },
+    "uncertain": [
+      "Yubo's own terms and help pages would not load for a direct read (the site's firewall blocked the connection). The minimum age of 18 comes from Yubo's announcement of 17 November 2025, published through PR Newswire; confirm it in the terms at yubo.live.",
+      "Blocking and reporting come from search summaries of Yubo's help and safety pages, which could not be opened."
+    ],
+    "similar": [
+      "snapchat",
+      "instagram",
+      "bereal",
+      "discord"
+    ],
+    "checked": "2026-11-28"
+  },
+  // TODO-JP-REVIEW (Meta AI): Google Play showed PEGI 3 for the Meta AI app with the UK country setting, read from a connection outside the UK; worth checking on a UK phone.
+  // TODO-JP-REVIEW (Meta AI): Meta paused teens' access to its AI characters globally on 23 January 2026 and said parental controls would come with a new version; whether that version has launched was not confirmed.
+  {
+    "slug": "meta-ai",
+    "name": "Meta AI",
+    "maker": "Meta",
+    "category": "ai",
+    "whatItIs": "Meta's AI assistant, in its own app and inside WhatsApp, Messenger, Instagram and Facebook, that answers questions, talks by voice and makes images and videos.",
+    "minAge": {
+      "value": 13,
+      "label": "13",
+      "gapAge": 13,
+      "rule": "Meta AI sets its own minimum age at 13",
+      "note": "Meta's AI terms say no one under 13, or a higher age where a country requires it, can use Meta AI. Meta says its replies to teens should not include anything that would feel out of place in a film rated for 13 and over.",
+      "sourceName": "Meta AIs Terms of Service, effective 13 May 2026",
+      "sourceUrl": "https://www.facebook.com/policies/other-policies/ais-terms",
+      "checked": true
+    },
+    "ratings": {
+      "appStore": {
+        "value": "13+",
+        "url": "https://apps.apple.com/gb/app/meta-ai/id1558240027",
+        "checked": true
+      },
+      "googlePlay": {
+        "value": "PEGI 3",
+        "url": "https://play.google.com/store/apps/details?id=com.facebook.stella&hl=en_GB&gl=GB",
+        "checked": true
+      },
+      "pegi": {
+        "value": "none",
+        "url": "https://pegi.info/search-pegi?q=Meta+AI",
+        "checked": true
+      }
+    },
+    "risks": [
+      {
+        "title": "Inside apps your child already uses",
+        "detail": "Meta AI can be used across WhatsApp, Messenger, Instagram, Facebook, Meta's AI glasses, the Meta AI app and meta.ai.",
+        "sourceUrl": "https://apps.apple.com/gb/app/meta-ai/id1558240027"
+      },
+      {
+        "title": "Answers drawn from social posts",
+        "detail": "Meta AI draws on what people share across Instagram, Facebook and Threads, and recommends products, brands and places.",
+        "sourceUrl": "https://apps.apple.com/gb/app/meta-ai/id1558240027"
+      },
+      {
+        "title": "Answers that can be wrong",
+        "detail": "Meta's AI terms say outputs may not be accurate, complete or current, and should not be relied on.",
+        "sourceUrl": "https://www.facebook.com/policies/other-policies/ais-terms"
+      },
+      {
+        "title": "Voice, images and AI videos",
+        "detail": "Users talk to Meta AI by voice, and make Vibes: AI videos that can star themselves or their friends.",
+        "sourceUrl": "https://apps.apple.com/gb/app/meta-ai/id1558240027"
+      },
+      {
+        "title": "Incognito chats",
+        "detail": "An incognito chat with Meta AI is temporary and visible only to the user.",
+        "sourceUrl": "https://apps.apple.com/gb/app/meta-ai/id1558240027"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Family Centre supervision",
+        "what": "Set up from the Meta AI app or from Family Centre, and covers your teen's Meta accounts in one place.",
+        "sourceUrl": "https://about.fb.com/news/2026/04/helping-parents-understand-conversations-their-teens-are-having-with-ai/"
+      },
+      {
+        "name": "Topic insights",
+        "what": "Shows the topics your teen asked Meta AI about in the last seven days, such as School or Health and Wellbeing, but not the conversations.",
+        "sourceUrl": "https://about.fb.com/news/2026/04/helping-parents-understand-conversations-their-teens-are-having-with-ai/"
+      },
+      {
+        "name": "Limited Content setting",
+        "what": "A parent can switch on a setting that restricts Meta AI's conversations with their teen further.",
+        "sourceUrl": "https://about.fb.com/news/2026/04/helping-parents-understand-conversations-their-teens-are-having-with-ai/"
+      },
+      {
+        "name": "Time limits",
+        "what": "Daily limits on Meta's apps, as low as 15 minutes a day, include the time spent with AI.",
+        "sourceUrl": "https://about.fb.com/news/2025/10/teen-ai-safety-approach/"
+      },
+      {
+        "name": "Teen protections",
+        "what": "Meta AI may decline some questions from teens and point them to help instead.",
+        "sourceUrl": "https://about.fb.com/news/2026/04/helping-parents-understand-conversations-their-teens-are-having-with-ai/"
+      }
+    ],
+    "setupSteps": {
+      "sourceUrl": "https://about.fb.com/news/2026/04/helping-parents-understand-conversations-their-teens-are-having-with-ai/",
+      "steps": [
+        "Make sure your teen's Meta accounts have their real date of birth, so the teen protections apply.",
+        "Set up supervision from the Meta AI app or from Family Centre, and ask your teen to accept the invitation.",
+        "Open the Insights tab in supervision to see the topics they have asked Meta AI about in the last seven days.",
+        "If you want its replies narrower, switch on the Limited Content setting.",
+        "Use the topics as a way into a conversation rather than a check: ask what they find it useful for."
+      ]
+    },
+    "underAge": {
+      "text": "",
+      "sourceUrl": ""
+    },
+    "uncertain": [
+      "Google Play showed PEGI 3 for the Meta AI app with the UK country setting, read from a connection outside the UK; worth checking on a UK phone.",
+      "Meta paused teens' access to its AI characters globally on 23 January 2026 and said parental controls would come with a new version; whether that version has launched was not confirmed."
+    ],
+    "similar": [
+      "chatgpt",
+      "gemini",
+      "character-ai",
+      "whatsapp"
+    ],
+    "checked": "2026-11-28"
+  },
+  // TODO-JP-REVIEW (Google Gemini): Google's help page says Gemini Apps are not available for supervised accounts in the UK; whether this also covers a teen of 13 or over whose account is supervised in Family Link was not confirmed.
+  {
+    "slug": "gemini",
+    "name": "Google Gemini",
+    "maker": "Google",
+    "category": "ai",
+    "whatItIs": "Google's AI assistant that answers questions, helps with writing and study, talks by voice in Gemini Live, and makes images, videos and music.",
+    "minAge": {
+      "value": 13,
+      "label": "13",
+      "gapAge": 13,
+      "rule": "Google sets 13 as the minimum age for Gemini",
+      "note": "Google says you must be 13 or over to use Gemini with a personal Google Account. Its help pages say Gemini is not available for supervised accounts in the UK, so a child under 13 on a Google Account managed with Family Link cannot use it here.",
+      "sourceName": "Gemini Apps Help, What you need to sign in to Gemini Apps",
+      "sourceUrl": "https://support.google.com/gemini/answer/13278668?hl=en-GB",
+      "checked": true
+    },
+    "ratings": {
+      "appStore": {
+        "value": "13+",
+        "url": "https://apps.apple.com/gb/app/google-gemini/id6477489729",
+        "checked": true
+      },
+      "googlePlay": {
+        "value": "Parental guidance (PEGI Parental Guidance Recommended)",
+        "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.bard&hl=en_GB&gl=GB",
+        "checked": true
+      },
+      "pegi": {
+        "value": "none",
+        "url": "https://pegi.info/search-pegi?q=Gemini",
+        "checked": true
+      }
+    },
+    "risks": [
+      {
+        "title": "It can feel like a person",
+        "detail": "Google says Gemini is conversational and can feel human, and its replies can sometimes seem overly encouraging or supportive.",
+        "sourceUrl": "https://support.google.com/gemini/answer/16109150?hl=en-GB"
+      },
+      {
+        "title": "Answers that can be wrong",
+        "detail": "Google says Gemini can present inaccurate information as fact.",
+        "sourceUrl": "https://support.google.com/gemini/answer/16109150?hl=en-GB"
+      },
+      {
+        "title": "Filters that are not perfect",
+        "detail": "Google's filters try to keep inappropriate content out, and Google says they are not perfect.",
+        "sourceUrl": "https://support.google.com/gemini/answer/16109150?hl=en-GB"
+      },
+      {
+        "title": "Voice, camera and screen sharing",
+        "detail": "Gemini Live lets a user talk things through out loud and share their camera or screen.",
+        "sourceUrl": "https://apps.apple.com/gb/app/google-gemini/id6477489729"
+      },
+      {
+        "title": "Making images, video and music",
+        "detail": "Gemini makes and edits photos, makes videos on paid plans, and creates soundtracks.",
+        "sourceUrl": "https://apps.apple.com/gb/app/google-gemini/id6477489729"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Added protections for minors",
+        "what": "Extra content filters for minors signed in to their own Google Account, including filters against Gemini claiming to be a person or role playing as a harmful character.",
+        "sourceUrl": "https://support.google.com/gemini/answer/16109150?hl=en-GB"
+      },
+      {
+        "name": "Gemini History",
+        "what": "Review and delete chats, change how long they are kept from 18 months to 3 or 36 months, and control whether they are used to train Google's models.",
+        "sourceUrl": "https://support.google.com/gemini/answer/13594961?hl=en-GB"
+      },
+      {
+        "name": "Family Link",
+        "what": "Where Gemini is offered to supervised children, a parent turns it on or off; Google says it is not available for supervised accounts in the UK.",
+        "sourceUrl": "https://support.google.com/gemini/answer/16109150?hl=en-GB"
+      },
+      {
+        "name": "Report a response",
+        "what": "Mark a reply as a bad response, or send feedback, when something inappropriate or wrong appears.",
+        "sourceUrl": "https://support.google.com/gemini/answer/16109150?hl=en-GB"
+      }
+    ],
+    "leadControl": "the added protections for minors",
+    "setupSteps": {
+      "sourceUrl": "https://support.google.com/gemini/answer/16109150?hl=en-GB",
+      "steps": [
+        "Check your child's Google Account has their real date of birth, so the added content filters for minors switch on.",
+        "Open Gemini together and explore it side by side the first few times.",
+        "Talk about Gemini being an app, not a person to confide in, and agree that details like their address or school never go in a chat.",
+        "Practise checking one answer against another source, because Gemini can present wrong information as fact.",
+        "Show them how to mark a bad response, and in Gemini History choose how long chats are kept."
+      ]
+    },
+    "underAge": {
+      "text": "",
+      "sourceUrl": ""
+    },
+    "uncertain": [
+      "Google's help page says Gemini Apps are not available for supervised accounts in the UK; whether this also covers a teen of 13 or over whose account is supervised in Family Link was not confirmed."
+    ],
+    "similar": [
+      "chatgpt",
+      "meta-ai",
+      "character-ai",
+      "youtube"
+    ],
+    "checked": "2026-11-28"
+  },
 ]
 
 export function appBySlug(slug: string): AppEntry | null {

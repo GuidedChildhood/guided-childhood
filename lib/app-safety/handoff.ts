@@ -44,6 +44,15 @@ export const WORRY_FOR_APP: Record<string, string | null> = {
   'ea-sports-fc': 'game_chat',
   'steam': 'game_chat',
   'capcut': null,
+  'facebook': 'social_media',
+  'messenger': 'group_chats',
+  'x-twitter': 'social_media',
+  'reddit': 'social_media',
+  'telegram': 'group_chats',
+  'kick': 'endless_youtube',
+  'yubo': 'social_media',
+  'meta-ai': 'ai_chatbots',
+  'gemini': 'ai_chatbots',
 }
 
 /**
