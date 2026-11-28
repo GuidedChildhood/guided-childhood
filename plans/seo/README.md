@@ -18,6 +18,15 @@ this shape, under a page:
    Monday. The first is built this session; the second too if it is small.
 4. **Needs Justin.** At most two things, plainly, with how long each takes.
 
+**AI search, every Monday too** (Justin, 28 November 2026; the whole system is
+in `plans/seo/ai-search-plan.md`). Before writing the plan, run the AI search
+scout (`.claude/agents/ai-search-scout.md`) over `content/seo/ai-prompts.json`
+and save its report as `content/seo/ai-visibility/<monday>.md`. Its three fixes
+are ranked with the Google ones, not in a separate list, and part 2 of the plan
+gains one line: cited and named counts against last week. Then update
+`content/seo/link-targets.md` with what landed and the next three outreach
+emails for Justin, each drafted and passed through founder-voice-review.
+
 The three fixes also go on the phone dashboard's setup table, so Justin sees
 the plan without opening GitHub. A fix that did not move its number after four
 weeks is dropped from the list with the reason, so the plan learns.
