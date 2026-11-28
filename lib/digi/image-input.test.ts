@@ -1,7 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { parseImage, parentSignalsSexualImage, userContentWithImage, IMAGE_GATE_REPLY, MAX_IMAGE_BASE64_CHARS } from './image-input'
-import { readGateVerdict } from './image-gate'
+import { parseImage, parentSignalsSexualImage, userContentWithImage, readGateVerdict, IMAGE_GATE_REPLY, MAX_IMAGE_BASE64_CHARS } from './image-input'
 
 const PNG = 'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg=='
 

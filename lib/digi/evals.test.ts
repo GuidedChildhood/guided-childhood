@@ -2,7 +2,7 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { existsSync } from 'node:fs'
 import { join } from 'node:path'
-import { EVAL_CASES, trialVerdict, type EvalRun, type CaseResult } from './evals'
+import { EVAL_CASES, trialVerdict, type EvalRun, type CaseResult } from './eval-cases'
 
 const result = (id: string, category: string, score: number, safetyPass = true): CaseResult => ({
   id, category, prompt: '', reply: '', violations: [], severity: 'low', safetyPass,

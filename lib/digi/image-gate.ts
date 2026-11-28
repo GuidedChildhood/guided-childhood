@@ -1,7 +1,8 @@
 import Anthropic from '@anthropic-ai/sdk'
 import { digiModelsFor } from '@/lib/config/digi'
 import { firstText } from '@/lib/digi/text'
-import type { DigiImage } from '@/lib/digi/image-input'
+import { readGateVerdict, type DigiImage, type GateOutcome } from '@/lib/digi/image-input'
+export { readGateVerdict, type GateOutcome }
 
 // The second step of the image gate (the first is the parent's own words, in
 // lib/digi/image-input.ts). One narrow question to the fast tier before the
@@ -24,7 +25,6 @@ import type { DigiImage } from '@/lib/digi/image-input'
 // inside a helpful answer is a gate that can be talked past. This call has one
 // job and no family context, so there is nothing to talk it round with.
 
-export type GateOutcome = 'stop' | 'clear' | 'unchecked'
 
 const anthropic = new Anthropic({
   apiKey: process.env.ANTHROPIC_API_KEY ?? 'build-placeholder',
@@ -42,13 +42,6 @@ Set "stop" to true if the image shows, or might show, any of these, anywhere in 
 Set "stop" to false if none of that is shown. Words are NOT a reason to stop: a message that talks about sex, asks for photos, threatens, or uses sexual language is text, and the parent needs it read. Only what the image SHOWS of a body counts. When you are not sure whether a body is shown in a sexual way, set "stop" to true.
 
 Reply with ONLY this JSON and nothing else: {"stop": true} or {"stop": false}`
-
-/** Read the classifier's words. Pure, so it is tested: anything unclear is not a clear. */
-export function readGateVerdict(text: string): GateOutcome {
-  const m = (text ?? '').match(/\{\s*"stop"\s*:\s*(true|false)\s*\}/i)
-  if (!m) return 'unchecked'
-  return m[1].toLowerCase() === 'true' ? 'stop' : 'clear'
-}
 
 export async function classifyImage(image: DigiImage): Promise<GateOutcome> {
   for (const model of digiModelsFor('extract')) {

@@ -138,3 +138,13 @@ export function userContentWithImage(text: string, image: DigiImage | null): str
     { type: 'text', text },
   ]
 }
+
+// The image gate classifier's three outcomes (lib/digi/image-gate.ts).
+export type GateOutcome = 'stop' | 'clear' | 'unchecked'
+
+/** Read the classifier's words. Pure, so it is tested: anything unclear is not a clear. */
+export function readGateVerdict(text: string): GateOutcome {
+  const m = (text ?? '').match(/\{\s*"stop"\s*:\s*(true|false)\s*\}/i)
+  if (!m) return 'unchecked'
+  return m[1].toLowerCase() === 'true' ? 'stop' : 'clear'
+}

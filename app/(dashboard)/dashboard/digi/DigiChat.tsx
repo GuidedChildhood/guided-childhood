@@ -45,7 +45,7 @@ async function shrinkPhoto(file: File): Promise<PhotoDraft> {
     canvas.height = Math.max(1, Math.round(img.naturalHeight * scale))
     const ctx = canvas.getContext('2d')
     if (!ctx) throw new Error('no canvas')
-    ctx.fillStyle = '#fff'
+    ctx.fillStyle = '#fff' // hex-ok: a canvas cannot read a CSS custom property
     ctx.fillRect(0, 0, canvas.width, canvas.height)
     ctx.drawImage(img, 0, 0, canvas.width, canvas.height)
     const dataUrl = canvas.toDataURL('image/jpeg', 0.85)
