@@ -32,9 +32,16 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 }
 
 const WRAP: CSSProperties = { maxWidth: '760px', margin: '0 auto', padding: '44px 16px 80px' }
-const EYEBROW: CSSProperties = { fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.14em', textTransform: 'uppercase', color: 'var(--terracotta)', margin: '0 0 10px' }
-const H2: CSSProperties = { fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-xl)', lineHeight: 1.2, color: 'var(--ink)', margin: '34px 0 8px' }
-const P: CSSProperties = { fontSize: 'var(--text-base)', lineHeight: 1.7, color: 'var(--ink-soft)', margin: '0 0 12px' }
+// The ages line was butter on cream, about 1.7 to 1 contrast, and the source
+// and "all guides" links were the dark butter at about 2.5 to 1: both under
+// the 4.5 to 1 body text needs. Ink text, butter only as the underline, the
+// same as the app safety pages (28 November 2026 quality pass).
+const EYEBROW: CSSProperties = { fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.14em', textTransform: 'uppercase', color: 'var(--ink-muted)', margin: '0 0 12px' }
+const H2: CSSProperties = { fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-xl)', lineHeight: 1.2, color: 'var(--ink)', margin: '40px 0 10px' }
+const LIST_H2: CSSProperties = { ...H2, fontSize: 'var(--text-lg)', margin: '0 0 6px' }
+const P: CSSProperties = { fontSize: 'var(--text-md)', lineHeight: 1.7, color: 'var(--ink-soft)', margin: '0 0 12px', maxWidth: '64ch' }
+const LINK: CSSProperties = { color: 'var(--ink)', textDecorationColor: 'var(--terracotta-dark)', textUnderlineOffset: '3px' }
+const ROW_LINK: CSSProperties = { display: 'flex', alignItems: 'center', minHeight: '48px', padding: '10px 0', borderTop: '1px solid var(--border)', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', lineHeight: 1.35, color: 'var(--ink)', textDecoration: 'none' }
 
 function LockIcon() {
   return (
@@ -54,10 +61,13 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
   const apps = (guide.apps ?? []).map(appBySlug).filter(a => a !== null)
   // The page's own three sections as questions and answers, word for word as
   // shown, so an AI answer engine can quote the page whole (28 November 2026).
+  const why = guide.plain?.mechanism ?? issue.mechanism
+  const works = guide.plain?.response ?? issue.response
+  const younger = guide.plain?.prevent ?? issue.prevent
   const qa = [
-    { q: guide.question, a: `${guide.intro} ${issue.response}` },
-    { q: 'Why does this keep happening?', a: issue.mechanism },
-    { q: 'How can I get ahead of this with a younger child?', a: issue.prevent },
+    { q: guide.question, a: `${guide.intro} ${works}` },
+    { q: 'Why does this keep happening?', a: why },
+    { q: 'How can I get ahead of this with a younger child?', a: younger },
   ]
 
   return (
@@ -91,16 +101,58 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
       </h1>
       <p style={{ ...P, fontSize: 'var(--text-lg)', color: 'var(--ink)' }}>{guide.intro}</p>
 
-      <h2 style={H2}>Why it keeps happening</h2>
-      <p style={P}>{issue.mechanism}</p>
+      {/* The answer first (28 November 2026 quality pass). "What works" sat
+          under "Why it keeps happening", below the first screen on a phone,
+          so a parent who came for the answer scrolled past theory to reach
+          it. It now opens in a quiet panel straight under the intro. */}
+      <section aria-labelledby="what-works" style={{ margin: '28px 0 0', background: 'var(--white)', border: '1.5px solid var(--border)', borderRadius: 'var(--radius-card)', padding: 'clamp(18px, 4vw, 26px)' }}>
+        <h2 id="what-works" style={{ ...H2, margin: '0 0 8px' }}>What works</h2>
+        <p style={{ ...P, color: 'var(--ink)', margin: 0 }}>{works}</p>
+      </section>
 
-      <h2 style={H2}>What works</h2>
-      <p style={P}>{issue.response}</p>
+      <h2 style={H2}>Why it keeps happening</h2>
+      <p style={P}>{why}</p>
 
       <h2 style={H2}>If your child is younger</h2>
-      <p style={P}>{issue.prevent}</p>
+      <p style={P}>{younger}</p>
 
-      <section aria-labelledby="in-the-app" style={{ marginTop: '36px', background: 'var(--white)', border: '1.5px solid var(--border)', borderRadius: 'var(--radius-card)', padding: '22px 20px' }}>
+      <p style={{ ...P, fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', marginTop: '18px' }}>
+        Source: <a href={issue.source.url} target="_blank" rel="noopener noreferrer" style={LINK}>{issue.source.name}</a>.
+        Checked {new Date(`${guide.updated}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}.
+      </p>
+
+      {apps.length > 0 && (
+        <nav aria-labelledby="guide-apps" style={{ marginTop: '40px' }}>
+          <h2 id="guide-apps" style={LIST_H2}>The apps this comes up with</h2>
+          <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
+            {apps.map(a => (
+              <li key={a.slug}>
+                <Link href={appPath(a.slug)} data-track={`guide-app-${a.slug}`} style={ROW_LINK}>{appPageTitle(a)}</Link>
+              </li>
+            ))}
+            <li><Link href={HUB_PATH} style={{ ...ROW_LINK, fontFamily: 'inherit', fontWeight: 700, fontSize: 'var(--text-sm)', textDecoration: 'underline', textDecorationColor: 'var(--terracotta-dark)', textUnderlineOffset: '3px' }}>Every app, by age</Link></li>
+          </ul>
+        </nav>
+      )}
+
+      {others.length > 0 && (
+        <nav aria-labelledby="more-guides" style={{ marginTop: '36px' }}>
+          <h2 id="more-guides" style={LIST_H2}>More guides</h2>
+          <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
+            {others.map(g => (
+              <li key={g.slug}>
+                <Link href={`/guides/${g.slug}`} style={ROW_LINK}>{g.question}</Link>
+              </li>
+            ))}
+            <li><Link href="/guides" style={{ ...ROW_LINK, fontFamily: 'inherit', fontWeight: 700, fontSize: 'var(--text-sm)', textDecoration: 'underline', textDecorationColor: 'var(--terracotta-dark)', textUnderlineOffset: '3px' }}>All guides</Link></li>
+          </ul>
+        </nav>
+      )}
+
+      {/* The page ends at the stage check (28 November 2026 quality pass):
+          the related links sat after it, so the last thing on every guide
+          was a list of other questions rather than the next step. */}
+      <section aria-labelledby="in-the-app" style={{ marginTop: '40px', background: 'var(--white)', border: '1.5px solid var(--border)', borderRadius: 'var(--radius-card)', padding: '22px 20px' }}>
         <h2 id="in-the-app" style={{ ...H2, margin: '0 0 6px', fontSize: 'var(--text-lg)' }}>The words to say, inside Guided Childhood</h2>
         <p style={{ ...P, fontSize: 'var(--text-sm)' }}>
           These are word for word scripts in the app for exactly this moment, matched to your child&apos;s stage.
@@ -115,45 +167,17 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         </ul>
       </section>
 
-      <section aria-label="Find your child's stage" style={{ marginTop: '28px', background: 'var(--ink)', color: 'var(--white)', borderRadius: 'var(--radius-card)', padding: '26px 22px', textAlign: 'center' }}>
-        <p style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-xl)', lineHeight: 1.25, margin: '0 0 16px' }}>{STAGE_CHECK_HOOK}</p>
+      <section aria-label="Find your child's stage" style={{ marginTop: '16px', background: 'var(--ink)', color: 'var(--white)', borderRadius: 'var(--radius-card)', padding: 'clamp(24px, 5vw, 32px) 22px', textAlign: 'center' }}>
+        {/* The hook's question as the heading, its promise as the quiet line:
+            as one centred block it broke as "Three / questions, no sign up". */}
+        <p style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-xl)', lineHeight: 1.25, margin: '0 0 6px' }}>{STAGE_CHECK_HOOK.split('? ')[0]}?</p>
+        <p style={{ fontSize: 'var(--text-sm)', lineHeight: 1.5, color: 'rgba(255,255,255,0.78)', margin: '0 0 18px' }}>{STAGE_CHECK_HOOK.split('? ').slice(1).join('? ')}</p>
         <Link href="/starter-pack" data-track={`guide-${guide.slug}`} className="btn btn-gold" style={{ fontSize: 'var(--text-base)', padding: '14px 28px' }}>
           Start the stage check
         </Link>
       </section>
 
-      <p style={{ ...P, fontSize: 'var(--text-sm)', marginTop: '22px' }}>
-        Source: <a href={issue.source.url} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--terracotta-dark)' }}>{issue.source.name}</a>.
-        Checked {new Date(`${guide.updated}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}.
-      </p>
 
-      {apps.length > 0 && (
-        <nav aria-label="App safety pages" style={{ marginTop: '34px', borderTop: '1px solid var(--border)', paddingTop: '22px' }}>
-          <p style={EYEBROW}>The apps this comes up with</p>
-          <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '10px' }}>
-            {apps.map(a => (
-              <li key={a.slug}>
-                <Link href={appPath(a.slug)} data-track={`guide-app-${a.slug}`} style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)' }}>{appPageTitle(a)}</Link>
-              </li>
-            ))}
-            <li><Link href={HUB_PATH} style={{ fontSize: 'var(--text-sm)', color: 'var(--terracotta-dark)', fontWeight: 700 }}>Every app, by age</Link></li>
-          </ul>
-        </nav>
-      )}
-
-      {others.length > 0 && (
-        <nav aria-label="More guides" style={{ marginTop: '34px', borderTop: '1px solid var(--border)', paddingTop: '22px' }}>
-          <p style={EYEBROW}>More guides</p>
-          <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '10px' }}>
-            {others.map(g => (
-              <li key={g.slug}>
-                <Link href={`/guides/${g.slug}`} style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)' }}>{g.question}</Link>
-              </li>
-            ))}
-            <li><Link href="/guides" style={{ fontSize: 'var(--text-sm)', color: 'var(--terracotta-dark)', fontWeight: 700 }}>All guides</Link></li>
-          </ul>
-        </nav>
-      )}
     </main>
   )
 }
