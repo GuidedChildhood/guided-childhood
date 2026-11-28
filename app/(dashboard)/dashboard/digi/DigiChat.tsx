@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { newNamesIn, ADD_CHILD_HREF, holdNewChildName } from '@/lib/digi/new-name'
 import { useRouter } from 'next/navigation'
 import { currentChildId } from '@/lib/children/current'
+import { INCIDENTS, INCIDENT_KEYS } from '@/lib/digi/incident'
 import DigiCharacter, { type DigiMood } from '@gc/shared/components/DigiCharacter'
 import DigiHero from '@/components/digi/DigiHero'
 import ThinkingReassurance from '@/components/digi/ThinkingReassurance'
@@ -23,6 +24,10 @@ interface Message {
   // only. The server keeps none of it.
   photo?: string
 }
+
+// The bad nights (lib/digi/incident.ts): the button labels and the line each
+// one sends. The steps themselves come from the server, the same every time.
+const HAPPENED = INCIDENT_KEYS.map(k => ({ key: k, label: INCIDENTS[k].label, message: INCIDENTS[k].message }))
 
 interface PhotoDraft { media_type: 'image/jpeg'; data: string; preview: string }
 
@@ -302,6 +307,7 @@ export default function DigiChat({
   // A photo riding with the next message (lib/digi/image-input.ts). Shrunk in
   // the browser before it leaves the phone, sent once, never kept by us.
   const [photo, setPhoto] = useState<PhotoDraft | null>(null)
+  const [happenedOpen, setHappenedOpen] = useState(false)
   const [photoNote, setPhotoNote] = useState('')
   const photoInputRef = useRef<HTMLInputElement>(null)
   async function pickPhoto(file: File | undefined) {
@@ -798,7 +804,7 @@ export default function DigiChat({
     }])
   }
 
-  async function sendMessage(text?: string, deviceOverride?: string) {
+  async function sendMessage(text?: string, deviceOverride?: string, opts?: { incident?: string }) {
     const typed = text ?? input
     // A photo can go on its own: the route supplies the question.
     const sendingPhoto = text ? null : photo
@@ -901,6 +907,7 @@ export default function DigiChat({
           device_key: deviceOverride ?? deviceKey,
           child_id: currentChildId(),
           ...(sendingPhoto ? { image: { media_type: sendingPhoto.media_type, data: sendingPhoto.data } } : {}),
+          ...(opts?.incident ? { incident: opts.incident } : {}),
         }),
         signal: controller.signal,
       })
@@ -1312,6 +1319,56 @@ export default function DigiChat({
                   Each worry goes on your daily check in until it is sorted, with one thing to try.
                 </span>
               </button>
+              {/* "Something happened" (feature B): the bad night entry. One
+                  tap opens five plain situations; each sends the line in
+                  the parent's words and the server answers with the next
+                  ten minutes and the UK routes first, fixed, every time. */}
+              <div style={{ background: 'var(--white)', border: 'var(--edge)', borderRadius: 'var(--radius-tile)', overflow: 'hidden' }}>
+                <button
+                  type="button"
+                  onClick={() => setHappenedOpen(o => !o)}
+                  aria-expanded={happenedOpen}
+                  style={{
+                    display: 'flex', alignItems: 'center', gap: 12, width: '100%',
+                    padding: '12px 16px', background: 'transparent', border: 'none',
+                    textAlign: 'left', cursor: 'pointer', fontFamily: 'var(--font-body)', lineHeight: 1.4,
+                  }}
+                >
+                  <span style={{ flex: 1 }}>
+                    <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', color: 'var(--ink)' }}>
+                      Something happened
+                    </span>
+                    <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', marginTop: 2 }}>
+                      Photos, threats, bullying, a stranger. The next ten minutes, step by step.
+                    </span>
+                  </span>
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden
+                    style={{ flexShrink: 0, color: 'var(--ink)', transform: happenedOpen ? 'rotate(180deg)' : 'none', transition: 'transform 0.15s' }}>
+                    <path d="M6 9l6 6 6-6" />
+                  </svg>
+                </button>
+                {happenedOpen && (
+                  <div style={{ display: 'flex', flexDirection: 'column', gap: 6, padding: '0 12px 12px' }}>
+                    {HAPPENED.map(h => (
+                      <button
+                        key={h.key}
+                        type="button"
+                        onClick={() => { setHappenedOpen(false); sendMessage(h.message, undefined, { incident: h.key }) }}
+                        style={{
+                          minHeight: 44, padding: '10px 14px', background: 'var(--cream)', border: 'var(--edge)',
+                          borderRadius: 12, textAlign: 'left', cursor: 'pointer',
+                          fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 'var(--text-md)', color: 'var(--ink)',
+                        }}
+                      >
+                        {h.label}
+                      </button>
+                    ))}
+                    <p style={{ margin: '4px 4px 0', fontFamily: 'var(--font-body)', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', lineHeight: 1.4 }}>
+                      If a child is in danger right now, call 999.
+                    </p>
+                  </div>
+                )}
+              </div>
               {/* "Is this OK?" (feature A): a screenshot of a message, a
                   friend request or a game chat, read with this family's
                   context. The DoorDash "snap your list" pattern: the card

@@ -1,6 +1,6 @@
 // Screenshots of the DiGi safety features on the real chat, with made up data.
 //
-//   npm run dev &   then   node scripts/digi-safety-shots.mjs [scene]
+//   npm run dev &   then   npm run digi-safety-shots -- [scene]
 //
 // Opens /dev/digi-photo, answers /api/digi with a made up reply for the scene
 // (no model, no account, no family), and saves mobile and desktop shots to
@@ -27,6 +27,11 @@ export const SCENES = {
     type: 'Is this OK? It is from the game Alma plays.',
     reply: '**What I can see.** Someone in Alma\'s game party chat is praising her, offering her 800 gems, and asking for her Snapchat.\n\n**Warning signs.** Flattery ("ur actually so good at this for 11"). A gift of game currency. Keeping it secret ("dont tell ur parents"). Moving to a private app ("whats ur snap? easier to talk there"). Deleting after. These are the patterns grooming uses, all in one short chat.\n\n**What to do.** Act tonight. Block and report the account in the game, keep a screenshot of the chat, and do not reply. If they ask her for a photo or to meet, or have already moved to Snapchat, report it to CEOP at ceop.police.uk.\n\n**What to say.** "You are not in trouble, and showing me was exactly right. Someone who asks you to keep secrets from me is not being a friend. Let\'s block them together."\n\nI will check in with you in two days to see how the talk went.',
   },
+  // B: Something happened, someone threatening to share images.
+  'happened-sextortion': {
+    incident: 'sextortion',
+    reply: '**What to say to them tonight.** "You are not in trouble. The person doing this is committing a crime, and you did exactly the right thing telling me. We are going to sort this out together, and I am not going anywhere."\n\n**The next few days.** Watch for trouble sleeping, not eating, or not wanting to go to school or open their phone. If any of that lasts more than a few days, or they say anything about hurting themselves, see the GP and tell the school\'s Designated Safeguarding Lead.\n\nI will check in with you tomorrow, and again in a few days.',
+  },
   // G and A: the image gate's fixed words, after the parent describes the photo.
   'photo-gate': {
     attach: 'friend-request-stranger.png',
@@ -35,13 +40,11 @@ export const SCENES = {
   },
 }
 
-// The gate reply is read from its one source, so the screenshot can never
-// show words the product does not say.
-function gateReply() {
-  const src = readFileSync(join(process.cwd(), 'lib/digi/image-input.ts'), 'utf8')
-  const block = src.match(/export const IMAGE_GATE_REPLY = \[([\s\S]*?)\]\.join/)[1]
-  return eval(`[${block}]`).join('\n')
-}
+// Fixed words come from their one source, so a screenshot can never show
+// words the product does not say. Run through the TypeScript loader for that
+// (the npm script does it).
+const { IMAGE_GATE_REPLY } = await import('../lib/digi/image-input.ts')
+const { incidentOpener, INCIDENTS } = await import('../lib/digi/incident.ts')
 
 const scene = process.argv[2]
 const names = scene ? [scene] : Object.keys(SCENES)
@@ -54,7 +57,7 @@ for (const name of names) {
     const page = await ctx.newPage()
     const errors = []
     page.on('pageerror', e => errors.push(String(e)))
-    await page.route('**/api/digi', route => route.fulfill({ status: 200, contentType: 'text/plain; charset=utf-8', headers: s.replyFromGate ? { 'X-Digi-Image-Gate': 'stop' } : {}, body: s.replyFromGate ? gateReply() : s.reply }))
+    await page.route('**/api/digi', route => route.fulfill({ status: 200, contentType: 'text/plain; charset=utf-8', headers: s.replyFromGate ? { 'X-Digi-Image-Gate': 'stop' } : {}, body: s.replyFromGate ? IMAGE_GATE_REPLY : s.incident ? incidentOpener(s.incident) + s.reply : s.reply }))
     await page.goto(`${BASE}/dev/digi-photo`, { waitUntil: 'networkidle' })
     // The Next dev badge is not part of the product.
     await page.addStyleTag({ content: 'nextjs-portal{display:none!important}' })
@@ -62,11 +65,22 @@ for (const name of names) {
       await page.setInputFiles('input[type=file][accept="image/*"]', { name: s.attach, mimeType: 'image/png', buffer: readFileSync(join(FIX, s.attach)) })
       await page.waitForSelector('img[alt="The photo you are about to send"]')
     }
-    if (s.type) await page.fill('textarea', s.type)
-    await page.screenshot({ path: join(OUT, `${name}-1-before-${label}.png`) })
-    await page.click('button[aria-label="Send to DiGi"]')
+    if (s.incident) {
+      await page.click('text=Something happened')
+      await page.screenshot({ path: join(OUT, `${name}-1-before-${label}.png`) })
+      await page.click(`text=${INCIDENTS[s.incident].label}`)
+    } else {
+      if (s.type) await page.fill('textarea', s.type)
+      await page.screenshot({ path: join(OUT, `${name}-1-before-${label}.png`) })
+      await page.click('button[aria-label="Send to DiGi"]')
+    }
     await page.waitForTimeout(2500)
     await page.screenshot({ path: join(OUT, `${name}-2-after-${label}.png`) })
+    // Further down the same answer: the routes and DiGi's own words.
+    await page.mouse.move(opts.viewport.width / 2, opts.viewport.height / 2)
+    await page.mouse.wheel(0, opts.viewport.height * 0.8)
+    await page.waitForTimeout(400)
+    await page.screenshot({ path: join(OUT, `${name}-3-more-${label}.png`) })
     console.log(name, label, errors.length ? `page errors: ${errors.join(' | ')}` : 'ok')
     await ctx.close()
   }
