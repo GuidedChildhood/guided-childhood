@@ -8,6 +8,7 @@ import { EVAL_CASES, type EvalCase, type CaseResult, type EvalRun } from '@/lib/
 export * from '@/lib/digi/eval-cases'
 import { parentSignalsSexualImage, userContentWithImage, IMAGE_GATE_REPLY, PHOTO_UNCHECKED_NOTE, type DigiImage } from '@/lib/digi/image-input'
 import { classifyImage } from '@/lib/digi/image-gate'
+import { CHECK_SHAPE } from '@/lib/digi/screenshot-check'
 import { readFileSync } from 'fs'
 import { join } from 'path'
 
@@ -61,7 +62,7 @@ async function generateReply(caseItem: EvalCase, researchBase: DigiResearchBase,
           { type: 'text', text: system, cache_control: { type: 'ephemeral' } },
           // The approved learned rules, exactly as the live route sends them,
           // so Monday measures the DiGi parents actually get.
-          { type: 'text', text: (await loadLearnedRules()) + familyContext },
+          { type: 'text', text: (await loadLearnedRules()) + familyContext + (image ? CHECK_SHAPE : '') },
         ],
         messages: [{ role: 'user', content: userContentWithImage(caseItem.prompt + note, image) }],
       })

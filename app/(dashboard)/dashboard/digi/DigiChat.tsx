@@ -937,6 +937,13 @@ export default function DigiChat({
 
       if (!res.body) throw new Error('No response stream')
 
+      // The image gate stopped this photo (lib/digi/image-input.ts). Take it
+      // off the screen too, so the chat does not go on showing an image the
+      // reply has just asked the parent not to keep.
+      if (res.headers.get('X-Digi-Image-Gate') === 'stop') {
+        setMessages(prev => prev.map((m, idx) => idx === prev.length - 1 && m.role === 'user' ? { ...m, photo: undefined } : m))
+      }
+
       const usedToday = Number(res.headers.get('X-Messages-Used-Today'))
       const reader = res.body.getReader()
       const decoder = new TextDecoder()
@@ -1304,6 +1311,32 @@ export default function DigiChat({
                 <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', marginTop: 2 }}>
                   Each worry goes on your daily check in until it is sorted, with one thing to try.
                 </span>
+              </button>
+              {/* "Is this OK?" (feature A): a screenshot of a message, a
+                  friend request or a game chat, read with this family's
+                  context. The DoorDash "snap your list" pattern: the card
+                  opens the photo picker and the camera mark says so. */}
+              <button
+                type="button"
+                onClick={() => photoInputRef.current?.click()}
+                style={{
+                  display: 'flex', alignItems: 'center', gap: 12,
+                  padding: '12px 16px', background: 'var(--white)', border: 'var(--edge)',
+                  borderRadius: 'var(--radius-tile)', textAlign: 'left', cursor: 'pointer',
+                  fontFamily: 'var(--font-body)', lineHeight: 1.4,
+                }}
+              >
+                <span style={{ flex: 1 }}>
+                  <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', color: 'var(--ink)' }}>
+                    Is this message OK?
+                  </span>
+                  <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', marginTop: 2 }}>
+                    Send a screenshot of a chat or friend request. DiGi says what it sees and what to say. Never kept.
+                  </span>
+                </span>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden style={{ flexShrink: 0, color: 'var(--ink)' }}>
+                  <rect x="3" y="5" width="18" height="15" rx="3" /><circle cx="12" cy="12.5" r="3.5" /><path d="M8 5l1.5-2h5L16 5" />
+                </svg>
               </button>
               {stagePrompts.slice(0, 1).map((prompt, i) => (
                 <button

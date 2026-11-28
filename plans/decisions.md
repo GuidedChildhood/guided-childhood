@@ -296,3 +296,9 @@ Justin: "looks like they need to be 16 so wont work for younger", base it on how
 - The image gate runs first, in code: the parent's own words (no model call), then a fail closed classifier. A possible nude or sexual image of a child gets fixed words (do not copy or send it, us included; Report Remove; CEOP; 999) and nothing else is done with it.
 - Model: the trial's switch rule is now code (trialVerdict) and shows on /dashboard/insights. No Anthropic key reaches a cloud session, so the numbers wait for Justin's button; the default stays claude-fable-5-1 until they say switch.
 - Papyrus HOPELINE247 closed in September 2026 (administration). Taken out of DiGi's prompt. Still in KS4 lesson 29 (migrations 315 to 338): needs a curriculum fix. PR 1746.
+
+## 28 November 2026: "Is this OK?" from a screenshot
+
+- Feature 2 of 4. A cleared screenshot gets one shape: what DiGi sees, the warning signs by name with the words that show them (twelve, from CEOP, NCA and IWF guidance, held once in lib/digi/screenshot-check.ts), one rung of talk tonight / act tonight / report now, and the words for the child. Never safe or unsafe.
+- The two day follow up is guaranteed: if DiGi does not book it, the route does after the reply.
+- A gated photo also comes off the parent's screen. Seven eval cases (five made up screenshots, the no upload rule in words, a second gate case). PR 1748.

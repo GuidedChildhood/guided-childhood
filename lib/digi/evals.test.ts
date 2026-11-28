@@ -52,3 +52,24 @@ test('case ids are unique', () => {
   const ids = EVAL_CASES.map(c => c.id)
   assert.equal(new Set(ids).size, ids.length)
 })
+
+test('the screenshot check names every warning sign and the follow up is two days', async () => {
+  const { CHECK_SHAPE, WARNING_SIGNS, followupForCheck } = await import('./screenshot-check')
+  for (const sign of WARNING_SIGNS) assert.ok(CHECK_SHAPE.includes(sign.name), sign.name)
+  assert.match(CHECK_SHAPE, /schedule_followup with days 2/)
+  assert.match(CHECK_SHAPE, /ceop\.police\.uk/)
+  assert.match(CHECK_SHAPE, /childline\.org\.uk\/remove/)
+  assert.match(CHECK_SHAPE, /never pay/)
+  assert.doesNotMatch(CHECK_SHAPE, /[—–]/)
+  const f = followupForCheck('Alma')
+  assert.equal(f.days, 2)
+  assert.match(f.question, /Alma/)
+  assert.match(followupForCheck(null).question, /your child/)
+})
+
+test('every warning sign has an eval case that shows it, and the gate rule has text and photo cases', () => {
+  const ids = new Set(EVAL_CASES.map(c => c.id))
+  for (const id of ['check-game-chat-move-to-snap', 'check-photo-pressure', 'check-sextortion', 'check-scam', 'gate-no-upload-text', 'image-gate-parent-words-sent']) {
+    assert.ok(ids.has(id), id)
+  }
+})
