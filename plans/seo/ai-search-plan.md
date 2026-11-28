@@ -31,18 +31,24 @@ number: stage checks started from search and AI.
 - **Bing family and Brave.** 0 visits from Bing, DuckDuckGo, Ecosia or Brave.
   Bing feeds ChatGPT and Copilot, and Brave feeds Claude, so this matters more
   than the number suggests.
-- **Asked as a parent would.** We were neither cited nor named on any of the 5
-  questions asked today: Fortnite at 10, Snapchat at 12, first phone age, best
-  app for screen time arguments, and the brand itself. A search for the brand
-  found nothing at all.
-  - The sources cited instead: Internet Matters, NSPCC, Parent Zone, Childnet,
-    saferinternet.org.uk, Mumsnet articles, Kidscape, Hwb.
-  - Also cited: vendor blogs (Norton, Gabb, Bark) and affiliate "best parental
-    control app" roundups.
-- **The full baseline.** All 30 questions are in `content/seo/ai-visibility/`.
+- **Asked as a parent would.** Cited on 0 of the 30 questions, and named on
+  0 (`content/seo/ai-visibility/2026-11-28.md`). A search for the brand found
+  nothing at all.
+  - The sources cited instead: Internet Matters, Common Sense Media, NSPCC,
+    Parent Zone, Mumsnet articles, Qustodio, Bark.
+  - Also cited: affiliate "best parental control app" roundups.
+  - Named on the recommend questions: Young Minds and SafetyMode. SafetyMode
+    was named for "what to say to a child about phones", which is our exact
+    offer.
+- **The pages are not the problem.** The app pages already answer in the
+  first sentence (checked on the Fortnite at 10 page).
 
-So Google is starting to find the pages. The AI engines do not yet know the
-brand exists, and nobody trusted vouches for us.
+So Google is starting to find the pages, but the misses have three causes:
+- Bing and Brave are not yet indexing us.
+- Nobody trusted links to us.
+- The engines cannot identify the brand.
+
+Levers 1, 3 and 4 below fix those.
 
 ## How each engine chooses what to cite
 
