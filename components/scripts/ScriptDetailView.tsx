@@ -4,6 +4,7 @@ import ScriptReader from '@/components/scripts/ScriptReader'
 import RehearseWithDigi, { type RehearseFixture } from '@/components/scripts/RehearseWithDigi'
 import ScriptHelpPrompt from '@/components/scripts/ScriptHelpPrompt'
 import ScriptStatusButtons from '@/components/scripts/ScriptStatusButtons'
+import SayItWhen from '@/components/scripts/SayItWhen'
 import MarkReadOnEnd from '@/components/scripts/MarkReadOnEnd'
 import ShareScript from '@/components/scripts/ShareScript'
 import TakeoverReader from '@/components/ui/TakeoverReader'
@@ -234,6 +235,11 @@ export default function ScriptDetailView({
         >
           Use it now <span aria-hidden>→</span>
         </Link>
+
+        {/* When will you say it (habit review fix 1): one tap sets one
+            reminder at that moment. Right under Use it now, because the plan
+            and the words are one decision. */}
+        <SayItWhen sortOrder={sortOrder} />
 
         {/* ── AND PASS IT ON ──────────────────────────────────────────────
             Directly under Use it now, because the two are the same decision
