@@ -45,9 +45,10 @@ five of six), and your past scores in `plans/review-board/scorecard.json`.
    No data is unknown, scored 0, owner `justin`.
 6. **AI visibility.** `/llms.txt` current with every app and guide; robots
    letting the AI crawlers in; FAQ data on the app pages; and, when known, the
-   `ai_source` visit count in PostHog. Ask two or three real questions of a
-   public AI search with WebSearch only if it is allowed; never invent a
-   citation.
+   `ai_source` visit count in PostHog. Read the newest
+   `content/seo/ai-visibility/*.md` (the AI search scout's weekly log): the
+   cited and named counts out of 30 are the score's evidence. With no log, ask
+   two or three real questions with WebSearch; never invent a citation.
 7. **Speed.** Vercel Speed Insights (`@vercel/speed-insights` in
    `app/layout.tsx`) is installed; the field numbers come from Justin's Vercel
    dashboard. Installed with no figures yet is a 6, never a 10.
