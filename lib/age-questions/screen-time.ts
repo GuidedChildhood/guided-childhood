@@ -11,7 +11,7 @@ import type { ScriptKey, SourceKey } from './shared'
 // one hour a day for 2 to 5 year olds, less if possible, with no screens in
 // the hour before bed and none in bedrooms or at mealtimes. For school age
 // children no UK body sets a number: the UK Chief Medical Officers found the
-// research "insufficiently conclusive" (2019) and the RCPCH endorses none.
+// research "insufficiently conclusive" (2019) and the RCPCH sets no number and formally endorses no screen time resources.
 // Every source is in lib/age-questions/shared.ts with what it says, read at the
 // source on 28 November 2026. The pages never invent a figure to fill the gap.
 //
@@ -258,7 +258,7 @@ export function guidanceLine(age: ScreenAge): string {
   if (age <= 5) {
     return 'The Department for Education published guidance for parents of under 5s in March 2026. For children aged 2 to 5 it says to try to keep screen time to one hour a day, less if possible, to avoid screens in the hour before bed, and to keep bedrooms and mealtimes free from screens. It is the only UK guidance with a number in it.'
   }
-  return `No UK body sets a daily screen time number for ${aAge(age)}. The UK Chief Medical Officers looked at the research in 2019 and found it "insufficiently conclusive" to set guidelines on how much screen use is best. The Royal College of Paediatrics and Child Health has archived its own 2019 guide, which set no limits, and does not currently endorse one. The one UK number, an hour a day, comes from the 2026 guidance for children aged 2 to 5.`
+  return `No UK body sets a daily screen time number for ${aAge(age)}. The UK Chief Medical Officers looked at the research in 2019 and found it "insufficiently conclusive" to set guidelines on how much screen use is best. The Royal College of Paediatrics and Child Health sets no number either: its 2019 guide has been superseded and archived, and it does not currently formally endorse any screen time resources. The one UK number, an hour a day, comes from the 2026 guidance for children aged 2 to 5.`
 }
 
 /** What the UK guidance does say at every age, beyond minutes. */

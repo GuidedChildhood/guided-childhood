@@ -105,7 +105,7 @@ export default function AgeHub({ kind }: { kind: 'phone' | 'screen' }) {
         <section aria-labelledby="guidance">
           <h2 id="guidance" style={H2}>What UK guidance does and does not say</h2>
           <p style={P}>For under 5s, the Department for Education&apos;s guidance of March 2026 says to try to keep screen time to one hour a day for children aged 2 to 5, less if possible, to avoid screens in the hour before bed, and to keep bedrooms and mealtimes free from screens. For children under 2 it says to avoid screens apart from shared activities with family.</p>
-          <p style={P}>For school age children there is no UK number. The UK Chief Medical Officers found the research &quot;insufficiently conclusive&quot; in 2019 to set guidelines on how much screen use is best, and advised screen free meal times and leaving phones outside the bedroom at bedtime. The Royal College of Paediatrics and Child Health archived its 2019 guide, which set no limits, and does not currently endorse one.</p>
+          <p style={P}>For school age children there is no UK number. The UK Chief Medical Officers found the research &quot;insufficiently conclusive&quot; in 2019 to set guidelines on how much screen use is best, and advised screen free meal times and leaving phones outside the bedroom at bedtime. The Royal College of Paediatrics and Child Health sets no number either: its 2019 guide has been superseded and archived, and it does not currently formally endorse any screen time resources.</p>
         </section>
       )}
 
