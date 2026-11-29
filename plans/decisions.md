@@ -317,3 +317,10 @@ Justin: "looks like they need to be 16 so wont work for younger", base it on how
 - Guides can now carry a checklist (`steps`), their own why, and named links; every setting named is one the device guides already hold (migrations 014, 077, 094). The checklist joins the FAQ structured data and /llms-full.txt.
 - App pages now link back to the guides that name the app. The Christmas set leads the guide list through December; move it below the worries in January.
 
+
+## 29 November 2026: a founder's SEO playbook, weighed
+
+- Justin shared a Starter Story interview about a tracker app growing through Google, with no paid ads, and asked to build every SEO idea from it. It went through the feedback filter, and the verdict table is in plans/2026-11-29-seo-transcript-weighed.md.
+- The biggest idea, a tool in the article, is adopted: the first step of the stage check now sits on guides and age pages (its own PR). A weekly question miner (.claude/agents/seo-question-miner.md) finds questions parents repeat on Mumsnet and Reddit, plus a monthly competitor sitemap gap.
+- A link check of all 602 pages found 0 broken links; four unlinked pages are now in the home footer.
+- Adapted rather than adopted: paid tools such as SEMrush (public sitemaps instead) and Google Trends (Search Console instead). Bing, structured data and AI drafting with checks were already built.
