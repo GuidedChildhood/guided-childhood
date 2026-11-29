@@ -14,39 +14,32 @@ timetable ("Year 6 is doing module X this week"), never about a child. No
 child is named, no lesson state is stored for a child. Justin approved this
 reading on 28 November.
 
-## Phase 1
+## Phase 1, as built (simpler than first drafted)
 
-1. **Migration (next free number, claimed in the PR).**
-   - `school_links.access_code` (nullable text): ties the hub's licence code
-     to the school's newsletter link, set by Justin on the admin schools page
-     beside licensed_until.
-   - `school_weeks` (school_link code, year_group 0 to 13, module_id, week_of
-     date, unique on school, year and week). Service role only; parents read
-     through a definer function scoped to their own school_link.
-   - `module_home_cards` (module_id primary key, learned, ask_one, ask_two,
-     script_title, approved boolean). Rows in the database, like the scripts.
-2. **Hub: "This week in RSHE"** (schools app, behind the code door): pick a
-   year group and a module; it writes the week for that school. It also shows
-   the ready to paste newsletter paragraph with the family link.
-3. **Parent side: "This week at school" card** on Home for a family whose
-   profile carries a school_link with a pick for their child's year group this
-   week, showing the home card and linking the script. Families with no school
-   are unchanged.
-4. **Home cards for Key Stages 2 and 3** (18 modules, ages 7 to 14), drafted
-   from each module's slides in `content/modules`, approved false until
-   Justin reads them; only approved cards show.
-5. **Release order for school families:** the class module of the week first;
-   nothing unlocks ahead of the class; otherwise by stage as now.
+Two finds on 29 November changed the plan. Every one of the 37 lessons already
+carries a reviewed parent note (`taught`, `family_question`), so no new home
+card table or drafts were needed. And teachers already press "mark delivered"
+with the class names (schools.lesson_records, migration 391, `year_groups`),
+which is the class level weekly fact, recorded after the lesson. So no
+separate weekly pick screen either.
+
+1. **Migration 410.** `lesson_records.share_ref` (written by markDelivered
+   from the same verified cookie), `school_links.share_ref` (founder sets it
+   for newsletter link families), and `class_this_week(p_year)`, a definer
+   function scoped to the caller's own school.
+2. **Home card "This week at school"** (`components/home/ClassWeekCard.tsx`),
+   second in the one slot's needs, after a waiting DiGi question.
+3. **Release:** the card shows only after the class had the lesson, for 14
+   days. Families with no school are unchanged.
 
 ## Checks
 
-Type check, the wiring guards, design tells, AI tells on every card, the
-schools pilot door and taster wall checks, a test for the week picker and the
-definer function scope. Screens at 390px and 1280px. The migration waits for
+Type check (both apps), wiring guards, design tells, AI tells, the home slot
+guard, and a rolled back dry run of 410 against the live schema. Screens at 390px and 1280px. The migration waits for
 Justin's yes before it goes live.
 
 ## Phase 2 (not now)
 
-The remaining 16 home cards (EYFS, KS1, KS4, KS5), the newsletter paragraph
+A share_ref field on the admin schools page, the newsletter paragraph
 sent automatically, and measuring the pilot: card opens, questions used,
 trial to paid.
