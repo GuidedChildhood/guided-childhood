@@ -294,3 +294,9 @@ Justin: "looks like they need to be 16 so wont work for younger", base it on how
 
 - Justin worried the product becomes a push button on AI. The upgrade page now leads, straight after what the family keeps, with a side by side table (a free chatbot against us, the chatbot given its tick for general advice), moves the eleven row parts list below the price, and adds "Why pay when I can ask a chatbot for free?" to the questions. The schools channel is the other answer: schools pay for evidence, which a chatbot cannot give.
 
+## 28 November 2026: the Christmas set, three search pages
+
+- Justin: double down on search. Three guides for the biggest device day of the year: /guides/new-phone-for-christmas, /guides/new-tablet-or-console-for-christmas, /guides/christmas-screen-time-rules. Each stands on a DEVICE_ISSUES entry (first_phone, in_game_spending, holiday_creep) and ends at the stage check.
+- Guides can now carry a checklist (`steps`), their own why, and named links; every setting named is one the device guides already hold (migrations 014, 077, 094). The checklist joins the FAQ structured data and /llms-full.txt.
+- App pages now link back to the guides that name the app. The Christmas set leads the guide list through December; move it below the worries in January.
+
