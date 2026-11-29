@@ -295,6 +295,12 @@ Justin: "looks like they need to be 16 so wont work for younger", base it on how
 - Justin worried the product becomes a push button on AI. The upgrade page now leads, straight after what the family keeps, with a side by side table (a free chatbot against us, the chatbot given its tick for general advice), moves the eleven row parts list below the price, and adds "Why pay when I can ask a chatbot for free?" to the questions. The schools channel is the other answer: schools pay for evidence, which a chatbot cannot give.
 
 
+## 28 November 2026: eleven more games in the app safety guide, ahead of Christmas
+
+- Justin: more long tail search before Christmas. Added Pokémon GO, Rocket League, Apex Legends, Valorant, Overwatch, Genshin, Free Fire, Toca Boca, Stumble Guys, Fall Guys and VRChat: 121 pages, every fact at the maker, pegi.info or the UK store listing, 28 TODO-JP-REVIEW lines where a page would not load (Epic, Blizzard, Meta, Garena).
+- Rec Room dropped: it closed for good on 1 June 2026, so there is nothing to source.
+- A store value of 'not listed' says a console and PC game has no UK listing, rather than "See the listing" with no listing behind it.
+- Names fit the 60 character title rule: Genshin (slug genshin-impact) and Toca Boca (the Toca Boca World app).
 ## 28 November 2026: nine social and AI apps in the safety guide
 
 - Search keeps sending parents to "is [app] safe" pages, so the guide gains Facebook, Messenger, X (Twitter), Reddit, Telegram, Kick, Yubo, Meta AI and Google Gemini: 99 pages, every fact at the maker, pegi.info or the UK store listing. All nine kept; none dropped.

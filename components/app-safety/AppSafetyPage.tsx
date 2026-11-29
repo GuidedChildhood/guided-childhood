@@ -10,7 +10,7 @@ import { JsonLd, faqPage } from '@/lib/seo/json-ld'
 import { appBySlug } from '@/lib/app-safety/apps'
 import { GUIDES } from '@/lib/content/guides'
 import { AGE_NOTES } from '@/lib/app-safety/ages'
-import { HUB_PATH, agePath, appPath, directAnswer, faqs, gapLabel, leadControl, nearbyAges, shortRating, stageFor } from '@/lib/app-safety/content'
+import { HUB_PATH, agePath, appPath, directAnswer, faqs, gapLabel, leadControl, nearbyAges, notListed, shortRating, stageFor } from '@/lib/app-safety/content'
 import { AGES, aAge, type Age, type AppEntry, type Sourced } from '@/lib/app-safety/types'
 
 // One app page, with or without an age. Server rendered: everything a search
@@ -39,6 +39,7 @@ function Fact({ label, value, url }: { label: string; value: ReactNode; url?: st
 
 function rating(r: Sourced<string>): ReactNode {
   if (!r.checked || !r.value) return <span style={{ ...SMALL, fontWeight: 600 }}>See the listing</span>
+  if (notListed(r.value)) return <span style={{ ...SMALL, fontWeight: 600 }}>Not listed in the UK</span>
   return r.value.toLowerCase() === 'none' ? 'Not rated' : shortRating(r.value)
 }
 
