@@ -1,5 +1,6 @@
 -- The RSHE scheme that goes home, Phase 1 (Justin, 28 November 2026).
 -- Plan: plans/2026-11-29-rshe-goes-home-plan.md.
+-- Applied live 29 November 2026 on Justin's "Migrate".
 --
 -- When a teacher marks a lesson delivered (schools/app/records/actions.ts),
 -- the families of that school whose child is in that year group see it on
