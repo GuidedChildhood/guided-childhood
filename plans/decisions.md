@@ -295,6 +295,11 @@ Justin: "looks like they need to be 16 so wont work for younger", base it on how
 - Justin worried the product becomes a push button on AI. The upgrade page now leads, straight after what the family keeps, with a side by side table (a free chatbot against us, the chatbot given its tick for general advice), moves the eleven row parts list below the price, and adds "Why pay when I can ask a chatbot for free?" to the questions. The schools channel is the other answer: schools pay for evidence, which a chatbot cannot give.
 
 
+## 28 November 2026: nine social and AI apps in the safety guide
+
+- Search keeps sending parents to "is [app] safe" pages, so the guide gains Facebook, Messenger, X (Twitter), Reddit, Telegram, Kick, Yubo, Meta AI and Google Gemini: 99 pages, every fact at the maker, pegi.info or the UK store listing. All nine kept; none dropped.
+- Adult oriented platforms state their own rule as a fact and the gap logic gives the pathway: Telegram's UK terms and Yubo (since 1 November 2025) set 18; X, Reddit and Kick set 13.
+- Help pages behind a bot wall (help.x.com, reddithelp, yubo.live) are flagged TODO-JP-REVIEW, 11 new in all. The page heading "The parental controls X has" reads oddly for apps with no parent tools (Telegram, X, Kick, Yubo): a follow up. PR in the branch claude/apps-batch-social-ai.
 ## 28 November 2026: age pages for the phone question and the screen time question
 
 - Justin: double down on search. /should-my-<age>-year-old-have-a-phone for 8 to 14 and /how-much-screen-time-for-a-<age>-year-old for 4 to 15, each with a hub, built like the app age pages (lib/age-questions). Every age has its own pathway, never the number swapped; never a yes or no.
