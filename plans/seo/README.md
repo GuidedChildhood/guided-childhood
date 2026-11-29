@@ -27,6 +27,14 @@ gains one line: cited and named counts against last week. Then update
 `content/seo/link-targets.md` with what landed and the next three outreach
 emails for Justin, each drafted and passed through founder-voice-review.
 
+**Questions parents repeat, every Monday too** (Justin, 29 November 2026;
+plans/2026-11-29-seo-transcript-weighed.md). Run the question miner
+(`.claude/agents/seo-question-miner.md`) and save its report as
+`content/seo/question-bank.md`. On the first Monday of the month it also
+reads the competitor sitemaps. A gap it finds with a proof path is ranked
+with the other fixes. A page family is never dropped for being quiet in its
+first month: search pays off around month six.
+
 The three fixes also go on the phone dashboard's setup table, so Justin sees
 the plan without opening GitHub. A fix that did not move its number after four
 weeks is dropped from the list with the reason, so the plan learns.
