@@ -16,6 +16,23 @@ test('only the public pages are tracked', () => {
   }
 })
 
+test('the age question pages and their hubs are tracked, lookalikes are not', () => {
+  for (const p of [
+    '/should-my-child-have-a-phone',
+    '/how-much-screen-time-should-a-child-have',
+    '/should-my-8-year-old-have-a-phone',
+    '/should-my-14-year-old-have-a-phone/',
+    '/how-much-screen-time-for-a-4-year-old',
+    '/how-much-screen-time-for-an-8-year-old?utm_source=google',
+    '/how-much-screen-time-for-an-11-year-old',
+  ]) assert.ok(isTrackedPath(p), p)
+  for (const p of ['/should-my-child-have-a-phone-now', '/should-my-x-year-old-have-a-phone', '/how-much-screen-time-for-a-k-year-old', '/should-my-8-year-old-have-a-phone/k/abc']) {
+    assert.ok(!isTrackedPath(p), p)
+  }
+  const out = cleanEvent(ev('$pageview', { $current_url: `https://${HOST}/how-much-screen-time-for-a-9-year-old?ref=x&school=ABC` }), HOST)
+  assert.equal(out?.properties.$current_url, `https://${HOST}/how-much-screen-time-for-a-9-year-old?ref=x`)
+})
+
 test('URLs keep utm and ref, lose everything else', () => {
   assert.equal(cleanUrl(`https://${HOST}/starter-pack?utm_source=linkedin&school=ABC123&ref=jp`, HOST), `https://${HOST}/starter-pack?utm_source=linkedin&ref=jp`)
   assert.equal(cleanUrl('/starter-pack?video=tok', HOST), '/starter-pack')

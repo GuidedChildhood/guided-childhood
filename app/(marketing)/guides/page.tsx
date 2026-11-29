@@ -3,6 +3,7 @@ import { pageMetadata } from '@/lib/seo/meta'
 import Link from 'next/link'
 import type { CSSProperties } from 'react'
 import { GUIDES } from '@/lib/content/guides'
+import { PHONE_HUB_PATH, SCREEN_HUB_PATH } from '@/lib/age-questions/paths'
 
 export const metadata: Metadata = pageMetadata({
   title: 'Guides for parents',
@@ -35,6 +36,9 @@ export default function GuidesIndex() {
         ))}
       </ul>
       <p style={{ fontSize: 'var(--text-base)', lineHeight: 1.65, color: 'var(--ink-soft)', margin: '30px 0 0' }}>
+        The two questions parents ask most, answered for every age: <Link href={PHONE_HUB_PATH} data-track="guides-index-phone-hub" style={{ color: 'var(--terracotta-dark)', fontWeight: 700 }}>should my child have a phone</Link>, from 8 to 14, and <Link href={SCREEN_HUB_PATH} data-track="guides-index-screen-hub" style={{ color: 'var(--terracotta-dark)', fontWeight: 700 }}>how much screen time</Link>, from 4 to 15.
+      </p>
+      <p style={{ fontSize: 'var(--text-base)', lineHeight: 1.65, color: 'var(--ink-soft)', margin: '14px 0 0' }}>
         Worried about one app in particular? <Link href="/app-safety-guide" data-track="guides-index-app-guide" style={{ color: 'var(--terracotta-dark)', fontWeight: 700 }}>The app safety guide</Link> has its own minimum age, its ratings and the settings to switch on first, for every age from 6 to 15.
       </p>
     </main>

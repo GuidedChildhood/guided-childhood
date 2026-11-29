@@ -2,6 +2,11 @@ import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 
 import AppSafetyPage from '@/components/app-safety/AppSafetyPage'
+import PhoneAgePage from '@/components/age-questions/PhoneAgePage'
+import ScreenTimeAgePage from '@/components/age-questions/ScreenTimeAgePage'
+import { PHONE_NOTES } from '@/lib/age-questions/phone'
+import { SCREEN_NOTES } from '@/lib/age-questions/screen-time'
+import { ageQuestionSegments, parseAgeQuestion, phonePath, phoneTitle, screenPath, screenTitle } from '@/lib/age-questions/paths'
 import { APPS, appBySlug } from '@/lib/app-safety/apps'
 import { agePath, appPageTitle, appPath, directAnswer, parseSegment } from '@/lib/app-safety/content'
 import { AGES, type Age } from '@/lib/app-safety/types'
@@ -16,6 +21,11 @@ import { pageMetadata } from '@/lib/seo/meta'
 // address a 404, exactly as it was before this route existed. Static routes
 // (/guides, /join and the rest) always win over a dynamic one, so none of them
 // can be shadowed.
+//
+// The age question pages share the segment (28 November 2026):
+// /should-my-<age>-year-old-have-a-phone and
+// /how-much-screen-time-for-a-<age>-year-old, listed the same way from
+// lib/age-questions/paths.ts, so every other address still 404s.
 
 export const dynamicParams = false
 
@@ -23,7 +33,7 @@ export function generateStaticParams() {
   return APPS.flatMap(app => [
     { slug: appPath(app.slug).slice(1) },
     ...AGES.map(age => ({ slug: agePath(app.slug, age).slice(1) })),
-  ])
+  ]).concat(ageQuestionSegments().map(slug => ({ slug })))
 }
 
 function resolve(segment: string) {
@@ -36,7 +46,14 @@ function resolve(segment: string) {
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
-  const hit = resolve((await params).slug)
+  const segment = (await params).slug
+  const question = parseAgeQuestion(segment)
+  if (question) {
+    return question.kind === 'phone'
+      ? pageMetadata({ title: phoneTitle(question.age), description: PHONE_NOTES[question.age].description, path: phonePath(question.age), type: 'article' })
+      : pageMetadata({ title: screenTitle(question.age), description: SCREEN_NOTES[question.age].description, path: screenPath(question.age), type: 'article' })
+  }
+  const hit = resolve(segment)
   if (!hit) return {}
   const { app, age } = hit
   return pageMetadata({
@@ -52,7 +69,10 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 }
 
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {
-  const hit = resolve((await params).slug)
+  const segment = (await params).slug
+  const question = parseAgeQuestion(segment)
+  if (question) return question.kind === 'phone' ? <PhoneAgePage age={question.age} /> : <ScreenTimeAgePage age={question.age} />
+  const hit = resolve(segment)
   if (!hit) notFound()
   return <AppSafetyPage app={hit.app} age={hit.age} />
 }

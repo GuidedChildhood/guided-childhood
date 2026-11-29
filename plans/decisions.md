@@ -294,6 +294,12 @@ Justin: "looks like they need to be 16 so wont work for younger", base it on how
 
 - Justin worried the product becomes a push button on AI. The upgrade page now leads, straight after what the family keeps, with a side by side table (a free chatbot against us, the chatbot given its tick for general advice), moves the eleven row parts list below the price, and adds "Why pay when I can ask a chatbot for free?" to the questions. The schools channel is the other answer: schools pay for evidence, which a chatbot cannot give.
 
+
+## 28 November 2026: age pages for the phone question and the screen time question
+
+- Justin: double down on search. /should-my-<age>-year-old-have-a-phone for 8 to 14 and /how-much-screen-time-for-a-<age>-year-old for 4 to 15, each with a hub, built like the app age pages (lib/age-questions). Every age has its own pathway, never the number swapped; never a yes or no.
+- Screen time is honest about the guidance: the only UK number is the DfE 2026 hour a day for 2 to 5s (Best Start in Life); the CMOs (2019) and the RCPCH set none for school age, so those pages say so and name what matters more.
+- AGE_NOTES for 7 no longer says "agree a two minute warning", which contradicted migration 371.
 ## 28 November 2026: the Christmas set, three search pages
 
 - Justin: double down on search. Three guides for the biggest device day of the year: /guides/new-phone-for-christmas, /guides/new-tablet-or-console-for-christmas, /guides/christmas-screen-time-rules. Each stands on a DEVICE_ISSUES entry (first_phone, in_game_spending, holiday_creep) and ends at the stage check.

@@ -3,6 +3,11 @@ import { GUIDES, withIssue } from '@/lib/content/guides'
 import { APPS } from '@/lib/app-safety/apps'
 import { appFaqs } from '@/lib/app-safety/app-faqs'
 import { HUB_PATH, appPath, directAnswer, leadControl, minAgeLine, ratingsLine } from '@/lib/app-safety/content'
+import { PHONE_HUB, SCREEN_HUB } from '@/lib/age-questions/hubs'
+import { PHONE_AGES, PHONE_HUB_PATH, SCREEN_AGES, SCREEN_HUB_PATH, phonePath, phoneTitle, screenPath, screenTitle } from '@/lib/age-questions/paths'
+import { PHONE_NOTES } from '@/lib/age-questions/phone'
+import { SCREEN_NOTES, guidanceAdvice, guidanceLine } from '@/lib/age-questions/screen-time'
+import { SOURCES } from '@/lib/age-questions/shared'
 
 // /llms-full.txt: THE ANSWERS THEMSELVES, FOR AI ANSWER ENGINES.
 //
@@ -48,6 +53,62 @@ export function GET() {
       `With a younger child: ${issue.prevent}`,
       '',
       `Source: ${issue.source.name}, ${issue.source.url}`,
+      '',
+    )
+  }
+
+  // The age question pages (28 November 2026), from lib/age-questions: the
+  // same words the pages show, the scripts named only by their pages.
+  lines.push('## Should my child have a phone? By age', '', `${url(PHONE_HUB_PATH)}`, '', PHONE_HUB.answer, '')
+  for (const age of PHONE_AGES) {
+    const n = PHONE_NOTES[age]
+    lines.push(
+      `### ${phoneTitle(age)}`,
+      '',
+      url(phonePath(age)),
+      '',
+      n.answer,
+      '',
+      `Usually ready for: ${n.readyFor}`,
+      '',
+      `First, the family agreement: ${n.agreement}`,
+      '',
+      `Where the phone sleeps: ${n.sleeps}`,
+      '',
+      `Which apps wait: ${n.waits}`,
+      '',
+      `Next step: ${n.next}`,
+      '',
+    )
+  }
+  lines.push(
+    '## How much screen time? By age',
+    '',
+    `${url(SCREEN_HUB_PATH)}`,
+    '',
+    SCREEN_HUB.answer,
+    '',
+    `Sources: ${[SOURCES.under5s, SOURCES.under5sNews, SOURCES.cmo, SOURCES.rcpch].map(s => `${s.label}, ${s.url}`).join('; ')}`,
+    '',
+  )
+  for (const age of SCREEN_AGES) {
+    const n = SCREEN_NOTES[age]
+    lines.push(
+      `### ${screenTitle(age)}`,
+      '',
+      url(screenPath(age)),
+      '',
+      n.answer,
+      '',
+      `UK guidance: ${guidanceLine(age)} ${guidanceAdvice(age)}`,
+      '',
+      `What matters more than minutes: ${n.matters.text}`,
+      '',
+      `When it ends: ${n.ending}`,
+      '',
+      `Sleep: ${n.sleep}`,
+      '',
+      `Next step: ${n.next}`,
       '',
     )
   }
