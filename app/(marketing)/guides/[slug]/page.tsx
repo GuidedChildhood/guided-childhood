@@ -50,13 +50,20 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
   const guide = guideBySlug(slug)
   if (!guide) notFound()
   const { issue } = guide
-  const others = relatedGuides(guide, 6)
+  // A moment guide (Christmas morning) names the pages it builds on; those go
+  // first under More guides, and the related list fills the rest.
+  const links = guide.links ?? []
+  const linked = new Set(links.map(l => l.href))
+  const others = relatedGuides(guide, 6 + links.length).filter(g => !linked.has(`/guides/${g.slug}`)).slice(0, Math.max(0, 6 - links.length))
   const apps = (guide.apps ?? []).map(appBySlug).filter(a => a !== null)
-  // The page's own three sections as questions and answers, word for word as
+  const why = guide.why ?? { q: 'Why does this keep happening?', a: issue.mechanism }
+  const steps = guide.steps
+  // The page's own sections as questions and answers, word for word as
   // shown, so an AI answer engine can quote the page whole (28 November 2026).
   const qa = [
     { q: guide.question, a: `${guide.intro} ${issue.response}` },
-    { q: 'Why does this keep happening?', a: issue.mechanism },
+    ...(steps ? [{ q: steps.q, a: steps.items.map(s => `${s.title}. ${s.body}`).join(' ') }] : []),
+    why,
     { q: 'How can I get ahead of this with a younger child?', a: issue.prevent },
   ]
 
@@ -91,8 +98,25 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
       </h1>
       <p style={{ ...P, fontSize: 'var(--text-lg)', color: 'var(--ink)' }}>{guide.intro}</p>
 
-      <h2 style={H2}>Why it keeps happening</h2>
-      <p style={P}>{issue.mechanism}</p>
+      {steps && (
+        <section aria-labelledby="steps">
+          <h2 id="steps" style={H2}>{steps.q}</h2>
+          <ol style={{ listStyle: 'none', padding: 0, margin: '14px 0 0', display: 'flex', flexDirection: 'column', gap: '12px' }}>
+            {steps.items.map((s, i) => (
+              <li key={s.title} style={{ display: 'flex', gap: '14px', alignItems: 'flex-start', background: 'var(--white)', border: '1.5px solid var(--border)', borderRadius: 'var(--radius-card)', padding: '18px 18px 16px' }}>
+                <span aria-hidden style={{ flexShrink: 0, width: '32px', height: '32px', borderRadius: '50%', background: 'var(--terracotta-lt)', color: 'var(--ink)', fontFamily: 'var(--font-mono)', fontWeight: 700, fontSize: 'var(--text-sm)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>{i + 1}</span>
+                <div>
+                  <h3 style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', lineHeight: 1.3, color: 'var(--ink)', margin: '4px 0 6px' }}>{s.title}</h3>
+                  <p style={{ ...P, margin: 0 }}>{s.body}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </section>
+      )}
+
+      <h2 style={H2}>{guide.why ? why.q : 'Why it keeps happening'}</h2>
+      <p style={P}>{why.a}</p>
 
       <h2 style={H2}>What works</h2>
       <p style={P}>{issue.response}</p>
@@ -141,10 +165,15 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         </nav>
       )}
 
-      {others.length > 0 && (
+      {others.length + links.length > 0 && (
         <nav aria-label="More guides" style={{ marginTop: '34px', borderTop: '1px solid var(--border)', paddingTop: '22px' }}>
           <p style={EYEBROW}>More guides</p>
           <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '10px' }}>
+            {links.map(l => (
+              <li key={l.href}>
+                <Link href={l.href} data-track={`guide-link-${guide.slug}`} style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)' }}>{l.label}</Link>
+              </li>
+            ))}
             {others.map(g => (
               <li key={g.slug}>
                 <Link href={`/guides/${g.slug}`} style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)' }}>{g.question}</Link>

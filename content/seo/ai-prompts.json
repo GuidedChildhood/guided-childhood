@@ -1,0 +1,47 @@
+{
+  "_note": "The questions the AI search scout asks every Monday (.claude/agents/ai-search-scout.md, plans/seo/ai-search-plan.md). Three kinds. brand: does the engine know who we are. answer: a parent question one of our pages answers, so we want to be cited. recommend: a parent asking which service to use, so we want to be named. Every question has the page that should win it (the proof path); a question with no page is a content gap the scout reports, never a reason to claim something the product does not do. Add the real wording parents use when Search Console shows it; drop a question only with a reason in plans/seo.",
+  "updated": "2026-11-28",
+  "engines": {
+    "_note": "How each engine finds its sources, so a miss can be traced to its cause. Probes run through WebSearch today; an engine API is used when its key is saved on the environment.",
+    "chatgpt": "Bing index plus OpenAI's own crawler (OAI-SearchBot). Bing Webmaster Tools and IndexNow are the levers.",
+    "copilot": "Bing index.",
+    "claude": "Brave Search index plus Anthropic's crawlers (Claude-SearchBot, Claude-User). Brave has no webmaster console; it finds pages through links and Brave browser visits.",
+    "gemini": "Google index (and Google AI Overviews). Search Console is the lever.",
+    "perplexity": "Its own index (PerplexityBot) plus others.",
+    "meta": "Meta AI, on the Muse models, inside WhatsApp, Instagram and meta.ai. Web answers come from search partners plus Meta's crawler (Meta-ExternalAgent)."
+  },
+  "prompts": [
+    { "id": "b1", "kind": "brand", "q": "What is Guided Childhood?", "page": "/" },
+    { "id": "b2", "kind": "brand", "q": "Is Guided Childhood a parental control app?", "page": "/" },
+    { "id": "b3", "kind": "brand", "q": "Guided Childhood review", "page": "/join" },
+    { "id": "b4", "kind": "brand", "q": "Who founded Guided Childhood?", "page": "/" },
+
+    { "id": "a1", "kind": "answer", "q": "Is Fortnite safe for a 10 year old?", "page": "/is-fortnite-safe-for-10-year-old" },
+    { "id": "a2", "kind": "answer", "q": "Is Snapchat safe for a 12 year old?", "page": "/is-snapchat-safe-for-12-year-old" },
+    { "id": "a3", "kind": "answer", "q": "Is Roblox safe for a 7 year old?", "page": "/is-roblox-safe-for-7-year-old" },
+    { "id": "a4", "kind": "answer", "q": "Is TikTok safe for a 12 year old UK?", "page": "/is-tiktok-safe-for-12-year-old" },
+    { "id": "a5", "kind": "answer", "q": "Is YouTube safe for a 12 year old?", "page": "/is-youtube-safe-for-12-year-old" },
+    { "id": "a6", "kind": "answer", "q": "Is Instagram safe for a 14 year old?", "page": "/is-instagram-safe-for-14-year-old" },
+    { "id": "a7", "kind": "answer", "q": "What age should my child get a phone UK?", "page": "/guides/when-should-my-child-get-a-phone" },
+    { "id": "a8", "kind": "answer", "q": "How do I stop screen time arguments with my child?", "page": "/guides/screen-time-arguments" },
+    { "id": "a9", "kind": "answer", "q": "My child has a meltdown when screen time ends, what do I say?", "page": "/guides/meltdown-when-screen-time-ends" },
+    { "id": "a10", "kind": "answer", "q": "Should my child have their phone in the bedroom at night?", "page": "/guides/phone-in-bedroom-at-night" },
+    { "id": "a11", "kind": "answer", "q": "What age is right for social media UK?", "page": "/guides/what-age-social-media" },
+    { "id": "a12", "kind": "answer", "q": "A stranger messaged my child online, what should I do?", "page": "/guides/stranger-messaged-my-child" },
+    { "id": "a13", "kind": "answer", "q": "My child got round the parental controls, what now?", "page": "/guides/child-got-round-parental-controls" },
+    { "id": "a14", "kind": "answer", "q": "How do children get round the under 16 social media ban?", "page": "/ban-workarounds" },
+    { "id": "a15", "kind": "answer", "q": "My child talks to an AI chatbot like a friend, should I worry?", "page": "/guides/child-talks-to-ai-chatbot-like-a-friend" },
+    { "id": "a16", "kind": "answer", "q": "What should a family screen time agreement include?", "page": "/agreement" },
+
+    { "id": "r1", "kind": "recommend", "q": "Best app to help parents with screen time arguments UK", "page": "/" },
+    { "id": "r2", "kind": "recommend", "q": "Is there an app that tells parents what to say to their child about phones?", "page": "/scripts" },
+    { "id": "r3", "kind": "recommend", "q": "Alternative to parental control apps that is not spying on my child", "page": "/" },
+    { "id": "r4", "kind": "recommend", "q": "How do I get my child ready for their first phone?", "page": "/starter-pack" },
+    { "id": "r5", "kind": "recommend", "q": "App where children earn screen time by doing jobs", "page": "/kids-app" },
+    { "id": "r6", "kind": "recommend", "q": "Digital parenting app UK for ages 4 to 16", "page": "/" },
+    { "id": "r7", "kind": "recommend", "q": "Online safety lessons for primary schools RSHE", "page": "https://schools.guidedchildhood.com" },
+    { "id": "r8", "kind": "recommend", "q": "Free online safety guide for parents to send home from school", "page": "/schools/parent-pack" },
+    { "id": "r9", "kind": "recommend", "q": "Smartphone Free Childhood alternative for parents who are giving a phone", "page": "/" },
+    { "id": "r10", "kind": "recommend", "q": "Best parenting app for screen time UK 2026", "page": "/" }
+  ]
+}

@@ -16,6 +16,7 @@ test('the four named AI tools, and Copilot, are read from the referrer', () => {
   assert.equal(aiSourceOf('https://gemini.google.com/app/123', ''), 'gemini')
   assert.equal(aiSourceOf('https://claude.ai/chat/xyz', ''), 'claude')
   assert.equal(aiSourceOf('https://copilot.microsoft.com/', ''), 'copilot')
+  assert.equal(aiSourceOf('https://www.meta.ai/prompt/abc', ''), 'meta')
 })
 
 test('utm_source works when the referrer is stripped', () => {
@@ -28,6 +29,8 @@ test('everything else is not an AI visit', () => {
   assert.equal(aiSourceOf('https://www.google.com/search?q=x', ''), null)
   assert.equal(aiSourceOf('https://google.com/', '?utm_source=linkedin'), null)
   assert.equal(aiSourceOf('https://notchatgpt.com/', ''), null, 'a lookalike host is not ChatGPT')
+  assert.equal(aiSourceOf('https://notmeta.ai/', ''), null, 'a lookalike host is not Meta AI')
+  assert.equal(aiSourceOf('https://www.facebook.com/', ''), null, 'Facebook itself is social, not Meta AI')
   assert.equal(aiSourceOf('not a url', ''), null)
   assert.equal(aiSourceOf('', ''), null)
 })
