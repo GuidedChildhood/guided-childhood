@@ -35,6 +35,13 @@ export type Guide = {
   /** App safety pages (lib/app-safety/apps.ts slugs) a parent with this worry looks at next. */
   apps?: string[]
   /**
+   * The page's own wording for a section, when the DEVICE_ISSUES line is
+   * written for DiGi and reads as shorthand to a parent ("displacement and
+   * delayed onset"). Same claim, same source, plainer words; DiGi and the
+   * dashboard keep the original (28 November 2026 quality pass).
+   */
+  plain?: { mechanism?: string; response?: string; prevent?: string }
+  /**
    * A guide whose question is a moment rather than a worry (Christmas morning)
    * says why in its own words, in place of the issue's mechanism. The question
    * is the heading and joins the FAQ structured data.
@@ -201,13 +208,14 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 11 to 15',
     intro: 'If you have ever seen the glow under the door at one in the morning, you already know the question. The answer most families land on has less to do with rules than with where the phone sleeps.',
     issueKey: 'night_phone',
+    plain: { mechanism: 'Mostly it is not the light from the screen. Sleep gets pushed later and cut shorter: a conversation that carried on without them, and a device within reach of the pillow.' },
     updated: '2026-11-28',
     apps: ['tiktok', 'snapchat', 'youtube'],
   },
   {
     slug: 'child-cannot-stop-gaming',
     question: 'How do I get my child off the console without a fight?',
-    description: 'Why calling time in the middle of a match always ends in a row, and how to stop at the real finishing line instead: the end of the game, agreed before it starts.',
+    description: 'Why calling time in the middle of a match always ends in a row, and how to stop at the real finishing line: the end of the game, agreed before it starts.',
     ages: 'Ages 8 to 13',
     intro: 'You say time is up, they say one more minute, and the shouting starts. Most of the time they are not defying you, and there is a calmer way to end the evening than the clock.',
     issueKey: 'gaming_stop',
@@ -217,7 +225,7 @@ export const GUIDES: Guide[] = [
   {
     slug: 'meltdown-when-screen-time-ends',
     question: 'Why does my child melt down when screen time ends?',
-    description: 'Children get good at staying on a task long before they get good at leaving one. How to hand the ending to the episode or the timer, so you stop being the bad guy.',
+    description: 'Children learn to stay on a task long before they learn to leave one. Hand the ending to the episode or the timer, so you stop being the bad guy.',
     ages: 'Ages 4 to 10',
     intro: 'The tears when the tablet goes off are not a sign you have got it all wrong. They are very common at this age, and the fix is smaller than it feels.',
     issueKey: 'transition_off',
@@ -247,7 +255,7 @@ export const GUIDES: Guide[] = [
   {
     slug: 'what-age-social-media',
     question: 'What age should my child have social media?',
-    description: 'The ask usually comes years before the age the apps set. A stage check instead of a flat no: what each app does at this age, and the plan you both work towards.',
+    description: 'The ask comes years before the age the apps set. Instead of a flat no: what each app does at this age, and the plan you both work towards.',
     ages: 'Ages 9 to 13',
     intro: 'Most big apps set their own minimum age at 13, and the asking often starts at nine or ten, because a friend already has it. A flat no tends to teach a child to set the account up without you. A plan keeps it in the open.',
     issueKey: 'social_media_request',
@@ -257,7 +265,7 @@ export const GUIDES: Guide[] = [
   {
     slug: 'class-whatsapp-group',
     question: 'Should my child be in the class WhatsApp group?',
-    description: 'The class group chat arrives with the first phone, often in Year 6. What to teach before your child joins, so a nasty message at eleven at night comes to you.',
+    description: 'The class group chat arrives with the first phone, often in Year 6. What to teach before your child joins, so a nasty message at 11pm comes to you.',
     ages: 'Ages 9 to 12',
     intro: 'The class group usually arrives with the first phone, often before anyone has talked about how a group chat works. Those skills can be taught before the group exists.',
     issueKey: 'class_group_chat',
@@ -301,6 +309,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 9 to 15',
     intro: 'If homework stretches across the whole evening, the phone on the desk is usually why. Every buzz is a switch, and each switch costs more than the seconds it takes. The fix is where the phone is, not how strong your child is.',
     issueKey: 'homework_displacement',
+    plain: { mechanism: 'The claim that phones push out homework is made more often than it is measured, but a phone in the room during homework turns forty minutes into three hours of switching.' },
     updated: '2026-11-28',
   },
   {
@@ -315,7 +324,7 @@ export const GUIDES: Guide[] = [
   {
     slug: 'child-got-round-parental-controls',
     question: 'My child got round the parental controls. What now?',
-    description: 'Controls without agreement invite workarounds. How to move to oversight your child can see and helped set, with repair rather than punishment when it slips.',
+    description: 'Controls without agreement invite workarounds. Move to oversight your child can see and helped set, with repair rather than punishment when it slips.',
     ages: 'Ages 9 to 15',
     intro: 'Finding out your child has beaten the controls can feel like a betrayal. It is also very common, and it tells you something useful: the controls were a wall to climb rather than a rule they agreed to. That can change.',
     issueKey: 'controls_bypassed',
@@ -328,6 +337,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 11 to 15',
     intro: 'Catching your child with a phone they were not meant to have is a gut punch. The lie is usually less about character than about who gets to decide, and the way you respond to this one decides whether there is a next one you never hear about.',
     issueKey: 'sneaking',
+    plain: { mechanism: 'The lie is usually about who gets to decide, not about character. Checking that is hidden or out of proportion predicts more secrecy, and the thing these same children most want adults to know is "I want them to trust me".' },
     updated: '2026-11-28',
   },
   {
@@ -337,6 +347,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 13 to 16',
     intro: 'By thirteen most children see their phone as their own business, so a rule handed down gets resisted, then hidden. The fight is not proof that rules have failed. It is a sign the rules need to start being shared.',
     issueKey: 'constant_battle',
+    plain: { mechanism: 'Teenagers see their own phone use as their own business, so a rule handed down reads as an intrusion, and it gets resisted, then hidden.', prevent: 'Rules that move from yours, to shared, to theirs, a step at a time from eight, so at thirteen the handover is already half done.' },
     updated: '2026-11-28',
     apps: ['tiktok', 'instagram', 'snapchat'],
   },

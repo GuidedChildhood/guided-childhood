@@ -24,14 +24,15 @@ const H2: CSSProperties = { fontFamily: 'var(--font-display)', fontWeight: 800, 
 const P: CSSProperties = { fontSize: 'var(--text-md)', lineHeight: 1.7, color: 'var(--ink-soft)', margin: '0 0 14px', maxWidth: '64ch' }
 const SMALL: CSSProperties = { fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', lineHeight: 1.6 }
 const LINK: CSSProperties = { color: 'var(--ink)', textDecorationColor: 'var(--terracotta-dark)', textUnderlineOffset: '3px' }
+const ROW: CSSProperties = { ...LINK, display: 'flex', alignItems: 'center', minHeight: '44px' }
 
 function Fact({ label, value, url }: { label: string; value: ReactNode; url?: string }) {
   return (
-    <div style={{ padding: '14px 0', borderTop: '1px solid var(--border)' }}>
+    <div style={{ padding: '14px 0', borderTop: '1px solid var(--border)', minWidth: 0 }}>
       <dt style={{ ...SMALL, marginBottom: '2px' }}>{label}</dt>
-      <dd style={{ margin: 0, fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-lg)', color: 'var(--ink)' }}>
+      <dd style={{ margin: 0, fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', lineHeight: 1.3, color: 'var(--ink)', overflowWrap: 'break-word' }}>
         {value}
-        {url && <a href={url} rel="noopener" target="_blank" style={{ ...LINK, ...SMALL, fontFamily: 'inherit', fontWeight: 600, marginLeft: '10px' }}>Source</a>}
+        {url && <a href={url} rel="noopener" target="_blank" style={{ ...LINK, ...SMALL, display: 'block', width: 'fit-content', fontFamily: 'var(--font-body)', fontWeight: 600, padding: '10px 12px 10px 0', margin: '-8px 0 -10px' }}>Source</a>}
       </dd>
     </div>
   )
@@ -117,8 +118,13 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
         </ul>
       </section>
 
-      <dl style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(160px, 1fr))', columnGap: '24px', margin: '26px 0 34px' }}>
-        <Fact label="Its own minimum age" value={app.minAge.checked ? app.minAge.label : <span style={{ ...SMALL, fontWeight: 600 }}>See its terms</span>} url={app.minAge.sourceUrl} />
+      {/* Two across on a phone, four on a desktop: one column spent about 360px
+          of the phone's height on four short facts (28 November 2026). */}
+      <dl style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(140px, 1fr))', columnGap: '20px', margin: '26px 0 34px' }}>
+        {/* A game with no account age of its own (GTA, Call of Duty) showed "Its
+            own minimum age: PEGI 18 rating"; the hub already calls that an age
+            rating, so this does too (28 November 2026 quality pass). */}
+        <Fact label={app.minAge.basis === 'rating' ? 'Age rating' : 'Its own minimum age'} value={app.minAge.checked ? (app.minAge.basis === 'rating' ? app.minAge.label.replace(/ rating$/, '') : app.minAge.label) : <span style={{ ...SMALL, fontWeight: 600 }}>See its terms</span>} url={app.minAge.sourceUrl} />
         <Fact label="App Store" value={rating(app.ratings.appStore)} url={app.ratings.appStore.url || undefined} />
         <Fact label="Google Play" value={rating(app.ratings.googlePlay)} url={app.ratings.googlePlay.url || undefined} />
         <Fact label="PEGI" value={rating(app.ratings.pegi)} url={app.ratings.pegi.url || undefined} />
@@ -168,9 +174,15 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
       <section aria-labelledby="setup">
         <h2 id="setup" style={H2}>{age ? `Setting up ${app.name} for ${aAge(age)}` : `Setting up ${app.name} for your child`}</h2>
         <p style={P}>{under ? `If ${app.name} is part of your child's life before ${app.minAge.gapAge}, set it up together, with these steps done before they use it on their own.` : 'Do these together, side by side, before they use it on their own. Your child seeing what each setting does is half the point.'}</p>
-        <ol style={{ margin: '0 0 12px', paddingLeft: '22px', maxWidth: '64ch' }}>
+        {/* The global reset strips list numbers, so the steps read as loose
+            indented paragraphs. Drawn numbers make them a sequence to follow
+            with the phone in the other hand (28 November 2026). */}
+        <ol style={{ listStyle: 'none', margin: '4px 0 12px', padding: 0, maxWidth: '64ch' }}>
           {app.setupSteps.steps.map((s, i) => (
-            <li key={i} style={{ ...P, margin: '0 0 10px', paddingLeft: '4px' }}>{s}</li>
+            <li key={i} style={{ display: 'grid', gridTemplateColumns: '30px 1fr', columnGap: '12px', alignItems: 'start', margin: '0 0 12px' }}>
+              <span aria-hidden style={{ width: '28px', height: '28px', marginTop: '1px', borderRadius: '50%', background: 'var(--ink)', color: 'var(--white)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-sm)' }}>{i + 1}</span>
+              <span style={{ ...P, margin: 0 }}>{s}</span>
+            </li>
           ))}
         </ol>
         <p style={SMALL}>From <a href={app.setupSteps.sourceUrl} rel="noopener" target="_blank" style={LINK}>{app.maker}&apos;s own help pages</a>. Menus move after updates, so the names may differ slightly.</p>
@@ -207,9 +219,9 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
         <h2 id="faq" style={H2}>Questions parents ask</h2>
         <div>
           {qa.map(f => (
-            <details key={f.q} style={{ borderTop: '1px solid var(--border)', padding: '14px 0' }}>
-              <summary style={{ cursor: 'pointer', fontWeight: 700, fontSize: 'var(--text-md)', color: 'var(--ink)', minHeight: '28px' }}>{f.q}</summary>
-              <p style={{ ...P, margin: '10px 0 0' }}>{f.a}</p>
+            <details key={f.q} style={{ borderTop: '1px solid var(--border)', padding: '4px 0' }}>
+              <summary style={{ cursor: 'pointer', fontWeight: 700, fontSize: 'var(--text-md)', lineHeight: 1.4, color: 'var(--ink)', padding: '12px 0', minHeight: '48px', boxSizing: 'border-box' }}>{f.q}</summary>
+              <p style={{ ...P, margin: '0 0 14px' }}>{f.a}</p>
             </details>
           ))}
         </div>
@@ -222,8 +234,9 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
           <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gap: '8px' }}>
             {pageScripts.map(s => (
               <li key={s.id}>
-                <Link href={`/say/${s.id}`} data-track="app-page-script" style={{ display: 'block', padding: '14px 16px', background: 'var(--white)', border: '1.5px solid var(--border)', borderRadius: '14px', textDecoration: 'none', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', color: 'var(--ink)' }}>
-                  {s.title}
+                <Link href={`/say/${s.id}`} data-track="app-page-script" style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '14px', minHeight: '56px', padding: '12px 16px', background: 'var(--white)', border: '1.5px solid var(--border)', borderRadius: '14px', textDecoration: 'none', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', lineHeight: 1.35, color: 'var(--ink)' }}>
+                  <span>{s.title}</span>
+                  <span aria-hidden style={{ flexShrink: 0, fontFamily: 'var(--font-body)', fontWeight: 700, fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', textDecoration: 'underline', textDecorationColor: 'var(--terracotta-dark)', textUnderlineOffset: '3px' }}>Read it</span>
                 </Link>
               </li>
             ))}
@@ -231,6 +244,34 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
         </section>
       )}
 
+      <section aria-labelledby="more" style={{ marginTop: '48px' }}>
+        <h2 id="more" style={{ ...H2, fontSize: 'var(--text-xl)', margin: '0 0 12px' }}>More on this</h2>
+        <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', columnGap: '24px' }}>
+          {age && nearbyAges(age).map(a => (
+            <li key={a}><Link href={agePath(app.slug, a)} style={ROW}>Is {app.name} safe for {aAge(a)}?</Link></li>
+          ))}
+          {age && <li><Link href={appPath(app.slug)} style={ROW}>{app.name} at every age</Link></li>}
+          {similar.map(s => (
+            <li key={s.slug}><Link href={age ? agePath(s.slug, age) : appPath(s.slug)} style={ROW}>Is {s.name} safe{age ? ` for ${aAge(age)}` : ' for children'}?</Link></li>
+          ))}
+          {guides.map(g => (
+            <li key={g.slug}><Link href={`/guides/${g.slug}`} data-track={`app-page-guide-${g.slug}`} style={ROW}>{g.question}</Link></li>
+          ))}
+          <li><Link href={HUB_PATH} style={ROW}>Every app in the guide</Link></li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="sources" style={{ marginTop: '44px' }}>
+        <h2 id="sources" style={{ ...H2, fontSize: 'var(--text-lg)', margin: '0 0 8px' }}>Sources</h2>
+        <ul style={{ ...SMALL, listStyle: 'none', padding: 0, margin: 0, display: 'grid', gap: '4px' }}>
+          {sources(app).map(s => <li key={s.url}><a href={s.url} rel="noopener" target="_blank" style={LINK}>{s.label}</a></li>)}
+        </ul>
+        <p style={{ ...SMALL, marginTop: '12px' }}>Guided Childhood is independent of {app.maker}. Apps change their settings often; tell us at hello@guidedchildhood.com if something here has moved.</p>
+      </section>
+
+      {/* The page ends at the stage check (28 November 2026 quality pass).
+          The related pages and the sources sat after the plan, so the last
+          screen of every app page was a list of links; they now come first. */}
       <section aria-labelledby="next" style={{ marginTop: '56px', background: 'var(--white)', border: '1.5px solid var(--border)', borderRadius: 'var(--radius-card)', padding: 'clamp(22px, 4vw, 32px)' }}>
         <h2 id="next" style={{ ...H2, margin: '0 0 10px' }}>One app is one part of it</h2>
         <p style={P}>Guided Childhood is the plan for all of it, ten minutes a day from 4 to 16: the words for the arguments, a plan for your child&apos;s age, and their own app where jobs earn the screen time you agree.</p>
@@ -245,31 +286,6 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
           sub="The jobs you agree together, a star chart for the fridge and the tokens to cut out. Free to print, sent to your inbox."
         />
       </div>
-
-      <section aria-labelledby="more" style={{ marginTop: '48px' }}>
-        <h2 id="more" style={{ ...H2, fontSize: 'var(--text-xl)', margin: '0 0 12px' }}>More on this</h2>
-        <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '10px' }}>
-          {age && nearbyAges(age).map(a => (
-            <li key={a}><Link href={agePath(app.slug, a)} style={LINK}>Is {app.name} safe for {aAge(a)}?</Link></li>
-          ))}
-          {age && <li><Link href={appPath(app.slug)} style={LINK}>{app.name} at every age</Link></li>}
-          {similar.map(s => (
-            <li key={s.slug}><Link href={age ? agePath(s.slug, age) : appPath(s.slug)} style={LINK}>Is {s.name} safe{age ? ` for ${aAge(age)}` : ' for children'}?</Link></li>
-          ))}
-          {guides.map(g => (
-            <li key={g.slug}><Link href={`/guides/${g.slug}`} data-track={`app-page-guide-${g.slug}`} style={LINK}>{g.question}</Link></li>
-          ))}
-          <li><Link href={HUB_PATH} style={LINK}>Every app in the guide</Link></li>
-        </ul>
-      </section>
-
-      <section aria-labelledby="sources" style={{ marginTop: '44px' }}>
-        <h2 id="sources" style={{ ...H2, fontSize: 'var(--text-lg)', margin: '0 0 8px' }}>Sources</h2>
-        <ul style={{ ...SMALL, paddingLeft: '18px', margin: 0 }}>
-          {sources(app).map(s => <li key={s.url}><a href={s.url} rel="noopener" target="_blank" style={LINK}>{s.label}</a></li>)}
-        </ul>
-        <p style={{ ...SMALL, marginTop: '12px' }}>Guided Childhood is independent of {app.maker}. Apps change their settings often; tell us at hello@guidedchildhood.com if something here has moved.</p>
-      </section>
 
     </main>
   )
