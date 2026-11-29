@@ -52,10 +52,15 @@ export const TRACKED_PATHS = [
   // The school parent pack (22 November 2026). Its ?school= is stripped like
   // every query; the school arrives as utm_campaign, which is kept.
   '/schools/parent-pack',
+  // The age question hubs (28 November 2026). Their age pages,
+  // /should-my-<age>-year-old-have-a-phone and
+  // /how-much-screen-time-for-a-<age>-year-old, match TRACKED_PATTERN.
+  '/should-my-child-have-a-phone',
+  '/how-much-screen-time-should-a-child-have',
 ] as const
 
 /** Public pages that come in families too large to list one by one. */
-export const TRACKED_PATTERN = /^\/is-[a-z0-9-]+-safe(?:-for-\d{1,2}-year-old)?$/
+export const TRACKED_PATTERN = /^\/(?:is-[a-z0-9-]+-safe(?:-for-\d{1,2}-year-old)?|should-my-\d{1,2}-year-old-have-a-phone|how-much-screen-time-for-an?-\d{1,2}-year-old)$/
 
 /** The stage check's steps, the only values stage_check_step may carry. */
 export const STAGE_CHECK_STEPS = ['intro', 'q1', 'q2', 'q4', 'reassure', 'result', 'account'] as const

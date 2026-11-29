@@ -8,6 +8,7 @@ import MagnetGate from '@/components/marketing/MagnetGate'
 import { SITE_URL } from '@/lib/config/site'
 import { JsonLd, faqPage } from '@/lib/seo/json-ld'
 import { appBySlug } from '@/lib/app-safety/apps'
+import { GUIDES } from '@/lib/content/guides'
 import { AGE_NOTES } from '@/lib/app-safety/ages'
 import { HUB_PATH, agePath, appPath, directAnswer, faqs, gapLabel, leadControl, nearbyAges, notListed, shortRating, stageFor } from '@/lib/app-safety/content'
 import { AGES, aAge, type Age, type AppEntry, type Sourced } from '@/lib/app-safety/types'
@@ -52,6 +53,9 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
   const under = age !== null && age < app.minAge.gapAge
   const url = `${SITE_URL}${age ? agePath(app.slug, age) : appPath(app.slug)}`
   const similar = app.similar.map(appBySlug).filter((a): a is AppEntry => !!a)
+  // The guides that already name this app (Guide.apps), so the link runs both
+  // ways. List order decides, which puts the Christmas set first in December.
+  const guides = GUIDES.filter(g => g.apps?.includes(app.slug)).slice(0, 3)
 
   return (
     <main style={WRAP}>
@@ -251,6 +255,9 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
           {age && <li><Link href={appPath(app.slug)} style={LINK}>{app.name} at every age</Link></li>}
           {similar.map(s => (
             <li key={s.slug}><Link href={age ? agePath(s.slug, age) : appPath(s.slug)} style={LINK}>Is {s.name} safe{age ? ` for ${aAge(age)}` : ' for children'}?</Link></li>
+          ))}
+          {guides.map(g => (
+            <li key={g.slug}><Link href={`/guides/${g.slug}`} data-track={`app-page-guide-${g.slug}`} style={LINK}>{g.question}</Link></li>
           ))}
           <li><Link href={HUB_PATH} style={LINK}>Every app in the guide</Link></li>
         </ul>
