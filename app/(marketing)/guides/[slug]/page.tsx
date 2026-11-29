@@ -57,16 +57,24 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
   const guide = guideBySlug(slug)
   if (!guide) notFound()
   const { issue } = guide
-  const others = relatedGuides(guide, 6)
+  // A moment guide (Christmas morning) names the pages it builds on; those go
+  // first under More guides, and the related list fills the rest.
+  const links = guide.links ?? []
+  const linked = new Set(links.map(l => l.href))
+  const others = relatedGuides(guide, 6 + links.length).filter(g => !linked.has(`/guides/${g.slug}`)).slice(0, Math.max(0, 6 - links.length))
+  const steps = guide.steps
   const apps = (guide.apps ?? []).map(appBySlug).filter(a => a !== null)
   // The page's own three sections as questions and answers, word for word as
   // shown, so an AI answer engine can quote the page whole (28 November 2026).
-  const why = guide.plain?.mechanism ?? issue.mechanism
+  // A moment guide says why in its own words, with its own question as the
+  // heading; otherwise the plain wording of the issue's mechanism.
+  const why = guide.why ?? { q: 'Why does this keep happening?', a: guide.plain?.mechanism ?? issue.mechanism }
   const works = guide.plain?.response ?? issue.response
   const younger = guide.plain?.prevent ?? issue.prevent
   const qa = [
     { q: guide.question, a: `${guide.intro} ${works}` },
-    { q: 'Why does this keep happening?', a: why },
+    ...(steps ? [{ q: steps.q, a: steps.items.map(st => `${st.title}. ${st.body}`).join(' ') }] : []),
+    why,
     { q: 'How can I get ahead of this with a younger child?', a: younger },
   ]
 
@@ -110,8 +118,25 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         <p style={{ ...P, color: 'var(--ink)', margin: 0 }}>{works}</p>
       </section>
 
-      <h2 style={H2}>Why it keeps happening</h2>
-      <p style={P}>{why}</p>
+      {steps && (
+        <section aria-labelledby="steps">
+          <h2 id="steps" style={H2}>{steps.q}</h2>
+          <ol style={{ listStyle: 'none', padding: 0, margin: '14px 0 0', display: 'flex', flexDirection: 'column', gap: '12px' }}>
+            {steps.items.map((st, i) => (
+              <li key={st.title} style={{ display: 'flex', gap: '14px', alignItems: 'flex-start', background: 'var(--white)', border: '1.5px solid var(--border)', borderRadius: 'var(--radius-card)', padding: '18px 18px 16px' }}>
+                <span aria-hidden style={{ flexShrink: 0, width: '32px', height: '32px', borderRadius: '50%', background: 'var(--terracotta-lt)', color: 'var(--ink)', fontFamily: 'var(--font-mono)', fontWeight: 700, fontSize: 'var(--text-sm)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>{i + 1}</span>
+                <div>
+                  <h3 style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', lineHeight: 1.3, color: 'var(--ink)', margin: '4px 0 6px' }}>{st.title}</h3>
+                  <p style={{ ...P, margin: 0 }}>{st.body}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </section>
+      )}
+
+      <h2 style={H2}>{guide.why ? why.q : 'Why it keeps happening'}</h2>
+      <p style={P}>{why.a}</p>
 
       <h2 style={H2}>If your child is younger</h2>
       <p style={P}>{younger}</p>
@@ -135,10 +160,15 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         </nav>
       )}
 
-      {others.length > 0 && (
+      {others.length + links.length > 0 && (
         <nav aria-labelledby="more-guides" style={{ marginTop: '36px' }}>
           <h2 id="more-guides" style={LIST_H2}>More guides</h2>
           <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
+            {links.map(l => (
+              <li key={l.href}>
+                <Link href={l.href} data-track={`guide-link-${guide.slug}`} style={ROW_LINK}>{l.label}</Link>
+              </li>
+            ))}
             {others.map(g => (
               <li key={g.slug}>
                 <Link href={`/guides/${g.slug}`} style={ROW_LINK}>{g.question}</Link>

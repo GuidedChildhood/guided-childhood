@@ -285,7 +285,42 @@ Justin: "looks like they need to be 16 so wont work for younger", base it on how
 - RSHE mapping already covered all 57 online requirements; six school posts drafted on primary source facts. The parent portal line (RSHE guidance paras 56 to 59) is the lead.
 - Habit review top five saved in plans/2026-11-28-worry-first-and-search-pages-plan.md, for Justin to choose. PR 1740.
 
+## 28 November 2026: the AI search system and the link strategy
+
+- Justin asked to be cited as the answer and named as the service in ChatGPT, Claude, Gemini and Meta AI (Muse), with an agent and a backlink plan. The system is in plans/seo/ai-search-plan.md, the agent is .claude/agents/ai-search-scout.md, and there are 30 questions in content/seo/ai-prompts.json.
+- Baseline: cited on 0 of 30 questions and named on 0. The app pages already answer in the first sentence, so the work is Bing and Brave indexing, trusted links and the brand entity, not rewrites. Google visits are 29 to 37 a day, but only 4 percent reach the stage check.
+- The Monday SEO routine now runs the scout and updates content/seo/link-targets.md with three outreach emails for Justin to send. No bought links, swaps or fake reviews. Meta AI is tagged in PostHog and its crawlers are named in robots. PR 1744.
 ## 28 November 2026: the upgrade page answers "why not a chatbot" first
 
 - Justin worried the product becomes a push button on AI. The upgrade page now leads, straight after what the family keeps, with a side by side table (a free chatbot against us, the chatbot given its tick for general advice), moves the eleven row parts list below the price, and adds "Why pay when I can ask a chatbot for free?" to the questions. The schools channel is the other answer: schools pay for evidence, which a chatbot cannot give.
 
+
+## 28 November 2026: eleven more games in the app safety guide, ahead of Christmas
+
+- Justin: more long tail search before Christmas. Added Pokémon GO, Rocket League, Apex Legends, Valorant, Overwatch, Genshin, Free Fire, Toca Boca, Stumble Guys, Fall Guys and VRChat: 121 pages, every fact at the maker, pegi.info or the UK store listing, 28 TODO-JP-REVIEW lines where a page would not load (Epic, Blizzard, Meta, Garena).
+- Rec Room dropped: it closed for good on 1 June 2026, so there is nothing to source.
+- A store value of 'not listed' says a console and PC game has no UK listing, rather than "See the listing" with no listing behind it.
+- Names fit the 60 character title rule: Genshin (slug genshin-impact) and Toca Boca (the Toca Boca World app).
+## 28 November 2026: nine social and AI apps in the safety guide
+
+- Search keeps sending parents to "is [app] safe" pages, so the guide gains Facebook, Messenger, X (Twitter), Reddit, Telegram, Kick, Yubo, Meta AI and Google Gemini: 99 pages, every fact at the maker, pegi.info or the UK store listing. All nine kept; none dropped.
+- Adult oriented platforms state their own rule as a fact and the gap logic gives the pathway: Telegram's UK terms and Yubo (since 1 November 2025) set 18; X, Reddit and Kick set 13.
+- Help pages behind a bot wall (help.x.com, reddithelp, yubo.live) are flagged TODO-JP-REVIEW, 11 new in all. The page heading "The parental controls X has" reads oddly for apps with no parent tools (Telegram, X, Kick, Yubo): a follow up. PR in the branch claude/apps-batch-social-ai.
+## 28 November 2026: age pages for the phone question and the screen time question
+
+- Justin: double down on search. /should-my-<age>-year-old-have-a-phone for 8 to 14 and /how-much-screen-time-for-a-<age>-year-old for 4 to 15, each with a hub, built like the app age pages (lib/age-questions). Every age has its own pathway, never the number swapped; never a yes or no.
+- Screen time is honest about the guidance: the only UK number is the DfE 2026 hour a day for 2 to 5s (Best Start in Life); the CMOs (2019) and the RCPCH set none for school age, so those pages say so and name what matters more.
+- AGE_NOTES for 7 no longer says "agree a two minute warning", which contradicted migration 371.
+## 28 November 2026: the Christmas set, three search pages
+
+- Justin: double down on search. Three guides for the biggest device day of the year: /guides/new-phone-for-christmas, /guides/new-tablet-or-console-for-christmas, /guides/christmas-screen-time-rules. Each stands on a DEVICE_ISSUES entry (first_phone, in_game_spending, holiday_creep) and ends at the stage check.
+- Guides can now carry a checklist (`steps`), their own why, and named links; every setting named is one the device guides already hold (migrations 014, 077, 094). The checklist joins the FAQ structured data and /llms-full.txt.
+- App pages now link back to the guides that name the app. The Christmas set leads the guide list through December; move it below the worries in January.
+
+
+## 29 November 2026: a founder's SEO playbook, weighed
+
+- Justin shared a Starter Story interview about a tracker app growing through Google, with no paid ads, and asked to build every SEO idea from it. It went through the feedback filter, and the verdict table is in plans/2026-11-29-seo-transcript-weighed.md.
+- The biggest idea, a tool in the article, is adopted: the first step of the stage check now sits on guides and age pages (its own PR). A weekly question miner (.claude/agents/seo-question-miner.md) finds questions parents repeat on Mumsnet and Reddit, plus a monthly competitor sitemap gap.
+- A link check of all 602 pages found 0 broken links; four unlinked pages are now in the home footer.
+- Adapted rather than adopted: paid tools such as SEMrush (public sitemaps instead) and Google Trends (Search Console instead). Bing, structured data and AI drafting with checks were already built.

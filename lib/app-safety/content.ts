@@ -57,8 +57,8 @@ export function directAnswer(app: AppEntry, age: number | null): string {
 export function ratingsLine(app: AppEntry): string {
   const parts: string[] = []
   const { appStore, googlePlay, pegi } = app.ratings
-  if (appStore.checked && appStore.value) parts.push(`${shortRating(appStore.value)} on the App Store`)
-  if (googlePlay.checked && googlePlay.value) parts.push(`${shortRating(googlePlay.value)} on Google Play`)
+  if (appStore.checked && appStore.value && !notListed(appStore.value)) parts.push(`${shortRating(appStore.value)} on the App Store`)
+  if (googlePlay.checked && googlePlay.value && !notListed(googlePlay.value)) parts.push(`${shortRating(googlePlay.value)} on Google Play`)
   // The first part of the PEGI value only: "PEGI 7, Violence, Fear" read
   // "rated PEGI 7, Violence, Fear, In game purchases from PEGI" (28 November 2026).
   if (pegi.checked && pegi.value && pegi.value.toLowerCase() !== 'none') parts.push(`${shortRating(pegi.value)} in the PEGI database`)
@@ -112,6 +112,15 @@ export function gapLabel(app: AppEntry, age: number): string {
 }
 
 export { stageFor }
+
+/**
+ * A console and PC game with no UK store listing at all (Valorant, Apex
+ * Legends, Overwatch, 28 November 2026) carries the store value 'not listed':
+ * the fact box says so, and the ratings sentence leaves that store out rather
+ * than calling the game rated "not listed".
+ */
+export const NOT_LISTED = 'not listed'
+export const notListed = (v: string): boolean => v.toLowerCase() === NOT_LISTED
 
 /** "Parental guidance (Parental guidance recommended. Users interact)" becomes "Parental guidance". */
 export function shortRating(v: string): string {

@@ -59,3 +59,15 @@ test('with no whole sentence long enough, it ends at a clause', () => {
   const t = 'Roblox sets its own minimum age at 13. Whether it suits your child depends on their age and on what is in place before they start: Linked accounts, chat set to friends only, and a spending limit.'
   assert.equal(fitDescription(t), 'Roblox sets its own minimum age at 13. Whether it suits your child depends on their age and on what is in place before they start.')
 })
+
+// The Christmas set (28 November 2026): a moment guide carries a checklist,
+// and its question doubles as the title, so it has to fit whole, and its own
+// description has to fit without fitDescription cutting it.
+import { GUIDES } from '../content/guides'
+
+test('every moment guide title and description fits as written', () => {
+  for (const g of GUIDES.filter(g => g.steps)) {
+    assert.ok(g.question.length <= TITLE_MAX, `${g.question.length}: ${g.question}`)
+    assert.ok(g.description.length <= DESC_MAX, `${g.description.length}: ${g.slug}`)
+  }
+})

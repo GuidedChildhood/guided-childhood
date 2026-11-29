@@ -11,11 +11,14 @@
 //
 // The result is one short name from AI_SOURCES, never the referrer itself, so
 // nothing about the conversation the parent was having reaches us. Copilot is
-// included because Bing's answers reach parents through it.
+// included because Bing's answers reach parents through it. Meta AI (the Muse
+// models, inside WhatsApp, Instagram and meta.ai) added 28 November 2026, when
+// Justin named it beside ChatGPT, Claude and Gemini for the AI search plan
+// (plans/seo/ai-search-plan.md).
 //
 // Pure and dependency free, so `npm run posthog-test` runs it under plain node.
 
-export const AI_SOURCES = ['chatgpt', 'perplexity', 'gemini', 'claude', 'copilot'] as const
+export const AI_SOURCES = ['chatgpt', 'perplexity', 'gemini', 'claude', 'copilot', 'meta'] as const
 export type AiSource = (typeof AI_SOURCES)[number]
 
 /** Host (or utm_source value) to source. A host matches itself and its subdomains. */
@@ -28,6 +31,7 @@ const HOSTS: [string, AiSource][] = [
   ['bard.google.com', 'gemini'],
   ['claude.ai', 'claude'],
   ['copilot.microsoft.com', 'copilot'],
+  ['meta.ai', 'meta'],
 ]
 
 function fromHost(host: string): AiSource | null {
