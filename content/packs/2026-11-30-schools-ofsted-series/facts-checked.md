@@ -28,7 +28,7 @@ https://www.gov.uk/government/statistics/state-funded-schools-inspections-and-ou
 
 **Our own count**, from Ofsted's school level CSV
 (https://assets.publishing.service.gov.uk/media/6aec9e0a05bab4df5458aee1/State-funded_schools_inspections_and_outcomes_between_10_November_2025_and_31_August_2026.csv),
-full inspections = event type "Schools - S5" plus "Schools - S8 deemed S5" = 3,188,
+full inspections = event types "Schools S5" plus "Schools S8 deemed S5" (as labelled in the file, which uses a spaced hyphen) = 3,188,
 matching Ofsted's total. Needs attention or urgent improvement by area: achievement
 908, curriculum and teaching 690, attendance and behaviour 501, leadership and
 governance 476, inclusion 318, early years 256 (of 2,190 with early years),
@@ -128,7 +128,7 @@ and the PDF https://assets.publishing.service.gov.uk/media/687a3d473f4bde279ef45
 |---|---|
 | E1 | Revised guidance published 15 July 2025, "came into effect on 1 September 2026" |
 | E2 | "Schools must have regard to the guidance and, where they depart from those parts of the guidance which state that they should or should not do something, they will need to have good reasons for doing so." (So "must teach" overstates; "should, with good reasons to depart" is right) |
-| E3 | Primary health education: "That there is a minimum age for joining social media sites (currently 13)". The guidance itself says "currently" |
+| E3 | Primary relationships education, online safety and awareness: "That there is a minimum age for joining social media sites (currently 13)". The guidance itself says "currently" (corrected after the red team: not health education) |
 
 Deepfakes, AI chatbots and the parent portal are already covered by GDC 069, 070
 and 068 (`content/linkedin/rshe-2026-school-series.md`), so this series does not
@@ -167,7 +167,13 @@ have been laid, the line becomes "laid before Parliament on <date>, not yet appr
 rules watch ("we track rule changes and tell you"). The carousel draft from the
 earlier session promised both on slides 8 and 10; both are removed here.
 
-**"Free pilot for two schools":** the brief and the Good News Post draft say two
-schools; the live page says five places with four left. Posts follow the live
-page and give no number. Justin decides whether the offer is "two local schools"
-(a press angle) and, if so, whether the pilot page should say so.
+**Pilot offer, decided:** Justin in chat, 30 November 2026: "the pilot is two
+local schools this spring". Posts and the carousel say a free one term pilot for
+two local schools this spring. The live pilot page still says five places with
+"4 of 5 places left", so the page must be changed to match before 080 or the
+carousel goes out (`schools/lib/pilot.ts`, `PILOT_PLACES`).
+
+**Figures approved for the carousel:** Justin in chat, 30 November 2026: "approve
+the six Ofsted figures for the carousel". 3,188, 15%, 95%, 72%, 37% and 99% (A2,
+A3, A5, A7, A8) are now carousel rows AF-85 to AF-88 in the carousel skill's
+approved figures, and in Research Pack 02 section 2c.
