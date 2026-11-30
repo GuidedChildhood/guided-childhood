@@ -13,7 +13,8 @@ const check = (name, ok, detail = '') => {
 
 const all = Object.fromEntries([...SLOT_NEEDS, ...SLOT_ROTATION].map(k => [k, true]))
 check('a waiting question beats everything', pickHomeSlot(all, 3) === 'digiQuestion')
-check('needs go in order', pickHomeSlot({ ...all, digiQuestion: false, catchup: false }, 3) === 'schoolWindow')
+check('a lesson the class had this week comes next', pickHomeSlot({ ...all, digiQuestion: false }, 3) === 'classWeek')
+check('needs go in order', pickHomeSlot({ ...all, digiQuestion: false, classWeek: false, catchup: false }, 3) === 'schoolWindow')
 
 const quiet = Object.fromEntries(SLOT_ROTATION.map(k => [k, true]))
 const seen = new Set([0, 1, 2, 3].map(d => pickHomeSlot(quiet, d)))
@@ -26,7 +27,7 @@ check('negative days still pick', SLOT_ROTATION.includes(pickHomeSlot(quiet, -3)
 // them without the gate would put the stack back.
 const page = readFileSync('app/(dashboard)/dashboard/page.tsx', 'utf8')
 const CARDS = {
-  digiQuestion: '<DigiQuestionCard', catchup: '<CatchupCard', schoolWindow: '<SchoolWindowCard',
+  digiQuestion: '<DigiQuestionCard', classWeek: '<ClassWeekCard', catchup: '<CatchupCard', schoolWindow: '<SchoolWindowCard',
   phoneBridge: '<PhoneBridgeCard', stickerNews: '<StickerNewsCard', schoolAhead: '<SchoolAheadCard',
   termPreview: '<TermPreviewCard', digiWord: '<DigiWordCard',
 }

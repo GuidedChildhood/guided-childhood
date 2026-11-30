@@ -4,6 +4,9 @@ import { redirect } from 'next/navigation'
 import { getSetupState } from '@/lib/setup/flags'
 import { getTodayCheckIn } from '@/lib/checkin/today'
 import SetupQuest from '@/components/setup/SetupQuest'
+import Link from 'next/link'
+import { worryScripts, type EmailConcern, type EmailScript } from '@/lib/email/worry-script'
+import { getStageFromAgeBand, type AgeBand } from '@/lib/content/stages'
 
 export const dynamic = 'force-dynamic'
 export const metadata = { title: 'Setup Quest · Guided Childhood' }
@@ -31,6 +34,30 @@ export default async function SetupPage() {
   const { rows: checkInRows } = await getTodayCheckIn(supabase, user.id)
   const checkInDone = checkInRows.length === 0
 
+  // ── THE FIRST WIN, BEFORE THE ADMIN (habit review fix 2, 28 November 2026) ─
+  //
+  // Every parent who joined in the sixty days before this added a child, ticked
+  // their worries, landed here, and stopped: the page they landed on was four
+  // admin steps and nothing to use. Motivation is highest right after signing
+  // up (Fogg 2009) and an early success is what builds competence (Ryan and
+  // Deci 2000), so the script for their top worry now sits above the steps.
+  // The same picker as the welcome email (lib/email/worry-script.ts), so the
+  // page and the inbox name the same words. Shown until a script is opened.
+  let firstWin: { worry: string; title: string; sayThis: string; sortOrder: number } | null = null
+  try {
+    const [{ data: opened }, { data: concerns }, { data: scripts }] = await Promise.all([
+      supabase.from('script_completions').select('id').eq('user_id', user.id).limit(1),
+      supabase.from('concerns').select('slug, label, status, times_flagged').eq('user_id', user.id),
+      supabase.from('scripts').select('sort_order, title, situation, category, stage_id, say_this'),
+    ])
+    if (!opened?.length) {
+      const band = (child as { age_band?: string | null } | null)?.age_band ?? null
+      const stageIds = ['foundation', 'builder', 'explorer', 'shaper', 'independent']
+      const stageId = band ? stageIds[getStageFromAgeBand(band as AgeBand).id - 1] ?? null : null
+      firstWin = worryScripts((concerns ?? []) as EmailConcern[], stageId, (scripts ?? []) as EmailScript[], 1)[0] ?? null
+    }
+  } catch { /* the steps still show; the card is a bonus */ }
+
   return (
     <div style={{ maxWidth: '640px', margin: '0 auto', padding: '24px 20px 48px' }}>
       <div style={{ marginBottom: '18px' }}>
@@ -44,6 +71,22 @@ export default async function SetupPage() {
           </p>
         )}
       </div>
+
+      {firstWin && (
+        <section aria-labelledby="first-win" style={{ background: 'var(--white)', border: '2px solid var(--ink)', borderRadius: 'var(--radius-card)', boxShadow: '0 4px 0 var(--ink)', padding: 'clamp(18px, 4.5vw, 24px)', marginBottom: '22px' }}>
+          <p className="eyebrow" style={{ marginBottom: '6px' }}>Your first one for tonight</p>
+          <h2 id="first-win" style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-xl)', lineHeight: 1.2, color: 'var(--ink)', margin: '0 0 10px' }}>
+            You told us {firstWin.worry.toLowerCase()} is the hard one
+          </h2>
+          <p style={{ margin: '0 0 14px', padding: '14px 16px', background: 'var(--cream)', border: '1.5px solid var(--border)', borderRadius: '12px', fontSize: 'var(--text-md)', lineHeight: 1.55, color: 'var(--ink)' }}>
+            &ldquo;{firstWin.sayThis.length > 240 ? `${firstWin.sayThis.slice(0, 240).replace(/\s+\S*$/, '')}…` : firstWin.sayThis}&rdquo;
+          </p>
+          <Link href={`/dashboard/scripts/${firstWin.sortOrder}`} className="btn btn-gold" style={{ minHeight: 52, display: 'inline-flex', alignItems: 'center' }}>
+            Read it, then set up
+          </Link>
+          <p style={{ margin: '10px 0 0', fontSize: 'var(--text-sm)', color: 'var(--ink-muted)' }}>From {firstWin.title}. The steps below will wait.</p>
+        </section>
+      )}
 
       <SetupQuest flags={flags} child={child} children={children} userId={user.id} checkInDone={checkInDone} steps={steps} signupAge={signupAge} />
     </div>

@@ -1,0 +1,70 @@
+{
+  "name": "2026-11-30-wed-thirteen-sixteen-eighteen",
+  "size": "portrait",
+  "lead": "nova",
+  "wordmark": "Guided Childhood",
+  "cards": [
+    {
+      "name": "hook",
+      "type": "hook",
+      "eyebrow": "What the terms say",
+      "headline": "13, 16<br><mark>and 18.</mark>",
+      "body": "Three ages in one app's own terms."
+    },
+    {
+      "name": "fair-point",
+      "type": "big",
+      "eyebrow": "First, the fair point",
+      "headline": "If you check<br>one thing,<br>check the age.",
+      "body": "It is the company's own line."
+    },
+    {
+      "name": "thirteen",
+      "type": "stat",
+      "eyebrow": "Age one",
+      "value": "13",
+      "body": "The age for an account. The one on the App Store.<span class=\"label\" style=\"display:block;margin-top:36px\">Source: TikTok terms of service, EEA and UK, clauses 4.3 and 4.4</span>"
+    },
+    {
+      "name": "sixteen",
+      "type": "stat",
+      "eyebrow": "Age two",
+      "value": "16",
+      "body": "Direct messages. Switched off before then.<span class=\"label\" style=\"display:block;margin-top:36px\">Source: TikTok terms of service, EEA and UK, clauses 4.3 and 4.4</span>"
+    },
+    {
+      "name": "eighteen",
+      "type": "stat",
+      "eyebrow": "Age three",
+      "value": "18",
+      "body": "Going LIVE, and virtual items. Teens can watch a LIVE, not host one.<span class=\"label\" style=\"display:block;margin-top:36px\">Source: TikTok terms of service, EEA and UK, clauses 4.3 and 4.4</span>"
+    },
+    {
+      "name": "which-bit",
+      "type": "big",
+      "eyebrow": "The tonight question",
+      "headline": "Which bit<br>do they <mark>want?</mark>",
+      "body": "Watching, posting or messaging. Ask tonight."
+    },
+    {
+      "name": "ask",
+      "type": "ask",
+      "eyebrow": "Before you go",
+      "headline": "Keep this one",
+      "save": "Save it for when the Christmas list comes out.",
+      "send": "Send it to the parent with TikTok on the list."
+    }
+  ],
+  "post": {
+    "date": "2026-12-02",
+    "day": "Wednesday 2 December",
+    "time": "10:00",
+    "channels": [
+      "Instagram",
+      "Facebook"
+    ],
+    "instagram": "Send this to the parent with TikTok on the Christmas list.\n\nFair point first: if you only check one thing, the age is the right one. It is the company's own line, and plenty of us never get as far as reading it.\n\nMost of us know the 13. It is on the App Store.\n\nTikTok's own UK terms have three ages in them. 13 for an account. 16 for direct messages, which are switched off before then. 18 for going LIVE and for virtual items.\n\nSo \"is TikTok OK at 13\" is really a few questions at once. Watching, messaging and going live are different things, and the company treats them differently too.\n\nTonight, ask which bit they actually want. Watching their friends' videos? Posting their own? Messaging? You will learn more from the answer than from any rating.\n\nWhich app did your child ask for first, by name?\n\nSource: TikTok Terms of Service (EEA and UK), clauses 4.3 and 4.4.",
+    "facebook": "Send this to the parent with TikTok on the Christmas list.\n\nFair point first: if you only check one thing, the age is the right one. It is the company's own line, and plenty of us never get as far as reading it.\n\nMost of us know the 13. It is on the App Store, and it is what everyone at the school gate quotes.\n\nTikTok's own UK terms have three ages in them. 13 for an account. 16 for direct messages, which are switched off before then. 18 for going LIVE and for virtual items. A teenager can watch someone else's LIVE, but TikTok does not let them host one.\n\nNone of those is a \"ready\" line. They are the company's rules for what an account can do. A store rating describes the content. Neither one has met your child.\n\nSo \"is TikTok OK at 13\" is really a few questions at once. Watching, messaging and going live are different things, and the company treats them differently too.\n\nTonight, ask which bit they actually want. Watching their friends' videos? Posting their own? Messaging? You will learn more from the answer than from any rating.\n\nWe put TikTok's terms, the settings to switch on first and the links to where we read them on one page: https://www.guidedchildhood.com/is-tiktok-safe?utm_source=facebook&utm_medium=social&utm_campaign=app-safety-week&utm_content=fb-three-ages\n\nWhich app did your child ask for first, by name?",
+    "alt": "Card one of seven. A purple card with Nova, the purple planet friend, and the headline 13, 16 and 18, three ages in one app's own terms. The next cards take each age in turn, the account at 13, direct messages at 16, going LIVE and virtual items at 18, then one question to ask tonight."
+  }
+}

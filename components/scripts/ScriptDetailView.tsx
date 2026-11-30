@@ -4,6 +4,7 @@ import ScriptReader from '@/components/scripts/ScriptReader'
 import RehearseWithDigi, { type RehearseFixture } from '@/components/scripts/RehearseWithDigi'
 import ScriptHelpPrompt from '@/components/scripts/ScriptHelpPrompt'
 import ScriptStatusButtons from '@/components/scripts/ScriptStatusButtons'
+import SayItWhen from '@/components/scripts/SayItWhen'
 import MarkReadOnEnd from '@/components/scripts/MarkReadOnEnd'
 import ShareScript from '@/components/scripts/ShareScript'
 import TakeoverReader from '@/components/ui/TakeoverReader'
@@ -50,6 +51,8 @@ type Props = {
   childId: string | null
   childHasApp: boolean
   workedRating: 'yes' | 'somewhat' | 'no' | null
+  /** The answer a parent tapped in the day 3 email, recorded on arrival. */
+  triedFromEmail?: 'yes' | 'somewhat' | 'notyet' | null
   scriptStatus: 'opened' | 'read' | 'used' | 'not_needed'
   /** Arrived from the road or the passport, so the exits point back there. */
   backToPathway?: boolean
@@ -85,7 +88,7 @@ const chip: React.CSSProperties = {
 
 export default function ScriptDetailView({
   script, sortOrder, showBanNote, isPaid,
-  childName, childPhone, childId, childHasApp, workedRating, scriptStatus,
+  childName, childPhone, childId, childHasApp, workedRating, triedFromEmail = null, scriptStatus,
   backToPathway = false, stageSlug = null, childIdParam = null,
   publicId = null, prevScript, nextScript, depthInitial, rehearseFixture,
 }: Props) {
@@ -233,6 +236,11 @@ export default function ScriptDetailView({
           Use it now <span aria-hidden>→</span>
         </Link>
 
+        {/* When will you say it (habit review fix 1): one tap sets one
+            reminder at that moment. Right under Use it now, because the plan
+            and the words are one decision. */}
+        <SayItWhen sortOrder={sortOrder} />
+
         {/* ── AND PASS IT ON ──────────────────────────────────────────────
             Directly under Use it now, because the two are the same decision
             seen from either side: this helped me, or this will help her.
@@ -319,7 +327,7 @@ export default function ScriptDetailView({
         <MarkReadOnEnd sortOrder={sortOrder} settled={scriptStatus === 'used' || scriptStatus === 'not_needed'} />
 
         {/* Did it help? DiGi asks, and the answer shapes what it suggests next. */}
-        <ScriptHelpPrompt sortOrder={sortOrder} initialWorked={workedRating} />
+        <ScriptHelpPrompt sortOrder={sortOrder} initialWorked={workedRating} fromEmail={triedFromEmail} />
         <ScriptStatusButtons sortOrder={sortOrder} status={scriptStatus} />
 
         {/* DiGi CTA */}

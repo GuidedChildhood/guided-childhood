@@ -8,7 +8,7 @@ import {
 import { cleanModuleId } from '@gc/shared/parent-share'
 import { codesToRecord, frenchLesson, frenchUnit } from '@/lib/languages/french'
 import { asList } from '@/lib/notes'
-import { missingColumn, readDeliveries, readOwnDelivery, recordsDb, recordsSchool } from '@/lib/records'
+import { missingColumn, readDeliveries, readOwnDelivery, recordsDb, recordsSchool, recordsShareRef } from '@/lib/records'
 
 // MARK LESSON DELIVERED, AND HOW THE CLASS DID (10 November 2026).
 //
@@ -97,7 +97,7 @@ export async function markDelivered(input: { subject: Subject; lessonKey: string
     if (had) return { ok: true, delivery: had }
   }
 
-  const { data, error } = await recordsDb.from('lesson_records').insert({
+  const row = {
     school_ref: ref,
     subject: input.subject,
     lesson_key: lesson.key,
@@ -106,7 +106,15 @@ export async function markDelivered(input: { subject: Subject; lessonKey: string
     academic_year: academicYear(new Date(`${today}T12:00:00Z`)),
     groups,
     year_groups: yearGroupsOf(groups),
-  }).select('id').single()
+  }
+  // THE LESSON GOES HOME (migration 410). The digital scheme's rows carry the
+  // school's share ref too, so its families see this week's lesson on Home.
+  // Before the migration is applied the column is missing and the row is
+  // written without it, exactly as before.
+  const shareRef = input.subject === 'digital' ? await recordsShareRef() : null
+  const insert = (r: Record<string, unknown>) => recordsDb.from('lesson_records').insert(r).select('id').single()
+  let { data, error } = await insert(shareRef ? { ...row, share_ref: shareRef } : row)
+  if (shareRef && (missingColumn(error) || error?.code === 'PGRST204')) ({ data, error } = await insert(row))
   const id = (data as { id: string } | null)?.id
   if (error || !id) {
     if (error) console.error('[records] delivery not saved:', error.message)

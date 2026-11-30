@@ -18,6 +18,8 @@ const PRIVATE = ['/dashboard', '/api', '/auth', '/onboarding', '/dev', '/ref-', 
 // choice deliberate and survives a future `*` change. Covered: OpenAI's
 // training, search and user fetchers, Anthropic's, Perplexity's, Google's AI
 // training token, Apple's, and Bing (which also feeds ChatGPT search).
+// Meta's two (Meta AI answers inside WhatsApp, Instagram and meta.ai) and
+// DuckDuckGo's assistant added 28 November 2026 (plans/seo/ai-search-plan.md).
 //
 // A named group REPLACES the `*` group for that crawler rather than adding to
 // it, so each one repeats the private list. Without that, GPTBot would be
@@ -33,6 +35,9 @@ const AI_AND_SEARCH_CRAWLERS = [
   'Perplexity-User',
   'Google-Extended',
   'Applebot-Extended',
+  'Meta-ExternalAgent',
+  'Meta-ExternalFetcher',
+  'DuckAssistBot',
   'Bingbot',
 ]
 
