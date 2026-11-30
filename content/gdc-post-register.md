@@ -122,7 +122,11 @@ Claimed means a number is spoken for, whatever state the post is in.
 
 | 073 | KCSIE 2026 puts parents into the online safety plan | **CLAIMED 28 Nov for the RSHE 2026 schools series.** v1. Facts read in the primary documents (RSHE guidance, Ofsted toolkit v2.0, KCSIE 2026), quotes in the pack. Claude Drive review done, verdict SHIP after Justin reads it. In Drive for ChatGPT to check. Not approved, not posted | content/linkedin/rshe-2026-school-series.md |
 
-**Next free number: 074.** 068 to 073 are the RSHE 2026 schools series (28 November). 064 is the GTA VI post; 065 and 066 are the 23 November radar; 067 is the 23 November LinkedIn pass. ChatGPT's provisional numbers from its Metricool queue were never claimed.
+| 074 | Only 17 percent of the 13 to 15 year olds the ban is written for say they would back it (DSIT children's survey, Savanta) | **CLAIMED 30 Nov by the Monday LinkedIn pass.** v1. Recruit strangers, ban lane. Figures read in the DSIT final report (15 July 2026) and checked by the citation verifier. Reserve, no slot: the weeks of 30 Nov and 7 Dec are full. Keep it out of the week of 067. Not approved, not posted | content/packs/2026-11-30-linkedin-week/linkedin.md |
+
+| 075 | The ban splits parents and children, but 75 and 76 percent agree on switching off features (DSIT children's survey, Savanta) | **CLAIMED 30 Nov by the Monday LinkedIn pass.** v1. Start an argument, parents lane. Same report as 074, so at least two weeks apart. Reserve, no slot. Not approved, not posted | content/packs/2026-11-30-linkedin-week/linkedin.md |
+
+**Next free number: 076.** 074 and 075 are the 30 November LinkedIn pass. 068 to 073 are the RSHE 2026 schools series (28 November). 064 is the GTA VI post; 065 and 066 are the 23 November radar; 067 is the 23 November LinkedIn pass. ChatGPT's provisional numbers from its Metricool queue were never claimed.
 
 **Why Claude claimed 054 rather than leaving it to ChatGPT.** The handoff tells
 Stage 2 to claim the next free number here before writing. ChatGPT cannot write
