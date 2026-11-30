@@ -13,7 +13,7 @@ export async function GET() {
   if (!user) return NextResponse.json({ error: 'unauthorized' }, { status: 401 })
 
   const pendingQuery = () => supabase
-    .from('digi_prompts').select('id, kind, title, body, href, created_at, outcome_id')
+    .from('digi_prompts').select('id, kind, title, body, href, created_at, outcome_id, cta, source')
     .eq('user_id', user.id).eq('status', 'pending').neq('kind', 'insight')
     .order('created_at', { ascending: false }).limit(3)
 

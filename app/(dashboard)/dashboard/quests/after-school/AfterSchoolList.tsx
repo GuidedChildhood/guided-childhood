@@ -5,12 +5,13 @@ import Link from 'next/link'
 import QRCode from 'qrcode'
 import HappyIcon from '@/components/kid/HappyIcon'
 import AfterSchoolChart from '@/components/quests/AfterSchoolChart'
+import StarCutSheet from '@/components/quests/StarCutSheet'
 import { jobIconFor } from '@/lib/quests/job-icon'
 import { scheduleLabel } from '@/lib/quests/due'
 import { canPrintHere } from '@/lib/kid/print-anywhere'
-import { chartWeekStart } from '@/lib/quests/star-week'
+import { starWeekStart } from '@/lib/quests/star-week'
 import {
-  HOMEWORK_CHIPS, HOME_CHIPS, LIST_JOB_STARS, emojiForTitle, listFor, onList, chartSectionsFor,
+  HOMEWORK_CHIPS, HOME_CHIPS, LIST_JOB_STARS, emojiForTitle, listFor, onList, chartSectionsFor, weekDates,
   type ListChip, type ListQuest, type ProposedTick,
 } from '@/lib/quests/after-school'
 
@@ -74,7 +75,7 @@ function isWeekend(): boolean {
   return d === 'Sat' || d === 'Sun'
 }
 
-const DAY_SHORT: Record<string, string> = { Monday: 'Mon', Tuesday: 'Tue', Wednesday: 'Wed', Thursday: 'Thu', Friday: 'Fri' }
+const DAY_SHORT: Record<string, string> = { Monday: 'Mon', Tuesday: 'Tue', Wednesday: 'Wed', Thursday: 'Thu', Friday: 'Fri', Saturday: 'Sat', Sunday: 'Sun' }
 
 function Switch({ on, label, onClick, disabled }: { on: boolean; label: string; onClick: () => void; disabled?: boolean }) {
   // The button is the full 44px tap target; the drawn switch sits inside it.
@@ -103,6 +104,8 @@ export default function AfterSchoolList({ initialChild }: { initialChild: string
   const [note, setNote] = useState<string | null>(null)
   const [error, setError] = useState<string | null>(null)
   const [qr, setQr] = useState<string | null>(null)
+  // The cut out star sheet prints after the chart unless this is turned off.
+  const [withStars, setWithStars] = useState(true)
 
   const load = useCallback(async () => {
     try {
@@ -188,6 +191,40 @@ export default function AfterSchoolList({ initialChild }: { initialChild: string
     flash(everyone && fresh.length > 1 ? `${clean} added for everyone` : `${clean} added for ${fresh[0].name}`)
   }
 
+  // "Same as Alma": a brother or sister's list copied across in one tap, then
+  // the parent takes off what does not fit. Justin's three share most of their
+  // home jobs, so this saves the most typing of anything on the page. Only
+  // jobs not already on this child's list are copied, with their own
+  // before screens setting, and the child hears one buzz for the lot.
+  async function copyFrom(fromId: string) {
+    if (!active || busy) return
+    const from = children.find(c => c.id === fromId)
+    const fresh = listFor(quests, fromId).filter(q => q.child_id === fromId && !onList(quests, active, q.title))
+    if (!from || fresh.length === 0) return
+    setBusy('copy'); setError(null)
+    let ok = 0
+    for (const q of fresh) {
+      const res = await fetch('/api/quests', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          title: q.title, emoji: q.emoji ?? emojiForTitle(q.title), stars: q.stars ?? LIST_JOB_STARS,
+          schedule: 'weekdays', band: 'after_school', blocks_screens: q.blocks_screens !== false, child_id: active, quiet: true,
+        }),
+      }).catch(() => null)
+      if (res?.ok) ok += 1
+    }
+    if (ok > 0) {
+      fetch('/api/quests/ping', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ child_id: active, message: `Your after school list has ${ok} new job${ok === 1 ? '' : 's'}. They come before screens.` }),
+      }).catch(() => {})
+    }
+    await load()
+    setBusy(null)
+    if (ok === 0) { setError('That did not copy. Check your connection and try again.'); return }
+    flash(`Copied ${ok} job${ok === 1 ? '' : 's'} from ${from.name}. Tap any that do not fit to take them off.`)
+  }
+
   async function setGate(q: Quest, on: boolean) {
     setBusy(q.id)
     // A job that is on the list only because it was flagged before screens
@@ -248,6 +285,18 @@ export default function AfterSchoolList({ initialChild }: { initialChild: string
 
   const chipOn = (c: ListChip) => (everyone ? children.every(k => onList(quests, k.id, c.title)) : !!active && onList(quests, active, c.title))
   const weekend = isWeekend()
+  // The live chart: this star week's ticks laid onto the same grid that
+  // prints, so the app and the fridge show one chart. Approved fills the
+  // box, a tick waiting on a yes goes dashed.
+  const thisWeek = weekDates(starWeekStart())
+  const live: Record<string, 'approved' | 'pending'> = {}
+  for (const t of ticks) {
+    const day = thisWeek.indexOf(t.tick_date)
+    if (day < 0 || (t.child_id !== active && t.child_id !== null)) continue
+    if (t.status === 'approved' || t.status === 'pending') live[`${t.quest_id}|${day}`] = t.status
+  }
+  const todayIdx = thisWeek.indexOf(today)
+  const sunday = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', weekday: 'short' }).format(new Date()) === 'Sun'
   const allDone = gated.length > 0 && gatedDone === gated.length
 
   return (
@@ -320,6 +369,19 @@ export default function AfterSchoolList({ initialChild }: { initialChild: string
         <p role="alert" style={{ ...BODY, color: 'var(--ink)', fontWeight: 700, background: 'var(--pastel-pink)', border: 'var(--edge)', borderRadius: 'var(--radius-tile)', padding: '10px 14px', margin: '12px 0' }}>
           {error}
         </p>
+      )}
+
+      {/* Sunday is when the paper week comes back into the app. */}
+      {sunday && list.length > 0 && (
+        <a href="#photo" style={{ ...GROUP, display: 'flex', alignItems: 'center', gap: 14, padding: '14px 16px', marginTop: 12, background: 'var(--butter)', textDecoration: 'none', color: 'var(--ink)' }}>
+          <span aria-hidden style={{ width: 48, height: 48, borderRadius: 'var(--radius-tile)', background: 'var(--white)', border: 'var(--edge)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
+            <HappyIcon name="camera" size={32} />
+          </span>
+          <span style={{ minWidth: 0 }}>
+            <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', lineHeight: 1.2 }}>It&apos;s Sunday. Snap the fridge chart</span>
+            <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', marginTop: 2 }}>One photo and {name}&apos;s week updates here, then print next week&apos;s.</span>
+          </span>
+        </a>
       )}
 
       {/* ── After school, before screens ─────────────────────────────── */}
@@ -395,6 +457,21 @@ export default function AfterSchoolList({ initialChild }: { initialChild: string
             <Switch on={everyone} label="Add for everyone" onClick={() => setEveryone(v => !v)} />
           </div>
         )}
+        {active && children.filter(c => c.id !== active).map(c => {
+          const missing = listFor(quests, c.id).filter(q => q.child_id === c.id && !onList(quests, active, q.title)).length
+          if (missing === 0) return null
+          return (
+            <div key={c.id} style={{ ...ROW, borderTop: HAIRLINE, justifyContent: 'space-between' }}>
+              <span style={{ minWidth: 0 }}>
+                <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)' }}>Same as {c.name}</span>
+                <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-muted)' }}>{missing} job{missing === 1 ? '' : 's'} {name} does not have yet</span>
+              </span>
+              <button type="button" onClick={() => copyFrom(c.id)} disabled={!!busy} style={PILL_BTN}>
+                {busy === 'copy' ? 'Copying' : 'Copy'}
+              </button>
+            </div>
+          )
+        })}
       </div>
       <p style={GROUP_FOOT}>Every school day. Tap a job to change it. They land on {everyone ? 'every child' : `${name}'s`} app straight away.</p>
 
@@ -446,24 +523,40 @@ export default function AfterSchoolList({ initialChild }: { initialChild: string
         These go on the chart after the After school section. <Link href={`/dashboard/quests/manage?child=${active ?? ''}`} style={{ color: 'var(--terracotta-dark)', fontWeight: 700 }}>Change them on Manage jobs</Link>
       </p>
 
-      {/* ── The chart, previewed exactly as it prints ─────────────────── */}
-      <p style={GROUP_HEAD}>{name}&apos;s star chart</p>
+      {/* ── The chart: live here, blank on the printed copy ───────────── */}
+      <p style={GROUP_HEAD}>{name}&apos;s chart this week</p>
       <div id="chart" style={{ ...GROUP, padding: 16, background: 'var(--cream)' }}>
+        <p style={{ ...BODY, fontSize: 'var(--text-sm)', maxWidth: 420, margin: '0 auto 12px' }}>
+          Live as {name} does the jobs: a coloured star is done and agreed, a dashed one is ticked and waiting for your yes. The printed copy comes out blank for the fridge, with last week’s total at the top.
+        </p>
         <div style={{ maxWidth: 420, margin: '0 auto', border: 'var(--edge)', borderRadius: 12, overflow: 'hidden', boxShadow: 'var(--lift)', background: 'var(--white)' }}>
-          {active && <AfterSchoolChart name={child?.name ?? 'Your child'} sections={sections} week={chartWeekStart()} qr={qr} />}
+          {active && <AfterSchoolChart name={child?.name ?? 'Your child'} sections={sections} week={starWeekStart()} qr={qr} live={live} today={todayIdx >= 0 ? todayIdx : undefined} />}
+        </div>
+        {withStars && active && (
+          <div style={{ maxWidth: 420, margin: '14px auto 0', border: 'var(--edge)', borderRadius: 12, overflow: 'hidden', boxShadow: 'var(--lift)', background: 'var(--white)' }}>
+            <StarCutSheet name={child?.name ?? 'Your child'} sections={sections} />
+          </div>
+        )}
+        <div style={{ ...ROW, maxWidth: 420, margin: '12px auto 0', padding: '6px 4px', justifyContent: 'space-between' }}>
+          <span style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)' }}>Add the stars to cut out</span>
+          <Switch on={withStars} label="Add the stars to cut out" onClick={() => setWithStars(v => !v)} />
         </div>
         <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', justifyContent: 'center', marginTop: 16 }}>
-          <Link href={`/dashboard/quests/after-school/print?child=${active ?? ''}&print=1`} onClick={safariIfNeeded} className="btn btn-gold" style={{ textDecoration: 'none', minHeight: 52, padding: '12px 22px', fontSize: 'var(--text-md)' }}>
+          <Link href={`/dashboard/quests/after-school/print?child=${active ?? ''}&print=1${withStars ? '' : '&stars=0'}`} onClick={safariIfNeeded} className="btn btn-gold" style={{ textDecoration: 'none', minHeight: 52, padding: '12px 22px', fontSize: 'var(--text-md)' }}>
             Print {name}&apos;s chart
           </Link>
           {children.length > 1 && (
-            <Link href="/dashboard/quests/after-school/print?print=1" onClick={safariIfNeeded} className="btn btn-outline" style={{ textDecoration: 'none', minHeight: 52, padding: '12px 22px', fontSize: 'var(--text-md)' }}>
+            <Link href={`/dashboard/quests/after-school/print?print=1${withStars ? '' : '&stars=0'}`} onClick={safariIfNeeded} className="btn btn-outline" style={{ textDecoration: 'none', minHeight: 52, padding: '12px 22px', fontSize: 'var(--text-md)' }}>
               Print everyone
             </Link>
           )}
         </div>
       </div>
-      <p style={GROUP_FOOT}>One A4 sheet, every job, After school first. The QR code brings you back here.</p>
+      <p style={GROUP_FOOT}>
+        {withStars
+          ? 'Plain A4: the chart, then a sheet of stars cut to fit its boxes, one for every job on every day it is due. Colour the stars in or stick them on, either works. Print a fresh one each Sunday.'
+          : 'One A4 sheet, every job, After school first. Colour each star in when a job is done. Print a fresh one each Sunday.'}
+      </p>
 
       {active && list.length > 0 && <ChartPhoto key={active} childId={active} name={name} onSaved={load} />}
     </div>

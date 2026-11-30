@@ -19,10 +19,10 @@ import AfterSchoolSheets from '@/components/quests/AfterSchoolSheets'
 export const dynamic = 'force-dynamic'
 export const metadata = { title: 'After school list to print · Guided Childhood' } // design-ok: the site wide page title pattern, not a meta line on the page
 
-export default async function AfterSchoolPrintPage({ searchParams }: { searchParams: Promise<{ child?: string; print?: string }> }) {
+export default async function AfterSchoolPrintPage({ searchParams }: { searchParams: Promise<{ child?: string; print?: string; stars?: string }> }) {
   const supabase = await createClient()
   const user = await sessionUser(supabase)
-  const { child, print } = await searchParams
+  const { child, print, stars } = await searchParams
   if (!user) redirect('/login?next=%2Fdashboard%2Fquests%2Fafter-school')
 
   const [{ data: kids }, { data: quests }] = await Promise.all([
@@ -33,14 +33,28 @@ export default async function AfterSchoolPrintPage({ searchParams }: { searchPar
   const chosen = (kids ?? []).filter(k => !child || k.id === child)
   const week = chartWeekStart()
 
+  // The week before the sheet's week, as a count of jobs done and agreed, so
+  // next week's chart opens with how this one went. On a Sunday that is the
+  // week just finishing, after the photo has put the paper stars in.
+  const prior = new Date(`${week}T12:00:00Z`)
+  prior.setUTCDate(prior.getUTCDate() - 7)
+  const { data: priorTicks } = await supabase
+    .from('quest_ticks').select('child_id')
+    .eq('user_id', user.id).eq('status', 'approved')
+    .gte('tick_date', prior.toISOString().slice(0, 10)).lt('tick_date', week)
+  const doneLastWeek = new Map<string, number>()
+  for (const t of priorTicks ?? []) {
+    if (t.child_id) doneLastWeek.set(t.child_id as string, (doneLastWeek.get(t.child_id as string) ?? 0) + 1)
+  }
+
   const sheets = await Promise.all(chosen.map(async k => {
     const sections = chartSectionsFor((quests ?? []) as (ListQuest & { schedule_days?: number[] | null })[], k.id as string)
     const qr = await QRCode.toString(`${APP_ORIGIN}/dashboard/quests/after-school?child=${encodeURIComponent(k.id as string)}#photo`, {
       type: 'svg', margin: 0, errorCorrectionLevel: 'M', color: { dark: '#1A1A2E', light: '#FFFFFF' }, // hex-ok: QR code SVG string, a custom property cannot reach inside it
     }).catch(() => null)
-    return { id: k.id as string, name: (k.name as string) || 'Your child', sections, qr }
+    return { id: k.id as string, name: (k.name as string) || 'Your child', sections, qr, lastWeek: doneLastWeek.get(k.id as string) ?? 0 }
   }))
   const back = `/dashboard/quests/after-school${child ? `?child=${child}` : ''}`
 
-  return <AfterSchoolSheets sheets={sheets} week={week} back={back} autoPrint={print === '1'} />
+  return <AfterSchoolSheets sheets={sheets} week={week} back={back} autoPrint={print === '1'} stars={stars !== '0'} />
 }

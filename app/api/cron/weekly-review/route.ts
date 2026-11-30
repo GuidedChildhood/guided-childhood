@@ -7,6 +7,7 @@ import { sendEmail, emailConfigured, unsubscribeUrl } from '@/lib/email'
 import { weeklyReviewEmail } from '@/lib/email/templates'
 import { sendPush } from '@/lib/push/send'
 import { getMovements, spanWords } from '@/lib/working/movement'
+import { queueFridgeChartCards } from '@/lib/quests/fridge-sunday'
 
 // The Sunday evening DiGi weekly review cron. Finds families that did anything
 // this week, builds each one a private review off their own numbers, stores it,
@@ -52,6 +53,11 @@ async function handler(request: Request) {
   ])]
 
   let built = 0
+
+  // The fridge chart's Sunday card (lib/quests/fridge-sunday.ts): snap this
+  // week's chart, print next week's. Its own try, so the review never waits on it.
+  let fridgeCards = 0
+  try { fridgeCards = await queueFridgeChartCards(admin) } catch { /* the review goes out regardless */ }
 
   // The community bite, once a month: on the first Sunday, the review email
   // carries what every family answered. Counted once for the whole run rather
@@ -171,7 +177,7 @@ async function handler(request: Request) {
     } catch { /* one family failing never stops the run */ }
   }
 
-  return NextResponse.json({ ok: true, families: userIds.length, built })
+  return NextResponse.json({ ok: true, families: userIds.length, built, fridgeCards })
 }
 
 export const GET = withHeartbeat('/api/cron/weekly-review', handler)

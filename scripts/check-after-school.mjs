@@ -1,7 +1,7 @@
 // The After school list's pure rules, checked (30 November 2026).
 // Run: node --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs scripts/check-after-school.mjs
 import assert from 'node:assert/strict'
-import { listFor, onList, proposeTicks, parseChartRead, weekdayDates, chartDays, chartSectionsFor } from '../lib/quests/after-school.ts'
+import { listFor, onList, proposeTicks, parseChartRead, weekdayDates, chartDays, chartSectionsFor, starsNeeded, weekDates } from '../lib/quests/after-school.ts'
 import { objectiveTitleSet, isRealChartJob } from '../lib/quests/chart-jobs.ts'
 
 const A = 'child-a', B = 'child-b'
@@ -45,4 +45,15 @@ const sections = chartSectionsFor(quests, A)
 assert.deepEqual(sections.map(s => s.key), ['after', 'other', 'bonus'])
 assert.deepEqual(sections[0].rows.map(r => r.id), ['q1', 'q2'])
 assert.deepEqual(sections[1].rows.map(r => r.id), ['q3'], 'the other jobs, never the one off School: record')
+// The cut out stars: one per box the week needs, by day; bonus counted apart.
+const need = starsNeeded(sections)
+assert.deepEqual(need.perDay, [3, 3, 3, 3, 3, 1, 1], 'two weekday list jobs plus one daily job, Monday first')
+assert.equal(need.bonus, 7, 'the bonus row is a gold star every day')
+// The whole week from a photo: seven columns, Saturday and Sunday included,
+// never a day after today.
+const week = weekDates('2026-11-30')
+assert.equal(week[6], '2026-12-06')
+const read7 = parseChartRead('{"readable": true, "rows": [{"row": 1, "title": "Feed the dog", "days": [true, false, false, false, false, true, true]}]}')
+const t7 = proposeTicks(read7, [{ id: 'q3', title: 'Feed the dog' }], week, '2026-12-05', new Set())
+assert.deepEqual(t7.map(t => `${t.day}|${t.date}`), ['Monday|2026-11-30', 'Saturday|2026-12-05'], 'Saturday counts, Sunday is still to come')
 console.log('after school list rules: ok')

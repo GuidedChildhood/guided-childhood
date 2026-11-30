@@ -6,7 +6,7 @@ import Link from 'next/link'
 import DigiCharacter from '@gc/shared/components/DigiCharacter'
 import { digiHeldHref, holdDigiPrompt } from '@/lib/digi/handoff'
 
-type Prompt = { id: string; kind: string; title: string; body: string; href?: string | null; outcome_id?: string | null }
+type Prompt = { id: string; kind: string; title: string; body: string; href?: string | null; outcome_id?: string | null; cta?: string | null; source?: string | null }
 
 const KIND_LABEL: Record<string, string> = {
   watch_for: 'Worth watching this week',
@@ -88,7 +88,7 @@ export default function DigiPrompts() {
           </span>
           <span style={{ flex: 1, minWidth: 0 }}>
             <span style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--terracotta-dark)' }}>
-              {KIND_LABEL[p.kind] ?? 'From DiGi'}
+              {p.source?.startsWith('fridge-chart:') ? 'Fridge chart Sunday' : KIND_LABEL[p.kind] ?? 'From DiGi'}
             </span>
             <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-lg)', color: 'var(--ink)', lineHeight: 1.25, marginTop: '3px' }}>
               {p.title}
@@ -154,7 +154,7 @@ export default function DigiPrompts() {
               boxShadow: '0 4px 0 var(--terracotta-dark)',
             }}
           >
-            {p.href ? 'Open Lessons' : p.kind === 'new_research' ? 'What it means for us' : 'Talk it through'}
+            {p.cta ?? (p.href ? 'Open Lessons' : p.kind === 'new_research' ? 'What it means for us' : 'Talk it through')}
             <span style={{ fontSize: 'var(--text-md)' }} aria-hidden>→</span>
           </Link>
           <button
