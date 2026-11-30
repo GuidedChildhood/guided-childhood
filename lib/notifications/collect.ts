@@ -8,6 +8,7 @@ import { followUpOpener } from '@/lib/digi/followup-queue'
 import { deviceLabel } from '@/lib/quests/device-time'
 import { digiPromptHref, resealDigiHref } from '@/lib/digi/prompt-token'
 import { isSituationKey, PARENT_LINE, PARENT_DIGI_LINE, ALERT_SHOW_HOURS } from '@/lib/kid/ask-before-tap'
+import { parentShowLine } from '@/lib/kid/ask-box'
 import { showFrom, shortDate, toGo, daysBetween } from '@/lib/school/lead-up'
 
 type NotifClient = Pick<import('@supabase/supabase-js').SupabaseClient, 'from'>
@@ -65,7 +66,9 @@ export async function getNotifications(supabase: NotifClient, userId: string): P
     // Ask before you tap (DiGi feature F, migration 412): a child tapped Tell
     // my grown up. The row is the situation key and the time, nothing else.
     // Fails soft to nothing before the migration.
-    supabase.from('ask_before_tap_alerts').select('id, child_id, situation_key, created_at').eq('user_id', userId).is('seen_at', null)
+    // select * so the via column (migration 414, DiGi feature G) is read where it
+    // exists and a database without it still reads.
+    supabase.from('ask_before_tap_alerts').select('*').eq('user_id', userId).is('seen_at', null)
       .gte('created_at', new Date(Date.now() - ALERT_SHOW_HOURS * 3600 * 1000).toISOString())
       .order('created_at', { ascending: false }).limit(10),
   ])
@@ -92,6 +95,19 @@ export async function getNotifications(supabase: NotifClient, userId: string): P
   for (const t of toldRes?.data ?? []) {
     const key = t.situation_key as string
     if (!isSituationKey(key)) continue
+    // Show my grown up, from the box (DiGi feature G): the same row, opened
+    // into Is this OK? (feature A) as a draft, so the parent asks to see the
+    // screen and adds the screenshot. Built from the key, never the words.
+    if (t.via === 'box') {
+      items.push({
+        id: `tell-${t.id}`, kind: 'tell', icon: '🙋', urgent: true,
+        title: `${nameOf(t.child_id as string)} wants to show you something`,
+        body: `${PARENT_LINE[key]} They want to show you what is on their screen. Ask to see it, then check it together.`,
+        href: digiPromptHref(userId, parentShowLine(key), { child: t.child_id as string, mode: 'draft' }),
+        at: String(t.created_at),
+      })
+      continue
+    }
     items.push({
       id: `tell-${t.id}`, kind: 'tell', icon: '🙋', urgent: true,
       title: `${nameOf(t.child_id as string)} tapped Tell my grown up`,
