@@ -7,6 +7,8 @@ import { JsonLd, faqPage } from '@/lib/seo/json-ld'
 import { GUIDES, guideBySlug, relatedGuides, STAGE_CHECK_HOOK } from '@/lib/content/guides'
 import { appBySlug } from '@/lib/app-safety/apps'
 import { HUB_PATH, appPageTitle, appPath } from '@/lib/app-safety/content'
+import { WORRY_FOR_ISSUE } from '@/lib/app-safety/on-page-check'
+import { AgeChips } from '@/components/stage-check/OnPageCheck'
 
 // One guide. Everything below the intro comes from the guide's DEVICE_ISSUES
 // entry, so a fix to the advice there reaches DiGi, the dashboard and this
@@ -117,6 +119,11 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         <h2 id="what-works" style={{ ...H2, margin: '0 0 8px' }}>What works</h2>
         <p style={{ ...P, color: 'var(--ink)', margin: 0 }}>{works}</p>
       </section>
+
+      {/* The stage check's first question, on the page (30 November 2026,
+          Justin's chosen search fix): the age as chips straight under the
+          answer, so the next step is one tap from the part they came for. */}
+      <AgeChips track="guide-age-chip" worry={WORRY_FOR_ISSUE[guide.issueKey]} style={{ marginTop: '16px' }} />
 
       {steps && (
         <section aria-labelledby="steps">

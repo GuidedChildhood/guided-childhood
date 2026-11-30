@@ -9,7 +9,9 @@ import { GUIDES } from '@/lib/content/guides'
 import { PHONE_NOTES, phoneFaqs, phoneStageLine } from '@/lib/age-questions/phone'
 import { PHONE_AGES, PHONE_HUB_PATH, SCREEN_AGES, ageCheckHref, phonePath, phoneTitle, screenPath, screenTitle, type PhoneAge } from '@/lib/age-questions/paths'
 
-import { AgeRow, Breadcrumb, EarlyCheck, Faqs, H1, H2, LEAD, LINK, MoreLinks, NextStep, P, SMALL, ScriptLinks, Sources, Step, WRAP } from './parts'
+import { PAGE_WORRIES } from '@/lib/app-safety/on-page-check'
+import { WorryChips } from '@/components/stage-check/OnPageCheck'
+import { AgeRow, Breadcrumb, Faqs, H1, H2, LEAD, LINK, MoreLinks, NextStep, P, SMALL, ScriptLinks, Sources, Step, WRAP } from './parts'
 
 // /should-my-<age>-year-old-have-a-phone. Server rendered and static: every
 // word a search engine or an AI tool reads is in the HTML. The answer is the
@@ -45,7 +47,9 @@ export default function PhoneAgePage({ age }: { age: PhoneAge }) {
       <p style={LEAD}>{n.answer}</p>
       <AgeRow ages={PHONE_AGES} current={age} href={phonePath} label="Other ages" />
 
-      <EarlyCheck href={check} track="phone-age-early" line={`See the plan for your ${age} year old: three questions, no sign up.`} />
+      {/* The early check asks the check's next question itself (30 November
+          2026): the age is known here, so the worry, as chips. */}
+      <WorryChips age={age} worries={PAGE_WORRIES.phone} fallback="asking_for_phone" track="phone-age-worry-chip" style={{ marginTop: '22px' }} />
 
       <section aria-labelledby="ready">
         <h2 id="ready" style={H2}>What {age} year olds are usually ready for</h2>

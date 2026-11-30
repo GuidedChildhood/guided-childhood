@@ -10,7 +10,9 @@ import { SOURCES } from '@/lib/age-questions/shared'
 import { SCREEN_NOTES, guidanceAdvice, guidanceLine, hasAppAgePage, screenChanges, screenFaqs, screenStageLine } from '@/lib/age-questions/screen-time'
 import { PHONE_AGES, SCREEN_AGES, SCREEN_HUB_PATH, ageCheckHref, phonePath, phoneTitle, screenPath, screenTitle, type ScreenAge } from '@/lib/age-questions/paths'
 
-import { AgeRow, Breadcrumb, EarlyCheck, Faqs, H1, H2, H3, LEAD, LINK, MoreLinks, NextStep, P, SMALL, ScriptLinks, Sources, WRAP } from './parts'
+import { PAGE_WORRIES } from '@/lib/app-safety/on-page-check'
+import { WorryChips } from '@/components/stage-check/OnPageCheck'
+import { AgeRow, Breadcrumb, Faqs, H1, H2, H3, LEAD, LINK, MoreLinks, NextStep, P, SMALL, ScriptLinks, Sources, WRAP } from './parts'
 
 // /how-much-screen-time-for-a-<age>-year-old. Static, server rendered. The
 // first sentence says plainly what UK guidance does and does not set at this
@@ -50,7 +52,9 @@ export default function ScreenTimeAgePage({ age }: { age: ScreenAge }) {
       <p style={LEAD}>{n.answer}</p>
       <AgeRow ages={SCREEN_AGES} current={age} href={screenPath} label="Other ages" />
 
-      <EarlyCheck href={check} track="screen-age-early" line={`See the plan for your ${age} year old: three questions, no sign up.`} />
+      {/* The early check asks the check's next question itself (30 November
+          2026): the age is known here, so the worry, as chips. */}
+      <WorryChips age={age} worries={PAGE_WORRIES.screen} fallback="wont_put_down" track="screen-age-worry-chip" style={{ marginTop: '22px' }} />
 
       <section aria-labelledby="guidance" style={{ marginTop: '36px', background: 'var(--white)', border: '1.5px solid var(--border)', borderRadius: 'var(--radius-card)', padding: 'clamp(18px, 4vw, 24px)' }}>
         <h2 id="guidance" style={{ ...H2, margin: '0 0 10px', fontSize: 'var(--text-xl)' }}>What UK guidance says at {age}</h2>
