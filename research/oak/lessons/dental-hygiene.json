@@ -1,0 +1,79 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "staying-safe-and-healthy-how-do-i-maintain-physical-health",
+ "unitTitle": "Staying safe and healthy: How do I maintain physical health?",
+ "slug": "dental-hygiene",
+ "title": "Dental hygiene",
+ "summary": {
+  "lessonTitle": "Dental hygiene",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/dental-hygiene",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/dental-hygiene",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-how-do-i-maintain-physical-health",
+    "unitTitle": "Staying safe and healthy: How do I maintain physical health?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "check-up",
+    "description": "in this context, a routine examination by a dentist to check for dental health issues"
+   },
+   {
+    "keyword": "plaque",
+    "description": "a sticky film of bacteria that forms on teeth and can cause cavities"
+   },
+   {
+    "keyword": "decay",
+    "description": "in this context, damage to the surface of a tooth caused by acids"
+   },
+   {
+    "keyword": "flossing",
+    "description": "a method of cleaning between the teeth using a thin, flexible thread"
+   },
+   {
+    "keyword": "calcium",
+    "description": "a mineral that helps to build strong bones and teeth"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Brushing and flossing remove plaque and prevent tooth decay."
+   },
+   {
+    "keyLearningPoint": "A diet low in sugar and high in calcium supports dental health."
+   },
+   {
+    "keyLearningPoint": "Regular dental check-ups help to identify and prevent dental issues."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Brushing once a day is enough to keep teeth healthy.",
+    "response": "Brushing twice a day is recommended to effectively remove plaque and prevent tooth decay."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how cleaning teeth, diet and dental check-ups support my dental health.",
+  "teacherTips": [
+   {
+    "teacherTip": "Referring to the dentist visits that pupils had in primary school would be useful for context and reassurance here."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

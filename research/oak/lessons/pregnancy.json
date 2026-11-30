@@ -1,0 +1,387 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "healthy-intimate-relationships-what-are-my-choices-in-pregnancy",
+ "unitTitle": "Healthy intimate relationships: What are my choices in pregnancy?",
+ "slug": "pregnancy",
+ "title": "Pregnancy",
+ "summary": {
+  "lessonTitle": "Pregnancy",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/pregnancy",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/pregnancy",
+  "units": [
+   {
+    "unitSlug": "healthy-intimate-relationships-what-are-my-choices-in-pregnancy",
+    "unitTitle": "Healthy intimate relationships: What are my choices in pregnancy?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "gestation",
+    "description": "refers to the period from conception to birth, typically lasting around 40 weeks"
+   },
+   {
+    "keyword": "trimester",
+    "description": "one of the three stages of pregnancy, each lasting about three months"
+   },
+   {
+    "keyword": "antenatal",
+    "description": "relating to the care and support given during pregnancy and before birth"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Pregnancy is divided into three trimesters, each with unique physiological changes and development milestones."
+   },
+   {
+    "keyLearningPoint": "Emotional support and practical help from partners, family and healthcare professionals are important."
+   },
+   {
+    "keyLearningPoint": "Miscarriages can happen at any stage of pregnancy but are most common in the first twelve weeks."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Morning sickness only occurs in the morning.",
+    "response": "Although commonly called 'morning sickness', nausea can occur at any time of day during pregnancy, not just in the morning."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the different stages of pregnancy and explain the importance of support during pregnancy.",
+  "teacherTips": [
+   {
+    "teacherTip": "You could use fruit or vegetables to illustrate the size of the foetus at each stage of pregnancy."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Using {{}} or drinking too much alcohol can make it harder to think clearly and to communicate in a relationship.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "drugs"
+     },
+     {
+      "type": "text",
+      "content": "illegal substances"
+     }
+    ]
+   },
+   {
+    "question": "Match each term to its correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "agreement"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "freely saying yes to something, without pressure or coercion"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "contraception"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "methods used to prevent pregnancy and sexually transmitted infections"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "labour"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "in this context, the process of giving birth"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What is the legal age of consent for sexual activity in England?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "14",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "16",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "18",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "21",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements about pregnancy is true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "A person cannot get pregnant the first time they have unprotected sex.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Contraception is 100% effective at preventing pregnancy.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "The fertilised egg implants in the uterus to begin pregnancy.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What is an example of a healthy intimate relationship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "One person always making the decisions for the other.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Partners communicating openly and respecting each other's boundaries.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Ignoring your partner’s feelings because they will ‘get over it’.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Checking your partner’s phone without their permission.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can drinking too much alcohol affect a person's ability to make safe decisions in a relationship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It improves communication and trust.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It makes it easier to remember important conversations.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It can lower inhibitions and lead to risky or unsafe choices.",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the following terms to their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "gestation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the period from conception to birth, typically lasting around 40 weeks"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "antenatal"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "relating to the care and support given during pregnancy & before birth"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "conception"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the moment when a sperm fertilises an egg"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Pregnancy is divided into three {{}}, each with unique physical changes and development milestones.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "trimesters"
+     }
+    ]
+   },
+   {
+    "question": "During which part of pregnancy are miscarriages most common?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the first twelve weeks",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the second trimester",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the last trimester",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Emotional support and practical help from partners, family and {{}} are essential for managing the challenges of pregnancy.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "medical professionals"
+     },
+     {
+      "type": "text",
+      "content": "healthcare professionals"
+     },
+     {
+      "type": "text",
+      "content": "midwives and doctors"
+     },
+     {
+      "type": "text",
+      "content": "midwives"
+     },
+     {
+      "type": "text",
+      "content": "doctors"
+     }
+    ]
+   },
+   {
+    "question": "Match the trimester to the period that it occurs in pregnancy.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "first trimester"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "0-13 weeks"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "second trimester"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "14-26 weeks"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "third trimester"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "27-40 weeks"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements about nausea during pregnancy is true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Nausea only occurs in the morning.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Nausea can happen at any time of the day.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Nausea only occurs in the evening.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Nausea is not a common symptom of pregnancy.",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

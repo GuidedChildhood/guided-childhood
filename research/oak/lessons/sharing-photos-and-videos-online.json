@@ -1,0 +1,330 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "our-online-lives-who-should-i-talk-to-online",
+ "unitTitle": "Our online lives: Who should I talk to online?",
+ "slug": "sharing-photos-and-videos-online",
+ "title": "Sharing photos and videos online",
+ "summary": {
+  "lessonTitle": "Sharing photos and videos online",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/sharing-photos-and-videos-online",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/sharing-photos-and-videos-online",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-who-should-i-talk-to-online",
+    "unitTitle": "Our online lives: Who should I talk to online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "share",
+    "description": "to send or post words, sounds, images or videos online"
+   },
+   {
+    "keyword": "private",
+    "description": "things that are just for us or the people we trust"
+   },
+   {
+    "keyword": "embarrassing",
+    "description": "something that makes us feel ashamed or uncomfortable"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "It is easy to share photos and videos online."
+   },
+   {
+    "keyLearningPoint": "We should not share images or videos, unless we do it with a trusted adult's permission and to someone we know offline."
+   },
+   {
+    "keyLearningPoint": "Photos and videos that are embarrassing or private should never be shared online."
+   },
+   {
+    "keyLearningPoint": "If we share an inappropriate picture or video by accident, we should tell an adult we trust straight away."
+   },
+   {
+    "keyLearningPoint": "It is possible for the police to remove a picture or video of a child."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Children only share images and videos intentionally.",
+    "response": "It is very easy for a child to accidentally send something while online. When giving examples of mistakes, it is important to emphasise that a child is never to blame for sharing an inappropriate image."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain what we can share online and what to do if we share something online by mistake.",
+  "teacherTips": [
+   {
+    "teacherTip": "Demonstrate how to delete a photo or video online. Be mindful of a digital device's content if you show pupils where the deleted file ends up."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "screenshot"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a picture of the screen of a digital device"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "personal information"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "details about you, like your name, age, address and school name"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "post"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "in this context, to put something online, such as a video or photo"
+      }
+     }
+    ]
+   },
+   {
+    "question": "We should take a {{}} if we see someone make an unkind comment online.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "screenshot"
+     },
+     {
+      "type": "text",
+      "content": "picture"
+     }
+    ]
+   },
+   {
+    "question": "What can we do online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "share photos, videos and messages",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "eat food",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "play games",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "give our friend a high five",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What should we do if we see something online that makes us feel worried?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "keep watching",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "show our friend",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "put our device away",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "tell our trusted adult",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "share"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to send or post words, sounds, images or videos online"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "private"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "things that are just for us or the people we trust"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "embarrassing"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that makes us feel ashamed or uncomfortable"
+      }
+     }
+    ]
+   },
+   {
+    "question": "It's difficult to share things online. True or false?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "False"
+     },
+     {
+      "type": "text",
+      "content": "F"
+     },
+     {
+      "type": "text",
+      "content": "Incorrect"
+     },
+     {
+      "type": "text",
+      "content": "No"
+     }
+    ]
+   },
+   {
+    "question": "What should we never share online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "videos of artwork",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "private photos or videos",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "pictures of pets",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "embarrassing photos or videos",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What should we do if share something online by mistake?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignore it",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell our friend",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "take a screenshot",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "The police can delete things online that are dangerous or harmful. True or false?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "True"
+     },
+     {
+      "type": "text",
+      "content": "Yes"
+     },
+     {
+      "type": "text",
+      "content": "Correct"
+     },
+     {
+      "type": "text",
+      "content": "T"
+     }
+    ]
+   },
+   {
+    "question": "Order the steps to share a message online.",
+    "questionType": "order",
+    "answers": [
+     {
+      "order": 1,
+      "type": "text",
+      "content": "type a message"
+     },
+     {
+      "order": 2,
+      "type": "text",
+      "content": "click the upload or share button"
+     },
+     {
+      "order": 3,
+      "type": "text",
+      "content": "people can see the message online"
+     }
+    ]
+   }
+  ]
+ }
+}

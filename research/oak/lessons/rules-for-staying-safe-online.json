@@ -1,0 +1,348 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "media-influence-is-everything-i-see-online-true",
+ "unitTitle": "Media influence: Is everything I see online true?",
+ "slug": "rules-for-staying-safe-online",
+ "title": "Rules for staying safe online",
+ "summary": {
+  "lessonTitle": "Rules for staying safe online",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/rules-for-staying-safe-online",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/rules-for-staying-safe-online",
+  "units": [
+   {
+    "unitSlug": "media-influence-is-everything-i-see-online-true",
+    "unitTitle": "Media influence: Is everything I see online true?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "online",
+    "description": "using the internet"
+   },
+   {
+    "keyword": "trusted adult",
+    "description": "someone we know offline who makes us feel safe and can help us"
+   },
+   {
+    "keyword": "personal information",
+    "description": "facts and information about ourselves that are sensitive and private"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We must always ask a trusted adult before going online."
+   },
+   {
+    "keyLearningPoint": "We must only use child-friendly websites and apps."
+   },
+   {
+    "keyLearningPoint": "We must  never share personal information online."
+   },
+   {
+    "keyLearningPoint": "We must always be kind  online."
+   },
+   {
+    "keyLearningPoint": "If we feel worried, we should ask an adult we trust for support."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "If we feel worried on the internet, it is our fault.",
+    "response": "Remind pupils that if they are scared, worried or upset online, it is never their fault. Trusted adults are there to look after them, even if they have made mistakes online."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain the rules for staying safe online.",
+  "teacherTips": [
+   {
+    "teacherTip": "Show pupils real images of different age rating symbols and discuss what they mean."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "World Wide Web"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the websites on the internet"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "search bar"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the box where you type in something you want to find online"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "information"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "words and pictures that we can use to understand something"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What we type when searching online is {{}} as this will helps us get the search results we need.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "important"
+     },
+     {
+      "type": "text",
+      "content": "very important"
+     }
+    ]
+   },
+   {
+    "question": "Who should we speak to if we see something online that worries or upsets us?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a younger cousin",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a teacher",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a parent or carer",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "someone online",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a grandparent",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How can trusted adults keep us safe online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "They can report upsetting content.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "They can delete the internet.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "They can block people from sending us messages.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "They can stop people from lying online.",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "online"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "using the internet"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "trusted adult"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone we know offline who makes us feel safe and can help us"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "personal information"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "facts and information about ourselves that are sensitive and private"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Who should we ask before going online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a stranger",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a younger sibling",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a friend",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "We must only use {{}} websites and apps.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "child-friendly"
+     },
+     {
+      "type": "text",
+      "content": "age appropriate"
+     },
+     {
+      "type": "text",
+      "content": "kid-friendly"
+     },
+     {
+      "type": "text",
+      "content": "appropriate"
+     },
+     {
+      "type": "text",
+      "content": "age-appropriate"
+     }
+    ]
+   },
+   {
+    "question": "What does personal information include?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "photos and videos of ourselves",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "our age",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "our favourite food",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "school name",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "We must always be {{}} online.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "funny",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "quiet",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "rude",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "kind",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "We must always tell a {{}} if we see something online that makes us worried or upset.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "trusted adult"
+     },
+     {
+      "type": "text",
+      "content": "parent"
+     },
+     {
+      "type": "text",
+      "content": "carer"
+     },
+     {
+      "type": "text",
+      "content": "teacher"
+     },
+     {
+      "type": "text",
+      "content": "adult we trust"
+     }
+    ]
+   }
+  ]
+ }
+}

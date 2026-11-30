@@ -1,0 +1,389 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "communities-how-can-we-ensure-fairness-and-respect-for-women-and-girls",
+ "unitTitle": "Communities: How can we ensure fairness and respect for women and girls?",
+ "slug": "challenging-gender-stereotypes",
+ "title": "Challenging gender stereotypes",
+ "summary": {
+  "lessonTitle": "Challenging gender stereotypes",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/challenging-gender-stereotypes",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/challenging-gender-stereotypes",
+  "units": [
+   {
+    "unitSlug": "communities-how-can-we-ensure-fairness-and-respect-for-women-and-girls",
+    "unitTitle": "Communities: How can we ensure fairness and respect for women and girls?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "stereotype",
+    "description": "an unfair belief about someone based on their characteristics"
+   },
+   {
+    "keyword": "discrimination",
+    "description": "treating a person unfairly because of their characteristics"
+   },
+   {
+    "keyword": "misogyny",
+    "description": "dislike or unfair treatment of women and girls, often shown through unkind beliefs or actions"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Women and girls face specific forms of discrimination and unequal treatment based on their gender."
+   },
+   {
+    "keyLearningPoint": "Issues may include being treated differently at work or school, and being made to feel unsafe."
+   },
+   {
+    "keyLearningPoint": "Stereotyping reinforces misogynistic attitudes and can normalise discriminatory behaviour toward women and girls."
+   },
+   {
+    "keyLearningPoint": "We can actively and safely challenge gender stereotypes and call out discriminatory language or assumptions."
+   },
+   {
+    "keyLearningPoint": "Achieving gender equality benefits society as a whole, not just women and girls."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Misogyny is harmless and does not have a serious impact.",
+    "response": "Misogyny is unacceptable. It can lead to the unfair or harmful treatment of women and girls, such as harassment and violence. It can also make them feel less confident, undervalued and even scared."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how society can make life better for women and girls in modern Britain.",
+  "teacherTips": [
+   {
+    "teacherTip": "Make yourself aware of any anti-sexism policies within your school, so that you can contextualise the learning."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Historic or outdated representations of people that may portray inequality or injustice."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which word means treating people differently or unfairly based on their gender?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "sexism"
+     }
+    ]
+   },
+   {
+    "question": "Which of these is an example of a gender stereotype?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "\"Boys are naturally better at maths than girls.\"",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "\"Some people are taller than others.\"",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "\"Everyone has different strengths and talents.\"",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "\"People should be kind to each other.\"",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "A girl wants to join the robotics club but is told \"that's for boys.\" What is happening here?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "she is being treated fairly and equally",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "she is being given helpful advice",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "she is experiencing discrimination based on gender",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "she is being offered equal opportunities",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Gender equality does {{}} mean trying to make women better than men.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "not"
+     }
+    ]
+   },
+   {
+    "question": "Why might gender stereotypes be harmful?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they help people make quick decisions",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they limit what people think they can do or be",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they are always true and accurate",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they make everyone feel included",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match each situation to whether it shows fair or unfair treatment.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "only boys picked for football team"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "unfair treatment based on gender"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "everyone can try out for school play"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "fair treatment based on equal opportunities"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "girls told they can't be engineers"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "lack of job opportunities caused by unfair treatment"
+      }
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "What are some inequalities women and girls may face in modern Britain?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "being treated differently at work or school",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "always being treated the same as men and boys",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "having more opportunities than men and boys",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What can happen if people believe unfair stereotypes about women and girls?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Everyone becomes more respectful.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It can lead to unkind behaviour.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It helps create equal opportunities.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Women and girls feel more supported to be themselves.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the word to its correct meaning.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "discrimination"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating a person unfairly because of their characteristics"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "misogyny"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "dislike or unfair treatment of women and girls"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "gender equality"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when people have fair opportunities and rights, regardless of gender"
+      }
+     }
+    ]
+   },
+   {
+    "question": "When we speak up and challenge stereotypes, we help make the world a {{}} place.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "fairer"
+     },
+     {
+      "type": "text",
+      "content": "better"
+     },
+     {
+      "type": "text",
+      "content": "safer"
+     },
+     {
+      "type": "text",
+      "content": "kinder"
+     },
+     {
+      "type": "text",
+      "content": "more inclusive"
+     }
+    ]
+   },
+   {
+    "question": "Someone says \"misogyny isn't a big deal - it's just words and doesn't really hurt anyone.\" Is this statement true or false?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "True - words can't cause real harm.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "False - misogyny can lead to harassment and violence.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "True - misogyny is harmless.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "False - but only because it's impolite.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Your friend says \"cooking is a girl's job.\" What is the safest way to challenge this gender stereotype?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignore it and say nothing",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "shout at your friend for being wrong",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "agree with them to avoid an argument",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "calmly explain this is an outdated stereotype",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

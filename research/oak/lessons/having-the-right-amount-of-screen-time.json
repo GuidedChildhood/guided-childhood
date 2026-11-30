@@ -1,0 +1,332 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "media-influence-how-do-i-decide-what-to-do-online",
+ "unitTitle": "Media influence: How do I decide what to do online?",
+ "slug": "having-the-right-amount-of-screen-time",
+ "title": "Having the right amount of screen time",
+ "summary": {
+  "lessonTitle": "Having the right amount of screen time",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/having-the-right-amount-of-screen-time",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/having-the-right-amount-of-screen-time",
+  "units": [
+   {
+    "unitSlug": "media-influence-how-do-i-decide-what-to-do-online",
+    "unitTitle": "Media influence: How do I decide what to do online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "internet",
+    "description": "a network connecting digital devices across the world"
+   },
+   {
+    "keyword": "online",
+    "description": "using the internet"
+   },
+   {
+    "keyword": "digital device",
+    "description": "a smartphone, tablet, laptop, computer or smartwatch"
+   },
+   {
+    "keyword": "screen time",
+    "description": "the amount of time that we spend using digital devices"
+   },
+   {
+    "keyword": "offline",
+    "description": "not using the internet"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Using digital devices can be fun."
+   },
+   {
+    "keyLearningPoint": "Using digital devices too much can make us sad."
+   },
+   {
+    "keyLearningPoint": "Too much screen time can make us grumpy or angry."
+   },
+   {
+    "keyLearningPoint": "It is important to have time offline."
+   },
+   {
+    "keyLearningPoint": "If our adults tell us to come offline, it is important to listen to them and stop using our devices."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Children are online too much.",
+    "response": "Although overuse is an increasing problem for young people, we should not assume that all children have too much screen time, some will not have access to the internet for a variety of reasons."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain why being online too much is bad for me.",
+  "teacherTips": [
+   {
+    "teacherTip": "Use a jar of sweets as an analogy to show how one or two sweets can be enjoyable, but the whole jar can make us feel unwell. Link this to screen time to discuss the impacts of going online for too long."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Going online means using the...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "internet"
+     }
+    ]
+   },
+   {
+    "question": "What can we do online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "watch videos",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "give a friend a hug",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "send messages",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "bake a cake",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Does everyone go online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "No, some people like to play outside or read books instead.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Yes, everyone uses the internet every day.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "No, only grown-ups go online.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What should you do if you see something that worries you online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "keep it to yourself",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "show a friend",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "stop watching",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Who is a stranger?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "someone we do not know and do not trust",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "someone in our class",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "someone who is a trusted adult",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "online"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "using the internet"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "offline"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "not using the internet"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "internet"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a network that connects digital devices across the world"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "digital device"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a phone, tablet, laptop, computer or smartwatch"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Some people enjoy going online because it makes them feel...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "excited"
+     },
+     {
+      "type": "text",
+      "content": "happy"
+     },
+     {
+      "type": "text",
+      "content": "calm"
+     },
+     {
+      "type": "text",
+      "content": "relaxed"
+     },
+     {
+      "type": "text",
+      "content": "good"
+     }
+    ]
+   },
+   {
+    "question": "What might happen if you spend too much time online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "you might feel happy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "your eyes might hurt",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "you might feel grumpy",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "you might have lots of energy",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What should we do if our trusted adult tells us to come offline?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignore them",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "stay online for five more minutes",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "put our digital device away",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "listen to them",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Do all children spend too much time online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Yes, every child uses tablets and computers all day.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "No, some children don't have devices to go online.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Yes, all children play games online after school.",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

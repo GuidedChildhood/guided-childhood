@@ -1,0 +1,405 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "media-influence-how-can-i-look-after-myself",
+ "unitTitle": "Media influence: How can I look after myself?",
+ "slug": "online-gambling",
+ "title": "Online gambling",
+ "summary": {
+  "lessonTitle": "Online gambling",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/online-gambling",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/online-gambling",
+  "units": [
+   {
+    "unitSlug": "media-influence-how-can-i-look-after-myself",
+    "unitTitle": "Media influence: How can I look after myself?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "gamble",
+    "description": "in this context, to bet money with the hope of winning more"
+   },
+   {
+    "keyword": "legal",
+    "description": "when something is within the law"
+   },
+   {
+    "keyword": "illegal",
+    "description": "when something is against the law"
+   },
+   {
+    "keyword": "addiction",
+    "description": "a loss of control over doing, taking or using something even when it is harmful"
+   },
+   {
+    "keyword": "debt",
+    "description": "money owed to someone else"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "It is illegal for under-18s to gamble, online or in person."
+   },
+   {
+    "keyLearningPoint": "People gamble for a variety of reasons, like excitement, entertainment or the chance to win money."
+   },
+   {
+    "keyLearningPoint": "People can become addicted to gambling and can lose large amounts of money or get into debt."
+   },
+   {
+    "keyLearningPoint": "There is support available for people with gambling addictions."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Gambling online has different laws than gambling in person.",
+    "response": "It is illegal to gamble online or in person under the age of 18."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the rules around online gambling, explain why people gamble and explain how to access support for an online gambling addiction.",
+  "teacherTips": [
+   {
+    "teacherTip": "Using real examples of age guidance ratings and gambling warning symbols will help students to recognise and understand these. Consider showing examples from gaming platforms that include loot boxes or in-game purchases."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "The dopamine rush that is experienced when interacting online can become…",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "addictive"
+     },
+     {
+      "type": "text",
+      "content": "an addiction"
+     }
+    ]
+   },
+   {
+    "question": "An online addiction can impact on someone’s wellbeing. It can...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "affect their relationships with others",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "affect their physical health",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "affect how much time they spend online",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "affect their mental health",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "affect their online gaming scores",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the words to the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "addiction"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a loss of control over doing, taking or using something"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "short-term"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "in this context, something that doesn’t last long"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "dopamine"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a chemical in the body that gives us a short-term feeling of reward"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "scrolling"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a way of moving through online content quickly"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Ways to reduce an online addiction can include:",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "tracking internet use",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "planning more offline, real life activities",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "taking regular breaks",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "setting a ‘digital curfew’",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only playing games online",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Setting a ‘digital curfew’ at bedtime can be helpful because it prevents late night scrolling and improves {{}}.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "sleep"
+     }
+    ]
+   },
+   {
+    "question": "The internet will often show {{}} images of people, this can impact a person's self-esteem.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "filtered"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "gamble"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to bet money with the hope of winning more"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "legal"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when something is within the law"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "addiction"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "not being able to stop doing something, despite knowing it could harm"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "debt"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "money owed to someone else"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Complete the sentence: People gamble for a variety of reasons, such as entertainment, {{}}, or the chance to win money.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "excitement"
+     }
+    ]
+   },
+   {
+    "question": "Online gambling sites can help people manage their addictions by...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "offering free credit",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "giving extra turns",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "setting ‘time-out’ limits",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "providing a ‘self-exclusion' option",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "True or false? Gambling online has different laws than gambling in person.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "True: gambling online has different laws than gambling in person.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "False: gambling online has the same laws as gambling in person.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match the following examples of the types of harm gambling can cause to the category of harm it falls into.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "financial"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "taking on debt to fund gambling"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "relationship"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "lying to people about your situation"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "health"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "losing sleep"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "social"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "poor academic or work performance"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What kind of help is available for people with gambling addictions?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "No help is available for gambling addictions",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "People with gambling addictions can access support services",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Only wealthy individuals can get help for gambling addictions",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Gambling addictions do not require any help",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

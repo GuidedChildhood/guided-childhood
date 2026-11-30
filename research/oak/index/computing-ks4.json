@@ -1,0 +1,1660 @@
+[
+ {
+  "unitSlug": "algorithms",
+  "unitTitle": "Algorithms",
+  "lessons": [
+   {
+    "lessonSlug": "comparing-algorithms-to-computer-programs",
+    "lessonTitle": "Comparing algorithms to computer programs"
+   },
+   {
+    "lessonSlug": "computational-thinking",
+    "lessonTitle": "Computational thinking"
+   },
+   {
+    "lessonSlug": "data-structures",
+    "lessonTitle": "Data structures"
+   },
+   {
+    "lessonSlug": "representing-algorithms-using-pseudocode",
+    "lessonTitle": "Representing algorithms using pseudocode"
+   },
+   {
+    "lessonSlug": "tackling-a-project-using-computational-thinking",
+    "lessonTitle": "Tackling a project using computational thinking"
+   },
+   {
+    "lessonSlug": "comparing-algorithms-to-computer-programs",
+    "lessonTitle": "Comparing algorithms to computer programs"
+   },
+   {
+    "lessonSlug": "representing-algorithms-using-flowcharts",
+    "lessonTitle": "Representing algorithms using flowcharts"
+   },
+   {
+    "lessonSlug": "representing-algorithms-using-pseudocode",
+    "lessonTitle": "Representing algorithms using pseudocode"
+   },
+   {
+    "lessonSlug": "algorithmic-bias",
+    "lessonTitle": "Algorithmic bias"
+   },
+   {
+    "lessonSlug": "tackling-a-project-using-computational-thinking",
+    "lessonTitle": "Tackling a project using computational thinking"
+   },
+   {
+    "lessonSlug": "tracing-algorithms",
+    "lessonTitle": "Tracing algorithms"
+   },
+   {
+    "lessonSlug": "computational-thinking",
+    "lessonTitle": "Computational thinking"
+   },
+   {
+    "lessonSlug": "data-structures",
+    "lessonTitle": "Data structures"
+   },
+   {
+    "lessonSlug": "algorithmic-bias",
+    "lessonTitle": "Algorithmic bias"
+   },
+   {
+    "lessonSlug": "tracing-algorithms",
+    "lessonTitle": "Tracing algorithms"
+   },
+   {
+    "lessonSlug": "representing-algorithms-using-flowcharts",
+    "lessonTitle": "Representing algorithms using flowcharts"
+   }
+  ]
+ },
+ {
+  "unitSlug": "boolean-logic",
+  "unitTitle": "Boolean logic",
+  "lessons": [
+   {
+    "lessonSlug": "implementing-boolean-logic-in-python",
+    "lessonTitle": "Implementing Boolean logic in Python"
+   },
+   {
+    "lessonSlug": "creating-logic-circuits",
+    "lessonTitle": "Creating logic circuits"
+   },
+   {
+    "lessonSlug": "boolean-logic-and-logic-gates",
+    "lessonTitle": "Boolean logic and logic gates"
+   },
+   {
+    "lessonSlug": "implementing-boolean-logic-in-python",
+    "lessonTitle": "Implementing Boolean logic in Python"
+   },
+   {
+    "lessonSlug": "creating-logic-circuits",
+    "lessonTitle": "Creating logic circuits"
+   },
+   {
+    "lessonSlug": "truth-tables",
+    "lessonTitle": "Truth tables"
+   },
+   {
+    "lessonSlug": "logic-statements-and-expressions",
+    "lessonTitle": "Logic statements and expressions"
+   },
+   {
+    "lessonSlug": "logic-statements-and-expressions",
+    "lessonTitle": "Logic statements and expressions"
+   },
+   {
+    "lessonSlug": "introduction-to-logic-circuits",
+    "lessonTitle": "Introduction to logic circuits"
+   },
+   {
+    "lessonSlug": "logic-gate-simulator-software",
+    "lessonTitle": "Logic gate simulator software"
+   },
+   {
+    "lessonSlug": "logic-gate-simulator-software",
+    "lessonTitle": "Logic gate simulator software"
+   },
+   {
+    "lessonSlug": "introduction-to-logic-circuits-23930",
+    "lessonTitle": "Introduction to logic circuit design"
+   },
+   {
+    "lessonSlug": "truth-tables",
+    "lessonTitle": "Truth tables"
+   },
+   {
+    "lessonSlug": "boolean-logic-and-logic-gates",
+    "lessonTitle": "Boolean logic and logic gates"
+   }
+  ]
+ },
+ {
+  "unitSlug": "computer-systems",
+  "unitTitle": "Computer Systems",
+  "lessons": [
+   {
+    "lessonSlug": "the-processor",
+    "lessonTitle": "The processor"
+   },
+   {
+    "lessonSlug": "secondary-storage",
+    "lessonTitle": "Secondary storage"
+   },
+   {
+    "lessonSlug": "software-and-embedded-systems",
+    "lessonTitle": "Software and embedded systems"
+   },
+   {
+    "lessonSlug": "software-and-embedded-systems",
+    "lessonTitle": "Software and embedded systems"
+   },
+   {
+    "lessonSlug": "computer-specifications",
+    "lessonTitle": "Computer specifications"
+   },
+   {
+    "lessonSlug": "secondary-storage",
+    "lessonTitle": "Secondary storage"
+   },
+   {
+    "lessonSlug": "environmental-impacts-of-computing-devices",
+    "lessonTitle": "Environmental impacts of computing devices"
+   },
+   {
+    "lessonSlug": "the-processor",
+    "lessonTitle": "The processor"
+   },
+   {
+    "lessonSlug": "operating-system",
+    "lessonTitle": "Operating system"
+   },
+   {
+    "lessonSlug": "computer-specifications",
+    "lessonTitle": "Computer specifications"
+   },
+   {
+    "lessonSlug": "main-memory",
+    "lessonTitle": "Main memory"
+   },
+   {
+    "lessonSlug": "the-fetch-execute-fe-cycle",
+    "lessonTitle": "The fetch-execute (FE) cycle"
+   },
+   {
+    "lessonSlug": "environmental-impacts-of-computing-devices",
+    "lessonTitle": "Environmental impacts of computing devices"
+   },
+   {
+    "lessonSlug": "main-memory",
+    "lessonTitle": "Main memory"
+   },
+   {
+    "lessonSlug": "the-fetch-execute-fe-cycle",
+    "lessonTitle": "The fetch-execute (FE) cycle"
+   },
+   {
+    "lessonSlug": "operating-system",
+    "lessonTitle": "Operating system"
+   }
+  ]
+ },
+ {
+  "unitSlug": "cyber-threats-and-security",
+  "unitTitle": "Cyber threats and security",
+  "lessons": [
+   {
+    "lessonSlug": "testing-as-a-form-of-defence",
+    "lessonTitle": "Testing as a form of defence"
+   },
+   {
+    "lessonSlug": "encryption-tools-to-protect-communication",
+    "lessonTitle": "Encryption tools to protect communication"
+   },
+   {
+    "lessonSlug": "common-ciphers",
+    "lessonTitle": "Common ciphers"
+   },
+   {
+    "lessonSlug": "testing-as-a-form-of-defence",
+    "lessonTitle": "Testing as a form of defence"
+   },
+   {
+    "lessonSlug": "careers-in-cyber-security",
+    "lessonTitle": "Careers in cyber security"
+   },
+   {
+    "lessonSlug": "the-cost-of-cyber-crime-and-hacker-motivation",
+    "lessonTitle": "The cost of cyber crime and hacker motivation"
+   },
+   {
+    "lessonSlug": "the-impact-of-fake-news",
+    "lessonTitle": "The impact of fake news"
+   },
+   {
+    "lessonSlug": "defence-against-malware",
+    "lessonTitle": "Defence against malware"
+   },
+   {
+    "lessonSlug": "defence-against-malware",
+    "lessonTitle": "Defence against malware"
+   },
+   {
+    "lessonSlug": "the-cost-of-cyber-crime-and-hacker-motivation",
+    "lessonTitle": "The cost of cyber crime and hacker motivation"
+   },
+   {
+    "lessonSlug": "careers-in-cyber-security",
+    "lessonTitle": "Careers in cyber security"
+   },
+   {
+    "lessonSlug": "encryption-tools-to-protect-communication",
+    "lessonTitle": "Encryption tools to protect communication"
+   },
+   {
+    "lessonSlug": "social-engineering-techniques",
+    "lessonTitle": "Social engineering techniques"
+   },
+   {
+    "lessonSlug": "malware-malicious-software",
+    "lessonTitle": "Malware: malicious software"
+   },
+   {
+    "lessonSlug": "malware-malicious-software",
+    "lessonTitle": "Malware: malicious software"
+   },
+   {
+    "lessonSlug": "the-impact-of-fake-news",
+    "lessonTitle": "The impact of fake news"
+   },
+   {
+    "lessonSlug": "common-ciphers",
+    "lessonTitle": "Common ciphers"
+   },
+   {
+    "lessonSlug": "social-engineering-techniques",
+    "lessonTitle": "Social engineering techniques"
+   }
+  ]
+ },
+ {
+  "unitSlug": "databases-and-sql",
+  "unitTitle": "Databases and SQL",
+  "lessons": [
+   {
+    "lessonSlug": "database-design",
+    "lessonTitle": "Database design"
+   },
+   {
+    "lessonSlug": "database-fundamentals",
+    "lessonTitle": "Database fundamentals"
+   },
+   {
+    "lessonSlug": "sql-searches",
+    "lessonTitle": "SQL searches"
+   },
+   {
+    "lessonSlug": "database-design",
+    "lessonTitle": "Database design"
+   },
+   {
+    "lessonSlug": "data-protection-copyright-and-the-law",
+    "lessonTitle": "Data protection, copyright and the law"
+   },
+   {
+    "lessonSlug": "sql-searches",
+    "lessonTitle": "SQL searches"
+   },
+   {
+    "lessonSlug": "big-data",
+    "lessonTitle": "Big data"
+   },
+   {
+    "lessonSlug": "the-environmental-impact-of-data-systems",
+    "lessonTitle": "The environmental impact of data systems"
+   },
+   {
+    "lessonSlug": "data-and-privacy",
+    "lessonTitle": "Data and privacy"
+   },
+   {
+    "lessonSlug": "data-and-privacy",
+    "lessonTitle": "Data and privacy"
+   },
+   {
+    "lessonSlug": "the-environmental-impact-of-data-systems",
+    "lessonTitle": "The environmental impact of data systems"
+   },
+   {
+    "lessonSlug": "sql-fundamentals",
+    "lessonTitle": "SQL fundamentals"
+   },
+   {
+    "lessonSlug": "big-data",
+    "lessonTitle": "Big data"
+   },
+   {
+    "lessonSlug": "data-protection-copyright-and-the-law",
+    "lessonTitle": "Data protection, copyright and the law"
+   },
+   {
+    "lessonSlug": "database-fundamentals",
+    "lessonTitle": "Database fundamentals"
+   },
+   {
+    "lessonSlug": "sql-fundamentals",
+    "lessonTitle": "SQL fundamentals"
+   },
+   {
+    "lessonSlug": "data-management-with-sql-statements",
+    "lessonTitle": "Data management with SQL statements"
+   }
+  ]
+ },
+ {
+  "unitSlug": "data-compression",
+  "unitTitle": "Data compression",
+  "lessons": [
+   {
+    "lessonSlug": "the-need-for-compression",
+    "lessonTitle": "The need for compression"
+   },
+   {
+    "lessonSlug": "practical-applications-of-compression",
+    "lessonTitle": "Practical applications of compression"
+   },
+   {
+    "lessonSlug": "practical-applications-of-compression",
+    "lessonTitle": "Practical applications of compression"
+   },
+   {
+    "lessonSlug": "run-length-encoding",
+    "lessonTitle": "Run length encoding"
+   },
+   {
+    "lessonSlug": "the-need-for-compression",
+    "lessonTitle": "The need for compression"
+   },
+   {
+    "lessonSlug": "comparing-compression-algorithms",
+    "lessonTitle": "Comparing compression algorithms"
+   },
+   {
+    "lessonSlug": "measurements-of-storage",
+    "lessonTitle": "Measurements of storage"
+   },
+   {
+    "lessonSlug": "comparing-compression-algorithms",
+    "lessonTitle": "Comparing compression algorithms"
+   },
+   {
+    "lessonSlug": "measurements-of-storage",
+    "lessonTitle": "Measurements of storage"
+   },
+   {
+    "lessonSlug": "huffman-coding",
+    "lessonTitle": "Huffman coding"
+   },
+   {
+    "lessonSlug": "compression-ratios",
+    "lessonTitle": "Compression ratios"
+   },
+   {
+    "lessonSlug": "compression-ratios",
+    "lessonTitle": "Compression ratios"
+   },
+   {
+    "lessonSlug": "lossy-and-lossless-compression",
+    "lessonTitle": "Lossy and lossless compression"
+   },
+   {
+    "lessonSlug": "lossy-and-lossless-compression",
+    "lessonTitle": "Lossy and lossless compression"
+   }
+  ]
+ },
+ {
+  "unitSlug": "data-science-ai-and-machine-learning",
+  "unitTitle": "Data science: AI and machine learning",
+  "lessons": [
+   {
+    "lessonSlug": "data-driven-models",
+    "lessonTitle": "Data driven models"
+   },
+   {
+    "lessonSlug": "classification",
+    "lessonTitle": "Classification"
+   },
+   {
+    "lessonSlug": "introduction-to-ai",
+    "lessonTitle": "Introduction to AI"
+   },
+   {
+    "lessonSlug": "social-and-ethical-issues-of-ai-systems",
+    "lessonTitle": "Social and ethical issues of AI systems"
+   },
+   {
+    "lessonSlug": "introduction-to-ai",
+    "lessonTitle": "Introduction to AI"
+   },
+   {
+    "lessonSlug": "approaches-to-training-machine-learning-models",
+    "lessonTitle": "Approaches to training machine learning models"
+   },
+   {
+    "lessonSlug": "predictive-vs-generative-ai",
+    "lessonTitle": "Predictive vs generative AI"
+   },
+   {
+    "lessonSlug": "predictive-vs-generative-ai",
+    "lessonTitle": "Predictive vs generative AI"
+   },
+   {
+    "lessonSlug": "machine-learning-engines",
+    "lessonTitle": "Machine learning engines"
+   },
+   {
+    "lessonSlug": "machine-learning-engines",
+    "lessonTitle": "Machine learning engines"
+   }
+  ]
+ },
+ {
+  "unitSlug": "digital-media",
+  "unitTitle": "Digital media",
+  "lessons": [
+   {
+    "lessonSlug": "legal-and-ethical-considerations-in-creating-digital-artefacts",
+    "lessonTitle": "Legal and ethical considerations in creating digital artefacts"
+   },
+   {
+    "lessonSlug": "project-lifecycle",
+    "lessonTitle": "Project lifecycle"
+   },
+   {
+    "lessonSlug": "digital-artefact-types-and-uses",
+    "lessonTitle": "Digital artefact types and uses"
+   },
+   {
+    "lessonSlug": "plan-and-create-a-digital-artefact-from-a-given-brief",
+    "lessonTitle": "Plan and create a digital artefact from a given brief"
+   },
+   {
+    "lessonSlug": "creating-digital-graphics",
+    "lessonTitle": "Creating digital graphics"
+   },
+   {
+    "lessonSlug": "creating-digital-video",
+    "lessonTitle": "Creating digital video"
+   },
+   {
+    "lessonSlug": "creating-a-multi-page-website",
+    "lessonTitle": "Creating a multi-page website"
+   },
+   {
+    "lessonSlug": "initiation-and-planning-digital-artefacts",
+    "lessonTitle": "Initiation and planning digital artefacts"
+   }
+  ]
+ },
+ {
+  "unitSlug": "html-programming-project",
+  "unitTitle": "HTML programming project",
+  "lessons": [
+   {
+    "lessonSlug": "javascript",
+    "lessonTitle": "JavaScript"
+   },
+   {
+    "lessonSlug": "web-page-layouts-using-css-divisions",
+    "lessonTitle": "Web page layouts using CSS divisions"
+   },
+   {
+    "lessonSlug": "images-and-links",
+    "lessonTitle": "Images and links"
+   },
+   {
+    "lessonSlug": "html-fundamentals",
+    "lessonTitle": "HTML fundamentals"
+   },
+   {
+    "lessonSlug": "web-page-layouts-using-css-divisions",
+    "lessonTitle": "Web page layouts using CSS divisions"
+   },
+   {
+    "lessonSlug": "web-based-project-i",
+    "lessonTitle": "Web based project I"
+   },
+   {
+    "lessonSlug": "html-fundamentals",
+    "lessonTitle": "HTML fundamentals"
+   },
+   {
+    "lessonSlug": "web-based-project-ii",
+    "lessonTitle": "Web based project II"
+   },
+   {
+    "lessonSlug": "planning-a-mini-website",
+    "lessonTitle": "Planning a mini website"
+   },
+   {
+    "lessonSlug": "css-fundamentals",
+    "lessonTitle": "CSS fundamentals"
+   },
+   {
+    "lessonSlug": "css-fundamentals",
+    "lessonTitle": "CSS fundamentals"
+   },
+   {
+    "lessonSlug": "css-for-layout",
+    "lessonTitle": "CSS for layout"
+   },
+   {
+    "lessonSlug": "planning-a-mini-website",
+    "lessonTitle": "Planning a mini website"
+   },
+   {
+    "lessonSlug": "javascript",
+    "lessonTitle": "JavaScript"
+   },
+   {
+    "lessonSlug": "web-based-project-ii",
+    "lessonTitle": "Web based project II"
+   },
+   {
+    "lessonSlug": "css-for-layout",
+    "lessonTitle": "CSS for layout"
+   },
+   {
+    "lessonSlug": "images-and-links",
+    "lessonTitle": "Images and links"
+   },
+   {
+    "lessonSlug": "web-based-project-i",
+    "lessonTitle": "Web based project I"
+   }
+  ]
+ },
+ {
+  "unitSlug": "it-and-the-world-of-work",
+  "unitTitle": "IT and the world of work",
+  "lessons": [
+   {
+    "lessonSlug": "tools-for-presenting-information",
+    "lessonTitle": "Tools for presenting information"
+   },
+   {
+    "lessonSlug": "tools-for-planning",
+    "lessonTitle": "Tools for planning"
+   },
+   {
+    "lessonSlug": "the-modern-world-of-work",
+    "lessonTitle": "The modern world of work"
+   },
+   {
+    "lessonSlug": "accessibility",
+    "lessonTitle": "Accessibility"
+   },
+   {
+    "lessonSlug": "personal-networks",
+    "lessonTitle": "Personal networks"
+   },
+   {
+    "lessonSlug": "cloud-computing",
+    "lessonTitle": "Cloud computing"
+   },
+   {
+    "lessonSlug": "tools-for-communication",
+    "lessonTitle": "Tools for communication"
+   },
+   {
+    "lessonSlug": "remote-working",
+    "lessonTitle": "Remote working"
+   },
+   {
+    "lessonSlug": "skills-for-the-world-of-work",
+    "lessonTitle": "Skills for the world of work"
+   }
+  ]
+ },
+ {
+  "unitSlug": "network-fundamentals",
+  "unitTitle": "Network fundamentals",
+  "lessons": [
+   {
+    "lessonSlug": "network-basics",
+    "lessonTitle": "Network basics"
+   },
+   {
+    "lessonSlug": "network-hardware-and-mac-addresses",
+    "lessonTitle": "Network hardware and MAC addresses"
+   },
+   {
+    "lessonSlug": "wired-networks",
+    "lessonTitle": "Wired networks"
+   },
+   {
+    "lessonSlug": "types-of-network",
+    "lessonTitle": "Types of network"
+   },
+   {
+    "lessonSlug": "wireless-networks",
+    "lessonTitle": "Wireless networks"
+   },
+   {
+    "lessonSlug": "network-hardware-and-mac-addresses",
+    "lessonTitle": "Network hardware and MAC addresses"
+   },
+   {
+    "lessonSlug": "wireless-networks",
+    "lessonTitle": "Wireless networks"
+   },
+   {
+    "lessonSlug": "network-basics",
+    "lessonTitle": "Network basics"
+   },
+   {
+    "lessonSlug": "network-addressing",
+    "lessonTitle": "Network addressing"
+   },
+   {
+    "lessonSlug": "network-addressing",
+    "lessonTitle": "Network addressing"
+   },
+   {
+    "lessonSlug": "the-impact-of-network-failure",
+    "lessonTitle": "The impact of network failure"
+   },
+   {
+    "lessonSlug": "network-performance",
+    "lessonTitle": "Network performance"
+   },
+   {
+    "lessonSlug": "types-of-network",
+    "lessonTitle": "Types of network"
+   },
+   {
+    "lessonSlug": "wired-networks",
+    "lessonTitle": "Wired networks"
+   },
+   {
+    "lessonSlug": "network-performance",
+    "lessonTitle": "Network performance"
+   },
+   {
+    "lessonSlug": "network-topologies",
+    "lessonTitle": "Network topologies"
+   },
+   {
+    "lessonSlug": "network-topologies",
+    "lessonTitle": "Network topologies"
+   }
+  ]
+ },
+ {
+  "unitSlug": "online-safety",
+  "unitTitle": "Online safety",
+  "lessons": [
+   {
+    "lessonSlug": "illegal-content",
+    "lessonTitle": "Illegal content"
+   },
+   {
+    "lessonSlug": "right-to-privacy",
+    "lessonTitle": "Right to privacy"
+   },
+   {
+    "lessonSlug": "protecting-myself-online",
+    "lessonTitle": "Protecting myself online"
+   },
+   {
+    "lessonSlug": "right-to-access",
+    "lessonTitle": "Right to access"
+   },
+   {
+    "lessonSlug": "being-safe-online",
+    "lessonTitle": "Being safe online"
+   },
+   {
+    "lessonSlug": "online-reputation",
+    "lessonTitle": "Online reputation"
+   },
+   {
+    "lessonSlug": "big-data-and-data-protection",
+    "lessonTitle": "Big data and data protection"
+   },
+   {
+    "lessonSlug": "social-media-bubbles",
+    "lessonTitle": "Social media bubbles"
+   }
+  ]
+ },
+ {
+  "unitSlug": "programming-dictionaries-and-data-files",
+  "unitTitle": "Programming: dictionaries and data files",
+  "lessons": [
+   {
+    "lessonSlug": "careers-in-programming",
+    "lessonTitle": "Careers in programming"
+   },
+   {
+    "lessonSlug": "reading-text-files",
+    "lessonTitle": "Reading text files"
+   },
+   {
+    "lessonSlug": "programming-project-dictionaries-i",
+    "lessonTitle": "Programming project - dictionaries I"
+   },
+   {
+    "lessonSlug": "programming-project-dictionaries-i",
+    "lessonTitle": "Programming project - dictionaries I"
+   },
+   {
+    "lessonSlug": "programming-project-dictionaries-ii",
+    "lessonTitle": "Programming project - dictionaries II"
+   },
+   {
+    "lessonSlug": "dictionary-challenge",
+    "lessonTitle": "Dictionary challenge"
+   },
+   {
+    "lessonSlug": "reading-csv-files",
+    "lessonTitle": "Reading CSV files"
+   },
+   {
+    "lessonSlug": "dictionary-challenge",
+    "lessonTitle": "Dictionary challenge"
+   },
+   {
+    "lessonSlug": "programming-project-dictionaries-ii",
+    "lessonTitle": "Programming project - dictionaries II"
+   },
+   {
+    "lessonSlug": "reading-csv-files",
+    "lessonTitle": "Reading CSV files"
+   },
+   {
+    "lessonSlug": "records-and-dictionaries",
+    "lessonTitle": "Records and dictionaries"
+   },
+   {
+    "lessonSlug": "records-and-dictionaries",
+    "lessonTitle": "Records and dictionaries"
+   },
+   {
+    "lessonSlug": "writing-to-csv-files",
+    "lessonTitle": "Writing to CSV files"
+   },
+   {
+    "lessonSlug": "writing-to-text-files",
+    "lessonTitle": "Writing to text files"
+   },
+   {
+    "lessonSlug": "writing-to-csv-files",
+    "lessonTitle": "Writing to CSV files"
+   },
+   {
+    "lessonSlug": "careers-in-programming",
+    "lessonTitle": "Careers in programming"
+   }
+  ]
+ },
+ {
+  "unitSlug": "programming-iteration",
+  "unitTitle": "Programming: iteration",
+  "lessons": [
+   {
+    "lessonSlug": "designing-robust-programs",
+    "lessonTitle": "Designing robust programs"
+   },
+   {
+    "lessonSlug": "designing-robust-programs",
+    "lessonTitle": "Designing robust programs"
+   },
+   {
+    "lessonSlug": "programming-project-iteration-ii",
+    "lessonTitle": "Programming project: iteration II"
+   },
+   {
+    "lessonSlug": "validating-data-input-in-a-program",
+    "lessonTitle": "Validating data input in a program"
+   },
+   {
+    "lessonSlug": "for-loops",
+    "lessonTitle": "For loops"
+   },
+   {
+    "lessonSlug": "nested-loops",
+    "lessonTitle": "Nested loops"
+   },
+   {
+    "lessonSlug": "nested-loops",
+    "lessonTitle": "Nested loops"
+   },
+   {
+    "lessonSlug": "programming-project-iteration-i",
+    "lessonTitle": "Programming project: iteration I"
+   },
+   {
+    "lessonSlug": "while-loops",
+    "lessonTitle": "While loops"
+   },
+   {
+    "lessonSlug": "for-loops",
+    "lessonTitle": "For loops"
+   },
+   {
+    "lessonSlug": "programming-project-iteration-ii",
+    "lessonTitle": "Programming project: iteration II"
+   },
+   {
+    "lessonSlug": "randomisation",
+    "lessonTitle": "Randomisation"
+   },
+   {
+    "lessonSlug": "while-loops",
+    "lessonTitle": "While loops"
+   },
+   {
+    "lessonSlug": "using-trace-tables",
+    "lessonTitle": "Using trace tables"
+   },
+   {
+    "lessonSlug": "using-trace-tables",
+    "lessonTitle": "Using trace tables"
+   }
+  ]
+ },
+ {
+  "unitSlug": "programming-selection",
+  "unitTitle": "Programming: selection",
+  "lessons": [
+   {
+    "lessonSlug": "using-selection-when-developing-programs",
+    "lessonTitle": "Using selection when developing programs"
+   },
+   {
+    "lessonSlug": "logical-operators",
+    "lessonTitle": "Logical operators"
+   },
+   {
+    "lessonSlug": "arithmetic-operators",
+    "lessonTitle": "Arithmetic operators"
+   },
+   {
+    "lessonSlug": "arithmetic-operators",
+    "lessonTitle": "Arithmetic operators"
+   },
+   {
+    "lessonSlug": "nested-selection",
+    "lessonTitle": "Nested selection"
+   },
+   {
+    "lessonSlug": "nested-selection",
+    "lessonTitle": "Nested selection"
+   },
+   {
+    "lessonSlug": "relational-operators",
+    "lessonTitle": "Relational operators"
+   },
+   {
+    "lessonSlug": "relational-operators",
+    "lessonTitle": "Relational operators"
+   },
+   {
+    "lessonSlug": "good-programming-practices",
+    "lessonTitle": "Good programming practices"
+   },
+   {
+    "lessonSlug": "good-programming-practices",
+    "lessonTitle": "Good programming practices"
+   },
+   {
+    "lessonSlug": "selection-challenge",
+    "lessonTitle": "Selection challenge"
+   },
+   {
+    "lessonSlug": "selection-challenge",
+    "lessonTitle": "Selection challenge"
+   },
+   {
+    "lessonSlug": "programming-project-selection-i",
+    "lessonTitle": "Programming project: selection I"
+   },
+   {
+    "lessonSlug": "programming-project-selection-i",
+    "lessonTitle": "Programming project: selection I"
+   },
+   {
+    "lessonSlug": "using-selection-when-developing-programs",
+    "lessonTitle": "Using selection when developing programs"
+   },
+   {
+    "lessonSlug": "programming-project-selection-ii",
+    "lessonTitle": "Programming project: selection II"
+   },
+   {
+    "lessonSlug": "programming-project-selection-ii",
+    "lessonTitle": "Programming project: selection II"
+   },
+   {
+    "lessonSlug": "logical-operators",
+    "lessonTitle": "Logical operators"
+   }
+  ]
+ },
+ {
+  "unitSlug": "programming-sequence",
+  "unitTitle": "Programming: sequence",
+  "lessons": [
+   {
+    "lessonSlug": "programming-project-sequence-ii",
+    "lessonTitle": "Programming project: sequence II"
+   },
+   {
+    "lessonSlug": "programming-project-sequence-i",
+    "lessonTitle": "Programming project: sequence I"
+   },
+   {
+    "lessonSlug": "common-data-types",
+    "lessonTitle": "Common data types"
+   },
+   {
+    "lessonSlug": "developing-programs-using-sequence",
+    "lessonTitle": "Developing programs using sequence"
+   },
+   {
+    "lessonSlug": "common-data-types",
+    "lessonTitle": "Common data types"
+   },
+   {
+    "lessonSlug": "developing-programs-using-sequence",
+    "lessonTitle": "Developing programs using sequence"
+   },
+   {
+    "lessonSlug": "high-and-low-level-languages",
+    "lessonTitle": "High and low level languages"
+   },
+   {
+    "lessonSlug": "programming-project-sequence-i",
+    "lessonTitle": "Programming project: sequence I"
+   },
+   {
+    "lessonSlug": "assembly-language",
+    "lessonTitle": "Assembly language"
+   },
+   {
+    "lessonSlug": "variables-and-constants-in-programs",
+    "lessonTitle": "Variables and constants in programs"
+   },
+   {
+    "lessonSlug": "programming-project-sequence-ii",
+    "lessonTitle": "Programming project: sequence II"
+   },
+   {
+    "lessonSlug": "input-and-output",
+    "lessonTitle": "Input and output"
+   },
+   {
+    "lessonSlug": "variables-and-constants-in-programs",
+    "lessonTitle": "Variables and constants in programs"
+   },
+   {
+    "lessonSlug": "input-and-output",
+    "lessonTitle": "Input and output"
+   },
+   {
+    "lessonSlug": "high-and-low-level-languages",
+    "lessonTitle": "High and low level languages"
+   },
+   {
+    "lessonSlug": "features-of-an-ide",
+    "lessonTitle": "Features of an IDE"
+   },
+   {
+    "lessonSlug": "features-of-an-ide",
+    "lessonTitle": "Features of an IDE"
+   }
+  ]
+ },
+ {
+  "unitSlug": "programming-strings-and-lists",
+  "unitTitle": "Programming: strings and lists",
+  "lessons": [
+   {
+    "lessonSlug": "2d-lists-challenge",
+    "lessonTitle": "2D lists challenge"
+   },
+   {
+    "lessonSlug": "arrays-and-lists",
+    "lessonTitle": "Arrays and lists"
+   },
+   {
+    "lessonSlug": "substrings",
+    "lessonTitle": "Substrings"
+   },
+   {
+    "lessonSlug": "programming-project-sense-hat-i",
+    "lessonTitle": "Programming project - Sense HAT I"
+   },
+   {
+    "lessonSlug": "list-methods",
+    "lessonTitle": "List methods"
+   },
+   {
+    "lessonSlug": "string-handling",
+    "lessonTitle": "String handling"
+   },
+   {
+    "lessonSlug": "list-methods",
+    "lessonTitle": "List methods"
+   },
+   {
+    "lessonSlug": "string-manipulation",
+    "lessonTitle": "String manipulation"
+   },
+   {
+    "lessonSlug": "2d-arrays-and-lists",
+    "lessonTitle": "2D arrays and lists"
+   },
+   {
+    "lessonSlug": "2d-arrays-and-lists",
+    "lessonTitle": "2D arrays and lists"
+   },
+   {
+    "lessonSlug": "string-manipulation",
+    "lessonTitle": "String manipulation"
+   },
+   {
+    "lessonSlug": "programming-project-sense-hat-ii",
+    "lessonTitle": "Programming project - Sense HAT II"
+   },
+   {
+    "lessonSlug": "programming-project-sense-hat-ii",
+    "lessonTitle": "Programming project - Sense HAT II"
+   },
+   {
+    "lessonSlug": "2d-lists-challenge",
+    "lessonTitle": "2D lists challenge"
+   },
+   {
+    "lessonSlug": "programming-project-sense-hat-i",
+    "lessonTitle": "Programming project - Sense HAT I"
+   },
+   {
+    "lessonSlug": "string-handling",
+    "lessonTitle": "String handling"
+   },
+   {
+    "lessonSlug": "arrays-and-lists",
+    "lessonTitle": "Arrays and lists"
+   },
+   {
+    "lessonSlug": "substrings",
+    "lessonTitle": "Substrings"
+   }
+  ]
+ },
+ {
+  "unitSlug": "programming-subroutines",
+  "unitTitle": "Programming: subroutines",
+  "lessons": [
+   {
+    "lessonSlug": "procedures",
+    "lessonTitle": "Procedures"
+   },
+   {
+    "lessonSlug": "functions-in-programs",
+    "lessonTitle": "Functions in programs"
+   },
+   {
+    "lessonSlug": "structured-programs",
+    "lessonTitle": "Structured programs"
+   },
+   {
+    "lessonSlug": "creating-an-xor-function",
+    "lessonTitle": "Creating an XOR function"
+   },
+   {
+    "lessonSlug": "structured-programming",
+    "lessonTitle": "Structured programming"
+   },
+   {
+    "lessonSlug": "global-and-local-variables",
+    "lessonTitle": "Global and local variables"
+   },
+   {
+    "lessonSlug": "functions",
+    "lessonTitle": "Functions"
+   },
+   {
+    "lessonSlug": "global-and-local-variables-in-programs",
+    "lessonTitle": "Global and local variables in programs"
+   },
+   {
+    "lessonSlug": "programming-project-subprograms-i",
+    "lessonTitle": "Programming project: subprograms I"
+   },
+   {
+    "lessonSlug": "procedures-in-programs",
+    "lessonTitle": "Procedures in programs"
+   },
+   {
+    "lessonSlug": "programming-project-subprograms-ii",
+    "lessonTitle": "Programming project: subprograms II"
+   },
+   {
+    "lessonSlug": "programming-project-subroutines-i",
+    "lessonTitle": "Programming project: subroutines I"
+   },
+   {
+    "lessonSlug": "programming-project-subroutines-ii",
+    "lessonTitle": "Programming project: subroutines II"
+   }
+  ]
+ },
+ {
+  "unitSlug": "python-programming-project",
+  "unitTitle": "Python programming project",
+  "lessons": [
+   {
+    "lessonSlug": "project-design",
+    "lessonTitle": "Project design"
+   },
+   {
+    "lessonSlug": "testing-and-refining-a-programming-project",
+    "lessonTitle": "Testing and refining a programming project"
+   },
+   {
+    "lessonSlug": "testing-and-refining-a-programming-project",
+    "lessonTitle": "Testing and refining a programming project"
+   },
+   {
+    "lessonSlug": "refining-code-in-a-programming-project",
+    "lessonTitle": "Refining code in a programming project"
+   },
+   {
+    "lessonSlug": "developing-code-for-a-programming-project",
+    "lessonTitle": "Developing code for a programming project"
+   },
+   {
+    "lessonSlug": "developing-code-for-a-programming-project",
+    "lessonTitle": "Developing code for a programming project"
+   },
+   {
+    "lessonSlug": "refining-code-for-a-programming-project",
+    "lessonTitle": "Refining code for a programming project"
+   },
+   {
+    "lessonSlug": "approaching-a-programming-project",
+    "lessonTitle": "Approaching a programming project"
+   },
+   {
+    "lessonSlug": "testing-principles",
+    "lessonTitle": "Testing principles"
+   },
+   {
+    "lessonSlug": "the-project-brief",
+    "lessonTitle": "The project brief"
+   },
+   {
+    "lessonSlug": "testing-principles",
+    "lessonTitle": "Testing principles"
+   },
+   {
+    "lessonSlug": "software-design-principles",
+    "lessonTitle": "Software design principles"
+   },
+   {
+    "lessonSlug": "evaluating-the-success-of-a-programming-project",
+    "lessonTitle": "Evaluating the success of a programming project"
+   },
+   {
+    "lessonSlug": "approaching-a-programming-project",
+    "lessonTitle": "Approaching a programming project"
+   },
+   {
+    "lessonSlug": "the-project-brief",
+    "lessonTitle": "The project brief"
+   },
+   {
+    "lessonSlug": "project-design",
+    "lessonTitle": "Project design"
+   },
+   {
+    "lessonSlug": "evaluating-the-success-of-a-programming-project",
+    "lessonTitle": "Evaluating the success of a programming project"
+   },
+   {
+    "lessonSlug": "software-design-principles",
+    "lessonTitle": "Software design principles"
+   }
+  ]
+ },
+ {
+  "unitSlug": "representation-of-numbers",
+  "unitTitle": "Representation of numbers",
+  "lessons": [
+   {
+    "lessonSlug": "number-bases",
+    "lessonTitle": "Number bases"
+   },
+   {
+    "lessonSlug": "why-do-computers-use-binary",
+    "lessonTitle": "Why do computers use binary?"
+   },
+   {
+    "lessonSlug": "number-bases",
+    "lessonTitle": "Number bases"
+   },
+   {
+    "lessonSlug": "binary-addition",
+    "lessonTitle": "Binary addition"
+   },
+   {
+    "lessonSlug": "binary-addition",
+    "lessonTitle": "Binary addition"
+   },
+   {
+    "lessonSlug": "why-do-computers-use-binary",
+    "lessonTitle": "Why do computers use binary?"
+   },
+   {
+    "lessonSlug": "hexadecimal",
+    "lessonTitle": "Hexadecimal"
+   },
+   {
+    "lessonSlug": "hexadecimal-number-conversions",
+    "lessonTitle": "Hexadecimal number conversions"
+   },
+   {
+    "lessonSlug": "binary-shifts",
+    "lessonTitle": "Binary shifts"
+   },
+   {
+    "lessonSlug": "hexadecimal-number-conversions",
+    "lessonTitle": "Hexadecimal number conversions"
+   },
+   {
+    "lessonSlug": "hexadecimal",
+    "lessonTitle": "Hexadecimal"
+   }
+  ]
+ },
+ {
+  "unitSlug": "representation-of-text-images-and-sound",
+  "unitTitle": "Representation of text, images and sound",
+  "lessons": [
+   {
+    "lessonSlug": "calculation-of-sound-file-sizes",
+    "lessonTitle": "Calculation of sound file sizes"
+   },
+   {
+    "lessonSlug": "bitmap-file-size-calculation",
+    "lessonTitle": "Bitmap file size calculation"
+   },
+   {
+    "lessonSlug": "representing-text-using-ascii-and-unicode",
+    "lessonTitle": "Representing text using ASCII and Unicode"
+   },
+   {
+    "lessonSlug": "text-file-size-calculation",
+    "lessonTitle": "Text file size calculation"
+   },
+   {
+    "lessonSlug": "representing-sound",
+    "lessonTitle": "Representing sound"
+   },
+   {
+    "lessonSlug": "representation-of-sound",
+    "lessonTitle": "Representation of sound"
+   },
+   {
+    "lessonSlug": "representation-using-binary-sequences",
+    "lessonTitle": "Representation using binary sequences"
+   },
+   {
+    "lessonSlug": "representation-using-binary-sequences",
+    "lessonTitle": "Representation using binary sequences"
+   },
+   {
+    "lessonSlug": "representing-bitmap-images",
+    "lessonTitle": "Representing bitmap images"
+   },
+   {
+    "lessonSlug": "text-file-size-calculations",
+    "lessonTitle": "Text file size calculations"
+   },
+   {
+    "lessonSlug": "bitmap-file-size-calculation",
+    "lessonTitle": "Bitmap file size calculation"
+   },
+   {
+    "lessonSlug": "representing-bitmap-images",
+    "lessonTitle": "Representing bitmap images"
+   },
+   {
+    "lessonSlug": "representing-text-using-unicode-and-ascii",
+    "lessonTitle": "Representing text using Unicode and ASCII"
+   },
+   {
+    "lessonSlug": "metadata",
+    "lessonTitle": "Metadata"
+   },
+   {
+    "lessonSlug": "calculation-of-sound-file-size",
+    "lessonTitle": "Calculation of sound file size"
+   }
+  ]
+ },
+ {
+  "unitSlug": "searching-and-sorting-algorithms",
+  "unitTitle": "Searching and sorting algorithms",
+  "lessons": [
+   {
+    "lessonSlug": "linear-search",
+    "lessonTitle": "Linear search"
+   },
+   {
+    "lessonSlug": "insertion-sort",
+    "lessonTitle": "Insertion sort"
+   },
+   {
+    "lessonSlug": "coding-sorting-algorithms",
+    "lessonTitle": "Coding sorting algorithms"
+   },
+   {
+    "lessonSlug": "bubble-sort-23973",
+    "lessonTitle": "Bubble sort"
+   },
+   {
+    "lessonSlug": "binary-search",
+    "lessonTitle": "Binary search"
+   },
+   {
+    "lessonSlug": "bubble-sort-23973",
+    "lessonTitle": "Bubble sort"
+   },
+   {
+    "lessonSlug": "merge-sort",
+    "lessonTitle": "Merge sort"
+   },
+   {
+    "lessonSlug": "comparing-searching-algorithms",
+    "lessonTitle": "Comparing searching algorithms"
+   },
+   {
+    "lessonSlug": "practice-searching-and-sorting-algorithms",
+    "lessonTitle": "Practice searching and sorting algorithms"
+   },
+   {
+    "lessonSlug": "code-sorting-algorithms",
+    "lessonTitle": "Code sorting algorithms"
+   },
+   {
+    "lessonSlug": "practice-searching-and-sorting-algorithms",
+    "lessonTitle": "Practice searching and sorting algorithms"
+   },
+   {
+    "lessonSlug": "binary-search",
+    "lessonTitle": "Binary search"
+   },
+   {
+    "lessonSlug": "linear-search",
+    "lessonTitle": "Linear search"
+   },
+   {
+    "lessonSlug": "merge-sort",
+    "lessonTitle": "Merge sort"
+   },
+   {
+    "lessonSlug": "comparing-searching-algorithms",
+    "lessonTitle": "Comparing searching algorithms"
+   }
+  ]
+ },
+ {
+  "unitSlug": "spreadsheets",
+  "unitTitle": "Spreadsheets",
+  "lessons": [
+   {
+    "lessonSlug": "data-validation-in-a-spreadsheet-model",
+    "lessonTitle": "Data validation in a spreadsheet model"
+   },
+   {
+    "lessonSlug": "spreadsheet-modelling",
+    "lessonTitle": "Spreadsheet modelling"
+   },
+   {
+    "lessonSlug": "formatting-in-a-spreadsheet-model",
+    "lessonTitle": "Formatting in a spreadsheet model"
+   },
+   {
+    "lessonSlug": "spreadsheet-project-i",
+    "lessonTitle": "Spreadsheet project I"
+   },
+   {
+    "lessonSlug": "spreadsheet-project-ii",
+    "lessonTitle": "Spreadsheet project II"
+   },
+   {
+    "lessonSlug": "visualising-data-using-charts-in-a-spreadsheet",
+    "lessonTitle": "Visualising data using charts in a spreadsheet"
+   },
+   {
+    "lessonSlug": "improving-a-spreadsheet-model",
+    "lessonTitle": "Improving a spreadsheet model"
+   },
+   {
+    "lessonSlug": "lookup-and-reference-functions",
+    "lessonTitle": "Lookup and reference functions"
+   },
+   {
+    "lessonSlug": "formulas-in-a-spreadsheet-model",
+    "lessonTitle": "Formulas in a spreadsheet model"
+   }
+  ]
+ },
+ {
+  "unitSlug": "the-internet-and-web-technologies",
+  "unitTitle": "The internet and web technologies",
+  "lessons": [
+   {
+    "lessonSlug": "web-technologies",
+    "lessonTitle": "Web technologies"
+   },
+   {
+    "lessonSlug": "internet-fundamentals",
+    "lessonTitle": "Internet fundamentals"
+   },
+   {
+    "lessonSlug": "network-models",
+    "lessonTitle": "Network models"
+   },
+   {
+    "lessonSlug": "web-technologies",
+    "lessonTitle": "Web technologies"
+   },
+   {
+    "lessonSlug": "threats-to-networks",
+    "lessonTitle": "Threats to networks"
+   },
+   {
+    "lessonSlug": "network-security",
+    "lessonTitle": "Network security"
+   },
+   {
+    "lessonSlug": "network-security",
+    "lessonTitle": "Network security"
+   },
+   {
+    "lessonSlug": "threats-to-networks",
+    "lessonTitle": "Threats to networks"
+   },
+   {
+    "lessonSlug": "protocols",
+    "lessonTitle": "Protocols"
+   },
+   {
+    "lessonSlug": "hosting-services",
+    "lessonTitle": "Hosting services"
+   },
+   {
+    "lessonSlug": "protocols",
+    "lessonTitle": "Protocols"
+   },
+   {
+    "lessonSlug": "the-tcp-ip-model",
+    "lessonTitle": "The TCP/IP model"
+   },
+   {
+    "lessonSlug": "hosting-services",
+    "lessonTitle": "Hosting services"
+   },
+   {
+    "lessonSlug": "how-data-travels-across-the-internet",
+    "lessonTitle": "How data travels across the internet"
+   },
+   {
+    "lessonSlug": "how-data-travels-across-the-internet",
+    "lessonTitle": "How data travels across the internet"
+   },
+   {
+    "lessonSlug": "the-tcp-ip-model",
+    "lessonTitle": "The TCP/IP model"
+   },
+   {
+    "lessonSlug": "network-models",
+    "lessonTitle": "Network models"
+   },
+   {
+    "lessonSlug": "internet-fundamentals",
+    "lessonTitle": "Internet fundamentals"
+   }
+  ]
+ },
+ {
+  "unitSlug": "using-data-science-and-ai-tools-effectively-and-safely",
+  "unitTitle": "Using data science and AI tools effectively and safely",
+  "lessons": [
+   {
+    "lessonSlug": "getting-the-most-out-of-an-llm",
+    "lessonTitle": "Getting the most out of an LLM"
+   },
+   {
+    "lessonSlug": "bias-and-accuracy-in-machine-learning",
+    "lessonTitle": "Bias and accuracy in machine learning"
+   },
+   {
+    "lessonSlug": "risk-mitigation-of-ai",
+    "lessonTitle": "Risk mitigation of AI"
+   },
+   {
+    "lessonSlug": "understanding-image-generators",
+    "lessonTitle": "Understanding image generators"
+   },
+   {
+    "lessonSlug": "uses-of-predictive-and-generative-ai",
+    "lessonTitle": "Uses of predictive and generative AI"
+   },
+   {
+    "lessonSlug": "chatbot-applications-and-other-llms",
+    "lessonTitle": "Chatbot applications and other LLMs"
+   },
+   {
+    "lessonSlug": "deepfakes-and-trust",
+    "lessonTitle": "Deepfakes and trust"
+   },
+   {
+    "lessonSlug": "ai-in-our-world-today",
+    "lessonTitle": "AI in our world today"
+   }
+  ]
+ },
+ {
+  "unitSlug": "using-it-in-project-management",
+  "unitTitle": "Using IT in project management",
+  "lessons": [
+   {
+    "lessonSlug": "start-your-own-project",
+    "lessonTitle": "Start your own project"
+   },
+   {
+    "lessonSlug": "carrying-out-a-project-part-ii",
+    "lessonTitle": "Carrying out a project part II"
+   },
+   {
+    "lessonSlug": "interpreting-project-briefs",
+    "lessonTitle": "Interpreting project briefs"
+   },
+   {
+    "lessonSlug": "evaluating-the-success-of-a-project",
+    "lessonTitle": "Evaluating the success of a project"
+   },
+   {
+    "lessonSlug": "evaluate-your-project",
+    "lessonTitle": "Evaluate your project"
+   },
+   {
+    "lessonSlug": "introduction-to-project-management",
+    "lessonTitle": "Introduction to project management"
+   },
+   {
+    "lessonSlug": "carrying-out-a-project-part-i",
+    "lessonTitle": "Carrying out a project part I"
+   },
+   {
+    "lessonSlug": "setting-project-aims-and-objectives",
+    "lessonTitle": "Setting project aims and objectives"
+   },
+   {
+    "lessonSlug": "execute-your-own-project",
+    "lessonTitle": "Execute your own project"
+   },
+   {
+    "lessonSlug": "tools-for-project-planning",
+    "lessonTitle": "Tools for project planning"
+   }
+  ]
+ },
+ {
+  "unitSlug": "using-physical-computing-to-create-a-robot-buggy",
+  "unitTitle": "Using physical computing to create a robot buggy",
+  "lessons": [
+   {
+    "lessonSlug": "creating-an-autonomous-vehicle",
+    "lessonTitle": "Creating an autonomous vehicle"
+   },
+   {
+    "lessonSlug": "presenting-a-physical-computing-project",
+    "lessonTitle": "Presenting a physical computing project"
+   },
+   {
+    "lessonSlug": "working-with-motors",
+    "lessonTitle": "Working with motors"
+   },
+   {
+    "lessonSlug": "optical-sensors-for-navigation",
+    "lessonTitle": "Optical sensors for navigation"
+   },
+   {
+    "lessonSlug": "adding-additional-features-to-your-buggy",
+    "lessonTitle": "Adding additional features to your buggy"
+   },
+   {
+    "lessonSlug": "chassis-design-and-build",
+    "lessonTitle": "Chassis design and build"
+   },
+   {
+    "lessonSlug": "introduction-to-physical-computing",
+    "lessonTitle": "Introduction to physical computing"
+   },
+   {
+    "lessonSlug": "ultrasonic-sensors-to-measure-distance",
+    "lessonTitle": "Ultrasonic sensors to measure distance"
+   }
+  ]
+ }
+]

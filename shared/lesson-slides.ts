@@ -161,6 +161,13 @@ type SlideBase = {
   // what to say or do while the child looks at it. Never the teacher's
   // script, which is classroom register. The kid audience drops it.
   together_prompt?: string
+  // THE FRIEND'S RECORDED VOICE (30 November 2026). Justin, reviewing the
+  // sample lesson against the French lessons: they win on sound, and ours was
+  // silent unless a clip played. A slide may carry one recorded line, spoken
+  // by the lesson's friend, which the player offers as a "Hear Orbit" button
+  // in place of the computer voice. `transcript` is what is said, word for
+  // word, so a pupil who cannot hear it still gets every word.
+  voice?: { src: string; who?: string; transcript: string }
 }
 
 export type TitleSlide = SlideBase & {
@@ -274,6 +281,18 @@ export type ScenarioSlide = SlideBase & {
     alt: string
     // The silly, staged around the friend. Two or three, no more.
     props?: string[]
+  }
+  // THE REAL EVIDENCE (30 November 2026). A deepfakes lesson where the
+  // evidence was an emoji: the class voted "real or made?" on a description.
+  // `media` is the made up thing itself, a clip, a picture or a voice note,
+  // always of an invented person and always badged "Made for this lesson".
+  // `tells` are the giveaways, hidden until the teacher presses Show the
+  // giveaways, so the class looks first and is told second.
+  media?: {
+    kind: 'video' | 'image' | 'audio'
+    src: string
+    alt: string
+    tells?: string[]
   }
   stats?: string // "❤ 89.2K   ↻ 41K   💬 12K" style engagement line
   prompt?: string // the question the class answers about this post

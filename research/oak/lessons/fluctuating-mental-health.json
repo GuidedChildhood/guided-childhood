@@ -1,0 +1,85 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "mental-health-how-might-my-mental-health-change",
+ "unitTitle": "Mental health: How might my mental health change?",
+ "slug": "fluctuating-mental-health",
+ "title": "Fluctuating mental health",
+ "summary": {
+  "lessonTitle": "Fluctuating mental health",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/fluctuating-mental-health",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/fluctuating-mental-health",
+  "units": [
+   {
+    "unitSlug": "mental-health-how-might-my-mental-health-change",
+    "unitTitle": "Mental health: How might my mental health change?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "mental health",
+    "description": "the health of our minds and emotions"
+   },
+   {
+    "keyword": "substance abuse",
+    "description": "using drugs or alcohol harmfully, hurting health, relationships or daily life in ways hard to control"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "You can experience a range of emotions while having good mental health."
+   },
+   {
+    "keyLearningPoint": "Mental health fluctuates across a lifetime."
+   },
+   {
+    "keyLearningPoint": "Big life events can affect mental health."
+   },
+   {
+    "keyLearningPoint": "Substance abuse and addiction can affect mental health, as well as being a sign of poor mental health."
+   },
+   {
+    "keyLearningPoint": "Online content can have long-lasting effects on mental health, and some of it promotes harmful behaviour."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Generally, a person's mental health tends to stay the same throughout their lifetime.",
+    "response": "Each person’s mental health can fluctuate both day-to-day and across their lifetime. The type of support that they might need can also change over time."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain what influences mental health over a lifetime.",
+  "teacherTips": [
+   {
+    "teacherTip": "This is a sensitive topic and pupils will have different experiences of mental health. It's important to use considered language and ensure that pupils are clearly signposted to further support where necessary."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Depiction or discussion of serious mental health issues including eating disorders, self-harm, suicide or attempted suicide, or the aftermath of such an event."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Drug, alcohol or substance abuse."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

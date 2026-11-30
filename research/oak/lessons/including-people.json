@@ -1,0 +1,80 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "healthy-relationships-are-all-friends-the-same",
+ "unitTitle": "Healthy relationships: Are all friends the same?",
+ "slug": "including-people",
+ "title": "Including people",
+ "summary": {
+  "lessonTitle": "Including people",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/including-people",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/including-people",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-are-all-friends-the-same",
+    "unitTitle": "Healthy relationships: Are all friends the same?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "unique",
+    "description": "being one of a kind or different from others"
+   },
+   {
+    "keyword": "excluded",
+    "description": "when someone or something is left out of a group or situation"
+   },
+   {
+    "keyword": "included",
+    "description": "when someone or something is invited and welcomed into a group or situation"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Everyone is unique."
+   },
+   {
+    "keyLearningPoint": "People can be excluded because they are different."
+   },
+   {
+    "keyLearningPoint": "Celebrating and including people makes them feel good."
+   },
+   {
+    "keyLearningPoint": "We need to make an effort to include everyone."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Inclusion will happen automatically if we choose to not be unkind.",
+    "response": "An inclusive environment isn’t just one where people who are seen as different are not treated unkindly, but it’s one where everyone makes the effort to include everyone and make them feel welcome."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how to create an inclusive environment.",
+  "teacherTips": [
+   {
+    "teacherTip": "Encourage pupils to put what they've learned in this lesson into practice, by being more inclusive and welcoming to each other."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

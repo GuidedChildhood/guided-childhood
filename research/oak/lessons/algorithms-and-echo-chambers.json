@@ -1,0 +1,379 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "media-influence-how-do-i-decide-what-is-true-online",
+ "unitTitle": "Media influence: How do I decide what is true online?",
+ "slug": "algorithms-and-echo-chambers",
+ "title": "Algorithms and echo chambers",
+ "summary": {
+  "lessonTitle": "Algorithms and echo chambers",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/algorithms-and-echo-chambers",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/algorithms-and-echo-chambers",
+  "units": [
+   {
+    "unitSlug": "media-influence-how-do-i-decide-what-is-true-online",
+    "unitTitle": "Media influence: How do I decide what is true online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "influence",
+    "description": "the effect that somebody has on the way a person thinks or behaves"
+   },
+   {
+    "keyword": "content",
+    "description": "posts, videos, reels or articles put online by a content creator"
+   },
+   {
+    "keyword": "algorithm",
+    "description": "a set of rules used or created by a computer program"
+   },
+   {
+    "keyword": "echo chamber",
+    "description": "a space where we only hear opinions and beliefs similar to our own"
+   },
+   {
+    "keyword": "polarised",
+    "description": "when something is split into two very different or opposite opinions, like when people strongly disagree about something"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Money influences how content is created, shared and viewed."
+   },
+   {
+    "keyLearningPoint": "People can pay money to advertise their products or boost their views."
+   },
+   {
+    "keyLearningPoint": "Content is suggested to us, based on computer algorithms that guess what we might enjoy."
+   },
+   {
+    "keyLearningPoint": "We are often shown identical content to people who are similar to us, creating an 'echo chamber'."
+   },
+   {
+    "keyLearningPoint": "Echo chambers create polarised opinions and can cause problems in society."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Most people think the same way as me.",
+    "response": "When we use the internet, we are normally shown things that reinforce our current opinions due to social media algorithms and human nature. This means we are often unaware of diverse viewpoints."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how algorithms and human behaviours influence what we consume online.",
+  "teacherTips": [
+   {
+    "teacherTip": "Be aware that pupils will have varying experiences with social media and the internet. Encourage pupils to discuss what they are aware of without judgement. Remind pupils that most social media is intended for use by those 13+."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "generate"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to create or make something"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "artificial intelligence (AI)"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "computer programs that can learn and think in a way similar to humans"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "identify"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to spot something or see it clearly"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statements about AI are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Videos and images need to be real in order to be uploaded to the internet.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It is easy to identify AI-generated images if we look closely.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "AI-generated images are commonly found online.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "AI images are rarely used by trusted websites.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Somebody could use a fake {{}} to steal information, pretend to be somebody else or promote a brand or product.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "image"
+     },
+     {
+      "type": "text",
+      "content": "picture"
+     },
+     {
+      "type": "text",
+      "content": "ID"
+     },
+     {
+      "type": "text",
+      "content": "profile"
+     },
+     {
+      "type": "text",
+      "content": "account"
+     }
+    ]
+   },
+   {
+    "question": "Which are ways we can identify if something is AI generated?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "see if it's been posted online",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "ask ourselves if it could be real",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "look to see it's from a trusted source",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ask ourselves if it looks like a photo",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which is the definition for the word 'bias'?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the reason why someone does something",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the person creating a website or app",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a feeling that influences how you respond to a situation or person",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "false or inaccurate information, getting the facts wrong",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "{{}} means influencing someone’s emotions to make them do something, for example, by using tactics.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "manipulation"
+     },
+     {
+      "type": "text",
+      "content": "persuasion"
+     },
+     {
+      "type": "text",
+      "content": "manipulating"
+     },
+     {
+      "type": "text",
+      "content": "persuading"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word with the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "content"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "posts, videos, reels or articles put online by a content creator"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "algorithm"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a set of rules used or created by a computer program"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "echo chamber"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a space where we only hear opinions and beliefs similar to our own"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What can influence how content is created, shared and viewed?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the money it could earn",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the device it's posted on",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the time of day it's posted",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Content is suggested to us, based on computer {{}} that guess what we might enjoy.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "algorithms"
+     },
+     {
+      "type": "text",
+      "content": "programs"
+     },
+     {
+      "type": "text",
+      "content": "programmes"
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Most people think the same way we do.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "People can pay money to advertise their products online.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "One company owns the internet.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Echo chambers create polarised opinions and can cause problems in society.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What are some of the consequences of living in an echo chamber?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "people not respecting each other",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "learning about different people's opinions",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "people discriminating against each other",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "being less likely to believe false information",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

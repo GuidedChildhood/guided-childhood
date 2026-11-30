@@ -1,0 +1,402 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "staying-safe-and-healthy-how-can-i-avoid-harm",
+ "unitTitle": "Staying safe and healthy: How can I avoid harm?",
+ "slug": "identifying-hazards",
+ "title": "Identifying hazards",
+ "summary": {
+  "lessonTitle": "Identifying hazards",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/identifying-hazards",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/identifying-hazards",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-how-can-i-avoid-harm",
+    "unitTitle": "Staying safe and healthy: How can I avoid harm?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "dangerous",
+    "description": "something that can cause us harm"
+   },
+   {
+    "keyword": "hazard",
+    "description": "something that might hurt you if you don't watch out for it"
+   },
+   {
+    "keyword": "open water",
+    "description": "a large area of water like a lake, sea, river or pond"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "There are multiple dangers outside the home."
+   },
+   {
+    "keyLearningPoint": "Roads and railways can be dangerous."
+   },
+   {
+    "keyLearningPoint": "Open water can be dangerous."
+   },
+   {
+    "keyLearningPoint": "Going through puberty means that we begin to become more independent."
+   },
+   {
+    "keyLearningPoint": "Becoming independent means being alert to hazards and risks."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Older children are safer from harm.",
+    "response": "Although older children are wiser than younger ones, the dangers often increase as they become teenagers. This is because they might take more risks and be less supervised."
+   }
+  ],
+  "pupilLessonOutcome": "I can identify common hazards.",
+  "teacherTips": [
+   {
+    "teacherTip": "Highlight the most important risks within your local area and community, according to the context of your school."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "pedestrian"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a person travelling on foot, including areas where vehicles might go"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "railway track"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the rails that trains move along"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "zebra crossing"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a section of road with black & white stripes where vehicles must stop"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "pelican crossing"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a section of the road controlled by traffic lights"
+      }
+     }
+    ]
+   },
+   {
+    "question": "The {{}} from a train track can seriously harm us.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "electricity"
+     }
+    ]
+   },
+   {
+    "question": "How can we keep safe at night near roads?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "wear dark, coloured clothing",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "wear bright, reflective clothing",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "stay close to a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "run across roads to avoid vehicles",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements are **false**?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "it's easy to drown in water",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "cold water is always safe to swim in",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "we can always see the dangers in water",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "we should never go swimming without a trusted adult",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which number should we call in an emergency?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "991",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "888",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "777",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "999",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What word describes a place where a road crosses a railway?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "level crossing"
+     },
+     {
+      "type": "text",
+      "content": "a level crossing"
+     },
+     {
+      "type": "text",
+      "content": "a railway crossing"
+     },
+     {
+      "type": "text",
+      "content": "railway crossing"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "dangerous"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that could hurt us badly"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "open water"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a large area of water like a lake, sea, river or pond"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "hazard"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that might hurt you if you don't watch out for it"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Why can railways be dangerous?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "electricity runs through train tracks",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "some platforms are narrow",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "trains always approach platforms slowly",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "trains are hot to touch",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why can open water be dangerous?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "strong currents can pull us under the water",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "we can always see dangers from above the water",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "areas of open water always have lifeguards",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "cold water can give us a shock, making it difficult to breathe and swim",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Older children are always safe from danger. True or false?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "False"
+     },
+     {
+      "type": "text",
+      "content": "No"
+     },
+     {
+      "type": "text",
+      "content": "Incorrect"
+     }
+    ]
+   },
+   {
+    "question": "Which of these can help us stay safe near roads?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "using a crossing when possible",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "running past pedestrians on pavements",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Stop, Look, Listen and Think before crossing the road",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "sprinting across the road to avoid vehicles",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can we keep safe in open water?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "wear a life jacket when doing water sports",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "always go swimming on your own",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only swim in open water if there is a lifeguard",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "swim in strong currents to get better at swimming",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

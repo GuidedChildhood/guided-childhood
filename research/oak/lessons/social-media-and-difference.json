@@ -1,0 +1,375 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "our-online-lives-how-can-being-online-impact-my-life",
+ "unitTitle": "Our online lives: How can being online impact my life?",
+ "slug": "social-media-and-difference",
+ "title": "Social media and difference",
+ "summary": {
+  "lessonTitle": "Social media and difference",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/social-media-and-difference",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/social-media-and-difference",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-how-can-being-online-impact-my-life",
+    "unitTitle": "Our online lives: How can being online impact my life?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "bias",
+    "description": "an assumption that influences how you act"
+   },
+   {
+    "keyword": "representation",
+    "description": "the amount that certain types of people are seen, shown and celebrated"
+   },
+   {
+    "keyword": "self-esteem",
+    "description": "how we value and perceive ourselves"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Due to people being biased, the internet is also biased."
+   },
+   {
+    "keyLearningPoint": "Search engines and some AI tools can copy bias found in society."
+   },
+   {
+    "keyLearningPoint": "Some people might feel unrepresented online."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "The things we experience online do not affect us in real life.",
+    "response": "What we experience online can have a real impact on our lives and shape our perspectives."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how social media is not always representative of society.",
+  "teacherTips": [
+   {
+    "teacherTip": "Remind pupils that, although algorithms may not suggest diverse content, we can alter our social media algorithms so that they do suggest more inclusive content."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Historic or outdated representations of people that may portray inequality or injustice."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "compare"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to look at how similar or different we are to someone else"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "discrimination"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when people are treated unfairly or differently"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "distort"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to twist or change reality"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements about misinformation are correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Smart people cannot be fooled by misinformation.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Misinformation can fool anyone.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Misinformation only appears in written posts.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Misinformation can cause tension within communities.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements about communities are **not** accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Online communities are the only way to connect with similar people.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Online communities allow people to connect globally.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Online communities are only useful for local groups.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Online communities can make people feel less empowered.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How can social media be a positive force?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "People can share their creativity and passions with others.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "People can engage in harmful or toxic behaviour.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "People can experience connection with others far away.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "People can spread misinformation.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which hormone may encourage excessive screen time?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "melatonin",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "oestrogen",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "dopamine",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "testosterone",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Complete the sentence: Misinformation can appear as photos, written posts, articles and ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "videos"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "representation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the amount that certain types of people are seen, shown and celebrated"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "bias"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an assumption that influences how you act"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "self-esteem"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "how we value and perceive ourselves"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What is missing from the list? There are different ways that internet bias can appear, such a through AI, algorithms, echo chambers and ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "search engines"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are **not** accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "The internet is biased by itself.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "The internet is biased because human beings are biased.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "The internet is not biased at all.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "The internet can show bias in different ways.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can underrepresentation online make people feel?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "included",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "isolated",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "seen",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "If your experiences online are affecting your mental health and wellbeing, it is important to speak to a {{}} or medical professional.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "trusted adult"
+     },
+     {
+      "type": "text",
+      "content": "adult"
+     }
+    ]
+   },
+   {
+    "question": "Match the beginning of the sentence with its end.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "What we experience online"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "can have a real impact on our lives and shape our perspectives."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Consuming content from people from one"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "demographic can mean the algorithm suggests more of the same content."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "AI and chatbots are"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "trained on the data they are given by humans."
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

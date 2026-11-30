@@ -1,0 +1,406 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "communities-who-am-i-who-are-you",
+ "unitTitle": "Communities: Who am I? Who are you?",
+ "slug": "we-are-all-equal",
+ "title": "We are all equal",
+ "summary": {
+  "lessonTitle": "We are all equal",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/we-are-all-equal",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/we-are-all-equal",
+  "units": [
+   {
+    "unitSlug": "communities-who-am-i-who-are-you",
+    "unitTitle": "Communities: Who am I? Who are you?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "kind",
+    "description": "treating other people well and thinking about their feelings"
+   },
+   {
+    "keyword": "important",
+    "description": "something that matters a lot"
+   },
+   {
+    "keyword": "welcome",
+    "description": "to welcome someone is to happily invite them in and make them feel comfortable and as if they belong"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We should be kind to everyone at school."
+   },
+   {
+    "keyLearningPoint": "People are important, no matter what they look like or who they are."
+   },
+   {
+    "keyLearningPoint": "We should try to make other people feel welcome at school."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Everyone feels welcomed at school.",
+    "response": "Some people need extra support to feel welcomed and included. Making extra effort to support friends is important and kind."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the ways in which I am the same as those around me.",
+  "teacherTips": [
+   {
+    "teacherTip": "Make a plan for how you might make new pupils at your school feel welcome and agree it as a class."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "unique"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being one of a kind or different from others"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "different"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "not the same as something else"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "included"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when someone is invited and welcomed into a group or situation"
+      }
+     }
+    ]
+   },
+   {
+    "question": "How do you feel when someone is nice to you?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "happy and good",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "sad and worried",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "angry and upset",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We should only be friends with people who are the same as us.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It's good to have different friends.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We can learn new things from having different friends.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Having different friends is boring.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which ways would **stop** us from finding out more about people?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by asking questions",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by ignoring them",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by listening to what they say",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by not talking to a new class member",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match the feeling with what might cause it.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "happy"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when someone includes you in their game"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sad"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when someone leaves you out of a game"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "scared"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when you don't know anyone"
+      }
+     }
+    ]
+   },
+   {
+    "question": "When you see someone sitting alone, they might be feeling ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "lonely"
+     },
+     {
+      "type": "text",
+      "content": "scared"
+     },
+     {
+      "type": "text",
+      "content": "worried"
+     },
+     {
+      "type": "text",
+      "content": "upset"
+     },
+     {
+      "type": "text",
+      "content": "sad"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "kind"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating other people well and thinking about their feelings"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "important"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that matters a lot"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "welcome"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to invite someone in, make them feel comfortable & as if they belong"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What things might people have in common with each other?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "we all look the same",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "we all have feelings",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "we all want to feel cared for and included",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "we all have the same family",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why is it important to welcome others?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It helps people to feel sad.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It helps people to feel left out.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It helps people to feel happy and cared for.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It helps people to make friends.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "People are {{}}, no matter what they look like or who they are.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "important"
+     },
+     {
+      "type": "text",
+      "content": "special"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Not everyone feels welcomed at school.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Some people need more support to feel welcomed.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Everyone always feels welcomed at school.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "There's nothing we can do to help people feel welcomed.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can we help other people to feel welcomed?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by laughing at them",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by ignoring them",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by asking them to play with us",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by smiling and saying 'hello'",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by showing them around",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

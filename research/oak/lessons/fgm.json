@@ -1,0 +1,396 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "staying-safe-and-healthy-forced-marriage-fgm-hymenoplasty-and-virginity-testing",
+ "unitTitle": "Staying safe and healthy: Forced marriage, FGM, hymenoplasty & virginity testing",
+ "slug": "fgm",
+ "title": "FGM",
+ "summary": {
+  "lessonTitle": "FGM",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/fgm",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/fgm",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-forced-marriage-fgm-hymenoplasty-and-virginity-testing",
+    "unitTitle": "Staying safe and healthy: Forced marriage, FGM, hymenoplasty & virginity testing"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "female genital mutilation",
+    "description": "the practice of altering or injuring female genitals for non-medical reasons"
+   },
+   {
+    "keyword": "cultural practice",
+    "description": "a tradition or custom observed by a particular community or society"
+   },
+   {
+    "keyword": "support services",
+    "description": "organisations and resources available to help victims of harmful practices"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "FGM stands for female genital mutilation."
+   },
+   {
+    "keyLearningPoint": "FGM has serious physical and psychological impacts."
+   },
+   {
+    "keyLearningPoint": "There are legal protections to prevent FGM."
+   },
+   {
+    "keyLearningPoint": "There are support services for victims, or potential victims of FGM."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "FGM is a religious practice.",
+    "response": "FGM is not mandated by any religion. It is a cultural practice, and many religious leaders condemn it."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe what female genital mutilation is and explain its impacts and where to get support in the UK.",
+  "teacherTips": [
+   {
+    "teacherTip": "Speak to your RSHE lead or DSL before teaching this lesson. Be mindful of FGM having different names in different languages, (lists of these can be found on charity websites)."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "FGM."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "Depiction or discussion of sexual or domestic abuse or violence, including  threats of or the aftermath of."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "References to forced marriage, violence against women and girls."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to its definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "hormones"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "chemicals in the body that act like messengers"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "acne"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when your skin gets spots or pimples because of blocked pores"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "personal hygiene"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the way we care for our bodies to keep us healthy and smelling good"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Puberty is the process of {{}} from a child's body into an adult's body.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "changing"
+     },
+     {
+      "type": "text",
+      "content": "maturing"
+     },
+     {
+      "type": "text",
+      "content": "developing"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements about caring for genitals is inaccurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "The penis should be cleaned daily with warm water.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "The vulva should be cleaned daily with scented soap and water.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "The vulva should be cleaned regularly with warm water.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It is a personal preference if you remove your pubic hair.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Pubic hair is unhygienic.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Pubic hair protects the genitals from bacteria and dirt.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Everyone's pubic hair looks exactly the same.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Pubic hair begins as fine, light hair and over time thickens and spreads.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "All genitals are different and their {{}} does not affect their function.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "appearance"
+     },
+     {
+      "type": "text",
+      "content": "look"
+     }
+    ]
+   },
+   {
+    "question": "How can someone properly care for their hair during puberty?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "shave facial hair every day to keep it clean",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "wash head hair when needed depending on hair type",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "wash facial hair with gentle skincare products",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "wash head hair every day regardless of hair type",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "What is FGM?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a neccessary medical procedure",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a compulsory religious ceremony",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "altering female genitals for non-medical reasons",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match the words to the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "cultural practice"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a tradition or custom observed by a particular community or society"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "legal protection"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "laws and regulations providing safety and rights to individuals"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "support services"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "organisations and resources available to help victims"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements about FGM is inaccurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "FGM is a religious practice.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "FGM is always medically unnecessary.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "FGM can involve removing the clitoris.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "FGM causes {{}} and psychological harm to the victim.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "physical"
+     }
+    ]
+   },
+   {
+    "question": "What is a legal consequence of performing FGM in the UK?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a small fine",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "community service",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "imprisonment",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which UK charity offers support for FGM victims?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "NSPCC"
+     },
+     {
+      "type": "text",
+      "content": "Childline"
+     },
+     {
+      "type": "text",
+      "content": "NSPCC FGM helpline"
+     },
+     {
+      "type": "text",
+      "content": "The NSPCC FGM helpline"
+     },
+     {
+      "type": "text",
+      "content": "The NSPCC"
+     }
+    ]
+   }
+  ]
+ }
+}

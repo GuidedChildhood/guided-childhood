@@ -1,0 +1,453 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "power-in-relationships-how-do-i-get-help-if-i-dont-feel-safe",
+ "unitTitle": "Power in relationships: How do I get help if I don't feel safe?",
+ "slug": "finding-support-when-i-feel-unsafe",
+ "title": "Finding support when I feel unsafe",
+ "summary": {
+  "lessonTitle": "Finding support when I feel unsafe",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/finding-support-when-i-feel-unsafe",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/finding-support-when-i-feel-unsafe",
+  "units": [
+   {
+    "unitSlug": "power-in-relationships-how-do-i-get-help-if-i-dont-feel-safe",
+    "unitTitle": "Power in relationships: How do I get help if I don't feel safe?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "situation",
+    "description": "what is happening around you at a particular time and place"
+   },
+   {
+    "keyword": "risky",
+    "description": "something that is potentially dangerous"
+   },
+   {
+    "keyword": "instinct",
+    "description": "your gut feeling about something"
+   },
+   {
+    "keyword": "bystander",
+    "description": "someone who witnesses something"
+   },
+   {
+    "keyword": "active bystander",
+    "description": "someone who takes action when something bad happens"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Sometimes we have to keep ourselves safe by making healthy choices."
+   },
+   {
+    "keyLearningPoint": "Some situations are particularly risky, such as meeting strangers online or leaving the house without trusted adults."
+   },
+   {
+    "keyLearningPoint": "We should use our instinct and our brains to decide what the right thing to do is."
+   },
+   {
+    "keyLearningPoint": "If we are worried, upset or scared, telling a trusted adult will help."
+   },
+   {
+    "keyLearningPoint": "We can support our friends by being active bystanders, instead of bystanders."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Being online is safer than going out of the house.",
+    "response": "Although there is limited risk of physical harm in the online space, young people are vulnerable online. Some people online deliberately hurt young people, take advantage of young people or share indecent images and videos of young people."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe situations where I might feel unsafe and explain how to be an active bystander.",
+  "teacherTips": [
+   {
+    "teacherTip": "Working closely with your DSL, add scenarios and examples of danger from local contextual safeguarding information."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of upsetting content",
+    "contentGuidanceDescription": "Depiction of scary, confusing or unsettling events or characters placed in danger, including creation of a scary atmosphere through the use of music and sound."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Feeling unsafe or being asked to keep secrets."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words with their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "motivation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the reason why someone does something"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "popular"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "how liked or admired someone is"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "discrimination"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating a person unfairly because of their characteristics"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "identity"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "who someone is"
+      }
+     }
+    ]
+   },
+   {
+    "question": "When people try to persuade or force you to do something, this is called ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "peer pressure"
+     },
+     {
+      "type": "text",
+      "content": "pressure"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It is not possible to know who someone really is online.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It is easy to delete something from the internet.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Healthy friendships feel equal and respectful.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We must always say 'yes' to our friends.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Adults should...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "keep us safe",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "never touch us in a way that makes us feel uncomfortable",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "make us feel unsafe",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "do whatever we ask",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "listen and respond to what we need",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are examples of respect?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "always doing what your friend asks you to do",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "listening to your friends' opinions, even if they are different to yours",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "shouting at your friend if they have a different opinion to you",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "balancing your needs with your friends' needs",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match the start of each sentence with how it should end.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Boundaries are..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "imaginary lines separating what we will and won't allow."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Ignoring someone's boundaries..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "is unacceptable."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "We can repair relationships..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "after arguments, if we both try."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "We can disagree..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "respectfully and kindly."
+      }
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words with their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "situation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "what is happening around you at a particular time and place"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "risky"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that is potentially dangerous"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "bystander"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone who witnesses something"
+      }
+     }
+    ]
+   },
+   {
+    "question": "In a risky situation, we can use our {{}} and our brains to decide what the right thing to do is.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "instinct"
+     },
+     {
+      "type": "text",
+      "content": "gut"
+     },
+     {
+      "type": "text",
+      "content": "intuition"
+     },
+     {
+      "type": "text",
+      "content": "gut instinct"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Sometimes we have to keep ourselves safe by making healthy choices.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Being online is always safer than going out of the house.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Young people are especially vulnerable online and can be harmed.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It is safe to meet strangers online.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What can we do if we are in a risky situation?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "always do what our friends are doing",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "say 'no' and leave the situation",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "be a bystander, not an active bystander",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can we be an active bystander?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by calling out when people are being unsafe",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by telling a trusted adult if someone is at risk",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by pressuring others to take a risk",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by ignoring a risky situation",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which situations are likely to be unsafe?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "leaving the house without trusted adults knowing where we are",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "going on a school trip",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "playing with cleaning products",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "learning to ride a bike with a trusted adult",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,363 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "staying-safe-and-healthy-how-can-i-keep-clean",
+ "unitTitle": "Staying safe and healthy: How can I take responsibility for my health?",
+ "slug": "emergencies",
+ "title": "Emergencies",
+ "summary": {
+  "lessonTitle": "Emergencies",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/emergencies",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/emergencies",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-how-can-i-keep-clean",
+    "unitTitle": "Staying safe and healthy: How can I take responsibility for my health?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "dangerous",
+    "description": "something that can cause us harm"
+   },
+   {
+    "keyword": "emergency services",
+    "description": "the people who help us if we are in danger, such as the police, fire fighters or ambulance crew"
+   },
+   {
+    "keyword": "emergency",
+    "description": "a dangerous situation which needs immediate help"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "The emergency services are police, fire and ambulance."
+   },
+   {
+    "keyLearningPoint": "In an emergency, we might need to call 999 to get help."
+   },
+   {
+    "keyLearningPoint": "We should never call 999 unless it is a real emergency."
+   },
+   {
+    "keyLearningPoint": "If we call 999, we need to say which service we need, where we are and what the emergency is."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "The emergency services will know where we live.",
+    "response": "The emergency services will find us much quicker if we can give them an address to come to."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe what to do in an emergency.",
+  "teacherTips": [
+   {
+    "teacherTip": "Remind pupils that it could cost lives if we call 999 for a joke and that this is something they should never do."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of upsetting content",
+    "contentGuidanceDescription": "Depiction of scary, confusing or unsettling events or characters placed in danger, including creation of a scary atmosphere through the use of music and sound."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "We can follow {{}} to help keep us safe.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "rules"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following instructions help to keep us safe in school?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "no pushing when lining up",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "no running in a classroom",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "always swing on your chairs",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "pass scissors handle side up",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Even if we try to stay safe, sometimes {{}} can happen.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "accidents"
+     },
+     {
+      "type": "text",
+      "content": "injuries"
+     }
+    ]
+   },
+   {
+    "question": "If someone was in danger, who could help them?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a pet",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the police",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a young baby",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How long should we wash our hands for to make sure we've killed any germs?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "five seconds",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "10 seconds",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "20 seconds",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What should we use to wash our hands and bodies to help keep them clean?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a toothbrush",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a bar of soap",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a washing machine",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "An {{}} is a dangerous situation which needs immediate help.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "emergency"
+     }
+    ]
+   },
+   {
+    "question": "If there is an emergency, it's important to ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "panic",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "stay calm",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "keep yourself safe",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "put yourself at risk",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "call the emergency services",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match the emergency service needed for the following accidents.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "police"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "people deliberately damaging equipment at a sports centre"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "fire service"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "smoke coming out of an empty building"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "ambulance service"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a person falling off their bike and banging their head"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "mountain rescue"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a person twisting their ankle up a mountain and not being able to walk"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Coastguard"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a person struggling to stay above the water in the sea"
+      }
+     }
+    ]
+   },
+   {
+    "question": "If someone calls 999 in an emergency, they must tell the operator ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "where they are",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "what the weather is like",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "what their hobbies are",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "what has happened",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which word means something that can cause us harm?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "dangerous"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "The emergency services will know where we live.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We should never call 999 unless it is a real emergency.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "The three main emergency services are police, fire and ambulance.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "The Coastguard should be called if there is a problem on a mountain.",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

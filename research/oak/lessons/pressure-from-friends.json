@@ -1,0 +1,93 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "power-in-relationships-what-does-a-healthy-relationships-feel-like-g2780",
+ "unitTitle": "Power in relationships: What does a healthy relationship feel like?",
+ "slug": "pressure-from-friends",
+ "title": "Pressure from friends",
+ "summary": {
+  "lessonTitle": "Pressure from friends",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/pressure-from-friends",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/pressure-from-friends",
+  "units": [
+   {
+    "unitSlug": "power-in-relationships-what-does-a-healthy-relationships-feel-like-g2780",
+    "unitTitle": "Power in relationships: What does a healthy relationship feel like?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "peer pressure",
+    "description": "when someone tries to persuade or force someone else to do something"
+   },
+   {
+    "keyword": "respect",
+    "description": "treating others kindly and valuing their feelings, ideas and boundaries; for example, listening carefully and being polite, even if you disagree"
+   },
+   {
+    "keyword": "boundary",
+    "description": "an imaginary line separating what we will and won't allow"
+   },
+   {
+    "keyword": "red flag",
+    "description": "a sign that a relationship is unhealthy"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Sometimes we need to say no to friends."
+   },
+   {
+    "keyLearningPoint": "Friends should respect our boundaries."
+   },
+   {
+    "keyLearningPoint": "Relationships can be unhealthy when some people have more power than others."
+   },
+   {
+    "keyLearningPoint": "Unhealthy friendships have warning signs called red flags."
+   },
+   {
+    "keyLearningPoint": "Friends should always use kind touch."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "We have to do what friends tell us to do.",
+    "response": "It is important that we make decisions about our actions and keep firm boundaries. Friends should respect these boundaries."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how to deal with peer pressure.",
+  "teacherTips": [
+   {
+    "teacherTip": "When dealing with incidents at break times, try to use the vocabulary from this lesson, such as 'boundaries', 'respect', 'healthy' and  'unhealthy'."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Feeling unsafe or being asked to keep secrets."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

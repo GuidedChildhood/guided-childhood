@@ -1,0 +1,722 @@
+[
+ {
+  "unitSlug": "3d-modelling",
+  "unitTitle": "3D Modelling",
+  "lessons": [
+   {
+    "lessonSlug": "make-your-own-name-badge",
+    "lessonTitle": "Make your own name badge"
+   },
+   {
+    "lessonSlug": "make-your-own-3d-model",
+    "lessonTitle": "Make your own 3D model"
+   },
+   {
+    "lessonSlug": "making-a-desk-tidy",
+    "lessonTitle": "Making a desk tidy"
+   },
+   {
+    "lessonSlug": "planning-a-3d-model",
+    "lessonTitle": "Planning a 3D model"
+   },
+   {
+    "lessonSlug": "introduction-to-3d-modelling",
+    "lessonTitle": "Introduction to 3D modelling"
+   },
+   {
+    "lessonSlug": "modifying-3d-objects",
+    "lessonTitle": "Modifying 3D objects"
+   }
+  ]
+ },
+ {
+  "unitSlug": "audio-production",
+  "unitTitle": "Audio production",
+  "lessons": [
+   {
+    "lessonSlug": "creating-a-podcast",
+    "lessonTitle": "Creating a podcast"
+   },
+   {
+    "lessonSlug": "combining-audio",
+    "lessonTitle": "Combining audio"
+   },
+   {
+    "lessonSlug": "recording-sounds",
+    "lessonTitle": "Recording sounds"
+   },
+   {
+    "lessonSlug": "planning-a-podcast",
+    "lessonTitle": "Planning a podcast"
+   },
+   {
+    "lessonSlug": "evaluating-podcasts",
+    "lessonTitle": "Evaluating podcasts"
+   },
+   {
+    "lessonSlug": "editing-audio",
+    "lessonTitle": "Editing audio"
+   }
+  ]
+ },
+ {
+  "unitSlug": "communication-and-the-internet",
+  "unitTitle": "Communication and the internet",
+  "lessons": [
+   {
+    "lessonSlug": "data-packets",
+    "lessonTitle": "Data packets"
+   },
+   {
+    "lessonSlug": "internet-addresses",
+    "lessonTitle": "Internet addresses"
+   },
+   {
+    "lessonSlug": "how-we-communicate",
+    "lessonTitle": "How we communicate"
+   },
+   {
+    "lessonSlug": "working-together",
+    "lessonTitle": "Working together"
+   },
+   {
+    "lessonSlug": "shared-working",
+    "lessonTitle": "Shared working"
+   },
+   {
+    "lessonSlug": "communicating-responsibly",
+    "lessonTitle": "Communicating responsibly"
+   }
+  ]
+ },
+ {
+  "unitSlug": "computer-networks",
+  "unitTitle": "Computer networks",
+  "lessons": [
+   {
+    "lessonSlug": "digital-devices",
+    "lessonTitle": "Digital devices"
+   },
+   {
+    "lessonSlug": "digital-devices-for-different-activities",
+    "lessonTitle": "Digital devices for different activities"
+   },
+   {
+    "lessonSlug": "designing-a-digital-device",
+    "lessonTitle": "Designing a digital device"
+   },
+   {
+    "lessonSlug": "transferring-information-between-devices",
+    "lessonTitle": "Transferring information between devices"
+   },
+   {
+    "lessonSlug": "physical-components-of-a-computer-network",
+    "lessonTitle": "Physical components of a computer network"
+   },
+   {
+    "lessonSlug": "connecting-digital-devices",
+    "lessonTitle": "Connecting digital devices"
+   }
+  ]
+ },
+ {
+  "unitSlug": "data-logging",
+  "unitTitle": "Data logging",
+  "lessons": [
+   {
+    "lessonSlug": "using-data-loggers-to-collect-data",
+    "lessonTitle": "Using data loggers to collect data"
+   },
+   {
+    "lessonSlug": "using-a-data-set-to-answer-a-question",
+    "lessonTitle": "Using a data set to answer a question"
+   },
+   {
+    "lessonSlug": "analysing-data-using-a-computer",
+    "lessonTitle": "Analysing data using a computer"
+   },
+   {
+    "lessonSlug": "using-a-digital-device-to-collect-data",
+    "lessonTitle": "Using a digital device to collect data"
+   },
+   {
+    "lessonSlug": "data-for-answers",
+    "lessonTitle": "Data for answers"
+   },
+   {
+    "lessonSlug": "using-data-from-sensors-to-answer-questions",
+    "lessonTitle": "Using data from sensors to answer questions"
+   }
+  ]
+ },
+ {
+  "unitSlug": "desktop-publishing",
+  "unitTitle": "Desktop publishing",
+  "lessons": [
+   {
+    "lessonSlug": "using-text-and-images-to-communicate",
+    "lessonTitle": "Using text and images to communicate"
+   },
+   {
+    "lessonSlug": "adding-content",
+    "lessonTitle": "Adding content"
+   },
+   {
+    "lessonSlug": "placeholders-in-templates",
+    "lessonTitle": "Placeholders in templates"
+   },
+   {
+    "lessonSlug": "applying-layout-in-desktop-publishing",
+    "lessonTitle": "Applying layout in desktop publishing"
+   },
+   {
+    "lessonSlug": "editing-and-improving-a-document",
+    "lessonTitle": "Editing and improving a document"
+   },
+   {
+    "lessonSlug": "editing-text",
+    "lessonTitle": "Editing text"
+   }
+  ]
+ },
+ {
+  "unitSlug": "events-and-actions-in-programs",
+  "unitTitle": "Events and actions in programs",
+  "lessons": [
+   {
+    "lessonSlug": "creating-a-maze-project",
+    "lessonTitle": "Creating a maze project"
+   },
+   {
+    "lessonSlug": "program-a-sprite-to-move-around-a-maze",
+    "lessonTitle": "Program a sprite to move around a maze"
+   },
+   {
+    "lessonSlug": "using-the-pen-tool-in-a-program",
+    "lessonTitle": "Using the pen tool in a program"
+   },
+   {
+    "lessonSlug": "adding-features-to-a-program",
+    "lessonTitle": "Adding features to a program"
+   },
+   {
+    "lessonSlug": "debugging-movement",
+    "lessonTitle": "Debugging movement"
+   },
+   {
+    "lessonSlug": "moving-a-sprite",
+    "lessonTitle": "Moving a sprite"
+   }
+  ]
+ },
+ {
+  "unitSlug": "exploring-selection-in-physical-computing",
+  "unitTitle": "Exploring selection in physical computing",
+  "lessons": [
+   {
+    "lessonSlug": "combining-outputs",
+    "lessonTitle": "Combining outputs"
+   },
+   {
+    "lessonSlug": "connecting-physical-computing-devices",
+    "lessonTitle": "Connecting physical computing devices"
+   },
+   {
+    "lessonSlug": "writing-and-testing-algorithms",
+    "lessonTitle": "Writing and testing algorithms"
+   },
+   {
+    "lessonSlug": "controlling-with-conditions",
+    "lessonTitle": "Controlling with conditions"
+   },
+   {
+    "lessonSlug": "design-physical-projects-that-include-selection",
+    "lessonTitle": "Design physical projects that include selection"
+   },
+   {
+    "lessonSlug": "using-selection-to-control-the-flow-of-a-program",
+    "lessonTitle": "Using selection to control the flow of a program"
+   }
+  ]
+ },
+ {
+  "unitSlug": "flat-file-databases",
+  "unitTitle": "Flat-file databases",
+  "lessons": [
+   {
+    "lessonSlug": "using-search-tools",
+    "lessonTitle": "Using search tools"
+   },
+   {
+    "lessonSlug": "comparing-data-visually",
+    "lessonTitle": "Comparing data visually"
+   },
+   {
+    "lessonSlug": "creating-a-paper-based-database",
+    "lessonTitle": "Creating a paper-based database"
+   },
+   {
+    "lessonSlug": "databases-in-real-life",
+    "lessonTitle": "Databases in real life"
+   },
+   {
+    "lessonSlug": "computer-databases",
+    "lessonTitle": "Computer databases"
+   },
+   {
+    "lessonSlug": "using-a-database",
+    "lessonTitle": "Using a database"
+   }
+  ]
+ },
+ {
+  "unitSlug": "introduction-to-computer-systems",
+  "unitTitle": "Introduction to computer systems",
+  "lessons": [
+   {
+    "lessonSlug": "how-search-results-can-be-influenced",
+    "lessonTitle": "How search results can be influenced"
+   },
+   {
+    "lessonSlug": "selecting-search-results",
+    "lessonTitle": "Selecting search results"
+   },
+   {
+    "lessonSlug": "digital-systems",
+    "lessonTitle": "Digital systems"
+   },
+   {
+    "lessonSlug": "computer-systems-in-society",
+    "lessonTitle": "Computer systems in society"
+   },
+   {
+    "lessonSlug": "searching-the-web",
+    "lessonTitle": "Searching the web"
+   },
+   {
+    "lessonSlug": "how-search-results-are-ranked",
+    "lessonTitle": "How search results are ranked"
+   }
+  ]
+ },
+ {
+  "unitSlug": "introduction-to-spreadsheets",
+  "unitTitle": "Introduction to spreadsheets",
+  "lessons": [
+   {
+    "lessonSlug": "event-planning-using-a-spreadsheet",
+    "lessonTitle": "Event planning using a spreadsheet"
+   },
+   {
+    "lessonSlug": "formatting-a-spreadsheet",
+    "lessonTitle": "Formatting a spreadsheet"
+   },
+   {
+    "lessonSlug": "collecting-data",
+    "lessonTitle": "Collecting data"
+   },
+   {
+    "lessonSlug": "using-formulas-in-a-spreadsheet",
+    "lessonTitle": "Using formulas in a spreadsheet"
+   },
+   {
+    "lessonSlug": "spreadsheet-formulas",
+    "lessonTitle": "Spreadsheet formulas"
+   },
+   {
+    "lessonSlug": "presenting-data-using-charts",
+    "lessonTitle": "Presenting data using charts"
+   }
+  ]
+ },
+ {
+  "unitSlug": "introduction-to-vector-graphics",
+  "unitTitle": "Introduction to vector graphics",
+  "lessons": [
+   {
+    "lessonSlug": "layers-and-objects",
+    "lessonTitle": "Layers and objects"
+   },
+   {
+    "lessonSlug": "create-a-vector-drawing",
+    "lessonTitle": "Create a vector drawing"
+   },
+   {
+    "lessonSlug": "shape-and-line-tools",
+    "lessonTitle": "Shape and line tools"
+   },
+   {
+    "lessonSlug": "creating-images-using-vector-graphics",
+    "lessonTitle": "Creating images using vector graphics"
+   },
+   {
+    "lessonSlug": "manipulating-objects",
+    "lessonTitle": "Manipulating objects"
+   },
+   {
+    "lessonSlug": "making-effective-drawings",
+    "lessonTitle": "Making effective drawings"
+   }
+  ]
+ },
+ {
+  "unitSlug": "organising-data-using-databases",
+  "unitTitle": "Organising data using databases",
+  "lessons": [
+   {
+    "lessonSlug": "making-groups",
+    "lessonTitle": "Making groups"
+   },
+   {
+    "lessonSlug": "making-a-dinosaur-identifier",
+    "lessonTitle": "Making a dinosaur identifier"
+   },
+   {
+    "lessonSlug": "yes-or-no-questions",
+    "lessonTitle": "Yes or no questions"
+   },
+   {
+    "lessonSlug": "creating-a-branching-database",
+    "lessonTitle": "Creating a branching database"
+   },
+   {
+    "lessonSlug": "structuring-a-branching-database",
+    "lessonTitle": "Structuring a branching database"
+   },
+   {
+    "lessonSlug": "planning-a-branching-database",
+    "lessonTitle": "Planning a branching database"
+   }
+  ]
+ },
+ {
+  "unitSlug": "photo-editing",
+  "unitTitle": "Photo editing",
+  "lessons": [
+   {
+    "lessonSlug": "changing-digital-images",
+    "lessonTitle": "Changing digital images"
+   },
+   {
+    "lessonSlug": "combining-images",
+    "lessonTitle": "Combining images"
+   },
+   {
+    "lessonSlug": "creating-digital-images-for-a-purpose",
+    "lessonTitle": "Creating digital images for a purpose"
+   },
+   {
+    "lessonSlug": "cloning-digital-images",
+    "lessonTitle": "Cloning digital images"
+   },
+   {
+    "lessonSlug": "recolouring-digital-images",
+    "lessonTitle": "Recolouring digital images"
+   },
+   {
+    "lessonSlug": "evaluating-digital-images",
+    "lessonTitle": "Evaluating digital images"
+   }
+  ]
+ },
+ {
+  "unitSlug": "programming-sequence-using-sound",
+  "unitTitle": "Programming sequence using sound",
+  "lessons": [
+   {
+    "lessonSlug": "programming-in-a-block-based-environment",
+    "lessonTitle": "Programming in a block-based environment"
+   },
+   {
+    "lessonSlug": "combining-code-blocks-in-a-sequence",
+    "lessonTitle": "Combining code blocks in a sequence"
+   },
+   {
+    "lessonSlug": "creating-a-project-using-a-block-based-environment",
+    "lessonTitle": "Creating a project using a block-based environment"
+   },
+   {
+    "lessonSlug": "programming-sprites",
+    "lessonTitle": "Programming sprites"
+   },
+   {
+    "lessonSlug": "ordering-commands",
+    "lessonTitle": "Ordering commands"
+   },
+   {
+    "lessonSlug": "sequences",
+    "lessonTitle": "Sequences"
+   }
+  ]
+ },
+ {
+  "unitSlug": "repetition-in-programs",
+  "unitTitle": "Repetition in programs",
+  "lessons": [
+   {
+    "lessonSlug": "create-an-algorithm-for-a-text-based-program",
+    "lessonTitle": "Create an algorithm for a text-based program"
+   },
+   {
+    "lessonSlug": "patterns-and-repeats",
+    "lessonTitle": "Patterns and repeats"
+   },
+   {
+    "lessonSlug": "creating-a-program-that-uses-loops",
+    "lessonTitle": "Creating a program that uses loops"
+   },
+   {
+    "lessonSlug": "programming-a-screen-turtle",
+    "lessonTitle": "Programming a screen turtle"
+   },
+   {
+    "lessonSlug": "count-controlled-loops",
+    "lessonTitle": "Count-controlled loops"
+   },
+   {
+    "lessonSlug": "procedures-in-programming",
+    "lessonTitle": "Procedures in programming"
+   }
+  ]
+ },
+ {
+  "unitSlug": "sensing-movement-with-physical-computing",
+  "unitTitle": "Sensing movement with physical computing",
+  "lessons": [
+   {
+    "lessonSlug": "sensing-inputs",
+    "lessonTitle": "Sensing inputs"
+   },
+   {
+    "lessonSlug": "making-a-step-counter",
+    "lessonTitle": "Making a step counter"
+   },
+   {
+    "lessonSlug": "conditional-statements",
+    "lessonTitle": "Conditional statements"
+   },
+   {
+    "lessonSlug": "the-micro-bit",
+    "lessonTitle": "The micro:bit"
+   },
+   {
+    "lessonSlug": "designing-a-step-counter",
+    "lessonTitle": "Designing a step counter"
+   },
+   {
+    "lessonSlug": "selection-to-control-the-flow-in-a-program",
+    "lessonTitle": "Selection to control the flow in a program"
+   }
+  ]
+ },
+ {
+  "unitSlug": "stop-frame-animation",
+  "unitTitle": "Stop-frame animation",
+  "lessons": [
+   {
+    "lessonSlug": "reviewing-an-animation",
+    "lessonTitle": "Reviewing an animation"
+   },
+   {
+    "lessonSlug": "consistency-in-frames",
+    "lessonTitle": "Consistency in frames"
+   },
+   {
+    "lessonSlug": "using-storyboards-to-plan-an-animation",
+    "lessonTitle": "Using storyboards to plan an animation"
+   },
+   {
+    "lessonSlug": "creating-animations-using-frames",
+    "lessonTitle": "Creating animations using frames"
+   },
+   {
+    "lessonSlug": "introduction-to-animation",
+    "lessonTitle": "Introduction to animation"
+   },
+   {
+    "lessonSlug": "adding-media-to-an-animation",
+    "lessonTitle": "Adding media to an animation"
+   }
+  ]
+ },
+ {
+  "unitSlug": "the-internet",
+  "unitTitle": "The internet",
+  "lessons": [
+   {
+    "lessonSlug": "ownership-and-the-world-wide-web",
+    "lessonTitle": "Ownership and the World Wide Web"
+   },
+   {
+    "lessonSlug": "connecting-networks",
+    "lessonTitle": "Connecting networks"
+   },
+   {
+    "lessonSlug": "sharing-information",
+    "lessonTitle": "Sharing information"
+   },
+   {
+    "lessonSlug": "the-internet-and-world-wide-web",
+    "lessonTitle": "The internet and World Wide Web"
+   },
+   {
+    "lessonSlug": "content-on-the-world-wide-web",
+    "lessonTitle": "Content on the World Wide Web"
+   },
+   {
+    "lessonSlug": "reliability-of-content-on-the-world-wide-web",
+    "lessonTitle": "Reliability of content on the World Wide Web"
+   }
+  ]
+ },
+ {
+  "unitSlug": "using-repetition-in-programming-to-create-a-game",
+  "unitTitle": "Using repetition in programming to create a game",
+  "lessons": [
+   {
+    "lessonSlug": "modifying-a-game",
+    "lessonTitle": "Modifying a game"
+   },
+   {
+    "lessonSlug": "creating-games",
+    "lessonTitle": "Creating games"
+   },
+   {
+    "lessonSlug": "types-of-loops",
+    "lessonTitle": "Types of loops"
+   },
+   {
+    "lessonSlug": "using-loops-in-a-program",
+    "lessonTitle": "Using loops in a program"
+   },
+   {
+    "lessonSlug": "designing-a-game",
+    "lessonTitle": "Designing a game"
+   },
+   {
+    "lessonSlug": "animating-text",
+    "lessonTitle": "Animating text"
+   }
+  ]
+ },
+ {
+  "unitSlug": "using-selection-in-programming-to-develop-a-quiz",
+  "unitTitle": "Using selection in programming to develop a quiz",
+  "lessons": [
+   {
+    "lessonSlug": "outcomes-from-selection-statements",
+    "lessonTitle": "Outcomes from selection statements"
+   },
+   {
+    "lessonSlug": "using-conditions-to-build-quiz-questions",
+    "lessonTitle": "Using conditions to build quiz questions"
+   },
+   {
+    "lessonSlug": "evaluating-a-quiz",
+    "lessonTitle": "Evaluating a quiz"
+   },
+   {
+    "lessonSlug": "conditions-in-selection-statements",
+    "lessonTitle": "Conditions in selection statements"
+   },
+   {
+    "lessonSlug": "designing-a-quiz",
+    "lessonTitle": "Designing a quiz"
+   },
+   {
+    "lessonSlug": "testing-a-quiz",
+    "lessonTitle": "Testing a quiz"
+   }
+  ]
+ },
+ {
+  "unitSlug": "using-variables-in-programming-to-develop-a-game",
+  "unitTitle": "Using variables in programming to develop a game",
+  "lessons": [
+   {
+    "lessonSlug": "updating-and-changing-values-in-a-variable",
+    "lessonTitle": "Updating and changing values in a variable"
+   },
+   {
+    "lessonSlug": "improving-a-game",
+    "lessonTitle": "Improving a game"
+   },
+   {
+    "lessonSlug": "design-a-game-that-uses-variables",
+    "lessonTitle": "Design a game that uses variables"
+   },
+   {
+    "lessonSlug": "design-to-code",
+    "lessonTitle": "Design to code"
+   },
+   {
+    "lessonSlug": "improving-and-sharing",
+    "lessonTitle": "Improving and sharing"
+   },
+   {
+    "lessonSlug": "introducing-variables",
+    "lessonTitle": "Introducing variables"
+   }
+  ]
+ },
+ {
+  "unitSlug": "video-production",
+  "unitTitle": "Video production",
+  "lessons": [
+   {
+    "lessonSlug": "planning-a-video-and-script-writing",
+    "lessonTitle": "Planning a video and script writing"
+   },
+   {
+    "lessonSlug": "filming-techniques",
+    "lessonTitle": "Filming techniques"
+   },
+   {
+    "lessonSlug": "what-is-a-video",
+    "lessonTitle": "What is a video?"
+   },
+   {
+    "lessonSlug": "using-a-storyboard",
+    "lessonTitle": "Using a storyboard"
+   },
+   {
+    "lessonSlug": "video-editing-and-evaluation",
+    "lessonTitle": "Video editing and evaluation"
+   },
+   {
+    "lessonSlug": "importing-and-editing-video",
+    "lessonTitle": "Importing and editing video"
+   }
+  ]
+ },
+ {
+  "unitSlug": "web-page-creation",
+  "unitTitle": "Web page creation",
+  "lessons": [
+   {
+    "lessonSlug": "features-of-a-good-website",
+    "lessonTitle": "Features of a good website"
+   },
+   {
+    "lessonSlug": "web-page-layout",
+    "lessonTitle": "Web page layout"
+   },
+   {
+    "lessonSlug": "follow-the-breadcrumbs",
+    "lessonTitle": "Follow the breadcrumbs"
+   },
+   {
+    "lessonSlug": "copyright-of-images",
+    "lessonTitle": "Copyright of images"
+   },
+   {
+    "lessonSlug": "think-before-you-link",
+    "lessonTitle": "Think before you link"
+   },
+   {
+    "lessonSlug": "device-compatibility",
+    "lessonTitle": "Device compatibility"
+   }
+  ]
+ }
+]

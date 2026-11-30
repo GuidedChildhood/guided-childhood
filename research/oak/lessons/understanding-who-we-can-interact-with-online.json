@@ -1,0 +1,372 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "our-online-lives-how-do-i-decide-who-to-trust-online",
+ "unitTitle": "Our online lives: How do I decide who to trust online?",
+ "slug": "understanding-who-we-can-interact-with-online",
+ "title": "Understanding who we can interact with online",
+ "summary": {
+  "lessonTitle": "Understanding who we can interact with online",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/understanding-who-we-can-interact-with-online",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/understanding-who-we-can-interact-with-online",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-how-do-i-decide-who-to-trust-online",
+    "unitTitle": "Our online lives: How do I decide who to trust online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "online stranger",
+    "description": "someone we do not know offline"
+   },
+   {
+    "keyword": "personal information",
+    "description": "facts and information about ourselves that are sensitive and private"
+   },
+   {
+    "keyword": "friend request",
+    "description": "being asked to be someone’s friend online"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "People we meet online are strangers."
+   },
+   {
+    "keyLearningPoint": "We should not share personal information with online strangers."
+   },
+   {
+    "keyLearningPoint": "People have the right to feel safe online and say no to sharing information."
+   },
+   {
+    "keyLearningPoint": "People might try to trick us to get information online."
+   },
+   {
+    "keyLearningPoint": "We should tell a trusted adult if we receive a friend request online."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "People who are kind to us online are our friends and we can trust them.",
+    "response": "Sadly, some people use flattery and give lots of compliments as a way to manipulate others online."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how to decide who to interact with online.",
+  "teacherTips": [
+   {
+    "teacherTip": "Discuss with pupils who their trusted adults are so that they are confident in who they can seek support from if a stranger interacts with them online."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of upsetting content",
+    "contentGuidanceDescription": "Immoral behaviour or minor criminal offences, e.g. shoplifting, graffiti."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "internet"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a network connecting digital devices across the world"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "World Wide Web"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the websites on the internet"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "online"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "using the internet"
+      }
+     }
+    ]
+   },
+   {
+    "question": "We should __________ speak to someone online if we don't know them offline.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "always",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "never",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "sometimes",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements are false?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Billions of people around the world are online.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Hundreds of people around the world are online.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Most people around the world use the internet.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Most countries don't have access to the internet.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Only children can use the internet.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Some people lie about their age online.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It is easy to find out who someone really is online.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It is difficult to find out who someone really is online.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "If someone we don't know messages us online, we should tell a trusted ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "adult"
+     },
+     {
+      "type": "text",
+      "content": "grown-up"
+     }
+    ]
+   },
+   {
+    "question": "What could someone's identity include?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "location",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "their hobbies and interests",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "appearance",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "age",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "pictures of their pet",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "online stranger"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone we do not know offline"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "friend request"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being asked to be someone's friend online"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "personal information"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "facts and information about ourselves that is sensitive and private"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which are examples of personal information?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "full name",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "favourite colour",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "picture of a sunset",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "school you go to",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "where you live",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "If someone is kind to us online, they are friends we can trust.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "People we have only met online are online strangers.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Everyone has the right to feel safe online.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It is unkind to say no to sharing information.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "People might try to {{}} us to get information online.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "trick"
+     },
+     {
+      "type": "text",
+      "content": "manipulate"
+     },
+     {
+      "type": "text",
+      "content": "lie to"
+     },
+     {
+      "type": "text",
+      "content": "flatter"
+     }
+    ]
+   },
+   {
+    "question": "What should we do if we receive a friend request online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "accept it",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "ignore it",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell a trusted adult",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

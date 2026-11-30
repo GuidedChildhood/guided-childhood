@@ -1,0 +1,337 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "healthy-intimate-relationships-what-are-my-choices-in-pregnancy",
+ "unitTitle": "Healthy intimate relationships: What are my choices in pregnancy?",
+ "slug": "abortion",
+ "title": "Abortion",
+ "summary": {
+  "lessonTitle": "Abortion",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/abortion",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/abortion",
+  "units": [
+   {
+    "unitSlug": "healthy-intimate-relationships-what-are-my-choices-in-pregnancy",
+    "unitTitle": "Healthy intimate relationships: What are my choices in pregnancy?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "abortion",
+    "description": "the termination of a pregnancy by removal or expulsion of an embryo or foetus"
+   },
+   {
+    "keyword": "Abortion Act of 1967",
+    "description": "an Act of Parliament in the UK that legalised abortions by registered practitioners and regulated them by law"
+   },
+   {
+    "keyword": "medical abortion",
+    "description": "a non-surgical procedure to terminate a pregnancy using pharmaceutical drugs"
+   },
+   {
+    "keyword": "surgical abortion",
+    "description": "a surgical procedure to remove the foetus or embryo from the uterus"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Abortion is a procedure to end a pregnancy and can be medical or surgical."
+   },
+   {
+    "keyLearningPoint": "The Abortion Act of 1967 allows abortion under certain conditions before and after 24 weeks."
+   },
+   {
+    "keyLearningPoint": "Two medical practitioners must approve an abortion unless in emergency cases to save the woman's life."
+   },
+   {
+    "keyLearningPoint": "Support from health professionals is important in decision-making about abortion."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Abortion is always a surgical procedure.",
+    "response": "There are two types of abortion: medical and surgical. Medical abortion uses medicine to end a pregnancy and is typically used in early stages."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the legalities and options of abortion in the UK, explain the differences between medical and surgical abortion, and explain the importance of seeking support.",
+  "teacherTips": [
+   {
+    "teacherTip": "Speak to your RSHE lead before delivering this lesson."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Depiction or discussion of abortion, euthanasia, organ donation."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What is an unintended pregnancy?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a pregnancy that was planned at the time of conception",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a pregnancy that was not planned or intended at the time of conception",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a pregnancy that happens after adoption",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "An abortion is a medical option for {{}} a pregnancy.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ending"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is a possible way to manage an unintended pregnancy?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "using only social media to find information",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "using unreliable and unverified information sources for advice",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "discussing all options with a healthcare professional",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match the words to their correct definitions:",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "condoms"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a thin cover used during sex to prevent pregnancy and infections."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "STIs"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "infections that spread through sexual contact."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "IUD"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a small device placed in the womb to prevent pregnancy."
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which types of support might be available for someone managing an unintended pregnancy?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "parenting classes",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "guidance from a GP",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "medical care from a medical professional",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Sarah is 21 years old and has recently found out she is pregnant. Who makes the final decision about what to do in this situation?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Sarah, because she is an adult and it is her pregnancy.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Sarah’s parents, because they are her legal guardians.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Sarah’s doctor, because they are responsible for her medical care.",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to their correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "abortion"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the termination of a pregnancy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "medical abortion"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a procedure to terminate a pregnancy using pharmaceutical drugs"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "surgical abortion"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a surgical procedure to remove the foetus or embryo from the uterus"
+      }
+     }
+    ]
+   },
+   {
+    "question": "The Abortion Act (1967) applies to {{}}, Scotland and Wales.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "England"
+     }
+    ]
+   },
+   {
+    "question": "Who must approve an abortion in cases that are not medical emergencies under UK law?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "one medical practitioner",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "two medical practitioners",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a judge",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a family member",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "A medical abortion is a {{}} procedure that uses medication to end a pregnancy.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "non-surgical"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is **not** a reason why support from health professionals is important when making decisions about abortion?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "To provide accurate information about procedures",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "To pressure the individual into making a decision",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "To ensure the individual feels supported",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "To address physical and emotional concerns",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Abortions after {{}} weeks are allowed only under specific conditions.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "24"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,372 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "communities-how-can-we-better-understand-and-respect-people-with-disabilities",
+ "unitTitle": "Communities: How can we better understand and respect people with disabilities?",
+ "slug": "the-paralympic-games",
+ "title": "The Paralympic Games",
+ "summary": {
+  "lessonTitle": "The Paralympic Games",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/the-paralympic-games",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/the-paralympic-games",
+  "units": [
+   {
+    "unitSlug": "communities-how-can-we-better-understand-and-respect-people-with-disabilities",
+    "unitTitle": "Communities: How can we better understand and respect people with disabilities?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "impairment",
+    "description": "a characteristic or feature that might impact the way that a person's body or mind functions, their physical appearance, or cause them pain"
+   },
+   {
+    "keyword": "rehabilitate",
+    "description": "to restore a person back to a healthy or usual way of living, through therapy or training"
+   },
+   {
+    "keyword": "Paralympian",
+    "description": "an athlete who competes in the Paralympic Games, an international multi-sport event for athletes with disabilities"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "The Paralympics began as a rehabilitation programme for injured war veterans."
+   },
+   {
+    "keyLearningPoint": "The Paralympics use a classification system to group athletes with similar abilities."
+   },
+   {
+    "keyLearningPoint": "Paralympians are elite athletes who train with the same dedication, skill and ambition as Olympians."
+   },
+   {
+    "keyLearningPoint": "Paralympians often demonstrate resilience in overcoming personal and societal barriers to achieve their goals."
+   },
+   {
+    "keyLearningPoint": "The Paralympics have left a lasting legacy and have had a positive effect on inclusion."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Paralympians only succeed because of their own willpower and determination.",
+    "response": "Paralympians need willpower and determination, but they also need support. For example, they might need funding for specialised equipment or coaching."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain what a Paralympian needs to succeed.",
+  "teacherTips": [
+   {
+    "teacherTip": "Be mindful of language around disability when delivering this lesson."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of violence or suffering",
+    "contentGuidanceDescription": "Depiction of war, threats of war, death or the aftermath of war."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Anything that stops or prevents something from happening or being achieved is called a ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "disability",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "impairment",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "barrier",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these best describes a community?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a group of people brought together by differing beliefs, attitudes or interests",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "people living in isolation without any connection or sense of belonging",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a group of people brought together by shared beliefs, attitudes or interests",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a group of people that are prejudiced towards one another",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "{{}} is the duty you have to care for or protect something.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Responsibility"
+     },
+     {
+      "type": "text",
+      "content": "A responsibility"
+     }
+    ]
+   },
+   {
+    "question": "Which of these is an example of a reasonable adjustment in school?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "giving a pupil lower grades",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "excluding a pupil from activities",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "providing coloured paper for a dyslexic pupil",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "making pupils work harder",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is a current UK law that protects people against discrimination?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "The Disabilities Discrimination Act 1995",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "The Equity Law 2020",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "The Equality Act 2010",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Discrimination can be direct or indirect.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "People with disabilities can only overcome barriers alone.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Modern Britain has improved its support towards people with disabilities.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Society should not make reasonable adjustments for people with disabilities.",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the following words to the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "impairment"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a characteristic that may impact how a person's body or mind functions"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "rehabilitate"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to restore a person back to a healthy or usual way of living"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Paralympian"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an athlete with a disability who competes in the Paralympics"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Dr Guttman used sport to rehabilitate injured servicemen and women after WW2.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Only people with spinal cord injury took part in the first official Paralympics.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Athletes with a temporary impairment can participate in the Paralympics.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "All events in the Paralympics are in the same Sport Class.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "A successful Paralympian requires {{}}, which is the ability to 'bounce back' from challenges.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "resilience"
+     }
+    ]
+   },
+   {
+    "question": "Which of these barriers might a Paralympian face?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "negative attitudes or stereotypes in society",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "strong support from family, coach and team",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "adaptive technology",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "lack of inclusion or opportunities",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Ellie Simmonds OBE is a famous Paralympian. Which of these facts about her are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "She represented the GB Paralympics team in yoga.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "She represented the GB Paralympics team in swimming.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "She has a vision impairment that affects her sight.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "She was one of the youngest gold medal winners in GB Paralympic history.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "She was successful due to natural talent, determination and willpower.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which statement is true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Paralympians only succeed because of their talent, determination and willpower.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Paralympians only succeed because of other people's support.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Paralympians succeed with talent, willpower, determination and support.",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

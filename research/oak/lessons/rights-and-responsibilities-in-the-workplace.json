@@ -1,0 +1,366 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "communities-why-is-respect-understanding-and-compassion-important",
+ "unitTitle": "Communities: Why is respect, understanding and compassion important?",
+ "slug": "rights-and-responsibilities-in-the-workplace",
+ "title": "Rights and responsibilities in the workplace",
+ "summary": {
+  "lessonTitle": "Rights and responsibilities in the workplace",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/rights-and-responsibilities-in-the-workplace",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/rights-and-responsibilities-in-the-workplace",
+  "units": [
+   {
+    "unitSlug": "communities-why-is-respect-understanding-and-compassion-important",
+    "unitTitle": "Communities: Why is respect, understanding and compassion important?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "rights",
+    "description": "the freedoms and protections everyone is entitled to, like safety, equality and free speech"
+   },
+   {
+    "keyword": "responsibilities",
+    "description": "the actions we are expected to take to respect others and follow the law"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Workers have legal rights such as fair pay, rest breaks and protection from discrimination."
+   },
+   {
+    "keyLearningPoint": "Employees are expected to follow rules, be punctual and treat others with respect."
+   },
+   {
+    "keyLearningPoint": "Unsafe or unfair treatment at work should be reported using clear steps."
+   },
+   {
+    "keyLearningPoint": "Support is available from managers or Human Resources (HR)."
+   },
+   {
+    "keyLearningPoint": "A respectful and safe workplace depends on everyone understanding their rights and responsibilities."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "You only get rights at work when you become an adult.",
+    "response": "Young workers have specific legal rights, including maximum working hours, rest breaks and protection from unsafe conditions or discrimination. This applies to weekend or holiday jobs."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain my basic rights and responsibilities at work and know what to do if something goes wrong.",
+  "teacherTips": [
+   {
+    "teacherTip": "You might want to link this lesson to any work experience or career events your setting might offer."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What do you think the term 'discrimination' means in a workplace context?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "getting promoted faster than others",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "working different hours from colleagues",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "treating someone unfairly because of who they are",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "having different job responsibilities",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match each scenario with what type of behaviour it represents.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "always arriving on time"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being responsible and reliable"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "helping a colleague learn a task"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "supporting team members"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "following safety rules"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "following workplace procedures"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "speaking politely to customers"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "showing respect to others"
+      }
+     }
+    ]
+   },
+   {
+    "question": "If you saw someone being bullied at work, what do you think would be the best first step?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignore it as it's not your business",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell the person being bullied to fight back",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "join in to fit in with others",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "report it to a manager or trusted adult",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "With rights come responsibilities, like following laws and {{}} others’ rights.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "respecting"
+     }
+    ]
+   },
+   {
+    "question": "Which of these is a practical safety strategy you could use if you were walking home alone and started feeling unsafe?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "confront anyone who seems suspicious",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "take shortcuts through alleyways to avoid people",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "stay in well-lit areas and contact police if needed",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ask a member of staff if Angela is working",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What is the main responsibility that comes with having freedom of speech?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "using it without harming others through hate speech or threats",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "you can say anything you want without consequences",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only speaking when adults give you permission",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "avoiding talking about important issues",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Which of the following is a legal right for all workers?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "choosing your own hours",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "taking as many breaks as you feel you need",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a safe working environment",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which action shows someone acting responsibly at work?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignoring safety instructions",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "arriving on time",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "posting complaints online",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "leaving early without permission",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "rights"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the freedoms and protections everyone is entitled to"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "responsibilities"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the actions we are expected to take to respect others"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "discrimination"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when people are treated unfairly or differently due to characteristics"
+      }
+     }
+    ]
+   },
+   {
+    "question": "{{}} has rights in the workplace.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Everybody"
+     },
+     {
+      "type": "text",
+      "content": "everyone"
+     }
+    ]
+   },
+   {
+    "question": "If something goes wrong at work, what is usually the first step?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignore it",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "speak to your line manager",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "go straight to the police",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "HR stands for ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Human Resources"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -167,7 +167,11 @@ for (const path of ['/hub', '/hub/cpd', '/hub/policy', '/print']) {
 // 14 became 15 on 23 November 2026: /trusts, the page a trust or MAT lead
 // lands on (Oak's advice that EdTech is bought at trust level). It is a
 // selling page like /pilot and /pricing, and nothing on it can be taught from.
-ok('the open path list is unchanged in size', OPEN_PATHS.length === 15,
+// 15 became 16 on 30 November 2026: /hub/new-curriculum-mapping, the map of
+// the government's announced new national curriculum onto this scheme. An
+// assurance document like the RSHE matrix: it names lessons and nothing on it
+// can be taught from.
+ok('the open path list is unchanged in size', OPEN_PATHS.length === 16,
   `OPEN_PATHS has ${OPEN_PATHS.length} entries. The taster is meant to travel through isTasterPath, not by adding routes here. If a page really should be public, change this number on purpose.`)
 
 // ── The two questions stay separate ─────────────────────────────────

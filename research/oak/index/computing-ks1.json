@@ -1,0 +1,182 @@
+[
+ {
+  "unitSlug": "building-sequences-in-programs",
+  "unitTitle": "Building sequences in programs",
+  "lessons": [
+   {
+    "lessonSlug": "programming-multiple-sprites-and-backgrounds",
+    "lessonTitle": "Programming multiple sprites and backgrounds"
+   },
+   {
+    "lessonSlug": "evaluating-and-improving-a-program",
+    "lessonTitle": "Evaluating and improving a program"
+   },
+   {
+    "lessonSlug": "programming-sequences",
+    "lessonTitle": "Programming sequences"
+   },
+   {
+    "lessonSlug": "building-blocks-to-create-a-sequence",
+    "lessonTitle": "Building blocks to create a sequence"
+   },
+   {
+    "lessonSlug": "outcomes-of-sequences",
+    "lessonTitle": "Outcomes of sequences"
+   },
+   {
+    "lessonSlug": "designing-and-creating-a-quiz-program",
+    "lessonTitle": "Designing and creating a quiz program"
+   }
+  ]
+ },
+ {
+  "unitSlug": "creating-animations-in-programs",
+  "unitTitle": "Creating animations in programs",
+  "lessons": [
+   {
+    "lessonSlug": "joining-command-blocks",
+    "lessonTitle": "Joining command blocks"
+   },
+   {
+    "lessonSlug": "designing-an-animated-program",
+    "lessonTitle": "Designing an animated program"
+   },
+   {
+    "lessonSlug": "programming-using-command-blocks",
+    "lessonTitle": "Programming using command blocks"
+   },
+   {
+    "lessonSlug": "changing-values-in-a-program",
+    "lessonTitle": "Changing values in a program"
+   },
+   {
+    "lessonSlug": "testing-a-program",
+    "lessonTitle": "Testing a program"
+   },
+   {
+    "lessonSlug": "controlling-sprites",
+    "lessonTitle": "Controlling sprites"
+   }
+  ]
+ },
+ {
+  "unitSlug": "digital-painting",
+  "unitTitle": "Digital painting",
+  "lessons": [
+   {
+    "lessonSlug": "comparing-computer-art-and-painting",
+    "lessonTitle": "Comparing computer art and painting"
+   },
+   {
+    "lessonSlug": "using-the-paintbrush-tool-to-create-digital-pictures",
+    "lessonTitle": "Using the paintbrush tool to create digital pictures"
+   },
+   {
+    "lessonSlug": "painting-using-computers",
+    "lessonTitle": "Painting using computers"
+   },
+   {
+    "lessonSlug": "using-lines-and-shapes-to-create-digital-pictures",
+    "lessonTitle": "Using lines and shapes to create digital pictures"
+   },
+   {
+    "lessonSlug": "creating-digital-pictures-in-the-style-of-an-artist",
+    "lessonTitle": "Creating digital pictures in the style of an artist"
+   },
+   {
+    "lessonSlug": "choosing-the-right-digital-painting-tool",
+    "lessonTitle": "Choosing the right digital painting tool"
+   }
+  ]
+ },
+ {
+  "unitSlug": "digital-writing",
+  "unitTitle": "Digital writing",
+  "lessons": [
+   {
+    "lessonSlug": "comparing-digital-writing-to-using-a-pencil",
+    "lessonTitle": "Comparing digital writing to using a pencil"
+   },
+   {
+    "lessonSlug": "exploring-the-toolbar",
+    "lessonTitle": "Exploring the toolbar"
+   },
+   {
+    "lessonSlug": "adding-and-removing-text",
+    "lessonTitle": "Adding and removing text"
+   },
+   {
+    "lessonSlug": "make-changes-to-text",
+    "lessonTitle": "Make changes to text"
+   },
+   {
+    "lessonSlug": "choosing-formatting-tools",
+    "lessonTitle": "Choosing formatting tools"
+   },
+   {
+    "lessonSlug": "exploring-the-keyboard",
+    "lessonTitle": "Exploring the keyboard"
+   }
+  ]
+ },
+ {
+  "unitSlug": "information-technology-in-the-world-beyond-school",
+  "unitTitle": "Information technology in the world beyond school",
+  "lessons": [
+   {
+    "lessonSlug": "using-information-technology-safely",
+    "lessonTitle": "Using information technology safely"
+   },
+   {
+    "lessonSlug": "benefits-of-information-technology",
+    "lessonTitle": "Benefits of information technology"
+   },
+   {
+    "lessonSlug": "information-technology-in-school",
+    "lessonTitle": "Information technology in school"
+   },
+   {
+    "lessonSlug": "making-choices-when-using-information-technology",
+    "lessonTitle": "Making choices when using information technology"
+   },
+   {
+    "lessonSlug": "introduction-to-information-technology",
+    "lessonTitle": "Introduction to information technology"
+   },
+   {
+    "lessonSlug": "information-technology-in-the-world",
+    "lessonTitle": "Information technology in the world"
+   }
+  ]
+ },
+ {
+  "unitSlug": "using-it-to-organise-and-present-data",
+  "unitTitle": "Using IT to organise and present data",
+  "lessons": [
+   {
+    "lessonSlug": "entering-data",
+    "lessonTitle": "Entering data"
+   },
+   {
+    "lessonSlug": "presenting-information-clearly",
+    "lessonTitle": "Presenting information clearly"
+   },
+   {
+    "lessonSlug": "creating-pictograms",
+    "lessonTitle": "Creating pictograms"
+   },
+   {
+    "lessonSlug": "comparing-data",
+    "lessonTitle": "Comparing data"
+   },
+   {
+    "lessonSlug": "counting-and-comparing-data",
+    "lessonTitle": "Counting and comparing data"
+   },
+   {
+    "lessonSlug": "attributes-in-data",
+    "lessonTitle": "Attributes in data"
+   }
+  ]
+ }
+]

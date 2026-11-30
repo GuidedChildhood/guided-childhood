@@ -1,0 +1,542 @@
+[
+ {
+  "unitSlug": "3d-animation",
+  "unitTitle": "3D animation",
+  "lessons": [
+   {
+    "lessonSlug": "organic-modelling",
+    "lessonTitle": "Organic modelling"
+   },
+   {
+    "lessonSlug": "keyframe-animation-and-parenting-objects",
+    "lessonTitle": "Keyframe animation and parenting objects"
+   },
+   {
+    "lessonSlug": "complex-models-and-colours",
+    "lessonTitle": "Complex models and colours"
+   },
+   {
+    "lessonSlug": "move-rotate-scale-colour",
+    "lessonTitle": "Move, rotate, scale, colour"
+   },
+   {
+    "lessonSlug": "lighting-and-cameras",
+    "lessonTitle": "Lighting and cameras"
+   },
+   {
+    "lessonSlug": "render-and-export-animations",
+    "lessonTitle": "Render and export animations"
+   }
+  ]
+ },
+ {
+  "unitSlug": "clear-messaging-in-digital-media",
+  "unitTitle": "Clear messaging in digital media",
+  "lessons": [
+   {
+    "lessonSlug": "features-of-a-poster",
+    "lessonTitle": "Features of a poster"
+   },
+   {
+    "lessonSlug": "reviewing-a-digital-product",
+    "lessonTitle": "Reviewing a digital product"
+   },
+   {
+    "lessonSlug": "poster-making",
+    "lessonTitle": "Poster making"
+   },
+   {
+    "lessonSlug": "creating-a-slide-deck",
+    "lessonTitle": "Creating a slide deck"
+   },
+   {
+    "lessonSlug": "poster-planning",
+    "lessonTitle": "Poster planning"
+   },
+   {
+    "lessonSlug": "creating-a-slide-deck-template",
+    "lessonTitle": "Creating a slide deck template"
+   }
+  ]
+ },
+ {
+  "unitSlug": "computer-networks-and-data-transmission",
+  "unitTitle": "Computer networks and data transmission",
+  "lessons": [
+   {
+    "lessonSlug": "internet-of-things",
+    "lessonTitle": "Internet of Things"
+   },
+   {
+    "lessonSlug": "exploring-the-world-wide-web-www",
+    "lessonTitle": "Exploring the World Wide Web (WWW)"
+   },
+   {
+    "lessonSlug": "the-internet",
+    "lessonTitle": "The internet"
+   },
+   {
+    "lessonSlug": "wired-and-wireless-networks",
+    "lessonTitle": "Wired and wireless networks"
+   },
+   {
+    "lessonSlug": "an-introduction-to-computer-networks",
+    "lessonTitle": "An introduction to computer networks"
+   },
+   {
+    "lessonSlug": "protocols-and-ip-addresses",
+    "lessonTitle": "Protocols and IP addresses"
+   }
+  ]
+ },
+ {
+  "unitSlug": "computer-systems-and-data-science",
+  "unitTitle": "Computer systems and data science",
+  "lessons": [
+   {
+    "lessonSlug": "computer-architecture",
+    "lessonTitle": "Computer architecture"
+   },
+   {
+    "lessonSlug": "the-operating-system",
+    "lessonTitle": "The operating system"
+   },
+   {
+    "lessonSlug": "data-science",
+    "lessonTitle": "Data science"
+   },
+   {
+    "lessonSlug": "boolean-logic",
+    "lessonTitle": "Boolean logic"
+   },
+   {
+    "lessonSlug": "machine-learning-and-artificial-intelligence",
+    "lessonTitle": "Machine learning and artificial intelligence"
+   },
+   {
+    "lessonSlug": "traditional-computer-systems",
+    "lessonTitle": "Traditional computer systems"
+   }
+  ]
+ },
+ {
+  "unitSlug": "data-modelling",
+  "unitTitle": "Data modelling",
+  "lessons": [
+   {
+    "lessonSlug": "collecting-data-for-a-purpose",
+    "lessonTitle": "Collecting data for a purpose"
+   },
+   {
+    "lessonSlug": "analysing-and-visualising-data",
+    "lessonTitle": "Analysing and visualising data"
+   },
+   {
+    "lessonSlug": "spreadsheet-calculations",
+    "lessonTitle": "Spreadsheet calculations"
+   },
+   {
+    "lessonSlug": "applying-conditional-formatting-to-data",
+    "lessonTitle": "Applying conditional formatting to data"
+   },
+   {
+    "lessonSlug": "formatting-data-in-a-spreadsheet",
+    "lessonTitle": "Formatting data in a spreadsheet"
+   },
+   {
+    "lessonSlug": "sorting-and-searching-data",
+    "lessonTitle": "Sorting and searching data"
+   }
+  ]
+ },
+ {
+  "unitSlug": "data-representation-images-and-sound",
+  "unitTitle": "Data representation: images and sound",
+  "lessons": [
+   {
+    "lessonSlug": "file-size-and-compression",
+    "lessonTitle": "File size and compression"
+   },
+   {
+    "lessonSlug": "representing-images-with-binary-data",
+    "lessonTitle": "Representing images with binary data"
+   },
+   {
+    "lessonSlug": "manipulating-digital-images",
+    "lessonTitle": "Manipulating digital images"
+   },
+   {
+    "lessonSlug": "editing-sound",
+    "lessonTitle": "Editing sound"
+   },
+   {
+    "lessonSlug": "file-size-of-digital-images",
+    "lessonTitle": "File size of digital images"
+   },
+   {
+    "lessonSlug": "representing-sound-with-binary-data",
+    "lessonTitle": "Representing sound with binary data"
+   }
+  ]
+ },
+ {
+  "unitSlug": "data-representation-text-and-numbers",
+  "unitTitle": "Data representation: text and numbers",
+  "lessons": [
+   {
+    "lessonSlug": "representing-characters",
+    "lessonTitle": "Representing characters"
+   },
+   {
+    "lessonSlug": "turings-mug-cryptography-challenge",
+    "lessonTitle": "Turing's mug cryptography challenge"
+   },
+   {
+    "lessonSlug": "representing-information",
+    "lessonTitle": "Representing information"
+   },
+   {
+    "lessonSlug": "measurements-of-data",
+    "lessonTitle": "Measurements of data"
+   },
+   {
+    "lessonSlug": "binary-digits",
+    "lessonTitle": "Binary digits"
+   },
+   {
+    "lessonSlug": "numbers-in-binary",
+    "lessonTitle": "Numbers in binary"
+   }
+  ]
+ },
+ {
+  "unitSlug": "developing-for-the-web",
+  "unitTitle": "Developing for the Web",
+  "lessons": [
+   {
+    "lessonSlug": "creating-a-custom-website",
+    "lessonTitle": "Creating a custom website"
+   },
+   {
+    "lessonSlug": "adding-images-to-a-web-page",
+    "lessonTitle": "Adding images to a web page"
+   },
+   {
+    "lessonSlug": "website-building-blocks",
+    "lessonTitle": "Website building blocks"
+   },
+   {
+    "lessonSlug": "search-engines-and-results-rankings",
+    "lessonTitle": "Search engines and results rankings"
+   },
+   {
+    "lessonSlug": "introduction-to-css",
+    "lessonTitle": "Introduction to CSS"
+   },
+   {
+    "lessonSlug": "using-search-and-web-navigation-effectively",
+    "lessonTitle": "Using search and web navigation effectively"
+   }
+  ]
+ },
+ {
+  "unitSlug": "developing-vector-graphics",
+  "unitTitle": "Developing vector graphics",
+  "lessons": [
+   {
+    "lessonSlug": "vector-paths",
+    "lessonTitle": "Vector paths"
+   },
+   {
+    "lessonSlug": "vector-markup",
+    "lessonTitle": "Vector markup"
+   },
+   {
+    "lessonSlug": "working-with-multiple-objects",
+    "lessonTitle": "Working with multiple objects"
+   },
+   {
+    "lessonSlug": "comparing-bitmap-and-vector-graphics",
+    "lessonTitle": "Comparing bitmap and vector graphics"
+   },
+   {
+    "lessonSlug": "using-vector-tools-to-draw-and-modify-shapes",
+    "lessonTitle": "Using vector tools to draw and modify shapes"
+   },
+   {
+    "lessonSlug": "developing-a-vector-product",
+    "lessonTitle": "Developing a vector product"
+   }
+  ]
+ },
+ {
+  "unitSlug": "introduction-to-cybersecurity",
+  "unitTitle": "Introduction to cybersecurity",
+  "lessons": [
+   {
+    "lessonSlug": "malicious-software",
+    "lessonTitle": "Malicious software"
+   },
+   {
+    "lessonSlug": "hacking-and-brute-force-attacks",
+    "lessonTitle": "Hacking and brute force attacks"
+   },
+   {
+    "lessonSlug": "protecting-personal-data",
+    "lessonTitle": "Protecting personal data"
+   },
+   {
+    "lessonSlug": "social-engineering",
+    "lessonTitle": "Social engineering"
+   },
+   {
+    "lessonSlug": "preventing-cyber-attacks",
+    "lessonTitle": "Preventing cyber attacks"
+   },
+   {
+    "lessonSlug": "protecting-networks-from-security-threats",
+    "lessonTitle": "Protecting networks from security threats"
+   }
+  ]
+ },
+ {
+  "unitSlug": "introduction-to-python-programming",
+  "unitTitle": "Introduction to Python programming",
+  "lessons": [
+   {
+    "lessonSlug": "building-a-program-using-control-structures",
+    "lessonTitle": "Building a program using control structures"
+   },
+   {
+    "lessonSlug": "working-with-numerical-inputs",
+    "lessonTitle": "Working with numerical inputs"
+   },
+   {
+    "lessonSlug": "iteration-using-while-loops",
+    "lessonTitle": "Iteration using while loops"
+   },
+   {
+    "lessonSlug": "using-selection",
+    "lessonTitle": "Using selection"
+   },
+   {
+    "lessonSlug": "selection-with-multiple-paths",
+    "lessonTitle": "Selection with multiple paths"
+   },
+   {
+    "lessonSlug": "writing-a-text-based-program",
+    "lessonTitle": "Writing a text-based program"
+   }
+  ]
+ },
+ {
+  "unitSlug": "machine-learning-using-the-micro-bit",
+  "unitTitle": "Machine learning using the micro:bit",
+  "lessons": [
+   {
+    "lessonSlug": "gathering-data-for-a-model",
+    "lessonTitle": "Gathering data for a model"
+   },
+   {
+    "lessonSlug": "documenting-and-evaluating-a-machine-learning-model",
+    "lessonTitle": "Documenting and evaluating a machine learning model"
+   },
+   {
+    "lessonSlug": "training-and-testing-a-model",
+    "lessonTitle": "Training and testing a model"
+   },
+   {
+    "lessonSlug": "improving-a-model",
+    "lessonTitle": "Improving a model"
+   },
+   {
+    "lessonSlug": "ai-and-machine-learning-applications",
+    "lessonTitle": "AI and machine learning applications"
+   },
+   {
+    "lessonSlug": "building-a-data-driven-application",
+    "lessonTitle": "Building a data-driven application"
+   }
+  ]
+ },
+ {
+  "unitSlug": "mobile-app-development",
+  "unitTitle": "Mobile app development",
+  "lessons": [
+   {
+    "lessonSlug": "multiple-screens-and-navigation",
+    "lessonTitle": "Multiple screens and navigation"
+   },
+   {
+    "lessonSlug": "app-development-project-part-2",
+    "lessonTitle": "App development project part 2"
+   },
+   {
+    "lessonSlug": "user-inputs-and-variables",
+    "lessonTitle": "User inputs and variables"
+   },
+   {
+    "lessonSlug": "events-and-interactions",
+    "lessonTitle": "Events and interactions"
+   },
+   {
+    "lessonSlug": "app-development-project-part-1",
+    "lessonTitle": "App development project part 1"
+   },
+   {
+    "lessonSlug": "introduction-to-app-design",
+    "lessonTitle": "Introduction to app design"
+   }
+  ]
+ },
+ {
+  "unitSlug": "physical-computing-using-the-micro-bit",
+  "unitTitle": "Physical computing using the micro:bit",
+  "lessons": [
+   {
+    "lessonSlug": "connecting-micro-bits-to-other-hardware",
+    "lessonTitle": "Connecting micro:bits to other hardware"
+   },
+   {
+    "lessonSlug": "developing-a-physical-computing-project",
+    "lessonTitle": "Developing a physical computing project"
+   },
+   {
+    "lessonSlug": "creating-programs-on-a-physical-computing-device",
+    "lessonTitle": "Creating programs on a physical computing device"
+   },
+   {
+    "lessonSlug": "designing-a-physical-computing-project",
+    "lessonTitle": "Designing a physical computing project"
+   },
+   {
+    "lessonSlug": "reflecting-on-a-physical-computing-project",
+    "lessonTitle": "Reflecting on a physical computing project"
+   },
+   {
+    "lessonSlug": "using-input-and-output",
+    "lessonTitle": "Using input and output"
+   }
+  ]
+ },
+ {
+  "unitSlug": "python-programming-with-sequences-of-data",
+  "unitTitle": "Python programming with sequences of data",
+  "lessons": [
+   {
+    "lessonSlug": "python-list-operations",
+    "lessonTitle": "Python list operations"
+   },
+   {
+    "lessonSlug": "creating-lists-in-python",
+    "lessonTitle": "Creating lists in Python"
+   },
+   {
+    "lessonSlug": "iterating-through-data-structures",
+    "lessonTitle": "Iterating through data structures"
+   },
+   {
+    "lessonSlug": "data-structure-projects-in-python",
+    "lessonTitle": "Data structure projects in Python"
+   },
+   {
+    "lessonSlug": "using-for-loops-to-iterate-data-structures",
+    "lessonTitle": "Using for loops to iterate data structures"
+   },
+   {
+    "lessonSlug": "mathematical-operations-in-data-structures",
+    "lessonTitle": "Mathematical operations in data structures"
+   }
+  ]
+ },
+ {
+  "unitSlug": "using-data-science",
+  "unitTitle": "Using data science",
+  "lessons": [
+   {
+    "lessonSlug": "data-cleansing",
+    "lessonTitle": "Data cleansing"
+   },
+   {
+    "lessonSlug": "capturing-data-to-investigate-an-issue",
+    "lessonTitle": "Capturing data to investigate an issue"
+   },
+   {
+    "lessonSlug": "using-data-to-make-recommendations",
+    "lessonTitle": "Using data to make recommendations"
+   },
+   {
+    "lessonSlug": "global-data",
+    "lessonTitle": "Global data"
+   },
+   {
+    "lessonSlug": "the-investigative-cycle",
+    "lessonTitle": "The investigative cycle"
+   },
+   {
+    "lessonSlug": "using-data-to-support-decision-making",
+    "lessonTitle": "Using data to support decision making"
+   }
+  ]
+ },
+ {
+  "unitSlug": "using-fundamental-programming-constructs-in-a-block-based-language",
+  "unitTitle": "Using fundamental programming constructs in a block-based language",
+  "lessons": [
+   {
+    "lessonSlug": "problem-solving-using-programming-constructs",
+    "lessonTitle": "Problem solving using programming constructs"
+   },
+   {
+    "lessonSlug": "operators",
+    "lessonTitle": "Operators"
+   },
+   {
+    "lessonSlug": "count-controlled-iteration",
+    "lessonTitle": "Count-controlled iteration"
+   },
+   {
+    "lessonSlug": "variables-23785",
+    "lessonTitle": "Program variables"
+   },
+   {
+    "lessonSlug": "selection",
+    "lessonTitle": "Selection"
+   },
+   {
+    "lessonSlug": "sequence",
+    "lessonTitle": "Sequence"
+   }
+  ]
+ },
+ {
+  "unitSlug": "using-media-to-gain-support-for-a-cause",
+  "unitTitle": "Using media to gain support for a cause",
+  "lessons": [
+   {
+    "lessonSlug": "research-and-planning-a-blog",
+    "lessonTitle": "Research and planning a blog"
+   },
+   {
+    "lessonSlug": "the-credibility-of-sources",
+    "lessonTitle": "The credibility of sources"
+   },
+   {
+    "lessonSlug": "features-of-a-blog",
+    "lessonTitle": "Features of a blog"
+   },
+   {
+    "lessonSlug": "use-criteria-to-develop-a-blog",
+    "lessonTitle": "Use criteria to develop a blog"
+   },
+   {
+    "lessonSlug": "using-images-appropriately",
+    "lessonTitle": "Using images appropriately"
+   },
+   {
+    "lessonSlug": "promoting-a-cause",
+    "lessonTitle": "Promoting a cause"
+   }
+  ]
+ }
+]

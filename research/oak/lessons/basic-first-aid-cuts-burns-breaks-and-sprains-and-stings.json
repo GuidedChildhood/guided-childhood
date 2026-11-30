@@ -1,0 +1,418 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "staying-safe-and-healthy-what-do-i-need-to-know-about-basic-first-aid",
+ "unitTitle": "Staying safe and healthy: What do I need to know about basic first aid?",
+ "slug": "basic-first-aid-cuts-burns-breaks-and-sprains-and-stings",
+ "title": "Basic first aid: cuts, burns, breaks and sprains, and stings",
+ "summary": {
+  "lessonTitle": "Basic first aid: cuts, burns, breaks and sprains, and stings",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/basic-first-aid-cuts-burns-breaks-and-sprains-and-stings",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/basic-first-aid-cuts-burns-breaks-and-sprains-and-stings",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-what-do-i-need-to-know-about-basic-first-aid",
+    "unitTitle": "Staying safe and healthy: What do I need to know about basic first aid?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "first aid",
+    "description": "immediate assistance given to someone who is injured or suddenly taken ill"
+   },
+   {
+    "keyword": "infection",
+    "description": "when harmful germs like bacteria or viruses enter your body and multiply, causing illness and triggering your immune system to fight back"
+   },
+   {
+    "keyword": "immobilise",
+    "description": "to restrict movement to prevent further injury"
+   },
+   {
+    "keyword": "sprain",
+    "description": "an injury where ligaments around a joint get overstretched or torn, causing pain and swelling"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Cuts should be cleaned and covered to prevent infection."
+   },
+   {
+    "keyLearningPoint": "Burns need to be cooled immediately with running water."
+   },
+   {
+    "keyLearningPoint": "Breaks and sprains require immobilisation and elevation."
+   },
+   {
+    "keyLearningPoint": "Stings should be treated by removing the sting and cleaning the area."
+   },
+   {
+    "keyLearningPoint": "Seek professional medical help when necessary."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "You always need to see a doctor for a sprain.",
+    "response": "Not always, mild sprains can be treated at home."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how to help in cases of cuts, burns, breaks and sprains, and stings.",
+  "teacherTips": [
+   {
+    "teacherTip": "Demonstrating how to make a sling using a scarf could be a useful activity here."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What is first aid?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the emergency service that transports patients in ambulances",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the immediate assistance given to someone who is injured or suddenly taken ill",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the type of medical care provided during an operation",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the words to their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sting"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "injury caused by the venomous stinger of insects or plants"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "burn"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "injury caused by something that is very hot"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "break"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "injury caused by bones snapping or cracking due to strong force"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emergency"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a dangerous situation which needs immediate help"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following injuries can be treated with self-care?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "mild rash",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "anaphylaxis",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "mosquito bites",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "small graze",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "broken leg",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "In which of the following situations should you seek medical help?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "someone is experiencing a runny nose and sore throat",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "someone is experiencing difficulty breathing or shortness of breath",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "someone is experiencing sudden dizziness",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "someone is experiencing pain or pressure in the stomach or chest",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "someone is experiencing nausea or vomiting",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Over {{}} degrees celsius is considered to be a high temperature for a person to have.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "38"
+     },
+     {
+      "type": "text",
+      "content": "thirty eight"
+     },
+     {
+      "type": "text",
+      "content": "38+"
+     }
+    ]
+   },
+   {
+    "question": "What is the role of a pharmacist?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they can perform minor operations",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they can offer advice on over-the-counter medicines",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they can prescribe all types of medication",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "infection"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when harmful germs like bacteria or viruses enter your body & multiply"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "immobilise"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to restrict movement to prevent further injury"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sprain"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an injury where ligaments around a joint get overstretched or torn"
+      }
+     }
+    ]
+   },
+   {
+    "question": "How should burns be treated?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "cool immediately with running water",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "warm immediately with running water",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "cover the burn with one layer of clingfilm",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "take paracetamol to help with any pain",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "apply ice or grease, like butter, to the burn",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How should stings be treated?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "wash the area and use ice to cool the swelling",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "if the stinger has been left behind, leave it in",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "if the stinger has been left behind, remove it",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "take over-the-counter-medication with trusted adult permission",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "When should a person who has been stung seek medical support?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "if they have the stinger left in the sting",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "if they have cold skin to the touch",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "if they have swelling in the throat, eyes or in the mouth",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "if they have a small red itchy bump",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "if they are fainting or losing consciousness",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Complete the sentence: Most breaks heal within {{}} weeks but some more complicated breaks can take longer.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "six to twelve"
+     },
+     {
+      "type": "text",
+      "content": "6-12"
+     },
+     {
+      "type": "text",
+      "content": "6 to 12"
+     },
+     {
+      "type": "text",
+      "content": "6 - 12"
+     }
+    ]
+   },
+   {
+    "question": "Complete the sentence: {{}} sprains can be treated at home.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "mild"
+     },
+     {
+      "type": "text",
+      "content": "less severe"
+     },
+     {
+      "type": "text",
+      "content": "moderate"
+     }
+    ]
+   }
+  ]
+ }
+}

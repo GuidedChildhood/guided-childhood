@@ -1,0 +1,394 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "physical-health-how-do-i-eat-a-balanced-diet",
+ "unitTitle": "Physical health: How do I eat a balanced diet?",
+ "slug": "my-healthy-food-week",
+ "title": "My healthy food week",
+ "summary": {
+  "lessonTitle": "My healthy food week",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/my-healthy-food-week",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/my-healthy-food-week",
+  "units": [
+   {
+    "unitSlug": "physical-health-how-do-i-eat-a-balanced-diet",
+    "unitTitle": "Physical health: How do I eat a balanced diet?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "balanced",
+    "description": "in this context, having different foods in the right amounts"
+   },
+   {
+    "keyword": "diet",
+    "description": "the kinds of foods a person eats"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Our meals should contain a balance of different foods."
+   },
+   {
+    "keyLearningPoint": "We can monitor what we drink to make sure we get enough water."
+   },
+   {
+    "keyLearningPoint": "Having lots of sugar is bad for our teeth and body."
+   },
+   {
+    "keyLearningPoint": "Planning what we eat and making healthy choices can help us get everything our bodies need."
+   },
+   {
+    "keyLearningPoint": "Food is expensive and takes time to prepare, so it is not always possible to eat a healthy diet."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Children have complete control over what they eat.",
+    "response": "Many children will have little control over their meal choices, so focus on awareness and try to highlight the areas where they might have control, such as what they may choose for lunch at school."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the range of foods I eat.",
+  "teacherTips": [
+   {
+    "teacherTip": "Talk about what pupils are eating that day when taking the register and show an interest in pupils' food choices outside of the lesson."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "starchy foods"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a type of food group including bread, pasta, potatoes and cereal"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "protein"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a type of food group including eggs, meat, fish and beans"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "healthy"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "taking care of our body and mind so that we feel good"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "alternative"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something you can choose instead of something else"
+      }
+     }
+    ]
+   },
+   {
+    "question": "We need a {{}} of different foods to stay healthy.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "balance"
+     },
+     {
+      "type": "text",
+      "content": "variety"
+     },
+     {
+      "type": "text",
+      "content": "range"
+     }
+    ]
+   },
+   {
+    "question": "Which food group helps our bones to grow strong?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "starchy foods",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "dairy",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "protein",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "fruit and vegetables",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Eating chocolates and sweets is always bad for me. True or false?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "False"
+     },
+     {
+      "type": "text",
+      "content": "F"
+     },
+     {
+      "type": "text",
+      "content": "No"
+     },
+     {
+      "type": "text",
+      "content": "Incorrect"
+     }
+    ]
+   },
+   {
+    "question": "True or false? All food is equally useful for our bodies.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "False"
+     },
+     {
+      "type": "text",
+      "content": "no"
+     }
+    ]
+   },
+   {
+    "question": "Match the type of food to the food group.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "almond milk"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "dairy alternative"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "chicken"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "protein"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "rice"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "starchy foods"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "peas"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "fruit and vegetables"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "cheese"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "dairy"
+      }
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "balanced"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "in this context, having different foods in the right amounts"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "diet"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the kinds of foods a person eats"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "the eatwell plate"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a guide that helps us know how to eat a balanced diet"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What foods should we eat to get a balanced diet?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "only fruit and vegetables",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only starchy foods",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "protein and sugary foods",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "starchy foods, fruit and vegetables, protein and dairy",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "It's easy to eat a balanced diet. True or false?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "False"
+     },
+     {
+      "type": "text",
+      "content": "F"
+     },
+     {
+      "type": "text",
+      "content": "Incorrect"
+     },
+     {
+      "type": "text",
+      "content": "No"
+     }
+    ]
+   },
+   {
+    "question": "How can we make sure we stay hydrated?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by asking our younger sibling if we should drink more water",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by regularly checking how much water we have drunk from our water bottles",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by trying to drink a full water bottle at school",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by drinking as much water as quickly as possible",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Eating too many sugary foods can be bad for our {{}} and bodies.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "teeth"
+     }
+    ]
+   },
+   {
+    "question": "Planning what we eat and making healthy {{}} can help us get everything our bodies need.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "choices"
+     },
+     {
+      "type": "text",
+      "content": "desicions"
+     }
+    ]
+   }
+  ]
+ }
+}

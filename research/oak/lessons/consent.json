@@ -1,0 +1,400 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "healthy-intimate-relationships-what-influences-risky-sexual-behaviour",
+ "unitTitle": "Healthy intimate relationships: What influences risky sexual behaviour?",
+ "slug": "consent",
+ "title": "Consent",
+ "summary": {
+  "lessonTitle": "Consent",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/consent",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/consent",
+  "units": [
+   {
+    "unitSlug": "healthy-intimate-relationships-what-influences-risky-sexual-behaviour",
+    "unitTitle": "Healthy intimate relationships: What influences risky sexual behaviour?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "consent",
+    "description": "everyone involved clearly agrees to sexual activity without pressure; it's freely given, can be withdrawn anytime, and requires understanding"
+   },
+   {
+    "keyword": "coercion",
+    "description": "forcing someone to do something against their will through threats, pressure or intimidation"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Consent must be freely given, informed and is reversible."
+   },
+   {
+    "keyLearningPoint": "Saying nothing is not the same as giving consent."
+   },
+   {
+    "keyLearningPoint": "Consent applies to all types of sexual activity."
+   },
+   {
+    "keyLearningPoint": "Everyone has the right to change their mind."
+   },
+   {
+    "keyLearningPoint": "Power imbalance can affect someone's ability to consent."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Consent is a one-off agreement.",
+    "response": "Consent needs to be ongoing and negotiated, for example, 'Is it ok if I touch you here?' or 'How is this for you?'."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain what consent means, why it matters, and how to recognise whether it is present.",
+  "teacherTips": [
+   {
+    "teacherTip": "Ask pupils to think about how consent might be broader than just physical intimacy. When else might people negotiate? For instance, sharing something, or playing a computer game, etc."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "Grooming, exploitation, coercion, harassment, rape."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Smoking, vaping or alcohol use."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "Depiction or discussion of sexual or domestic abuse or violence, including  threats of or the aftermath of."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "In a healthy relationship, people should feel safe to express their {{}} and have them respected.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "boundaries"
+     },
+     {
+      "type": "text",
+      "content": "opinions"
+     },
+     {
+      "type": "text",
+      "content": "views"
+     }
+    ]
+   },
+   {
+    "question": "Which of these is an example of someone respecting another person's decision?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "asking someone repeatedly until they agree",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "accepting when someone says they don't want to do something",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "getting upset when someone changes their mind",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "telling someone they're being silly for saying no",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match each scenario to whether it shows healthy or unhealthy behaviour in relationships.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "listening when someone says 'stop'"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "healthy - shows respect for boundaries"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "ignoring if someone looks uncomfortable"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "unhealthy - ignores non-verbal communication and feelings"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "asking 'are you ok with this?'"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "healthy - checks in and seeks agreement"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "making someone feel guilty for saying no"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "unhealthy - uses emotional pressure to manipulate"
+      }
+     }
+    ]
+   },
+   {
+    "question": "If someone stays silent when asked if they want to do something, what does this mean?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they definitely want to do it",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they're not sure, so you should decide for them",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they don't mind either way",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they haven't clearly agreed, so you shouldn't assume",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these is an example of how unhealthy relationships can affect physical health?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "difficulty sleeping or poor quality sleep",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "forming harmful coping mechanisms, e.g., heavy drinking",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "stress-related skin conditions",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "anxiety or stress from feeling guarded",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "If your friend seems continuously withdrawn, stops talking to other friends and appears anxious, this might be a sign that ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they're just going through a phase",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they don't want to be friends anymore",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they're in an unhealthy relationship",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they're just busy with schoolwork",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Using threats or pressure to make someone do something against their will is called ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "coercion"
+     }
+    ]
+   },
+   {
+    "question": "Why might someone find it difficult to say 'no' to a teacher, boss, or someone older than them?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "because there's a power imbalance in the relationship",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "because they're too shy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "because they always agree with authority figures",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "because they don't know how to say no",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Gabe asks his partner if they want to be intimate. His partner doesn't respond and stays quiet. What should Gabe do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "assume silence means yes and continue",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "stop and ask again more clearly for a verbal response",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "decide based on their body language alone",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "assume they don't mind and proceed",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Jan and Ashley gave consent to kiss. Later, Ashley starts removing Jan's clothing. Does Ashley still have Jan's consent?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Yes, because Jan already gave consent to be intimate.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Yes, because they're in a relationship.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "No, consent for one activity doesn't mean consent for everything.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It depends on if Jan gave Ashley consent for this last time they were intimate.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which scenario shows all the key features of valid consent?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "agreeing after being told \"everyone else is doing it\"",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "saying yes without knowing what you're agreeing to",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "voluntarily agreeing, understanding what's involved and knowing you can stop",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "agreeing once you're officially going out with a person",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Everyone has the right to {{}} their mind during sexual activity and can say 'stop' at any time.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "change"
+     }
+    ]
+   }
+  ]
+ }
+}

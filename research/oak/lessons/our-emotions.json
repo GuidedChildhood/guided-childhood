@@ -1,0 +1,462 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "emotions-how-do-i-feel-today",
+ "unitTitle": "Emotions: How do I feel today?",
+ "slug": "our-emotions",
+ "title": "Our emotions",
+ "summary": {
+  "lessonTitle": "Our emotions",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/our-emotions",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/our-emotions",
+  "units": [
+   {
+    "unitSlug": "emotions-how-do-i-feel-today",
+    "unitTitle": "Emotions: How do I feel today?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "emotions",
+    "description": "feelings we have inside, like happiness, sadness or anger"
+   },
+   {
+    "keyword": "happy",
+    "description": "a feeling of joy or gladness"
+   },
+   {
+    "keyword": "sad",
+    "description": "a feeling of being unhappy or without joy"
+   },
+   {
+    "keyword": "angry",
+    "description": "feeling annoyed or frustrated"
+   },
+   {
+    "keyword": "worried",
+    "description": "feeling scared or nervous about something that might happen"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We feel happy when we feel safe and enjoy what is happening."
+   },
+   {
+    "keyLearningPoint": "We feel sad when something happens that we do not enjoy or if we want something to stop."
+   },
+   {
+    "keyLearningPoint": "We feel worried when we are unsure or do not feel confident about something that has not happened yet."
+   },
+   {
+    "keyLearningPoint": "We feel angry when something unkind or unfair happens."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Being happy is the only healthy emotion.",
+    "response": "Being mentally healthy is when we feel all of these emotions but are able to manage how we react to them and are able to return to being happy."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the basic human emotions.",
+  "teacherTips": [
+   {
+    "teacherTip": "Show pupils a range of pictures of people expressing the core basic emotions on their face."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "healthy"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "good for us - our minds and bodies"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "body"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "your head, arms, legs, hands, feet and tummy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "relaxed"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when your body feels calm and soft"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What might you do if someone breaks your toy?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "smile",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "say, \"Thank you.\"",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "frown or cross your arms",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What might you do if you win a game?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "jump up and down",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "cry",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "smile",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "stomp your feet",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "True or false? We should speak to a trusted adult if something goes wrong.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "true"
+     },
+     {
+      "type": "text",
+      "content": "T"
+     },
+     {
+      "type": "text",
+      "content": "Yes"
+     }
+    ]
+   },
+   {
+    "question": "Which of these shows someone feeling sad?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "image",
+      "content": {
+       "url": "https://cloudinary-res.thenational.academy/image/upload/v1747649150/zvs9rwptxuwwc1odh9qb.png",
+       "width": 1181,
+       "height": 2838
+      },
+      "distractor": true
+     },
+     {
+      "type": "image",
+      "content": {
+       "url": "https://cloudinary-res.thenational.academy/image/upload/v1746540761/ibvdvgznoa6fwzurau40.png",
+       "width": 2362,
+       "height": 3543
+      },
+      "distractor": true
+     },
+     {
+      "type": "image",
+      "content": {
+       "url": "https://cloudinary-res.thenational.academy/image/upload/v1732791247/cumzbjsku5zez0xhjnzy.png",
+       "width": 478,
+       "height": 498
+      },
+      "distractor": true
+     },
+     {
+      "type": "image",
+      "content": {
+       "url": "https://cloudinary-res.thenational.academy/image/upload/v1729525763/l9jc47vckhf6sdnzl3r0.png",
+       "width": 478,
+       "height": 498
+      },
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which emotion is this person showing?",
+    "questionType": "short-answer",
+    "questionImage": {
+     "url": "https://cloudinary-res.thenational.academy/image/upload/v1746540761/ibvdvgznoa6fwzurau40.png",
+     "width": 2362,
+     "height": 3543
+    },
+    "answers": [
+     {
+      "type": "text",
+      "content": "angry"
+     },
+     {
+      "type": "text",
+      "content": "annoyed"
+     },
+     {
+      "type": "text",
+      "content": "frustated"
+     },
+     {
+      "type": "text",
+      "content": "anger"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emotion"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feelings we have inside, like happiness, sadness or anger"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "happy"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a feeling of joy or gladness"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sad"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a feeling of being unhappy or without joy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "angry"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feeling annoyed or frustrated"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "worried"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feeling scared or nervous about something that might happen"
+      }
+     }
+    ]
+   },
+   {
+    "question": "When do we feel happy?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "when we are safe",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "when we have fallen over",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "when we are enjoying what is happening",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "when we want something to stop",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "When might we feel angry?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "when someone shares their toys with us",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "when someone says something unkind to us",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "when someone is being unfair to us",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "when someone is being kind to us",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the emotion to the situation.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sad"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "we're not enjoying what is happening"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "worried"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "we feel scared about going to a new place"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "angry"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone has broken our toy"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which person is feeling sad?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "image",
+      "content": {
+       "url": "https://cloudinary-res.thenational.academy/image/upload/v1747649150/zvs9rwptxuwwc1odh9qb.png",
+       "width": 1181,
+       "height": 2838
+      },
+      "distractor": true
+     },
+     {
+      "type": "image",
+      "content": {
+       "url": "https://cloudinary-res.thenational.academy/image/upload/v1746540761/ibvdvgznoa6fwzurau40.png",
+       "width": 2362,
+       "height": 3543
+      },
+      "distractor": true
+     },
+     {
+      "type": "image",
+      "content": {
+       "url": "https://cloudinary-res.thenational.academy/image/upload/v1729525763/l9jc47vckhf6sdnzl3r0.png",
+       "width": 478,
+       "height": 498
+      },
+      "distractor": false
+     },
+     {
+      "type": "image",
+      "content": {
+       "url": "https://cloudinary-res.thenational.academy/image/upload/v1732791247/cumzbjsku5zez0xhjnzy.png",
+       "width": 478,
+       "height": 498
+      },
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What can we do if we are feeling sad, angry or worried?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "do something we enjoy",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "talk to a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "take some deep breaths",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "do something we don't enjoy",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

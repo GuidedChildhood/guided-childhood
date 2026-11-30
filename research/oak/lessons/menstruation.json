@@ -1,0 +1,373 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "puberty-how-will-i-change-as-i-grow-up",
+ "unitTitle": "Puberty: How will I change as I grow up?",
+ "slug": "menstruation",
+ "title": "Menstruation",
+ "summary": {
+  "lessonTitle": "Menstruation",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/menstruation",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/menstruation",
+  "units": [
+   {
+    "unitSlug": "puberty-how-will-i-change-as-i-grow-up",
+    "unitTitle": "Puberty: How will I change as I grow up?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "menstrual cycle",
+    "description": "the monthly cycle, during which someone ovulates and menstruates"
+   },
+   {
+    "keyword": "period",
+    "description": "another word for menstruation"
+   },
+   {
+    "keyword": "menstruation",
+    "description": "the time of the month when blood comes out of the vagina"
+   },
+   {
+    "keyword": "vagina",
+    "description": "the opening in female genitalia between the womb and the vulva"
+   },
+   {
+    "keyword": "ovulation",
+    "description": "the time of the month when an egg is released from the ovaries"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Menstruation happens in females as part of puberty."
+   },
+   {
+    "keyLearningPoint": "Menstruation most commonly starts between the ages of 10 and 15."
+   },
+   {
+    "keyLearningPoint": "Menstruation happens roughly once a month."
+   },
+   {
+    "keyLearningPoint": "During menstruation, small amounts of blood will be released from the vagina."
+   },
+   {
+    "keyLearningPoint": "There are many different ways to manage menstrual blood."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Females are irritable during their period.",
+    "response": "During the menstrual cycle, females may experience intensified emotions that can impact their mood. However, this does not make their emotions any less valid."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain what menstruation is and how to manage it.",
+  "teacherTips": [
+   {
+    "teacherTip": "Balance the positives and negatives of menstruation. Avoid any ideas of it being dirty or shameful. However, do not avoid discussing the challenges, such as cramps. emotional changes and managing menstrual blood."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "You become an adult once you turn {{}} years old.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "18"
+     },
+     {
+      "type": "text",
+      "content": "eighteen"
+     }
+    ]
+   },
+   {
+    "question": "Match the words with the definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "puberty"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the stage in life between childhood and adulthood"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emotional"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "about your feelings and thoughts"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "physical"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "about your body"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "genitals"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the sensitive parts of our bodies between our legs"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Why should we learn the scientific names for our genitals?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It is wrong to use different names for our genitals.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It helps if we need to talk to a doctor.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It helps if we are worried and need to talk to a trusted adult.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which statements about puberty are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Some physical changes happen gradually.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Everyone experiences puberty in the same way.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Female puberty usually starts between eight and 14 years old.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Male puberty finishes at around 12.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which are healthy ways of managing feelings during puberty?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignore our feelings",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "talk to a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "draw or write about our feelings",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "eat sugary foods",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which is part of the female genitals?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "penis",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "vagina",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "testicles",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "breasts",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "vagina"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the opening in female genitalia between the womb and the vulva"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "menstrual cycle"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the monthly cycle, during which someone ovulates and menstruates"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "menstruation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the time of the month when blood comes out of the vagina"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "ovulation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the time of the month when an egg is released from the ovaries"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "period"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "another word for menstruation"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Most females have their first period between the ages of 10 and 15 as part of going through {{}}.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "puberty"
+     }
+    ]
+   },
+   {
+    "question": "Which menstrual product should be put in the bin once it has been used?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "disposable pad",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "tampon",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "menstrual cup",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "period underwear",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements about menstruation are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "All females are moody during their period.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Some females experience emotional changes around menstruation.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "There are no physical symptoms of menstruation.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Exercise can help manage emotions around menstruation.",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

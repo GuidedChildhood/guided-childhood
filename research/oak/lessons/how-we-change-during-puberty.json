@@ -1,0 +1,364 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "puberty-how-will-i-change-as-i-grow-up",
+ "unitTitle": "Puberty: How will I change as I grow up?",
+ "slug": "how-we-change-during-puberty",
+ "title": "How we change during puberty",
+ "summary": {
+  "lessonTitle": "How we change during puberty",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/how-we-change-during-puberty",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/how-we-change-during-puberty",
+  "units": [
+   {
+    "unitSlug": "puberty-how-will-i-change-as-i-grow-up",
+    "unitTitle": "Puberty: How will I change as I grow up?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "puberty",
+    "description": "the time when a child’s body starts to change and grow into an adult body"
+   },
+   {
+    "keyword": "emotional",
+    "description": "relating to your feelings and thoughts"
+   },
+   {
+    "keyword": "physical",
+    "description": "relating to your body"
+   },
+   {
+    "keyword": "genitals",
+    "description": "the body parts that help with reproduction and other bodily functions; they are important for health, are private and are different for different bodies"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Our bodies and emotions change during puberty."
+   },
+   {
+    "keyLearningPoint": "There is no normal way to experience puberty."
+   },
+   {
+    "keyLearningPoint": "Key areas of physical change include size, genitals, breasts and body hair."
+   },
+   {
+    "keyLearningPoint": "Key areas of emotional change include risk-taking, attraction, mood and independence."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Teenagers are lazy.",
+    "response": "The circadian rhythm of teenagers often changes, compared to children and adults. During puberty, many people naturally wake up and fall asleep later in the day."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the changes that people go through during puberty.",
+  "teacherTips": [
+   {
+    "teacherTip": "Be mindful of how pupils will have a different awareness of puberty and if there are children who may find discussion around genitals challenging."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What is meant by the term trusted adult?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "any adult we meet",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "someone we know offline who makes us feel safe who can help us",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "any of our friends at school",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "someone we know online",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "exercise"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "physical activities that help keep our bodies healthy and strong"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "healthy eating"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "consuming a variety of foods in appropriate amounts"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "hygiene"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "practices that maintain health and prevent the spread of disease"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emotions"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the way people feel"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements about mental health are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Everyone experiences emotions for different reasons.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "You should not ask for help if you are struggling with your mental health.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "All emotions are important.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It is unusual to experience mental health issues.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Meeting strangers online is risky.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It is safe to leave the house without telling trusted adults.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "If we are worried, upset or scared, telling a trusted adult will help.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We should always do what a friend tells us to do.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What is self-esteem?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "liking how we look",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "admiring other people",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "being confident in ourselves",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "having high aspirations",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "{{}} is a natural state of rest for the body and mind that helps us stay healthy and happy.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "sleep"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words with the definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "puberty"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when a child’s body starts to change and grow into an adult body"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emotional"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "relating to your feelings and thoughts"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "physical"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "relating to your body"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "genitals"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the private parts of the body used later in life for reproduction"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which physical changes happen to both males and females during puberty?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "periods",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "larger penis and testicles",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "increased body odour",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "significantly deeper voice",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "body hair",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which statements about sleep are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Teenagers tend to sleep and wake up later as their circadian rhythm changes.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Puberty means you should sleep less.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Teenagers are always lazy.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It is important to get plenty of sleep during puberty.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Our {{}} changes during puberty because our hormones change.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "mood"
+     },
+     {
+      "type": "text",
+      "content": "feelings"
+     },
+     {
+      "type": "text",
+      "content": "emotions"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "media-influence-who-decides-what-i-experience-in-the-online-world",
+ "unitTitle": "Media influence: Who decides what I experience in the online world?",
+ "slug": "how-algorithms-influence-what-we-see",
+ "title": "How algorithms influence what we see",
+ "summary": {
+  "lessonTitle": "How algorithms influence what we see",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/how-algorithms-influence-what-we-see",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/how-algorithms-influence-what-we-see",
+  "units": [
+   {
+    "unitSlug": "media-influence-who-decides-what-i-experience-in-the-online-world",
+    "unitTitle": "Media influence: Who decides what I experience in the online world?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "algorithm",
+    "description": "a set of rules used or created by a computer program"
+   },
+   {
+    "keyword": "content",
+    "description": "posts, videos, reels and articles put online by a content creator"
+   },
+   {
+    "keyword": "data",
+    "description": "detailed information stored online"
+   },
+   {
+    "keyword": "viewpoint",
+    "description": "a person's opinion or perspective, their point of view"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Algorithms are computer programs that make choices about what content is suggested to us."
+   },
+   {
+    "keyLearningPoint": "If we watch or like content, the algorithm will suggest similar content that we are more likely to enjoy."
+   },
+   {
+    "keyLearningPoint": "The content that is suggested to us depends on data that is collected by social media companies."
+   },
+   {
+    "keyLearningPoint": "We are often shown the same content as people who are similar to us."
+   },
+   {
+    "keyLearningPoint": "We are often unaware that other content, ideas, and viewpoints exist, other than the ones see."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "I've seen most of the things on the internet.",
+    "response": "We only see a fraction of the information on the internet. Algorithms suggest content that we are more likely to enjoy, and shield us from content that we are less likely to watch, often excluding diverse viewpoints."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how algorithms influence the content we see online.",
+  "teacherTips": [
+   {
+    "teacherTip": "Encourage pupils to discuss how their own interests could be reflected in algorithms they see, now or in the future. Be conscious that pupils will have varying experiences of the internet and remind them of social media age restrictions, (typically 13+)."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

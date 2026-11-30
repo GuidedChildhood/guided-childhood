@@ -1,0 +1,395 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "emotions-how-can-i-manage-my-emotions",
+ "unitTitle": "Emotions: How can I manage my emotions?",
+ "slug": "emotions-and-deep-feelings",
+ "title": "Emotions and deep feelings",
+ "summary": {
+  "lessonTitle": "Emotions and deep feelings",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/emotions-and-deep-feelings",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/emotions-and-deep-feelings",
+  "units": [
+   {
+    "unitSlug": "emotions-how-can-i-manage-my-emotions",
+    "unitTitle": "Emotions: How can I manage my emotions?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "experience",
+    "description": "things that happen to us and how they make us feel"
+   },
+   {
+    "keyword": "love",
+    "description": "a feeling of caring deeply about someone or something"
+   },
+   {
+    "keyword": "care",
+    "description": "to be kind to someone"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Deep feelings are formed by our experiences in life."
+   },
+   {
+    "keyLearningPoint": "Love is a deep feeling."
+   },
+   {
+    "keyLearningPoint": "Deep feelings tell us that we really care about something."
+   },
+   {
+    "keyLearningPoint": "Sometimes deep feelings are difficult to explain."
+   },
+   {
+    "keyLearningPoint": "Deep feelings are a normal part of being human and many people experience them."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Deep feelings are bad.",
+    "response": "Deep feelings are a normal part of being human and many people experience them. Deep feelings help us understand what is important to us and tell us what we care about."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain what deep feelings are.",
+  "teacherTips": [
+   {
+    "teacherTip": "Reinforce the message that if any pupil is struggling with deep feelings that they speak to a trusted adult. Remind pupils of the adults they can speak to at school."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emotions"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feelings we have inside, like happiness, sadness or anger"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "change"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the way things become different to how they used to be"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "support"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to provide help and encouragement to others"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We feel our emotions in the same strength.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We can feel emotions in different strengths.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Everyone feels emotions the same.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Everyone feels emotions differently.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Strong emotions are ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "when the emotion lasts for a long time",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "when the emotion lasts a short time",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "when it feels more difficult to manage",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "when it feels easier to manage",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can we tell if we are experiencing a strong emotion?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by asking our younger sibling",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by listening to our bodies",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by noticing how we feel",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by asking our toys",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are examples of strong emotions?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "your friend made you smile at a joke",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "you feel a bit annoyed for dropping your pencil on the floor",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "you've been worried all week for a test at school",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "you fell out with your friend at lunch time and you feel angry all day",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How can we regulate our strong emotions?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by keeping our feelings to ourselves",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by talking to a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by writing or drawing our feelings",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by taking a break in a quiet area",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "experience"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "things that happen to us and how they make us feel"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "love"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a feeling of caring deeply about someone or something"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "care"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to be kind to someone"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Deep feelings ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "are formed by our experiences in life",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "are formed by the foods we eat",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell us that we really care about something",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "tell us our favourite colour",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Deep feelings help us understand what is {{}} to us.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "important"
+     },
+     {
+      "type": "text",
+      "content": "special"
+     }
+    ]
+   },
+   {
+    "question": "When might we experience deep feelings?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "when we feel tired",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "when we feel bored",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "when something good happens to us",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "when something changes in our life",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which statements are **false**?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Deep feelings are always ok.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Deep feelings are never ok.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Only adults experience deep feelings.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Many people experience deep feelings.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Who can help us when we experience deep feelings?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "our younger sibling",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "parent or carer",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "our pet",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "teachers and school staff",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

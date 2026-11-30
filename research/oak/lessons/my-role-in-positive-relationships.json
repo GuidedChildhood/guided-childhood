@@ -1,0 +1,355 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "power-in-relationships-how-can-we-create-positive-relationships",
+ "unitTitle": "Power in relationships: How can we create positive relationships?",
+ "slug": "my-role-in-positive-relationships",
+ "title": "My role in positive relationships",
+ "summary": {
+  "lessonTitle": "My role in positive relationships",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/my-role-in-positive-relationships",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/my-role-in-positive-relationships",
+  "units": [
+   {
+    "unitSlug": "power-in-relationships-how-can-we-create-positive-relationships",
+    "unitTitle": "Power in relationships: How can we create positive relationships?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "dynamics",
+    "description": "the ways in which people interact, communicate and behave towards each other"
+   },
+   {
+    "keyword": "boundary",
+    "description": "an imaginary line separating what we will and won't allow"
+   },
+   {
+    "keyword": "respect",
+    "description": "being considerate of others and the world around you, treating people fairly and how you would like to be treated"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "It is important we set clear boundaries for ourselves and respect other people's boundaries too."
+   },
+   {
+    "keyLearningPoint": "We can work on relationships by listening to others, expressing our feelings, and being trustworthy."
+   },
+   {
+    "keyLearningPoint": "The dynamics of a relationship depends on the type of relationship we have with someone."
+   },
+   {
+    "keyLearningPoint": "There are people and places we can go to for support if we are concerned about a relationship."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "If a relationship is positive, it will always be positive.",
+    "response": "In order for a relationship to remain positive, we have to be proactive and make conscious choices to keep the relationship positive."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how to work at maintaining positive relationships.",
+  "teacherTips": [
+   {
+    "teacherTip": "You might wish to relate positive traits to the values of your school, for example, honesty, good manners or collaboration."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Drug, alcohol or substance abuse."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "If this is the definition, then what what is the word? Being considerate of others and the world around you; treating people fairly and how you would like to be treated.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "respect",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "boundaries",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "positive",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "relationship",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "In which relationships would we find a power imbalance?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "with parents, carers or guardians",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "with romantic partners",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "with friends",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "with those in authority",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "In any relationship, healthy power should make everyone involved feel {{}} and secure.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "safe"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Change is not normal: if a relationship is good, it will always be good.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Change in relationships only happens when someone does something wrong.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Change is a normal part of all relationships as we grow and situations change.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Sam's friend has been pressuring her to do things she doesn't want to. They say things like \"if you were really my friend you would do it\". Which word best describes what Sam's friend is doing to her?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "respecting",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "encouraging",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "manipulating",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "supporting",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What can control feel like in a friendship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It can make people feel disrespected.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It can make people feel not listened to.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It can make people feel happy and comforted.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It can make people feel confident and secure.",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "If this is the definition, then what is the word? Ways in which people interact, communicate and behave towards each other.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "dynamics",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "respect",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "boundaries",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements about boundaries are **not** accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Boundaries are only present in romantic relationships.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It is ok to push people's boundaries if we want to.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We should respect other people's boundaries and they should respect ours.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Every relationship contains boundaries.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Being reliable means ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "doing what you want, when you want to",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "doing what you say you will",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "doing everything the other person wants you to",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "doing what makes you happy, regardless of how it makes others feel",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "We can work on relationships by listening to others, expressing our feelings and being ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "trustworthy"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is accurate about the dynamics of friendships?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Friendships should always continue, even when boundaries have been crossed.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Friendships are built on equal responsibility and mutual respect.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Friendships should always have one person with more authority than the other.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Friendships do not need to have boundaries.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Danny is concerned about his relationship with his boyfriend, as they are arguing frequently. What should he do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Ignore the problems, conflict is inevitable.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Speak openly to him about his feelings without placing blame.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Tell his boyfriend that he is solely to blame for their issues.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Speak to a trusted adult about the concerns he has and ask for support.",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}
