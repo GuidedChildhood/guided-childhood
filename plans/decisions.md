@@ -289,3 +289,8 @@ Justin: "approve 060 v2". v2 replaces v1 as the approved text; founder voice rev
 - After a read only investigation (game invite, "he says" vs "I checked"), Justin approved plans/2026-12-digi-final-plan.md: six weeks, one PR a day. Problem map plus Casebook feed chat, Try DiGi, SEO, email, push and posts, all ending at the stage check.
 - Rulings: a calibrated yes with named conditions is a pathway, not an allow. Try DiGi starts as approved chip answers. The system checks the privacy wording for personalised emails in week 4.
 - Day 1: the weighing rules moved to lib/digi/precedence.ts (live prompt byte identical), and the evals now send them plus the tool rules at chat effort. Until now Monday scored a slightly different DiGi from the one parents get.
+## 30 November 2026: the stage check's first question, on the search pages
+
+- Justin's fix one for the week (plans/seo/2026-11-23-plan.md). Every guide now asks "How old is your child?" under its answer, as age buttons 4 to 16; the 19 phone and screen time age pages ask four worries in place of their early button (EarlyCheck, removed).
+- One tap opens /starter-pack?age=N&worry=X on question two with both filled in, params the check already read (appHandoff), so nothing changed in the check. One component, components/marketing/StageStart.tsx; the guide issue to worry table is new, in lib/seo/stage-start.ts, held by a test.
+- Plain links, nothing stored, one data-track label per group (guide-age-pick, phone-age-worry, screen-age-worry); PostHog keeps the path, never the age or worry. Measure: Google sessions reaching the check, 4 percent on 28 November.
