@@ -77,12 +77,15 @@ function isWeekend(): boolean {
 const DAY_SHORT: Record<string, string> = { Monday: 'Mon', Tuesday: 'Tue', Wednesday: 'Wed', Thursday: 'Thu', Friday: 'Fri' }
 
 function Switch({ on, label, onClick, disabled }: { on: boolean; label: string; onClick: () => void; disabled?: boolean }) {
+  // The button is the full 44px tap target; the drawn switch sits inside it.
   return (
     <button
       type="button" role="switch" aria-checked={on} aria-label={label} onClick={onClick} disabled={disabled}
-      style={{ width: 52, height: 32, borderRadius: 'var(--radius-pill)', border: 'var(--edge)', background: on ? 'var(--retro-green)' : 'var(--cream)', position: 'relative', flexShrink: 0, cursor: 'pointer', padding: 0, boxSizing: 'border-box' }}
+      style={{ width: 56, height: 44, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', background: 'none', border: 'none', flexShrink: 0, cursor: 'pointer', padding: 0 }}
     >
-      <span aria-hidden style={{ position: 'absolute', top: 2, left: on ? 22 : 2, width: 24, height: 24, borderRadius: '50%', background: 'var(--white)', border: 'var(--edge)', boxSizing: 'border-box', transition: 'left 0.15s' }} />
+      <span aria-hidden style={{ width: 52, height: 32, borderRadius: 'var(--radius-pill)', border: 'var(--edge)', background: on ? 'var(--retro-green)' : 'var(--cream)', position: 'relative', boxSizing: 'border-box', display: 'block' }}>
+        <span style={{ position: 'absolute', top: 2, left: on ? 22 : 2, width: 24, height: 24, borderRadius: '50%', background: 'var(--white)', border: 'var(--edge)', boxSizing: 'border-box', transition: 'left 0.15s' }} />
+      </span>
     </button>
   )
 }
