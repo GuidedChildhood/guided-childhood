@@ -33,7 +33,14 @@ becomes a task, and a normal session builds the task.
 
 1. `git fetch origin main` and work from the latest commit of main.
 2. Read THE-STORY.md sections 1 to 3, 9 and 12, and review.md sections 1 and 2.
-3. `npm run review-board -- list --all` and read `plans/review-board/scorecard.json`
+3. Learn before judging (Justin, 30 November 2026: "self learning, constantly
+   improving"). `npm run review-board -- close-merged` first: it marks done any
+   open task a merge on main names since the last run. Then
+   `npm run review-board -- learnings`, and put its output at the top of the
+   brief every agent reads: the board's own lessons, whether its last fixes
+   moved a score, and the tasks Justin dropped, which no lens and no chief may
+   suggest again in any wording.
+4. `npm run review-board -- list --all` and read `plans/review-board/scorecard.json`
    (last run's scores, headlines and top gaps).
 4. Gather the week once, so ten agents do not each gather it:
    - `git log origin/main --since="7 days ago" --merges --pretty="%h %ad %s" --date=short`
@@ -118,7 +125,11 @@ non negotiable. Fix the JSON rather than pass a bad list through.
 ## Phase 4: write it down
 
 1. Assemble the run file in the scratchpad:
-   `{ "date", "report": "plans/review-board/runs/<date>.md", "pulse_line": "<the line from Phase 0>", "scorecards": [eleven], "skeptic": [...], "chief": {...} }`
+   `{ "date", "report": "plans/review-board/runs/<date>.md", "pulse_line": "<the line from Phase 0>", "did": [...], "scorecards": [eleven], "skeptic": [...], "chief": {...} }`
+   `did` is up to eight plain lines Justin reads on the dashboard under "What
+   the board did": what you read, what you found, what you changed (for
+   example "Read 23 merges since 14 November", "Closed 3 tasks a merge had
+   finished", "The skeptic held value above AI at 9"). Facts only, no dashes.
 2. `npm run review-board -- ingest <run file>`. This writes the scores and the
    tasks, folds in every answer Justin gave this week, writes the full report
    to `plans/review-board/runs/<date>.md` (score table, every lens's strengths,
