@@ -1,0 +1,75 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "media-influence-who-decides-what-i-experience-in-the-online-world",
+ "unitTitle": "Media influence: Who decides what I experience in the online world?",
+ "slug": "understanding-online-influencers",
+ "title": "Understanding online influencers",
+ "summary": {
+  "lessonTitle": "Understanding online influencers",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/understanding-online-influencers",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/understanding-online-influencers",
+  "units": [
+   {
+    "unitSlug": "media-influence-who-decides-what-i-experience-in-the-online-world",
+    "unitTitle": "Media influence: Who decides what I experience in the online world?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "influencer",
+    "description": "someone famous or trying to be famous through posting content online"
+   },
+   {
+    "keyword": "audience",
+    "description": "in this context, the viewers or followers of an online influencer"
+   },
+   {
+    "keyword": "engage",
+    "description": "in this context, to engage is to like, comment or interact with an online post or social media account"
+   },
+   {
+    "keyword": "motivation",
+    "description": "the reason why someone does something"
+   },
+   {
+    "keyword": "authentic",
+    "description": "something that is real and genuine"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Online influencers are normally motivated by passion, popularity, fame or money."
+   },
+   {
+    "keyLearningPoint": "Online influencers use tactics to gain likes and followers."
+   },
+   {
+    "keyLearningPoint": "Influencers sometimes lie, exaggerate and do controversial things."
+   },
+   {
+    "keyLearningPoint": "There are ways you can tell if something an influencer posts is an advert or is authentic."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Online influencers have easy and perfect lives.",
+    "response": "It takes hard work, capital investment and a large team of people to create successful online content. Videos have often been heavily edited and manipulated to make the influencer's life seem more attractive and fun than it really is."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the motivations of online influencers and explain why this means I shouldn’t always trust their content.",
+  "teacherTips": [
+   {
+    "teacherTip": "Give pupils time and space to share their experiences with internet culture. Be aware of varying experiences and that some pupils will be unfamiliar with this topic. Be cautious to not pass judgement on pupils' experiences or attitudes to internet culture, unless it poses a safeguarding issue."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

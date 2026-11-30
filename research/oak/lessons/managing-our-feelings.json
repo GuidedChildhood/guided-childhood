@@ -1,0 +1,392 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "emotions-how-do-i-feel-today",
+ "unitTitle": "Emotions: How do I feel today?",
+ "slug": "managing-our-feelings",
+ "title": "Managing our feelings",
+ "summary": {
+  "lessonTitle": "Managing our feelings",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/managing-our-feelings",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/managing-our-feelings",
+  "units": [
+   {
+    "unitSlug": "emotions-how-do-i-feel-today",
+    "unitTitle": "Emotions: How do I feel today?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "change",
+    "description": "the way things become different to how they used to be"
+   },
+   {
+    "keyword": "react",
+    "description": "the way you behave because of how you feel"
+   },
+   {
+    "keyword": "identify",
+    "description": "to spot something or see it clearly"
+   },
+   {
+    "keyword": "manage",
+    "description": "in this context, to find good ways to handle big emotions without them taking over"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Emotions change how we feel and react."
+   },
+   {
+    "keyLearningPoint": "Our bodies react to different emotions."
+   },
+   {
+    "keyLearningPoint": "It is important to identify which emotions we are feeling."
+   },
+   {
+    "keyLearningPoint": "There are a range of things you can do on your own to manage your feelings."
+   },
+   {
+    "keyLearningPoint": "You can always ask for help if your feelings feel too big."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "We always have to do something to make us feel happy if we do not feel happy.",
+    "response": "Sometimes we have to give our emotions space. Knowing what makes you feel happy means you know what to do when you are ready."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how to respond positively when I feel an emotion.",
+  "teacherTips": [
+   {
+    "teacherTip": "Pupils could keep an emotion diary over a week so that they have regular opportunities to discuss and identify their own emotions, and see how they change during the day and across days."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emotions"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feelings we have inside, like happiness, sadness or anger"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sad"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a feeling of being unhappy or without joy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "angry"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feeling annoyed or frustrated"
+      }
+     }
+    ]
+   },
+   {
+    "question": "How can we share how we're feeling with others?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by using words to describe our emotions",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by only telling people when we're feeling happy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by drawing a picture of how we feel",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by keeping our emotions to ourselves",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What can we do to understand our emotions better?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "think about why we feel happy, sad, angry or worried",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "think about our favourite colour",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "talk to a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "talk to our pet fish",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "All of our emotions are {{}} for us to feel.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "healthy"
+     },
+     {
+      "type": "text",
+      "content": "ok"
+     },
+     {
+      "type": "text",
+      "content": "okay"
+     }
+    ]
+   },
+   {
+    "question": "Lucas' heart is beating faster and his hands are feeling sweaty. What emotion might he be feeling?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "worry"
+     },
+     {
+      "type": "text",
+      "content": "worried"
+     },
+     {
+      "type": "text",
+      "content": "scared"
+     },
+     {
+      "type": "text",
+      "content": "fear"
+     },
+     {
+      "type": "text",
+      "content": "angry"
+     }
+    ]
+   },
+   {
+    "question": "What is an emotion chart?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a way for us to show how we're feeling",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a chart showing different colours",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a chart with pictures of different emotions on",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a way for us to show what we want to order in a cafe",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "change"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the way things become different to how they used to be"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "identify"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to spot something or see it clearly"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "reaction"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the way you behave because of how you feel"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "manage"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to find good ways to handle big emotions without them taking over"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Emotions {{}} how we feel and react.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "change"
+     }
+    ]
+   },
+   {
+    "question": "How can we identify our emotions?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by listening to our bodies",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by asking our younger sibling",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by asking our pet cat",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by noticing how we feel",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How can we manage our emotions?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by talking about how we feel with others",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by breaking toys and shouting",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by hurting other people and being unkind",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by taking deep breaths and doing mindfulness activities",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Who can we get help from to manage our emotions?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "pets",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "trusted adults",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "younger siblings",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements are false?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It's ok to feel sad, angry or worried.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We always have to be happy.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We have to manage our feelings alone.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We can get help to manage our feelings.",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,337 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "our-online-lives-what-should-i-do-if-i-feel-unsafe-online",
+ "unitTitle": "Our online lives: What should I do if I feel unsafe online?",
+ "slug": "feeling-safe-online",
+ "title": "Feeling safe online",
+ "summary": {
+  "lessonTitle": "Feeling safe online",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/feeling-safe-online",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/feeling-safe-online",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-what-should-i-do-if-i-feel-unsafe-online",
+    "unitTitle": "Our online lives: What should I do if I feel unsafe online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "safe",
+    "description": "something that won't hurt us"
+   },
+   {
+    "keyword": "worried",
+    "description": "thinking about something bad or upsetting"
+   },
+   {
+    "keyword": "trusted adult",
+    "description": "someone we know offline who makes us feel safe and can help us"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We should feel safe if we are online."
+   },
+   {
+    "keyLearningPoint": "Even if we are having fun, we could still be in danger."
+   },
+   {
+    "keyLearningPoint": "Bad things can happen online."
+   },
+   {
+    "keyLearningPoint": "If we are worried online, we should tell an adult we trust."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Children have to understand what is happening to know when to get help.",
+    "response": "At this age, online safety is largely a matter of following our \"gut feeling\", using our emotions and intuition to keep us safe. This is in addition to basic rules about avoiding strangers and seeking support from trusted adults."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how I should feel online and explain how to stay safe online.",
+  "teacherTips": [
+   {
+    "teacherTip": "Suggest how pupils can report a concern they have in the future. For example, by suggesting trusted adults they can talk to at school."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "online"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "using the internet"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "digital device"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a smartphone, tablet, laptop, computer or smartwatch"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "trusted adult"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone we know offline who makes us feel safe and can help us"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What can we do online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "watch videos",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "speak to our friends in person",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "give our sibling a hug",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "learn new things",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Why do some people not go online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "some people don't own a digital device",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "everyone goes online as it is the law",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "some people prefer doing things offline",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "some people get ill from using the internet",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Who should we tell if we see something online that makes us worried?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a parent",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a pet",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a teacher",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a younger cousin",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a carer",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "We should make good {{}} about what we do online.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "choices"
+     },
+     {
+      "type": "text",
+      "content": "decisions"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "worried"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "thinking about something bad or upsetting"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "safe"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that won't hurt us"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "dangerous"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that can cause us harm"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Everyone should feel {{}} online.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "safe"
+     },
+     {
+      "type": "text",
+      "content": "happy"
+     },
+     {
+      "type": "text",
+      "content": "comfortable"
+     }
+    ]
+   },
+   {
+    "question": "What things might make us worried online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "scary videos",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "interesting facts",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "messages from people we don't know",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "scary games",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What should we do if we see something online that makes us feel worried?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "put our digital device down",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "keep watching",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "pretend it hasn't happened",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell our trusted adult",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "It’s important to always ask a {{}} before going online.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "trusted adult"
+     },
+     {
+      "type": "text",
+      "content": "parent"
+     },
+     {
+      "type": "text",
+      "content": "carer"
+     },
+     {
+      "type": "text",
+      "content": "teacher"
+     },
+     {
+      "type": "text",
+      "content": "grandparent"
+     }
+    ]
+   }
+  ]
+ }
+}

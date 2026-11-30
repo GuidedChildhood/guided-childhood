@@ -1,0 +1,409 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "communities-what-does-it-mean-to-be-british",
+ "unitTitle": "Communities: What does it mean to be British?",
+ "slug": "mutual-respect-and-tolerance",
+ "title": "Mutual respect and tolerance",
+ "summary": {
+  "lessonTitle": "Mutual respect and tolerance",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/mutual-respect-and-tolerance",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/mutual-respect-and-tolerance",
+  "units": [
+   {
+    "unitSlug": "communities-what-does-it-mean-to-be-british",
+    "unitTitle": "Communities: What does it mean to be British?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "respect",
+    "description": "treating others kindly and valuing their feelings, ideas and boundaries; for example, listening carefully and being polite, even if you disagree"
+   },
+   {
+    "keyword": "tolerance",
+    "description": "understanding that not everyone has to think, look or act the same way you do, and being ok with those differences"
+   },
+   {
+    "keyword": "faith",
+    "description": "a person’s religion or set of beliefs"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Mutual respect and tolerance is one of the fundamental British values."
+   },
+   {
+    "keyLearningPoint": "Respect means treating people fairly and kindly, even when they are different from us."
+   },
+   {
+    "keyLearningPoint": "Tolerance means accepting differences in faith and belief without being unkind."
+   },
+   {
+    "keyLearningPoint": "People may follow many different religions or none at all. It is important to be respectful regardless."
+   },
+   {
+    "keyLearningPoint": "Mutual respect and tolerance do not mean always agreeing, they mean valuing people as they are."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Respect means you have to believe the same things as others.",
+    "response": "Respect means listening and valuing others, even if your beliefs are different."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how to show mutual respect and tolerance for people with different beliefs and faiths.",
+  "teacherTips": [
+   {
+    "teacherTip": "Use examples of celebrations (Christmas, Eid, Diwali, Lunar New Year) to show how people respect each other’s traditions."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which British value means the freedom to believe, speak and express yourself?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "democracy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "rule of law",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "individual liberty",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these shows treating someone kindly?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "laughing at someone's clothes",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "listening when they speak",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignoring them completely",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "copying their homework",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "People celebrate different {{}} like Christmas, Eid and Diwali.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "festivals"
+     },
+     {
+      "type": "text",
+      "content": "holidays"
+     },
+     {
+      "type": "text",
+      "content": "traditions"
+     },
+     {
+      "type": "text",
+      "content": "religious holidays"
+     },
+     {
+      "type": "text",
+      "content": "special days"
+     }
+    ]
+   },
+   {
+    "question": "Match each celebration to something people might do.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Eid"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "share special food and give money to charity"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Christmas"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "put up a special tree and give presents"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Diwali"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "light lamps and share special sweets"
+      }
+     }
+    ]
+   },
+   {
+    "question": "If you have the freedom to choose, you should still be {{}} to others.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "kind"
+     },
+     {
+      "type": "text",
+      "content": "nice"
+     },
+     {
+      "type": "text",
+      "content": "respectful"
+     },
+     {
+      "type": "text",
+      "content": "caring"
+     }
+    ]
+   },
+   {
+    "question": "What should you do if a friend believes something different from you?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "tell them they are wrong",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "stop being their friend",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "make fun of their ideas",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "still be kind to them",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "respect"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating others kindly and valuing their feelings, ideas & boundaries"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "tolerance"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "knowing that not everyone is the same as you & being ok with this"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "faith"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a person’s religion or set of beliefs"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statement about religion in Britain is true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Everyone follows the same religion.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Only Christians live in Britain.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "People may follow different religions or none at all.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Everyone must choose a religion to follow.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match these respectful actions to the situations.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "listening carefully"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when someone explains their different beliefs to you"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sharing a special meal together"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when someone shares their traditions with you"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "including everyone"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when someone invites you to join in"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "using kind words"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when someone talks about other people’s faith and traditions"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Does showing respect mean you have to believe the same things as someone else?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "No, we can have different beliefs and still respect each other.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Yes, we must all believe the same things.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Yes, respect means agreeing with everything.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "No, but we should avoid people who are different.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What does tolerance mean when someone has different beliefs from you?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "You must change your beliefs to match theirs.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "You should avoid talking to them.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Tell them their beliefs are wrong.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Accept their differences without being unkind.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Mutual respect and tolerance do not mean always {{}}, they mean valuing people as they are.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "agreeing"
+     }
+    ]
+   }
+  ]
+ }
+}

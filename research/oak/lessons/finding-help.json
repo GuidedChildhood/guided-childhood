@@ -1,0 +1,406 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "power-in-relationships-when-do-i-feel-safe",
+ "unitTitle": "Power in relationships: When do I feel safe?",
+ "slug": "finding-help",
+ "title": "Finding help",
+ "summary": {
+  "lessonTitle": "Finding help",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/finding-help",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/finding-help",
+  "units": [
+   {
+    "unitSlug": "power-in-relationships-when-do-i-feel-safe",
+    "unitTitle": "Power in relationships: When do I feel safe?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "support",
+    "description": "to provide help and encouragement to others"
+   },
+   {
+    "keyword": "trusted adult",
+    "description": "someone we know offline who makes us feel safe and can help us"
+   },
+   {
+    "keyword": "carer",
+    "description": "someone who helps people who can't fully take care of themselves due to age, illness or disability"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We can get help from many people in our lives."
+   },
+   {
+    "keyLearningPoint": "Trusted adults are people in our family, at school or in our community who make us feel safe."
+   },
+   {
+    "keyLearningPoint": "If we feel unsafe, that is a sign that something is not right, and we should find support from a trusted adult."
+   },
+   {
+    "keyLearningPoint": "If a trusted adult does not listen to us or help us, we should keep trying until we feel heard."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Everyone can get all that they need from their family and carers.",
+    "response": "Sometimes, our family and carers need support from other trusted adults to look after us."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how to get help from trusted adults if I need it.",
+  "teacherTips": [
+   {
+    "teacherTip": "Be mindful that some pupils will not be adequately supported by their families and carers. Make sure pupils know what to do if they have worries and make space for them to report worries to you or other trusted adults at school or in their communities."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Feeling unsafe or being asked to keep secrets."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "home"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the place or places where we live"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "doctor"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone who is trained to help us get better when we are ill"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "happy"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a feeling of joy or gladness"
+      }
+     }
+    ]
+   },
+   {
+    "question": "We should feel {{}} and supported with our trusted adults.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "safe"
+     },
+     {
+      "type": "text",
+      "content": "happy"
+     },
+     {
+      "type": "text",
+      "content": "comfortable"
+     }
+    ]
+   },
+   {
+    "question": "Why are rules important?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they make life boring",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they keep us safe",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they teach us things",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they make us unhappy",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How might our family and carers support us?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they might listen to our feelings",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they might make us feel sad",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they might ignore our feelings",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they might help us if something is tricky",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Who are the grown-ups in your family who typically take care of you every day?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "teachers at school",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "adult family members or carers",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "people you don't know",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "family members who are children",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "When we feel scared or worried, we need {{}} from a trusted adult.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "help"
+     },
+     {
+      "type": "text",
+      "content": "support"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "carer"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone who helps people who can't fully take care of themselves"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "trusted adult"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone we know offline who makes us feel safe and who can help us"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "support"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to provide help and encouragement to others"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What things do children need to be happy?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to feel safe at home and school",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to eat unhealthy food",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to have enough time to rest and play",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to go to bed late every night",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Who can help us if we need support?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "strangers",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "parents and carers",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "teachers and school staff",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "younger siblings",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Can families and carers always give children everything they need by themselves?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Yes, families should do everything alone.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "No, sometimes families need support from other trusted adults.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Yes, all families and carers never need support.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "No, only carers need extra help from trusted adults.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the trusted adult to where you might find them.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "your teacher"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "at school helping you learn"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "your doctor"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "at a doctor's surgery keeping you healthy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "your grandparent"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "at home or visiting your family"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "a police officer"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "in the community helping keep everyone safe"
+      }
+     }
+    ]
+   },
+   {
+    "question": "If one trusted adult doesn't listen to you or help you, what should you do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "keep trying by telling another trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "give up and keep your worries to yourself",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "wait and hope they will listen later",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

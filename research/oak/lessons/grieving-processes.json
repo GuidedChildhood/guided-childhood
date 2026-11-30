@@ -1,0 +1,354 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "healthy-relationships-how-do-separation-and-change-affect-relationships",
+ "unitTitle": "Healthy relationships: How do separation and change affect relationships?",
+ "slug": "grieving-processes",
+ "title": "Grieving processes",
+ "summary": {
+  "lessonTitle": "Grieving processes",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/grieving-processes",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/grieving-processes",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-how-do-separation-and-change-affect-relationships",
+    "unitTitle": "Healthy relationships: How do separation and change affect relationships?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "bereavement",
+    "description": "the experience of losing a person that is important and significant to us"
+   },
+   {
+    "keyword": "grief",
+    "description": "a physical and emotional response to a loss or bereavement"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Grieving is not linear - people may move through stages in different orders."
+   },
+   {
+    "keyLearningPoint": "Common grieving stages include denial, anger, bargaining, depression, and acceptance."
+   },
+   {
+    "keyLearningPoint": "There is no time limit for grief."
+   },
+   {
+    "keyLearningPoint": "Coping strategies include talking, writing, art, and time alone."
+   },
+   {
+    "keyLearningPoint": "Ongoing support can help manage long-term grief."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Someone should be 'over it' after a few weeks.",
+    "response": "Grief has no set timeline; it’s normal to feel ups and downs over time, even years later."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain some common processes of grief and how I can get support.",
+  "teacherTips": [
+   {
+    "teacherTip": "Reinforce the importance of empathy and non-judgement in peer conversations."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Drug, alcohol or substance abuse."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Why is grief described as personal?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "because only certain people are allowed to feel it",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "because everyone experiences it in their own way",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "because it’s the same for everyone",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What emotion might someone feel during grief, besides sadness?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "boredom",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "numbness",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "neither of these",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can culture or beliefs affect how someone grieves?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they can influence the traditions or ways people express grief",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they stop people from feeling sad",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they make everyone grieve in the same way",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they have no effect on how people cope",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Grief is a natural and {{}} response to loss.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "personal"
+     }
+    ]
+   },
+   {
+    "question": "After the family dog dies, Priya feels sad for weeks but later starts drawing pictures of her pet to remember the good times. What does this show about her grief?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "that she’s forgotten her pet",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "that she’s finding a healthy way to remember",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "that she isn’t feeling any emotions",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "that grief should only last a short time",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "After his grandad dies, Leo sometimes feels angry at small things, then guilty for feeling that way. What does this show about grief?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "that Leo is reacting in an unhealthy way",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "that it’s normal for grief to bring mixed emotions",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "that grief only causes sadness",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "that he should try to ignore how he feels",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the term to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "bereavement"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the experience of losing a person who is important and significant"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "grief"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a physical and emotional response to a loss or bereavement"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "funeral"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a ceremony held to remember and say goodbye to someone who has died"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What does it mean when people say grieving is not linear?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "everyone goes through the same stages in the same order",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "people may move through stages in different orders and times",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "grief always gets better every day",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "grieving only happens once",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these is one of the common stages of grief?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "anger",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "excitement",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "confusion",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What is true about the time it takes to grieve?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "it should be over within a few weeks",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "it depends on the person and situation",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "everyone needs the same amount of time",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "it never ends completely",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these can be a healthy coping strategy for grief?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "avoiding all memories of the person",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "talking to a trusted person or people",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "bottling up emotions",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Ongoing {{}} can help someone manage long-term grief.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "support"
+     }
+    ]
+   }
+  ]
+ }
+}

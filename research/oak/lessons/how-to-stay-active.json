@@ -1,0 +1,69 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "physical-health-why-stay-active",
+ "unitTitle": "Physical health: Why stay active?",
+ "slug": "how-to-stay-active",
+ "title": "How to stay active",
+ "summary": {
+  "lessonTitle": "How to stay active",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/how-to-stay-active",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/how-to-stay-active",
+  "units": [
+   {
+    "unitSlug": "physical-health-why-stay-active",
+    "unitTitle": "Physical health: Why stay active?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "physical activity",
+    "description": "any movement that requires energy, such as walking or sports"
+   },
+   {
+    "keyword": "fitness",
+    "description": "being in good shape by staying active, eating healthy, and taking care of your body so you can feel strong and energised"
+   },
+   {
+    "keyword": "heart rate",
+    "description": "the number of heartbeats per minute, a measure of cardiovascular activity"
+   },
+   {
+    "keyword": "moderate activity",
+    "description": "activity that raises the heart rate and includes actions like brisk walking or cycling"
+   },
+   {
+    "keyword": "vigorous activity",
+    "description": "activity that causes a significant increase in heart rate"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "The UK Government recommendation for weekly physical activity is 60 mimutes per day."
+   },
+   {
+    "keyLearningPoint": "There are some activites that count as moderate or vigorous activity."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Only vigorous physical activity is beneficial.",
+    "response": "Both moderate and vigorous activities are essential for health, offering different benefits."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how much physical activity is needed each week and what counts as physical activity.",
+  "teacherTips": [
+   {
+    "teacherTip": "Discuss the different activities pupils do in their PE lessons and use these to identify whether these are moderate or vigorous examples."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

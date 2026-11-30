@@ -1,0 +1,377 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "communities-how-can-we-show-respect-to-people-of-different-races-and-cultures",
+ "unitTitle": "Communities: How can we show respect to people of different races and cultures?",
+ "slug": "discrimination-and-law-in-britain",
+ "title": "Discrimination and law in Britain",
+ "summary": {
+  "lessonTitle": "Discrimination and law in Britain",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/discrimination-and-law-in-britain",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/discrimination-and-law-in-britain",
+  "units": [
+   {
+    "unitSlug": "communities-how-can-we-show-respect-to-people-of-different-races-and-cultures",
+    "unitTitle": "Communities: How can we show respect to people of different races and cultures?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "discrimination",
+    "description": "treating a person unfairly because of their characteristics"
+   },
+   {
+    "keyword": "characteristic",
+    "description": "an important trait or feature of a person"
+   },
+   {
+    "keyword": "stereotype",
+    "description": "an unfair belief about someone based on their characteristics"
+   },
+   {
+    "keyword": "Equality Act of 2010",
+    "description": "the law that protects people in Britain from discrimination"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Discrimination is the unfair treatment of a person based on their characteristics."
+   },
+   {
+    "keyLearningPoint": "Harmful stereotypes could lead to prejudiced viewpoints or discrimination."
+   },
+   {
+    "keyLearningPoint": "In Britain, it is against the law to treat a person unfairly because of their characteristics."
+   },
+   {
+    "keyLearningPoint": "Everyone has the right to be treated fairly and with respect."
+   },
+   {
+    "keyLearningPoint": "The Equality Act of 2010 protects people against discrimination."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "The Equality Act of 2010 only protects some groups of people.",
+    "response": "The Equality Act protects everyone in Britain."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain what discrimination means and describe how the law in Britain protects people from unfair treatment.",
+  "teacherTips": [
+   {
+    "teacherTip": "You should speak to your RSHE lead or DSL before teaching this lesson. You might want to frame some explanations to align with your setting's policies."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of violence or suffering",
+    "contentGuidanceDescription": "Depiction or discussion of violence or fighting, including threats of violence or the aftermath of violence."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words with their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "community"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a group of people who live, work or spend time in the same place"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "diversity"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "having many different types of people together in one place or group"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "ethnicity"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the group you belong to with shared culture, language and history"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What is an asylum seeker?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "someone who has moved to another country, usually to live there permanently",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "someone who has had to leave their home country due to danger",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "someone from the United Kingdom of Great Britain and Northern Ireland",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "People from all backgrounds contribute to Britain’s achievements.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "The Windrush generation arrived in Britain during the 1400s.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Immigrants have been part of Britain for thousands of years.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "No one believes racist myths anymore.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "There are {{}} British Values.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "four"
+     },
+     {
+      "type": "text",
+      "content": "4"
+     }
+    ]
+   },
+   {
+    "question": "Polly thinks that only boys can be good at science and maths. What is this an example of?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a stereotype",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "racism",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "equality",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "__________ is fear or hatred towards people that are from different countries, cultures or backgrounds.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ableism",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "inequality",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "discrimination",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "xenophobia",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words with their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "discrimination"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating a person unfairly because of their characteristics"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "characteristic"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an important trait or feature of a person"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "respect"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating others kindly and valuing their feelings, ideas & boundaries"
+      }
+     }
+    ]
+   },
+   {
+    "question": "The {{}} is a law that protects people against discrimination.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Equality Act"
+     },
+     {
+      "type": "text",
+      "content": "Equality Act (2010)"
+     },
+     {
+      "type": "text",
+      "content": "Equality Act 2010"
+     },
+     {
+      "type": "text",
+      "content": "Equality Act of 2010"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "There are four protected characteristics.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Everyone has the right to be treated fairly and with respect.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "The Equality Act only protects some groups of people.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "The Equality Act protects everyone in Britain.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Charlie has been physically assaulted on the street because of his ethnicity. What is this an example of?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a hate crime",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "sex discrimination",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "bullying",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What advice should Charlie's friend give him following a racist attack?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "report it to the police",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "tell a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignore it",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "find the person who hurt him",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What year was the Equality Act passed?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "2010"
+     }
+    ]
+   }
+  ]
+ }
+}

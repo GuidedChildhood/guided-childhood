@@ -1,0 +1,314 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "media-influence-how-do-i-keep-myself-safe-online",
+ "unitTitle": "Media influence: How do I keep myself safe online?",
+ "slug": "how-to-be-responsible-online",
+ "title": "How to be responsible online",
+ "summary": {
+  "lessonTitle": "How to be responsible online",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/how-to-be-responsible-online",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/how-to-be-responsible-online",
+  "units": [
+   {
+    "unitSlug": "media-influence-how-do-i-keep-myself-safe-online",
+    "unitTitle": "Media influence: How do I keep myself safe online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "wellbeing",
+    "description": "how healthy we feel in our mind and body"
+   },
+   {
+    "keyword": "information",
+    "description": "facts about something or someone"
+   },
+   {
+    "keyword": "influencer",
+    "description": "a person who is famous or trying to get famous online"
+   },
+   {
+    "keyword": "content",
+    "description": "posts, videos, reels and articles put online by a content creator"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Finding the right balance of activities is important online and offline."
+   },
+   {
+    "keyLearningPoint": "It is important to choose carefully what we play and view online."
+   },
+   {
+    "keyLearningPoint": "Keeping personal information secure is important to keep ourselves safe."
+   },
+   {
+    "keyLearningPoint": "Influencers create content that is designed to get them likes and followers."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Devices can help people to feel connected to others.",
+    "response": "Although devices can enable people to connect, there is a risk of feeling isolated or lonely if we don't get a healthy balance or use devices responsibly. It is important to remember to connect with people offline too."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how best to be safe and responsible online.",
+  "teacherTips": [
+   {
+    "teacherTip": "Draw on the experiences of young people in your class to make this lesson as relevant as possible. Use your professional judgement and understanding of the context of your class to focus the lesson on the aspect that best meets the needs of the pupils."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "The internet is like a giant {{}} with lots of information.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "library"
+     }
+    ]
+   },
+   {
+    "question": "Which online content is being used in the examples below?",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "photos"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "Alex wants to draw a car and needs a picture to copy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "videos"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "Izzy and her trusted adult want to watch how to bake a cake"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "games"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "Jacob wants to play online with his cousin"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "messages"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "Sam wants to say hello to her older sister"
+      }
+     }
+    ]
+   },
+   {
+    "question": "People that make online content are called content...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "creators"
+     }
+    ]
+   },
+   {
+    "question": "People that are famous or trying to get famous for posting online content are called...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "investigators",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "imposters",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "influencers",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "It's important to take regular {{}} from our digital devices.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "breaks"
+     }
+    ]
+   },
+   {
+    "question": "If we are worried about anything online, we should always talk to...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "our best friend",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "no one, we should keep it to ourselves",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Wellbeing is how healthy we feel in our body and...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "mind"
+     }
+    ]
+   },
+   {
+    "question": "It's important for our wellbeing to get a {{}} between time online and time away from screens.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "balance"
+     }
+    ]
+   },
+   {
+    "question": "Can you complete the sentences by matching the start of the sentence with the correct end of the sentence?",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Balancing screen with non-screen time is"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "coming off a device when a time limit pops up."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Using devices in safe spaces means"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "never playing with devices alone in our bedroom."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Scrolling if you have nothing else to do"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "could 'switch off' our brains and makes us feel lonely."
+      }
+     }
+    ]
+   },
+   {
+    "question": "True or false? If a stranger asks for personal information about us online, we should ignore them.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "True"
+     },
+     {
+      "type": "text",
+      "content": "T"
+     },
+     {
+      "type": "text",
+      "content": "Yes"
+     },
+     {
+      "type": "text",
+      "content": "Correct"
+     }
+    ]
+   },
+   {
+    "question": "Which of these are safe passwords?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "password123",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "sabertooth29%!",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "abcde",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "To help us decide if we can trust someone online, we should...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ask our best friend",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "ask a younger brother or sister",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "ask a trusted adult",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

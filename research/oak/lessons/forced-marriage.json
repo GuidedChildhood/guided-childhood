@@ -1,0 +1,377 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "staying-safe-and-healthy-forced-marriage-fgm-hymenoplasty-and-virginity-testing",
+ "unitTitle": "Staying safe and healthy: Forced marriage, FGM, hymenoplasty & virginity testing",
+ "slug": "forced-marriage",
+ "title": "Forced marriage",
+ "summary": {
+  "lessonTitle": "Forced marriage",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/forced-marriage",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/forced-marriage",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-forced-marriage-fgm-hymenoplasty-and-virginity-testing",
+    "unitTitle": "Staying safe and healthy: Forced marriage, FGM, hymenoplasty & virginity testing"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "forced marriage",
+    "description": "when someone is made to marry without their consent – including anyone under 18, anyone pressured or threatened, or anyone who cannot make that decision"
+   },
+   {
+    "keyword": "coercion",
+    "description": "forcing someone to do something against their will through threats, pressure or intimidation"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "A legal marriage in the UK is where both partners are over 18 and fully consent with no threats or coercion."
+   },
+   {
+    "keyLearningPoint": "A forced marriage is where one or both people cannot or do not consent to the marriage."
+   },
+   {
+    "keyLearningPoint": "In a forced marriage, pressure, threats or abuse are used to make someone marry."
+   },
+   {
+    "keyLearningPoint": "Forced marriage is illegal in the UK and punishable by up to seven years in prison."
+   },
+   {
+    "keyLearningPoint": "Concerns about forced marriage can be raised with a trusted adult, teacher or the police."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Forced marriages are the same as arranged marriages.",
+    "response": "Arranged marriages involve family support in choosing a partner, but both people freely consent. Forced marriage removes consent and involves pressure, threats or abuse."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain forced marriage, the law relating to it, and where someone could access support if they are concerned.",
+  "teacherTips": [
+   {
+    "teacherTip": "Before delivering this lesson, consult with your RSHE lead or Designated Safeguarding Lead (DSL). They can provide guidance on handling sensitive questions, and may help you connect with local safeguarding teams or specialist organisations, such as the Forced Marriage Unit."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "Grooming, exploitation, coercion, harassment, rape."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "References to forced marriage, violence against women and girls."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Feeling unsafe or being asked to keep secrets."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of serious crime",
+    "contentGuidanceDescription": "Honour based violence, terrorism, extremism and radicalisation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What term refers to a medically invalid and harmful procedure that attempts to determine whether a girl or woman has had sexual intercourse?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "virginity testing"
+     }
+    ]
+   },
+   {
+    "question": "If someone is being pressured to do something they don't want to do, what should they remember?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they should just go along with it to avoid conflict",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they have the right to say no and get help",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "it's normal and happens to everyone",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they should handle it completely on their own",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match each situation with the best response.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "a friend tells you something serious"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "listen without judgement and encourage them to seek help"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "you witness harmful behaviour"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "report it to a trusted adult even if it feels difficult"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "someone asks you to keep a secret"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "explain you can't keep secrets that put people at risk"
+      }
+     }
+    ]
+   },
+   {
+    "question": "A hymenoplasty is a surgical procedure to 'repair' or 'restore' the {{}}.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "hymen"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following shows consent?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "doing what your family wants you to do",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "following what everyone else is doing",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "agreeing to something freely without pressure or threats",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "making decisions quickly without thinking",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Who can you talk to at school if you're worried about virginity testing and hymenoplasty?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a Designated Safeguarding Lead",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a teacher",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a parent/carer",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a friend",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the term to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "forced marriage"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "where one or both people do not, or cannot, consent to the marriage"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Forced Marriage Unit"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a UK team that helps stop and prevent forced marriage"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "coercion"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "using pressure, threats or force to make someone comply"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What is the minimum legal age for marriage in the UK?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "16",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "18",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "21",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What is the maximum prison sentence for arranging a forced marriage in the UK?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "three years",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "five years",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "seven years",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ten years",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Concerns about forced marriage can be raised with a trusted {{}}, a teacher, a DSL or the police.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "adult"
+     }
+    ]
+   },
+   {
+    "question": "Amira’s parents have arranged for her to marry a family friend’s son. She tells them she does not want to marry him, but they say she has no choice. What type of marriage might this be?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "legal marriage",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "forced marriage",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "arranged marriage",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Liam’s uncle tells him he must marry someone he has never met. Liam says no, but his uncle threatens to harm his family members if he refuses. What is being used to make Liam marry?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "giving gifts",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "coercion",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "flattery",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

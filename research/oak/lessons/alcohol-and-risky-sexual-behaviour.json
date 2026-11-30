@@ -1,0 +1,384 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "healthy-intimate-relationships-what-influences-risky-sexual-behaviour",
+ "unitTitle": "Healthy intimate relationships: What influences risky sexual behaviour?",
+ "slug": "alcohol-and-risky-sexual-behaviour",
+ "title": "Alcohol and risky sexual behaviour",
+ "summary": {
+  "lessonTitle": "Alcohol and risky sexual behaviour",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/alcohol-and-risky-sexual-behaviour",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/alcohol-and-risky-sexual-behaviour",
+  "units": [
+   {
+    "unitSlug": "healthy-intimate-relationships-what-influences-risky-sexual-behaviour",
+    "unitTitle": "Healthy intimate relationships: What influences risky sexual behaviour?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "safer sex",
+    "description": "practices that reduce risk of sexually transmitted infections (STIs) and unintended pregnancy"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Alcohol can cloud thinking and lower inhibitions, leading to risky behaviours."
+   },
+   {
+    "keyLearningPoint": "Consent must be clear, voluntary and coherent; it cannot be given if a person is under the influence of alcohol."
+   },
+   {
+    "keyLearningPoint": "If someone is drunk they cannot legally give consent."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "If both people are drunk, consent doesn’t matter.",
+    "response": "Consent must still be clear and mutual. Being intoxicated can prevent a person from legally giving consent."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how alcohol can influence decision-making and lead to risky sexual behaviours.",
+  "teacherTips": [
+   {
+    "teacherTip": "Emphasise practical strategies for safety, like going out with trusted friends and looking after each other."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "Grooming, exploitation, coercion, harassment, rape."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Smoking, vaping or alcohol use."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which of the following statements is correct? Risky sexual behaviours are ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "more likely when under the influence of drugs",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "less likely when under the influence of drugs",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "no more or less likely when under the influence of drugs",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "decision-making"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the process of making choices"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "inhibitions"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the body’s way of regulating words and actions"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "coercion"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "pressuring someone into something they do not want to do"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements about consent is true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Consent applies to all types of sexual activity.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Saying nothing is the same as giving consent.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Everyone has the right to withdraw their consent.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Once sexual activity starts, you cannot change your mind.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Risky sexual behaviour can be described as sexual activities which could lead to an increased chance of {{}}, unintended pregnancy or feelings of regret.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "STIs"
+     },
+     {
+      "type": "text",
+      "content": "STDs"
+     },
+     {
+      "type": "text",
+      "content": "sexually transmitted infection"
+     },
+     {
+      "type": "text",
+      "content": "sexually transmitted diseases"
+     }
+    ]
+   },
+   {
+    "question": "Mia is concerned about a recent incident involving drugs and risky sexual behaviour. Who is a reliable source of information and support?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a General Practitioner",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a social worker",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a social media influencer",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a recognised charity, such as Childline",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "an anonymous post on an online forum or thread",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are strategies which may help avoid risky situations involving drugs and sex?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "getting full consent before engaging in sexual contact",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "carrying a condom to reduce the risk of unprotected sex",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "being unsure about boundaries",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "going out alone or with people who cannot be trusted",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "What does safer sex aim to prevent?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "headaches and tiredness",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "STIs and unplanned pregnancy",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "sunburn and heatstroke",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Consent must be freely given, clearly {{}} and willing.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "communicated"
+     }
+    ]
+   },
+   {
+    "question": "Match each word to its correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "contraception"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "methods or devices used to prevent pregnancy during sexual intercourse"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "consent"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when people give clear agreement to sexual activity"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "STI"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an infection passed on through sexual contact"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is the best example of safer sex?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "having sex while drinking but using a condom",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "discussing boundaries and using protection while sober",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "talking about contraception only after sex",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements is legally correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Consent must be clear and can’t be given when drunk.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Consent only matters the first time you have sex.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "As long as no one says no, it’s considered consent.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "In England and Wales, the age of consent is ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "14",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "16",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "18",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

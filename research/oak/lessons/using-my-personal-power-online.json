@@ -1,0 +1,373 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "our-online-lives-what-can-i-share-online",
+ "unitTitle": "Our online lives: How can I stay in control online?",
+ "slug": "using-my-personal-power-online",
+ "title": "Using my personal power online",
+ "summary": {
+  "lessonTitle": "Using my personal power online",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/using-my-personal-power-online",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/using-my-personal-power-online",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-what-can-i-share-online",
+    "unitTitle": "Our online lives: How can I stay in control online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "institution",
+    "description": "a large official organisation, such as a college, university or hospital"
+   },
+   {
+    "keyword": "employer",
+    "description": "a person or organisation that hires and pays people to work for them"
+   },
+   {
+    "keyword": "bystander",
+    "description": "someone who witnesses something"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We have a lot of power in the online space to keep ourselves safe."
+   },
+   {
+    "keyLearningPoint": "Institutions might use our social media to find out more about us."
+   },
+   {
+    "keyLearningPoint": "We can use settings and online tools to control what we see and who can contact us."
+   },
+   {
+    "keyLearningPoint": "We can be positive and active bystanders to online abuse."
+   },
+   {
+    "keyLearningPoint": "Negative actions online can have a huge impact on others."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "What I post online is my business, it doesn't impact anyone else.",
+    "response": "What you post online can affect others — it might hurt someone, spread misinformation, or damage your reputation. Once it’s out there, you can’t always take it back."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the ways in which I have power online and explain how to use my power online responsibly.",
+  "teacherTips": [
+   {
+    "teacherTip": "Show some anonymised social media posts (some positive and some ambiguous / some negative)  and evaluate what potential employers might think about the person posting / sharing them."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "influencer"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a person who uses social media to influence behaviour of followers"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "harass"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to repeatedly annoy, bully or disturb someone"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "online persona"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an identity people use online to shape the way people view them"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Why might someone use an online persona?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to hide areas of their personality they don't want people to see",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to show people who they really are in real life",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to show a certain side of their personality",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to be authentic with followers so they really know who you are",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements about social media are accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Everyone has the same motivation for posting online.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Some people use social media as a way to influence other people.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "People use social media as a way to have a more private life.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "People use social media as a way to connect with family, friends and loved ones.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are an example of 'exclusion'?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "repeatedly sending harmful messages to someone",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "making a fake profile to pretend to be someone else",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "leaving someone out of a group chat to upset them",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "following a person's activity on social media to find out where they are",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "If used correctly, internet use can form part of a healthy, {{}} lifestyle.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "balanced"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements about social media are **not** accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Social media can lead to improved body image and self-esteem.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Social media makes it easy for us to compare ourselves to others.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Everyone is helpful, constructive and kind online.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Some online spaces encourage toxic or harmful behaviour.",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "institution"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a large official organisation, such as a university or hospital"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "employer"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a person or organisation that hires and pays people to work for them"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "bystander"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone who witnesses something"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statement about power online is accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "You have to have millions of followers to influence others online.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "The things we post and share online can't influence others.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "The things we share online can shape other people's ideas and opinions.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "We have the power online to influence others, find and share information, keep ourselves safe and find meaningful and fulfilling ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "employment"
+     }
+    ]
+   },
+   {
+    "question": "How might some employers use our social media?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to become our friend and interact with us",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to learn more about our lives offline",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to share or spread misinformation about us",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can we ensure employers see us in a positive light online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "sharing funny things so they know we have a good sense of humour",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "considering how we want others to see us before we post anything",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "keeping everything we do online public, so that employers know we are honest",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these actions are that of a passive bystander?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "reporting a harmful account",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "ignoring online bullying",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "reaching out to a victim of harmful behaviour",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "liking the comments made by a bully",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

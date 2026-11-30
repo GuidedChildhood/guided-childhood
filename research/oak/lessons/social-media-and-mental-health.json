@@ -1,0 +1,395 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "our-online-lives-how-can-being-online-impact-my-life",
+ "unitTitle": "Our online lives: How can being online impact my life?",
+ "slug": "social-media-and-mental-health",
+ "title": "Social media and mental health",
+ "summary": {
+  "lessonTitle": "Social media and mental health",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/social-media-and-mental-health",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/social-media-and-mental-health",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-how-can-being-online-impact-my-life",
+    "unitTitle": "Our online lives: How can being online impact my life?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "distort",
+    "description": "to change or twist something away from its normal or true form"
+   },
+   {
+    "keyword": "mental health",
+    "description": "the health of our minds and emotions"
+   },
+   {
+    "keyword": "compare",
+    "description": "to look at how similar or different we are to someone else"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Social media enables us to stay in touch with people around the world."
+   },
+   {
+    "keyLearningPoint": "Social media can make comparison with the lives of others easy."
+   },
+   {
+    "keyLearningPoint": "Social media can distort our sense of what is normal."
+   },
+   {
+    "keyLearningPoint": "Other people's social media feeds can look better than reality."
+   },
+   {
+    "keyLearningPoint": "Unhealthy online activity can lead to mental health problems, such as anxiety, depression and addiction."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "What we see on social media is a reflection of people's real lives and experiences.",
+    "response": "Social media feeds can distort what is real because people often show only the best parts of their lives."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the potential effects of social media on mental health.",
+  "teacherTips": [
+   {
+    "teacherTip": "Find examples of social media influencers using filters or editing their photos. Explain what changes have been made and discuss the harm of comparing ourselves to a distorted ideal. Be mindful to include appropriate examples."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Depiction or discussion of serious mental health issues including eating disorders, self-harm, suicide or attempted suicide, or the aftermath of such an event."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "socialise"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to talk to or spend time with friends, family or new people"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "influence"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the effect that something has on the way a person thinks or behaves"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "impact"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "having an effect on something"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Our time online should be combined with...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "plenty of good quality sleep.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "infrequent physical activity.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "use of screen limits.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "socialising with people offline.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is an unhealthy way to use the internet?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "socialising with friends who live far away",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "putting off other jobs to spend time online",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "using the internet for homework",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the type of unhealthy online behaviour with the correct description.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "doomscrolling"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "scrolling through negative content for hours at a time"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "comparison trap"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "seeing another person's lifestyle/body image and wishing you had it"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "echo chamber"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "only looking at content that you agree with or is the same as yours"
+      }
+     }
+    ]
+   },
+   {
+    "question": "The internet can connect people through communities with shared...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "experiences"
+     },
+     {
+      "type": "text",
+      "content": "solidarity"
+     },
+     {
+      "type": "text",
+      "content": "interests"
+     },
+     {
+      "type": "text",
+      "content": "experience"
+     },
+     {
+      "type": "text",
+      "content": "hobbies"
+     }
+    ]
+   },
+   {
+    "question": "If this is the definition, 'how we value and perceive ourselves', what is the word?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "self-confidence",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "self-esteem",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "body image",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "distort"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to change or twist something away from its normal or true form"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "mental health"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the health of our minds and emotions"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "compare"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to look at how similar or different we are to someone else"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is **not** a benefit of social media?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "connecting people and communities",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "creating space for people to explore hobbies",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "looking at images that have been edited by filters",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Social media can {{}} our view of what we consider 'normal'.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "distort"
+     },
+     {
+      "type": "text",
+      "content": "change"
+     },
+     {
+      "type": "text",
+      "content": "twist"
+     },
+     {
+      "type": "text",
+      "content": "alter"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements about social media are **incorrect**?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Social media always reflects reality.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Social media can make people's reality look better than it is.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Social media can be a part of a balanced lifestyle.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Unhealthy social media use can cause serious {{}} conditions.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "mental health"
+     }
+    ]
+   },
+   {
+    "question": "How can we support ourselves and others to use social media safely?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "report and block harmful accounts",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "speak to a trusted adult about concerns",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignore poor mental health and keep worries to yourself",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "follow accounts that promote positive messages",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "compare ourselves to unrealistic social media posts",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

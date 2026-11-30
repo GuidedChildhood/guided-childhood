@@ -1,0 +1,375 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "our-online-lives-how-do-i-report-and-find-support-for-things-i-see-online",
+ "unitTitle": "Our online lives: How do I report and find support for things I see online?",
+ "slug": "recognising-when-to-report-harmful-online-content",
+ "title": "Recognising when to report harmful online content",
+ "summary": {
+  "lessonTitle": "Recognising when to report harmful online content",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/recognising-when-to-report-harmful-online-content",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/recognising-when-to-report-harmful-online-content",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-how-do-i-report-and-find-support-for-things-i-see-online",
+    "unitTitle": "Our online lives: How do I report and find support for things I see online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "inappropriate content",
+    "description": "online material that is offensive, harmful or unsuitable for certain audiences"
+   },
+   {
+    "keyword": "harmful content",
+    "description": "online material that may cause distress, fear or encourage dangerous behaviour"
+   },
+   {
+    "keyword": "report",
+    "description": "to inform a platform or trusted adult about harmful or inappropriate content"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Some online content can be harmful or inappropriate."
+   },
+   {
+    "keyLearningPoint": "Knowing when to report harmful or inappropriate content helps keep online spaces safe."
+   },
+   {
+    "keyLearningPoint": "Trust your instincts if something feels wrong online, it is always better to report something."
+   },
+   {
+    "keyLearningPoint": "Reporting protects yourself and others from harm online."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "If I see something harmful or inappropriate online, it's not my problem. I should just ignore it.",
+    "response": "Ignoring harmful or inappropriate content might seem like the easiest option, but it can allow dangerous or offensive material to spread. Reporting helps protect yourself and others, creating a safer online space."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how to identify harmful or inappropriate online content and explain when it is necessary to report it to protect myself and others.",
+  "teacherTips": [
+   {
+    "teacherTip": "You may want to adapt this lesson to include the ways you report content in your setting."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "opportunity"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the chance to try something new that could lead to good things"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "positive"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something good, exciting or joyful"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "ICT"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "Information and Communication Technology"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "internet"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a global network that connects millions of digital devices"
+      }
+     }
+    ]
+   },
+   {
+    "question": "The internet can help us {{}} , develop and grow in many different ways.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "learn"
+     }
+    ]
+   },
+   {
+    "question": "Jess uses the internet to join an online school art club and watch drawing tutorials. What benefit(s) is she getting?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "learning",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "sleeping",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "developing",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Ali enjoys reading sports blogs, while Ruby prefers coding games. What does this show?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "everyone likes the same things",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the internet is only for games",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "we all enjoy different things online",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these best shows how the internet can offer positive opportunities?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "browsing random videos",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "learning to design a website",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "posting daily selfies",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "scrolling through comments",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "learning how to code",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Taylor and her dad start a blog to share book reviews and join a reading group online. What is this an example of?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "wasting time online",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "passive screen use",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "positive online engagement",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Some online content can be {{}} or inappropriate.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "harmful"
+     }
+    ]
+   },
+   {
+    "question": "Match the words to the definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "inappropriate content"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "material that is offensive, harmful or unsuitable"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "online safety"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being aware of the dangers or threats you could encounter when online"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "report"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to inform a platform or trusted adult about particular content"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What should you do if you see something online that seems harmful or makes you feel uncomfortable?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignore it and hope it goes away",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "re-post it to all of your friends to see what they think",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "report it using the platform’s in-built tools",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "tell a trusted adult what you have seen",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Liam sees a post online that includes violent language and threats. It makes him feel uneasy. What should he do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Liam should report the post to the platform.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Liam should scroll past it and forget about it.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Liam should re-share the content in a group chat.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Liam should show his younger sibling the content.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why is reporting harmful or inappropriate content important?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "it helps you avoid getting in trouble",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "it helps protect you and others from being hurt online",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "it helps the person who posted it get more views",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can you tell when something online should be reported?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "if it’s shared by someone you don’t know",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "if it gets fewer likes than usual",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "if it makes you feel uneasy, scared or unsafe",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

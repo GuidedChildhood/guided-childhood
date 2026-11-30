@@ -1,0 +1,408 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "power-in-relationships-what-does-a-healthy-relationships-feel-like",
+ "unitTitle": "Power in relationships:  What does a healthy relationship feel like?",
+ "slug": "recognising-abuse-and-violence",
+ "title": "Recognising abuse and violence",
+ "summary": {
+  "lessonTitle": "Recognising abuse and violence",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/recognising-abuse-and-violence",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/recognising-abuse-and-violence",
+  "units": [
+   {
+    "unitSlug": "power-in-relationships-what-does-a-healthy-relationships-feel-like",
+    "unitTitle": "Power in relationships:  What does a healthy relationship feel like?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "abuse",
+    "description": "to hurt, mistreat or control another person on purpose, either physically, emotionally, or verbally, causing harm or pain"
+   },
+   {
+    "keyword": "recipient of abuse",
+    "description": "any individual who experiences abusive treatment"
+   },
+   {
+    "keyword": "perpetrator",
+    "description": "an individual who has committed a harmful act"
+   },
+   {
+    "keyword": "consent",
+    "description": "everyone involved clearly agrees to sexual activity without pressure; it's freely given, can be withdrawn anytime, and requires understanding"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Domestic abuse comes in many forms."
+   },
+   {
+    "keyLearningPoint": "People in abusive relationships may not realise they are being abused."
+   },
+   {
+    "keyLearningPoint": "It can be difficult and dangerous to leave abusive relationships, and recipients of abuse need support."
+   },
+   {
+    "keyLearningPoint": "If you suspect someone you know is experiencing domestic abuse, there are people and organisations that can help."
+   },
+   {
+    "keyLearningPoint": "There are laws surrounding domestic abuse, including the Domestic Abuse Act 2021."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "It is only possible to experience one type of abuse in the same relationship, and recipients of abuse are always women.",
+    "response": "Multiple forms of abuse can be present in the same relationship, and recipients of domestic abuse can be men."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe different forms of domestic abuse and explain how to seek support.",
+  "teacherTips": [
+   {
+    "teacherTip": "Handle discussions with care - offer anonymous question boxes and signpost support services."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "Grooming, exploitation, coercion, harassment, rape."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of violence or suffering",
+    "contentGuidanceDescription": "Depiction or discussion of violence or fighting, including threats of violence or the aftermath of violence."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "Depiction or discussion of sexual or domestic abuse or violence, including  threats of or the aftermath of."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Drug, alcohol or substance abuse."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What does the term 'respect' mean in a relationship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "always agreeing with the other person",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "never having disagreements",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "treating someone fairly and how you'd like to be treated",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "doing whatever the other person wants",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "A {{}} is an imaginary line separating what we will and won't allow in relationships.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "boundary"
+     },
+     {
+      "type": "text",
+      "content": "boundaries"
+     }
+    ]
+   },
+   {
+    "question": "In a healthy relationship, conflict is:",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a sign the relationship is failing",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "something that should never happen",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "normal and can be resolved through communication",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "always someone's fault",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What does it mean if someone has good emotional intelligence?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they're aware of their feelings",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they never feel sad or angry",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they avoid talking about emotions",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they understand how others feel",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they always know the right answer",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "The exchange of words to express thoughts and feelings is called ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Communication"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are examples of conflict resolution strategies?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "active listening",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignoring each other",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "compromise",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "finding common ground",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "screaming and shouting",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Which of these are forms of domestic abuse?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "physical abuse only",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "physical, sexual and emotional abuse only",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "coercive control, physical, sexual, emotional, financial and online abuse",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only abuse that leaves visible injuries",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the words to their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "perpetrator"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an individual who has committed a harmful act"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "recipient of abuse"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an individual who experiences abusive treatment"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "abuse"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "hurting, mistreating or controlling another person on purpose"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true about domestic abuse?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Only women can be recipients of abuse.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Multiple forms of abuse can occur in a relationship.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Only one type of abuse happens in a relationship at a time.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Anyone can be a recipient of abuse.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Men cannot experience domestic abuse.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why might recipients of abuse find it difficult to leave an abusive relationship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they may not realise they are being abused",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they don't want help",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "it's always easy to leave if they really want to",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they may experience threats, isolation or financial dependency",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "If you suspect someone is experiencing domestic abuse, what should you do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "create a safe space to talk and actively listen",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "confront the perpetrator yourself",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "signpost them to support services",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignore it as it's not your business",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell a trusted adult",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "When was the Domestic Abuse Act passed?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "2021"
+     }
+    ]
+   }
+  ]
+ }
+}

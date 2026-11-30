@@ -1,0 +1,341 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "media-influence-how-do-i-keep-myself-safe-online",
+ "unitTitle": "Media influence: How do I keep myself safe online?",
+ "slug": "deciding-who-to-trust-online",
+ "title": "Deciding who to trust online",
+ "summary": {
+  "lessonTitle": "Deciding who to trust online",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/deciding-who-to-trust-online",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/deciding-who-to-trust-online",
+  "units": [
+   {
+    "unitSlug": "media-influence-how-do-i-keep-myself-safe-online",
+    "unitTitle": "Media influence: How do I keep myself safe online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "content",
+    "description": "posts, videos, reels and articles put online by a content creator"
+   },
+   {
+    "keyword": "content creator",
+    "description": "someone who makes things to be posted online"
+   },
+   {
+    "keyword": "influencer",
+    "description": "a person who is famous or trying to get famous online"
+   },
+   {
+    "keyword": "stranger",
+    "description": "someone we do not know well or at all"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "People online are strangers unless we know and trust them offline."
+   },
+   {
+    "keyLearningPoint": "It is not easy to tell who someone really is online."
+   },
+   {
+    "keyLearningPoint": "Influencers and content creators online have motivations."
+   },
+   {
+    "keyLearningPoint": "Content is normally generated to make people popular, rich or famous."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Online influencers are trustworthy because we like them and enjoy their content.",
+    "response": "Online influencers have their own motivations. These are normally around gaining popularity, money or fame. We need to be cautious of the opinions and ideas that these people have."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe what content can be found online and explain if influencers are trustworthy.",
+  "teacherTips": [
+   {
+    "teacherTip": "Pupils will have vastly different knowledge of the online space. Some of them will be heavily involved in the digital world and some will have limited experience. Ensure that your lesson caters to all levels of understanding."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the facts to the type of information that they give.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "birthday"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "16th January"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "favourite food"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "cheese and tomato pasta"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "name of school"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "Oak National Academy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "home address"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "123 Pretend Road"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Games and apps have privacy settings to keep us...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "safe"
+     }
+    ]
+   },
+   {
+    "question": "With your personal information, strangers might...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "send messages pretending to be you",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "open accounts pretending to be you",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "do nothing and keep your information safe",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "buy things pretending to be you",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "If a stranger asks for your personal information, always say...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "no"
+     }
+    ]
+   },
+   {
+    "question": "Which of these is a secure password?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Izzy123",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "squirrel@%",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Andeep2024",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Using an {{}} instead of our real photo can help to keep us safe online.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "avatar"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "The internet is like a giant library with lots of...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "information"
+     }
+    ]
+   },
+   {
+    "question": "Match the correct definition to the word.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "content"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that is posted online"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "content creator"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone who makes things to be posted online"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "influencer"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a person who is famous or trying to get famous online"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "stranger"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone we do not know well or at all"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Some examples of content that can be found online include...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "photos",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "real magazines",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "messages",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "videos",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Influencers share content which can change the way we think or...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "behave"
+     },
+     {
+      "type": "text",
+      "content": "act"
+     },
+     {
+      "type": "text",
+      "content": "feel"
+     }
+    ]
+   },
+   {
+    "question": "True or false? Influencers never tell lies.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "true",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "false",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "To decide if we can trust an influencer, we should always speak to...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "our parent",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "our best friend",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "our teacher",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "our carer",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

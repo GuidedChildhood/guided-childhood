@@ -1,0 +1,403 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "communities-how-do-we-respect-people-of-different-faiths",
+ "unitTitle": "Communities: How do we respect people of different faiths?",
+ "slug": "the-role-of-faith-groups-in-a-community",
+ "title": "The role of faith groups in a community",
+ "summary": {
+  "lessonTitle": "The role of faith groups in a community",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/the-role-of-faith-groups-in-a-community",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/the-role-of-faith-groups-in-a-community",
+  "units": [
+   {
+    "unitSlug": "communities-how-do-we-respect-people-of-different-faiths",
+    "unitTitle": "Communities: How do we respect people of different faiths?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "faith",
+    "description": "a person’s religion or set of beliefs"
+   },
+   {
+    "keyword": "respect",
+    "description": "being considerate of others and the world around you; treating people fairly and how you would like to be treated"
+   },
+   {
+    "keyword": "cohesion",
+    "description": "when things or people stick together to make a united group or whole"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Faith groups can play a significant role in building and maintaining community cohesion."
+   },
+   {
+    "keyLearningPoint": "Respecting different faith groups involves understanding and valuing their contributions."
+   },
+   {
+    "keyLearningPoint": "There are various ways to show respect to people of different faiths."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "All faith groups are the same.",
+    "response": "While there are similarities, each faith group has unique beliefs and practices that contribute to the diversity of a community."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how faith contributes to a community and describe ways to respect different faiths.",
+  "teacherTips": [
+   {
+    "teacherTip": "You could spend some time looking at the various faith groups within the local area and the different services that they provide for the wider community."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What does the word community mean?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "only people who have the same job",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a group of people who live far apart and have nothing in common",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a group of people brought together by shared beliefs, interests or location",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "people who never talk to each other",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "When people work together as a team, we say they show good ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "teamwork"
+     },
+     {
+      "type": "text",
+      "content": "teamwork skills"
+     },
+     {
+      "type": "text",
+      "content": "cohesion"
+     },
+     {
+      "type": "text",
+      "content": "cooperation"
+     }
+    ]
+   },
+   {
+    "question": "Which of these is the best example of showing respect to someone?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignoring them completely",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "listening when they speak",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "making fun of their differences",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only talking about yourself",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match each word with its correct meaning.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "tradition"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something passed down through generations"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "celebration"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a special event or festival"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "volunteer"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone who helps without being paid"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "charity"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an organisation that helps people in need"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Why might different groups of people have different customs and traditions?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "because of their history and background",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "because they want to be difficult",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "because they don't like other people",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "because they live in different countries only",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What does it mean when we say a community has 'diversity'?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "everyone looks exactly the same",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "no one talks to anyone else",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "everyone has the same opinions",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "people have different backgrounds and experiences",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "faith"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a person’s religion or set of beliefs"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "respect"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being considerate of others and the world around you"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "cohesion"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when things or people stick together to make a united group or whole"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "The UK only has one faith group.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "The UK is a multi-faith society.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "All faith groups are the same.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Each faith group has unique beliefs and practices.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are ways that faith groups might support their local community?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "food banks",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "soup kitchens",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "toddler groups",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "events only for certain faith groups",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "When there is cohesion in a community, people may feel a sense of:",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "belonging",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "identity",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "isolation",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "distrust",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "harmony",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Cohesion in a community can help to make the community more ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "resilient"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are examples of **not** showing respect towards faith groups in the community?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "saying that the customs of a faith group are wrong because they are different",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "being inconsiderate about rules in a faith group's place of worship",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "keeping an open mind and asking respectful questions about a faith group",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "safely challenging someone when they mock another person's faith group",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

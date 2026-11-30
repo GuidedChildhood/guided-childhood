@@ -1,0 +1,402 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "communities-who-is-in-my-community",
+ "unitTitle": "Communities: Who is in my community?",
+ "slug": "celebrating-difference",
+ "title": "Celebrating difference",
+ "summary": {
+  "lessonTitle": "Celebrating difference",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/celebrating-difference",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/celebrating-difference",
+  "units": [
+   {
+    "unitSlug": "communities-who-is-in-my-community",
+    "unitTitle": "Communities: Who is in my community?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "accept",
+    "description": "to like and respect someone for who they are"
+   },
+   {
+    "keyword": "celebrate",
+    "description": "to praise someone for who they are or something they have done"
+   },
+   {
+    "keyword": "contribute",
+    "description": "to give time or money towards something important"
+   },
+   {
+    "keyword": "community",
+    "description": "a group of people who live, work or spend time in the same place"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "When we accept and celebrate people's identities, they are free to be themselves."
+   },
+   {
+    "keyLearningPoint": "Celebrating each others' identities makes us feel happier."
+   },
+   {
+    "keyLearningPoint": "If people feel happier, they can contribute more to their communities."
+   },
+   {
+    "keyLearningPoint": "There are many things we can do to accept and celebrate each other's differences."
+   },
+   {
+    "keyLearningPoint": "When we accept and celebrate each other's differences, it keeps everyone feeling safe and welcome."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Tolerating difference is enough.",
+    "response": "Tolerating means that we put up with something, despite not liking it. Acceptance is a more generous position, because it encourages us to enjoy and celebrate difference."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how acceptance and celebration of difference creates more joyful communities.",
+  "teacherTips": [
+   {
+    "teacherTip": "Find ways of celebrating the differences within your classroom."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "important"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that matters a lot"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "special"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "unlike anything else"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "welcome"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to happily invite someone in and make them feel comfortable"
+      }
+     }
+    ]
+   },
+   {
+    "question": "How does including people make them feel?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "lonely",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "happy",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "cared for",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "sad",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can we include others?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by asking them to play with us",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by saying unkind words",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by ignoring them",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by asking them questions to find out about them",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We should include everyone.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We should only include our best friends.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We should celebrate everyone at school.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We should only celebrate some people at school.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What can it mean when someone is \"different\" from you?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they are bad",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they like different things",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they don't want to be your friend",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they are silly",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match each example to what action it shows.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sharing toys"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "kind action"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "calling someone names"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "unkind action"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "helping others"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "helpful action"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "leaving someone out on purpose"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "hurtful action"
+      }
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "accept"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to like and respect someone for who they are"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "celebrate"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to praise someone for who they are or something they have done"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "contribute"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to give time or money towards something important"
+      }
+     }
+    ]
+   },
+   {
+    "question": "We are all {{}} and enjoy doing different things.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "different"
+     },
+     {
+      "type": "text",
+      "content": "special"
+     },
+     {
+      "type": "text",
+      "content": "important"
+     }
+    ]
+   },
+   {
+    "question": "We should ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "accept our differences",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "be unkind to people who are different",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "ignore people who are different",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "celebrate our differences",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What happens when we accept and celebrate each other's differences?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "People feel lonely and unwelcome.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "People feel happy to be themselves.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "People are more likely to contribute to their community.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "People are more likely to be unkind to others.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can we accept and celebrate each other's differences?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We can say kind words.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We can use unkind hands.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We can cheer each other on.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We can ask questions and listen carefully.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We can leave people out.",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "our-online-lives-what-should-i-do-if-i-feel-unsafe-online",
+ "unitTitle": "Our online lives: What should I do if I feel unsafe online?",
+ "slug": "having-fun-online",
+ "title": "Having fun online",
+ "summary": {
+  "lessonTitle": "Having fun online",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/having-fun-online",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/having-fun-online",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-what-should-i-do-if-i-feel-unsafe-online",
+    "unitTitle": "Our online lives: What should I do if I feel unsafe online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "online",
+    "description": "using the internet"
+   },
+   {
+    "keyword": "digital device",
+    "description": "a phone, tablet, laptop, computer or smartwatch"
+   },
+   {
+    "keyword": "trusted adult",
+    "description": "someone we know offline who makes us feel safe and can help us"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Not everyone goes online, and that is fine."
+   },
+   {
+    "keyLearningPoint": "Each person enjoys different aspects of using digital devices and going online."
+   },
+   {
+    "keyLearningPoint": "Not everything online is fun."
+   },
+   {
+    "keyLearningPoint": "If we are upset about something online, we should tell an adult we trust."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Everything is fun online.",
+    "response": "The online world can be scary as well as fun."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe things that I like to do online.",
+  "teacherTips": [
+   {
+    "teacherTip": "Collect a range of positives and negatives about the online world."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

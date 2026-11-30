@@ -1,0 +1,78 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "physical-health-why-have-a-healthy-diet",
+ "unitTitle": "Physical health: Why have a healthy diet?",
+ "slug": "a-healthy-diet",
+ "title": "A healthy diet",
+ "summary": {
+  "lessonTitle": "A healthy diet",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/a-healthy-diet",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/a-healthy-diet",
+  "units": [
+   {
+    "unitSlug": "physical-health-why-have-a-healthy-diet",
+    "unitTitle": "Physical health: Why have a healthy diet?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "nutrients",
+    "description": "substances in food that the body needs for growth, energy, and maintaining health"
+   },
+   {
+    "keyword": "balanced diet",
+    "description": "a diet that includes a variety of different foods in the right proportions to maintain health"
+   },
+   {
+    "keyword": "vitamins",
+    "description": "nutrients in food that help you to grow, heal and fight off sickness"
+   },
+   {
+    "keyword": "minerals",
+    "description": "elements, such as calcium and iron, which are needed by the body for various functions"
+   },
+   {
+    "keyword": "calories",
+    "description": "a unit of energy that we get from food and drinks"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "A healthy diet includes a balance of different food groups."
+   },
+   {
+    "keyLearningPoint": "Nutrients, such as vitamins and minerals, are essential for body functions."
+   },
+   {
+    "keyLearningPoint": "Poor dietary choices can lead to health issues, such as tooth decay."
+   },
+   {
+    "keyLearningPoint": "Understanding the sources of different nutrients helps us make better food choices."
+   },
+   {
+    "keyLearningPoint": "Maintaining a healthy and balanced diet promotes overall wellbeing and disease prevention."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "You can tell if someone is healthy by their appearance.",
+    "response": "Being healthy isn’t about how we look, it’s about how we take care of our body and mind. This helps us to feel good, have lots of energy, and do all the things we enjoy."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain what makes up a healthy diet and the potential impacts of eating unhealthily.",
+  "teacherTips": [
+   {
+    "teacherTip": "Using school dinner menus to show what a healthy meal can look like could be a useful real world example."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

@@ -1,0 +1,326 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "healthy-relationships-how-can-i-build-good-relationships",
+ "unitTitle": "Healthy relationships: How can I build good relationships?",
+ "slug": "making-new-friends",
+ "title": "Making new friends",
+ "summary": {
+  "lessonTitle": "Making new friends",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/making-new-friends",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/making-new-friends",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-how-can-i-build-good-relationships",
+    "unitTitle": "Healthy relationships: How can I build good relationships?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "friendship",
+    "description": "a relationship between two or more people who care about and support each other"
+   },
+   {
+    "keyword": "online safety",
+    "description": "being aware of the dangers or threats you could encounter when online"
+   },
+   {
+    "keyword": "communication",
+    "description": "the exchange of words, either verbal or written, to express thoughts, feelings and ideas"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "There are signs of healthy friendships."
+   },
+   {
+    "keyLearningPoint": "There are different ways to make new freinds."
+   },
+   {
+    "keyLearningPoint": "It can be unsafe to make new friends online."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "I can only be friends with someone I see a lot.",
+    "response": "You don't have to spend lots of time with people for them to be good friends."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how I can make new friends safely.",
+  "teacherTips": [
+   {
+    "teacherTip": "Adapt this lesson by adding in the details of all the clubs and activities at your school and in your local area."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Feeling unsafe or being asked to keep secrets."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What word helps people to communicate their needs, feelings and comfort levels?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "boundaries"
+     }
+    ]
+   },
+   {
+    "question": "Which words describe how you might feel in a healthy relationship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "safe",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "happy ",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "honest",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "confident",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Where can friendships take place?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "only online",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only in person",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "online and in person",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are ways that you can show respect to a friend?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "giving a friend personal space when it is needed",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "allowing a friend to express their emotions without judgement",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by pushing a friend to share their feelings even if they don't want to",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are features of a healthy friendship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "honesty",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "emotions",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "kindness",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "respect",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "In which type of friendship might we feel disrespected?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "healthy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "unhealthy",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "The word for the exchange of words, either verbal or written, to express thoughts, feelings and ideas is ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "communication"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements is correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "You can only be friends with someone who you see all the time.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "You can only be friends with someone who you don't see much.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "You can be friends with someone you see both frequently and infrequently.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Fill in the missing word. You should expect healthy friendships to have lots of __________ behaviours.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "negative",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "funny",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "positive",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these are examples of places in which we can safely make new friends?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "community groups",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "extracurricular activities",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "online",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "at school",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Complete the sentence. A relationship between two or more people who care about and support each other is known as a ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "friendship"
+     },
+     {
+      "type": "text",
+      "content": "friendships"
+     }
+    ]
+   },
+   {
+    "question": "How and where can we make new friends?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "only online",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only in person",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by talking about shared interests or experiences",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by talking only about our own interests or experiences",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

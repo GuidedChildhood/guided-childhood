@@ -1,0 +1,74 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "physical-health-whats-so-important-about-sleep",
+ "unitTitle": "Physical health: What's so important about sleep?",
+ "slug": "good-sleep-routines",
+ "title": "Good sleep routines",
+ "summary": {
+  "lessonTitle": "Good sleep routines",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/good-sleep-routines",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/good-sleep-routines",
+  "units": [
+   {
+    "unitSlug": "physical-health-whats-so-important-about-sleep",
+    "unitTitle": "Physical health: What's so important about sleep?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "insomnia",
+    "description": "a sleep disorder where someone regularly has problems falling asleep, or staying asleep"
+   },
+   {
+    "keyword": "circadian rhythm",
+    "description": "our internal cycle that makes us feel sleepy at night and wakes us in the morning"
+   },
+   {
+    "keyword": "melatonin",
+    "description": "a hormone that is important for sleep"
+   },
+   {
+    "keyword": "routine",
+    "description": "a set of actions or tasks you do regularly"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Regular sleep and wake times promote good sleep."
+   },
+   {
+    "keyLearningPoint": "We should avoid screens in the hour before sleep."
+   },
+   {
+    "keyLearningPoint": "Creating relaxing routines before bed tells your brain it's time to sleep."
+   },
+   {
+    "keyLearningPoint": "Getting outside in daylight and doing exercise promotes good sleep."
+   },
+   {
+    "keyLearningPoint": "A healthy diet promotes good sleep."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Exercise is more important than diet for good sleep.",
+    "response": "A balanced diet and regular exercise can both help someone to have good quality sleep."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how to maximise my chances of getting a good night's sleep.",
+  "teacherTips": [
+   {
+    "teacherTip": "Sharing exam revision tips that include the importance of good sleep with students could be helpful."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

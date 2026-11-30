@@ -1,0 +1,88 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "staying-safe-and-healthy-what-do-i-need-to-know-about-basic-first-aid",
+ "unitTitle": "Staying safe and healthy: What do I need to know about basic first aid?",
+ "slug": "basic-first-aid-heat-imbalances-choking-and-anaphylaxis",
+ "title": "Basic first aid: heat imbalances, choking and anaphylaxis",
+ "summary": {
+  "lessonTitle": "Basic first aid: heat imbalances, choking and anaphylaxis",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/basic-first-aid-heat-imbalances-choking-and-anaphylaxis",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/basic-first-aid-heat-imbalances-choking-and-anaphylaxis",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-what-do-i-need-to-know-about-basic-first-aid",
+    "unitTitle": "Staying safe and healthy: What do I need to know about basic first aid?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "heat imbalance",
+    "description": "a condition where the body cannot regulate its temperature properly, leading to heat exhaustion or heat stroke"
+   },
+   {
+    "keyword": "cold water shock",
+    "description": "a sudden and dangerous reaction of the body to cold water, causing muscle paralysis and difficulty breathing"
+   },
+   {
+    "keyword": "choking",
+    "description": "a blockage of the airway that prevents normal breathing"
+   },
+   {
+    "keyword": "anaphylaxis",
+    "description": "a severe allergic reaction that can cause breathing difficulties"
+   },
+   {
+    "keyword": "adrenaline auto-injector",
+    "description": "a device used to deliver a dose of adrenaline to treat anaphylaxis"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Heat imbalances include conditions like heat exhaustion and heat stroke."
+   },
+   {
+    "keyLearningPoint": "Cold water shock can be life-threatening and requires immediate action."
+   },
+   {
+    "keyLearningPoint": "Choking requires quick and effective first aid to clear the airway."
+   },
+   {
+    "keyLearningPoint": "Anaphylaxis is a severe allergic reaction that needs urgent treatment with an adrenaline auto-injector."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Cold water shock is only dangerous in very cold water.",
+    "response": "Cold water shock can occur in any temperature below 15°C."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how to help casualties suffering from heat imbalances, choking and anaphylaxis.",
+  "teacherTips": [
+   {
+    "teacherTip": "Referencing local bodies of water that could be dangerous could be helpful to contextualise the learning."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

@@ -1,0 +1,333 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "our-changing-bodies-what-do-i-need-to-know-about-menstruation",
+ "unitTitle": "Our changing bodies: What do I need to know about menstruation?",
+ "slug": "menstruation-and-my-emotions",
+ "title": "Menstruation and my emotions",
+ "summary": {
+  "lessonTitle": "Menstruation and my emotions",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/menstruation-and-my-emotions",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/menstruation-and-my-emotions",
+  "units": [
+   {
+    "unitSlug": "our-changing-bodies-what-do-i-need-to-know-about-menstruation",
+    "unitTitle": "Our changing bodies: What do I need to know about menstruation?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "menarche",
+    "description": "pronounced men-ar-kee, the time when a female has her first period"
+   },
+   {
+    "keyword": "irregular cycles",
+    "description": "when the gap between menstruation (periods) is less than 21 days or more than 35 days"
+   },
+   {
+    "keyword": "shame",
+    "description": "a strong feeling when someone thinks that they are bad or wrong, and worries that others will judge them"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Emotions and bodily sensations change during the menstrual cycle."
+   },
+   {
+    "keyLearningPoint": "Menstrual cycles change with time."
+   },
+   {
+    "keyLearningPoint": "Menstruation is not dirty or shameful and anyone can talk about it."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Menstruation is dirty and shameful.",
+    "response": "Anyone of any background can talk about menstruation.  Make sure people who are most affected have the space to speak for themselves."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how emotions might change linked to cycles and how to support a menstruating person.",
+  "teacherTips": [
+   {
+    "teacherTip": "Check where pupils might be able to access free period products in your school."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Menstrual products are either {{}} or reusable.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "disposable"
+     },
+     {
+      "type": "text",
+      "content": "single use"
+     }
+    ]
+   },
+   {
+    "question": "Internal menstrual products include ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "tampons",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "sanitary towels",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "menstrual cups",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "period underwear",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "External menstrual products are worn {{}} the body.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "outside"
+     },
+     {
+      "type": "text",
+      "content": "out of"
+     }
+    ]
+   },
+   {
+    "question": "Reusable menstrual products can ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "increase plastic waste",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "reduce plastic waste",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "keep plastic waste levels the same",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "If disposable menstrual products are flushed away in toilets, they could ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "block sewer pipes",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "end up in the sea",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "rot away in soil",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "wash up on beaches",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "The menstrual product a female chooses to wear should be determined by ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the menstrual products their friends wear",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "their menstrual flow",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "their lifestyle and activities",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "how comfortable the product feels",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Some females experience a change in their {{}} and moods a few days before their period.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "emotions"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following might help someone to cope with mood changes before a period?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "not doing any exercise",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "mindfulness or relaxation activities",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "getting plenty of sleep",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "eating lots of junk food",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the following words to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "menarche"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the time when a female has her first period"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "premenstrual syndrome (PMS)"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "changes in emotions, mood and physical sensations before a period"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "irregular cycle"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when the gap between periods is less than 21 days or more than 35 days"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Menstruation or having periods is dirty and shameful.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "True - it's embarrassing to talk about.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "False - periods are a natural part of growing up.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "True - people shouldn't discuss periods openly.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these are period positive behaviours or attitudes?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "asking questions and wanting to learn the facts about periods",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "pulling faces to show disgust when a person mentions periods",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "hiding menstrual products at the bottom of a bag",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Menstrual health is a {{}} right.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "human"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,402 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "our-online-lives-how-can-being-online-impact-my-life",
+ "unitTitle": "Our online lives: How can being online impact my life?",
+ "slug": "what-healthy-internet-use-looks-like",
+ "title": "What healthy internet use looks like",
+ "summary": {
+  "lessonTitle": "What healthy internet use looks like",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/what-healthy-internet-use-looks-like",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/what-healthy-internet-use-looks-like",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-how-can-being-online-impact-my-life",
+    "unitTitle": "Our online lives: How can being online impact my life?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "socialise",
+    "description": "to talk or spend time with friends, family or new people"
+   },
+   {
+    "keyword": "balance",
+    "description": "to have good health in all aspects of your life"
+   },
+   {
+    "keyword": "unhealthy",
+    "description": "something that is harmful to our health"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "There are positive and negative ways to use the internet."
+   },
+   {
+    "keyLearningPoint": "Going online can be part of a healthy and balanced lifestyle."
+   },
+   {
+    "keyLearningPoint": "We need to get a balance of joy, sleep, socialising, exercise and learning."
+   },
+   {
+    "keyLearningPoint": "Some people use the internet in an unhealthy way."
+   },
+   {
+    "keyLearningPoint": "The internet can give people the chance to find community."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "There is no healthy way to use the internet.",
+    "response": "The internet can form part of a healthy, balanced lifestyle if used in the right way. Putting limits on the use of certain apps, or ensuring other responsiblities are completed before going online can make internet use more purposeful."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe healthy online activity and explain how the internet can connect people.",
+  "teacherTips": [
+   {
+    "teacherTip": "When talking about how the internet connects people, it may be useful to show localised sites that can provide support to vulnerable young people. For example, local young carer meet ups, or NHS sites and services that offer mental health support."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Depiction or discussion of serious mental health issues including eating disorders, self-harm, suicide or attempted suicide, or the aftermath of such an event."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "resource"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something we can use to help us"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "community"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a group of people brought together by shared beliefs or location"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "inclusion"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "making sure everyone belongs, can participate and is treated fairly"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What year was the Equality Act passed?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "2005",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "2006",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "2009",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "2010",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "When someone uses social media a lot, they may start to {{}} themselves to others.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "compare"
+     }
+    ]
+   },
+   {
+    "question": "What are some of the impacts of screen time?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "difficulty concentrating",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "better body image",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "poor sleep",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "improved self-esteem",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Bullying online could cause a person to feel ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "like there is no one to turn to",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "confident and secure in themselves",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "connected within a community",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "isolated and alone",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Community is important because it can help people to feel more ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "isolated",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "connected",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "empowered",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "sad",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "socialise"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to talk or spend time with friends, family or new people"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "balance"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to have good health in all aspects of your life"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "unhealthy"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that is harmful to our health"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Going online can be a part of a {{}} and healthy lifestyle.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "balanced"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following can be a healthy way of using the internet?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "doomscrolling",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "comparing yourself to others online",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "joining online communities",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "procrastinating",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the start of the sentence with its end.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Online communities can help prevent"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "isolation."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Using the internet to avoid tasks is"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an example of procrastination."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "A compulsion to use the internet is"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "called an online addiction."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "The internet can help people"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to connect with each other."
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements is correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "There is no healthy way to use the internet.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "The internet can form part of a healthy, balanced lifestyle.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Using the internet for entertainment is more important than our responsibilites.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "You don't need screen time limits to have a healthy balance online.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How are online communities helpful?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "They can connect people with similar life experiences.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "They can help groups to share misinformation.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "They can connect people seeking information.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "They can help people feeling isolated to find connections.",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

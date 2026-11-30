@@ -1,0 +1,374 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "our-online-lives-what-can-i-share-online",
+ "unitTitle": "Our online lives: How can I stay in control online?",
+ "slug": "financial-security-online",
+ "title": "Financial security online",
+ "summary": {
+  "lessonTitle": "Financial security online",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/financial-security-online",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/financial-security-online",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-what-can-i-share-online",
+    "unitTitle": "Our online lives: How can I stay in control online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "HTTPS",
+    "description": "stands for HyperText Transfer Protocol Secure; used to secure communications over a computer network"
+   },
+   {
+    "keyword": "two-factor authentication",
+    "description": "a security system that requires two or more methods of confirming a user's identity"
+   },
+   {
+    "keyword": "identity theft",
+    "description": "the deliberate use of someone else's identity, usually as a method to gain a financial advantage"
+   },
+   {
+    "keyword": "phishing",
+    "description": "messages or calls disguised as if from trustworthy organisations, sent to trick people into giving sensitive information"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "A secure website uses HTTPS and has a padlock symbol in the address bar."
+   },
+   {
+    "keyLearningPoint": "Common online financial risks include phishing, identity theft and fake websites."
+   },
+   {
+    "keyLearningPoint": "Strategies to avoid scams include: strong passwords, enabling multi-factor authentication and being cautious of emails."
+   },
+   {
+    "keyLearningPoint": "Online scams can be very sophisticated and can be hard to spot."
+   },
+   {
+    "keyLearningPoint": "Phishing and fake sites can be used to steal passwords."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "All websites with a padlock symbol are safe.",
+    "response": "While the padlock symbol indicates a secure connection, it does not guarantee that the website itself is legitimate."
+   }
+  ],
+  "pupilLessonOutcome": "I can evaluate the financial security of different websites and explain how to avoid online scams.",
+  "teacherTips": [
+   {
+    "teacherTip": "Oak have more resources on Financial Education on our website."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which term means illegal language used to insult or attack others based on things like their race, gender or beliefs?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "hate speech"
+     }
+    ]
+   },
+   {
+    "question": "Complete the sentence: People online can target groups and individuals with ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "harassment"
+     }
+    ]
+   },
+   {
+    "question": "How should we respond to online abuse?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignore it",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "block the sender",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "tell a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "report the sender",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "respond to it",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are laws that bullying and harassment can be prosecuted under in the UK?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Anti-Bullying Act (2025)",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Social Media Bullying Act (1980)",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Communications Act (2003)",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Defamation Act (2013)",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Equality Act (2010)",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following groups may face online harassment more than others?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "members of cake baking communities",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "members of the LGBT+ community",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "racial and ethnic minorities",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "people with blue eyes",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Being found guilty of an offence relating to online harassment could result in which of the following?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "hard labour",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "fine",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "death penalty",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "prison sentence",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "HTTPS"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "used to secure communications over a computer network"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "phishing"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "messages or calls sent to trick people"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "two-factor authentication"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a security system that requires two methods to confirm an identity"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which URL looks to be the most secure?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "https://www.bankingonline.co.uk",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "http://www.bankingonline.co.uk",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "http://www.bank1ngonline.com.co",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statement about risks online is accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Phishing scams are done to steal money and passwords.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We can avoid online scams if we use public WiFi networks.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We can avoid online scams if we have a secure password.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We can avoid online scams if we click any link sent to us.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Two-factor authentication can help us to:",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "avoid people accessing our accounts",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "make it easier to access our accounts",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "notify us someone is accessing our account",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "make our passwords easier to remember",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What makes a strong password?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "having all lower case letters",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "having a series of consecutive numbers",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "having a mix of upper and lower case letters",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "having a mix of upper and lower case letters with symbols and random numbers",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Identify the correct statements.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "All websites with a padlock symbol are safe.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "This padlock means the site has a security certificate known as an SSL.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Not every SSL is valid and so it is important to check it.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "The padlock symbol is an indication that the site has been hacked recently.",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

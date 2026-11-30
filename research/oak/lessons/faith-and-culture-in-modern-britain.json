@@ -1,0 +1,322 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "communities-how-do-we-respect-people-of-different-faiths",
+ "unitTitle": "Communities: How do we respect people of different faiths?",
+ "slug": "faith-and-culture-in-modern-britain",
+ "title": "Faith and culture in modern Britain",
+ "summary": {
+  "lessonTitle": "Faith and culture in modern Britain",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/faith-and-culture-in-modern-britain",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/faith-and-culture-in-modern-britain",
+  "units": [
+   {
+    "unitSlug": "communities-how-do-we-respect-people-of-different-faiths",
+    "unitTitle": "Communities: How do we respect people of different faiths?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "diverse",
+    "description": "including people or things from a range of different backgrounds or types"
+   },
+   {
+    "keyword": "respect",
+    "description": "being considerate of others and the world around you; treating people fairly and how you would like to be treated"
+   },
+   {
+    "keyword": "tolerance",
+    "description": "the ability to remain open-minded towards people who have different opinions, backgrounds or ways of life, even when you disagree"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Modern Britain is home to a diverse range of faiths and cultures."
+   },
+   {
+    "keyLearningPoint": "Different faiths and cultures contribute positively to British society."
+   },
+   {
+    "keyLearningPoint": "Diverse cultures and faiths can enrich communities."
+   },
+   {
+    "keyLearningPoint": "Respect and tolerance are crucial in a diverse society."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Multiple faiths and cultures could lead to a loss of national identity.",
+    "response": "Diverse faiths and cultures can help us to learn from one another and enrich our national identity."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the diversity of faiths and cultures in modern Britain, and explain their contributions to society.",
+  "teacherTips": [
+   {
+    "teacherTip": "Provide an opportunity for those pupils that are willing, to share or talk about their own traditions."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What is the term for a person's religion or set of beliefs?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "faith"
+     }
+    ]
+   },
+   {
+    "question": "Which of these is an example of treating someone with respect?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignoring someone because they are different to you",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "listening to someone's viewpoint even if you disagree with them",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only being friends with people who share your beliefs",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "making fun of someone's traditions or customs",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "When different groups work together in harmony, this helps build community ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "cohesion"
+     }
+    ]
+   },
+   {
+    "question": "Which of these is an example of how a faith group might help their local community?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "organising a food bank to support people in need",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "refusing to speak to people from other faith groups",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only helping members of their own faith group",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "preventing people from different backgrounds from joining activities",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why might people from different cultural backgrounds celebrate different festivals throughout the year?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "because they want to be difficult and different",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "because they don't know about other people's festivals",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "because their cultures have unique traditions and important dates",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "because they think their festivals are better than everyone else's",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match each example to whether it shows respect, lack of respect or inclusion.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "respect"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "asking questions to learn about someone's culture"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "lack of respect"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "making fun of someone's traditional clothing"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "inclusion"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "including everyone in activities regardless of background"
+      }
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "diverse"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "including people from a range of different backgrounds or types"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "respect"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being considerate of others and the world around you"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "tolerance"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being open-minded towards people with different views"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statement accurately describes modern Britain?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Modern Britain has only one main faith and culture.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Modern Britain is home to a diverse range of faiths and cultures.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Modern Britain discourages people from different backgrounds settling.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Modern Britain only welcomes people who speak English as their first language.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How do different faiths and cultures contribute positively to British society?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "They bring unique ideas and creativity to areas like business and arts.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "They make everyone think and behave in exactly the same way.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "They create opportunities for people to learn from different perspectives.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "They enrich communities through diverse traditions and celebrations.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these is an example of showing mutual respect and tolerance towards people with different faiths and beliefs?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "listening to others’ beliefs",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "discussing differences respectfully",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignoring someone because their religion is different from yours",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

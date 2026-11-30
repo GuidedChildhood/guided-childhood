@@ -1,0 +1,97 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "risky-substances-what-do-i-need-to-know-about-illegal-and-prescription-drugs",
+ "unitTitle": "Risky substances: What do I need to know about illegal and prescription drugs?",
+ "slug": "drugs-and-their-risks",
+ "title": "Drugs and their risks",
+ "summary": {
+  "lessonTitle": "Drugs and their risks",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/drugs-and-their-risks",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/drugs-and-their-risks",
+  "units": [
+   {
+    "unitSlug": "risky-substances-what-do-i-need-to-know-about-illegal-and-prescription-drugs",
+    "unitTitle": "Risky substances: What do I need to know about illegal and prescription drugs?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "drug",
+    "description": "a substance that changes the way the brain and body work"
+   },
+   {
+    "keyword": "illegal",
+    "description": "when something is against the law"
+   },
+   {
+    "keyword": "misuse",
+    "description": "in this context, using a drug in a way that was not intended, or using an illegal drug"
+   },
+   {
+    "keyword": "dependency",
+    "description": "when a person's body or mind relies on a drug to feel or function normally"
+   },
+   {
+    "keyword": "risk",
+    "description": "possible negative consequences"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "A drug is any substance that changes how the brain and/or body works."
+   },
+   {
+    "keyLearningPoint": "Many different people take drugs for many different reasons, including medical reasons."
+   },
+   {
+    "keyLearningPoint": "Some drugs are legal, some are legal with age restrictions, and some are illegal."
+   },
+   {
+    "keyLearningPoint": "Drug misuse and taking illegal drugs always carries risks; the risks may increase depending on different factors."
+   },
+   {
+    "keyLearningPoint": "Drug use and poor mental health are closely linked — each can make the other worse."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Each drug will affect every person the same way every time.",
+    "response": "How a drug affects a person depends on the drug itself, the person's body, their existing health and other individual differences. The same drug can affect different people in different ways — and can affect the same person differently each time."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain what drugs are, distinguish between legal and illegal drugs, explain why people might take them and identify the risks involved.",
+  "teacherTips": [
+   {
+    "teacherTip": "Be mindful that some pupils may have personal or family experience of drug misuse. The distancing techniques used throughout this lesson (speaking in the third person, using fictional characters in tasks) are important tools for keeping the lesson safe for all pupils."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Smoking, vaping or alcohol use."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Drug, alcohol or substance abuse."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

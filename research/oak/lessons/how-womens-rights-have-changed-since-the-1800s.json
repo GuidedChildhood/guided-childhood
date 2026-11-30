@@ -1,0 +1,384 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "communities-how-can-we-ensure-fairness-and-respect-for-women-and-girls",
+ "unitTitle": "Communities: How can we ensure fairness and respect for women and girls?",
+ "slug": "how-womens-rights-have-changed-since-the-1800s",
+ "title": "How women's rights have changed since the 1800s",
+ "summary": {
+  "lessonTitle": "How women's rights have changed since the 1800s",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/how-womens-rights-have-changed-since-the-1800s",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/how-womens-rights-have-changed-since-the-1800s",
+  "units": [
+   {
+    "unitSlug": "communities-how-can-we-ensure-fairness-and-respect-for-women-and-girls",
+    "unitTitle": "Communities: How can we ensure fairness and respect for women and girls?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "inequality",
+    "description": "when there is an unfair situation where one person has more opportunities or rights than another"
+   },
+   {
+    "keyword": "stereotype",
+    "description": "an unfair belief about someone based on their characteristics"
+   },
+   {
+    "keyword": "discrimination",
+    "description": "treating a person unfairly because of their characteristics"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Women had far fewer rights in the 1800s."
+   },
+   {
+    "keyLearningPoint": "The women's suffrage movement fought for women to have the right to vote."
+   },
+   {
+    "keyLearningPoint": "During World War One, women worked in jobs traditionally done by men, which improved how people viewed women."
+   },
+   {
+    "keyLearningPoint": "Women today have many more rights, however, there are still improvements needed for equality."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Women don't need to fight for rights anymore as enough progress has been made.",
+    "response": "Although progress has been made, campaigning for women's rights is still important as there are many inequalities between women and men, for example, the gender pay gap."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how the lives of women have changed over time.",
+  "teacherTips": [
+   {
+    "teacherTip": "Highlight that some male allies supported the fight for women's rights throughout history, e.g., Frederick Pethick-Lawrence was an important supporter of the suffrage movement. Discuss with pupils why having male supporters was important in helping to change people's views about women's rights."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Historic or outdated representations of people that may portray inequality or injustice."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of violence or suffering",
+    "contentGuidanceDescription": "Depiction of war, threats of war, death or the aftermath of war."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of violence or suffering",
+    "contentGuidanceDescription": "Depiction or discussion of violence or fighting, including threats of violence or the aftermath of violence."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What does the word 'equality' mean?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "when one person is better than another",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "when everyone has fair opportunities and rights",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "when people are divided into groups",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "when someone wins a competition",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Treating someone unfairly because of their characteristics is called...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "discrimination"
+     }
+    ]
+   },
+   {
+    "question": "In the past, who was usually expected to stay at home and look after children?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "men",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "both men and women equally",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "women",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "neither - children looked after themselves",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these is an example of a gender stereotype?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "girls must wear dresses",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "children need to go to school",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "everyone should be kind to others",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "people need food and water to survive",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "In the 1800s and early 1900s, which jobs were women **not** usually allowed to do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "teaching young children",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "sewing and dressmaking",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "working as a maid or nanny",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "being a doctor or lawyer",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "In the past, women were not allowed to {{}} in elections.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "vote"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Which statement is true for women in the 1800s?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Women could vote and own land.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Women had far fewer rights than men.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Women could be Prime Minister.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What were the Suffragists and Suffragettes fighting for?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the right to vote for women",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the right to work for men",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the right to play for children",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the right to speak for animals",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How did World War One change how people saw women?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It made people think women could not do farm work.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It changed how people saw women as it showed women were just as capable as men.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It meant women had to stop working completely.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It meant women could only do traditionally 'male' jobs from now on.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the word to its meaning.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "inequality"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when someone has more chances or rights than another person"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "stereotype"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an unfair belief about someone based on their characteristics"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "rights"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "things people are allowed to do by law"
+      }
+     }
+    ]
+   },
+   {
+    "question": "The {{}} used dramatic actions like chaining themselves to buildings and smashing windows to try to get the right to vote for women.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Suffragettes"
+     },
+     {
+      "type": "text",
+      "content": "The Suffragettes"
+     },
+     {
+      "type": "text",
+      "content": "The WSPU"
+     },
+     {
+      "type": "text",
+      "content": "WSPU"
+     }
+    ]
+   },
+   {
+    "question": "\"Women have equal rights now, so they don't need to campaign anymore.\" Is this statement true or false?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "True - women have complete equality today.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "True - the Suffragists and the Suffragettes solved all problems.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "False - there are still inequalities like the gender pay gap.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "False - women have no rights at all today.",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

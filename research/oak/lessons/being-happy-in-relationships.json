@@ -1,0 +1,368 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "power-in-relationships-how-can-we-create-positive-relationships",
+ "unitTitle": "Power in relationships: How can we create positive relationships?",
+ "slug": "being-happy-in-relationships",
+ "title": "Being happy in relationships",
+ "summary": {
+  "lessonTitle": "Being happy in relationships",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/being-happy-in-relationships",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/being-happy-in-relationships",
+  "units": [
+   {
+    "unitSlug": "power-in-relationships-how-can-we-create-positive-relationships",
+    "unitTitle": "Power in relationships: How can we create positive relationships?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "power",
+    "description": "having the ability to influence or control what happens in a situation or how other people act or feel"
+   },
+   {
+    "keyword": "conflict",
+    "description": "a disagreement between two or more people"
+   },
+   {
+    "keyword": "emotional maturity",
+    "description": "the ability to manage your emotions, and think rationally even if you are upset or angry"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "In relationships, we work through problems that come up."
+   },
+   {
+    "keyLearningPoint": "Power in relationships can be positive and negative."
+   },
+   {
+    "keyLearningPoint": "In relationships, we have the power to say what we want and need."
+   },
+   {
+    "keyLearningPoint": "We have the power to leave the relationship if it's not working."
+   },
+   {
+    "keyLearningPoint": "There are people and places we can go to to find support if we are concerned about a relationship."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Good relationships just happen with the right people; it can't be a good relationship if it needs work.",
+    "response": "All relationships need work to make them succeed - even the best ones. We maintain good relationships by working through problems and having open communication."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain why relationships need work to keep them healthy and can describe ways to do this.",
+  "teacherTips": [
+   {
+    "teacherTip": "Ask pupils to think of other things in their lives that need work in order to be successful, such as school work, their future jobs or skills they want to learn. Use this to frame how relationships also need work in order to be successful."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "If this is the definition then what is the word? 'The ability to influence situations and others.'",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "dynamics",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "power",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "respect",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements about boundaries are accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Boundaries should be expressed clearly in all our relationships.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We don't need boundaries with friends.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Other people's boundaries don't matter as much as ours.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Respect for boundaries should be mutual.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following does **not** sound like a healthy dynamic?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a friend who makes all the decisions about the ways you spend time together",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a teacher who tells us how to behave and what work to do in class",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a parent who tells us what time we have to go to bed and wake up in the morning",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a romantic parter who controls who we speak to and when",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "We can work on relationships by being trustworthy, {{}} our emotions and listening to others.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "expressing"
+     }
+    ]
+   },
+   {
+    "question": "What can you do if you are concerned about a relationship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Speak to a trusted adult for advice and support.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Only communicate issues with the other person; it is no one else's business.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Have a shouting argument with the other person to get all your emotions out.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why is it important to respect other people’s boundaries?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It means we can win their approval.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It means they don’t get angry with us.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It shows we care and treat others fairly.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It helps us control the relationship.",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "power"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "having the ability to influence or control what happens"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "conflict"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a disagreement between two or more people"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emotional maturity"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the ability to manage your emotions, and think rationally"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statements about relationships are **not** accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Good relationships stay good forever.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Only romantic relationships take work.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Relationships need work because they involve people with different needs.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "If a relationship needs work, it means it isn't working.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Relationships need work because important elements such as reliability and {{}} take time to build.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "trust"
+     }
+    ]
+   },
+   {
+    "question": "Which statements about power in relationships are accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We don't have power in our relationships.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Power in relationships can be positive or negative.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We can use our power in relationships to make a relationship work.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It is other people's responsibility to make a relationship work, not ours.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statement about power in relationships are **not** accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We have the power to say what we want and need.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We have the power to tell others what they want and need.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We have the power to push other people's boundaries.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We have the power to leave the relationship if it's not working.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Chris is no longer happy in their relationship with their girlfriend. They regularly have conflict, and their girlfriend often blames them for the issues that they face. What should Chris do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Argue back and say it is her fault, not Chris's.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Speak to an adult at home or at school for support.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Just put up with the conflict; it is typical in any relationship.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Leave the relationship if it is no longer working.",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

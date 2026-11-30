@@ -1,0 +1,343 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "our-online-lives-how-do-i-report-and-find-support-for-things-i-see-online",
+ "unitTitle": "Our online lives: How do I report and find support for things I see online?",
+ "slug": "what-happens-after-reporting-a-concern",
+ "title": "What happens after reporting a concern",
+ "summary": {
+  "lessonTitle": "What happens after reporting a concern",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/what-happens-after-reporting-a-concern",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/what-happens-after-reporting-a-concern",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-how-do-i-report-and-find-support-for-things-i-see-online",
+    "unitTitle": "Our online lives: How do I report and find support for things I see online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "community guidelines",
+    "description": "in this context, rules set by online platforms to keep users safe"
+   },
+   {
+    "keyword": "enforcement",
+    "description": "in this context, actions taken to remove or restrict harmful content or users"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Reports are reviewed by moderators."
+   },
+   {
+    "keyLearningPoint": "Actions taken can include warnings, bans or support interventions."
+   },
+   {
+    "keyLearningPoint": "Not all reports lead to immediate action."
+   },
+   {
+    "keyLearningPoint": "Reporting helps create a safer environment for everyone."
+   },
+   {
+    "keyLearningPoint": "Reporting does not always work. It's also important to tell a trusted adult and block offending accounts."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Nothing ever happens when you report something, so there’s no point.",
+    "response": "It might feel like reporting doesn’t make a difference, but action is often taken behind the scenes."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain what happens after reporting online content, and how my actions contribute to a safer online community.",
+  "teacherTips": [
+   {
+    "teacherTip": "The CEOP website contains helpful how-to report guides for each popular social media platform. Showing these to pupils can help them feel more confident in reporting harmful or inappropriate content themselves."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Feeling unsafe or being asked to keep secrets."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "To {{}} means to take actions to protect pupils from harm or danger.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "safeguard"
+     }
+    ]
+   },
+   {
+    "question": "Which of these are examples of ICT misuse?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "causing deliberate damage to school equipment",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "hacking into someone else’s account",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "forgetting your school login details",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Lila sees a cruel comment left on a class tablet. She knows the person who posted it, but isn’t sure what to do. What’s the most important reason to report it?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "so the teacher knows who was mean",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "so the tablet gets confiscated",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "so others don’t see or get hurt by it",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "so Lila isn't blamed later",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Sarah gets a message on her school email calling her names. She wants it to stop, but worries no one will believe her. What should she do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "reply with a horrible message",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "screenshot it",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignore it",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "speak to a trusted adult",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which statement(s) best describes what happens after you report ICT misuse in school?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "your name is shared with everyone involved",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "it’s only investigated if others agree",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "it's taken seriously by the school",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "it's handled sensitively by staff",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Ellis shares a joke in an online class group that upsets someone, though he didn’t mean to cause harm. What is the best action to take next?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "say it was “just a joke” and move on",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "apologise and report it if harm was caused",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ask others to defend him in the group",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "It might feel like {{}} doesn’t make a difference, but action is often taken behind the scenes.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "reporting"
+     }
+    ]
+   },
+   {
+    "question": "Match the term to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "community guidelines"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "rules set by online platforms to keep users safe"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "enforcement"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "actions taken to remove or restrict harmful content or users"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "safeguarding"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "actions taken to protect pupils from harm or danger"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What happens after someone submits a report on most platforms?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "it’s posted on your profile",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "it’s always deleted without being read",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "it is reviewed by a moderator or safety team",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following might happen after harmful behaviour is reported?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the account gets more followers",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the platform might issue a ban",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the platform might issue a warning",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the account holder is never held accountable",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why might it seem like nothing happens after you report someone online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the moderators never read reports",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "reports are only for adults",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "some actions are taken behind the scenes",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "After reporting a user who sent her upsetting messages, Tia notices the account is still active and the messages haven’t stopped. What should she do next?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "keep replying to the harmful messages",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "stay silent so she doesn’t make things worse",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "block the person and speak to a trusted adult",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

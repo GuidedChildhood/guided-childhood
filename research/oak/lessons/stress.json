@@ -1,0 +1,417 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "mental-health-what-are-common-types-of-mental-ill-health",
+ "unitTitle": "What are common types of mental health conditions?",
+ "slug": "stress",
+ "title": "Stress",
+ "summary": {
+  "lessonTitle": "Stress",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/stress",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/stress",
+  "units": [
+   {
+    "unitSlug": "mental-health-what-are-common-types-of-mental-ill-health",
+    "unitTitle": "What are common types of mental health conditions?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "stress",
+    "description": "your body and mind's response to challenging situations"
+   },
+   {
+    "keyword": "anxiety",
+    "description": "a state of unease, worry or nervousness about uncertain outcomes, often accompanied by physical sensations"
+   },
+   {
+    "keyword": "relaxation techniques",
+    "description": "methods used to reduce stress and anxiety by creating a feeling of calm, such as deep breathing and meditation"
+   },
+   {
+    "keyword": "time management",
+    "description": "the process of organising and planning how to divide your time between specific activities"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Common causes of stress include fear of failure, lack of preparation and high expectations."
+   },
+   {
+    "keyLearningPoint": "Symptoms of stress can be physical, emotional and behavioural."
+   },
+   {
+    "keyLearningPoint": "Strategies to manage stress include effective time management, relaxation techniques and seeking support."
+   },
+   {
+    "keyLearningPoint": "Creating a personal action plan can help in effectively managing stress, including exam stress."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Talking about anxieties shows weakness.",
+    "response": "Discussing feelings and anxieties with others is a strength. Opening up leads to support and learning strategies for managing stress and anxiety."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe common stressors, the effects of stress, how to manage it and when to get help.",
+  "teacherTips": [
+   {
+    "teacherTip": "Referring to real exam periods and using school timetables to help time management could be helpful here. Signpost members of staff in school that can help and direct pupils to resources available - for example, the use of the study support centre or library for a quiet place to work."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Depiction or discussion of serious mental health issues including eating disorders, self-harm, suicide or attempted suicide, or the aftermath of such an event."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What might be a sign that a person is struggling with their mental health?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "enjoying new hobbies",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "sudden changes in sleep habits",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "feeling hopeless or continuously anxious",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "spending quality time with friends",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "sleeping well and feeling rested",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "It is important for young people to talk about their {{}} to get the support they need.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "mental health"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following does **not** support good mental health?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "getting enough sleep",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "eating nutritious food",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "isolating from others",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "asking for help when needed",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "exercising and staying healthy",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can social media negatively impact a person's mental health?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It can boost self-confidence.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It can create strong friendships.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It can lead to low self-esteem.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It can help to eliminate stress.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Put these five actions into the best order for managing stress in a healthy way:",
+    "questionType": "order",
+    "answers": [
+     {
+      "order": 1,
+      "type": "text",
+      "content": "recognise that you're feeling stressed"
+     },
+     {
+      "order": 2,
+      "type": "text",
+      "content": "take deep breaths or do a calming activity"
+     },
+     {
+      "order": 3,
+      "type": "text",
+      "content": "identify what's causing the stress"
+     },
+     {
+      "order": 4,
+      "type": "text",
+      "content": "talk to someone you trust"
+     },
+     {
+      "order": 5,
+      "type": "text",
+      "content": "make a plan together to deal with it"
+     }
+    ]
+   },
+   {
+    "question": "Match the words to the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "anxiety"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a state of unease, worry or nervousness about uncertain outcomes"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "depression"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a persistent feeling of sadness and loss of interest"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "support"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "actions taken to help someone in a difficult situation"
+      }
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "stress"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "your body and mind's response to challenging situations"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "relaxation techniques"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "methods used to reduce stress and anxiety by creating a calm feeling"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "time management"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the process of organising and planning how to divide your time"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Stress can trigger the release of which hormones?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "cortisol",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "oestrogen",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "adrenaline",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "endorphins",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these is **not** an emotional symptom of stress?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "stomach ache",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "irritability",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "mood changes",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "feeling tearful",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "feeling overwhelmed",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these is **not** a useful relaxation technique?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "listening to calming music",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "being outside in nature",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "using a mindfulness app",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "stretching and light exercise",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "staying up late to cram for an exam",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these are useful to include on an action plan?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "planned time for self-care and hobbies",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "breaks and days off study",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ways to get support",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a long list of things to do without time allocation",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "daily relaxation techniques",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "It is important to get {{}} when feeling stressed because it helps you feel less alone, gives you new ways to cope and can prevent the stress from becoming overwhelming.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "support"
+     },
+     {
+      "type": "text",
+      "content": "help"
+     }
+    ]
+   }
+  ]
+ }
+}

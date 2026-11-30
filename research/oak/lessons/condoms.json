@@ -1,0 +1,388 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "healthy-intimate-relationships-how-can-sex-be-safe",
+ "unitTitle": "Healthy intimate relationships: How can sex be safe?",
+ "slug": "condoms",
+ "title": "Condoms",
+ "summary": {
+  "lessonTitle": "Condoms",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/condoms",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/condoms",
+  "units": [
+   {
+    "unitSlug": "healthy-intimate-relationships-how-can-sex-be-safe",
+    "unitTitle": "Healthy intimate relationships: How can sex be safe?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "condom",
+    "description": "a barrier form of contraception which also provides protection against sexually transmitted infections (STIs)"
+   },
+   {
+    "keyword": "contraception",
+    "description": "methods used to prevent pregnancy and some reduce the risk of sexually transmitted infections"
+   },
+   {
+    "keyword": "sexually transmitted infection",
+    "description": "shortened to STI; an infection transmitted through sexual contact, affecting sexual and reproductive health"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Condoms are an effective barrier method of contraception."
+   },
+   {
+    "keyLearningPoint": "Condoms help prevent the transmission of STIs."
+   },
+   {
+    "keyLearningPoint": "Correct usage of condoms is essential for maximum effectiveness."
+   },
+   {
+    "keyLearningPoint": "Condoms are widely accessible and easy to use."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Condoms can only be worn externally.",
+    "response": "There are different types of condoms: external and internal. Internal condoms are designed to be used inside the body."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain the purpose of condoms and how they are used.",
+  "teacherTips": [
+   {
+    "teacherTip": "You may wish to speak to your RSHE lead about the availability of the C-Card scheme in your area."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Healthy intimate relationships are built on mutual {{}} and trust.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "respect"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are signs of a healthy intimate relationship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignoring each other’s boundaries",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "open and honest communication",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "constantly seeking approval",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "keeping secrets from one another",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "respecting each other's boundaries",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What are good strategies for ensuring you do not pressure someone into intimacy?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "avoid discussing boundaries",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "assume they are ready",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "communicate clearly",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignore their feelings",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "respect their boundaries",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What might help someone resist pressure in a relationship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "being passive and avoiding conflict",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "practising confidence and assertiveness",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "giving in to avoid arguments",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "relying on others to make decisions",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "intimate relationship"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a close relationship that may involve different types of closeness"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "boundary"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an imaginary line separating what we will and won't allow"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "pressure"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "use of persuasion to make someone do something they may not want to do"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Why is personal readiness important before engaging in intimacy?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It helps avoid discomfort or regret later.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It is not important at all.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It guarantees that a relationship will last forever.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It only applies to one person in the relationship.",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Which of these statements is true about condoms?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Condoms are only for preventing pregnancy.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Condoms help protect against sexually transmitted infections (STIs).",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Condoms are effective even if not used correctly.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Condoms are a hormonal method of contraception.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "condom"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a barrier form of contraception also providing protection against STIs"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sexually transmitted infection"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an infection transmitted through sexual contact"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "contraception"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "methods used to prevent pregnancy and reduce the risk of STIs"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements about condoms is true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Condoms are only for men.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Condoms are widely accessible and easy to use.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Condoms can be used more than once.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Condoms provide protection against STIs.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements challenges the misconception that condoms are just for men?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Women can use internal condoms, which are worn inside the vagina.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Men must always be responsible for providing condoms.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Condoms are only effective when used by men.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Condoms are unnecessary for women who use other contraception.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why is the correct usage of condoms essential?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "incorrect usage can lead to breakage or slippage",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "incorrect usage makes them ineffective against pregnancy and STIs",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "correct usage is not necessary; condoms work regardless",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "It is important to check the {{}} date on a condom because expired condoms are more likely to break or be less effective.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "expiration"
+     },
+     {
+      "type": "text",
+      "content": "expiry"
+     }
+    ]
+   }
+  ]
+ }
+}

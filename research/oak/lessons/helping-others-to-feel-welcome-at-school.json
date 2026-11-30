@@ -1,0 +1,362 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "communities-who-is-in-my-community",
+ "unitTitle": "Communities: Who is in my community?",
+ "slug": "helping-others-to-feel-welcome-at-school",
+ "title": "Helping others to feel welcome at school",
+ "summary": {
+  "lessonTitle": "Helping others to feel welcome at school",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/helping-others-to-feel-welcome-at-school",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/helping-others-to-feel-welcome-at-school",
+  "units": [
+   {
+    "unitSlug": "communities-who-is-in-my-community",
+    "unitTitle": "Communities: Who is in my community?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "welcome",
+    "description": "to welcome someone is to happily invite them in and make them feel comfortable and as if they belong"
+   },
+   {
+    "keyword": "inclusive",
+    "description": "making everyone feel welcome and part of the group, no matter who they are"
+   },
+   {
+    "keyword": "celebrate",
+    "description": "to praise someone for who they are or something they have done"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We should try to make school more inclusive."
+   },
+   {
+    "keyLearningPoint": "When school is inclusive, everyone can join in."
+   },
+   {
+    "keyLearningPoint": "To make someone feel welcome, we should listen, be kind, ask questions and invite them to play with us."
+   },
+   {
+    "keyLearningPoint": "We should celebrate everyone in our school."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "We only have to include people who are our best friends.",
+    "response": "It is ok to have best friends and it is ok to like some people more than others. However, we should still work to create inclusive spaces where everyone feels welcome and can be part of what's going on, as long as they are kind."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how to make our school welcoming and inclusive for everyone.",
+  "teacherTips": [
+   {
+    "teacherTip": "Make a plan as a class for how to include everyone within your school. Encourage pupils to agree to this plan and apply it to others in the class and to anyone who might join the school."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which word means treating others kindly and valuing their feelings, ideas and boundaries?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "respect"
+     }
+    ]
+   },
+   {
+    "question": "What do basic needs include?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the latest toys",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "clothes",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "food",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "holidays",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Our basic needs are {{ }} to the things we want.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "different"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Different people will need different things.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We all need the same things to do well at school.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "When we have everything we want, we can do well at school.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "When all of our needs are met, we can do well at school.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Your friend says they need to eat their lunch first before playing because they feel dizzy when they're hungry. What should you do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Tell them to hurry up and eat faster.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Listen to what they need and wait for them to finish eating.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Say they're being silly and should play now.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Eat their lunch for them so they can play quicker.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How are plants and people similar?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "They both like to play games.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "They can both walk around.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "They both wear clothes.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "They both need water, food and care.",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "inclusive"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "making everyone feel welcome and part of the group"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "welcome"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to happily invite someone in and make them feel comfortable"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "celebrate"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to praise someone for who they are or something they have done"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Why is including people a good thing?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "because it helps everyone get what they want",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "because it helps people to feel happy and cared for",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "because we can learn new things from other people",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "because it makes things boring",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "We should try to make our school and classroom more ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "inclusive"
+     },
+     {
+      "type": "text",
+      "content": "welcoming"
+     },
+     {
+      "type": "text",
+      "content": ""
+     },
+     {
+      "type": "text",
+      "content": ""
+     },
+     {
+      "type": "text",
+      "content": ""
+     }
+    ]
+   },
+   {
+    "question": "How can we make others feel welcome?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by inviting them to play with us",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by ignoring other people",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by asking them questions",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by using unkind words",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We should only include people who are our best friends.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We should include everyone in our school.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "When school is inclusive, everyone can join in and do their best.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "When is school is inclusive, only some people can join in.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "When you see a new pupil at school, what is a good thing to do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Say hello and smile.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Ignore them.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Hide from them.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Stare at them.",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

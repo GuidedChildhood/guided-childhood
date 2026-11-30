@@ -1,0 +1,271 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "healthy-relationships-what-makes-a-good-friend",
+ "unitTitle": "Healthy relationships: What makes a good friend?",
+ "slug": "being-a-good-friend",
+ "title": "Being a good friend",
+ "summary": {
+  "lessonTitle": "Being a good friend",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/being-a-good-friend",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/being-a-good-friend",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-what-makes-a-good-friend",
+    "unitTitle": "Healthy relationships: What makes a good friend?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "kind",
+    "description": "treating other people well and thinking about their feelings"
+   },
+   {
+    "keyword": "listen",
+    "description": "to hear and try to understand what someone is saying"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "A good friend is kind."
+   },
+   {
+    "keyLearningPoint": "A good friend listens."
+   },
+   {
+    "keyLearningPoint": "A good friend stops what they're doing if we say no."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "A good friend always wants to do the same things as us.",
+    "response": "No-one is identical. It's ok if our friends want to do different activities to us. We might even enjoy doing what other people want to do."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the features of a good friend and a good listener.",
+  "teacherTips": [
+   {
+    "teacherTip": "Refer to your school's policy around bullying or behaviour to help explain why the school has the rules that it does and how your classroom practices help students to be good friends in and outside of the classroom."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "A good friend uses kind {{}}. ",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "hands"
+     },
+     {
+      "type": "text",
+      "content": "words"
+     },
+     {
+      "type": "text",
+      "content": "feet"
+     }
+    ]
+   },
+   {
+    "question": "What does a good friend do when you're playing?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "runs away",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "shares",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "breaks your toy",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the feeling to the action.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "happy"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when my friend shares with me"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sad"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when no one wants to play with me"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "angry"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when someone breaks my toy"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What do you do if you see your friend upset?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "tell an adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "laugh at them",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "ask if they want to play",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "run away",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "What does a good friend do when you're talking?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "talks over you",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "looks at you",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignores you",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What does a kind friend do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "shares",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignores you when you are stuck",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "stops what they're doing when you say no",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only lets some people have a turn",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the action with the correct response.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "A friend says, \"No, I don't like that.\""
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "You stop what you're doing."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "A friend shares their toy with you."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "You thank them and play together."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "A friend wants to do something different"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "You say \"that's ok\" and find something else to do. "
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which word means treating other people well and thinking about their feelings?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "kind"
+     },
+     {
+      "type": "text",
+      "content": "being a good friend"
+     },
+     {
+      "type": "text",
+      "content": "kindness"
+     },
+     {
+      "type": "text",
+      "content": "being kind"
+     }
+    ]
+   }
+  ]
+ }
+}

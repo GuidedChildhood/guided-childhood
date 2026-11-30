@@ -1,0 +1,404 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "our-online-lives-how-can-i-stay-safe",
+ "unitTitle": "Our online lives: How can I stay safe?",
+ "slug": "responding-to-online-bullying",
+ "title": "Responding to online bullying",
+ "summary": {
+  "lessonTitle": "Responding to online bullying",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/responding-to-online-bullying",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/responding-to-online-bullying",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-how-can-i-stay-safe",
+    "unitTitle": "Our online lives: How can I stay safe?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "bystander",
+    "description": "someone who witnesses something"
+   },
+   {
+    "keyword": "active bystander",
+    "description": "someone who takes action when something bad happens"
+   },
+   {
+    "keyword": "passive bystander",
+    "description": "someone who does nothing when something bad happens"
+   },
+   {
+    "keyword": "ignore",
+    "description": "to pretend that something is not happening or not important"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "It is good to be an active bystander in order to reduce online bullying."
+   },
+   {
+    "keyLearningPoint": "It is not acceptable to ignore online bullying if we witness it."
+   },
+   {
+    "keyLearningPoint": "We can report our concerns to the website or app that we are using."
+   },
+   {
+    "keyLearningPoint": "We can report our concerns to trusted adults and the police."
+   },
+   {
+    "keyLearningPoint": "If we are the victim of bullying, we will need support from trusted people."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "If I am not the bully, I've done nothing wrong.",
+    "response": "Witnessing bullying and doing nothing is also a serious problem. Bystanders often have the power to report or challenge harmful behaviour and protect those around them."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain what to do if I witness online bullying.",
+  "teacherTips": [
+   {
+    "teacherTip": "Pupils should be encouraged to be positive and active bystanders when they witness harmful behaviour. They should also be taught to assess the risk to themselves when challenging and reporting abuse. Sometimes, it is necessary to seek further support."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "mental health"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the health of our minds and emotions"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "body image"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "how we see, think or feel about our body"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "screen time"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "any time spent on a digital device with a screen, e.g., a smartphone"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements about online bullying are **not** correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Online bullying only impacts someone in the moment.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "If you are bullied online, just log off and ignore the problem.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Online bullying can have an impact on someone offline.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Online bullying is just as harmful as in-person bullying.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What should a person never do if they experience online bullying?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "respond to it",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "report it",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "retaliate",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "block the account",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why is online bullying so harmful?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It is always private and only the victim ever experiences it.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It can become a public spectacle and others can join in.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It can be hard to know who is responsible due to anonymous accounts.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It is always easy to tell who online bullies are and so we can avoid them.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are **not** potential effects of online bullying?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "improved body image",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "lowered self-esteem",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "worries for physical safety",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a feeling of safety and security at home",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Who can you go to for support with online bullying?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "site administrators and moderators",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "other strangers online",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the police",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "ignore"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to pretend that something is not happening or not important"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "passive bystander"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone who does nothing when something bad happens"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "active bystander"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone who takes action when something bad happens"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements about online bullying are accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It is the responsibility of only the victim to stand up to online bullying.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "If you aren't the one being bullied, it's not your problem.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It is everyone's responsibility to stand up to online bullying.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are examples of how an active bystander behaves in relation to cyberbullying?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "retaliate aggressively to the bully",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "report the bully on the site they are using",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "reach out to the victim to check in",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignore the bullying because it's not happening to them",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What can happen if we retaliate when we see online bullying?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "The bully may stop.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "The bully can become more aggressive.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "The bully may say sorry.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "If we are the victim of online bullying, we can go to {{}} people for support.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "trusted"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following shows the traits of an active bystander?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignoring when a person is discriminated against online",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "reporting when a person is discriminated against online",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "spreading harmful disinformation against groups of people online",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "asking if a person needs support after receiving unkind messages online",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

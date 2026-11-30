@@ -1,0 +1,374 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "risky-substances-what-do-i-need-to-know-about-tobacco-and-vaping",
+ "unitTitle": "Risky substances: What do I need to know about tobacco and vaping?",
+ "slug": "the-impact-of-smoking-and-vaping",
+ "title": "The impact of smoking and vaping",
+ "summary": {
+  "lessonTitle": "The impact of smoking and vaping",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/the-impact-of-smoking-and-vaping",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/the-impact-of-smoking-and-vaping",
+  "units": [
+   {
+    "unitSlug": "risky-substances-what-do-i-need-to-know-about-tobacco-and-vaping",
+    "unitTitle": "Risky substances: What do I need to know about tobacco and vaping?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "nicotine",
+    "description": "an addictive drug that cigarettes and some vapes contain"
+   },
+   {
+    "keyword": "healthy choice",
+    "description": "a decision that contributes to physical and mental wellbeing"
+   },
+   {
+    "keyword": "peer pressure",
+    "description": "when you feel pushed by friends to act a certain way, make choices or do things just to fit in with the group"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Smoking, vaping and using nicotine products are linked to serious health concerns."
+   },
+   {
+    "keyLearningPoint": "Making healthy choices benefits physical and mental health; quitting smoking or vaping are examples of healthy choices."
+   },
+   {
+    "keyLearningPoint": "Smoking, vaping and using nicotine products can impact a person socially."
+   },
+   {
+    "keyLearningPoint": "Saying no assertively rather than aggressively can help challenge peer pressure safely and respectfully."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Smoking only affects the lungs.",
+    "response": "Smoking affects multiple body systems, increasing the risk of heart disease, strokes and respiratory illnesses."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the physical and social impacts of smoking, vaping and using nicotine products and explain how best to say no to peer pressure.",
+  "teacherTips": [
+   {
+    "teacherTip": "Consider role-playing appropriate scenarios to help pupils practise saying no assertively. Emphasise the difference between assertive (calm, clear) and aggressive (hostile) refusal. Remind pupils that real friends respect boundaries and that it's always ok to walk away from pressure."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Smoking, vaping or alcohol use."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Vapes do {{}} contain tar.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "not"
+     }
+    ]
+   },
+   {
+    "question": "Is it true that illegal vapes are hard to spot?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "No, they always look very different from legal vapes.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Yes, they can look very similar to legal vapes.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Yes, but only adults find them hard to spot.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "No, illegal vapes are banned so they don't exist in the UK.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "{{}} is an addictive substance.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Nicotine"
+     }
+    ]
+   },
+   {
+    "question": "A vape is legal in the UK if it contains no more than __________ puffs.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "200 puffs",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "500 puffs",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "600 puffs",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "1000 puffs",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "4000 puffs",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Cigarettes contain over __________ harmful substances.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "50",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "500",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "5000",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "50000",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements about vapes is **incorrect**?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Vapes contain substances also found in skin care products.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Vapes contain substances also found in soap.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Vapes contain substances also found when burning fossil fuels.",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "What is the definition of a healthy choice?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a decision that contributes to physical and mental wellbeing",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "influence from members of one's peer group to act in a certain way",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a substance in tobacco smoke that can cause cancer and damage the lungs",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Starting with the earliest, order the steps to explain how smoking can damage the heart.",
+    "questionType": "order",
+    "answers": [
+     {
+      "order": 1,
+      "type": "text",
+      "content": "Nicotine increases blood pressure and damages artery walls."
+     },
+     {
+      "order": 2,
+      "type": "text",
+      "content": "Chemicals in smoke cause fatty deposits to build up in the damaged arteries."
+     },
+     {
+      "order": 3,
+      "type": "text",
+      "content": "These deposits make it harder for oxygen-rich blood to reach the heart & brain."
+     },
+     {
+      "order": 4,
+      "type": "text",
+      "content": "Over time, arteries become clogged."
+     },
+     {
+      "order": 5,
+      "type": "text",
+      "content": "Clogged arteries can cause a heart attack or stroke."
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are examples of healthy choices?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "never smoking or vaping",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "starting to vape due to peer pressure",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only smoking at social events",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "quitting smoking, vaping or using nicotine products",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is an example of an aggressive way to say 'no' to peer pressure?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "\"I'm just not into that kind of thing.\"",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "\"You're an idiot if you smoke.\"",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "\"No thank you, I don't want to try.\"",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "\"Let's talk about something else instead!\"",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is **not** a social impact of smoking or vaping?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "irritability with others due to nicotine withdrawal",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "unpleasant smell on breath",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "breathlessness that limits ability to exercise",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "lung damage",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "social isolation",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Smoking damages {{}} body parts, not just the lungs.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "multiple"
+     },
+     {
+      "type": "text",
+      "content": "many"
+     },
+     {
+      "type": "text",
+      "content": "lots of"
+     }
+    ]
+   }
+  ]
+ }
+}

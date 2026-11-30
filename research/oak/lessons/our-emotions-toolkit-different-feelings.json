@@ -1,0 +1,78 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "emotions-what-helps-me-to-be-happy",
+ "unitTitle": "Emotions: What helps me to be happy?",
+ "slug": "our-emotions-toolkit-different-feelings",
+ "title": "Our emotions toolkit: different feelings",
+ "summary": {
+  "lessonTitle": "Our emotions toolkit: different feelings",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/our-emotions-toolkit-different-feelings",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/our-emotions-toolkit-different-feelings",
+  "units": [
+   {
+    "unitSlug": "emotions-what-helps-me-to-be-happy",
+    "unitTitle": "Emotions: What helps me to be happy?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "emotions",
+    "description": "feelings we have inside, like happiness, sadness or anger"
+   },
+   {
+    "keyword": "information",
+    "description": "facts about something or someone"
+   },
+   {
+    "keyword": "strong",
+    "description": "when something or someone has power or force"
+   },
+   {
+    "keyword": "experience",
+    "description": "things that happen to us and how they make us feel"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "There are many different emotions."
+   },
+   {
+    "keyLearningPoint": "Emotions give us information about ourselves and the world around us."
+   },
+   {
+    "keyLearningPoint": "We can feel emotions in different strengths."
+   },
+   {
+    "keyLearningPoint": "Our emotions can change quickly, and many times, over a day."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Emotions always feel the same way.",
+    "response": "The way different people experience emotions can vary, but you can also feel the same emotions differently, depending on what makes you feel that way and other facts about your day."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe a range of emotions that humans can feel.",
+  "teacherTips": [
+   {
+    "teacherTip": "Remind pupils that there are no 'good' or 'bad' emotions; all emotions can be managed and are often useful to us in some way."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

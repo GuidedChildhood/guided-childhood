@@ -1,0 +1,375 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "power-in-relationships-should-i-keep-secrets",
+ "unitTitle": "Power in relationships: Should I keep secrets?",
+ "slug": "respecting-other-peoples-bodies",
+ "title": "Respecting other people's bodies",
+ "summary": {
+  "lessonTitle": "Respecting other people's bodies",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/respecting-other-peoples-bodies",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/respecting-other-peoples-bodies",
+  "units": [
+   {
+    "unitSlug": "power-in-relationships-should-i-keep-secrets",
+    "unitTitle": "Power in relationships: Should I keep secrets?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "permission",
+    "description": "approval to do something"
+   },
+   {
+    "keyword": "non-verbally",
+    "description": "talking without using words, like waving hello, pointing at things or making faces"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Everyone's body is important."
+   },
+   {
+    "keyLearningPoint": "We should always use kind hands on other people."
+   },
+   {
+    "keyLearningPoint": "We should get permission before touching someone's body."
+   },
+   {
+    "keyLearningPoint": "If someone tells us to stop touching them, we must stop immediately."
+   },
+   {
+    "keyLearningPoint": "People can give or take away their permission at any time."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "The only way to give permission is verbally.",
+    "response": "Many children give permission using non-verbal cues, such as nodding their head."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain why it is so important to respect other people's bodies.",
+  "teacherTips": [
+   {
+    "teacherTip": "Model body language that helps children to understand non-verbal permission."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "genitals"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the private parts of our body between our legs"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "uncomfortable"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feeling anxious, worried or unable to relax"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "worried"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feeling scared or nervous about something that might happen"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What is the word we to use to describe a boy's genitals?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "vulva",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "vagina",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "penis",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "lungs",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Our genitals are a {{}} part of our body.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "private"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We should not give permission to our friends to touch or look at our genitals.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It is ok for anyone to touch or look at our genitals.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Doctors will ask for permission before touching or looking at our genitals.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Our friends can touch or look at our genitals if it's a game.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What should we do if someone touches or looks at our genitals without our permission?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignore them",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell a trusted adult straight away",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "keep telling other adults until you are heard",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "tell our pet",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statement about secrets and surprises is correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Surprises can be fun to share later, secrets can make us uncomfortable.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Secrets are more important than surprises because they're harder to keep.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Surprises make people happy when told, secrets should never be shared.",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "respect"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being kind, listening, and treating others how you want to be treated"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "permission"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "approval to do something"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "trusted adult"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone we know offline who makes us feel safe and can help us"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Everyone's body is ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "important",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "special",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the same",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "little",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "We should always use {{}} hands on other people.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "kind"
+     },
+     {
+      "type": "text",
+      "content": "gentle"
+     }
+    ]
+   },
+   {
+    "question": "What should we do before touching someone's body?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ask them what their favourite colour is",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "ask for their permission",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ask them what they had for breakfast",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "nothing, we can do what we like",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What should we do if someone asks us to stop touching them?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "listen",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignore them",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "find a different place on their body to touch",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "stop touching them immediately",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We can give permission to others using words.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Only adults can give permission.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We can give permission to others non-verbally.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "You cannot change your mind if you have already given permission.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "People can give or take their permission away whenever they like.",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

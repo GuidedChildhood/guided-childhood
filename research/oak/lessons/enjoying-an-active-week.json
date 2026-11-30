@@ -1,0 +1,83 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "physical-health-how-do-i-plan-a-healthy-week",
+ "unitTitle": "Physical health: How do I plan a healthy week?",
+ "slug": "enjoying-an-active-week",
+ "title": "Enjoying an active week",
+ "summary": {
+  "lessonTitle": "Enjoying an active week",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/enjoying-an-active-week",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/enjoying-an-active-week",
+  "units": [
+   {
+    "unitSlug": "physical-health-how-do-i-plan-a-healthy-week",
+    "unitTitle": "Physical health: How do I plan a healthy week?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "active",
+    "description": "taking part in anything that gets your body moving"
+   },
+   {
+    "keyword": "exercise",
+    "description": "physical activities that help keep our bodies healthy and strong"
+   },
+   {
+    "keyword": "health",
+    "description": "how well your body and mind feel"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Being active has a positive effect on our physical and mental health."
+   },
+   {
+    "keyLearningPoint": "If we don't stay active, we increase the risk of health issues."
+   },
+   {
+    "keyLearningPoint": "It's important to exercise regularly."
+   },
+   {
+    "keyLearningPoint": "There are lots of different ways in which we can get our bodies moving."
+   },
+   {
+    "keyLearningPoint": "It's essential for our bodies to rest in between activities."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "The only physical activity we can do is sports.",
+    "response": "There are lots of different ways we can stay active that don't involve playing sports. Everyone enjoys moving their body in a different way."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how to stay active and why it’s important.",
+  "teacherTips": [
+   {
+    "teacherTip": "Use inclusive language when discussing physical activity and remind pupils that walking, dancing and running around are all great ways of exercising. Offer examples of free exercise activities wherever possible that all pupils can access."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

@@ -1,0 +1,305 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "physical-health-how-can-i-look-after-my-body",
+ "unitTitle": "Physical health: How can I look after my body?",
+ "slug": "the-importance-of-exercise-21171",
+ "title": "Why exercise is important",
+ "summary": {
+  "lessonTitle": "Why exercise is important",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/the-importance-of-exercise-21171",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/the-importance-of-exercise-21171",
+  "units": [
+   {
+    "unitSlug": "physical-health-how-can-i-look-after-my-body",
+    "unitTitle": "Physical health: How can I look after my body?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "exercise",
+    "description": "moving our bodies to stay strong and healthy"
+   },
+   {
+    "keyword": "healthy",
+    "description": "when something is healthy it means it is good for us, our minds and bodies"
+   },
+   {
+    "keyword": "energy",
+    "description": "the strength needed to do things, like playing or learning"
+   },
+   {
+    "keyword": "routine",
+    "description": "doing things regularly at a particular time of the day"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Exercise helps keep our bodies healthy."
+   },
+   {
+    "keyLearningPoint": "There are many different types of exercises."
+   },
+   {
+    "keyLearningPoint": "Exercise can be a fun part of our daily routines."
+   },
+   {
+    "keyLearningPoint": "Regular exercise can make us feel happier and more energetic."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Exercise is only for grown-ups.",
+    "response": "Exercise is important for everyone, including children. Activities like playing games, running, and jumping are all forms of exercise."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain why exercise is important and identify different types of exercises.",
+  "teacherTips": [
+   {
+    "teacherTip": "Plan different exercises with the class to do in the following PE lesson."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "How can we look after our bodies?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "brush our teeth",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "eat lots of sweets",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "get enough sleep each night",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "watch TV all day",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Running and climbing is {{}} for us.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "good"
+     },
+     {
+      "type": "text",
+      "content": "healthy"
+     }
+    ]
+   },
+   {
+    "question": "Why is moving our bodies important?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "it makes us sad",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "it makes us tired",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "it helps us be strong",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Swimming and playing football are types of...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "exercise"
+     },
+     {
+      "type": "text",
+      "content": "exercises"
+     },
+     {
+      "type": "text",
+      "content": "movement"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "exercise"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "moving our bodies to stay strong and healthy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "healthy"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when something is good for us, our minds and bodies"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "routine"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "doing things regularly at a particular time of the day"
+      }
+     }
+    ]
+   },
+   {
+    "question": "{{}} keeps our body healthy.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Exercise"
+     },
+     {
+      "type": "text",
+      "content": "Doing exercise"
+     },
+     {
+      "type": "text",
+      "content": "Regular exercise"
+     },
+     {
+      "type": "text",
+      "content": "Doing regular exercise"
+     },
+     {
+      "type": "text",
+      "content": "Exercising"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are examples of exercise?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "running",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "sleeping",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tennis",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "painting",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "It is {{}} true that only adults should exercise.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "not"
+     }
+    ]
+   },
+   {
+    "question": "How can exercising make us feel?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "happy",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "full of energy",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "sad",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "worried",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can we include exercise in our daily routine?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "walking to school",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "sleeping all day",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "playing outside at lunchtimes",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "watching TV all day",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

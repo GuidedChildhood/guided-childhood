@@ -1,0 +1,74 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "physical-health-how-can-i-get-active-and-eat-well-every-day",
+ "unitTitle": "Physical health: How can I get active and eat well every day?",
+ "slug": "a-healthy-week",
+ "title": "A healthy week",
+ "summary": {
+  "lessonTitle": "A healthy week",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/a-healthy-week",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/a-healthy-week",
+  "units": [
+   {
+    "unitSlug": "physical-health-how-can-i-get-active-and-eat-well-every-day",
+    "unitTitle": "Physical health: How can I get active and eat well every day?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "exercise",
+    "description": "moving our bodies to stay strong and healthy"
+   },
+   {
+    "keyword": "healthy",
+    "description": "when something is healthy, it means good for us, our minds and bodies"
+   },
+   {
+    "keyword": "nutrients",
+    "description": "substances found in food that help our body to live and grow"
+   },
+   {
+    "keyword": "rest",
+    "description": "to relax or sleep to allow your body and mind to take a break and have more energy"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Exercise is important for keeping our body and mind healthy."
+   },
+   {
+    "keyLearningPoint": "Exercising can make us feel positive and give us more energy."
+   },
+   {
+    "keyLearningPoint": "Eating a healthy diet gives our bodies the nutrients it needs to grow."
+   },
+   {
+    "keyLearningPoint": "A healthy week should have a balance of activities and regular exercise."
+   },
+   {
+    "keyLearningPoint": "A healthy week should also include plenty of rest and relaxation."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Children have no control over how healthy their week is.",
+    "response": "Children are able to make healthier food choices and can choose to exercise throughout the week. They can also choose to make enough time for rest and relaxation."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe what a healthy week looks like and why it is important.",
+  "teacherTips": [
+   {
+    "teacherTip": "Encourage pupils to think about the healthy choices they already make in their week and where they could make healthy swaps."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

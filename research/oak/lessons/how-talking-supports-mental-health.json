@@ -1,0 +1,398 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "mental-health-how-can-i-support-my-mental-health",
+ "unitTitle": "Mental health: How can I support my mental health?",
+ "slug": "how-talking-supports-mental-health",
+ "title": "How talking supports mental health",
+ "summary": {
+  "lessonTitle": "How talking supports mental health",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/how-talking-supports-mental-health",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/how-talking-supports-mental-health",
+  "units": [
+   {
+    "unitSlug": "mental-health-how-can-i-support-my-mental-health",
+    "unitTitle": "Mental health: How can I support my mental health?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "mental health",
+    "description": "the health of our minds and emotions"
+   },
+   {
+    "keyword": "support",
+    "description": "the actions taken to help someone who is in a difficult or dangerous situation, such as providing care and seeking medical attention"
+   },
+   {
+    "keyword": "stress",
+    "description": "your body and mind's response to challenging situations"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Everyone has mental health."
+   },
+   {
+    "keyLearningPoint": "Everyone's mental health is different, as is the type of support they might need."
+   },
+   {
+    "keyLearningPoint": "Bottling up feelings or ignoring feelings makes things more difficult later."
+   },
+   {
+    "keyLearningPoint": "There are lots of places and people who can provide mental health support."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Talking about feelings is a sign of weakness.",
+    "response": "Anyone can talk about their feelings - everyone has feelings and talking about them is a sign of strength, not weakness."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how talking about feelings can help manage problems.",
+  "teacherTips": [
+   {
+    "teacherTip": "Encourage students to reflect on the stresses that fill their buckets, and consider who they could talk to about their feelings."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "feelings"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "our thoughts and opinions about things"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emotions"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feelings we have inside, like happiness, sadness or anger"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sensations"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a feeling in our bodies or on our skin"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Everyone has mental health.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It's important to feel all feelings, including tricky ones like anger or worry.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Our mental health is less important than our physical health.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Mental health concerns should be dealt with alone.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these can support better mental health?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "lots of screen time without breaks",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "spending all our free time alone",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "connecting with friends and family",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "getting very little sleep",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "exercising regularly",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Andeep is starting a new sports club. His heart is racing, his palms are sweaty and his legs feel like jelly. Which emotion do you think he might be feeling?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "confidence",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "jealousy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "anger",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "worry",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "happiness",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are healthy ways to communicate feelings?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "pictures",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "metaphors",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "shouting at people",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "an emotions chart",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "If we are struggling to work out how we are feeling, we can talk to a {{}}.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "trusted adult"
+     },
+     {
+      "type": "text",
+      "content": "parent"
+     },
+     {
+      "type": "text",
+      "content": "carer"
+     },
+     {
+      "type": "text",
+      "content": "teacher"
+     },
+     {
+      "type": "text",
+      "content": "member of staff"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the following words to the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "mental health"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the health of our minds and emotions"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "support"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the actions taken to help anyone in a difficult or dangerous situation"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "stress"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "your body and mind's response to challenging situations"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Mental health is the same for everyone.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Mental health varies from one person to the next.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Mental health can change depending on people's circumstances.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "There is no support available for mental health.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Good mental health doesn't mean being {{}} all the time.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "happy"
+     }
+    ]
+   },
+   {
+    "question": "Talking to people about your feelings is ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "wrong because your feelings are private",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a sign of weakness",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "healthy because it can help your stresses to feel lighter",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a sign of strength",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Alex is worried about a friend who has been struggling with their mental health for a very long time. What should Alex do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "keep it to himself",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "wait and see if things improve by themselves",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "talk to a trusted adult, like a parent, carer or teacher",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "distance himself from that friend until they cheer up",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these might be examples of day-to-day stresses?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "preparing for exams",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "falling out with a friend",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the loss of a loved one",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "forgetting to do a homework",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,392 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "communities-how-are-we-all-different",
+ "unitTitle": "Communities: How are we all different?",
+ "slug": "the-equality-act-28131",
+ "title": "The Equality Act",
+ "summary": {
+  "lessonTitle": "The Equality Act",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/the-equality-act-28131",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/the-equality-act-28131",
+  "units": [
+   {
+    "unitSlug": "communities-how-are-we-all-different",
+    "unitTitle": "Communities: How are we all different?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "discrimination",
+    "description": "treating a person unfairly because of their characteristics"
+   },
+   {
+    "keyword": "Equality Act of 2010",
+    "description": "the law that protects people in Britain from discrimination"
+   },
+   {
+    "keyword": "characteristic",
+    "description": "an important trait or feature of a person"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Each one of us is different and unique, but that's what makes us special."
+   },
+   {
+    "keyLearningPoint": "Treating someone unfairly because of their differences is discrimination."
+   },
+   {
+    "keyLearningPoint": "The Equality Act 2010 is a law which ensures that everyone is treated fairly."
+   },
+   {
+    "keyLearningPoint": "It is against the law to discriminate against any of the nine protected characteristics."
+   },
+   {
+    "keyLearningPoint": "Being curious and empathetic helps us to learn more about and celebrate our differences."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "People often think that the Equality Act 2010 is about treating people the same.",
+    "response": "The Equality Act isn’t about treating people the same, but giving everyone what they need so that they have the same opportunities as other people."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain what the Equality Act is, and how it protects people from discrimination.",
+  "teacherTips": [
+   {
+    "teacherTip": "Ask pupils to think about the school rules and how they ensure that people are given the same opportunities as one another."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Historic or outdated representations of people that may portray inequality or injustice."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Everyone in our class is different in some way. Which of these is an example of a difference between people?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "having the same birthday",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "speaking different languages at home",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "living on the same street",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "wearing the same school uniform",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Everyone deserves to be treated ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "fairly"
+     }
+    ]
+   },
+   {
+    "question": "A new pupil joins your class and they look different to you. What is the best thing to do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignore them because they're different",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "make fun of how they look",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "welcome them and be friendly",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only play with your existing friends",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match each word to its meaning.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "fair"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when everyone gets what they need"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "unique"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being one of a kind or different from others"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "respect"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating others kindly and valuing their feelings, ideas & boundaries"
+      }
+     }
+    ]
+   },
+   {
+    "question": "If someone is being unkind to another person, you should tell a ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "trusted adult"
+     },
+     {
+      "type": "text",
+      "content": "trusted grown-up"
+     },
+     {
+      "type": "text",
+      "content": "trusted grown up"
+     }
+    ]
+   },
+   {
+    "question": "In a fair classroom, which of these would a teacher do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "only help pupils who are good at maths",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "treat everyone exactly the same way",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "let pupils choose whether to follow rules",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "give each pupil what they need to learn well",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "What makes everyone special?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "we all look and think the same",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "our different talents and interests",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "doing what other people do",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "being better than everyone else",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the term to its correct meaning.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "discrimination"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating a person unfairly because of their characteristics"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Equality Act of 2010"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the law that protects people in Britain from discrimination"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "characteristic"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an important trait or feature of a person"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What helps us celebrate our differences?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignoring other people’s opinions",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "being curious and empathetic",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only spending time with people like us",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only being nice to people who look like us",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How many protected characteristics does the Equality Act 2010 protect people from discrimination against?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "nine"
+     },
+     {
+      "type": "text",
+      "content": "9"
+     },
+     {
+      "type": "text",
+      "content": "nine protected characteristics"
+     },
+     {
+      "type": "text",
+      "content": "9 protected characteristics"
+     }
+    ]
+   },
+   {
+    "question": "A teacher gives Georgia extra time to complete her test because of her learning difficulty. Other pupils finish in the usual time. Is this fair?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "No, because everyone should be treated exactly the same.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "No, because Georgia gets an advantage over others.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Yes, because fair means giving everyone what they need.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Yes, but only if all pupils get extra time too.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements best describes why our differences are important?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Differences make us special and help us learn from each other.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Differences divide us and cause problems.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Differences should be hidden to fit in.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Differences don't matter and should be ignored.",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

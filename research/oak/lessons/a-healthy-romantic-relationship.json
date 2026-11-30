@@ -1,0 +1,411 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "healthy-relationships-how-do-relationships-change",
+ "unitTitle": "Healthy relationships: How do relationships change?",
+ "slug": "a-healthy-romantic-relationship",
+ "title": "A healthy romantic relationship",
+ "summary": {
+  "lessonTitle": "A healthy romantic relationship",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/a-healthy-romantic-relationship",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/a-healthy-romantic-relationship",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-how-do-relationships-change",
+    "unitTitle": "Healthy relationships: How do relationships change?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "respect",
+    "description": "being considerate of others and the world around you; treating people fairly and how you would like to be treated"
+   },
+   {
+    "keyword": "trust",
+    "description": "the confidence that someone will act in your best interest and be honest with you"
+   },
+   {
+    "keyword": "communication",
+    "description": "the exchange of words, either verbal or written, to express thoughts, feelings and ideas"
+   },
+   {
+    "keyword": "boundary",
+    "description": "an imaginary line separating what we will and won't allow"
+   },
+   {
+    "keyword": "mutual",
+    "description": "in this context, something shared between partners in a fair and equal way, such as respect or trust"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "A healthy romantic relationship is based on mutual respect and trust."
+   },
+   {
+    "keyLearningPoint": "Communication is key to maintaining a healthy romantic relationship."
+   },
+   {
+    "keyLearningPoint": "Boundaries are important in a romantic relationship to ensure mutual respect."
+   },
+   {
+    "keyLearningPoint": "Trust is built over time through consistent and honest behaviour."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "We should alter our boundaries to suit what our partner wants and expects.",
+    "response": "Boundaries should be mutually respected. If our boundaries do not align with another person's, or they do not respect our boundaries, then a relationship is not healthy."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the features of healthy romantic relationships.",
+  "teacherTips": [
+   {
+    "teacherTip": "While this lesson focuses on the features of a healthy relationship, be mindful that pupils might disclose information about unhealthy relationships. Make sure you're familiar with the safeguarding policies and procedures for your setting."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What does it mean when someone says they 'trust' another person in everyday life?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they think the person is popular",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they believe the person will be reliable and honest",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they think the person is fun to be around",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they believe the person will always agree with them",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "When someone consistently does what they promise to do, they are being ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "reliable"
+     },
+     {
+      "type": "text",
+      "content": "trustworthy"
+     },
+     {
+      "type": "text",
+      "content": "consistent"
+     }
+    ]
+   },
+   {
+    "question": "Match each situation with the type of communication being used.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "writing a text message"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "written communication"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "having a face-to-face conversation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "verbal communication"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "using body language and gestures"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "non-verbal communication"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "talking on the phone"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "digital verbal communication"
+      }
+     }
+    ]
+   },
+   {
+    "question": "In friendships, what happens when someone consistently ignores what makes you uncomfortable?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It shows they care about you deeply.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It proves they want to help you grow.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It suggests they don't respect your feelings.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It means they are being a good friend.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these is the best example of two people sharing something equally in a friendship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "both people take turns choosing activities",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "one person always decides what to do",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "one person always pays for everything",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "both people never disagree about anything",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Good relationships require both people to {{}} and share their thoughts openly with each other.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "listen"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "mutual"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something shared between partners in a fair and equal way"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "communication"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the exchange of words to express thoughts, feelings and ideas"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "boundary"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an imaginary line separating what we will and won't allow"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statements about trust in healthy relationships are accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We have faith our partner's actions will match their words.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Our partner says one thing and does another.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We should have trust in our partners, but they don't need to have it in us.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Trust can make a relationship feel safe and secure.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How can respect impact a relationship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It makes people feel like their opinions are not important.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It builds a foundation of safety and trust.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It can lead to mistrust and insecurity.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It makes people secure enough to pursue their own interests.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "It is enough just to say {{}} to communicate what we don't want to do.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "'no'"
+     },
+     {
+      "type": "text",
+      "content": "no"
+     },
+     {
+      "type": "text",
+      "content": "\"no\""
+     },
+     {
+      "type": "text",
+      "content": "no thank you"
+     },
+     {
+      "type": "text",
+      "content": "no thanks"
+     }
+    ]
+   },
+   {
+    "question": "Healthy communication is ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "only important in friendships, not romantic relationships.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "avoiding conflict at all costs.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a respectful way to tell our partner our thoughts and feelings.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "telling our partners what they want to hear to keep them happy.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Your partner wants you to change some of your personal boundaries to match what they expect. What should you do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Change your boundaries to make them happy.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Ask your friends what boundaries you should have.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Stay quiet and hope they change the subject.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Explain to them why your boundaries are important and ask they respect them.",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

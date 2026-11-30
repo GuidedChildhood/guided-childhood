@@ -1,0 +1,84 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "puberty-what-happens-during-adolescence",
+ "unitTitle": "Puberty: What happens during adolescence?",
+ "slug": "male-and-female-changes-during-puberty",
+ "title": "Male and female changes during puberty",
+ "summary": {
+  "lessonTitle": "Male and female changes during puberty",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/male-and-female-changes-during-puberty",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/male-and-female-changes-during-puberty",
+  "units": [
+   {
+    "unitSlug": "puberty-what-happens-during-adolescence",
+    "unitTitle": "Puberty: What happens during adolescence?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "puberty",
+    "description": "the time when a child's body starts to change and grow into an adult body"
+   },
+   {
+    "keyword": "genitals",
+    "description": "the body parts that help with reproduction and other bodily functions; they are important for health, are private and are different for different bodies"
+   },
+   {
+    "keyword": "biological sex",
+    "description": "refers to the physical body parts and features, like reproductive organs, that a person is born with"
+   },
+   {
+    "keyword": "menstruation",
+    "description": "when the uterus sheds a small amount of blood each month"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Many changes during puberty are the same, no matter whether a person is male or female."
+   },
+   {
+    "keyLearningPoint": "Some changes during puberty are specific to males or females."
+   },
+   {
+    "keyLearningPoint": "Females first experience menstruation during puberty."
+   },
+   {
+    "keyLearningPoint": "Biological sex is determined by genetics, genitals and hormones."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "The male and female experience of puberty is completely different.",
+    "response": "Although there are some significant differences between males and females, many changes during puberty are similar."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the specific changes that happen to males and females during puberty.",
+  "teacherTips": [
+   {
+    "teacherTip": "Use the term 'menstrual products' rather than 'sanitary products.'"
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of nudity",
+    "contentGuidanceDescription": "Depiction or discussion of nudity (including in historic content)."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

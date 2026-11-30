@@ -1,0 +1,83 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "media-influence-is-the-internet-a-good-influence-in-our-lives",
+ "unitTitle": "Media influence: Is the internet a good influence in our lives?",
+ "slug": "online-relationships",
+ "title": "Online relationships",
+ "summary": {
+  "lessonTitle": "Online relationships",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/online-relationships",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/online-relationships",
+  "units": [
+   {
+    "unitSlug": "media-influence-is-the-internet-a-good-influence-in-our-lives",
+    "unitTitle": "Media influence: Is the internet a good influence in our lives?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "overwhelming",
+    "description": "the feeling of not being able to cope with the amount of activity or information a person is exposed to"
+   },
+   {
+    "keyword": "manipulation",
+    "description": "influencing someone’s emotions to make them do something"
+   },
+   {
+    "keyword": "hacking",
+    "description": "to gain unauthorised access to data in a system or computer"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Relationships happen both online and offline."
+   },
+   {
+    "keyLearningPoint": "The way we communicate online can be different to offline."
+   },
+   {
+    "keyLearningPoint": "We can be overwhelmed by social media and online communication."
+   },
+   {
+    "keyLearningPoint": "We need to be careful when we communicate with new people online."
+   },
+   {
+    "keyLearningPoint": "Some people use manipulation tactics online."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "If an online profile has a photograph, or if a link is sent from a friend's email, then the information is trustworthy.",
+    "response": "Catfishing is when people use other people's images to create a fake profile. Email accounts can also be hacked without people realising. Therefore, we can't always trust information online just because it comes from a friend."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how online communications can impact relationships and how to communicate safely online.",
+  "teacherTips": [
+   {
+    "teacherTip": "Making reference to popular or current social media platforms can help provide a more realistic context for these conversations."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "Grooming, exploitation, coercion, harassment, rape."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}
