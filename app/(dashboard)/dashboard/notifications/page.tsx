@@ -4,6 +4,9 @@ import { redirect } from 'next/navigation'
 import NotificationCard from '@/components/notifications/NotificationCard'
 import { getNotifications } from '@/lib/notifications/collect'
 
+// The urgent red the cards already use for their own border and label.
+const ALARM = '#B93B3F' // hex-ok: matches NotificationCard's urgent red, no token for it yet
+
 export const dynamic = 'force-dynamic'
 export const metadata = { title: 'Notifications · Guided Childhood' }
 
@@ -23,9 +26,9 @@ export default async function NotificationsPage() {
   const urgent = items.filter(n => n.urgent && n.kind !== 'tell' && n.kind !== 'school')
   const rest = items.filter(n => !n.urgent && n.kind !== 'school')
   const groups: { label: string; color: string; list: typeof items }[] = [
-    { label: 'Your child told you', color: '#B93B3F', list: tells },
+    { label: 'Your child told you', color: ALARM, list: tells },
     { label: 'Coming up', color: 'var(--terracotta-dark)', list: school },
-    { label: 'Waiting on you', color: '#B93B3F', list: urgent },
+    { label: 'Waiting on you', color: ALARM, list: urgent },
     { label: 'Also here', color: 'var(--ink-muted)', list: rest },
   ].filter(g => g.list.length > 0)
   const showLabels = groups.length > 1
