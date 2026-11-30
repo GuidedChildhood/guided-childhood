@@ -7,7 +7,7 @@ import StarChartSheet, { MAX_ROWS, penRows } from '@/components/printables/StarC
 import SchoolWeekSheet, { type SchoolItem } from '@/components/printables/SchoolWeekSheet'
 import KidBackLink from '@/components/kid/KidBackLink'
 import HappyIcon from '@/components/kid/HappyIcon'
-import { HAPPY, HappyMasthead, Burst } from '@/components/kid/HappyNewsBits'
+import { HAPPY, HappyMasthead, Burst, Sticker, WavyRule, Ribbon, type HappyAccent } from '@/components/kid/HappyNewsBits'
 import { printOrOpen, packForUrl, tickPrintableStep, fiveADayHref } from '@/lib/kid/print-anywhere'
 
 // Build the star chart, THEN print it. The paper chart has four blank rows for
@@ -31,13 +31,13 @@ import { printOrOpen, packForUrl, tickPrintableStep, fiveADayHref } from '@/lib/
 
 type Job = { emoji: string; text: string; stars: number }
 
-const POOL: { group: string; jobs: Job[] }[] = [
+const POOL: { group: string; worth: string; jobs: Job[] }[] = [
   // THE ONES EVERY HOUSE FIGHTS ABOUT, first (Justin, 17 November 2026, from
   // his own three: TV asked for first thing, the room, hair and shoes at
   // leaving time, homework checked, the reading record). Written as what the
   // child does, never as what they must not do, so every row is a star to win.
   {
-    group: 'The morning and school ones, worth 2 stars',
+    group: 'Morning and school', worth: '2 stars each',
     jobs: [
       { emoji: '📺', text: 'Dressed before TV', stars: 2 },
       { emoji: '👟', text: 'Out the door on time', stars: 2 },
@@ -48,7 +48,7 @@ const POOL: { group: string; jobs: Job[] }[] = [
     ],
   },
   {
-    group: 'Every day, worth 1 star',
+    group: 'Every day', worth: '1 star each',
     jobs: [
       { emoji: '👕', text: 'Get dressed', stars: 1 },
       { emoji: '🛏️', text: 'Make my bed', stars: 1 },
@@ -59,7 +59,7 @@ const POOL: { group: string; jobs: Job[] }[] = [
     ],
   },
   {
-    group: 'A bit more, worth 2 stars',
+    group: 'A bit more', worth: '2 stars each',
     jobs: [
       { emoji: '🍽️', text: 'Lay the table', stars: 2 },
       { emoji: '🍴', text: 'Load the dishwasher', stars: 2 },
@@ -70,7 +70,7 @@ const POOL: { group: string; jobs: Job[] }[] = [
     ],
   },
   {
-    group: 'The big ones, worth 3 stars',
+    group: 'The big ones', worth: '3 stars each',
     jobs: [
       { emoji: '🏃', text: 'Play outside', stars: 3 },
       { emoji: '📚', text: 'Read together', stars: 3 },
@@ -114,6 +114,27 @@ function JobRow({ job, on, onToggle }: { job: Job; on: boolean; onToggle: () => 
 }
 
 const ROWS: React.CSSProperties = { display: 'grid', gap: 6 }
+
+// A newspaper section: white stock, an ink edge, a band of colour across the
+// top, the headline in Nunito 900 and the worth on a tilted sticker. One
+// accent per section, rotated, the way the paper colour blocks its pages.
+const SECTION_ACCENTS: HappyAccent[] = ['butter', 'coral', 'green', 'sky']
+const ACCENT_FILL: Record<HappyAccent, string> = { butter: HAPPY.butter, coral: HAPPY.coral, green: HAPPY.green, sky: HAPPY.sky }
+
+function NewsSection({ title, sticker, accent, children }: { title: string; sticker?: string; accent: HappyAccent; children: React.ReactNode }) {
+  return (
+    <section style={{ position: 'relative', background: '#fff', border: 'var(--edge)', borderRadius: 'var(--radius-btn)', boxShadow: 'var(--lift)', overflow: 'hidden' }}>
+      <div aria-hidden style={{ height: 8, background: ACCENT_FILL[accent], borderBottom: 'var(--edge)' }} />
+      <div style={{ padding: '12px 12px 13px' }}>
+        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10, margin: '0 2px 10px' }}>
+          <h3 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', color: 'var(--ink)', letterSpacing: '-0.01em', lineHeight: 1.15, margin: 0 }}>{title}</h3>
+          {sticker && <Sticker accent={accent} rotate={-5} size="sm">{sticker}</Sticker>}
+        </div>
+        {children}
+      </div>
+    </section>
+  )
+}
 
 export type YourJob = Job & { childId: string | null }
 
@@ -277,15 +298,17 @@ export default function StarChartBuilder({
             <Link href={backHref} style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', textDecoration: 'none' }}>
               ← {backLabel}
             </Link>
-            <p className="eyebrow" style={{ color: 'var(--terracotta-dark)', margin: '14px 0 8px' }}>
-              Star chart builder
-            </p>
-            <h1 style={{ fontSize: 'clamp(1.6rem, 5vw, 2.1rem)', fontWeight: 900, letterSpacing: '-0.03em', lineHeight: 1.1, marginBottom: 10 }}>
-              Put your own jobs on it, then print
-            </h1>
-            <p style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.6, marginBottom: 26, maxWidth: 560 }}>
-              One press prints two pages: the chart with your jobs on it, and a sheet of gold stars to cut out. No phone needed on their side: you tick the jobs in the app, and their screen time runs from your phone on the family TV, console or tablet. The whole loop is printed on the sheet.
-            </p>
+            {/* The Happy News front page (Justin, 30 November 2026: "the best
+                looking, fancy, stylish, happy newspaper style"). Paper tone:
+                white stock with colour printed on it, the way the real paper
+                is, so the butter print button still stands out below. */}
+            <HappyMasthead
+              tone="paper"
+              kicker="The Star Chart Times"
+              title="Pick the jobs, then print"
+              sub="Your jobs lead. Tick, untick, add your own, and see the chart before it prints."
+              style={{ margin: '14px 0 22px' }}
+            />
           </>
         )}
 
@@ -366,12 +389,10 @@ export default function StarChartBuilder({
             up the board should recognise this page immediately rather than
             hunting our menu for things they have already typed once. */}
         {mine.length > 0 && (
-          <div style={{ background: 'var(--terracotta-lt)', border: 'var(--edge)', boxShadow: 'var(--lift)', borderRadius: 'var(--radius-btn)', padding: '15px 16px', marginBottom: 12 }}>
-            <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--terracotta-dark)', marginBottom: 5 }}>
-              Your jobs, already on the board
-            </div>
-            <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.5, marginBottom: 11 }}>
-              These are ticked for you. Change a job on the quests board and print this again to keep the fridge and the app saying the same thing.
+          <div style={{ marginBottom: 12 }}>
+          <NewsSection title="Your jobs" sticker="Already on the board" accent="butter">
+            <p style={{ fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', lineHeight: 1.5, margin: '0 2px 10px' }}>
+              Ticked for you. Change one on the quests board and print again, so the fridge and the app agree.
             </p>
             <div style={ROWS}>
               {mine.map(job => (
@@ -379,6 +400,7 @@ export default function StarChartBuilder({
                   onToggle={() => toggle({ emoji: job.emoji, text: job.text, stars: job.stars })} />
               ))}
             </div>
+          </NewsSection>
           </div>
         )}
 
@@ -400,17 +422,14 @@ export default function StarChartBuilder({
         )}
         {menuOpen && (
           <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', gap: 12, marginBottom: 12 }}>
-            {POOL.map(group => (
-              <div key={group.group} style={{ background: 'var(--cream)', border: 'var(--edge)', borderRadius: 'var(--radius-btn)', padding: '13px 12px' }}>
-                <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--ink-muted)', margin: '0 2px 9px' }}>
-                  {group.group}
-                </div>
+            {POOL.map((group, gi) => (
+              <NewsSection key={group.group} title={group.group} sticker={group.worth} accent={SECTION_ACCENTS[(gi + 1) % SECTION_ACCENTS.length]}>
                 <div style={ROWS}>
                   {group.jobs.map(job => (
                     <JobRow key={job.text} job={job} on={pickedText.has(job.text)} onToggle={() => toggle(job)} />
                   ))}
                 </div>
-              </div>
+              </NewsSection>
             ))}
           </div>
         )}
@@ -482,8 +501,9 @@ export default function StarChartBuilder({
           Add Our school week: reading, homework, front seat rota and the Sunday check
         </label>
       )}
-      <div id="chart-preview" className="no-print" style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--terracotta-dark)', margin: '6px 0 10px', scrollMarginTop: 80 }}>
-        Your chart, as it will print
+      <div id="chart-preview" className="no-print" style={{ margin: '8px 0 14px', scrollMarginTop: 80, textAlign: 'center' }}>
+        <WavyRule style={{ marginBottom: 12 }} />
+        <Ribbon>Your chart, as it will print</Ribbon>
       </div>
       <StarChartSheet
         name={name} weekLabel={week?.label ?? null} jobs={picked} starMinutes={rate} fullDays={fullDays}
