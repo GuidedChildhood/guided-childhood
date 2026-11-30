@@ -239,3 +239,8 @@ GDC 081 to 086 claimed. App safety week handoff corrected: automatic publishing 
 - Justin approved it ("all needs to be wired in"). /dashboard/quests/after-school: child tabs, one add box, Homework and Home chips, Add for everyone, a fridge A4 per child with a QR code, and a photo of the chart read into proposed ticks. PR 1789, no migration.
 - Every job is an ordinary quest (weekdays, band after_school, blocks_screens on), so the existing screen gate holds the timer. Photo: DIGI_MODEL vision, structured read only, parent confirms, ticks go through /api/quests/approve (new dated batch, one push per child). The photo is never stored or logged.
 - Bug: curriculum objectives on the chart builder came from the learning page's "Make it a job" seeding the DfE wording. That link now seeds a job in the child's words, and the chart filters out one offs, School: records and objective wording (lib/quests/chart-jobs.ts). Two such rows remain on the live account, hidden from the chart.
+
+## 30 November 2026: the After school chart, round 2
+
+- Justin: one beautiful chart, every job, After school first, all on one page, Apple style, print that works. One A4 star chart per child in the style of his Pinterest reference (components/quests/AfterSchoolChart.tsx), previewed live on the list page, which is now an iOS grouped list (WHOOP plan overview on Mobbin). PR 1792, no migration.
+- Print: the page link opens the print page with ?print=1, which asks for the dialog once fonts load; inside the installed iPhone app it opens in Safari instead (lib/kid/print-anywhere). Tested: the dialog opens on arrival and from the button, three children print as exactly three A4 pages.

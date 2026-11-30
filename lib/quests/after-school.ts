@@ -162,3 +162,53 @@ export function parseChartRead(raw: string): ChartRead {
     return { readable: false, rows: [] }
   }
 }
+
+// ── The one chart (round 2, Justin, 30 November 2026 evening) ─────────────
+//
+// "This all needs to be one beautiful chart... all job just starting with
+// after school section." Every recurring job the child has, on one A4 sheet:
+// the After school list first, because that is the part screens wait on, then
+// everything else, then a bonus row. Monday first, each column a day.
+
+export const CHART_DAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'] as const
+
+/** Which of Monday to Sunday a job is due on, by the same rule as questDueToday. */
+export function chartDays(schedule: string | null | undefined, scheduleDays?: number[] | null): boolean[] {
+  return CHART_DAYS.map((_, i) => {
+    const js = (i + 1) % 7 // Monday first here, Sunday 0 in Date
+    if (scheduleDays && scheduleDays.length > 0) return scheduleDays.includes(js)
+    if (schedule === 'weekdays') return i < 5
+    if (schedule === 'weekend') return i >= 5
+    return true
+  })
+}
+
+export type ChartRow = { id: string; title: string; emoji?: string | null; days: boolean[] }
+export type ChartSection = { key: 'after' | 'other' | 'bonus'; title: string; rows: ChartRow[] }
+
+type ChartQuest = ListQuest & { schedule_days?: number[] | null }
+
+/** The most rows one A4 holds and still reads from across a kitchen. */
+export const CHART_MAX_ROWS = 14
+
+/**
+ * The child's chart, in sections. After school first, then every other
+ * recurring job, then one bonus row. One offs and "School:" lesson records are
+ * never jobs on a weekly chart (see lib/quests/chart-jobs.ts).
+ */
+export function chartSectionsFor(quests: ChartQuest[], childId: string): ChartSection[] {
+  const after = listFor(quests, childId)
+  const afterIds = new Set(after.map(q => q.id))
+  const others = quests
+    .filter(q => (q.child_id === childId || q.child_id === null) && !afterIds.has(q.id))
+    .filter(q => q.schedule !== 'once' && !/^school:/i.test(q.title.trim()))
+    .sort((a, b) => String(a.created_at ?? '').localeCompare(String(b.created_at ?? '')))
+  const toRow = (q: ChartQuest): ChartRow => ({ id: q.id, title: q.title, emoji: q.emoji, days: chartDays(q.schedule, q.schedule_days) })
+  const afterRows = after.slice(0, CHART_MAX_ROWS).map(toRow)
+  const otherRows = others.slice(0, Math.max(0, CHART_MAX_ROWS - afterRows.length)).map(toRow)
+  const sections: ChartSection[] = []
+  if (afterRows.length) sections.push({ key: 'after', title: 'After school, before screens', rows: afterRows })
+  if (otherRows.length) sections.push({ key: 'other', title: 'My other jobs', rows: otherRows })
+  sections.push({ key: 'bonus', title: 'Bonus stars', rows: [{ id: 'bonus', title: 'Something kind', emoji: '💛', days: CHART_DAYS.map(() => true) }] })
+  return sections
+}

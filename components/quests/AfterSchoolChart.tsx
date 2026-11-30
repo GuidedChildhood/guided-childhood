@@ -1,0 +1,159 @@
+import HappyIcon from '@/components/kid/HappyIcon'
+import { HAPPY, CRAYON } from '@gc/shared/happy-news'
+import { jobIconFor } from '@/lib/quests/job-icon'
+import { CHART_DAYS, type ChartSection } from '@/lib/quests/after-school'
+import { formatWeekBeginning } from '@/lib/quests/star-week'
+
+// One child's star chart on one A4 sheet (the After school list, round 2,
+// Justin, 30 November 2026 evening, with a Pinterest "MY STAR CHART" as the
+// reference): a big coloured title, a coloured pill for each day, a drawn
+// picture beside every job, and a star box in that day's colour. The After
+// school section leads because screens wait on it. A day a job is not due is
+// a soft blank, never an empty star the child cannot earn.
+//
+// Everything is sized in container units, so the same sheet renders as the
+// small live preview on the list page and as the full A4 on the print page.
+// Colours come from the Happy News palette (shared/happy-news), the crayon
+// set every printable already uses.
+
+const DAY_COLOURS = [HAPPY.coral, HAPPY.sky, HAPPY.butterDark, HAPPY.green, CRAYON.pink, CRAYON.teal, HAPPY.butter]
+const DAY_TEXT = [HAPPY.cream, HAPPY.cream, HAPPY.cream, HAPPY.cream, HAPPY.ink, HAPPY.ink, HAPPY.ink]
+const TITLE_COLOURS = [HAPPY.coral, HAPPY.sky, HAPPY.butterDark, HAPPY.green, HAPPY.ink]
+
+const SECTION_TINT: Record<ChartSection['key'], string> = {
+  after: HAPPY.butterLt,
+  other: HAPPY.cream,
+  bonus: HAPPY.pink,
+}
+
+function Star({ colour }: { colour: string }) {
+  return (
+    <svg viewBox="0 0 40 40" width="100%" height="100%" aria-hidden>
+      <path
+        d="M20 4.5l4.6 9.6 10.5 1.4-7.7 7.3 1.9 10.4L20 28.2l-9.3 5 1.9-10.4-7.7-7.3 10.5-1.4z"
+        fill="none" stroke={colour} strokeWidth="2.6" strokeLinejoin="round"
+      />
+    </svg>
+  )
+}
+
+/** The title, one colour per letter, the way the reference chart does it. */
+function RainbowTitle({ text }: { text: string }) {
+  let n = 0
+  return (
+    <>
+      {[...text].map((ch, i) => {
+        if (ch === ' ') return <span key={i}> </span>
+        const colour = TITLE_COLOURS[n++ % TITLE_COLOURS.length]
+        return <span key={i} style={{ color: colour }}>{ch}</span>
+      })}
+    </>
+  )
+}
+
+export type AfterSchoolChartProps = {
+  name: string
+  sections: ChartSection[]
+  week: string
+  qr: string | null
+}
+
+export default function AfterSchoolChart({ name, sections, week, qr }: AfterSchoolChartProps) {
+  const rows = sections.reduce((n, s) => n + s.rows.length, 0)
+  // Room for the job rows once the title, day pills, section bands and the
+  // footer have taken theirs, in container widths. A short list gets big
+  // friendly rows; a long one shrinks to fit rather than spill onto page two.
+  const room = 78 - sections.length * 5.2
+  const rowH = Math.min(9.5, room / Math.max(1, rows))
+  const box = Math.max(4, Math.min(rowH - 1.4, 7.6))
+  const label = rowH >= 7 ? 3.1 : 2.6
+  const title = `${name.toUpperCase()}'S STAR CHART`
+
+  return (
+    <div className="asc-sheet" style={{ containerType: 'inline-size', width: '100%', aspectRatio: '210 / 297', background: 'var(--white)', boxSizing: 'border-box', padding: '4.5cqw 4.5cqw 3.5cqw', display: 'flex', flexDirection: 'column', overflow: 'hidden' }}>
+      <style>{`.asc-ico svg { width: 100% !important; height: 100% !important; display: block; }`}</style>
+
+      <h2 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: title.length > 18 ? '7.4cqw' : '8.6cqw', lineHeight: 1, letterSpacing: '-0.02em', textAlign: 'center', margin: '0 0 1.2cqw', overflowWrap: 'anywhere' }}>
+        <RainbowTitle text={title} />
+      </h2>
+      <p style={{ fontFamily: 'var(--font-mono)', fontSize: '1.9cqw', fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--ink-soft)', textAlign: 'center', margin: '0 0 2.4cqw' }}>
+        Week beginning {formatWeekBeginning(week)}
+      </p>
+
+      {/* Day pills, one colour each. The first column is the job. */}
+      <div style={{ display: 'grid', gridTemplateColumns: '34% repeat(7, 1fr)', columnGap: '0.8cqw', marginBottom: '1cqw' }}>
+        <span />
+        {CHART_DAYS.map((d, i) => (
+          <span key={d} style={{ background: DAY_COLOURS[i], color: DAY_TEXT[i], borderRadius: '1.6cqw 1.6cqw 0.6cqw 0.6cqw', textAlign: 'center', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: '2.3cqw', padding: '0.9cqw 0', letterSpacing: '0.04em' }}>
+            {d.toUpperCase()}
+          </span>
+        ))}
+      </div>
+
+      {sections.map(s => (
+        <section key={s.key} aria-label={s.title} style={{ marginBottom: '0.8cqw' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '1.4cqw', background: SECTION_TINT[s.key], border: '0.3cqw solid var(--ink)', borderRadius: '1.6cqw', padding: '0.7cqw 1.6cqw', margin: '0.6cqw 0 0.6cqw' }}>
+            {s.key !== 'other' && <span className="asc-ico" style={{ width: '3.4cqw', height: '3.4cqw', display: 'inline-flex', flexShrink: 0 }}><HappyIcon name={s.key === 'after' ? 'lock' : 'star'} size={28} /></span>}
+            <span style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: '2.6cqw', color: 'var(--ink)', letterSpacing: '0.02em' }}>
+              {s.title}
+            </span>
+          </div>
+          {s.rows.map(r => (
+            <div key={r.id} style={{ display: 'grid', gridTemplateColumns: '34% repeat(7, 1fr)', columnGap: '0.8cqw', alignItems: 'center', height: `${rowH}cqw`, borderBottom: '0.15cqw dashed var(--ink-light)' }}>
+              <span style={{ display: 'flex', alignItems: 'center', gap: '1.3cqw', minWidth: 0 }}>
+                <span className="asc-ico" style={{ width: `${Math.min(6, rowH - 1.6)}cqw`, height: `${Math.min(6, rowH - 1.6)}cqw`, flexShrink: 0, display: 'inline-flex' }}>
+                  <HappyIcon name={jobIconFor(r.emoji, r.title)} size={40} />
+                </span>
+                <span style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: `${label}cqw`, lineHeight: 1.12, color: 'var(--ink)', overflow: 'hidden', display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical' }}>
+                  {r.title}
+                </span>
+              </span>
+              {r.days.map((due, i) => (
+                <span key={i} style={{ display: 'flex', justifyContent: 'center' }}>
+                  {due ? (
+                    <span aria-label={`${CHART_DAYS[i]} star`} style={{ width: `${box}cqw`, height: `${box}cqw`, display: 'block' }}>
+                      <Star colour={DAY_COLOURS[i]} />
+                    </span>
+                  ) : (
+                    <span aria-label={`${CHART_DAYS[i]}, not today's job`} style={{ width: `${box * 0.5}cqw`, height: '0.5cqw', borderRadius: 4, background: 'var(--ink-light)', opacity: 0.45 }} />
+                  )}
+                </span>
+              ))}
+            </div>
+          ))}
+        </section>
+      ))}
+
+      <div style={{ flex: 1, minHeight: '1cqw' }} />
+
+      <div style={{ display: 'flex', alignItems: 'center', gap: '2.6cqw', border: '0.4cqw solid var(--ink)', borderRadius: '2.4cqw', background: 'var(--butter)', padding: '2cqw 2.8cqw' }}>
+        <span style={{ display: 'inline-flex', gap: '1cqw', flexShrink: 0 }}>
+          {(['tv', 'lock'] as const).map(icon => (
+            <span key={icon} className="asc-ico" style={{ width: '7.6cqw', height: '7.6cqw', background: 'var(--white)', border: '0.3cqw solid var(--ink)', borderRadius: '1.8cqw', padding: '0.9cqw', boxSizing: 'border-box', display: 'inline-flex' }}>
+              <HappyIcon name={icon} size={40} />
+            </span>
+          ))}
+        </span>
+        <span style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: '4.8cqw', lineHeight: 1.05, letterSpacing: '-0.02em', color: 'var(--ink)' }}>
+          All done? Screens unlocked
+        </span>
+      </div>
+
+      <div style={{ display: 'flex', alignItems: 'center', gap: '2.4cqw', marginTop: '2.2cqw' }}>
+        {qr && (
+          <span
+            aria-label="QR code to update the stars in the app"
+            style={{ width: '11cqw', height: '11cqw', flexShrink: 0, display: 'block' }}
+            dangerouslySetInnerHTML={{ __html: qr.replace('<svg', '<svg width="100%" height="100%"') }}
+          />
+        )}
+        <p style={{ fontSize: '2.2cqw', color: 'var(--ink-soft)', lineHeight: 1.4, margin: 0, flex: 1 }}>
+          Take a photo of this chart in the app and we will update the stars. Scan the code to open {name}&apos;s page, or tick the jobs there by hand.
+        </p>
+        <p style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: '2.8cqw', color: HAPPY.coral, margin: 0, textAlign: 'right', flexShrink: 0 }}>
+          You&apos;re doing<br />amazing!
+        </p>
+      </div>
+    </div>
+  )
+}
