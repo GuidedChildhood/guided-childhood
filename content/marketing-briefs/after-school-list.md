@@ -2,6 +2,10 @@
 
 Built 30 November 2026, approved by Justin ("all needs to be wired in"). PR 1789.
 
+## Round 2, the same evening
+
+Justin asked for one beautiful chart with every job, After school first, all on one page, Apple style, with a print button that works. Now: one A4 star chart per child (coloured title, a coloured pill per day, a drawn picture by every job, stars in each day's colour, Bonus stars, "All done? Screens unlocked"), previewed live at the bottom of the list page exactly as it prints. The page is an iOS style grouped list: After school jobs with the add row inside, then the child's other jobs, then the chart and Print. PR 1792.
+
 ## What it is, in one line
 
 Each child's homework and home jobs for every school day, ticked off before the TV or the tablet goes on, on the phone and on the fridge.
@@ -15,7 +19,7 @@ The five o'clock fight: "have you done your reading?" asked six times, then the 
 1. Quests, then After school list. Tabs across the top, one per child.
 2. Type a job, or tap one: Reading record, Times Tables Rock Stars, Spelling, Phonics, Handwriting, Check Google Classroom, Check homework; Shoes, coat and bag away, Water bottle by the sink, Bedroom tidy, Help a brother or sister. "Add for everyone" puts it on every child at once.
 3. Every job lands on the child's own app, weekdays, marked before screens. A switch on each job turns that off.
-4. Print the week: one A4 per child, big name, Monday to Friday star boxes, "All done? Screens unlocked" along the bottom, and a QR code.
+4. Print the chart: one A4 per child with every job, After school first, Monday to Sunday star boxes in each day's colour, "All done? Screens unlocked" along the bottom, and a QR code. The preview on the page is exactly what prints.
 5. Friday (or any day), "Add a photo of the chart". The app reads which stars are filled in, the parent checks the list and confirms. Stars land, the child's phone is told once.
 
 ## Proof paths (every claim)
@@ -40,7 +44,7 @@ Never say: "locks the TV" or "blocks the tablet" (it holds the app's screen time
 - Desktop: after-school-list/desktop.png
 - After tapping every button: after-school-list/phone-after-taps.png
 - Photo, proposed ticks: after-school-list/phone-photo-review.png
-- Photo, saved: after-school-list/phone-photo-saved.png
+- The chart preview on the page: after-school-list/phone-chart-preview.png
 - Larger text: after-school-list/phone-larger-text.png
 - The A4 sheet: after-school-list/print-a4.png
 

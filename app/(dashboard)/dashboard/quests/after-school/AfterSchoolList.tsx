@@ -2,47 +2,66 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import Link from 'next/link'
+import QRCode from 'qrcode'
 import HappyIcon from '@/components/kid/HappyIcon'
+import AfterSchoolChart from '@/components/quests/AfterSchoolChart'
 import { jobIconFor } from '@/lib/quests/job-icon'
+import { scheduleLabel } from '@/lib/quests/due'
+import { canPrintHere } from '@/lib/kid/print-anywhere'
+import { chartWeekStart } from '@/lib/quests/star-week'
 import {
-  HOMEWORK_CHIPS, HOME_CHIPS, LIST_JOB_STARS, emojiForTitle, listFor, onList,
+  HOMEWORK_CHIPS, HOME_CHIPS, LIST_JOB_STARS, emojiForTitle, listFor, onList, chartSectionsFor,
   type ListChip, type ListQuest, type ProposedTick,
 } from '@/lib/quests/after-school'
 
-// The After school list, the parent's side (Justin, 30 November 2026).
+// The After school list, the parent's side.
 //
-// The shape is from the Mobbin pass: Jomo's habit picker (one box, one tap
-// suggestions, your own typed the same way, one Add), Life Reset's grouped
-// chips, Stoic's "blocked until you check in" line, and Duolingo's daily
-// quests complete moment. In our butter, ink and Nunito.
+// Round 1 (30 November 2026): Jomo's one box and one tap suggestions, Life
+// Reset's grouped chips, Stoic's "blocked until you check in" line.
+//
+// Round 2, the same evening. Justin: "this all needs to be one beautiful
+// chart... all on one page for jobs and easy to use... Apple style UX... make
+// sure preview and print button works." So the page is now one scroll in the
+// shape of an iOS grouped list (WHOOP's plan overview on Mobbin: a section per
+// kind of job, each job a row), and the chart is previewed live at the bottom
+// of the same page, exactly as it prints, with Print beside it. Every job the
+// child has is on that chart, the After school section first.
 //
 // Every job here is an ordinary quest (lib/quests/after-school.ts), so the
-// child sees it in their own app, ticks it, the parent approves, and the
-// screen gate that already exists lets the timer start once the list is done.
-// Nothing on this page grants or refuses screens itself: it shows what the
-// gate will do and gives the parent the controls to change it.
+// child sees it in their own app, ticks it, the parent approves, and the screen
+// gate that already exists lets the timer start once the list is done. Nothing
+// on this page grants or refuses screens itself.
 
 type Child = { id: string; name: string }
 type Tick = { id: string; quest_id: string; child_id: string | null; tick_date: string; status: string }
-type Quest = ListQuest & { stars?: number | null }
+type Quest = ListQuest & { stars?: number | null; schedule_days?: number[] | null }
 
-const CARD: React.CSSProperties = {
+// The iOS grouped list, in our ink and butter: a small header outside the
+// card, rows inside it with hairlines between.
+const GROUP: React.CSSProperties = {
   background: 'var(--white)', border: 'var(--edge)', borderRadius: 'var(--radius-card)', boxShadow: 'var(--lift)',
-  padding: 18, marginBottom: 16,
+  overflow: 'hidden', marginBottom: 8,
 }
-const EYEBROW: React.CSSProperties = {
+const GROUP_HEAD: React.CSSProperties = {
   fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.12em',
-  textTransform: 'uppercase', color: 'var(--terracotta-dark)', margin: '0 0 8px',
+  textTransform: 'uppercase', color: 'var(--ink-muted)', margin: '26px 4px 8px',
 }
+const GROUP_FOOT: React.CSSProperties = { fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', lineHeight: 1.45, margin: '0 4px 6px' }
+const ROW: React.CSSProperties = { display: 'flex', alignItems: 'center', gap: 12, minHeight: 60, padding: '10px 14px' }
+const HAIRLINE = '1px solid var(--ink-light)'
+const BODY: React.CSSProperties = { fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.5, margin: 0 }
 const H2: React.CSSProperties = {
   fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-xl)', color: 'var(--ink)',
   letterSpacing: '-0.01em', lineHeight: 1.15, margin: '0 0 6px',
 }
-const BODY: React.CSSProperties = { fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.5, margin: 0 }
-const SMALL_BTN: React.CSSProperties = {
-  minHeight: 44, padding: '8px 14px', borderRadius: 'var(--radius-tile)', border: 'var(--edge)', background: 'var(--white)',
-  boxShadow: '0 3px 0 var(--ink)', cursor: 'pointer', fontFamily: 'var(--font-display)', fontWeight: 800,
-  fontSize: 'var(--text-sm)', color: 'var(--ink)', whiteSpace: 'nowrap',
+const CARD: React.CSSProperties = { ...GROUP, padding: 18, marginTop: 26 }
+const EYEBROW: React.CSSProperties = {
+  fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.12em',
+  textTransform: 'uppercase', color: 'var(--terracotta-dark)', margin: '0 0 8px',
+}
+const PILL_BTN: React.CSSProperties = {
+  minHeight: 40, padding: '7px 14px', borderRadius: 'var(--radius-pill)', border: 'var(--edge)', background: 'var(--white)',
+  cursor: 'pointer', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-sm)', color: 'var(--ink)', whiteSpace: 'nowrap',
 }
 
 function todayKey(): string {
@@ -57,6 +76,17 @@ function isWeekend(): boolean {
 
 const DAY_SHORT: Record<string, string> = { Monday: 'Mon', Tuesday: 'Tue', Wednesday: 'Wed', Thursday: 'Thu', Friday: 'Fri' }
 
+function Switch({ on, label, onClick, disabled }: { on: boolean; label: string; onClick: () => void; disabled?: boolean }) {
+  return (
+    <button
+      type="button" role="switch" aria-checked={on} aria-label={label} onClick={onClick} disabled={disabled}
+      style={{ width: 52, height: 32, borderRadius: 'var(--radius-pill)', border: 'var(--edge)', background: on ? 'var(--retro-green)' : 'var(--cream)', position: 'relative', flexShrink: 0, cursor: 'pointer', padding: 0, boxSizing: 'border-box' }}
+    >
+      <span aria-hidden style={{ position: 'absolute', top: 2, left: on ? 22 : 2, width: 24, height: 24, borderRadius: '50%', background: 'var(--white)', border: 'var(--edge)', boxSizing: 'border-box', transition: 'left 0.15s' }} />
+    </button>
+  )
+}
+
 export default function AfterSchoolList({ initialChild }: { initialChild: string | null }) {
   const [children, setChildren] = useState<Child[]>([])
   const [quests, setQuests] = useState<Quest[]>([])
@@ -66,8 +96,10 @@ export default function AfterSchoolList({ initialChild }: { initialChild: string
   const [typed, setTyped] = useState('')
   const [everyone, setEveryone] = useState(false)
   const [busy, setBusy] = useState<string | null>(null)
+  const [open, setOpen] = useState<string | null>(null)
   const [note, setNote] = useState<string | null>(null)
   const [error, setError] = useState<string | null>(null)
+  const [qr, setQr] = useState<string | null>(null)
 
   const load = useCallback(async () => {
     try {
@@ -95,9 +127,21 @@ export default function AfterSchoolList({ initialChild }: { initialChild: string
     }
   }, [loading])
 
+  // The preview carries the same QR code the printed sheet does.
+  useEffect(() => {
+    if (!active || typeof window === 'undefined') return
+    let live = true
+    QRCode.toString(`${window.location.origin}/dashboard/quests/after-school?child=${encodeURIComponent(active)}#photo`, {
+      type: 'svg', margin: 0, errorCorrectionLevel: 'M', color: { dark: '#1A1A2E', light: '#FFFFFF' }, // hex-ok: QR code SVG string, a custom property cannot reach inside it
+    }).then(s => { if (live) setQr(s) }).catch(() => { if (live) setQr(null) })
+    return () => { live = false }
+  }, [active])
+
   const child = children.find(c => c.id === active) ?? null
   const name = child?.name && child.name !== 'Your child' ? child.name : 'your child'
   const list = useMemo(() => (active ? listFor(quests, active) : []), [quests, active])
+  const sections = useMemo(() => (active ? chartSectionsFor(quests, active) : []), [quests, active])
+  const others = sections.find(s => s.key === 'other')?.rows ?? []
   const today = todayKey()
   const tickFor = (questId: string) => ticks.find(t => t.quest_id === questId && t.tick_date === today && (t.child_id === active || t.child_id === null))
   const gated = list.filter(q => q.blocks_screens)
@@ -144,7 +188,7 @@ export default function AfterSchoolList({ initialChild }: { initialChild: string
   async function setGate(q: Quest, on: boolean) {
     setBusy(q.id)
     // A job that is on the list only because it was flagged before screens
-    // moves into the after school band as the flag comes off, so the toggle
+    // moves into the after school band as the flag comes off, so the switch
     // never makes a row vanish under the parent's thumb.
     const res = await fetch('/api/quests', {
       method: 'PATCH', headers: { 'Content-Type': 'application/json' },
@@ -162,6 +206,7 @@ export default function AfterSchoolList({ initialChild }: { initialChild: string
       body: JSON.stringify({ quest_id: q.id }),
     }).catch(() => null)
     if (!res?.ok) setError('That did not come off. Try again.')
+    setOpen(null)
     await load()
     setBusy(null)
   }
@@ -175,6 +220,15 @@ export default function AfterSchoolList({ initialChild }: { initialChild: string
     if (!res?.ok) setError('That did not save. Try again.')
     await load()
     setBusy(null)
+  }
+
+  // The print page asks for the dialog as soon as it opens. Inside an
+  // installed iPhone app no dialog can open at all (lib/kid/print-anywhere),
+  // so there the same link opens in Safari, which can print.
+  function safariIfNeeded(e: React.MouseEvent<HTMLAnchorElement>) {
+    if (canPrintHere()) return
+    e.preventDefault()
+    window.open(e.currentTarget.href, '_blank', 'noopener')
   }
 
   if (loading) return <div style={{ height: 240, opacity: 0.35 }} aria-hidden />
@@ -194,49 +248,48 @@ export default function AfterSchoolList({ initialChild }: { initialChild: string
   const allDone = gated.length > 0 && gatedDone === gated.length
 
   return (
-    <div style={{ maxWidth: 620, margin: '0 auto', padding: '22px 16px 56px' }}>
-      <Link href="/dashboard/quests" style={{ display: 'inline-flex', alignItems: 'center', gap: 6, minHeight: 44, fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', textDecoration: 'none', fontFamily: 'var(--font-mono)', letterSpacing: '0.04em', margin: '-10px 0 4px' }}>
+    <div style={{ maxWidth: 620, margin: '0 auto', padding: '22px 16px 64px' }}>
+      <Link href="/dashboard/quests" style={{ display: 'inline-flex', alignItems: 'center', gap: 6, minHeight: 44, fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', textDecoration: 'none', fontFamily: 'var(--font-mono)', letterSpacing: '0.04em', margin: '-10px 0 2px' }}>
         ← Quests
       </Link>
-      <p className="eyebrow" style={{ marginBottom: 4 }}>Before screens</p>
-      <h1 style={{ fontSize: 'clamp(1.9rem, 6.5vw, 2.4rem)', fontWeight: 900, letterSpacing: '-0.03em', lineHeight: 1.05, margin: '0 0 8px' }}>
+      <h1 style={{ fontSize: 'clamp(2rem, 7vw, 2.5rem)', fontWeight: 900, letterSpacing: '-0.03em', lineHeight: 1.05, margin: '0 0 6px' }}>
         After school list
       </h1>
-      <p style={{ ...BODY, fontSize: 'var(--text-md)', marginBottom: 18 }}>
-        Homework and home jobs for each child, every school day. When they are ticked and you say yes, the screen timer can start.
+      <p style={{ ...BODY, fontSize: 'var(--text-md)', marginBottom: 16 }}>
+        The jobs that come before screens, and one star chart for the fridge.
       </p>
 
-      {/* Child tabs across the top. */}
-      <div role="tablist" aria-label="Whose list" style={{ display: 'flex', gap: 8, overflowX: 'auto', paddingBottom: 6, marginBottom: 16 }}>
-        {children.map(c => {
-          const on = c.id === active
-          return (
-            <button
-              key={c.id}
-              role="tab"
-              aria-selected={on}
-              onClick={() => setActive(c.id)}
-              style={{
-                flexShrink: 0, minHeight: 48, padding: '10px 20px', borderRadius: 'var(--radius-pill)', cursor: 'pointer',
-                border: 'var(--edge)', background: on ? 'var(--butter)' : 'var(--white)', boxShadow: on ? 'var(--lift)' : 'none',
-                fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-md)', color: 'var(--ink)',
-              }}
-            >
-              {c.name}
-            </button>
-          )
-        })}
-      </div>
+      {/* The iOS segmented control: one segment per child. */}
+      {children.length > 1 && (
+        <div role="tablist" aria-label="Whose list" style={{ display: 'flex', gap: 4, padding: 4, background: 'var(--cream)', border: 'var(--edge)', borderRadius: 'var(--radius-pill)', marginBottom: 14, overflowX: 'auto' }}>
+          {children.map(c => {
+            const on = c.id === active
+            return (
+              <button
+                key={c.id} role="tab" aria-selected={on}
+                onClick={() => { setActive(c.id); setOpen(null) }}
+                style={{
+                  flex: '1 0 auto', minHeight: 44, padding: '8px 16px', borderRadius: 'var(--radius-pill)', cursor: 'pointer',
+                  border: on ? 'var(--edge)' : '2px solid transparent', background: on ? 'var(--butter)' : 'transparent',
+                  fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-md)', color: 'var(--ink)',
+                }}
+              >
+                {c.name}
+              </button>
+            )
+          })}
+        </div>
+      )}
 
       {/* The Stoic line: what the gate will do today, said plainly. */}
       {list.length > 0 && (
         <div role="status" style={{
-          ...CARD, display: 'flex', alignItems: 'center', gap: 14,
+          ...GROUP, display: 'flex', alignItems: 'center', gap: 14, padding: '14px 16px',
           background: weekend ? 'var(--cream)' : allDone ? 'var(--tint-green)' : 'var(--butter-lt)',
           borderColor: allDone && !weekend ? 'var(--retro-green)' : 'var(--ink)',
         }}>
-          <span aria-hidden style={{ width: 52, height: 52, borderRadius: 'var(--radius-tile)', background: 'var(--white)', border: 'var(--edge)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
-            <HappyIcon name={allDone || weekend ? 'tv' : 'lock'} size={34} />
+          <span aria-hidden style={{ width: 48, height: 48, borderRadius: 'var(--radius-tile)', background: 'var(--white)', border: 'var(--edge)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
+            <HappyIcon name={allDone || weekend ? 'tv' : 'lock'} size={32} />
           </span>
           <div style={{ minWidth: 0 }}>
             <p style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', color: 'var(--ink)', lineHeight: 1.2, margin: 0 }}>
@@ -249,181 +302,167 @@ export default function AfterSchoolList({ initialChild }: { initialChild: string
                     : `${gatedDone} of ${gated.length} done today`}
             </p>
             {!weekend && gated.length > 0 && !allDone && (
-              <p style={{ ...BODY, marginTop: 3 }}>The screen timer waits until each one is ticked and you have said yes.</p>
+              <p style={{ ...BODY, fontSize: 'var(--text-sm)', marginTop: 2 }}>The screen timer waits until each one is ticked and you have said yes.</p>
             )}
           </div>
         </div>
       )}
 
       {note && (
-        <div role="status" style={{
-          display: 'flex', alignItems: 'center', gap: 8, background: 'var(--retro-green)', color: 'var(--white)',
-          borderRadius: 'var(--radius-tile)', padding: '12px 15px', marginBottom: 14,
-          fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)',
-        }}>
+        <div role="status" style={{ display: 'flex', alignItems: 'center', gap: 8, background: 'var(--retro-green)', color: 'var(--white)', borderRadius: 'var(--radius-tile)', padding: '12px 15px', margin: '12px 0', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)' }}>
           <span aria-hidden>✓</span> {note}
         </div>
       )}
       {error && (
-        <p role="alert" style={{ ...BODY, color: 'var(--ink)', fontWeight: 700, background: 'var(--pastel-pink)', border: 'var(--edge)', borderRadius: 'var(--radius-tile)', padding: '10px 14px', marginBottom: 14 }}>
+        <p role="alert" style={{ ...BODY, color: 'var(--ink)', fontWeight: 700, background: 'var(--pastel-pink)', border: 'var(--edge)', borderRadius: 'var(--radius-tile)', padding: '10px 14px', margin: '12px 0' }}>
           {error}
         </p>
       )}
 
-      {/* One box, one Add, the chips underneath. */}
-      <div style={CARD}>
-        <form onSubmit={e => { e.preventDefault(); add(typed) }}>
-          <label htmlFor="asl-add" style={{ ...H2, display: 'block' }}>
+      {/* ── After school, before screens ─────────────────────────────── */}
+      <p style={GROUP_HEAD}>After school, before screens</p>
+      <div style={GROUP}>
+        {list.map((q, i) => {
+          const tick = tickFor(q.id)
+          const done = tick?.status === 'approved'
+          const waiting = tick?.status === 'pending'
+          const isOpen = open === q.id
+          return (
+            <div key={q.id} style={{ borderTop: i === 0 ? 'none' : HAIRLINE, background: done ? 'var(--tint-green)' : 'var(--white)' }}>
+              <div style={ROW}>
+                <button
+                  type="button" onClick={() => setOpen(isOpen ? null : q.id)} aria-expanded={isOpen}
+                  style={{ flex: 1, minWidth: 0, display: 'flex', alignItems: 'center', gap: 12, background: 'none', border: 'none', padding: 0, cursor: 'pointer', textAlign: 'left', minHeight: 44 }}
+                >
+                  <HappyIcon name={jobIconFor(q.emoji, q.title)} size={30} />
+                  <span style={{ minWidth: 0 }}>
+                    <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.25, overflowWrap: 'anywhere' }}>{q.title}</span>
+                    <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-muted)' }}>
+                      {q.blocks_screens ? 'Before screens' : 'Does not hold screens'}
+                    </span>
+                  </span>
+                </button>
+                {weekend ? null : done ? (
+                  <span style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-sm)', color: 'var(--retro-green-dark)', whiteSpace: 'nowrap' }}>Done ✓</span>
+                ) : waiting ? (
+                  <button onClick={() => approve(q, tick)} disabled={busy === q.id} style={{ ...PILL_BTN, background: 'var(--butter)' }}>Say yes</button>
+                ) : (
+                  <button onClick={() => approve(q)} disabled={busy === q.id} style={PILL_BTN}>Mark done</button>
+                )}
+              </div>
+              {isOpen && (
+                <div style={{ padding: '0 14px 12px 56px', display: 'flex', flexDirection: 'column', gap: 8 }}>
+                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10 }}>
+                    <span style={{ fontSize: 'var(--text-base)', color: 'var(--ink)', fontWeight: 600 }}>Holds screens until done</span>
+                    <Switch on={!!q.blocks_screens} label={`${q.title} holds screens`} onClick={() => setGate(q, !q.blocks_screens)} disabled={busy === q.id} />
+                  </div>
+                  <button
+                    type="button" onClick={() => remove(q)} disabled={busy === q.id}
+                    style={{ alignSelf: 'flex-start', minHeight: 44, background: 'none', border: 'none', padding: 0, cursor: 'pointer', fontFamily: 'var(--font-body)', fontWeight: 700, fontSize: 'var(--text-base)', color: 'var(--coral-dark)' }}
+                  >
+                    Take {q.title} off the list
+                  </button>
+                </div>
+              )}
+            </div>
+          )
+        })}
+
+        {/* The Reminders style add row, always the last row of the list. */}
+        <form onSubmit={e => { e.preventDefault(); add(typed) }} style={{ ...ROW, borderTop: list.length ? HAIRLINE : 'none' }}>
+          <span aria-hidden style={{ width: 30, height: 30, borderRadius: '50%', background: 'var(--butter)', border: 'var(--edge)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontWeight: 900, flexShrink: 0, boxSizing: 'border-box' }}>+</span>
+          <label htmlFor="asl-add" style={{ position: 'absolute', width: 1, height: 1, overflow: 'hidden', clip: 'rect(0 0 0 0)' }}>
             {everyone ? 'Add a job for everyone' : `Add a job for ${name}`}
           </label>
-          <div style={{ display: 'flex', gap: 8, marginTop: 10, flexWrap: 'wrap' }}>
-            <input
-              id="asl-add"
-              value={typed}
-              onChange={e => setTyped(e.target.value)}
-              placeholder="Type a job, or tap one below"
-              maxLength={120}
-              autoComplete="off"
-              style={{
-                flex: '1 1 220px', minWidth: 0, minHeight: 52, padding: '12px 14px', borderRadius: 'var(--radius-tile)',
-                border: 'var(--edge)', fontFamily: 'var(--font-body)', fontSize: 'var(--text-md)', color: 'var(--ink)', background: 'var(--white)',
-              }}
-            />
-            <button type="submit" className="btn btn-gold" disabled={!typed.trim() || busy === 'add'} style={{ flex: '0 0 auto', minHeight: 52, padding: '12px 22px', fontSize: 'var(--text-md)', opacity: typed.trim() ? 1 : 0.55 }}>
+          <input
+            id="asl-add" value={typed} onChange={e => setTyped(e.target.value)}
+            placeholder={everyone ? 'Add a job for everyone' : `Add a job for ${name}`}
+            maxLength={120} autoComplete="off"
+            style={{ flex: 1, minWidth: 0, minHeight: 44, border: 'none', outline: 'none', background: 'transparent', fontFamily: 'var(--font-body)', fontSize: 'var(--text-md)', color: 'var(--ink)' }}
+          />
+          {typed.trim() && (
+            <button type="submit" className="btn btn-gold" disabled={busy === 'add'} style={{ minHeight: 40, padding: '8px 16px', fontSize: 'var(--text-base)' }}>
               {busy === 'add' ? 'Adding' : 'Add'}
             </button>
-          </div>
+          )}
         </form>
-
         {children.length > 1 && (
-          <button
-            type="button"
-            role="switch"
-            aria-checked={everyone}
-            onClick={() => setEveryone(v => !v)}
-            style={{
-              display: 'inline-flex', alignItems: 'center', gap: 10, marginTop: 12, minHeight: 44, padding: '6px 14px 6px 6px',
-              borderRadius: 'var(--radius-pill)', border: 'var(--edge)', background: everyone ? 'var(--butter)' : 'var(--white)', cursor: 'pointer',
-              fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)',
-            }}
-          >
-            <span aria-hidden style={{ width: 30, height: 30, borderRadius: '50%', border: 'var(--edge)', background: everyone ? 'var(--ink)' : 'var(--white)', color: 'var(--white)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: 'var(--text-sm)' }}>
-              {everyone ? '✓' : ''}
-            </span>
-            Add for everyone
-          </button>
-        )}
-
-        {[{ label: 'Homework', chips: HOMEWORK_CHIPS }, { label: 'Home', chips: HOME_CHIPS }].map(group => (
-          <div key={group.label} style={{ marginTop: 18 }}>
-            <p style={EYEBROW}>{group.label}</p>
-            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
-              {group.chips.map(c => {
-                const on = chipOn(c)
-                return (
-                  <button
-                    key={c.title}
-                    type="button"
-                    onClick={() => add(c.title, c.emoji)}
-                    disabled={on || busy === 'add'}
-                    aria-label={on ? `${c.title}, on the list` : `Add ${c.title}`}
-                    style={{
-                      display: 'inline-flex', alignItems: 'center', gap: 7, minHeight: 44, padding: '8px 14px 8px 10px',
-                      borderRadius: 'var(--radius-pill)', border: 'var(--edge)', cursor: on ? 'default' : 'pointer',
-                      background: on ? 'var(--cream)' : 'var(--white)', opacity: on ? 0.7 : 1,
-                      fontFamily: 'var(--font-body)', fontWeight: 700, fontSize: 'var(--text-base)', color: 'var(--ink)',
-                    }}
-                  >
-                    <HappyIcon name={jobIconFor(c.emoji, c.title)} size={22} />
-                    {c.title}
-                    <span aria-hidden style={{ fontWeight: 900, color: on ? 'var(--retro-green)' : 'var(--terracotta-dark)' }}>{on ? '✓' : '+'}</span>
-                  </button>
-                )
-              })}
-            </div>
+          <div style={{ ...ROW, borderTop: HAIRLINE, justifyContent: 'space-between' }}>
+            <span style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)' }}>Add for everyone</span>
+            <Switch on={everyone} label="Add for everyone" onClick={() => setEveryone(v => !v)} />
           </div>
-        ))}
+        )}
       </div>
+      <p style={GROUP_FOOT}>Every school day. Tap a job to change it. They land on {everyone ? 'every child' : `${name}'s`} app straight away.</p>
 
-      {/* The list itself. */}
-      <div style={CARD}>
-        <p style={EYEBROW}>{name}&apos;s list</p>
-        {list.length === 0 ? (
-          <p style={BODY}>Nothing yet. Tap a few above, or type your own. They land on {name}&apos;s app straight away.</p>
-        ) : (
-          <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: 10 }}>
-            {list.map(q => {
-              const tick = tickFor(q.id)
-              const done = tick?.status === 'approved'
-              const waiting = tick?.status === 'pending'
+      {/* One tap suggestions, grouped. */}
+      {[{ label: 'Homework', chips: HOMEWORK_CHIPS }, { label: 'Home', chips: HOME_CHIPS }].map(group => (
+        <div key={group.label} style={{ marginTop: 14 }}>
+          <p style={{ ...GROUP_HEAD, margin: '0 4px 8px' }}>{group.label}</p>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
+            {group.chips.map(c => {
+              const on = chipOn(c)
               return (
-                <li key={q.id} style={{ border: 'var(--edge)', borderRadius: 'var(--radius-tile)', padding: '12px 12px 10px', background: done ? 'var(--tint-green)' : 'var(--white)' }}>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-                    <HappyIcon name={jobIconFor(q.emoji, q.title)} size={30} />
-                    <span style={{ flex: 1, minWidth: 0, fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.25, overflowWrap: 'anywhere' }}>
-                      {q.title}
-                    </span>
-                    {weekend ? null : done ? (
-                      <span style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-sm)', color: 'var(--retro-green-dark)', whiteSpace: 'nowrap' }}>Done ✓</span>
-                    ) : waiting ? (
-                      <button onClick={() => approve(q, tick)} disabled={busy === q.id} style={{ ...SMALL_BTN, background: 'var(--butter)' }}>Ticked. Say yes</button>
-                    ) : (
-                      <button onClick={() => approve(q)} disabled={busy === q.id} style={SMALL_BTN}>Mark done</button>
-                    )}
-                  </div>
-                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10, marginTop: 8, flexWrap: 'wrap' }}>
-                    <button
-                      type="button"
-                      role="switch"
-                      aria-checked={!!q.blocks_screens}
-                      onClick={() => setGate(q, !q.blocks_screens)}
-                      disabled={busy === q.id}
-                      style={{ display: 'inline-flex', alignItems: 'center', gap: 8, minHeight: 44, background: 'none', border: 'none', padding: 0, cursor: 'pointer', fontFamily: 'var(--font-body)', fontWeight: 700, fontSize: 'var(--text-sm)', color: 'var(--ink-soft)' }}
-                    >
-                      <span aria-hidden style={{ width: 44, height: 26, borderRadius: 'var(--radius-pill)', border: 'var(--edge)', background: q.blocks_screens ? 'var(--retro-green)' : 'var(--cream)', position: 'relative', flexShrink: 0, boxSizing: 'border-box' }}>
-                        <span style={{ position: 'absolute', top: 2, left: q.blocks_screens ? 20 : 2, width: 18, height: 18, borderRadius: '50%', background: 'var(--white)', border: 'var(--edge)', boxSizing: 'border-box', transition: 'left 0.15s' }} />
-                      </span>
-                      {q.blocks_screens ? 'Before screens' : 'Does not hold screens'}
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => remove(q)}
-                      disabled={busy === q.id}
-                      aria-label={`Take ${q.title} off the list`}
-                      style={{ minHeight: 44, background: 'none', border: 'none', padding: '0 4px', cursor: 'pointer', fontFamily: 'var(--font-body)', fontWeight: 700, fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', textDecoration: 'underline', textUnderlineOffset: 3 }}
-                    >
-                      Take off
-                    </button>
-                  </div>
-                </li>
+                <button
+                  key={c.title} type="button" onClick={() => add(c.title, c.emoji)} disabled={on || busy === 'add'}
+                  aria-label={on ? `${c.title}, on the list` : `Add ${c.title}`}
+                  style={{
+                    display: 'inline-flex', alignItems: 'center', gap: 7, minHeight: 44, padding: '8px 14px 8px 10px',
+                    borderRadius: 'var(--radius-pill)', border: 'var(--edge)', cursor: on ? 'default' : 'pointer',
+                    background: on ? 'var(--cream)' : 'var(--white)', opacity: on ? 0.65 : 1,
+                    fontFamily: 'var(--font-body)', fontWeight: 700, fontSize: 'var(--text-base)', color: 'var(--ink)',
+                  }}
+                >
+                  <HappyIcon name={jobIconFor(c.emoji, c.title)} size={22} />
+                  {c.title}
+                  <span aria-hidden style={{ fontWeight: 900, color: on ? 'var(--retro-green)' : 'var(--terracotta-dark)' }}>{on ? '✓' : '+'}</span>
+                </button>
               )
             })}
-          </ul>
-        )}
-      </div>
+          </div>
+        </div>
+      ))}
 
-      {/* The fridge. */}
-      <div style={CARD}>
-        <p style={EYEBROW}>On the fridge</p>
-        <h2 style={H2}>Print the week</h2>
-        <p style={{ ...BODY, marginBottom: 14 }}>One A4 sheet per child, Monday to Friday, a star box each day. A QR code on it brings you back here.</p>
-        <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
-          <Link href={`/dashboard/quests/after-school/print?child=${active ?? ''}`} className="btn btn-gold" style={{ textDecoration: 'none', minHeight: 52, padding: '12px 20px', fontSize: 'var(--text-md)' }}>
-            Print {name}&apos;s sheet
+      {/* ── Their other jobs ──────────────────────────────────────────── */}
+      <p style={GROUP_HEAD}>{name}&apos;s other jobs</p>
+      <div style={GROUP}>
+        {others.length === 0 ? (
+          <p style={{ ...BODY, padding: '14px 16px' }}>No other jobs yet. Anything you add on Manage jobs shows here and on the chart.</p>
+        ) : others.map((r, i) => {
+          const q = quests.find(x => x.id === r.id)
+          return (
+            <div key={r.id} style={{ ...ROW, borderTop: i === 0 ? 'none' : HAIRLINE }}>
+              <HappyIcon name={jobIconFor(r.emoji, r.title)} size={28} />
+              <span style={{ flex: 1, minWidth: 0, fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)', overflowWrap: 'anywhere' }}>{r.title}</span>
+              <span style={{ fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', whiteSpace: 'nowrap' }}>{q ? scheduleLabel(q.schedule ?? null, q.schedule_days ?? null) : ''}</span>
+            </div>
+          )
+        })}
+      </div>
+      <p style={GROUP_FOOT}>
+        These go on the chart after the After school section. <Link href={`/dashboard/quests/manage?child=${active ?? ''}`} style={{ color: 'var(--terracotta-dark)', fontWeight: 700 }}>Change them on Manage jobs</Link>
+      </p>
+
+      {/* ── The chart, previewed exactly as it prints ─────────────────── */}
+      <p style={GROUP_HEAD}>{name}&apos;s star chart</p>
+      <div id="chart" style={{ ...GROUP, padding: 16, background: 'var(--cream)' }}>
+        <div style={{ maxWidth: 420, margin: '0 auto', border: 'var(--edge)', borderRadius: 12, overflow: 'hidden', boxShadow: 'var(--lift)', background: 'var(--white)' }}>
+          {active && <AfterSchoolChart name={child?.name ?? 'Your child'} sections={sections} week={chartWeekStart()} qr={qr} />}
+        </div>
+        <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', justifyContent: 'center', marginTop: 16 }}>
+          <Link href={`/dashboard/quests/after-school/print?child=${active ?? ''}&print=1`} onClick={safariIfNeeded} className="btn btn-gold" style={{ textDecoration: 'none', minHeight: 52, padding: '12px 22px', fontSize: 'var(--text-md)' }}>
+            Print {name}&apos;s chart
           </Link>
           {children.length > 1 && (
-            <Link href="/dashboard/quests/after-school/print" className="btn btn-outline" style={{ textDecoration: 'none', minHeight: 52, padding: '12px 20px', fontSize: 'var(--text-md)' }}>
+            <Link href="/dashboard/quests/after-school/print?print=1" onClick={safariIfNeeded} className="btn btn-outline" style={{ textDecoration: 'none', minHeight: 52, padding: '12px 22px', fontSize: 'var(--text-md)' }}>
               Print everyone
             </Link>
           )}
         </div>
       </div>
+      <p style={GROUP_FOOT}>One A4 sheet, every job, After school first. The QR code brings you back here.</p>
 
       {active && list.length > 0 && <ChartPhoto key={active} childId={active} name={name} onSaved={load} />}
-
-      <Link href="/dashboard/printables/star-chart" style={{ display: 'flex', justifyContent: 'center', minHeight: 44, alignItems: 'center', marginTop: 8, fontFamily: 'var(--font-body)', fontWeight: 700, fontSize: 'var(--text-base)', color: 'var(--ink-soft)' }}>
-        Want the full weekly star chart instead? Open the chart builder
-      </Link>
     </div>
   )
 }
