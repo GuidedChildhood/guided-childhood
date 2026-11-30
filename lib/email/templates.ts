@@ -66,6 +66,37 @@ function worryBlock(w: EmailWorry, second = false): string {
     button('Use it tonight', `${APP}/dashboard/scripts/${w.sortOrder}`)
 }
 
+// ── DAY 3: DID YOU TRY THE WORDS? (28 November 2026) ────────────────────────
+//
+// The habit review found nothing in the first week asked a parent whether the
+// script worked: days 1 to 7 were a tour and a sales email. Asking is the
+// feedback and review step the behaviour change evidence rates highest
+// (Michie et al 2013), and the answer is the same rating the script page
+// already records (/api/completions, worked), so DiGi learns from it too.
+// Yes and Sort of are recorded on the script page the link opens; Not yet
+// records nothing and simply puts the words back in front of them.
+export function triedTheWordsEmail(params: { worry: EmailWorry; unsubscribe: string }): EmailContent {
+  const { worry: w, unsubscribe } = params
+  const base = `${APP}/dashboard/scripts/${w.sortOrder}`
+  const worry = escapeHtml(w.worry.toLowerCase())
+  const answer = (label: string, tried: string) =>
+    `<table role="presentation" cellpadding="0" cellspacing="0" style="margin:0 0 10px"><tr><td style="background:#fff;border:2px solid ${INK};border-radius:14px;box-shadow:0 3px 0 ${INK}">
+    <a href="${base}?tried=${tried}" style="display:inline-block;padding:13px 24px;font-size:16px;font-weight:700;color:${INK};text-decoration:none">${label}</a>
+  </td></tr></table>`
+  return {
+    subject: `Did you get to try the words for ${worry}?`,
+    html: wrapper(
+      heading('Did you get to try the words?') +
+      p(`A few days ago you told us <strong>${worry}</strong> was the hard one, and we sent you <strong>${escapeHtml(w.title)}</strong>. One tap tells us how it went, and it shapes what DiGi suggests next.`) +
+      answer('Yes, it helped', 'yes') +
+      answer('Sort of', 'somewhat') +
+      answer('Not yet', 'notyet') +
+      p(`Not yet is a perfectly good answer. Most evenings do not go to plan, and the words will keep until the next one.`),
+      unsubscribe,
+    ),
+  }
+}
+
 // ── THE STARTER PACK BUTTON KNOWS WHO IS READING ────────────────────────────
 //
 // Justin, 15 October 2026, holding the printable email on his phone: "The link

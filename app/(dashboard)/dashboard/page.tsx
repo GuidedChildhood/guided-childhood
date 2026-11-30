@@ -43,6 +43,8 @@ import { nextEventForChild, aroundWhen } from '@/lib/learning/calendar'
 import { academicYearStart } from '@/lib/learning/term'
 import { transitionFor, transitionAsk } from '@/lib/learning/transition'
 import SchoolAheadCard from '@/components/home/SchoolAheadCard'
+import ClassWeekCard from '@/components/home/ClassWeekCard'
+import { classThisWeek } from '@/lib/school/class-week'
 import TermPreviewCard from '@/components/home/TermPreviewCard'
 import ChildAppGone from '@/components/home/ChildAppGone'
 import { linkHealth, daysSinceSeen } from '@/lib/kid/link-health'
@@ -1031,7 +1033,12 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
   // THE ONE SLOT (lib/home/home-slot.ts, 12 November 2026). Eight cards used
   // to stack under the lead on a busy day; now they share one place. Each card
   // still renders where it always did, gated on being today's pick.
+  // This week at school (migration 410): what the child's class was taught,
+  // for families whose school is on the scheme. Null for everyone else.
+  const classWeek = await classThisWeek(supabase, child as { date_of_birth?: string | null } | null)
+
   const homeSlot = pickHomeSlot({
+    classWeek: Boolean(classWeek),
     digiQuestion: !firstRun && Boolean(pendingQuestionResult?.data?.question),
     catchup: !firstRun && Boolean(catchup),
     schoolWindow: Boolean(schoolWindow),
@@ -1309,6 +1316,9 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
           meets their child's week before they are handed another checklist.
           Nothing happened means no card, and a parent who is here every day
           never sees it, which is the point. It is news. */}
+      {/* What the class had at school this week, and the question for tea. */}
+      {homeSlot === 'classWeek' && classWeek && <ClassWeekCard week={classWeek} childName={(child?.name as string | null) ?? null} />}
+
       {homeSlot === 'catchup' && catchup && <CatchupCard catchup={catchup} childName={child?.name ?? null} />}
 
       {/* One quiet card, only when something is true, and only ever one.

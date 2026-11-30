@@ -21,6 +21,9 @@ export function parseSegment(segment: string): { slug: string; age: number | nul
   return plain ? { slug: plain[1], age: null } : null
 }
 
+/** "Brawl Stars'" rather than "Brawl Stars's", "TikTok's" as before. */
+export const possessive = (name: string): string => (/s$/i.test(name) ? `${name}'` : `${name}'s`)
+
 /** The setting the direct answer names: the first control, without its bracketed aside. */
 export const leadControl = (app: AppEntry): string | null =>
   app.leadControl ?? (app.controls[0] ? app.controls[0].name.replace(/\s*\(.*?\)/g, '') : null)
@@ -30,13 +33,15 @@ export function minAgeLine(app: AppEntry): string {
   if (app.minAge.basis === 'rating') return `${app.minAge.rule}.${note}`
   if (app.minAge.value === null) return `${app.name} does not set one minimum age.${note}`
   if (!app.minAge.checked) return `${app.name} usually sets ${app.minAge.value} as its minimum age, though we could not yet confirm the UK terms.${note}`
-  return `${app.name}'s own minimum age in the UK is ${app.minAge.value}.${note}`
+  return `${possessive(app.name)} own minimum age in the UK is ${app.minAge.value}.${note}`
 }
 
 /** The two sentence direct answer at the top of the page. */
 export function directAnswer(app: AppEntry, age: number | null): string {
   const control = leadControl(app)
-  const first = control ? `${control} in place` : 'the strictest privacy settings in place'
+  // "in place" once, not twice: the answer read "what is in place: Family
+  // Pairing in place" (28 November 2026 quality pass).
+  const first = control ? `${control} set up` : 'the strictest privacy settings on'
   const rest = `${first}, agreed times for using it, and a promise that telling you about a problem will never cost them the device.`
   if (age === null) {
     const unconfirmed = app.minAge.checked ? '' : ', though we could not yet confirm this in its UK terms'
@@ -52,8 +57,8 @@ export function directAnswer(app: AppEntry, age: number | null): string {
 export function ratingsLine(app: AppEntry): string {
   const parts: string[] = []
   const { appStore, googlePlay, pegi } = app.ratings
-  if (appStore.checked && appStore.value) parts.push(`${shortRating(appStore.value)} on the App Store`)
-  if (googlePlay.checked && googlePlay.value) parts.push(`${shortRating(googlePlay.value)} on Google Play`)
+  if (appStore.checked && appStore.value && !notListed(appStore.value)) parts.push(`${shortRating(appStore.value)} on the App Store`)
+  if (googlePlay.checked && googlePlay.value && !notListed(googlePlay.value)) parts.push(`${shortRating(googlePlay.value)} on Google Play`)
   // The first part of the PEGI value only: "PEGI 7, Violence, Fear" read
   // "rated PEGI 7, Violence, Fear, In game purchases from PEGI" (28 November 2026).
   if (pegi.checked && pegi.value && pegi.value.toLowerCase() !== 'none') parts.push(`${shortRating(pegi.value)} in the PEGI database`)
@@ -78,7 +83,7 @@ export function faqs(app: AppEntry, age: number | null): Faq[] {
     list.push({ q: `How do I set up ${app.name} for my child?`, a: `${app.setupSteps.steps.slice(0, 3).join(' ')} The full steps are on this page, taken from ${app.maker}'s own help pages.` })
   }
   if (controls.length) list.push({ q: `What parental controls does ${app.name} have?`, a: `${joinAnd(controls)}. Each is explained on this page with a link to ${app.maker}'s own guide.` })
-  list.push({ q: `What is ${app.name}'s age rating?`, a: ratingsLine(app) })
+  list.push({ q: `What is ${possessive(app.name)} age rating?`, a: ratingsLine(app) })
   if (app.underAge.text && app.minAge.gapAge > 0 && (age === null || age < app.minAge.gapAge)) {
     list.push({ q: `What can a child under ${app.minAge.gapAge} use instead of ${app.name}?`, a: app.underAge.text })
   }
@@ -107,6 +112,15 @@ export function gapLabel(app: AppEntry, age: number): string {
 }
 
 export { stageFor }
+
+/**
+ * A console and PC game with no UK store listing at all (Valorant, Apex
+ * Legends, Overwatch, 28 November 2026) carries the store value 'not listed':
+ * the fact box says so, and the ratings sentence leaves that store out rather
+ * than calling the game rated "not listed".
+ */
+export const NOT_LISTED = 'not listed'
+export const notListed = (v: string): boolean => v.toLowerCase() === NOT_LISTED
 
 /** "Parental guidance (Parental guidance recommended. Users interact)" becomes "Parental guidance". */
 export function shortRating(v: string): string {

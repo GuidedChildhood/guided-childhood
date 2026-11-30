@@ -22,6 +22,7 @@
 
 export type HomeSlotKey =
   | 'digiQuestion'
+  | 'classWeek'
   | 'catchup'
   | 'schoolWindow'
   | 'phoneBridge'
@@ -31,7 +32,10 @@ export type HomeSlotKey =
   | 'digiWord'
 
 /** Waiting on the parent: the first of these that applies takes the slot. */
-export const SLOT_NEEDS: HomeSlotKey[] = ['digiQuestion', 'catchup', 'schoolWindow', 'phoneBridge']
+// classWeek (migration 410): the child's class had a lesson this week and the
+// question for home is fresh now; next week it is stale. Second only to a
+// question DiGi is waiting on.
+export const SLOT_NEEDS: HomeSlotKey[] = ['digiQuestion', 'classWeek', 'catchup', 'schoolWindow', 'phoneBridge']
 
 /** Suggestions: one a day, in turn. */
 export const SLOT_ROTATION: HomeSlotKey[] = ['stickerNews', 'schoolAhead', 'termPreview', 'digiWord']

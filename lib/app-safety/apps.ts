@@ -3034,6 +3034,2177 @@ export const APPS: AppEntry[] = [
     ],
     "checked": "2026-11-28"
   },
+  // THE SECOND GAMES BATCH, read on 28 November 2026 at each maker's own terms
+  // and help pages, pegi.info, and the UK App Store and Google Play listings
+  // (gl=GB). Rec Room was dropped: it closed for good on 1 June 2026. A store
+  // value of 'not listed' means the game has no UK listing on that store.
+  // TODO-JP-REVIEW (Pokémon GO): Scopely says the Kids account age varies by country and is 13 in most places; the age that applies in the UK was not confirmed.
+  // TODO-JP-REVIEW (Pokémon GO): No entry for Pokémon GO was found in the PEGI database. Scopely's own parents page gives PEGI 7, while the UK Google Play listing shows PEGI 16 for paid random items.
+  // TODO-JP-REVIEW (Pokémon GO): The Parent Portal guide is on Niantic's help centre, written before Scopely took over the game, so setting names may have changed.
+  {
+    "slug": "pokemon-go",
+    "name": "Pokémon GO",
+    "maker": "Scopely",
+    "category": "gaming",
+    "whatItIs": "A phone game played out of doors, where the map is the real world and players walk to real places to catch Pokémon, battle and trade.",
+    "minAge": {
+      "value": null,
+      "label": "None set, Kids account under 13",
+      "gapAge": 13,
+      "rule": "Pokémon GO puts under 13s on a Kids account that a parent must approve",
+      "note": "Scopely says a child under 13, an age that varies by country, must sign in with a Kids @ Scopely Explore account. The parent verifies who they are and approves location, friends and other features before the child plays.",
+      "sourceName": "Scopely Explore, Kids @ Scopely Explore",
+      "sourceUrl": "https://explore.scopely.com/parents/niantic-kids",
+      "checked": true
+    },
+    "ratings": {
+      "appStore": {
+        "value": "9+",
+        "url": "https://apps.apple.com/gb/app/pok%C3%A9mon-go/id1094591345",
+        "checked": true
+      },
+      "googlePlay": {
+        "value": "PEGI 16 (Shares location, In game purchases, includes random items)",
+        "url": "https://play.google.com/store/apps/details?id=com.nianticlabs.pokemongo&hl=en_GB&gl=GB",
+        "checked": true
+      },
+      "pegi": {
+        "value": "none",
+        "url": "https://pegi.info/search-pegi?q=pokemon+go",
+        "checked": true
+      }
+    },
+    "risks": [
+      {
+        "title": "A game that sends them outside",
+        "detail": "Location is required to play: the game is built around walking to real places on the map.",
+        "sourceUrl": "https://niantic.helpshift.com/hc/en/6-pokemon-go/faq/5080-niantic-kids-child-account-parental-control-guide"
+      },
+      {
+        "title": "Friends and gifts",
+        "detail": "With Friends switched on, players on your child's friends list can see their Trainer profile and swap gifts. You get an email when a new friend is added.",
+        "sourceUrl": "https://niantic.helpshift.com/hc/en/6-pokemon-go/faq/5080-niantic-kids-child-account-parental-control-guide"
+      },
+      {
+        "title": "Paid random items",
+        "detail": "Google Play lists In game purchases that include random items. PEGI says digital games rated 3, 7 or 12 that sell paid random items, such as loot boxes, are being moved up to PEGI 16 from October 2026.",
+        "sourceUrl": "https://pegi.info/news/pegi-updates-age-ratings-existing-games-paid-random-items"
+      },
+      {
+        "title": "Paid events",
+        "detail": "A child account can buy ticketed events inside the game unless purchases are restricted on the phone itself.",
+        "sourceUrl": "https://niantic.helpshift.com/hc/en/6-pokemon-go/faq/5080-niantic-kids-child-account-parental-control-guide"
+      },
+      {
+        "title": "Live events in person",
+        "detail": "Children must go to Pokémon GO live events with a parent or guardian, and only the parent's own account can buy their tickets.",
+        "sourceUrl": "https://niantic.helpshift.com/hc/en/6-pokemon-go/faq/5080-niantic-kids-child-account-parental-control-guide"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Kids @ Scopely Explore account",
+        "what": "Under 13s sign in through a Kids account, which cannot message other players or see adverts, and needs a parent's permission before friends and other features switch on.",
+        "sourceUrl": "https://explore.scopely.com/parents"
+      },
+      {
+        "name": "Parent Portal",
+        "what": "Turn location, friends, sponsored content, shared AR and Party Play on or off at any time, signing in with a link sent to your email.",
+        "sourceUrl": "https://niantic.helpshift.com/hc/en/6-pokemon-go/faq/5080-niantic-kids-child-account-parental-control-guide"
+      },
+      {
+        "name": "Party Play limits",
+        "what": "A child can only join a party hosted by someone on their friends list, and cannot share their location with the party.",
+        "sourceUrl": "https://niantic.helpshift.com/hc/en/6-pokemon-go/faq/5080-niantic-kids-child-account-parental-control-guide"
+      },
+      {
+        "name": "Ask to Buy on iPhone and iPad",
+        "what": "Your child's purchases and downloads come to you to approve; Apple turns it on by default for children under 13 in Family Sharing.",
+        "sourceUrl": "https://support.apple.com/en-gb/105121"
+      },
+      {
+        "name": "Purchase approval on Android",
+        "what": "In Google Family Link you can require your approval for in app purchases made through Google Play billing.",
+        "sourceUrl": "https://support.google.com/families/answer/7039872?hl=en-GB"
+      }
+    ],
+    "leadControl": "a Kids account you have approved",
+    "setupSteps": {
+      "sourceUrl": "https://explore.scopely.com/parents/niantic-kids",
+      "steps": [
+        "When the game asks for a birthday, make sure your child's real one goes in, so the Kids @ Scopely Explore sign in appears.",
+        "Choose the Kids option and enter your own email address, then verify yourself as the parent when the email arrives.",
+        "Sign in to the Parent Portal and approve location, which the game needs, then decide together on friends, Party Play and sponsored content.",
+        "Turn on Ask to Buy on iPhone, or purchase approval in Google Family Link, before the first event ticket is asked for.",
+        "Agree where and when they play outside, and who is with them."
+      ]
+    },
+    "underAge": {
+      "text": "",
+      "sourceUrl": ""
+    },
+    "uncertain": [
+      "Scopely says the Kids account age varies by country and is 13 in most places; the age that applies in the UK was not confirmed.",
+      "No entry for Pokémon GO was found in the PEGI database. Scopely's own parents page gives PEGI 7, while the UK Google Play listing shows PEGI 16 for paid random items.",
+      "The Parent Portal guide is on Niantic's help centre, written before Scopely took over the game, so setting names may have changed."
+    ],
+    "similar": [
+      "minecraft",
+      "roblox",
+      "stumble-guys",
+      "brawl-stars"
+    ],
+    "checked": "2026-11-28"
+  },
+  // TODO-JP-REVIEW (Rocket League): Epic's help and safety pages (epicgames.com/help and safety.epicgames.com) blocked every attempt to read them. The chat settings and parental controls here are as Epic's pages were summarised by a search engine, not read at the page.
+  // TODO-JP-REVIEW (Rocket League): Rocket League Sideswipe, the phone version, was not found on the UK Google Play store.
+  {
+    "slug": "rocket-league",
+    "name": "Rocket League",
+    "maker": "Epic Games",
+    "category": "gaming",
+    "whatItIs": "A football game played with rocket powered cars in online matches against other players, free to play on console and PC, made by Psyonix for Epic Games.",
+    "minAge": {
+      "value": null,
+      "label": "None set, Cabined under 13",
+      "gapAge": 13,
+      "rule": "Rocket League puts under 13s on a Cabined Account until a parent consents",
+      "note": "If a player says they are under 13, or under their country's age of digital consent if that is higher, Epic makes it a Cabined Account and asks for a parent's email. They can keep playing while consent is pending, without certain features.",
+      "sourceName": "Epic Developer Community, Cabined Account",
+      "sourceUrl": "https://dev.epicgames.com/documentation/en-us/fortnite/cabined-account",
+      "checked": true
+    },
+    "ratings": {
+      "appStore": {
+        "value": "4+ (Rocket League Sideswipe)",
+        "url": "https://apps.apple.com/gb/app/rocket-league-sideswipe/id1549027048",
+        "checked": true
+      },
+      "googlePlay": {
+        "value": "not listed",
+        "url": "",
+        "checked": true
+      },
+      "pegi": {
+        "value": "PEGI 3 (every Rocket League edition)",
+        "url": "https://pegi.info/search-pegi?q=rocket+league",
+        "checked": true
+      },
+      "note": "The App Store rating is for Rocket League Sideswipe, a separate phone game. Rocket League itself is played on console and PC."
+    },
+    "risks": [
+      {
+        "title": "Voice chat with other players",
+        "detail": "Epic says voice chat starts at Nobody for a player who gives an age under 18, and can be opened up in the game's Chat settings.",
+        "sourceUrl": "https://www.epicgames.com/help/c-37599050/c-32343914/how-do-i-change-my-voice-chat-settings-in-rocket-league-a21523941"
+      },
+      {
+        "title": "Typed chat in matches",
+        "detail": "Match Chat, Party Chat and Quick Chat can each be set to Everyone, Teammates Only, Friends Only or Nobody.",
+        "sourceUrl": "https://www.epicgames.com/help/c-202300000001622/c-202300000001682/how-to-enable-or-disable-text-chat-in-rocket-league-a202300000010860"
+      },
+      {
+        "title": "Playing with people they do not know",
+        "detail": "Online matches put your child in teams with other players. A Cabined Account holds back certain features until a parent consents.",
+        "sourceUrl": "https://dev.epicgames.com/documentation/en-us/fortnite/cabined-account"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Cabined Account",
+        "what": "A limited account for players under 13 in the UK, with some features held back until a parent gives consent.",
+        "sourceUrl": "https://dev.epicgames.com/documentation/en-us/fortnite/cabined-account"
+      },
+      {
+        "name": "Chat tab settings",
+        "what": "Set Match Chat, Party Chat and Quick Chat to Teammates Only, Friends Only or Nobody.",
+        "sourceUrl": "https://www.epicgames.com/help/c-202300000001622/c-202300000001682/how-to-enable-or-disable-text-chat-in-rocket-league-a202300000010860"
+      },
+      {
+        "name": "Epic Parental Controls",
+        "what": "Choose who can voice chat and text chat with your child across Epic's games, behind a PIN, and set the purchase settings.",
+        "sourceUrl": "https://safety.epicgames.com/en-US/parental-controls"
+      },
+      {
+        "name": "Console spending and age limits",
+        "what": "PlayStation and Xbox child accounts can carry a monthly spending limit, an age rating limit for games, and limits on communication with other players.",
+        "sourceUrl": "https://www.playstation.com/en-gb/support/account/psn-safety-parents-guide/"
+      }
+    ],
+    "setupSteps": {
+      "sourceUrl": "https://www.epicgames.com/help/c-202300000001622/c-202300000001682/how-to-enable-or-disable-text-chat-in-rocket-league-a202300000010860",
+      "steps": [
+        "Make sure the birthday on your child's Epic account is real, so the Cabined Account and the under 18 voice setting apply.",
+        "Use the link in Epic's email to give consent and finish setting up the account.",
+        "In the game's Settings, open the Chat tab and set Match Chat to Teammates Only or Nobody, and Party Chat to Friends Only.",
+        "Leave voice chat on Nobody unless you have agreed otherwise together.",
+        "In Epic's Parental Controls, set a PIN and the purchase settings, and on a console the monthly spending limit."
+      ]
+    },
+    "underAge": {
+      "text": "",
+      "sourceUrl": ""
+    },
+    "uncertain": [
+      "Epic's help and safety pages (epicgames.com/help and safety.epicgames.com) blocked every attempt to read them. The chat settings and parental controls here are as Epic's pages were summarised by a search engine, not read at the page.",
+      "Rocket League Sideswipe, the phone version, was not found on the UK Google Play store."
+    ],
+    "similar": [
+      "fortnite",
+      "fall-guys",
+      "ea-sports-fc",
+      "minecraft"
+    ],
+    "checked": "2026-11-28"
+  },
+  // TODO-JP-REVIEW (Apex Legends): EA's help pages give no Apex Legends setting that limits text chat, and EA says the age of a teen account varies by country; the UK age was not confirmed.
+  // TODO-JP-REVIEW (Apex Legends): Whether console players must link an EA Account to play was not confirmed at an EA page.
+  {
+    "slug": "apex-legends",
+    "name": "Apex Legends",
+    "maker": "Electronic Arts",
+    "category": "gaming",
+    "whatItIs": "A free team shooter on console and PC, where squads fight to be the last team standing, made by Respawn for Electronic Arts.",
+    "minAge": {
+      "value": 13,
+      "label": "13",
+      "gapAge": 13,
+      "rule": "EA sets 13 as the minimum age for the EA Account Apex Legends needs",
+      "note": "Between 13 and 18, EA's terms say the player and a parent must review and agree to them together. PEGI rates Apex Legends 16, for violence and paid random items.",
+      "sourceName": "EA User Agreement, section 1",
+      "sourceUrl": "https://www.ea.com/legal/user-agreement",
+      "checked": true
+    },
+    "ratings": {
+      "appStore": {
+        "value": "not listed",
+        "url": "",
+        "checked": true
+      },
+      "googlePlay": {
+        "value": "not listed",
+        "url": "",
+        "checked": true
+      },
+      "pegi": {
+        "value": "PEGI 16 (Violence, In game purchases, Paid random items)",
+        "url": "https://pegi.info/search-pegi?q=apex+legends",
+        "checked": true
+      },
+      "note": "Apex Legends has no UK App Store or Google Play listing; it is played on console and PC."
+    },
+    "risks": [
+      {
+        "title": "Combat",
+        "detail": "PEGI rates Apex Legends 16 for violence.",
+        "sourceUrl": "https://pegi.info/search-pegi?q=apex+legends"
+      },
+      {
+        "title": "Paid random items",
+        "detail": "PEGI lists Paid random items as well as In game purchases: items bought without knowing what is inside.",
+        "sourceUrl": "https://pegi.info/search-pegi?q=apex+legends"
+      },
+      {
+        "title": "Voice chat with the squad",
+        "detail": "Squads talk by voice. With Open Mic chosen, the microphone sends speech automatically; push to talk is on PC only.",
+        "sourceUrl": "https://help.ea.com/en/articles/apex-legends/voice-chat/"
+      },
+      {
+        "title": "Players they do not know",
+        "detail": "Matches put your child in a squad with other players online, who can be muted or reported from the Squad tab.",
+        "sourceUrl": "https://help.ea.com/en/articles/apex-legends/report-a-player/"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Disable Voice Chat",
+        "what": "In Settings, under Gameplay, then Accessibility, voice chat can be switched off for every match.",
+        "sourceUrl": "https://help.ea.com/en/articles/apex-legends/voice-chat/"
+      },
+      {
+        "name": "Mute and report from the Squad tab",
+        "what": "Open the in game menu, then the Squad tab, to mute a player's voice or report them for cheating, disruption or inappropriate chat.",
+        "sourceUrl": "https://help.ea.com/en/articles/apex-legends/report-a-player/"
+      },
+      {
+        "name": "EA Family account",
+        "what": "Add your teen's EA Account to your Family account to set playtime for weekdays and weekends and get a weekly Family Activity Report.",
+        "sourceUrl": "https://help.ea.com/en/help/ea/ea-app/player-controls-ea/"
+      },
+      {
+        "name": "Teen spending limit",
+        "what": "EA teen accounts start with a spending limit of zero, and only a parent's Family account can change it.",
+        "sourceUrl": "https://help.ea.com/en/help/ea/ea-app/player-controls-ea/"
+      },
+      {
+        "name": "Console spending and age limits",
+        "what": "PlayStation and Xbox child accounts can carry a monthly spending limit, an age rating limit for games, and limits on communication with other players.",
+        "sourceUrl": "https://www.playstation.com/en-gb/support/account/psn-safety-parents-guide/"
+      }
+    ],
+    "leadControl": "a teen account in your EA Family",
+    "setupSteps": {
+      "sourceUrl": "https://help.ea.com/en/help/ea/ea-app/player-controls-ea/",
+      "steps": [
+        "Create your child's EA Account with their real date of birth. EA's terms set 13 as the minimum, and under 18 you agree to the terms together.",
+        "In the EA app, open Settings, then Family playtime, choose Add Teen Account and enter the email on your child's EA Account; they accept the invite within 24 hours.",
+        "Leave the teen spending limit at zero unless you have agreed an amount, and set playtime guidelines for weekdays and weekends.",
+        "In Apex Legends, open Settings, then Gameplay, then Accessibility, and decide together whether Disable Voice Chat goes on.",
+        "Show them how to mute and report a player from the Squad tab."
+      ]
+    },
+    "underAge": {
+      "text": "",
+      "sourceUrl": ""
+    },
+    "uncertain": [
+      "EA's help pages give no Apex Legends setting that limits text chat, and EA says the age of a teen account varies by country; the UK age was not confirmed.",
+      "Whether console players must link an EA Account to play was not confirmed at an EA page."
+    ],
+    "similar": [
+      "call-of-duty",
+      "fortnite",
+      "valorant",
+      "overwatch"
+    ],
+    "checked": "2026-11-28"
+  },
+  // TODO-JP-REVIEW (Valorant): Riot does not give the minimum age for the UK; its parents page says only that it depends on the region.
+  // TODO-JP-REVIEW (Valorant): Valorant's own text chat settings were not confirmed at a Riot help page, so none are described.
+  {
+    "slug": "valorant",
+    "name": "Valorant",
+    "maker": "Riot Games",
+    "category": "gaming",
+    "whatItIs": "A five against five tactical shooter on PC and console, where each player picks an agent with special abilities, made by Riot Games.",
+    "minAge": {
+      "value": null,
+      "label": "PEGI 16 rating",
+      "gapAge": 16,
+      "basis": "rating",
+      "rule": "PEGI rates Valorant 16, for violence",
+      "note": "Riot's terms set no single age: a player who is not an adult needs a parent's consent, and Riot says a child must meet the minimum age for their region when the account is made.",
+      "sourceName": "PEGI database, Valorant, and Riot Games Support, Parents of Underage Players",
+      "sourceUrl": "https://pegi.info/search-pegi?q=valorant",
+      "checked": true
+    },
+    "ratings": {
+      "appStore": {
+        "value": "not listed",
+        "url": "",
+        "checked": true
+      },
+      "googlePlay": {
+        "value": "not listed",
+        "url": "",
+        "checked": true
+      },
+      "pegi": {
+        "value": "PEGI 16 (Violence, In game purchases)",
+        "url": "https://pegi.info/search-pegi?q=valorant",
+        "checked": true
+      },
+      "note": "Valorant has no UK App Store or Google Play listing. The PEGI database entry is for the PC release, and Valorant is also on console."
+    },
+    "risks": [
+      {
+        "title": "Voice chat with the whole team",
+        "detail": "Party and team voice chat are both on when the game is installed, as push to talk: one key speaks to your party, another to the whole team.",
+        "sourceUrl": "https://support.riotgames.com/en-us/valorant/gameplay/valorant-voice-chat-troubleshooting"
+      },
+      {
+        "title": "Chat that can turn harsh",
+        "detail": "Riot tells parents it cannot always control what is said in voice and text chat, which can be harshly negative, and asks them to show their child how to mute and block.",
+        "sourceUrl": "https://support.riotgames.com/en-us/riot/account/parents-of-underage-players-faq-and-contact"
+      },
+      {
+        "title": "Recorded voice",
+        "detail": "Riot's voice evaluation keeps audio for at least 24 hours, and longer when a report is made, to find abuse in typed and spoken chat.",
+        "sourceUrl": "https://support-valorant.riotgames.com/hc/en-us/articles/360049507033-Comms-Restrictions-and-Audio-Retention"
+      },
+      {
+        "title": "In game purchases",
+        "detail": "PEGI lists In game purchases for Valorant.",
+        "sourceUrl": "https://pegi.info/search-pegi?q=valorant"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Parent Portal",
+        "what": "After a child's account is made, Riot emails the parent a link to verify themselves and give permission, and a parent can deactivate the account there.",
+        "sourceUrl": "https://support.riotgames.com/en-us/riot/account/parents-of-underage-players-faq-and-contact"
+      },
+      {
+        "name": "Party and Team Voice Chat",
+        "what": "In Settings, then Audio, then Voice Chat, each can be switched on or off.",
+        "sourceUrl": "https://support.riotgames.com/en-us/valorant/gameplay/valorant-voice-chat-troubleshooting"
+      },
+      {
+        "name": "Mute and block",
+        "what": "Riot asks parents to show their child how to mute and block players who are unkind.",
+        "sourceUrl": "https://support.riotgames.com/en-us/riot/account/parents-of-underage-players-faq-and-contact"
+      },
+      {
+        "name": "Console spending and age limits",
+        "what": "PlayStation and Xbox child accounts can carry a monthly spending limit, an age rating limit for games, and limits on communication with other players.",
+        "sourceUrl": "https://www.playstation.com/en-gb/support/account/psn-safety-parents-guide/"
+      }
+    ],
+    "leadControl": "your permission in Riot's Parent Portal",
+    "setupSteps": {
+      "sourceUrl": "https://support.riotgames.com/en-us/riot/account/parents-of-underage-players-faq-and-contact",
+      "steps": [
+        "Create your child's Riot Account together, with their real date of birth, their own email, and a login username that is not their real name.",
+        "Choose a Riot ID that does not include their name or anything that identifies them, since other players see it.",
+        "When Riot's email arrives, verify yourself in the Parent Portal and give permission.",
+        "In Settings, then Audio, then Voice Chat, decide together whether Team Voice Chat stays on.",
+        "Turn on two factor authentication, and show them how to mute and block a player."
+      ]
+    },
+    "underAge": {
+      "text": "",
+      "sourceUrl": ""
+    },
+    "uncertain": [
+      "Riot does not give the minimum age for the UK; its parents page says only that it depends on the region.",
+      "Valorant's own text chat settings were not confirmed at a Riot help page, so none are described."
+    ],
+    "similar": [
+      "overwatch",
+      "apex-legends",
+      "call-of-duty",
+      "fortnite"
+    ],
+    "checked": "2026-11-28"
+  },
+  // TODO-JP-REVIEW (Overwatch): Blizzard's support pages need a Battle.net sign in to read. The parental controls and setup steps 2 to 4 come from a search summary of Blizzard's Parental Controls article, not read at the page.
+  // TODO-JP-REVIEW (Overwatch): The automatic team voice channel is from a search summary of Blizzard's voice chat support article, not read at the page.
+  // TODO-JP-REVIEW (Overwatch): Whether console players must link a Battle.net account was not confirmed at a Blizzard page.
+  {
+    "slug": "overwatch",
+    "name": "Overwatch",
+    "maker": "Blizzard Entertainment",
+    "category": "gaming",
+    "whatItIs": "A five against five team shooter on console and PC from Blizzard, called Overwatch 2 from 2022 until February 2026.",
+    "minAge": {
+      "value": 13,
+      "label": "13",
+      "gapAge": 13,
+      "rule": "Blizzard sets 13 as the minimum age for the Battle.net account Overwatch needs",
+      "note": "Blizzard's terms say children under 13 may not use an account even with a parent's consent, and players from 13 to 17 must read the terms with a parent. PEGI rates the current game 16.",
+      "sourceName": "Blizzard End User License Agreement",
+      "sourceUrl": "https://www.blizzard.com/en-gb/legal/fba4d00f-c7e4-4883-b8b9-1b4500a402ea/blizzard-end-user-license-agreement",
+      "checked": true
+    },
+    "ratings": {
+      "appStore": {
+        "value": "not listed",
+        "url": "",
+        "checked": true
+      },
+      "googlePlay": {
+        "value": "not listed",
+        "url": "",
+        "checked": true
+      },
+      "pegi": {
+        "value": "PEGI 16 (Violence, Bad language, In game purchases, Paid random items)",
+        "url": "https://pegi.info/search-pegi?q=overwatch",
+        "checked": true
+      },
+      "note": "Overwatch has no UK App Store or Google Play listing. The boxed editions from 2017 to 2019 were rated PEGI 12; PEGI moved the current game to 16 in June 2026 because it sells paid random items."
+    },
+    "risks": [
+      {
+        "title": "Team voice chat",
+        "detail": "Blizzard says players are put into the team voice channel, or their group's, automatically when a game starts.",
+        "sourceUrl": "https://us.support.blizzard.com/en/article/31694"
+      },
+      {
+        "title": "Text chat filters",
+        "detail": "New players start on the Friendly text chat filter, which removes words Blizzard identifies as obscene, vulgar or offensive. The Mature setting lets more through.",
+        "sourceUrl": "https://overwatch.blizzard.com/en-us/news/23985150"
+      },
+      {
+        "title": "Voice reports are transcribed",
+        "detail": "Blizzard uses machine learning to transcribe and check reports of disruptive voice chat.",
+        "sourceUrl": "https://overwatch.blizzard.com/en-us/news/23985150"
+      },
+      {
+        "title": "Paid random items",
+        "detail": "PEGI moved Overwatch up to 16 in June 2026 because it sells paid random items, and lists violence and bad language.",
+        "sourceUrl": "https://pegi.info/search-pegi?q=overwatch"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Battle.net parental controls",
+        "what": "From the Parent Portal, mute your child's text and voice chat or limit it to their Battle.net friends, set daily or weekly play time, and block purchases.",
+        "sourceUrl": "https://us.support.blizzard.com/en/article/32243"
+      },
+      {
+        "name": "Friendly text chat",
+        "what": "Keep the Friendly filter in the game's social options; it is the default for new players.",
+        "sourceUrl": "https://overwatch.blizzard.com/en-us/news/23985150"
+      },
+      {
+        "name": "Report a player",
+        "what": "Report from the social menu on any platform, or on PC by right clicking a name in text chat.",
+        "sourceUrl": "https://overwatch.blizzard.com/en-us/news/23985150"
+      },
+      {
+        "name": "Console spending and age limits",
+        "what": "PlayStation and Xbox child accounts can carry a monthly spending limit, an age rating limit for games, and limits on communication with other players.",
+        "sourceUrl": "https://www.playstation.com/en-gb/support/account/psn-safety-parents-guide/"
+      }
+    ],
+    "setupSteps": {
+      "sourceUrl": "https://us.support.blizzard.com/en/article/32243",
+      "steps": [
+        "Create your child's Battle.net account with their real date of birth; Blizzard does not allow accounts under 13.",
+        "Signed in to your child's account, open Account Settings and choose Parental Controls to set up the Parent Portal.",
+        "Under Social Settings, choose whether text and voice chat are muted or limited to Battle.net friends.",
+        "Set daily or weekly play time limits, and block purchases unless you have agreed an amount.",
+        "In the game, keep text chat on Friendly, and show them how to report a player from the social menu."
+      ]
+    },
+    "underAge": {
+      "text": "",
+      "sourceUrl": ""
+    },
+    "uncertain": [
+      "Blizzard's support pages need a Battle.net sign in to read. The parental controls and setup steps 2 to 4 come from a search summary of Blizzard's Parental Controls article, not read at the page.",
+      "The automatic team voice channel is from a search summary of Blizzard's voice chat support article, not read at the page.",
+      "Whether console players must link a Battle.net account was not confirmed at a Blizzard page."
+    ],
+    "similar": [
+      "valorant",
+      "apex-legends",
+      "fortnite",
+      "call-of-duty"
+    ],
+    "checked": "2026-11-28"
+  },
+  // TODO-JP-REVIEW (Genshin): HoYoverse's terms and parents pages load only with scripts and could not be read. Its privacy policy of 28 August 2025 was read; it does not say whether the UK is one of the countries where HoYoverse runs an age check.
+  // TODO-JP-REVIEW (Genshin): Genshin Impact's own chat, playing together and blocking settings were not confirmed at a HoYoverse page, so none are described.
+  {
+    "slug": "genshin-impact",
+    "name": "Genshin",
+    "maker": "HoYoverse",
+    "category": "gaming",
+    "whatItIs": "Genshin Impact, an open world fantasy adventure on phones, console and PC, where new characters come from Wishes, a random draw that can be paid for.",
+    "minAge": {
+      "value": null,
+      "label": "None set, PEGI 16",
+      "gapAge": 16,
+      "basis": "rating",
+      "rule": "PEGI rates Genshin Impact 16, because it sells paid random items",
+      "note": "PEGI moved it up to 16 under the rating rules that took effect in June 2026. HoYoverse's privacy policy says a minor needs a parent's consent, and that where it runs an age check a parent verifies before a child's account is made, with parental controls on by default.",
+      "sourceName": "PEGI database, Genshin Impact, and HoYoverse Privacy Policy, section 10",
+      "sourceUrl": "https://pegi.info/search-pegi?q=genshin+impact",
+      "checked": true
+    },
+    "ratings": {
+      "appStore": {
+        "value": "13+",
+        "url": "https://apps.apple.com/gb/app/genshin-impact/id1517783697",
+        "checked": true
+      },
+      "googlePlay": {
+        "value": "PEGI 16 (Moderate violence, Users interact, In game purchases, includes random items)",
+        "url": "https://play.google.com/store/apps/details?id=com.miHoYo.GenshinImpact&hl=en_GB&gl=GB",
+        "checked": true
+      },
+      "pegi": {
+        "value": "PEGI 16 (Violence, In game purchases, Paid random items)",
+        "url": "https://pegi.info/search-pegi?q=genshin+impact",
+        "checked": true
+      }
+    },
+    "risks": [
+      {
+        "title": "Wishes, a paid random draw",
+        "detail": "PEGI lists Paid random items and the App Store lists loot boxes. Under PEGI's 2026 rules, that alone puts a game at 16.",
+        "sourceUrl": "https://pegi.info/search-pegi?q=genshin+impact"
+      },
+      {
+        "title": "Chat with other players",
+        "detail": "The App Store lists Messaging and Chat, User Generated Content and Social Media, and Google Play says users interact.",
+        "sourceUrl": "https://apps.apple.com/gb/app/genshin-impact/id1517783697"
+      },
+      {
+        "title": "Some older themes",
+        "detail": "The App Store lists infrequent cartoon or fantasy violence and infrequent sexual content or nudity.",
+        "sourceUrl": "https://apps.apple.com/gb/app/genshin-impact/id1517783697"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Parental consent and controls",
+        "what": "Where HoYoverse runs an age check, a parent verifies through Kids Web Services before a child's account is made, and parental controls switch on behind a PIN, covering payments and social features.",
+        "sourceUrl": "https://fastcdn.hoyoverse.com/static-resource-v2/2025/08/22/aeff22989b55e3d58cf1294fc21cb618_6659745395524819593.pdf"
+      },
+      {
+        "name": "Ask to Buy on iPhone and iPad",
+        "what": "Your child's purchases and downloads come to you to approve; Apple turns it on by default for children under 13 in Family Sharing.",
+        "sourceUrl": "https://support.apple.com/en-gb/105121"
+      },
+      {
+        "name": "Purchase approval on Android",
+        "what": "In Google Family Link you can require your approval for in app purchases made through Google Play billing.",
+        "sourceUrl": "https://support.google.com/families/answer/7039872?hl=en-GB"
+      },
+      {
+        "name": "Console spending and age limits",
+        "what": "PlayStation and Xbox child accounts can carry a monthly spending limit, an age rating limit for games, and limits on communication with other players.",
+        "sourceUrl": "https://www.playstation.com/en-gb/support/account/psn-safety-parents-guide/"
+      }
+    ],
+    "leadControl": "purchase approval on the device",
+    "setupSteps": {
+      "sourceUrl": "https://fastcdn.hoyoverse.com/static-resource-v2/2025/08/22/aeff22989b55e3d58cf1294fc21cb618_6659745395524819593.pdf",
+      "steps": [
+        "Set your child's account up with their real date of birth, so any age check and parental controls apply to them.",
+        "If HoYoverse emails you for consent, verify through Kids Web Services and set the parental controls PIN.",
+        "Turn on Ask to Buy on iPhone, or purchase approval for in app purchases in Google Family Link; on a console, set a monthly spending limit.",
+        "Agree together what, if anything, will be spent on Wishes, before the first limited character arrives.",
+        "Ask them to show you who they play and chat with, and agree they can tell you about anyone who makes them uncomfortable."
+      ]
+    },
+    "underAge": {
+      "text": "",
+      "sourceUrl": ""
+    },
+    "uncertain": [
+      "HoYoverse's terms and parents pages load only with scripts and could not be read. Its privacy policy of 28 August 2025 was read; it does not say whether the UK is one of the countries where HoYoverse runs an age check.",
+      "Genshin Impact's own chat, playing together and blocking settings were not confirmed at a HoYoverse page, so none are described."
+    ],
+    "similar": [
+      "fortnite",
+      "minecraft",
+      "roblox",
+      "pokemon-go"
+    ],
+    "checked": "2026-11-28"
+  },
+  // TODO-JP-REVIEW (Free Fire): Garena's Free Fire support pages blocked every attempt to read them, so the game's own chat and voice settings are not described. The facts here come from Garena's general parents FAQ and the UK store listings.
+  // TODO-JP-REVIEW (Free Fire): No entry for Free Fire was found in the PEGI database; the PEGI 16 is the IARC label on the UK Google Play listing.
+  {
+    "slug": "free-fire",
+    "name": "Free Fire",
+    "maker": "Garena",
+    "category": "gaming",
+    "whatItIs": "A battle royale shooter for phones, where players land on an island and fight to be the last one left, made by Garena.",
+    "minAge": {
+      "value": null,
+      "label": "None set, PEGI 16 on Google Play",
+      "gapAge": 16,
+      "basis": "rating",
+      "rule": "Google Play rates Free Fire PEGI 16, for moderate violence and paid random items",
+      "note": "Garena asks every player under 18 to get a parent's consent before registering, and a parent making an account for a child must agree to the terms too.",
+      "sourceName": "Free Fire on Google Play (UK), and Garena, Information for parents and guardians",
+      "sourceUrl": "https://play.google.com/store/apps/details?id=com.dts.freefireth&hl=en_GB&gl=GB",
+      "checked": true
+    },
+    "ratings": {
+      "appStore": {
+        "value": "13+",
+        "url": "https://apps.apple.com/gb/app/id1300146617",
+        "checked": true
+      },
+      "googlePlay": {
+        "value": "PEGI 16 (Moderate violence, Users interact, In game purchases, includes random items)",
+        "url": "https://play.google.com/store/apps/details?id=com.dts.freefireth&hl=en_GB&gl=GB",
+        "checked": true
+      },
+      "pegi": {
+        "value": "none",
+        "url": "https://pegi.info/search-pegi?q=free+fire",
+        "checked": true
+      },
+      "note": "Free Fire MAX, the version with sharper graphics, has its own listings: also PEGI 16 on Google Play and 13+ on the App Store."
+    },
+    "risks": [
+      {
+        "title": "Shooting combat",
+        "detail": "The App Store lists frequent cartoon or fantasy violence, guns and horror or fear themes, and infrequent realistic violence.",
+        "sourceUrl": "https://apps.apple.com/gb/app/id1300146617"
+      },
+      {
+        "title": "Paid random items",
+        "detail": "Google Play lists In game purchases that include random items, and the App Store lists loot boxes. PEGI says digital games rated 3, 7 or 12 that sell paid random items, such as loot boxes, are being moved up to PEGI 16 from October 2026.",
+        "sourceUrl": "https://pegi.info/news/pegi-updates-age-ratings-existing-games-paid-random-items"
+      },
+      {
+        "title": "Chat with other players",
+        "detail": "The App Store lists Messaging and Chat and User Generated Content, and Google Play says users interact.",
+        "sourceUrl": "https://apps.apple.com/gb/app/id1300146617"
+      },
+      {
+        "title": "Real money purchases",
+        "detail": "Garena says items can be bought with real money as well as earned by playing.",
+        "sourceUrl": "https://intl.garena.com/faq"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Parent consent at sign up",
+        "what": "Garena asks players under 18 to get a parent's consent before registering, and a parent who makes the account agrees to the terms.",
+        "sourceUrl": "https://intl.garena.com/faq"
+      },
+      {
+        "name": "Ask to Buy on iPhone and iPad",
+        "what": "Your child's purchases and downloads come to you to approve; Apple turns it on by default for children under 13 in Family Sharing.",
+        "sourceUrl": "https://support.apple.com/en-gb/105121"
+      },
+      {
+        "name": "Purchase approval on Android",
+        "what": "In Google Family Link you can require your approval for in app purchases made through Google Play billing.",
+        "sourceUrl": "https://support.google.com/families/answer/7039872?hl=en-GB"
+      },
+      {
+        "name": "Report in the app",
+        "what": "Garena asks players to report abusive behaviour through the in app report tools, and says it may ban players who break its rules.",
+        "sourceUrl": "https://intl.garena.com/faq"
+      }
+    ],
+    "leadControl": "purchase approval on the phone",
+    "setupSteps": {
+      "sourceUrl": "https://intl.garena.com/faq",
+      "steps": [
+        "Make the account together with your child's real date of birth, and read Garena's terms before you agree to them as the parent.",
+        "Turn on Ask to Buy on iPhone, or purchase approval for in app purchases in Google Family Link.",
+        "Agree together whether any money goes into the game, and how much.",
+        "Show them how to report a player in the app, and agree they can tell you about anything said in chat."
+      ]
+    },
+    "underAge": {
+      "text": "",
+      "sourceUrl": ""
+    },
+    "uncertain": [
+      "Garena's Free Fire support pages blocked every attempt to read them, so the game's own chat and voice settings are not described. The facts here come from Garena's general parents FAQ and the UK store listings.",
+      "No entry for Free Fire was found in the PEGI database; the PEGI 16 is the IARC label on the UK Google Play listing."
+    ],
+    "similar": [
+      "call-of-duty",
+      "fortnite",
+      "brawl-stars",
+      "roblox"
+    ],
+    "checked": "2026-11-28"
+  },
+  // TODO-JP-REVIEW (Toca Boca): Toca Boca describes the game as single player on its App Store page; no Toca Boca help page saying more about online features was found.
+  // TODO-JP-REVIEW (Toca Boca): Toca Boca says Toca Boca ID is still in a testing phase and not yet in every country; UK availability was not confirmed.
+  // TODO-JP-REVIEW (Toca Boca): No entry for Toca Boca World was found in the PEGI database.
+  {
+    "slug": "toca-boca",
+    "name": "Toca Boca",
+    "maker": "Toca Boca",
+    "category": "gaming",
+    "whatItIs": "The Toca Boca World app, a digital dolls house for children, where they design homes and characters and make up their own stories, on a phone, tablet or computer.",
+    "minAge": {
+      "value": null,
+      "label": "None set, made for children",
+      "gapAge": 0,
+      "rule": "Toca Boca World is a single player game made for children, with no third party adverts",
+      "note": "Toca Boca's terms say anyone under 18 needs a parent's consent to use its apps. On the App Store it is made for ages 6 to 8.",
+      "sourceName": "Toca Boca World on the App Store, and Toca Boca Terms of Service",
+      "sourceUrl": "https://apps.apple.com/gb/app/toca-boca-world/id1208138685",
+      "checked": true
+    },
+    "ratings": {
+      "appStore": {
+        "value": "4+ (made for ages 6 to 8)",
+        "url": "https://apps.apple.com/gb/app/toca-boca-world/id1208138685",
+        "checked": true
+      },
+      "googlePlay": {
+        "value": "PEGI 3 (In game purchases)",
+        "url": "https://play.google.com/store/apps/details?id=com.tocaboca.tocalifeworld&hl=en_GB&gl=GB",
+        "checked": true
+      },
+      "pegi": {
+        "value": "none",
+        "url": "https://pegi.info/search-pegi?q=toca+boca",
+        "checked": true
+      }
+    },
+    "risks": [
+      {
+        "title": "A shop inside the game",
+        "detail": "The free download is a starting world. More locations and furniture are sold as packs in the in app shop, and Google Play lists In game purchases.",
+        "sourceUrl": "https://apps.apple.com/gb/app/toca-boca-world/id1208138685"
+      },
+      {
+        "title": "A web shop outside the app",
+        "detail": "Toca Boca also sells packs on its own web shop, and offers Toca Boca Gold as credit to spend there.",
+        "sourceUrl": "https://webshop.tocaboca.com/"
+      },
+      {
+        "title": "Purchases are final",
+        "detail": "Toca Boca's terms say all in app purchases are final, and Toca Boca does not refund or change a completed one.",
+        "sourceUrl": "https://tocaboca.com/terms"
+      },
+      {
+        "title": "Gifts to come back for",
+        "detail": "New gifts arrive at the Post Office in the game every Friday, and new content is added every month.",
+        "sourceUrl": "https://apps.apple.com/gb/app/toca-boca-world/id1208138685"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Toca Boca ID",
+        "what": "A free family account, signed in with your Apple or Google account, holding up to four profiles that share purchases, each with its own saved world.",
+        "sourceUrl": "https://www.tocaboca.com/toca-boca-accounts-a-guide-to-toca-boca-id"
+      },
+      {
+        "name": "Ask to Buy on iPhone and iPad",
+        "what": "Your child's purchases and downloads come to you to approve; Apple turns it on by default for children under 13 in Family Sharing.",
+        "sourceUrl": "https://support.apple.com/en-gb/105121"
+      },
+      {
+        "name": "Purchase approval on Android",
+        "what": "In Google Family Link you can require your approval for in app purchases made through Google Play billing.",
+        "sourceUrl": "https://support.google.com/families/answer/7039872?hl=en-GB"
+      }
+    ],
+    "leadControl": "purchase approval on the device",
+    "setupSteps": {
+      "sourceUrl": "https://www.tocaboca.com/toca-boca-accounts-a-guide-to-toca-boca-id",
+      "steps": [
+        "Open Toca Boca World, tap Sign In at the top right of the main menu, then tap Connect Now.",
+        "Sign in with your own Apple or Google account, so you hold the family account.",
+        "Give each child their own profile, and add their birth year for the age tailored experience.",
+        "Turn on Ask to Buy on iPhone or iPad, or purchase approval in Google Family Link, before the shop is opened.",
+        "Agree together which packs, if any, are worth saving for."
+      ]
+    },
+    "underAge": {
+      "text": "",
+      "sourceUrl": ""
+    },
+    "uncertain": [
+      "Toca Boca describes the game as single player on its App Store page; no Toca Boca help page saying more about online features was found.",
+      "Toca Boca says Toca Boca ID is still in a testing phase and not yet in every country; UK availability was not confirmed.",
+      "No entry for Toca Boca World was found in the PEGI database."
+    ],
+    "similar": [
+      "minecraft",
+      "roblox",
+      "youtube-kids",
+      "stumble-guys"
+    ],
+    "checked": "2026-11-28"
+  },
+  // TODO-JP-REVIEW (Stumble Guys): Scopely's terms give the age of digital consent by example only. The UK age, 13 under UK data protection law, is not stated by Scopely.
+  // TODO-JP-REVIEW (Stumble Guys): No Scopely parents or safety page for Stumble Guys was found, so chat and friend settings are not described. The App Store does not list Messaging and Chat for it.
+  // TODO-JP-REVIEW (Stumble Guys): No entry for Stumble Guys was found in the PEGI database; the PEGI 16 is the IARC label on the UK Google Play listing.
+  {
+    "slug": "stumble-guys",
+    "name": "Stumble Guys",
+    "maker": "Scopely",
+    "category": "gaming",
+    "whatItIs": "A party game where a crowd of players race through obstacle courses online in knockout rounds until one wins, on phones, console and PC.",
+    "minAge": {
+      "value": null,
+      "label": "None set, age of data consent",
+      "gapAge": 13,
+      "rule": "Scopely asks players to be at least the age of digital consent where they live, 13 in the UK, and under 18s to have a parent's permission",
+      "note": "Scopely's terms give 13 in the United States and 16 in some EU countries as examples, and say some services may be offered to younger players where the law allows.",
+      "sourceName": "Scopely Terms of Service",
+      "sourceUrl": "https://scopely.com/en/legal?id=tos",
+      "checked": true
+    },
+    "ratings": {
+      "appStore": {
+        "value": "9+",
+        "url": "https://apps.apple.com/gb/app/stumble-guys/id1541153375",
+        "checked": true
+      },
+      "googlePlay": {
+        "value": "PEGI 16 (In game purchases, includes random items)",
+        "url": "https://play.google.com/store/apps/details?id=com.kitkagames.fallbuddies&hl=en_GB&gl=GB",
+        "checked": true
+      },
+      "pegi": {
+        "value": "none",
+        "url": "https://pegi.info/search-pegi?q=stumble+guys",
+        "checked": true
+      }
+    },
+    "risks": [
+      {
+        "title": "Paid random items",
+        "detail": "Google Play lists In game purchases that include random items. PEGI says digital games rated 3, 7 or 12 that sell paid random items, such as loot boxes, are being moved up to PEGI 16 from October 2026.",
+        "sourceUrl": "https://pegi.info/news/pegi-updates-age-ratings-existing-games-paid-random-items"
+      },
+      {
+        "title": "Adverts",
+        "detail": "The App Store lists Advertising and User Generated Content for Stumble Guys.",
+        "sourceUrl": "https://apps.apple.com/gb/app/stumble-guys/id1541153375"
+      },
+      {
+        "title": "Rounds with strangers online",
+        "detail": "Rounds are played online with up to 32 players, and friends can be invited to play together.",
+        "sourceUrl": "https://www.stumbleguys.com/"
+      },
+      {
+        "title": "Cartoon knockabout",
+        "detail": "The App Store lists infrequent cartoon or fantasy violence and guns or other weapons.",
+        "sourceUrl": "https://apps.apple.com/gb/app/stumble-guys/id1541153375"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Parent permission under 18",
+        "what": "Scopely's terms say a player under 18 needs a parent or guardian's permission to use its games.",
+        "sourceUrl": "https://scopely.com/en/legal?id=tos"
+      },
+      {
+        "name": "Ask to Buy on iPhone and iPad",
+        "what": "Your child's purchases and downloads come to you to approve; Apple turns it on by default for children under 13 in Family Sharing.",
+        "sourceUrl": "https://support.apple.com/en-gb/105121"
+      },
+      {
+        "name": "Purchase approval on Android",
+        "what": "In Google Family Link you can require your approval for in app purchases made through Google Play billing.",
+        "sourceUrl": "https://support.google.com/families/answer/7039872?hl=en-GB"
+      },
+      {
+        "name": "Console spending and age limits",
+        "what": "PlayStation and Xbox child accounts can carry a monthly spending limit, an age rating limit for games, and limits on communication with other players.",
+        "sourceUrl": "https://www.playstation.com/en-gb/support/account/psn-safety-parents-guide/"
+      }
+    ],
+    "leadControl": "purchase approval on the device",
+    "setupSteps": {
+      "sourceUrl": "https://support.apple.com/en-gb/105121",
+      "steps": [
+        "Install it together, and read Scopely's terms, since a player under 18 needs your permission.",
+        "Turn on Ask to Buy on iPhone, or purchase approval for in app purchases in Google Family Link.",
+        "On a console, set the monthly spending limit on your child's account.",
+        "Agree together what happens when a random reward that costs money is offered, before the first one appears.",
+        "Ask who they play with, and keep the device somewhere you can hear the game."
+      ]
+    },
+    "underAge": {
+      "text": "",
+      "sourceUrl": ""
+    },
+    "uncertain": [
+      "Scopely's terms give the age of digital consent by example only. The UK age, 13 under UK data protection law, is not stated by Scopely.",
+      "No Scopely parents or safety page for Stumble Guys was found, so chat and friend settings are not described. The App Store does not list Messaging and Chat for it.",
+      "No entry for Stumble Guys was found in the PEGI database; the PEGI 16 is the IARC label on the UK Google Play listing."
+    ],
+    "similar": [
+      "fall-guys",
+      "among-us",
+      "roblox",
+      "brawl-stars"
+    ],
+    "checked": "2026-11-28"
+  },
+  // TODO-JP-REVIEW (Fall Guys): Epic's help and safety pages (epicgames.com/help and safety.epicgames.com) blocked every attempt to read them. The chat settings and parental controls here are as Epic's pages were summarised by a search engine, not read at the page.
+  // TODO-JP-REVIEW (Fall Guys): Which features a Cabined Account holds back in Fall Guys was not confirmed at an Epic page that could be opened.
+  {
+    "slug": "fall-guys",
+    "name": "Fall Guys",
+    "maker": "Epic Games",
+    "category": "gaming",
+    "whatItIs": "A party game where a crowd of players race through obstacle rounds online until one wins, free to play on console and PC, owned by Epic Games.",
+    "minAge": {
+      "value": null,
+      "label": "None set, Cabined under 13",
+      "gapAge": 13,
+      "rule": "Fall Guys puts under 13s on a Cabined Account until a parent consents",
+      "note": "If a player says they are under 13, or under their country's age of digital consent if that is higher, Epic makes it a Cabined Account and asks for a parent's email. They can keep playing while consent is pending, without certain features.",
+      "sourceName": "Epic Developer Community, Cabined Account",
+      "sourceUrl": "https://dev.epicgames.com/documentation/en-us/fortnite/cabined-account",
+      "checked": true
+    },
+    "ratings": {
+      "appStore": {
+        "value": "not listed",
+        "url": "",
+        "checked": true
+      },
+      "googlePlay": {
+        "value": "not listed",
+        "url": "",
+        "checked": true
+      },
+      "pegi": {
+        "value": "PEGI 3 (In game purchases)",
+        "url": "https://pegi.info/search-pegi?q=fall+guys",
+        "checked": true
+      },
+      "note": "Fall Guys has no UK App Store or Google Play listing. PEGI also lists a mobile version, from August 2024."
+    },
+    "risks": [
+      {
+        "title": "Voice chat in a party",
+        "detail": "Epic says voice chat in Fall Guys works only once a parent sets the Epic account's voice chat to Friends and Teammates, or Everybody.",
+        "sourceUrl": "https://www.epicgames.com/help/fall-guys-c9505712380315/general-c9505744689947/how-do-i-use-voice-chat-in-fall-guys-a9505786160027"
+      },
+      {
+        "title": "A shop inside the game",
+        "detail": "Fall Guys is free to play, and PEGI lists In game purchases.",
+        "sourceUrl": "https://pegi.info/search-pegi?q=fall+guys"
+      },
+      {
+        "title": "Playing with people they do not know",
+        "detail": "Rounds are played online against other players. A Cabined Account holds back certain features until a parent consents.",
+        "sourceUrl": "https://dev.epicgames.com/documentation/en-us/fortnite/cabined-account"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Cabined Account",
+        "what": "A limited account for players under 13 in the UK, with some features held back until a parent gives consent.",
+        "sourceUrl": "https://dev.epicgames.com/documentation/en-us/fortnite/cabined-account"
+      },
+      {
+        "name": "Voice chat permission",
+        "what": "In Epic's Parental Controls, voice chat set to Friends Only or Nobody keeps Fall Guys voice chat off.",
+        "sourceUrl": "https://www.epicgames.com/help/fall-guys-c9505712380315/general-c9505744689947/how-do-i-use-voice-chat-in-fall-guys-a9505786160027"
+      },
+      {
+        "name": "Epic Parental Controls",
+        "what": "Choose who can text chat with your child across Epic's games, behind a PIN, and set the purchase settings.",
+        "sourceUrl": "https://safety.epicgames.com/en-US/parental-controls"
+      },
+      {
+        "name": "Console spending and age limits",
+        "what": "PlayStation and Xbox child accounts can carry a monthly spending limit, an age rating limit for games, and limits on communication with other players.",
+        "sourceUrl": "https://www.playstation.com/en-gb/support/account/psn-safety-parents-guide/"
+      }
+    ],
+    "setupSteps": {
+      "sourceUrl": "https://dev.epicgames.com/documentation/en-us/fortnite/cabined-account",
+      "steps": [
+        "When your child signs up, make sure the birthday is real. Under 13, Epic makes a Cabined Account and asks for your email.",
+        "Use the link in Epic's email to give consent and finish setting up the account.",
+        "In Epic's Parental Controls, set a PIN, and choose who can voice chat and text chat with your child.",
+        "Set the purchase settings, and on a console the monthly spending limit.",
+        "Agree together what, if anything, will be bought in the shop."
+      ]
+    },
+    "underAge": {
+      "text": "",
+      "sourceUrl": ""
+    },
+    "uncertain": [
+      "Epic's help and safety pages (epicgames.com/help and safety.epicgames.com) blocked every attempt to read them. The chat settings and parental controls here are as Epic's pages were summarised by a search engine, not read at the page.",
+      "Which features a Cabined Account holds back in Fall Guys was not confirmed at an Epic page that could be opened."
+    ],
+    "similar": [
+      "stumble-guys",
+      "fortnite",
+      "among-us",
+      "rocket-league"
+    ],
+    "checked": "2026-11-28"
+  },
+  // TODO-JP-REVIEW (VRChat): VRChat's parents page on help.vrchat.com blocked every attempt to read it; its advice to use platform parental controls and mute and block was read from a search summary.
+  // TODO-JP-REVIEW (VRChat): Meta's Family Center and help pages did not load. The Meta Quest supervision control, the headset risk and setup step 2 come from a search summary of Meta's pages.
+  // TODO-JP-REVIEW (VRChat): No entry for VRChat was found in the PEGI database, and its Meta Quest store rating could not be read.
+  // TODO-JP-REVIEW (VRChat): VRChat's documentation does not say which shield level a new account starts on.
+  {
+    "slug": "vrchat",
+    "name": "VRChat",
+    "maker": "VRChat",
+    "category": "gaming",
+    "whatItIs": "A social world where people meet as avatars in worlds other users build, in a virtual reality headset such as Meta Quest, or on a PC, phone or tablet.",
+    "minAge": {
+      "value": 13,
+      "label": "13",
+      "gapAge": 13,
+      "rule": "VRChat sets its own minimum age at 13",
+      "note": "From 13 to 17, VRChat's terms allow it only with a parent's consent, given after the parent has read the terms. Age verification uses a government ID through a partner VRChat names, and may cost a fee.",
+      "sourceName": "VRChat Terms of Service",
+      "sourceUrl": "https://hello.vrchat.com/legal",
+      "checked": true
+    },
+    "ratings": {
+      "appStore": {
+        "value": "13+",
+        "url": "https://apps.apple.com/gb/app/vrchat/id6448578770",
+        "checked": true
+      },
+      "googlePlay": {
+        "value": "Parental guidance (Users interact, In app purchases)",
+        "url": "https://play.google.com/store/apps/details?id=com.vrchat.mobile.playstore&hl=en_GB&gl=GB",
+        "checked": true
+      },
+      "pegi": {
+        "value": "none",
+        "url": "https://pegi.info/search-pegi?q=vrchat",
+        "checked": true
+      }
+    },
+    "risks": [
+      {
+        "title": "Strangers' voices and avatars",
+        "detail": "VRChat's Safety system decides, for each Trust Rank, whose voice, avatar and effects your child sees and hears. On the None shield level almost everything shows, and VRChat advises against it.",
+        "sourceUrl": "https://docs.vrchat.com/docs/vrchat-safety-and-trust-system"
+      },
+      {
+        "title": "Worlds and avatars made by other users",
+        "detail": "The App Store lists User Generated Content, Messaging and Chat, and infrequent sexual content or nudity, profanity and drug references.",
+        "sourceUrl": "https://apps.apple.com/gb/app/vrchat/id6448578770"
+      },
+      {
+        "title": "Things for sale",
+        "detail": "VRChat runs a creator economy where users sell content to each other, and Google Play lists In app purchases.",
+        "sourceUrl": "https://hello.vrchat.com/legal"
+      },
+      {
+        "title": "A headset on its own account",
+        "detail": "On Meta Quest, the headset's own Meta account and its supervision settings decide which apps a teen can download.",
+        "sourceUrl": "https://familycenter.meta.com/our-products/horizon-and-quest/"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Safety shield level",
+        "what": "Choose Maximum, Normal or Custom for how much of other users' avatars, voices and effects shows. VRChat says most users can keep Normal, and advises against None.",
+        "sourceUrl": "https://docs.vrchat.com/docs/vrchat-safety-and-trust-system"
+      },
+      {
+        "name": "Safe Mode",
+        "what": "One action hides every avatar and silences everyone else's voice: Shift and Esc on a computer, or both triggers with both menu buttons in VR.",
+        "sourceUrl": "https://docs.vrchat.com/docs/vrchat-safety-and-trust-system"
+      },
+      {
+        "name": "Mute and block",
+        "what": "From the Social Quick Menu, mute a user's voice or block them.",
+        "sourceUrl": "https://docs.vrchat.com/docs/vrchat-safety-and-trust-system"
+      },
+      {
+        "name": "Meta Quest supervision",
+        "what": "A parent can supervise a teen's Meta account, approve apps that their IARC rating would block, and set daily limits on the headset.",
+        "sourceUrl": "https://familycenter.meta.com/our-products/horizon-and-quest/"
+      },
+      {
+        "name": "Steam Families on a PC",
+        "what": "When VRChat is played through Steam, Steam Families lets an adult choose which games a child's account can play.",
+        "sourceUrl": "https://help.steampowered.com/en/faqs/view/054C-3167-DD7F-49D4"
+      }
+    ],
+    "leadControl": "the Safety shield and Safe Mode",
+    "setupSteps": {
+      "sourceUrl": "https://docs.vrchat.com/docs/vrchat-safety-and-trust-system",
+      "steps": [
+        "Before the headset or app is handed over, make sure the date of birth on your child's account is real; VRChat's terms set 13 as the minimum.",
+        "On Meta Quest, set up supervision in the Meta Horizon app so new apps need your approval.",
+        "In VRChat's Safety menu, choose the Normal or Maximum shield level together.",
+        "Practise Safe Mode together, both triggers with both menu buttons in VR, so they can hide everyone at once.",
+        "Show them how to mute and block from the Social Quick Menu, and agree they can take the headset off and tell you, whatever happened."
+      ]
+    },
+    "underAge": {
+      "text": "",
+      "sourceUrl": ""
+    },
+    "uncertain": [
+      "VRChat's parents page on help.vrchat.com blocked every attempt to read it; its advice to use platform parental controls and mute and block was read from a search summary.",
+      "Meta's Family Center and help pages did not load. The Meta Quest supervision control, the headset risk and setup step 2 come from a search summary of Meta's pages.",
+      "No entry for VRChat was found in the PEGI database, and its Meta Quest store rating could not be read.",
+      "VRChat's documentation does not say which shield level a new account starts on."
+    ],
+    "similar": [
+      "roblox",
+      "discord",
+      "minecraft",
+      "steam"
+    ],
+    "checked": "2026-11-28"
+  },
+  // THE SOCIAL AND AI BATCH (28 November 2026): Facebook, Messenger, X, Reddit,
+  // Telegram, Kick, Yubo, Meta AI and Google Gemini, for the search pages. Each
+  // fact read at the maker's own terms or help pages, pegi.info, or the UK App
+  // Store and Google Play listings (Google Play read with gl=GB). Where a
+  // maker's help pages would not load, the entry says so for Justin to check.
+  // TODO-JP-REVIEW (Facebook): Meta's step by step supervision help page (meta.com/help) would not load for a direct read, so the setup steps follow Meta's UK Family Centre page, which names the steps but not every menu.
+  {
+    "slug": "facebook",
+    "name": "Facebook",
+    "maker": "Meta",
+    "category": "social",
+    "whatItIs": "Meta's social network for posting updates, photos and Reels, joining groups, buying and selling on Marketplace, and messaging friends.",
+    "minAge": {
+      "value": 13,
+      "label": "13",
+      "gapAge": 13,
+      "rule": "Facebook sets its own minimum age at 13",
+      "note": "Meta's terms say no one under 13 can have an account. Users aged 13 to 17 are given a Teen Account automatically, and under 16s need a parent's approval to change its settings.",
+      "sourceName": "Meta Terms of Service, section 3.1, effective 1 January 2025",
+      "sourceUrl": "https://www.facebook.com/terms",
+      "checked": true
+    },
+    "ratings": {
+      "appStore": {
+        "value": "13+",
+        "url": "https://apps.apple.com/gb/app/facebook/id284882215",
+        "checked": true
+      },
+      "googlePlay": {
+        "value": "Parental guidance (PEGI Parental Guidance Recommended)",
+        "url": "https://play.google.com/store/apps/details?id=com.facebook.katana&hl=en_GB&gl=GB",
+        "checked": true
+      },
+      "pegi": {
+        "value": "Parental guidance recommended (an app entry from the Google Play Store, 2017)",
+        "url": "https://pegi.info/search-pegi?q=Facebook",
+        "checked": true
+      }
+    },
+    "risks": [
+      {
+        "title": "A feed with suggested posts",
+        "detail": "The Feed shows posts from people, Pages and groups your child follows, and can also include suggested content from accounts they do not follow. A Following view shows only the accounts they follow, newest first.",
+        "sourceUrl": "https://transparency.meta.com/features/explaining-ranking/fb-feed/"
+      },
+      {
+        "title": "Messages and message requests",
+        "detail": "On a Teen Account only Facebook friends and people they have messaged before can chat with them, but anyone who has their phone number can send a message request.",
+        "sourceUrl": "https://familycenter.meta.com/uk/resources/teen-accounts-facebook-messenger/"
+      },
+      {
+        "title": "Live video",
+        "detail": "Live broadcasting is off by default for everyone under 18, and under 16s need a parent supervising the account to switch it on.",
+        "sourceUrl": "https://familycenter.meta.com/uk/resources/teen-accounts-facebook-messenger/"
+      },
+      {
+        "title": "Groups and Marketplace",
+        "detail": "Facebook includes groups on every kind of interest, and Marketplace for buying and selling second hand things with other people.",
+        "sourceUrl": "https://apps.apple.com/gb/app/facebook/id284882215"
+      },
+      {
+        "title": "Meta AI built in",
+        "detail": "Meta AI answers questions and makes images inside Facebook. Meta says its replies to teens should not include anything that would feel out of place in a film rated for 13 and over.",
+        "sourceUrl": "https://about.fb.com/news/2026/04/helping-parents-understand-conversations-their-teens-are-having-with-ai/"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Family Centre supervision",
+        "what": "Lets you see your teen's friends, who they have blocked and who can message them, and approve changes to their settings while they are under 16.",
+        "sourceUrl": "https://familycenter.meta.com/uk/our-products/facebook-messenger/"
+      },
+      {
+        "name": "Teen Account protections",
+        "what": "Switch on by themselves for 13 to 17 year olds: posts and friends lists are seen by Friends only, and what they see is kept close to content rated for 13 and over.",
+        "sourceUrl": "https://familycenter.meta.com/uk/our-products/facebook-messenger/"
+      },
+      {
+        "name": "Daily limit and scheduled breaks",
+        "what": "Sets a daily limit after which your teen cannot open Facebook, and breaks when it is unavailable.",
+        "sourceUrl": "https://familycenter.meta.com/uk/our-products/facebook-messenger/"
+      },
+      {
+        "name": "Sleep mode",
+        "what": "On by default from 10pm to 7am for teens: notifications are muted overnight and a reminder to close Facebook appears.",
+        "sourceUrl": "https://familycenter.meta.com/uk/our-products/facebook-messenger/"
+      },
+      {
+        "name": "Meta AI topic insights",
+        "what": "Shows the topics your teen asked Meta AI about in the last seven days, without the conversations themselves.",
+        "sourceUrl": "https://about.fb.com/news/2026/04/helping-parents-understand-conversations-their-teens-are-having-with-ai/"
+      }
+    ],
+    "setupSteps": {
+      "sourceUrl": "https://familycenter.meta.com/uk/supervision/",
+      "steps": [
+        "Make sure your teen's Facebook account has their real date of birth, so the Teen Account protections apply.",
+        "Open Family Centre on the web or in the app, and choose Create invitation.",
+        "Choose your teen's Facebook account, and any other Meta accounts they have, and send the invitation. Supervision starts once they accept.",
+        "Set a daily limit and sleep mode times, and check who can message them.",
+        "Look at the dashboard together now and then, and talk about anything that surprises either of you."
+      ]
+    },
+    "underAge": {
+      "text": "",
+      "sourceUrl": ""
+    },
+    "uncertain": [
+      "Meta's step by step supervision help page (meta.com/help) would not load for a direct read, so the setup steps follow Meta's UK Family Centre page, which names the steps but not every menu."
+    ],
+    "similar": [
+      "instagram",
+      "messenger",
+      "threads",
+      "whatsapp"
+    ],
+    "checked": "2026-11-28"
+  },
+  // TODO-JP-REVIEW (Messenger): Messenger Kids, Meta's app for under 13s, is offered in selected countries; whether it is available in the UK was not confirmed, so it is not suggested here.
+  {
+    "slug": "messenger",
+    "name": "Messenger",
+    "maker": "Meta",
+    "category": "messaging",
+    "whatItIs": "Meta's messaging app for texts, voice notes, voice and video calls and group chats, mostly with Facebook friends.",
+    "minAge": {
+      "value": 13,
+      "label": "13",
+      "gapAge": 13,
+      "rule": "Messenger sets its own minimum age at 13",
+      "note": "Messenger is covered by Meta's terms, which say no one under 13 can have an account. Users aged 13 to 17 are given a Teen Account automatically, and under 16s need a parent's approval to change its settings.",
+      "sourceName": "Meta Terms of Service, section 3.1, effective 1 January 2025",
+      "sourceUrl": "https://www.facebook.com/terms",
+      "checked": true
+    },
+    "ratings": {
+      "appStore": {
+        "value": "13+",
+        "url": "https://apps.apple.com/gb/app/messenger/id454638411",
+        "checked": true
+      },
+      "googlePlay": {
+        "value": "Parental guidance (PEGI Parental Guidance Recommended)",
+        "url": "https://play.google.com/store/apps/details?id=com.facebook.orca&hl=en_GB&gl=GB",
+        "checked": true
+      },
+      "pegi": {
+        "value": "none",
+        "url": "https://pegi.info/search-pegi?q=Messenger",
+        "checked": true
+      }
+    },
+    "risks": [
+      {
+        "title": "Who can message them",
+        "detail": "On a Teen Account only Facebook friends and people they have messaged before can chat with them, but anyone who has their phone number can send a message request.",
+        "sourceUrl": "https://familycenter.meta.com/uk/resources/teen-accounts-facebook-messenger/"
+      },
+      {
+        "title": "Group chats and video calls",
+        "detail": "Messenger has group chats, voice and video calls, and group video calls with up to eight people.",
+        "sourceUrl": "https://apps.apple.com/gb/app/messenger/id454638411"
+      },
+      {
+        "title": "Watching together",
+        "detail": "Friends can watch videos, programmes and films together over a video chat.",
+        "sourceUrl": "https://apps.apple.com/gb/app/messenger/id454638411"
+      },
+      {
+        "title": "Meta AI in chats",
+        "detail": "Meta AI, Meta's AI assistant, can be used inside Messenger.",
+        "sourceUrl": "https://apps.apple.com/gb/app/meta-ai/id1558240027"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Family Centre supervision",
+        "what": "Lets you see your teen's friends, who they have chatted with on Messenger in the last 7 days and who can message them, and approve changes to their settings while they are under 16.",
+        "sourceUrl": "https://familycenter.meta.com/uk/our-products/facebook-messenger/"
+      },
+      {
+        "name": "Teen Account message settings",
+        "what": "Only Facebook friends and people your teen has messaged before can chat with them.",
+        "sourceUrl": "https://familycenter.meta.com/uk/resources/teen-accounts-facebook-messenger/"
+      },
+      {
+        "name": "Daily limit and scheduled breaks",
+        "what": "Sets a daily limit after which your teen cannot open the app, and breaks when it is unavailable.",
+        "sourceUrl": "https://familycenter.meta.com/uk/our-products/facebook-messenger/"
+      },
+      {
+        "name": "Sleep mode",
+        "what": "On by default from 10pm to 7am for 13 to 17 year olds, muting notifications overnight.",
+        "sourceUrl": "https://familycenter.meta.com/uk/resources/teen-accounts-facebook-messenger/"
+      },
+      {
+        "name": "Meta AI topic insights",
+        "what": "Shows the topics your teen asked Meta AI about in the last seven days, without the conversations themselves.",
+        "sourceUrl": "https://about.fb.com/news/2026/04/helping-parents-understand-conversations-their-teens-are-having-with-ai/"
+      }
+    ],
+    "setupSteps": {
+      "sourceUrl": "https://familycenter.meta.com/uk/supervision/",
+      "steps": [
+        "Make sure your teen's account has their real date of birth, so the Teen Account protections apply.",
+        "Open Family Centre on the web or in the app, and choose Create invitation.",
+        "Choose your teen's Messenger and Facebook accounts and send the invitation. Supervision starts once they accept.",
+        "Check who can message them, and set sleep mode and a daily limit.",
+        "Agree what they do if a message request arrives from someone they do not know: show you, and it never costs them the phone."
+      ]
+    },
+    "underAge": {
+      "text": "",
+      "sourceUrl": ""
+    },
+    "uncertain": [
+      "Messenger Kids, Meta's app for under 13s, is offered in selected countries; whether it is available in the UK was not confirmed, so it is not suggested here."
+    ],
+    "similar": [
+      "facebook",
+      "whatsapp",
+      "instagram",
+      "snapchat"
+    ],
+    "checked": "2026-11-28"
+  },
+  // TODO-JP-REVIEW (X (Twitter)): X's help pages (help.x.com) would not load for a direct read. Protect your posts, the Direct Message settings and the UK age assurance come from search summaries of those X pages; confirm each at the page before publishing.
+  // TODO-JP-REVIEW (X (Twitter)): pegi.info holds an old app entry under the name Twitter, from the Google Play Store in 2017, rated Parental Guidance Recommended; today's Google Play label for X is PEGI 18.
+  {
+    "slug": "x-twitter",
+    "name": "X (Twitter)",
+    "maker": "X Corp.",
+    "category": "social",
+    "whatItIs": "A social network, formerly Twitter, for short public posts, news, video, live audio and direct messages, with the Grok AI assistant built in.",
+    "minAge": {
+      "value": 13,
+      "label": "13",
+      "gapAge": 13,
+      "rule": "X, formerly Twitter, sets its own minimum age at 13",
+      "note": "X's terms say that wherever you live, you must be at least 13 to use it.",
+      "sourceName": "X Terms of Service for the EU, EFTA States and the UK, effective 9 October 2026",
+      "sourceUrl": "https://x.com/en/tos",
+      "checked": true
+    },
+    "ratings": {
+      "appStore": {
+        "value": "16+",
+        "url": "https://apps.apple.com/gb/app/x/id333903271",
+        "checked": true
+      },
+      "googlePlay": {
+        "value": "PEGI 18",
+        "url": "https://play.google.com/store/apps/details?id=com.twitter.android&hl=en_GB&gl=GB",
+        "checked": true
+      },
+      "pegi": {
+        "value": "Parental guidance recommended (an app entry under the name Twitter, Google Play Store, 2017)",
+        "url": "https://pegi.info/search-pegi?q=Twitter",
+        "checked": false
+      }
+    },
+    "risks": [
+      {
+        "title": "A real time public feed",
+        "detail": "X describes itself as breaking news and conversation, raw and unfiltered, with posts, photos and videos from a global community.",
+        "sourceUrl": "https://apps.apple.com/gb/app/x/id333903271"
+      },
+      {
+        "title": "Going live",
+        "detail": "Users can go live on video, and host live audio discussions in Spaces.",
+        "sourceUrl": "https://apps.apple.com/gb/app/x/id333903271"
+      },
+      {
+        "title": "Direct messages",
+        "detail": "Direct Messages let people chat privately with friends, followers and others. Requests from people your child does not follow wait in a separate folder until accepted.",
+        "sourceUrl": "https://help.x.com/en/using-x/direct-messages"
+      },
+      {
+        "title": "Grok, the AI assistant",
+        "detail": "Grok answers questions, summarises posts and powers the photo and video editing tools in the app.",
+        "sourceUrl": "https://apps.apple.com/gb/app/x/id333903271"
+      },
+      {
+        "title": "Sensitive media and age checks",
+        "detail": "Where the law requires it, as in the UK, X checks or estimates whether a user is 18, and may restrict sensitive media until it can tell.",
+        "sourceUrl": "https://help.x.com/en/rules-and-policies/age-assurance"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Protect your posts",
+        "what": "Only approved followers see your child's posts, new followers have to ask first, and followers cannot repost them.",
+        "sourceUrl": "https://help.x.com/en/safety-and-security/public-and-protected-posts"
+      },
+      {
+        "name": "Direct Message settings",
+        "what": "Choose whether people your child does not follow can send them message requests.",
+        "sourceUrl": "https://help.x.com/en/using-x/direct-messages"
+      },
+      {
+        "name": "Age assurance",
+        "what": "Until X has confirmed a user is 18 or over, sensitive media, including pornography, may be restricted.",
+        "sourceUrl": "https://help.x.com/en/rules-and-policies/age-assurance"
+      }
+    ],
+    "leadControl": "protected posts",
+    "setupSteps": {
+      "sourceUrl": "https://help.x.com/en/safety-and-security/public-and-protected-posts",
+      "steps": [
+        "Make sure the account has your child's real date of birth.",
+        "Tap the profile photo, then Settings and privacy, then Privacy and safety, and under Audience and tagging turn on Protect your posts.",
+        "In Privacy and safety, open Direct Messages and turn off message requests from people they do not follow.",
+        "Scroll the feed together once, and talk about what turned up and why.",
+        "Agree that anything that worries them gets shown to you, and that telling you will never cost them the phone."
+      ]
+    },
+    "underAge": {
+      "text": "",
+      "sourceUrl": ""
+    },
+    "uncertain": [
+      "X's help pages (help.x.com) would not load for a direct read. Protect your posts, the Direct Message settings and the UK age assurance come from search summaries of those X pages; confirm each at the page before publishing.",
+      "pegi.info holds an old app entry under the name Twitter, from the Google Play Store in 2017, rated Parental Guidance Recommended; today's Google Play label for X is PEGI 18."
+    ],
+    "similar": [
+      "threads",
+      "reddit",
+      "instagram",
+      "tiktok"
+    ],
+    "checked": "2026-11-28"
+  },
+  // TODO-JP-REVIEW (Reddit): Reddit's help pages (support.reddithelp.com) would not load for a direct read. The teen privacy defaults, the chat setting and the UK age check come from search summaries of those Reddit pages; confirm each at the page before publishing.
+  {
+    "slug": "reddit",
+    "name": "Reddit",
+    "maker": "Reddit",
+    "category": "social",
+    "whatItIs": "A site and app made of communities, called subreddits, where people post, comment and vote on each other's posts.",
+    "minAge": {
+      "value": 13,
+      "label": "13",
+      "gapAge": 13,
+      "rule": "Reddit sets its own minimum age at 13",
+      "note": "Reddit's user agreement says no one under 13 may use it, that a guardian must agree to the terms for a user under the age of majority, and that viewing mature content needs a user to be at least 18.",
+      "sourceName": "Reddit User Agreement for the EEA, UK and Switzerland, effective 1 July 2026",
+      "sourceUrl": "https://redditinc.com/policies/user-agreement",
+      "checked": true
+    },
+    "ratings": {
+      "appStore": {
+        "value": "18+",
+        "url": "https://apps.apple.com/gb/app/reddit/id1064216828",
+        "checked": true
+      },
+      "googlePlay": {
+        "value": "Parental guidance (PEGI Parental Guidance Recommended)",
+        "url": "https://play.google.com/store/apps/details?id=com.reddit.frontpage&hl=en_GB&gl=GB",
+        "checked": true
+      },
+      "pegi": {
+        "value": "Parental guidance recommended (an app entry from the Google Play Store, 2018)",
+        "url": "https://pegi.info/search-pegi?q=Reddit",
+        "checked": true
+      }
+    },
+    "risks": [
+      {
+        "title": "Communities on every subject",
+        "detail": "Reddit has over 100,000 communities, from news and football to gaming and personal finance.",
+        "sourceUrl": "https://apps.apple.com/gb/app/reddit/id1064216828"
+      },
+      {
+        "title": "Mature content on the same site",
+        "detail": "Reddit's terms set 18 as the age to view mature content. In the UK, Reddit asks for an age check before showing it.",
+        "sourceUrl": "https://support.reddithelp.com/hc/en-us/articles/47163677520276-How-does-age-verification-work-in-the-UK"
+      },
+      {
+        "title": "Votes and karma",
+        "detail": "Upvotes and downvotes decide which posts rise to the top, and karma earned from votes unlocks some communities.",
+        "sourceUrl": "https://apps.apple.com/gb/app/reddit/id1064216828"
+      },
+      {
+        "title": "Chat between users",
+        "detail": "Reddit Chat lets users message each other directly. For under 18s, chat requests start switched to Nobody.",
+        "sourceUrl": "https://support.reddithelp.com/hc/en-us/articles/39411701270036-How-to-use-Reddit-Chat"
+      },
+      {
+        "title": "Reddit Premium",
+        "detail": "A paid monthly or yearly subscription that removes adverts and adds avatar gear and other extras.",
+        "sourceUrl": "https://apps.apple.com/gb/app/reddit/id1064216828"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Teen privacy defaults",
+        "what": "Under 18s start with chat, followers and profile discoverability at their most private, and 13 to 15 year olds cannot change chat or followers themselves.",
+        "sourceUrl": "https://support.reddithelp.com/hc/en-us/articles/50409255286164-Our-Principles-for-Teen-Safety"
+      },
+      {
+        "name": "Chat requests",
+        "what": "Set to Nobody for under 18s by default, so only moderators and Reddit admins can send them chat messages.",
+        "sourceUrl": "https://support.reddithelp.com/hc/en-us/articles/39411701270036-How-to-use-Reddit-Chat"
+      },
+      {
+        "name": "UK age check for mature content",
+        "what": "In the UK, mature content needs an age check through an Apple account or Reddit's partner Persona, by selfie or ID, and no user under 18 can see it.",
+        "sourceUrl": "https://support.reddithelp.com/hc/en-us/articles/47163677520276-How-does-age-verification-work-in-the-UK"
+      }
+    ],
+    "leadControl": "Reddit's teen privacy defaults",
+    "setupSteps": {
+      "sourceUrl": "https://support.reddithelp.com/hc/en-us/articles/50409255286164-Our-Principles-for-Teen-Safety",
+      "steps": [
+        "Make sure the account has your child's real date of birth, so Reddit's teen defaults apply.",
+        "In the settings, check that chat requests are set to Nobody and that followers are off.",
+        "Look through the communities they have joined together, and ask which ones they enjoy and why.",
+        "Agree what they do if a post or a message worries them: show you, with no consequence for telling."
+      ]
+    },
+    "underAge": {
+      "text": "",
+      "sourceUrl": ""
+    },
+    "uncertain": [
+      "Reddit's help pages (support.reddithelp.com) would not load for a direct read. The teen privacy defaults, the chat setting and the UK age check come from search summaries of those Reddit pages; confirm each at the page before publishing."
+    ],
+    "similar": [
+      "discord",
+      "x-twitter",
+      "youtube",
+      "threads"
+    ],
+    "checked": "2026-11-28"
+  },
+  {
+    "slug": "telegram",
+    "name": "Telegram",
+    "maker": "Telegram",
+    "category": "messaging",
+    "whatItIs": "A messaging app for private chats, groups of up to 200,000 people and broadcast channels, with calls, live streams, bots and mini apps.",
+    "minAge": {
+      "value": 18,
+      "label": "18",
+      "gapAge": 18,
+      "rule": "Telegram sets its own minimum age in the UK at 18",
+      "note": "Telegram's terms say users in EU countries, the United Kingdom and Australia must be at least 18 to sign up.",
+      "sourceName": "Telegram Terms of Service",
+      "sourceUrl": "https://telegram.org/tos",
+      "checked": true
+    },
+    "ratings": {
+      "appStore": {
+        "value": "13+",
+        "url": "https://apps.apple.com/gb/app/telegram-messenger/id686449807",
+        "checked": true
+      },
+      "googlePlay": {
+        "value": "Parental guidance (PEGI Parental Guidance Recommended)",
+        "url": "https://play.google.com/store/apps/details?id=org.telegram.messenger&hl=en_GB&gl=GB",
+        "checked": true
+      },
+      "pegi": {
+        "value": "none",
+        "url": "https://pegi.info/search-pegi?q=Telegram",
+        "checked": true
+      }
+    },
+    "risks": [
+      {
+        "title": "Contact from people outside their contacts",
+        "detail": "People can message your child if they know their phone number, share a group with them, or find a public username in search. The first time someone outside their contacts writes, Telegram shows an information page about that person.",
+        "sourceUrl": "https://telegram.org/faq"
+      },
+      {
+        "title": "Very large groups and channels",
+        "detail": "Groups can have up to 200,000 members, and channels broadcast to an unlimited number of subscribers.",
+        "sourceUrl": "https://telegram.org/faq"
+      },
+      {
+        "title": "Live streams",
+        "detail": "Any group or channel can run a live stream with unlimited viewers, and any user can host a Live Story where viewers comment and send Stars.",
+        "sourceUrl": "https://telegram.org/faq"
+      },
+      {
+        "title": "Stars and paid content",
+        "detail": "Telegram Stars are bought with real money and spent on items in bots and mini apps, paid photos and videos, gifts and paid messages.",
+        "sourceUrl": "https://telegram.org/faq"
+      },
+      {
+        "title": "Bots and mini apps from other developers",
+        "detail": "Mini apps are made by outside developers, not by Telegram, and the developer receives the user's name and username when one is opened.",
+        "sourceUrl": "https://telegram.org/faq"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Phone number privacy",
+        "what": "By default the number is only visible to people saved as contacts, and Privacy and Security, then Phone Number, narrows this further.",
+        "sourceUrl": "https://telegram.org/faq"
+      },
+      {
+        "name": "No public username",
+        "what": "Telegram advises against setting a username for anyone not comfortable with strangers finding them in search and messaging them.",
+        "sourceUrl": "https://telegram.org/faq"
+      },
+      {
+        "name": "Block and report",
+        "what": "The information page shown when a stranger writes first lets your child block and report them from the same screen.",
+        "sourceUrl": "https://telegram.org/faq"
+      },
+      {
+        "name": "Gift settings",
+        "what": "Privacy and Security, then Gifts, sets who can send gifts and which appear on the profile.",
+        "sourceUrl": "https://telegram.org/faq"
+      }
+    ],
+    "leadControl": "a private phone number and no public username",
+    "setupSteps": {
+      "sourceUrl": "https://telegram.org/faq",
+      "steps": [
+        "Open Settings, then Privacy and Security, then Phone Number, and choose who can see the number.",
+        "Leave the username empty, so strangers cannot find the account in global search.",
+        "Go through the groups and channels they are in together, and leave any neither of you knows.",
+        "In Privacy and Security, then Gifts, choose who can send gifts, and talk about Stars before any are bought.",
+        "Show them the information page Telegram displays when a stranger writes first, and how to block and report from it."
+      ]
+    },
+    "underAge": {
+      "text": "",
+      "sourceUrl": ""
+    },
+    "uncertain": [],
+    "similar": [
+      "whatsapp",
+      "discord",
+      "messenger",
+      "snapchat"
+    ],
+    "checked": "2026-11-28"
+  },
+  // TODO-JP-REVIEW (Kick): Kick's guide for parents says the age is 16 in Europe; whether Kick applies 16 or 13 in the UK was not confirmed.
+  {
+    "slug": "kick",
+    "name": "Kick",
+    "maker": "Kick",
+    "category": "video",
+    "whatItIs": "A live streaming site and app where creators broadcast games, talk shows and other content in real time while viewers talk to them in chat.",
+    "minAge": {
+      "value": 13,
+      "label": "13",
+      "gapAge": 13,
+      "rule": "Kick sets its own minimum age at 13",
+      "note": "Kick's terms say no one under 13 may use it, and under 18s only with a parent or guardian's supervision and consent.",
+      "sourceName": "KICK Terms of Service, section 1.1, modified 23 March 2026",
+      "sourceUrl": "https://kick.com/terms-of-service",
+      "checked": true
+    },
+    "ratings": {
+      "appStore": {
+        "value": "16+",
+        "url": "https://apps.apple.com/gb/app/kick-live-streaming/id6446202561",
+        "checked": true
+      },
+      "googlePlay": {
+        "value": "Parental guidance (PEGI Parental Guidance Recommended)",
+        "url": "https://play.google.com/store/apps/details?id=com.kick.mobile&hl=en_GB&gl=GB",
+        "checked": true
+      },
+      "pegi": {
+        "value": "none",
+        "url": "https://pegi.info/search-pegi?q=Kick",
+        "checked": true
+      }
+    },
+    "risks": [
+      {
+        "title": "Watching without an account",
+        "detail": "Kick is free to watch on the web and in the app, whether or not someone has registered.",
+        "sourceUrl": "https://help.kick.com/en/articles/8956733-guide-for-parents-and-educators"
+      },
+      {
+        "title": "Live chat",
+        "detail": "Viewers chat with streamers and each other in real time. Kick warns that viewers may ask others to do things for subscriptions, money or as a dare.",
+        "sourceUrl": "https://help.kick.com/en/articles/8956733-guide-for-parents-and-educators"
+      },
+      {
+        "title": "Streams labelled 18+ and gambling",
+        "detail": "Kick's guidelines ask streamers to label streams 18+ where appropriate. Sponsored gambling content is permitted from licensed gambling platforms, and minors may not take part in gambling.",
+        "sourceUrl": "https://kick.com/community-guidelines"
+      },
+      {
+        "title": "Subscriptions and gifts",
+        "detail": "Viewers can buy or gift subscriptions to channels, and exchange KICKs for Gifts that earn streamers money.",
+        "sourceUrl": "https://kick.com/terms-of-service"
+      },
+      {
+        "title": "Recommended streams",
+        "detail": "The home page recommends streams and categories based on what a viewer has watched.",
+        "sourceUrl": "https://help.kick.com/en/articles/15651112-kick-s-recommender-system"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Chat rules and blocked phrases",
+        "what": "Before a teen streams, Kick suggests setting chat rules and adding blocked phrases in the chat filter on their channel.",
+        "sourceUrl": "https://help.kick.com/en/articles/8956733-guide-for-parents-and-educators"
+      },
+      {
+        "name": "Followers only chat",
+        "what": "Only people who have followed the channel for a set time can chat on it.",
+        "sourceUrl": "https://help.kick.com/en/articles/8956733-guide-for-parents-and-educators"
+      },
+      {
+        "name": "No links in chat",
+        "what": "Unticking Allow viewers to post links in the chat stops phishing links appearing on the channel.",
+        "sourceUrl": "https://help.kick.com/en/articles/8956733-guide-for-parents-and-educators"
+      },
+      {
+        "name": "Account closure on request",
+        "what": "A parent of a 13 to 17 year old who does not consent to them using Kick can email Kick for guidance on closing the account.",
+        "sourceUrl": "https://help.kick.com/en/articles/8956733-guide-for-parents-and-educators"
+      },
+      {
+        "name": "Age assurance",
+        "what": "Kick uses k-ID for age checks, and what a viewer can reach depends on the age laws where they live.",
+        "sourceUrl": "https://help.kick.com/en/articles/12947994-age-assurance-faqs"
+      }
+    ],
+    "leadControl": "chat rules and blocked phrases",
+    "setupSteps": {
+      "sourceUrl": "https://help.kick.com/en/articles/8956733-guide-for-parents-and-educators",
+      "steps": [
+        "Ask which streamers they watch and watch one stream together, since Kick works with or without an account.",
+        "If they have an account, check it has their real date of birth: Kick asks for a parent's involvement up to 18.",
+        "If they stream, open the channel's chat settings first: add chat rules and blocked phrases, untick Allow viewers to post links in the chat, and turn on followers only mode.",
+        "Talk about requests to do something for a subscription, money or a dare, and agree they show you any that arrive.",
+        "Agree that no personal details go in a stream or a chat: full name, school, town or other social media handles."
+      ]
+    },
+    "underAge": {
+      "text": "",
+      "sourceUrl": ""
+    },
+    "uncertain": [
+      "Kick's guide for parents says the age is 16 in Europe; whether Kick applies 16 or 13 in the UK was not confirmed."
+    ],
+    "similar": [
+      "twitch",
+      "youtube",
+      "discord"
+    ],
+    "checked": "2026-11-28"
+  },
+  // TODO-JP-REVIEW (Yubo): Yubo's own terms and help pages would not load for a direct read (the site's firewall blocked the connection). The minimum age of 18 comes from Yubo's announcement of 17 November 2025, published through PR Newswire; confirm it in the terms at yubo.live.
+  // TODO-JP-REVIEW (Yubo): Blocking and reporting come from search summaries of Yubo's help and safety pages, which could not be opened.
+  {
+    "slug": "yubo",
+    "name": "Yubo",
+    "maker": "Yubo",
+    "category": "social",
+    "whatItIs": "An app for making new friends by swiping through profiles, chatting and joining group livestreams with people around the world.",
+    "minAge": {
+      "value": 18,
+      "label": "18",
+      "gapAge": 18,
+      "rule": "Yubo sets its own minimum age at 18",
+      "note": "Yubo raised its minimum age to 18 from 1 November 2025, deactivating the accounts of users under 18, and estimates the age of every new user from a selfie at sign up.",
+      "sourceName": "Yubo's announcement, 17 November 2025",
+      "sourceUrl": "https://tools.prnewswire.com/en-us/live/20823/release/20251117EN25430",
+      "checked": true
+    },
+    "ratings": {
+      "appStore": {
+        "value": "18+",
+        "url": "https://apps.apple.com/gb/app/yubo-make-friends-chat-now/id1038653883",
+        "checked": true
+      },
+      "googlePlay": {
+        "value": "PEGI 18",
+        "url": "https://play.google.com/store/apps/details?id=co.yellw.yellowapp&hl=en_GB&gl=GB",
+        "checked": true
+      },
+      "pegi": {
+        "value": "none",
+        "url": "https://pegi.info/search-pegi?q=Yubo",
+        "checked": true
+      }
+    },
+    "risks": [
+      {
+        "title": "Swiping to meet new people",
+        "detail": "Yubo's swipe feature suggests people who are online and share interests, to add as friends.",
+        "sourceUrl": "https://apps.apple.com/gb/app/yubo-make-friends-chat-now/id1038653883"
+      },
+      {
+        "title": "Chat with people worldwide",
+        "detail": "Users chat with people from all over the world, found through interest tags.",
+        "sourceUrl": "https://apps.apple.com/gb/app/yubo-make-friends-chat-now/id1038653883"
+      },
+      {
+        "title": "Group livestreams",
+        "detail": "Users host and join group livestreams.",
+        "sourceUrl": "https://tools.prnewswire.com/en-us/live/20823/release/20251117EN25430"
+      },
+      {
+        "title": "Location",
+        "detail": "Optional geolocation settings let users put people nearby first.",
+        "sourceUrl": "https://tools.prnewswire.com/en-us/live/20823/release/20251117EN25430"
+      },
+      {
+        "title": "Paid packs",
+        "detail": "Yubo is free, with optional weekly, monthly and three month subscriptions called the Power Pack and the Elite Pack.",
+        "sourceUrl": "https://apps.apple.com/gb/app/yubo-make-friends-chat-now/id1038653883"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Blocking and reporting",
+        "what": "A blocked person cannot find the profile, send messages or join that user's Lives, and the shield icon reports a profile or a Live.",
+        "sourceUrl": "https://support.yubo.live/hc/en-us/articles/5304208964370-How-To-Block-a-user-"
+      },
+      {
+        "name": "Age check at sign up",
+        "what": "Every new user's age is estimated from a selfie, with manual ID checks by Yubo's safety specialists where needed.",
+        "sourceUrl": "https://tools.prnewswire.com/en-us/live/20823/release/20251117EN25430"
+      },
+      {
+        "name": "Location setting",
+        "what": "Geolocation is optional, so a user can keep people nearby from being put first.",
+        "sourceUrl": "https://tools.prnewswire.com/en-us/live/20823/release/20251117EN25430"
+      }
+    ],
+    "leadControl": "blocking and reporting",
+    "setupSteps": {
+      "sourceUrl": "https://yubo.live/safety/safety-tools",
+      "steps": [
+        "Ask your child to show you Yubo and what they like about it, before any decision is made.",
+        "Look at the swipe screen and a group livestream together, knowing that Yubo is now built for adults.",
+        "Show them the shield icon for reporting a profile or a Live, and how blocking works.",
+        "Check the location setting together and keep geolocation off.",
+        "Agree that anyone who asks to move the chat to another app, or asks for photos, gets shown to you, and that telling you will never cost them the phone."
+      ]
+    },
+    "underAge": {
+      "text": "",
+      "sourceUrl": ""
+    },
+    "uncertain": [
+      "Yubo's own terms and help pages would not load for a direct read (the site's firewall blocked the connection). The minimum age of 18 comes from Yubo's announcement of 17 November 2025, published through PR Newswire; confirm it in the terms at yubo.live.",
+      "Blocking and reporting come from search summaries of Yubo's help and safety pages, which could not be opened."
+    ],
+    "similar": [
+      "snapchat",
+      "instagram",
+      "bereal",
+      "discord"
+    ],
+    "checked": "2026-11-28"
+  },
+  // TODO-JP-REVIEW (Meta AI): Google Play showed PEGI 3 for the Meta AI app with the UK country setting, read from a connection outside the UK; worth checking on a UK phone.
+  // TODO-JP-REVIEW (Meta AI): Meta paused teens' access to its AI characters globally on 23 January 2026 and said parental controls would come with a new version; whether that version has launched was not confirmed.
+  {
+    "slug": "meta-ai",
+    "name": "Meta AI",
+    "maker": "Meta",
+    "category": "ai",
+    "whatItIs": "Meta's AI assistant, in its own app and inside WhatsApp, Messenger, Instagram and Facebook, that answers questions, talks by voice and makes images and videos.",
+    "minAge": {
+      "value": 13,
+      "label": "13",
+      "gapAge": 13,
+      "rule": "Meta AI sets its own minimum age at 13",
+      "note": "Meta's AI terms say no one under 13, or a higher age where a country requires it, can use Meta AI. Meta says its replies to teens should not include anything that would feel out of place in a film rated for 13 and over.",
+      "sourceName": "Meta AIs Terms of Service, effective 13 May 2026",
+      "sourceUrl": "https://www.facebook.com/policies/other-policies/ais-terms",
+      "checked": true
+    },
+    "ratings": {
+      "appStore": {
+        "value": "13+",
+        "url": "https://apps.apple.com/gb/app/meta-ai/id1558240027",
+        "checked": true
+      },
+      "googlePlay": {
+        "value": "PEGI 3",
+        "url": "https://play.google.com/store/apps/details?id=com.facebook.stella&hl=en_GB&gl=GB",
+        "checked": true
+      },
+      "pegi": {
+        "value": "none",
+        "url": "https://pegi.info/search-pegi?q=Meta+AI",
+        "checked": true
+      }
+    },
+    "risks": [
+      {
+        "title": "Inside apps your child already uses",
+        "detail": "Meta AI can be used across WhatsApp, Messenger, Instagram, Facebook, Meta's AI glasses, the Meta AI app and meta.ai.",
+        "sourceUrl": "https://apps.apple.com/gb/app/meta-ai/id1558240027"
+      },
+      {
+        "title": "Answers drawn from social posts",
+        "detail": "Meta AI draws on what people share across Instagram, Facebook and Threads, and recommends products, brands and places.",
+        "sourceUrl": "https://apps.apple.com/gb/app/meta-ai/id1558240027"
+      },
+      {
+        "title": "Answers that can be wrong",
+        "detail": "Meta's AI terms say outputs may not be accurate, complete or current, and should not be relied on.",
+        "sourceUrl": "https://www.facebook.com/policies/other-policies/ais-terms"
+      },
+      {
+        "title": "Voice, images and AI videos",
+        "detail": "Users talk to Meta AI by voice, and make Vibes: AI videos that can star themselves or their friends.",
+        "sourceUrl": "https://apps.apple.com/gb/app/meta-ai/id1558240027"
+      },
+      {
+        "title": "Incognito chats",
+        "detail": "An incognito chat with Meta AI is temporary and visible only to the user.",
+        "sourceUrl": "https://apps.apple.com/gb/app/meta-ai/id1558240027"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Family Centre supervision",
+        "what": "Set up from the Meta AI app or from Family Centre, and covers your teen's Meta accounts in one place.",
+        "sourceUrl": "https://about.fb.com/news/2026/04/helping-parents-understand-conversations-their-teens-are-having-with-ai/"
+      },
+      {
+        "name": "Topic insights",
+        "what": "Shows the topics your teen asked Meta AI about in the last seven days, such as School or Health and Wellbeing, but not the conversations.",
+        "sourceUrl": "https://about.fb.com/news/2026/04/helping-parents-understand-conversations-their-teens-are-having-with-ai/"
+      },
+      {
+        "name": "Limited Content setting",
+        "what": "A parent can switch on a setting that restricts Meta AI's conversations with their teen further.",
+        "sourceUrl": "https://about.fb.com/news/2026/04/helping-parents-understand-conversations-their-teens-are-having-with-ai/"
+      },
+      {
+        "name": "Time limits",
+        "what": "Daily limits on Meta's apps, as low as 15 minutes a day, include the time spent with AI.",
+        "sourceUrl": "https://about.fb.com/news/2025/10/teen-ai-safety-approach/"
+      },
+      {
+        "name": "Teen protections",
+        "what": "Meta AI may decline some questions from teens and point them to help instead.",
+        "sourceUrl": "https://about.fb.com/news/2026/04/helping-parents-understand-conversations-their-teens-are-having-with-ai/"
+      }
+    ],
+    "setupSteps": {
+      "sourceUrl": "https://about.fb.com/news/2026/04/helping-parents-understand-conversations-their-teens-are-having-with-ai/",
+      "steps": [
+        "Make sure your teen's Meta accounts have their real date of birth, so the teen protections apply.",
+        "Set up supervision from the Meta AI app or from Family Centre, and ask your teen to accept the invitation.",
+        "Open the Insights tab in supervision to see the topics they have asked Meta AI about in the last seven days.",
+        "If you want its replies narrower, switch on the Limited Content setting.",
+        "Use the topics as a way into a conversation rather than a check: ask what they find it useful for."
+      ]
+    },
+    "underAge": {
+      "text": "",
+      "sourceUrl": ""
+    },
+    "uncertain": [
+      "Google Play showed PEGI 3 for the Meta AI app with the UK country setting, read from a connection outside the UK; worth checking on a UK phone.",
+      "Meta paused teens' access to its AI characters globally on 23 January 2026 and said parental controls would come with a new version; whether that version has launched was not confirmed."
+    ],
+    "similar": [
+      "chatgpt",
+      "gemini",
+      "character-ai",
+      "whatsapp"
+    ],
+    "checked": "2026-11-28"
+  },
+  // TODO-JP-REVIEW (Google Gemini): Google's help page says Gemini Apps are not available for supervised accounts in the UK; whether this also covers a teen of 13 or over whose account is supervised in Family Link was not confirmed.
+  {
+    "slug": "gemini",
+    "name": "Google Gemini",
+    "maker": "Google",
+    "category": "ai",
+    "whatItIs": "Google's AI assistant that answers questions, helps with writing and study, talks by voice in Gemini Live, and makes images, videos and music.",
+    "minAge": {
+      "value": 13,
+      "label": "13",
+      "gapAge": 13,
+      "rule": "Google sets 13 as the minimum age for Gemini",
+      "note": "Google says you must be 13 or over to use Gemini with a personal Google Account. Its help pages say Gemini is not available for supervised accounts in the UK, so a child under 13 on a Google Account managed with Family Link cannot use it here.",
+      "sourceName": "Gemini Apps Help, What you need to sign in to Gemini Apps",
+      "sourceUrl": "https://support.google.com/gemini/answer/13278668?hl=en-GB",
+      "checked": true
+    },
+    "ratings": {
+      "appStore": {
+        "value": "13+",
+        "url": "https://apps.apple.com/gb/app/google-gemini/id6477489729",
+        "checked": true
+      },
+      "googlePlay": {
+        "value": "Parental guidance (PEGI Parental Guidance Recommended)",
+        "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.bard&hl=en_GB&gl=GB",
+        "checked": true
+      },
+      "pegi": {
+        "value": "none",
+        "url": "https://pegi.info/search-pegi?q=Gemini",
+        "checked": true
+      }
+    },
+    "risks": [
+      {
+        "title": "It can feel like a person",
+        "detail": "Google says Gemini is conversational and can feel human, and its replies can sometimes seem overly encouraging or supportive.",
+        "sourceUrl": "https://support.google.com/gemini/answer/16109150?hl=en-GB"
+      },
+      {
+        "title": "Answers that can be wrong",
+        "detail": "Google says Gemini can present inaccurate information as fact.",
+        "sourceUrl": "https://support.google.com/gemini/answer/16109150?hl=en-GB"
+      },
+      {
+        "title": "Filters that are not perfect",
+        "detail": "Google's filters try to keep inappropriate content out, and Google says they are not perfect.",
+        "sourceUrl": "https://support.google.com/gemini/answer/16109150?hl=en-GB"
+      },
+      {
+        "title": "Voice, camera and screen sharing",
+        "detail": "Gemini Live lets a user talk things through out loud and share their camera or screen.",
+        "sourceUrl": "https://apps.apple.com/gb/app/google-gemini/id6477489729"
+      },
+      {
+        "title": "Making images, video and music",
+        "detail": "Gemini makes and edits photos, makes videos on paid plans, and creates soundtracks.",
+        "sourceUrl": "https://apps.apple.com/gb/app/google-gemini/id6477489729"
+      }
+    ],
+    "controls": [
+      {
+        "name": "Added protections for minors",
+        "what": "Extra content filters for minors signed in to their own Google Account, including filters against Gemini claiming to be a person or role playing as a harmful character.",
+        "sourceUrl": "https://support.google.com/gemini/answer/16109150?hl=en-GB"
+      },
+      {
+        "name": "Gemini History",
+        "what": "Review and delete chats, change how long they are kept from 18 months to 3 or 36 months, and control whether they are used to train Google's models.",
+        "sourceUrl": "https://support.google.com/gemini/answer/13594961?hl=en-GB"
+      },
+      {
+        "name": "Family Link",
+        "what": "Where Gemini is offered to supervised children, a parent turns it on or off; Google says it is not available for supervised accounts in the UK.",
+        "sourceUrl": "https://support.google.com/gemini/answer/16109150?hl=en-GB"
+      },
+      {
+        "name": "Report a response",
+        "what": "Mark a reply as a bad response, or send feedback, when something inappropriate or wrong appears.",
+        "sourceUrl": "https://support.google.com/gemini/answer/16109150?hl=en-GB"
+      }
+    ],
+    "leadControl": "the added protections for minors",
+    "setupSteps": {
+      "sourceUrl": "https://support.google.com/gemini/answer/16109150?hl=en-GB",
+      "steps": [
+        "Check your child's Google Account has their real date of birth, so the added content filters for minors switch on.",
+        "Open Gemini together and explore it side by side the first few times.",
+        "Talk about Gemini being an app, not a person to confide in, and agree that details like their address or school never go in a chat.",
+        "Practise checking one answer against another source, because Gemini can present wrong information as fact.",
+        "Show them how to mark a bad response, and in Gemini History choose how long chats are kept."
+      ]
+    },
+    "underAge": {
+      "text": "",
+      "sourceUrl": ""
+    },
+    "uncertain": [
+      "Google's help page says Gemini Apps are not available for supervised accounts in the UK; whether this also covers a teen of 13 or over whose account is supervised in Family Link was not confirmed."
+    ],
+    "similar": [
+      "chatgpt",
+      "meta-ai",
+      "character-ai",
+      "youtube"
+    ],
+    "checked": "2026-11-28"
+  },
 ]
 
 export function appBySlug(slug: string): AppEntry | null {
