@@ -210,6 +210,8 @@ Justin: "approve 060 v2". v2 replaces v1 as the approved text; founder voice rev
 - Search Console flagged "Excluded by noindex" on the five try a lesson pages, which were noindex on purpose from 26 November. A check of all 602 sitemap pages found none of them noindex.
 - Justin chose to index them: a real lesson is what a parent or teacher searching the topic should find, and it helps the schools channel. They now use pageMetadata (canonical) and are in the sitemap. A module that fails to load stays noindex.
 
+### 30 November 2026: content catch-up (PR 1779)
+GDC 081 to 086 claimed. App safety week handoff corrected: automatic publishing OFF (the 23 Nov handoff said on), app count twenty to 46, v2 needs Justin's renewed approval; old Drive handoff marked SUPERSEDED. New: 084 Roblox (21 Dec), 085 parental controls (23 Dec), 086 phone free schools (January reserve), 062/063 family captions, newsletter 13 Dec draft, three carousels. Fix: a RESERVE post in the completion queue was draftable once complete; post-manifest now blocks it, with a test.
 ## 30 November 2026: DiGi model trial runs on GitHub; keep Fable 5.1 for now
 
 - The trial now runs from Actions with the repo's own key (Mondays, on demand, and on PRs touching DiGi's prompt or cases), so it needs no founder login. PR 1773.
@@ -229,3 +231,8 @@ Justin: "approve 060 v2". v2 replaces v1 as the approved text; founder voice rev
 
 ### 30 November 2026: DiGi G, Tell me what is happening (safer version)
 Justin approved the safer version. A box on Ask before you tap; DIGI_MODEL only classifies into F's six keys or none, never writes to the child. Text never stored or logged; Show my grown up sends key, time and via='box' and opens Is this OK? as a draft for the parent. Off by default: KID_ASK_BOX flag AND per child `children.ask_box_on`. Migration 414. PR 1786.
+## 30 November 2026: the After school list
+
+- Justin approved it ("all needs to be wired in"). /dashboard/quests/after-school: child tabs, one add box, Homework and Home chips, Add for everyone, a fridge A4 per child with a QR code, and a photo of the chart read into proposed ticks. PR 1789, no migration.
+- Every job is an ordinary quest (weekdays, band after_school, blocks_screens on), so the existing screen gate holds the timer. Photo: DIGI_MODEL vision, structured read only, parent confirms, ticks go through /api/quests/approve (new dated batch, one push per child). The photo is never stored or logged.
+- Bug: curriculum objectives on the chart builder came from the learning page's "Make it a job" seeding the DfE wording. That link now seeds a job in the child's words, and the chart filters out one offs, School: records and objective wording (lib/quests/chart-jobs.ts). Two such rows remain on the live account, hidden from the chart.

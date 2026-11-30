@@ -580,7 +580,7 @@ export async function PATCH(req: NextRequest) {
   const { data: { user } } = await supabase.auth.getUser()
   if (!user) return NextResponse.json({ error: 'Unauthorised' }, { status: 401 })
 
-  const { quest_id, title, stars, schedule, schedule_days, blocks_screens, is_family_job, steps } = await req.json()
+  const { quest_id, title, stars, schedule, schedule_days, blocks_screens, is_family_job, steps, band } = await req.json()
   if (!quest_id) return NextResponse.json({ error: 'quest_id required' }, { status: 400 })
 
   const patch: Record<string, unknown> = {}
@@ -611,6 +611,10 @@ export async function PATCH(req: NextRequest) {
     patch.schedule_days = null
   }
   if (typeof blocks_screens === 'boolean') patch.blocks_screens = blocks_screens
+  // The part of the day (migration 223's band). The After school list sets it
+  // when a before screens job joins the list, so the job keeps its place there.
+  if (['morning', 'after_school', 'evening'].includes(band)) patch.band = band
+  else if (band === null) patch.band = null
   if (Object.keys(patch).length === 0) return NextResponse.json({ error: 'nothing to update' }, { status: 400 })
 
   let { error } = await supabase

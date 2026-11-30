@@ -4,7 +4,7 @@
 // then DiGi stepping in, then school and the rest. One shape, newest and
 // most urgent first, each with the one tap that acts on it.
 
-import { followUpOpener } from '@/lib/digi/followup-queue'
+import { followUpOpener, newsOpener } from '@/lib/digi/followup-queue'
 import { deviceLabel } from '@/lib/quests/device-time'
 import { digiPromptHref, resealDigiHref } from '@/lib/digi/prompt-token'
 import { isSituationKey, PARENT_LINE, PARENT_DIGI_LINE, ALERT_SHOW_HOURS } from '@/lib/kid/ask-before-tap'
@@ -29,6 +29,9 @@ export type Notification = {
   // well done is for), so the card acts in place (13 October 2026).
   childId?: string
   ref?: string
+  // DiGi only: the button's words when the card is news, not a worry the
+  // parent raised (30 November 2026).
+  cta?: string
 }
 
 export type NotificationFeed = {
@@ -177,9 +180,12 @@ export async function getNotifications(supabase: NotifClient, userId: string): P
       // child and the family's words, so it never rides in the URL as text. A
       // card stored before 7 November 2026 with ?q= words is resealed here.
       href: resealDigiHref(d.href as string | null, userId) || digiPromptHref(userId,
-        d.kind === 'follow_up' ? followUpOpener(String(d.body)) : `You flagged: ${d.title}. Can we talk it through?`,
+        d.kind === 'follow_up' ? followUpOpener(String(d.body))
+          : d.kind === 'new_research' ? newsOpener(String(d.title))
+          : `You flagged: ${d.title}. Can we talk it through?`,
       ),
       at: String(d.created_at),
+      cta: d.kind === 'new_research' ? 'What it means for us' : undefined,
     })
   }
 

@@ -1,0 +1,164 @@
+// The After school list (Justin, 30 November 2026).
+//
+// "add individual bits for homework so per child a bit different like maths
+// TTRS so we can detail for them to tick off each day... print out for fridge
+// so before they watch TV... it releases then the use of watching TV or being
+// on their gadgets. It needs to be super simple to use."
+//
+// NOTHING NEW UNDERNEATH. Every job added on the page is an ordinary
+// family_quests row: weekdays, band after_school, blocks_screens on unless the
+// parent turns it off. The screen gate that already exists
+// (app/api/quests/time/start, 'chores first') then holds the timer until each
+// one is approved today, so the list is wired into the real economy rather
+// than sitting beside it. This file holds only what the page, the print and the
+// photo route need to agree on: the chips, which jobs count as the list, the
+// week's dates, and how a read of the photo is matched back to real jobs.
+
+export type ListChip = { title: string; emoji: string }
+
+/** Homework first, because that is the half that differs child to child. */
+export const HOMEWORK_CHIPS: ListChip[] = [
+  { title: 'Reading record', emoji: '📖' },
+  { title: 'Times Tables Rock Stars', emoji: '🎸' },
+  { title: 'Spelling', emoji: '🔤' },
+  { title: 'Phonics', emoji: '🗣️' },
+  { title: 'Handwriting', emoji: '✍️' },
+  { title: 'Check Google Classroom', emoji: '💻' },
+  { title: 'Check homework', emoji: '✅' },
+]
+
+/** The first thing in the door, and the jobs that keep a house running. */
+export const HOME_CHIPS: ListChip[] = [
+  { title: 'Shoes, coat and bag away', emoji: '👟' },
+  { title: 'Water bottle by the sink', emoji: '💧' },
+  { title: 'Bedroom tidy', emoji: '🛏️' },
+  { title: 'Help a brother or sister', emoji: '💛' },
+]
+
+/** One star each: the list is a habit, not a pay rise. A parent can change it on Manage jobs. */
+export const LIST_JOB_STARS = 1
+
+/** The emoji a chip carries, or a plain star for anything typed. */
+export function emojiForTitle(title: string): string {
+  const key = norm(title)
+  return [...HOMEWORK_CHIPS, ...HOME_CHIPS].find(c => norm(c.title) === key)?.emoji ?? '⭐'
+}
+
+export type ListQuest = {
+  id: string
+  title: string
+  emoji?: string | null
+  child_id: string | null
+  band?: string | null
+  blocks_screens?: boolean | null
+  schedule?: string | null
+  created_at?: string | null
+}
+
+/**
+ * Which of a family's live jobs make up one child's After school list.
+ *
+ * Anything placed in the after school band, plus anything already marked as
+ * before screens, because a parent who flagged "Homework before screens" on
+ * Manage jobs last month has already started this list and should find it here
+ * rather than add it twice. One off jobs are left out: the list is the shape of
+ * every school day, and a one off is a Tuesday.
+ */
+export function listFor<T extends ListQuest>(quests: T[], childId: string): T[] {
+  return quests
+    .filter(q => q.child_id === childId || q.child_id === null)
+    .filter(q => q.schedule !== 'once')
+    .filter(q => q.band === 'after_school' || q.blocks_screens === true)
+    .sort((a, b) => String(a.created_at ?? '').localeCompare(String(b.created_at ?? '')))
+}
+
+/** Is this title already on the child's list? Case and spacing never double a job. */
+export function onList(quests: ListQuest[], childId: string, title: string): boolean {
+  const key = norm(title)
+  return listFor(quests, childId).some(q => norm(q.title) === key)
+}
+
+export function norm(s: string): string {
+  return s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()
+}
+
+// ── The week on the fridge ───────────────────────────────────────────────
+
+export const WEEKDAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'] as const
+
+/** The five school day dates of the week beginning `monday` (YYYY-MM-DD). */
+export function weekdayDates(monday: string): string[] {
+  return [0, 1, 2, 3, 4].map(i => {
+    const d = new Date(`${monday}T12:00:00Z`)
+    d.setUTCDate(d.getUTCDate() + i)
+    return d.toISOString().slice(0, 10)
+  })
+}
+
+// ── Reading the photo back into ticks ────────────────────────────────────
+
+/** What the vision call is allowed to return, and nothing else. */
+export type ChartRead = {
+  readable: boolean
+  rows: { row: number; title: string; days: boolean[] }[]
+}
+
+export type ProposedTick = { quest_id: string; title: string; date: string; day: string }
+
+/**
+ * Turn the model's read into ticks we could save, against the real list.
+ *
+ * Matched by the printed title first, then by row number, because the list can
+ * change between printing on Sunday and the photo on Thursday and a moved row
+ * must never tick the wrong job. Only days up to today count (a filled box for
+ * Friday on a Wednesday is a child getting ahead of themselves, not a done
+ * job), and anything already approved is left out so confirming twice changes
+ * nothing.
+ */
+export function proposeTicks(
+  read: ChartRead,
+  list: { id: string; title: string }[],
+  weekDates: string[],
+  today: string,
+  alreadyApproved: Set<string>,
+): ProposedTick[] {
+  if (!read.readable) return []
+  const out: ProposedTick[] = []
+  const used = new Set<string>()
+  for (const r of read.rows) {
+    const byTitle = list.find(j => !used.has(j.id) && norm(j.title) === norm(r.title))
+    const byRow = !byTitle && Number.isInteger(r.row) ? list[r.row - 1] : undefined
+    const job = byTitle ?? (byRow && !used.has(byRow.id) ? byRow : undefined)
+    if (!job) continue
+    used.add(job.id)
+    r.days.slice(0, 5).forEach((filled, i) => {
+      const date = weekDates[i]
+      if (!filled || !date || date > today) return
+      if (alreadyApproved.has(`${job.id}|${date}`)) return
+      out.push({ quest_id: job.id, title: job.title, date, day: WEEKDAYS[i] })
+    })
+  }
+  return out
+}
+
+/** Defensive parse of the model's JSON. Anything off shape reads as unreadable. */
+export function parseChartRead(raw: string): ChartRead {
+  try {
+    const match = raw.match(/\{[\s\S]*\}/)
+    if (!match) return { readable: false, rows: [] }
+    const j = JSON.parse(match[0]) as { readable?: unknown; rows?: unknown }
+    if (j.readable !== true || !Array.isArray(j.rows)) return { readable: false, rows: [] }
+    const rows = j.rows.slice(0, 20).flatMap(r => {
+      const o = r as { row?: unknown; title?: unknown; days?: unknown }
+      if (!Array.isArray(o.days)) return []
+      return [{
+        row: Number(o.row),
+        title: String(o.title ?? '').slice(0, 120),
+        days: o.days.slice(0, 5).map(d => d === true),
+      }]
+    })
+    return { readable: true, rows }
+  } catch {
+    return { readable: false, rows: [] }
+  }
+}

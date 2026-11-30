@@ -1,6 +1,6 @@
 'use client'
 
-import { followUpOpener } from '@/lib/digi/followup-queue'
+import { followUpOpener, newsOpener } from '@/lib/digi/followup-queue'
 import { useEffect, useState } from 'react'
 import Link from 'next/link'
 import DigiCharacter from '@gc/shared/components/DigiCharacter'
@@ -144,7 +144,7 @@ export default function DigiPrompts() {
             href={p.href ?? digiHeldHref()}
             onClick={() => {
               if (p.href) dismiss(p.id)
-              else holdDigiPrompt(p.kind === 'follow_up' ? followUpOpener(p.body) : `You flagged: ${p.title}. Can we talk it through?`)
+              else holdDigiPrompt(p.kind === 'follow_up' ? followUpOpener(p.body) : p.kind === 'new_research' ? newsOpener(p.title) : `You flagged: ${p.title}. Can we talk it through?`)
             }}
             style={{
               display: 'inline-flex', alignItems: 'center', gap: '7px',
@@ -154,7 +154,7 @@ export default function DigiPrompts() {
               boxShadow: '0 4px 0 var(--terracotta-dark)',
             }}
           >
-            {p.href ? 'Open Lessons' : 'Talk it through'}
+            {p.href ? 'Open Lessons' : p.kind === 'new_research' ? 'What it means for us' : 'Talk it through'}
             <span style={{ fontSize: 'var(--text-md)' }} aria-hidden>→</span>
           </Link>
           <button

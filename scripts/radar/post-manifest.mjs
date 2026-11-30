@@ -144,7 +144,10 @@ function queueEntry(item) {
   if (!voice.ok) holds.push(`the founder voice review is ${voice.status}`)
   if (item.state === 'RESERVE') holds.push('held in reserve until Justin approves it')
   const complete = Boolean(item.sourceDoc) && !(item.needs?.length && !done)
-  const cleared = complete && voice.ok && item.state !== 'HOLD'
+  // A post held in reserve has not been approved by Justin, so it is never
+  // draftable, however complete it is (found 30 November 2026: three reserve
+  // posts with every piece written came out draftable and schedulable).
+  const cleared = complete && voice.ok && !['HOLD', 'RESERVE'].includes(item.state)
   const p = permissions({ complete, cleared, slot: null, approved })
   return {
     gdcNumber: item.gdc,
