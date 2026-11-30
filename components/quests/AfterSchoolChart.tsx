@@ -103,7 +103,7 @@ export default function AfterSchoolChart({ name, sections, week, qr, live, today
     <div className="asc-sheet" style={{ containerType: 'inline-size', width: '100%', aspectRatio: '210 / 297', background: 'var(--white)', boxSizing: 'border-box', padding: '4.5cqw 4.5cqw 3.5cqw', display: 'flex', flexDirection: 'column', overflow: 'hidden' }}>
       <style>{`.asc-ico svg { width: 100% !important; height: 100% !important; display: block; }`}</style>
 
-      <h2 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: title.length > 18 ? '7.4cqw' : '8.6cqw', lineHeight: 1, letterSpacing: '-0.02em', textAlign: 'center', margin: '0 0 1.2cqw', overflowWrap: 'anywhere' }}>
+      <h2 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: `${Math.min(8.6, 140 / title.length)}cqw`, lineHeight: 1, letterSpacing: '-0.02em', textAlign: 'center', margin: '0 0 1.2cqw', whiteSpace: 'nowrap' }}>
         <RainbowTitle text={title} />
       </h2>
       <p style={{ fontFamily: 'var(--font-mono)', fontSize: '1.9cqw', fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--ink-soft)', textAlign: 'center', margin: '0 0 2.4cqw' }}>
@@ -181,21 +181,40 @@ export default function AfterSchoolChart({ name, sections, week, qr, live, today
         </span>
       </div>
 
-      <div style={{ display: 'flex', alignItems: 'center', gap: '2.4cqw', marginTop: '2.2cqw' }}>
+      {/* How the paper week gets back into the app, said on the paper itself
+          (Justin, 30 November 2026: "make sure the chart says to photo upload
+          and we will add results to the app"). Three steps a child can follow,
+          and the honest reason to do the third: the stars on paper only turn
+          into screen time once the photo is in. */}
+      <div style={{ display: 'flex', alignItems: 'stretch', gap: '1.6cqw', marginTop: '2.2cqw' }}>
+        {([
+          { icon: 'star', head: 'Job done?', text: 'Colour a star in or stick one on.' },
+          { icon: 'camera', head: 'Every Sunday', text: 'Take a photo of this chart in the app.' },
+          { icon: 'tv', head: 'We add your stars', text: 'They land in the app, ready to spend as screen time.' },
+        ] as const).map((step, i) => (
+          <div key={step.head} style={{ flex: 1, minWidth: 0, display: 'flex', gap: '1.2cqw', alignItems: 'flex-start', border: '0.3cqw solid var(--ink)', borderRadius: '1.8cqw', padding: '1.3cqw 1.4cqw', background: i === 1 ? HAPPY.butterLt : 'var(--white)' }}>
+            <span className="asc-ico" style={{ width: '4.6cqw', height: '4.6cqw', flexShrink: 0, display: 'inline-flex' }}><HappyIcon name={step.icon} size={32} /></span>
+            <span style={{ minWidth: 0 }}>
+              <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: '2.3cqw', color: 'var(--ink)', lineHeight: 1.1 }}>{i + 1}. {step.head}</span>
+              <span style={{ display: 'block', fontSize: '1.95cqw', color: 'var(--ink-soft)', lineHeight: 1.3, marginTop: '0.4cqw' }}>{step.text}</span>
+            </span>
+          </div>
+        ))}
         {qr && (
-          <span
-            aria-label="QR code to update the stars in the app"
-            style={{ width: '11cqw', height: '11cqw', flexShrink: 0, display: 'block' }}
-            dangerouslySetInnerHTML={{ __html: qr.replace('<svg', '<svg width="100%" height="100%"') }}
-          />
+          <span style={{ flexShrink: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '0.5cqw' }}>
+            <span
+              aria-label="QR code that opens the photo page in the app"
+              style={{ width: '10cqw', height: '10cqw', display: 'block' }}
+              dangerouslySetInnerHTML={{ __html: qr.replace('<svg', '<svg width="100%" height="100%"') }}
+            />
+            <span style={{ fontFamily: 'var(--font-mono)', fontSize: '1.6cqw', fontWeight: 700, color: 'var(--ink-soft)' }}>Scan to snap</span>
+          </span>
         )}
-        <p style={{ fontSize: '2.2cqw', color: 'var(--ink-soft)', lineHeight: 1.4, margin: 0, flex: 1 }}>
-          Colour in a star or stick one on when a job is done. Every Sunday, take a photo of this chart in the app and we will update the stars, then print next week&apos;s.
-        </p>
-        <p style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: '2.8cqw', color: HAPPY.coral, margin: 0, textAlign: 'right', flexShrink: 0 }}>
-          You&apos;re doing<br />amazing!
-        </p>
       </div>
+      <p style={{ display: 'flex', justifyContent: 'space-between', gap: '2cqw', fontSize: '2cqw', color: 'var(--ink-soft)', margin: '1.4cqw 0 0' }}>
+        <span>Then print next week&apos;s chart. It shows how this week went.</span>
+        <span style={{ fontFamily: 'var(--font-display)', fontWeight: 900, color: HAPPY.coral, flexShrink: 0 }}>You&apos;re doing amazing!</span>
+      </p>
     </div>
   )
 }

@@ -230,7 +230,9 @@ export function chartSectionsFor(quests: ChartQuest[], childId: string): ChartSe
  */
 export function chartSizing(sections: ChartSection[]): { rowH: number; box: number } {
   const rows = sections.reduce((n, s) => n + s.rows.length, 0)
-  const room = 78 - sections.length * 5.2
+  // 74 container widths for job rows once the title, day pills and the three
+  // step footer have theirs (the footer grew on 30 November 2026).
+  const room = 74 - sections.length * 5.2
   const rowH = Math.min(9.5, room / Math.max(1, rows))
   return { rowH, box: Math.max(4, Math.min(rowH - 1.4, 7.6)) }
 }

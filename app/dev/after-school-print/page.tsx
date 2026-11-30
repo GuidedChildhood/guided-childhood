@@ -7,13 +7,18 @@ import { FAMILY_FIXTURE } from '@/app/dev/after-school/fixture'
 // The fridge sheets with fixture data, for the A4 screenshot. Justin's own
 // example from 30 November 2026, plus a few everyday jobs so the chart shows
 // every section. ?print=1 asks for the dialog, as the real page does.
-export default async function DevAfterSchoolPrint({ searchParams }: { searchParams: Promise<{ print?: string; stars?: string; chrome?: string }> }) {
-  const { print, stars, chrome } = await searchParams
-  const sheets = await Promise.all(FAMILY_FIXTURE.kids.map(async k => ({
+export default async function DevAfterSchoolPrint({ searchParams }: { searchParams: Promise<{ print?: string; stars?: string; chrome?: string; long?: string }> }) {
+  const { print, stars, chrome, long } = await searchParams
+  // ?long=1 adds a child with the most rows a sheet takes (CHART_MAX_ROWS), so
+  // the print check proves a full chart still fits one page.
+  const longQuests = Array.from({ length: 16 }, (_, i) => ({ ...FAMILY_FIXTURE.quests[i % FAMILY_FIXTURE.quests.length], id: `long${i}`, child_id: 'max', title: `${FAMILY_FIXTURE.quests[i % FAMILY_FIXTURE.quests.length].title} ${i + 1}` }))
+  const kids = long === '1' ? [...FAMILY_FIXTURE.kids, { id: 'max', name: 'Maximilian' }] : FAMILY_FIXTURE.kids
+  const allQuests = long === '1' ? [...FAMILY_FIXTURE.quests, ...longQuests] : FAMILY_FIXTURE.quests
+  const sheets = await Promise.all(kids.map(async k => ({
     id: k.id,
     name: k.name,
-    sections: chartSectionsFor(FAMILY_FIXTURE.quests, k.id),
-    lastWeek: { teo: 23, alma: 17, olga: 0 }[k.id] ?? 0,
+    sections: chartSectionsFor(allQuests, k.id),
+    lastWeek: ({ teo: 23, alma: 17 } as Record<string, number>)[k.id] ?? 0,
     qr: await QRCode.toString(`https://www.guidedchildhood.com/dashboard/quests/after-school?child=${k.id}#photo`, {
       type: 'svg', margin: 0, errorCorrectionLevel: 'M', color: { dark: '#1A1A2E', light: '#FFFFFF' }, // hex-ok: QR code SVG string, a custom property cannot reach inside it
     }),

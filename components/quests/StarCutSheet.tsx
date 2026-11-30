@@ -61,7 +61,7 @@ export default function StarCutSheet({ name, sections }: { name: string; section
 
       <div style={{ flex: 1 }} />
       <p style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: '2.6cqw', color: 'var(--ink)', textAlign: 'center', margin: 0 }}>
-        Glue stick or a dot of Blu Tack holds them. Photograph the chart in the app and the stars count.
+        Glue stick or a dot of Blu Tack holds them. Every Sunday, photograph the chart in the app: we add the stars to the app, ready to spend as screen time.
       </p>
     </div>
   )
