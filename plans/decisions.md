@@ -260,3 +260,9 @@ Titles only. Open the archive at the line number in its own index for the full e
 
 - Both weeks to 11 December are full, so 074 and 075 are reserve, written to the gap the picker named: start an argument, recruit strangers and the ban lane. Source: DSIT/Savanta, 15 July 2026, read in full; 16 claims checked, 1 corrected (a hypothetical must be 16 rule, asked before the ban). PR 1761.
 - Australia one year on dropped a second week (esafety.gov.au 503), Ofcom's harmful content report too (403). Justin could download both PDFs to unlock them.
+
+## 30 November 2026: DiGi F, Ask before you tap, in the child's app
+
+- Justin approved F. The child's Planet Friend offers six worries (scam, photo, stranger, mean, upset, download). Each one gives a reviewed answer per stage from the database (30 rows, migration 412) and one Tell my grown up button. It is not AI chat: no text box, no model, so no flag was needed.
+- The photo rule is held by test and restored by code: photo, stranger and mean always open with "You are not in trouble", then stop replying, do not send anything, keep it, tell a grown up now. Childline is shown at every stage, Report Remove from Explorer up.
+- What is kept: which worry and when, only on Tell, only the parent sees it, deleted after 90 days. The privacy policy and the child's privacy note are updated. The alert leads the parent's bell and Home and opens the B playbook. The feature is not behind the paywall. PR 1770.
