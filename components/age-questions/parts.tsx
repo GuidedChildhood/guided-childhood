@@ -47,16 +47,6 @@ export function AgeRow({ ages, current, href, label }: { ages: readonly number[]
   )
 }
 
-/** The stage check near the top: one plain link carrying the age and the worry. */
-export function EarlyCheck({ href, track, line }: { href: string; track: string; line: string }) {
-  return (
-    <section aria-label="Find your child's stage" style={{ ...CARD, background: 'var(--cream)', margin: '22px 0 0', display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: '14px' }}>
-      <p style={{ ...P, margin: 0, color: 'var(--ink)', fontWeight: 700, flex: '1 1 260px' }}>{line}</p>
-      <Link href={href} className="btn btn-gold" data-track={track} style={{ minHeight: '48px' }}>Find their stage</Link>
-    </section>
-  )
-}
-
 /** Two scripts, opened through their public pages. */
 export function ScriptLinks({ keys, track }: { keys: readonly ScriptKey[]; track: string }) {
   return (
