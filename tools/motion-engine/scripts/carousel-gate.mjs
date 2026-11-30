@@ -23,7 +23,7 @@ export function checkCarousel(spec, cleared = '') {
   const warnings = []
   const pages = Array.isArray(spec?.pages) ? spec.pages : []
   if (pages.length < LIMITS.pagesMin || pages.length > LIMITS.pagesMax) reasons.push(`${pages.length} pages; a carousel has ${LIMITS.pagesMin} to ${LIMITS.pagesMax}, one idea each`)
-  if (!spec?.notForPublication && !/^\d{3}$/.test(String(spec?.gdc || ''))) reasons.push('no GDC number on the spec (it is never printed on a page, but the files are filed by it)')
+  if (!spec?.notForPublication && !/^\d{3}$/.test(String(spec?.gdc || '')) && !/^\d{4}-\d{2}-\d{2}$/.test(String(spec?.edition || ''))) reasons.push('no GDC number (or newsletter edition date) on the spec; it is never printed on a page, but the files are filed by it')
   if (!String(spec?.source || '').trim()) reasons.push('no source line for the last page')
   else if (spec.source.length > LIMITS.source) reasons.push(`the source line is ${spec.source.length} characters, the most that fits is ${LIMITS.source}`)
   const allowed = new Set(numbersIn(cleared))
