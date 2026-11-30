@@ -218,6 +218,24 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ ok: true })
   }
 
+  // Take back a star tapped by mistake on the chart (Justin, 30 November 2026:
+  // one chart, done from the app or the fridge or both). A parent can tap any
+  // box on the live chart, so a slip has to be undoable from the same box.
+  // Only this star week, and only the parent: the child's own app still can
+  // never undo an approved tick (app/api/quests/tick). It goes quietly, with
+  // no note to the child, because it is a correction of a tap, not a "not
+  // yet". The week's bank reads approved ticks, so the star simply leaves it.
+  if (tick_id && decision === 'take_back') {
+    const { data: undone, error: undoError } = await supabase
+      .from('quest_ticks')
+      .update({ status: 'rejected', approved_at: null })
+      .eq('id', tick_id).eq('user_id', user.id).eq('status', 'approved')
+      .gte('tick_date', starWeekStart())
+      .select('id')
+    if (undoError) return NextResponse.json({ error: undoError.message }, { status: 500 })
+    return NextResponse.json({ ok: true, undone: undone?.length ?? 0 })
+  }
+
   if (!tick_id || !['approve', 'reject'].includes(decision)) {
     return NextResponse.json({ error: 'tick_id and decision required' }, { status: 400 })
   }

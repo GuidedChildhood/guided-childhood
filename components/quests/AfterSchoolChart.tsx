@@ -41,7 +41,8 @@ export function HappyStar({ fill }: { fill: string }) {
   )
 }
 
-function Star({ colour, waiting = false }: { colour: string; waiting?: boolean }) {
+/** The outline star: an empty box on the chart, dashed while it waits on a yes. */
+export function Star({ colour, waiting = false }: { colour: string; waiting?: boolean }) {
   return (
     <svg viewBox="0 0 40 40" width="100%" height="100%" aria-hidden>
       <path

@@ -3,8 +3,8 @@ import { redirect } from 'next/navigation'
 import { createClient } from '@/lib/supabase/server'
 import { sessionUser } from '@/lib/supabase/session'
 import { APP_ORIGIN } from '@/lib/config/site'
-import { chartWeekStart } from '@/lib/quests/star-week'
-import { chartSectionsFor, photoStreak, type ListQuest } from '@/lib/quests/after-school'
+import { chartWeekStart, starWeekStart } from '@/lib/quests/star-week'
+import { chartSectionsFor, photoStreak, weekDates, type ListQuest } from '@/lib/quests/after-school'
 import AfterSchoolSheets from '@/components/quests/AfterSchoolSheets'
 
 // The After school list on the fridge: one A4 per child (Justin, 30 November
@@ -62,12 +62,30 @@ export default async function AfterSchoolPrintPage({ searchParams }: { searchPar
     }
   } catch { /* no streak this print */ }
 
+  // Printed mid week, the boxes already done and agreed this week come out
+  // filled, so the paper and the app agree from the moment it is printed. On
+  // a Sunday the sheet is next week's and starts blank.
+  const live = new Map<string, Record<string, 'approved'>>()
+  if (week === starWeekStart()) {
+    const days = weekDates(week)
+    const { data: done } = await supabase
+      .from('quest_ticks').select('quest_id, child_id, tick_date')
+      .eq('user_id', user.id).eq('status', 'approved').gte('tick_date', week)
+    for (const t of done ?? []) {
+      const i = days.indexOf(String(t.tick_date))
+      if (i < 0 || !t.child_id) continue
+      const m = live.get(t.child_id as string) ?? {}
+      m[`${t.quest_id}|${i}`] = 'approved'
+      live.set(t.child_id as string, m)
+    }
+  }
+
   const sheets = await Promise.all(chosen.map(async k => {
     const sections = chartSectionsFor((quests ?? []) as (ListQuest & { schedule_days?: number[] | null })[], k.id as string)
     const qr = await QRCode.toString(`${APP_ORIGIN}/dashboard/quests/after-school?child=${encodeURIComponent(k.id as string)}#photo`, {
       type: 'svg', margin: 0, errorCorrectionLevel: 'M', color: { dark: '#1A1A2E', light: '#FFFFFF' }, // hex-ok: QR code SVG string, a custom property cannot reach inside it
     }).catch(() => null)
-    return { id: k.id as string, name: (k.name as string) || 'Your child', sections, qr, lastWeek: doneLastWeek.get(k.id as string) ?? 0, streak: photoStreak(photoWeeks.get(k.id as string) ?? [], priorWeek) }
+    return { id: k.id as string, name: (k.name as string) || 'Your child', sections, qr, lastWeek: doneLastWeek.get(k.id as string) ?? 0, streak: photoStreak(photoWeeks.get(k.id as string) ?? [], priorWeek), live: live.get(k.id as string) }
   }))
   const back = `/dashboard/quests/after-school${child ? `?child=${child}` : ''}`
 

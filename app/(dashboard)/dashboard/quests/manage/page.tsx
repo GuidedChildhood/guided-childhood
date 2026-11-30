@@ -31,5 +31,16 @@ export default async function ManageJobsPage({
   // learning page's week brief. Capped so a mangled link cannot flood the
   // input, and trimmed because the composer trusts its pending title.
   const initialTitle = (title ?? '').trim().slice(0, 80) || null
-  return <ManageJobs initialChild={child ?? null} initialTab={tab ?? null} initialTitle={initialTitle} />
+  // One picker (Justin, 30 November 2026: "all one job picker and one chart").
+  // Adding a weekly job now happens on the chart itself, so an arrival here
+  // to add one goes there, with the child and any prefilled title. This page
+  // keeps what is not picking: the two waiting tabs, and one off jobs, which
+  // are a Tuesday rather than a row on a weekly chart.
+  if (tab !== 'agree' && tab !== 'theirs' && tab !== 'once') {
+    const q = new URLSearchParams()
+    if (child) q.set('child', child)
+    if (initialTitle) q.set('title', initialTitle)
+    redirect(`/dashboard/quests/after-school${q.size ? `?${q}` : ''}`)
+  }
+  return <ManageJobs initialChild={child ?? null} initialTab={tab === 'once' ? 'add' : (tab ?? null)} initialTitle={initialTitle} />
 }

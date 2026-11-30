@@ -39,6 +39,7 @@ The five o'clock fight: "have you done your reading?" asked six times, then the 
 | One tap to add for every child | app/(dashboard)/dashboard/quests/after-school/AfterSchoolList.tsx |
 | The photo is never kept | app/api/quests/after-school/photo/route.ts: read in memory, nothing stored or logged |
 | The parent confirms before anything is saved | Confirmed ticks go through /api/quests/approve, the normal approve path |
+| One chart, ticked in the app, on the fridge or both, each day counted once | components/quests/JobsChartBoard.tsx on /dashboard/quests/after-school; taps go through /api/quests/approve (dated ticks, take_back), which counts one tick per job per day |
 | "3 Sundays in a row" on next week's sheet | chart_photo_weeks (migration 416), one row per child per week a chart photo was read; counted by photoStreak in lib/quests/after-school.ts |
 
 ## Say / never say
@@ -57,6 +58,9 @@ Never say: "locks the TV" or "blocks the tablet" (it holds the app's screen time
 - The chart preview on the page: after-school-list/phone-chart-preview.png
 - Larger text: after-school-list/phone-larger-text.png
 - The A4 sheet: after-school-list/print-a4.png
+- The one chart (Jobs and star chart), phone: after-school-list/one-chart-phone.png
+- The one chart, desktop: after-school-list/one-chart-desktop.png
+- After tapping boxes, moving a job and adding one: after-school-list/one-chart-after-taps.png
 - The sheet with the photo streak pill: after-school-list/streak-chart.png
 
 Screenshots use the family's own example (Teo, Alma, Olga) as fixture data on /dev/after-school and /dev/after-school-print, not a live account.
