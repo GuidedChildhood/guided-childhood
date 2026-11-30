@@ -6,7 +6,7 @@ import { createClient } from '@supabase/supabase-js'
 import { interestUrl } from '@/lib/email'
 import { parentFirstName } from '@/lib/email/parent-name'
 import { sendEmail, emailConfigured, unsubscribeUrl, leadUnsubscribeUrl, starterCtaUrl, type EmailKind } from '@/lib/email'
-import { welcomeEmail, openTheirAppEmail, day2StageEmail, day3TourEmail, day4DigiEmail, day7FounderEmail, weeklyDigestEmail, trialEndingEmail, winBackEmail, founderPrechargeEmail, leadNurtureEmail, childPhoneEmail, screenTimeEmail, lessonsEmail, schoolRemindersEmail, familyAgreementEmail, printablesRevealEmail, balanceRevealEmail, mentalHealthRevealEmail, passportRevealEmail, digiTeaserEmail, appsTeaserEmail, scriptsTeaserEmail, printablesTeaserEmail, balanceTeaserEmail, mentalHealthTeaserEmail, safetyTeaserEmail, passportTeaserEmail, founderLeadEmail, curriculumStrandsEmail, curriculumSchoolEmail, digiBrainEmail, digiLearnsEmail, digiFeedbackLoopEmail, digiChecksEmail, winBackUnusedEmail, winBackLastEmail, paidUnlockedEmail, paidAskMeEmail, paidCommonQuestionsEmail, pastDueEmail, paidChildSideEmail, paidTellYouEmail, paidReadAheadEmail, paidTheNumbersEmail, paidWholeFamilyEmail } from '@/lib/email/templates'
+import { welcomeEmail, openTheirAppEmail, day2StageEmail, triedTheWordsEmail, day3TourEmail, day4DigiEmail, day7FounderEmail, weeklyDigestEmail, trialEndingEmail, winBackEmail, founderPrechargeEmail, leadNurtureEmail, childPhoneEmail, screenTimeEmail, lessonsEmail, schoolRemindersEmail, familyAgreementEmail, printablesRevealEmail, balanceRevealEmail, mentalHealthRevealEmail, passportRevealEmail, digiTeaserEmail, appsTeaserEmail, scriptsTeaserEmail, printablesTeaserEmail, balanceTeaserEmail, mentalHealthTeaserEmail, safetyTeaserEmail, passportTeaserEmail, founderLeadEmail, curriculumStrandsEmail, curriculumSchoolEmail, digiBrainEmail, digiLearnsEmail, digiFeedbackLoopEmail, digiChecksEmail, winBackUnusedEmail, winBackLastEmail, paidUnlockedEmail, paidAskMeEmail, paidCommonQuestionsEmail, pastDueEmail, paidChildSideEmail, paidTellYouEmail, paidReadAheadEmail, paidTheNumbersEmail, paidWholeFamilyEmail } from '@/lib/email/templates'
 import type { EmailContent } from '@/lib/email/templates'
 import { founderStoryEmail, philosophyEmail, researchAnchorsEmail, wisdomInsightsEmail, jobsStarsEmail, checkinEvidenceEmail, scriptsDeepEmail, schoolWeekEmail, deviceTimeEmail, yearAheadEmail } from '@/lib/email/weekly-programme'
 import { METHOD_WEEK } from '@/lib/email/method-week'
@@ -528,10 +528,20 @@ async function handler(req: NextRequest) {
       }), 'day2', trialKind)
     }
 
-    if (days >= 3 && !alreadySent(profile.id, 'day3-tour')) {
+    // Day 3 asks whether the welcome's words were tried (habit review, 28
+    // November 2026). A parent with a worry script hears that first and the
+    // tour moves to day 5; a parent without one keeps the tour on day 3.
+    if (worries[0] && days >= 3 && !alreadySent(profile.id, 'day3-tried')) {
+      await deliver(profile.id, profile.email, 'day3-tried', triedTheWordsEmail({ worry: worries[0], unsubscribe }), 'day3', trialKind)
+    }
+
+    if (days >= (worries[0] ? 5 : 3) && !alreadySent(profile.id, 'day3-tour')) {
+      // With a worry script the tour has given its day 3 slot to the question
+      // above, so it arrives on day 5, after the free days, as a programme
+      // email under the weekly floor. The trial clock still carries six.
       await deliver(profile.id, profile.email, 'day3-tour', day3TourEmail({
         parentName: name, childName, unsubscribe,
-      }), 'day3', trialKind)
+      }), 'day3', worries[0] ? 'programme' : trialKind)
     }
 
     if (days >= 4 && !alreadySent(profile.id, 'day4-digi')) {

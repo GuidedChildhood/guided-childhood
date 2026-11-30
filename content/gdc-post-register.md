@@ -110,7 +110,19 @@ Claimed means a number is spoken for, whatever state the post is in.
 
 | 067 | 77 percent of parents back the ban and only 45 percent expect it to work (YouGov, 15 June) | **APPROVED by Justin 23 Nov** ("067 approved"). Slot Fri 11 Dec 08:00, the next free Monday, Wednesday or Friday slot, unless Justin says otherwise. **CLAIMED 23 Nov by the Monday LinkedIn pass.** v1. Start an argument. Five claims verified, two corrected. Drive doc and Post Desk carry it. Reserve, no slot assigned. Not approved, not posted | content/packs/2026-11-23-linkedin-week/linkedin.md |
 
-**Next free number: 068.** 064 is the GTA VI post; 065 and 066 are the 23 November radar; 067 is the 23 November LinkedIn pass. ChatGPT's provisional numbers from its Metricool queue were never claimed.
+| 068 | The DfE RSHE guidance says parents should be able to view every RSHE material, and calls contract clauses that stop it void (the parent portal) | **CLAIMED 28 Nov for the RSHE 2026 schools series.** v1. Facts read in the primary documents (RSHE guidance, Ofsted toolkit v2.0, KCSIE 2026), quotes in the pack. Claude Drive review done, verdict SHIP after Justin reads it. In Drive for ChatGPT to check. Not approved, not posted | content/linkedin/rshe-2026-school-series.md |
+
+| 069 | The revised RSHE guidance names AI chatbots and fake intimacy | **CLAIMED 28 Nov for the RSHE 2026 schools series.** v1. Facts read in the primary documents (RSHE guidance, Ofsted toolkit v2.0, KCSIE 2026), quotes in the pack. Claude Drive review done, verdict SHIP after Justin reads it. In Drive for ChatGPT to check. Not approved, not posted | content/linkedin/rshe-2026-school-series.md |
+
+| 070 | RSHE now asks schools to teach how to identify deepfakes | **CLAIMED 28 Nov for the RSHE 2026 schools series.** v1. Facts read in the primary documents (RSHE guidance, Ofsted toolkit v2.0, KCSIE 2026), quotes in the pack. Claude Drive review done, verdict SHIP after Justin reads it. In Drive for ChatGPT to check. Not approved, not posted | content/linkedin/rshe-2026-school-series.md |
+
+| 071 | What Ofsted's school inspection toolkit says about RSHE | **CLAIMED 28 Nov for the RSHE 2026 schools series.** v1. Facts read in the primary documents (RSHE guidance, Ofsted toolkit v2.0, KCSIE 2026), quotes in the pack. Claude Drive review done, verdict SHIP after Justin reads it. In Drive for ChatGPT to check. Not approved, not posted | content/linkedin/rshe-2026-school-series.md |
+
+| 072 | Primary RSHE includes the minimum age for social media, currently 13 (wellbeing online) | **CLAIMED 28 Nov for the RSHE 2026 schools series.** v1. Facts read in the primary documents (RSHE guidance, Ofsted toolkit v2.0, KCSIE 2026), quotes in the pack. Claude Drive review done, verdict SHIP after Justin reads it. In Drive for ChatGPT to check. Not approved, not posted | content/linkedin/rshe-2026-school-series.md |
+
+| 073 | KCSIE 2026 puts parents into the online safety plan | **CLAIMED 28 Nov for the RSHE 2026 schools series.** v1. Facts read in the primary documents (RSHE guidance, Ofsted toolkit v2.0, KCSIE 2026), quotes in the pack. Claude Drive review done, verdict SHIP after Justin reads it. In Drive for ChatGPT to check. Not approved, not posted | content/linkedin/rshe-2026-school-series.md |
+
+**Next free number: 074.** 068 to 073 are the RSHE 2026 schools series (28 November). 064 is the GTA VI post; 065 and 066 are the 23 November radar; 067 is the 23 November LinkedIn pass. ChatGPT's provisional numbers from its Metricool queue were never claimed.
 
 **Why Claude claimed 054 rather than leaving it to ChatGPT.** The handoff tells
 Stage 2 to claim the next free number here before writing. ChatGPT cannot write

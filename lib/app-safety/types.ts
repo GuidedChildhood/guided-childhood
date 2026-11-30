@@ -56,6 +56,7 @@ export type AppEntry = {
     checked: boolean
   }
   ratings: {
+    /** 'not listed' (with an empty url) when the game has no UK listing on that store. */
     appStore: Sourced<string>
     googlePlay: Sourced<string>
     /** 'none' when the app has no PEGI game rating, which is most social apps. */

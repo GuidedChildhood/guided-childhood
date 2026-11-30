@@ -3,6 +3,7 @@ import type { Assessment, Delivery, Subject } from '@gc/shared/lesson-records'
 import { ACCESS_COOKIE, tokenAccess } from './access'
 import { LANGUAGES_COOKIE, languagesTokenAccess } from './languages-access'
 import { db } from './supabase/server-db'
+import { schoolShareRef } from '@gc/shared/parent-share'
 
 // THE SCHOOL'S RECORD, READ AND WRITTEN (10 November 2026).
 //
@@ -52,6 +53,17 @@ export async function recordsSchool(subject: Subject): Promise<string | null> {
   if (!token || !access?.langs.includes(subject)) return null
   // lang|code|expires|signature, read only after the signature was checked.
   return refOf(subject, token.split('|')[1] ?? '')
+}
+
+/** The school's parent share ref (shared/parent-share.ts), for the digital
+ *  scheme only, so a delivered lesson can reach that school's own families on
+ *  Home (migration 410). Read from the same verified cookie as the records
+ *  pseudonym; null when the share secret is unset, which fails closed. */
+export async function recordsShareRef(): Promise<string | null> {
+  const store = await cookies()
+  const token = store.get(ACCESS_COOKIE)?.value
+  if (!token || !(await tokenAccess(token))) return null
+  return schoolShareRef(token.split('|')[0] ?? '', process.env.PARENT_SHARE_SECRET || '')
 }
 
 type Row = {

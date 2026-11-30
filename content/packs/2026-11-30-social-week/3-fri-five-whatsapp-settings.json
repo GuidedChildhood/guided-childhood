@@ -1,0 +1,31 @@
+{
+  "name": "2026-11-30-fri-five-whatsapp-settings",
+  "size": "portrait",
+  "ground": "cream",
+  "wordmark": "Guided Childhood",
+  "numbered": false,
+  "cards": [
+    {
+      "name": "setup-steps",
+      "type": "shot",
+      "eyebrow": "Inside Guided Childhood",
+      "headline": "Five WhatsApp settings<br>before <mark>the first phone.</mark>",
+      "image": "content/packs/2026-11-30-social-week/images/whatsapp-setup-steps-390.png",
+      "width": 380,
+      "top": 400,
+      "caption": "A real screen, the free WhatsApp page"
+    }
+  ],
+  "post": {
+    "date": "2026-12-04",
+    "day": "Friday 4 December",
+    "time": "10:00",
+    "channels": [
+      "Instagram",
+      "Facebook"
+    ],
+    "instagram": "The phone is wrapped. Somewhere, a class group chat is already waiting for it.\n\nWhatsApp's own minimum age in the UK is 13. Whenever it arrives in your house, these are the five settings we would switch on first, all on your child's phone, all in Settings:\n\n1. Privacy, Groups: My contacts.\n2. Silence unknown callers.\n3. Profile photo, last seen and online: My contacts.\n4. Default message timer: off.\n5. Two step verification: on.\n\nWe put these, with the steps and the links to WhatsApp's own help pages, on a free page. There is one for nineteen other apps too, and an age page for every age from 6 to 15. Each one ends with a three question check, and that hands you on to the plan for your child's exact age.\n\nLeft on the default, anyone with your child's number can add them to a group without asking.\n\nWhich app would you most like someone to just tell you the settings for?\n\nWhat stage is your child? Three questions, no sign up, link in bio.",
+    "facebook": "The phone is wrapped. Somewhere, a class group chat is already waiting for it.\n\nWhatsApp's own minimum age in the UK is 13. Whenever it arrives in your house, these are the five settings we would switch on first, all on your child's phone, all in Settings:\n\n1. Privacy, Groups: My contacts. Only saved contacts can add them to a group; anyone else has to send an invite they can turn down.\n2. Silence unknown callers. Calls from numbers they do not know stop ringing.\n3. Profile photo, last seen and online: My contacts.\n4. Default message timer: off, so messages do not vanish unless they choose it.\n5. Two step verification: on.\n\nThe page has the steps and the links to WhatsApp's own help pages. There is one for nineteen other apps too, and an age page for every age from 6 to 15. Each ends with a three question check that hands you on to the plan for your child's exact age: https://www.guidedchildhood.com/is-whatsapp-safe?utm_source=facebook&utm_medium=social&utm_campaign=app-safety-week&utm_content=fb-whatsapp-five\n\nLeft on the default, anyone with your child's number can add them to a group without asking.\n\nWhich app would you most like someone to just tell you the settings for?",
+    "alt": "A card titled Five WhatsApp settings before the first phone, above a phone showing the setup steps on the Guided Childhood WhatsApp page."
+  }
+}

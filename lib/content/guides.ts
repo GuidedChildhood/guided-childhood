@@ -34,9 +34,138 @@ export type Guide = {
   updated: string
   /** App safety pages (lib/app-safety/apps.ts slugs) a parent with this worry looks at next. */
   apps?: string[]
+  /**
+   * The page's own wording for a section, when the DEVICE_ISSUES line is
+   * written for DiGi and reads as shorthand to a parent ("displacement and
+   * delayed onset"). Same claim, same source, plainer words; DiGi and the
+   * dashboard keep the original (28 November 2026 quality pass).
+   */
+  plain?: { mechanism?: string; response?: string; prevent?: string }
+  /**
+   * A guide whose question is a moment rather than a worry (Christmas morning)
+   * says why in its own words, in place of the issue's mechanism. The question
+   * is the heading and joins the FAQ structured data.
+   */
+  why?: { q: string; a: string }
+  /**
+   * The checklist a moment guide is for. Every step traces to a surface in the
+   * product: a device guide in the device_guides or phone_setup_guides tables,
+   * an agreement clause, or the timer. Settings appear only where those
+   * tables already hold them, so a menu change is fixed in one place.
+   */
+  steps?: { q: string; items: { title: string; body: string }[] }
+  /** The pages the guide builds on, listed first under More guides. */
+  links?: { href: string; label: string }[]
 }
 
 export const GUIDES: Guide[] = [
+  // THE CHRISTMAS SET, 28 November 2026. Justin: double down on search.
+  // Christmas Day is the biggest day of the year for a first phone, tablet or
+  // console, so these three lead the list (and so the hub, the app pages and
+  // the related lists) through December. Move them below the worries in
+  // January. Each stands on a DEVICE_ISSUES entry with its scripts, and every
+  // setting named in `steps` is one the device guides already hold:
+  //   phone: phone_setup_guides (migration 094), device_guides iphone and
+  //     android (014), the store, search and browser guides (077), all kept
+  //     current by the monthly review (119).
+  //   tablet or console: device_guides switch, xbox, playstation, firetablet
+  //     and roblox (014); the treat on the timer (078, lib/quests/daily-guide.ts).
+  //   Christmas Day: the agreement clauses (lib/content/agreement-clauses.ts),
+  //     the Christmas window and its small lift (lib/learning/holidays.ts),
+  //     the holiday bank (migration 127).
+  {
+    slug: 'new-phone-for-christmas',
+    question: 'New phone for Christmas: what to set up before they open it',
+    description: 'Set it up as a child\'s phone before it is wrapped: linked to yours, downloads asked for first, only the essentials, and three things agreed together.',
+    ages: 'Ages 9 to 13',
+    intro: 'Set the phone up as your child\'s phone before it goes under the tree: a child account linked to yours, every download asked for first, and only the essentials on the first day. Then, before the box is opened, agree together what the phone is for and where it sleeps at night. A phone that starts small can open up a step at a time as trust grows, which lands far better than taking things away in January.',
+    issueKey: 'first_phone',
+    updated: '2026-11-28',
+    apps: ['whatsapp', 'snapchat', 'tiktok', 'youtube'],
+    why: {
+      q: 'Why set it up before Christmas morning?',
+      a: 'Because a phone is far easier to open up than to close down. Family Link works best set up before your child\'s Google account is created, since adding it afterwards is harder, and both Family Link and Apple\'s Screen Time let you start the phone almost locked down and hand access back a little at a time. Christmas morning, in the middle of everything, is the hardest moment to do any of that well.',
+    },
+    steps: {
+      q: 'What should I set up before Christmas Day?',
+      items: [
+        { title: 'Make it a child\'s phone, linked to yours', body: 'On an iPhone, add your child as a child in Family Sharing. On Android, create their account inside Google Family Link before the phone is first used. Either way, the settings live on your phone, not theirs.' },
+        { title: 'Every download asks you first', body: 'Turn on Ask to Buy on an iPhone, or approval for every download in Family Link. Nothing new arrives without a conversation, and saying yes often to fair asks is what keeps the gate trusted.' },
+        { title: 'Start with the essentials only', body: 'Calls, messages, maps, the camera and a couple of learning apps, with SafeSearch on and the browser kept to approved sites. Nothing else on the first day. Social media stays last, until the readiness is built.' },
+        { title: 'A Screen Time passcode they do not know', body: 'On an iPhone, use a Screen Time passcode that is different from the unlock code. If your child knows both, the controls do nothing.' },
+        { title: 'A bedtime for the phone', body: 'Set Downtime on an iPhone, or a bedtime in Family Link, so the phone locks at night on its own. Then choose where it charges overnight, outside the bedroom, grown ups\' phones included.' },
+        { title: 'Three things agreed before the box is opened', body: 'What the phone is for, where it charges at night, and a promise said out loud: telling you about something bad online will never cost them the phone.' },
+      ],
+    },
+    links: [
+      { href: '/guides/when-should-my-child-get-a-phone', label: 'When should my child get their first phone?' },
+      { href: '/guides/phone-in-bedroom-at-night', label: 'Should my child have their phone in their bedroom at night?' },
+      { href: '/guides/christmas-screen-time-rules', label: 'Christmas Day screen time rules: a family agreement' },
+      { href: '/agreement', label: 'The family agreement: one page everyone signs' },
+    ],
+  },
+  {
+    slug: 'new-tablet-or-console-for-christmas',
+    question: 'Setting up your child\'s new tablet or console for Christmas',
+    description: 'Set it up before it is wrapped, on a child account linked to you: the age level, a daily limit, chat and spending sorted before the first game.',
+    ages: 'Ages 6 to 13',
+    intro: 'Set it up before it is wrapped, on a child account linked to yours, with four things sorted: the age level, a daily play limit and bedtime, who they can talk to online, and whether it can spend money. Nintendo, Xbox, PlayStation and Amazon each have family settings, run from your own phone or account. The last thing is a conversation rather than a setting: how much Christmas money can go on the game, agreed before the first ask.',
+    issueKey: 'in_game_spending',
+    updated: '2026-11-28',
+    apps: ['fortnite', 'roblox', 'minecraft', 'ea-sports-fc', 'call-of-duty'],
+    why: {
+      q: 'Why sort the spending before the first game?',
+      a: 'Because the shop inside a game asks your child, never you, and none of the top grossing games with loot boxes sought parental consent. Christmas brings a new account and gift cards on the same morning, so a plan made before the first ask is the one that holds.',
+    },
+    steps: {
+      q: 'What should I set up before Christmas Day?',
+      items: [
+        { title: 'A child account with their real birthday', body: 'Set the console up with a child account under your family, and give it your child\'s real date of birth. Many protections switch on by age, so an older age quietly turns them off.' },
+        { title: 'Your family app, linked to the device', body: 'Nintendo Switch: the Parental Controls app, linked with a code. Xbox: the Xbox Family Settings app. PlayStation 5: Family Management on your PlayStation account. Amazon Fire tablet: an Amazon Kids profile and the Parent Dashboard.' },
+        { title: 'The age level, a daily limit and a bedtime', body: 'Set the content level to their age, then a daily play time and a bedtime. The console locks or signs out when time is up, so the device calls time rather than you. Inside Guided Childhood the timer holds the daily guide for their age, and a longer session you choose to give goes down as a treat, never a rule broken.' },
+        { title: 'Chat off, or friends only', body: 'For younger children, turn online chat off, or keep it to friends only, and look at friend requests together. Online friends should be people they know in real life.' },
+        { title: 'No card saved on the account', body: 'Ask for approval on every purchase, set a monthly spending limit where the console offers one, and do not save a card. A gift card bought together, for an amount you agreed first, does the rest.' },
+        { title: 'The game rules agreed together', body: 'The tablet and gaming agreement covers it on one page: when screens go off, where devices sleep, asking before anything new, and spending in games.' },
+      ],
+    },
+    links: [
+      { href: '/guides/roblox-robux-spending', label: 'How do I stop my child spending money on Roblox?' },
+      { href: '/guides/child-cannot-stop-gaming', label: 'How do I get my child off the console without a fight?' },
+      { href: '/guides/christmas-screen-time-rules', label: 'Christmas Day screen time rules: a family agreement' },
+      { href: '/agreement', label: 'The family agreement: one page everyone signs' },
+    ],
+  },
+  {
+    slug: 'christmas-screen-time-rules',
+    question: 'Christmas Day screen time rules: a family agreement',
+    description: 'Agree the Christmas rules together before the day: a longer screen day planned on purpose, the same night time lines, and a date it goes back to normal.',
+    ages: 'Ages 4 to 13',
+    intro: 'Agree a Christmas version of your usual rules together before the day, rather than making them up on Boxing Day: a longer screen day planned on purpose, the same night time lines, and a date when the holiday goes back to normal. The Christmas holidays run about two weeks, and the routine that holds a school day goes with them. A plan your child helped make is the one they keep when the new presents come out.',
+    issueKey: 'holiday_creep',
+    updated: '2026-11-28',
+    apps: ['youtube', 'roblox', 'minecraft'],
+    why: {
+      q: 'Why do screen rules slip over Christmas?',
+      a: 'Because the structure that holds a school day disappears for about two weeks, and the screen fills the gap by default. New presents arrive on the same morning, often with no rules made for them yet.',
+    },
+    steps: {
+      q: 'What goes in a Christmas screen agreement?',
+      items: [
+        { title: 'Christmas Day can be different', body: 'Say it out loud: the day has more screen time, and that is a choice you made together. Inside Guided Childhood, a longer session you give on the timer goes down as a treat, never a rule broken.' },
+        { title: 'The night time lines stay', body: 'When screens go off at night, and devices charging outside bedrooms, grown ups included. Sleep is the biggest thing screens take, so these two hold every day of the holiday.' },
+        { title: 'A screen free Christmas dinner', body: 'A basket for phones during the meal, grown ups too, is one of the clauses the agreement offers. Christmas dinner is the meal most worth having everyone properly at the table.' },
+        { title: 'New presents are set up together', body: 'A new phone, tablet or console gets its settings before it is played with, and new games and apps are agreed before they are downloaded.' },
+        { title: 'Jobs still earn', body: 'Screen time still comes from jobs done. In Guided Childhood the daily guide lifts a little on its own over the Christmas holidays, and stars your child earned in term that the week had no room for are banked for the school holidays, so the extra time is time they earned.' },
+        { title: 'A date it goes back to normal', body: 'Pick the day the holiday rules end, a few days before term starts, and write it in, so the first school morning is not the first argument.' },
+      ],
+    },
+    links: [
+      { href: '/agreement', label: 'The family agreement: one page everyone signs' },
+      { href: '/guides/new-phone-for-christmas', label: 'New phone for Christmas: what to set up before they open it' },
+      { href: '/guides/new-tablet-or-console-for-christmas', label: 'Setting up your child\'s new tablet or console for Christmas' },
+      { href: '/guides/phones-at-the-dinner-table', label: 'How do we keep phones off the dinner table?' },
+    ],
+  },
   {
     slug: 'screen-time-arguments',
     question: 'How do I stop the screen time argument every night?',
@@ -79,13 +208,14 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 11 to 15',
     intro: 'If you have ever seen the glow under the door at one in the morning, you already know the question. The answer most families land on has less to do with rules than with where the phone sleeps.',
     issueKey: 'night_phone',
+    plain: { mechanism: 'Mostly it is not the light from the screen. Sleep gets pushed later and cut shorter: a conversation that carried on without them, and a device within reach of the pillow.' },
     updated: '2026-11-28',
     apps: ['tiktok', 'snapchat', 'youtube'],
   },
   {
     slug: 'child-cannot-stop-gaming',
     question: 'How do I get my child off the console without a fight?',
-    description: 'Why calling time in the middle of a match always ends in a row, and how to stop at the real finishing line instead: the end of the game, agreed before it starts.',
+    description: 'Why calling time in the middle of a match always ends in a row, and how to stop at the real finishing line: the end of the game, agreed before it starts.',
     ages: 'Ages 8 to 13',
     intro: 'You say time is up, they say one more minute, and the shouting starts. Most of the time they are not defying you, and there is a calmer way to end the evening than the clock.',
     issueKey: 'gaming_stop',
@@ -95,7 +225,7 @@ export const GUIDES: Guide[] = [
   {
     slug: 'meltdown-when-screen-time-ends',
     question: 'Why does my child melt down when screen time ends?',
-    description: 'Children get good at staying on a task long before they get good at leaving one. How to hand the ending to the episode or the timer, so you stop being the bad guy.',
+    description: 'Children learn to stay on a task long before they learn to leave one. Hand the ending to the episode or the timer, so you stop being the bad guy.',
     ages: 'Ages 4 to 10',
     intro: 'The tears when the tablet goes off are not a sign you have got it all wrong. They are very common at this age, and the fix is smaller than it feels.',
     issueKey: 'transition_off',
@@ -125,7 +255,7 @@ export const GUIDES: Guide[] = [
   {
     slug: 'what-age-social-media',
     question: 'What age should my child have social media?',
-    description: 'The ask usually comes years before the age the apps set. A stage check instead of a flat no: what each app does at this age, and the plan you both work towards.',
+    description: 'The ask comes years before the age the apps set. Instead of a flat no: what each app does at this age, and the plan you both work towards.',
     ages: 'Ages 9 to 13',
     intro: 'Most big apps set their own minimum age at 13, and the asking often starts at nine or ten, because a friend already has it. A flat no tends to teach a child to set the account up without you. A plan keeps it in the open.',
     issueKey: 'social_media_request',
@@ -135,7 +265,7 @@ export const GUIDES: Guide[] = [
   {
     slug: 'class-whatsapp-group',
     question: 'Should my child be in the class WhatsApp group?',
-    description: 'The class group chat arrives with the first phone, often in Year 6. What to teach before your child joins, so a nasty message at eleven at night comes to you.',
+    description: 'The class group chat arrives with the first phone, often in Year 6. What to teach before your child joins, so a nasty message at 11pm comes to you.',
     ages: 'Ages 9 to 12',
     intro: 'The class group usually arrives with the first phone, often before anyone has talked about how a group chat works. Those skills can be taught before the group exists.',
     issueKey: 'class_group_chat',
@@ -179,6 +309,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 9 to 15',
     intro: 'If homework stretches across the whole evening, the phone on the desk is usually why. Every buzz is a switch, and each switch costs more than the seconds it takes. The fix is where the phone is, not how strong your child is.',
     issueKey: 'homework_displacement',
+    plain: { mechanism: 'The claim that phones push out homework is made more often than it is measured, but a phone in the room during homework turns forty minutes into three hours of switching.' },
     updated: '2026-11-28',
   },
   {
@@ -193,7 +324,7 @@ export const GUIDES: Guide[] = [
   {
     slug: 'child-got-round-parental-controls',
     question: 'My child got round the parental controls. What now?',
-    description: 'Controls without agreement invite workarounds. How to move to oversight your child can see and helped set, with repair rather than punishment when it slips.',
+    description: 'Controls without agreement invite workarounds. Move to oversight your child can see and helped set, with repair rather than punishment when it slips.',
     ages: 'Ages 9 to 15',
     intro: 'Finding out your child has beaten the controls can feel like a betrayal. It is also very common, and it tells you something useful: the controls were a wall to climb rather than a rule they agreed to. That can change.',
     issueKey: 'controls_bypassed',
@@ -206,6 +337,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 11 to 15',
     intro: 'Catching your child with a phone they were not meant to have is a gut punch. The lie is usually less about character than about who gets to decide, and the way you respond to this one decides whether there is a next one you never hear about.',
     issueKey: 'sneaking',
+    plain: { mechanism: 'The lie is usually about who gets to decide, not about character. Checking that is hidden or out of proportion predicts more secrecy, and the thing these same children most want adults to know is "I want them to trust me".' },
     updated: '2026-11-28',
   },
   {
@@ -215,6 +347,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 13 to 16',
     intro: 'By thirteen most children see their phone as their own business, so a rule handed down gets resisted, then hidden. The fight is not proof that rules have failed. It is a sign the rules need to start being shared.',
     issueKey: 'constant_battle',
+    plain: { mechanism: 'Teenagers see their own phone use as their own business, so a rule handed down reads as an intrusion, and it gets resisted, then hidden.', prevent: 'Rules that move from yours, to shared, to theirs, a step at a time from eight, so at thirteen the handover is already half done.' },
     updated: '2026-11-28',
     apps: ['tiktok', 'instagram', 'snapchat'],
   },
