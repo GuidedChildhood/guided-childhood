@@ -1,6 +1,6 @@
 import { HAPPY } from '@gc/shared/happy-news'
 import { CHART_DAYS, chartSizing, starsNeeded, type ChartSection } from '@/lib/quests/after-school'
-import { DAY_COLOURS } from '@/components/quests/AfterSchoolChart'
+import { DAY_COLOURS, HappyStar } from '@/components/quests/AfterSchoolChart'
 
 // The stars to cut out, one A4 after each child's chart (Justin, 30 November
 // 2026: "printable stars to cut out... will the chart look the best possible,
@@ -14,20 +14,6 @@ import { DAY_COLOURS } from '@/components/quests/AfterSchoolChart'
 // stays plain enough to read across a kitchen and the cutting and sticking is
 // the treat. Same container units as the chart, so the preview and the print
 // are the same size relative to the sheet.
-
-function HappyStar({ fill }: { fill: string }) {
-  return (
-    <svg viewBox="0 0 40 40" width="100%" height="100%" aria-hidden>
-      <path
-        d="M20 3.5l4.9 10 11 1.5-8 7.7 2 10.9L20 28.4l-9.9 5.2 2-10.9-8-7.7 11-1.5z"
-        fill={fill} stroke={HAPPY.ink} strokeWidth="2" strokeLinejoin="round"
-      />
-      <circle cx="16.6" cy="19.2" r="1.5" fill={HAPPY.ink} />
-      <circle cx="23.4" cy="19.2" r="1.5" fill={HAPPY.ink} />
-      <path d="M16.4 23.2c1.9 2.2 5.3 2.2 7.2 0" fill="none" stroke={HAPPY.ink} strokeWidth="1.6" strokeLinecap="round" />
-    </svg>
-  )
-}
 
 function StarRow({ label, colour, count, size, labelText }: { label: string; colour: string; count: number; size: number; labelText: string }) {
   const cell = size + 2.4

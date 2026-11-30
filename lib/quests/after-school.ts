@@ -85,6 +85,17 @@ export function norm(s: string): string {
 // ── The week on the fridge ───────────────────────────────────────────────
 
 export const WEEKDAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'] as const
+/** The whole chart week, Monday first, as the photo reader names the days. */
+export const WEEK_DAYS = [...WEEKDAYS, 'Saturday', 'Sunday'] as const
+
+/** All seven dates of the star week beginning `monday`, Monday first. */
+export function weekDates(monday: string): string[] {
+  return [0, 1, 2, 3, 4, 5, 6].map(i => {
+    const d = new Date(`${monday}T12:00:00Z`)
+    d.setUTCDate(d.getUTCDate() + i)
+    return d.toISOString().slice(0, 10)
+  })
+}
 
 /** The five school day dates of the week beginning `monday` (YYYY-MM-DD). */
 export function weekdayDates(monday: string): string[] {
@@ -131,11 +142,11 @@ export function proposeTicks(
     const job = byTitle ?? (byRow && !used.has(byRow.id) ? byRow : undefined)
     if (!job) continue
     used.add(job.id)
-    r.days.slice(0, 5).forEach((filled, i) => {
+    r.days.slice(0, weekDates.length).forEach((filled, i) => {
       const date = weekDates[i]
       if (!filled || !date || date > today) return
       if (alreadyApproved.has(`${job.id}|${date}`)) return
-      out.push({ quest_id: job.id, title: job.title, date, day: WEEKDAYS[i] })
+      out.push({ quest_id: job.id, title: job.title, date, day: WEEK_DAYS[i] ?? '' })
     })
   }
   return out
@@ -154,7 +165,7 @@ export function parseChartRead(raw: string): ChartRead {
       return [{
         row: Number(o.row),
         title: String(o.title ?? '').slice(0, 120),
-        days: o.days.slice(0, 5).map(d => d === true),
+        days: o.days.slice(0, 7).map(d => d === true),
       }]
     })
     return { readable: true, rows }

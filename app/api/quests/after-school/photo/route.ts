@@ -4,7 +4,7 @@ import { createClient } from '@/lib/supabase/server'
 import { DIGI_MODEL, DIGI_MODEL_FALLBACKS } from '@/lib/config/digi'
 import { firstText } from '@/lib/digi/text'
 import { starWeekStart } from '@/lib/quests/star-week'
-import { listFor, parseChartRead, proposeTicks, weekdayDates, type ListQuest } from '@/lib/quests/after-school'
+import { chartSectionsFor, parseChartRead, proposeTicks, weekDates, type ListQuest } from '@/lib/quests/after-school'
 
 // Photo of the fridge chart, read into proposed ticks (the After school list,
 // Justin, 30 November 2026).
@@ -67,17 +67,22 @@ export async function POST(req: NextRequest) {
   if (!child) return NextResponse.json({ error: 'unknown child' }, { status: 404 })
 
   const { data: quests } = await supabase
-    .from('family_quests').select('id, title, emoji, child_id, band, blocks_screens, schedule, created_at')
+    .from('family_quests').select('id, title, emoji, child_id, band, blocks_screens, schedule, schedule_days, created_at')
     .eq('user_id', user.id).eq('active', true)
-  const list = listFor((quests ?? []) as ListQuest[], childId)
+  // Every job row on the printed chart, in the order it printed: the After
+  // school section, then the other jobs. The Bonus row is not a job, so a
+  // filled bonus star is the child's to enjoy, not a tick to save.
+  const list = chartSectionsFor((quests ?? []) as (ListQuest & { schedule_days?: number[] | null })[], childId)
+    .filter(s => s.key !== 'bonus')
+    .flatMap(s => s.rows)
   if (list.length === 0) return NextResponse.json({ error: 'no list' }, { status: 400 })
 
   const monday = starWeekStart()
-  const dates = weekdayDates(monday)
+  const dates = weekDates(monday)
   const today = new Date().toISOString().slice(0, 10)
 
   const rows = list.map((q, i) => `${i + 1}. ${q.title}`).join('\n')
-  const system = `You read a printed weekly chart from a photo. The chart is a grid: one row per job down the left, and five columns, Monday to Friday, each with one star box. A box counts as filled when it has been coloured in, ticked, crossed, stickered or drawn on. An empty printed outline is not filled.
+  const system = `You read a printed weekly star chart from a photo. The chart is a grid: one row per job down the left, in sections, and seven columns, Monday to Sunday, each with one star box or a short dash where the job is not due. A box counts as filled when it has been coloured in, ticked, crossed, drawn on, or has a cut out paper star stuck on it. An empty printed star outline is not filled, and a dash is never filled. Ignore the Bonus stars row.
 
 The jobs printed on this chart, in order, are:
 ${rows}
@@ -85,11 +90,11 @@ ${rows}
 Rules:
 1. Report only what you can see. If you cannot make out the grid, set readable to false.
 2. One entry per job row you can see, using the row number and the job title as printed.
-3. days is exactly five true or false values, Monday first.
+3. days is exactly seven true or false values, Monday first.
 4. Describe nothing else in the photo. If there is anything other than the chart, ignore it.
 
 Reply with ONLY this JSON, no prose:
-{"readable": true, "rows": [{"row": 1, "title": "Reading record", "days": [true, false, false, false, false]}]}`
+{"readable": true, "rows": [{"row": 1, "title": "Reading record", "days": [true, false, false, false, false, false, false]}]}`
 
   let raw = ''
   try {

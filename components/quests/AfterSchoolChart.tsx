@@ -26,12 +26,27 @@ const SECTION_TINT: Record<ChartSection['key'], string> = {
   bonus: HAPPY.pink,
 }
 
-function Star({ colour }: { colour: string }) {
+/** The drawn happy star: the cut out sheet, and a done box on the live chart. */
+export function HappyStar({ fill }: { fill: string }) {
+  return (
+    <svg viewBox="0 0 40 40" width="100%" height="100%" aria-hidden>
+      <path
+        d="M20 3.5l4.9 10 11 1.5-8 7.7 2 10.9L20 28.4l-9.9 5.2 2-10.9-8-7.7 11-1.5z"
+        fill={fill} stroke={HAPPY.ink} strokeWidth="2" strokeLinejoin="round"
+      />
+      <circle cx="16.6" cy="19.2" r="1.5" fill={HAPPY.ink} />
+      <circle cx="23.4" cy="19.2" r="1.5" fill={HAPPY.ink} />
+      <path d="M16.4 23.2c1.9 2.2 5.3 2.2 7.2 0" fill="none" stroke={HAPPY.ink} strokeWidth="1.6" strokeLinecap="round" />
+    </svg>
+  )
+}
+
+function Star({ colour, waiting = false }: { colour: string; waiting?: boolean }) {
   return (
     <svg viewBox="0 0 40 40" width="100%" height="100%" aria-hidden>
       <path
         d="M20 4.5l4.6 9.6 10.5 1.4-7.7 7.3 1.9 10.4L20 28.2l-9.3 5 1.9-10.4-7.7-7.3 10.5-1.4z"
-        fill="none" stroke={colour} strokeWidth="2.6" strokeLinejoin="round"
+        fill="none" stroke={colour} strokeWidth={waiting ? 3.4 : 2.6} strokeLinejoin="round" strokeDasharray={waiting ? '4 3' : undefined}
       />
     </svg>
   )
@@ -56,14 +71,26 @@ export type AfterSchoolChartProps = {
   sections: ChartSection[]
   week: string
   qr: string | null
+  /**
+   * The live chart in the app (Justin, 30 November 2026: "a live version on
+   * app that mirrors printable"). Keyed `${questId}|${dayIndex}`, Monday 0:
+   * approved boxes fill with the happy star, ticks waiting on a yes go dashed.
+   * Left out, the chart is the blank one that prints.
+   */
+  live?: Record<string, 'approved' | 'pending'>
+  /** Monday 0 to Sunday 6, ringed on the live chart. */
+  today?: number
 }
 
-export default function AfterSchoolChart({ name, sections, week, qr }: AfterSchoolChartProps) {
+export default function AfterSchoolChart({ name, sections, week, qr, live, today }: AfterSchoolChartProps) {
   // Room for the job rows once the title, day pills, section bands and the
   // footer have taken theirs, in container widths. A short list gets big
   // friendly rows; a long one shrinks to fit rather than spill onto page two.
   const { rowH, box } = chartSizing(sections)
-  const label = rowH >= 7 ? 3.1 : 2.6
+  // Two lines only when two lines fit the row; a tight chart drops to one
+  // line, so a long job name never runs into the row below it.
+  const lines = rowH >= 6.6 ? 2 : 1
+  const label = Math.min(rowH >= 7 ? 3.1 : 2.6, (rowH - 0.8) / (lines * 1.12))
   const title = `${name.toUpperCase()}'S STAR CHART`
 
   return (
@@ -81,7 +108,7 @@ export default function AfterSchoolChart({ name, sections, week, qr }: AfterScho
       <div style={{ display: 'grid', gridTemplateColumns: '34% repeat(7, 1fr)', columnGap: '0.8cqw', marginBottom: '1cqw' }}>
         <span />
         {CHART_DAYS.map((d, i) => (
-          <span key={d} style={{ background: DAY_COLOURS[i], color: DAY_TEXT[i], borderRadius: '1.6cqw 1.6cqw 0.6cqw 0.6cqw', textAlign: 'center', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: '2.3cqw', padding: '0.9cqw 0', letterSpacing: '0.04em' }}>
+          <span key={d} aria-current={live && today === i ? 'date' : undefined} style={{ background: DAY_COLOURS[i], color: DAY_TEXT[i], borderRadius: '1.6cqw 1.6cqw 0.6cqw 0.6cqw', textAlign: 'center', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: '2.3cqw', padding: '0.9cqw 0', letterSpacing: '0.04em', boxShadow: live && today === i ? '0 0 0 0.5cqw var(--ink)' : undefined }}>
             {d.toUpperCase()}
           </span>
         ))}
@@ -101,17 +128,23 @@ export default function AfterSchoolChart({ name, sections, week, qr }: AfterScho
                 <span className="asc-ico" style={{ width: `${Math.min(6, rowH - 1.6)}cqw`, height: `${Math.min(6, rowH - 1.6)}cqw`, flexShrink: 0, display: 'inline-flex' }}>
                   <HappyIcon name={jobIconFor(r.emoji, r.title)} size={40} />
                 </span>
-                <span style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: `${label}cqw`, lineHeight: 1.12, color: 'var(--ink)', overflow: 'hidden', display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical' }}>
+                <span style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: `${label}cqw`, lineHeight: 1.12, color: 'var(--ink)', overflow: 'hidden', display: '-webkit-box', WebkitLineClamp: lines, WebkitBoxOrient: 'vertical', overflowWrap: 'anywhere' }}>
                   {r.title}
                 </span>
               </span>
               {r.days.map((due, i) => (
                 <span key={i} style={{ display: 'flex', justifyContent: 'center' }}>
-                  {due ? (
-                    <span aria-label={`${CHART_DAYS[i]} star`} style={{ width: `${box}cqw`, height: `${box}cqw`, display: 'block' }}>
-                      <Star colour={DAY_COLOURS[i]} />
-                    </span>
-                  ) : (
+                  {due ? (() => {
+                    const state = live?.[`${r.id}|${i}`]
+                    return (
+                      <span
+                        aria-label={`${CHART_DAYS[i]} star${state === 'approved' ? ', done' : state === 'pending' ? ', ticked, waiting for a yes' : ''}`}
+                        style={{ width: `${box}cqw`, height: `${box}cqw`, display: 'block' }}
+                      >
+                        {state === 'approved' ? <HappyStar fill={DAY_COLOURS[i]} /> : <Star colour={DAY_COLOURS[i]} waiting={state === 'pending'} />}
+                      </span>
+                    )
+                  })() : (
                     <span aria-label={`${CHART_DAYS[i]}, not today's job`} style={{ width: `${box * 0.5}cqw`, height: '0.5cqw', borderRadius: 4, background: 'var(--ink-light)', opacity: 0.45 }} />
                   )}
                 </span>
@@ -145,7 +178,7 @@ export default function AfterSchoolChart({ name, sections, week, qr }: AfterScho
           />
         )}
         <p style={{ fontSize: '2.2cqw', color: 'var(--ink-soft)', lineHeight: 1.4, margin: 0, flex: 1 }}>
-          Take a photo of this chart in the app and we will update the stars. Scan the code to open {name}&apos;s page, or tick the jobs there by hand.
+          Every Sunday, take a photo of this chart in the app and we will update the stars. Scan the code to open {name}&apos;s page, or tick the jobs there by hand.
         </p>
         <p style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: '2.8cqw', color: HAPPY.coral, margin: 0, textAlign: 'right', flexShrink: 0 }}>
           You&apos;re doing<br />amazing!

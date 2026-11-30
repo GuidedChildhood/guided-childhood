@@ -9,9 +9,9 @@ import StarCutSheet from '@/components/quests/StarCutSheet'
 import { jobIconFor } from '@/lib/quests/job-icon'
 import { scheduleLabel } from '@/lib/quests/due'
 import { canPrintHere } from '@/lib/kid/print-anywhere'
-import { chartWeekStart } from '@/lib/quests/star-week'
+import { starWeekStart } from '@/lib/quests/star-week'
 import {
-  HOMEWORK_CHIPS, HOME_CHIPS, LIST_JOB_STARS, emojiForTitle, listFor, onList, chartSectionsFor,
+  HOMEWORK_CHIPS, HOME_CHIPS, LIST_JOB_STARS, emojiForTitle, listFor, onList, chartSectionsFor, weekDates,
   type ListChip, type ListQuest, type ProposedTick,
 } from '@/lib/quests/after-school'
 
@@ -75,7 +75,7 @@ function isWeekend(): boolean {
   return d === 'Sat' || d === 'Sun'
 }
 
-const DAY_SHORT: Record<string, string> = { Monday: 'Mon', Tuesday: 'Tue', Wednesday: 'Wed', Thursday: 'Thu', Friday: 'Fri' }
+const DAY_SHORT: Record<string, string> = { Monday: 'Mon', Tuesday: 'Tue', Wednesday: 'Wed', Thursday: 'Thu', Friday: 'Fri', Saturday: 'Sat', Sunday: 'Sun' }
 
 function Switch({ on, label, onClick, disabled }: { on: boolean; label: string; onClick: () => void; disabled?: boolean }) {
   // The button is the full 44px tap target; the drawn switch sits inside it.
@@ -287,6 +287,18 @@ export default function AfterSchoolList({ initialChild }: { initialChild: string
 
   const chipOn = (c: ListChip) => (everyone ? children.every(k => onList(quests, k.id, c.title)) : !!active && onList(quests, active, c.title))
   const weekend = isWeekend()
+  // The live chart: this star week's ticks laid onto the same grid that
+  // prints, so the app and the fridge show one chart. Approved fills the
+  // box, a tick waiting on a yes goes dashed.
+  const thisWeek = weekDates(starWeekStart())
+  const live: Record<string, 'approved' | 'pending'> = {}
+  for (const t of ticks) {
+    const day = thisWeek.indexOf(t.tick_date)
+    if (day < 0 || (t.child_id !== active && t.child_id !== null)) continue
+    if (t.status === 'approved' || t.status === 'pending') live[`${t.quest_id}|${day}`] = t.status
+  }
+  const todayIdx = thisWeek.indexOf(today)
+  const sunday = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', weekday: 'short' }).format(new Date()) === 'Sun'
   const allDone = gated.length > 0 && gatedDone === gated.length
 
   return (
@@ -359,6 +371,19 @@ export default function AfterSchoolList({ initialChild }: { initialChild: string
         <p role="alert" style={{ ...BODY, color: 'var(--ink)', fontWeight: 700, background: 'var(--pastel-pink)', border: 'var(--edge)', borderRadius: 'var(--radius-tile)', padding: '10px 14px', margin: '12px 0' }}>
           {error}
         </p>
+      )}
+
+      {/* Sunday is when the paper week comes back into the app. */}
+      {sunday && list.length > 0 && (
+        <a href="#photo" style={{ ...GROUP, display: 'flex', alignItems: 'center', gap: 14, padding: '14px 16px', marginTop: 12, background: 'var(--butter)', textDecoration: 'none', color: 'var(--ink)' }}>
+          <span aria-hidden style={{ width: 48, height: 48, borderRadius: 'var(--radius-tile)', background: 'var(--white)', border: 'var(--edge)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
+            <HappyIcon name="camera" size={32} />
+          </span>
+          <span style={{ minWidth: 0 }}>
+            <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', lineHeight: 1.2 }}>It&apos;s Sunday. Snap the fridge chart</span>
+            <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', marginTop: 2 }}>One photo and {name}&apos;s week updates here, then print next week&apos;s.</span>
+          </span>
+        </a>
       )}
 
       {/* ── After school, before screens ─────────────────────────────── */}
@@ -500,11 +525,14 @@ export default function AfterSchoolList({ initialChild }: { initialChild: string
         These go on the chart after the After school section. <Link href={`/dashboard/quests/manage?child=${active ?? ''}`} style={{ color: 'var(--terracotta-dark)', fontWeight: 700 }}>Change them on Manage jobs</Link>
       </p>
 
-      {/* ── The chart, previewed exactly as it prints ─────────────────── */}
-      <p style={GROUP_HEAD}>{name}&apos;s star chart</p>
+      {/* ── The chart: live here, blank on the printed copy ───────────── */}
+      <p style={GROUP_HEAD}>{name}&apos;s chart this week</p>
       <div id="chart" style={{ ...GROUP, padding: 16, background: 'var(--cream)' }}>
+        <p style={{ ...BODY, fontSize: 'var(--text-sm)', maxWidth: 420, margin: '0 auto 12px' }}>
+          Live as {name} does the jobs: a coloured star is done and agreed, a dashed one is ticked and waiting for your yes. The printed copy comes out blank, ready for the fridge.
+        </p>
         <div style={{ maxWidth: 420, margin: '0 auto', border: 'var(--edge)', borderRadius: 12, overflow: 'hidden', boxShadow: 'var(--lift)', background: 'var(--white)' }}>
-          {active && <AfterSchoolChart name={child?.name ?? 'Your child'} sections={sections} week={chartWeekStart()} qr={qr} />}
+          {active && <AfterSchoolChart name={child?.name ?? 'Your child'} sections={sections} week={starWeekStart()} qr={qr} live={live} today={todayIdx >= 0 ? todayIdx : undefined} />}
         </div>
         {withStars && active && (
           <div style={{ maxWidth: 420, margin: '14px auto 0', border: 'var(--edge)', borderRadius: 12, overflow: 'hidden', boxShadow: 'var(--lift)', background: 'var(--white)' }}>
