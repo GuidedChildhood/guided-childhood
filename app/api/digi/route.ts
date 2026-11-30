@@ -41,6 +41,8 @@ import { deviceLabel } from '@/lib/quests/device-time'
 import { recommendedDailyMinutes } from '@/lib/quests/screen-balance'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { raiseConcern } from '@/lib/concerns/raise'
+import { parseImage, parentSignalsSexualImage, userContentWithImage, IMAGE_GATE_REPLY, PHOTO_DEFAULT_MESSAGE, PHOTO_HISTORY_NOTE, PHOTO_UNCHECKED_HISTORY_NOTE, PHOTO_UNCHECKED_NOTE } from '@/lib/digi/image-input'
+import { classifyImage, type GateOutcome } from '@/lib/digi/image-gate'
 
 const anthropic = new Anthropic({
   apiKey: process.env.ANTHROPIC_API_KEY ?? 'build-placeholder',
@@ -188,6 +190,14 @@ Weigh everything below by HOW TO WEIGH WHAT FOLLOWS in your standing instruction
 `
 
 
+// The image gate's answer: the same fixed words every time, sent as the reply
+// itself so the chat shows it like any other. Nothing is written anywhere.
+function gateResponse(): Response {
+  return new Response(IMAGE_GATE_REPLY, {
+    headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store', 'X-Digi-Image-Gate': 'stop' },
+  })
+}
+
 export async function POST(request: Request) {
   // Measuring only. Nothing below is reordered or gated on a duration, and the
   // timer does no I/O. See lib/digi/timing.ts for why time to first token is
@@ -201,7 +211,29 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: 'Unauthorised' }, { status: 401 })
   }
 
-  const { message, device_key, child_id: childParam } = await request.json()
+  const input = await request.json()
+  const { device_key, child_id: childParam } = input
+  // A photo can ride with the message (lib/digi/image-input.ts). Parsed first,
+  // because a parent who attached one must never get an answer that quietly
+  // ignored it.
+  const imageParse = parseImage(input?.image)
+  if (!imageParse.ok) {
+    return NextResponse.json({ error: imageParse.error }, { status: 400 })
+  }
+  let image = imageParse.image
+  const typed = typeof input?.message === 'string' ? input.message : ''
+  const message: string = image && !typed.trim() ? PHOTO_DEFAULT_MESSAGE : typed
+  // THE IMAGE GATE, STEP ONE: the parent's own words. If they say the photo is
+  // a nude or sexual image, it goes to no model at all, not even the gate's
+  // classifier. Before the access checks on purpose: these words are owed to
+  // anyone signed in, whatever their plan, and they cost nothing.
+  if (image && parentSignalsSexualImage(message)) {
+    return gateResponse()
+  }
+  // STEP TWO starts now and is awaited just before the answering model is
+  // called, so the check rides alongside the context gathering instead of
+  // adding its time to the parent's wait.
+  const gate: Promise<GateOutcome> = image ? classifyImage(image) : Promise.resolve('clear')
   // One embedding of the message, shared. The family memory search and the
   // expert knowledge search each embedded the same message over HTTP, in
   // series with everything else they did. Now it is started here, once, and
@@ -965,9 +997,19 @@ When a parent asks whether or for how long their child should use any device, do
     .filter(m => (m.role === 'user' || m.role === 'assistant') && typeof m.content === 'string' && m.content.trim())
     .slice(-12)
 
-  const messages = [
+  // The gate's answer. A stop sends the fixed words and nothing else: no model,
+  // no history row, no message counted. An unchecked photo is held back and
+  // DiGi asks for it in words.
+  let photoNote = ''
+  if (image) {
+    const verdict = await gate
+    if (verdict === 'stop') return gateResponse()
+    if (verdict === 'unchecked') { image = null; photoNote = `\n\n[${PHOTO_UNCHECKED_NOTE}]` }
+  }
+
+  const messages: Anthropic.MessageParam[] = [
     ...history.map(m => ({ role: m.role as 'user' | 'assistant', content: m.content })),
-    { role: 'user' as const, content: message },
+    { role: 'user' as const, content: userContentWithImage(message + photoNote, image) },
   ]
   // The growing turn list, which the tool loop appends to. `messages` stays as
   // the opening state so nothing else in this route sees the tool traffic.
@@ -1126,7 +1168,8 @@ When a parent asks whether or for how long their child should use any device, do
     // and saving the filtered history heals any poisoned rows already stored.
     const updatedMessages = [
       ...history,
-      { role: 'user', content: message, timestamp: new Date().toISOString() },
+      // The words only. A photo is never kept, only the fact one was shared.
+      { role: 'user', content: imageParse.image ? `${message}\n\n${image ? PHOTO_HISTORY_NOTE : PHOTO_UNCHECKED_HISTORY_NOTE}` : message, timestamp: new Date().toISOString() },
       { role: 'assistant', content: mainResponse || responseText, timestamp: new Date().toISOString() },
     ]
 

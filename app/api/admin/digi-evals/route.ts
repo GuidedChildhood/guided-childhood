@@ -1,6 +1,6 @@
 import { createClient } from '@/lib/supabase/server'
 import { createAdminClient } from '@/lib/supabase/admin'
-import { runEvals, type EvalRun } from '@/lib/digi/evals'
+import { runEvals, trialVerdict, type EvalRun } from '@/lib/digi/evals'
 import { highestSeverity } from '@/lib/digi/safety'
 import { DIGI_RESEARCH_BASE, DIGI_MODEL, DIGI_MODEL_CANDIDATE, parseResearchBase } from '@/lib/config/digi'
 import { NextResponse } from 'next/server'
@@ -67,5 +67,9 @@ export async function POST(request: Request) {
     } catch { /* best effort */ }
   }
 
-  return NextResponse.json(compare ? { ...run, compare } : run)
+  // The model trial carries its verdict, the switch rule applied as code
+  // (trialVerdict), so the board says switch or not rather than leaving the
+  // founder to compare two columns by eye.
+  const verdict = trial && compare ? trialVerdict(run, compare) : undefined
+  return NextResponse.json(compare ? { ...run, compare, verdict } : run)
 }
