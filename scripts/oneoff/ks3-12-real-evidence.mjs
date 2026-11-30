@@ -40,12 +40,12 @@ delete two.image
 two.media = {
   kind: 'image',
   src: CLIPS + 'breakfast.jpg',
-  alt: 'A worried woman in a lab coat holds up a bowl of cereal under a red banner that says CONFIRMED. She is an invented person, made by a computer for this lesson.',
+  alt: 'A worried woman in a lab coat holds up a bowl of cereal under a red banner: CONFIRMED: SCIENTISTS WARN THIS BREAKFAST IS HARMING CHILDREN. Lower down: The study they don\'t want parents to see. A yellow tag: SHARE BEFORE IT\'S DELETED. She is an invented person, made by a computer for this lesson.',
   tells: [
     'The bottle label is nonsense letters',
     'The name badge is squiggles, so there is no name to check',
-    'The spoon melts into the bowl',
-    'No scientist named, no study linked',
+    'The bowl has a handle that goes nowhere',
+    '"The study they don\'t want parents to see", but no study is named',
   ],
 }
 two.script = two.script + LOOK
