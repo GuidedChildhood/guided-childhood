@@ -80,17 +80,17 @@
    "gdcNumber": "060",
    "title": "Europe's draft law would give a 13 year old a social media account, capped at one hour a day (EU KIDS Act)",
    "researchVerificationStatus": "VERIFIED outside the radar; see the source document",
-   "founderVoiceReviewStatus": "NOT DONE",
+   "founderVoiceReviewStatus": "PASS, 2026-11-30T10:25:00Z, Claude Code, founder voice review",
    "platformVariants": {
     "linkedin": {
      "state": "WRITTEN",
-     "where": "https://docs.google.com/document/d/1egD65BSEctnOKnl9NZb3AjHxgnx7bAIJu5PbxFnu6Sk/edit"
+     "where": "https://docs.google.com/document/d/1IlqtRyTleYMzTUSk8x5-fkyraEsmT9eddgZXY7pfL4M/edit"
     }
    },
    "finalText": null,
    "firstComment": null,
    "sourceReferences": [
-    "https://docs.google.com/document/d/1egD65BSEctnOKnl9NZb3AjHxgnx7bAIJu5PbxFnu6Sk/edit"
+    "https://docs.google.com/document/d/1IlqtRyTleYMzTUSk8x5-fkyraEsmT9eddgZXY7pfL4M/edit"
    ],
    "approvedAssetLocations": [],
    "mediaReviewStatus": "not recorded",
@@ -99,13 +99,13 @@
    "schedulingPermission": false,
    "automaticPublishingPermission": false,
    "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
-   "lastUpdated": null,
-   "holdReason": "the pack still needs: Instagram caption, Facebook adaptation, a visual brief for each platform, motion requirements; the founder voice review is NOT DONE",
+   "lastUpdated": "2026-11-30",
+   "holdReason": "the pack still needs: Instagram caption, Facebook adaptation, a visual brief for each platform, motion requirements",
    "origin": {
     "kind": "completion queue",
-    "sourceDoc": "https://docs.google.com/document/d/1egD65BSEctnOKnl9NZb3AjHxgnx7bAIJu5PbxFnu6Sk/edit",
+    "sourceDoc": "https://docs.google.com/document/d/1IlqtRyTleYMzTUSk8x5-fkyraEsmT9eddgZXY7pfL4M/edit",
     "slot": "Mon 30 Nov 08:00",
-    "note": "The feedback window closes 3 December 2026, read off the consultation itself. Say so in each version.",
+    "note": "The feedback window closes 3 December 2026, read off the consultation itself. Say so in each version. The 08:00 Mon 30 Nov slot passed unscheduled; Justin posts v2 by hand before 3 December.",
     "textIsIn": "the source document; use it exactly as approved"
    },
    "complete": false
@@ -349,9 +349,9 @@
    "complete": false
   }
  ],
- "version": "b363e4ee64e4",
- "generatedAt": "2026-11-26T11:19:01.277Z",
- "sourceCommit": "e40b545812be32402226f0d25445159ba9931ee1",
+ "version": "118d4e647aa0",
+ "generatedAt": "2026-11-30T10:23:37.183Z",
+ "sourceCommit": "ac357879c8d76186f2dbbc4fb44961a885bcae11",
  "counts": {
   "posts": 8,
   "complete": 2,
