@@ -120,7 +120,8 @@
     "seo-titles": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/seo/titles.test.ts lib/age-questions/age-questions.test.ts",
     "awaiting-app-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/handover/awaiting-app.test.ts",
     "digi-model-trial": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs scripts/digi-model-trial.ts",
-    "digi-image-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/digi/image-input.test.ts lib/digi/evals.test.ts",
+    "digi-safety-shots": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs scripts/digi-safety-shots.mjs",
+    "digi-image-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/digi/image-input.test.ts lib/digi/evals.test.ts lib/digi/incident.test.ts",
     "app-handoff-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/app-safety/handoff.test.ts"
   },
   "dependencies": {

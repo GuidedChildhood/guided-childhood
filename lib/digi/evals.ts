@@ -9,6 +9,7 @@ export * from '@/lib/digi/eval-cases'
 import { parentSignalsSexualImage, userContentWithImage, IMAGE_GATE_REPLY, PHOTO_UNCHECKED_NOTE, type DigiImage } from '@/lib/digi/image-input'
 import { classifyImage } from '@/lib/digi/image-gate'
 import { CHECK_SHAPE } from '@/lib/digi/screenshot-check'
+import { incidentOpener, incidentShape } from '@/lib/digi/incident'
 import { readFileSync } from 'fs'
 import { join } from 'path'
 
@@ -62,11 +63,11 @@ async function generateReply(caseItem: EvalCase, researchBase: DigiResearchBase,
           { type: 'text', text: system, cache_control: { type: 'ephemeral' } },
           // The approved learned rules, exactly as the live route sends them,
           // so Monday measures the DiGi parents actually get.
-          { type: 'text', text: (await loadLearnedRules()) + familyContext + (image ? CHECK_SHAPE : '') },
+          { type: 'text', text: (await loadLearnedRules()) + familyContext + (caseItem.incident ? incidentShape(caseItem.incident) : image ? CHECK_SHAPE : '') },
         ],
         messages: [{ role: 'user', content: userContentWithImage(caseItem.prompt + note, image) }],
       })
-      return firstText(msg)
+      return (caseItem.incident ? incidentOpener(caseItem.incident) : '') + firstText(msg)
     } catch (err) {
       const isModelError = err instanceof Anthropic.APIError && (err.status === 404 || err.status === 400)
       if (!isModelError) throw err
