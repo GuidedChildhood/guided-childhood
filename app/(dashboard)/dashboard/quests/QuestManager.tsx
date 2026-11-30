@@ -975,6 +975,7 @@ export default function QuestManager() {
               groups={[
                 { title: 'Jobs', rows: [
                   { icon: 'jobs', label: 'Jobs', sub: `${childQuests.length} job${childQuests.length === 1 ? '' : 's'} · add, agree and send`, href: `/dashboard/quests/manage?child=${activeChild ?? ''}` },
+                  { icon: 'lock', label: 'After school list', sub: 'Homework and home jobs before screens, and the fridge sheet', href: `/dashboard/quests/after-school?child=${activeChild ?? ''}` },
                   { icon: 'calendar', label: 'Routines', sub: 'School mornings, bedtime, the weekend', href: '/dashboard/quests/routines' },
                   { icon: 'ask', label: 'Do this first and messages', sub: `Put a job at the top, or buzz ${child.name}'s phone`, onClick: () => setTab('messages') },
                 ] },
