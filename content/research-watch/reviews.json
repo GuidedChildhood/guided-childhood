@@ -98,5 +98,14 @@
     "limitations": "Advocacy, and the lead author cites her own earlier survey. The 19 seconds grooming figure and the 51 percent extremism figure were read only as quoted in the essay, not at source, so neither is cleared. Sales and revenue figures are press estimates. US framing (ESRB, Congress).",
     "reason": "Closest After Babel has come to our own line: name the design fault, do not make the game the villain, and do not keep children from playing. Already in the pipeline as GDC 064 (PR 1660), so no new candidate from this run. Haidt and the authors may be named when quoted accurately.",
     "parentProblem": "none"
+  },
+  "https://www.afterbabel.com/p/handwriting-vs-screens-schools": {
+    "verdict": "CONTEXT",
+    "read": "full",
+    "design": "Guest essay by Zach Schonbrun on After Babel, 23 November 2026, introduced by Jon Haidt. Not a study and no new data. Built on secondary sources: a review of 30 handwriting and typing studies, a review of nearly 120 studies, Karin James (2017), a 1992 American Journal of Occupational Therapy paper and its 2020 replication, two EdWeek teacher surveys from 2026, a 2018 UK shoelace survey, plus interviews and a lab visit described without data.",
+    "finding": "Argues the screens in schools debate looks at what children see and misses what they do with their hands: typing skips the motor and touch steps that handwriting uses, so it is weaker for early literacy and memory. Quotes the share of the school day spent on fine motor work falling from as much as 60 percent (1992) to 18 percent for fourth graders (2020 replication), and teachers reporting weaker fine motor skills in most four and five year olds.",
+    "limitations": "Opinion essay. The school day figures are two US studies 28 years apart. The teacher surveys are perception, not measurement. The brain network findings show handwriting engages more regions, not that typing harms learning. US classrooms throughout. None of the figures was opened at source, so none is cleared.",
+    "reason": "No position. Handwriting against typing is a classroom pedagogy question, not a phone or feed question, and nothing in our product teaches or measures it. Fair to note it moves the After Babel argument away from screen time toward what the activity does, which is closer to our line than their usual one. No candidate.",
+    "parentProblem": "none"
   }
 }
