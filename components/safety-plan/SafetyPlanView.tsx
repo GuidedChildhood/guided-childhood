@@ -63,7 +63,7 @@ export default function SafetyPlanView({ plan, print = false }: Props) {
         {print ? (
           <ol style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gridTemplateColumns: 'repeat(5, 1fr)', gap: 6 }}>
             {STAGE_PAGES.map((s, i) => (
-              <li key={s.num} style={{ border: states[i] === 'here' ? '2px solid #222' : '1px solid #999', borderRadius: 8, padding: '4px 6px', fontSize: 11, lineHeight: 1.3 }}>
+              <li key={s.num} style={{ border: states[i] === 'here' ? '2px solid var(--ink)' : '1px solid var(--ink-light)', borderRadius: 8, padding: '4px 6px', fontSize: 11, lineHeight: 1.3 }}>
                 <strong>{states[i] === 'stamped' ? '✓ ' : ''}{s.name}</strong><br />{states[i] === 'stamped' ? 'Stamped' : states[i] === 'here' ? 'Now' : `Ages ${s.ages}`}
               </li>
             ))}
@@ -78,8 +78,8 @@ export default function SafetyPlanView({ plan, print = false }: Props) {
                 <span aria-hidden style={{
                   width: 28, height: 28, borderRadius: 999, flexShrink: 0, display: 'grid', placeItems: 'center',
                   fontWeight: 900, fontSize: 14, border: 'var(--edge)', position: 'relative',
-                  background: st === 'stamped' ? 'var(--terracotta)' : st === 'here' ? 'var(--ink)' : '#fff',
-                  color: st === 'here' ? '#fff' : 'var(--ink)',
+                  background: st === 'stamped' ? 'var(--terracotta)' : st === 'here' ? 'var(--ink)' : 'var(--white)',
+                  color: st === 'here' ? 'var(--white)' : 'var(--ink)',
                 }}>{st === 'stamped' ? '✓' : s.num}</span>
                 <span style={{ paddingTop: 3 }}>
                   <span style={{ fontWeight: 800, fontSize: print ? 14 : 'var(--text-md)' }}>{s.name}</span>
@@ -191,7 +191,7 @@ function Section({ title, print, children }: { title: string; print: boolean; ch
   return (
     <div style={{ marginTop: print ? 14 : 22, breakInside: 'avoid' }}>
       <h2 style={{ fontSize: print ? 16 : 'var(--text-lg)', fontWeight: 900, margin: '0 0 8px' }}>{title}</h2>
-      <div style={print ? { borderTop: '1px solid #222', paddingTop: 6 } : CARD}>{children}</div>
+      <div style={print ? { borderTop: '1px solid var(--ink)', paddingTop: 6 } : CARD}>{children}</div>
     </div>
   )
 }
@@ -201,8 +201,8 @@ function Item({ title, note, done, print, href, cta }: { title: string; note?: s
     <li style={{ display: 'flex', alignItems: 'center', gap: 12, padding: print ? '3px 0' : '9px 0', borderBottom: print ? 'none' : '1px solid var(--border)' }}>
       <span aria-hidden style={{
         width: print ? 16 : 24, height: print ? 16 : 24, borderRadius: 999, flexShrink: 0, display: 'grid', placeItems: 'center',
-        fontWeight: 900, fontSize: print ? 10 : 13, border: print ? '1.5px solid #222' : 'var(--edge)',
-        background: done && !print ? 'var(--terracotta)' : '#fff',
+        fontWeight: 900, fontSize: print ? 10 : 13, border: print ? '1.5px solid var(--ink)' : 'var(--edge)',
+        background: done && !print ? 'var(--terracotta)' : 'var(--white)',
       }}>{done ? '✓' : ''}</span>
       <span style={{ flex: 1, minWidth: 0 }}>
         <span style={{ display: 'block', fontWeight: 700, fontSize: print ? 13 : 'var(--text-md)' }}>{title}</span>
@@ -225,6 +225,6 @@ function Quiet({ text, href, cta, print }: { text: string; href: string; cta: st
 }
 
 const CARD: React.CSSProperties = {
-  background: '#fff', border: 'var(--edge)', boxShadow: 'var(--lift)', borderRadius: 'var(--radius-btn)', padding: '12px 16px',
+  background: 'var(--white)', border: 'var(--edge)', boxShadow: 'var(--lift)', borderRadius: 'var(--radius-btn)', padding: '12px 16px',
 }
 const LIST: React.CSSProperties = { listStyle: 'none', padding: 0, margin: 0 }

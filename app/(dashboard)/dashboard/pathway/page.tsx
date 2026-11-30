@@ -579,7 +579,7 @@ export default async function PathwayPage({ searchParams }: { searchParams: Prom
         {primaryChild && (
           <Link href={`/dashboard/safety-plan?child=${primaryChild.id}&from=passport`} style={{
             display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 12, marginTop: 16,
-            padding: '14px 16px', background: '#fff', border: 'var(--edge)', boxShadow: 'var(--lift)',
+            padding: '14px 16px', background: 'var(--white)', border: 'var(--edge)', boxShadow: 'var(--lift)',
             borderRadius: 'var(--radius-btn)', color: 'var(--ink)', textDecoration: 'none', minHeight: 56,
           }}>
             <span>

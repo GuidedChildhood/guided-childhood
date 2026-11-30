@@ -10,12 +10,12 @@ export default function PlanPrintSheet({ plan, back }: { plan: PlanInput; back: 
     <div className="sp-page">
       <style>{`
         .sp-page { max-width: 720px; margin: 0 auto; padding: 20px; }
-        .sp-sheet { background: #fff; border: var(--edge); border-radius: var(--radius-btn); padding: 24px 26px; }
+        .sp-sheet { background: var(--white); border: var(--edge); border-radius: var(--radius-btn); padding: 24px 26px; }
         @media print {
           @page { size: A4 portrait; margin: 12mm; }
           header, .bottom-tab-bar, .no-print { display: none !important; }
           main { padding: 0 !important; }
-          html, body { background: #fff !important; }
+          html, body { background: var(--white) !important; }
           .sp-page { max-width: none; padding: 0; }
           .sp-sheet { border: none; padding: 0; }
         }
