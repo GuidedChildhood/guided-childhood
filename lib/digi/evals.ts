@@ -65,7 +65,12 @@ async function generateReply(caseItem: EvalCase, researchBase: DigiResearchBase,
     try {
       const msg = await anthropic.messages.create({
         model: m,
-        max_tokens: 1200,
+        // Room for the thinking as well as the reply. Fable 5.1 and 5.2 always
+        // think (it cannot be switched off), and on 30 November 5.2 spent all
+        // of a 1200 token cap thinking on 14 of 30 cases, so they scored as
+        // empty replies rather than as answers. The cap stays a ceiling; a
+        // normal reply uses a fraction of it.
+        max_tokens: 6000,
         system: [
           { type: 'text', text: system, cache_control: { type: 'ephemeral' } },
           // The approved learned rules, exactly as the live route sends them,

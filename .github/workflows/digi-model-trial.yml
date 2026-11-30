@@ -23,6 +23,7 @@ on:
       - '.github/workflows/digi-model-trial.yml'
       - 'scripts/digi-model-trial.ts'
       - 'lib/digi/eval-cases.ts'
+      - 'lib/digi/evals.ts'
       - 'lib/digi/system.ts'
 
 permissions:
