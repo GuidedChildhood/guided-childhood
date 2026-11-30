@@ -106,6 +106,8 @@ export default function AfterSchoolList({ initialChild }: { initialChild: string
   const [qr, setQr] = useState<string | null>(null)
   // The cut out star sheet prints after the chart unless this is turned off.
   const [withStars, setWithStars] = useState(true)
+  // A4 for most kitchens, A3 for a bigger chart on the fridge.
+  const [paper, setPaper] = useState<'a4' | 'a3'>('a4')
 
   const load = useCallback(async () => {
     try {
@@ -513,12 +515,25 @@ export default function AfterSchoolList({ initialChild }: { initialChild: string
           <span style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)' }}>Add the stars to cut out</span>
           <Switch on={withStars} label="Add the stars to cut out" onClick={() => setWithStars(v => !v)} />
         </div>
+        <div style={{ ...ROW, maxWidth: 420, margin: '0 auto', padding: '6px 4px', justifyContent: 'space-between', flexWrap: 'wrap' }}>
+          <span style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)' }}>Paper</span>
+          <span role="radiogroup" aria-label="Paper size" style={{ display: 'inline-flex', gap: 4, padding: 3, background: 'var(--white)', border: 'var(--edge)', borderRadius: 'var(--radius-pill)' }}>
+            {([['a4', 'A4'], ['a3', 'A3, bigger']] as const).map(([key, label]) => (
+              <button
+                key={key} type="button" role="radio" aria-checked={paper === key} onClick={() => setPaper(key)}
+                style={{ minHeight: 44, padding: '6px 14px', borderRadius: 'var(--radius-pill)', border: paper === key ? 'var(--edge)' : '2px solid transparent', background: paper === key ? 'var(--butter)' : 'transparent', cursor: 'pointer', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-sm)', color: 'var(--ink)' }}
+              >
+                {label}
+              </button>
+            ))}
+          </span>
+        </div>
         <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', justifyContent: 'center', marginTop: 16 }}>
-          <Link href={`/dashboard/quests/after-school/print?child=${active ?? ''}&print=1${withStars ? '' : '&stars=0'}`} onClick={safariIfNeeded} className="btn btn-gold" style={{ textDecoration: 'none', minHeight: 52, padding: '12px 22px', fontSize: 'var(--text-md)' }}>
+          <Link href={`/dashboard/quests/after-school/print?child=${active ?? ''}&print=1${withStars ? '' : '&stars=0'}${paper === 'a3' ? '&paper=a3' : ''}`} onClick={safariIfNeeded} className="btn btn-gold" style={{ textDecoration: 'none', minHeight: 52, padding: '12px 22px', fontSize: 'var(--text-md)' }}>
             Print {name}&apos;s chart
           </Link>
           {children.length > 1 && (
-            <Link href={`/dashboard/quests/after-school/print?print=1${withStars ? '' : '&stars=0'}`} onClick={safariIfNeeded} className="btn btn-outline" style={{ textDecoration: 'none', minHeight: 52, padding: '12px 22px', fontSize: 'var(--text-md)' }}>
+            <Link href={`/dashboard/quests/after-school/print?print=1${withStars ? '' : '&stars=0'}${paper === 'a3' ? '&paper=a3' : ''}`} onClick={safariIfNeeded} className="btn btn-outline" style={{ textDecoration: 'none', minHeight: 52, padding: '12px 22px', fontSize: 'var(--text-md)' }}>
               Print everyone
             </Link>
           )}
@@ -526,8 +541,8 @@ export default function AfterSchoolList({ initialChild }: { initialChild: string
       </div>
       <p style={GROUP_FOOT}>
         {withStars
-          ? 'The chart, then a sheet of stars cut to fit its boxes: one for every job on every day it is due. The QR code brings you back here.'
-          : 'One A4 sheet, every job, After school first. The QR code brings you back here.'}
+          ? `The chart, then a sheet of stars cut to fit its boxes: one for every job on every day it is due. ${paper === 'a3' ? 'A3 prints everything bigger; pick A3 in the print box too.' : 'The QR code brings you back here.'}`
+          : `One ${paper === 'a3' ? 'A3' : 'A4'} sheet, every job, After school first. The QR code brings you back here.`}
       </p>
 
       {active && list.length > 0 && <ChartPhoto key={active} childId={active} name={name} onSaved={load} />}

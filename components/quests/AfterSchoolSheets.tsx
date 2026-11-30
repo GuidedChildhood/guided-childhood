@@ -16,19 +16,42 @@ export type AfterSchoolSheet = {
   qr: string | null
 }
 
-export default function AfterSchoolSheets({ sheets, week, back, autoPrint = false, stars = true }: { sheets: AfterSchoolSheet[]; week: string; back: string; autoPrint?: boolean; stars?: boolean }) {
+// A4 for most kitchens, A3 for a bigger chart on the fridge. The sheet is the
+// printable area inside the margin, so the chart (sized in container units)
+// simply scales up on A3 with nothing reflowing.
+export const PAPER = {
+  a4: { page: 'A4', margin: 8, w: 194, h: 281 },
+  a3: { page: 'A3', margin: 10, w: 277, h: 400 },
+} as const
+export type PaperSize = keyof typeof PAPER
+
+export default function AfterSchoolSheets({ sheets, week, back, autoPrint = false, stars = true, size = 'a4' }: { sheets: AfterSchoolSheet[]; week: string; back: string; autoPrint?: boolean; stars?: boolean; size?: PaperSize }) {
+  const paper = PAPER[size]
   const withJobs = sheets.filter(s => s.sections.some(x => x.key !== 'bonus'))
   return (
     <div className="asl-print-wrap" style={{ maxWidth: 840, margin: '0 auto', padding: '20px 16px 60px' }}>
       <style>{`
         .asl-page { max-width: 794px; margin: 0 auto 28px; border: var(--edge); border-radius: var(--radius-card); box-shadow: var(--lift); overflow: hidden; background: var(--white); }
         @media print {
-          @page { size: A4 portrait; margin: 0; }
-          header, nav, .bottom-tab-bar, .rightnow-desktop, .desktop-nav, .no-print { display: none !important; }
-          html, body, .gc-shell { background: var(--white) !important; }
+          /* A margin the printer keeps, not zero: home printers cannot ink the
+             last few millimetres, and Safari on an iPhone adds its own margin
+             whatever the page asks, which pushed a full bleed sheet onto a
+             second page. The sheet is sized to fit INSIDE the margin, so it
+             lands on one page either way. */
+          @page { size: ${paper.page} portrait; margin: ${paper.margin}mm; }
+
+          /* Everything that is not the sheets, or does not hold them, goes.
+             Hiding the dashboard frame piece by piece missed the child rail,
+             the banners, the install prompt and the floating button, and any
+             of them could land on the fridge chart. */
+          body:has(.asl-print-wrap) *:not(:has(.asl-print-wrap)):not(.asl-print-wrap):not(.asl-print-wrap *) { display: none !important; }
+          body:has(.asl-print-wrap) :has(.asl-print-wrap) { display: block !important; padding: 0 !important; margin: 0 !important; min-height: 0 !important; height: auto !important; background: var(--white) !important; box-shadow: none !important; border: none !important; }
+          .no-print { display: none !important; }
+          html, body { background: var(--white) !important; }
           body { zoom: 1 !important; }
           .asl-print-wrap { max-width: none !important; padding: 0 !important; margin: 0 !important; }
-          .asl-page { width: 210mm; height: 297mm; max-width: none; margin: 0; border: none; border-radius: 0; box-shadow: none; break-after: page; page-break-after: always; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+          .asl-page { width: ${paper.w}mm; height: ${paper.h}mm; max-width: none; margin: 0; border: none; border-radius: 0; box-shadow: none; overflow: hidden; display: flex; align-items: flex-start; justify-content: center; break-inside: avoid; break-after: page; page-break-after: always; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+          .asl-page > * { width: 100% !important; }
           .asl-print-wrap > div:last-child > .asl-page:last-child { break-after: auto; page-break-after: auto; }
         }
       `}</style>
@@ -40,7 +63,7 @@ export default function AfterSchoolSheets({ sheets, week, back, autoPrint = fals
           </Link>
           <h1 style={{ fontSize: 'var(--text-2xl)', fontWeight: 900, letterSpacing: '-0.02em', margin: 0 }}>For the fridge</h1>
           <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink-soft)', margin: '4px 0 0' }}>
-            {stars ? 'Plain A4: each chart, then its stars to cut out.' : 'Plain A4, one sheet each.'}
+            {`Plain ${paper.page}${stars ? ': each chart, then its stars to cut out.' : ', one sheet each.'}`}
           </p>
         </div>
         {withJobs.length > 0 && <PrintChartButton auto={autoPrint} />}
