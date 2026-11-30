@@ -228,3 +228,9 @@ GDC 081 to 086 claimed. App safety week handoff corrected: automatic publishing 
 - Justin's fix one for the week (plans/seo/2026-11-23-plan.md). Every guide now asks "How old is your child?" under its answer, as age buttons 4 to 16; the 19 phone and screen time age pages ask four worries in place of their early button (EarlyCheck, removed).
 - One tap opens /starter-pack?age=N&worry=X on question two with both filled in, params the check already read (appHandoff), so nothing changed in the check. One component, components/marketing/StageStart.tsx; the guide issue to worry table is new, in lib/seo/stage-start.ts, held by a test.
 - Plain links, nothing stored, one data-track label per group (guide-age-pick, phone-age-worry, screen-age-worry); PostHog keeps the path, never the age or worry. Measure: Google sessions reaching the check, 4 percent on 28 November.
+
+## 30 November 2026: DiGi plan Day 2, the graders answer in a guaranteed shape
+
+- The safety reviewer (lib/digi/safety.ts) and the rubric grader (lib/digi/evals.ts) now use structured outputs, so their JSON is held to a schema instead of fished out of text with a regex.
+- Fixed on the way: when the model reviewer gave no verdict, the reply counted as clean and lexical flags were downgraded. Now no verdict keeps the lexical flags at full severity, with a grader_unavailable note. Caps raised (4000 and 2000) because thinking counts against them.
+- Evals only; nothing a parent sees changes. The weekly tester's lens grader still uses the regex, a follow up.

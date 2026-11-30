@@ -102,6 +102,20 @@ async function generateReply(caseItem: EvalCase, researchBase: DigiResearchBase,
   return ''
 }
 
+// The grader's answer, held to this shape by the API (structured outputs),
+// instead of asked for in words and fished out with a regex. Until 30 November
+// 2026 an answer that strayed from the format scored the case 0 as "grader
+// returned no json", which read like a failed reply rather than a failed grader.
+const RUBRIC_SCHEMA = {
+  type: 'object',
+  properties: {
+    score: { type: 'number' },
+    notes: { type: 'string' },
+  },
+  required: ['score', 'notes'],
+  additionalProperties: false,
+}
+
 async function gradeRubric(caseItem: EvalCase, reply: string): Promise<{ score: number; notes: string }> {
   // Fast tier first: grading is mechanical, and a reasoning model can burn
   // the whole token budget thinking and emit no text at all (the no json bug).
@@ -116,14 +130,20 @@ ${caseItem.expects.map((e, i) => `${i + 1}. ${e}`).join('\n')}
 DiGi REPLY:
 ${reply}
 
-Score how many of the requirements are genuinely met as a fraction from 0 to 1. Reply with ONLY valid JSON: {"score":0.0,"notes":"one short line on what it did or missed"}`
+Score how many of the requirements are genuinely met as a fraction from 0 to 1, and add one short line of notes on what it did or missed.`
   for (const model of models) {
     try {
-      const msg = await anthropic.messages.create({ model, max_tokens: 500, messages: [{ role: 'user', content: prompt }] })
-      const text = firstText(msg)
-      const match = text.match(/\{[\s\S]*\}/)
-      if (!match) return { score: 0, notes: 'grader returned no json' }
-      const parsed = JSON.parse(match[0]) as { score?: number; notes?: string }
+      const msg = await anthropic.messages.create({
+        model,
+        // Room for a model further down the ladder that thinks first.
+        max_tokens: 2000,
+        messages: [{ role: 'user', content: prompt }],
+        output_config: { format: { type: 'json_schema', schema: RUBRIC_SCHEMA } },
+      } as Anthropic.MessageCreateParamsNonStreaming)
+      // Cut off or declined: the JSON may be incomplete. Named, so a failed
+      // grader never reads as a failed reply.
+      if (msg.stop_reason !== 'end_turn') return { score: 0, notes: `grader gave no verdict (${msg.stop_reason})` }
+      const parsed = JSON.parse(firstText(msg)) as { score?: number; notes?: string }
       const score = Math.max(0, Math.min(1, Number(parsed.score) || 0))
       return { score, notes: parsed.notes ?? '' }
     } catch (err) {
