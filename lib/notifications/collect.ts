@@ -7,13 +7,14 @@
 import { followUpOpener } from '@/lib/digi/followup-queue'
 import { deviceLabel } from '@/lib/quests/device-time'
 import { digiPromptHref, resealDigiHref } from '@/lib/digi/prompt-token'
+import { isSituationKey, PARENT_LINE, PARENT_DIGI_LINE, ALERT_SHOW_HOURS } from '@/lib/kid/ask-before-tap'
 import { showFrom, shortDate, toGo, daysBetween } from '@/lib/school/lead-up'
 
 type NotifClient = Pick<import('@supabase/supabase-js').SupabaseClient, 'from'>
 
 export type Notification = {
   id: string
-  kind: 'approve' | 'ask' | 'digi' | 'school' | 'device' | 'screen' | 'win'
+  kind: 'approve' | 'ask' | 'digi' | 'school' | 'device' | 'screen' | 'win' | 'tell'
   icon: string
   title: string
   body: string
@@ -39,7 +40,7 @@ export async function getNotifications(supabase: NotifClient, userId: string): P
   const weekAgo = new Date(Date.now() - 7 * 86400000).toISOString().slice(0, 10)
   const twoDaysAgo = new Date(Date.now() - 48 * 3600 * 1000).toISOString()
   const [childrenRes, questsRes, ticksRes, asksRes, schoolRes, digiRes, sessionsRes, printablesRes,
-    screenAsksRes, daysRes, lessonsRes, wellDoneRes] = await Promise.all([
+    screenAsksRes, daysRes, lessonsRes, wellDoneRes, toldRes] = await Promise.all([
     supabase.from('children').select('id, name').eq('parent_id', userId),
     supabase.from('family_quests').select('id, title, emoji').eq('user_id', userId),
     supabase.from('quest_ticks').select('id, quest_id, child_id, tick_date').eq('user_id', userId).eq('status', 'pending').gte('tick_date', weekAgo),
@@ -61,6 +62,12 @@ export async function getNotifications(supabase: NotifClient, userId: string): P
     // The well dones already sent, so an answered win leaves (migration 376;
     // select * so a database without the ref column reads, not errors).
     supabase.from('kid_nudges').select('*').eq('user_id', userId).gte('created_at', twoDaysAgo).limit(50),
+    // Ask before you tap (DiGi feature F, migration 412): a child tapped Tell
+    // my grown up. The row is the situation key and the time, nothing else.
+    // Fails soft to nothing before the migration.
+    supabase.from('ask_before_tap_alerts').select('id, child_id, situation_key, created_at').eq('user_id', userId).is('seen_at', null)
+      .gte('created_at', new Date(Date.now() - ALERT_SHOW_HOURS * 3600 * 1000).toISOString())
+      .order('created_at', { ascending: false }).limit(10),
   ])
 
   const childName = new Map((childrenRes.data ?? []).map(c => [c.id as string, c.name as string]))
@@ -78,6 +85,21 @@ export async function getNotifications(supabase: NotifClient, userId: string): P
   const nameOf = (id: string | null) => (id && childName.get(id)) || 'Your child'
 
   const items: Notification[] = []
+
+  // A child chose to tell. Leads the feed: urgent, and the tap opens DiGi with
+  // the situation in the parent's words (for a photo or a stranger, the
+  // "Something happened" playbook), sealed so no words ride in the link.
+  for (const t of toldRes?.data ?? []) {
+    const key = t.situation_key as string
+    if (!isSituationKey(key)) continue
+    items.push({
+      id: `tell-${t.id}`, kind: 'tell', icon: '🙋', urgent: true,
+      title: `${nameOf(t.child_id as string)} tapped Tell my grown up`,
+      body: `${PARENT_LINE[key]} They chose to tell you, which is the part that matters.`,
+      href: digiPromptHref(userId, PARENT_DIGI_LINE[key], { child: t.child_id as string }),
+      at: String(t.created_at),
+    })
+  }
 
   // A child ticked a quest and is waiting on the stars: the most urgent, a
   // child is stood there.

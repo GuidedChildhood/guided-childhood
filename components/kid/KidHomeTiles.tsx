@@ -61,7 +61,7 @@ function Well({ tint, children, size = 76 }: { tint: string; children: React.Rea
 // anything to find it.
 const SHOWN = 3
 
-export default function KidHomeTiles({ minutesReady, unlocked, rule, onUseTime, tiles, onFriends, tellHref }: {
+export default function KidHomeTiles({ minutesReady, unlocked, rule, onUseTime, tiles, onFriends, tellHref, checkHref, checkFriend }: {
   minutesReady?: number
   /** All jobs done and stars in the bank: the door is open, still an ask. */
   unlocked?: boolean
@@ -72,6 +72,10 @@ export default function KidHomeTiles({ minutesReady, unlocked, rule, onUseTime, 
   tiles: HomeTile[]
   onFriends: () => void
   tellHref?: string | null
+  /** Ask before you tap (DiGi feature F): the child's own check for a worry. */
+  checkHref?: string | null
+  /** The stage's Planet Friend, who does the asking. */
+  checkFriend?: { name: string; img: string } | null
 }) {
   const [more, setMore] = useState(false)
   const first = tiles.filter(t => t.front).slice(0, SHOWN)
@@ -144,6 +148,28 @@ export default function KidHomeTiles({ minutesReady, unlocked, rule, onUseTime, 
         <button className="kid-tile" onClick={onFriends} style={{ ...EDGE, background: CRAYON.butter, width: '100%', marginTop: 12, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 10, cursor: 'pointer', padding: '12px 16px', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-md)', color: INK }}>
           <HappyIcon name="friends" size={30} /> Meet the Planet Friends
         </button>
+      )}
+
+      {/* Ask before you tap (DiGi feature F, 30 November 2026). Always on the
+          home page, never behind More: a worry in the moment cannot wait for a
+          child to find a fold. Above Telling a grown up, because checking is
+          the first step and telling is the second. */}
+      {checkHref && (
+        <a className="kid-tile" href={checkHref} data-ask-before-tap style={{ ...EDGE, background: CRAYON.paper, width: '100%', marginTop: 12, display: 'flex', alignItems: 'center', gap: 12, padding: '12px 14px', textDecoration: 'none', color: INK, boxSizing: 'border-box' }}>
+          <Well tint="var(--white)" size={56}>
+            {checkFriend
+              // eslint-disable-next-line @next/next/no-img-element
+              ? <img src={checkFriend.img} alt="" width={44} height={44} style={{ width: 44, height: 44, objectFit: 'contain' }} />
+              : <HappyIcon name="tell" size={34} />}
+          </Well>
+          <span style={{ flex: 1, minWidth: 0 }}>
+            <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', lineHeight: 1.1 }}>Ask before you tap</span>
+            <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 600, fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', marginTop: 3, lineHeight: 1.35 }}>
+              Not sure about something? Check with {checkFriend?.name ?? 'DiGi'}
+            </span>
+          </span>
+          <span aria-hidden style={{ flexShrink: 0, fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', color: 'var(--ink-muted)' }}>›</span>
+        </a>
       )}
 
       {/* Telling a grown up: on its own, under the playful tiles, with room. */}

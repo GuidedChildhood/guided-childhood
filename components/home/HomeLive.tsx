@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react'
 import Link from 'next/link'
 import LiveTimerChip from '@/components/home/LiveTimerChip'
 import { NOTIFS_CHANGED_EVENT } from '@/components/dashboard/NotificationsBell'
+import { markToldSeen } from '@/components/notifications/NotificationCard'
 
 // The Now slot: the one place on Home where somebody is waiting on you.
 //
@@ -48,6 +49,10 @@ export default function HomeLive({
   // The approvals count, read here on the same cadence and the same wake ups
   // the notifications bell uses. null means not answered yet.
   const [urgent, setUrgent] = useState<number | null>(null)
+  // A child tapped Tell my grown up in Ask before you tap (DiGi feature F).
+  // That outranks an approval: a child who chose to tell is the most
+  // important person waiting on this parent today.
+  const [told, setTold] = useState<{ id: string; title: string; href: string } | null>(null)
 
   useEffect(() => {
     let live = true
@@ -56,8 +61,10 @@ export default function HomeLive({
         .then(r => r.json())
         .then(d => {
           if (!live) return
-          const items = (d.items ?? []) as { urgent?: boolean }[]
-          setUrgent(items.filter(i => i.urgent).length)
+          const items = (d.items ?? []) as { id?: string; urgent?: boolean; kind?: string; title?: string; href?: string }[]
+          const tell = items.find(i => i.kind === 'tell')
+          setTold(tell ? { id: String(tell.id ?? ''), title: String(tell.title ?? ''), href: String(tell.href ?? '/dashboard/notifications') } : null)
+          setUrgent(items.filter(i => i.urgent && i.kind !== 'tell').length)
         })
         .catch(() => { if (live) setUrgent(0) })
     }
@@ -96,8 +103,9 @@ export default function HomeLive({
   // Approvals keep the slot, because they are the one thing that is genuinely
   // NOT on the road: a child is stood there waiting on a yes, and that cannot
   // wait for a parent to walk the day in order.
-  const now =
-    urgent !== null && urgent > 0
+  const now = told
+    ? { href: told.href, title: told.title, line: 'They chose to tell you. Tap for what to say.' }
+    : urgent !== null && urgent > 0
       ? {
           href: '/dashboard/notifications',
           title: `${urgent} ${urgent === 1 ? 'thing' : 'things'} to approve`,
@@ -121,7 +129,7 @@ export default function HomeLive({
       `}</style>
       <LiveTimerChip />
       {now ? (
-        <Link href={now.href} style={{ textDecoration: 'none', display: 'block', marginBottom: 14 }}>
+        <Link href={now.href} onClick={() => { if (told) markToldSeen(told.id) }} style={{ textDecoration: 'none', display: 'block', marginBottom: 14 }}>
           <div style={{
             display: 'flex', alignItems: 'center', gap: 12,
             background: 'var(--terracotta)', color: 'var(--ink)', border: 'var(--edge)',
