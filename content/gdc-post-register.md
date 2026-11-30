@@ -126,6 +126,18 @@ Claimed means a number is spoken for, whatever state the post is in.
 
 | 075 | The ban splits parents and children, but 75 and 76 percent agree on switching off features (DSIT children's survey, Savanta) | **CLAIMED 30 Nov by the Monday LinkedIn pass.** v1. Start an argument, parents lane. Same report as 074, so at least two weeks apart. Reserve, no slot. Not approved, not posted | content/packs/2026-11-30-linkedin-week/linkedin.md |
 
+| 081 | TikTok's terms have three ages in them (app safety week L1) | **CLAIMED 30 Nov by the content catch-up (PR 1779).** App safety week L1, approved by Justin 23 Nov as v1, slot Mon 14 Dec 08:00. v1 says twenty apps, now 46, so v1 must not go out as written. v2 written 30 Nov (count fixed, invented reflection cut, repost ask cut), voice review CHANGES MADE: **needs Justin's renewed approval**. Automatic publishing false (the 23 Nov handoff wrongly said on; corrected handoff in the Approval Desk). Not posted | content/packs/2026-11-30-catch-up/app-safety-week/linkedin-v2.md (v1: content/packs/2026-11-24-app-safety-week/posts.md) |
+
+| 082 | The school parent pack (app safety week L3) | **CLAIMED 30 Nov by the content catch-up (PR 1779).** App safety week L3, approved 23 Nov as v1, slot Wed 16 Dec 08:00. v2: twenty apps to 46, keeps the repost ask and question. **Needs Justin's renewed approval.** Automatic publishing false. Not posted | content/packs/2026-11-30-catch-up/app-safety-week/linkedin-v2.md |
+
+| 083 | A check with no score at the end (app safety week L2) | **CLAIMED 30 Nov by the content catch-up (PR 1779).** App safety week L2, approved 23 Nov as v1, slot Fri 18 Dec 08:00. v2: twenty apps to 46, repost ask and hypothetical question cut. **Needs Justin's renewed approval.** Automatic publishing false. Not posted | content/packs/2026-11-30-catch-up/app-safety-week/linkedin-v2.md |
+
+| 084 | Roblox: how often strangers message children who game, and what Roblox's age checks change | **CLAIMED 30 Nov by the content catch-up (PR 1779).** v1. Proposed slot Mon 21 Dec 08:00. Figures read at source 30 Nov (Children's Commissioner 2026, Roblox Q3 2026 shareholder letter, Roblox newsroom, Ofcom Children's Media Lives 2026, CPS). Voice review in the pack. Five page carousel, PDF and motion in content/motion/GDC-084. Not approved, not posted | content/packs/2026-11-30-catch-up/084-roblox/linkedin.md |
+
+| 085 | Practical parental controls before Christmas Day (PlayStation spending limit starts at zero) | **CLAIMED 30 Nov by the content catch-up (PR 1779).** v1. Proposed slot Wed 23 Dec 08:00. Vendor help pages and DSIT circumvention survey read at source 30 Nov. Five page carousel, PDF and motion in content/motion/GDC-085. Not approved, not posted | content/packs/2026-11-30-catch-up/085-parental-controls/linkedin.md |
+
+| 086 | Phone free schools and teaching children to handle phones do different jobs (SMART Schools, DfE guidance) | **CLAIMED 30 Nov by the content catch-up (PR 1779).** v1. Reserve for early January when schools reopen. SMART Schools (Lancet Regional Health Europe 2025), DfE guidance, RSHE 2026 and Children's Commissioner read at source. Five page carousel, PDF and motion in content/motion/GDC-086. Not approved, not posted | content/packs/2026-11-30-catch-up/086-phone-free-schools/linkedin.md |
+
 **Next free number: 076.** 074 and 075 are the 30 November LinkedIn pass. 068 to 073 are the RSHE 2026 schools series (28 November). 064 is the GTA VI post; 065 and 066 are the 23 November radar; 067 is the 23 November LinkedIn pass. ChatGPT's provisional numbers from its Metricool queue were never claimed.
 
 **Why Claude claimed 054 rather than leaving it to ChatGPT.** The handoff tells
