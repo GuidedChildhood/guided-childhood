@@ -187,9 +187,31 @@ Titles only. Open the archive at the line number in its own index for the full e
 - Justin approved F. The child's Planet Friend offers six worries (scam, photo, stranger, mean, upset, download). Each one gives a reviewed answer per stage from the database (30 rows, migration 412) and one Tell my grown up button. It is not AI chat: no text box, no model, so no flag was needed.
 - The photo rule is held by test and restored by code: photo, stranger and mean always open with "You are not in trouble", then stop replying, do not send anything, keep it, tell a grown up now. Childline is shown at every stage, Report Remove from Explorer up.
 - What is kept: which worry and when, only on Tell, only the parent sees it, deleted after 30 days (Justin, 30 November: nothing reads an alert after 72 hours). The privacy policy and the child's privacy note are updated. The alert leads the parent's bell and Home and opens the B playbook. The feature is not behind the paywall. PR 1770.
+## 30 November 2026: the sample lesson gets real fakes and Orbit's voice
+
+- The review against Oak and the French lessons (plans/2026-11-30-lesson-power-review.md) found we beat Oak on motion and home, and trail the French lessons on sound, not animation. The real gap: ks3-12 asked "real or made?" about evidence shown as emoji.
+- Justin approved the credits (about 16 used). Three fakes of invented people (clip, picture, voice note), each badged "Made for this lesson", with the giveaways shown only when the teacher taps. Orbit speaks the three checks and the recap, using the voice Juno, chosen by Justin.
+- Two new slide fields, `media` and `voice`, are added. Migration 411 changes five slides of ks3-12 and nothing else, and needs Migrate once merged. PR 1764.
+
+## 30 November 2026: the curriculum consultation, weighed
+
+- DfE launched the national curriculum consultation (30 Nov): misinformation, algorithms and AI content from KS1 to KS4, financial literacy statutory in all state schools including academies, first teaching September 2028, no delivery funding named. "Cutting science to make room" is spin.
+- Comment, post and map: content/packs/2026-11-30-curriculum-shakeup/pack.md. Sources and the four ways to get ahead: plans/2026-11-30-curriculum-shakeup-weighed.md. Justin to choose which to build.
+
+## 30 November 2026: the new curriculum map, public
+
+- Justin: "build the map first". /hub/new-curriculum-mapping quotes the DfE's 29 and 30 November announcements word for word (checked on GOV.UK) and answers each line: 3 taught now, 3 part taught with the gap named, 2 for another subject. Every taught claim is held to phrases in the lessons by scripts/check-new-curriculum-map.mjs (in CI).
+- Public like the RSHE matrix, since a head asks "are we covered?" before buying. Linked from the Hub, the subject lead kit, the pricing page and the sitemap. It found that "bias", the government's own word for secondary, is not named in our Year 8 or Year 10 lessons.
+- The health scare fake was remade with real headline text, at Justin's request.
 ### 30 November 2026: GDC 060 v2 approved
 Justin: "approve 060 v2". v2 replaces v1 as the approved text; founder voice review PASS stored in the pack and the completion queue; new Drive copy, the v1 doc left as it was. The 08:00 slot today passed unscheduled, so Justin posts it by hand before the consultation closes on 3 December. Instagram, Facebook and visuals still to write.
 ## 30 November 2026: the try lessons opened to Google
 
 - Search Console flagged "Excluded by noindex" on the five try a lesson pages, which were noindex on purpose from 26 November. A check of all 602 sitemap pages found none of them noindex.
 - Justin chose to index them: a real lesson is what a parent or teacher searching the topic should find, and it helps the schools channel. They now use pageMetadata (canonical) and are in the sitemap. A module that fails to load stays noindex.
+
+## 30 November 2026: the stage check's first question, on the search pages
+
+- Justin's fix one for the week (plans/seo/2026-11-23-plan.md). Every guide now asks "How old is your child?" under its answer, as age buttons 4 to 16; the 19 phone and screen time age pages ask four worries in place of their early button (EarlyCheck, removed).
+- One tap opens /starter-pack?age=N&worry=X on question two with both filled in, params the check already read (appHandoff), so nothing changed in the check. One component, components/marketing/StageStart.tsx; the guide issue to worry table is new, in lib/seo/stage-start.ts, held by a test.
+- Plain links, nothing stored, one data-track label per group (guide-age-pick, phone-age-worry, screen-age-worry); PostHog keeps the path, never the age or worry. Measure: Google sessions reaching the check, 4 percent on 28 November.

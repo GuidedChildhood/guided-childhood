@@ -1,0 +1,474 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "staying-safe-and-healthy-what-do-i-need-to-know-about-minor-ailments",
+ "unitTitle": "Staying safe and healthy: What do I need to know about minor ailments?",
+ "slug": "coughs-colds-and-flu",
+ "title": "Coughs, colds and flu",
+ "summary": {
+  "lessonTitle": "Coughs, colds and flu",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/coughs-colds-and-flu",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/coughs-colds-and-flu",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-what-do-i-need-to-know-about-minor-ailments",
+    "unitTitle": "Staying safe and healthy: What do I need to know about minor ailments?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "cold",
+    "description": "a common viral infection of the nose and throat, causing symptoms like a runny nose and sore throat"
+   },
+   {
+    "keyword": "flu",
+    "description": "a more severe viral infection than a cold, causing fever, body aches and fatigue"
+   },
+   {
+    "keyword": "hydration",
+    "description": "maintaining an adequate amount of water in the body to support its functions"
+   },
+   {
+    "keyword": "over-the-counter medicines",
+    "description": "medicines available without a prescription to relieve symptoms of common illnesses"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Common symptoms of coughs include a dry or productive cough."
+   },
+   {
+    "keyLearningPoint": "Cold symptoms include a runny or blocked nose, sore throat and sneezing."
+   },
+   {
+    "keyLearningPoint": "Flu symptoms are more severe and include fever, body aches and fatigue."
+   },
+   {
+    "keyLearningPoint": "Home treatments include rest, hydration and over-the-counter medications."
+   },
+   {
+    "keyLearningPoint": "Seek medical help if symptoms worsen or do not improve after a few days."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Antibiotics are needed for all coughs, colds and flu.",
+    "response": "Antibiotics are not effective against viruses. Most coughs, colds and flu are caused by viruses and do not require antibiotics."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe symptoms of common coughs, colds and flu, how to treat myself at home, and when to seek medical help.",
+  "teacherTips": [
+   {
+    "teacherTip": "Making reference to any school policies on illness and when pupils shouldn't come in, for example, for 48 hours after vomiting, would be useful here."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Good levels of hydration are important because ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "it helps the body to support its functions",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "it regulates our body temperature",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "it supports muscle development",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "it makes us look healthy to other people",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What is the recommended amount of moderate to vigorous physical activity per day for young people?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "30 minutes",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "45 minutes",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "60 minutes",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "90 minutes",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following habits is best for maintaining general good health?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "getting at least 8-10 hours of sleep per night",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "avoiding physical activity",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "eating a high processed food diet",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only drinking sugary drinks instead of water",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "A _________ is a healthcare professional who specialises in preparing, dispensing and advising on medications.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "nurse",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "midwife",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "doctor",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "pharmacist",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "health worker",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the words to their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "hygiene"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "practices that help maintain health and prevent the spread of diseases"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "virus"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a tiny infectious agent that replicates inside living cells"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "self-care"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the practice of taking action to preserve or improve one's own health"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "symptom"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a physical or mental feature that indicates a condition or disease"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Even if you have the same symptoms as someone, you should not use their prescription medication because ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "it could be dangerous",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "it may not be the right dosage",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "it is left over and will go to waste",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "it might cause an allergic reaction",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "it could help to treat your symptoms",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "cold"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a common viral infection of the nose and throat"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "flu"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a more severe viral infection than a cold"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "hydration"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "maintaining an adequate amount of water in the body"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "over-the-counter medicines"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "medicines available without a prescription"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Antibiotics are not always useful to treat a cold, cough or the flu because ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they are not suitable for all types of illness",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they will clear the infection too quickly",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they will improve our immune system",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "The flu can be more serious for someone who ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "is older",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "has a weakened immune system",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "has other health conditions",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "is physically fit and active",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "has no underlying health conditions",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the illness to the correct symptoms.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "cold"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a sense of pressure in your ears and face from mucus build up"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "cough"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a dry, tickly feeling in your throat"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "flu"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "high temperature that comes on very quickly"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Ways to help treat a cold at home include ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "eating sugary foods for energy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "drinking plenty of water for hydration",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "taking over-the-counter medicine when appropriate",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "taking antibiotics prescribed by the doctor",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "exercising to sweat it out",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Complete the sentence: A drink of  _____ and _____ water can help to ease a sore throat.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "honey",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "orange",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "lemon",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "apple",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "chocolate",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

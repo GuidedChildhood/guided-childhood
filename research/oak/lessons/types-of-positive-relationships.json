@@ -1,0 +1,74 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "power-in-relationships-how-can-we-create-positive-relationships",
+ "unitTitle": "Power in relationships: How can we create positive relationships?",
+ "slug": "types-of-positive-relationships",
+ "title": "Types of positive relationships",
+ "summary": {
+  "lessonTitle": "Types of positive relationships",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/types-of-positive-relationships",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/types-of-positive-relationships",
+  "units": [
+   {
+    "unitSlug": "power-in-relationships-how-can-we-create-positive-relationships",
+    "unitTitle": "Power in relationships: How can we create positive relationships?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "relationship",
+    "description": "in this context, the ways in which people connect with each other"
+   },
+   {
+    "keyword": "boundary",
+    "description": "an imaginary line separating what we will and won't allow"
+   },
+   {
+    "keyword": "respect",
+    "description": "being considerate of others and the world around you; treating people fairly and how you would like to be treated"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We have lots of different types of relationships in our lives with family, friends, teachers or medical professionals."
+   },
+   {
+    "keyLearningPoint": "We have relationships for lots of different reasons."
+   },
+   {
+    "keyLearningPoint": "All positive relationships contain healthy boundaries and respect."
+   },
+   {
+    "keyLearningPoint": "Positive relationships should make a person feel valued, safe and secure."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "The qualities of all relationships are exactly the same.",
+    "response": "Although all relationships should be built on healthy boundaries and respect, the qualities of a relationship can vary depending on who the relationship is with."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe different types of positive relationships and explain why they are important.",
+  "teacherTips": [
+   {
+    "teacherTip": "Ask pupils to reflect on various boundaries in school which encourage respect for all pupils and staff."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

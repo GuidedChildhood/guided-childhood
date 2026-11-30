@@ -1,0 +1,383 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "media-influence-how-do-i-decide-what-is-true-online",
+ "unitTitle": "Media influence: How do I decide what is true online?",
+ "slug": "verifying-what-i-see-online",
+ "title": "Verifying what I see online",
+ "summary": {
+  "lessonTitle": "Verifying what I see online",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/verifying-what-i-see-online",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/verifying-what-i-see-online",
+  "units": [
+   {
+    "unitSlug": "media-influence-how-do-i-decide-what-is-true-online",
+    "unitTitle": "Media influence: How do I decide what is true online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "misinformation",
+    "description": "articles, videos or images that are untrue, designed to confuse or mislead us"
+   },
+   {
+    "keyword": "analyse",
+    "description": "in this context, looking closely at where information has come from"
+   },
+   {
+    "keyword": "verify",
+    "description": "to decide if information is accurate and trustworthy"
+   },
+   {
+    "keyword": "author",
+    "description": "in this context, the person creating a website or app"
+   },
+   {
+    "keyword": "motivation",
+    "description": "the reason why someone does something"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Misinformation is common online."
+   },
+   {
+    "keyLearningPoint": "We must verify information to ensure it is true."
+   },
+   {
+    "keyLearningPoint": "Understanding the motivation of the author can help us decide if information is trustworthy."
+   },
+   {
+    "keyLearningPoint": "Deciding what is real and what is fake online is difficult, even for adults."
+   },
+   {
+    "keyLearningPoint": "Misinformation can have serious consequences for us and the world."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Misinformation is harmless.",
+    "response": "Misinformation causes many problems in the world. It can lead to bullying, hatred, violence and serious political issues."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how to analyse and verify the information I consume online.",
+  "teacherTips": [
+   {
+    "teacherTip": "Acknowledge that adults also find it hard to tell what is real and what is not online. The only way to be sure of something is to cross-reference with reliable sources of information."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word with the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "content"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "posts, videos, reels or articles put online by a content creator"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "post"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "in this context, to put something online, such as a video or image"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "influencer"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone famous or trying to be famous through posting content"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "social media"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "websites and apps used to share words and images with other people"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are false?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Most people think the same way we do.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "People can pay money to advertise their products.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "One company owns the internet.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Echo chambers create polarised opinions and can cause problems in society.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How content is created, shared and viewed online is influenced by how much {{}} it could earn.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "money"
+     },
+     {
+      "type": "text",
+      "content": "revenue"
+     },
+     {
+      "type": "text",
+      "content": "cash"
+     }
+    ]
+   },
+   {
+    "question": "Everyone is {{}} in some way, even if they try to be kind.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "biased"
+     },
+     {
+      "type": "text",
+      "content": "bias"
+     }
+    ]
+   },
+   {
+    "question": "An __________ is when we only hear opinions and beliefs similar to our own.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "algorithm",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "echo chamber",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "influencer",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "advert",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What is the term used to describe computer programs that can learn and think in a way similar to humans?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "artificial intelligence"
+     },
+     {
+      "type": "text",
+      "content": "artificial intelligence (AI)"
+     },
+     {
+      "type": "text",
+      "content": "AI"
+     },
+     {
+      "type": "text",
+      "content": "a i"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "misinformation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "content that is untrue and designed to mislead or confuse us"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "motivation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the reason why someone does something"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "verify"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to decide if information is accurate and trustworthy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "analyse"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "in this context, looking closely at where information has come from"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which is **not** an effective way of analysing information online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "checking other websites",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "asking if it seems real",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "asking a friend what they think",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "checking the source",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Misinformation is harmless.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Misinformation can have powerful consequences.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Everyone recognises misinformation easily.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Everyone, including adults, can find it hard to identify misinformation.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Understanding the __________ of the author can help us decide if information is trustworthy.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "opinion",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "location",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "motivation",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Verifying information by looking up the information elsewhere is called ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "cross-checking"
+     },
+     {
+      "type": "text",
+      "content": "cross-referencing"
+     },
+     {
+      "type": "text",
+      "content": "cross checking"
+     },
+     {
+      "type": "text",
+      "content": "cross referencing"
+     }
+    ]
+   }
+  ]
+ }
+}

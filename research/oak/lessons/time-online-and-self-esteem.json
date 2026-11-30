@@ -1,0 +1,383 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "media-influence-whats-a-healthy-way-to-spend-my-time-online",
+ "unitTitle": "Media influence: What's a healthy way to spend my time online?",
+ "slug": "time-online-and-self-esteem",
+ "title": "Time online and self-esteem",
+ "summary": {
+  "lessonTitle": "Time online and self-esteem",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/time-online-and-self-esteem",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/time-online-and-self-esteem",
+  "units": [
+   {
+    "unitSlug": "media-influence-whats-a-healthy-way-to-spend-my-time-online",
+    "unitTitle": "Media influence: What's a healthy way to spend my time online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "online persona",
+    "description": "an identity people use online to shape the way people view them; it is often different to how a person is in real life"
+   },
+   {
+    "keyword": "self-esteem",
+    "description": "how we value and perceive ourselves"
+   },
+   {
+    "keyword": "self-confidence",
+    "description": "the faith that we have in our ability to achieve something"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "People will often post pictures online of material items or lavish holidays and this might make people feel jealous."
+   },
+   {
+    "keyLearningPoint": "The way people portray themselves online is not always representative of who they are."
+   },
+   {
+    "keyLearningPoint": "People may act differently online than they do in person."
+   },
+   {
+    "keyLearningPoint": "The number of online friends or likes someone has does not determine their worth."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Having lots of followers means a person is really popular and has lots of friends.",
+    "response": "Online followers are not 'friends'. Your friends are people you know personally. Celebrities and influencers can have hundreds of thousands of followers, the majority of which they do not know."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe ways that social media can impact my self-esteem.",
+  "teacherTips": [
+   {
+    "teacherTip": "Be mindful that there are age limits for most social media platforms."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "A {{}} is an effect used on a photo or video to alter the way you look.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "filter"
+     }
+    ]
+   },
+   {
+    "question": "Body image is how we feel about ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "our shape",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "our religion",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "our size",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "our politics",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are true statements?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Body shaming is ok as long as you follow the comment with a compliment.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Body shaming is not something to be upset about as all people experience it.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Body shaming can appear in different forms.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Body shaming can have several harmful effects on the people who experience it.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "If you experience body shaming, you should speak to a trusted adult.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following could be considered a common beauty standard?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "expecting female bodies to all have large breasts",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "expecting male bodies to all be muscular",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "expecting female bodies to all have the same hair colour",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "expecting female bodies to all have flat stomachs",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "expecting male bodies to all have the same eye colour",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Body {{}} is a condition where a person spends a lot of time worrying about their appearance and how they look to others and themselves.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "dysmorphia"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following can be caused by unrealistic beauty standards?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "improved body image",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "improved self-confidence",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "poor body image",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "poor self-confidence",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "online persona"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an identity people use online to shape the way people view them"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "self-esteem"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "how we value and perceive ourselves"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "self-confidence"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the faith that we have in ourselves and our abilities"
+      }
+     }
+    ]
+   },
+   {
+    "question": "People may post images of lavish holidays or material possessions which may make other people feel ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "confident",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "jealous",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "happy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "proud",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "People's online worth might be measured by how many {{}}, comments or followers they receive.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "likes"
+     },
+     {
+      "type": "text",
+      "content": "interactions"
+     }
+    ]
+   },
+   {
+    "question": "Why do some people choose to post on social media?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to forget memories",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to preserve memories",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to connect with friends",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to connect with people in real life",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to show a particular side of their personality or life",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Focusing on personal growth, rather than other people’s achievements can help us feel more ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "insecure",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "secure",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "sincere",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "insincere",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can we feel more secure when using social media?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "focus on accounts which encourage feelings of comparison",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "follow accounts that promote positive feelings",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "focus on your own personal achievements",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "mindfully increase your screen time",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "mindfully reduce your screen time",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

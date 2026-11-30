@@ -1,0 +1,353 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "healthy-relationships-why-should-we-prevent-bullying",
+ "unitTitle": "Healthy relationships: Why should we prevent bullying?",
+ "slug": "how-to-stop-bullying",
+ "title": "How to stop bullying",
+ "summary": {
+  "lessonTitle": "How to stop bullying",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/how-to-stop-bullying",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/how-to-stop-bullying",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-why-should-we-prevent-bullying",
+    "unitTitle": "Healthy relationships: Why should we prevent bullying?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "bullying",
+    "description": "behaviour which is intended to hurt someone emotionally or physically"
+   },
+   {
+    "keyword": "blocking",
+    "description": "stopping someone from seeing your posts, messaging you or interacting with your online account"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "If faced with bullying, try not to react to the bully, do your best to ignore it and report it to a trusted adult."
+   },
+   {
+    "keyLearningPoint": "Bullying someone back is never an acceptable way to deal with bullying."
+   },
+   {
+    "keyLearningPoint": "Block or report accounts that are engaging in cyberbullying and tell a trusted adult."
+   },
+   {
+    "keyLearningPoint": "There are lots of sites available for support and guidance around bullying, including Childline."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Reporting a bully will make things worse.",
+    "response": "Bullying will always be taken seriously. It is important that you speak to someone you trust about what is happening, whether it is to a trusted adult in school, at home or a national helpline service."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain different ways of stopping bullying and evaluate their effectiveness.",
+  "teacherTips": [
+   {
+    "teacherTip": "Share anonymised examples of bullying and talk to the class about what they could do in these situations."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "If this is the definition, what is the word: 'a person who is harmed as a result of another's actions'?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "bully",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "perpetrator",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "victim",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "bystander",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statement about bullying is **not** accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Bullying can have a long-term impact on the victim.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Bullying can create a culture of fear.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Bullying only has an immediate, short-term effect on the victim.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is an example of an active bystander?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Contacting the victim and offering them support.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Walking away when you see someone being bullied.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Sharing bullying comments you see online with others.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Blocking the victim and the perpetrator online so you don't have to see it.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Bullying can also impact the {{ }}, for example, they can experience increased aggression and antisocial behaviour.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "perpetrator"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are potential impacts on a victim of bullying?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "anxiety and depression",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "low self-esteem",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "improved body image",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "feeling more outgoing and confident",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Bullying can cause a victim to experience ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "difficulty at school.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "improved work ethic.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a greater desire to socialise with others.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "isolation from friends and family.",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "bullying"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "behaviour which is intended to hurt someone emotionally or physically"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "blocking"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "stopping someone from interacting with your online account"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "perpetrator"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an individual who has committed a harmful act"
+      }
+     }
+    ]
+   },
+   {
+    "question": "James is experiencing bullying. How should he react?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Call the bully equally horrible names.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Do nothing and hope it stops.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Say something worse back to the bully.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Ignore it and walk away.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Talk to a trusted adult.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How can we deal with bullying?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Speak to a trusted adult at home or at school.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Bully the person back to show them they are wrong.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Share the harmful content with others online.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Speak up if we feel safe to do so, using confident, assertive words.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which statement about cyberbullying is accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "You should ignore cyberbullying. It isn't as bad as in-person bullying.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "You should report and block any account responsible for cyberbullying.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "You should share the bullying comments to bring awareness to them.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "You should keep a record of what was said or done.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "People might feel scared to report bullying because they think it will make things worse, but it can actually make the situation better and {{ }} it from happening to others.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "prevents"
+     },
+     {
+      "type": "text",
+      "content": "stops"
+     }
+    ]
+   },
+   {
+    "question": "Which service offers 24/7 support, seven days a week for victims of bullying?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Childline"
+     }
+    ]
+   }
+  ]
+ }
+}

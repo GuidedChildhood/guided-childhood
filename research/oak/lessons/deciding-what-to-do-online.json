@@ -1,0 +1,316 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "our-online-lives-who-should-i-talk-to-online",
+ "unitTitle": "Our online lives: Who should I talk to online?",
+ "slug": "deciding-what-to-do-online",
+ "title": "Deciding what to do online",
+ "summary": {
+  "lessonTitle": "Deciding what to do online",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/deciding-what-to-do-online",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/deciding-what-to-do-online",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-who-should-i-talk-to-online",
+    "unitTitle": "Our online lives: Who should I talk to online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "risk",
+    "description": "something that could be dangerous"
+   },
+   {
+    "keyword": "positive",
+    "description": "something that makes us feel good or happy"
+   },
+   {
+    "keyword": "negative",
+    "description": "something that makes us feel sad or worried"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Some people enjoy using digital devices."
+   },
+   {
+    "keyLearningPoint": "Some people do not enjoy going online and that is fine."
+   },
+   {
+    "keyLearningPoint": "There are many things to do online, both positive and negative."
+   },
+   {
+    "keyLearningPoint": "If we go online, we should choose carefully what we watch and do."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Everyone goes online.",
+    "response": "Many children do not or cannot go online. It is important to normalise offline activities and encourage children to get a healthy lifestyle balance, even when we are focusing on online issues."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how to choose what to do online.",
+  "teacherTips": [
+   {
+    "teacherTip": "For Task A, if pupils don't have experience with being online themselves, encourage them to draw a picture of something they have seen their trusted adult doing online or provide them with some suggestions."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "worried"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "thinking about something bad or upsetting"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "safe"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that can't hurt us"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "dangerous"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that can cause us harm"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What should we do if we see something online that makes us worried?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "keep watching",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell our younger sibling",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "put our digital device away",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell our trusted adult",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Some people use digital devices to go ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "online"
+     }
+    ]
+   },
+   {
+    "question": "What do some people enjoy doing online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "watching videos",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "playing outside",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "making dinner",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "playing games",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "risk"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that could be dangerous"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "positive"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that makes us feel good or happy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "negative"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that makes us feel sad or worried"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Everyone goes online. True or false?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "False"
+     },
+     {
+      "type": "text",
+      "content": "No"
+     },
+     {
+      "type": "text",
+      "content": "Incorrect"
+     },
+     {
+      "type": "text",
+      "content": "F"
+     }
+    ]
+   },
+   {
+    "question": "Why might some people not go online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they prefer doing other things",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "their internet is too slow",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "their trusted adult says they cannot go online",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only adults can go online",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What are some of the positive things about going online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "we can chat to school friends and family",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "we can bake cakes",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "we can high five our friends",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "we can learn new information",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What are some of the negative things about going online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "it can take us away from doing other things offline, like exercising",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "there are too many games to play online",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "some things online can make us feel worried or upset",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the internet can be slow",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "If we go online, we must be {{}} about what we choose to do.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "careful"
+     }
+    ]
+   }
+  ]
+ }
+}

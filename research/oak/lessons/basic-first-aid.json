@@ -1,0 +1,85 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "staying-safe-and-healthy-how-can-i-save-a-life",
+ "unitTitle": "Staying safe and healthy: How can I save a life?",
+ "slug": "basic-first-aid",
+ "title": "Basic first aid",
+ "summary": {
+  "lessonTitle": "Basic first aid",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/basic-first-aid",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/basic-first-aid",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-how-can-i-save-a-life",
+    "unitTitle": "Staying safe and healthy: How can I save a life?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "faint",
+    "description": "to lose consciousness for a short amount of time"
+   },
+   {
+    "keyword": "recovery position",
+    "description": "a safe way to lay an unconscious person on their side to keep their airway open"
+   },
+   {
+    "keyword": "airway",
+    "description": "a tube inside our body that carries oxygen to our lungs"
+   },
+   {
+    "keyword": "wound",
+    "description": "an injury to our body that has broken the skin"
+   },
+   {
+    "keyword": "sling",
+    "description": "a piece of fabric that can be tied to support an injured arm"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "To avoid fainting, it is better for our head to be below our heart."
+   },
+   {
+    "keyLearningPoint": "It is important to put anyone unconscious, but breathing, in the recovery position and check their airway."
+   },
+   {
+    "keyLearningPoint": "We can stem bleeding with pressure and bandages."
+   },
+   {
+    "keyLearningPoint": "Small wounds should be cleaned and dressed."
+   },
+   {
+    "keyLearningPoint": "If someone has injured their arm, it might be best to put it in a triangular sling."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Plasters are always useful.",
+    "response": "Some wounds might not bleed very much at all, so plasters are not always useful. Other wounds might need medical treatment, such as stitches or a bandage."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how to perform basic first aid.",
+  "teacherTips": [
+   {
+    "teacherTip": "Some children feel faint at descriptions of injury, pain and blood. To avoid injury during fainting, ensure children are sat down during instruction. Let them know what to do if they feel faint by putting their head between their legs or lying on the floor."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

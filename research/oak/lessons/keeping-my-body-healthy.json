@@ -1,0 +1,74 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "physical-health-what-makes-a-balanced-lifestyle",
+ "unitTitle": "Physical health: What makes a balanced lifestyle?",
+ "slug": "keeping-my-body-healthy",
+ "title": "Keeping my body healthy",
+ "summary": {
+  "lessonTitle": "Keeping my body healthy",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/keeping-my-body-healthy",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/keeping-my-body-healthy",
+  "units": [
+   {
+    "unitSlug": "physical-health-what-makes-a-balanced-lifestyle",
+    "unitTitle": "Physical health: What makes a balanced lifestyle?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "rest",
+    "description": "to relax or sleep to allow your body and mind to take a break and have more energy"
+   },
+   {
+    "keyword": "diet",
+    "description": "the kinds of foods a person eats"
+   },
+   {
+    "keyword": "exercise",
+    "description": "moving our bodies to stay strong and healthy"
+   },
+   {
+    "keyword": "hygiene",
+    "description": "keeping ourselves clean and healthy"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Our body is good at telling us what it needs."
+   },
+   {
+    "keyLearningPoint": "We need to protect our body because it is so important."
+   },
+   {
+    "keyLearningPoint": "We can stay healthy by eating a balanced diet and exercising regularly."
+   },
+   {
+    "keyLearningPoint": "Practising good hygiene can help us to protect our body and stay healthy."
+   },
+   {
+    "keyLearningPoint": "Rest and relaxation are also important for our body."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Healthy eating and exercise is only important for people who want to change how their body looks.",
+    "response": "It's important to eat well and exercise because we care for our body, not because we want to change it. Caring for our body is part of looking after ourselves."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe different ways of looking after my body.",
+  "teacherTips": [
+   {
+    "teacherTip": "Encourage pupils to discuss and notice the signs their body gives them when they feel worried, hungry, thirsty or tired."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

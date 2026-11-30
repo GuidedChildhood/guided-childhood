@@ -1,0 +1,420 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "emotions-managing-our-emotions-through-periods-of-change",
+ "unitTitle": "Emotions: How can we manage our emotions through periods of change?",
+ "slug": "we-are-unique",
+ "title": "We are unique",
+ "summary": {
+  "lessonTitle": "We are unique",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/we-are-unique",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/we-are-unique",
+  "units": [
+   {
+    "unitSlug": "emotions-managing-our-emotions-through-periods-of-change",
+    "unitTitle": "Emotions: How can we manage our emotions through periods of change?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "unique",
+    "description": "being one of a kind or different from others"
+   },
+   {
+    "keyword": "discrimination",
+    "description": "treating a person unfairly because of their characteristics"
+   },
+   {
+    "keyword": "ally",
+    "description": "someone who supports other people that are being treated unfairly"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "It is important to celebrate difference."
+   },
+   {
+    "keyLearningPoint": "The ways we are different can be invisible."
+   },
+   {
+    "keyLearningPoint": "We do not always know everything about other people."
+   },
+   {
+    "keyLearningPoint": "Some of the ways people are different are called protected characteristics."
+   },
+   {
+    "keyLearningPoint": "Discrimination is when you treat someone differently just because they are different."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Discimination can only be of characteristics that someone cannot control, like the protected characteristics.",
+    "response": "Discrimination is any time someone is treated unfairly or unkindly due to a characteristic. This also includes choices that someone makes, including how they want to look or live their life."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain the importance of mine and others' differences.",
+  "teacherTips": [
+   {
+    "teacherTip": "Each pupil's decorated outline from Task A could be put on display to celebrate all the differences in the class."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "challenge"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something new and difficult which needs determination and effort"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "depressed"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when you feel very sad for a long time and you lose interest in things"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "support"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to provide help and encouragement to others"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We all have mental health.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Mental health is less important than physical health.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Mental health is just as important as physical health.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Mental health concerns are caused by a person doing something wrong.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "People have to struggle with mental health concerns alone.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "The feelings that we have inside, such as happiness or anger, are called {{}}.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "emotions"
+     },
+     {
+      "type": "text",
+      "content": "emotion"
+     }
+    ]
+   },
+   {
+    "question": "Maya is struggling to eat and sleep because of some exams coming up. How do you think she might be feeling?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "excited",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "worried",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "confident",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "jealous",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "nervous",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these signs might your body give if you are excited about something?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "yawning",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "heartbeat slows down",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "heartbeat speeds up",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "tummy feels funny",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How can we look after our mental health?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "drink fizzy drinks instead of water",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "spend hours online without breaks",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "spend time outside in nature",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "connect with other people face-to-face",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "exercise once a week",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "unique"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being one of a kind or different from others"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "discrimination"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating a person unfairly because of their characteristics"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "ally"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone who supports other people that are being treated unfairly"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Some differences between people might be easy to spot.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "The ways in which people are different are always obvious.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We do not always know everything about other people.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Mental health is an example of an 'invisible' difference.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Our differences are what make us unique.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are protected characteristics according to the Equality Act (2010)?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "gender",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "biological sex",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "hair colour",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a person's job title",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "disability",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "An ally is someone who respects differences and {{}} with people that might be discriminated against.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "empathises"
+     },
+     {
+      "type": "text",
+      "content": "sympathises"
+     }
+    ]
+   },
+   {
+    "question": "We can be an ally by...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignoring discriminatory behaviour towards others",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "being a good friend to someone",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "standing up for someone that is struggling",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "saying unkind things to people that are different to you",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Discrimination is only against protected characteristics.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Discrimination is creating fair opportunities for all people.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Discrimination can be against non-protected characteristics (like appearance).",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Discrimination is treating someone unfairly or unkindly due to a characteristic.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Discrimination improves self-esteem.",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

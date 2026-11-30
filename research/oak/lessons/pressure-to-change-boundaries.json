@@ -1,0 +1,83 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "healthy-relationships-how-can-we-have-healthy-boundaries",
+ "unitTitle": "Healthy relationships: How can we have healthy boundaries?",
+ "slug": "pressure-to-change-boundaries",
+ "title": "Pressure to change boundaries",
+ "summary": {
+  "lessonTitle": "Pressure to change boundaries",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/pressure-to-change-boundaries",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/pressure-to-change-boundaries",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-how-can-we-have-healthy-boundaries",
+    "unitTitle": "Healthy relationships: How can we have healthy boundaries?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "boundary",
+    "description": "an imaginary line separating what we will and won't allow"
+   },
+   {
+    "keyword": "peer pressure",
+    "description": "when someone tries to persuade or force someone else to do something"
+   },
+   {
+    "keyword": "maintain",
+    "description": "in this context, putting in effort to keep a relationship healthy and working"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Sometimes we experience peer pressure to change our boundaries."
+   },
+   {
+    "keyLearningPoint": "We may feel pressure from friends to do things we do not want to do."
+   },
+   {
+    "keyLearningPoint": "We may feel pressure to share images or videos that are embarrassing or make us feel uncomfortable."
+   },
+   {
+    "keyLearningPoint": "We should seek support if someone is not respecting our boundaries."
+   },
+   {
+    "keyLearningPoint": "Good friends respect each other's boundaries."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Our boundaries are more important than those of other people.",
+    "response": "Everyone's boundaries are equally important and worthy of respect."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe tactics for maintaining my boundaries.",
+  "teacherTips": [
+   {
+    "teacherTip": "Remind pupils that they have the right to our own boundaries, but not the right to control those of other people."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

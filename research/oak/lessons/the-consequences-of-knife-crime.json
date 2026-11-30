@@ -1,0 +1,399 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "staying-safe-what-do-i-need-to-know-about-knife-crime",
+ "unitTitle": "Staying safe: what do I need to know about knife crime?",
+ "slug": "the-consequences-of-knife-crime",
+ "title": "The consequences of knife crime",
+ "summary": {
+  "lessonTitle": "The consequences of knife crime",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/the-consequences-of-knife-crime",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/the-consequences-of-knife-crime",
+  "units": [
+   {
+    "unitSlug": "staying-safe-what-do-i-need-to-know-about-knife-crime",
+    "unitTitle": "Staying safe: what do I need to know about knife crime?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "victim",
+    "description": "a person who is harmed as a result of another's actions"
+   },
+   {
+    "keyword": "perpetrator",
+    "description": "an individual who has committed a harmful act"
+   },
+   {
+    "keyword": "consequence",
+    "description": "the result of something happening"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Knife crime can have legal, physical and emotional consequences for everyone involved."
+   },
+   {
+    "keyLearningPoint": "Victims, perpetrators, families and communities are all affected by knife crime."
+   },
+   {
+    "keyLearningPoint": "Being involved in knife crime can affect future education, employment and travel opportunities."
+   },
+   {
+    "keyLearningPoint": "Healthy, positive decision-making reduces risks and promotes safer communities."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Carrying a knife is only dangerous for the person it’s used against.",
+    "response": "Carrying or being near knives puts everyone at risk, including the person holding it. Many injuries in knife crime happen to the person carrying the weapon."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain the consequences of knife crime for individuals and communities and how it impacts future choices.",
+  "teacherTips": [
+   {
+    "teacherTip": "Before delivering this lesson, speak with your RSHE lead or Designated Safeguarding Lead (DSL). They may help you connect with specialist charities or local networks that can provide support, advice and information about knife crime relating to your educational setting."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of serious crime",
+    "contentGuidanceDescription": "Depictions of murder."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of violence or suffering",
+    "contentGuidanceDescription": "Depiction or discussion of violence or fighting, including threats of violence or the aftermath of violence."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of serious crime",
+    "contentGuidanceDescription": "References to gangs, knife crime, Child criminal exploitation, county lines."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "If someone breaks a law, they have committed an ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "offence"
+     }
+    ]
+   },
+   {
+    "question": "What does the word 'possession' mean in a legal context?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "wanting to own something",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "borrowing an item temporarily",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "having something under your control",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "seeing something in a shop",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the type of knife to the correct category as determined by UK law.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "disguised knives"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "banned knives and weapons"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "a knife with a blade longer than 7.62 cm"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "knives you can own, but can't carry in public without good reason"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "folding pocket knife with short blade"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "legal carry knives"
+      }
+     }
+    ]
+   },
+   {
+    "question": "There is {{}} ‘good reason’ defence for possessing banned offensive weapons.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "no"
+     }
+    ]
+   },
+   {
+    "question": "Is it an offence for a 16-year-old to try to order a kitchen knife online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "No - the buyer is over 16 so can legally buy a kitchen knife.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Yes - the buyer is under 18 so cannot legally buy knives.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "No - the seller would not get into trouble if they carried out an age check.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Yes - the seller would also commit an offence if they allowed the sale.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "A criminal record could affect which of the following?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "only your school grades",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only your friendships and family relationships",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "your favourite hobbies",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "future job and travel opportunities",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "victim"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a person who is harmed as a result of another's actions"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "perpetrator"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an individual who has committed a harmful act"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "consequence"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the result of something happening"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Who might be affected when knife crime happens in a community?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "only the victim",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "families of those involved",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "people living in the area",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only local businesses",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match each type of knife crime consequence to an example.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "legal"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being arrested or getting a criminal record"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "physical"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "getting injured or hurt"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emotional"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feeling scared or worried"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Healthy, positive decision-making {{}} risks and promotes safer communities.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "reduces"
+     },
+     {
+      "type": "text",
+      "content": "removes"
+     },
+     {
+      "type": "text",
+      "content": "decreases"
+     }
+    ]
+   },
+   {
+    "question": "If anyone feels worried about weapon-related crime in their community, they should:",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "report it anonymously to Crimestoppers",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "always speak to a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "keep it to themselves so as not to be called a 'snitch'",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "angrily confront the person carrying the weapon",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements is **false**?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Knife attacks can be fatal.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Carrying or being near knives puts everyone at risk.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Carrying a knife is only dangerous for the person it’s used against.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Many injuries in knife crime happen to the person carrying the weapon.",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

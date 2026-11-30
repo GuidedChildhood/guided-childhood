@@ -1,0 +1,395 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "puberty-what-happens-during-adolescence",
+ "unitTitle": "Puberty: What happens during adolescence?",
+ "slug": "emotional-changes-during-puberty",
+ "title": "Emotional changes during puberty",
+ "summary": {
+  "lessonTitle": "Emotional changes during puberty",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/emotional-changes-during-puberty",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/emotional-changes-during-puberty",
+  "units": [
+   {
+    "unitSlug": "puberty-what-happens-during-adolescence",
+    "unitTitle": "Puberty: What happens during adolescence?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "puberty",
+    "description": "the time when a child’s body starts to change and grow into an adult’s body"
+   },
+   {
+    "keyword": "emotions",
+    "description": "feelings we have inside, like happiness, sadness, or anger; they help us react to things happening around us and with others"
+   },
+   {
+    "keyword": "attracted",
+    "description": "having romantic feelings for another person"
+   },
+   {
+    "keyword": "independence",
+    "description": "doing something without other people supporting us"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "There is no 'normal' way to experience puberty as everyone has a different experience."
+   },
+   {
+    "keyLearningPoint": "Key areas of emotional change include risk-taking, attraction, mood and independence."
+   },
+   {
+    "keyLearningPoint": "Some teenagers struggle with getting enough sleep."
+   },
+   {
+    "keyLearningPoint": "Some teenagers need extra support with managing their emotions during puberty."
+   },
+   {
+    "keyLearningPoint": "There are lots different types of support to help people during puberty."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Teenagers are always moody.",
+    "response": "Emotions can be heightened in puberty. Teenagers are often also dealing with new stresses and experiences, which can make it harder to regulate emotions. They may also seek out more time alone or with friends. Support is more useful than judgement."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the emotional changes that take place during puberty and explain where to get support.",
+  "teacherTips": [
+   {
+    "teacherTip": "Ensure that there is clarity in differentiating between myths and facts. Be clear in your language concerning when things are true, false or partially true."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of nudity",
+    "contentGuidanceDescription": "Depiction or discussion of nudity (including in historic content)."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Is there such thing as a 'normal' puberty experience? Yes or no?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "No"
+     },
+     {
+      "type": "text",
+      "content": "N"
+     }
+    ]
+   },
+   {
+    "question": "How can we look after ourselves?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "eating a healthy diet",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "exercising",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "staying up late",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "talking about our emotions",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Puberty usually starts between the ages of eight and ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "fourteen"
+     },
+     {
+      "type": "text",
+      "content": "14"
+     }
+    ]
+   },
+   {
+    "question": "How can we help others during puberty?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "not making comments about others",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignoring how others are feeling",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "excluding others",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "reminding others that everyone experiences puberty differently",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match the words to the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "genitals"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the body parts that help with reproduction and other bodily functions"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "insecure"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feeling unsure about yourself or worried about what others think"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "puberty"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the time when a child’s body starts to change into an adult's"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Match the genitals to the biological sex.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "vulva"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "female"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "testicles"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "male"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "scrotum"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "male"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "clitoris"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "female"
+      }
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emotions"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feelings we have inside, like happiness, sadness, or anger"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "attraction"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "having romantic feelings for another person"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "independence"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "doing something without other people supporting us"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What causes emotions to change rapidly during puberty?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "hormones",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "emotions",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "appetite",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "lack of sleep",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What emotional changes might happen during puberty?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "heightened emotions",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "needing less sleep",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "things that are important to people might change",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "school work becomes easier",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "starting menstruation for first time",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "When taking risks, people should think about the ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "consequences"
+     },
+     {
+      "type": "text",
+      "content": "effects of their actions"
+     }
+    ]
+   },
+   {
+    "question": "What can people do to manage emotions during puberty?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "go to sleep late",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "write their feelings down",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "speak to a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignore how they feel",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Some teenagers struggle with getting enough ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "sleep"
+     },
+     {
+      "type": "text",
+      "content": "rest"
+     }
+    ]
+   }
+  ]
+ }
+}

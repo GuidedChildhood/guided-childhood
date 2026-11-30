@@ -1,0 +1,384 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "our-online-lives-how-can-i-be-kind-and-happy-online",
+ "unitTitle": "Our online lives: How can I be kind and happy online?",
+ "slug": "our-favourite-things-online",
+ "title": "Our favourite things online",
+ "summary": {
+  "lessonTitle": "Our favourite things online",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/our-favourite-things-online",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/our-favourite-things-online",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-how-can-i-be-kind-and-happy-online",
+    "unitTitle": "Our online lives: How can I be kind and happy online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "online",
+    "description": "using the internet"
+   },
+   {
+    "keyword": "personal",
+    "description": "something about us that is sensitive and private"
+   },
+   {
+    "keyword": "information",
+    "description": "facts about something or someone"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Being online can be both very fun and very risky."
+   },
+   {
+    "keyLearningPoint": "We can put the things we enjoy in different categories."
+   },
+   {
+    "keyLearningPoint": "Sometimes we have to pay to do things online."
+   },
+   {
+    "keyLearningPoint": "Sometimes activities are free online but we have to enter our personal information."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "If we don't pay for something then there is no cost.",
+    "response": "We often pay with our information instead of with money. Companies can collect our data and pass it on to other people for large amounts of money."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe enjoyable things to do online and explain how to keep personal information safe.",
+  "teacherTips": [
+   {
+    "teacherTip": "Stay open-minded about the children's online activities. Avoid appearing judgmental or concerned, unless there is a  safeguarding risk."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Who are examples of a trusted adult?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "teacher",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "friend at school",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "parent/carer",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "online strangers",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Some people do not enjoy going online and that is fine.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It is ok to be unkind online.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We should only talk to people online who we know offline as well.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Everything online is true.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "online stranger"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone we do not know offline"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "share"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to send or post words, sounds, images or videos online"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "communicate"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to talk to someone using text, words, images or video"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "internet"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a network connecting digital devices across the world"
+      }
+     }
+    ]
+   },
+   {
+    "question": "If people are unkind online, we should stop talking to them, take a {{}} and tell a trusted adult.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "screenshot"
+     }
+    ]
+   },
+   {
+    "question": "What is the World Wide Web?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a network connecting digital devices across the world",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a device that uses the internet",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the websites on the internet",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the box where you type in something you want to find online",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "We can type things into a {{}} on a digital device to find information online.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "search bar"
+     },
+     {
+      "type": "text",
+      "content": "search bars"
+     },
+     {
+      "type": "text",
+      "content": "searchbars"
+     },
+     {
+      "type": "text",
+      "content": "searchbar"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "online"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "using the internet"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "personal"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something about us that is sensitive and private"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "information"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "facts about something or someone"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Being online can be both very fun and very risky.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Everything online is free.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Lots of people enjoy going online.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Everything that is fun online is always safe.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the online activity to the correct category.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "using a colouring app"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "playing and creating"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "clicking on a video"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "watching and listening"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "using a website to help with homework"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "learning"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sending a message"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "connecting"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Sometimes we don't have to pay money online, but we do have to pay by giving our personal ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "information"
+     },
+     {
+      "type": "text",
+      "content": "data"
+     },
+     {
+      "type": "text",
+      "content": "details"
+     },
+     {
+      "type": "text",
+      "content": "info"
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are false?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Companies can collect our online data and sell it.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "If we don't pay for something online, then there is no cost.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "If something says it is free online, it always is.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Trusted adults can help us check for hidden costs online.",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

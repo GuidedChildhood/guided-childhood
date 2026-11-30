@@ -1,0 +1,301 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "media-influence-is-everything-i-see-online-true",
+ "unitTitle": "Media influence: Is everything I see online true?",
+ "slug": "how-to-search-online",
+ "title": "How to search online",
+ "summary": {
+  "lessonTitle": "How to search online",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/how-to-search-online",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/how-to-search-online",
+  "units": [
+   {
+    "unitSlug": "media-influence-is-everything-i-see-online-true",
+    "unitTitle": "Media influence: Is everything I see online true?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "internet",
+    "description": "a network connecting digital devices across the world"
+   },
+   {
+    "keyword": "online",
+    "description": "using the internet"
+   },
+   {
+    "keyword": "World Wide Web",
+    "description": "the websites on the internet"
+   },
+   {
+    "keyword": "information",
+    "description": "facts about something or someone"
+   },
+   {
+    "keyword": "search  bar",
+    "description": "the box where you type in something you want to find online"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We can type things into search bars to find information online."
+   },
+   {
+    "keyLearningPoint": "What we type is very important."
+   },
+   {
+    "keyLearningPoint": "We need to spell words correctly to find the things we want."
+   },
+   {
+    "keyLearningPoint": "If we see something that makes us upset, unsure or worried, we should ask a trusted adult for help."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "The tnternet understands what we are thinking.",
+    "response": "Because the tnternet is increasingly intuitive and often autocompletes and autocorrects our searches, it can be easy to assume that it understands us as people. However, we must be specific when typing search queries."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how to search the internet safely and effectively.",
+  "teacherTips": [
+   {
+    "teacherTip": "Demonstrate both effective and ineffective web searching throughout the lesson to help pupils understand how to do it. Perform a test run before the lesson to ensure search results are age appropriate."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Depiction or discussion of household items that could pose a risk."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "online"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "using the internet"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "internet"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a network connecting digital devices across the world"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "worried"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "thinking about something bad or upsetting"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What can we do online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "learn new information",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "play with our toys",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "give our friend a high five",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "message people we know and trust",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Some people might try to {{}} us online.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "trick"
+     }
+    ]
+   },
+   {
+    "question": "Who should we speak to if we see something online that makes us feel worried or upset?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a friend",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a stranger",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "our pet",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "World Wide Web"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the websites on the internet"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "information"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "facts about something or someone"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "search bar"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the box where you type in something you want to find online"
+      }
+     }
+    ]
+   },
+   {
+    "question": "We can type things into {{}} to find something online.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "search bars"
+     },
+     {
+      "type": "text",
+      "content": "search bar"
+     },
+     {
+      "type": "text",
+      "content": "a search bar"
+     }
+    ]
+   },
+   {
+    "question": "What should we do when we search things online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "be specific when typing",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "spell words incorrectly",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "ask a trusted adult before we click on a website or app",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "use trusted websites",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "The internet does {{}} understands what we are thinking.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "not"
+     }
+    ]
+   },
+   {
+    "question": "What should we do if we see something online that makes us feel worried or upset?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignore how we feel",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell our younger sibling",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "run away",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell a trusted adult",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

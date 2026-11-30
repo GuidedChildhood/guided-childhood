@@ -1,0 +1,358 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "media-influence-is-the-internet-a-good-influence-in-our-lives",
+ "unitTitle": "Media influence: Is the internet a good influence in our lives?",
+ "slug": "seeking-support-online",
+ "title": "Seeking support online",
+ "summary": {
+  "lessonTitle": "Seeking support online",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/seeking-support-online",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/seeking-support-online",
+  "units": [
+   {
+    "unitSlug": "media-influence-is-the-internet-a-good-influence-in-our-lives",
+    "unitTitle": "Media influence: Is the internet a good influence in our lives?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "reliable",
+    "description": "the quality of being trustworthy"
+   },
+   {
+    "keyword": "manipulation",
+    "description": "influencing someone’s emotions to make them do something"
+   },
+   {
+    "keyword": "influencer",
+    "description": "a person who uses social media to influence the behaviour of their followers"
+   },
+   {
+    "keyword": "misinformation",
+    "description": "false or inaccurate information shared without intent to deceive; getting the facts wrong by mistake"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "The internet can be a great place to find support and guidance."
+   },
+   {
+    "keyLearningPoint": "There are many chat and advice services that provide support to young people."
+   },
+   {
+    "keyLearningPoint": "It is important to remember when looking for support online that there is a lot of misinformation on the internet."
+   },
+   {
+    "keyLearningPoint": "Websites, apps and influencers are often trying to make money and so their advice is not always reliable."
+   },
+   {
+    "keyLearningPoint": "Influencers’ content can be very believable, even if it is not always totally honest."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "All influencers are trustworthy and reliable sources of information.",
+    "response": "Influencers have various motivations and might not be totally honest. There are different ways we can evaluate online advice to determine if it is appropriate or not."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain which online resources are reliable sources of support and advice.",
+  "teacherTips": [
+   {
+    "teacherTip": "There are many popular influencers that students may follow - making reference to real life examples would be helpful to illustrate some of the key learning points in this lesson."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Group chats online are...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "public conversations on media platforms.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "private conversations that happen on messaging apps.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "email exchanges between multiple people.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "A way to reduce the amount of notifications you get from group chats could be to...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "mute conversations.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "block senders.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "leave a group.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Catfishing, extortion and cyberstalking are all examples of the ways people can {{}} you online.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "manipulate"
+     },
+     {
+      "type": "text",
+      "content": "harass"
+     },
+     {
+      "type": "text",
+      "content": "threaten"
+     }
+    ]
+   },
+   {
+    "question": "Match the word to its correct description.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "report"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to inform the platform about the email address"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "block"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to stop the email address emailing again"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "delete"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to remove the email from your inbox"
+      }
+     }
+    ]
+   },
+   {
+    "question": "If your email or social media account is hacked, this means someone has been able to...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "send you an email or message from their account.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "access your account without your permission.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "view your public posts.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "If we feel overwhelmed by the content we see online, we can...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "keep scrolling and ignore it.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "take a break from screens and talk to a trusted adult.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "post about how we feel on social media.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "engage in arguments with people online to express our feelings.",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "reliable"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the quality of being trustworthy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "manipulation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "influencing someone’s emotions to make them do something"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "influencer"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone famous or trying to be famous through posting content online"
+      }
+     }
+    ]
+   },
+   {
+    "question": "If you want to check if a charity or business is legitimate, you can...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "check online with gov.uk.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "email them to ask.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "check their social media.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "If you want to know how a company uses your data, you can request to see their...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "data protection policy"
+     },
+     {
+      "type": "text",
+      "content": "data policy"
+     },
+     {
+      "type": "text",
+      "content": "policy on data protection"
+     },
+     {
+      "type": "text",
+      "content": "policy on data"
+     }
+    ]
+   },
+   {
+    "question": "A reliable influencer is someone who...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "gives advice on topics they have experience with or have training on.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "is being paid by companies to give a good review of their products.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "is passionate about their subject and so shares lots of information.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is the most reliable way to find accurate support and advice online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "following advice from popular influencers on social media",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "using websites or apps that are recommended by trusted organisations",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "searching for advice on random websites you find through a search engine",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "taking advice from anonymous people in online forums",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "It is important to remember when looking for support online that there is a lot of {{}} on the internet.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "misinformation"
+     }
+    ]
+   }
+  ]
+ }
+}

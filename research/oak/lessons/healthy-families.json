@@ -1,0 +1,413 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "power-in-relationships-what-does-a-healthy-relationships-feel-like-g2780",
+ "unitTitle": "Power in relationships: What does a healthy relationship feel like?",
+ "slug": "healthy-families",
+ "title": "Healthy families",
+ "summary": {
+  "lessonTitle": "Healthy families",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/healthy-families",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/healthy-families",
+  "units": [
+   {
+    "unitSlug": "power-in-relationships-what-does-a-healthy-relationships-feel-like-g2780",
+    "unitTitle": "Power in relationships: What does a healthy relationship feel like?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "family",
+    "description": "the people we live with and may be related to"
+   },
+   {
+    "keyword": "struggle",
+    "description": "when someone is finding it hard to overcome a challenge"
+   },
+   {
+    "keyword": "rules",
+    "description": "expectations to follow that can keep us safe"
+   },
+   {
+    "keyword": "secret",
+    "description": "something that is kept hidden"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Families are never perfect and many families struggle."
+   },
+   {
+    "keyLearningPoint": "Parents and carers may not always have as much money and time for us as we would like."
+   },
+   {
+    "keyLearningPoint": "Families need rules and routines to keep things fair and safe."
+   },
+   {
+    "keyLearningPoint": "There is a difference between secrets and surprises."
+   },
+   {
+    "keyLearningPoint": "Problems in our families are never our fault and we should seek help if we don't feel safe."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "I am responsible for how my family is.",
+    "response": "Although we can help our parents and carers, it can never be a child's responsibility to ensure the wellbeing of the whole family. Even if a child makes mistakes, or has additional needs, the health of the family is the responsibility of the adults."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe what a healthy family should feel like.",
+  "teacherTips": [
+   {
+    "teacherTip": "Emphasise that love and care are the most important things."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Feeling unsafe or being asked to keep secrets."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words with their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "healthy"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when something is good for us, our minds and bodies"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "respect"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating others kindly, valuing their feelings, ideas and boundaries"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "boundary"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an imaginary line separating what we will and won't allow"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "There are many types of families around the UK.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "There is one type of family that is normal.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Families always stay the same.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Families can change over time.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Who are examples of trusted adults?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "parents/carers",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "any adult we meet",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "school staff",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "adults online",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Finish the sentences so that they are correct.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Families should treat each other ..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "kindly and with love."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Families shouldn't make each other ..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feel scared or worried most of the time."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "We should ask our family for help if ..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "we are upset, worried or sad."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Parents and carers should ..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "provide the things that children need."
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which are examples of phrases we can use to stick up for ourselves by firmly stating what we feel and what we need?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "\"I don't want to play that game today thanks, let's play it tomorrow instead.\"",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "\"I never want to play with you again as you suck!\"",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "\"Your ideas for games are rubbish, I don't want to play with you again.\"",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "In friendships, we need to {{}} our needs and the needs of others.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "balance"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words with their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "family"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the people we live with and may be related to"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "struggle"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when someone is finding it hard to overcome a challenge"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "secret"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that is kept hidden"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Families need {{}} to keep things fair and safe, for example, treat each other with respect and ask before you borrow something from someone else.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "rules"
+     },
+     {
+      "type": "text",
+      "content": ""
+     },
+     {
+      "type": "text",
+      "content": ""
+     },
+     {
+      "type": "text",
+      "content": ""
+     },
+     {
+      "type": "text",
+      "content": ""
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "I am responsible for how my family is.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It can never be a child's responsibility to ensure the wellbeing of the family.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Our family's health is the adult's responsibility, although we can help.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Some families are perfect.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these scenarios are surprises?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "an adult has made you feel uncomfortable",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "someone has told you not to tell your trusted adults something",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "there is a birthday party next week for your grandpa that he doesn't know about",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "you have a present to give to your friend",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What should we do if we don't feel safe or if we are worried about our family?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "speak to a teacher",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "not tell anyone",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "blame ourselves",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "It's important to remember that families are never {{}} and that all families struggle at some point.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "happy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "content",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "perfect",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

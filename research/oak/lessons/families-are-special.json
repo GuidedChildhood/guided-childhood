@@ -1,0 +1,64 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "healthy-relationships-whos-in-my-family",
+ "unitTitle": "Healthy relationships: Who's in my family?",
+ "slug": "families-are-special",
+ "title": "Families are special",
+ "summary": {
+  "lessonTitle": "Families are special",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/families-are-special",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/families-are-special",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-whos-in-my-family",
+    "unitTitle": "Healthy relationships: Who's in my family?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "family",
+    "description": "the people we live with and may be related to"
+   },
+   {
+    "keyword": "special",
+    "description": "unlike anything else"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Families can have adults and children."
+   },
+   {
+    "keyLearningPoint": "Each person's family is special."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "All families look the same.",
+    "response": "Families are made up of so many different combinations of people."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain why families are special.",
+  "teacherTips": [
+   {
+    "teacherTip": "Ensure to use inclusive language such as parent / carer to ensure that you are not creating the idea of normal / other in your description of families."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

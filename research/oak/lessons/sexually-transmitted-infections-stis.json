@@ -1,0 +1,343 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "healthy-intimate-relationships-how-can-sex-be-safe",
+ "unitTitle": "Healthy intimate relationships: How can sex be safe?",
+ "slug": "sexually-transmitted-infections-stis",
+ "title": "Sexually transmitted infections (STIs)",
+ "summary": {
+  "lessonTitle": "Sexually transmitted infections (STIs)",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/sexually-transmitted-infections-stis",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/sexually-transmitted-infections-stis",
+  "units": [
+   {
+    "unitSlug": "healthy-intimate-relationships-how-can-sex-be-safe",
+    "unitTitle": "Healthy intimate relationships: How can sex be safe?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "symptom",
+    "description": "a physical or mental sign that indicates a condition or disease"
+   },
+   {
+    "keyword": "asymptomatic",
+    "description": "showing no symptoms of disease"
+   },
+   {
+    "keyword": "transmission",
+    "description": "the act of passing a disease from one person to another"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Sexually transmitted infections (STIs) are infections transmitted through sexual contact."
+   },
+   {
+    "keyLearningPoint": "Common STIs include chlamydia, gonorrhoea, and HIV."
+   },
+   {
+    "keyLearningPoint": "STIs can have a range of symptoms or be asymptomatic."
+   },
+   {
+    "keyLearningPoint": "STIs are transmitted through unprotected sexual activity."
+   },
+   {
+    "keyLearningPoint": "Using condoms and regular testing can help prevent STIs."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "STIs always have visible symptoms.",
+    "response": "Some STIs can be asymptomatic, meaning they show no symptoms but can still be transmitted and cause health issues."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe what STIs are, how they are transmitted, and ways to prevent them.",
+  "teacherTips": [
+   {
+    "teacherTip": "You may wish to speak to your RSHE lead before delivering this lesson."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Smoking, vaping or alcohol use."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Drug, alcohol or substance abuse."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Reliable sources of advice on sexual and reproductive health include GPs, sexual health {{}}, and trusted online resources.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "clinics"
+     }
+    ]
+   },
+   {
+    "question": "Match the words to the definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "confidential"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "keeping information private and not sharing it"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "General Practitioner (GP)"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a doctor who provides general medical care and advice"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "reproductive health"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the health of the reproductive system"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Why might someone feel nervous or worried about asking for support for sexual or reproductive health?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Fear of being judged",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Not knowing where to go",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Feeling embarrassed to talk about personal topics",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "No one ever feels nervous or worried doing this",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What does 'confidential advice' mean when seeking help for sexual or reproductive health?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "advice that is shared with your family",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "advice that is kept private and not shared without your permission",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "advice that is only available online",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "advice that is given in public",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is an example of a trusted online resource for sexual and reproductive health advice?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "A random blog found on the internet",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "NHS website",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Social media influencers",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "A group chat with friends",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "STI"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a sexually transmitted infection"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "symptom"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a physical or mental feature that indicates a condition or disease"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "transmission"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the act of passing a disease from one person to another"
+      }
+     }
+    ]
+   },
+   {
+    "question": "STIs can have a range of symptoms or be...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "asymptomatic"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is an example of an STI?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "influenza",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "chlamydia",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "common cold",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is true about STIs?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "STIs always cause visible symptoms.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "STIs never cause any health problems.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "STIs don’t always have visible symptoms.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is a method to help prevent STIs?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "using barrier method contraceptives",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only having regular check-ups with no contraception",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "avoiding any form of physical exercise",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Complete the sentence: Regular {{}} is important in preventing the spread of STIs.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "testing"
+     }
+    ]
+   }
+  ]
+ }
+}

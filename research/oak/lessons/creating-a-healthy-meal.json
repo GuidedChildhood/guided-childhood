@@ -1,0 +1,81 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "physical-health-how-do-i-plan-a-healthy-week",
+ "unitTitle": "Physical health: How do I plan a healthy week?",
+ "slug": "creating-a-healthy-meal",
+ "title": "Creating a healthy meal",
+ "summary": {
+  "lessonTitle": "Creating a healthy meal",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/creating-a-healthy-meal",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/creating-a-healthy-meal",
+  "units": [
+   {
+    "unitSlug": "physical-health-how-do-i-plan-a-healthy-week",
+    "unitTitle": "Physical health: How do I plan a healthy week?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "diet",
+    "description": "the kinds of foods a person eats"
+   },
+   {
+    "keyword": "health",
+    "description": "how well your body and mind feel"
+   },
+   {
+    "keyword": "balanced",
+    "description": "in this context, having different foods in the right amounts"
+   },
+   {
+    "keyword": "food group",
+    "description": "a category of food"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Diet can affect our physical and mental health."
+   },
+   {
+    "keyLearningPoint": "Food is the fuel that helps our bodies to develop and grow."
+   },
+   {
+    "keyLearningPoint": "Having a healthy diet can help us to avoid some serious health problems."
+   },
+   {
+    "keyLearningPoint": "Drinking plenty of water is also an important part of a healthy diet."
+   },
+   {
+    "keyLearningPoint": "A balanced diet is made up of various food groups."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Children don't have any choice over what they eat.",
+    "response": "There are many circumstances where children can choose what they eat and where they are able to choose healthier options."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain the importance of a balanced diet and how to make healthy food choices.",
+  "teacherTips": [
+   {
+    "teacherTip": "Be aware of any pupils who may have a challenging relationship with food and be conscious to use judgement-free language when discussing the impact of an unhealthy diet. It may also be useful to familiarise yourself with resources available to children who struggle to access a healthy diet."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

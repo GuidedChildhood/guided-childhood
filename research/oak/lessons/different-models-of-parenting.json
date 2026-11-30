@@ -1,0 +1,407 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "healthy-relationships-what-is-good-parenting",
+ "unitTitle": "Healthy relationships: What is good parenting?",
+ "slug": "different-models-of-parenting",
+ "title": "Different models of parenting",
+ "summary": {
+  "lessonTitle": "Different models of parenting",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/different-models-of-parenting",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/different-models-of-parenting",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-what-is-good-parenting",
+    "unitTitle": "Healthy relationships: What is good parenting?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "authoritarian",
+    "description": "in this context, a parenting style with strict rules, high control and limited emotional warmth"
+   },
+   {
+    "keyword": "authoritative",
+    "description": "in this context, a parenting style combining clear boundaries with emotional support and warmth"
+   },
+   {
+    "keyword": "permissive",
+    "description": "in this context, a parenting style with minimal rules and high warmth, but low expectations or control"
+   },
+   {
+    "keyword": "uninvolved",
+    "description": "in this context, a parenting style with low emotional involvement and minimal rules or expectations"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Each parenting style has strengths and weaknesses, and they need to be adapted for the individual child."
+   },
+   {
+    "keyLearningPoint": "Authoritarian parenting is strict and less nurturing."
+   },
+   {
+    "keyLearningPoint": "Authoritative parenting blends warmth with clear rules."
+   },
+   {
+    "keyLearningPoint": "Permissive parenting lacks firm boundaries."
+   },
+   {
+    "keyLearningPoint": "Uninvolved parenting is dismissive with limited boundaries."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "All parenting styles are equally effective for all children.",
+    "response": "Authoritative parenting tends to lead to the most positive outcomes. However, 'bubble parenting' shows no parent/carer needs to be perfect - being mostly authoritative is good enough."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe different parenting styles and explain their effects.",
+  "teacherTips": [
+   {
+    "teacherTip": "Discuss examples of parenting in popular culture and work out what sort of parenting styles are used."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which word means an imaginary line separating what we will or won’t allow?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "boundary"
+     },
+     {
+      "type": "text",
+      "content": "a boundary"
+     },
+     {
+      "type": "text",
+      "content": "boundaries"
+     }
+    ]
+   },
+   {
+    "question": "Who developed three parenting principles to support a child’s healthy growth?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Brené Brown",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Daniel Siegel",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Donald Winnicott",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Mary Hartzell",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements is correct according to the 'good enough' parenting theory?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Children must have perfect parents or carers.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Children don’t need perfect parents or carers.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Children need perfect parents but imperfect carers.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which scenario shows a parent setting a clear boundary while still being supportive?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "\"You can't go out and that's final - no discussion!\"",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "\"Maybe you can go out, or maybe not - we'll see what happens.\"",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "\"Do whatever you want, I don't really care what you choose.\"",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "\"I understand you want to go out, but you need to finish homework first.\"",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What does the theory that parents/carers don't need to be 'perfect' mean?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Parenting doesn't matter much, so mistakes by parents/carers are fine.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Parents/carers can make mistakes as long as they learn and repair relationships.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Children should lower their expectations of their parents/carers.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Being a perfect parent/carer is automatic, so parents/carers don't have to try.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match each parenting approach with its likely outcome.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "very strict rules, no flexibility"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "children may become rebellious or anxious"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "no rules or expectations"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "children may lack self-discipline"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "clear rules with explanations"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "children feel supported but guided"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "little involvement or interest"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "children may feel neglected or insecure"
+      }
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word with the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "authoritarian"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "strict parenting, high expectations, low warmth"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "authoritative"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "warm parenting, responsive, sets clear rules and expectations"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "permissive"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "minimal rules, high warmth, but low expectations or control"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "uninvolved"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "low emotional involvement and minimal rules or expectations"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which parenting style is most likely to have clear, explained boundaries?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "permissive",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "authoritarian",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "uninvolved",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "authoritative",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "all of the above",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "{{}} is considered the most strict parenting style.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "authoritarian"
+     }
+    ]
+   },
+   {
+    "question": "What effect might permissive parenting have on children?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "They might be able to think through consequences to their actions.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "They might be afraid of their parents.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "They might be more impulsive and have less self-discipline.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "They might feel unimportant or invisible.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "They might appear confident but lack resilience.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Uninvolved parents are ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "warm but lacking boundaries, leading to impulsive children.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "warm with clear boundaries, leading to confident and responsible children.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "strict and less nurturing, leading to obedient children with lower self-esteem.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "indifferent and distant, leading to children struggling with relationships.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which term refers to the idea that mostly authoritative parenting is good enough?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "'bubble parenting'"
+     },
+     {
+      "type": "text",
+      "content": "bubble parenting"
+     }
+    ]
+   }
+  ]
+ }
+}

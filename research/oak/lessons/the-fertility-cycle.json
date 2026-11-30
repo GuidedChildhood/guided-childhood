@@ -1,0 +1,86 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "healthy-intimate-relationships-what-are-my-choices-in-pregnancy",
+ "unitTitle": "Healthy intimate relationships: What are my choices in pregnancy?",
+ "slug": "the-fertility-cycle",
+ "title": "The fertility cycle",
+ "summary": {
+  "lessonTitle": "The fertility cycle",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/the-fertility-cycle",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/the-fertility-cycle",
+  "units": [
+   {
+    "unitSlug": "healthy-intimate-relationships-what-are-my-choices-in-pregnancy",
+    "unitTitle": "Healthy intimate relationships: What are my choices in pregnancy?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "ovulation",
+    "description": "the release of eggs from the ovaries, a key part of the female reproductive cycle"
+   },
+   {
+    "keyword": "fertility",
+    "description": "how well a person can produce eggs or sperm and achieve pregnancy"
+   },
+   {
+    "keyword": "menopause",
+    "description": "when a female’s monthly periods end and the body stops releasing eggs, typically occurring in their mid-50s"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Fertility varies throughout the menstrual cycle, with the highest chance of conception occurring during ovulation."
+   },
+   {
+    "keyLearningPoint": "Fertility declines with age for both men and women."
+   },
+   {
+    "keyLearningPoint": "Menopause marks the end of a woman's reproductive years and significantly impacts fertility."
+   },
+   {
+    "keyLearningPoint": "Lifestyle choices affect fertility for men and women."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Menopause occurs at the same age for all women.",
+    "response": "Menopause typically occurs around age 55 but can vary greatly."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how fertility changes during the menstrual cycle and how it changes over a life course.",
+  "teacherTips": [
+   {
+    "teacherTip": "You may want to work with your Science Department to ensure common language and approaches."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Smoking, vaping or alcohol use."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

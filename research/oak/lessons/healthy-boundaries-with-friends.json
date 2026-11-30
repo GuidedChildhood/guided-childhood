@@ -1,0 +1,67 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "healthy-relationships-are-friendships-ever-perfect",
+ "unitTitle": "Healthy relationships: Are friendships ever perfect?",
+ "slug": "healthy-boundaries-with-friends",
+ "title": "Healthy boundaries with friends",
+ "summary": {
+  "lessonTitle": "Healthy boundaries with friends",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/healthy-boundaries-with-friends",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/healthy-boundaries-with-friends",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-are-friendships-ever-perfect",
+    "unitTitle": "Healthy relationships: Are friendships ever perfect?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "boundary",
+    "description": "an imaginary line separating what we will and won't allow"
+   },
+   {
+    "keyword": "respect",
+    "description": "treating others kindly and valuing their feelings, ideas and boundaries; for example, listening carefully and being polite, even if you disagree"
+   },
+   {
+    "keyword": "unacceptable",
+    "description": "doing or saying something that is not ok"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We all have boundaries around what we will and won't do."
+   },
+   {
+    "keyLearningPoint": "We have to decide when to say yes and no."
+   },
+   {
+    "keyLearningPoint": "Good friends respect each other's boundaries."
+   },
+   {
+    "keyLearningPoint": "Ignoring someone's boundaries is unacceptable."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "If someone does something we don’t like, this means they are crossing a personal boundary.",
+    "response": "It's important to remember that personal boundaries only apply to things that affect us. We cannot have boundaries that control other people's actions, even if this means they do something that we don't like."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain why personal boundaries are important and why we should respect other people’s boundaries.",
+  "teacherTips": [
+   {
+    "teacherTip": "Ensure to differentiate between \"what we want\" and \"our personal boundaries\". It is inappropriate for us to dictate what the people around us do. However, it is important to state what we want, and for others to respect our personal space and boundaries."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

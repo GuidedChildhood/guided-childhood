@@ -1,0 +1,315 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "media-influence-is-everything-i-see-online-true",
+ "unitTitle": "Media influence: Is everything I see online true?",
+ "slug": "spotting-fakes",
+ "title": "Spotting fakes",
+ "summary": {
+  "lessonTitle": "Spotting fakes",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/spotting-fakes",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/spotting-fakes",
+  "units": [
+   {
+    "unitSlug": "media-influence-is-everything-i-see-online-true",
+    "unitTitle": "Media influence: Is everything I see online true?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "internet",
+    "description": "a network connecting digital devices across the world"
+   },
+   {
+    "keyword": "online",
+    "description": "using the internet"
+   },
+   {
+    "keyword": "identify",
+    "description": "to spot something or see it clearly"
+   },
+   {
+    "keyword": "fake",
+    "description": "when something is fake, it is not real"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Not everything online is real or true."
+   },
+   {
+    "keyLearningPoint": "It is difficult to identify fake information as sometimes people might try to trick us online."
+   },
+   {
+    "keyLearningPoint": "There are different ways to identify whether something is fake online."
+   },
+   {
+    "keyLearningPoint": "Trusted adults and trusted websites can help us identify things that are fake online."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "If something looks real, then it is real.",
+    "response": "It is becoming harder and harder to identify AI-generated images. We have to think about why the picture was made, who made it, and if we can check that it’s real."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain why some things online are not real and explain how to identify when they are fake.",
+  "teacherTips": [
+   {
+    "teacherTip": "Demonstrate how easy it is to generate AI images by using a free online AI image generator. Ask pupils what picture they would like to create and see what the results are. Check the software for appropriate pop-ups or adverts beforehand."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which word describes a smartphone, tablet, laptop, computer or smartwatch?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "digital device"
+     },
+     {
+      "type": "text",
+      "content": "device"
+     },
+     {
+      "type": "text",
+      "content": "digital devices"
+     },
+     {
+      "type": "text",
+      "content": "a digital device"
+     }
+    ]
+   },
+   {
+    "question": "What can we use to go online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a smartphone",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a book",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a laptop",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a washing machine",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "{{}} everyone goes online.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Not"
+     }
+    ]
+   },
+   {
+    "question": "What should you do if you see something online that worries you?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignore it",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "stop watching",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "show your friend",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell a trusted adult",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "People can {{}} things online, like photos, videos and messages.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "share"
+     },
+     {
+      "type": "text",
+      "content": "post"
+     },
+     {
+      "type": "text",
+      "content": "put"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "internet"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a network connecting digital devices across the world"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "online"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "using the internet"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "identify"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to spot something or see it clearly"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "fake"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when something is not real"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Sometimes it can be difficult to {{}} if something online is real or fake.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "identify"
+     },
+     {
+      "type": "text",
+      "content": "spot"
+     },
+     {
+      "type": "text",
+      "content": "know"
+     },
+     {
+      "type": "text",
+      "content": "work out"
+     }
+    ]
+   },
+   {
+    "question": "What could trick us online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "people pretending to be someone else",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "trusted websites",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "fake links",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "pop-ups and adverts",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "We can look closely to see if something online looks {{}} to help us decide if it is real or fake.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "strange"
+     },
+     {
+      "type": "text",
+      "content": "odd"
+     },
+     {
+      "type": "text",
+      "content": "off"
+     },
+     {
+      "type": "text",
+      "content": "weird"
+     }
+    ]
+   },
+   {
+    "question": "Who can help us identify if something online is real or fake?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "our best friend",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "our younger sibling",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

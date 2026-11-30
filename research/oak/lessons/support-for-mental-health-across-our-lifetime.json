@@ -1,0 +1,419 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "mental-health-how-might-my-mental-health-change",
+ "unitTitle": "Mental health: How might my mental health change?",
+ "slug": "support-for-mental-health-across-our-lifetime",
+ "title": "Support for mental health across our lifetime",
+ "summary": {
+  "lessonTitle": "Support for mental health across our lifetime",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/support-for-mental-health-across-our-lifetime",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/support-for-mental-health-across-our-lifetime",
+  "units": [
+   {
+    "unitSlug": "mental-health-how-might-my-mental-health-change",
+    "unitTitle": "Mental health: How might my mental health change?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "support",
+    "description": "the actions taken to help someone who is in a difficult or dangerous situation, such as providing care and seeking medical attention"
+   },
+   {
+    "keyword": "therapy",
+    "description": "in this context, professional support to help people work through difficulties, improve mental health and develop coping skills"
+   },
+   {
+    "keyword": "AI chatbot",
+    "description": "computer software powered by Artificial Intelligence (AI) that simulates conversations and interacts with human users"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "There are many types of support you can get for a range of mental health needs."
+   },
+   {
+    "keyLearningPoint": "Early support can be available for everyday concerns, this can include talking therapies."
+   },
+   {
+    "keyLearningPoint": "There are mental health services that support specific needs."
+   },
+   {
+    "keyLearningPoint": "Recently, AI chatbots are starting to be used as mental health support, but we need to be careful when using these."
+   },
+   {
+    "keyLearningPoint": "More structured support may be available for long-term or severe mental illness."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Support for mental health can only be given on diagnosis, or if a person is referred by a GP.",
+    "response": "Some support, such as talking therapies, can be accessed via self-referrals and without a diagnosis."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe different sources of mental health support available and explain how to access them.",
+  "teacherTips": [
+   {
+    "teacherTip": "Many different types of support are discussed in this lesson, and the key takeaway is that there are a variety of services available so that people can access what they need and do not have to struggle alone."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Depiction or discussion of serious mental health issues including eating disorders, self-harm, suicide or attempted suicide, or the aftermath of such an event."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Drug, alcohol or substance abuse."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which of the following best describes the connection between physical and mental health?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "They are completely separate and don't affect each other.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "They are closely linked and can influence one another.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Physical health is more important than mental health.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Mental health only affects how we think, not our bodies.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "When someone is treated unfairly because of a mental health condition, this is called ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "stigma"
+     }
+    ]
+   },
+   {
+    "question": "Which major life changes might affect someone's mental health?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "only traumatic events like accidents",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only events that happen to you directly",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "life stages like puberty, pregnancy or chronic illness",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "mental health changes only happen randomly with no cause",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Postnatal depression can begin many {{}} after giving birth.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "months"
+     },
+     {
+      "type": "text",
+      "content": "weeks"
+     },
+     {
+      "type": "text",
+      "content": "years"
+     }
+    ]
+   },
+   {
+    "question": "Match each age group or life stage to a mental health factor that might affect them.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "teenagers"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "puberty and hormonal changes affecting mood"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "new parents"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "postnatal depression after having a baby"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "older adults"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "menopause and physical health changes"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statement about looking after our bodies and mental health is most accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Good physical health always prevents mental health problems.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "If you eat well and exercise, you'll never feel depressed or anxious.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Physical health and mental health are completely unrelated.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Looking after our bodies helps but can't always prevent low mental health.",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "support"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "actions taken to help someone in a difficult or dangerous situation"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "therapy"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "professional support to help people improve mental health"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "AI chatbot"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "computer software powered by AI that simulates conversations"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Why should AI chatbots be used with caution for mental health support?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "They cost too much money to use regularly.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "They lack human empathy.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "They are only available during office hours.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "They require a prescription from a doctor.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "They lack understanding of complex emotions.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which statement about accessing mental health support is correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Some talking therapies can be accessed through self-referral without diagnosis.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "You must have a diagnosis before getting any mental health support.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "All mental health support requires a GP referral first.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Only severe mental illness qualifies for professional support.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which best describes the range of mental health support available?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Only doctors and hospitals can provide mental health support.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "There are many types of support for a wide range of mental health needs.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Mental health support is limited to talking therapies only.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Support is only available for people with severe mental illness.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match each scenario to the type of support that might help.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "feeling stressed about exams"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "early support like talking to a teacher or counsellor"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "ongoing depression"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "more structured, long-term professional support"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "family dealing with chronic illness"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "family support services and counselling"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "specific eating disorder"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "specialist services for specific mental health conditions"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which type of confidential support service is available 24/7?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "helplines"
+     },
+     {
+      "type": "text",
+      "content": "a helpline"
+     },
+     {
+      "type": "text",
+      "content": "Samaritans"
+     }
+    ]
+   }
+  ]
+ }
+}

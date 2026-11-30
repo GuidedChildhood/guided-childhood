@@ -1,0 +1,67 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "media-influence-is-everything-i-see-online-true",
+ "unitTitle": "Media influence: Is everything I see online true?",
+ "slug": "understanding-why-people-tell-lies-online",
+ "title": "Understanding why people tell lies online",
+ "summary": {
+  "lessonTitle": "Understanding why people tell lies online",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/understanding-why-people-tell-lies-online",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/understanding-why-people-tell-lies-online",
+  "units": [
+   {
+    "unitSlug": "media-influence-is-everything-i-see-online-true",
+    "unitTitle": "Media influence: Is everything I see online true?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "truth",
+    "description": "something that is real"
+   },
+   {
+    "keyword": "lie",
+    "description": "something that is not true"
+   },
+   {
+    "keyword": "reason",
+    "description": "why something has happened"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "People do not have to tell the truth online."
+   },
+   {
+    "keyLearningPoint": "It is easy to lie online."
+   },
+   {
+    "keyLearningPoint": "People have their own reasons for making and doing things online."
+   },
+   {
+    "keyLearningPoint": "Trusted adults can help us spot lies online."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Everything posted on the internet is always correct.",
+    "response": "Because of adult behaviour, it is natural for children to assume that the internet is always correct. However, content can be created by anyone, and people have their own motivations for posting content, beyond telling the truth."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain why some people lie online and explain how to identify when they are lying.",
+  "teacherTips": [
+   {
+    "teacherTip": "Demonstrate how easy it is to lie online by making an example post that is silly and untrue. You could do this on a word processor, slideshow or an actual blog, depending on what you have access to."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

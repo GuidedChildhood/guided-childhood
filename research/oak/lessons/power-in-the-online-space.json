@@ -1,0 +1,349 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "our-online-lives-what-should-i-share-online",
+ "unitTitle": "Our online lives: What should I share online?",
+ "slug": "power-in-the-online-space",
+ "title": "Power in the online space",
+ "summary": {
+  "lessonTitle": "Power in the online space",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/power-in-the-online-space",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/power-in-the-online-space",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-what-should-i-share-online",
+    "unitTitle": "Our online lives: What should I share online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "power",
+    "description": "in this context, having the ability to control or influence others"
+   },
+   {
+    "keyword": "influence",
+    "description": "the effect that somebody has on the way a person thinks or behaves"
+   },
+   {
+    "keyword": "popular",
+    "description": "how liked or admired someone is"
+   },
+   {
+    "keyword": "status",
+    "description": "how respected someone is because of things they own or do"
+   },
+   {
+    "keyword": "anonymous",
+    "description": "unknown, with a hidden identity"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "People can use their power to influence others online."
+   },
+   {
+    "keyLearningPoint": "Power comes from popularity, status, money and fame."
+   },
+   {
+    "keyLearningPoint": "People behave differently in the online space."
+   },
+   {
+    "keyLearningPoint": "People have the power to pretend to be someone they are not online."
+   },
+   {
+    "keyLearningPoint": "We have the power to protect or harm each other online."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Children are powerless online.",
+    "response": "Children actually have a lot of power online: the power to say no, to turn off their digital device, to take screenshots, to report, to block and to tell trusted adults and the police."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe where power comes from online and explain how I can use my power online.",
+  "teacherTips": [
+   {
+    "teacherTip": "Remind pupils that most social media sites are for people aged 13+. It may be appropriate to discuss with pupils the different situations that may arise online which should be reported to a trusted adult, and which situations should also be reported to the police."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of upsetting content",
+    "contentGuidanceDescription": "Immoral behaviour or minor criminal offences, e.g. shoplifting, graffiti."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Feeling unsafe or being asked to keep secrets."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "peer pressure"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when people try to persuade or force you to do something"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "social media"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "websites and apps used to share words and images with other people"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "relationship"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the connection between people"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What does it mean to 'share' online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to change someone's mind",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to send or post words, sounds, images or videos online",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to accept an online friend request",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to influence someone’s emotions to make them do something",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Who is an online stranger?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "someone we can trust",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "someone we know offline",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "someone we do not know offline",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "someone we know online and offline",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "An {{}} is someone famous or trying to be famous through posting online.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "influencer"
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "People might try to manipulate us online.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It is safe to share all personal information online.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Choosing who to trust online is an important decision.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Children are not allowed to use the Internet.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Influencing someone’s emotions to make them do something is called {{}}.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "manipulation"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "power"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "in this context, having the ability to control or influence others "
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "influence"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the effect that somebody has on the way a person thinks or behaves"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "anonymous"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "unknown, with a hidden identity"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Power online often comes from popularity, {{}}, money and fame.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "status"
+     }
+    ]
+   },
+   {
+    "question": "How can people use their power negatively online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to pretend to be someone they're not",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to become less popular",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to discriminate against others",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "People can use their power to influence others online.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Only adults have power online.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "People may behave differently in the online space. ",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "People can only use their power to harm others online.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How should children use their power online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to say no when they don't want to do something",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to hurt other people's feelings",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to make friends with online strangers",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to block and report other accounts",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

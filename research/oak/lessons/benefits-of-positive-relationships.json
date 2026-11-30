@@ -1,0 +1,437 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "power-in-relationships-how-can-we-create-positive-relationships",
+ "unitTitle": "Power in relationships: How can we create positive relationships?",
+ "slug": "benefits-of-positive-relationships",
+ "title": "Benefits of positive relationships",
+ "summary": {
+  "lessonTitle": "Benefits of positive relationships",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/benefits-of-positive-relationships",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/benefits-of-positive-relationships",
+  "units": [
+   {
+    "unitSlug": "power-in-relationships-how-can-we-create-positive-relationships",
+    "unitTitle": "Power in relationships: How can we create positive relationships?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "power",
+    "description": "having the ability to influence or control what happens in a situation or how other people act or feel"
+   },
+   {
+    "keyword": "dynamics",
+    "description": "ways in which people interact, communicate and behave towards each other"
+   },
+   {
+    "keyword": "boundary",
+    "description": "an imaginary line separating what we will and won't allow"
+   },
+   {
+    "keyword": "respect",
+    "description": "being considerate of others and the world around you; treating people fairly and how you would like to be treated"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "There are different types of power in relationships."
+   },
+   {
+    "keyLearningPoint": "There are different power dynamics in different relationships."
+   },
+   {
+    "keyLearningPoint": "Positive relationships can make someone feel listened to, respected, supported and safe."
+   },
+   {
+    "keyLearningPoint": "Negative relationships can make someone feel insecure, sad, lonely and anxious."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Power in relationships is always unhealthy.",
+    "response": "Power comes into all relationships and it can be used to create safe, healthy relationships."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain the importance of different relationships.",
+  "teacherTips": [
+   {
+    "teacherTip": "Use real-life scenarios to help pupils identify healthy vs unhealthy power dynamics. For example, discuss situations like: a friend who always decides what games to play vs friends who take turns choosing activities."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which of the following statements about relationships are **not** accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Relationships are only with people we are attracted to.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We have different types of relationships with different people.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Relationships are how two or more people are connected.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Every family is exactly the same.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is an example of a positive relationship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "each person respects the other's boundaries",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "people respect our boundaries, but we don't respect theirs",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "people feel unsafe and unvalued",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "In a friendship, everyone has to have the same interests.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Family relationships don't have boundaries.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Colleagues should show respect to each other.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Communication between friends are bound by confidentiality.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "All positive relationships contain boundaries and ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "respect"
+     }
+    ]
+   },
+   {
+    "question": "Match each relationship type with where you're most likely to find it.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "friend"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "at the playground or at a club"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "teacher"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "at school during lessons"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "doctor"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "at a hospital, surgery or clinic"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "family member"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "at home or family gatherings"
+      }
+     }
+    ]
+   },
+   {
+    "question": "How should a positive relationship make you feel?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "worried and nervous most of the time",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "like you have to change who you are",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "scared to share your opinions",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "safe, valued, and respected",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the correct defintion.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "power"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "having the ability to influence or control what happens in a situation"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "dynamics"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "ways in which people interact, communicate & behave towards each other"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "boundary"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an imaginary line separating what we will and won't allow"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements is **not** accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Parents, carers or guardians may have more power because they have authority.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We have equal power in our relationships with teachers and school staff.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We have equal power in our relationships with friends.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "In a romantic relationship, power should be reciprocal.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is a healthy use of power?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "helping another person make positive choices",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "pressuring friends to behave in a certain way",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "pushing another person's boundaries",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "being accountable when we make mistakes",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are warning signs of unhealthy power in a relationship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "control",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "manipulation",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "blame and denial",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "positive influence",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "collaborative decision-making",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which emotions might someone experience in a relationship with healthy power dynamics?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "anxious",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "respected",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "listened to",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "secure",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "worried",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match each relationship type with how power works in that relationship",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "friendships"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "equal power - friends share thoughts & influence decisions together"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "parent-child"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "unequal - adults have authority, children can communicate feelings"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "teacher-pupil"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "unequal - adults make rules, pupils express thoughts respectfully"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "doctor-patient"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "different power - experts have expertise, patients decide their care"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "romantic partners"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "equal power - partners communicate feelings & make decisions together"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

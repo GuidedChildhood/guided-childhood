@@ -1,0 +1,78 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "media-influence-whats-a-healthy-way-to-spend-my-time-online",
+ "unitTitle": "Media influence: What's a healthy way to spend my time online?",
+ "slug": "how-i-spend-my-time-online",
+ "title": "How I spend my time online",
+ "summary": {
+  "lessonTitle": "How I spend my time online",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/how-i-spend-my-time-online",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/how-i-spend-my-time-online",
+  "units": [
+   {
+    "unitSlug": "media-influence-whats-a-healthy-way-to-spend-my-time-online",
+    "unitTitle": "Media influence: What's a healthy way to spend my time online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "socialise",
+    "description": "to talk, play, or spend time with friends, family or new people"
+   },
+   {
+    "keyword": "entertainment",
+    "description": "anything that makes you feel happy, interested, or excited, like movies, games, music, or sports"
+   },
+   {
+    "keyword": "unique",
+    "description": "something or someone that is one-of-a-kind, special, and different from anything else"
+   },
+   {
+    "keyword": "long-term",
+    "description": "something that takes a long period of time or has long-lasting effects"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We all have unique ways of enjoying the online world."
+   },
+   {
+    "keyLearningPoint": "Online activities include socialising, watching videos, playing games, learning and working."
+   },
+   {
+    "keyLearningPoint": "Some online activities are healthy in the long-term, some are entertaining, and some are harmful."
+   },
+   {
+    "keyLearningPoint": "Getting a healthy balance of fun, social, learning, creative and work activities is important, both online and offline."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Everyone spends time online in the same way.",
+    "response": "Each person explores the online world in their own, unique, way. We all have different interests and needs, and so we will all follow them in our own style."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain the importance of managing my time online effectively.",
+  "teacherTips": [
+   {
+    "teacherTip": "Create a safe space by using the ground rules so pupils can talk about their online time without fear or judgement or punishment. To keep young people safe, they must feel able to talk about their online experiences openly and without shame."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Depiction or discussion of serious mental health issues including eating disorders, self-harm, suicide or attempted suicide, or the aftermath of such an event."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

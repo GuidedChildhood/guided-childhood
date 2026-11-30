@@ -1,0 +1,350 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "puberty-what-happens-during-adolescence",
+ "unitTitle": "Puberty: What happens during adolescence?",
+ "slug": "physical-changes-during-puberty",
+ "title": "Physical changes during puberty",
+ "summary": {
+  "lessonTitle": "Physical changes during puberty",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/physical-changes-during-puberty",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/physical-changes-during-puberty",
+  "units": [
+   {
+    "unitSlug": "puberty-what-happens-during-adolescence",
+    "unitTitle": "Puberty: What happens during adolescence?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "puberty",
+    "description": "the time when a child's body starts to change and grow into an adult's body"
+   },
+   {
+    "keyword": "genitals",
+    "description": "the body parts that help with reproduction and other bodily functions; they are important for health, are private and are different for different bodies"
+   },
+   {
+    "keyword": "insecure",
+    "description": "feeling unsure about yourself or worried about what others think"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Puberty usually begins between ages 8 and 14 and there is no 'normal' way to experience it."
+   },
+   {
+    "keyLearningPoint": "Key areas of physical change include size, genitals, breasts and body hair."
+   },
+   {
+    "keyLearningPoint": "It is important to know the scientific names for genitals."
+   },
+   {
+    "keyLearningPoint": "People can feel insecure about the way their body changes during puberty."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Everyone starts puberty by aged 12.",
+    "response": "Many people do not start puberty until they are older than 12. Puberty can start anytime from ages 8 to 14. Some people go through puberty quickly and some people develop more slowly. Both fast and slow developments are healthy and normal."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the physical changes that happen during puberty.",
+  "teacherTips": [
+   {
+    "teacherTip": "Emphasise that there is no single, normal way to experience puberty. Changes can happen in a number of different orders and speeds. Repeat that there is huge variation in the way that puberty occurs."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "When does puberty usually begin?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "before 8 years old",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "after 18 years old",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "between 8 and 14 years old",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How could you manage your emotions during puberty?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "write your feelings down",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignore your feelings",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "talk about how you feel",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "avoid spending time with others",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Teenagers tend to sleep and wake up {{}} than children and adults.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "later"
+     },
+     {
+      "type": "text",
+      "content": "longer"
+     }
+    ]
+   },
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "puberty"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when a child's body starts to change and grow into an adult body"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emotional"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "relating to your thoughts and feelings"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "physical"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "relating to your body"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Everyone experiences puberty ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "at the same time",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "at different times",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "at the same speed",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "at different speeds",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "genitals"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "private parts that help with reproduction and other bodily functions"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "insecure"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feeling unsure about yourself or worried about what others think"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "puberty"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when a child's body starts to change and grow into an adult body"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Everyone starts puberty at the same time. True or false?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "false"
+     },
+     {
+      "type": "text",
+      "content": "no"
+     },
+     {
+      "type": "text",
+      "content": "incorrect"
+     },
+     {
+      "type": "text",
+      "content": "F"
+     }
+    ]
+   },
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "vulva"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "all of the female genitals on the outside of the body"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "labia"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the lips at the side of the vulva"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "scrotum"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "soft sack of skin that protects the testicles"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "foreskin"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a ring of skin that covers the end of a penis"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What do both females and males experience during puberty?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "body hair growing on their genitals",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "greasy hair and skin which can lead to acne",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "widening of the hips",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "significantly deeper voice",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Some people might feel {{}} during puberty.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "insecure"
+     },
+     {
+      "type": "text",
+      "content": "unconfident"
+     },
+     {
+      "type": "text",
+      "content": "upset"
+     }
+    ]
+   }
+  ]
+ }
+}

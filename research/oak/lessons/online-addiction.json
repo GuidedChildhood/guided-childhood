@@ -1,0 +1,91 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "media-influence-how-can-i-look-after-myself",
+ "unitTitle": "Media influence: How can I look after myself?",
+ "slug": "online-addiction",
+ "title": "Online addiction",
+ "summary": {
+  "lessonTitle": "Online addiction",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/online-addiction",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/online-addiction",
+  "units": [
+   {
+    "unitSlug": "media-influence-how-can-i-look-after-myself",
+    "unitTitle": "Media influence: How can I look after myself?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "short-term",
+    "description": "in this context, something that doesn’t last long"
+   },
+   {
+    "keyword": "scrolling",
+    "description": "a way of moving through online content quickly"
+   },
+   {
+    "keyword": "dopamine",
+    "description": "a chemical in the body that gives us a short-term feeling of reward"
+   },
+   {
+    "keyword": "pleasure",
+    "description": "a feeling of joy or happiness"
+   },
+   {
+    "keyword": "addiction",
+    "description": "a loss of control over doing, taking or using something, even when it is harmful"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Many online activities involve short bursts of pleasure, which leave us wanting more of this 'reward' feeling."
+   },
+   {
+    "keyLearningPoint": "Being online can make us feel good in the short-term, but it can be hard to stop due to dopamine rushes."
+   },
+   {
+    "keyLearningPoint": "People can become addicted to the short-term rewards of online activity."
+   },
+   {
+    "keyLearningPoint": "Addictive online activity includes: scrolling on social media and news sites, playing games and watching pornography."
+   },
+   {
+    "keyLearningPoint": "Screen time can be reduced in various ways, like setting time limits and spending time doing activities offline."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Dopamine caused by online activity is always beneficial as it creates feelings of pleasure.",
+    "response": "Dopamine rushes caused by online activity are only short-term feelings and are not always beneficial as they can become addictive."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the signs of online addiction and explain how to manage screen time.",
+  "teacherTips": [
+   {
+    "teacherTip": "The words 'addiction' and 'addictive' are used in this lesson but avoid using the term 'addict', as this can be stigmatising and can label people. Focus on behaviours rather than identity."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Texts which include sexual content."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

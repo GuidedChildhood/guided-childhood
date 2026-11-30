@@ -1,0 +1,409 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "healthy-relationships-how-can-we-have-healthy-boundaries",
+ "unitTitle": "Healthy relationships: How can we have healthy boundaries?",
+ "slug": "being-an-inclusive-friend",
+ "title": "Being an inclusive friend",
+ "summary": {
+  "lessonTitle": "Being an inclusive friend",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/being-an-inclusive-friend",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/being-an-inclusive-friend",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-how-can-we-have-healthy-boundaries",
+    "unitTitle": "Healthy relationships: How can we have healthy boundaries?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "equality",
+    "description": "treating everyone the same and giving them the same opportunities, no matter who they are"
+   },
+   {
+    "keyword": "characteristic",
+    "description": "an important trait or feature of a person"
+   },
+   {
+    "keyword": "discriminate",
+    "description": "to treat a person unfairly because of their characteristics"
+   },
+   {
+    "keyword": "inclusive",
+    "description": "making everyone feel welcome and part of the group, no matter who they are"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "There are nine protected characteristics under the Equality Act 2010."
+   },
+   {
+    "keyLearningPoint": "We should treat all people fairly, whatever their characteristics."
+   },
+   {
+    "keyLearningPoint": "Friends should never discriminate based on the protected characteristics."
+   },
+   {
+    "keyLearningPoint": "We should all practice being an inclusive friend."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "It is ok to discriminate against somebody because of a characteristic if it is not protected under the Equality Act.",
+    "response": "It is important to never discriminate against anyone, regardless of their characteristics."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how to be an inclusive friend.",
+  "teacherTips": [
+   {
+    "teacherTip": "Connect the protected characteristics with your school's ethos, rules and displays."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What does it mean to include someone?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to praise someone for who they are",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to make someone feel like they are welcome and belong",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to leave someone out",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to look after someone",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "trait"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a particular part of you"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "acceptance"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being liked for who we are"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "celebrate"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "praise someone for who they are"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "prejudice"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "think badly of someone because of how they look or who they are"
+      }
+     }
+    ]
+   },
+   {
+    "question": "A {{}} is a fixed idea about someone that is not fair or true, for example, relating to their gender.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "stereotype"
+     }
+    ]
+   },
+   {
+    "question": "Which of these are ways of building a strong relationship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "put in a lot of effort",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "encourage them to do the same things as you",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "listen to them when they are speaking",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "accept them for who they are",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only spend time with that person",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statement regarding friendship is true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Friendship requires no effort.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We should only be friends with people like us.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Friendships are always healthy.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We all need to put in work to build and maintain friendships.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Lucas wants to play football today, but his friend Laura wants to play rugby. They decide to play football today and rugby tomorrow. What is this an example of?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "compromise"
+     },
+     {
+      "type": "text",
+      "content": "a compromise"
+     },
+     {
+      "type": "text",
+      "content": "compromising"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Which of these are protected characteristics?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "hair colour",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "where you live",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "sexuality",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "opinions",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "disability",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Who does the Equality Act 2010 apply to?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "people who are not from the UK",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only people with disabilities",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "people with jobs",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "everyone in the UK",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only religious people",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "characteristic"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an important trait or feature of a person"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "equality"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating everyone the same and giving them the same opportunities"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "discriminate"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to treat a person unfairly because of their characteristics"
+      }
+     }
+    ]
+   },
+   {
+    "question": "It is {{}} ok to discriminate against somebody because of a characteristic.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "not"
+     },
+     {
+      "type": "text",
+      "content": "never"
+     }
+    ]
+   },
+   {
+    "question": "Which of these defines the word 'inclusive'?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "discriminating against everybody in the group, so no one is left out",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "making everyone feel welcome and part of the group, no matter who they are",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "listening to everyone in the group, so no one is left out",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "making friends with everyone we meet, no matter who they are",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which are ways of being an inclusive friend?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "only being friends with people like you",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "being friends with people different from you",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "telling an adult if we see discrimination happen",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "discriminating against others",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "including everyone in games we play",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

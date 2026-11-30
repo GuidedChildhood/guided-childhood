@@ -1,0 +1,390 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "our-changing-bodies-what-changes-occur-as-you-age",
+ "unitTitle": "Our changing bodies: When might I need to seek support?",
+ "slug": "menstruation-and-how-to-access-support",
+ "title": "Women's health conditions",
+ "summary": {
+  "lessonTitle": "Women's health conditions",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/menstruation-and-how-to-access-support",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/menstruation-and-how-to-access-support",
+  "units": [
+   {
+    "unitSlug": "our-changing-bodies-what-changes-occur-as-you-age",
+    "unitTitle": "Our changing bodies: When might I need to seek support?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "PMS",
+    "description": "Premenstrual Syndrome - a group of physical and emotional symptoms that happen before a period"
+   },
+   {
+    "keyword": "endometriosis",
+    "description": "a condition where tissue similar to the lining of the uterus grows outside the uterus"
+   },
+   {
+    "keyword": "PMDD",
+    "description": "Premenstrual Dysphoric Disorder - a severe condition linked to the menstrual cycle that can affect mood and daily life"
+   },
+   {
+    "keyword": "PMOS",
+    "description": "Polyendocrine Metabolic Ovarian Syndrome - an endocrine condition that affects hormone regulation throughout the body and may affect menstruation, metabolism, skin, hair and fertility."
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Women's health includes many aspects of physical and mental health."
+   },
+   {
+    "keyLearningPoint": "Some women's health conditions affect the menstrual cycle, while others affect hormones or different body systems."
+   },
+   {
+    "keyLearningPoint": "PMS, endometriosis, PMDD and PMOS are different health conditions with different causes and symptoms."
+   },
+   {
+    "keyLearningPoint": "PMOS is an endocrine condition that affects hormone regulation throughout the body."
+   },
+   {
+    "keyLearningPoint": "Healthcare professionals can provide advice, diagnosis and treatment."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "All women's health conditions are menstrual disorders.",
+    "response": "Women's health conditions affect different body systems. Some mainly affect the menstrual cycle, while others affect hormones or several body systems. PMOS is an endocrine condition, although menstrual changes can be one of its symptoms."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe some common women's health conditions and explain when someone should seek support from a healthcare professional.",
+  "teacherTips": [
+   {
+    "teacherTip": "Remind pupils that symptoms vary from person to person. Encourage them to focus on recognising when symptoms may need medical support rather than trying to diagnose a health condition themselves."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "True or False? Males and females can both experience acne as a symptom of puberty.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "True, because hormones during puberty increase oil production in everyone.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "False, because only females produce the hormones that cause acne.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "True, because males and females go through identical physical changes.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "False, because acne only affects people after puberty has finished.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "acne"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when your skin gets spots or pimples because of blocked pores"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "body odour"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a smell that is caused by bacteria on the skin breaking down proteins"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "puberty"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the process of changing from a child's body to an adult's body"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Puberty varies for everyone, but it can start from the age of {{}}",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Eight"
+     },
+     {
+      "type": "text",
+      "content": "8"
+     }
+    ]
+   },
+   {
+    "question": "Males produce a hormone called __________ during puberty.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "oestrogen",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "testosterone",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "cortisol",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "adrenaline",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Females produce a hormone called __________ during puberty.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "adrenaline",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "testosterone",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "cortisol",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "oestogen",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "{{}} spurts during puberty are very common.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Growth"
+     },
+     {
+      "type": "text",
+      "content": "growth"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Which statement best describes PMS?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a condition where tissue grows outside the uterus",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "physical and emotional symptoms before a period",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "bleeding that is heavier than usual",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "an endocrine condition affecting hormones",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What is heavy menstrual bleeding?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "bleeding that is heavier or lasts longer than is usual",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "bleeding that always lasts more than seven days",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "bleeding that only happens after exercise",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "bleeding caused by every women's health condition",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which body system is mainly affected by PMOS?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "digestive system",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "endocrine system",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "respiratory system",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "skeletal system",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Who should someone speak to if symptoms are worrying them?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a trusted adult or healthcare professional",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only a friend",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "nobody, because symptoms always go away",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "someone on social media",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match each condition to its description.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "PMS"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "physical and emotional symptoms before a period"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "endometriosis"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "tissue grows outside the uterus"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "PMDD"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "severe symptoms that affect daily life before a period"
+      }
+     }
+    ]
+   },
+   {
+    "question": "A teacher is an example of a {{}} adult you could go to for support.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "trusted"
+     }
+    ]
+   }
+  ]
+ }
+}

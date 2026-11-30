@@ -1,0 +1,439 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "communities-how-can-we-show-respect-to-people-of-different-races-and-cultures",
+ "unitTitle": "Communities: How can we show respect to people of different races and cultures?",
+ "slug": "diversity-in-modern-britain",
+ "title": "Diversity in modern Britain",
+ "summary": {
+  "lessonTitle": "Diversity in modern Britain",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/diversity-in-modern-britain",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/diversity-in-modern-britain",
+  "units": [
+   {
+    "unitSlug": "communities-how-can-we-show-respect-to-people-of-different-races-and-cultures",
+    "unitTitle": "Communities: How can we show respect to people of different races and cultures?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "diversity",
+    "description": "having many different types of people together in one place or group"
+   },
+   {
+    "keyword": "community",
+    "description": "a group of people who live, work or spend time in the same place"
+   },
+   {
+    "keyword": "celebrate",
+    "description": "to praise someone for who they are or something they have done"
+   },
+   {
+    "keyword": "respect",
+    "description": "treating others kindly and valuing their feelings, ideas and boundaries; for example, listening carefully and being polite, even if you disagree"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Britain includes people from many ethnicities, cultures and faiths."
+   },
+   {
+    "keyLearningPoint": "Diversity makes communities richer and more interesting."
+   },
+   {
+    "keyLearningPoint": "People from all backgrounds contribute to Britain’s achievements."
+   },
+   {
+    "keyLearningPoint": "Respecting differences helps everyone feel valued and included."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Britain has only recently become diverse.",
+    "response": "Britain has long been shaped by people from different backgrounds."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain what diversity means in Britain today and how respecting people of different backgrounds makes our society fairer.",
+  "teacherTips": [
+   {
+    "teacherTip": "Use examples that pupils will recognise, such as sport, music and food, to show the impact of diversity every day."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words with their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "British"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone from the United Kingdom of Great Britain and Northern Ireland"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "immigrant"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone who has moved to another country, usually to live there"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "scandal"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "wrong/dishonest behaviour by important people that upsets the public"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "discrimination"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating a person unfairly because of their characteristics"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which word is missing from this sentence? The __________ generation are the people who migrated to the UK from the Caribbean between 1948 and 1971.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Caribbean",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "rebuild",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Windrush",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "migration",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Racist myths no longer exist.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Racist myths were invented a long time ago.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Discrimination because of race/ethnicity is illegal.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Being British means the same thing for everyone.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can we reduce discrimination against women and girls?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "believe stereotypes about what women and girls can and can't do",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "challenge stereotypes about what women and girls can and can't do",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "call out discrimination when we see it",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "use sexist language ourseleves",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which law protects people from discrimination?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "The Discrimination Act 2010",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "The Inequality Act 2010",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "The Equality Act 2010",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "The Equal Act 2010",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "An {{}} seeker is someone who has had to leave their home country due to danger and is looking for protection in a different country.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "asylum"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words with their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "diversity"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "having many different types of people together in one place or group"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "respect"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating others kindly, valuing their feelings, ideas and boundaries"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "celebrate"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to praise someone for who they are or something they have done"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Our {{}} is the people who live and work around us.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "community"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Britain has only recently become diverse.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Britain has long been shaped by people from different backgrounds.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Diversity makes communities richer and more interesting.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Britain is made up of people who are the same ethnicity and religion.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the start of each sentence with its correct ending.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "People from all backgrounds ..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "contribute to Britain’s achievements."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Respecting differences helps ..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "everyone feel valued and included."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "We can celebrate diversity by ..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "challenging discrimination."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Diverse communities allow ..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "everyone to learn, grow and achieve."
+      }
+     }
+    ]
+   },
+   {
+    "question": "How can diversity make life better for everyone?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It brings new ideas, foods and traditions to enjoy.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It helps people become kinder and more understanding.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It makes everyone follow the same rules and traditions.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It stops people from learning about each other.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the sporting champion to their correct sport.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Emma Raducanu"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "tennis"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Mo Farah"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "athletics"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Marcus Rashford"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "football"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Hannah Cockroft"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "wheelchair racing"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

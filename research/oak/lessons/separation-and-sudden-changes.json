@@ -1,0 +1,379 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "healthy-relationships-how-do-separation-and-change-affect-relationships",
+ "unitTitle": "Healthy relationships: How do separation and change affect relationships?",
+ "slug": "separation-and-sudden-changes",
+ "title": "Separation and sudden changes",
+ "summary": {
+  "lessonTitle": "Separation and sudden changes",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/separation-and-sudden-changes",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/separation-and-sudden-changes",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-how-do-separation-and-change-affect-relationships",
+    "unitTitle": "Healthy relationships: How do separation and change affect relationships?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "separation",
+    "description": "in this context, when people who were together (like parents or carers) part ways"
+   },
+   {
+    "keyword": "support network",
+    "description": "people or services that offer help with emotional and practical needs"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Separation and family changes can deeply affect emotions and wellbeing."
+   },
+   {
+    "keyLearningPoint": "Not all separations are negative, but all involve adjustment."
+   },
+   {
+    "keyLearningPoint": "Everyone reacts differently to change and that's ok."
+   },
+   {
+    "keyLearningPoint": "Support networks help people cope with big life transitions."
+   },
+   {
+    "keyLearningPoint": "Talking about emotions can reduce confusion and anxiety."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Separation always means that a family has failed.",
+    "response": "Separation may be the healthiest option in some cases and doesn’t mean a lack of love or care."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how separation or sudden change can affect people and explain where to find support.",
+  "teacherTips": [
+   {
+    "teacherTip": "Handle discussions with care; you could offer anonymous question boxes and signpost support services."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "relationship"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the way in which two or more people are connected"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "feelings"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "our thoughts and opinions about things"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "state of mind"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the emotional state that a person is in"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are ways to help us manage our feelings?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignore them and hope that they improve with time",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "try breathing exercises to help calm yourself",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "focus completely on your feelings and think about nothing else",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "distract yourself with something to give yourself a mental break",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements about our feelings are **not** accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "All feelings are valid.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We should not allow ourselves to feel emotions like sadness or anger.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Feelings can help us to learn about ourselves.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Feelings only tell us what we think about others.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Sam wants to show her friend that she is listening to her express her feelings about a difficult time she is going through. What can Sam do to show she is really listening to her friend?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "summarise what her friend has said",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "look the other way while she is talking",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "ask follow-up questions to show she understands",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "try to focus the conversation on herself to take her friend's mind off it",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Every relationship we have may involve different power __________.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "dynamics"
+     }
+    ]
+   },
+   {
+    "question": "If a relationship encounters conflict, we should ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "make sure the other person knows everything they have done wrong.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "use 'I' statements when talking about our feelings.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ask for support if the conflict is unhealthy.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "end the relationship, only unhealthy relationships have conflict.",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "If this is the definition, what is the word: 'when people who were together (like parents or carers) part ways'?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "separation",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "support network",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "relationship",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "conflict",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Separation can ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "make us feel a mixture of emotions.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "affect our emotions and wellbeing.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "always make us sad.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "make everyone feel happy.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Not all separations are negative, but all require ___________.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "adjustment"
+     },
+     {
+      "type": "text",
+      "content": "change"
+     },
+     {
+      "type": "text",
+      "content": "adapation"
+     },
+     {
+      "type": "text",
+      "content": "adapting"
+     },
+     {
+      "type": "text",
+      "content": "changes"
+     }
+    ]
+   },
+   {
+    "question": "Which statements about support networks are accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We don't need support networks, we should just deal with it ourselves.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Support networks can provide us with advice and guidance.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Support networks should only be made up of professionals.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Support networks will look different for everyone.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which statements about feelings relating to change are **not** accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Everyone deals with change the same way.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It is odd to feel positively about change and separation.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We may experience physical feelings such as insomnia or a tight chest.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "The only valid feeling about separation is sadness.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statement is the most accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Separation always means that a family has failed.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Separation may be the healthiest option in some cases.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Separation means that there is a lack of love or care.",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

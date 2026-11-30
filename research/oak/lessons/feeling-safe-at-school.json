@@ -1,0 +1,376 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "communities-who-am-i-who-are-you",
+ "unitTitle": "Communities: Who am I? Who are you?",
+ "slug": "feeling-safe-at-school",
+ "title": "Feeling safe at school",
+ "summary": {
+  "lessonTitle": "Feeling safe at school",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/feeling-safe-at-school",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/feeling-safe-at-school",
+  "units": [
+   {
+    "unitSlug": "communities-who-am-i-who-are-you",
+    "unitTitle": "Communities: Who am I? Who are you?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "safe",
+    "description": "something that won't hurt us"
+   },
+   {
+    "keyword": "respect",
+    "description": "treating others kindly and valuing their feelings, ideas and boundaries; for example, listening carefully and being polite, even if you disagree"
+   },
+   {
+    "keyword": "rules",
+    "description": "expectations to follow that can keep us safe"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We should all feel safe at school."
+   },
+   {
+    "keyLearningPoint": "Adults at school help keep us all safe."
+   },
+   {
+    "keyLearningPoint": "School rules help to keep us all safe and happy."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Rules are there so teachers can tell us off.",
+    "response": "Rules are there so everyone in school is treated fairly and so we know how to behave kindly to each other."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how adults and rules keep us safe at school.",
+  "teacherTips": [
+   {
+    "teacherTip": "Refer to your own class or school rules so that pupils understand that this lesson is relevant to them."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "kind"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating other people well and thinking about their feelings"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "learn"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to find out about new things"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "important"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that matters a lot"
+      }
+     }
+    ]
+   },
+   {
+    "question": "How should we treat others at school?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "unkindly",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "kindly",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "respectfully",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "rudely",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Everyone at school is {{}}.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "important"
+     },
+     {
+      "type": "text",
+      "content": "special"
+     },
+     {
+      "type": "text",
+      "content": "unique"
+     }
+    ]
+   },
+   {
+    "question": "How can we help others feel welcomed at school?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by ignoring them",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by asking them if they want to play with us",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by helping them if they are stuck",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by laughing at them if they get things wrong",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which word means being polite and using good manners, like saying please and thank you?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "courteous",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "fairly",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "respectful",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which examples show everyone working together to make their school a better place for everyone to learn and grow?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "\"I never listen to what my teacher tells me to do.\"",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "\"In our class, we work as a team to keep our classroom tidy.\"",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "\"My teacher helped me understand how to be a good friend.\"",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "\"My friend and I don't look after the books in our classroom library.\"",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "rules"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "expectations to follow that can keep us safe"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "respect"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating others kindly, and valuing their feelings and ideas"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "safe"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that won’t hurt us"
+      }
+     }
+    ]
+   },
+   {
+    "question": "How should we feel at school?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "unhappy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "safe",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "calm",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "worried",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Who can keep us safe at school?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "strangers",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "teachers",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the school pet",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "lunchtime staff",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "School rules are there so that everyone in school is treated fairly.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "School rules are only there for teachers to tell us off.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Only adults can help keep us safe at school.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Children should help keep each other safe at school.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How can we help keep each other safe at school?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by ignoring the school rules",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by following the school rules",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by telling trusted adults when someone needs help",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by ignoring when someone needs help",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "School rules make {{}} easier.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "learning"
+     },
+     {
+      "type": "text",
+      "content": "listening"
+     }
+    ]
+   }
+  ]
+ }
+}

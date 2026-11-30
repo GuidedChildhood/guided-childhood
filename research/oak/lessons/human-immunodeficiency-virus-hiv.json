@@ -1,0 +1,388 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "healthy-intimate-relationships-how-can-sex-be-safe",
+ "unitTitle": "Healthy intimate relationships: How can sex be safe?",
+ "slug": "human-immunodeficiency-virus-hiv",
+ "title": "Human immunodeficiency virus (HIV)",
+ "summary": {
+  "lessonTitle": "Human immunodeficiency virus (HIV)",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/human-immunodeficiency-virus-hiv",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/human-immunodeficiency-virus-hiv",
+  "units": [
+   {
+    "unitSlug": "healthy-intimate-relationships-how-can-sex-be-safe",
+    "unitTitle": "Healthy intimate relationships: How can sex be safe?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "HIV",
+    "description": "short for human immunodeficiency virus; a virus that attacks the immune system"
+   },
+   {
+    "keyword": "CD4 cell",
+    "description": "a type of white blood cell that is targeted and destroyed by HIV"
+   },
+   {
+    "keyword": "AIDS",
+    "description": "short for acquired immunodeficiency syndrome; the most advanced stage of HIV infection"
+   },
+   {
+    "keyword": "transmission",
+    "description": "passing an infection from one person to another"
+   },
+   {
+    "keyword": "ART",
+    "description": "short for antiretroviral therapy; a treatment for HIV that helps manage the virus"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "HIV is a virus that attacks the immune system, specifically targeting CD4 cells."
+   },
+   {
+    "keyLearningPoint": "HIV is transmitted through bodily fluids such as blood, semen, vaginal fluids and breast milk."
+   },
+   {
+    "keyLearningPoint": "Transmission rates can vary based on factors such as type of exposure and presence of other STIs."
+   },
+   {
+    "keyLearningPoint": "HIV can lead to AIDS if left untreated, severely weakening the immune system."
+   },
+   {
+    "keyLearningPoint": "There are effective prevention methods and treatments available, including PrEP, PEP and antiretroviral therapy (ART)."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Only certain groups of people can get HIV.",
+    "response": "HIV can affect anyone regardless of age, gender, sexual orientation or socio-economic status."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain what HIV is, how it is transmitted, its transmission rates, and how it affects the immune system.",
+  "teacherTips": [
+   {
+    "teacherTip": "You might want to check with your RSHE lead or policy before delivering this lesson. Be prepared to address questions sensitively and direct pupils to appropriate support services if needed."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of violence or suffering",
+    "contentGuidanceDescription": "Depiction or discussion of famine, disease, natural disasters."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Depiction or discussion of abortion, euthanasia, organ donation."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What is the main function of the immune system?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to produce red blood cells",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to protect the body from infections",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to transport oxygen throughout the body",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the word with the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "infection"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the invasion and multiplication of microorganisms in the body"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "bacteria"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "single cells that can live on their own; some help, others harm"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "viruses"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "particles that need a host cell to reproduce, often causing disease"
+      }
+     }
+    ]
+   },
+   {
+    "question": "How do infections spread?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by breathing in clean air",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "through eating healthy food",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "through contact with infected individuals or surfaces",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which colour blood cells help protect your body from infections?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "white"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is an example of a barrier method of contraception?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "condoms",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "hormonal implants",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the pill",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What are the basic components of the immune system?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "nervous system, muscles and bones",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "red blood cells, platelets, and plasma",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "white blood cells, antibodies and the lymphatic system",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "HIV can affect {{}} regardless of age, gender, sexual orientation or socio-economic status.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "anyone"
+     },
+     {
+      "type": "text",
+      "content": "everybody"
+     },
+     {
+      "type": "text",
+      "content": "any one"
+     }
+    ]
+   },
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "HIV"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a virus that attacks the immune system"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "AIDS"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the most advanced stage of HIV infection"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "transmission"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the act of passing a disease from one person to another"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "ART"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treatment for HIV that helps manage the virus"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What type of cells does HIV destroy?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "CD4 cells"
+     },
+     {
+      "type": "text",
+      "content": "CD4"
+     },
+     {
+      "type": "text",
+      "content": "CD4 cell"
+     }
+    ]
+   },
+   {
+    "question": "How is HIV mainly transmitted?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "through casual contact",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "through specific body fluids",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "through the air",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What can HIV lead to if left untreated?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "diabetes",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "AIDS",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "heart disease",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "asthma",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What can help reduce the transmission rates of HIV from mother-to-child?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "avoiding casual contact",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "eating healthy food",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "proper medical care",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,461 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "healthy-relationships-what-is-good-parenting",
+ "unitTitle": "Healthy relationships: What is good parenting?",
+ "slug": "where-parents-and-carers-can-get-support",
+ "title": "Where parents and carers can get support",
+ "summary": {
+  "lessonTitle": "Where parents and carers can get support",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/where-parents-and-carers-can-get-support",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/where-parents-and-carers-can-get-support",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-what-is-good-parenting",
+    "unitTitle": "Healthy relationships: What is good parenting?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "health visitor",
+    "description": "a nurse or midwife who has done extra training to work specifically with families and young children"
+   },
+   {
+    "keyword": "general practitioner (GP)",
+    "description": "a doctor who provides general medical care and advice"
+   },
+   {
+    "keyword": "SENDCO",
+    "description": "stands for Special Educational Needs and/or Disabilities Coordinator; this is a teacher whose responsibility it is to coordinate support for children with special educational needs and disabilities"
+   },
+   {
+    "keyword": "support network",
+    "description": "people or services that offer help with emotional and practical needs"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Parents and carers can access support from health visitors, GPs and support groups."
+   },
+   {
+    "keyLearningPoint": "Asking for support is a strength, not a weakness."
+   },
+   {
+    "keyLearningPoint": "Online and local resources can support parenting challenges."
+   },
+   {
+    "keyLearningPoint": "Support is available for all types of families."
+   },
+   {
+    "keyLearningPoint": "Sometimes, parents and carers have to work very hard to get the appropriate support for their child and themselves."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Good parents and carers should never need help.",
+    "response": "All parents and carers face challenges; seeking support shows strength and responsibility."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain where parents and carers can go for support with all aspects of parenting.",
+  "teacherTips": [
+   {
+    "teacherTip": "Encourage pupils to talk to their trusted adults about the support those adults felt they needed and received when they were parenting."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Depiction or discussion of serious mental health issues including eating disorders, self-harm, suicide or attempted suicide, or the aftermath of such an event."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What do you think is the most immediate concern for new parents/carers in their first few weeks?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "living too far from family members",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "lack of sleep and constant demands from baby",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "difficulty understanding baby's different cries",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "working out which solid foods to feed the baby",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which type of healthcare professional will families with young children regularly see for check-ups and advice?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a GP"
+     },
+     {
+      "type": "text",
+      "content": "a doctor"
+     },
+     {
+      "type": "text",
+      "content": "a nurse"
+     },
+     {
+      "type": "text",
+      "content": "a health visitor"
+     },
+     {
+      "type": "text",
+      "content": "a general practitioner"
+     }
+    ]
+   },
+   {
+    "question": "Match each family situation with a type of support they might need most.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "single parent/carer working full-time"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "childcare assistance and time management"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "parents/carers of child with disability"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "specialist educational support and advocacy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "new parents/carers feeling isolated"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "social groups and community connections"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "parents/carers struggling financially"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "financial advice and benefit guidance"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What does SENDCO stand for?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Special Educational Network and Data Coordinator",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Social and Emotional Needs Development Coordinator",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Special Educational Needs and/or Disabilities Coordinator",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are incorrect?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "All parents/carers face challenges at some point in their parenting journey.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Good parents/carers should never need help from others.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Parenting skills can be learned and improved over time.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Different families may need different types of support.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What is the term for the group of people and services that help someone with emotional and practical needs?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "support network"
+     },
+     {
+      "type": "text",
+      "content": "support group"
+     },
+     {
+      "type": "text",
+      "content": "network"
+     },
+     {
+      "type": "text",
+      "content": "support system"
+     },
+     {
+      "type": "text",
+      "content": "community"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to their definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "midwives"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a healthcare professional who helps with pregnancy and birth"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "health visitor"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a nurse or midwife trained to support families with young children"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "general practitioner"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a doctor providing general medical treatment and advice"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Match the source of support to the help they can offer.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "GP"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "help with general medical issues and referrals to other services"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "health visitor"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "support families, babies and preschool children with health/wellbeing"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "SENDCO"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "support special educational needs and disabilities"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "friends and family"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "often provide emotional, practical and financial support"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "support groups"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "often for specific concerns or issues; they meet in person or online"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Asking for help is a sign of {{}}, not a sign of weakness.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "strength"
+     },
+     {
+      "type": "text",
+      "content": "responsibility"
+     },
+     {
+      "type": "text",
+      "content": "good parenting"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Only families with adopted children can access support.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Parents or carers do not always need the same support as each other.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Most parents and carers will need support at some time.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Only single parent families can access support.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Parents and carers can still sometimes struggle to access the right support.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What might make it hard for parents and carers to get support?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "not knowing where to go for support",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "feeling like they might be judged",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "being a confident parent or carer",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "believing good parents and carers don't need support",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "feeling like they have the support they need already",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Good parents and carers ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "never ask for help",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "get support when they know they need it",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "develop a reliable support network with a variety of help",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "wait until they are offered help",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,435 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "our-online-lives-how-do-i-report-and-find-support-for-things-i-see-online",
+ "unitTitle": "Our online lives: How do I report and find support for things I see online?",
+ "slug": "harmful-content-online",
+ "title": "Harmful content online",
+ "summary": {
+  "lessonTitle": "Harmful content online",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/harmful-content-online",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/harmful-content-online",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-how-do-i-report-and-find-support-for-things-i-see-online",
+    "unitTitle": "Our online lives: How do I report and find support for things I see online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "inappropriate",
+    "description": "behaviour or content that is offensive, harmful or unsuitable for certain audiences"
+   },
+   {
+    "keyword": "distort",
+    "description": "to change or twist something away from its normal or true form"
+   },
+   {
+    "keyword": "sextortion",
+    "description": "a form of bribery online which involves the threat of sharing intimate images or videos, in order to gain money or force a person to do something"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "The internet contains inappropriate and upsetting content."
+   },
+   {
+    "keyLearningPoint": "Unacceptable content includes content which encourages violence and use of weapons."
+   },
+   {
+    "keyLearningPoint": "Online content can present a distorted view of the world, and normalise/glamorise behaviours which are unhealthy/wrong."
+   },
+   {
+    "keyLearningPoint": "There are people you can go to for advice and support about something you have seen online."
+   },
+   {
+    "keyLearningPoint": "If someone is worried about sextotion, there is suppport available, including from a trusted adult."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "It’s legal to buy weapons, like knives, online.",
+    "response": "It is illegal to buy weapons if you are under 18, and many types of weapons are banned completely. Buying them can lead to serious consequences."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe different types of inappropriate or harmful online content, and explain who I can go to for advice or support.",
+  "teacherTips": [
+   {
+    "teacherTip": "You should speak to your RSHE lead or DSL before delivering this lesson. You may also want to adapt the lesson to explain how pupils should report harmful or upsetting online content in your educational setting."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "Grooming, exploitation, coercion, harassment, rape."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of violence or suffering",
+    "contentGuidanceDescription": "Depiction or discussion of violence or fighting, including threats of violence or the aftermath of violence."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "Depiction or discussion of sexual or domestic abuse or violence, including  threats of or the aftermath of."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of serious crime",
+    "contentGuidanceDescription": "References to gangs, knife crime, Child criminal exploitation, county lines."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of serious crime",
+    "contentGuidanceDescription": "Honour based violence, terrorism, extremism and radicalisation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "opportunity"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the chance to try something new that could lead to good things"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "positive"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something good, exciting or joyful"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "internet"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a global network that connects millions of digital devices"
+      }
+     }
+    ]
+   },
+   {
+    "question": "The internet can help us {{}}, develop and grow in many different ways.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "learn"
+     }
+    ]
+   },
+   {
+    "question": "Ali enjoys reading sports blogs, while Ruby prefers coding games. What does this show?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "everyone likes doing the same things online",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the internet is only for games",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "we all enjoy doing different things online",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these examples shows how the internet can offer positive opportunities?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "browsing random videos",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "learning to design a website",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "scrolling through comments",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "learning a new language",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Taylor and her dad join a reading group online. What is this an example of?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "positive online engagement",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "wasting time online",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "passive screen use",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "In this scenario, Megan has used the internet to do what? \"I’m part of an online network run by Young Carers. This has helped me connect with others in a similar situation as me.\"",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "further a hobby",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "watch tutorials",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "find community",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "find future opportunities",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the following words to the correct definitions:",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "inappropriate"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "content that is offensive, harmful or unsuitable for some audiences"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "distort"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to change or present something in a misleading way"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sextortion"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "bribery online which involves the threat of sharing intimate content"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following might be considered inappropriate online content?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "videos of cats doing funny things",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "pictures of sunsets",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "memes with a racist message",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "videos of a fight at school",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Anyone under the age of 18 can buy weapons, like knives, online.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It is illegal for anyone under 18 to buy weapons, like knives, online.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Adults over 18 can buy knives online with proof of age.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "There are no consequences for buying weapons online underage.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "The internet may contain fake content, such as:",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "heavily edited images",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "fact-checked news stories",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "deepfakes",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "scams",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following might be signs of a scam?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a sense of urgency in the message",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a sender or contact that you know",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "an unknown sender or contact",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "accurate spelling and grammar",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "poor spelling and grammar",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Sextortion often occurs over social media or other messaging services.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Sextortion is an example of a scam.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Sextortion is the victim's fault.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Nothing can be done about sextortion.",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,385 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "healthy-relationships-are-friendships-ever-perfect",
+ "unitTitle": "Healthy relationships: Are friendships ever perfect?",
+ "slug": "making-up-after-arguments",
+ "title": "Making up after arguments",
+ "summary": {
+  "lessonTitle": "Making up after arguments",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/making-up-after-arguments",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/making-up-after-arguments",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-are-friendships-ever-perfect",
+    "unitTitle": "Healthy relationships: Are friendships ever perfect?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "argument",
+    "description": "when people disagree and give reasons why they think their idea is correct"
+   },
+   {
+    "keyword": "relationship",
+    "description": "the connection between people"
+   },
+   {
+    "keyword": "repair",
+    "description": "to fix something"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Sometimes we have arguments with friends."
+   },
+   {
+    "keyLearningPoint": "Arguments happen when we don't understand each other."
+   },
+   {
+    "keyLearningPoint": "Arguments can happen when someone’s needs haven’t been met."
+   },
+   {
+    "keyLearningPoint": "We can repair relationships after arguments if we both try."
+   },
+   {
+    "keyLearningPoint": "We need to listen and understand to repair relationships."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Once people fall out, they cannot be friends.",
+    "response": "Good friendships are strong enough to withstand difficult times, especially when both people want to repair the relationship and are willing to put in the effort."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe strategies to repair relationships after arguments.",
+  "teacherTips": [
+   {
+    "teacherTip": "Remind pupils that it takes time and effort to maintain a healthy relationship. We cannot take them for granted."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words with their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "respect"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating others kindly, valuing their feelings, ideas and boundaries"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "unacceptable"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "doing or saying something that is not ok"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "compromise"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an agreement where all people are happy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "disagree"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to have a different opinion from someone else"
+      }
+     }
+    ]
+   },
+   {
+    "question": "We should make others feel __________ in our class.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "left out",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "embarrassed",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "welcome",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "cared for",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Good friends respect each other's ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "boundaries"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Good friends always have the same interests and ideas.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Good friends celebrate each other's differences.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Good friends never disagree with each other.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Good friends disagree respectfully and kindly.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "When should we ask a trusted adult for help?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "if someone is being bullied",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "if we have made a compromise with a friend",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "if someone believes that it's ok to be unkind to others",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "if our friend is different to us",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What does it mean to support someone?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to think the same thing as them",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to think something different to them",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to do something we find hard",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to provide help and encouragement to others",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to laugh at someone when they get something wrong",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words with their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "argument"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when people disagree and say why they think their idea is correct"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "relationship"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the connection between people"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "repair"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to fix something"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Why might we have an argument with friends?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "because we don't understand each other",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "because we are feeling happy and calm",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "because someone’s needs haven’t been met",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "because arguments always make our relationships stronger",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "To help repair a relationship, we may need to say {{}} for the role that we played in the argument.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "sorry"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We need to argue with friends until they say sorry.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Once people fall out, they cannot be friends",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We need to listen to repair relationships.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Both people need to try to repair a friendship.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "It’s typical to have arguments with friends {{}}, but they shouldn’t happen all the time.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "occasionally"
+     },
+     {
+      "type": "text",
+      "content": "sometimes"
+     }
+    ]
+   },
+   {
+    "question": "William and Mohammed have argued. William shouted at Mohammed for missing a goal in their football game. This made Mohammed feel upset so he shouted back. How should they try to repair the friendship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "apologise for their part in the argument",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "listen to each other and focus on how the other person feels",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "never speak to each other again",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "ignore each other for the next two weeks",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "healthy-relationships-how-can-we-stop-bullying",
+ "unitTitle": "Healthy relationships: How can we stop bullying?",
+ "slug": "bullying-at-school",
+ "title": "Bullying at school",
+ "summary": {
+  "lessonTitle": "Bullying at school",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/bullying-at-school",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/bullying-at-school",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-how-can-we-stop-bullying",
+    "unitTitle": "Healthy relationships: How can we stop bullying?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "bullying",
+    "description": "when someone repeatedly uses mean words or actions to hurt, scare or make someone feel bad on purpose"
+   },
+   {
+    "keyword": "upset",
+    "description": "feeling sad, worried or angry when something doesn't go the way you want or expect"
+   },
+   {
+    "keyword": "victim",
+    "description": "in this context, the person who is being bullied"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Bullying is when someone repeatedly uses mean words or actions to hurt, scare or make someone feel bad on purpose."
+   },
+   {
+    "keyLearningPoint": "Bullying is a serious problem."
+   },
+   {
+    "keyLearningPoint": "Bullying can make victims very upset."
+   },
+   {
+    "keyLearningPoint": "There are different types of bullying, for example: physical, emotional, group and discriminatory."
+   },
+   {
+    "keyLearningPoint": "Anyone who is experiencing bullying or sees bullying happen should get help from a trusted adult."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "If someone disagrees with us, or upsets us, it must be bullying.",
+    "response": "Bullying is more serious than someone doing something that we do not like. Bullying is someone or a group of people being mean to us repeatedly."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain why bullying is bad.",
+  "teacherTips": [
+   {
+    "teacherTip": "Refer to your school's anti-bullying policy, so pupils are clear on what should happen if they are the victim of, or witness, bullying."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of violence or suffering",
+    "contentGuidanceDescription": "Depiction or discussion of violence or fighting, including threats of violence or the aftermath of violence."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

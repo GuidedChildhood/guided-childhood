@@ -1,0 +1,442 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "staying-safe-and-healthy-how-can-i-check-my-body-is-healthy",
+ "unitTitle": "Staying safe and healthy: How can I check my body is healthy?",
+ "slug": "signs-of-health-problems",
+ "title": "Signs of health problems",
+ "summary": {
+  "lessonTitle": "Signs of health problems",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/signs-of-health-problems",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/signs-of-health-problems",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-how-can-i-check-my-body-is-healthy",
+    "unitTitle": "Staying safe and healthy: How can I check my body is healthy?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "persistent",
+    "description": "in this context, continuing to exist or endure over a prolonged period"
+   },
+   {
+    "keyword": "abnormal",
+    "description": "when something is not normal for you; this could be something that changes suddenly or over time"
+   },
+   {
+    "keyword": "acute",
+    "description": "sudden, quick or sometimes severe"
+   },
+   {
+    "keyword": "chronic",
+    "description": "persistent for a long time, or recurring"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "It is important to know what is normal for your body and watch out for changes that don't go away after two weeks."
+   },
+   {
+    "keyLearningPoint": "Weight loss or gain without trying is a sign of a potential problem."
+   },
+   {
+    "keyLearningPoint": "Persistent tiredness is a cause for concern."
+   },
+   {
+    "keyLearningPoint": "If you experience changes to your bowel habits you should seek medical support."
+   },
+   {
+    "keyLearningPoint": "If you experience pain, abnormal bleeding or discharge from any area of the body you should seek medical support."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Only serious symptoms, like fainting or chest pain, mean something is wrong.",
+    "response": "While serious symptoms are important, early or mild signs, like changes in sleep, appetite, or energy, can also signal a health issue. It’s best to notice and act early by speaking to a trusted adult or health professional."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the bodily signs that signal a potential health issue and explain what to do if I spot them.",
+  "teacherTips": [
+   {
+    "teacherTip": "Encourage pupils to take all health concerns seriously, remind them that even small or vague symptoms are worth noticing and talking about with a trusted adult."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "How many hours of sleep should a teenager get each night?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "4 - 6 hours",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "6 - 8 hours",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "8 - 10 hours",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "10 + hours",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Feeling extremely thirsty, tired and a dry mouth could be a sign of...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "indigestion",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "dehydration",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "constipation",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "insomnia",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "The recovery position should...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "be used if someone is unconscious and not breathing",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "be used to position the person lying flat on their back",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "be used if someone is unconscious but breathing normally",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "be used if someone is bleeding heavily",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "An AED is a device that can be used to deliver an electric shock to the heart in case of a sudden cardiac arrest. They are also known as...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "inhalers",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "defibrillators",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "nebulisers",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "auto-injectors",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the words to the definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "casualty"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a person who is in need of medical attention due to injury or illness"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "infection"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when bacteria or viruses enter your body and multiply, causing illness"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "choking"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a blockage of the airway that prevents normal breathing"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "anaphylaxis"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a severe allergic reaction that can cause breathing difficulties"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "cardiac arrest"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when the heart stops beating unexpectedly"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Complete the sentence: CPR is a life-saving technique used when someone's breathing or heartbeat has stopped, combining chest {{}} with rescue breaths if needed.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "compressions"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to their definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "abnormal"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when something is not normal for you;"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "persistent"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "in this context, continuing to exist or endure over a prolonged period"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "acute"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "sudden, quick or sometimes severe"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "chronic"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "persistent for a long time, or recurring"
+      }
+     }
+    ]
+   },
+   {
+    "question": "It is important to know what is normal for your body and watch out for changes that don't go away after how many weeks?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "one",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "two",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "three",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "four",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "five",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Complete the sentence: Unexplained weight gain or {{}} should be referred to a healthcare professional.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "loss"
+     }
+    ]
+   },
+   {
+    "question": "Select the correct options to complete this sentence: Persistent tiredness...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "is normal, if you exercise regularly",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "can be cured with a good night's sleep",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "can get better if you sleep for longer at night",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "can be a sign of a health issue",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "can be a sign of a chronic condition",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Changes to bowel movements can be a sign of a health issue; things to look for include:",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "regular bowel movements",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "noticing blood in the stool or toilet water",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "stools that are soft and easy to pass",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "very dark stools",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the bowel feeling completely empty after going to the toilet",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "All health symptoms, not just serious symptoms like chest pain or fainting, should be seen by a doctor because...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "it can prevent a small issue from getting worse",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "doctors have nothing to do and like to keep themselves busy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the internet isn't reliable for diagnosis",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignoring symptoms can speed up treatment",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they can order further tests and treatment if needed",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

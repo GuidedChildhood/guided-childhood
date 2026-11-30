@@ -1,0 +1,422 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "mental-health-how-might-my-mental-health-change",
+ "unitTitle": "Mental health: How might my mental health change?",
+ "slug": "impacts-of-poor-mental-health",
+ "title": "Impacts of poor mental health",
+ "summary": {
+  "lessonTitle": "Impacts of poor mental health",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/impacts-of-poor-mental-health",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/impacts-of-poor-mental-health",
+  "units": [
+   {
+    "unitSlug": "mental-health-how-might-my-mental-health-change",
+    "unitTitle": "Mental health: How might my mental health change?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "quality of life",
+    "description": "how good and satisfying someone’s life feels overall, including their health, relationships and happiness"
+   },
+   {
+    "keyword": "withdrawal",
+    "description": "pulling away from people or activities, often because of feeling low or struggling with mental health"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Poor mental health can happen to anyone."
+   },
+   {
+    "keyLearningPoint": "Poor mental health can affect your life in many ways, including appetite, sleep patterns and social life."
+   },
+   {
+    "keyLearningPoint": "Poor mental health can affect your quality of life, including the ability to work and maintain healthy relationships."
+   },
+   {
+    "keyLearningPoint": "Poor mental health of an individual can impact the lives of those around them."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "If a person suffers with poor mental health, they are unlikely to recover.",
+    "response": "Mental health conditions can be treated, and with the right support, people can go on to live content and meaningful lives. Recovery looks different for everyone, and many people successfully manage their mental health and thrive."
+   }
+  ],
+  "pupilLessonOutcome": "I can evaluate the impacts of poor mental health on individuals, families and communities.",
+  "teacherTips": [
+   {
+    "teacherTip": "Before teaching this lesson, make sure you speak to the RSHE, DSL, or mental health lead for your setting. You might want to signpost mental health support and services specific to your setting."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Depiction or discussion of serious mental health issues including eating disorders, self-harm, suicide or attempted suicide, or the aftermath of such an event."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Drug, alcohol or substance abuse."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the following words to the correct definitions:",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "mental health"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the health of our minds and emotions"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "fluctuating"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when something is changing continuously"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emotions"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feelings we have inside, like happiness, sadness or anger"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following might cause a person to feel stressed or worried?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "winning a sports competition",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "relaxing after a busy day at school",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "conflict with a friend",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "an important exam coming up",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "too much time on social media",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "{{}} means using drugs or alcohol harmfully, hurting health, relationships or daily life in ways hard to control.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Substance abuse"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Spending lots of time online can have long-lasting effects on our mental health.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "People may feel pressured to check their social media accounts regularly.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Self-esteem can become high through constant comparisons to others online.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Excessive screen time can impact a person's physical health.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "If we ask a trusted adult for help but we're not heard straight away, we should ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "keep asking for help until we are listened to",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "stop asking for help and deal with the issue ourselves",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "ask just once more, then solve the issue ourselves",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "talk to a younger family member for advice",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "try asking another trusted adult instead",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are **false**?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Mental health is less important than physical health.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We all have mental health.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Mental health can be affected by a variety of factors, such as big life events.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Mental health concerns are always a person’s fault.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Mental health concerns cannot be supported or treated.",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Which term means how good and satisfying someone’s life feels overall, including their health, relationships and happiness?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "quality of life"
+     }
+    ]
+   },
+   {
+    "question": "One way poor mental health can affect a person is by causing social ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "withdrawal"
+     },
+     {
+      "type": "text",
+      "content": "withdraw"
+     }
+    ]
+   },
+   {
+    "question": "People can get support with their mental health by ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "facing it alone",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "speaking to their GP",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "using online forums to read non-expert advice",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "contacting free helplines",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "using online resources from trusted organisations",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How can poor mental health affect a person's life? It can affect their ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "appetite",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "sleep patterns",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "eye colour",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "social life",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ability to work",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Only adults experience mental health problems.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Poor mental health of an individual can impact the lives of those around them.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "If a person suffers with poor mental health, they are unlikely to recover.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Mental health issues always last forever.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the impact of poor mental health with the area of life it affects.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "loss of appetite"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "physical health and eating habits"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "social withdrawal"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "relationships and friendships"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sleep problems"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "rest and daily energy levels"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "work difficulties"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "employment and career progression"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}
