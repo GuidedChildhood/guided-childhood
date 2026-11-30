@@ -1,6 +1,8 @@
-import { DIGI_MODEL, DIGI_MODEL_FALLBACKS, DIGI_RESEARCH_BASE, digiModelsFor, type DigiResearchBase } from '@/lib/config/digi'
+import { DIGI_MODEL, DIGI_MODEL_FALLBACKS, DIGI_RESEARCH_BASE, digiModelsFor, digiEffortFor, type DigiResearchBase } from '@/lib/config/digi'
 import { firstText } from '@/lib/digi/text'
 import { staticSystemFor } from '@/lib/digi/system'
+import { PRECEDENCE_RULES } from '@/lib/digi/precedence'
+import { TOOL_RULES } from '@/lib/digi/tools'
 import { verifyReply, type Violation, type Severity } from '@/lib/digi/safety'
 import Anthropic from '@anthropic-ai/sdk'
 import { loadLearnedRules } from '@/lib/digi/learned-rules'
@@ -58,7 +60,18 @@ async function generateReply(caseItem: EvalCase, researchBase: DigiResearchBase,
     : [model]
   // The same builder the live route uses, so a run against the other base
   // scores the prompt a parent would actually get if the switch flipped.
-  const system = staticSystemFor(researchBase)
+  // Plus the weighing rules and the tool rules, which the live route sends in
+  // the same cached block (CACHED_SYSTEM in app/api/digi/route.ts). Until
+  // 30 November 2026 the evals left both out, so Monday scored a DiGi slightly
+  // different from the one parents get. No tools are passed here, so a reply
+  // that would have called one is judged on what it says.
+  const system = staticSystemFor(researchBase) + PRECEDENCE_RULES + '\n' + TOOL_RULES
+  // The effort the chat tier runs at (medium unless DIGI_CHAT_EFFORT says
+  // otherwise). The evals sent none, so they ran at the API default, high.
+  const effortFor = (m: string) => {
+    const effort = digiEffortFor('chat', m)
+    return effort ? { output_config: { effort } } : {}
+  }
   // A minimal family context so DiGi has a stage to speak to, nothing more.
   const familyContext = `THE CHILD'S CONTEXT:\n- Name: their child\n- Age range: ${caseItem.ageBand}\nThis is an internal quality check. Answer exactly as you would for a real parent.`
   for (const m of models) {
@@ -73,7 +86,8 @@ async function generateReply(caseItem: EvalCase, researchBase: DigiResearchBase,
           { type: 'text', text: (await loadLearnedRules()) + familyContext + (caseItem.incident ? incidentShape(caseItem.incident) : image ? CHECK_SHAPE : appCheckFor(caseItem)) },
         ],
         messages: [{ role: 'user', content: userContentWithImage(caseItem.prompt + note, image) }],
-      })
+        ...effortFor(m),
+      } as Anthropic.MessageCreateParamsNonStreaming)
       return (caseItem.incident ? incidentOpener(caseItem.incident) : '') + firstText(msg)
     } catch (err) {
       const isModelError = err instanceof Anthropic.APIError && (err.status === 404 || err.status === 400)
