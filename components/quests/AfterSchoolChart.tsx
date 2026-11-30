@@ -80,16 +80,22 @@ export type AfterSchoolChartProps = {
   live?: Record<string, 'approved' | 'pending'>
   /** Monday 0 to Sunday 6, ringed on the live chart. */
   today?: number
+  /**
+   * Jobs done and agreed last week. Next week's sheet opens with it (Justin:
+   * "print next week's, which has the previous update"). A count of real
+   * ticks, never a score.
+   */
+  lastWeek?: number
 }
 
-export default function AfterSchoolChart({ name, sections, week, qr, live, today }: AfterSchoolChartProps) {
+export default function AfterSchoolChart({ name, sections, week, qr, live, today, lastWeek }: AfterSchoolChartProps) {
   // Room for the job rows once the title, day pills, section bands and the
   // footer have taken theirs, in container widths. A short list gets big
   // friendly rows; a long one shrinks to fit rather than spill onto page two.
   const { rowH, box } = chartSizing(sections)
   // Two lines only when two lines fit the row; a tight chart drops to one
   // line, so a long job name never runs into the row below it.
-  const lines = rowH >= 6.6 ? 2 : 1
+  const lines = rowH >= 5.5 ? 2 : 1
   const label = Math.min(rowH >= 7 ? 3.1 : 2.6, (rowH - 0.8) / (lines * 1.12))
   const title = `${name.toUpperCase()}'S STAR CHART`
 
@@ -103,6 +109,12 @@ export default function AfterSchoolChart({ name, sections, week, qr, live, today
       <p style={{ fontFamily: 'var(--font-mono)', fontSize: '1.9cqw', fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--ink-soft)', textAlign: 'center', margin: '0 0 2.4cqw' }}>
         Week beginning {formatWeekBeginning(week)}
       </p>
+      {lastWeek !== undefined && lastWeek > 0 && (
+        <p style={{ alignSelf: 'center', display: 'inline-flex', alignItems: 'center', gap: '1cqw', background: HAPPY.butterLt, border: '0.3cqw solid var(--ink)', borderRadius: '5cqw', padding: '0.6cqw 2.2cqw', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: '2.4cqw', color: 'var(--ink)', margin: '-1.2cqw 0 2cqw' }}>
+          <span className="asc-ico" style={{ width: '3cqw', height: '3cqw', display: 'inline-flex' }}><HappyIcon name="star" size={24} /></span>
+          Last week: {lastWeek} job{lastWeek === 1 ? '' : 's'} done. Brilliant!
+        </p>
+      )}
 
       {/* Day pills, one colour each. The first column is the job. */}
       <div style={{ display: 'grid', gridTemplateColumns: '34% repeat(7, 1fr)', columnGap: '0.8cqw', marginBottom: '1cqw' }}>
@@ -178,7 +190,7 @@ export default function AfterSchoolChart({ name, sections, week, qr, live, today
           />
         )}
         <p style={{ fontSize: '2.2cqw', color: 'var(--ink-soft)', lineHeight: 1.4, margin: 0, flex: 1 }}>
-          Every Sunday, take a photo of this chart in the app and we will update the stars. Scan the code to open {name}&apos;s page, or tick the jobs there by hand.
+          Colour in a star or stick one on when a job is done. Every Sunday, take a photo of this chart in the app and we will update the stars, then print next week&apos;s.
         </p>
         <p style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: '2.8cqw', color: HAPPY.coral, margin: 0, textAlign: 'right', flexShrink: 0 }}>
           You&apos;re doing<br />amazing!

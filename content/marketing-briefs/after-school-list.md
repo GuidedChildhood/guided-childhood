@@ -10,6 +10,10 @@ Justin asked for one beautiful chart with every job, After school first, all on 
 
 The print now adds a second A4 after each chart: one happy star for every box the week needs, in that day's colour and cut to the size of the chart's boxes, plus gold Bonus stars. A switch on the page turns it off. "Same as Alma" copies a brother or sister's list across in one tap; take off whatever does not fit. PR 1793. Screenshot: after-school-list/print-stars-a4.png.
 
+## The weekly rhythm
+
+A4 only. Every Sunday evening DiGi leaves one card: snap this week's fridge chart so the stars count, then print next week's, which opens with "Last week: N jobs done". Children colour the stars in or stick the cut outs on; the photo reads both. Screenshot: after-school-list/print-pages-a4.png.
+
 ## What it is, in one line
 
 Each child's homework and home jobs for every school day, ticked off before the TV or the tablet goes on, on the phone and on the fridge.

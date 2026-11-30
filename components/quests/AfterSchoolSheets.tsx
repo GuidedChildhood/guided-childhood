@@ -14,19 +14,15 @@ export type AfterSchoolSheet = {
   name: string
   sections: ChartSection[]
   qr: string | null
+  /** Jobs done and agreed last week, printed at the top of next week's sheet. */
+  lastWeek?: number
 }
 
-// A4 for most kitchens, A3 for a bigger chart on the fridge. The sheet is the
-// printable area inside the margin, so the chart (sized in container units)
-// simply scales up on A3 with nothing reflowing.
-export const PAPER = {
-  a4: { page: 'A4', margin: 8, w: 194, h: 281 },
-  a3: { page: 'A3', margin: 10, w: 277, h: 400 },
-} as const
-export type PaperSize = keyof typeof PAPER
+// A4 only (Justin, 30 November 2026: "it will have to be A4"). The sheet is
+// the printable area inside the margin.
+const paper = { page: 'A4', margin: 8, w: 194, h: 281 } as const
 
-export default function AfterSchoolSheets({ sheets, week, back, autoPrint = false, stars = true, size = 'a4' }: { sheets: AfterSchoolSheet[]; week: string; back: string; autoPrint?: boolean; stars?: boolean; size?: PaperSize }) {
-  const paper = PAPER[size]
+export default function AfterSchoolSheets({ sheets, week, back, autoPrint = false, stars = true }: { sheets: AfterSchoolSheet[]; week: string; back: string; autoPrint?: boolean; stars?: boolean }) {
   const withJobs = sheets.filter(s => s.sections.some(x => x.key !== 'bonus'))
   return (
     <div className="asl-print-wrap" style={{ maxWidth: 840, margin: '0 auto', padding: '20px 16px 60px' }}>
@@ -78,7 +74,7 @@ export default function AfterSchoolSheets({ sheets, week, back, autoPrint = fals
       {withJobs.map(s => (
         <div key={s.id}>
           <div className="asl-page">
-            <AfterSchoolChart name={s.name} sections={s.sections} week={week} qr={s.qr} />
+            <AfterSchoolChart name={s.name} sections={s.sections} week={week} qr={s.qr} lastWeek={s.lastWeek} />
           </div>
           {stars && (
             <div className="asl-page">

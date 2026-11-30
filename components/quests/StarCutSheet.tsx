@@ -51,7 +51,7 @@ export default function StarCutSheet({ name, sections }: { name: string; section
         {name}&apos;s <span style={{ color: HAPPY.coral }}>stars</span> to cut out
       </h2>
       <p style={{ fontSize: '2.5cqw', color: 'var(--ink-soft)', textAlign: 'center', lineHeight: 1.4, margin: '0 0 3cqw' }}>
-        Cut round the dotted circles. When a job is done, stick that day&apos;s star in its box.
+        Cut round the dotted circles. When a job is done, stick that day&apos;s star in its box, or just colour the box in on the chart.
       </p>
 
       {CHART_DAYS.map((d, i) => perDay[i] > 0 && (
