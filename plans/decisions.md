@@ -273,3 +273,7 @@ Titles only. Open the archive at the line number in its own index for the full e
 - Justin approved E. One living page per child at /dashboard/safety-plan: screens and accounts with their settings (from D's walks), apps checked with DiGi, conversations tried, lessons finished, the agreement, and the five passport pages on the way to sixteen. One next step on top, chosen in code (lib/safety-plan/plan.ts), and a print page that fits one A4 sheet for the fridge.
 - No score, no percentage, no red. An age passed before the family started reads "Before you started here", never a missed stamp. An empty plan shows one first step only.
 - Everything is read from rows that exist. The one new table is child_app_checks (migration 412): feature C's app checks left no record, so the DiGi route now writes the app slug and the date, nothing from the chat. PR 1772, stacked on 1769.
+## 30 November 2026: the try lessons opened to Google
+
+- Search Console flagged "Excluded by noindex" on the five try a lesson pages, which were noindex on purpose from 26 November. A check of all 602 sitemap pages found none of them noindex.
+- Justin chose to index them: a real lesson is what a parent or teacher searching the topic should find, and it helps the schools channel. They now use pageMetadata (canonical) and are in the sitemap. A module that fails to load stays noindex.
