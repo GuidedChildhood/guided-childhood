@@ -1,0 +1,63 @@
+{
+  "name": "2026-11-30-sat-good-in-the-christmas-list",
+  "size": "portrait",
+  "lead": "bloop",
+  "wordmark": "Guided Childhood",
+  "cards": [
+    {
+      "name": "hook",
+      "type": "hook",
+      "eyebrow": "The good side",
+      "headline": "The apps on<br>the Christmas list,<br>and the good<br><mark>in them.</mark>",
+      "scale": "h-l"
+    },
+    {
+      "name": "minecraft",
+      "type": "big",
+      "eyebrow": "Minecraft",
+      "headline": "Whole worlds,<br>built block<br>by block.",
+      "body": "On a child account, a parent controls online play and chat."
+    },
+    {
+      "name": "roblox",
+      "type": "big",
+      "eyebrow": "Roblox",
+      "headline": "Millions of<br>games made<br>by players.",
+      "body": "Accounts are sorted by age, and a parent can link in."
+    },
+    {
+      "name": "youtube",
+      "type": "big",
+      "eyebrow": "YouTube",
+      "headline": "Learn almost<br>anything by<br>watching.",
+      "body": "On a child account, comments, uploads and live chat are off."
+    },
+    {
+      "name": "whatsapp",
+      "type": "big",
+      "eyebrow": "WhatsApp",
+      "headline": "Voice notes<br>and calls with<br>the people<br>they love.",
+      "body": "Groups set to My contacts, so only people they know can add them."
+    },
+    {
+      "name": "ask",
+      "type": "ask",
+      "eyebrow": "Before you go",
+      "headline": "Keep this one",
+      "save": "Save it for Christmas morning. The rest is in our app guide.",
+      "send": "Send it to the parent with Roblox on the list."
+    }
+  ],
+  "post": {
+    "date": "2026-12-05",
+    "day": "Saturday 5 December",
+    "time": "10:00",
+    "channels": [
+      "Instagram",
+      "Facebook"
+    ],
+    "instagram": "The apps on the Christmas list, and the good in them.\n\nWe spend a lot of time on the settings. This one is about why the apps are worth setting up properly at all.\n\nMinecraft: whole worlds, built block by block, alone or with friends.\n\nRoblox: millions of games made by other players, to build, play and chat in.\n\nYouTube: somewhere to learn almost anything by watching.\n\nWhatsApp: voice notes, photos and calls with the people they love.\n\nScreens can be good, used right. Connection, making things, learning. Pretending otherwise would mean not believing what we see in our own house.\n\nThe first setting for each is on the cards. The rest are in our free app guide, linked in today's Story.\n\nWhat is something good your child has made or learned on a screen this year?",
+    "facebook": "The apps on the Christmas list, and the good in them.\n\nWe spend a lot of time on the settings. This one is about why the apps are worth setting up properly at all.\n\nMinecraft is whole worlds, built block by block, alone or with friends. On a child account, a parent decides whether online play and chat are switched on, so a younger child can build on their own first.\n\nRoblox is millions of games made by other players, to build, play and chat in. Roblox sorts accounts by age, and a parent can link their own account to manage the controls.\n\nYouTube is somewhere to learn almost anything by watching. On a supervised child account, comments, uploads and live chat are switched off, and a parent can turn autoplay off.\n\nWhatsApp is voice notes, photos and calls with the people they love. One setting, Groups set to My contacts, means only people they know can add them to a group.\n\nScreens can be good, used right. Connection, making things, learning. Pretending otherwise would mean not believing what we see in our own house.\n\nEvery app, its own minimum age with the source, and the settings to switch on first: https://www.guidedchildhood.com/app-safety-guide?utm_source=facebook&utm_medium=social&utm_campaign=app-safety-week&utm_content=fb-christmas-list\n\nWhat is something good your child has made or learned on a screen this year?",
+    "alt": "Card one of six. A soft green card with Bloop, the green planet friend, and the headline The apps on the Christmas list, and the good in them. The next cards name the good in Minecraft, Roblox, YouTube and WhatsApp, each with one setting."
+  }
+}

@@ -52,18 +52,29 @@ export default function AppSafetyGuide() {
         </p>
         <p style={SMALL}>{APPS.length} apps, ages 6 to 15. Checked against each company&apos;s own pages.</p>
 
+        {/* Twenty six apps make a long page on a phone; a parent who came for
+            one game should not scroll past every social app to reach it. */}
+        <nav aria-label="Jump to a kind of app" style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', margin: '20px 0 0' }}>
+          {GROUPS.filter(g => APPS.some(a => a.category === g.category)).map(g => (
+            <a key={g.category} href={`#g-${g.category}`} style={{ display: 'inline-flex', alignItems: 'center', minHeight: '44px', padding: '0 16px', borderRadius: '999px', border: '1.5px solid var(--border)', background: 'var(--white)', color: 'var(--ink)', fontWeight: 700, fontSize: 'var(--text-sm)', textDecoration: 'none' }}>{g.title}</a>
+          ))}
+        </nav>
+
         {GROUPS.map(g => {
           const apps = APPS.filter(a => a.category === g.category)
           if (!apps.length) return null
           return (
             <section key={g.category} aria-labelledby={`g-${g.category}`}>
-              <h2 id={`g-${g.category}`} style={H2}>{g.title}</h2>
+              <h2 id={`g-${g.category}`} style={{ ...H2, scrollMarginTop: '80px' }}>{g.title}</h2>
               <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
                 {apps.map(a => (
                   <li key={a.slug} style={{ padding: '16px 0', borderTop: '1px solid var(--border)' }}>
-                    <div style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', gap: '12px', flexWrap: 'wrap' }}>
-                      <Link href={appPath(a.slug)} style={{ ...LINK, fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-lg)' }}>Is {a.name} safe?</Link>
-                      <span style={SMALL}>{a.minAge.basis === 'rating' ? `Age rating: ${a.minAge.label.replace(/ rating$/, '')}` : `Its own minimum age: ${a.minAge.checked ? a.minAge.label : 'see its terms'}`}</span>
+                    {/* The age line sat beside the name when it fitted and
+                        under it when it did not, so the list zigzagged. Always
+                        under it now (28 November 2026 quality pass). */}
+                    <div>
+                      <Link href={appPath(a.slug)} style={{ ...LINK, display: 'inline-flex', alignItems: 'center', minHeight: '44px', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-lg)' }}>Is {a.name} safe?</Link>
+                      <span style={{ ...SMALL, display: 'block', color: 'var(--ink)', fontWeight: 600 }}>{a.minAge.basis === 'rating' ? `Age rating: ${a.minAge.label.replace(/ rating$/, '')}` : `Its own minimum age: ${a.minAge.checked ? a.minAge.label : 'see its terms'}`}</span>
                     </div>
                     <p style={{ ...SMALL, margin: '4px 0 8px' }}>{a.whatItIs}</p>
                     <nav aria-label={`${a.name} by age`} style={{ display: 'flex', alignItems: 'center', gap: '6px', flexWrap: 'wrap' }}>

@@ -30,13 +30,13 @@ export default async function ScriptDetailPage({
   searchParams,
 }: {
   params: Promise<{ id: string }>
-  searchParams: Promise<{ from?: string; stage?: string; child?: string }>
+  searchParams: Promise<{ from?: string; stage?: string; child?: string; tried?: string }>
 }) {
   const { id } = await params
   // Arrived from the road or the passport, so the way back is the road and not
   // the library. Read off the link rather than the referrer, matching the
   // devices page and the scripts index.
-  const { from, stage, child: childParam } = await searchParams
+  const { from, stage, child: childParam, tried } = await searchParams
   const cameFromPathway = from === 'pathway' || from === 'passport'
   const sortOrder = parseInt(id, 10)
   if (isNaN(sortOrder) || sortOrder < 1) notFound()
@@ -155,6 +155,8 @@ export default async function ScriptDetailPage({
       // paid library. See app/say/[id]/page.tsx.
       publicId={script.id}
       workedRating={workedRating}
+      // The day 3 email's answer (lib/email/templates.ts, triedTheWordsEmail).
+      triedFromEmail={tried === 'yes' || tried === 'somewhat' || tried === 'notyet' ? tried : null}
       scriptStatus={scriptStatus}
       prevScript={prevScript ?? null}
       nextScript={nextScript ?? null}

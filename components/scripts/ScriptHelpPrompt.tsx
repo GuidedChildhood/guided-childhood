@@ -1,6 +1,6 @@
 'use client'
 import { card, cardPad, chunky } from '@/components/scripts/card-system'
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { currentChildId } from '@/lib/children/current'
 import DigiCharacter from '@gc/shared/components/DigiCharacter'
 
@@ -30,7 +30,7 @@ import DigiCharacter from '@gc/shared/components/DigiCharacter'
 
 type Worked = 'yes' | 'somewhat' | 'no'
 
-export default function ScriptHelpPrompt({ sortOrder, initialWorked }: { sortOrder: number; initialWorked?: Worked | null }) {
+export default function ScriptHelpPrompt({ sortOrder, initialWorked, fromEmail = null }: { sortOrder: number; initialWorked?: Worked | null; fromEmail?: 'yes' | 'somewhat' | 'notyet' | null }) {
   const [worked, setWorked] = useState<Worked | null>(initialWorked ?? null)
   const [saving, setSaving] = useState(false)
   const [lines, setLines] = useState<string[] | null>(null)
@@ -68,6 +68,20 @@ export default function ScriptHelpPrompt({ sortOrder, initialWorked }: { sortOrd
     } catch { /* best effort */ }
   }
 
+  // The day 3 email asks "did you try the words?" and its Yes and Sort of
+  // buttons land here with ?tried=. Record that answer once, through the same
+  // rate() a tap here uses, and bring the card into view so the parent sees it
+  // was heard and can pick the line that worked. Not yet records nothing.
+  const fromEmailDone = useRef(false)
+  const box = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    if (fromEmailDone.current || !fromEmail) return
+    fromEmailDone.current = true
+    if (fromEmail !== 'notyet' && !initialWorked) void rate(fromEmail)
+    if (fromEmail !== 'notyet') box.current?.scrollIntoView({ behavior: 'smooth', block: 'center' })
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [fromEmail])
+
   const settled = worked
     ? worked === 'yes' ? 'Brilliant. DiGi will lean on this one for you.'
       : worked === 'somewhat' ? 'Good to know. DiGi will help you tweak it next time.'
@@ -77,7 +91,7 @@ export default function ScriptHelpPrompt({ sortOrder, initialWorked }: { sortOrd
   const askWhich = settled && worked !== 'no' && !chosen && (lines?.length ?? 0) >= 2
 
   return (
-    <div style={{ ...card, padding: cardPad }}>
+    <div ref={box} style={{ ...card, padding: cardPad }}>
       <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: settled && !askWhich ? 0 : '14px' }}>
         <span style={{ flexShrink: 0, width: 40, height: 40, borderRadius: '50%', background: 'var(--terracotta-lt)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
           <DigiCharacter size={26} mood={worked === 'yes' ? 'happy' : 'idle'} />

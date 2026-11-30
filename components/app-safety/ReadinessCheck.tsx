@@ -83,7 +83,7 @@ export default function ReadinessCheck({ app, slug, presetAge }: { app: CheckApp
           <p style={q}>How much do they use {app.name} now?</p>
           <p style={sub}>
             {age ? `For ${aAge(age)}. ` : ''}
-            <button type="button" onClick={() => setStep('age')} style={{ background: 'none', border: 'none', padding: 0, color: 'var(--ink)', textDecoration: 'underline', cursor: 'pointer', font: 'inherit' }}>Change age</button>
+            <button type="button" onClick={() => setStep('age')} style={{ background: 'none', border: 'none', padding: '12px 4px', margin: '-12px -4px', color: 'var(--ink)', textDecoration: 'underline', cursor: 'pointer', font: 'inherit' }}>Change age</button>
           </p>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
             {USE_OPTIONS.map(o => (
