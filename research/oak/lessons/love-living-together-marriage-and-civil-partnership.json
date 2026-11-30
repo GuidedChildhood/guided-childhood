@@ -1,0 +1,345 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "healthy-relationships-how-can-we-live-in-harmony",
+ "unitTitle": "Healthy relationships: How can we live in harmony?",
+ "slug": "love-living-together-marriage-and-civil-partnership",
+ "title": "Love, living together, marriage and civil partnership",
+ "summary": {
+  "lessonTitle": "Love, living together, marriage and civil partnership",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/love-living-together-marriage-and-civil-partnership",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/love-living-together-marriage-and-civil-partnership",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-how-can-we-live-in-harmony",
+    "unitTitle": "Healthy relationships: How can we live in harmony?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "marriage",
+    "description": "a legal commitment between two people who choose to spend their lives together"
+   },
+   {
+    "keyword": "civil partnership",
+    "description": "a legal relationship between two people, like marriage, that gives them similar rights"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "People can fall in love with people of any gender and may decide to commit to each other."
+   },
+   {
+    "keyLearningPoint": "Sometimes couples choose to live together, get married or have a civil partnership."
+   },
+   {
+    "keyLearningPoint": "You have to be 18 years old in the UK to get married or enter into a civil partnership."
+   },
+   {
+    "keyLearningPoint": "Sometimes people choose to stay together for a long time, sometimes people decide to separate."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "A marriage must be between a man and a woman.",
+    "response": "Marriage can occur between two people regardless of gender in England, Wales, Scotland and Northern Ireland."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain why people choose to maintain relationships, live together or get married.",
+  "teacherTips": [
+   {
+    "teacherTip": "Ensure pupils know that a marriage or a civil partnership is a legally recognised union between two people."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "relationship"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the connection between people"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "romantic"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the connection between people who are in love or drawn to each other"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "partner"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a person who is in a long-term romantic relationship"
+      }
+     }
+    ]
+   },
+   {
+    "question": "A heathy romantic relationship should make {{}} people happy.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "both"
+     },
+     {
+      "type": "text",
+      "content": "all"
+     }
+    ]
+   },
+   {
+    "question": "How should good partners behave towards each other?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "respectfully",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "selfishly",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "kindly",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "disrespectfully",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Partners should spend all their time with each other.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Partners should spend time apart from each other.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Partners should respect each other's boundaries.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Partners should pressure each other into doing things they don't want to do.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can a couple keep their relationship healthy?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "communicate honestly with each other",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "listen carefully to each other",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "make each other feel bad about themselves",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "get annoyed if their partner has different interests",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "When should a couple break up?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "if they can't make the relationship work anymore",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "if they both feel happy in the relationship",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "if they both want to be in the relationship",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "if their partner has made them feel unsafe or disrespected",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Which word means a legal commitment between two people who choose to spend their lives together?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "marriage"
+     },
+     {
+      "type": "text",
+      "content": "a marriage"
+     }
+    ]
+   },
+   {
+    "question": "How might a couple commit to each other?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by getting a plant",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by getting married",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by forming a civil relationship",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by living together",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "People can fall in love with any person of any ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "gender"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Anyone of any gender can get married or form a civil partnership in the UK.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Only opposite sex couples can get married in the UK.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Only same-sex couples can form a civil partnership in the UK.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Same-sex couples will need permission to have a religious ceremony marriage.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "If a couple are struggling to get on, which of the following might they decide to do to help improve their relationship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they might talk about their problems to try and resolve their issues",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they might seek support from children to help fix their relationship",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they might seek support from a trusted friend, family member or professional",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they might decide to separate, divorce or end their civil partnership",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "You have to be aged {{}} to get married or enter into a civil partnership in the UK.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "18"
+     },
+     {
+      "type": "text",
+      "content": "eighteen"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,420 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "power-in-relationships-what-are-my-boundaries",
+ "unitTitle": "Power in relationships: What are my boundaries?",
+ "slug": "why-saying-no-is-important",
+ "title": "Why saying 'no' is important",
+ "summary": {
+  "lessonTitle": "Why saying 'no' is important",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/why-saying-no-is-important",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/why-saying-no-is-important",
+  "units": [
+   {
+    "unitSlug": "power-in-relationships-what-are-my-boundaries",
+    "unitTitle": "Power in relationships: What are my boundaries?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "different",
+    "description": "not the same as something else"
+   },
+   {
+    "keyword": "uncomfortable",
+    "description": "feeling anxious, worried or unable to relax"
+   },
+   {
+    "keyword": "respect",
+    "description": "treating others kindly and valuing their feelings, ideas and boundaries; for example, listening carefully and being polite, even if you disagree"
+   },
+   {
+    "keyword": "consent",
+    "description": "permission to do something"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Sometimes we want different things to our friends and the people around us."
+   },
+   {
+    "keyLearningPoint": "Sometimes we have to say 'no' to people."
+   },
+   {
+    "keyLearningPoint": "It can be hard to say 'no' but good friends should respect if and when we do."
+   },
+   {
+    "keyLearningPoint": "Sometimes we need support to say 'no'."
+   },
+   {
+    "keyLearningPoint": "If we don't get the help we need from a trusted adult, we should keep asking or find another trusted adult."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "People don't always know what they want, so it's ok to do things anyway when they say 'no'.",
+    "response": "Even if we disagree with someone, we must listen and respect their wishes, particularly around physical touch, sharing photos and sharing private information."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe ways to say 'no' respectfully and explain when I might need support from trusted adults.",
+  "teacherTips": [
+   {
+    "teacherTip": "You might want to speak to your RSHE lead or DSL before teaching the lesson. You might also adapt the lesson to include relevant examples of your setting's behaviour policy."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to their definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "personal power"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the strength to know ourselves and make decisions about our actions"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "self-respect"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being proud of ourselves and valuing who we are"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "peer pressure"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when someone tries to persuade or force someone else to do something"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "trusted adult"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone we know offline who makes us feel safe and can help us"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which situations are risky?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "accepting a friend request from an online stranger",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "talking to a friend at school",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "playing an online game for adults",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "using a child-friendly search engine",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "An {{ }} bystander is someone who sees something bad happening and takes positive action.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "active"
+     }
+    ]
+   },
+   {
+    "question": "Match each sentence starter with how it should end.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "If we feel unsafe..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "we should tell an adult we trust."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "We need to balance our needs..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "and the needs of others."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Adults should be there..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to keep us safe."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Healthy friendships..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feel equal and respectful."
+      }
+     }
+    ]
+   },
+   {
+    "question": "What can we use to decide what the right thing to do is?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "our instinct",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "what other people do",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "our brains",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "what will make us popular",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which is an unsafe rule?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Always do what an adult tells you to, even if it makes you feel uncomfortable.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Do what an adult tells you to do, if it will keep you safe and comfortable.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Always use kind touch.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Respect each other's boundaries.",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words with their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "different"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "not the same as something else"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "uncomfortable"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feeling anxious, worried or unable to relax"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "respect"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating others kindly, valuing their feelings, ideas and boundaries"
+      }
+     }
+    ]
+   },
+   {
+    "question": "We should always ask for {{ }} before touching someone, sharing their photo or their personal information.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "consent"
+     },
+     {
+      "type": "text",
+      "content": "permission"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It's ok to do something to anyone, even if they say 'no'.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Sometimes we want different things to our friends and the people around us.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We always have to say 'yes' to our friends and family.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Even if we disagree with someone, we must listen and respect their wishes.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What can we do if we want to say 'no'?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Be firm and respectful.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Shout at someone.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Get support from a trusted adult.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Say 'yes' if our friend wants us to.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following say 'no' respectfully, but firmly?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "\"No way, I can't believe you'd ask me to do that!\"",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "\"No thanks, I'd rather do something else.\"",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "\"Hmm... maybe... I'm not sure.\"",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "\"No, I'm good. Why don't we do this instead?\"",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What should we do if we ask a trusted adult for help and they don't listen?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Don't bring it up again.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Ask them for help again.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Find another trusted adult and ask for help.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Tell a younger sibling.",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

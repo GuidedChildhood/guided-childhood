@@ -373,4 +373,6 @@ test('the report carries the line the run gave it, or says unknown', () => {
   assert.match(renderReport(withLine, state), /## Real behaviour this week\n\nReal behaviour, from the product pulse of 2026-10-16: day done rate 67%\./)
   const without = sampleRun('2026-10-16')
   assert.match(renderReport(without, state), /## Real behaviour this week\n\nReal behaviour: unknown/)
+  const report = renderReport(withLine, state)
+  assert.ok(report.indexOf('## Real behaviour this week') < report.indexOf('| # | Lens |'), 'real behaviour leads, before the scores')
 })

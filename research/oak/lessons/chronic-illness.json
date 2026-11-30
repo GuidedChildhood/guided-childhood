@@ -1,0 +1,81 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "physical-health-how-can-physical-health-affect-others",
+ "unitTitle": "Physical health: How can physical health affect others?",
+ "slug": "chronic-illness",
+ "title": "Chronic illness",
+ "summary": {
+  "lessonTitle": "Chronic illness",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/chronic-illness",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/chronic-illness",
+  "units": [
+   {
+    "unitSlug": "physical-health-how-can-physical-health-affect-others",
+    "unitTitle": "Physical health: How can physical health affect others?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "acute illness",
+    "description": "a health condition that may be sudden, or come on quickly, and is sometimes severe"
+   },
+   {
+    "keyword": "symptom",
+    "description": "a physical or mental feature that indicates a condition or disease"
+   },
+   {
+    "keyword": "chronic illness",
+    "description": "a health condition that lasts a long time, often for life, and can affect how your body or mind works, for example, diabetes or asthma"
+   },
+   {
+    "keyword": "fatigue",
+    "description": "extreme tiredness, in this case, as a result of illness"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Chronic health conditions have symptoms that fluctuate and may last indefinitely."
+   },
+   {
+    "keyLearningPoint": "Cures for chronic illnesses are rare but some people do get better."
+   },
+   {
+    "keyLearningPoint": "Common chronic health conditions include heart disease, stroke, cancer, arthritis and diabetes."
+   },
+   {
+    "keyLearningPoint": "There are many symptoms of chronic illness; if these are noticed, you must seek medical help."
+   },
+   {
+    "keyLearningPoint": "There are many ways people can manage their symptoms and reduce the risk of developing a chronic condition."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "People with chronic heath conditions just need to be more determined and get on with it.",
+    "response": "Everything takes energy - seeing friends, exercising and pain management. When someone has a chronic illness, it can be very difficult to manage."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the symptoms of some common chronic illnesses.",
+  "teacherTips": [
+   {
+    "teacherTip": "Consult your RSHE lead and policy before teaching this lesson. Be mindful to pupils in the class who may have direct experience with chronic illness."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

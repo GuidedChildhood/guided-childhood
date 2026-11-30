@@ -1,0 +1,387 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "emotions-how-can-i-manage-my-emotions",
+ "unitTitle": "Emotions: How can I manage my emotions?",
+ "slug": "our-emotions-toolkit-strong-emotions",
+ "title": "Our emotions toolkit: strong emotions",
+ "summary": {
+  "lessonTitle": "Our emotions toolkit: strong emotions",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/our-emotions-toolkit-strong-emotions",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/our-emotions-toolkit-strong-emotions",
+  "units": [
+   {
+    "unitSlug": "emotions-how-can-i-manage-my-emotions",
+    "unitTitle": "Emotions: How can I manage my emotions?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "strong",
+    "description": "when something or someone has power or force"
+   },
+   {
+    "keyword": "manage",
+    "description": "in this context, to find good ways to handle big emotions without them taking over"
+   },
+   {
+    "keyword": "regulate",
+    "description": "to notice your feelings and choose how to deal with them in a safe and helpful way"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We can feel emotions in different strengths."
+   },
+   {
+    "keyLearningPoint": "Strong feelings are when the emotion lasts longer or is more difficult to manage."
+   },
+   {
+    "keyLearningPoint": "Strong feelings happen when something affects us in a big way."
+   },
+   {
+    "keyLearningPoint": "Strong feelings are normal."
+   },
+   {
+    "keyLearningPoint": "Different people have strong feelings about different things."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Strong emotions mean you have poor mental health.",
+    "response": "Strong emotions are very normal, and happen to many people. They are important because they tell us we need to pay attention to what is happening and make sure we take care of ourselves."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the differences between everyday emotions and stronger feelings.",
+  "teacherTips": [
+   {
+    "teacherTip": "Encourage pupils to create a 'Feelings Journal'. Each day they can record how they feel using words or images, and the different ways they regulated their emotions."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emotion"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feelings we have inside, like happiness, sadness or anger"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "experience"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "things that happen to us and how they make us feel"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sensation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a feeling in our bodies or on our skin"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Our emotions can {{}} quickly and many times in a day.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "change"
+     },
+     {
+      "type": "text",
+      "content": "shift"
+     },
+     {
+      "type": "text",
+      "content": "vary"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Being hungry can affect the way we feel.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Only some people experience many emotions.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We all experience emotions in the same way.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Being tired can affect the way we feel.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What can help us to feel better when we experience big emotions?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignoring our feelings",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "having friends who help us",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "talking to a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "running away",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "When might we feel angry?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "when we feel safe",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "when something is unfair",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "when we enjoy what is happening",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "when someone says something unkind to us",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What sensations might we experience when we are sad?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a warm fuzzy feeling in our tummy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a lump in our throat",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "feeling full of energy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a heavy feeling in our body",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "strong"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when something or someone has power or force"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "manage"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to find good ways to handle big emotions without them taking over"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "regulate"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to notice your feelings and choose how to deal with them in a safe way"
+      }
+     }
+    ]
+   },
+   {
+    "question": "When are emotions considered strong?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "when our emotions change slowly",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "when our emotions feel small",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "when the emotion lasts for a long time",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "when our emotions feel difficult to manage",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Strong emotions are normal.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Strong emotions are not normal.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Many people experience strong emotions.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Only some people experience strong emotions.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Different people will have strong feelings about {{}} things.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "different"
+     },
+     {
+      "type": "text",
+      "content": "various"
+     }
+    ]
+   },
+   {
+    "question": "How can we tell if we are experiencing a strong emotion?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by listening to our bodies and noticing how we feel",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by ignoring how we feel",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by seeing if our sensations last for a long time",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by asking our pet",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can we talk about our emotions?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by shouting at other people",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by using words and sentences to describe our feelings",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by writing our feelings down",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by keeping our emotions to ourselves",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

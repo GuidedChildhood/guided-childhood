@@ -1,0 +1,376 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "staying-safe-and-healthy-forced-marriage-fgm-hymenoplasty-and-virginity-testing",
+ "unitTitle": "Staying safe and healthy: Forced marriage, FGM, hymenoplasty & virginity testing",
+ "slug": "hymenoplasty-and-virginity-testing",
+ "title": "Hymenoplasty and virginity testing",
+ "summary": {
+  "lessonTitle": "Hymenoplasty and virginity testing",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/hymenoplasty-and-virginity-testing",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/hymenoplasty-and-virginity-testing",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-forced-marriage-fgm-hymenoplasty-and-virginity-testing",
+    "unitTitle": "Staying safe and healthy: Forced marriage, FGM, hymenoplasty & virginity testing"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "virginity testing",
+    "description": "a medically invalid and harmful procedure that attempts to determine whether a girl or woman has had sexual intercourse"
+   },
+   {
+    "keyword": "hymenoplasty",
+    "description": "a surgical procedure to 'repair' or 'restore' the hymen, often linked to controlling women and girls"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Virginity testing and hymenoplasty are harmful practices that violate rights and can cause physical and emotional harm."
+   },
+   {
+    "keyLearningPoint": "Both practices are based on myths about virginity and female purity that have no medical or scientific basis."
+   },
+   {
+    "keyLearningPoint": "It is a criminal offence to perform, assist in, or arrange virginity testing or hymenoplasty in the UK or abroad."
+   },
+   {
+    "keyLearningPoint": "Failing to protect someone under 16 from these practices is also against the law."
+   },
+   {
+    "keyLearningPoint": "Support and protection are available through trusted adults, schools, the NHS and helplines such as NSPCC or Childline."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Virginity testing shows if someone has had sex or not.",
+    "response": "There is no medical test that can prove virginity. The hymen can stretch for many reasons."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain why virginity testing and hymenoplasty are harmful, illegal practices, and explain where to seek help and support.",
+  "teacherTips": [
+   {
+    "teacherTip": "Speak to your RSHE lead before teaching this lesson. When delivering the lesson, reinforce the key messages that these practices are harmful, illegal and never the victim’s fault. Be aware of the safeguarding and disclosure policies for your setting before teaching this lesson."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "FGM."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "References to forced marriage, violence against women and girls."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What does the term 'cultural practice' mean?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "something only done in one country",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a tradition observed by a particular community",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a medical procedure",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a religious ceremony",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "FGM stands for female genital ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "mutilation"
+     }
+    ]
+   },
+   {
+    "question": "Which of these are good examples of support services?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a social media group",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a friend's older sibling",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Childline helpline",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a GP or nurse",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Why might some harmful practices continue even though they cause damage?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "because of tradition and pressure from communities",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "because they are required by law",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "because doctors recommend them",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "because they help people stay healthy",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "In the UK, what is the purpose of having laws about harmful practices?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to control what families do in private",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to punish people from other cultures",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to make doctors' jobs easier",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to protect people, especially children, from harm",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "FGM is {{}} a religious practice and many religious leaders condemn it.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "not"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the term to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "virginity testing"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an inaccurate procedure that tries to check if someone has had sex"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "hymenoplasty"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a surgical procedure people falsely claim will 'restore' the hymen"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "consent"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "permission for something to happen or an agreement to do something"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statement about virginity testing is **true**?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It can accurately show if someone has had sex.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It is a harmful and illegal practice.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It is a private medical test offered in hospitals.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why are virginity testing and hymenoplasty banned by law?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they are unsafe",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they are based on myths about purity",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they only harm adults",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they violate human rights",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What does UK law say about these practices?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "They are allowed with parental permission.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "They carry a prison sentence of up to five years.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It’s also illegal to take someone abroad for them.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "They are legal if done privately outside the UK.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Who can you talk to if you’re worried about someone being pressured into these practices?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "school safeguarding staff",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a police officer",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a helpline, like Childline",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "no one; it’s a private issue",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the person performing the procedure",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Virginity testing and hymenoplasty are harmful practices that violate a person’s rights and can cause physical and {{}} damage.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "emotional"
+     }
+    ]
+   }
+  ]
+ }
+}

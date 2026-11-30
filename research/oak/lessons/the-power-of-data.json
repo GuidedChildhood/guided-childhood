@@ -1,0 +1,354 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "media-influence-who-decides-what-i-experience-in-the-online-world",
+ "unitTitle": "Media influence: Who decides what I experience in the online world?",
+ "slug": "the-power-of-data",
+ "title": "The power of data",
+ "summary": {
+  "lessonTitle": "The power of data",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/the-power-of-data",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/the-power-of-data",
+  "units": [
+   {
+    "unitSlug": "media-influence-who-decides-what-i-experience-in-the-online-world",
+    "unitTitle": "Media influence: Who decides what I experience in the online world?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "data",
+    "description": "detailed information stored online"
+   },
+   {
+    "keyword": "personal data",
+    "description": "detailed information about us stored online"
+   },
+   {
+    "keyword": "advertise",
+    "description": "persuade someone to buy something"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Online data is worth a huge amount of money."
+   },
+   {
+    "keyLearningPoint": "Social media companies use data to advertise things to us."
+   },
+   {
+    "keyLearningPoint": "Our personal data is used to guess things about us."
+   },
+   {
+    "keyLearningPoint": "Social media companies can often do what they like with our information."
+   },
+   {
+    "keyLearningPoint": "We have some control over how our personal information is shared, used and stored."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Most things on the internet are free.",
+    "response": "Although we often do not need to pay money for online services, that doesn't mean that they come at no cost. We often pay with our attention (as consumers and viewers of adverts) and our personal information, which is shared widely."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how powerful shared data is in the online world.",
+  "teacherTips": [
+   {
+    "teacherTip": "Explain how data could be shared without a person's knowledge. For example, a targeted advert, junk email or a social media post that is shared without consent."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which of these are examples of private information?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "full name",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "picture of a drawing you've made",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "picture of your house",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the school you go to",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "hobbies",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the words to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "post"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to put something online, such as a video, image or text"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "consequence"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the result of our actions"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "manipulation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "influencing someone's emotions to make them do something"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "tactic"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the method to achieve something"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We should not share our passwords with anyone, including our friends.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We should give our friends any information they ask for.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We should not use the same password for multiple sites.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We should use passwords that are easy to guess eg. password",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It can be difficult to find viewpoints different to ours online.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We are often shown the same content as people who are different to us.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "The internet is full of content from people with different viewpoints.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We have seen everything on the internet.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these are strategies influencers use to get more likes and followers?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "posting rarely on social media",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "pretending to be relatable or aspirational online",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "lying and exaggerating on social media",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "never posting adverts",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "An {{}} is a set of rules used or created by a computer program.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "algorithm"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "data"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "detailed information stored online"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "personal data"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "detailed information about us stored online"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "advertise"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "persuade someone to buy something"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What do social media companies use our data for?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "advertising",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "creating videos",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "analysing",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "designing their website",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "True or false: social media companies can only use people's money to create targeted adverts.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "true",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "false",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "One way we can control our data is by only accepting necessary {{}}.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "cookies"
+     }
+    ]
+   },
+   {
+    "question": "Which are ways we can control our data online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "restrict access to location",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "allow all apps access to our photos",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "delete apps and accounts we don't need",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "upload data to the cloud when we can",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

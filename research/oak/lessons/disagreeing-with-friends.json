@@ -1,0 +1,426 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "healthy-relationships-are-friendships-ever-perfect",
+ "unitTitle": "Healthy relationships: Are friendships ever perfect?",
+ "slug": "disagreeing-with-friends",
+ "title": "Disagreeing with friends",
+ "summary": {
+  "lessonTitle": "Disagreeing with friends",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/disagreeing-with-friends",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/disagreeing-with-friends",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-are-friendships-ever-perfect",
+    "unitTitle": "Healthy relationships: Are friendships ever perfect?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "agree",
+    "description": "to have the same opinion as someone else"
+   },
+   {
+    "keyword": "ideas",
+    "description": "someone's thoughts or opinions"
+   },
+   {
+    "keyword": "disagree",
+    "description": "to have a different opinion from someone else"
+   },
+   {
+    "keyword": "respect",
+    "description": "treating others kindly and valuing their feelings, ideas and boundaries; for example, listening carefully and being polite, even if you disagree"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Good friends do not always agree."
+   },
+   {
+    "keyLearningPoint": "We can learn things when people have different ideas to ourselves."
+   },
+   {
+    "keyLearningPoint": "We can disagree respectfully and kindly."
+   },
+   {
+    "keyLearningPoint": "When we disagree with someone, it’s still important to listen to their ideas."
+   },
+   {
+    "keyLearningPoint": "If someone has a belief that means that they are unkind to others, we can tell a trusted adult."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Good friends never disagree with each other because it’s rude to disagree with someone you’re friends with.",
+    "response": "Good friends learn how to disagree with respect. Listening to and learning from the people around us is a lifelong skill that helps us to connect with other people and accept that we are all wrong sometimes."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how to disagree with respect and kindness.",
+  "teacherTips": [
+   {
+    "teacherTip": "Make the link between disagreeing and learning. Often, we disagree with someone initially and then realise that they have a valid point. Listening with respect helps us to decide when we might need to change our mind about something."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words with their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "care"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to be kind to someone"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "compromise"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an agreement where all people are happy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "support"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to provide help and encouragement to others"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "welcome"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to happily invite someone in and make them feel comfortable"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Good friends celebrate each other's differences.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Good friends only support each other when they are happy.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Good friends listen to each other.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Good friends never say no to each other.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "If someone repeatedly uses mean words or actions to hurt or upset someone on purpose, this is called {{}}.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "bullying"
+     }
+    ]
+   },
+   {
+    "question": "What is the correct definition for 'culture'?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the way that everyone lives",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the way groups of people live including foods, music and celebrations",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the ages of people in a group",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the type of language that some people speak",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What should we do if someone makes us feel uncomfortable?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "walk away",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "say 'no'",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "do what they say to do",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "keep it to ourselves",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the behaviour with whether it is a healthy boundary or not.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "not wanting hugs from friends"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "healthy boundary"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "not wanting friends to hug other people"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "not a healthy boundary"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "not watching TV after 7pm"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "healthy boundary"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "not wanting friends to play with others"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "not a healthy boundary"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "needing some space after seeing friends"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "healthy boundary"
+      }
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word with the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "agree"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to have the same opinion as someone else"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "ideas"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone's thoughts or opinions"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "disagree"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to have a different opinion from someone else"
+      }
+     }
+    ]
+   },
+   {
+    "question": "We can disagree {{}} and kindly.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "respectfully"
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It’s rude to disagree with someone you’re friends with.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We can learn things when people have different ideas to us.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "If someone thinks differently to us, it's always because they're wrong.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Good friends can disagree with us from time to time.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How can we disagree with someone respectfully?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "listen to them",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "argue until they change their mind",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "'agree to disagree'",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ask a trusted adult for help",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "If we disagree with someone, we can come to a {{}} to show respect for everyone's ideas.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "argument",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "disagreement",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "compromise",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "suggestion",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What should we do if someone has a belief that means that they are unkind to others?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "high five the person",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "shout at the person",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

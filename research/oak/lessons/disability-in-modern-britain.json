@@ -1,0 +1,411 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "communities-how-can-we-better-understand-and-respect-people-with-disabilities",
+ "unitTitle": "Communities: How can we better understand and respect people with disabilities?",
+ "slug": "disability-in-modern-britain",
+ "title": "Disability in modern Britain",
+ "summary": {
+  "lessonTitle": "Disability in modern Britain",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/disability-in-modern-britain",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/disability-in-modern-britain",
+  "units": [
+   {
+    "unitSlug": "communities-how-can-we-better-understand-and-respect-people-with-disabilities",
+    "unitTitle": "Communities: How can we better understand and respect people with disabilities?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "Equality Act of 2010",
+    "description": "a UK law passed in 2010 that aims to protect individuals from unjust treatment"
+   },
+   {
+    "keyword": "discrimination",
+    "description": "when people are treated unfairly or differently because of things like their race, gender or beliefs"
+   },
+   {
+    "keyword": "reasonable adjustment",
+    "description": "changes made to remove or reduce barriers experienced by people with disabilities"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "The Equality Act 2010 protects people from discrimination against characteristics, disability being one of them."
+   },
+   {
+    "keyLearningPoint": "There have been many changes and improvements for people with disabilities in modern Britain."
+   },
+   {
+    "keyLearningPoint": "There are schemes that provide support and promote inclusivity for people with disabilities, like the Blue Badge Scheme."
+   },
+   {
+    "keyLearningPoint": "Disability-specific discrimination laws did not exist in the UK until 1995."
+   },
+   {
+    "keyLearningPoint": "People have not always thought that we should adapt our society to include people with disabilities."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "People with disabilities need constant help.",
+    "response": "With reasonable adjustments and support to overcome barriers, many people with disabilities can live independent and fulfilling lives."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how the Equality Act 2010 protects people with disabilities and describe reasonable adjustments that promote inclusivity.",
+  "teacherTips": [
+   {
+    "teacherTip": "You might refer to accessibile features of your educational setting, such as lifts or ramps."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Historic or outdated representations of people that may portray inequality or injustice."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the following words to the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "impairment"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a characteristic that may impact how a person's body or mind functions"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "barrier"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "anything that stops or prevents something from happening"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "accessibility"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the design of products and services for people with disabilities"
+      }
+     }
+    ]
+   },
+   {
+    "question": "How can we make life fairer for people with disabilities?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by changing how we act",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by ignoring their suggestions",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by designing accessible spaces",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by only having stairs for the majority",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "People can be held back if others don’t make {{}} for their needs.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "adjustments"
+     },
+     {
+      "type": "text",
+      "content": "reasonable adjustments"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "The lives of people with disabilities can be improved by adding barriers.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Impairment and disability are not the same thing.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "People with disabilities could solve their problems if they put in more effort.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "The lives of people with disabilities can be improved by removing barriers.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following might be a barrier for a person using a mobility aid?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a ramp",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a lift",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "stairs",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "narrow doorways",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following do you think are protected characteristics under the Equality Act 2010?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "sex",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "race or ethnicity",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "religion or belief",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "height",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "hair colour",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the following words to the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Equality Act of 2010"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a UK law that aims to protect individuals from unjust treatment"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "discrimination"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating people unfairly or differently because of characteristics"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "reasonable adjustment"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "changes to remove or reduce barriers for people with disabilities"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "People with disabilities get the same opportunities as people without.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "People with disabilities might not get the same opportunities as people without.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Historically, society has always been inclusive of people with disabilities.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Historically, society has not always been inclusive of people with disabilities.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "{{}} discrimination is when a person with a particular characteristic is treated differently or unfairly compared to a person without.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Direct"
+     }
+    ]
+   },
+   {
+    "question": "Councils producing leaflets which have a font too small for people with visual impairment to read is an example of ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "indirect discrimination"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "People with disabilities need constant help.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "With adjustments, many people with disabilities can live independently.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Organisations can make reasonable adjustments to help remove barriers.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Organisations should not be expected to make reasonable adjustments.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the following types of support with what their aim is.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Blue Badge Scheme"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "parking space close to destination to improve access to goods/services"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Access to Work"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "support to help people with disabilities find or stay in employment"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Personal Independence Payment (PIP)"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "financial support to cover extra living costs for everyday tasks"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "SEND support"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "support for assessing/making provisions for young people in education"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "British Sign Language (BSL) Act"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "more accessible information for BSL users with hearing impairments"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

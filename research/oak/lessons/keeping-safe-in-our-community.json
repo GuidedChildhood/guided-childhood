@@ -1,0 +1,375 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "communities-how-do-we-respect-people-of-different-faiths",
+ "unitTitle": "Communities: How do we respect people of different faiths?",
+ "slug": "keeping-safe-in-our-community",
+ "title": "Keeping safe in our community",
+ "summary": {
+  "lessonTitle": "Keeping safe in our community",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/keeping-safe-in-our-community",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/keeping-safe-in-our-community",
+  "units": [
+   {
+    "unitSlug": "communities-how-do-we-respect-people-of-different-faiths",
+    "unitTitle": "Communities: How do we respect people of different faiths?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "precautions",
+    "description": "steps taken in advance to keep yourself or others safe from harm"
+   },
+   {
+    "keyword": "instinct",
+    "description": "your gut feeling about something"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We can use personal safety strategies in public spaces, such as staying alert and being aware of our surroundings."
+   },
+   {
+    "keyLearningPoint": "Trusting instincts is an important way of recognising when a situation doesn’t feel right."
+   },
+   {
+    "keyLearningPoint": "There are places and people you can ask for help in public spaces and ways to report harmful behaviour."
+   },
+   {
+    "keyLearningPoint": "Taking steps to increase safety does not mean someone is at fault if they experience harmful behaviour."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "If someone experiences harm in public spaces, it’s because they didn’t take enough precautions.",
+    "response": "Harmful behaviour is always the responsibility of the perpetrator, not the victim. Safety strategies help reduce risk but do not remove blame from someone who causes harm."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how to stay safe in public spaces, to trust my instincts and to seek help or report harmful behaviour.",
+  "teacherTips": [
+   {
+    "teacherTip": "Speak to your RSHE lead or Designated Safeguarding Lead (DSL) before teaching this lesson. You may decide to provide information on local safe places or support networks specific to your area (e.g., police community support officers, helplines, etc)."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which term means the state of being equal?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "equality"
+     }
+    ]
+   },
+   {
+    "question": "Which of these is an example of showing respect to others in a public space?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "only being polite to people you know",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "ignoring everyone around you",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "speaking politely to staff in shops and cafes",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only helping people who are similar to you",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "holding the door open for someone carrying heavy bags",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Everyone has equal {{}} under the law, no matter their background.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "rights"
+     }
+    ]
+   },
+   {
+    "question": "Why is it important to be kind to people we don't know in public spaces?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Our actions affect everyone around us and help create safer communities.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It's not important - we only need to be kind to friends.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Because we might get in trouble if we're not kind.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "So that people will always be kind back to us.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What does it mean to take 'precautions'?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to worry about everything that might go wrong",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to blame yourself when something bad happens",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to take steps in advance to keep yourself or others safe",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to avoid going out in public spaces",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match each scenario to whether it shows kindness and respect or not.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "laughing at someone's traditional outfit"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being disrespectful of someone's culture"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "helping someone pick up dropped items"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "showing kindness and respect"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "excluding someone from a group"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being unkind and unwelcoming"
+      }
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "precautions"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "steps taken in advance to keep yourself or others safe from harm"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "instinct"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "your gut feeling about something"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "safety plan"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "steps you’ll take to stay safe and what to do if something feels wrong"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are examples of personal safety strategies in public spaces?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "listening to music on full volume through headphones",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "staying alert and being aware of our surroundings",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "moving away quickly and calmly if we’re uncomfortable",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "purposefully keeping to poorly-lit areas to avoid seeing anyone",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Ivy is walking through town when she notices someone following her. Her heart starts beating faster and she feels uneasy. What should Ivy do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Ignore the feeling because she can't explain why she's worried.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Trust her instinct and move to a safe place like a shop or library.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Wait to see if something bad happens before taking action.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Continue walking home the same way to prove she's not scared.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match each safe place or person to what they can do to help.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "police officer or PCSO"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a trusted adult who can provide help in public spaces"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "shop displaying Safe Spaces sign"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a business that has agreed to be a safe place for young people"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Childline"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "confidential helpline for advice and support"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Harry was walking home when someone shouted aggressively at him, making him feel scared. Who is responsible for this harmful behaviour?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Harry, because he didn't take enough precautions.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Harry, because he should have taken a different route.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "The person who shouted aggressively at Harry.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Both Harry and the person who shouted equally.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Trusting {{}} is an important way of recognising when a situation doesn’t feel right.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "instincts"
+     },
+     {
+      "type": "text",
+      "content": "your gut"
+     },
+     {
+      "type": "text",
+      "content": "your instincts"
+     }
+    ]
+   }
+  ]
+ }
+}

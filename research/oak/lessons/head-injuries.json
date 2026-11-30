@@ -1,0 +1,83 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "staying-safe-and-healthy-how-can-i-save-a-life",
+ "unitTitle": "Staying safe and healthy: How can I save a life?",
+ "slug": "head-injuries",
+ "title": "Head injuries",
+ "summary": {
+  "lessonTitle": "Head injuries",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/head-injuries",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/head-injuries",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-how-can-i-save-a-life",
+    "unitTitle": "Staying safe and healthy: How can I save a life?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "brain",
+    "description": "the organ inside our head that controls all of our body's functions"
+   },
+   {
+    "keyword": "injury",
+    "description": "damage to your body"
+   },
+   {
+    "keyword": "symptom",
+    "description": "something that someone experiences if they have an illness or injury"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Our brain is extremely important in controlling our bodily functions."
+   },
+   {
+    "keyLearningPoint": "A head injury could lead to severe damage to the brain."
+   },
+   {
+    "keyLearningPoint": "We can protect our brain by wearing a helmet during some sports and activities."
+   },
+   {
+    "keyLearningPoint": "If we experience a head injury, we should tell an adult straight away."
+   },
+   {
+    "keyLearningPoint": "There are symptoms to watch out for after a head injury that could indicate that the person needs medical help."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Head injuries are not dangerous.",
+    "response": "Some head injuries do not require medical help, but others are serious and could cause severe damage to the brain. Unfortunately, major head injuries can result in death, especially if this person does not get medical help."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the signs of a major head injury and explain where to get support.",
+  "teacherTips": [
+   {
+    "teacherTip": "Explain to pupils the 'bumped head' procedure at your setting and emphasise the importance of telling an adult if they have hurt their head."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

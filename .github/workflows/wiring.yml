@@ -353,6 +353,9 @@ jobs:
       # computing's subject content, three statements taught and held to
       # phrases in the lessons, the rest named as the school's own scheme.
       - run: node scripts/check-computing-coverage.mjs
+      # The new national curriculum map (consultation, 30 November 2026): every
+      # taught claim held to phrases in the named lessons' slides.
+      - run: node --experimental-strip-types scripts/check-new-curriculum-map.mjs
       # The daily screen guide and the base under it. Both are just numbers, so
       # nothing else can catch a base that climbs above its own ceiling.
       - run: node scripts/check-screen-guide.mjs

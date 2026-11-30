@@ -1,0 +1,424 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "power-in-relationships-what-does-a-healthy-relationships-feel-like",
+ "unitTitle": "Power in relationships:  What does a healthy relationship feel like?",
+ "slug": "healthy-relationships",
+ "title": "Healthy relationships",
+ "summary": {
+  "lessonTitle": "Healthy relationships",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/healthy-relationships",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/healthy-relationships",
+  "units": [
+   {
+    "unitSlug": "power-in-relationships-what-does-a-healthy-relationships-feel-like",
+    "unitTitle": "Power in relationships:  What does a healthy relationship feel like?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "respect",
+    "description": "being considerate of others and the world around you; treating people fairly and how you would like to be treated"
+   },
+   {
+    "keyword": "communication",
+    "description": "the exchange of words, either verbal or written, to express thoughts, feelings and ideas"
+   },
+   {
+    "keyword": "boundary",
+    "description": "an imaginary line separating what we will and won't allow"
+   },
+   {
+    "keyword": "conflict resolution",
+    "description": "ways to solve disagreements or fights peacefully by talking, listening and finding solutions that work for everyone involved"
+   },
+   {
+    "keyword": "emotional intelligence",
+    "description": "being aware of your own feelings and understanding how others feel, then using this knowledge to handle situations better"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Healthy relationships require ongoing effort and commitment."
+   },
+   {
+    "keyLearningPoint": "Effective communication is crucial for understanding and resolving issues."
+   },
+   {
+    "keyLearningPoint": "Respect and boundaries are fundamental to maintaining trust and mutual support."
+   },
+   {
+    "keyLearningPoint": "Conflict resolution strategies help prevent and manage disagreements."
+   },
+   {
+    "keyLearningPoint": "Emotional intelligence enhances relationship quality."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Healthy relationships are free of conflict.",
+    "response": "Even healthy relationships experience conflict. It's the management and resolution of these conflicts that contribute to the health of the relationship."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe aspects of healthy long-term relationships.",
+  "teacherTips": [
+   {
+    "teacherTip": "Handle discussions with care; offer anonymous question boxes and signpost support services."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "References to forced marriage, violence against women and girls."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Feeling unsafe or being asked to keep secrets."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "In any relationship, what is the most important factor for building trust between two people?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "having similar interests and hobbies",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "consistent honesty and reliability over time",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "spending every moment together",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "never having any disagreements or conflicts",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Healthy relationships require both people to understand and respect each other's personal ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "boundaries"
+     }
+    ]
+   },
+   {
+    "question": "Match each communication style to its description.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "passive"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "avoiding conflict, not expressing needs"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "aggressive"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "hostile, demanding, dismissive of others"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "assertive"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "direct and honest while respecting others"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "passive-aggressive"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "indirect expressions of negative feelings"
+      }
+     }
+    ]
+   },
+   {
+    "question": "When someone you care about is going through a difficult time, what is usually the most helpful response?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "tell them about a time when you had it worse",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "distract them by changing the subject completely",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "listen actively and ask how you can support them",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "give them advice on exactly how to fix their problems",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "When two people have different opinions or needs that seem to clash, this situation is called a ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "conflict"
+     },
+     {
+      "type": "text",
+      "content": "disagreement"
+     },
+     {
+      "type": "text",
+      "content": "argument"
+     }
+    ]
+   },
+   {
+    "question": "Which statement best describes how emotions affect our relationships with others?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Understanding and managing emotions improves relationship quality.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Strong emotions should always be hidden to avoid problems.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Emotions are private and should never influence how we treat others.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Emotional people are too unstable to maintain good relationships.",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "respect"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being considerate of others and the world around you"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "communication"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the exchange of words to express thoughts, feelings and ideas"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "conflict resolution"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "ways to solve disagreements or fights peacefully"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statement is true about conflict in healthy long-term relationships?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Healthy relationships never experience any conflict or disagreements.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Conflict always means the relationship is failing and should end.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "People in healthy relationships avoid discussing problems to keep peace.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Healthy relationships do experience conflict but manage it constructively.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What does it mean that healthy relationships require \"ongoing effort and commitment\"?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "You must spend every free moment with your partner or friend.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Relationships need consistent attention, care and work from both people.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Only one person needs to make an effort for the relationship to work.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Effort is only needed at the beginning of a relationship.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How do respect and boundaries work together to maintain trust and mutual support in relationships?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Respecting someone's boundaries shows you value and respect them.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Boundaries create distance so respect isn't necessary.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Boundaries and respect are opposites that can't work together.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Only romantic relationships need boundaries and respect.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Using {{}} helps you understand your own emotions and respond thoughtfully during conflicts.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "emotional intelligence"
+     }
+    ]
+   },
+   {
+    "question": "Match each conflict resolution strategy to an example of how it works in practice.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "active listening"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "\"So what you're saying is that you felt ignored at lunch?\""
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "compromise"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "\"How about we alternate who chooses the breaktime activity?\""
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "taking a break"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "\"Let's talk about this tomorrow when we've cooled down.\""
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "finding common ground"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "\"I can see we both want to feel valued in this friendship.\""
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

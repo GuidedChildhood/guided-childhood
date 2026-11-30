@@ -1,0 +1,358 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "emotions-how-do-i-feel-today",
+ "unitTitle": "Emotions: How do I feel today?",
+ "slug": "describing-our-feelings",
+ "title": "Describing our feelings",
+ "summary": {
+  "lessonTitle": "Describing our feelings",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/describing-our-feelings",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/describing-our-feelings",
+  "units": [
+   {
+    "unitSlug": "emotions-how-do-i-feel-today",
+    "unitTitle": "Emotions: How do I feel today?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "experience",
+    "description": "things that happen to us and how they make us feel"
+   },
+   {
+    "keyword": "sensation",
+    "description": "a feeling in our bodies or on our skin"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We all experience emotions differently."
+   },
+   {
+    "keyLearningPoint": "We can expereince emotions in our bodies."
+   },
+   {
+    "keyLearningPoint": "Some emotions can make us want to move around a lot."
+   },
+   {
+    "keyLearningPoint": "Some emotions may make us want to not be around other people."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Everyone experiences emotions in the same way.",
+    "response": "People feel emotions differently. Some people find it easy to cry, and others don't. Some people smile and have lots of energy when they are happy, while other people may feel happiness as a sense of calm."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how the basic emotions feel in my body.",
+  "teacherTips": [
+   {
+    "teacherTip": "Give pupils mirrors to practise expressing different feelings using their face."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "happy"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a feeling of joy or gladness"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sad"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a feeling of being unhappy or without joy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "angry"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feeling annoyed or frustrated"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "worried"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feeling scared or nervous about something that might happen"
+      }
+     }
+    ]
+   },
+   {
+    "question": "People might feel sad if they don't {{}} what is happening.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "enjoy"
+     },
+     {
+      "type": "text",
+      "content": "like"
+     }
+    ]
+   },
+   {
+    "question": "When do people feel happy?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "when they enjoy what is happening",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "when something is unfair",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "when they feel safe",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "when they feel unsure about something that hasn't happened yet",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Alex has to go to bed earlier than his sister. He thinks this is unfair. How might Alex be feeling?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "angry"
+     },
+     {
+      "type": "text",
+      "content": "frustrated"
+     }
+    ]
+   },
+   {
+    "question": "Laura is starting a new swimming class and doesn't know anyone. How might she be feeling?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "worried"
+     },
+     {
+      "type": "text",
+      "content": "unsure"
+     },
+     {
+      "type": "text",
+      "content": "scared"
+     },
+     {
+      "type": "text",
+      "content": "excited"
+     }
+    ]
+   },
+   {
+    "question": "Which person is feeling worried?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "image",
+      "content": {
+       "url": "https://cloudinary-res.thenational.academy/image/upload/v1747649150/zvs9rwptxuwwc1odh9qb.png",
+       "width": 1181,
+       "height": 2838
+      },
+      "distractor": false
+     },
+     {
+      "type": "image",
+      "content": {
+       "url": "https://cloudinary-res.thenational.academy/image/upload/v1746540761/ibvdvgznoa6fwzurau40.png",
+       "width": 2362,
+       "height": 3543
+      },
+      "distractor": true
+     },
+     {
+      "type": "image",
+      "content": {
+       "url": "https://cloudinary-res.thenational.academy/image/upload/v1732791247/cumzbjsku5zez0xhjnzy.png",
+       "width": 478,
+       "height": 498
+      },
+      "distractor": true
+     },
+     {
+      "type": "image",
+      "content": {
+       "url": "https://cloudinary-res.thenational.academy/image/upload/v1729525763/l9jc47vckhf6sdnzl3r0.png",
+       "width": 478,
+       "height": 498
+      },
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emotions"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feelings we have inside, like happiness, sadness or anger"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sensation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a feeling in our bodies or on our skin"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "experience"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "things that happen to us and how they make us feel"
+      }
+     }
+    ]
+   },
+   {
+    "question": "We all experience emotions ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "differently"
+     }
+    ]
+   },
+   {
+    "question": "What are some of the sensations we might experience when we are happy?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a warm feeling in our tummy",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "sweaty hands",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a shaky voice",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "feeling full of energy",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Lucas has a lump in his throat and his body feels heavy. How might he be feeling?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "sad"
+     },
+     {
+      "type": "text",
+      "content": "upset"
+     }
+    ]
+   },
+   {
+    "question": "Izzy feels fidgety and can't sit still. She feels hot and she doesn't want to be around other people. How might she be feeling?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "angry"
+     },
+     {
+      "type": "text",
+      "content": "frustated"
+     }
+    ]
+   },
+   {
+    "question": "Which emotions can make us want to move around a lot?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "angry",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "worried",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "calm",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "relaxed",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

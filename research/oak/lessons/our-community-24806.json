@@ -1,0 +1,376 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "communities-how-can-we-better-understand-and-respect-people-with-disabilities",
+ "unitTitle": "Communities: How can we better understand and respect people with disabilities?",
+ "slug": "our-community-24806",
+ "title": "Our community",
+ "summary": {
+  "lessonTitle": "Our community",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/our-community-24806",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/our-community-24806",
+  "units": [
+   {
+    "unitSlug": "communities-how-can-we-better-understand-and-respect-people-with-disabilities",
+    "unitTitle": "Communities: How can we better understand and respect people with disabilities?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "community",
+    "description": "a group of people brought together by shared attitudes, interests, beliefs or location"
+   },
+   {
+    "keyword": "diversity",
+    "description": "involving people from a range of different backgrounds"
+   },
+   {
+    "keyword": "responsible",
+    "description": "taking care of or protecting something"
+   },
+   {
+    "keyword": "inclusion",
+    "description": "actively making sure everyone belongs, can participate fully and is treated fairly, no matter their differences or backgrounds"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We can be members of multiple communities."
+   },
+   {
+    "keyLearningPoint": "Communities can be made up of a range of diverse people."
+   },
+   {
+    "keyLearningPoint": "We have a responsibility to make communities welcoming and inclusive."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Only the 'leaders' of a community have a responsibility within it.",
+    "response": "Communities are shared spaces and it is the responsibility of everyone within a community to make sure it is kept safe and inclusive."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe what an inclusive community looks like and explain why it is important for a community to be inclusive.",
+  "teacherTips": [
+   {
+    "teacherTip": "This lesson looks at different communities. You might to explain the content linked to the values of your school."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which of these is **not** a characteristic of a respectful community?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "supporting each other",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "sharing ideas",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "having a common goal",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "respecting each other",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only listening to one person's opinion",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "In a community, some people's opinions are {{}} more important than others.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "not"
+     },
+     {
+      "type": "text",
+      "content": "never"
+     }
+    ]
+   },
+   {
+    "question": "A community needs to be responsible. Match these synonyms (words with similar meanings) for 'responsible' to their definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "trustworthy"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to be relied on as honest"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "dependable"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to be reliable"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "conscientious"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to try to do things that are right"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which word best describes people working together in a community?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "competition",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "cooperation",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "isolation",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "argument",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "For a community to be successful they need to __________ each other.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "respect",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "like",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "agree with",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "disagree with",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "My school community includes all of the _____ that study and work there.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "pupils and staff"
+     },
+     {
+      "type": "text",
+      "content": "students and staff"
+     },
+     {
+      "type": "text",
+      "content": "children and adults"
+     },
+     {
+      "type": "text",
+      "content": "pupils and school staff"
+     },
+     {
+      "type": "text",
+      "content": "students and school staff"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Which of the following statements is true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Community groups need to think about the needs of all members.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Community groups need to appoint a leader.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Community groups can only meet in person.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Community groups have to campaign for something.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "An {{}} community can be just as supportive as a community that meets in person.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "online"
+     },
+     {
+      "type": "text",
+      "content": "internet"
+     },
+     {
+      "type": "text",
+      "content": "web based"
+     },
+     {
+      "type": "text",
+      "content": "virtual"
+     }
+    ]
+   },
+   {
+    "question": "Which option is the correct definition of the word inclusive?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "treating everyone fairly and welcoming all people",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a group of people brought together by shared attitudes, interests or beliefs",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the duty to care for or protect something",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "We can be members of {{}} communities.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "multiple"
+     },
+     {
+      "type": "text",
+      "content": "many"
+     },
+     {
+      "type": "text",
+      "content": "more than one"
+     }
+    ]
+   },
+   {
+    "question": "Match the words to their definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "community"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a group of people brought together by shared attitudes and beliefs"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "diverse"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "involving people from a range of different backgrounds"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "responsible"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "taking care of or protecting something"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Is it true that only the 'leaders' of a community have a responsibility within it?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Yes - only leaders should be responsible for safety and inclusivity.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "No - safety and inclusivity are the responsibility of everyone.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "No - leaders are responsible for inclusivity while members monitor safety.",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

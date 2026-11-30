@@ -1,0 +1,499 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "staying-safe-and-healthy-how-do-i-use-the-health-care-system",
+ "unitTitle": "Staying safe and healthy: How do I use the health care system?",
+ "slug": "using-dentists-and-doctors",
+ "title": "Using dentists and doctors",
+ "summary": {
+  "lessonTitle": "Using dentists and doctors",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/using-dentists-and-doctors",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/using-dentists-and-doctors",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-how-do-i-use-the-health-care-system",
+    "unitTitle": "Staying safe and healthy: How do I use the health care system?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "general practitioner (GP)",
+    "description": "a doctor who provides general medical care and advice"
+   },
+   {
+    "keyword": "register",
+    "description": "in this context, the process of signing up with a GP or dental practice to receive healthcare services"
+   },
+   {
+    "keyword": "check-up",
+    "description": "a medical or dental examination to assess health and identify any potential issues"
+   },
+   {
+    "keyword": "preventive care",
+    "description": "healthcare services that focus on preventing illnesses and maintaining health"
+   },
+   {
+    "keyword": "dental practice",
+    "description": "a healthcare facility that provides dental care services such as check-ups, cleanings and treatments"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "GP practices provide a range of services including consultations, vaccinations and health checks."
+   },
+   {
+    "keyLearningPoint": "Dental practices offer services such as check-ups, cleanings and treatments for dental issues."
+   },
+   {
+    "keyLearningPoint": "Registering with a GP requires providing key information like your name, date of birth and address."
+   },
+   {
+    "keyLearningPoint": "Registering with a dental practice involves similar steps to registering with a GP."
+   },
+   {
+    "keyLearningPoint": "Patients can use GP and dental services for preventive care, treatment and health advice."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "You need to pay to register with an NHS GP.",
+    "response": "Registering with an NHS GP and NHS dentist is free of charge. GP services are free, whereas some dental treatments may be charged for, depending on your eligibility."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how to register with GP and dental practices and I know what I can use these services for.",
+  "teacherTips": [
+   {
+    "teacherTip": "It could be useful to look at dental and GP services local to the school area and model using the NHS search online service using the school postcode."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Complete the sentence: Cold water shock is ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a sudden and dangerous reaction of the body to cold water",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a type of mild sunburn caused by swimming in cold water without sunscreen",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a condition where your body slowly adjusts to cold temperatures",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a fear of drinking very cold drinks on a summer's day",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Cold water shock only happens in freezing weather.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Currents can normally be seen from the water's surface.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Climbing into open water slowly is safer than jumping in.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Alcohol and drugs are more likely to make someone take risks.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "If you see someone struggling in the water, you should jump in to save them.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the terms to the definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "infrared"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "invisible light rays that can be felt as heat"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "throw rescue"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a method of helping someone in water using a float or rope"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "fake tan"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a lotion or spray that temporarily gives the skin a tanned appearance"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "acute"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "severe or intense"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "antibodies"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "disease-fighting proteins"
+      }
+     }
+    ]
+   },
+   {
+    "question": "A chronic condition is {{}}, recurring or lasts for a long time.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "persistent"
+     },
+     {
+      "type": "text",
+      "content": "constant"
+     },
+     {
+      "type": "text",
+      "content": "continous"
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are correct? Breast and testicular self-examinations are important because ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they help you spot unusual lumps or changes early",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they can help detect signs of cancer before it spreads",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they replace the need to ever see a doctor",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they help you get to know what’s normal for your body",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they make you immune to illnesses",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Identify the **incorrect** statement about immunisation.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It helps protect individuals and communities from infectious diseases.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Vaccines go through rigorous testing to ensure they are safe.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Herd immunity happens when a large amount of people are immunised.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Vaccines cause the diseases they are meant to prevent.",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Whom is NHS dental care generally **not** free for?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "everyone under the age of 18",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "anyone aged over 18 and in full-time employment",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "anyone aged 18 or 19 in full-time education",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "pregnant women and those who have had a baby in the last 12 months",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "certain people receiving financial support",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What do you usually need when registering with a GP?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "passport and bank statement",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "school report and birth certificate",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "personal information including full name and DOB",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "dental records and vaccination card",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the words to the definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "register"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the process of signing up with a GP or dental practice"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "check-up"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a medical or dental examination to identify any health issues"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "preventative care"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "healthcare services that focus on stopping conditions from progressing"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "prescription"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a document by a medical professional that authorises medication"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Match each health professional to their role.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "general practitioner (GP)"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a doctor who offers general medical advice"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "dental hygienist"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "provides dental cleanings and advice on oral care"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "nurse"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "helps prevent illnesses and provides care"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "pharmacist"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a person who is qualified to prepare and dispense medicine"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "orthodontist"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a specialist dentist who helps to fix irregularities in teeth"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statements about NHS GP and dental practices are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "All dental treatments are free at NHS practices.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "You need to pay to register with an NHS dentist.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "NHS dental practices may charge some people for certain treatments.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "GP practices only provide emergency services.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Registering with an NHS GP is free of charge.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Put the steps for registering with an NHS GP or dental service in order.",
+    "questionType": "order",
+    "answers": [
+     {
+      "order": 1,
+      "type": "text",
+      "content": "Use the NHS website to find your local practice by entering your postcode."
+     },
+     {
+      "order": 2,
+      "type": "text",
+      "content": "Call or check online to see if they are accepting new patients."
+     },
+     {
+      "order": 3,
+      "type": "text",
+      "content": "Fill out a registration form online or in person."
+     },
+     {
+      "order": 4,
+      "type": "text",
+      "content": "Provide your name, personal details and NHS number if you have one."
+     },
+     {
+      "order": 5,
+      "type": "text",
+      "content": "Make an initial appointment or access when needed."
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -39,6 +39,7 @@ const DEEP_DIVE: { stage: string; rows: [string, string, string][] }[] = [
       ['Why do you teach this, and why in this order?', 'The progression map: each lesson, the earlier ones it builds on and the later ones it leads to.', '/hub/progression'],
       ['How do you know it meets the statutory guidance?', 'Statutory coverage, requirement by requirement, in the guidance\'s own words.', '/hub/rshe-mapping'],
       ['How does it sit beside computing?', 'Every statement of the computing curriculum, and which ones this scheme teaches.', '/hub/computing-mapping'],
+      ['Are you ready for the new national curriculum?', 'What the government says the new curriculum will teach about misinformation, AI and money, and which lessons already teach it.', '/hub/new-curriculum-mapping'],
       ['What does a year look like?', 'The year plan, with a suggested year and term for every lesson.', '/hub/year-plan'],
     ],
   },

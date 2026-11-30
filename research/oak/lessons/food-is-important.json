@@ -1,0 +1,320 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "physical-health-how-do-i-eat-a-balanced-diet",
+ "unitTitle": "Physical health: How do I eat a balanced diet?",
+ "slug": "food-is-important",
+ "title": "Food is important",
+ "summary": {
+  "lessonTitle": "Food is important",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/food-is-important",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/food-is-important",
+  "units": [
+   {
+    "unitSlug": "physical-health-how-do-i-eat-a-balanced-diet",
+    "unitTitle": "Physical health: How do I eat a balanced diet?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "healthy",
+    "description": "when something is healthy it means it is good for us, our minds and bodies"
+   },
+   {
+    "keyword": "starchy foods",
+    "description": "a type of food group including bread, pasta, potatoes and cereal"
+   },
+   {
+    "keyword": "protein",
+    "description": "a type of food group including eggs, meat, fish and beans"
+   },
+   {
+    "keyword": "hydrated",
+    "description": "when you drink enough water so your body feels good and works properly"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Food and drink provides us with everything our bodies need to grow and be strong."
+   },
+   {
+    "keyLearningPoint": "Food gives us energy and contains vitamins and minerals that keep us healthy."
+   },
+   {
+    "keyLearningPoint": "Water keeps our body hydrated, which helps us to feel better and concentrate more."
+   },
+   {
+    "keyLearningPoint": "Food can help repair our bodies."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Eating chocolate and sweets is always bad for me.",
+    "response": "Occasionally eating chocolate and sweets in small portions is fine, as long as it is eaten alongside a balanced diet and regular exercise."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain why eating a range of foods is important.",
+  "teacherTips": [
+   {
+    "teacherTip": "Encourage pupils to think about which food groups are in their school dinners or packed lunches."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Everyone enjoys eating {{}} types of food.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "different"
+     }
+    ]
+   },
+   {
+    "question": "The way groups of people live, including foods, music and celebrations is called ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "communities",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "parties",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "culture",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "The foods we enjoy can change as we get...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "older"
+     }
+    ]
+   },
+   {
+    "question": "What we eat is often influenced by what our __________ eat at home.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "friends",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "family",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "teachers",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the part of the world to the ingredient which is commonly found there.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Mexico"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "corn"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Japan"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "fish"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "South America"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "bananas"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which word means a large piece of land where people live with one government?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "country"
+     },
+     {
+      "type": "text",
+      "content": "a country"
+     },
+     {
+      "type": "text",
+      "content": "countries"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "healthy"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when something is good for us, our minds and bodies"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "starchy foods"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a type of food group including bread, pasta, potatoes and cereal"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "protein"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a type of food group including eggs, meat, fish and beans"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "hydrated"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when you drink enough water so your body feels good and works properly"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Why is it important to eat healthy food?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "so our bodies can grow strong",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "so we can become the fastest runner in our class",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "so our bodies can repair if we get sick",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "so we can become tired",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Different types of food have {{}} and minerals that are good for us.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "vitamins"
+     }
+    ]
+   },
+   {
+    "question": "Water is a healthy drink that keeps us...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "hydrated"
+     }
+    ]
+   },
+   {
+    "question": "It is {{}} true that eating foods that are high in sugar or fat is always bad for me.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "not"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are important reasons for drinking water and staying hydrated?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to feel awake and alert",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to have better concentration",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to feel tired",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to have poor concentration",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

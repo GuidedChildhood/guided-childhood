@@ -1,0 +1,512 @@
+[
+ {
+  "unitSlug": "activities-singular-regular-er-verbs",
+  "unitTitle": "Activities: singular regular -ER verbs",
+  "lessons": [
+   {
+    "lessonSlug": "family-activities-singular-regular-er-verbs",
+    "lessonTitle": "Family activities: singular regular -er verbs"
+   },
+   {
+    "lessonSlug": "family-activities-translating-french-present-tense-into-english",
+    "lessonTitle": "Family activities: translating French present tense into English"
+   },
+   {
+    "lessonSlug": "menton-carnival-uses-of-de",
+    "lessonTitle": "Menton Carnival: uses of 'de'"
+   },
+   {
+    "lessonSlug": "menton-carnival-singular-adjective-agreement",
+    "lessonTitle": "Menton Carnival: singular adjective agreement"
+   }
+  ]
+ },
+ {
+  "unitSlug": "celebrations-in-france-and-haiti-plural-er-verbs-est-ce-que-negation",
+  "unitTitle": "Celebrations in France and Haiti: plural -ER verbs, est-ce que, negation",
+  "lessons": [
+   {
+    "lessonSlug": "presentation-about-haiti-est-ce-que-questions",
+    "lessonTitle": "Presentation about Haiti: 'est-ce que' questions"
+   },
+   {
+    "lessonSlug": "new-years-traditions-vous-meaning-formal-you",
+    "lessonTitle": "New Year's traditions: 'vous' meaning formal you"
+   },
+   {
+    "lessonSlug": "1st-january-in-haiti-er-verbs-ils-and-elles",
+    "lessonTitle": "1st January in Haiti: -er verbs 'ils' and 'elles'"
+   },
+   {
+    "lessonSlug": "la-chandeleur-negation-er-singular-verbs",
+    "lessonTitle": "La Chandeleur: negation, -er singular verbs"
+   },
+   {
+    "lessonSlug": "mardi-gras-negation-singular-verbs",
+    "lessonTitle": "Mardi gras: negation, singular verbs"
+   },
+   {
+    "lessonSlug": "christmas-in-haiti-and-france-er-verbs-nous-and-vous",
+    "lessonTitle": "Christmas in Haiti and France: -er verbs 'nous' and 'vous'"
+   }
+  ]
+ },
+ {
+  "unitSlug": "introductions-singular-etre-avoir-and-regular-adjectives",
+  "unitTitle": "Introductions: singular 'être', 'avoir', and regular adjectives",
+  "lessons": [
+   {
+    "lessonSlug": "introductions-voici-je-suis-and-il-elle-est",
+    "lessonTitle": "Introductions: voici, 'je suis' and 'il, elle est'"
+   },
+   {
+    "lessonSlug": "my-birthday-quand",
+    "lessonTitle": "My birthday: 'quand'"
+   },
+   {
+    "lessonSlug": "my-monster-numbers-1-12-des-combien",
+    "lessonTitle": "My monster: numbers 1-12, 'des', 'combien'"
+   },
+   {
+    "lessonSlug": "how-are-you-today-avoir-meaning-be",
+    "lessonTitle": "How are you today? 'Avoir' meaning 'be'"
+   },
+   {
+    "lessonSlug": "im-sick-avoir-meaning-be",
+    "lessonTitle": "I'm sick! 'Avoir' meaning 'be'"
+   },
+   {
+    "lessonSlug": "my-monster-il-y-a-and-il-a",
+    "lessonTitle": "My monster: 'il y a' and 'il a'"
+   },
+   {
+    "lessonSlug": "new-friends-mon-ma-ton-ta",
+    "lessonTitle": "New friends: 'mon, ma', 'ton, ta'"
+   },
+   {
+    "lessonSlug": "age-avoir-meaning-be",
+    "lessonTitle": "Age: 'avoir' meaning 'be'"
+   },
+   {
+    "lessonSlug": "months-of-the-year",
+    "lessonTitle": "Months of the year"
+   },
+   {
+    "lessonSlug": "im-hungry-avoir-meaning-be",
+    "lessonTitle": "I'm hungry: 'avoir' meaning 'be'"
+   }
+  ]
+ },
+ {
+  "unitSlug": "me-and-others-plural-etre-and-regular-adjectives",
+  "unitTitle": "Me and others: plural 'être' and regular adjectives",
+  "lessons": [
+   {
+    "lessonSlug": "teachers-nous-sommes-and-plural-adjective-agreement",
+    "lessonTitle": "Teachers: 'nous sommes' and plural adjective agreement"
+   },
+   {
+    "lessonSlug": "birthdays-numbers-1-31-months",
+    "lessonTitle": "Birthdays: numbers 1-31, months"
+   },
+   {
+    "lessonSlug": "christmas-traditions-in-haiti",
+    "lessonTitle": "Christmas traditions in Haiti"
+   },
+   {
+    "lessonSlug": "description-ils-elles-sont-and-plural-adjective-agreement",
+    "lessonTitle": "Description: 'ils, elles sont' and plural adjective agreement"
+   },
+   {
+    "lessonSlug": "birthdays-quand-dates",
+    "lessonTitle": "Birthdays: 'quand', dates"
+   },
+   {
+    "lessonSlug": "dates-quel-and-quelle",
+    "lessonTitle": "Dates: 'quel' and 'quelle'"
+   },
+   {
+    "lessonSlug": "story-soura-la-souris",
+    "lessonTitle": "Story: Soura, la souris"
+   },
+   {
+    "lessonSlug": "in-the-classroom-ils-and-elles-meaning-they-for-nouns",
+    "lessonTitle": "In the classroom: 'ils' and 'elles' meaning 'they' for nouns"
+   },
+   {
+    "lessonSlug": "cousins-vous-etes-and-plural-adjective-agreement",
+    "lessonTitle": "Cousins: 'vous êtes' and plural adjective agreement"
+   },
+   {
+    "lessonSlug": "back-to-school-information-questions-with-qui-and-comment",
+    "lessonTitle": "Back to school: information questions with 'qui' and 'comment'"
+   }
+  ]
+ },
+ {
+  "unitSlug": "me-and-others-singular-etre-and-regular-adjectives",
+  "unitTitle": "Me and others: singular 'être' and regular adjectives",
+  "lessons": [
+   {
+    "lessonSlug": "is-it-going-ok-ca-va",
+    "lessonTitle": "Is it going OK? 'Ça va ?'"
+   },
+   {
+    "lessonSlug": "practice-with-french-vowels-and-verbs-for-the-classroom",
+    "lessonTitle": "Practice with French vowels and verbs for the classroom"
+   },
+   {
+    "lessonSlug": "the-vowels-in-french-a-e-i",
+    "lessonTitle": "The vowels in French: [a] [e] [i]"
+   },
+   {
+    "lessonSlug": "what-you-are-like-tu-es",
+    "lessonTitle": "What you are like: 'tu es'"
+   },
+   {
+    "lessonSlug": "poem-matthieu-le-merveilleux",
+    "lessonTitle": "Poem: Matthieu le merveilleux"
+   },
+   {
+    "lessonSlug": "im-brave-adjectives-ending-in-eux-euse",
+    "lessonTitle": "I'm brave! Adjectives ending in -eux, -euse"
+   },
+   {
+    "lessonSlug": "in-class-intonation-questions",
+    "lessonTitle": "In class: intonation questions"
+   },
+   {
+    "lessonSlug": "what-is-he-or-she-like-intonation-questions",
+    "lessonTitle": "What is he or she like? Intonation questions"
+   },
+   {
+    "lessonSlug": "what-you-are-like-singular-regular-adjective-agreement",
+    "lessonTitle": "What you are like: singular regular adjective agreement"
+   },
+   {
+    "lessonSlug": "christmas-practice-with-key-sounds",
+    "lessonTitle": "Christmas: practice with key sounds"
+   },
+   {
+    "lessonSlug": "introductions-and-taking-the-register-singular-regular-adjective-agreement",
+    "lessonTitle": "Introductions and taking the register: singular regular adjective agreement"
+   },
+   {
+    "lessonSlug": "greetings-je-suis-and-il-elle-est",
+    "lessonTitle": "Greetings: 'je suis' and 'il, elle est'"
+   },
+   {
+    "lessonSlug": "its-monday-cest-and-days-of-the-week",
+    "lessonTitle": "It's Monday! 'C'est' and days of the week"
+   },
+   {
+    "lessonSlug": "friends-adjectives-ending-in-e",
+    "lessonTitle": "Friends: adjectives ending in -e"
+   }
+  ]
+ },
+ {
+  "unitSlug": "numbers-il-y-a-plural-nouns",
+  "unitTitle": "Numbers: 'il y a', plural nouns",
+  "lessons": [
+   {
+    "lessonSlug": "numbers-il-y-a-liaison",
+    "lessonTitle": "Numbers: 'il y a', liaison"
+   },
+   {
+    "lessonSlug": "numbers-plural-indefinite-article-des-combien",
+    "lessonTitle": "Numbers: plural indefinite article 'des', 'combien'"
+   },
+   {
+    "lessonSlug": "numbers-1-12-des",
+    "lessonTitle": "Numbers: 1-12, 'des'"
+   },
+   {
+    "lessonSlug": "numbers-1-12-plural-nouns-il-y-a",
+    "lessonTitle": "Numbers: 1-12, plural nouns, 'il y a'"
+   }
+  ]
+ },
+ {
+  "unitSlug": "people-places-things-adjective-agreement-subject-pronouns-it",
+  "unitTitle": "People, places, things: adjective agreement, subject pronouns 'it'",
+  "lessons": [
+   {
+    "lessonSlug": "at-the-zoo-il-elle-it-and-adjective-agreement",
+    "lessonTitle": "At the zoo: 'il, elle' (it) and adjective agreement"
+   },
+   {
+    "lessonSlug": "describe-what-you-have-speaking-in-sentences",
+    "lessonTitle": "Describe what you have: speaking in sentences"
+   },
+   {
+    "lessonSlug": "what-it-is-like-adjectives-after-the-noun",
+    "lessonTitle": "What it is like: adjectives after the noun"
+   },
+   {
+    "lessonSlug": "describe-what-you-have-adjectives-after-the-noun",
+    "lessonTitle": "Describe what you have: adjectives after the noun"
+   },
+   {
+    "lessonSlug": "tintin-person-nouns-avoir-etre",
+    "lessonTitle": "Tintin: person nouns, 'avoir', 'être'"
+   },
+   {
+    "lessonSlug": "mothers-day-in-la-francophonie-il-and-elle-meaning-it",
+    "lessonTitle": "Mother's day in 'la Francophonie': 'il' and 'elle' meaning 'it'"
+   },
+   {
+    "lessonSlug": "what-do-you-have-jai-and-tu-as",
+    "lessonTitle": "What do you have? 'J'ai' and 'tu as'"
+   },
+   {
+    "lessonSlug": "mothers-day-in-la-francophonie-mon-ma-and-ton-ta",
+    "lessonTitle": "Mother's day in 'la Francophonie': 'mon', 'ma' and 'ton', 'ta'"
+   },
+   {
+    "lessonSlug": "at-the-zoo-writing-from-a-word-list-for-reference",
+    "lessonTitle": "At the zoo: writing from a word list for reference"
+   }
+  ]
+ },
+ {
+  "unitSlug": "school-avoir-etre-il-y-a-and-regular-verbs-in-the-present",
+  "unitTitle": "School: 'avoir', 'être' , 'il y a' and regular verbs in the present",
+  "lessons": [
+   {
+    "lessonSlug": "numbers-1-31-il-ny-a-pas-de",
+    "lessonTitle": "Numbers 1-31: 'il n'y a pas de'"
+   },
+   {
+    "lessonSlug": "school-ils-elles-ont-and-ils-elles-sont",
+    "lessonTitle": "School: 'ils, elles ont' and 'ils, elles sont'"
+   },
+   {
+    "lessonSlug": "school-instructions-in-class",
+    "lessonTitle": "School: Instructions in class"
+   }
+  ]
+ },
+ {
+  "unitSlug": "what-i-and-others-do-faire-singular-persons-quest-ce-que",
+  "unitTitle": "What I and others do: 'faire' singular persons, qu'est-ce que",
+  "lessons": [
+   {
+    "lessonSlug": "sports-faire-singular-persons-with-sports",
+    "lessonTitle": "Sports: 'faire' singular persons with sports"
+   },
+   {
+    "lessonSlug": "activities-at-home-questions-with-quest-ce-que",
+    "lessonTitle": "Activities at home: questions with 'qu'est-ce que …'"
+   },
+   {
+    "lessonSlug": "activities-at-home-tu-fais",
+    "lessonTitle": "Activities at home: 'tu fais'"
+   },
+   {
+    "lessonSlug": "my-friends-mes-and-tes",
+    "lessonTitle": "My friends: 'mes' and 'tes'"
+   },
+   {
+    "lessonSlug": "sports-jouer-singular-persons",
+    "lessonTitle": "Sports: 'jouer' singular persons"
+   },
+   {
+    "lessonSlug": "activities-at-home-negation",
+    "lessonTitle": "Activities at home: negation"
+   },
+   {
+    "lessonSlug": "summer-time-understand-a-longer-text",
+    "lessonTitle": "Summer time: understand a longer text"
+   },
+   {
+    "lessonSlug": "sports-intonation-questions-with-quel-and-quelle",
+    "lessonTitle": "Sports: intonation questions with 'quel' and 'quelle'"
+   },
+   {
+    "lessonSlug": "weather-il-fait",
+    "lessonTitle": "Weather: 'il fait'"
+   },
+   {
+    "lessonSlug": "activities-at-home-je-fais-and-il-elle-fait",
+    "lessonTitle": "Activities at home: 'je fais' and 'il, elle fait'"
+   }
+  ]
+ },
+ {
+  "unitSlug": "what-i-and-others-do-singular-regular-er-verbs",
+  "unitTitle": "What I and others do: singular regular -er verbs",
+  "lessons": [
+   {
+    "lessonSlug": "a-birthday-er-verbs-she-he",
+    "lessonTitle": "A birthday: -er verbs 'she, he'"
+   },
+   {
+    "lessonSlug": "at-school-singular-er-verbs",
+    "lessonTitle": "At school: singular -er verbs"
+   },
+   {
+    "lessonSlug": "at-school-er-verbs-i-and-you",
+    "lessonTitle": "At school: -er verbs 'I' and 'you'"
+   },
+   {
+    "lessonSlug": "in-class-activities-er-infinitive-verbs",
+    "lessonTitle": "In class activities: -er infinitive verbs"
+   },
+   {
+    "lessonSlug": "in-class-activities-translating-er-infinitive-verbs-into-english",
+    "lessonTitle": "In-class activities: translating -er infinitive verbs into English"
+   },
+   {
+    "lessonSlug": "a-family-singular-definite-articles-le-and-la",
+    "lessonTitle": "A family: singular definite articles 'le' and 'la'"
+   }
+  ]
+ },
+ {
+  "unitSlug": "what-i-and-others-have-plural-avoir-and-nouns",
+  "unitTitle": "What I and others have: plural 'avoir' and nouns",
+  "lessons": [
+   {
+    "lessonSlug": "our-own-space-ils-ont-elles-ont-and-adjectives-before-the-noun",
+    "lessonTitle": "Our own space: 'ils ont', 'elles ont' and adjectives before the noun"
+   },
+   {
+    "lessonSlug": "to-have-or-to-be-avoir-and-etre-singular",
+    "lessonTitle": "To have or to be: 'avoir' and 'être' singular"
+   },
+   {
+    "lessonSlug": "my-ideal-teacher-singular-and-plural-adjectives",
+    "lessonTitle": "My ideal teacher: singular and plural adjectives"
+   },
+   {
+    "lessonSlug": "exchange-school-in-england-nous-avons-and-vous-avez",
+    "lessonTitle": "Exchange school in England: 'nous avons' and 'vous avez'"
+   },
+   {
+    "lessonSlug": "hair-and-eyes-singular-and-plural-adjective-agreement",
+    "lessonTitle": "Hair and eyes: singular and plural adjective agreement"
+   },
+   {
+    "lessonSlug": "all-about-me-presenting-myself-in-french",
+    "lessonTitle": "All about me: presenting myself in French"
+   },
+   {
+    "lessonSlug": "a-horrible-week-avoir-singular-persons-and-adjectives-after-the-noun",
+    "lessonTitle": "A horrible week! 'Avoir' singular persons and adjectives after the noun"
+   },
+   {
+    "lessonSlug": "in-class-il-y-a-and-ce-sont",
+    "lessonTitle": "In class: 'il y a' and 'ce sont'"
+   }
+  ]
+ },
+ {
+  "unitSlug": "what-i-and-others-have-singular-avoir-and-nouns",
+  "unitTitle": "What I and others have: singular 'avoir' and nouns",
+  "lessons": [
+   {
+    "lessonSlug": "what-is-it-cest-and-liaison",
+    "lessonTitle": "What is it? C'est and liaison"
+   },
+   {
+    "lessonSlug": "what-is-it-naming-belongings-with-un-and-une",
+    "lessonTitle": "What is it? Naming belongings with 'un' and 'une'"
+   },
+   {
+    "lessonSlug": "a-strange-dream-practice-with-key-sounds",
+    "lessonTitle": "A strange dream: practice with key sounds"
+   },
+   {
+    "lessonSlug": "an-excursion-tu-as-and-intonation-questions",
+    "lessonTitle": "An excursion: 'tu as' and intonation questions"
+   },
+   {
+    "lessonSlug": "what-is-it-intonation-questions-and-quoi",
+    "lessonTitle": "What is it? Intonation questions and 'quoi'"
+   },
+   {
+    "lessonSlug": "story-lulu-la-tortue",
+    "lessonTitle": "Story: Lulu, la tortue"
+   },
+   {
+    "lessonSlug": "who-has-what-singular-avoir-and-intonation-questions",
+    "lessonTitle": "Who has what? Singular 'avoir' and intonation questions"
+   },
+   {
+    "lessonSlug": "who-has-what-singular-avoir-and-etre",
+    "lessonTitle": "Who has what? Singular 'avoir' and 'être'"
+   },
+   {
+    "lessonSlug": "what-i-and-others-have-jai-and-il-elle-a",
+    "lessonTitle": "What I and others have: 'j'ai' and 'il, elle a'"
+   },
+   {
+    "lessonSlug": "packing-a-bag-singular-avoir",
+    "lessonTitle": "Packing a bag: singular 'avoir'"
+   }
+  ]
+ },
+ {
+  "unitSlug": "what-i-and-others-like-doing-2-verb-phrases",
+  "unitTitle": "What I and others like doing: 2-verb phrases",
+  "lessons": [
+   {
+    "lessonSlug": "friendship-plural-definite-article-les",
+    "lessonTitle": "Friendship: plural definite article 'les'"
+   },
+   {
+    "lessonSlug": "message-to-a-friend-writing-words-and-phrases",
+    "lessonTitle": "Message to a friend: writing words and phrases"
+   },
+   {
+    "lessonSlug": "activities-at-school-er-1-and-2-verb-phrases",
+    "lessonTitle": "Activities at school: -er 1 and 2-verb phrases"
+   },
+   {
+    "lessonSlug": "all-about-me-intonation-questions-adjectives-and-er-verbs",
+    "lessonTitle": "All about me: intonation questions, adjectives and -er verbs"
+   }
+  ]
+ },
+ {
+  "unitSlug": "what-i-and-others-like-opinion-verbs",
+  "unitTitle": "What I and others like: opinion verbs",
+  "lessons": [
+   {
+    "lessonSlug": "likes-aimer-mon-ma-and-ton-ta",
+    "lessonTitle": "Likes: 'aimer', 'mon', 'ma' and 'ton', 'ta'"
+   },
+   {
+    "lessonSlug": "preferences-singular-verbs-of-opinion",
+    "lessonTitle": "Preferences: singular verbs of opinion"
+   },
+   {
+    "lessonSlug": "preferences-extending-my-sentences",
+    "lessonTitle": "Preferences: extending my sentences"
+   },
+   {
+    "lessonSlug": "my-friend-singular-er-verbs",
+    "lessonTitle": "My friend: singular -er verbs"
+   }
+  ]
+ },
+ {
+  "unitSlug": "where-i-am-going-aller-singular-persons-ou-est-ce-que",
+  "unitTitle": "Where I am going: 'aller' singular persons, où est-ce que",
+  "lessons": [
+   {
+    "lessonSlug": "canada-je-vais-and-il-elle-va",
+    "lessonTitle": "Canada: 'je vais' and 'il, elle va'"
+   },
+   {
+    "lessonSlug": "canada-dans-and-a-both-meaning-in-and-to",
+    "lessonTitle": "Canada: 'dans' and 'à' both meaning 'in' and 'to'"
+   },
+   {
+    "lessonSlug": "places-in-town-tu-vas",
+    "lessonTitle": "Places in town: 'tu vas'"
+   }
+  ]
+ }
+]

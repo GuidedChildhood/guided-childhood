@@ -1,0 +1,97 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "staying-safe-and-healthy-how-can-i-look-after-my-body",
+ "unitTitle": "Staying safe and healthy: How can I look after my body?",
+ "slug": "dangers-in-the-home",
+ "title": "Dangers in the home",
+ "summary": {
+  "lessonTitle": "Dangers in the home",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/dangers-in-the-home",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/dangers-in-the-home",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-how-can-i-look-after-my-body",
+    "unitTitle": "Staying safe and healthy: How can I look after my body?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "dangerous",
+    "description": "something that can cause us harm"
+   },
+   {
+    "keyword": "battery",
+    "description": "something we put in electronic things to make them work"
+   },
+   {
+    "keyword": "swallow",
+    "description": "when your throat muscles push something into your stomach"
+   },
+   {
+    "keyword": "chemical",
+    "description": "a substance that can change things that it touches"
+   },
+   {
+    "keyword": "emergency",
+    "description": "a dangerous situation that needs immediate help"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Fire is very dangerous."
+   },
+   {
+    "keyLearningPoint": "Button batteries can kill us if we swallow them."
+   },
+   {
+    "keyLearningPoint": "Shelves and cupboards can fall on us."
+   },
+   {
+    "keyLearningPoint": "Chemicals and tablets can be dangerous if we swallow them."
+   },
+   {
+    "keyLearningPoint": "We can call 999 in an emergency."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Medicine is always ok for us as it makes us feel better if we are sick.",
+    "response": "Unless the medicine is given to us by a doctor or pharmacist, it could make us more ill. We must only ever take medicine if a trusted adult has said it is ok to do so."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe dangers in the home and explain what to do in an emergency situation.",
+  "teacherTips": [
+   {
+    "teacherTip": "Create a homework task where pupils identify dangers in their homes. With the help of a trusted adult, or working as a group, go around the school identifying where similar dangers are in the school environment."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Depiction or discussion of household items that could pose a risk."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

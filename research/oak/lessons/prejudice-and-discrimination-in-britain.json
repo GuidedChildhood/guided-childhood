@@ -1,0 +1,372 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "communities-how-are-we-all-different",
+ "unitTitle": "Communities: How are we all different?",
+ "slug": "prejudice-and-discrimination-in-britain",
+ "title": "Prejudice and discrimination in Britain",
+ "summary": {
+  "lessonTitle": "Prejudice and discrimination in Britain",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/prejudice-and-discrimination-in-britain",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/prejudice-and-discrimination-in-britain",
+  "units": [
+   {
+    "unitSlug": "communities-how-are-we-all-different",
+    "unitTitle": "Communities: How are we all different?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "prejudice",
+    "description": "when someone judges or dislikes others unfairly, without knowing them, based on things like race, gender or appearance"
+   },
+   {
+    "keyword": "discrimination",
+    "description": "treating a person unfairly because of their characteristics"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Prejudice is a negative opinion about people which is not based on facts."
+   },
+   {
+    "keyLearningPoint": "Prejudice has existed throughout history in Britain and around the world."
+   },
+   {
+    "keyLearningPoint": "Prejudice can lead to discrimination."
+   },
+   {
+    "keyLearningPoint": "Britain has laws, like the Equality Act 2010, and the British values that aim to protect people against discrimination."
+   },
+   {
+    "keyLearningPoint": "We can reduce prejudice by safely challenging it with support from trusted adults."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Prejudice is a thing of the past.",
+    "response": "While things have improved in many ways, prejudice still exists today. That's why it's important we all work to challenge it."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain what prejudice is and why it's important to safely challenge it.",
+  "teacherTips": [
+   {
+    "teacherTip": "You should speak to your RSHE lead or DSL before teaching this lesson. Consider which examples of prejudice would be most relevant and age-appropriate for your class context."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Historic or outdated representations of people that may portray inequality or injustice."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of violence or suffering",
+    "contentGuidanceDescription": "Depiction of war, threats of war, death or the aftermath of war."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which word means a feeling or belief about something or someone which is not based on evidence?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "assumption"
+     },
+     {
+      "type": "text",
+      "content": "an assumption"
+     },
+     {
+      "type": "text",
+      "content": "assumptions"
+     }
+    ]
+   },
+   {
+    "question": "{{}} are assumptions that people make about others based on their characteristics.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Stereotypes"
+     },
+     {
+      "type": "text",
+      "content": "a stereotype"
+     }
+    ]
+   },
+   {
+    "question": "Which of these is an example of judging someone without knowing them?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "deciding someone can't play football because they're a girl",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "learning about someone's hobbies by talking to them",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "making friends with someone new at school",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "asking questions to get to know someone better",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "If you see or hear something unfair happening to someone, what should you always do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignore it and walk away",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "join in with the others",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "keep it a secret",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What is the ending to this well-known saying: 'Never judge a book by its ...'",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "pages",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "title",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "cover",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "author",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these shows respect for differences between people?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "only being friends with people who are exactly like you",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "making fun of someone who looks different",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "avoiding people who have different interests",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "learning about and celebrating what makes people unique",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "prejudice"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when someone judges or dislikes others unfairly, without knowing them"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "discrimination"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating a person unfairly because of their characteristics"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "characteristic"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an important trait or feature of a person"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What can prejudice lead to?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "discrimination",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "friendship",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "freedom",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Has there always been prejudice in Britain?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Yes, sadly there has always been some prejudice.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "No, it only started this year.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "No, it happens in other countries but not here.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can people help stop prejudice?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignore it and walk away",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "join in with the unkind behaviour",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "speak up kindly and safely",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Britain has rules and the British {{}} that help to protect people from discrimination.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "values"
+     }
+    ]
+   },
+   {
+    "question": "Cairo hears someone in his class say, “People from that country aren’t friendly.” What is the best way for Cairo to safely challenge this if he feels comfortable?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "calmly say that it’s not true",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "explain that everyone is different",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "tell everyone else what was said",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "laugh along with the person",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

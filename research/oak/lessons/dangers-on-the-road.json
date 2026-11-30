@@ -1,0 +1,74 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "staying-safe-and-healthy-how-can-i-stay-safe-on-a-trip",
+ "unitTitle": "Staying safe and healthy: How can I stay safe while out and about?",
+ "slug": "dangers-on-the-road",
+ "title": "Dangers on the road",
+ "summary": {
+  "lessonTitle": "Dangers on the road",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/dangers-on-the-road",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/dangers-on-the-road",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-how-can-i-stay-safe-on-a-trip",
+    "unitTitle": "Staying safe and healthy: How can I stay safe while out and about?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "pedestrian",
+    "description": "a person travelling on foot, including in areas where vehicles might go"
+   },
+   {
+    "keyword": "zebra crossing",
+    "description": "a section of road painted with black and white stripes where vehicles must stop to let people cross"
+   },
+   {
+    "keyword": "pelican crossing",
+    "description": "a section of road controlled by traffic lights where vehicles must stop to let people cross"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We should wear bright colours at night near roads."
+   },
+   {
+    "keyLearningPoint": "Before crossing, we should look both ways and listen."
+   },
+   {
+    "keyLearningPoint": "We should use a pedestrian crossing, like a zebra or pelican crossing, if possible."
+   },
+   {
+    "keyLearningPoint": "Holding a trusted adult's hand will keep us safer near roads."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "It is safer to run across the road.",
+    "response": "Running is less safe because we might trip over. Additionally, running makes us less aware of our surroundings."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe dangers around roads and explain how to stay safe.",
+  "teacherTips": [
+   {
+    "teacherTip": "Identify dangerous crossings near the school and discuss how to cross safely, with the use of pictures, street view or maps to support. If you have a local crossing guard, include a picture of them in the lesson (with their permission) so pupils are familiar with them."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

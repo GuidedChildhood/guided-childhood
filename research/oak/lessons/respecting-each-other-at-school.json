@@ -1,0 +1,401 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "communities-who-am-i-who-are-you",
+ "unitTitle": "Communities: Who am I? Who are you?",
+ "slug": "respecting-each-other-at-school",
+ "title": "Respecting each other at school",
+ "summary": {
+  "lessonTitle": "Respecting each other at school",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/respecting-each-other-at-school",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/respecting-each-other-at-school",
+  "units": [
+   {
+    "unitSlug": "communities-who-am-i-who-are-you",
+    "unitTitle": "Communities: Who am I? Who are you?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "fair",
+    "description": "when everyone gets what they need"
+   },
+   {
+    "keyword": "important",
+    "description": "something that matters a lot"
+   },
+   {
+    "keyword": "respect",
+    "description": "treating others kindly and valuing their feelings, ideas and boundaries; for example, listening carefully and being polite, even if you disagree"
+   },
+   {
+    "keyword": "courteous",
+    "description": "being polite and using good manners, like saying please and thank you"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Fairness is important at school."
+   },
+   {
+    "keyLearningPoint": "Everyone at school is important."
+   },
+   {
+    "keyLearningPoint": "We should respect the people around us, and be kind and courteous."
+   },
+   {
+    "keyLearningPoint": "School helps everyone to learn, be kind and get better at doing things."
+   },
+   {
+    "keyLearningPoint": "Everyone has an important job to do at school, including adults and children."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Fairness means everyone getting exactly the same thing.",
+    "response": "Fairness is about everyone having what they need. We all want and need different things, so we won't always get exactly the same thing as other people, and this is still fair."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain what fairness means and describe how to treat other people with respect at school.",
+  "teacherTips": [
+   {
+    "teacherTip": "Schedule time for pupils to display their posters from Task B around the school, helping to promote a whole-school message of kindness and respect."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "kind"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating other people well and thinking about their feelings"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "safe"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that won't hurt us"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "listen"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to hear and try to understand what someone is saying"
+      }
+     }
+    ]
+   },
+   {
+    "question": "We should be {{}} to everyone at school.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "kind"
+     },
+     {
+      "type": "text",
+      "content": "nice"
+     },
+     {
+      "type": "text",
+      "content": "welcoming"
+     },
+     {
+      "type": "text",
+      "content": "respectful"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "All people are important, no matter who they are.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Only children are important.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "All people are important, no matter what they look like.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Only adults are important.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How should we make others feel at school?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "worried",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "upset",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "welcomed",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "safe",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Zara is new to your school and looks sad at playtime because she doesn't know anyone. What would be the best way to help her feel welcome?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignore her and play with your usual friends",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "ask her to join your game and introduce her to others",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "tell the teacher she looks sad",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match each action with what it shows.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sharing your toys"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being kind and thinking about others' feelings"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "smiling at someone new"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "making someone feel welcome and included"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "helping if someone is stuck"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "showing you care and want to help others"
+      }
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "fair"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when everyone gets what they need"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "courteous"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being polite and using good manners, like saying please and thank you"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "respect"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating others kindly, and valuing their feelings and ideas"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Fairness is {{}} at school.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "important"
+     }
+    ]
+   },
+   {
+    "question": "How can we respect people at school?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by using kind hands and words",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by ignoring people",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by listening to others",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by snatching things",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What important jobs should children do at school?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignore school rules",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tidy and look after all the things in their classroom",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "keep others safe by telling trusted adults if someone needs help",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "be rude and unkind",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "During PE, Ben wears his glasses to help him see the ball clearly, but Ellie doesn't need glasses and plays without them. Is this fair? Why?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "No, because they should both dress the same way for PE.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Yes, because they both get what they need to play safely.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "No, because Ben gets to wear something extra.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match each person's job at school with why it's important.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "children tidy the classroom"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "makes our school a nice place for everyone to be"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "teachers help us learn"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "helps everyone to get better at doing things"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "children follow school rules"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "keeps everyone safe and helps learning happen smoothly"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

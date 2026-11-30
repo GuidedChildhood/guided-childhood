@@ -1,0 +1,395 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "healthy-intimate-relationships-how-can-sex-be-safe",
+ "unitTitle": "Healthy intimate relationships: How can sex be safe?",
+ "slug": "healthy-intimate-relationships",
+ "title": "Healthy intimate relationships",
+ "summary": {
+  "lessonTitle": "Healthy intimate relationships",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/healthy-intimate-relationships",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/healthy-intimate-relationships",
+  "units": [
+   {
+    "unitSlug": "healthy-intimate-relationships-how-can-sex-be-safe",
+    "unitTitle": "Healthy intimate relationships: How can sex be safe?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "intimate relationship",
+    "description": "a close personal relationship that may involve emotional, physical or intellectual closeness"
+   },
+   {
+    "keyword": "boundary",
+    "description": "an imaginary line separating what we will and won't allow"
+   },
+   {
+    "keyword": "pressure",
+    "description": "the use of persuasion or influence to make someone do something they may not want to do"
+   },
+   {
+    "keyword": "mutual respect",
+    "description": "valuing each other’s feelings, opinions and boundaries in a fair and equal way"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Healthy intimate relationships are built on mutual respect, trust and communication."
+   },
+   {
+    "keyLearningPoint": "Personal readiness for intimacy varies."
+   },
+   {
+    "keyLearningPoint": "Strategies for not pressuring others include clear communication and respecting boundaries."
+   },
+   {
+    "keyLearningPoint": "Resisting pressure involves confidence, assertiveness and seeking support if needed."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Feeling pressured is a normal part of relationships.",
+    "response": "Feeling pressured is a sign of an unhealthy relationship dynamic. Healthy relationships are built on mutual respect and consent."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the features of healthy intimate relationships, evaluate readiness for intimacy, and discuss strategies for not pressuring or resisting pressure.",
+  "teacherTips": [
+   {
+    "teacherTip": "You should speak to your RSHE lead and check your RSHE policy before teaching this lesson. Be mindful this will be a senesitive topic."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "Grooming, exploitation, coercion, harassment, rape."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What is the meaning of the word ‘consent’?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "agreeing to something freely and willingly",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "being told what to do by someone older",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "saying yes because you feel pressured",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "ignoring someone’s request",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is an example of a healthy relationship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "one person makes all the decisions",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "both people feel respected and can communicate openly",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "one person feels pressured to do things they are uncomfortable with",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "arguments are solved by ignoring each other",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these is a possible emotional impact of an unhealthy relationship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "feeling safe and supported",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "increased self-confidence",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "feeling anxious or pressured",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "wanting to share personal thoughts and feelings",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What is the legal age of consent for sexual activity in England?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "14",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "16",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "18",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "21",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match each term to its correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "trust"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "believing someone or something is honest, reliable and respectful"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "intimacy"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feeling safe, valued and able to express emotions in a relationship"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "healthy relationship"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a relationship where people involved feel valued and safe"
+      }
+     }
+    ]
+   },
+   {
+    "question": "The ability to talk openly and honestly about feelings, needs and boundaries is an important part of {{}} in a relationship.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "communication"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "pressure"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the use of persuasion or influence to make someone do something"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "boundary"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an imaginary line separating what we will and won't allow"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "mutual respect"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "valuing each other’s feelings, opinions and boundaries in an equal way"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is a key foundation of a healthy intimate relationship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "mutual respect",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "jealousy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "pressure to act a certain way",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "ignoring each other's feelings",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What is a good strategy to avoid pressuring someone else in a relationship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignoring their feelings",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "assuming they agree with you",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "communicating clearly and respecting boundaries",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "pressuring them until they give in",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why is it important to assess personal readiness for intimacy?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "To make sure you are doing what everyone else is doing",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "To ensure your decisions align with your own feelings, values and readiness",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "To meet your partner's expectations",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "To avoid communication",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements best **challenges** the idea that \"feeling pressured is a normal part of relationships\"?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Feeling pressured is common, but not healthy or acceptable.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Relationships should involve mutual respect and communication, not pressure.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It’s ok to pressure your partner if you think it’s for their benefit.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Pressure is an inevitable part of any relationship.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Mutual {{}} means valuing each other’s feelings, opinions and boundaries in a fair and equal way.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "respect"
+     }
+    ]
+   }
+  ]
+ }
+}

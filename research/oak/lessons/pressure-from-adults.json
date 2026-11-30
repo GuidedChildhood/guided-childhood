@@ -1,0 +1,418 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "power-in-relationships-what-does-a-healthy-relationships-feel-like-g2780",
+ "unitTitle": "Power in relationships: What does a healthy relationship feel like?",
+ "slug": "pressure-from-adults",
+ "title": "Pressure from adults",
+ "summary": {
+  "lessonTitle": "Pressure from adults",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/pressure-from-adults",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/pressure-from-adults",
+  "units": [
+   {
+    "unitSlug": "power-in-relationships-what-does-a-healthy-relationships-feel-like-g2780",
+    "unitTitle": "Power in relationships: What does a healthy relationship feel like?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "rules",
+    "description": "expectations to follow that can keep us safe"
+   },
+   {
+    "keyword": "trusted adult",
+    "description": "someone we know offline who makes us feel safe who can help us"
+   },
+   {
+    "keyword": "pressure",
+    "description": "when people try to persuade or force you to do something"
+   },
+   {
+    "keyword": "uncomfortable",
+    "description": "feeling anxious, worried or unable to relax"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Adults should be there to keep us safe and sometimes need to tell us what to do."
+   },
+   {
+    "keyLearningPoint": "Rules should be fair and should be there to keep everyone safe and happy."
+   },
+   {
+    "keyLearningPoint": "Adults might put pressure on us that feels uncomfortable."
+   },
+   {
+    "keyLearningPoint": "Adults should never touch us in a way that makes us feel uncomfortable."
+   },
+   {
+    "keyLearningPoint": "If we feel unsafe we should tell an adult we trust."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Adults are always kind.",
+    "response": "Sadly, adults are not always kind. Hopefully, we all have trusted adults who care for us and will protect us if they can. Most children have trusted adults at home and at school, who they can speak to if they are worried."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe what unhealthy pressure from adults looks like.",
+  "teacherTips": [
+   {
+    "teacherTip": "This subject matter could be triggering for a child who has experienced abuse. Use your professional judgement to decide how to support that child before, during and after the lesson. Some pupils may need to be removed from this lesson altogether if they have experienced significant trauma."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Feeling unsafe or being asked to keep secrets."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words with their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "peer pressure"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when someone tries to persuade or force someone else to do something"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "respect"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating others kindly, valuing their feelings, ideas and boundaries"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "boundary"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an imaginary line separating what we will and won't allow"
+      }
+     }
+    ]
+   },
+   {
+    "question": "A sign that a relationship is unhealthy is called a ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "red flag"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It is good to be kind and we also need to stick up for ourselves.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It is our fault if there are problems in our family.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Surprises and secrets mean the same thing.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Each family is unique.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What is consent?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "permission to do something",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "hurting someone by ignoring what they want",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "providing help and encouragement to others",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "an agreement where all people are happy",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the start of each sentence with how it should end:",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Every part of our body"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "is important."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Our genitals are"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a private part of our body."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Typically, boys have"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "penises."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Typically, girls have"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "vulvas."
+      }
+     }
+    ]
+   },
+   {
+    "question": "In which scenarios should we tell a trusted adult what has happened?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "someone asks us to keep a secret that makes us feel worried",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "if something has happened that has made us feel unsafe",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "if someone asks us for a hug and we say yes",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "if someone tells us about a surprise birthday present",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words with their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "trusted adult"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone we know offline who makes us feel safe who can help us"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "rules"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "expectations to follow that can keep us safe"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "uncomfortable"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feeling anxious, worried or unable to relax"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Some adults might put {{}} on us that feels uncomfortable.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "pressure"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "All adults are always kind.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Not all adults are always kind.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We should all have trusted adults who care for us and will protect us.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Children can only speak to trusted adults at home if they are worried.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How do adults keep us safe?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "They sometimes need to tell us what to do.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "They give us rules.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "They make us feel uncomfortable.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "They put us under pressure.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Adults should {{}} touch us in a way that makes us feel uncomfortable.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "always",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "sometimes",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "never",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What should we do if we feel unsafe?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "leave the situation",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "tell a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "say 'no' loudly and clearly",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignore how we feel",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "do what makes us feel uncomfortable",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

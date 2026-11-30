@@ -1,0 +1,77 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "physical-health-how-can-i-get-active-and-eat-well-every-day",
+ "unitTitle": "Physical health: How can I get active and eat well every day?",
+ "slug": "choosing-food-carefully",
+ "title": "Choosing food carefully",
+ "summary": {
+  "lessonTitle": "Choosing food carefully",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/choosing-food-carefully",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/choosing-food-carefully",
+  "units": [
+   {
+    "unitSlug": "physical-health-how-can-i-get-active-and-eat-well-every-day",
+    "unitTitle": "Physical health: How can I get active and eat well every day?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "nutrients",
+    "description": "substances found in food that help our body to live and grow"
+   },
+   {
+    "keyword": "diet",
+    "description": "the kinds of foods a person eats"
+   },
+   {
+    "keyword": "healthy",
+    "description": "when something is healthy it means it is good for us, our minds and bodies"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Nutrients are important for good health, development and growth."
+   },
+   {
+    "keyLearningPoint": "Different food groups contain different nutrients."
+   },
+   {
+    "keyLearningPoint": "A healthy diet should include food from each food group in varying quantities."
+   },
+   {
+    "keyLearningPoint": "Calcium and vitamin D are particulary good for bone strength."
+   },
+   {
+    "keyLearningPoint": "Protein-rich foods can help to build and repair muscles."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "We can't be healthy if we eat high fat and sugary foods.",
+    "response": "High fat and sugary foods can be eaten in small amounts as part of a healthy balanced diet."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain which foods help to keep my body healthy.",
+  "teacherTips": [
+   {
+    "teacherTip": "It may be useful to look at the school's weekly lunch menu and encourage pupils to identify the different food groups from each option. They can also reflect on the food groups they eat from each day and note any healthy swaps or additions they could make."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

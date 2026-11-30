@@ -1,0 +1,94 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "risky-substances-why-do-people-get-addicted",
+ "unitTitle": "Risky substances: Why do people get addicted?",
+ "slug": "understanding-addiction",
+ "title": "Understanding addiction",
+ "summary": {
+  "lessonTitle": "Understanding addiction",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/understanding-addiction",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/understanding-addiction",
+  "units": [
+   {
+    "unitSlug": "risky-substances-why-do-people-get-addicted",
+    "unitTitle": "Risky substances: Why do people get addicted?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "drug",
+    "description": "a substance that affects the way our body or mind works"
+   },
+   {
+    "keyword": "substance",
+    "description": "a solid, liquid or gas that affects the way our body or mind works, e.g., caffeine, illegal drugs, alcohol"
+   },
+   {
+    "keyword": "addictive",
+    "description": "if something is addictive, it makes you want to keep using it, even if it’s not good for you"
+   },
+   {
+    "keyword": "addiction",
+    "description": "when someone can’t stop doing something, even if it’s not good for them"
+   },
+   {
+    "keyword": "dependency",
+    "description": "relying on a drug to feel ‘normal’, socialise or relax"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Addiction means being unable to stop taking an addictive substance because of the feelings or experiences it creates."
+   },
+   {
+    "keyLearningPoint": "Dependency means relying on an addictive substance to feel normal, to socialise or to relax, and struggling without it."
+   },
+   {
+    "keyLearningPoint": "People with addictions are unwell but can get better with the right support."
+   },
+   {
+    "keyLearningPoint": "It is important to seek support if loved ones are experiencing addiction."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "People who are addicted to or take drugs are bad people.",
+    "response": "People who experience addiction are not bad people - they are unwell and need support to get better."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe what drug addiction is and how it affects people.",
+  "teacherTips": [
+   {
+    "teacherTip": "Good drugs education focuses on being informed about the risks of drug-taking and addiction. Emphasise the importance of compassion and being non-judgemental towards people experiencing drug addiction."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of upsetting content",
+    "contentGuidanceDescription": "Immoral behaviour or minor criminal offences, e.g. shoplifting, graffiti."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

@@ -1,0 +1,330 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "communities-how-are-we-all-different",
+ "unitTitle": "Communities: How are we all different?",
+ "slug": "ageism",
+ "title": "Ageism",
+ "summary": {
+  "lessonTitle": "Ageism",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/ageism",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/ageism",
+  "units": [
+   {
+    "unitSlug": "communities-how-are-we-all-different",
+    "unitTitle": "Communities: How are we all different?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "opportunity",
+    "description": "the chance to try something new that could lead to good things"
+   },
+   {
+    "keyword": "ageism",
+    "description": "treating someone unfairly or being unkind to them just because of how old or young they are"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Ageism is prejudice or the unfair treatment of people simply because of their age."
+   },
+   {
+    "keyLearningPoint": "Stereotypes around age, e.g., older people can't learn new things, can lead to prejudice."
+   },
+   {
+    "keyLearningPoint": "Ageism can have a negative impact on people, such as poor mental health or missed opportunities."
+   },
+   {
+    "keyLearningPoint": "A person's age is one of the characteristics protected under the Equality Act 2010."
+   },
+   {
+    "keyLearningPoint": "By speaking up safely, being an ally and getting support from trusted adults if needed, we can challenge assumptions."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Ageism only impacts older people.",
+    "response": "Ageism is prejudice against anyone because of their age, and it can affect young people as well as older people, for example, 'Young people are always glued to screens'."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain what ageism is and how we can safely challenge it.",
+  "teacherTips": [
+   {
+    "teacherTip": "Emphasise that challenging discrimination is primarily an adult responsibility. Reinforce that pupils should always involve trusted adults rather than confronting alone."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which word means when someone judges or dislikes others unfairly, without knowing them?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "prejudice"
+     },
+     {
+      "type": "text",
+      "content": "prejudiced"
+     }
+    ]
+   },
+   {
+    "question": "What does it mean to make an assumption about someone?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to get to know them really well first",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to believe something about them without knowing if it's true",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to ask them lots of questions about themselves",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to treat them fairly and with respect",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Prejudice can lead to ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "discrimination"
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements is true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Prejudice still exists today, which is why we need to challenge it.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Prejudice only happened a long time ago and doesn't exist anymore.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Only adults can experience prejudice, not children.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What does it mean to be an ally?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to keep quiet when you see something wrong happening",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to ignore when someone is being unkind to others",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to support and stand up for someone who is being treated unfairly",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "The Equality Act 2010 is a law in the UK. What is its main purpose?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to make sure everyone has exactly the same hobbies and interests",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to protect people from being treated unfairly because of their characteristics",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to make sure everyone in the country is the same age but has different opinions",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "What does ageism mean?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "being kind to people of every age",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "treating someone unfairly because of their age",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "when you celebrate your birthday",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "playing with someone the same age as you",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these is an age stereotype?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "saying \"older people can’t learn new things\"",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "asking for help from a teacher",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "listening to your grandparents’ stories",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "playing with a friend at school",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can ageism make people feel?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "happy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "proud",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "left out",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "sad",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How does the Equality Act 2010 protect people from ageism?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Age is a protected characteristic, so it's illegal to discriminate based on age.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It says everyone must be exactly the same age to be treated fairly.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It says people can discriminate as long as they apologise afterwards.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Ageism doesn’t just hurt older people - it can hurt {{}} people too.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "younger"
+     },
+     {
+      "type": "text",
+      "content": "young"
+     }
+    ]
+   },
+   {
+    "question": "What is the safest way to challenge ageism?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "confront the person on your own without telling anyone else",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "ignore it and hope it goes away by itself",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "speak up safely and be an ally",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "get support from trusted adults if needed",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

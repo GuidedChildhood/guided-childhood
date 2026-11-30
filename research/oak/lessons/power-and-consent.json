@@ -1,0 +1,424 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "power-in-relationships-how-can-we-keep-safe",
+ "unitTitle": "Power in relationships: How can we keep safe?",
+ "slug": "power-and-consent",
+ "title": "Power and consent",
+ "summary": {
+  "lessonTitle": "Power and consent",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/power-and-consent",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/power-and-consent",
+  "units": [
+   {
+    "unitSlug": "power-in-relationships-how-can-we-keep-safe",
+    "unitTitle": "Power in relationships: How can we keep safe?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "power imbalance",
+    "description": "a situation where one person has more power or influence over another"
+   },
+   {
+    "keyword": "consent",
+    "description": "everyone involved clearly agrees to sexual activity without pressure; it's freely given, can be withdrawn anytime and requires understanding"
+   },
+   {
+    "keyword": "manipulate",
+    "description": "to influence someone’s emotions to make them do something"
+   },
+   {
+    "keyword": "coerce",
+    "description": "to force someone to do something against their will through threats, pressure or intimidation"
+   },
+   {
+    "keyword": "grooming",
+    "description": "when an adult or older young personbuilds trust with a young person to manipulate them for harmful purposes, often leading to abuse or exploitation"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Power imbalances can affect an individual's ability to give or refuse consent."
+   },
+   {
+    "keyLearningPoint": "Sexual violence is any unwanted sexual activity without consent and includes rape and sexual assault."
+   },
+   {
+    "keyLearningPoint": "Grooming involves building trust with the intention of manipulation or abuse."
+   },
+   {
+    "keyLearningPoint": "Recognising the signs of grooming is crucial for prevention and intervention."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Grooming only happens online.",
+    "response": "Grooming can occur in any environment, not just online. It can happen in communities and within families."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how power imbalances affect consent and describe what grooming is.",
+  "teacherTips": [
+   {
+    "teacherTip": "Talk about listening to gut feelings with the class. Often our gut feelings about a situation can help assess what is going on. If something doesn't feel quite right, listen to those instincts."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "Grooming, exploitation, coercion, harassment, rape."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "Depiction or discussion of sexual or domestic abuse or violence, including  threats of or the aftermath of."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Feeling unsafe or being asked to keep secrets."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to the definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "disclosure"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when someone shares something private, like an experience of harm"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "victim"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a person who is harmed as a result of another's actions"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "boundary"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an imaginary line separating what we will and won't allow"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "All relationships have the same power dynamics.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Friendships are based on equal power.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Trusted adults at home have greater power and authority than us.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We have more power and authority than our colleagues at work.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is an example of harmful sexual behaviour?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "asking someone for their consent before engaging in sexual activity",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "pressuring someone to engage in sexual behaviour",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "making sexualised comments or jokes towards someone",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "respecting someones boundaries if they say no",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "It is {{}} for someone to possess, take or share a nude image or video of someone under 18, even if they are under 18 themselves.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "illegal"
+     },
+     {
+      "type": "text",
+      "content": "against the law"
+     }
+    ]
+   },
+   {
+    "question": "What is the definition of perpetrator?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "an individual who experiences a harmful act",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "an individual who witnesses a harmful act",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "an individual who reports a harmful act",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "an individual who has committed a harmful act",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are examples of being an active bystander?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Someone who witnesses harmful behaviour online and does nothing.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Someone who witnesses harmful behaviour online and does the same back.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Someone who witnesses harmful behaviour online and reports it.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Someone who witnesses harmful behaviour online and reaches out to the victim.",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "grooming"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when an adult builds trust with a young person to manipulate them"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "coerce"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to force someone to do something through threats or pressure"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "manipulate"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to influence someone’s emotions to make them do something"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Consent must be given freely, willingly and without ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "pressure"
+     },
+     {
+      "type": "text",
+      "content": "force"
+     },
+     {
+      "type": "text",
+      "content": "manipulation"
+     },
+     {
+      "type": "text",
+      "content": "threats"
+     },
+     {
+      "type": "text",
+      "content": "coercion"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements about imbalances of power is **inaccurate**?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Power imbalances help someone to give free consent.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Power imbalances affect someone's ability to give or refuse consent.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Power imbalances can make people feel unsafe to refuse consent.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "People can misuse power to manipulate or coerce a victim.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statement about grooming is **incorrect**?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Grooming only happens online.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Grooming can happen online and in person.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Grooming can happen within organisations.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are potential signs someone is being groomed?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they become secretive",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "their behaviour changes in a negative way",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they become more outgoing",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they become more open with friends",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Sexual {{}} is any unwanted sexual activity without consent.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "violence"
+     },
+     {
+      "type": "text",
+      "content": "assault"
+     },
+     {
+      "type": "text",
+      "content": "abuse"
+     }
+    ]
+   }
+  ]
+ }
+}

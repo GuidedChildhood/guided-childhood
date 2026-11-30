@@ -1,0 +1,365 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "physical-health-how-can-i-look-after-my-body",
+ "unitTitle": "Physical health: How can I look after my body?",
+ "slug": "my-body-is-important",
+ "title": "My body is important",
+ "summary": {
+  "lessonTitle": "My body is important",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/my-body-is-important",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/my-body-is-important",
+  "units": [
+   {
+    "unitSlug": "physical-health-how-can-i-look-after-my-body",
+    "unitTitle": "Physical health: How can I look after my body?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "physical activity",
+    "description": "moving our bodies, for example, by playing games, dancing or swimming"
+   },
+   {
+    "keyword": "healthy eating",
+    "description": "eating a range of foods in the right amounts to help your body stay strong and feel good"
+   },
+   {
+    "keyword": "rest",
+    "description": "to relax or sleep to allow your body and mind to take a break and have more energy"
+   },
+   {
+    "keyword": "hygiene",
+    "description": "keeping ourselves clean and healthy"
+   },
+   {
+    "keyword": "hydrated",
+    "description": "when you drink enough water so your body feels good and works properly"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Physical activity helps keep the body strong and healthy."
+   },
+   {
+    "keyLearningPoint": "Healthy eating provides the nutrients needed for growth and energy."
+   },
+   {
+    "keyLearningPoint": "Rest and sleep are important for recovery and overall wellbeing."
+   },
+   {
+    "keyLearningPoint": "Personal hygiene helps prevent illness and keeps the body clean."
+   },
+   {
+    "keyLearningPoint": "Drinking water is essential to stay hydrated and healthy."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Healthy eating restricts treats.",
+    "response": "A balanced diet can include occasional treats in moderation alongside nutritious foods."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain why my body is important and how to look after it.",
+  "teacherTips": [
+   {
+    "teacherTip": "Encourage pupils to drink water throughout the day and refer back to this lesson."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sleep"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a natural state of rest for the body and mind"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "health"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "how well your body and mind feel"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "bedtime"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the time when we go to bed to sleep"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Why is sleep important?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "our bodies can rest and get ready for the next day",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "our bodies can repair and grow",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "sleep makes our nails grow quickly",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "sleep makes us feel clean",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "If we do not get enough sleep, we might feel tired and {{}} the next day.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "grumpy"
+     },
+     {
+      "type": "text",
+      "content": "moody"
+     },
+     {
+      "type": "text",
+      "content": "angry"
+     },
+     {
+      "type": "text",
+      "content": "frustrated"
+     },
+     {
+      "type": "text",
+      "content": "agitated"
+     }
+    ]
+   },
+   {
+    "question": "What could we do before bedtime to help us fall asleep?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "listen to calming music",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "go running",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "watch hours of online videos",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "read a story",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which word means doing things regularly at a particular time of the day?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "routine"
+     },
+     {
+      "type": "text",
+      "content": "a routine"
+     },
+     {
+      "type": "text",
+      "content": "routines"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "hydrated"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when you drink enough water so your body feels good and works properly"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "hygiene"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "keeping ourselves clean and healthy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "rest"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to relax or sleep to allow your body and mind to take a break"
+      }
+     }
+    ]
+   },
+   {
+    "question": "How can we look after our bodies?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "stay hydrated",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "eat sweets all day",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "get enough sleep and rest",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "sleep all day long",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Healthy eating does {{}} mean never eating sweets or chocolates.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "not"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are types of physical activities?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "swimming",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "playing outside",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "watching a film",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "sleeping",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can we make sure that we have good hygiene?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "brush our teeth twice a day",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "never brush our teeth",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "never have a bath",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "wash our hands before eating",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "When is it particularly important to stay hydrated?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "after physical exercise",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "before going to bed",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "on a cold day",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "on a hot day",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

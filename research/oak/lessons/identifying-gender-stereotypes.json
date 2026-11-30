@@ -1,0 +1,354 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "communities-how-can-we-ensure-fairness-and-respect-for-women-and-girls",
+ "unitTitle": "Communities: How can we ensure fairness and respect for women and girls?",
+ "slug": "identifying-gender-stereotypes",
+ "title": "Identifying gender stereotypes",
+ "summary": {
+  "lessonTitle": "Identifying gender stereotypes",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/identifying-gender-stereotypes",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/identifying-gender-stereotypes",
+  "units": [
+   {
+    "unitSlug": "communities-how-can-we-ensure-fairness-and-respect-for-women-and-girls",
+    "unitTitle": "Communities: How can we ensure fairness and respect for women and girls?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "stereotype",
+    "description": "an unfair belief about someone based on their characteristics"
+   },
+   {
+    "keyword": "sexism",
+    "description": "treating people differently or unfairly based on their gender"
+   },
+   {
+    "keyword": "gender equality",
+    "description": "when people have fair opportunities and rights, and are treated equally regardless of their gender"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "There are many stereotypes about gender that are untrue."
+   },
+   {
+    "keyLearningPoint": "'Fundamental difference' and 'average difference' are not the same thing."
+   },
+   {
+    "keyLearningPoint": "Gender stereotypes are harmful and can allow mistreatment of women to continue."
+   },
+   {
+    "keyLearningPoint": "If we can identify stereotypes, we can challenge them."
+   },
+   {
+    "keyLearningPoint": "Gender equality means everyone should be treated fairly and have the same opportunities, no matter their gender."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Gender equality is about trying to make women better than men.",
+    "response": "Gender equality is not about trying to make one gender better than another; it's about making them equal. Gender equality is the belief that all people should have the same rights, opportunities and respect, regardless of their gender."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe examples of gender stereotypes and explain ways to challenge them.",
+  "teacherTips": [
+   {
+    "teacherTip": "Acknowledge some of the observations that pupils may have made about gendered differences (such as average height). Ensure that you regularly counteract this with examples of people who defy gendered norms and prove that gender should not be a barrier to almost all activities."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Historic or outdated representations of people that may portray inequality or injustice."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of violence or suffering",
+    "contentGuidanceDescription": "Depiction or discussion of violence or fighting, including threats of violence or the aftermath of violence."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which word means when there is an unfair situation where one person has more opportunities or rights than another?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "inequality"
+     }
+    ]
+   },
+   {
+    "question": "The 1800s were a time of inequality and {{}} for women.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "discrimination"
+     }
+    ]
+   },
+   {
+    "question": "Which group **only** used peaceful tactics when trying to get the vote for women?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the Suffragettes",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the Suffragists",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "both the Suffragettes and the Suffragists",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which war improved how people viewed women and helped lead to women getting the vote?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "World War One",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Wars of the Roses",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "The Crimean War",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "World War Two",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Put the following events in chronological order.",
+    "questionType": "order",
+    "answers": [
+     {
+      "order": 2,
+      "type": "text",
+      "content": "The Suffragists and the Suffragettes were founded."
+     },
+     {
+      "order": 3,
+      "type": "text",
+      "content": "The First World War broke out."
+     },
+     {
+      "order": 4,
+      "type": "text",
+      "content": "Women over 30 were given the right to vote."
+     },
+     {
+      "order": 5,
+      "type": "text",
+      "content": "Women over 21 were given the right to vote."
+     }
+    ]
+   },
+   {
+    "question": "Why is campaigning for women's rights still important today?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "There are still many inequalities between women and men.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Women have equal rights now, so they don't need to campaign anymore.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Women today have far fewer rights than they had in the 1800s.",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "What is a gender stereotype?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a fair idea about everyone’s interests",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "an unfair belief about people based on gender",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a rule that everyone must follow",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why can gender stereotypes be harmful?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they help everyone get along better",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they can lead to unfair treatment",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they make things equal for men and women",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they can result in missed opportunities",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What does gender equality mean?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "everyone should have the same rights and chances",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "one gender should have more power than others",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "men and women should stay in separate roles",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the word to its correct meaning.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sexism"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating people differently or unfairly based on their gender"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "average difference"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "on average, one group might be different from another group"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "fundamental difference"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something is true for all people in a group, with no exceptions"
+      }
+     }
+    ]
+   },
+   {
+    "question": "If we can spot {{}}, we can challenge them and make things fairer.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "stereotypes"
+     }
+    ]
+   },
+   {
+    "question": "Why is it especially important to challenge stereotypes about women and girls?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they are more likely to experience sexism",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they are treated unfairly more often than other groups",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "men and boys don't experience stereotypes",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "gender equality only benefits women and girls",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

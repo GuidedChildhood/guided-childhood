@@ -1,0 +1,387 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "communities-who-am-i-who-are-you",
+ "unitTitle": "Communities: Who am I? Who are you?",
+ "slug": "we-are-all-unique",
+ "title": "We are all unique",
+ "summary": {
+  "lessonTitle": "We are all unique",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/we-are-all-unique",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/we-are-all-unique",
+  "units": [
+   {
+    "unitSlug": "communities-who-am-i-who-are-you",
+    "unitTitle": "Communities: Who am I? Who are you?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "different",
+    "description": "not the same as something else"
+   },
+   {
+    "keyword": "unique",
+    "description": "being one of a kind or different from others"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We all have many things in common."
+   },
+   {
+    "keyLearningPoint": "We are all different to each other."
+   },
+   {
+    "keyLearningPoint": "Being different means that we are all special, and this is a good thing."
+   },
+   {
+    "keyLearningPoint": "We might not always understand things when they are new or different to what we expect."
+   },
+   {
+    "keyLearningPoint": "If we ask questions, we can find out more about the people around us."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "We should only be friends with people who are the same as us.",
+    "response": "When we have lots of different friends, we can learn new things and find out interesting things about the world."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the ways in which I am different from those around me.",
+  "teacherTips": [
+   {
+    "teacherTip": "Consider making time for pupils to share the things about themselves that make them special, for example, by bringing in an object from home that means something to them or tells a story about their family."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to the definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "friend"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone who cares for you, helps you and makes you feel happy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "important"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that matters a lot"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "listen"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to hear and try to understand what someone is saying"
+      }
+     }
+    ]
+   },
+   {
+    "question": "A good friend...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "listens to us",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignores us",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "is kind",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "is mean",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Friends always want to do the same thing as us.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Friends always agree with us.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It's ok if our friends want to do something different to us.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Friends can have different ideas to us.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Every person in the world is {{}} and special.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "unique"
+     },
+     {
+      "type": "text",
+      "content": "different"
+     }
+    ]
+   },
+   {
+    "question": "Which of these shows that people can be different from each other?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "we all have the same favourite colour",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "some people have brown eyes, some have blue eyes",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "everyone likes the same foods",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "all families live in the same type of house",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these is true about **all** people?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We all have the same birthday.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We all live in the same country.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We are all special in our own way.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We all have the same number of brothers and sisters.",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "different"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "not the same as something else"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "unique"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being one of a kind or different from others"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "learn"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to find out about new things"
+      }
+     }
+    ]
+   },
+   {
+    "question": "We are all {{}} to each other.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "different"
+     }
+    ]
+   },
+   {
+    "question": "How are we different to each other?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We might look different.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We might live in a different galaxy.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We might have different super powers.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We might like different things.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Why is it a good thing that we are all different?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We can become faster runners.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We can learn new things from each other.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We can work better as a team.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We can grow taller.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It's a good thing to be friends with different people.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We should only be friends with people who are the same as us.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "People who are different to us are strange.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We might not understand things when they are different.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How can we find out about other people?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by asking questions",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by ignoring people",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by listening carefully",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by playing on our own",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by spending time with people",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

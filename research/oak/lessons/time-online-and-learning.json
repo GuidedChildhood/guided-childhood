@@ -1,0 +1,64 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "media-influence-whats-a-healthy-way-to-spend-my-time-online",
+ "unitTitle": "Media influence: What's a healthy way to spend my time online?",
+ "slug": "time-online-and-learning",
+ "title": "Time online and learning",
+ "summary": {
+  "lessonTitle": "Time online and learning",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/time-online-and-learning",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/time-online-and-learning",
+  "units": [
+   {
+    "unitSlug": "media-influence-whats-a-healthy-way-to-spend-my-time-online",
+    "unitTitle": "Media influence: What's a healthy way to spend my time online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "screen time",
+    "description": "any time spent on a digital device with a screen, for example, a smartphone or laptop"
+   },
+   {
+    "keyword": "attention span",
+    "description": "the length of time a person is able to concentrate"
+   },
+   {
+    "keyword": "dopamine",
+    "description": "a chemical in the body that gives us a short-term feeling of reward"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Watching lots of short form videos can affect our attention span."
+   },
+   {
+    "keyLearningPoint": "It can take up to 20 minutes to refocus on learning after engaging in an online activity, like browsing social media."
+   },
+   {
+    "keyLearningPoint": "Some sites can benefit learning, but regular screen breaks should be taken if using digital devices."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "If you are using a screen for learning, there are no negative impacts.",
+    "response": "Even if you are using a screen for learning, it is important to take regular breaks. Every hour, take a 5-10 minute break and walk around."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how my time online can impact my learning.",
+  "teacherTips": [
+   {
+    "teacherTip": "Ask pupils to think of the apps and sites they use the most, do they think they have a positive or negative impact on learning? If they say negative, ask them to consider what they could do to benefit their learning, for example, follow educational content."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

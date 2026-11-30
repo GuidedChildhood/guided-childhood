@@ -1,0 +1,368 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "our-online-lives-what-can-i-share-online",
+ "unitTitle": "Our online lives: How can I stay in control online?",
+ "slug": "responding-to-online-harassment",
+ "title": "Responding to online harassment",
+ "summary": {
+  "lessonTitle": "Responding to online harassment",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/responding-to-online-harassment",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/responding-to-online-harassment",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-what-can-i-share-online",
+    "unitTitle": "Our online lives: How can I stay in control online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "harassment",
+    "description": "when someone repeatedly bothers, bullies or disturbs another person, making them feel unsafe, uncomfortable or upset"
+   },
+   {
+    "keyword": "hate speech",
+    "description": "illegal language used to insult or attack others based on things like their race, gender or beliefs"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "People online can target groups and individuals with harassment."
+   },
+   {
+    "keyLearningPoint": "We can block and report online abuse and offer support to the person experiencing harassment."
+   },
+   {
+    "keyLearningPoint": "Retaliating against online harassment should be avoided."
+   },
+   {
+    "keyLearningPoint": "There are several different laws which protect people from harassment."
+   },
+   {
+    "keyLearningPoint": "The police may get involved in cases of online harassment."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Harassment can only happen in person.",
+    "response": "Harassment can take place online. There can be serious consequences for those who harass others online."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how to respond to online harassment.",
+  "teacherTips": [
+   {
+    "teacherTip": "Show pupils the steps they can take to block and report accounts on popular social media sites."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Feeling unsafe or being asked to keep secrets."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "We have a lot of {{}} in the online space to keep ourselves safe.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "power"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following best explains why sharing negative or mocking content online can be harmful?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It can cause embarrassment, stress or harm to others.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It is usually meant as a joke and is rarely taken seriously.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It doesn't matter as most people don’t care what’s said online.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the term to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "institution"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a large official organisation"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "advocate"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone who speaks up or takes action to help keep others safe"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "employer"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a person or organisation that hires and pays people to work for them"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Amir is preparing to apply for a competitive job. His public profile includes offensive humour and inappropriate language. What is a realistic consequence of this?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "his friends might share his posts more widely",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the employer may view his content negatively and reject his application",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "his online posts will remain private by default",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the employer is unlikely to check his social media profiles",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Leila receives frequent, unwanted messages from someone she doesn't know on a social platform. What are the most appropriate and effective actions she should take?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "update her privacy settings",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "block the user",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "change her profile picture",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "scroll on and hope it stops",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Jamie notices classmates posting unkind and mocking comments about another pupil under a shared video. What is the most responsible way for Jamie to respond?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "add a light-hearted comment and emoji to blend in",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "report the comments and offer support to the targeted pupil",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "repost the video with a warning to all of his followers",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "There can be serious consequences for those who {{}} others online.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "harass"
+     },
+     {
+      "type": "text",
+      "content": "bully"
+     }
+    ]
+   },
+   {
+    "question": "Match the term to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "harassment"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when someone repeatedly bothers, bullies or disturbs another person"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "hate speech"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "illegal language to attack others based on protected characteristics"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "bystander"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone who witnesses something"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Over several weeks, a group of users has been posting cruel comments under Samira’s videos, mocking her name and appearance. The messages have become more aggressive. What is this an example of?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "just harmless teasing that should be ignored",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a disagreement that doesn’t count as serious",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "targeting a person online with harassment",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Why is retaliating against someone who is harassing you online not a good idea?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It shows them you’re just as strong.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It helps prove your point to others.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It might make the situation worse.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What should you do if someone is being harassed online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "watch but stay silent so you don’t get involved",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "join in to defend your friend by insulting the bully",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "report the content and block the person",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "support the person being targeted",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Gia has received threatening messages online for weeks and feels unsafe. What could happen if she reports it?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the police may become involved if the messages are threatening",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "she might be blamed for starting the argument",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "she will automatically be banned from the platform",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "she would be protected by laws that deal with online harassment",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

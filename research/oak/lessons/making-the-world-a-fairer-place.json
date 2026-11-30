@@ -1,0 +1,368 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "communities-how-can-we-ensure-fairness-and-respect-for-women-and-girls",
+ "unitTitle": "Communities: How can we ensure fairness and respect for women and girls?",
+ "slug": "making-the-world-a-fairer-place",
+ "title": "Making the world a fairer place",
+ "summary": {
+  "lessonTitle": "Making the world a fairer place",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/making-the-world-a-fairer-place",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/making-the-world-a-fairer-place",
+  "units": [
+   {
+    "unitSlug": "communities-how-can-we-ensure-fairness-and-respect-for-women-and-girls",
+    "unitTitle": "Communities: How can we ensure fairness and respect for women and girls?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "opportunity",
+    "description": "the chance to try something new that could lead to good things"
+   },
+   {
+    "keyword": "fairness",
+    "description": "when everyone gets what they need and is treated with respect"
+   },
+   {
+    "keyword": "discrimination",
+    "description": "treating a person unfairly because of their characteristics"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Fairness can look different for different people."
+   },
+   {
+    "keyLearningPoint": "Everyone has a legal right to be treated equally and with respect."
+   },
+   {
+    "keyLearningPoint": "Recognising unfair treatment helps us take positive action to challenge it."
+   },
+   {
+    "keyLearningPoint": "Each of us can play a part in building a fairer, safer, and more welcoming world."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "It’s someone else’s job to make our school fair.",
+    "response": "Creating a fair and respectful school is everyone’s responsibility - fairness starts with each of us."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how to promote fairness and prevent discrimination.",
+  "teacherTips": [
+   {
+    "teacherTip": "Model fairness and inclusion in every discussion. Encourage pupils to share ideas for small, practical actions that make the classroom and school community more equal, welcoming and kind."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What does the word 'fair' mean?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "everyone gets exactly the same thing",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "everyone gets what they need",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only some people get help",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the tallest person decides",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "A {{}} is an unfair belief about someone based on their characteristics.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "stereotype"
+     }
+    ]
+   },
+   {
+    "question": "Match each situation to whether it shows fair or unfair treatment.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "fair treatment in sports"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "letting everyone join a ballet class"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "unfair treatment in sports"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "saying boys can't perform ballet"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "unfair treatment in school"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "only inviting some children to play"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "fair treatment in school"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "listening when others speak"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these is an example of a gender stereotype?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "\"Boys and girls can both be good at maths.\"",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "\"Everyone should be treated with respect.\"",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "\"Only boys should be doctors.\"",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "\"People have different strengths.\"",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why is it important to safely challenge stereotypes?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to stop unfair assumptions becoming discrimination",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to make people feel bad about their beliefs",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to show you know more than others",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to win arguments with friends",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which word means dislike or unfair treatment of women and girls?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "misogyny"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match each word to its correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "opportunity"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the chance to try something new that could lead to good things"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "fairness"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when everyone gets what they need and is treated with respect"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "discrimination"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating a person unfairly because of their characteristics"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Who is responsible for creating a fair and respectful school?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "only the head teacher and senior staff",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only the teachers in classrooms",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "everyone - fairness starts with each of us",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only the oldest pupils in Year 6",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Fairness can look {{}} for different people.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "different"
+     }
+    ]
+   },
+   {
+    "question": "In Britain, which law makes sure everyone has the same opportunities, regardless of their characteristics?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "The Equality Act",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "The School Rules Act",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "The Fairness Act",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "The Respect Act",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these actions helps to build a fairer, safer, and more welcoming world?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignoring unfair treatment when you see it",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only helping your close friends",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "celebrating differences",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "challenging harmful assumptions",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Put these in the correct order to show how unfair treatment can develop, starting with the earliest.",
+    "questionType": "order",
+    "answers": [
+     {
+      "order": 1,
+      "type": "text",
+      "content": "Stereotype: ‘Boys are better than girls at football.'"
+     },
+     {
+      "order": 2,
+      "type": "text",
+      "content": "Prejudice: ‘I bet you’re not as good at football as the boys in your class.’"
+     },
+     {
+      "order": 3,
+      "type": "text",
+      "content": "Discrimination: ‘I’ll pick boys for the trickier matches as they’re better.'"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,342 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "healthy-relationships-how-can-i-help-my-family",
+ "unitTitle": "Healthy relationships: How can I help my family?",
+ "slug": "healthy-and-safe-families",
+ "title": "Healthy and safe families",
+ "summary": {
+  "lessonTitle": "Healthy and safe families",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/healthy-and-safe-families",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/healthy-and-safe-families",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-how-can-i-help-my-family",
+    "unitTitle": "Healthy relationships: How can I help my family?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "safe",
+    "description": "something that won't hurt us"
+   },
+   {
+    "keyword": "secure",
+    "description": "feeling protected and safe from harm"
+   },
+   {
+    "keyword": "worried",
+    "description": "feeling scared or nervous about something that might happen"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Families should treat each other kindly and with love."
+   },
+   {
+    "keyLearningPoint": "Healthy families make each other feel safe and secure."
+   },
+   {
+    "keyLearningPoint": "Families should not make each other feel scared or worried."
+   },
+   {
+    "keyLearningPoint": "If our trusted adults have worries, they are not our fault, and we should still feel safe and secure."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Every child gets the support, love and care that they need.",
+    "response": "Many children do not have their needs met and may require extra support. For example, this can come from school or social care."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the way that a healthy family should treat each other.",
+  "teacherTips": [
+   {
+    "teacherTip": "Pupils who do not have a healthy home environment may find this lesson upsetting. Ensure that you create space for pupils to share their worries with you, and be prepared to record disclosures if appropriate."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Feeling unsafe or being asked to keep secrets."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Who might be part of a family?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "only people who are related to you",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only your mum and dad",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "people you live with and care about",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only people who look like you",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "A trusted adult is someone who keeps you {{}} and listens to you.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "safe"
+     }
+    ]
+   },
+   {
+    "question": "If you feel upset or worried, what is the best thing to do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "keep it a secret and don't tell anyone",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "talk to a trusted adult about how you feel",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignore your feelings and hope they go away",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only tell your teddy bear how you feel",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these shows someone is being kind to their family?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "helping to set the table for dinner",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "shouting at your brother when he borrows your toy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "refusing to share anything with your sister",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "ignoring your parent when they ask you a question",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match each action to whether it shows kindness or unkindness.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sharing your toys"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "shows kindness"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "calling someone names"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "shows unkindness"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "asking someone if they want a hug"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "shows thoughtfulness"
+      }
+     }
+    ]
+   },
+   {
+    "question": "If you ask for help but don't get it, you should keep {{}} until someone listens.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "trying"
+     },
+     {
+      "type": "text",
+      "content": "asking"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Which of these are ways a healthy family shows they care for each other?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignoring each other and not talking",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only thinking about themselves",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "never spending time together",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "helping, sharing and showing kindness",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What word means 'feeling protected and safe from harm'?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "secure"
+     }
+    ]
+   },
+   {
+    "question": "How should a healthy family make you feel?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "scared and worried most of the time",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "safe, happy and secure",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "nervous about what might happen",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "like you need to solve problems alone",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Grown-ups never have worries.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "If grown-ups have worries, it's my fault.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Grown-ups will sometimes have worries and this is normal.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "I should still feel safe even if my grown-ups are worried.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Do all children get the love, support and care they need from their family?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Yes, every child always gets everything they need.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Yes, families alone always meet children's needs.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "No, some children need extra support from school or social care.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "If you feel scared or {{}} around family, you should talk to a trusted adult.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "worried"
+     }
+    ]
+   }
+  ]
+ }
+}

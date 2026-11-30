@@ -1,0 +1,814 @@
+[
+ {
+  "unitSlug": "communities-how-are-we-all-different",
+  "unitTitle": "Communities: How are we all different?",
+  "lessons": [
+   {
+    "lessonSlug": "prejudice-and-discrimination-in-britain",
+    "lessonTitle": "Prejudice and discrimination in Britain"
+   },
+   {
+    "lessonSlug": "stereotypes-and-their-impact",
+    "lessonTitle": "Stereotypes and their impact"
+   },
+   {
+    "lessonSlug": "ageism",
+    "lessonTitle": "Ageism"
+   },
+   {
+    "lessonSlug": "the-equality-act-28131",
+    "lessonTitle": "The Equality Act"
+   }
+  ]
+ },
+ {
+  "unitSlug": "communities-how-can-we-ensure-fairness-and-respect-for-women-and-girls",
+  "unitTitle": "Communities: How can we ensure fairness and respect for women and girls?",
+  "lessons": [
+   {
+    "lessonSlug": "identifying-gender-stereotypes",
+    "lessonTitle": "Identifying gender stereotypes"
+   },
+   {
+    "lessonSlug": "making-the-world-a-fairer-place",
+    "lessonTitle": "Making the world a fairer place"
+   },
+   {
+    "lessonSlug": "challenging-gender-stereotypes",
+    "lessonTitle": "Challenging gender stereotypes"
+   },
+   {
+    "lessonSlug": "how-womens-rights-have-changed-since-the-1800s",
+    "lessonTitle": "How women's rights have changed since the 1800s"
+   }
+  ]
+ },
+ {
+  "unitSlug": "communities-how-can-we-show-respect-to-people-of-different-races-and-cultures",
+  "unitTitle": "Communities: How can we show respect to people of different races and cultures?",
+  "lessons": [
+   {
+    "lessonSlug": "discrimination-and-law-in-britain",
+    "lessonTitle": "Discrimination and law in Britain"
+   },
+   {
+    "lessonSlug": "diversity-in-modern-britain",
+    "lessonTitle": "Diversity in modern Britain"
+   },
+   {
+    "lessonSlug": "the-history-of-racism-in-britain",
+    "lessonTitle": "The history of racism in Britain"
+   },
+   {
+    "lessonSlug": "the-arrival-of-the-windrush-generation",
+    "lessonTitle": "The arrival of the Windrush generation"
+   },
+   {
+    "lessonSlug": "feeling-like-we-belong",
+    "lessonTitle": "Feeling like we belong"
+   },
+   {
+    "lessonSlug": "being-british",
+    "lessonTitle": "Being British"
+   }
+  ]
+ },
+ {
+  "unitSlug": "communities-what-does-it-mean-to-be-british",
+  "unitTitle": "Communities: What does it mean to be British?",
+  "lessons": [
+   {
+    "lessonSlug": "individual-liberty",
+    "lessonTitle": "Individual liberty"
+   },
+   {
+    "lessonSlug": "fundamental-british-values",
+    "lessonTitle": "Fundamental British values"
+   },
+   {
+    "lessonSlug": "democracy",
+    "lessonTitle": "Democracy"
+   },
+   {
+    "lessonSlug": "mutual-respect-and-tolerance",
+    "lessonTitle": "Mutual respect and tolerance"
+   },
+   {
+    "lessonSlug": "rule-of-law",
+    "lessonTitle": "Rule of law"
+   }
+  ]
+ },
+ {
+  "unitSlug": "emotions-how-can-i-manage-my-emotions",
+  "unitTitle": "Emotions: How can I manage my emotions?",
+  "lessons": [
+   {
+    "lessonSlug": "managing-strong-emotions",
+    "lessonTitle": "Managing strong emotions"
+   },
+   {
+    "lessonSlug": "managing-conflict-in-healthy-ways",
+    "lessonTitle": "Managing conflict in healthy ways"
+   },
+   {
+    "lessonSlug": "emotions-and-deep-feelings",
+    "lessonTitle": "Emotions and deep feelings"
+   },
+   {
+    "lessonSlug": "our-emotions-toolkit-strong-emotions",
+    "lessonTitle": "Our emotions toolkit: strong emotions"
+   }
+  ]
+ },
+ {
+  "unitSlug": "emotions-how-can-we-add-to-our-emotions-toolkit",
+  "unitTitle": "Emotions: How can we add to our emotions toolkit?",
+  "lessons": [
+   {
+    "lessonSlug": "managing-my-emotions",
+    "lessonTitle": "Managing my emotions"
+   },
+   {
+    "lessonSlug": "feeling-down-and-lonely",
+    "lessonTitle": "Feeling down and lonely"
+   },
+   {
+    "lessonSlug": "living-happy-lives",
+    "lessonTitle": "Living happy lives"
+   },
+   {
+    "lessonSlug": "our-emotions-toolkit-self-esteem",
+    "lessonTitle": "Our emotions toolkit: self-esteem"
+   }
+  ]
+ },
+ {
+  "unitSlug": "emotions-how-to-manage-new-emotions",
+  "unitTitle": "Emotions: How can we manage challenges?",
+  "lessons": [
+   {
+    "lessonSlug": "facing-challenges",
+    "lessonTitle": "Facing challenges"
+   },
+   {
+    "lessonSlug": "our-emotions-toolkit-challenges",
+    "lessonTitle": "Our emotions toolkit: challenges"
+   },
+   {
+    "lessonSlug": "all-emotions-are-important",
+    "lessonTitle": "All emotions are important"
+   }
+  ]
+ },
+ {
+  "unitSlug": "emotions-managing-our-emotions-through-periods-of-change",
+  "unitTitle": "Emotions: How can we manage our emotions through periods of change?",
+  "lessons": [
+   {
+    "lessonSlug": "we-are-unique",
+    "lessonTitle": "We are unique"
+   },
+   {
+    "lessonSlug": "our-emotional-toolkit-handling-transition",
+    "lessonTitle": "Our emotional toolkit: handling transition"
+   },
+   {
+    "lessonSlug": "we-all-have-mental-health",
+    "lessonTitle": "We all have mental health"
+   }
+  ]
+ },
+ {
+  "unitSlug": "healthy-relationships-are-all-friends-the-same",
+  "unitTitle": "Healthy relationships: Are all friends the same?",
+  "lessons": [
+   {
+    "lessonSlug": "understanding-gender-stereotypes",
+    "lessonTitle": "Understanding gender stereotypes"
+   },
+   {
+    "lessonSlug": "we-are-all-similar-we-are-all-different",
+    "lessonTitle": "We are all similar, we are all different"
+   },
+   {
+    "lessonSlug": "including-people",
+    "lessonTitle": "Including people"
+   },
+   {
+    "lessonSlug": "stopping-sexism-in-our-school",
+    "lessonTitle": "Stopping sexism in our school"
+   }
+  ]
+ },
+ {
+  "unitSlug": "healthy-relationships-are-friendships-ever-perfect",
+  "unitTitle": "Healthy relationships: Are friendships ever perfect?",
+  "lessons": [
+   {
+    "lessonSlug": "making-up-after-arguments",
+    "lessonTitle": "Making up after arguments"
+   },
+   {
+    "lessonSlug": "disagreeing-with-friends",
+    "lessonTitle": "Disagreeing with friends"
+   },
+   {
+    "lessonSlug": "how-to-be-a-good-friend",
+    "lessonTitle": "How to be a good friend"
+   },
+   {
+    "lessonSlug": "healthy-boundaries-with-friends",
+    "lessonTitle": "Healthy boundaries with friends"
+   }
+  ]
+ },
+ {
+  "unitSlug": "healthy-relationships-do-all-families-look-the-same",
+  "unitTitle": "Healthy relationships: Do all families look the same?",
+  "lessons": [
+   {
+    "lessonSlug": "coping-with-grief",
+    "lessonTitle": "Coping with grief"
+   },
+   {
+    "lessonSlug": "challenges-for-families",
+    "lessonTitle": "Challenges for families"
+   },
+   {
+    "lessonSlug": "helping-each-other-to-feel-supported",
+    "lessonTitle": "Helping each other to feel supported"
+   },
+   {
+    "lessonSlug": "family-changes",
+    "lessonTitle": "Family changes"
+   },
+   {
+    "lessonSlug": "celebrating-difference-in-our-community",
+    "lessonTitle": "Celebrating difference in our community"
+   }
+  ]
+ },
+ {
+  "unitSlug": "healthy-relationships-how-can-i-be-a-great-friend",
+  "unitTitle": "Healthy relationships: How can I be a great friend?",
+  "lessons": [
+   {
+    "lessonSlug": "changing-and-ending-friendships",
+    "lessonTitle": "Changing and ending friendships"
+   },
+   {
+    "lessonSlug": "repairing-damaged-friendships",
+    "lessonTitle": "Repairing damaged friendships"
+   },
+   {
+    "lessonSlug": "building-strong-friendships",
+    "lessonTitle": "Building strong friendships"
+   },
+   {
+    "lessonSlug": "maintaining-friendships",
+    "lessonTitle": "Maintaining friendships"
+   }
+  ]
+ },
+ {
+  "unitSlug": "healthy-relationships-how-can-i-help-my-family",
+  "unitTitle": "Healthy relationships: How can I help my family?",
+  "lessons": [
+   {
+    "lessonSlug": "asking-for-help",
+    "lessonTitle": "Asking for help"
+   },
+   {
+    "lessonSlug": "being-a-good-family-member",
+    "lessonTitle": "Being a good family member"
+   },
+   {
+    "lessonSlug": "healthy-and-safe-families",
+    "lessonTitle": "Healthy and safe families"
+   }
+  ]
+ },
+ {
+  "unitSlug": "healthy-relationships-how-can-we-have-healthy-boundaries",
+  "unitTitle": "Healthy relationships: How can we have healthy boundaries?",
+  "lessons": [
+   {
+    "lessonSlug": "mapping-our-boundaries",
+    "lessonTitle": "Mapping our boundaries"
+   },
+   {
+    "lessonSlug": "pressure-to-change-boundaries",
+    "lessonTitle": "Pressure to change boundaries"
+   },
+   {
+    "lessonSlug": "respecting-boundaries-in-friendships",
+    "lessonTitle": "Respecting boundaries in friendships"
+   },
+   {
+    "lessonSlug": "being-an-inclusive-friend",
+    "lessonTitle": "Being an inclusive friend"
+   }
+  ]
+ },
+ {
+  "unitSlug": "healthy-relationships-how-can-we-live-in-harmony",
+  "unitTitle": "Healthy relationships: How can we live in harmony?",
+  "lessons": [
+   {
+    "lessonSlug": "love-living-together-marriage-and-civil-partnership",
+    "lessonTitle": "Love, living together, marriage and civil partnership"
+   },
+   {
+    "lessonSlug": "healthy-romantic-relationships",
+    "lessonTitle": "Healthy romantic relationships"
+   }
+  ]
+ },
+ {
+  "unitSlug": "healthy-relationships-is-there-such-a-thing-as-a-perfect-family",
+  "unitTitle": "Healthy relationships: Is there such a thing as a perfect family?",
+  "lessons": [
+   {
+    "lessonSlug": "no-two-families-are-the-same",
+    "lessonTitle": "No two families are the same"
+   },
+   {
+    "lessonSlug": "family-change-and-challenges",
+    "lessonTitle": "Family change and challenges"
+   }
+  ]
+ },
+ {
+  "unitSlug": "media-influence-how-do-i-decide-what-is-true-online",
+  "unitTitle": "Media influence: How do I decide what is true online?",
+  "lessons": [
+   {
+    "lessonSlug": "recognising-fake-and-ai-generated-images",
+    "lessonTitle": "Recognising fake and AI-generated images"
+   },
+   {
+    "lessonSlug": "online-motivations-and-bias",
+    "lessonTitle": "Online motivations and bias"
+   },
+   {
+    "lessonSlug": "algorithms-and-echo-chambers",
+    "lessonTitle": "Algorithms and echo chambers"
+   },
+   {
+    "lessonSlug": "verifying-what-i-see-online",
+    "lessonTitle": "Verifying what I see online"
+   },
+   {
+    "lessonSlug": "finding-health-information-online",
+    "lessonTitle": "Finding health information online"
+   }
+  ]
+ },
+ {
+  "unitSlug": "media-influence-how-do-i-keep-myself-safe-online",
+  "unitTitle": "Media influence: How do I keep myself safe online?",
+  "lessons": [
+   {
+    "lessonSlug": "the-importance-of-wellbeing",
+    "lessonTitle": "The importance of wellbeing"
+   },
+   {
+    "lessonSlug": "sharing-our-personal-information",
+    "lessonTitle": "Sharing our personal information"
+   },
+   {
+    "lessonSlug": "choosing-what-to-do-online",
+    "lessonTitle": "Choosing what to do online"
+   },
+   {
+    "lessonSlug": "deciding-who-to-trust-online",
+    "lessonTitle": "Deciding who to trust online"
+   },
+   {
+    "lessonSlug": "getting-the-right-kind-of-screen-time",
+    "lessonTitle": "Getting the right kind of screen time"
+   },
+   {
+    "lessonSlug": "how-to-be-responsible-online",
+    "lessonTitle": "How to be responsible online"
+   }
+  ]
+ },
+ {
+  "unitSlug": "media-influence-what-is-fake-news",
+  "unitTitle": "Media influence: What is fake news?",
+  "lessons": [
+   {
+    "lessonSlug": "the-problem-with-fake-news",
+    "lessonTitle": "The problem with fake news"
+   },
+   {
+    "lessonSlug": "understanding-what-we-see-online",
+    "lessonTitle": "Understanding what we see online"
+   },
+   {
+    "lessonSlug": "deciding-what-is-real-and-what-is-fake",
+    "lessonTitle": "Deciding what is real and what is fake"
+   },
+   {
+    "lessonSlug": "understanding-bias",
+    "lessonTitle": "Understanding bias"
+   }
+  ]
+ },
+ {
+  "unitSlug": "media-influence-who-decides-what-i-experience-in-the-online-world",
+  "unitTitle": "Media influence: Who decides what I experience in the online world?",
+  "lessons": [
+   {
+    "lessonSlug": "understanding-my-power-online",
+    "lessonTitle": "Understanding my power online"
+   },
+   {
+    "lessonSlug": "the-power-of-data",
+    "lessonTitle": "The power of data"
+   },
+   {
+    "lessonSlug": "understanding-online-influencers",
+    "lessonTitle": "Understanding online influencers"
+   },
+   {
+    "lessonSlug": "how-algorithms-influence-what-we-see",
+    "lessonTitle": "How algorithms influence what we see"
+   }
+  ]
+ },
+ {
+  "unitSlug": "our-online-lives-how-can-i-be-kind-and-happy-online",
+  "unitTitle": "Our online lives: How can I be kind and happy online?",
+  "lessons": [
+   {
+    "lessonSlug": "the-rules-for-friendship-online",
+    "lessonTitle": "The rules for friendship online"
+   },
+   {
+    "lessonSlug": "what-to-do-if-we-feel-uncomfortable-online",
+    "lessonTitle": "What to do if we feel uncomfortable online"
+   },
+   {
+    "lessonSlug": "keeping-safe-in-the-online-world",
+    "lessonTitle": "Keeping safe in the online world"
+   },
+   {
+    "lessonSlug": "our-favourite-things-online",
+    "lessonTitle": "Our favourite things online"
+   },
+   {
+    "lessonSlug": "deciding-if-a-question-is-too-personal",
+    "lessonTitle": "Deciding if a question is too personal"
+   }
+  ]
+ },
+ {
+  "unitSlug": "our-online-lives-how-do-i-decide-who-to-trust-online",
+  "unitTitle": "Our online lives: How do I decide who to trust online?",
+  "lessons": [
+   {
+    "lessonSlug": "understanding-who-uses-the-internet",
+    "lessonTitle": "Understanding who uses the internet"
+   },
+   {
+    "lessonSlug": "knowing-who-to-trust-online",
+    "lessonTitle": "Knowing who to trust online"
+   },
+   {
+    "lessonSlug": "understanding-who-we-can-interact-with-online",
+    "lessonTitle": "Understanding who we can interact with online"
+   },
+   {
+    "lessonSlug": "communicating-online-safely",
+    "lessonTitle": "Communicating online safely"
+   }
+  ]
+ },
+ {
+  "unitSlug": "our-online-lives-how-do-i-thrive-online",
+  "unitTitle": "Our online lives: How do I thrive online?",
+  "lessons": [
+   {
+    "lessonSlug": "dangers-to-watch-out-for-in-the-online-space",
+    "lessonTitle": "Dangers to watch out for in the online space"
+   },
+   {
+    "lessonSlug": "group-chats",
+    "lessonTitle": "Group chats"
+   },
+   {
+    "lessonSlug": "online-comparisons",
+    "lessonTitle": "Online comparisons"
+   },
+   {
+    "lessonSlug": "thriving-online",
+    "lessonTitle": "Thriving online"
+   }
+  ]
+ },
+ {
+  "unitSlug": "our-online-lives-what-should-i-share-online",
+  "unitTitle": "Our online lives: What should I share online?",
+  "lessons": [
+   {
+    "lessonSlug": "power-in-the-online-space",
+    "lessonTitle": "Power in the online space"
+   },
+   {
+    "lessonSlug": "deciding-what-to-share-online",
+    "lessonTitle": "Deciding what to share online"
+   },
+   {
+    "lessonSlug": "discrimination-in-the-online-space",
+    "lessonTitle": "Discrimination in the online space"
+   },
+   {
+    "lessonSlug": "peer-pressure-online",
+    "lessonTitle": "Peer pressure online"
+   }
+  ]
+ },
+ {
+  "unitSlug": "physical-health-how-can-i-get-active-and-eat-well-every-day",
+  "unitTitle": "Physical health: How can I get active and eat well every day?",
+  "lessons": [
+   {
+    "lessonSlug": "making-an-activity-plan",
+    "lessonTitle": "Making an activity plan"
+   },
+   {
+    "lessonSlug": "choosing-food-carefully",
+    "lessonTitle": "Choosing food carefully"
+   },
+   {
+    "lessonSlug": "keeping-our-bodies-strong",
+    "lessonTitle": "Keeping our bodies strong"
+   },
+   {
+    "lessonSlug": "a-healthy-week",
+    "lessonTitle": "A healthy week"
+   }
+  ]
+ },
+ {
+  "unitSlug": "physical-health-how-do-i-plan-a-healthy-week",
+  "unitTitle": "Physical health: How do I plan a healthy week?",
+  "lessons": [
+   {
+    "lessonSlug": "enjoying-an-active-week",
+    "lessonTitle": "Enjoying an active week"
+   },
+   {
+    "lessonSlug": "creating-a-healthy-meal",
+    "lessonTitle": "Creating a healthy meal"
+   }
+  ]
+ },
+ {
+  "unitSlug": "physical-health-is-it-hard-to-be-healthy",
+  "unitTitle": "Physical health: Is it hard to be healthy?",
+  "lessons": [
+   {
+    "lessonSlug": "pressure-to-look-a-certain-way",
+    "lessonTitle": "Pressure to look a certain way"
+   },
+   {
+    "lessonSlug": "how-to-have-a-healthy-and-balanced-week",
+    "lessonTitle": "How to have a healthy and balanced week"
+   },
+   {
+    "lessonSlug": "differences-in-our-health",
+    "lessonTitle": "Differences in our health"
+   }
+  ]
+ },
+ {
+  "unitSlug": "physical-health-what-makes-a-balanced-lifestyle",
+  "unitTitle": "Physical health: What makes a balanced lifestyle?",
+  "lessons": [
+   {
+    "lessonSlug": "keeping-my-body-healthy",
+    "lessonTitle": "Keeping my body healthy"
+   },
+   {
+    "lessonSlug": "the-importance-of-sleep-and-rest",
+    "lessonTitle": "The importance of sleep and rest"
+   },
+   {
+    "lessonSlug": "healthy-teeth",
+    "lessonTitle": "Healthy teeth"
+   }
+  ]
+ },
+ {
+  "unitSlug": "power-in-relationships-how-do-i-get-help-if-i-dont-feel-safe",
+  "unitTitle": "Power in relationships: How do I get help if I don't feel safe?",
+  "lessons": [
+   {
+    "lessonSlug": "understanding-peer-pressure",
+    "lessonTitle": "Understanding peer pressure"
+   },
+   {
+    "lessonSlug": "finding-support-when-i-feel-unsafe",
+    "lessonTitle": "Finding support when I feel unsafe"
+   },
+   {
+    "lessonSlug": "feeling-powerful",
+    "lessonTitle": "Feeling powerful"
+   }
+  ]
+ },
+ {
+  "unitSlug": "power-in-relationships-what-are-my-boundaries",
+  "unitTitle": "Power in relationships: What are my boundaries?",
+  "lessons": [
+   {
+    "lessonSlug": "why-saying-no-is-important",
+    "lessonTitle": "Why saying 'no' is important"
+   },
+   {
+    "lessonSlug": "understanding-my-boundaries",
+    "lessonTitle": "Understanding my boundaries"
+   }
+  ]
+ },
+ {
+  "unitSlug": "power-in-relationships-what-does-a-healthy-relationships-feel-like-g2780",
+  "unitTitle": "Power in relationships: What does a healthy relationship feel like?",
+  "lessons": [
+   {
+    "lessonSlug": "pressure-from-friends",
+    "lessonTitle": "Pressure from friends"
+   },
+   {
+    "lessonSlug": "healthy-friendships",
+    "lessonTitle": "Healthy friendships"
+   },
+   {
+    "lessonSlug": "healthy-families",
+    "lessonTitle": "Healthy families"
+   },
+   {
+    "lessonSlug": "pressure-from-adults",
+    "lessonTitle": "Pressure from adults"
+   }
+  ]
+ },
+ {
+  "unitSlug": "power-in-relationships-who-does-my-body-belong-to",
+  "unitTitle": "Power in relationships: Who does my body belong to?",
+  "lessons": [
+   {
+    "lessonSlug": "amazing-bodies",
+    "lessonTitle": "Amazing bodies"
+   },
+   {
+    "lessonSlug": "my-body-belongs-to-me",
+    "lessonTitle": "My body belongs to me"
+   }
+  ]
+ },
+ {
+  "unitSlug": "puberty-how-will-i-change-as-i-grow-up",
+  "unitTitle": "Puberty: How will I change as I grow up?",
+  "lessons": [
+   {
+    "lessonSlug": "menstruation",
+    "lessonTitle": "Menstruation"
+   },
+   {
+    "lessonSlug": "how-we-change-during-puberty",
+    "lessonTitle": "How we change during puberty"
+   },
+   {
+    "lessonSlug": "staying-clean-during-puberty",
+    "lessonTitle": "Staying clean during puberty"
+   }
+  ]
+ },
+ {
+  "unitSlug": "puberty-what-happens-during-adolescence",
+  "unitTitle": "Puberty: What happens during adolescence?",
+  "lessons": [
+   {
+    "lessonSlug": "emotional-changes-during-puberty",
+    "lessonTitle": "Emotional changes during puberty"
+   },
+   {
+    "lessonSlug": "male-and-female-changes-during-puberty",
+    "lessonTitle": "Male and female changes during puberty"
+   },
+   {
+    "lessonSlug": "physical-changes-during-puberty",
+    "lessonTitle": "Physical changes during puberty"
+   }
+  ]
+ },
+ {
+  "unitSlug": "risky-substances-why-do-people-get-addicted",
+  "unitTitle": "Risky substances: Why do people get addicted?",
+  "lessons": [
+   {
+    "lessonSlug": "the-facts-about-smoking-and-vaping",
+    "lessonTitle": "The facts about smoking and vaping"
+   },
+   {
+    "lessonSlug": "understanding-addiction",
+    "lessonTitle": "Understanding addiction"
+   }
+  ]
+ },
+ {
+  "unitSlug": "risky-substances-why-do-people-use-alcohol-and-drugs",
+  "unitTitle": "Risky substances: Why do people use alcohol and drugs?",
+  "lessons": [
+   {
+    "lessonSlug": "the-facts-about-drugs",
+    "lessonTitle": "The facts about drugs"
+   },
+   {
+    "lessonSlug": "the-facts-about-alcohol",
+    "lessonTitle": "The facts about alcohol"
+   }
+  ]
+ },
+ {
+  "unitSlug": "staying-safe-and-healthy-how-can-i-avoid-harm",
+  "unitTitle": "Staying safe and healthy: How can I avoid harm?",
+  "lessons": [
+   {
+    "lessonSlug": "fire-safety-burns-and-fireworks",
+    "lessonTitle": "Fire safety, burns and fireworks"
+   },
+   {
+    "lessonSlug": "identifying-hazards",
+    "lessonTitle": "Identifying hazards"
+   },
+   {
+    "lessonSlug": "the-importance-of-vaccines",
+    "lessonTitle": "The importance of vaccines"
+   },
+   {
+    "lessonSlug": "reporting-an-emergency",
+    "lessonTitle": "Reporting an emergency"
+   }
+  ]
+ },
+ {
+  "unitSlug": "staying-safe-and-healthy-how-can-i-save-a-life",
+  "unitTitle": "Staying safe and healthy: How can I save a life?",
+  "lessons": [
+   {
+    "lessonSlug": "head-injuries",
+    "lessonTitle": "Head injuries"
+   },
+   {
+    "lessonSlug": "basic-first-aid",
+    "lessonTitle": "Basic first aid"
+   },
+   {
+    "lessonSlug": "asthma-28479",
+    "lessonTitle": "What is asthma?"
+   }
+  ]
+ },
+ {
+  "unitSlug": "staying-safe-and-healthy-how-can-i-stay-safe-on-a-trip",
+  "unitTitle": "Staying safe and healthy: How can I stay safe while out and about?",
+  "lessons": [
+   {
+    "lessonSlug": "staying-safe-near-water",
+    "lessonTitle": "Staying safe near water"
+   },
+   {
+    "lessonSlug": "staying-safe-near-railways",
+    "lessonTitle": "Staying safe near railways"
+   },
+   {
+    "lessonSlug": "dangers-on-the-road",
+    "lessonTitle": "Dangers on the road"
+   }
+  ]
+ },
+ {
+  "unitSlug": "staying-safe-and-healthy-how-do-i-avoid-getting-ill",
+  "unitTitle": "Staying safe and healthy: How do I avoid getting ill?",
+  "lessons": [
+   {
+    "lessonSlug": "keeping-our-bodies-clean-and-healthy",
+    "lessonTitle": "Keeping our bodies clean and healthy"
+   },
+   {
+    "lessonSlug": "preventing-the-spread-of-disease",
+    "lessonTitle": "Preventing the spread of disease"
+   },
+   {
+    "lessonSlug": "sunburn-stings-allergies-and-anaphylaxis",
+    "lessonTitle": "Sunburn, stings, allergies and anaphylaxis"
+   }
+  ]
+ }
+]

@@ -1,0 +1,439 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "healthy-relationships-are-all-friends-the-same",
+ "unitTitle": "Healthy relationships: Are all friends the same?",
+ "slug": "understanding-gender-stereotypes",
+ "title": "Understanding gender stereotypes",
+ "summary": {
+  "lessonTitle": "Understanding gender stereotypes",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/understanding-gender-stereotypes",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/understanding-gender-stereotypes",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-are-all-friends-the-same",
+    "unitTitle": "Healthy relationships: Are all friends the same?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "assumption",
+    "description": "a feeling or belief about something or someone which is not based on evidence"
+   },
+   {
+    "keyword": "stereotype",
+    "description": "an unfair belief about someone based on their characteristics"
+   },
+   {
+    "keyword": "harmful",
+    "description": "something that can hurt you or others or make you feel bad"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Our gender has a significant impact on our life."
+   },
+   {
+    "keyLearningPoint": "Stereotypes are assumptions made about another person, which are often wrong."
+   },
+   {
+    "keyLearningPoint": "Stereotypes do not give a full picture of a person."
+   },
+   {
+    "keyLearningPoint": "Stereotypes can be harmful."
+   },
+   {
+    "keyLearningPoint": "Stereotypes limit what we imagine is possible."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "There are some jobs and careers that only males can do properly.",
+    "response": "Males and females can do a range of different jobs and careers."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe what gender stereotypes are and explain why they are harmful.",
+  "teacherTips": [
+   {
+    "teacherTip": "You may wish to consult your RSHE or DSL lead before teaching this lesson."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Historic or outdated representations of people that may portray inequality or injustice."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match each word with its definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "respect"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating others kindly by valuing their feelings, ideas and boundaries"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "compromise"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an agreement where all people are happy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "unique"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being one of a kind or different from others"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What is a boundary?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "giving someone a compliment",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "when people disagree and give reasons why they think their idea is correct",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "an imaginary line separating what we will and won't allow",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "controlling someone else's behaviour when it does not directly affect us",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the statements with whether they are true or false.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Only some people are unique."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "false"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Humans are more similar than different."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "true"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Being different is not a bad thing."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "true"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "It's ok to treat people unfairly."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "false"
+      }
+     }
+    ]
+   },
+   {
+    "question": "We can {{}} things when people have different ideas to ourselves.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "learn"
+     },
+     {
+      "type": "text",
+      "content": "find out"
+     }
+    ]
+   },
+   {
+    "question": "How can we make others feel welcome in class?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "accept people for who they are",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignore bullying",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "support victims of bullying",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "make friends with different people",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only make friends with people similar to us",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which word is missing? Bullying can take the form of physical, emotional or {{}} unkindness.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "silent",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "family",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "friendship",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "discriminatory",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words with their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "harmful"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that can hurt you or others or make you feel bad"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "assumption"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a belief about something or someone which is not based on evidence"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "stereotype"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an unfair belief about someone based on their characteristics"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "There are some jobs and careers that only males can do properly.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Males and females can do a range of different jobs and careers.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Stereotypes do not give a full picture of a person.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Stereotypes are assumptions made about another person that are usually correct.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Stereotypes can be {{}}, for example, if they make someone feel bad about who they are.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "harmful"
+     },
+     {
+      "type": "text",
+      "content": "bad"
+     },
+     {
+      "type": "text",
+      "content": "hurtful"
+     }
+    ]
+   },
+   {
+    "question": "Which are examples of a gender stereotype?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Dancing is only for girls.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Sport is for everyone.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Boys should only have short hair.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Some girls are great at maths.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true and which are false?",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "only girls can cry"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "false"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "only girls can like art"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "false"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "only boys can play basketball"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "false"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "only boys can be pilots"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "false"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "anyone can be a plumber"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "true"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "anyone can be a beautician"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "true"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

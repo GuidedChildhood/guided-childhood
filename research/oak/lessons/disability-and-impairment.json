@@ -1,0 +1,392 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "communities-how-can-we-better-understand-and-respect-people-with-disabilities",
+ "unitTitle": "Communities: How can we better understand and respect people with disabilities?",
+ "slug": "disability-and-impairment",
+ "title": "Disability and impairment",
+ "summary": {
+  "lessonTitle": "Disability and impairment",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/disability-and-impairment",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/disability-and-impairment",
+  "units": [
+   {
+    "unitSlug": "communities-how-can-we-better-understand-and-respect-people-with-disabilities",
+    "unitTitle": "Communities: How can we better understand and respect people with disabilities?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "impairment",
+    "description": "a characteristic or feature that might impact the way that a person’s body or mind functions, their physical appearance, or cause them pain"
+   },
+   {
+    "keyword": "disabilities",
+    "description": "the barriers experienced by a person with impairments in a world that is not designed for their needs"
+   },
+   {
+    "keyword": "barrier",
+    "description": "anything that stops or prevents something from happening or being achieved"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Impairment and disability are not the same thing."
+   },
+   {
+    "keyLearningPoint": "We can make life fairer for people with disabilities by changing how we act and design places."
+   },
+   {
+    "keyLearningPoint": "The social model of disability says people are disabled by barriers in the world around them."
+   },
+   {
+    "keyLearningPoint": "People can be held back if others don’t make adjustments for their needs."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "People with disabilities could solve their problems if they just tried harder.",
+    "response": "It's a harmful myth that people with disabilities face issues because of a lack of effort. The lives of people with disabilities can be improved by adapting the environment, removing barriers to their inclusion, participation and ability to thrive."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe some of the barriers for people with disabilities.",
+  "teacherTips": [
+   {
+    "teacherTip": "Consider how you are applying the social model of disability to your classroom environment. Without pointing out individuals, discuss how the buildings and lessons at school have been adapted to include people with learning difficulties and disabilities."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "A {{}} is a group of people brought together by shared attitudes, interests, beliefs or location.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "community",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "diversity",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "responsible",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "You can only belong to one community.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "You can belong to more than one community.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Being part of a community makes us feel isolated.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Being part of a community makes us feel like we belong.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Having a {{}} community means that we can represent a range of voices and experiences.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "diverse"
+     },
+     {
+      "type": "text",
+      "content": "multi-cultural"
+     },
+     {
+      "type": "text",
+      "content": "varied"
+     },
+     {
+      "type": "text",
+      "content": "inclusive"
+     }
+    ]
+   },
+   {
+    "question": "Being part of a responsible community means:",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "excluding people",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only listening to some opinions",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "including everyone",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "listening to everyone's opinions",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "being unfair in decision-making",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How could communities raise awareness or campaign for change? They could ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "start a petition for an important cause",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "give a speech encouraging others to join",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "keep their ideas to themselves",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "make a leaflet to raise awareness",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are **false**?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Only community leaders have responsibilities within it.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Everyone within a community has the responsibility to make sure it's kept safe.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Everyone within a community has the responsibility to make sure it's inclusive.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Communities are shared spaces.",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "impairment"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a characteristic that may impact how a person's body or mind functions"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "disabilities"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "barriers experienced by a person with impairments"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "barrier"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "anything that stops or prevents something from happening"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Impairment and disability are the same thing.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Impairment and disability are not the same thing.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "An impairment is caused by barriers in the environment.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "A disability is caused by barriers in the environment.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "The {{}} of disability suggests that it is barriers in society that cause a person's disability, not the impairment itself.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "social model"
+     }
+    ]
+   },
+   {
+    "question": "Match the type of barrier to the example.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "no lift for mobility aid users"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "physical"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "font too small for visually impaired"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "communication"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "make assumptions about impaired people"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "attitudinal"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these adjustments could help improve accessibility for someone who is hearing impaired?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "braille or large font",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "British Sign Language (BSL) interpreters",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a hearing induction loop",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ramps or lift access",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "People with disabilities could overcome barriers if ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they tried a little harder",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "people's attitudes towards those with disabilities improve",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "society thinks carefully about the way in which places are designed",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

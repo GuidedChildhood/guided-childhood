@@ -1,0 +1,81 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "staying-safe-and-healthy-how-can-i-save-a-life",
+ "unitTitle": "Staying safe and healthy: How can I save a life?",
+ "slug": "asthma-28479",
+ "title": "What is asthma?",
+ "summary": {
+  "lessonTitle": "What is asthma?",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/asthma-28479",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/asthma-28479",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-how-can-i-save-a-life",
+    "unitTitle": "Staying safe and healthy: How can I save a life?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "lungs",
+    "description": "a pair of organs in the body that supply the body with oxygen"
+   },
+   {
+    "keyword": "asthma",
+    "description": "a lung condition that can cause breathing difficulties"
+   },
+   {
+    "keyword": "asthma attack",
+    "description": "when the symptoms of asthma get worse for a short period of time"
+   },
+   {
+    "keyword": "inhaler",
+    "description": "a type of medicine that is breathed into the lungs, it can be used to treat the symptoms of asthma"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Our lungs allow us to breathe which keeps us alive."
+   },
+   {
+    "keyLearningPoint": "Asthma is a lung condition that can cause someone to have breathing difficulties."
+   },
+   {
+    "keyLearningPoint": "An asthma attack makes breathing more difficult and is caused by muscles in the lungs spasming."
+   },
+   {
+    "keyLearningPoint": "If someone has an asthma attack, they should be given their inhaler."
+   },
+   {
+    "keyLearningPoint": "In some cases, 999 should be called if someone has an asthma attack."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "People with asthma should not do exercise in case it makes their breathing worse.",
+    "response": "Exercise can improve lung health for people with asthma and forms part of a healthy lifestyle. People with asthma can still do exercise, but should take breaks and have their inhaler available in case their symptoms worsen."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain what asthma is and how to help someone who is having an asthma attack.",
+  "teacherTips": [
+   {
+    "teacherTip": "It may be useful to remind pupils that everyone with asthma is different and may have different symptoms and triggers."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

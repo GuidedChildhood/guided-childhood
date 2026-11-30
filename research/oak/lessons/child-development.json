@@ -1,0 +1,409 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "healthy-relationships-what-is-good-parenting",
+ "unitTitle": "Healthy relationships: What is good parenting?",
+ "slug": "child-development",
+ "title": "Child development",
+ "summary": {
+  "lessonTitle": "Child development",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/child-development",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/child-development",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-what-is-good-parenting",
+    "unitTitle": "Healthy relationships: What is good parenting?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "infancy",
+    "description": "the stage of childhood from birth to two years of age"
+   },
+   {
+    "keyword": "early childhood",
+    "description": "the stage of childhood from two to six years of age"
+   },
+   {
+    "keyword": "middle childhood",
+    "description": "the stage of childhood from six to twelve years of age"
+   },
+   {
+    "keyword": "adolescence",
+    "description": "the stage of development from twelve to eighteen years of age"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Parenting plays a crucial role in childhood development."
+   },
+   {
+    "keyLearningPoint": "There are four stages in childhood development: infancy, early childhood, middle childhood and adolescence."
+   },
+   {
+    "keyLearningPoint": "Each stage is marked by different physical, cognitive, social and emotional changes."
+   },
+   {
+    "keyLearningPoint": "Each stage has challenges for a child to overcome."
+   },
+   {
+    "keyLearningPoint": "Parents and carers support children through these challenges, which change as they grow and develop."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Children need parents and carers to fulfil the same roles throughout their childhood.",
+    "response": "Parents and carers have the roles of caregiver, teacher, disciplinarian, supporter and role model which are needed throughout childhood. However, the emphasis and importance of each role will change over time and at different stages."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain the different parenting roles needed for the different stages in childhood development.",
+  "teacherTips": [
+   {
+    "teacherTip": "Have pupils think about parents or carers they know who have children of different ages, and ask them to identify the roles those parents or carers play."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which parenting style is categorised as having strict rules, high control and limited emotional warmth?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "authoritative",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "authoritarian",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "permissive",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "uninvolved",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which parenting style is categorised as having low emotional involvement and minimal rules or expectations?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "uninvolved"
+     },
+     {
+      "type": "text",
+      "content": "uninvolved parenting"
+     },
+     {
+      "type": "text",
+      "content": "uninvolved parenting style"
+     },
+     {
+      "type": "text",
+      "content": "the uninvolved parenting style"
+     },
+     {
+      "type": "text",
+      "content": "the uninvolved style"
+     }
+    ]
+   },
+   {
+    "question": "If a parent/carer always gives in when their child has a tantrum in a shop, what is the child most likely to learn?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "that tantrums are embarrassing and should be avoided",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "that their parent/carer is inconsistent and unpredictable",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "that tantrums are an effective way to get what they want",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "that shopping is a stressful experience for the whole family",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match each parenting approach to its likely outcome for the child.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "very strict with many rules"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "may rebel or lack confidence"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "warm but with clear expectations"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "usually well-balanced development"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "few rules, very relaxed"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "might struggle with boundaries"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "little involvement or attention"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "may feel neglected"
+      }
+     }
+    ]
+   },
+   {
+    "question": "'Bubble parenting' shows no parent/carer needs to be {{}} - being mostly authoritative is good enough.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "perfect"
+     }
+    ]
+   },
+   {
+    "question": "Name one way that a child might behave if their parents/carers set no rules at home.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "They become more creative and independent in their thinking.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "They develop better problem-solving skills on their own.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "They struggle to understand what behaviour is appropriate.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "They learn to make responsible choices without guidance.",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Which term refers to the stage of childhood from birth to two years of age?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "infancy"
+     }
+    ]
+   },
+   {
+    "question": "Match each area of child development to what it involves.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "physical development"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "movement and body growth"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "cognitive development"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "understanding and knowledge"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emotional development"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feelings and moods"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "social development"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "interactions with others"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which parental role is most important for an infant who is just learning to walk and talk?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "being a caregiver who meets their basic needs and provides comfort",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "being a supporter who encourages their individual interests and hobbies",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "being a teacher who helps them with homework and academic skills",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "being a role model who demonstrates complex social relationships",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which types of external support can parents/carers rely on?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "only themselves",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the child they are parenting",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "community resources",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "extended family",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match each stage of childhood development to the correct age group.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "early childhood"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "two to six years"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "middle childhood"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "six to twelve years"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "adolescence"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "twelve to eighteen years"
+      }
+     }
+    ]
+   },
+   {
+    "question": "A 14-year-old wants to choose their own clothes but also worries about fitting in with friends. This shows ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they are confused and need their parents/carers to make decisions for them.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the normal tension between wanting independence and wanting to belong.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they lack confidence and should focus more on their schoolwork instead.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they are being influenced too much by social media.",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,437 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "healthy-intimate-relationships-what-influences-risky-sexual-behaviour",
+ "unitTitle": "Healthy intimate relationships: What influences risky sexual behaviour?",
+ "slug": "safety-respect-and-trust-in-intimate-relationships",
+ "title": "Safety, respect and trust in intimate relationships",
+ "summary": {
+  "lessonTitle": "Safety, respect and trust in intimate relationships",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/safety-respect-and-trust-in-intimate-relationships",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/safety-respect-and-trust-in-intimate-relationships",
+  "units": [
+   {
+    "unitSlug": "healthy-intimate-relationships-what-influences-risky-sexual-behaviour",
+    "unitTitle": "Healthy intimate relationships: What influences risky sexual behaviour?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "respect",
+    "description": "being considerate of others and the world around you; treating people fairly and how you would like to be treated"
+   },
+   {
+    "keyword": "trust",
+    "description": "the confidence that someone will act in your best interest and be honest with you"
+   },
+   {
+    "keyword": "consent",
+    "description": "everyone involved clearly agrees to sexual activity without pressure; it's freely given, can be withdrawn anytime, and requires understanding"
+   },
+   {
+    "keyword": "boundary",
+    "description": "an imaginary line separating what we will and won't allow"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Healthy intimate relationships are built on mutual respect, trust and open communication."
+   },
+   {
+    "keyLearningPoint": "Consent is essential in all relationships; it must be freely given, enthusiastic and can be withdrawn at any time."
+   },
+   {
+    "keyLearningPoint": "Any behaviour that causes fear, pain, or restricts someone’s movement or breathing is unsafe and against the law."
+   },
+   {
+    "keyLearningPoint": "Everyone has the right to feel safe, respected and in control of what happens to their body."
+   },
+   {
+    "keyLearningPoint": "If a relationship feels unsafe or uncomfortable, support is always available from trusted adults or organisations."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Physical closeness means someone always cares about you.",
+    "response": "Real care and affection never involve fear, pain or pressure. Any behaviour that makes a person feel scared, trapped or unable to breathe is unsafe and illegal, no matter the intention."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain the qualities of a healthy intimate relationship, describe unsafe or harmful behaviours, and explain where to get help and support.",
+  "teacherTips": [
+   {
+    "teacherTip": "Speak to your RSHE lead or DSL before teaching this lesson. Reinforce that pupils have the right to feel safe and can always seek help from trusted adults or organisations such as Childline."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "Grooming, exploitation, coercion, harassment, rape."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "Depiction or discussion of sexual or domestic abuse or violence, including  threats of or the aftermath of."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "References to forced marriage, violence against women and girls."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which of these is an example of someone respecting your boundaries?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignoring you when you say 'no'",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "trying to persuade you to change your mind",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "stopping immediately when you say you're uncomfortable",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "saying you're overreacting",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "If something in a relationship feels wrong or uncomfortable, you should speak to a {{}} adult.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "trusted"
+     }
+    ]
+   },
+   {
+    "question": "What is a key sign that someone genuinely cares about you?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they never make you feel scared, pressured or uncomfortable",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they always want to spend time together",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they get jealous when you see friends",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "physical closeness is always present",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What does consent mean?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "doing what someone asks to avoid conflict",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "going along with what everyone else is doing",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "not saying no when asked",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "clearly agreeing to something without pressure",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "If someone stays silent when asked if they want to do something, does this mean they've given consent?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Yes, silence means they agree.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "No, saying nothing is not the same as giving consent.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Yes, if they don't say no then it's fine.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It depends on the situation.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match each scenario to whether consent is present or not present.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "someone says \"yes\" enthusiastically"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "consent is present verbally"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "someone is pressured until they agree"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "consent is not present verbally or non-verbally"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "someone nods & says \"ok, sure!\""
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "consent is present verbally and non-verbally"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "someone shakes their head & says \"fine\""
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "consent is not present non-verbally"
+      }
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "In a healthy relationship, consent should be ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "assumed once you've been together a while",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "ongoing and negotiated each time",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "given once at the start and that's enough",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only needed for certain activities",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What does it mean to respect someone in a relationship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "doing whatever they tell you to do",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "always agreeing with everything they say",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "treating them fairly and how you'd like to be treated",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "never disagreeing with them",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Trust means believing someone will be {{}} with you.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "honest"
+     },
+     {
+      "type": "text",
+      "content": "real"
+     },
+     {
+      "type": "text",
+      "content": "truthful"
+     }
+    ]
+   },
+   {
+    "question": "Match each situation to whether it shows a healthy or unhealthy relationship dynamic.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "partner stops when you say \"no\""
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "healthy relationship as boundaries respected"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "feeling scared to disagree"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "unhealthy relationship as no mutual respect"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "lots of messages after you ask for space"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "unhealthy relationship as boundaries not respected"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "able to express your feelings openly"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "healthy relationship as mutual respect"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Any behaviour that causes fear, pain, or restricts someone’s movement or breathing is unsafe and ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "against the law"
+     },
+     {
+      "type": "text",
+      "content": "illegal"
+     }
+    ]
+   },
+   {
+    "question": "Fiona's friend tells her that their partner keeps pressuring them to do things they're uncomfortable with. What should Fiona suggest her friend does?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "just avoid seeing their partner for a while",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "contact organisations like Childline or Refuge",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "keep it private because it's embarrassing",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "give their partner another chance first",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "speak to a trusted adult",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

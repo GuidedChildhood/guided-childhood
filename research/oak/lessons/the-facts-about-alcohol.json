@@ -1,0 +1,351 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "risky-substances-why-do-people-use-alcohol-and-drugs",
+ "unitTitle": "Risky substances: Why do people use alcohol and drugs?",
+ "slug": "the-facts-about-alcohol",
+ "title": "The facts about alcohol",
+ "summary": {
+  "lessonTitle": "The facts about alcohol",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/the-facts-about-alcohol",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/the-facts-about-alcohol",
+  "units": [
+   {
+    "unitSlug": "risky-substances-why-do-people-use-alcohol-and-drugs",
+    "unitTitle": "Risky substances: Why do people use alcohol and drugs?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "alcohol",
+    "description": "a special sort of liquid that can change how people feel and act; it is found in drinks like beer and wine"
+   },
+   {
+    "keyword": "poisoning",
+    "description": "when someone eats, drinks or touches something that can harm their body, like a dangerous chemical or some plants or foods"
+   },
+   {
+    "keyword": "addiction",
+    "description": "when someone cannot stop taking a substance"
+   },
+   {
+    "keyword": "dependency",
+    "description": "in this context, a feeling of needing alcohol to carry out normal daily activities"
+   },
+   {
+    "keyword": "boundary",
+    "description": "an imaginary line separating what a person will and won't allow"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "It is illegal to buy alcohol under the age of 18."
+   },
+   {
+    "keyLearningPoint": "Although many adults do drink alcohol responsibly, it can still be risky for their health."
+   },
+   {
+    "keyLearningPoint": "Dangers include loss of control, risk-taking, alcohol poisoning and addiction."
+   },
+   {
+    "keyLearningPoint": "There are a number of motivations for drinking alcohol."
+   },
+   {
+    "keyLearningPoint": "Peer pressure is a strong influlence for young people and it is important to have strong boundaries around alcohol."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "It's fine to drink alcohol because everybody does it.",
+    "response": "Although many adults drink alcohol responsibly, there are also many issues that arise from people drinking too much, such as addiction, health problems and relationship difficulties."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the effects and risks of alcohol and explain why some people choose to drink alcohol.",
+  "teacherTips": [
+   {
+    "teacherTip": "Do not glamourise or demonise alcohol use. Although drinking alcohol is normal for many adults, drinking culture is sometimes unhealthy. Also be sensitive to the fact that some children will have family members with dependency problems, and this may be a sensitive issue for them."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "A drug is a substance that affects the way our {{}} and mind work.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "body"
+     },
+     {
+      "type": "text",
+      "content": "bodies"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are drugs?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "alcohol",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "water",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "cigarettes",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "paracetamol",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Can you match the following drugs to where they are are commonly found?",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "ibuprofen"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "pain relief tablets"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "caffeine"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "coffee, tea and energy drinks"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "nicotine"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "cigarettes"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Many drugs are addictive which means not being able to {{}} taking a substance.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "stop"
+     },
+     {
+      "type": "text",
+      "content": "give up"
+     }
+    ]
+   },
+   {
+    "question": "To stay safe in tricky situations, it is helpful to have clear...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "junctions",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "boundaries",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "outlets",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Put these statements in order from most assertive to least assertive when trying to refuse peer pressure.",
+    "questionType": "order",
+    "answers": [
+     {
+      "order": 1,
+      "type": "text",
+      "content": "No, I don't want to."
+     },
+     {
+      "order": 2,
+      "type": "text",
+      "content": "I'm not sure whether I should."
+     },
+     {
+      "order": 3,
+      "type": "text",
+      "content": "I might try a little bit."
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Alcohol is a strong chemical that affects the {{}} and mind.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "body"
+     }
+    ]
+   },
+   {
+    "question": "Alcohol is commonly found in:",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "beer",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "wine",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "cola",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "spirits",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are short-term effects of alcohol?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "organs are damaged",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "your brain and nervous system slow down",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "your heart rate speeds up",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "impact on relationships and employment",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "In the UK, it is illegal for anyone under the age of {{}} years to drink or buy alcohol.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "18"
+     },
+     {
+      "type": "text",
+      "content": "eighteen"
+     }
+    ]
+   },
+   {
+    "question": "Being unable to stop drinking alcohol, even when it is causing harm, is an example of:",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "addiction",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "connection",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "obsession",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "People might choose to drink alcohol because...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they give into peer pressure.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they are curious about the taste.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "it helps them to remember their worries.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "it might make them feel more confident.",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

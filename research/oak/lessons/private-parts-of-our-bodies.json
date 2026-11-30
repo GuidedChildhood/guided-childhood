@@ -1,0 +1,389 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "power-in-relationships-should-i-keep-secrets",
+ "unitTitle": "Power in relationships: Should I keep secrets?",
+ "slug": "private-parts-of-our-bodies",
+ "title": "Private parts of our bodies",
+ "summary": {
+  "lessonTitle": "Private parts of our bodies",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/private-parts-of-our-bodies",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/private-parts-of-our-bodies",
+  "units": [
+   {
+    "unitSlug": "power-in-relationships-should-i-keep-secrets",
+    "unitTitle": "Power in relationships: Should I keep secrets?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "genitals",
+    "description": "the private parts of our body between our legs"
+   },
+   {
+    "keyword": "penis",
+    "description": "a private body part that boys and men have between their legs"
+   },
+   {
+    "keyword": "vulva",
+    "description": "a private body part that girls and women have between their legs"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Every part of our body is important."
+   },
+   {
+    "keyLearningPoint": "Our genitals are between our legs; they are important as they help us go to the toilet."
+   },
+   {
+    "keyLearningPoint": "Boys have penises and girls have vulvas."
+   },
+   {
+    "keyLearningPoint": "Some parts of our body are private, like our genitals."
+   },
+   {
+    "keyLearningPoint": "If someone asks to look at or touch your genitals, or makes you feel uncomfortable, you can say ‘stop’ or ‘no’."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Only some parts of our body are important.",
+    "response": "All parts of the body are important as they all serve different functions."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe which parts of my body are private.",
+  "teacherTips": [
+   {
+    "teacherTip": "It's best practice for child protection to teach scientific names for genitals so disclosures are clear. The term 'vulva' is the most relevant term when discussing female genitals, however, the term 'vagina' has also been included as this is a word that is more commonly used."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "trusted adult"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone we know offline who makes us feel safe and can help us"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "doctor"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone who is trained to help us get better when we are ill"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "important"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when something matters a lot"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Who can help us if we worried?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "our younger siblings",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a parent or carer",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a teacher",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "our pet",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What makes a good friend?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "someone who ignores our feelings",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "someone who listens to our feelings",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "someone who is unkind",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "someone who is kind",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "A good friend {{}} if we say 'no'.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "stops"
+     },
+     {
+      "type": "text",
+      "content": "listens"
+     },
+     {
+      "type": "text",
+      "content": "respects"
+     }
+    ]
+   },
+   {
+    "question": "What does 'respect' mean?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "disliking something or somebody else",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "treating others kindly and valuing their feelings",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "something that is important, unique, or loved in its own way",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What makes a family special?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignore",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "love",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "care",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "support",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "unkindness",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "genitals"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the private parts of our body between our legs"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "penis"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a private body part that boys and men have between their legs"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "vulva"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a private body part that girls and women have between their legs"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Every part of our body is {{}}.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "important"
+     },
+     {
+      "type": "text",
+      "content": "special"
+     }
+    ]
+   },
+   {
+    "question": "Which part of our body is private?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "our eyes",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "our genitals",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "our toe nails",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "our legs",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Where on our body are our genitals?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "on our arms",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "on our back",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "between our legs",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "between our ears",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Anyone should look at our genitals.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Anyone should touch our genitals.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Only trusted adults should look at our genitals when necessary.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Only trusted adults should touch our genitals when necessary.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What should we do if someone looks at or touches our genitals?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "say 'stop' or 'no'",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "say 'it's ok' or 'yes'",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell a trusted adult",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

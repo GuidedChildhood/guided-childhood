@@ -1,0 +1,356 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "communities-how-can-we-understand-and-respect-different-types-of-relationships",
+ "unitTitle": "Communities: How can we understand and respect different types of relationships?",
+ "slug": "diversity-and-the-law-in-modern-britain",
+ "title": "Diversity and the law in modern Britain",
+ "summary": {
+  "lessonTitle": "Diversity and the law in modern Britain",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/diversity-and-the-law-in-modern-britain",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/diversity-and-the-law-in-modern-britain",
+  "units": [
+   {
+    "unitSlug": "communities-how-can-we-understand-and-respect-different-types-of-relationships",
+    "unitTitle": "Communities: How can we understand and respect different types of relationships?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "diversity",
+    "description": "involving people from a range of different backgrounds"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Britain is diverse, with people of different ethnicities, sexualities, faiths and types of family in our communities."
+   },
+   {
+    "keyLearningPoint": "The law protects relationships and identities, giving rights and preventing discrimination."
+   },
+   {
+    "keyLearningPoint": "Protests are allowed, but they must be lawful, peaceful and respectful of others’ rights."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "People in Britain can protest in any way they choose.",
+    "response": "In Britain, the right to protest is protected, but protests must be lawful, peaceful and must not incite hatred or violence."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain diversity in Britain, legal protections, and the difference between acceptable and unacceptable protest.",
+  "teacherTips": [
+   {
+    "teacherTip": "Frame discussions positively, using inclusive language and ground rules."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "In 2013, England and Wales introduced the Marriage (Same Sex Couples) Act. This is often called ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "marriage equality"
+     }
+    ]
+   },
+   {
+    "question": "Which of these are examples of a peaceful protest?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "signing a petition",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "damaging property",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "threatening people",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "writing to your Member of Parliament (MP)",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these family types exist in modern Britain?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "only families with a mother and father",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only families with same-sex parents",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "many different types, including blended and single-parent families",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only families with married parents",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Before same-sex marriage became legal, what was introduced in 2004 to give same-sex couples some legal recognition?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "domestic partnerships",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "civil partnerships",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "legal unions",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "registered relationships",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which term means when people are treated unfairly or differently because of things like their race, gender or beliefs?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "discrimination"
+     }
+    ]
+   },
+   {
+    "question": "Match each example to the type of diversity it represents.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "speaking Polish at home"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "linguistic diversity"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "having two mums"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "family diversity"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "celebrating Diwali"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "religious diversity"
+      }
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "What does diversity mean in modern Britain?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "everyone being the same",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "having people from many different backgrounds",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "living in separate communities",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which law protects people from unfair treatment because of who they are?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the Voting Act",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the Equality Act",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the Marriage Act",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the Education Act",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match each action to whether it would make a protest acceptable or unacceptable.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "writing to your MP"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "acceptable - expresses views to representatives"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "using hate speech"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "unacceptable - illegal and harmful"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "peaceful march"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "acceptable - lawful public demonstration"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Why are laws about rights and equality important?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they help everyone feel safe and valued",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they stop people from sharing opinions",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they make any kind of protest illegal",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the word to what it means.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "diversity"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "involving people from a range of different backgrounds"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "equality"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the state of being equal, especially in status, rights & opportunities"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "protest"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "speaking out peacefully to show disagreement"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Laws about equality and protest exist to help keep society {{}} and respectful for everyone.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "fair"
+     },
+     {
+      "type": "text",
+      "content": "kind"
+     }
+    ]
+   }
+  ]
+ }
+}

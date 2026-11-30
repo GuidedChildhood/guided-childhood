@@ -1,0 +1,429 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "emotions-how-can-i-manage-my-emotions",
+ "unitTitle": "Emotions: How can I manage my emotions?",
+ "slug": "managing-conflict-in-healthy-ways",
+ "title": "Managing conflict in healthy ways",
+ "summary": {
+  "lessonTitle": "Managing conflict in healthy ways",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/managing-conflict-in-healthy-ways",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/managing-conflict-in-healthy-ways",
+  "units": [
+   {
+    "unitSlug": "emotions-how-can-i-manage-my-emotions",
+    "unitTitle": "Emotions: How can I manage my emotions?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "conflict",
+    "description": "when people don't agree about something and have different ideas about what should happen"
+   },
+   {
+    "keyword": "disagree",
+    "description": "to have a different opinion from someone else"
+   },
+   {
+    "keyword": "frustrating",
+    "description": "something that makes you feel a little annoyed or upset"
+   },
+   {
+    "keyword": "calm",
+    "description": "feeling peaceful and relaxed, with no big emotions"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Everyone experiences conflict."
+   },
+   {
+    "keyLearningPoint": "It is ok to have conflict with friends."
+   },
+   {
+    "keyLearningPoint": "We need to make sure we handle conflict healthily."
+   },
+   {
+    "keyLearningPoint": "Strategies to handle conflict include listening, speaking calmly and taking some space."
+   },
+   {
+    "keyLearningPoint": "Conflict can feel frustrating and upsetting."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "We should never argue or disagree with anyone because then it means that you are not friends.",
+    "response": "Being able to disagree is important. You do not have to agree on everything, but having a conversation about different opinions helps us understand each other."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how to handle conflict in a positive way.",
+  "teacherTips": [
+   {
+    "teacherTip": "Display some of the pupils' posters from LC3 around the classroom so that they can refer to them throughout the year."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "experience"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "things that happen to us and how they make us feel"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emotion"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feelings we have inside, like happiness, sadness or anger"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sensation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a feeling in our bodies or on our skin"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "strong"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when something or someone has power or force"
+      }
+     }
+    ]
+   },
+   {
+    "question": "We cannot {{}} what feelings we have.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "control"
+     },
+     {
+      "type": "text",
+      "content": "decide"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Strong feelings are easy to manage.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Strong feelings can be difficult to manage.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Everyone experiences emotions differently.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Everyone experiences emotions the same way.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Laura is experiencing a tight feeling in her tummy and she wants to be alone. How might Laura be feeling?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "angry",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "happy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "excited",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "confident",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How could we manage our emotions in a healthy way?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "take deep breaths",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "run away and hide",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "shout at everyone around us",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "talk to a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "write our feelings down",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "When might we need support?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "when our emotions feel too big to manage",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "when our strong emotions last a long time",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "when our strong emotions begin to affect our lives",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "when our emotions feel easy to manage",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "conflict"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when people don't agree about something"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "disagree"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to have a different opinion from someone else"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "frustrating"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that makes you feel a little annoyed or upset"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "calm"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feeling peaceful and relaxed, with no big emotions"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Only some people experience conflicts.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Everyone experiences conflicts.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Conflicts can happen between friends, family members or classmates.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Conflicts can only happen with people we don't like.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "It's {{}} to have conflicts with other people.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ok"
+     },
+     {
+      "type": "text",
+      "content": "fine"
+     },
+     {
+      "type": "text",
+      "content": "normal"
+     },
+     {
+      "type": "text",
+      "content": "usual"
+     },
+     {
+      "type": "text",
+      "content": "common"
+     }
+    ]
+   },
+   {
+    "question": "How might we feel during a conflict?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "excited",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "worried",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "frustated",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "confused",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "calm",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why is it important to handle conflicts in a healthy way?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "so we can win arguments",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "so that our relationships can stay strong and respectful",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "so we can boss other people around",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "so we can find a solution to the problem",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How can we handle conflicts in a healthy way?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by listening to the other person",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by shouting",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by blaming the other person",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by using kind words to explain how we feel",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

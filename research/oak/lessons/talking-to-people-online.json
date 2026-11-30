@@ -1,0 +1,356 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "our-online-lives-who-should-i-talk-to-online",
+ "unitTitle": "Our online lives: Who should I talk to online?",
+ "slug": "talking-to-people-online",
+ "title": "Talking to people online",
+ "summary": {
+  "lessonTitle": "Talking to people online",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/talking-to-people-online",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/talking-to-people-online",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-who-should-i-talk-to-online",
+    "unitTitle": "Our online lives: Who should I talk to online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "communicate",
+    "description": "to talk to someone using text, words, images or video"
+   },
+   {
+    "keyword": "online stranger",
+    "description": "someone we do not know offline"
+   },
+   {
+    "keyword": "screenshot",
+    "description": "a picture of the screen of a digital device"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Anyone in the world could go online."
+   },
+   {
+    "keyLearningPoint": "We should only talk to people we know offline as well."
+   },
+   {
+    "keyLearningPoint": "There are many different ways to talk to someone online."
+   },
+   {
+    "keyLearningPoint": "Communicating online can help us feel closer to family and friends."
+   },
+   {
+    "keyLearningPoint": "If people are unkind, we should stop talking to them, take a screenshot and tell a trusted adult."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "All communication online is bad.",
+    "response": "Being online is particularly important to children with family members who live far away. This is a valid and important part of many family's routine."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain who is safe to speak to online and what to do if I come across an online stranger.",
+  "teacherTips": [
+   {
+    "teacherTip": "Demonstrate how to take a screenshot on various digital devices, be mindful of what content you're taking a screenshot of and the device's camera roll if you show pupils where the screnshot saves to."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "trusted adult"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone we know offline who makes us feel safe and can help us"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "digital device"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a smartphone, tablet, laptop, computer or smartwatch"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "online"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "using the internet"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Everyone goes online. True or false?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "False"
+     },
+     {
+      "type": "text",
+      "content": "F"
+     },
+     {
+      "type": "text",
+      "content": "Incorrect"
+     },
+     {
+      "type": "text",
+      "content": "No"
+     },
+     {
+      "type": "text",
+      "content": "Not true"
+     }
+    ]
+   },
+   {
+    "question": "We should think {{}} about what we say and do online.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "carefully"
+     },
+     {
+      "type": "text",
+      "content": "mindfully"
+     }
+    ]
+   },
+   {
+    "question": "How can we be kind online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by speaking to people nicely",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by listening if someone says no",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by saying something rude",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by ignoring if someone says no ",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Who can use the internet?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "only children",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only adults",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "anyone in the world",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "communicate"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to talk to someone using text, words, images or video"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "online stranger"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone we do not know offline"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "screenshot"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a picture of the screen of a digital device"
+      }
+     }
+    ]
+   },
+   {
+    "question": "We should only talk to people online that we know {{}}.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "offline"
+     },
+     {
+      "type": "text",
+      "content": "in real life"
+     },
+     {
+      "type": "text",
+      "content": "in person "
+     },
+     {
+      "type": "text",
+      "content": "from school"
+     },
+     {
+      "type": "text",
+      "content": "from home"
+     }
+    ]
+   },
+   {
+    "question": "How do some people communicate online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "text messages",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "postcards",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "video calls",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "gaming chats",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Communicating online can help us feel {{}} to friends and family.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "closer"
+     },
+     {
+      "type": "text",
+      "content": "connected"
+     },
+     {
+      "type": "text",
+      "content": "close"
+     }
+    ]
+   },
+   {
+    "question": "What should we do if we see someone online being unkind?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "show our friend at school",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "take a screenshot",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "tell our trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "reply to them",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Who is it safe to talk to online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "friends from clubs",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "online strangers",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "family",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "anyone the same age as us",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

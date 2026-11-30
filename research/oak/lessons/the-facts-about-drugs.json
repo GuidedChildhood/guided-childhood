@@ -1,0 +1,329 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "risky-substances-why-do-people-use-alcohol-and-drugs",
+ "unitTitle": "Risky substances: Why do people use alcohol and drugs?",
+ "slug": "the-facts-about-drugs",
+ "title": "The facts about drugs",
+ "summary": {
+  "lessonTitle": "The facts about drugs",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/the-facts-about-drugs",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/the-facts-about-drugs",
+  "units": [
+   {
+    "unitSlug": "risky-substances-why-do-people-use-alcohol-and-drugs",
+    "unitTitle": "Risky substances: Why do people use alcohol and drugs?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "drug",
+    "description": "a substance that affects the way our body or mind work"
+   },
+   {
+    "keyword": "prescription",
+    "description": "medicine given by a doctor or pharmacist"
+   },
+   {
+    "keyword": "effect",
+    "description": "when our body or mind is changed by a substance"
+   },
+   {
+    "keyword": "side-effect",
+    "description": "an unexpected or unwanted change, caused by a substance"
+   },
+   {
+    "keyword": "motivation",
+    "description": "the reason why someone does something"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Prescription drugs come from doctors or pharmacists and can help with medical conditions."
+   },
+   {
+    "keyLearningPoint": "It is dangerous to take medicines that are not meant for us."
+   },
+   {
+    "keyLearningPoint": "Drugs have powerful short-term and long-term effects and side-effects."
+   },
+   {
+    "keyLearningPoint": "There are a number of motivations for taking drugs."
+   },
+   {
+    "keyLearningPoint": "Most young people do not take any drugs."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "It's always good to take medicines.",
+    "response": "Medicines can cure illness. However, taking the wrong medicines or the wrong amount can be very dangerous."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the effects and risks of drugs.",
+  "teacherTips": [
+   {
+    "teacherTip": "Avoid stigmatising drug use or addiction. Good drugs education focuses on facts, giving children the information to make healthy choices. Scaremongering often leads to young people making bad choices and having weak boundaries."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "A {{}} is a substance that affects the way our body or mind work.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "drug"
+     }
+    ]
+   },
+   {
+    "question": "Which of these are possible short-term effects of alcohol?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "faster reactions",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "aggressive behaviour",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "poorer coordination",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "brain and nervous system become more alert",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "It is illegal for anyone under the age of {{}} years to buy alcohol.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "18"
+     }
+    ]
+   },
+   {
+    "question": "Match the following words to the correct definitions:",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "addiction"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "cannot stop using a substance even though it's doing harm"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "dependency"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "relying on a substance to feel alright"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "boundary"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "imaginary lines that separate what we will or won't allow"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Alcohol poisoning can increase the risks of",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "seizures",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "improved balance and coordination",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "accidents and hospital admissions",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these is an assertive phrase?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "'Let me try some.'",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "'I'm not sure if I should.'",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "'No, I don't want to.'",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "A drug is a substance that can affect the way the body and {{}} work.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "mind"
+     }
+    ]
+   },
+   {
+    "question": "A drug that is given to you by a doctor or pharmacist is called a ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "prevention drug",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "prescription drug",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "protection drug",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "An over the {{}} drug is one that can be legally bought by an adult to treat minor illnesses.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "counter"
+     }
+    ]
+   },
+   {
+    "question": "Match the correct drug type to its effect:",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "depressant"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "drop in heart rate and blood pressure"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "stimulant"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "poor quality sleep and headaches"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "depressant"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "coordination and reactions slow down"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "stimulant"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "lack of appetite and weight loss"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Drug use can lead to {{}} which is when the body relies on a substance to feel alright.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "dependency"
+     },
+     {
+      "type": "text",
+      "content": "reliance"
+     }
+    ]
+   },
+   {
+    "question": "To stay safe around drugs, it is really important to have ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "clear boundaries",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "communication",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "friends",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

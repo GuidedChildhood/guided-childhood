@@ -1,0 +1,311 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "media-influence-how-do-i-decide-what-to-do-online",
+ "unitTitle": "Media influence: How do I decide what to do online?",
+ "slug": "choosing-what-you-do-online",
+ "title": "Choosing what you do online",
+ "summary": {
+  "lessonTitle": "Choosing what you do online",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/choosing-what-you-do-online",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/choosing-what-you-do-online",
+  "units": [
+   {
+    "unitSlug": "media-influence-how-do-i-decide-what-to-do-online",
+    "unitTitle": "Media influence: How do I decide what to do online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "online",
+    "description": "using the internet"
+   },
+   {
+    "keyword": "worried",
+    "description": "thinking about something bad or upsetting"
+   },
+   {
+    "keyword": "scared",
+    "description": "feeling afraid or worried about what might happen"
+   },
+   {
+    "keyword": "trusted adult",
+    "description": "someone we know offline who makes us feel safe and can help us"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "There are lots of things we can do online."
+   },
+   {
+    "keyLearningPoint": "Many people enjoy watching online content."
+   },
+   {
+    "keyLearningPoint": "Not everyone goes online a lot."
+   },
+   {
+    "keyLearningPoint": "Some online things can be upsetting or confusing for children."
+   },
+   {
+    "keyLearningPoint": "If we see something online that worries or scares us, we should stop watching and tell a trusted adult."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Everybody uses the internet.",
+    "response": "Although by the end of primary school, more than 90% of children will be active users of the internet, many children do not have access due to financial issues or parental choices. In year 1, many children will not use the internet often."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe what I can do online and explain what to do if I see something online that worries or scares me.",
+  "teacherTips": [
+   {
+    "teacherTip": "Acknowledge that it is not important for young people to go online at this age."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What should we do if we are sad?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "tell a parent or carer",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignore how we feel",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell a teacher",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "we should hide",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which photo shows a tablet?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "image",
+      "content": {
+       "url": "https://cloudinary-res.thenational.academy/image/upload/v1714577573/qfmjhutguym7fkhzgkvg.jpg",
+       "width": 853,
+       "height": 1280,
+       "text": "1"
+      },
+      "distractor": true
+     },
+     {
+      "type": "image",
+      "content": {
+       "url": "https://cloudinary-res.thenational.academy/image/upload/v1709802150/p5macxv47xjsxcv8c28w.jpg",
+       "width": 853,
+       "height": 1280,
+       "text": "2"
+      },
+      "distractor": true
+     },
+     {
+      "type": "image",
+      "content": {
+       "url": "https://cloudinary-res.thenational.academy/image/upload/v1722946052/tablet%20computer%20notebook.jpg",
+       "width": 1280,
+       "height": 854,
+       "text": "3"
+      },
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What might you use a tablet or a computer for?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "playing games",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "eating",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "watching videos",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "sleeping",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Being {{}} means feeling afraid or worried.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "scared"
+     }
+    ]
+   },
+   {
+    "question": "It's always ok to tell a trusted {{}} if you're feeling scared.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "adult"
+     },
+     {
+      "type": "text",
+      "content": "grown up"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "online"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "using the internet"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "trusted adult"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone we know offline who makes us feel safe and can help us"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "worried"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "thinking about something bad or upsetting"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What can we do online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "chat to friends",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "give our friend a high five",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "learn new information",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "play outside",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "{{}} everyone goes online.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Not"
+     }
+    ]
+   },
+   {
+    "question": "Some things online can be scary or...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "worrying"
+     },
+     {
+      "type": "text",
+      "content": "inappropriate"
+     },
+     {
+      "type": "text",
+      "content": "unsuitable"
+     },
+     {
+      "type": "text",
+      "content": "upsetting"
+     }
+    ]
+   },
+   {
+    "question": "What should we do if we see something online that makes us worried or scared?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "stop watching",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "show a friend",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignore how we feel",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

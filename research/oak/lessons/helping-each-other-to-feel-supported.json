@@ -1,0 +1,436 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "healthy-relationships-do-all-families-look-the-same",
+ "unitTitle": "Healthy relationships: Do all families look the same?",
+ "slug": "helping-each-other-to-feel-supported",
+ "title": "Helping each other to feel supported",
+ "summary": {
+  "lessonTitle": "Helping each other to feel supported",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/helping-each-other-to-feel-supported",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/helping-each-other-to-feel-supported",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-do-all-families-look-the-same",
+    "unitTitle": "Healthy relationships: Do all families look the same?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "challenge",
+    "description": "in this context, a problem that is difficult to solve or overcome"
+   },
+   {
+    "keyword": "support",
+    "description": "to provide help and encouragement to others"
+   },
+   {
+    "keyword": "struggling",
+    "description": "when someone is finding it hard to overcome a problem or situation"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Families all face challenges."
+   },
+   {
+    "keyLearningPoint": "We can help other people when they go through tough times."
+   },
+   {
+    "keyLearningPoint": "There are good ways to offer support to someone who may be struggling."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Children should help solve big problems for other people, including their parents or carers.",
+    "response": "It is not the child's responsibility to help fix big problems for other people. Children should speak to a trusted adult if someone else is struggling, including adults at home."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe different types of support and explain how to help other people who are struggling.",
+  "teacherTips": [
+   {
+    "teacherTip": "Emphasise that there is not one way we can always help someone else. Listening and patience are often required to support someone who is struggling."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "change"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the way things become different to how they used to be"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "break-up"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when two people end or change their relationship"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "die"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "in this context, when a body stops working and a person stops living"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "grief"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "strong emotional feelings caused by experiencing the death of someone"
+      }
+     }
+    ]
+   },
+   {
+    "question": "When do most people die?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "when they're young",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "people never die",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "when they're old",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only some people die",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Bereavement is a {{}} thing to experience.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "difficult"
+     },
+     {
+      "type": "text",
+      "content": "challenging"
+     },
+     {
+      "type": "text",
+      "content": "hard"
+     }
+    ]
+   },
+   {
+    "question": "What kind of support might someone need when they experience bereavement?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they might need support from a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they should be ignored until they feel happy again",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they might need support from a counsellor",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they should stay at home until they feel better",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "grief lasts forever",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "during grief, some days are good and some days are bad",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "over time, grief becomes easier to manage as our lives get bigger",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "over time, grief becomes easier to manage as we forget the person who has died",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What strategies could someone use to help themselves when they are struggling?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "draw or write about their feelings",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "stay at home for long periods of time",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "do something they enjoy",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "eat lots of chocolate",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "create a memory box of the person they are grieving",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "challenge"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "in this context, a problem that is difficult to solve or overcome"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "support"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to provide help and encouragement to others"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "struggling"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when someone is finding it hard to overcome a problem or situation"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Everyone needs the same support when they are struggling. True or false?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "False"
+     },
+     {
+      "type": "text",
+      "content": "F"
+     },
+     {
+      "type": "text",
+      "content": "Incorrect"
+     },
+     {
+      "type": "text",
+      "content": "No"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are examples of different types of support?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "support from a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignoring someone's feelings",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "receiving an act of kindness",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "arguing with a friend",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "time and a quiet space to feel calm",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What could we say to someone who is struggling?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "How are you feeling?",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "You're not doing a very good job at...",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "I'm going to play with someone who isn't in a bad mood!",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Would you like help with anything?",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It's not a child's job to fix big problems.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Children should fix big problems.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "If someone is really struggling, we should tell a trusted adult.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "If someone is really struggling, we should keep it to ourselves.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the type of support with the correct example.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "act of kindness"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being included in a game"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "support from a trusted adult"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "helpful advice"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "needing space and time"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "finding a quiet place to calm down"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "doing something you enjoy"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "reading a book"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}
