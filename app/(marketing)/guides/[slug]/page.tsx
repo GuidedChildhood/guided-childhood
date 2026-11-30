@@ -7,6 +7,8 @@ import { JsonLd, faqPage } from '@/lib/seo/json-ld'
 import { GUIDES, guideBySlug, relatedGuides, STAGE_CHECK_HOOK } from '@/lib/content/guides'
 import { appBySlug } from '@/lib/app-safety/apps'
 import { HUB_PATH, appPageTitle, appPath } from '@/lib/app-safety/content'
+import StageStart from '@/components/marketing/StageStart'
+import { START_LABELS, WORRY_FOR_ISSUE } from '@/lib/seo/stage-start'
 
 // One guide. Everything below the intro comes from the guide's DEVICE_ISSUES
 // entry, so a fix to the advice there reaches DiGi, the dashboard and this
@@ -117,6 +119,11 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         <h2 id="what-works" style={{ ...H2, margin: '0 0 8px' }}>What works</h2>
         <p style={{ ...P, color: 'var(--ink)', margin: 0 }}>{works}</p>
       </section>
+
+      {/* The stage check's first question, under the answer (30 November
+          2026): a tap on the age carries it and this guide's worry into the
+          check, which opens on question two (lib/seo/stage-start.ts). */}
+      <StageStart kind="age" worry={WORRY_FOR_ISSUE[issue.key] ?? null} track={START_LABELS.guide} />
 
       {steps && (
         <section aria-labelledby="steps">
