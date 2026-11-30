@@ -164,7 +164,7 @@ export default function SetupWalk(props: Props) {
               {variants.map(v => (
                 <button key={v.key} type="button" aria-pressed={variant === v.key}
                   onClick={() => { setVariant(v.key); setDone(new Set()); setSkipped(new Set()) }}
-                  style={{ ...CHOICE, background: variant === v.key ? 'var(--tint-butter)' : '#fff', borderColor: variant === v.key ? 'var(--ink)' : 'var(--border)' }}>
+                  style={{ ...CHOICE, background: variant === v.key ? 'var(--tint-butter)' : 'var(--white)', borderColor: variant === v.key ? 'var(--ink)' : 'var(--border)' }}>
                   {v.name}
                 </button>
               ))}
@@ -221,7 +221,7 @@ export default function SetupWalk(props: Props) {
             <li key={s.id} style={{ display: 'flex', gap: 12, alignItems: 'center', padding: '10px 0', borderBottom: '1px solid var(--border)' }}>
               <span aria-hidden style={{
                 width: 28, height: 28, borderRadius: 999, flexShrink: 0, display: 'grid', placeItems: 'center', fontWeight: 900,
-                background: done.has(s.id) ? 'var(--terracotta)' : '#fff', border: 'var(--edge)',
+                background: done.has(s.id) ? 'var(--terracotta)' : 'var(--white)', border: 'var(--edge)',
               }}>{done.has(s.id) ? '✓' : ''}</span>
               <span style={{ flex: 1, fontSize: 'var(--text-md)', fontWeight: 700 }}>
                 {s.title}
@@ -321,7 +321,7 @@ const H1: React.CSSProperties = {
   fontSize: 'clamp(1.75rem, 6vw, 2.25rem)', fontWeight: 900, letterSpacing: '-0.02em', lineHeight: 1.1, margin: 0,
 }
 const CARD: React.CSSProperties = {
-  background: '#fff', border: 'var(--edge)', boxShadow: 'var(--lift)', borderRadius: 'var(--radius-btn)', padding: '12px 16px',
+  background: 'var(--white)', border: 'var(--edge)', boxShadow: 'var(--lift)', borderRadius: 'var(--radius-btn)', padding: '12px 16px',
 }
 const QUIET: React.CSSProperties = {
   background: 'none', border: 'none', padding: '12px 8px', minHeight: 48, fontFamily: 'var(--font-body)',
