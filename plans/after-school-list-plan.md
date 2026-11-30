@@ -9,3 +9,11 @@ Approved by Justin, 30 November 2026: "all needs to be wired in".
 5. Fridge print: one A4 per child, Monday to Friday star boxes, screens unlocked strip, QR to the photo page.
 6. Photo to update: vision call on DIGI_MODEL, structured ticks only, parent confirms, normal approve path, photo never stored.
 7. Bug: curriculum objectives leaking into "Your jobs, already on the board" on the star chart builder.
+
+## Round 2 (Justin, 30 November 2026 evening)
+
+"This all needs to be one beautiful chart... all job just starting with after school section... all on one page for jobs and easy to use... Apple style UX... make sure preview and print button works." Reference: a Pinterest "MY STAR CHART" (coloured title, coloured day pills, a picture per job, rainbow star boxes, bonus stars, a cheerful footer).
+
+1. One chart per child with every job on it, After school (before screens) first, then the rest of their jobs, then bonus stars.
+2. The chart previews live on the same page as the list, with one Print button beside it.
+3. Print works in the installed iPhone app too (printOrOpen falls back to opening the print page in Safari).
