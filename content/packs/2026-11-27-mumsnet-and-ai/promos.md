@@ -2,8 +2,8 @@
 
 From the approved edition (`newsletter.md`, approved by Justin 30 November).
 Nothing here adds a claim the edition does not make. Assets are in
-`content/motion/newsletter-2026-12-06/carousel/`. Promos are drafts for
-Justin's yes; the edition text itself is approved.
+`content/motion/newsletter-2026-12-06/carousel/`. Promos and cover
+approved by Justin, 30 November 2026 ("promos approved").
 
 ## LinkedIn promo (Justin's profile, the day the edition goes out)
 
