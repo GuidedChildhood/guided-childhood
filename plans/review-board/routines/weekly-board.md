@@ -143,8 +143,33 @@ for N days" until that lands.
 
 Publish the dashboard to the URL in `scorecard.json` if the Artifact tool is
 there (say so if it is not). Then three lines for Justin: the scores and what
-moved, the one thing, what he needs to do. Then the dashboard link and the
-branch or pull request.
+moved, the one thing, what he needs to do. Then the dashboard link, the
+branch or pull request, and the draft pull request section 7 opened, if any.
 
 This is a scheduled run with nobody to answer, so skip the session start
 alert's questions.
+
+## 7. Build one task as a draft pull request
+
+Justin, 30 November 2026: "yes to draft PRs". After the hand over (section 6), and
+only if the run was saved to GitHub, build one task:
+
+1. Pick Claude's top open task: owner claude, size small, priority 1 first,
+   then the oldest due date. Skip any task that needs a migration, touches
+   payments or Stripe, rewrites a lesson or a script in the scripts table, or
+   is outward copy (a post, an email, a page's marketing words). If none is
+   left, say "No small task to build this week" and stop here.
+2. Check it is not claimed: no `origin/claude/*` branch from the last seven
+   days names the task id (`git for-each-ref` as in section 2).
+3. From a fresh `origin/main`, create `claude/board-fix-<task id>`. Build the
+   smallest change that does the task. Follow CLAUDE.md and review.md, run the
+   guards and tests for what you touched and `npx tsc --noEmit -p .` when you
+   touched TypeScript.
+4. Commit and push the way section 1 says (message in a file, each git command
+   its own call), adding only the files you changed, by name.
+5. If a pull request tool is in the session, open a DRAFT pull request whose
+   title starts with the task id and whose body says what changed and how it
+   was checked. If not, give the branch name. A merge that names the task id
+   closes it at the next run (`close-merged`).
+6. Never merge, never mark it ready for review, never more than one a run. If
+   a check fails and you cannot fix it in the run, leave the draft and say so.
