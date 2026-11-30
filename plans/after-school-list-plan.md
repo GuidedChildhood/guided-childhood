@@ -17,3 +17,8 @@ Approved by Justin, 30 November 2026: "all needs to be wired in".
 1. One chart per child with every job on it, After school (before screens) first, then the rest of their jobs, then bonus stars.
 2. The chart previews live on the same page as the list, with one Print button beside it.
 3. Print works in the installed iPhone app too (printOrOpen falls back to opening the print page in Safari).
+
+## Round 3 (Justin, 30 November 2026 night): "Next build"
+
+1. A cut out star sheet printed after each child's chart: one happy star per box the week needs, in that day's colour, the same size as the chart's boxes, plus gold super stars for Bonus stars. On by default, a switch turns it off.
+2. Copy a list from one child to another ("Same as Alma"), then take off what does not fit.
