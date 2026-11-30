@@ -56,7 +56,7 @@ export default function PrivacyPage() {
 
       <h2 style={H2}>Your child’s information</h2>
       <p style={P}>
-        Children do not have accounts and never log in. When you share a quest link with your child it is a private code that opens only their quests, with no way back to your account or anyone else’s. We hold the minimum about a child, a first name and an age band, plus a birthday and interests if you chose to add them, and only ever because you chose to add them. You are always in control of it and can remove it at any time. If your child uses Ask before you tap in their app and taps Tell my grown up, we keep which of the six worries they chose and when, so we can let you know. Nothing they read there is kept, there is nowhere to type, only you can see it, and it is deleted after 90 days.
+        Children do not have accounts and never log in. When you share a quest link with your child it is a private code that opens only their quests, with no way back to your account or anyone else’s. We hold the minimum about a child, a first name and an age band, plus a birthday and interests if you chose to add them, and only ever because you chose to add them. You are always in control of it and can remove it at any time. If your child uses Ask before you tap in their app and taps Tell my grown up, we keep which of the six worries they chose and when, so we can let you know. Nothing they read there is kept, there is nowhere to type, only you can see it, and it is deleted after 30 days.
       </p>
 
       <h2 style={H2}>How your child is doing, and why we ask</h2>

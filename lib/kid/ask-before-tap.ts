@@ -179,4 +179,4 @@ export const ALERT_DEDUPE_MINUTES = 10
 /** How long the parent's Home and bell show an alert. */
 export const ALERT_SHOW_HOURS = 72
 /** Rows older than this are deleted on the next alert from the family. */
-export const ALERT_KEEP_DAYS = 90
+export const ALERT_KEEP_DAYS = 30

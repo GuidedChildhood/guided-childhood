@@ -151,7 +151,7 @@ test('the alert keeps only the child, the family and the situation key, and push
   assert.equal(pushes[0].urgent, true)
   assert.equal(pushes[0].title, 'Sam tapped Tell my grown up')
   assert.ok(!pushes[0].body.includes('please keep me'))
-  assert.equal(purged[0], '2026-09-01T20:00:00.000Z')
+  assert.equal(purged[0], '2026-10-31T20:00:00.000Z')
 })
 
 test('the alert refuses anything that is not one of the six keys, and an unknown link', async () => {

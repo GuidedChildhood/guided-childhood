@@ -37,7 +37,7 @@ For a public feed, lead with the six worries list, the download check or the sca
 | Childline and Report Remove where they belong | `helpLinesFor`; numbers from `lib/digi/uk-routes.ts`, checked 28 November 2026, Report Remove rechecked on the IWF page 30 November 2026 |
 | One tap tells the grown up | `POST /api/kid/ask-before-tap` pushes the parent and leads their bell and Home (`lib/notifications/collect.ts`, `components/home/HomeLive.tsx`) |
 | The parent gets help with what to do next | the alert opens DiGi; for a photo or a stranger, the Something happened playbook (feature B), held by the test |
-| Keeps almost nothing | only which worry and when, only if they tap Tell; only their parent sees it; deleted after 90 days (migration 412 header, privacy policy, the child's What my grown up can see note) |
+| Keeps almost nothing | only which worry and when, only if they tap Tell; only their parent sees it; deleted after 30 days (migration 412 header, privacy policy, the child's What my grown up can see note) |
 | Never says yes or no about an app | the download answers are a check to do together; the test rejects allow or deny wording |
 
 ## What must never be claimed

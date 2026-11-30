@@ -22,7 +22,7 @@
 -- (there is nowhere to type), no record of answers they only read, no device,
 -- no location, no score. Only their own parent can read it (RLS on user_id),
 -- the child app writes it through the service key scoped by the link token,
--- and the route deletes the family's rows older than 90 days on each new alert.
+-- and the route deletes the family's rows older than 30 days on each new alert.
 --
 -- THE PHOTO RULE. Every photo, stranger and mean row says "You are not in
 -- trouble", "Stop replying", "Do not send anything", "Keep it", "Tell a grown
