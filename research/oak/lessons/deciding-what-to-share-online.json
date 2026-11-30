@@ -1,0 +1,91 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "our-online-lives-what-should-i-share-online",
+ "unitTitle": "Our online lives: What should I share online?",
+ "slug": "deciding-what-to-share-online",
+ "title": "Deciding what to share online",
+ "summary": {
+  "lessonTitle": "Deciding what to share online",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/deciding-what-to-share-online",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/deciding-what-to-share-online",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-what-should-i-share-online",
+    "unitTitle": "Our online lives: What should I share online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "share",
+    "description": "in this context, to send or post words, sounds, images or videos online"
+   },
+   {
+    "keyword": "relationship",
+    "description": "the connection between people"
+   },
+   {
+    "keyword": "motivation",
+    "description": "the reason why someone does something"
+   },
+   {
+    "keyword": "inappropriate",
+    "description": "when something is not suitable or right"
+   },
+   {
+    "keyword": "persuade",
+    "description": "to try to change someone’s mind or behaviour"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Being online can feel connecting and fun."
+   },
+   {
+    "keyLearningPoint": "Sharing things online can be risky."
+   },
+   {
+    "keyLearningPoint": "Sharing inappropriate photos and videos can have serious consequences."
+   },
+   {
+    "keyLearningPoint": "People online may have hidden motivations."
+   },
+   {
+    "keyLearningPoint": "People may use manipulation tactics to persuade someone to trust them or share something."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Sharing things is always dangerous.",
+    "response": "We can make healthy choices that reduce our risk. For example, only sharing with people we know offline. Never sharing embarrassing or inappropriate images."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain the risks of sharing online and how to identify if someone is trying to manipulate you into sharing online.",
+  "teacherTips": [
+   {
+    "teacherTip": "It's important to remind pupils that most social media platforms have a minimum age of 13+. Be aware that pupils will have varying experiences of being online and social media so it is important to guide discussion sensitively."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Feeling unsafe or being asked to keep secrets."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

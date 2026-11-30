@@ -1,0 +1,395 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "power-in-relationships-how-can-we-keep-safe",
+ "unitTitle": "Power in relationships: How can we keep safe?",
+ "slug": "sexual-harassment",
+ "title": "Sexual harassment",
+ "summary": {
+  "lessonTitle": "Sexual harassment",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/sexual-harassment",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/sexual-harassment",
+  "units": [
+   {
+    "unitSlug": "power-in-relationships-how-can-we-keep-safe",
+    "unitTitle": "Power in relationships: How can we keep safe?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "sexual harassment",
+    "description": "unwanted words, actions or behaviours of a sexual nature that make someone uncomfortable, upset or afraid"
+   },
+   {
+    "keyword": "consent",
+    "description": "everyone involved clearly agrees to sexual activity without pressure; it's freely given, can be withdrawn anytime, and requires understanding"
+   },
+   {
+    "keyword": "legal recourse",
+    "description": "the ability to seek assistance or justice through legal means"
+   },
+   {
+    "keyword": "support",
+    "description": "the actions taken to help someone who is in a difficult or dangerous situation, such as providing care and seeking medical attention"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Sexual harassment is unwanted sexual words, actions or behaviours that make someone uncomfortable, upset or afraid."
+   },
+   {
+    "keyLearningPoint": "Sexual harassment can be physical, verbal, non-verbal or digital."
+   },
+   {
+    "keyLearningPoint": "The law protects individuals from sexual harassment and provides legal recourse."
+   },
+   {
+    "keyLearningPoint": "There are various ways to seek help and support if experiencing or witnessing sexual harassment."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Sexual harassment is always physical.",
+    "response": "Sexual harassment can also be verbal or non-verbal, such as sending threatening messages or making inappropriate gestures."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain what sexual harassment is, the law surrounding it and how to get help.",
+  "teacherTips": [
+   {
+    "teacherTip": "Speak with your RSHE lead or DSL before delivering this lesson."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "victim"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a person who is harmed as a result of another's actions"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "perpetrator"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an individual who has committed a harmful act"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "coercion"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "forcing someone to do something against their will through threats"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statement is **inaccurate**?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "People can use power imbalances to abuse others.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Power imbalances are always concerning.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Power imbalances can sometimes lead to exploitation.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Healthy romantic relationships should have equal power.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are risks associated with CSE (Child Sexual Exploitation)?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "feeling more safe and secure",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "experiencing serious mental health conditions",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "increased socialising with loved ones",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "becoming involved in substance abuse",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Unwanted sexual actions that hurt, pressure or make others feel unsafe or uncomfortable are known as ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "harmful sexual behaviour"
+     },
+     {
+      "type": "text",
+      "content": "harmful sexual behaviours"
+     },
+     {
+      "type": "text",
+      "content": "harmful sexual behaviour (HSB)"
+     }
+    ]
+   },
+   {
+    "question": "If this is the definition, what is the word? To influence someone’s emotions to make them do something.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "manipulate",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "groom",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "exploit",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Only some relationships require boundaries.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We should only worry about our own boundaries.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Boundaries don't exist if there is a power imbalance.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Boundaries exist in every type of relationship we have.",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sexual harassment"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "unwanted sexual behaviour that makes someone feel unsafe/uncomfortable"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "consent"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "everyone involved clearly agrees to sexual activity without pressure"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "legal recourse"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the ability to seek assistance or justice through legal means"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statement about sexual harassment is accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Sexual harassment is always physical.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Sexual harassment can only happen in person.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Sexual harassment only counts as words or physical actions.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Sexual harassment can be verbal, non-verbal, physical or digital.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match the action to the form of sexual harassment.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sharing sexual content without consent"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "digital sexual harassment"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "kissing someone without consent"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "physical sexual harassment"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "making a sexualised joke"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "verbal sexual harassment"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "making inappropriate gestures"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "non-verbal sexual harassment"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statement is **not** accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Sexual harassment does not have to be repetitive behaviour.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Victims only have legal recourse if sexual harassment occurs in person.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "The Equality Act covers sexual harassment at work, school and public services.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Sexual harassment that comes under the Sexual Offences Act (2003) and the Online Safety Act (2023) are considered {{ }} offences.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "criminal"
+     }
+    ]
+   },
+   {
+    "question": "Crimestoppers, the police, trusted adults and the NSPCC are all places that victims can go to for ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "support"
+     },
+     {
+      "type": "text",
+      "content": "help"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,259 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "healthy-relationships-what-does-a-family-look-like",
+ "unitTitle": "Healthy relationships: What does a family look like?",
+ "slug": "all-families-are-different",
+ "title": "All families are different",
+ "summary": {
+  "lessonTitle": "All families are different",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/all-families-are-different",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/all-families-are-different",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-what-does-a-family-look-like",
+    "unitTitle": "Healthy relationships: What does a family look like?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "foster",
+    "description": "to take care of a child who cannot live with their birth family"
+   },
+   {
+    "keyword": "unique",
+    "description": "being one of a kind or different from others"
+   },
+   {
+    "keyword": "tradition",
+    "description": "something special that a family or group does again and again"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Every family is one of a kind and can look different, but they are all special in their own way."
+   },
+   {
+    "keyLearningPoint": "Even though families are different, they all show love and care, and do special things together, like traditions."
+   },
+   {
+    "keyLearningPoint": "We should celebrate and respect all kinds of families."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "You need a mum and a dad to have a proper family.",
+    "response": "Some families have a mum and a dad, but others might have two mums, two dads, one parent or carers. All these families are proper families because they love and look after each other."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe similarities between families and explain why it is important to celebrate diversity.",
+  "teacherTips": [
+   {
+    "teacherTip": "Give positive examples of diversity within families. Emphasise that all types of family can be loving, supportive and caring."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What do families do to help keep us safe and healthy?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "let us stay up all night every night",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "care for us and make sure we eat well",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "give us chocolate for every meal",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these is a way families show love?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "shouting loudly at each other",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "spending time with each other",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignoring each other",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements about families is true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Families stop loving us when things change.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Families always stay the same.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Sometimes, families change.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Families always care even when things change.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements about change is false?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Change can feel different or even a little tricky.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Change can brings lots of emotions.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Families stop loving us when things change.",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Which statement is true about families?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "All families look the same.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "All families are the same size.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "All families are related.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "All families show love and care to each other.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What do families do when someone feels sad?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "laugh at them",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "walk away",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "give a hug",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "share kind words",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which word means to take care of a child who cannot live with their birth family?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "foster",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "family",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tradition",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What is the best way to treat families that are different to yours?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "be kind and respectful",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignore them and walk away",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell them to change",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

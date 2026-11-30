@@ -1,0 +1,398 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "mental-health-how-can-i-talk-about-my-feelings",
+ "unitTitle": "Mental health: How can I talk about my feelings?",
+ "slug": "describing-my-feelings",
+ "title": "Describing my feelings",
+ "summary": {
+  "lessonTitle": "Describing my feelings",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/describing-my-feelings",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/describing-my-feelings",
+  "units": [
+   {
+    "unitSlug": "mental-health-how-can-i-talk-about-my-feelings",
+    "unitTitle": "Mental health: How can I talk about my feelings?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "feelings",
+    "description": "our thoughts and opinions about things, like feeling proud of our drawing or feeling worried about a test"
+   },
+   {
+    "keyword": "specific",
+    "description": "something that is in precise detail and is clearly defined"
+   },
+   {
+    "keyword": "feelings wheel",
+    "description": "a visual representation of different feelings"
+   },
+   {
+    "keyword": "metaphor",
+    "description": "in this context, describing how we feel as something else, for example, an object, a type of weather or an animal"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "There are lots of words to describe feelings - it can help to try to find just the right word."
+   },
+   {
+    "keyLearningPoint": "Feelings wheels can help find words for feelings."
+   },
+   {
+    "keyLearningPoint": "Pictures and metaphors can help explain our feelings."
+   },
+   {
+    "keyLearningPoint": "Talking about how you feel can help you feel better."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "If we can't find the right way to describe our feelings, we can't get help.",
+    "response": "There are lots of different ways that we can describe our feelings, including with pictures and metaphors. It's important to ask for help even if it's tricky to describe our feelings."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe my feelings using different techniques and explain why it’s important to talk about my feelings.",
+  "teacherTips": [
+   {
+    "teacherTip": "It may be useful to print a copy of the feelings wheel used in this lesson for students to use regularly."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Depiction or discussion of serious mental health issues including eating disorders, self-harm, suicide or attempted suicide, or the aftermath of such an event."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words with their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "respond"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "what we do after something has happened"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emotion"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a feeling such as happiness or sadness which have different causes"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "wellbeing"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "how healthy we feel in our mind and body"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Bodily {{}} are a feeling in our bodies or on our skin.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "sensations"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We should never feel uncomfortable feelings.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "There are no 'good' or 'bad' feelings.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We have no choice over what we do as a result of our feelings.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "There are lots of different ways that we can respond to our emotions.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How can we look after our mental health?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignore how we feel",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "talk about how we feel",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "eat a balanced diet",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "sleep for just a few hours every night",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "get regular exercise",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these are examples of poor mental health that many people may experience in their lifetimes?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "depression",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "anxiety",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "an eating disorder",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What is an ally?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "someone who supports other people that are being treated unfarily",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "someone who discriminates against others based on their characteristics",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "someone who has a personal mental health concern",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "someone who has more than one protected characteristic",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words with their definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "feelings"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "our thoughts & opinions about things, like feeling proud of a drawing'"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "specific"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that is in precise detail and is clearly defined"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "metaphor"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "describing how we feel as something else, like an object or weather"
+      }
+     }
+    ]
+   },
+   {
+    "question": "To help us find words for our feelings, we can use a ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "feelings wheel"
+     },
+     {
+      "type": "text",
+      "content": "feeling wheel"
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "If we can't find the right way to describe our feelings, we can't get help.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It can be helpful to try to find just the right word to describe our feelings.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We can only use words to explain our feelings.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It's important to ask for help even if it's tricky to describe our feelings.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Laura is struggling to describe her feelings. What could she use to help her?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "pictures",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a pencil",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "metaphors",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a balanced diet",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the metaphor to the correct type.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "object"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "\"I feel as angry as a roaring fire that’s spreading quickly.\""
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "weather"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "\"I feel as sad as dark, grey clouds raining constantly.\""
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "animal"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "\"I feel as excitable as a laughing hyena.\""
+      }
+     }
+    ]
+   },
+   {
+    "question": "Who could we talk to about our feelings?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a parent/carer",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "an online stranger",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a teacher/staff member at school",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

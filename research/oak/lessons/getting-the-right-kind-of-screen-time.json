@@ -1,0 +1,331 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "media-influence-how-do-i-keep-myself-safe-online",
+ "unitTitle": "Media influence: How do I keep myself safe online?",
+ "slug": "getting-the-right-kind-of-screen-time",
+ "title": "Getting the right kind of screen time",
+ "summary": {
+  "lessonTitle": "Getting the right kind of screen time",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/getting-the-right-kind-of-screen-time",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/getting-the-right-kind-of-screen-time",
+  "units": [
+   {
+    "unitSlug": "media-influence-how-do-i-keep-myself-safe-online",
+    "unitTitle": "Media influence: How do I keep myself safe online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "screen time",
+    "description": "the amount of time that we spend using digital devices, such as, computers, tablets and smartphones"
+   },
+   {
+    "keyword": "creative",
+    "description": "being creative means using your imagination to come up with new ideas, art, or solutions to problems"
+   },
+   {
+    "keyword": "wellbeing",
+    "description": "how healthy we feel in our mind and body"
+   },
+   {
+    "keyword": "mindful",
+    "description": "being aware of what’s happening around you and how that makes you feel"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We need to balance screen time and offline time."
+   },
+   {
+    "keyLearningPoint": "What we do on digital devices is just as important as how long we spend on them."
+   },
+   {
+    "keyLearningPoint": "Knowing the Digital 5 A Day can help us make good choices online."
+   },
+   {
+    "keyLearningPoint": "Using digital devices unhealthily is bad for our mental and physical wellbeing."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Everything we do online is bad for us.",
+    "response": "Being online can be a positive thing, as long as it does not interfere with socialising, being physically active, learning and sleep, which are all essential for our wellbeing."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how to make healthy choices around screen time.",
+  "teacherTips": [
+   {
+    "teacherTip": "Ensure that you are positive about the digital world, while also giving advice around the risks of unbalanced use of digital devices."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which of the following is a digital device?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "tablet",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "smartphone",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "book",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "computer",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Complete the sentence. It is important to have {{}} from devices.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "breaks"
+     },
+     {
+      "type": "text",
+      "content": "a break"
+     }
+    ]
+   },
+   {
+    "question": "Which of these are side effects of too much screen time?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "improved eyesight",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "better sleep",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "headaches",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "more energy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tired eyes",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these is an example of exercise?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "watching a football game on TV",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "going swimming with family or friends",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "playing a basketball game on the computer",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following would be bad times to start using digital devices?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "when you are getting ready for school",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "when you get home after school",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "right before you go to bed at night",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "If you are on a digital device and feel worried about something, you should {{}} a trusted adult straightaway.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "tell"
+     },
+     {
+      "type": "text",
+      "content": "ask"
+     },
+     {
+      "type": "text",
+      "content": "call for"
+     },
+     {
+      "type": "text",
+      "content": "get"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Screen {{}} is how long we spend using digital devices.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "time"
+     }
+    ]
+   },
+   {
+    "question": "Sensible uses of screen time include:",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "video calling family and friends",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "sending nasty messages to people",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "learning how to play an instrument",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "It is important to take regular {{}} away from screens.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "breaks"
+     },
+     {
+      "type": "text",
+      "content": "time"
+     },
+     {
+      "type": "text",
+      "content": "periods"
+     }
+    ]
+   },
+   {
+    "question": "Which of these can help with our wellbeing?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "not getting enough sleep",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "getting fresh air often",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "eating unhealthily",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "exercising regularly ",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "To help with our wellbeing, we can remember the Digital {{}} A Day.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "5"
+     },
+     {
+      "type": "text",
+      "content": "five"
+     }
+    ]
+   },
+   {
+    "question": "Which of these are some of the Digital 5 A Day?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "disconnect",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "mindful",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "giving",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "inactive",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "creative",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

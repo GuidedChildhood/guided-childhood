@@ -1,0 +1,418 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "our-online-lives-how-can-being-online-impact-my-life",
+ "unitTitle": "Our online lives: How can being online impact my life?",
+ "slug": "social-media-and-conflict",
+ "title": "Social media and conflict",
+ "summary": {
+  "lessonTitle": "Social media and conflict",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/social-media-and-conflict",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/social-media-and-conflict",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-how-can-being-online-impact-my-life",
+    "unitTitle": "Our online lives: How can being online impact my life?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "conflict",
+    "description": "a disagreement between two or more people"
+   },
+   {
+    "keyword": "escalate",
+    "description": "to make a situation become more serious, intense or dangerous, often by increasing conflict or tension"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Social media can lead to escalations in conflicts."
+   },
+   {
+    "keyLearningPoint": "There are different ways to avoid these escalations."
+   },
+   {
+    "keyLearningPoint": "There are different sources available to pupils for help and advice."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "When a person's friend gets into an argument or fight on social media, the person should join in to back them up.",
+    "response": "Joining in a conflict on social media doesn't usually make things better; it usually makes them worse. Young people can support their friends in safer ways, like encouraging them to stay calm, to report it or to speak to a trusted adult."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how social media can escalate conflicts, describe ways to avoid this, and explain where to go for help and advice.",
+  "teacherTips": [
+   {
+    "teacherTip": "You should speak to your RSHE Lead or DSL before delivering this lesson. You may also want to adapt the lesson to explain how pupils should report harmful or upsetting online content in your educational setting."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "Grooming, exploitation, coercion, harassment, rape."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which word describes an assumption that influences how you act?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "bias"
+     },
+     {
+      "type": "text",
+      "content": "biased"
+     },
+     {
+      "type": "text",
+      "content": "a bias"
+     }
+    ]
+   },
+   {
+    "question": "Which of these best describes what happens when a disagreement between two people gets worse and involves more people?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "The disagreement resolves itself.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "The disagreement escalates.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "The disagreement disappears.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "The disagreement becomes private.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "If you saw a friend being treated unfairly online, what would be the most helpful response?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "join the argument to defend them publicly",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "encourage others to take sides",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "suggest they talk to a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "share screenshots to show everyone",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What do we call it when certain groups of people are not fairly shown or included in media and online content?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "underrepresented"
+     },
+     {
+      "type": "text",
+      "content": "underrepresentation"
+     }
+    ]
+   },
+   {
+    "question": "Why might the content you see on social media not represent everyone in society fairly?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "algorithms show content based on your previous activity",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "everyone uses social media in exactly the same way",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "all content creators make identical posts",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "social media companies control every post",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match each online behaviour with its likely consequence.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "posting angry comments online"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "arguments get worse and spread further"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "taking time before responding"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "conflicts are less likely to get bigger"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sharing private screenshots"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "trust between friends gets damaged"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "asking questions calmly"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "misunderstandings can be cleared up"
+      }
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "conflict"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a disagreement between two or more people"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "escalate"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to make a situation become more serious, intense or dangerous"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "de-escalate"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to use actions or words to calm a situation down or reduce tension"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What is one way to avoid the escalation of conflict on social media?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by replying with angry messages",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by blocking or muting the person",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by sharing the argument to get more people involved",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by posting your own insults to defend yourself",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Mason sees his friend Jordan arguing in social media comments. With tensions rising and others joining in, what is the best way for Mason to help?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "jump into the comments and argue back to defend Jordan",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "message Jordan privately and suggest he steps away and reports it",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "share the post in a group chat for backup",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "post insults to shut the other person down",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Knowing {{}} for de-escalation can help people avoid conflict on social media.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "strategies"
+     },
+     {
+      "type": "text",
+      "content": "ways"
+     },
+     {
+      "type": "text",
+      "content": "methods"
+     }
+    ]
+   },
+   {
+    "question": "Where can you get help if online conflict is upsetting or threatening?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "trusted adults in school, such as school staff",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "social media influencers who give advice",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "nowhere — you should deal with it alone",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "trusted adults at home, such as parents or carers",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match each online platform feature with how it might affect disagreements.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "public comments"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "anyone can see and join the argument"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "screenshot ability"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "arguments can be saved and shared"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "instant messaging"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "people respond quickly without thinking"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "group chats"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "multiple people can get involved at once"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

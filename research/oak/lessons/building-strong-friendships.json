@@ -1,0 +1,400 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "healthy-relationships-how-can-i-be-a-great-friend",
+ "unitTitle": "Healthy relationships: How can I be a great friend?",
+ "slug": "building-strong-friendships",
+ "title": "Building strong friendships",
+ "summary": {
+  "lessonTitle": "Building strong friendships",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/building-strong-friendships",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/building-strong-friendships",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-how-can-i-be-a-great-friend",
+    "unitTitle": "Healthy relationships: How can I be a great friend?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "green flag",
+    "description": "a sign that a relationship is healthy"
+   },
+   {
+    "keyword": "respect",
+    "description": "treating others kindly and valuing their feelings, ideas and boundaries; for example, listening carefully and being polite, even if you disagree"
+   },
+   {
+    "keyword": "celebrate",
+    "description": "to praise someone for who they are or something they have done"
+   },
+   {
+    "keyword": "maintain",
+    "description": "in this context, putting in effort to keep a relationship healthy and working"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Strong friendships have certain positive traits, known as green flags."
+   },
+   {
+    "keyLearningPoint": "Good friends accept and celebrate each other."
+   },
+   {
+    "keyLearningPoint": "Differences among friends are a positive thing."
+   },
+   {
+    "keyLearningPoint": "Building and maintaining strong friendships requires care and effort."
+   },
+   {
+    "keyLearningPoint": "We need to listen to friends to maintain a friendship."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "A good friendship requires no effort.",
+    "response": "We all need to put in work to build and maintain friendships. Connecting with other people takes time, curiosity and acceptance of differences."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how to build strong friendships.",
+  "teacherTips": [
+   {
+    "teacherTip": "Create opportunities for pupils to connect with each other in a meaningful way, such as by working as a team or sharing an experience."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words with their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "support"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to provide help and encouragement to others"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "argument"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when people disagree and give reasons why they think they are correct"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "boundary"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an imaginary line separating what we will and won't allow"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What does it mean to be unique?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to be left out of a group",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to be invited and welcomed into a group",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to be one of a kind or different from others",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to be unkind because of someone's gender",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Being different is a bad thing.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "People can be excluded because they are different.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Humans are more different than similar.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We need to make an effort to include everyone.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "We can {{}} relationships after arguments if both people in the friendship try.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "repair"
+     }
+    ]
+   },
+   {
+    "question": "Match the behaviour with whether it relates to being a good friend or a bad friend.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "listening to each other"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "good friend"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "ignoring boundaries"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "bad friend"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "compromising with each other"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "good friend"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "disagreeing without respect"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "bad friend"
+      }
+     }
+    ]
+   },
+   {
+    "question": "{{}} could take the form of physical, emotional or discriminatory unkindness.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Bullying"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "respect"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating others kindly, valuing their feelings, ideas and boundaries"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "celebrate"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to praise someone for who they are or something they have done"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "maintain"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "putting in effort to keep a relationship healthy and working"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these are green flags in a friendship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "caring for and respecting each other",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "your boundaries being ignored",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "experiencing pressure to change who you are",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "being able to be yourself around them",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "A good friendship requires no effort.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Differences among friends is a positive thing.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "All friendships require work and effort.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "In a friendship, only one friend needs to put in the effort.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "We need to {{}} to learn how our friends think and feel.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "listen"
+     }
+    ]
+   },
+   {
+    "question": "Match the fact with whether it's true or false.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Most friends argue from time to time."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "true"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Good friends argue all the time."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "false"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Friends should always respect us."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "true"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Friends should never disagree."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "false"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Building and maintaining strong friendships requires care and ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "effort"
+     }
+    ]
+   }
+  ]
+ }
+}

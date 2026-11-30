@@ -1,0 +1,392 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "healthy-relationships-do-all-families-look-the-same",
+ "unitTitle": "Healthy relationships: Do all families look the same?",
+ "slug": "coping-with-grief",
+ "title": "Coping with grief",
+ "summary": {
+  "lessonTitle": "Coping with grief",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/coping-with-grief",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/coping-with-grief",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-do-all-families-look-the-same",
+    "unitTitle": "Healthy relationships: Do all families look the same?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "die",
+    "description": "in this context, when a body stops working and a person stops living"
+   },
+   {
+    "keyword": "bereavement",
+    "description": "the death of someone we love"
+   },
+   {
+    "keyword": "grief",
+    "description": "strong emotional feelings caused by experiencing the death of someone we love"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Death is a natural part of life."
+   },
+   {
+    "keyLearningPoint": "Everyone experiences grief or loss at some point."
+   },
+   {
+    "keyLearningPoint": "Grief affects people differently."
+   },
+   {
+    "keyLearningPoint": "Bereavement is a very hard thing to experience."
+   },
+   {
+    "keyLearningPoint": "People need support to deal with the death of someone they love."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Children are not affected by death.",
+    "response": "Although this is a sensitive topic, children are often affected by bereavement and are better able to cope with grief if they understand some of the basic processes and support systems in this aspect."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain the impact of death and how to cope with grief.",
+  "teacherTips": [
+   {
+    "teacherTip": "Death and dying are highly sensitive topics. Make yourself aware of any personal connection pupils may have with bereavement. Give pupils a warning before the lessons takes place of what you are discussing and signpost them to support within school before, during and after the lesson."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "challenge"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a problem that is difficult to solve or overcome"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "struggling"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "finding it hard to overcome a problem or situation"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "break-up"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when two people end or change their relationship"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Everyone responds to change and challenges {{}}.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "differently"
+     }
+    ]
+   },
+   {
+    "question": "Why might two parents or carers decide to break-up?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "because of the children",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "because they can't fix a problem together",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "because they're hungry",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they might have different ideas or feelings",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How might someone feel if their parents or carers broke-up?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "angry",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "thirsty",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "excited",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "rejected",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "upset",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "daily routines might change after two parents or carers break-up",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "parents or carers always get married to someone new after a break-up",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "everything stays the same after a break-up",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a parent or carer might move to a new place after a break-up",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Who could we get support from if we are struggling?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "trusted adults",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "our pets",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "younger siblings",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "online strangers",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "die"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "in this context, when a body stops working and a person stops living"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "bereavement"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the death of someone we love"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "grief"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "strong emotional feelings caused by experiencing the death of someone"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What happens when someone dies?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they stop living and we don't get to see them again",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they continue to live",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they go away for a bit, and then come back",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "children should not talk about death",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "talking about death helps children manage their emotions",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only adults will experience a bereavement",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "everyone will experience a bereavement at some point in their lives",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "People experience grief {{}}.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "differently"
+     }
+    ]
+   },
+   {
+    "question": "Who can we get support from when we are struggling?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "parents and carers",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "school staff",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "younger siblings",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "counsellors",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "online strangers",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Order the stages of emotions we might experience during grief.",
+    "questionType": "order",
+    "answers": [
+     {
+      "order": 1,
+      "type": "text",
+      "content": "shock, confusion or denial"
+     },
+     {
+      "order": 2,
+      "type": "text",
+      "content": "anger"
+     },
+     {
+      "order": 3,
+      "type": "text",
+      "content": "sadness"
+     },
+     {
+      "order": 4,
+      "type": "text",
+      "content": "acceptance"
+     },
+     {
+      "order": 5,
+      "type": "text",
+      "content": "healing"
+     }
+    ]
+   }
+  ]
+ }
+}

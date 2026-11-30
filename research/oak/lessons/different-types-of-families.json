@@ -1,0 +1,74 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "healthy-relationships-whos-in-my-family",
+ "unitTitle": "Healthy relationships: Who's in my family?",
+ "slug": "different-types-of-families",
+ "title": "Different types of families",
+ "summary": {
+  "lessonTitle": "Different types of families",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/different-types-of-families",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/different-types-of-families",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-whos-in-my-family",
+    "unitTitle": "Healthy relationships: Who's in my family?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "parents or carers",
+    "description": "adults who care for or look after children"
+   },
+   {
+    "keyword": "siblings",
+    "description": "someone's sisters or brothers"
+   },
+   {
+    "keyword": "change",
+    "description": "the way things become different to how they used to be"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Every family is special and different."
+   },
+   {
+    "keyLearningPoint": "Not every family looks the same."
+   },
+   {
+    "keyLearningPoint": "Families can change over time."
+   },
+   {
+    "keyLearningPoint": "Family can be people we are related to and people we are not."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Families always stay the same.",
+    "response": "There are many reasons that a family might change such as a new baby or parents or carers separating. Family change brings mixed emotions. Even when families change they still love each other."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe different types of family structures and explain why families might change over time.",
+  "teacherTips": [
+   {
+    "teacherTip": "Ensure that you celebrate the diversity of families. Never refer to 'normal families', as this can lead to feelings of exclusion."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

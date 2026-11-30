@@ -1,0 +1,412 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "our-online-lives-how-do-i-thrive-online",
+ "unitTitle": "Our online lives: How do I thrive online?",
+ "slug": "online-comparisons",
+ "title": "Online comparisons",
+ "summary": {
+  "lessonTitle": "Online comparisons",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/online-comparisons",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/online-comparisons",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-how-do-i-thrive-online",
+    "unitTitle": "Our online lives: How do I thrive online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "social media",
+    "description": "websites and apps used to share words and images with other people"
+   },
+   {
+    "keyword": "compare",
+    "description": "to look at how similar or different we are to someone else"
+   },
+   {
+    "keyword": "influencer",
+    "description": "an online celebrity who is famous or trying to get famous"
+   },
+   {
+    "keyword": "anxious",
+    "description": "feeling worried, nervous, or unsure about something that might happen, like before a test or speaking in front of people; the feeling can also be felt in your body"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Comparison between our lives and the lives of others can impact our mental health."
+   },
+   {
+    "keyLearningPoint": "There is often a difference between how things appear and how they really are online."
+   },
+   {
+    "keyLearningPoint": "Our expectations of online content do not always align with reality."
+   },
+   {
+    "keyLearningPoint": "Online content and behaviour can increase anxiety and feelings of comparison."
+   },
+   {
+    "keyLearningPoint": "Negative and pressurising content can impact our mental wellbeing."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Images and videos of influencers we see online show the reality of someone's life.",
+    "response": "It often takes a huge team to create content, making influencers seem more conventionally attractive, happy or energetic than they normally are."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain why things online can affect our mental health.",
+  "teacherTips": [
+   {
+    "teacherTip": "Show real examples of unrealistic posts shared by online influencers. Ensure the examples of posts you share are age-appropriate and do not include harmful content or inappropriate language."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "post"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to put something online, such as a video, image or text"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "content"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "posts, videos, reels and articles put online by a content creator"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "advertise"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "persuade someone to buy something"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Some influencers lie on social media. True or false?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "True"
+     },
+     {
+      "type": "text",
+      "content": "Yes"
+     },
+     {
+      "type": "text",
+      "content": "Correct"
+     },
+     {
+      "type": "text",
+      "content": "T"
+     }
+    ]
+   },
+   {
+    "question": "What can influencers do online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "post content",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "decide who will become famous online",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "engage with their followers",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "delete other people's posts",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Some influencers create content to get money. True or false?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "True"
+     },
+     {
+      "type": "text",
+      "content": "Yes"
+     },
+     {
+      "type": "text",
+      "content": "Correct"
+     },
+     {
+      "type": "text",
+      "content": "T"
+     }
+    ]
+   },
+   {
+    "question": "We should {{}} group chats with strangers.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "avoid"
+     },
+     {
+      "type": "text",
+      "content": "leave"
+     },
+     {
+      "type": "text",
+      "content": "never be in"
+     },
+     {
+      "type": "text",
+      "content": "never join"
+     },
+     {
+      "type": "text",
+      "content": "not accept"
+     }
+    ]
+   },
+   {
+    "question": "What do some people use group chats for?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "search something online",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "play games",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "organise events",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "share information",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "social media"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "websites and apps used to share words and images with other people"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "influencer"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an online celebrity who is famous or trying to get famous"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "anxiety"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feeling worried, nervous, or unsure about something that might happen"
+      }
+     }
+    ]
+   },
+   {
+    "question": "How might someone make their life appear more interesting on social media than it actually is?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "edit their photos",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only post unedited photos",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "always share the worst part of their lives",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only share the best part of their lives",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Photos and videos shared by influencers always show the reality of their lives. True or false?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "False"
+     },
+     {
+      "type": "text",
+      "content": "F"
+     },
+     {
+      "type": "text",
+      "content": "Incorrect"
+     },
+     {
+      "type": "text",
+      "content": "No"
+     }
+    ]
+   },
+   {
+    "question": "What might happen if we compare ourselves to others on social media?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "we can learn how to get more followers",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "it can make us feel anxious or worried",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "we will feel better about ourselves",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "we might feel pressured to change ourselves",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How might someone make their life appear more interesting on social media than it actually is?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "only post unedited photos",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "always share the worst parts of their lives",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "edit all of their photos",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only share the best parts of their lives",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What might happen if we compare ourselves to others on social media?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "it can make us feel anxious or low",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "we will feel better about ourselves",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "we might feel pressured to change ourselves",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "we can learn how to get more followers",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

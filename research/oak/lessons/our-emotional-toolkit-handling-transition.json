@@ -1,0 +1,435 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "emotions-managing-our-emotions-through-periods-of-change",
+ "unitTitle": "Emotions: How can we manage our emotions through periods of change?",
+ "slug": "our-emotional-toolkit-handling-transition",
+ "title": "Our emotional toolkit: handling transition",
+ "summary": {
+  "lessonTitle": "Our emotional toolkit: handling transition",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/our-emotional-toolkit-handling-transition",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/our-emotional-toolkit-handling-transition",
+  "units": [
+   {
+    "unitSlug": "emotions-managing-our-emotions-through-periods-of-change",
+    "unitTitle": "Emotions: How can we manage our emotions through periods of change?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "challenge",
+    "description": "in this context, something new and difficult which needs determination and effort"
+   },
+   {
+    "keyword": "transition",
+    "description": "when something changes or becomes something else"
+   },
+   {
+    "keyword": "anxious",
+    "description": "feeling worried, nervous or unsure about something that might happen, like before a test or speaking in front of people; the feeling can also be felt in your body"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Everybody faces change and challenge during their life."
+   },
+   {
+    "keyLearningPoint": "Change can cause a range of emotions."
+   },
+   {
+    "keyLearningPoint": "We might feel anxious if we do not know what to expect."
+   },
+   {
+    "keyLearningPoint": "We might feel disappointment if something does not go as we planned or hoped."
+   },
+   {
+    "keyLearningPoint": "Emotions around change can be tricky, as change can often feel like something we cannot control."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Change should be avoided or controlled.",
+    "response": "Change happens in many different ways across your lifetime. Many changes are really positive and mean new experiences and opportunities."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain some of the emotions young people may feel about change and challenge.",
+  "teacherTips": [
+   {
+    "teacherTip": "Arranging visits from local secondary school staff or organising an online 'hot seat' opportunity can be useful for pupils to ask questions around transition."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which of these is the correct definition of the word 'emotions'?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "what a person looks like on the outside, for example, hair colour",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "symbols used for online messages, for example, a smiley face",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "feelings we have inside, for example, happiness, sadness or anger",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these emotions might a person feel if someone said something unkind to them?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "confident",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "joyful",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "angry",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "sad",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "excited",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the following emotions with signs that the body might give.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "happy"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "face feeling relaxed or smiley"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "worried"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "heart beating a little faster and tummy feeling twisted"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "angry"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feeling hot in the face and like you want to stomp your feet"
+      }
+     }
+    ]
+   },
+   {
+    "question": "If we are struggling to manage our emotions, we can talk to a ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "trusted adult"
+     },
+     {
+      "type": "text",
+      "content": "parent"
+     },
+     {
+      "type": "text",
+      "content": "carer"
+     },
+     {
+      "type": "text",
+      "content": "teacher"
+     },
+     {
+      "type": "text",
+      "content": "friend"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are helpful ways to manage our emotions?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "get plenty of sleep",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "exercise regularly",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignore how we feel",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "talk to a younger sibling",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "spend lots of time online without breaks",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "We can explain to other people how we might be feeling by ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "shouting and screaming at them",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "writing our feelings down",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "drawing a picture to describe it",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "pointing it out on an emotions chart",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word with the definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "challenge"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something new and difficult which needs determination and effort"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "transition"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "changing from one thing to another"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "anxious"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feeling worried, nervous or unsure about something that might happen"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Only some people face changes or challenges in their life.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Everybody faces changes or challenges in their life.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Change should be avoided at all costs.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Some types of change can provide us with opportunities to learn and develop.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Emotions around change can be tricky because we can't control the outcome.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "It is {{}} to feel anxious about change because we don't always know what to expect.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "normal"
+     },
+     {
+      "type": "text",
+      "content": "usual"
+     },
+     {
+      "type": "text",
+      "content": "okay"
+     },
+     {
+      "type": "text",
+      "content": "ok"
+     },
+     {
+      "type": "text",
+      "content": "common"
+     }
+    ]
+   },
+   {
+    "question": "Which of these are examples of big changes?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "having your hair trimmed",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "moving house",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "eating a different flavour packet of crisps",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "moving from primary to secondary school",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the birth of a younger sibling",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Maisie is moving to a new school and is worried about making friends as she doesn't know anyone at the new school. Which of these emotions might she be feeling?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "anxious",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "nervous",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "confident",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "joyful",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "We might feel {{}} if something does not go as we planned or hoped.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "disappointment"
+     },
+     {
+      "type": "text",
+      "content": "upset"
+     },
+     {
+      "type": "text",
+      "content": "let down"
+     },
+     {
+      "type": "text",
+      "content": "sad"
+     },
+     {
+      "type": "text",
+      "content": "frustrated"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "staying-safe-and-healthy-how-can-i-check-my-body-is-healthy",
+ "unitTitle": "Staying safe and healthy: How can I check my body is healthy?",
+ "slug": "immunisation",
+ "title": "Immunisation",
+ "summary": {
+  "lessonTitle": "Immunisation",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/immunisation",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/immunisation",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-how-can-i-check-my-body-is-healthy",
+    "unitTitle": "Staying safe and healthy: How can I check my body is healthy?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "immunisation",
+    "description": "the process of becoming immune or resistant to a disease, usually through a vaccine"
+   },
+   {
+    "keyword": "vaccination",
+    "description": "the process of receiving a vaccine, for example, receiving the injection, or taking an oral or nasal dose"
+   },
+   {
+    "keyword": "antibodies",
+    "description": "disease-fighting proteins that play a crucial role in the immune system; they recognise infectious invaders, such as bacteria and viruses, and help the body destroy them"
+   },
+   {
+    "keyword": "live vaccines",
+    "description": "contain weakened versions of viruses or bacteria, giving long-term protection"
+   },
+   {
+    "keyword": "non-live vaccines",
+    "description": "contain viruses or bacteria that have been destroyed, or just parts of them; several doses or a booster are needed for full protection"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Vaccines protect against deadly diseases."
+   },
+   {
+    "keyLearningPoint": "Vaccines are thoroughly tested before being used."
+   },
+   {
+    "keyLearningPoint": "Vaccines do not contain anything harmful, only ingredients to make them work."
+   },
+   {
+    "keyLearningPoint": "Vaccines have made deadly diseases like smallpox, polio and tetanus, rare or eliminated in the UK."
+   },
+   {
+    "keyLearningPoint": "If people stop having vaccines, it's possible for infectious diseases to quickly spread again."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "You only have vaccinations as a baby or young child.",
+    "response": "Vaccinations are offered by health professionals at different ages."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain the benefits of immunisation and evaluate the arguments around them.",
+  "teacherTips": [
+   {
+    "teacherTip": "You may wish to work with your local public health team to time delivering this lesson at the same time that pupils might receive vaccinations."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

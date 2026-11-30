@@ -1,0 +1,79 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "our-changing-bodies-what-do-i-need-to-know-about-menstruation",
+ "unitTitle": "Our changing bodies: What do I need to know about menstruation?",
+ "slug": "managing-menstruation",
+ "title": "Managing menstruation",
+ "summary": {
+  "lessonTitle": "Managing menstruation",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/managing-menstruation",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/managing-menstruation",
+  "units": [
+   {
+    "unitSlug": "our-changing-bodies-what-do-i-need-to-know-about-menstruation",
+    "unitTitle": "Our changing bodies: What do I need to know about menstruation?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "reusable menstrual products",
+    "description": "products that are designed to be cleaned and used again"
+   },
+   {
+    "keyword": "disposable menstrual products",
+    "description": "products that are designed for a single use"
+   },
+   {
+    "keyword": "internal menstrual products",
+    "description": "products worn inside the vagina"
+   },
+   {
+    "keyword": "external menstrual products",
+    "description": "products worn outside the vagina"
+   },
+   {
+    "keyword": "menstrual flow",
+    "description": "used to describe how much blood and tissue is being shed during a period; described as lighter or heavier"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "There are internal and external menstrual products."
+   },
+   {
+    "keyLearningPoint": "There are disposable and reusable menstrual products."
+   },
+   {
+    "keyLearningPoint": "The menstrual cycle can affect other parts of the body."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Lots of blood is lost every cycle.",
+    "response": "Between two to six tablespoons of blood is lost each cycle."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe what menstrual products are available and evaluate their suitability.",
+  "teacherTips": [
+   {
+    "teacherTip": "Check where pupils might be able to access free period products in your school."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

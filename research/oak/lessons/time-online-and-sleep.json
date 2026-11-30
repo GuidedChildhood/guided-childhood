@@ -1,0 +1,64 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "media-influence-whats-a-healthy-way-to-spend-my-time-online",
+ "unitTitle": "Media influence: What's a healthy way to spend my time online?",
+ "slug": "time-online-and-sleep",
+ "title": "Time online and sleep",
+ "summary": {
+  "lessonTitle": "Time online and sleep",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/time-online-and-sleep",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/time-online-and-sleep",
+  "units": [
+   {
+    "unitSlug": "media-influence-whats-a-healthy-way-to-spend-my-time-online",
+    "unitTitle": "Media influence: What's a healthy way to spend my time online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "screen time",
+    "description": "any time spent on a digital device with a screen, for example, a smartphone or laptop"
+   },
+   {
+    "keyword": "melatonin",
+    "description": "a natural chemical in your body that helps control sleep by making you feel sleepy when it gets dark"
+   },
+   {
+    "keyword": "blue light",
+    "description": "a bright light from screens that can keep you awake by tricking your brain into thinking it's still daytime"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Blue light is produced by electronic screens and disturbs sleeping patterns."
+   },
+   {
+    "keyLearningPoint": "Disturbed sleep can impact our physical wellbeing."
+   },
+   {
+    "keyLearningPoint": "Not using screens at least one hour before bed can help us to sleep."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Looking at my phone helps me get to sleep.",
+    "response": "You may believe your phone is helping you to sleep, but without the blue light that comes from your phone you could get to sleep much faster, and have a deeper sleep. Try reading a book in bed instead."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe ways to manage my time online and keep a healthy sleep schedule.",
+  "teacherTips": [
+   {
+    "teacherTip": "It could be useful for teachers to show pupils how to switch on 'night mode' on digital devices. This reduces blue light emissions which can reduce the melatonin supression when using devices before bed. However, be clear that this is not a 'fix' for pupils using screens before bed."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

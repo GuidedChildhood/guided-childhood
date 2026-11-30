@@ -1,0 +1,403 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "media-influence-what-is-fake-news",
+ "unitTitle": "Media influence: What is fake news?",
+ "slug": "understanding-bias",
+ "title": "Understanding bias",
+ "summary": {
+  "lessonTitle": "Understanding bias",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/understanding-bias",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/understanding-bias",
+  "units": [
+   {
+    "unitSlug": "media-influence-what-is-fake-news",
+    "unitTitle": "Media influence: What is fake news?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "assumption",
+    "description": "a feeling or belief about something or someone which is not based on evidence"
+   },
+   {
+    "keyword": "bias",
+    "description": "a feeling that influences how you respond to a situation or person"
+   },
+   {
+    "keyword": "unconscious",
+    "description": "in this context, a thought or feeling that happens without you realising"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "People often make assumptions about those around them."
+   },
+   {
+    "keyLearningPoint": "Assumptions can make people biased without realising it."
+   },
+   {
+    "keyLearningPoint": "People can be biased because of the things they see online."
+   },
+   {
+    "keyLearningPoint": "People sometimes create biased online content to get more likes, followers or money."
+   },
+   {
+    "keyLearningPoint": "Bias can lead to discrimination, which can leave victims feeling sad, lonely, anxious or angry."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Pupils may think that being biased means we are bad people.",
+    "response": "Being biased is part of being human. It is only a problem when we don't realise how biased we are and don't treat people fairly."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe what bias is and explain the impacts of bias.",
+  "teacherTips": [
+   {
+    "teacherTip": "Show examples of biased content and discuss the impacts of this content being shared online. Be mindful of the examples you choose and ensure they are appropriate for your class setting."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "website"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an online place: for example, a news page or gaming site"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "link"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a word or picture that takes you to a new place if you click or tap it"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "app"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an application on a phone or tablet"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "search bar"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a feature you would use to find information on a website"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Adverts on the internet are not always {{}}.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "true"
+     },
+     {
+      "type": "text",
+      "content": "honest"
+     },
+     {
+      "type": "text",
+      "content": "truthful"
+     },
+     {
+      "type": "text",
+      "content": "the truth"
+     }
+    ]
+   },
+   {
+    "question": "Why do we need to be careful when clicking links on the internet?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "They may give us an electric shock.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "They may take us to something that we do not like.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "They may do nothing.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "They may save our work.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Inference means ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "when you guess what is happening with no information",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "when you say only what you know is happening",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "when you guess using the information that you have",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "when you think about the options of what may happen next",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why do some websites and apps have adverts?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to give away free items",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to make money",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to tell us how to use them",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Sometimes we can infer that a link or advert is not safe because ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the advert shows an offer that is too good to be true",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the link is not a familiar website",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the advert has a good amount of information",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the link is one you have visited before and is safe",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "assumption"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a feeling or belief about something or someone, not based on evidence"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "bias"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a feeling that influences how you respond to a situation or person"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "unconscious"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "in this context, a thought/feeling that happens without you realising"
+      }
+     }
+    ]
+   },
+   {
+    "question": "People can be biased because of the things they see {{}}.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "online"
+     },
+     {
+      "type": "text",
+      "content": "on the internet"
+     }
+    ]
+   },
+   {
+    "question": "What might be the impact of bias?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It can help us work faster.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It can change the way we treat other people.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It can make it easier to understand other people.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It can change how much we respect or listen to a person.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Who can be biased?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "older people",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "teachers",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "politicians",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "children",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "anyone",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "People sometimes create biased online content to get more likes, {{}} or money.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "followers"
+     }
+    ]
+   },
+   {
+    "question": "How might someone feel if they experience discrimination?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "angry",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "happy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "upset",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "isolated",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "included",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,389 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "our-online-lives-how-do-i-decide-who-to-trust-online",
+ "unitTitle": "Our online lives: How do I decide who to trust online?",
+ "slug": "communicating-online-safely",
+ "title": "Communicating online safely",
+ "summary": {
+  "lessonTitle": "Communicating online safely",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/communicating-online-safely",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/communicating-online-safely",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-how-do-i-decide-who-to-trust-online",
+    "unitTitle": "Our online lives: How do I decide who to trust online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "communicate",
+    "description": "to talk to someone using text, words, images or videos"
+   },
+   {
+    "keyword": "social media",
+    "description": "websites and apps used to share words and images with other people"
+   },
+   {
+    "keyword": "information",
+    "description": "facts about something or someone"
+   },
+   {
+    "keyword": "personal",
+    "description": "something about us that is sensitive and private"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Most children are not on social media, but may send messages to one another on other platforms."
+   },
+   {
+    "keyLearningPoint": "Social media platforms often have age restrictions."
+   },
+   {
+    "keyLearningPoint": "Some information is too personal to share online."
+   },
+   {
+    "keyLearningPoint": "We should make decisions carefully if we are thinking of sharing something online."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Most children are on social media.",
+    "response": "Most children are not on social media. People have to be above the age of 13 to open an account with most social media platforms."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how to stay safe if I communicate online.",
+  "teacherTips": [
+   {
+    "teacherTip": "When discussing rules around communicating online, encourage pupils to think about what they should do online as well as what they shouldn't."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of upsetting content",
+    "contentGuidanceDescription": "Immoral behaviour or minor criminal offences, e.g. shoplifting, graffiti."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "risk"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that could be dangerous"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "friend request"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being asked to be someone's friend online"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "personal information"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "facts and information about ourselves that is sensitive and private"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What is an online stranger?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "someone we meet offline",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "someone online who we also know offline",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "someone we do not know offline",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "If we receive a friend request from someone we don't know, we should always tell a trusted...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "adult"
+     }
+    ]
+   },
+   {
+    "question": "Which are examples of information that could be safe to share online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "full name",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "favourite colour",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "picture of a pet",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "school you go to",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "where you live",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We cannot trust someone we only know online.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It is safe to make friends with people online.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Everyone has the right to feel safe online.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It is unkind to not share information online.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Someone online could trick us by making us feel {{}} for not sharing information with them.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "guilty"
+     },
+     {
+      "type": "text",
+      "content": "bad"
+     },
+     {
+      "type": "text",
+      "content": "mean"
+     },
+     {
+      "type": "text",
+      "content": "sad"
+     },
+     {
+      "type": "text",
+      "content": "upset"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words with the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "communicate"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to talk to someone using text, words, images or videos"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "personal"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something about us that is sensitive and private"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "information"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "facts about something or someone"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What is social media?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a network connecting digital devices across the world",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "being asked to be someone's friend online",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "websites and apps used to share words and images with other people",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a word or picture that takes you to a new place if you click or tap it",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Most children are on social media.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Some information is too personal to share online.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Some children might communicate with their friends online.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It is safe to share any information about ourselves online.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "The minimum age to use most social media platforms is {{}} years old.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "13"
+     },
+     {
+      "type": "text",
+      "content": "thirteen"
+     },
+     {
+      "type": "text",
+      "content": "13+"
+     },
+     {
+      "type": "text",
+      "content": "thirteen+"
+     },
+     {
+      "type": "text",
+      "content": "13 plus"
+     }
+    ]
+   },
+   {
+    "question": "Which are some rules for communicating safely online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We should make decisions carefully if we want to share something online.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It is better to be unkind to someone online rather than offline.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We should always tell a trusted adult if we are worried about something online.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "If someone asks for personal information, we should always say yes.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Some children will message each other on platforms that aren't...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "social media"
+     }
+    ]
+   }
+  ]
+ }
+}

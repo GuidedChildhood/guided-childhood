@@ -1,0 +1,63 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "healthy-relationships-whos-in-my-family",
+ "unitTitle": "Healthy relationships: Who's in my family?",
+ "slug": "family-connections",
+ "title": "Family connections",
+ "summary": {
+  "lessonTitle": "Family connections",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/family-connections",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/family-connections",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-whos-in-my-family",
+    "unitTitle": "Healthy relationships: Who's in my family?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "family",
+    "description": "the people we live with and may be related to"
+   },
+   {
+    "keyword": "role",
+    "description": "the things we do to help other people"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We all have a different role in our family."
+   },
+   {
+    "keyLearningPoint": "The adults in families have different roles to the children."
+   },
+   {
+    "keyLearningPoint": "Family roles are important for keeping everyone safe and happy."
+   },
+   {
+    "keyLearningPoint": "It is not only parents/carers who can look after children."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Only adults have a role in families.",
+    "response": "Some roles only adults can do, some roles children can do by themselves, some roles adults and children can do together."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the roles people have in my family.",
+  "teacherTips": [
+   {
+    "teacherTip": "Use words such as 'mum' and 'dad' thoughtfully. Many children do not have both and mother and father, although most do. Consider also using words such as 'parent' and 'carer' whenever you are generalising."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

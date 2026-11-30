@@ -1,0 +1,406 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "mental-health-how-can-i-support-my-mental-health",
+ "unitTitle": "Mental health: How can I support my mental health?",
+ "slug": "influences-on-mental-health",
+ "title": "Influences on mental health",
+ "summary": {
+  "lessonTitle": "Influences on mental health",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/influences-on-mental-health",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/influences-on-mental-health",
+  "units": [
+   {
+    "unitSlug": "mental-health-how-can-i-support-my-mental-health",
+    "unitTitle": "Mental health: How can I support my mental health?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "biological",
+    "description": "related to living things and life processes"
+   },
+   {
+    "keyword": "social",
+    "description": "any activity in which you meet and spend time with other people"
+   },
+   {
+    "keyword": "psychological",
+    "description": "anything related to the mind or emotions"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Mental health can be influenced by lots of different factors."
+   },
+   {
+    "keyLearningPoint": "Biological factors, such as lack of sleep and exercise, can have a negative impact on mental health."
+   },
+   {
+    "keyLearningPoint": "Social factors, such as loneliness or a poor work-life balance, can increase the risk of mental health concerns."
+   },
+   {
+    "keyLearningPoint": "Psychological factors, such as discrimination and body image, can affect our ability to manage mental health."
+   },
+   {
+    "keyLearningPoint": "We can make choices to positively influence our mental health, such as good quality sleep and exercise."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "We cannot do anything to protect our mental health.",
+    "response": "There are lots of things that we can do to protect our mental health, such as exercising regularly, forming social connections and seeking early support."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain what can influence my mental health in positive and negative ways.",
+  "teacherTips": [
+   {
+    "teacherTip": "Encourage pupils to think of three positive choices (biological, social and psychological) that they might make to support their mental health."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Depiction or discussion of serious mental health issues including eating disorders, self-harm, suicide or attempted suicide, or the aftermath of such an event."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "mental health"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the health of our minds and emotions"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "listen"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to hear and try to understand what someone is saying"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emotion"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a feeling caused by a situation, your body or people you're with"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Mental health can be visualised as a {{}}.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "spectrum"
+     }
+    ]
+   },
+   {
+    "question": "Good mental health is ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the ability to be happy all the time",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only feeling sad on certain days",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "being able to cope with normal, day-to-day stress",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "coping with problems alone",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements about the stress bucket analogy are correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Everyone's bucket is the same size.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "The bucket represents our capacity to cope with stress.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Each time we feel stressed, the bucket feels lighter.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Talking about our feelings helps the bucket to feel lighter.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "If we don't talk about our feelings, the bucket could overflow.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Ben is finding it tricky to manage his mental health. What should he do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Ignore the feelings; they'll go away in time.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Talk to a trusted adult.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Bottle his feelings up because it's weak to talk about them.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Isolate himself from others until he feels better.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Finish the sentence: No one should ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "talk about their mental health.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "accept support for their mental health.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "struggle with their mental health alone.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "worry about their mental health.",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the following words with the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "biological"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "related to living things and life processes"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "social"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "any activity in which you meet and spend time with other people"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "psychological"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "anything related to the mind or emotions"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following social factors might have a negative effect on mental health?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "spending time with friends and family",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "feeling isolated and alone",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a healthy work-life balance",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a poor work-life balance",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following psychological factors might have a negative effect on mental health?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "high resilience",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "high self-esteem",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "low resilience",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "low self-esteem",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We cannot do anything to protect our mental health.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We can make positive choices to look after our mental health.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Looking after our mental health makes us less prepared to cope with stresses.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Looking after our mental health makes us more prepared to cope with stresses.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these could have a positive influence on mental health?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "getting less than eight hours of sleep per night",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "getting regular, moderate exercise",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "eating lots of ultra-processed foods",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "connecting with friends and family",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "lots of screen time without breaks",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "If someone is finding it difficult to manage their mental health, it's important to seek early {{}}.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "support"
+     },
+     {
+      "type": "text",
+      "content": "help"
+     },
+     {
+      "type": "text",
+      "content": "advice"
+     }
+    ]
+   }
+  ]
+ }
+}

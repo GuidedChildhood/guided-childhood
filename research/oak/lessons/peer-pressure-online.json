@@ -1,0 +1,85 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "our-online-lives-what-should-i-share-online",
+ "unitTitle": "Our online lives: What should I share online?",
+ "slug": "peer-pressure-online",
+ "title": "Peer pressure online",
+ "summary": {
+  "lessonTitle": "Peer pressure online",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/peer-pressure-online",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/peer-pressure-online",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-what-should-i-share-online",
+    "unitTitle": "Our online lives: What should I share online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "peer pressure",
+    "description": "when someone tries to persuade or force someone else to do something"
+   },
+   {
+    "keyword": "body image",
+    "description": "how we feel about our physical appearance"
+   },
+   {
+    "keyword": "social media",
+    "description": "websites and apps used to share words, images and videos with other people"
+   },
+   {
+    "keyword": "manipulation",
+    "description": "when someone tries to influence someone's emotions to make them do something"
+   },
+   {
+    "keyword": "harass",
+    "description": "to repeatedly bother, annoy or upset someone"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We face many different pressures online."
+   },
+   {
+    "keyLearningPoint": "We may feel pressure to change how we look, our body, our lifestyle, what we do and how we use social media."
+   },
+   {
+    "keyLearningPoint": "Pressure can be caused by manipulation tactics, such as flattery, guilt-tripping and extortion."
+   },
+   {
+    "keyLearningPoint": "Pressure can come from people we know and strangers online."
+   },
+   {
+    "keyLearningPoint": "We should tell a trusted adult if someone is harassing or bullying us online, as they can can report and block people."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Resisting peer pressure is easy.",
+    "response": "It can be very hard to go against what your friends tell you, especially if you like them. Learning to say no requires strength and practice. Good friends will respect your boundaries."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe tactics for identifying and resisting peer pressure.",
+  "teacherTips": [
+   {
+    "teacherTip": "It is important to emphasise that respecting boundaries goes both ways. Children should be encouraged to respect other people's boundaries as well as feel empowered to communicate their own."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

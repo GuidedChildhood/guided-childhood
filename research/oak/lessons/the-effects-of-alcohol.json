@@ -1,0 +1,96 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "risky-substances-what-do-i-need-to-know-about-alcohol",
+ "unitTitle": "Risky substances: What do I need to know about alcohol?",
+ "slug": "the-effects-of-alcohol",
+ "title": "The effects of alcohol",
+ "summary": {
+  "lessonTitle": "The effects of alcohol",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/the-effects-of-alcohol",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/the-effects-of-alcohol",
+  "units": [
+   {
+    "unitSlug": "risky-substances-what-do-i-need-to-know-about-alcohol",
+    "unitTitle": "Risky substances: What do I need to know about alcohol?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "short-term effects",
+    "description": "in this context, immediate consequences of alcohol consumption, such as, impaired judgement and coordination"
+   },
+   {
+    "keyword": "long-term effects",
+    "description": "in this context, health issues that arise from prolonged alcohol misuse, including liver damage and addiction"
+   },
+   {
+    "keyword": "alcohol dependency",
+    "description": "a feeling of needing alcohol to carry out normal daily activities"
+   },
+   {
+    "keyword": "misuse",
+    "description": "using something in the wrong way"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Alcohol consumption can have short-term effects such as impaired judgement and coordination."
+   },
+   {
+    "keyLearningPoint": "Long-term alcohol misuse can lead to serious health issues including liver damage and addiction."
+   },
+   {
+    "keyLearningPoint": "Alcohol consumption can lead to a vicious cycle of poor mental health, including depression and anxiety."
+   },
+   {
+    "keyLearningPoint": "Alcohol can negatively impact a person and can lead to relationship breakdowns, financial troubles and dependency."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Alcohol can only effect the body if consumed in large amounts.",
+    "response": "Alcohol can impact the body even if only consumed casually. Alcohol impacts the brain and can lead to impaired judgement and engaging in risky behaviour."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain the short-term and long-term effects of alcohol on the body and mind.",
+  "teacherTips": [
+   {
+    "teacherTip": "You might want to speak to your RSHE lead before teaching this lesson. You could consider adapting the lesson to include information about the health information and resources linked to your educational setting."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Smoking, vaping or alcohol use."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Depiction or discussion of serious mental health issues including eating disorders, self-harm, suicide or attempted suicide, or the aftermath of such an event."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Drug, alcohol or substance abuse."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

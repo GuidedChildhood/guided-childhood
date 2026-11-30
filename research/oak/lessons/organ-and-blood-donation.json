@@ -1,0 +1,99 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "physical-health-how-can-physical-health-affect-others",
+ "unitTitle": "Physical health: How can physical health affect others?",
+ "slug": "organ-and-blood-donation",
+ "title": "Organ, blood and stem cell donation",
+ "summary": {
+  "lessonTitle": "Organ, blood and stem cell donation",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/organ-and-blood-donation",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/organ-and-blood-donation",
+  "units": [
+   {
+    "unitSlug": "physical-health-how-can-physical-health-affect-others",
+    "unitTitle": "Physical health: How can physical health affect others?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "donation",
+    "description": "in this context, the act of giving blood or organs to help someone in need"
+   },
+   {
+    "keyword": "transfusion",
+    "description": "the process of transferring donated blood to a patient in need"
+   },
+   {
+    "keyword": "ethical consideration",
+    "description": "the evaluation of what is right and wrong"
+   },
+   {
+    "keyword": "consent",
+    "description": "in this context, permission for something to happen or an agreement to do something"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Organ, blood and stem cell donations are crucial for saving lives."
+   },
+   {
+    "keyLearningPoint": "There are different blood types."
+   },
+   {
+    "keyLearningPoint": "The process of becoming a donor involves specific steps and criteria."
+   },
+   {
+    "keyLearningPoint": "Ethical and personal considerations play a significant role in the decision to donate."
+   },
+   {
+    "keyLearningPoint": "In the UK, we have an opt-out organ donation system."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Blood donation is a lengthy process.",
+    "response": "The process of donating blood is relatively quick, and it takes only 24 hours for the body to replenish the blood volume."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain the importance of blood, organ and stem cell donation and how people can make informed decisions about donation.",
+  "teacherTips": [
+   {
+    "teacherTip": "Showing the official organ donation registration site and the official blood donation site could be useful to show pupils how these work."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of violence or suffering",
+    "contentGuidanceDescription": "Depiction or discussion of famine, disease, natural disasters."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Depiction or discussion of abortion, euthanasia, organ donation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

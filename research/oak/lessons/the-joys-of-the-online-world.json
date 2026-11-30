@@ -1,0 +1,403 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "our-online-lives-how-do-i-report-and-find-support-for-things-i-see-online",
+ "unitTitle": "Our online lives: How do I report and find support for things I see online?",
+ "slug": "the-joys-of-the-online-world",
+ "title": "The joys of the online world",
+ "summary": {
+  "lessonTitle": "The joys of the online world",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/the-joys-of-the-online-world",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/the-joys-of-the-online-world",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-how-do-i-report-and-find-support-for-things-i-see-online",
+    "unitTitle": "Our online lives: How do I report and find support for things I see online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "opportunity",
+    "description": "the chance to try something new that could lead to good things"
+   },
+   {
+    "keyword": "positive",
+    "description": "something good, exciting or joyful"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "The internet can be a fun place."
+   },
+   {
+    "keyLearningPoint": "The internet can help us learn."
+   },
+   {
+    "keyLearningPoint": "The internet can bring opportunities."
+   },
+   {
+    "keyLearningPoint": "We all like different things in the online world."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "The internet only exists for fun.",
+    "response": "Although online spaces can be fun, exciting or engaging, it also provides us with opportunities to learn, develop and grow."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe my favourite things online.",
+  "teacherTips": [
+   {
+    "teacherTip": "Ask pupils to make a mindmap exploring the things that bring them joy online and discuss it as a class."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "content creator"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a person who makes something to share online"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "motivation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the reason why someone does something"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "influencer"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a person who uses social media to influence their followers"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What statement about the content we see online is accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We can believe everything we see online.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Disinformation can only appear in written form.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We should verify the information we see on social media.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Smart people can't be fooled by fake news.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "If this is the definition then what is the word? 'Being considerate of others and the world around you; treating people fairly and how you would like to be treated.'",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "discrimination",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "dynamics",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "boundaries",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "respect",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Negative or harmful content that we see online can lead to {{}} in real life.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "prejudice"
+     },
+     {
+      "type": "text",
+      "content": "discrimination"
+     },
+     {
+      "type": "text",
+      "content": "harm"
+     },
+     {
+      "type": "text",
+      "content": "issues"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following best describes an echo chamber?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a state where we can see lots of different ideas",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "when you're actively searching for different perspectives",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only looking at or engaging with content you already agree with",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "engaging in meaningful discussions with people about important topics",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Sadie has seen that someone she knows has been posting and sharing harmful content online and engaging in cyberbullying someone else at school. What should she do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Ignore it, it doesn't affect her.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Speak to a trusted adult at school or at home.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Retaliate and bully her friend back to show her it's not nice.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Report and block the account so she doesn't have to see the harmful content.",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "opportunity"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the chance to try something new that could lead to good things"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "positive"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something good, exciting or joyful"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "online safety"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being aware of the dangers or threats you could encounter when online"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statements about the internet are correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Everyone uses the internet in the same way.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Everyone enjoys the internet in different ways.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "The internet is only useful for entertainment.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "The internet has very few positive opportunities.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "When can the internet be a positive place?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "when it helps us to learn",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "when it is a part of a healthy balanced life",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "when it stops people connecting with others",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "when it traps you in echo chambers",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are positive opportunities online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "finding meaningful work",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "posting hurtful content",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "learning new skills",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "watching lots of funny videos",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Although the internet can be a positive space, we can still encounter {{}} things.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "harmful"
+     },
+     {
+      "type": "text",
+      "content": "scary"
+     },
+     {
+      "type": "text",
+      "content": "upsetting"
+     },
+     {
+      "type": "text",
+      "content": "worrying"
+     },
+     {
+      "type": "text",
+      "content": "negative"
+     }
+    ]
+   },
+   {
+    "question": "What is missing from the list of ways the internet be a positive place? Access information, connection, opportunities, education, raising awareness and ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "self-expression",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "selfishness",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "self-conscious",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "self-control",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

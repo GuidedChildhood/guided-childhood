@@ -1,0 +1,420 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "our-online-lives-how-do-i-thrive-online",
+ "unitTitle": "Our online lives: How do I thrive online?",
+ "slug": "thriving-online",
+ "title": "Thriving online",
+ "summary": {
+  "lessonTitle": "Thriving online",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/thriving-online",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/thriving-online",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-how-do-i-thrive-online",
+    "unitTitle": "Our online lives: How do I thrive online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "social media",
+    "description": "websites and apps used to share words and images with other people"
+   },
+   {
+    "keyword": "communicate",
+    "description": "to talk to someone using text, words, images or video"
+   },
+   {
+    "keyword": "behaviour",
+    "description": "the things that someone does and says"
+   },
+   {
+    "keyword": "risk",
+    "description": "something that could be dangerous"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Offline activities are crucial to our mental wellbeing."
+   },
+   {
+    "keyLearningPoint": "We should be aware of the risks of social media."
+   },
+   {
+    "keyLearningPoint": "Being able to recognise unhealthy behaviour and relationships is vital to our wellbeing"
+   },
+   {
+    "keyLearningPoint": "Group chats can be an especially risky places."
+   },
+   {
+    "keyLearningPoint": "Not everything we see online is true."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Social media makes us feel more connected.",
+    "response": "Although we can often communicate with our loved ones in a meaningful way online, some aspects of social media can leave us feeling isolated and lonely."
+   }
+  ],
+  "pupilLessonOutcome": "I can give advice on how to thrive online.",
+  "teacherTips": [
+   {
+    "teacherTip": "Pupils might have experienced online friendship issues. Ensure that you use distancing techniques and remind pupils of the ground rules at the beginning of the lesson."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Feeling unsafe or being asked to keep secrets."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "relationship"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the connection between people"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "unhealthy"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when something is not good for us"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "manipulation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "influencing someone’s emotions to make them do something"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "group chat"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an online conversation between multiple people"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What red flags might someone show in an unhealthy relationship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they might ignore the person's thoughts and feelings",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they might compliment the person on something they are good at",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they might follow them on social media",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they might pressure the person to do something they don't want to do",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Group chats with strangers can be risky. True or false?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "True"
+     },
+     {
+      "type": "text",
+      "content": "Yes"
+     },
+     {
+      "type": "text",
+      "content": "T"
+     },
+     {
+      "type": "text",
+      "content": "Correct"
+     }
+    ]
+   },
+   {
+    "question": "Why might some things online not be realistic?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "influencers have lots of followers who like their posts",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "influencers have a team who can edit photos and videos",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "some people lie or exaggerate online",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "some people do not get many likes on their posts",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Manipulation tactics can be {{}} to spot.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "hard"
+     },
+     {
+      "type": "text",
+      "content": "difficult"
+     },
+     {
+      "type": "text",
+      "content": "tricky"
+     }
+    ]
+   },
+   {
+    "question": "We can be added to group chats without our ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "permission"
+     },
+     {
+      "type": "text",
+      "content": "knowledge"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "social media"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "websites and apps used to share words and images with other people"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "communicate"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to talk to someone using text, words, images or video"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "behaviour"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the things that someone does and says"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "risk"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that could be dangerous"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Getting the right balance between online and offline time is important for our ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "wellbeing"
+     },
+     {
+      "type": "text",
+      "content": "mental health"
+     },
+     {
+      "type": "text",
+      "content": "health"
+     }
+    ]
+   },
+   {
+    "question": "What red flag behaviours should we look out for in unhealthy relationships?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "feeling pressured to do something we don't want to do",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "respecting each other's differences",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "manipulating someone to do something for us",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "having different interests and hobbies",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Social media always makes us feel more connected to others. True or false?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "False"
+     },
+     {
+      "type": "text",
+      "content": "F"
+     },
+     {
+      "type": "text",
+      "content": "Incorrect"
+     },
+     {
+      "type": "text",
+      "content": "Not true"
+     }
+    ]
+   },
+   {
+    "question": "Why can group chats be a risky place?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "we might get lots of messages",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "people might send funny messages",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "we can be put into a group chat with strangers",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "we can be added to a group chat without our permission",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Is everything we see online true? Yes or no?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "No"
+     },
+     {
+      "type": "text",
+      "content": "False"
+     },
+     {
+      "type": "text",
+      "content": "Incorrect"
+     },
+     {
+      "type": "text",
+      "content": "N"
+     },
+     {
+      "type": "text",
+      "content": "Not true"
+     }
+    ]
+   }
+  ]
+ }
+}

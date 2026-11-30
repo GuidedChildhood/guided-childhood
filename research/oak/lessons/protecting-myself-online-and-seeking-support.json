@@ -1,0 +1,370 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "power-in-relationships-what-do-we-need-to-know-about-the-law",
+ "unitTitle": "Power in relationships: What do we need to know about the law?",
+ "slug": "protecting-myself-online-and-seeking-support",
+ "title": "Protecting myself online and seeking support",
+ "summary": {
+  "lessonTitle": "Protecting myself online and seeking support",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/protecting-myself-online-and-seeking-support",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/protecting-myself-online-and-seeking-support",
+  "units": [
+   {
+    "unitSlug": "power-in-relationships-what-do-we-need-to-know-about-the-law",
+    "unitTitle": "Power in relationships: What do we need to know about the law?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "grooming",
+    "description": "when an adult builds trust with a young person to manipulate them for harmful purposes, often leading to abuse or exploitation"
+   },
+   {
+    "keyword": "harassment",
+    "description": "when someone repeatedly bothers, bullies or disturbs another person, making them feel unsafe, uncomfortable or upset"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "The law protects us from online threats like harassment, grooming and image sharing."
+   },
+   {
+    "keyLearningPoint": "Personal information should be kept private to stay safe online."
+   },
+   {
+    "keyLearningPoint": "If something online feels wrong or uncomfortable, it's important to tell a trusted adult."
+   },
+   {
+    "keyLearningPoint": "Blocking, reporting and privacy settings help protect us and others online."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "If I delete something online, no one can find it or see it.",
+    "response": "Even if you delete something you have shared online, others may have saved or shared it. Think before posting online and speak to a trusted adult if you make a mistake or feel unsafe."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how I can protect myself online and how to seek support.",
+  "teacherTips": [
+   {
+    "teacherTip": "Ensure pupils know how to report issues at home and in your school environment."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "Grooming, exploitation, coercion, harassment, rape."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "References to forced marriage, violence against women and girls."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Feeling unsafe or being asked to keep secrets."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "A positive relationship can make someone feel...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "respected",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "undervalued",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "supported",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "betrayed",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "anxious",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the words to their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "relationship"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the connection between people"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "respect"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being considerate of others and the world around you"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "dynamics"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the ways people interact, communicate and behave towards each other"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Emotional {{}} is the ability to manage your emotions and think rationally even if you are upset or angry.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "maturity"
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements about relationships are correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We can leave the relationship if it is not working.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "There are people and places we can go to to find support if we are concerned.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Healthy relationships mean never disagreeing with each other.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "A good relationship requires spending all your free time together.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "It is important we set clear {{}} for ourselves and respect other people's.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "boundaries"
+     }
+    ]
+   },
+   {
+    "question": "Which of these are examples of a healthy friendship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Ben always agrees with Leah, even when he feels differently, to avoid arguments.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Leah listens to Ben’s ideas and they support each other’s goals.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Leah tells Ben not to share how he feels with anyone else.",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "grooming"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when an adult builds trust with a young person to manipulate them"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "harassment"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when someone repeatedly bothers, bullies or disturbs another person"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "personal information"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "data that tells people something about us, such as, name or D.O.B."
+      }
+     }
+    ]
+   },
+   {
+    "question": "Even if you {{}} something online, others may have saved or shared it.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "delete"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are ways to keep your personal information private online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "post your personal information regularly",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "share your strong passwords with your friends",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only use strong and secure passwords that don't contain your name",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these situations could involve something the law protects you from online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "someone messaging you often to ask when homework is due",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a friend jokingly tagging you in a meme without asking",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a person you do not know pressuring you to send an explicit image",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "someone deleting your comment in a group chat",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "If something online feels wrong or uncomfortable, it's important to tell a ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "trusted adult"
+     },
+     {
+      "type": "text",
+      "content": "grown up"
+     },
+     {
+      "type": "text",
+      "content": "adult"
+     }
+    ]
+   },
+   {
+    "question": "What does reporting someone online do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "tells your friends about them",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "sends a message to the person to stop",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "alerts the app or website to check the person's behaviour",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "blocks them straight away",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

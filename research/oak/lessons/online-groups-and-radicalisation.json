@@ -1,0 +1,379 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "our-online-lives-what-can-i-share-online",
+ "unitTitle": "Our online lives: How can I stay in control online?",
+ "slug": "online-groups-and-radicalisation",
+ "title": "Online groups and radicalisation",
+ "summary": {
+  "lessonTitle": "Online groups and radicalisation",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/online-groups-and-radicalisation",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/online-groups-and-radicalisation",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-what-can-i-share-online",
+    "unitTitle": "Our online lives: How can I stay in control online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "incel",
+    "description": "a person who self-identifies as an 'involuntary celibate' and believes that they are unable to form romantic or sexual relationships, often blaming women for this"
+   },
+   {
+    "keyword": "misogyny",
+    "description": "hatred or prejudice against women, often shown through negative beliefs or actions"
+   },
+   {
+    "keyword": "radicalisation",
+    "description": "the process by which someone comes to adopt extreme political, social or religious views"
+   },
+   {
+    "keyword": "grooming",
+    "description": "when an adult builds trust with a young person to manipulate them for harmful purposes, often leading to abuse or exploitation"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "'Incel' means 'involuntary celibate' and is a term linked to online communities that promote hatred towards women."
+   },
+   {
+    "keyLearningPoint": "Incel ideology promotes violence, blame and extreme beliefs."
+   },
+   {
+    "keyLearningPoint": "Grooming often starts with trust-building, then isolation and manipulation."
+   },
+   {
+    "keyLearningPoint": "Radicalisers use coded language and emotional manipulation to influence others."
+   },
+   {
+    "keyLearningPoint": "There are ways to stay safe, such as questioning content, talking to trusted adults and reporting harmful behaviour."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Only socially isolated or unpopular individuals become radicalised.",
+    "response": "Radicalisation can affect anyone, regardless of social status or popularity. It's essential to understand behaviours, not stereotypes, to identify risks accurately."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain what incel ideology is, identify the dangers associated with it, and describe strategies to protect myself and others from radicalisation.",
+  "teacherTips": [
+   {
+    "teacherTip": "The content of this lesson is sensitive. Please speak to your RSHE Lead and/or DSL before teaching this lesson."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "Grooming, exploitation, coercion, harassment, rape."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "Depiction or discussion of sexual or domestic abuse or violence, including  threats of or the aftermath of."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "References to forced marriage, violence against women and girls."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of serious crime",
+    "contentGuidanceDescription": "Honour based violence, terrorism, extremism and radicalisation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "A secure website uses HTTPS and has a {{}} symbol in the address bar.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "padlock"
+     }
+    ]
+   },
+   {
+    "question": "Match the online risk to its correct description.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "phishing"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "messages or calls sent to trick people"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "identity theft"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when someone uses your personal info to pretend to be you"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "fake websites"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "sites that look real but are made to trick you into giving away info"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Amira wants to avoid online scams. Which of these actions would help her stay safer?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "using the same password for all accounts",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "ignoring two-factor authentication",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "using strong passwords",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "turning on two-factor authentication",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "clicking on every link in her emails",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why are some online scams difficult to spot?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they are only sent to adults",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they look very realistic",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they only happen on gaming websites",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they're always easy to spot",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Elliot clicks a link in a message claiming he's won a prize. The site asks for his login details and bank information. What online risk is he facing?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "phishing",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "safe browsing",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "cookie tracking",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "file sharing",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "HTTPS stands for HyperText Transfer Protocol ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Secure"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Radicalisation can affect {{}}, regardless of social status or popularity.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "anyone"
+     }
+    ]
+   },
+   {
+    "question": "Match the term to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "incel"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a person who self-identifies as an 'involuntary celibate'"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "grooming"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when an adult builds trust with a young person to manipulate them"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "misogyny"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "hatred or prejudice against women"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What is a common early tactic used by someone grooming a young person online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "publicly shaming them to control their behaviour",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "building trust before isolating and manipulating them",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "asking for money or gifts straight away",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How might someone trying to radicalise others make their ideas seem more acceptable?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they use coded language and emotions",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they ask teachers to share their views in class",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they send long, boring paragraphs of text",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What is one way you can stay safe when exposed to harmful online content?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "share it with others so they can decide for themselves",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "keep quiet and ignore it to avoid causing trouble",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "talk to a trusted adult, question the content and report it",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "A classmate starts using unusual phrases and referencing ideas that seem extreme or hateful. What might this be a sign of?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they’re just exploring new internet trends",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they may be repeating radical content they’ve seen online",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they are trying to impress others with complex language",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

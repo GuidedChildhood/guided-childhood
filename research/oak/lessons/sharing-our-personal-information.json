@@ -1,0 +1,71 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "media-influence-how-do-i-keep-myself-safe-online",
+ "unitTitle": "Media influence: How do I keep myself safe online?",
+ "slug": "sharing-our-personal-information",
+ "title": "Sharing our personal information",
+ "summary": {
+  "lessonTitle": "Sharing our personal information",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/sharing-our-personal-information",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/sharing-our-personal-information",
+  "units": [
+   {
+    "unitSlug": "media-influence-how-do-i-keep-myself-safe-online",
+    "unitTitle": "Media influence: How do I keep myself safe online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "information",
+    "description": "facts about something or someone"
+   },
+   {
+    "keyword": "personal",
+    "description": "something about us that is sensitive and private"
+   },
+   {
+    "keyword": "private",
+    "description": "things about you that only the people you trust should know"
+   },
+   {
+    "keyword": "sensitive",
+    "description": "delicate and important"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Our personal information is sensitive and important."
+   },
+   {
+    "keyLearningPoint": "Small bits of personal information can give away sensitive details of our lives."
+   },
+   {
+    "keyLearningPoint": "Personal information includes images and videos of our faces."
+   },
+   {
+    "keyLearningPoint": "We should not share personal information online."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "It is ok to give away small bits of personal information.",
+    "response": "Even tiny details can be added together to build a 'jigsaw' of our lives. For example, a school uniform, favourite football team and street name could be pieced together to work out our location."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how to keep my personal information safe.",
+  "teacherTips": [
+   {
+    "teacherTip": "Ensure that you give positive alternatives as well as identifying dangers. For example: \"use an avatar instead of a real photograph for a profile picture\"."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

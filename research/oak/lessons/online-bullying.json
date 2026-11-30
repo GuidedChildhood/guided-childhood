@@ -1,0 +1,434 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "our-online-lives-how-can-i-stay-safe",
+ "unitTitle": "Our online lives: How can I stay safe?",
+ "slug": "online-bullying",
+ "title": "Online bullying",
+ "summary": {
+  "lessonTitle": "Online bullying",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/online-bullying",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/online-bullying",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-how-can-i-stay-safe",
+    "unitTitle": "Our online lives: How can I stay safe?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "discrimination",
+    "description": "when people are treated unfairly or differently because of things like their race, gender or beliefs"
+   },
+   {
+    "keyword": "harassment",
+    "description": "when someone repeatedly bothers, bullies, or disturbs another person, making them feel unsafe, uncomfortable or upset"
+   },
+   {
+    "keyword": "humiliation",
+    "description": "making someone feel embarrassed, ashamed or unimportant"
+   },
+   {
+    "keyword": "exclusion",
+    "description": "being purposefully left out of a group"
+   },
+   {
+    "keyword": "impersonation",
+    "description": "pretending to be another person"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Online bullying is often linked to discrimination."
+   },
+   {
+    "keyLearningPoint": "Discrimination could be about any of the protected characteristics, as well as lifestyle choices and financial status."
+   },
+   {
+    "keyLearningPoint": "Online bullying can take the form of threats, harassment, humiliation, cyberstalking, exclusion or impersonation."
+   },
+   {
+    "keyLearningPoint": "Online bullying can take place anywhere online."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "If bullying happens online, it can't hurt the victim in real life.",
+    "response": "Online bullying is just as harmful as in-person bullying. The effects of online bullying can spill over into real life and cause harm to the victim."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain what online bullying is.",
+  "teacherTips": [
+   {
+    "teacherTip": "Online bullying often involves discrimination and/or hate speech and online bullies are often more emboldened to spread bigoted views online than they are in-person. Explain to pupils that the law gives some protection to victims of hate speech and this carries significant sentencing in some cases."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "screen time"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "any time spent on a digital device with a screen, e.g., a smartphone"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "body image"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "how we see, think or feel about our body"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "long-term"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that takes a long period of time or has long-lasting effects"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statements about comparing yourself to others online are **not** accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Comparing yourself to others online can harm self-esteem.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Comparing yourself to others online can cause issues with body image.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Comparing yourself to others online can boost self-esteem.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Comparing yourself to others online can be aspirational.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Screens produce {{}} light, which mimics daylight.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "green",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "yellow",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "blue",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "white",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which word means a fixed idea about a person or group that is not fair or true?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "stereotype"
+     }
+    ]
+   },
+   {
+    "question": "A person who is present at an incident but does not engage or intervene is known as a __________.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "bypasser",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "bystander",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "bully",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which year was the Equality Act passed in?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "2010",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "2009",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "2008",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "2007",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to their correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "discrimination"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when people are treated unfairly because of their characteristics"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "exclusion"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being purposefully left out of a group"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "harassment"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when someone repeatedly bothers, bullies or disturbs another person"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "humiliation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "making someone feel embarrassed, ashamed or unimportant"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statement about online bullying is accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Online bullying is not as harmful as in-person bullying.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Online bullying only affects your life online.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Online bullying can negatively impact people in real life.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Online bullying has no consequences.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What should someone do if they experience online bullying?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "respond",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "retaliate",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "report and block",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "tell a trusted adult",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Cyberbullying can take place {{}} online.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "anywhere"
+     }
+    ]
+   },
+   {
+    "question": "Match the form of cyberbullying to the example.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "threats"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "making threatening comments"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "harassment"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "repeatedly sending lots of messages"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "cyberstalking"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "hacking another person’s online accounts"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "impersonation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "setting up a fake profile pretending to be someone else"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "exclusion"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "purposefully not including someone in something"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "humiliation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "sharing embarrassing pictures without consent"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Online bullying is often linked to {{}}.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "discrimination"
+     }
+    ]
+   }
+  ]
+ }
+}

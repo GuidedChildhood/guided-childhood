@@ -1,0 +1,473 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "staying-safe-and-healthy-how-do-i-use-the-health-care-system",
+ "unitTitle": "Staying safe and healthy: How do I use the health care system?",
+ "slug": "healthcare-clinics-drop-in-centres-and-online-services",
+ "title": "Healthcare clinics, drop-in centres and online services",
+ "summary": {
+  "lessonTitle": "Healthcare clinics, drop-in centres and online services",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/healthcare-clinics-drop-in-centres-and-online-services",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/healthcare-clinics-drop-in-centres-and-online-services",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-how-do-i-use-the-health-care-system",
+    "unitTitle": "Staying safe and healthy: How do I use the health care system?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "clinic",
+    "description": "a healthcare facility where patients receive medical treatment or advice"
+   },
+   {
+    "keyword": "online services",
+    "description": "in this context, health services that can be accessed via the internet for advice and consultations"
+   },
+   {
+    "keyword": "drop-in centre",
+    "description": "a place where individuals can receive immediate help and services without an appointment"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Local clinics offer health services for various needs."
+   },
+   {
+    "keyLearningPoint": "Drop-in centres provide immediate support without appointments."
+   },
+   {
+    "keyLearningPoint": "Online services can be accessed for health advice and consultations."
+   },
+   {
+    "keyLearningPoint": "Choosing the right service depends on individual needs."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "All clinics offer the same services.",
+    "response": "Different clinics specialise in different types of health services. It's important to understand what each clinic offers."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe what local clinics, drop-in centres and online services offer, and assess their suitability for my needs.",
+  "teacherTips": [
+   {
+    "teacherTip": "It would be helpful for pupils to have a local map displayed of where the nearest urgent care walk-in centre is. This could also be compared to where the hospital is as part of the discussion about when emergency care is needed."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which of the following is a service provided by a GP surgery?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "tooth extraction",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "managing long-term conditions",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "eye tests",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "plaque removal",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "When should you visit an NHS dentist rather than a GP?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "when you have a sore throat and fever",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "when you need a check-up or have toothache",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "when you need a prescription for antibiotics",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "when you have an unexplained skin rash",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "when you have a wound that needs stitches",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "{{ }} is when a person seeks support without needing a professional to refer them.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Self-referral"
+     }
+    ]
+   },
+   {
+    "question": "Match the words to the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "antibodies"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "disease-fighting proteins that play a role in the immune system"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "vaccination"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the process of receiving a vaccine"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "immunisation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the process of becoming immune to a disease"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "melanoma"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a type of skin cancer that starts in cells that make skin colour"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statement is **incorrect**?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "You should apply sunscreen with at least SPF 30 and reapply it every two hours.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "You can’t get sunburnt on a cloudy day as there's no UV rays.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Wearing a hat, sunglasses and covering your skin helps protect against UV rays.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Sunburn increases your risk of skin cancer later in life.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Staying in the shade during peak sun hours helps prevent sun damage.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Just like we take care of our physical health, it's important to look after our {{ }} health too, especially during stressful or challenging times in life.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "mental"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "clinic"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "healthcare facility where patients receive medical treatment or advice"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "drop-in centre"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a place where individuals can receive help without an appointment"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "online services"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "health services that can be accessed via the internet"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Match the symptom or need to the appropriate clinic.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "contraception advice"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "sexual health clinic"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "collect prescription"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "pharmacy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sprained ankle"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "urgent treatment centre"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "anxiety or depression"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "mental health clinic"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emergency care"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "accident and emergency"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "long-term health condition"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "GP surgery"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following would you **not** go to an urgent treatment centre for?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "skin infections or rashes",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "high temperature but otherwise well",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "minor eye injuries or infections",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "chest pain or difficulty breathing",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "minor burns or scalds",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "A {{ }} clinic or an urgent treatment centre do not require appointments in advance.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "walk-in"
+     },
+     {
+      "type": "text",
+      "content": "drop-in"
+     }
+    ]
+   },
+   {
+    "question": "Match the condition to whether you would see a nurse, GP or pharmacist.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "diagnosis of illness"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "GP"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "wound dressing"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "nurse"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "repeat prescription fulfilment"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "pharmacist"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "prescribe medication"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "GP"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "blood test"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "nurse"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these is **not** an online service?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "video call appointments",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "web chat support",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "text message reminders",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "online booking portal",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "taking blood samples",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

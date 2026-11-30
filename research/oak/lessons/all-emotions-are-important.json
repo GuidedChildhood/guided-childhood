@@ -1,0 +1,406 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "emotions-how-to-manage-new-emotions",
+ "unitTitle": "Emotions: How can we manage challenges?",
+ "slug": "all-emotions-are-important",
+ "title": "All emotions are important",
+ "summary": {
+  "lessonTitle": "All emotions are important",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/all-emotions-are-important",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/all-emotions-are-important",
+  "units": [
+   {
+    "unitSlug": "emotions-how-to-manage-new-emotions",
+    "unitTitle": "Emotions: How can we manage challenges?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "emotions",
+    "description": "feelings we have inside, like happiness, sadness or anger"
+   },
+   {
+    "keyword": "important",
+    "description": "something that matters a lot"
+   },
+   {
+    "keyword": "experience",
+    "description": "things that happen to us and how they make us feel"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "It is desirable to be happy; happiness helps us enjoy life and feel good about ourselves and our experiences."
+   },
+   {
+    "keyLearningPoint": "Tricky emotions are still important; sadness is important as it helps us know when we need something."
+   },
+   {
+    "keyLearningPoint": "Anger is important as it helps us know when we do not feel safe or when something is unfair."
+   },
+   {
+    "keyLearningPoint": "Anxiety is important because it helps us understand what we care about."
+   },
+   {
+    "keyLearningPoint": "There are many things that can affect how we feel, including being hungry and tired, and our emotions change as we grow."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "People feel happy most of the time.",
+    "response": "Our emotions change all the time depending on what we are doing, how tired we are, how hungry we are and lots of other things. It is ok to feel sad, angry or worried sometimes, it is a part of being human."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain why all emotions are important and why our emotions can change.",
+  "teacherTips": [
+   {
+    "teacherTip": "In small groups, have pupils discuss one situation and compare their different emotional reactions to it."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "positive"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "good, encouraging thoughts or comments"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "manage"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to find good ways to handle big emotions without them taking over"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "change"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the way things become different to how they used to be"
+      }
+     }
+    ]
+   },
+   {
+    "question": "A challenge is ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "something that is easy to overcome or solve",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a problem that is difficult to solve or overcome",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "something that we should give up on",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "something you always get right the first time",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It's not normal to feel sad or down.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We should be happy all the time.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It's normal to feel sad or down.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It's ok not to be happy all the time.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How can we manage our mental health?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by staying indoors all day",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by exercising regularly",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by talking to trusted adults or friends about our feelings",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by finding things to be grateful for",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by focusing on the things we don't like about ourselves",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What can we do if we don't feel ready to talk about feelings?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "write our feelings down",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignore how we feel",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "keep our emotions to ourselves",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "draw a picture to show how we're feeling",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How can we tell if we're experiencing a strong emotion?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by asking our younger sibling",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by listening to our bodies",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by watching TV all night",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by noticing how we feel",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emotions"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feelings we have inside, like happiness, sadness or anger"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "important"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that matters a lot"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "experience"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "things that happen to us and how they make us feel"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Why are emotions important?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they help us understand ourselves better",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they determine how successful we will be in life",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they make other people like us",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they help us make decisions",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "We all feel the same types of emotions, but we might feel them at {{}} times.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "different"
+     }
+    ]
+   },
+   {
+    "question": "Why might our emotions change throughout our lives?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "because as we grow and learn, we understand things in new ways",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "because we stop feeling emotions as adults",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "because different things can affect our emotions, such as being hungry or tired",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "because we only feel one type of emotion as adults",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "People feel happy all of the time.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "People feel a range of emotions.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Learning about emotions helps us manage them better.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "There is nothing we can do to manage our emotions.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the emotion to the reason why it is important.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sadness"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "helps us know when we need something, like support or rest"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "anger"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "helps us know when we do not feel safe or when something isn't fair"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "anxiety"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "helps us understand what we care about"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

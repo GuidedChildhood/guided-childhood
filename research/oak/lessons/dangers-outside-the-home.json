@@ -1,0 +1,423 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "staying-safe-and-healthy-how-can-i-look-after-my-body",
+ "unitTitle": "Staying safe and healthy: How can I look after my body?",
+ "slug": "dangers-outside-the-home",
+ "title": "Dangers outside the home",
+ "summary": {
+  "lessonTitle": "Dangers outside the home",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/dangers-outside-the-home",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/dangers-outside-the-home",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-how-can-i-look-after-my-body",
+    "unitTitle": "Staying safe and healthy: How can I look after my body?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "dangerous",
+    "description": "something that can cause us harm"
+   },
+   {
+    "keyword": "emergency",
+    "description": "a dangerous situation that needs immediate help"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We should be careful when crossing the road."
+   },
+   {
+    "keyLearningPoint": "Lakes, rivers, pools, ponds and the sea are dangerous."
+   },
+   {
+    "keyLearningPoint": "We can call 999 in an emergency."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "It is always fun to swim outdoors by ourselves.",
+    "response": "Although swimming can be fun, it is very dangerous to get in the water without a trusted adult."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe dangers outside the home and ways to keep myself safe.",
+  "teacherTips": [
+   {
+    "teacherTip": "Talk about places in the local area that are especially dangerous (for example, a local river where people sometimes go swimming or a dangerous road crossing). Take pictures and talk through how pupils can stay safe in these places."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Depiction or discussion of household items that could pose a risk."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word with the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "swallow"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when your throat muscles push something into your stomach"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "battery"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something we put in electronic things to make them work"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "chemical"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a substance that can change things that it touches"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "poisonous"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that can make us very ill if we swallow it"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What dangers might we find in our homes?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "toys",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "fire",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "batteries",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "food",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What can happen if we swallow a battery?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "it can make us feel happy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "it can make us very sick",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "it can make us feel tired",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "it can kill us",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "We can call {{}} in an emegency.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "999"
+     },
+     {
+      "type": "text",
+      "content": "the police"
+     },
+     {
+      "type": "text",
+      "content": "firefighters"
+     },
+     {
+      "type": "text",
+      "content": "the ambulance service"
+     },
+     {
+      "type": "text",
+      "content": "the emergency services"
+     }
+    ]
+   },
+   {
+    "question": "Which statement is correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Medicine is always good for us.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Medicine is always bad for us.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Medicine is only safe to take if a trusted adult has told us to take it.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these things could fall on us and hurt us?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "feathers",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "shelves",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "pillows",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "cupboards",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "dangerous"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something can cause us harm"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emergency"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a dangerous situation that needs immediate help"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "pedestrian button"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the button we press to cross the road at a pelican crossing"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What dangers do we need to be careful of outside our homes?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "trees",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "roads",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "water",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "fish",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How do we keep safe around roads?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "we play on roads",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "we run on roads",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "we always hold our trusted adult's hand",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "we look both ways before crossing the road",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "we listen carefully before crossing the road",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Rivers and the sea can have strong {{}}.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "currents"
+     },
+     {
+      "type": "text",
+      "content": "waves"
+     },
+     {
+      "type": "text",
+      "content": "current"
+     }
+    ]
+   },
+   {
+    "question": "It's always fun to swim in the water by ourselves. True or false?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "False"
+     },
+     {
+      "type": "text",
+      "content": "F"
+     },
+     {
+      "type": "text",
+      "content": "Incorrect"
+     },
+     {
+      "type": "text",
+      "content": "No"
+     },
+     {
+      "type": "text",
+      "content": "false"
+     }
+    ]
+   },
+   {
+    "question": "How can we stay safe around water?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "we should go into the water on our own",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "we could wear armbands or use a floating device",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "we should swim with a trusted adult in the shallow parts of the pool or sea",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "we should run around a swimming pool",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "we should only swim in the deep end of the swimming pool",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

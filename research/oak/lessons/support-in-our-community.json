@@ -1,0 +1,85 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "communities-why-is-respect-understanding-and-compassion-important",
+ "unitTitle": "Communities: Why is respect, understanding and compassion important?",
+ "slug": "support-in-our-community",
+ "title": "Support in our community",
+ "summary": {
+  "lessonTitle": "Support in our community",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/support-in-our-community",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/support-in-our-community",
+  "units": [
+   {
+    "unitSlug": "communities-why-is-respect-understanding-and-compassion-important",
+    "unitTitle": "Communities: Why is respect, understanding and compassion important?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "support",
+    "description": "the actions taken to help someone who is in a difficult or dangerous situation, such as providing care and seeking medical attention"
+   },
+   {
+    "keyword": "uncomfortable",
+    "description": "in this context, feeling uneasy, worried or unsafe because of a situation or someone’s behaviour"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Friendships, social situations, and being away from home can sometimes feel uncomfortable or unsafe."
+   },
+   {
+    "keyLearningPoint": "There are safe adults and services we can go to when we need help or support."
+   },
+   {
+    "keyLearningPoint": "We can ask for support in different ways, including with words or actions."
+   },
+   {
+    "keyLearningPoint": "Trusting our instincts can help us recognise when something doesn’t feel right, especially in new environments."
+   },
+   {
+    "keyLearningPoint": "If we are harmed, it is never our fault – we can still get help and support."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "If someone feels uncomfortable but nothing bad has happened, they don't need to tell anyone.",
+    "response": "People don't need to wait until something serious happens to ask for help. If a situation feels wrong or they're unsure, it's always ok to speak to someone they trust — it can prevent problems before they get worse."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain when I might need support in a public space, describe different sources of support, and practise ways to ask for help.",
+  "teacherTips": [
+   {
+    "teacherTip": "When discussing first holidays without parents/carers, focus on practical strategies rather than risks alone. Use examples, like knowing where your accommodation is, keeping in touch with friends or family, and planning safe meeting points."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Drug, alcohol or substance abuse."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Feeling unsafe or being asked to keep secrets."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

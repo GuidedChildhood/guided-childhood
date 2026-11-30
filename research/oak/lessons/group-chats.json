@@ -1,0 +1,391 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "our-online-lives-how-do-i-thrive-online",
+ "unitTitle": "Our online lives: How do I thrive online?",
+ "slug": "group-chats",
+ "title": "Group chats",
+ "summary": {
+  "lessonTitle": "Group chats",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/group-chats",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/group-chats",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-how-do-i-thrive-online",
+    "unitTitle": "Our online lives: How do I thrive online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "group chat",
+    "description": "an online conversation between multiple people"
+   },
+   {
+    "keyword": "online stranger",
+    "description": "someone we do not know offline"
+   },
+   {
+    "keyword": "socialise",
+    "description": "to chat or hang out with someone we know"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "It is possible to get added to group chats without your permission."
+   },
+   {
+    "keyLearningPoint": "Group chats with online strangers are risky places."
+   },
+   {
+    "keyLearningPoint": "Settings can often be changed to make us safer."
+   },
+   {
+    "keyLearningPoint": "Group chats are an increasingly powerful part of socialising as we get older."
+   },
+   {
+    "keyLearningPoint": "We cannot trust everyone in group chats, even if we were added by someone we know."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "We cannot control which groups we are part of.",
+    "response": "We can often change our settings so we cannot be added automatically into group chats. We can also choose to leave them at any time."
+   }
+  ],
+  "pupilLessonOutcome": "I can identify the risks of group chats.",
+  "teacherTips": [
+   {
+    "teacherTip": "Find out what apps students are using. Show them how to change the settings on those apps so they cannot be added to a new group by someone not in their contacts. There will often be videos and instructions about how to do this, that can be found by searching online."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "manipulation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "influencing someone’s emotions to make them do something"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "inappropriate"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "not suitable or right"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "screenshot"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a picture of the screen of a digital device"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "risk"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that could be dangerous"
+      }
+     }
+    ]
+   },
+   {
+    "question": "People online are {{}} unless we know them and trust them offline.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "strangers"
+     }
+    ]
+   },
+   {
+    "question": "We should be cautious of being added to group chats or receiving friend requests. True or false?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "True"
+     },
+     {
+      "type": "text",
+      "content": "Yes"
+     },
+     {
+      "type": "text",
+      "content": "Correct"
+     },
+     {
+      "type": "text",
+      "content": "T"
+     }
+    ]
+   },
+   {
+    "question": "How might someone try to manipulate us online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they might pressure us to do something",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they might like or comment on our photo or video",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they might make us feel guilty for not doing something",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they might ask to follow us on social media",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they might give us lots of compliments so we do as they ask",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Manipulation tactics are easy to spot. True or false?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "False"
+     },
+     {
+      "type": "text",
+      "content": "F"
+     },
+     {
+      "type": "text",
+      "content": "Incorrect"
+     },
+     {
+      "type": "text",
+      "content": "No"
+     }
+    ]
+   },
+   {
+    "question": "Spotting red flags in someone's behaviour can help us avoid {{}} relationships.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "unhealthy"
+     },
+     {
+      "type": "text",
+      "content": "bad"
+     },
+     {
+      "type": "text",
+      "content": "negative"
+     },
+     {
+      "type": "text",
+      "content": "poor"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "group chat"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an online conversation between multiple people"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "online stranger"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone we do not know offline"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "socialise"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to chat or hang out with someone we know"
+      }
+     }
+    ]
+   },
+   {
+    "question": "It is possible to be added to a group chat without your permission. True or false?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "True"
+     },
+     {
+      "type": "text",
+      "content": "Correct"
+     },
+     {
+      "type": "text",
+      "content": "Yes"
+     },
+     {
+      "type": "text",
+      "content": "T"
+     }
+    ]
+   },
+   {
+    "question": "Which group chats should you avoid?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "group chats with online strangers",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "group chats with family members",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "group chats that pressure you to do something",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "group chats that organise events, like birthdays",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can you make group chats safer?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "never use group chats",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "change your settings so that only people you know can add you to a group chat",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "move to a private chat with an online stranger",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "leave a group chat that you don't want to be in",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "As we get older, group chats may become a more {{}} way to socialise.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "common"
+     },
+     {
+      "type": "text",
+      "content": "normal"
+     }
+    ]
+   },
+   {
+    "question": "What do some people use group chats for?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to organise events",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to create artworks",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to share information for work",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to watch online videos",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

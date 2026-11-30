@@ -1,0 +1,424 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "staying-safe-and-healthy-how-can-i-stay-safe-on-a-trip",
+ "unitTitle": "Staying safe and healthy: How can I stay safe while out and about?",
+ "slug": "staying-safe-near-water",
+ "title": "Staying safe near water",
+ "summary": {
+  "lessonTitle": "Staying safe near water",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/staying-safe-near-water",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/staying-safe-near-water",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-how-can-i-stay-safe-on-a-trip",
+    "unitTitle": "Staying safe and healthy: How can I stay safe while out and about?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "drown",
+    "description": "when someone stays underwater too long and can’t breathe, which can be very dangerous"
+   },
+   {
+    "keyword": "safe",
+    "description": "to avoid danger and stay out of harm"
+   },
+   {
+    "keyword": "emergency",
+    "description": "a dangerous situation which needs immediate help"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "It is easy to drown in water and many young people drown every year."
+   },
+   {
+    "keyLearningPoint": "Cold and moving water are especially dangerous."
+   },
+   {
+    "keyLearningPoint": "There can be hidden dangers under the water that we can't see."
+   },
+   {
+    "keyLearningPoint": "We should never go swimming without a trusted adult."
+   },
+   {
+    "keyLearningPoint": "We should follow the Water Safety Code."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "If the water looks safe, then it is.",
+    "response": "Cold water can kill people quickly. There are sometimes hidden dangers under water that we cannot see."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe dangers around water and explain how to keep safe.",
+  "teacherTips": [
+   {
+    "teacherTip": "Speak with your local police team or community support officers for more information and support. You could create a display or write to parents and carers before the summer holidays to remind them of the Water Safety Code."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of upsetting content",
+    "contentGuidanceDescription": "Depiction of scary, confusing or unsettling events or characters placed in danger, including creation of a scary atmosphere through the use of music and sound."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "nutrients"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "substances found in food that help our body to live and grow"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "rest"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to relax or sleep to allow your body and mind to take a break"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "exercise"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "moving our bodies to stay strong and healthy"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What is the missing word? When something is {{}}, it means good for us, our minds and bodies.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "healthy"
+     }
+    ]
+   },
+   {
+    "question": "Match the healthy life style choices with the correct example.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "60 minutes of exercise every day"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "running, skipping, playing sport"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "eating a balanced diet"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "having lots of fruits and vegetables and small amounts of sugar"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "reducing screentime"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "turning off digital devices one hour before bed"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "getting enough rest"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "9-12 hours of sleep every night"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What should a healthy week include?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "staying up late every night to watch TV",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "making healthy food choices",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "getting enough rest and relaxation",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "making time for regular exercise",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "spending all your free time on digital devices",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What are the positives of exercise for our bodies?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "our sleep improves",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "our bones and muscles get stronger",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "our mood will be lower",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "we are less likely to get a serious illness",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "we are more likely to go to bed late",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Who should you speak to if you are worried about your diet or someone else’s?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "your best friend",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "your trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "your younger sibling",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "your pet rabbit",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "drown"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when someone stays underwater too long and can't breathe"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emergency"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a dangerous situation which needs immediate help"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "safe"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to avoid danger and stay out of harm"
+      }
+     }
+    ]
+   },
+   {
+    "question": "A child should never go swimming without a ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "trusted adult"
+     }
+    ]
+   },
+   {
+    "question": "Put the steps of the Water Safety Code into the correct order.",
+    "questionType": "order",
+    "answers": [
+     {
+      "order": 1,
+      "type": "text",
+      "content": "Stop and think"
+     },
+     {
+      "order": 2,
+      "type": "text",
+      "content": "Stay together"
+     },
+     {
+      "order": 3,
+      "type": "text",
+      "content": "Call 999"
+     },
+     {
+      "order": 4,
+      "type": "text",
+      "content": "Float"
+     }
+    ]
+   },
+   {
+    "question": "Why can water be dangerous?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "cold water can kill people quickly",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "swimming on your own is never dangerous",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "there can be hidden dangers underwater",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "when water looks safe, there is no danger",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Who can help us if there is an emergency involving water?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a pet cat",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a younger cousin",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a lifeguard",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a librarian",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can we help ourselves if we get into a dangerous situation in the water?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "make ourselves into a pencil shape so we sink faster",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "float with our hands and legs stretched out like a starfish",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "shout and wave our arms if possible to get help",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "dive down deeper under the water",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

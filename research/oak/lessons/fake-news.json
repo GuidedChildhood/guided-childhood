@@ -1,0 +1,379 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "media-influence-how-can-i-evaluate-the-truth-online",
+ "unitTitle": "Media influence: How can I evaluate the truth online?",
+ "slug": "fake-news",
+ "title": "Fake news",
+ "summary": {
+  "lessonTitle": "Fake news",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/fake-news",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/fake-news",
+  "units": [
+   {
+    "unitSlug": "media-influence-how-can-i-evaluate-the-truth-online",
+    "unitTitle": "Media influence: How can I evaluate the truth online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "disinformation",
+    "description": "articles, videos or images that are untrue and are designed to confuse or mislead us"
+   },
+   {
+    "keyword": "misinformation",
+    "description": "false or inaccurate information shared without intent to deceive; getting the facts wrong by mistake"
+   },
+   {
+    "keyword": "prejudice",
+    "description": "when someone judges or dislikes others unfairly, without knowing them, based on things like race, gender or appearance"
+   },
+   {
+    "keyword": "bias",
+    "description": "an assumption that influences how you act"
+   },
+   {
+    "keyword": "influence",
+    "description": "the effect that somebody or something has on the way a person thinks or behaves"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Fake news is common online; it can come in text, picture or video form."
+   },
+   {
+    "keyLearningPoint": "There are different ways that we can identify fake news."
+   },
+   {
+    "keyLearningPoint": "Fake news can have serious consequences; it can lead to prejudice and bias."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Fake news doesn't have an impact on real life.",
+    "response": "Fake news that contains harmful disinformation can be read and believed by people who unknowingly spread misinformation. This fake news often contains bias towards particular people or groups and can lead to prejudice when spread."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe different ways to identify fake news online and explain its effects.",
+  "teacherTips": [
+   {
+    "teacherTip": "Young people are particularly susceptible to fake news as it appears quite a lot on social media. It could be useful to show pupils where to access legitimate news and to show them a real news article and examine it using the tips for identifying fake news."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Why might someone create or share false information online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to get attention or make money",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to help to educate people",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to keep everyone safe",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to provide accurate news",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What is the definition of 'online safety'?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "being aware of the dangers or threats you could encounter when online",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "sharing private usernames and passwords with friends",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "responding to messages online from strangers",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "sending photos of people online without their permission",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Not everything you read online is ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "true"
+     },
+     {
+      "type": "text",
+      "content": "real"
+     },
+     {
+      "type": "text",
+      "content": "accurate"
+     },
+     {
+      "type": "text",
+      "content": "factual"
+     },
+     {
+      "type": "text",
+      "content": "correct"
+     }
+    ]
+   },
+   {
+    "question": "When you see surprising or shocking news online, what should you do first?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "share it immediately with friends",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "assume it must be true",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "check if it appears on other trusted sites",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "A {{}} is a fixed idea about someone that is not accurate, fair or true.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "stereotype"
+     }
+    ]
+   },
+   {
+    "question": "Something that is correct and proved by evidence is a ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "fiction",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "faction",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "fact",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "face",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "disinformation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "content that is untrue and is designed to confuse or mislead us"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "misinformation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "false or inaccurate information shared without intent to deceive"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "prejudice"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when someone judges or dislikes others unfairly without knowing them"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "influence"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the effect that somebody has on the way a person thinks or behaves"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following web addresses are examples of fake news sites?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "www.newstoday.com",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "www.realnews.com.co",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "www.worldnews24.co.uk",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "www.thenews.co.co",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Fake news can appear in which of the following forms?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "text, pictures and videos",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only written articles",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only on social media",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only as images",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Does fake news have an impact on real life?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "No, it only exists online so doesn't matter.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Yes, but only if millions of people see it.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "No, people can tell the difference easily.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Yes, it can cause serious harm to people and groups.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are ways to identify fake news online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "check if the story appears on other reputable news sites",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "share it immediately to test if it's real",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "research whether the author has written other articles",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "believe anything with a dramatic headline",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Believing and sharing fake news can lead to {{}} against certain groups.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "prejudice"
+     }
+    ]
+   }
+  ]
+ }
+}

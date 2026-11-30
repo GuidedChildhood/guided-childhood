@@ -1,0 +1,412 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "emotions-how-can-we-add-to-our-emotions-toolkit",
+ "unitTitle": "Emotions: How can we add to our emotions toolkit?",
+ "slug": "our-emotions-toolkit-self-esteem",
+ "title": "Our emotions toolkit: self-esteem",
+ "summary": {
+  "lessonTitle": "Our emotions toolkit: self-esteem",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/our-emotions-toolkit-self-esteem",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/our-emotions-toolkit-self-esteem",
+  "units": [
+   {
+    "unitSlug": "emotions-how-can-we-add-to-our-emotions-toolkit",
+    "unitTitle": "Emotions: How can we add to our emotions toolkit?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "confidence",
+    "description": "believing in yourself and your abilities and feeling sure you can do things, even when they're hard"
+   },
+   {
+    "keyword": "self-esteem",
+    "description": "feeling good about yourself and knowing that you're a good person who deserves to be treated well"
+   },
+   {
+    "keyword": "positive",
+    "description": "good, encouraging thoughts or comments"
+   },
+   {
+    "keyword": "negative",
+    "description": "bad, unkind thoughts or comments"
+   },
+   {
+    "keyword": "failure",
+    "description": "when something doesn't work out how you wanted or when we don't achieve something we wanted to"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Confidence is when we feel it is possible we can do something."
+   },
+   {
+    "keyLearningPoint": "We all have different strengths."
+   },
+   {
+    "keyLearningPoint": "Self-esteem is how confident we feel about ourselves in general."
+   },
+   {
+    "keyLearningPoint": "Self-esteem is built by positivity and success."
+   },
+   {
+    "keyLearningPoint": "Self-esteem is broken down by negativity, unkindness and failure."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Confidence and self-esteem are the same thing.",
+    "response": "Self-esteem is an overall feeling about yourself. Confidence can be different in different situations."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain what self-esteem is and what affects it.",
+  "teacherTips": [
+   {
+    "teacherTip": "Consider how you can use classroom displays to celebrate pupils to build self-esteem."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emotion"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feelings we have inside, like happiness, sadness or anger"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "experience"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "things that happen to us and how they make us feel"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "change"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the way things become different to how they used to be"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What do emotions give us?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "presents and birthday cards",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "information about ourselves",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "information about the world around us",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "information about animals",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We cannot control which emotions we feel.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We can control which emotions we feel.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We can do things to manage our feelings.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We cannot do things to manage our feelings.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Strong emotions ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "are easy to manage",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "are normal",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "can be difficult to manage",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "are not normal",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "If we were feeling worried, what could we do to manage our emotions?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "run away",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "keep our emotions to ourself",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "write our feelings down",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "speak to a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "do something we enjoy",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Why is it important to manage our feelings?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "so that we can stay in control",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "so that our emotions can take over our lives",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "so that we can feel happy forever",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "so that we can stay calm",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "confidence"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "believing in yourself and your abilities"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "self-esteem"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "general confidence in yourself"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "failure"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "not achieving something that we wanted to"
+      }
+     }
+    ]
+   },
+   {
+    "question": "We all have {{}} strengths.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "different"
+     },
+     {
+      "type": "text",
+      "content": "many"
+     },
+     {
+      "type": "text",
+      "content": "various"
+     }
+    ]
+   },
+   {
+    "question": "Self-esteem is ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "how confident we feel about ourselves in general",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "how confident we feel at any one time",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "something that changes or grows over time",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "something that stays the same forever",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can we build our self-esteem?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by focusing on the things we can't do",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by reminding ourselves of the things we can do",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by reminding ourselves of the things that make us special",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by seeing failure as something bad",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can self-esteem get broken down?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by thinking we're not good enough",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by seeing failure as a chance to try again",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by receiving positive comments about ourselves from other people",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by receiving negative comments about ourselves from other people",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How can we feel good about ourselves?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "we can say positive things about ourselves",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "we can get support from our trusted adults",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "we should surround ourselves with people who support us",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "we should only listen to our negative thoughts",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

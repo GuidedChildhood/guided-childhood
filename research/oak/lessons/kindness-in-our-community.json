@@ -1,0 +1,74 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "communities-how-do-we-respect-people-of-different-faiths",
+ "unitTitle": "Communities: How do we respect people of different faiths?",
+ "slug": "kindness-in-our-community",
+ "title": "Kindness in our community",
+ "summary": {
+  "lessonTitle": "Kindness in our community",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/kindness-in-our-community",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/kindness-in-our-community",
+  "units": [
+   {
+    "unitSlug": "communities-how-do-we-respect-people-of-different-faiths",
+    "unitTitle": "Communities: How do we respect people of different faiths?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "kindness",
+    "description": "being nice, caring and thinking about how others feel"
+   },
+   {
+    "keyword": "equality",
+    "description": "the state of being equal, especially in status, rights and opportunities"
+   },
+   {
+    "keyword": "respect",
+    "description": "being considerate of others and the world around you; treating people fairly and how you would like to be treated"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Treating others with kindness and respect helps create safer, more positive communities, including in public spaces."
+   },
+   {
+    "keyLearningPoint": "Everyone has equal rights under the law regardless of their background."
+   },
+   {
+    "keyLearningPoint": "We all have a responsibility to treat people fairly."
+   },
+   {
+    "keyLearningPoint": "Understanding how our words and actions impact others helps prevent harm and promotes inclusion."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Kindness only matters with friends or people I know.",
+    "response": "Kindness and respect are important with everyone, including strangers and people in public spaces."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain why kindness and respect matter in our community and how my actions can positively impact others.",
+  "teacherTips": [
+   {
+    "teacherTip": "Use examples from everyday life, such as holding doors open, respecting personal space, or speaking politely to staff in shops, to make the concept of kindness in public spaces concrete and relatable for pupils."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Contains strong language",
+    "contentGuidanceDescription": "Expressions that are regarded as coarse or otherwise unacceptable, including swear words and rude words."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

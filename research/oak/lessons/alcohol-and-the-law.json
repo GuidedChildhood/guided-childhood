@@ -1,0 +1,387 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "risky-substances-what-do-i-need-to-know-about-alcohol",
+ "unitTitle": "Risky substances: What do I need to know about alcohol?",
+ "slug": "alcohol-and-the-law",
+ "title": "Alcohol and the law",
+ "summary": {
+  "lessonTitle": "Alcohol and the law",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/alcohol-and-the-law",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/alcohol-and-the-law",
+  "units": [
+   {
+    "unitSlug": "risky-substances-what-do-i-need-to-know-about-alcohol",
+    "unitTitle": "Risky substances: What do I need to know about alcohol?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "legal age",
+    "description": "the minimum age at which a person is allowed to do something by law, such as purchasing alcohol"
+   },
+   {
+    "keyword": "alcohol",
+    "description": "a substance containing ethanol which can impair judgement and coordination"
+   },
+   {
+    "keyword": "underage drinking",
+    "description": "the consumption of alcohol by someone who is below the legal drinking age"
+   },
+   {
+    "keyword": "offence",
+    "description": "a breach of a law or rule; an illegal act"
+   },
+   {
+    "keyword": "criminal record",
+    "description": "a list of a person's previous criminal convictions"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "People have different attitudes towards drinking alcohol."
+   },
+   {
+    "keyLearningPoint": "The legal age to purchase alcohol in the UK is 18."
+   },
+   {
+    "keyLearningPoint": "Alcohol affects the brain and can cause serious health problems."
+   },
+   {
+    "keyLearningPoint": "Underage drinking is an offence that can result in fines, arrest or a criminal record."
+   },
+   {
+    "keyLearningPoint": "Criminal records can affect future travel, employment and education opportunities."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Only adults face consequences for breaking alcohol laws.",
+    "response": "Young people can face serious consequences for breaking alcohol laws, including being fined or arrested if caught drinking in public or purchasing alcohol."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain why people might choose to drink alcohol, the associated risks with alcohol and the law surrounding it.",
+  "teacherTips": [
+   {
+    "teacherTip": "Consider cultural sensitivity. Some religions prohibit alcohol entirely. Frame discussions inclusively, celebrating diverse perspectives rather than treating abstinence as unusual."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Smoking, vaping or alcohol use."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Depiction or discussion of serious mental health issues including eating disorders, self-harm, suicide or attempted suicide, or the aftermath of such an event."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Drug, alcohol or substance abuse."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "The UK government puts {{}} on harmful substances such as nicotine or alcohol.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "age restrictions"
+     },
+     {
+      "type": "text",
+      "content": "age limits"
+     }
+    ]
+   },
+   {
+    "question": "The legal age to buy cigarettes or vapes is ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "16",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "18",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "21",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "{{}} are decisions that contribute positively to our physical and mental wellbeing.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "healthy choices"
+     },
+     {
+      "type": "text",
+      "content": "healthy options"
+     }
+    ]
+   },
+   {
+    "question": "Match the word to its correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "lifestyle"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the way in which a person lives, including their habits and behaviours"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "moderation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "doing something within reasonable limits, not in excess"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "self-care"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the practice of taking action to preserve or improve one's own health"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Match the consequence to the type of situation.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "fine"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a monetary penalty you must pay for breaking a law"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "arrest"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being taken into police custody for committing an offence"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "criminal record"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an official record of your convictions that can last for years"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "imprisonment"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being sent to prison as punishment for a serious crime"
+      }
+     }
+    ]
+   },
+   {
+    "question": "It is against the {{}} to purchase age-restricted products for someone underage.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "law"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to their correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "legal age"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the minimum age at which a person is allowed to do something by law"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "alcohol"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a substance containing ethanol which can impair judgement"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "offence"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a breach of a law or rule; an illegal act"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "criminal record"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a list of a person’s previous criminal convictions"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Mia says: \"Only adults get in trouble for breaking alcohol laws.\" Is Mia correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Yes, only adults face consequences.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "No, young people can also be fined or arrested.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Yes, young people just get a warning.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "No, but young people only get told off.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What is the legal age to purchase alcohol in the UK?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "18"
+     }
+    ]
+   },
+   {
+    "question": "Match each alcohol-related offence to its potential consequence.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "underage drinking"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "can result in a fine, arrest or criminal record"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "using a fake ID"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "maximum fine of £5000 and/or 10 years imprisonment"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "drink-driving"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "fine up to £5000, imprisonment and driving ban"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these is a serious health problem that can be caused by drinking alcohol over long periods of time?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "improved memory",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "liver disease",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "better coordination",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "stronger bones",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

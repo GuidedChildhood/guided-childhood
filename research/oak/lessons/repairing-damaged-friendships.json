@@ -1,0 +1,85 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "healthy-relationships-how-can-i-be-a-great-friend",
+ "unitTitle": "Healthy relationships: How can I be a great friend?",
+ "slug": "repairing-damaged-friendships",
+ "title": "Repairing damaged friendships",
+ "summary": {
+  "lessonTitle": "Repairing damaged friendships",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/repairing-damaged-friendships",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/repairing-damaged-friendships",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-how-can-i-be-a-great-friend",
+    "unitTitle": "Healthy relationships: How can I be a great friend?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "damaged",
+    "description": "in this context, a friendship which has been hurt"
+   },
+   {
+    "keyword": "responsibility",
+    "description": "to accept blame for something"
+   },
+   {
+    "keyword": "repair",
+    "description": "to fix something"
+   },
+   {
+    "keyword": "compromise",
+    "description": "an agreement where all people are happy"
+   },
+   {
+    "keyword": "red flag",
+    "description": "a sign that a relationship is unhealthy"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Sometimes a friendship can be damaged, and this can affect how we feel."
+   },
+   {
+    "keyLearningPoint": "A friendship could be damaged by a misunderstanding, unkind words or broken trust."
+   },
+   {
+    "keyLearningPoint": "To repair friendships, we need to listen, compromise and take responsibility for our actions."
+   },
+   {
+    "keyLearningPoint": "Unhealthy relationship traits are known as red flags."
+   },
+   {
+    "keyLearningPoint": "Sometimes we need to walk away from unhealthy friendships."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "We should maintain all friendships.",
+    "response": "Some friendships are unhealthy. It’s important to be able to spot red flags and know when to walk away from a friendship that makes us feel unhappy or unsafe."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how to repair damaged friendships.",
+  "teacherTips": [
+   {
+    "teacherTip": "Be aware of healthy and unhealthy relationship patterns among pupils. Ensure that they know what to do if they are experiencing friendship issues and take their concerns seriously. Remember that friendship issues often happen online."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

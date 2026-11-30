@@ -1,0 +1,81 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "risky-substances-how-do-i-stay-safe-at-home",
+ "unitTitle": "Risky substances: How do I stay safe at home?",
+ "slug": "avoiding-dangerous-medicines",
+ "title": "Avoiding dangerous medicines",
+ "summary": {
+  "lessonTitle": "Avoiding dangerous medicines",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/avoiding-dangerous-medicines",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/avoiding-dangerous-medicines",
+  "units": [
+   {
+    "unitSlug": "risky-substances-how-do-i-stay-safe-at-home",
+    "unitTitle": "Risky substances: How do I stay safe at home?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "doctor",
+    "description": "someone who is trained to help us get better when we are ill"
+   },
+   {
+    "keyword": "pharmacist",
+    "description": "someone who is trained to give advice and give us medicine"
+   },
+   {
+    "keyword": "medicine",
+    "description": "something that can make us better when we are ill"
+   },
+   {
+    "keyword": "dangerous",
+    "description": "something that can cause us harm"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Only doctors and pharmacists can give out medicines safely."
+   },
+   {
+    "keyLearningPoint": "Medicine can be important for making people feel better."
+   },
+   {
+    "keyLearningPoint": "Taking the wrong medicine can be very dangerous."
+   },
+   {
+    "keyLearningPoint": "Taking too much medicine than prescribed can be very dangerous."
+   },
+   {
+    "keyLearningPoint": "Some medicines might look like sweets but are not; they can be dangerous."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "All medicines are good for you.",
+    "response": "Although medicines given by doctors or pharmacists can be very important, taking the wrong medicines, or too much medicine from what has been prescribed, can be very harmful."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how to stay safe around medicines in the home.",
+  "teacherTips": [
+   {
+    "teacherTip": "Bring in some empty medicines for the children to see in real life, so they appreciate the size, variety and packaging that they come in."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

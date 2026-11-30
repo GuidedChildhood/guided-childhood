@@ -1,0 +1,426 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "communities-what-does-it-mean-to-be-british",
+ "unitTitle": "Communities: What does it mean to be British?",
+ "slug": "rule-of-law",
+ "title": "Rule of law",
+ "summary": {
+  "lessonTitle": "Rule of law",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/rule-of-law",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/rule-of-law",
+  "units": [
+   {
+    "unitSlug": "communities-what-does-it-mean-to-be-british",
+    "unitTitle": "Communities: What does it mean to be British?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "rules",
+    "description": "expectations to follow that can keep us safe"
+   },
+   {
+    "keyword": "laws",
+    "description": "important rules made by the government that everyone in the country must follow"
+   },
+   {
+    "keyword": "rule of law",
+    "description": "the idea that everyone, including leaders, must follow the same rules and laws to keep things fair"
+   },
+   {
+    "keyword": "citizen",
+    "description": "someone who belongs to a community and helps to look after it"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Laws keep people safe and protect everyone’s rights."
+   },
+   {
+    "keyLearningPoint": "Laws apply equally to all members of society."
+   },
+   {
+    "keyLearningPoint": "Police enforce laws but do not make them."
+   },
+   {
+    "keyLearningPoint": "Without rules, people may get hurt or feel unsafe."
+   },
+   {
+    "keyLearningPoint": "Rule of law is a fundamental British value; it means that no one is above the law."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "The police make the laws.",
+    "response": "The police enforce the law."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain why rules and laws are important and describe what the rule of law means.",
+  "teacherTips": [
+   {
+    "teacherTip": "You could edit the slides to include a photograph and name of the local Member of Parliament (MP) for your educational setting."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "democracy"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when people vote to choose leaders who make laws for everyone"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "vote"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to choose someone or something in an election"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "value"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something we think is important and should guide how we behave"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Maya says \"Democracy is great because everyone always gets what they want!\" Is Maya right?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Yes, everyone always gets their way in democracy.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "No, everyone gets to share ideas, but the majority decides.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Yes, but only for the most important decisions.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What should you think if your choice doesn't win in a class vote?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "\"The voting wasn't fair.\"",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "\"Everyone else made a bad choice.\"",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "\"I should be upset with my classmates.\"",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "\"The process was still fair even though I lost.\"",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Is democracy used in every country around the world?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Yes, every single country uses democracy.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Only countries that speak English use democracy.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "No, democracy isn't the most common type of government.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Democracy is only used in Europe and Asia.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Who should follow the rules in your classroom?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "only the naughty children",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "just the youngest children",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "everyone, including the teacher",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only children, not adults",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Rules help us know the {{}} way to behave around other people.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "right"
+     },
+     {
+      "type": "text",
+      "content": "good"
+     },
+     {
+      "type": "text",
+      "content": "correct"
+     },
+     {
+      "type": "text",
+      "content": "proper"
+     },
+     {
+      "type": "text",
+      "content": "nice"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "rules"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "expectations to follow that can keep us safe"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "laws"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "important rules made by the government that everyone must follow"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "rule of law"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "one of the British fundamental values"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What happens in a classroom without any rules?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the teacher becomes happier",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "everyone learns better and faster",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "children might get hurt or feel worried",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "everything stays exactly the same",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why do some families have rules about bedtime and screen time?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to keep children healthy and safe",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to make children unhappy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "because parents like making rules",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to copy what other families do",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match each reason why we might need rules with what that reason helps us achieve.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "keeping everyone safe"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "rules protect us from getting hurt"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "being fair to all"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "everyone follows the same guidelines"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "helping people know what to do"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "instructions help us behave well"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "stopping arguments"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "clear expectations prevent fights"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Who makes the laws in the UK?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the police make the laws",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Parliament makes the laws",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "teachers make the laws",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "judges make the laws",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why is it important that laws apply equally to everyone, including monarchs and prime ministers?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "so leaders can feel important",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to make things fair",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to prevent powerful people from breaking rules",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "so everyone knows who's in charge",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,407 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "emotions-how-can-we-add-to-our-emotions-toolkit",
+ "unitTitle": "Emotions: How can we add to our emotions toolkit?",
+ "slug": "managing-my-emotions",
+ "title": "Managing my emotions",
+ "summary": {
+  "lessonTitle": "Managing my emotions",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/managing-my-emotions",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/managing-my-emotions",
+  "units": [
+   {
+    "unitSlug": "emotions-how-can-we-add-to-our-emotions-toolkit",
+    "unitTitle": "Emotions: How can we add to our emotions toolkit?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "mental health",
+    "description": "the health of our minds and emotions"
+   },
+   {
+    "keyword": "grateful",
+    "description": "being thankful for what you have"
+   },
+   {
+    "keyword": "manage",
+    "description": "in this context, to find good ways to handle big emotions without them taking over"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We all have mental health."
+   },
+   {
+    "keyLearningPoint": "Mental health means the different ways we feel emotions and how we cope with them."
+   },
+   {
+    "keyLearningPoint": "We do not have to be happy all the time to have good mental health."
+   },
+   {
+    "keyLearningPoint": "Finding things to be grateful for is one way to manage mental health."
+   },
+   {
+    "keyLearningPoint": "Being outside and being physical are also good ways to manage mental health."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "You have to be happy to be mentally healthy.",
+    "response": "Being mentally healthy means we feel all emotions but that we are able to return to feeling calm and content."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe several strategies to manage mental health.",
+  "teacherTips": [
+   {
+    "teacherTip": "Create a class 'worry box' and encourage pupils to write down any worries they may have."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emotions"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feelings we have inside, like happiness, sadness or anger"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "positive"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "good, encouraging thoughts or comments"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "manage"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to find good ways to handle big emotions without them taking over"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Emotions give us information about ourselves and the world around us.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Our emotions stay the same throughout the day.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Our emotions can change throughout the day.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "There are only four emotions that we can feel.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "We cannot control which {{}} we feel.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "emotions"
+     },
+     {
+      "type": "text",
+      "content": "feelings"
+     }
+    ]
+   },
+   {
+    "question": "Strong emotions...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "can be easy to manage",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "can be difficult to manage",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "can last a long time",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "always last a short time",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "When people are down, they are more likely to...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "laugh",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "be full of energy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "cry",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "want to be alone",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What can we do to feel better if we are feeling down?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "talk to a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "keep our feelings to ourselves",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "do something we enjoy",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "exercise",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "shout at others",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "mental health"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the health of our minds and emotions"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "grateful"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being thankful for what you have"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "manage"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to find good ways to handle big emotions without them taking over"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What does mental health affect?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "how we feel",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "how long our hair grows",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "how tall we are",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "how we think",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "how we act on a day-to-day basis",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "We do not have to be {{}} all the time to have good mental health.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "happy"
+     },
+     {
+      "type": "text",
+      "content": "content"
+     },
+     {
+      "type": "text",
+      "content": "calm"
+     }
+    ]
+   },
+   {
+    "question": "How can we help ourselves be mentally healthy?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "find things to be grateful for",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "stay in bed all day",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "exercise",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "spend time outside",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "keep our emotions to ourselves",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Who can we talk to if we are struggling with our mental health?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "our pets",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "teachers",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "parents and carers",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "younger siblings",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are examples of 'busy hands' activities?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "shouting",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "knitting",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "colouring",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "arts and crafts",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "worrying",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

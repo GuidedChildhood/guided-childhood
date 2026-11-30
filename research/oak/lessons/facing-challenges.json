@@ -1,0 +1,386 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "emotions-how-to-manage-new-emotions",
+ "unitTitle": "Emotions: How can we manage challenges?",
+ "slug": "facing-challenges",
+ "title": "Facing challenges",
+ "summary": {
+  "lessonTitle": "Facing challenges",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/facing-challenges",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/facing-challenges",
+  "units": [
+   {
+    "unitSlug": "emotions-how-to-manage-new-emotions",
+    "unitTitle": "Emotions: How can we manage challenges?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "challenge",
+    "description": "in this context, a problem that is difficult to solve or overcome"
+   },
+   {
+    "keyword": "strategy",
+    "description": "a plan you make to reach a goal or win something, like figuring out the best moves in a game or how to study for a test"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "There are many reasons we may find something challenging, including our self-esteem, energy levels and emotional state."
+   },
+   {
+    "keyLearningPoint": "Paying attention to our emotions helps us understand why we find something challenging; then we can apply strategies."
+   },
+   {
+    "keyLearningPoint": "If we feel nervous about something, we can take deep breaths, break it down into smaller steps and talk about it."
+   },
+   {
+    "keyLearningPoint": "If we feel frustrated by something, we can take a break, try doing it another way or ask someone if they might help."
+   },
+   {
+    "keyLearningPoint": "If we feel sad and alone, we can make a plan to go and do something or reach out to a friend."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "We should solve challenges on our own.",
+    "response": "Some challenges need more time, effort and support to overcome. Asking for help isn’t a weakness - it's a good way to learn and feel supported."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain why I am feeling challenged and describe ways to take action to overcome this.",
+  "teacherTips": [
+   {
+    "teacherTip": "Display pupils' answers to Task B in the classroom. Encourage pupils to refer to the display when they need support to overcome a challenge."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emotions"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feelings we have inside, like happiness, sadness or anger"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "frustrated"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feeling mad or upset when things don't go the way you want them to go"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "self-esteem"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feeling good about yourself and knowing that you're a good person"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What type of challenges might we face in life?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "feeling pressured to fit in",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "feeling confident in ourselves",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "friendship troubles",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "finding school work easy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "changes at home or school",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Some challenges can feel easy to manage.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Some challenges can feel difficult to manage.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "All challenges are easy to manage.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "All challenges are difficult to manage.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Different people will respond to challenges in {{}} ways and that is ok.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "different"
+     }
+    ]
+   },
+   {
+    "question": "How can we overcome challenges?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by having a negative mindset",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by having a positive mindset",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by looking after ourselves during challenges",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by keeping our emotions to ourselves",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What should we do if a challenge feels too difficult to manage?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "give up",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "stay indoors all day",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "shout at other people",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "talk to a trusted adult",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "challenge"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "in this context, a problem that is difficult to solve or overcome"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "attention"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when you focus on something"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "strategy"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a plan you make to reach a goal or win something"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What can affect how we face challenges in life?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "our energy levels",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the clothes we wear",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "our self-esteem",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "how we feel emotionally",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "how many siblings we have",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How might a challenge affect us?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "challenges make our lives easier",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "challenges can help us to learn and grow as people",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "challenges can make us grow taller",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "challenges can affect our emotions",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "challenges can help us develop our resilience",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Paying {{}} to our emotions helps us to understand why we find something challenging.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "attention"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We should solve challenges on our own.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Asking for help is a sign of weakness.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Some challenges require more time, effort and support to overcome.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It's ok to ask for help to overcome a challenge.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How can we overcome challenges?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by breaking challenges down into manageable steps",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by giving up and never doing the thing again",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by asking for help from a trusted adult or friend",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by trying to solve the challenge in a different way",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

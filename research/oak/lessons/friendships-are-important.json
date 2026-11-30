@@ -1,0 +1,316 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "healthy-relationships-what-makes-a-good-friend",
+ "unitTitle": "Healthy relationships: What makes a good friend?",
+ "slug": "friendships-are-important",
+ "title": "Friendships are important",
+ "summary": {
+  "lessonTitle": "Friendships are important",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/friendships-are-important",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/friendships-are-important",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-what-makes-a-good-friend",
+    "unitTitle": "Healthy relationships: What makes a good friend?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "support",
+    "description": "providing help and encouragement to others"
+   },
+   {
+    "keyword": "kindness",
+    "description": "being nice, caring and thinking about how others feel"
+   },
+   {
+    "keyword": "trust",
+    "description": "the belief that someone is reliable and honest"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Good friendships involve trust and communication."
+   },
+   {
+    "keyLearningPoint": "Making friends requires sharing and kindness."
+   },
+   {
+    "keyLearningPoint": "Listening is a key part of being a good friend."
+   },
+   {
+    "keyLearningPoint": "Friendships need kindness, care and time to stay strong."
+   },
+   {
+    "keyLearningPoint": "Friendships enrich our lives with support and joy."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Friendships don't require effort.",
+    "response": "Friendships require effort, communication and mutual respect to grow and thrive."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain why friends are important and why trust is important in friendships.",
+  "teacherTips": [
+   {
+    "teacherTip": "Remind pupils of times when they have helped each other or when they have been exceptionally kind to each other and celebrate these examples."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which of these statements about friendships are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Friends always look alike.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Friends always have the same interests.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Friends are always the same age.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Friends can look different and have different interests.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How can we appreciate and celebrate our friends’ differences?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "make them a card",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "tell them",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignore them ",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "When we appreciate our friends we make them feel ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "valued and loved",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "happy and sad",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "angry and upset ",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What is a friend?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "your family or teachers ",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "someone who cares for you, helps you and makes you feel happy",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a school of children ",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Complete the sentence with the missing word: {{}} qualities make each friend special.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "unique"
+     },
+     {
+      "type": "text",
+      "content": "special"
+     },
+     {
+      "type": "text",
+      "content": "different"
+     }
+    ]
+   },
+   {
+    "question": "Which word means not the same as something else?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "different"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "What is one quality of a good friend?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "being bossy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "being kind",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "taking things",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can you make a friend?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by being rude",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by ignoring them",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by sharing and being kind",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Why is trust important in friendships?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It doesn't matter.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It makes friendships stronger.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It makes friendships weaker.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What do friendships need to stay strong?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "water, food and warmth ",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "kindness, care and time",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "play, laughter and arguing ",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which word means providing help and encouragement to others?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "support"
+     },
+     {
+      "type": "text",
+      "content": "supports"
+     },
+     {
+      "type": "text",
+      "content": "supporting"
+     },
+     {
+      "type": "text",
+      "content": "supported"
+     }
+    ]
+   },
+   {
+    "question": "Complete the sentence: {{}} means being nice, caring and thinking about how others feel.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "kindness"
+     },
+     {
+      "type": "text",
+      "content": "being kind"
+     },
+     {
+      "type": "text",
+      "content": "kind"
+     }
+    ]
+   }
+  ]
+ }
+}

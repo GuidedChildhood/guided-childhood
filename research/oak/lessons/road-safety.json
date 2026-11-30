@@ -1,0 +1,416 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "staying-safe-and-healthy-how-can-i-look-after-my-body",
+ "unitTitle": "Staying safe and healthy: How can I look after my body?",
+ "slug": "road-safety",
+ "title": "Road safety",
+ "summary": {
+  "lessonTitle": "Road safety",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/road-safety",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/road-safety",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-how-can-i-look-after-my-body",
+    "unitTitle": "Staying safe and healthy: How can I look after my body?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "dangerous",
+    "description": "something that can cause us harm"
+   },
+   {
+    "keyword": "zebra crossing",
+    "description": "a section of road painted with black and white stripes where vehicles must stop to let people cross"
+   },
+   {
+    "keyword": "pelican crossing",
+    "description": "a section of road controlled by traffic lights where vehicles must stop to let people cross"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Roads are very dangerous for children."
+   },
+   {
+    "keyLearningPoint": "We should never step into a road without looking both ways or listening carefully."
+   },
+   {
+    "keyLearningPoint": "We should use a zebra crossing or a pelican crossing if possible."
+   },
+   {
+    "keyLearningPoint": "A lollipop person/crossing guard can help us keep safe when crossing roads."
+   },
+   {
+    "keyLearningPoint": "Holding a trusted adult's hand and wearing bright colours at night near roads will keep us safer."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Drivers can see me when I cross.",
+    "response": "Drivers often cannot see children because they are small and cannot be seen behind parked cars."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how to be safe near roads.",
+  "teacherTips": [
+   {
+    "teacherTip": "Create an opportunity to practice crossing the road by marking out a road on the playground and physically acting it out with pupils."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emergency"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a dangerous situation that needs immediate help"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "battery"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something we put in electronic things to make them work"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "swallow"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to put something in our mouths to eat or drink"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "chemical"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a liquid that can change things that it touches"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What dangers might we find outside the home?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "flowers",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the sea",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "buildings",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "roads",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "rivers",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How can we stay safe around water?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "only swim in the water with a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "always swim in the deep end of the pool or sea",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "always swim in the shallow end of the pool or sea",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "run really fast around the swimming pool",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "We must only ever call 999 if we are in a {{}} emergency.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "real"
+     },
+     {
+      "type": "text",
+      "content": "serious"
+     }
+    ]
+   },
+   {
+    "question": "Which ones are examples of vehicles that go on roads?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "car",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "lorry",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "motorbike",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "bicycle",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "aeroplane",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why can water be dangerous?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It can help keep us nice and cool on a hot day.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It can be difficult to know how deep the water is.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "The ground underneath the water can be slippery.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Rivers and the sea might have a strong current.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Lifeguards always keep us safe near water.",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "dangerous"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that can cause us harm"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "crossing"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a place where we can cross the road"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "vehicle"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a thing used to get from one place to another"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Roads are very ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "dangerous"
+     },
+     {
+      "type": "text",
+      "content": "unsafe"
+     },
+     {
+      "type": "text",
+      "content": "fast"
+     }
+    ]
+   },
+   {
+    "question": "How can we stay safe near roads?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "look both ways before crossing",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "wear dark clothes at night",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "wait for vehicles to stop before crossing",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "run ahead from our trusted adult",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "listen carefully for any vehicles",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Why can drivers not always see children when they are near the road?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "because children are very tall and wide",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "because children are smaller than parked cars",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "because children aren't allowed to wear bright clothes",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What type of crossings should we use to help us cross the road safely?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "elephant crossing",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "pelican crossing",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "mouse crossing",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "zebra crossing",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "badger crossing",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "A {{}} person can help us to cross the road safely.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "lollipop"
+     },
+     {
+      "type": "text",
+      "content": "lollypop"
+     },
+     {
+      "type": "text",
+      "content": "crossing guard"
+     }
+    ]
+   }
+  ]
+ }
+}

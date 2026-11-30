@@ -1,0 +1,352 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "healthy-relationships-how-do-separation-and-change-affect-relationships",
+ "unitTitle": "Healthy relationships: How do separation and change affect relationships?",
+ "slug": "death-grief-and-loss",
+ "title": "Death, grief and loss",
+ "summary": {
+  "lessonTitle": "Death, grief and loss",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/death-grief-and-loss",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/death-grief-and-loss",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-how-do-separation-and-change-affect-relationships",
+    "unitTitle": "Healthy relationships: How do separation and change affect relationships?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "grief",
+    "description": "a physical and emotional response to a loss or bereavement"
+   },
+   {
+    "keyword": "separation",
+    "description": "in this context, losing someone or something important, making you feel a strong sense of loss"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Loss can include death, but also things like moving or relationships ending."
+   },
+   {
+    "keyLearningPoint": "Grief is a natural and personal response to loss."
+   },
+   {
+    "keyLearningPoint": "People experience grief in different ways and at different paces."
+   },
+   {
+    "keyLearningPoint": "It is understandable for someone expriencing the loss or death of a loved one to feel a range of emotions."
+   },
+   {
+    "keyLearningPoint": "Cultural and personal beliefs shape how we process death and loss."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Grief always means crying or sadness.",
+    "response": "Grief can show up as a range of emotions, including anger, numbness, or silence. There’s no 'right' way to grieve."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain the possible impacts of grief and know where to get support.",
+  "teacherTips": [
+   {
+    "teacherTip": "Ensure you are aware of pupils' situations before teaching this lesson. Pupils who have recently experienced a loss may find the content of this lesson difficult to go through."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the term to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "separation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "in this context, when people who were together part ways"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "support network"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "people or services that offer help with emotional and practical needs"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "divorce"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when a married couple legally ends their marriage"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statement about separation is true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "all separations are bad",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "not all separations are negative, but all involve adjustment",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "separation means people no longer care about each other",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How do people react to family change?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "everyone reacts the same way",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only parents and carers are affected",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "everyone reacts differently",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "{{}} about emotions can reduce a person's confusion and anxiety.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "talking"
+     },
+     {
+      "type": "text",
+      "content": "speaking"
+     }
+    ]
+   },
+   {
+    "question": "How can support networks help during big life transitions?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they can make people feel less alone and more supported",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they make things worse by bringing up emotions",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they stop people from feeling anything",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they can only help adults, not children",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can separation or family changes affect a person?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they can deeply affect emotions and wellbeing",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they don’t really change how people feel",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they always make people feel happier",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the term to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "separation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when people who were together part ways"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "relationship"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the way in which two or more people are connected"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "support services"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "organisations that offer help"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What is grief?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a medical condition that needs curing",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a natural response to loss",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a stage everyone goes through in the same way",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How might people experience grief differently?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "everyone feels the same emotions at the same time",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "people grieve in different ways and at different speeds",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only adults experience grief properly",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Grief can involve many {{}}, including feeling numb at times.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "emotions"
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements about grief and culture is true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "cultural and personal beliefs shape how people process loss",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "grief is the same everywhere in the world",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only religion affects how people grieve",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Where can people get support when they are grieving?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "only from their family",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "from helplines, friends, family, or school staff",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "nowhere - people must cope alone",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only from medical professionals",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}
