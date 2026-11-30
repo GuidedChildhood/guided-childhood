@@ -97,6 +97,12 @@ It writes, into `content/motion/GDC-NNN/carousel/`:
 - with `--portrait`, `gdc-NNN-motion-portrait.mp4` at 1080 by 1920 with the text
   inside the Reels and Stories safe zones (not kept in git; it goes to Drive)
 
+For the weekly newsletter the same engine makes the cover and the teasers:
+`--landscape` renders 1920 by 1080 pages (and, with `--motion`, a landscape
+teaser), a `cover` block in the spec renders the header image, and an
+`edition` date (YYYY-MM-DD) takes the place of the GDC number. Example:
+`content/motion/newsletter-2026-12-06/carousel.json`.
+
 The gate (`scripts/carousel-gate.mjs`, tested by `node scripts/test-carousel.mjs`)
 refuses: fewer than four or more than seven pages, a figure not in the cleared
 text (the record's cleared figures, or for a post outside the radar the approved
