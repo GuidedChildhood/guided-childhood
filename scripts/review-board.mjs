@@ -418,6 +418,9 @@ export function renderReport(run, state) {
   const tens = Object.values(entry.scores).filter(s => s === 10).length
   out.push(`# Review board, ${run.date}`, '')
   out.push(`${tens} of ${Object.keys(entry.scores).length} lenses at ten. Drawn by \`npm run review-board -- ingest\` from the run file; the dashboard is \`plans/review-board/dashboard.html\`.`, '')
+  // Real behaviour first (board task board-routine-saves-its-run): what
+  // families did is the line every score is read against, so it leads.
+  out.push('## Real behaviour this week', '', typeof run.pulse_line === 'string' && run.pulse_line.trim() ? run.pulse_line.trim() : pulseLine(null), '')
   if (entry.one_thing) out.push(`**The one thing this week.** ${entry.one_thing}`, '')
   out.push('| # | Lens | Last run | This run | Skeptic |', '| --- | --- | --- | --- | --- |')
   for (const l of LENSES) {
@@ -427,7 +430,6 @@ export function renderReport(run, state) {
     out.push(`| ${l.n} | ${l.name} | ${Number.isInteger(before) ? before : 'first run'} | ${entry.scores[l.id]} | ${sk ? `lowered from ${sk.from}` : ''} |`)
   }
   out.push('')
-  out.push('## Real behaviour this week', '', typeof run.pulse_line === 'string' && run.pulse_line.trim() ? run.pulse_line.trim() : pulseLine(null), '')
   if (entry.roundup) out.push('## The round up', '', entry.roundup, '')
   for (const l of LENSES) {
     const c = byLens[l.id]
