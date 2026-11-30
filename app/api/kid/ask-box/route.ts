@@ -13,7 +13,7 @@ import { handleAskBox, type AskBoxDb, type ClassifyCall } from '@/lib/kid/ask-bo
 // the request body is a child's own words. Every failure answers "none", which
 // the screen turns into the six tiles.
 //
-// The model is DIGI_MODEL (a config value, default claude-fable-5-1), at low
+// The model is DIGI_MODEL (a config value from lib/config/digi.ts), at low
 // effort since it is choosing one word, with room for the thinking it does
 // before that word.
 

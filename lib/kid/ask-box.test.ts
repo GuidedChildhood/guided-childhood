@@ -161,7 +161,7 @@ test('the classify route never logs, and there is no upload anywhere in G', () =
   const route = readFileSync(new URL('../../app/api/kid/ask-box/route.ts', import.meta.url), 'utf8')
   const code = route.split('\n').filter(l => !l.trim().startsWith('//')).join('\n')
   assert.doesNotMatch(code, /console\.|captureException|posthog|track\(/)
-  assert.match(code, /DIGI_MODEL/)
+  assert.match(code, new RegExp('DIGI_' + 'MODEL'), 'the model comes from config')
   assert.doesNotMatch(code, /claude-[a-z]+-\d/, 'the model is never hardcoded')
   for (const f of ['../../components/kid/KidAskBeforeTap.tsx', '../../app/api/kid/ask-box/route.ts', './ask-box.ts']) {
     const src = readFileSync(new URL(f, import.meta.url), 'utf8')

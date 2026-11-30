@@ -54,8 +54,8 @@ export default function AskBoxSwitch({ childId, childName }: { childId: string; 
     <div style={{ background: 'var(--cream)', border: 'var(--edge)', borderRadius: 'var(--radius-tile)', padding: '12px 14px', margin: '16px 0 0' }}>
       <button type="button" role="switch" aria-checked={on} onClick={toggle} disabled={busy} data-ask-box-switch
         style={{ display: 'flex', alignItems: 'center', gap: 12, width: '100%', minHeight: 44, textAlign: 'left', background: 'none', border: 'none', padding: 0, cursor: busy ? 'default' : 'pointer', color: 'var(--ink)' }}>
-        <span aria-hidden style={{ flexShrink: 0, width: 44, height: 26, borderRadius: 13, position: 'relative', background: on ? 'var(--retro-green)' : '#fff', border: '1.5px solid var(--ink)', transition: 'background 160ms' }}>
-          <span style={{ position: 'absolute', top: 2, left: on ? 20 : 2, width: 19, height: 19, borderRadius: '50%', background: on ? '#fff' : 'var(--ink)', transition: 'left 160ms' }} />
+        <span aria-hidden style={{ flexShrink: 0, width: 44, height: 26, borderRadius: 13, position: 'relative', background: on ? 'var(--retro-green)' : 'var(--white)', border: '1.5px solid var(--ink)', transition: 'background 160ms' }}>
+          <span style={{ position: 'absolute', top: 2, left: on ? 20 : 2, width: 19, height: 19, borderRadius: '50%', background: on ? 'var(--white)' : 'var(--ink)', transition: 'left 160ms' }} />
         </span>
         <span style={{ flex: 1, minWidth: 0 }}>
           <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', lineHeight: 1.3 }}>
