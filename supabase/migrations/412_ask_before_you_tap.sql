@@ -63,6 +63,15 @@ create table if not exists public.ask_before_tap_alerts (
 create index if not exists idx_ask_before_tap_alerts_user
   on public.ask_before_tap_alerts (user_id, created_at desc);
 
+-- Grants, since Supabase stopped granting new public tables to the Data API
+-- (30 October 2026). As narrow as the policies below: the answers are read by
+-- anyone; a signed in parent may only read alerts (RLS limits it to their own),
+-- and only the service key writes them.
+grant select on public.ask_before_tap_answers to anon, authenticated;
+grant all on public.ask_before_tap_answers to service_role;
+grant select on public.ask_before_tap_alerts to authenticated;
+grant all on public.ask_before_tap_alerts to service_role;
+
 alter table public.ask_before_tap_answers enable row level security;
 alter table public.ask_before_tap_alerts enable row level security;
 

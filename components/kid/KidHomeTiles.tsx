@@ -156,7 +156,7 @@ export default function KidHomeTiles({ minutesReady, unlocked, rule, onUseTime, 
           the first step and telling is the second. */}
       {checkHref && (
         <a className="kid-tile" href={checkHref} data-ask-before-tap style={{ ...EDGE, background: CRAYON.paper, width: '100%', marginTop: 12, display: 'flex', alignItems: 'center', gap: 12, padding: '12px 14px', textDecoration: 'none', color: INK, boxSizing: 'border-box' }}>
-          <Well tint="#fff" size={56}>
+          <Well tint="var(--white)" size={56}>
             {checkFriend
               // eslint-disable-next-line @next/next/no-img-element
               ? <img src={checkFriend.img} alt="" width={44} height={44} style={{ width: 44, height: 44, objectFit: 'contain' }} />

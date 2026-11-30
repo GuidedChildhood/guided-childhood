@@ -33,7 +33,7 @@ export type TapAnswer = {
 type Theme = { bg: string; ink: string; inkSoft: string; inkMuted: string; panel: string; panelBorder: string; shadow: string }
 
 const INK = HAPPY.ink
-const EDGE: React.CSSProperties = { background: '#fff', border: `2px solid ${INK}`, borderRadius: 'var(--radius-card)', boxShadow: `0 4px 0 ${INK}` }
+const EDGE: React.CSSProperties = { background: 'var(--white)', border: `2px solid ${INK}`, borderRadius: 'var(--radius-card)', boxShadow: `0 4px 0 ${INK}` }
 const LABEL: React.CSSProperties = { fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase' }
 
 type Sent = 'idle' | 'sending' | 'told' | 'failed'
