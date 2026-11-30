@@ -4,7 +4,7 @@ import { createClient } from '@/lib/supabase/server'
 import { sessionUser } from '@/lib/supabase/session'
 import { APP_ORIGIN } from '@/lib/config/site'
 import { chartWeekStart } from '@/lib/quests/star-week'
-import { chartSectionsFor, type ListQuest } from '@/lib/quests/after-school'
+import { chartSectionsFor, photoStreak, type ListQuest } from '@/lib/quests/after-school'
 import AfterSchoolSheets from '@/components/quests/AfterSchoolSheets'
 
 // The After school list on the fridge: one A4 per child (Justin, 30 November
@@ -47,12 +47,27 @@ export default async function AfterSchoolPrintPage({ searchParams }: { searchPar
     if (t.child_id) doneLastWeek.set(t.child_id as string, (doneLastWeek.get(t.child_id as string) ?? 0) + 1)
   }
 
+  // The photo streak (migration 416): Sundays in a row each child's chart came
+  // back as a photo, counted through the week just finishing. Best effort, so a
+  // database without the table prints the sheet with no streak pill.
+  const priorWeek = prior.toISOString().slice(0, 10)
+  const photoWeeks = new Map<string, string[]>()
+  try {
+    const { data: rows, error } = await supabase
+      .from('chart_photo_weeks').select('child_id, week_start')
+      .eq('user_id', user.id).order('week_start', { ascending: false }).limit(300)
+    if (!error) for (const r of rows ?? []) {
+      const id = r.child_id as string
+      photoWeeks.set(id, [...(photoWeeks.get(id) ?? []), String(r.week_start)])
+    }
+  } catch { /* no streak this print */ }
+
   const sheets = await Promise.all(chosen.map(async k => {
     const sections = chartSectionsFor((quests ?? []) as (ListQuest & { schedule_days?: number[] | null })[], k.id as string)
     const qr = await QRCode.toString(`${APP_ORIGIN}/dashboard/quests/after-school?child=${encodeURIComponent(k.id as string)}#photo`, {
       type: 'svg', margin: 0, errorCorrectionLevel: 'M', color: { dark: '#1A1A2E', light: '#FFFFFF' }, // hex-ok: QR code SVG string, a custom property cannot reach inside it
     }).catch(() => null)
-    return { id: k.id as string, name: (k.name as string) || 'Your child', sections, qr, lastWeek: doneLastWeek.get(k.id as string) ?? 0 }
+    return { id: k.id as string, name: (k.name as string) || 'Your child', sections, qr, lastWeek: doneLastWeek.get(k.id as string) ?? 0, streak: photoStreak(photoWeeks.get(k.id as string) ?? [], priorWeek) }
   }))
   const back = `/dashboard/quests/after-school${child ? `?child=${child}` : ''}`
 

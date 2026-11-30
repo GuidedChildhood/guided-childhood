@@ -251,3 +251,26 @@ export function starsNeeded(sections: ChartSection[]): { perDay: number[]; bonus
   })
   return { perDay, bonus }
 }
+
+// ── The photo streak (round 4, Justin: "yes photo streak works") ──────────
+
+function mondayBefore(week: string, weeks = 1): string {
+  const d = new Date(`${week}T12:00:00Z`)
+  d.setUTCDate(d.getUTCDate() - 7 * weeks)
+  return d.toISOString().slice(0, 10)
+}
+
+/**
+ * Sundays in a row: consecutive star weeks with a chart photo, counted back
+ * from `throughWeek`. The week in hand is a grace week: until it is over, a
+ * photo not yet taken does not break the run, so on a Wednesday the streak
+ * still shows last week's count. A whole week missed restarts it at nothing,
+ * quietly; there is no penalty anywhere for a week without a photo.
+ */
+export function photoStreak(weeks: string[], throughWeek: string): number {
+  const have = new Set(weeks)
+  let week = have.has(throughWeek) ? throughWeek : mondayBefore(throughWeek)
+  let n = 0
+  while (have.has(week)) { n += 1; week = mondayBefore(week) }
+  return n
+}

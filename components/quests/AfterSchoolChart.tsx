@@ -86,9 +86,14 @@ export type AfterSchoolChartProps = {
    * ticks, never a score.
    */
   lastWeek?: number
+  /** Sundays in a row the chart has come back as a photo (migration 416). */
+  streak?: number
 }
 
-export default function AfterSchoolChart({ name, sections, week, qr, live, today, lastWeek }: AfterSchoolChartProps) {
+// The two small wins at the top of next week's sheet.
+const PILL: React.CSSProperties = { display: 'inline-flex', alignItems: 'center', gap: '1cqw', background: HAPPY.butterLt, border: '0.3cqw solid var(--ink)', borderRadius: '5cqw', padding: '0.6cqw 2.2cqw', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: '2.4cqw', color: 'var(--ink)', margin: 0 }
+
+export default function AfterSchoolChart({ name, sections, week, qr, live, today, lastWeek, streak }: AfterSchoolChartProps) {
   // Room for the job rows once the title, day pills, section bands and the
   // footer have taken theirs, in container widths. A short list gets big
   // friendly rows; a long one shrinks to fit rather than spill onto page two.
@@ -109,11 +114,21 @@ export default function AfterSchoolChart({ name, sections, week, qr, live, today
       <p style={{ fontFamily: 'var(--font-mono)', fontSize: '1.9cqw', fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--ink-soft)', textAlign: 'center', margin: '0 0 2.4cqw' }}>
         Week beginning {formatWeekBeginning(week)}
       </p>
-      {lastWeek !== undefined && lastWeek > 0 && (
-        <p style={{ alignSelf: 'center', display: 'inline-flex', alignItems: 'center', gap: '1cqw', background: HAPPY.butterLt, border: '0.3cqw solid var(--ink)', borderRadius: '5cqw', padding: '0.6cqw 2.2cqw', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: '2.4cqw', color: 'var(--ink)', margin: '-1.2cqw 0 2cqw' }}>
-          <span className="asc-ico" style={{ width: '3cqw', height: '3cqw', display: 'inline-flex' }}><HappyIcon name="star" size={24} /></span>
-          Last week: {lastWeek} job{lastWeek === 1 ? '' : 's'} done. Brilliant!
-        </p>
+      {((lastWeek ?? 0) > 0 || (streak ?? 0) >= 2) && (
+        <div style={{ display: 'flex', justifyContent: 'center', flexWrap: 'wrap', gap: '1.2cqw', margin: '-1.2cqw 0 2cqw' }}>
+          {(lastWeek ?? 0) > 0 && (
+            <p style={PILL}>
+              <span className="asc-ico" style={{ width: '3cqw', height: '3cqw', display: 'inline-flex' }}><HappyIcon name="star" size={24} /></span>
+              Last week: {lastWeek} job{lastWeek === 1 ? '' : 's'} done. Brilliant!
+            </p>
+          )}
+          {(streak ?? 0) >= 2 && (
+            <p style={{ ...PILL, background: HAPPY.pink }}>
+              <span className="asc-ico" style={{ width: '3cqw', height: '3cqw', display: 'inline-flex' }}><HappyIcon name="camera" size={24} /></span>
+              {streak} Sundays in a row!
+            </p>
+          )}
+        </div>
       )}
 
       {/* Day pills, one colour each. The first column is the job. */}

@@ -19,6 +19,7 @@ export default async function DevAfterSchoolPrint({ searchParams }: { searchPara
     name: k.name,
     sections: chartSectionsFor(allQuests, k.id),
     lastWeek: ({ teo: 23, alma: 17 } as Record<string, number>)[k.id] ?? 0,
+    streak: ({ teo: 3, alma: 1 } as Record<string, number>)[k.id] ?? 0,
     qr: await QRCode.toString(`https://www.guidedchildhood.com/dashboard/quests/after-school?child=${k.id}#photo`, {
       type: 'svg', margin: 0, errorCorrectionLevel: 'M', color: { dark: '#1A1A2E', light: '#FFFFFF' }, // hex-ok: QR code SVG string, a custom property cannot reach inside it
     }),
