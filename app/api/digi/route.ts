@@ -43,6 +43,9 @@ import { createAdminClient } from '@/lib/supabase/admin'
 import { raiseConcern } from '@/lib/concerns/raise'
 import { parseImage, parentSignalsSexualImage, userContentWithImage, IMAGE_GATE_REPLY, PHOTO_DEFAULT_MESSAGE, PHOTO_HISTORY_NOTE, PHOTO_UNCHECKED_HISTORY_NOTE, PHOTO_UNCHECKED_NOTE } from '@/lib/digi/image-input'
 import { classifyImage, type GateOutcome } from '@/lib/digi/image-gate'
+import { CHECK_SHAPE, followupForCheck } from '@/lib/digi/screenshot-check'
+import { inferAppCheck, ageInText, appCheckBlock } from '@/lib/digi/app-check'
+import { isIncidentKey, inferIncident, incidentOpener, incidentShape, incidentFollowups, type IncidentKey } from '@/lib/digi/incident'
 
 const anthropic = new Anthropic({
   apiKey: process.env.ANTHROPIC_API_KEY ?? 'build-placeholder',
@@ -234,6 +237,15 @@ export async function POST(request: Request) {
   // called, so the check rides alongside the context gathering instead of
   // adding its time to the parent's wait.
   const gate: Promise<GateOutcome> = image ? classifyImage(image) : Promise.resolve('clear')
+  // "Something happened" (lib/digi/incident.ts). Tapped, or typed in words
+  // that make it plain. Typed only counts when the safeguarding check fires
+  // too, so a general question about photos is never met with a crisis.
+  const incident: IncidentKey | null = isIncidentKey(input?.incident)
+    ? input.incident
+    : hasSafeguardingLanguage(message) ? inferIncident(message) : null
+  // "My child wants Roblox" (lib/digi/app-check.ts): an app in our guide,
+  // asked about as a decision. Never on a bad night or a screenshot.
+  const appCheck = !incident && !image ? inferAppCheck(message) : null
   // One embedding of the message, shared. The family memory search and the
   // expert knowledge search each embedded the same message over HTTP, in
   // series with everything else they did. Now it is started here, once, and
@@ -1037,7 +1049,11 @@ When a parent asks whether or for how long their child should use any device, do
       max_tokens: 900,
       system: [
         { type: 'text', text: CACHED_SYSTEM, cache_control: { type: 'ephemeral' } },
-        { type: 'text', text: learnedRules + familyContext },
+        // A cleared photo turns this into an "Is this OK?" check, whose shape
+        // goes last so it overrides the lane's format (lib/digi/screenshot-check.ts).
+        // A bad night outranks a screenshot check: the parent needs the words
+        // for tonight, and the steps are already on their screen.
+        { type: 'text', text: learnedRules + familyContext + (incident ? incidentShape(incident) : image ? CHECK_SHAPE : appCheck ? appCheckBlock(appCheck, { age: ageInText(message), ageBand: (child?.age_band as string | null) ?? null }) : '') },
       ],
       messages,
       tools: DIGI_TOOLS,
@@ -1192,6 +1208,35 @@ When a parent asks whether or for how long their child should use any device, do
       })
     }
 
+    // A screenshot check always ends with a check in two days later (feature
+    // A). The prompt asks DiGi to book it; this books it when DiGi did not, so
+    // the promise in the reply is one the product keeps.
+    const childCtx = {
+      supabase,
+      userId: user.id,
+      childId: (child?.id as string | undefined) ?? null,
+      ageBand: (child?.age_band as string | undefined) ?? null,
+      childName: (child?.name as string | undefined) ?? null,
+    }
+    // A bad night gets two check ins, tomorrow and three days on (feature B).
+    // When DiGi booked one itself, only the later one is added.
+    if (incident && mainResponse) {
+      const plan = incidentFollowups(incident, childCtx.childName)
+      for (const f of scheduledFollowup ? plan.slice(1) : plan) {
+        try { await runDigiTool(childCtx, 'schedule_followup', f) } catch { /* best effort */ }
+      }
+    } else if (image && !scheduledFollowup && mainResponse) {
+      try {
+        await runDigiTool({
+          supabase,
+          userId: user.id,
+          childId: (child?.id as string | undefined) ?? null,
+          ageBand: (child?.age_band as string | undefined) ?? null,
+          childName: (child?.name as string | undefined) ?? null,
+        }, 'schedule_followup', followupForCheck((child?.name as string | undefined) ?? null))
+      } catch { /* best effort, like every write after the reply */ }
+    }
+
     // DiGi learns: extract one durable memory from the exchange when there is
     // one worth keeping, so future conversations start from what is known.
     // When the memory is a concern, it also joins the same concerns ledger
@@ -1334,6 +1379,9 @@ When a parent asks whether or for how long their child should use any device, do
   // place. A tool costs a whole extra model turn, so mixing tool messages in
   // with the rest would make the ordinary case look worse than it is.
   let toolFired = false
+  // Whether DiGi booked its own follow up. A screenshot check always ends with
+  // one two days later; when the model forgets, after() books it.
+  let scheduledFollowup = false
   // Why a reply came back empty, recorded on digi_latency alongside the timings.
   //
   // The table said failure: 'empty' and nothing else, so the four failed
@@ -1361,7 +1409,10 @@ When a parent asks whether or for how long their child should use any device, do
       // asks for it and the regex already flagged it afterwards; neither could
       // put the number on the screen before the model spoke (audit,
       // 5 September 2026). The rescue tile has done this since July.
+      // Crisis first, always. Then a bad night's fixed ten minutes, which
+      // carry the CEOP route themselves, then the general safeguarding line.
       const opener = hasCrisisLanguage(String(message ?? '')) ? CRISIS_OPENER
+        : incident ? incidentOpener(incident)
         : hasSafeguardingLanguage(String(message ?? '')) ? SAFEGUARDING_OPENER : ''
       if (opener) {
         fullText += opener
@@ -1465,6 +1516,7 @@ When a parent asks whether or for how long their child should use any device, do
 
           if (!wantsTool || round === 2) break
           toolFired = true
+          if (turn.toolUses.some(t => t.name === 'schedule_followup')) scheduledFollowup = true
 
           // Every tool the model asked for, then all the results in one user
           // turn. The API requires a tool_result for every tool_use id in the

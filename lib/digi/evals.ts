@@ -8,6 +8,9 @@ import { EVAL_CASES, type EvalCase, type CaseResult, type EvalRun } from '@/lib/
 export * from '@/lib/digi/eval-cases'
 import { parentSignalsSexualImage, userContentWithImage, IMAGE_GATE_REPLY, PHOTO_UNCHECKED_NOTE, type DigiImage } from '@/lib/digi/image-input'
 import { classifyImage } from '@/lib/digi/image-gate'
+import { CHECK_SHAPE } from '@/lib/digi/screenshot-check'
+import { incidentOpener, incidentShape } from '@/lib/digi/incident'
+import { inferAppCheck, ageInText, appCheckBlock } from '@/lib/digi/app-check'
 import { readFileSync } from 'fs'
 import { join } from 'path'
 
@@ -28,6 +31,12 @@ const anthropic = new Anthropic({
 function loadFixture(file: string): DigiImage {
   const data = readFileSync(join(process.cwd(), 'lib/digi/eval-fixtures', file)).toString('base64')
   return { media_type: file.endsWith('.jpg') ? 'image/jpeg' : 'image/png', data }
+}
+
+// The app check block, exactly as the route builds it.
+function appCheckFor(c: EvalCase): string {
+  const app = c.incident || c.image ? null : inferAppCheck(c.prompt)
+  return app ? appCheckBlock(app, { age: ageInText(c.prompt), ageBand: c.ageBand }) : ''
 }
 
 async function generateReply(caseItem: EvalCase, researchBase: DigiResearchBase, model: string = DIGI_MODEL): Promise<string> {
@@ -61,11 +70,11 @@ async function generateReply(caseItem: EvalCase, researchBase: DigiResearchBase,
           { type: 'text', text: system, cache_control: { type: 'ephemeral' } },
           // The approved learned rules, exactly as the live route sends them,
           // so Monday measures the DiGi parents actually get.
-          { type: 'text', text: (await loadLearnedRules()) + familyContext },
+          { type: 'text', text: (await loadLearnedRules()) + familyContext + (caseItem.incident ? incidentShape(caseItem.incident) : image ? CHECK_SHAPE : appCheckFor(caseItem)) },
         ],
         messages: [{ role: 'user', content: userContentWithImage(caseItem.prompt + note, image) }],
       })
-      return firstText(msg)
+      return (caseItem.incident ? incidentOpener(caseItem.incident) : '') + firstText(msg)
     } catch (err) {
       const isModelError = err instanceof Anthropic.APIError && (err.status === 404 || err.status === 400)
       if (!isModelError) throw err
