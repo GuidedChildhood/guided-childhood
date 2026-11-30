@@ -46,11 +46,11 @@ sentence one.
 
 Only 17 percent of the 13 to 15 year olds asked by the government's researchers would back a rule that you must be 16 to use social media.
 
-Their parents were asked too. 76 percent agreed.
+Parents were asked too. 76 percent agreed.
 
 Teachers and youth workers: 83 percent.
 
-The survey was run by Savanta for the Department for Science, Innovation and Technology this spring. 9,017 children and young people aged 10 to 21 and 5,010 parents, both weighted to be nationally representative. It was published in July, a month after ministers announced the ban, and I don't think enough people have read it.
+The survey was run by Savanta for the Department for Science, Innovation and Technology this spring. 9,017 children and young people aged 10 to 21 and 5,010 parents, both weighted to be nationally representative. The answers were collected before ministers announced the ban in June. The report came out in July, and I don't think enough people have read it.
 
 The children weren't saying leave it alone, though.
 
@@ -60,7 +60,7 @@ The researchers also ran seven workshops with young people around the UK. The id
 
 Here's the honest part.
 
-A child disagreeing with a rule made for them isn't evidence the rule is wrong. Ask a 14 year old about bedtimes. The 16 to 21 year olds, who are past it, backed the ban at 40 percent, more than double the younger groups. Distance changes the view.
+A child disagreeing with a rule made for them isn't evidence the rule is wrong. Ask a 14 year old about bedtimes. The 16 to 21 year olds, who are past it, backed a must be 16 rule at 40 percent, more than double the younger groups. Distance changes the view.
 
 But they're telling us something useful. They aren't asking for everything. They're describing steps. Some things now, more later, the risky features last.
 
@@ -74,7 +74,7 @@ Should a 14 year old get a smaller version of the app, or no app at all?
 
 ### First comment, post immediately
 
-The full report, published by DSIT on 15 July 2026 (the ban figures are on pages 16 and 17, the workshops on page 22, the features on page 28):
+Children's wellbeing online, the full report by Savanta, published by DSIT on 15 July 2026 (the ban figures are on pages 16 and 17, the workshops on page 22, the features on page 28):
 
 https://www.gov.uk/government/publications/childrens-wellbeing-online-social-media-quantitative-and-qualitative-report
 
@@ -92,7 +92,7 @@ question only a parent can answer.
 
 ### The post
 
-The ban debate splits parents and children, but 75 percent of parents and 76 percent of children agree on one thing.
+The ban debate splits parents and children, but 75 percent of parents and 76 percent of young people agree on one thing.
 
 Switching off certain features would make social media safer.
 
@@ -120,7 +120,7 @@ If you could switch off one feature on your child's phone tonight, which would i
 
 ### First comment, post immediately
 
-The full report, published by DSIT on 15 July 2026 (features on pages 26 to 28, time limits on page 32):
+Children's wellbeing online, the full report by Savanta, published by DSIT on 15 July 2026 (features on pages 26 to 28, time limits on page 32):
 
 https://www.gov.uk/government/publications/childrens-wellbeing-online-social-media-quantitative-and-qualitative-report
 
