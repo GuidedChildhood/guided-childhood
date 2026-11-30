@@ -37,7 +37,17 @@
         "version": 2,
         "notes": "Guard PASS (post and first comment). Meter: mean 15.8 words, spread 65 percent, 2 comma series, both real lists. Openings, endings and house tics: none against the last posts. Ten checks 1 to 10 PASS. Read aloud PASS. Nothing changed."
       },
-      "updated": "2026-11-30"
+      "updated": "2026-11-30",
+      "familyDraft": {
+        "file": "content/packs/2026-11-30-gdc-060-family/instagram-facebook.md",
+        "state": "WRITTEN, awaiting Justin's yes",
+        "covers": [
+          "Instagram caption",
+          "Facebook adaptation",
+          "a visual brief for each platform",
+          "motion requirements"
+        ]
+      }
     },
     {
       "gdc": "067",
