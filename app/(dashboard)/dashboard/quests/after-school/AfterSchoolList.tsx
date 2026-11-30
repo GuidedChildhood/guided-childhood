@@ -325,7 +325,11 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
       ? { tick_id: tick.id, decision: 'take_back' }
       : state === 'pending' && tick
         ? { tick_id: tick.id, decision: 'approve' }
-        : { child_id: active, ticks: [{ quest_id: rowId, tick_date: date }] }
+        : date === today
+          // Today is the ordinary Mark done: the child hears that one job,
+          // a screen gift is paid back, the day star and the streak count.
+          ? { quest_id: rowId, child_id: active }
+          : { child_id: active, source: 'app', ticks: [{ quest_id: rowId, tick_date: date }] }
     const res = await fetch('/api/quests/approve', {
       method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body),
     }).catch(() => null)
