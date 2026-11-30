@@ -7,7 +7,7 @@ import StarChartSheet, { MAX_ROWS, penRows } from '@/components/printables/StarC
 import SchoolWeekSheet, { type SchoolItem } from '@/components/printables/SchoolWeekSheet'
 import KidBackLink from '@/components/kid/KidBackLink'
 import HappyIcon from '@/components/kid/HappyIcon'
-import { HAPPY, HappyMasthead, Burst } from '@/components/kid/HappyNewsBits'
+import { HAPPY, HappyMasthead, Burst, Sticker, WavyRule, Ribbon, type HappyAccent } from '@/components/kid/HappyNewsBits'
 import { printOrOpen, packForUrl, tickPrintableStep, fiveADayHref } from '@/lib/kid/print-anywhere'
 
 // Build the star chart, THEN print it. The paper chart has four blank rows for
@@ -31,56 +31,110 @@ import { printOrOpen, packForUrl, tickPrintableStep, fiveADayHref } from '@/lib/
 
 type Job = { emoji: string; text: string; stars: number }
 
-const POOL: { group: string; jobs: Job[] }[] = [
+const POOL: { group: string; worth: string; jobs: Job[] }[] = [
   // THE ONES EVERY HOUSE FIGHTS ABOUT, first (Justin, 17 November 2026, from
   // his own three: TV asked for first thing, the room, hair and shoes at
   // leaving time, homework checked, the reading record). Written as what the
   // child does, never as what they must not do, so every row is a star to win.
   {
-    group: 'The morning and school ones, worth 2 stars',
+    group: 'Morning and school', worth: '2 stars each',
     jobs: [
-      { emoji: '📺', text: 'TV waits till I am dressed and fed', stars: 2 },
-      { emoji: '👟', text: 'Hair done, shoes on, at the door on time', stars: 2 },
-      { emoji: '📖', text: 'Reading done and record signed', stars: 2 },
-      { emoji: '✏️', text: 'Homework done and shown to a grown up', stars: 2 },
-      { emoji: '🛏️', text: 'Room reset: floor clear before tea', stars: 2 },
-      { emoji: '🎒', text: 'Bag packed the night before', stars: 2 },
+      { emoji: '📺', text: 'Dressed before TV', stars: 2 },
+      { emoji: '👟', text: 'Out the door on time', stars: 2 },
+      { emoji: '📖', text: 'Reading record signed', stars: 2 },
+      { emoji: '✏️', text: 'Homework shown', stars: 2 },
+      { emoji: '🛏️', text: 'Bedroom floor clear', stars: 2 },
+      { emoji: '🎒', text: 'Bag packed', stars: 2 },
     ],
   },
   {
-    group: 'Every day, worth 1 star',
+    group: 'Every day', worth: '1 star each',
     jobs: [
-      { emoji: '👕', text: 'Get dressed on my own', stars: 1 },
+      { emoji: '👕', text: 'Get dressed', stars: 1 },
       { emoji: '🛏️', text: 'Make my bed', stars: 1 },
-      { emoji: '🪥', text: 'Brush my teeth, no fuss', stars: 1 },
+      { emoji: '🪥', text: 'Brush my teeth', stars: 1 },
       { emoji: '🧸', text: 'Tidy my toys away', stars: 1 },
       { emoji: '👟', text: 'Shoes and coat away', stars: 1 },
-      { emoji: '🧺', text: 'Dirty clothes in the basket', stars: 1 },
+      { emoji: '🧺', text: 'Clothes in the basket', stars: 1 },
     ],
   },
   {
-    group: 'A bit more, worth 2 stars',
+    group: 'A bit more', worth: '2 stars each',
     jobs: [
-      { emoji: '🍽️', text: 'Lay or clear the table', stars: 2 },
-      { emoji: '🍴', text: 'Help load the dishwasher', stars: 2 },
+      { emoji: '🍽️', text: 'Lay the table', stars: 2 },
+      { emoji: '🍴', text: 'Load the dishwasher', stars: 2 },
       { emoji: '🐕', text: 'Feed the pet', stars: 2 },
       { emoji: '🗑️', text: 'Take the bins out', stars: 2 },
-      { emoji: '🛒', text: 'Help put the shopping away', stars: 2 },
-      { emoji: '🧹', text: 'Sweep or hoover one room', stars: 2 },
+      { emoji: '🛒', text: 'Shopping away', stars: 2 },
+      { emoji: '🧹', text: 'Hoover one room', stars: 2 },
     ],
   },
   {
-    group: 'The big ones, worth 3 stars',
+    group: 'The big ones', worth: '3 stars each',
     jobs: [
-      { emoji: '🏃', text: 'Play outside for half an hour', stars: 3 },
-      { emoji: '📚', text: 'Read with a grown up', stars: 3 },
-      { emoji: '🎨', text: 'Make something with my hands', stars: 3 },
-      { emoji: '🍲', text: 'Help cook a whole meal', stars: 3 },
-      { emoji: '🧑‍🤝‍🧑', text: 'A job for someone else in the family', stars: 3 },
-      { emoji: '🌱', text: 'Water the plants or the garden', stars: 3 },
+      { emoji: '🏃', text: 'Play outside', stars: 3 },
+      { emoji: '📚', text: 'Read together', stars: 3 },
+      { emoji: '🎨', text: 'Make something', stars: 3 },
+      { emoji: '🍲', text: 'Help cook a meal', stars: 3 },
+      { emoji: '🧑‍🤝‍🧑', text: 'Help someone', stars: 3 },
+      { emoji: '🌱', text: 'Water the plants', stars: 3 },
     ],
   },
 ]
+
+// One job, one line (Justin, 30 November 2026: "this one just seems off").
+// The menu was a wall of centred pills, and every job over twenty characters
+// wrapped into a fat two line lozenge, so eleven jobs filled three screens.
+// Mobbin's task pickers (GoHenry's tasks, Craft, Rover's service list) agree:
+// a left aligned row, the icon, the words, the worth, a round tick on the
+// right. Same tap target, a third of the height.
+function JobRow({ job, on, onToggle }: { job: Job; on: boolean; onToggle: () => void }) {
+  return (
+    <button
+      onClick={onToggle}
+      aria-pressed={on}
+      style={{
+        display: 'flex', alignItems: 'center', gap: 12, width: '100%', minHeight: 48,
+        padding: '8px 12px', borderRadius: 'var(--radius-tile)', cursor: 'pointer', textAlign: 'left',
+        border: `1.5px solid ${on ? 'var(--terracotta-dark)' : 'var(--border)'}`,
+        background: on ? 'var(--white)' : 'rgba(255,255,255,0.6)',
+        fontFamily: 'var(--font-body)', color: 'var(--ink)',
+      }}
+    >
+      <span aria-hidden style={{ fontSize: 'var(--text-lg)', width: 26, textAlign: 'center', flexShrink: 0 }}>{job.emoji}</span>
+      <span style={{ flex: 1, minWidth: 0, fontSize: 'var(--text-base)', fontWeight: 700, lineHeight: 1.3, overflowWrap: 'anywhere' }}>{job.text}</span>
+      <span aria-hidden style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, color: 'var(--ink-muted)', flexShrink: 0 }}>{job.stars}★</span>
+      <span aria-hidden style={{
+        width: 26, height: 26, borderRadius: 13, flexShrink: 0, display: 'inline-grid', placeItems: 'center',
+        border: `2px solid ${on ? 'var(--terracotta-dark)' : 'var(--border)'}`,
+        background: on ? 'var(--terracotta)' : 'var(--white)', color: 'var(--ink)', fontWeight: 900, fontSize: 14,
+      }}>{on ? '✓' : ''}</span>
+    </button>
+  )
+}
+
+const ROWS: React.CSSProperties = { display: 'grid', gap: 6 }
+
+// A newspaper section: white stock, an ink edge, a band of colour across the
+// top, the headline in Nunito 900 and the worth on a tilted sticker. One
+// accent per section, rotated, the way the paper colour blocks its pages.
+const SECTION_ACCENTS: HappyAccent[] = ['butter', 'coral', 'green', 'sky']
+const ACCENT_FILL: Record<HappyAccent, string> = { butter: HAPPY.butter, coral: HAPPY.coral, green: HAPPY.green, sky: HAPPY.sky }
+
+function NewsSection({ title, sticker, accent, children }: { title: string; sticker?: string; accent: HappyAccent; children: React.ReactNode }) {
+  return (
+    <section style={{ position: 'relative', background: '#fff', border: 'var(--edge)', borderRadius: 'var(--radius-btn)', boxShadow: 'var(--lift)', overflow: 'hidden' }}>
+      <div aria-hidden style={{ height: 8, background: ACCENT_FILL[accent], borderBottom: 'var(--edge)' }} />
+      <div style={{ padding: '12px 12px 13px' }}>
+        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10, margin: '0 2px 10px' }}>
+          <h3 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', color: 'var(--ink)', letterSpacing: '-0.01em', lineHeight: 1.15, margin: 0 }}>{title}</h3>
+          {sticker && <Sticker accent={accent} rotate={-5} size="sm">{sticker}</Sticker>}
+        </div>
+        {children}
+      </div>
+    </section>
+  )
+}
 
 export type YourJob = Job & { childId: string | null }
 
@@ -187,6 +241,8 @@ export default function StarChartBuilder({
       : [POOL[0].jobs[0], POOL[0].jobs[3], POOL[1].jobs[0], POOL[2].jobs[0], POOL[2].jobs[1]],
   )
   const [custom, setCustom] = useState('')
+  const [showOurs, setShowOurs] = useState(false)
+  const menuOpen = showOurs || mine.length === 0
 
   const pickedText = new Set(picked.map(p => p.text))
 
@@ -242,15 +298,17 @@ export default function StarChartBuilder({
             <Link href={backHref} style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', textDecoration: 'none' }}>
               ← {backLabel}
             </Link>
-            <p className="eyebrow" style={{ color: 'var(--terracotta-dark)', margin: '14px 0 8px' }}>
-              Star chart builder
-            </p>
-            <h1 style={{ fontSize: 'clamp(1.6rem, 5vw, 2.1rem)', fontWeight: 900, letterSpacing: '-0.03em', lineHeight: 1.1, marginBottom: 10 }}>
-              Put your own jobs on it, then print
-            </h1>
-            <p style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.6, marginBottom: 26, maxWidth: 560 }}>
-              One press prints two pages: the chart with your jobs on it, and a sheet of gold stars to cut out. No phone needed on their side: you tick the jobs in the app, and their screen time runs from your phone on the family TV, console or tablet. The whole loop is printed on the sheet.
-            </p>
+            {/* The Happy News front page (Justin, 30 November 2026: "the best
+                looking, fancy, stylish, happy newspaper style"). Paper tone:
+                white stock with colour printed on it, the way the real paper
+                is, so the butter print button still stands out below. */}
+            <HappyMasthead
+              tone="paper"
+              kicker="The Star Chart Times"
+              title="Pick the jobs, then print"
+              sub="Your jobs lead. Tick, untick, add your own, and see the chart before it prints."
+              style={{ margin: '14px 0 22px' }}
+            />
           </>
         )}
 
@@ -331,82 +389,50 @@ export default function StarChartBuilder({
             up the board should recognise this page immediately rather than
             hunting our menu for things they have already typed once. */}
         {mine.length > 0 && (
-          <div style={{ background: 'var(--terracotta-lt)', border: 'var(--edge)', boxShadow: 'var(--lift)', borderRadius: 'var(--radius-btn)', padding: '15px 16px', marginBottom: 12 }}>
-            <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--terracotta-dark)', marginBottom: 5 }}>
-              Your jobs, already on the board
-            </div>
-            <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.5, marginBottom: 11 }}>
-              These are ticked for you. Change a job on the quests board and print this again to keep the fridge and the app saying the same thing.
+          <div style={{ marginBottom: 12 }}>
+          <NewsSection title="Your jobs" sticker="Already on the board" accent="butter">
+            <p style={{ fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', lineHeight: 1.5, margin: '0 2px 10px' }}>
+              Ticked for you. Change one on the quests board and print again, so the fridge and the app agree.
             </p>
-            <div className="chip-row">
-              {mine.map(job => {
-                const on = pickedText.has(job.text)
-                return (
-                  <button
-                    key={`mine-${job.text}`}
-                    onClick={() => toggle({ emoji: job.emoji, text: job.text, stars: job.stars })}
-                    aria-pressed={on}
-                    style={{
-                      padding: '9px 14px', borderRadius: 'var(--radius-pill)', cursor: 'pointer',
-                      border: `2px solid ${on ? 'var(--terracotta-dark)' : 'var(--ink)'}`,
-                      background: on ? '#fff' : 'rgba(255,255,255,0.55)',
-                      fontFamily: 'var(--font-body)', fontSize: 'var(--text-base)', fontWeight: 600, color: 'var(--ink)',
-                      display: 'inline-flex', alignItems: 'center', gap: 7,
-                    }}
-                  >
-                    <span aria-hidden>{job.emoji}</span>
-                    <span>{job.text}</span>
-                    <span aria-hidden style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, color: 'var(--ink-muted)' }}>
-                      {job.stars}★
-                    </span>
-                    {on && <span aria-hidden style={{ color: 'var(--terracotta-dark)', fontWeight: 800 }}>✓</span>}
-                  </button>
-                )
-              })}
+            <div style={ROWS}>
+              {mine.map(job => (
+                <JobRow key={`mine-${job.text}`} job={job} on={pickedText.has(job.text)}
+                  onToggle={() => toggle({ emoji: job.emoji, text: job.text, stars: job.stars })} />
+              ))}
             </div>
+          </NewsSection>
           </div>
         )}
 
         {/* The menu, each worth band in its own soft card so the three groups
             read cleanly instead of running together. Headed once a family has
             their own, so it is plainly extra rather than the main event. */}
+        {/* Ours fold away once a family has their own, so their jobs lead and
+            the page is short. A family with none sees ours open, because for
+            them ours ARE the starting point. */}
         {mine.length > 0 && (
-          <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--ink-muted)', margin: '20px 0 10px' }}>
-            Or add one of ours
+          <button
+            onClick={() => setShowOurs(o => !o)}
+            aria-expanded={menuOpen}
+            style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', width: '100%', minHeight: 48, margin: '8px 0 10px', padding: '10px 14px', borderRadius: 'var(--radius-tile)', border: 'var(--edge)', background: '#fff', cursor: 'pointer', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)' }}
+          >
+            <span>{menuOpen ? 'Hide our ideas' : 'Add one of our ideas'}</span>
+            <span aria-hidden>{menuOpen ? '▴' : '▾'}</span>
+          </button>
+        )}
+        {menuOpen && (
+          <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', gap: 12, marginBottom: 12 }}>
+            {POOL.map((group, gi) => (
+              <NewsSection key={group.group} title={group.group} sticker={group.worth} accent={SECTION_ACCENTS[(gi + 1) % SECTION_ACCENTS.length]}>
+                <div style={ROWS}>
+                  {group.jobs.map(job => (
+                    <JobRow key={job.text} job={job} on={pickedText.has(job.text)} onToggle={() => toggle(job)} />
+                  ))}
+                </div>
+              </NewsSection>
+            ))}
           </div>
         )}
-        <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', gap: 12, marginBottom: 12 }}>
-          {POOL.map(group => (
-            <div key={group.group} style={{ background: 'var(--cream)', border: 'var(--edge)', boxShadow: 'var(--lift)', borderRadius: 'var(--radius-btn)', padding: '15px 16px' }}>
-              <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--ink-muted)', marginBottom: 11 }}>
-                {group.group}
-              </div>
-              <div className="chip-row">
-                {group.jobs.map(job => {
-                  const on = pickedText.has(job.text)
-                  return (
-                    <button
-                      key={job.text}
-                      onClick={() => toggle(job)}
-                      aria-pressed={on}
-                      style={{
-                        padding: '9px 14px', borderRadius: 'var(--radius-pill)', cursor: 'pointer',
-                        border: `2px solid ${on ? 'var(--terracotta)' : 'var(--ink)'}`,
-                        background: on ? 'var(--terracotta-lt)' : '#fff',
-                        fontFamily: 'var(--font-body)', fontSize: 'var(--text-base)', fontWeight: 600, color: 'var(--ink)',
-                        display: 'inline-flex', alignItems: 'center', gap: 7, maxWidth: '100%', textAlign: 'left',
-                      }}
-                    >
-                      <span aria-hidden>{job.emoji}</span>
-                      <span>{job.text}</span>
-                      {on && <span aria-hidden style={{ color: 'var(--terracotta-dark)', fontWeight: 800 }}>✓</span>}
-                    </button>
-                  )
-                })}
-              </div>
-            </div>
-          ))}
-        </div>
 
         {/* Add your own, matched to the same card look. */}
         <div style={{ background: 'var(--cream)', border: 'var(--edge)', boxShadow: 'var(--lift)', borderRadius: 'var(--radius-btn)', padding: '15px 16px', marginBottom: 24 }}>
@@ -475,6 +501,10 @@ export default function StarChartBuilder({
           Add Our school week: reading, homework, front seat rota and the Sunday check
         </label>
       )}
+      <div id="chart-preview" className="no-print" style={{ margin: '8px 0 14px', scrollMarginTop: 80, textAlign: 'center' }}>
+        <WavyRule style={{ marginBottom: 12 }} />
+        <Ribbon>Your chart, as it will print</Ribbon>
+      </div>
       <StarChartSheet
         name={name} weekLabel={week?.label ?? null} jobs={picked} starMinutes={rate} fullDays={fullDays}
         extraPage={variant === 'parent' && withSchool
@@ -498,8 +528,13 @@ export default function StarChartBuilder({
             never the thing that wraps away. Side by side again once there is
             room for both. */}
         <div style={{ maxWidth: 820, margin: '0 auto', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 12, flexWrap: 'wrap-reverse' }}>
-          <span style={{ fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.4 }}>
-            {picked.length}/{MAX_ROWS} jobs on the chart{blanks > 0 ? `, ${blanks} blank ${blanks === 1 ? 'row' : 'rows'} for a pen` : ', full chart'}
+          <span style={{ display: 'flex', alignItems: 'center', gap: 12, flexWrap: 'wrap' }}>
+            <span style={{ fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.4 }}>
+              {picked.length}/{MAX_ROWS} jobs{blanks > 0 ? `, ${blanks} blank for a pen` : ', full chart'}
+            </span>
+            <a href="#chart-preview" style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)', textDecoration: 'underline', textUnderlineOffset: 3, minHeight: 44, display: 'inline-flex', alignItems: 'center' }}>
+              See the chart
+            </a>
           </span>
           <button
             // Record the print, then print. Fire and forget, and never awaited:
