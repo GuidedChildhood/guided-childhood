@@ -2000,6 +2000,8 @@ export default function KidQuestScreen({
               tiles={focusDay ? [] : tiles}
               onFriends={() => { setShowIntro(true); playKidSound('tap') }}
               tellHref={token ? `/k/${token}/tell` : null}
+              checkHref={token ? `/k/${token}/check` : null}
+              checkFriend={(() => { const f = characterForStage(stageId); return f ? { name: f.name, img: f.cutout } : null })()}
             />
           )
         })()}

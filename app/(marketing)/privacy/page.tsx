@@ -18,7 +18,9 @@ export const metadata: Metadata = pageMetadata({
 // Bumped 19 November 2026: what we do when the police, a court or anyone else
 // asks for data. Meta's Muse review asks how such requests are handled, and
 // "no documented process" was the honest answer until this section existed.
-const EFFECTIVE = '19 November 2026'
+// Bumped 30 November 2026: Ask before you tap, the one thing kept when a child
+// chooses to tell their grown up from their own app.
+const EFFECTIVE = '30 November 2026'
 
 const WRAP: CSSProperties = { maxWidth: '760px', margin: '0 auto', padding: '48px 22px 80px' }
 const H1: CSSProperties = { fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'clamp(2rem, 6vw, 2.8rem)', letterSpacing: '-0.03em', lineHeight: 1.08, marginBottom: '10px' }
@@ -54,7 +56,7 @@ export default function PrivacyPage() {
 
       <h2 style={H2}>Your child’s information</h2>
       <p style={P}>
-        Children do not have accounts and never log in. When you share a quest link with your child it is a private code that opens only their quests, with no way back to your account or anyone else’s. We hold the minimum about a child, a first name and an age band, plus a birthday and interests if you chose to add them, and only ever because you chose to add them. You are always in control of it and can remove it at any time.
+        Children do not have accounts and never log in. When you share a quest link with your child it is a private code that opens only their quests, with no way back to your account or anyone else’s. We hold the minimum about a child, a first name and an age band, plus a birthday and interests if you chose to add them, and only ever because you chose to add them. You are always in control of it and can remove it at any time. If your child uses Ask before you tap in their app and taps Tell my grown up, we keep which of the six worries they chose and when, so we can let you know. Nothing they read there is kept, there is nowhere to type, only you can see it, and it is deleted after 90 days.
       </p>
 
       <h2 style={H2}>How your child is doing, and why we ask</h2>

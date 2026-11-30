@@ -16,7 +16,7 @@ import type { Notification } from '@/lib/notifications/collect'
 
 const KIND_LABEL: Record<Notification['kind'], string> = {
   approve: 'Approve', ask: 'A request', digi: 'DiGi', school: 'School', device: 'Device time',
-  screen: 'Screen time ask', win: 'A win',
+  screen: 'Screen time ask', win: 'A win', tell: 'Your child told you',
 }
 
 function ctaLabel(n: Notification): string {
@@ -24,8 +24,21 @@ function ctaLabel(n: Notification): string {
   if (n.kind === 'ask') return 'See the request'
   if (n.kind === 'device' || n.kind === 'screen') return 'See the timer'
   if (n.kind === 'win') return 'Send a well done'
+  if (n.kind === 'tell') return 'What to say'
   if (n.kind === 'digi') return n.href.includes('/printables') ? 'Open Printables' : n.href.includes('/lessons') ? 'Open Lessons' : 'Talk it through'
   return 'Open'
+}
+
+/** A child's Tell my grown up, opened by the parent. Best effort, keepalive so
+ *  it lands as the page navigates to DiGi. */
+export function markToldSeen(notificationId: string) {
+  try {
+    fetch('/api/notifications/told', {
+      method: 'PATCH', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ id: notificationId.replace(/^tell-/, '') }), keepalive: true,
+    }).catch(() => {})
+    notifsChanged()
+  } catch { /* the link still opens */ }
 }
 
 function notifsChanged() {
@@ -220,6 +233,9 @@ export default function NotificationCard({ n }: { n: Notification }) {
   // acted as it opens, so it clears from the bell.
   const isDigi = n.kind === 'digi'
   const onClick = () => {
+    // Ask before you tap: opening it is the parent seeing it, so it leaves
+    // Home and the bell (DiGi feature F).
+    if (n.kind === 'tell') { markToldSeen(n.id); return }
     if (!isDigi) return
     const id = n.id.replace(/^digi-/, '')
     try {

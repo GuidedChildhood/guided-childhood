@@ -42,7 +42,10 @@ export default function KidPrivacyNote() {
           <ul style={{ margin: '0 0 12px', paddingLeft: 20 }}>
             <li style={{ fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.6, marginBottom: 5 }}>the jobs you tick off</li>
             <li style={{ fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.6, marginBottom: 5 }}>the stars you earn and spend</li>
-            <li style={{ fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.6 }}>how long your screen time timer has been running</li>
+            <li style={{ fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.6, marginBottom: 5 }}>how long your screen time timer has been running</li>
+            {/* Ask before you tap (30 November 2026). Only when the child taps
+                Tell my grown up, and only which of the six they picked. */}
+            <li style={{ fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.6 }}>which worry you picked, but only if you tap Tell my grown up in Ask before you tap</li>
           </ul>
           <p style={{ fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.6, margin: '0 0 10px' }}>
             That is so they can say well done and send your stars. It is not there to catch you out.
