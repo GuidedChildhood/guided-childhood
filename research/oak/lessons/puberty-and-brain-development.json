@@ -1,0 +1,77 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "our-changing-bodies-what-changes-occur-as-you-age",
+ "unitTitle": "Our changing bodies: When might I need to seek support?",
+ "slug": "puberty-and-brain-development",
+ "title": "Puberty and brain development",
+ "summary": {
+  "lessonTitle": "Puberty and brain development",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/puberty-and-brain-development",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/puberty-and-brain-development",
+  "units": [
+   {
+    "unitSlug": "our-changing-bodies-what-changes-occur-as-you-age",
+    "unitTitle": "Our changing bodies: When might I need to seek support?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "puberty",
+    "description": "the process of changing from a child's body to an adult's; it usually starts between the ages of 8-14"
+   },
+   {
+    "keyword": "hormones",
+    "description": "chemical substances that help to transport messages around our bodies"
+   },
+   {
+    "keyword": "adolescence",
+    "description": "the stage of development from 12-18 years of age"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Puberty is a natural stage of growing up that everyone experiences differently."
+   },
+   {
+    "keyLearningPoint": "The body and brain go through physical, emotional and social changes."
+   },
+   {
+    "keyLearningPoint": "Hormones help control growth, mood and development."
+   },
+   {
+    "keyLearningPoint": "The adolescent brain keeps developing, which influences choices and feelings."
+   },
+   {
+    "keyLearningPoint": "Healthy habits and support help us manage these changes positively."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Everyone goes through puberty at the same time and in the same way.",
+    "response": "Puberty is unique to each person. Some changes happen earlier or later; both are normal. Respecting differences helps everyone feel comfortable and confident."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how my body and brain change during puberty and how to stay healthy as I grow.",
+  "teacherTips": [
+   {
+    "teacherTip": "Use reassuring, inclusive language. Emphasise that puberty is a positive part of development, not something to worry about. Encourage questions and remind pupils that support is always available if they have concerns. Be mindful that some pupils may have started puberty earlier or later than peers."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

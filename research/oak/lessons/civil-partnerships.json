@@ -1,0 +1,420 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "healthy-relationships-how-do-relationships-change",
+ "unitTitle": "Healthy relationships: How do relationships change?",
+ "slug": "civil-partnerships",
+ "title": "Civil partnerships",
+ "summary": {
+  "lessonTitle": "Civil partnerships",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/civil-partnerships",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/civil-partnerships",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-how-do-relationships-change",
+    "unitTitle": "Healthy relationships: How do relationships change?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "civil partnership",
+    "description": "a legal union that gives two people similar rights and responsibilities to marriage"
+   },
+   {
+    "keyword": "legal rights",
+    "description": "rights recognised and protected by the law"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Civil partnership is a legally recognised union with rights similar to marriage."
+   },
+   {
+    "keyLearningPoint": "People might choose civil partnership for legal, personal or financial reasons."
+   },
+   {
+    "keyLearningPoint": "The Civil Partnership Act 2004 is the key legislation governing civil partnerships in the UK."
+   },
+   {
+    "keyLearningPoint": "Civil partnerships are available to both same-sex and opposite-sex couples."
+   },
+   {
+    "keyLearningPoint": "Civil partnerships offer similar legal protections as marriage."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Civil partnership is only for same-sex couples.",
+    "response": "Since 2019, civil partnerships have been available to both same-sex and opposite-sex couples in the UK."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain the importance of civil partnerships and why people might choose to enter into a civil partnership.",
+  "teacherTips": [
+   {
+    "teacherTip": "You may wish to speak to your DSL or RSHE lead before teaching this lesson as it discusses separation and inheritance in the event of someone's death."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Historic or outdated representations of people that may portray inequality or injustice."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What word describes 'a legally or formally recognised union of two people as partners in a personal relationship'?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "marriage"
+     },
+     {
+      "type": "text",
+      "content": "a marriage"
+     }
+    ]
+   },
+   {
+    "question": "Match each term with its correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "legal union"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "official relationship status in law"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "personal choice"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "individual decision about life"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "formal ceremony"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "special celebration or ritual"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "government recognition"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "state acceptance of relationship"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these is **not** typically a reason why people choose to get married?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to show love and commitment",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to gain legal protections",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to follow family traditions",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to avoid paying taxes entirely",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match the relationship concept with why it might be important to couples.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "legal rights"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "protection under the law for couples"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "public recognition"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "society acknowledging the relationship"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "financial security"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "shared money and property benefits"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emotional support"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "provides personal wellbeing"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these situations would most likely require legal rights and protections for couples?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "going on a date together",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "making medical decisions for a partner",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "choosing what to watch on TV",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "deciding where to go for dinner",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What is the minimum age for marriage in England and Wales?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "18"
+     },
+     {
+      "type": "text",
+      "content": "18 years old"
+     },
+     {
+      "type": "text",
+      "content": "eighteen"
+     },
+     {
+      "type": "text",
+      "content": "eighteen years old"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "What is a civil partnership?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a type of friendship",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a religious marriage",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a legally recognised union",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Who can form a civil partnership in the UK today?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "only same-sex couples",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only couples over 21",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "both same-sex and opposite-sex couples",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only couples with children",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is a legal benefit of civil partnership that cohabiting couples do not have?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "sharing a home",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "automatic inheritance rights",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "joint holiday bookings",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the term to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Civil Partnership Act 2004"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the law that gave legal recognition to civil partnerships in the UK"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "dissolution"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the process of legally ending a civil partnership"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "legal rights"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "rights recognised and protected by the law"
+      }
+     }
+    ]
+   },
+   {
+    "question": "A civil partnership ceremony must not include any {{}} content.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "religious"
+     }
+    ]
+   },
+   {
+    "question": "Match the reason for why some people might want to have a civil partnership to the reason type.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "legal"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "protection for property and separation"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "financial"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "accessing pension benefits"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "personal"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feel marriage is too traditional or tied to religion"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

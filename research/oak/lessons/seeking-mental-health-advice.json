@@ -1,0 +1,465 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "staying-safe-and-healthy-how-do-i-use-the-health-care-system",
+ "unitTitle": "Staying safe and healthy: How do I use the health care system?",
+ "slug": "seeking-mental-health-advice",
+ "title": "Seeking mental health advice",
+ "summary": {
+  "lessonTitle": "Seeking mental health advice",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/seeking-mental-health-advice",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/seeking-mental-health-advice",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-how-do-i-use-the-health-care-system",
+    "unitTitle": "Staying safe and healthy: How do I use the health care system?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "mental health",
+    "description": "the health of our minds and emotions"
+   },
+   {
+    "keyword": "self-referral",
+    "description": "in this context, when a person seeks support without needing a professional to refer them"
+   },
+   {
+    "keyword": "CAMHS",
+    "description": "stands for Child and Adolescent Mental Health Services, the NHS service that supports young people up to their 18th birthday with their mental health"
+   },
+   {
+    "keyword": "trusted",
+    "description": "a person or organisation that is reliable, safe and honest, and we can believe their advice"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Physical and mental health are closely connected."
+   },
+   {
+    "keyLearningPoint": "Mental health support is available from a range of trusted sources."
+   },
+   {
+    "keyLearningPoint": "It’s important to match support to your individual needs."
+   },
+   {
+    "keyLearningPoint": "Online advice should be from credible and safe sources."
+   },
+   {
+    "keyLearningPoint": "Supporting friends with mental health concerns requires knowing when to involve trusted adults."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "You should only ask for mental health support in a crisis.",
+    "response": "Mental health support is for anyone, at any time; seeking help early can stop issues from becoming crises."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain where to go for physical and mental health advice and how to assess what is appropriate for my needs.",
+  "teacherTips": [
+   {
+    "teacherTip": "Signposting who in school can help with mental health and where to seek support would be useful in this lesson."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Depiction or discussion of serious mental health issues including eating disorders, self-harm, suicide or attempted suicide, or the aftermath of such an event."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Unless they experience a problem, adults should go for a dental check up every ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "six months",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "year",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "one to two years",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "three years",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "when they have a toothache",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which one of these professionals will help to clean teeth and remove plaque?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "pharmacist",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "physician",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "physiotherapist",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "hygienist",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "orthodontist",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Who is eligible for free dental treatment on the NHS in the UK?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "everyone under 21",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "everyone over 18",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "everyone under 18",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "everyone over 60",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "To register with a GP surgery independently, you need to be:",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "12",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "14",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "16",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "18",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "21",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the words to the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "register"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the process of signing up with a GP or dental practice"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "check-up"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a medical or dental examination to identify any health issues"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "persistent"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "continuing to exist or endure over a prolonged period"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "self-examination"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an inspection of the appearance and feel of areas of the body"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "monitor"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to observe and check the progress or quality of (something) over time"
+      }
+     }
+    ]
+   },
+   {
+    "question": "A doctor is someone who provides general medical treatment and advice to patients. They are also referred to as a ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "GP"
+     },
+     {
+      "type": "text",
+      "content": "general practitioner"
+     },
+     {
+      "type": "text",
+      "content": "general practitioner (GP)"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "mental health"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the health of our minds and emotions"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "self-referral"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when a person seeks support without needing a professional referral"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "trusted"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a person or organisation that is reliable, safe and honest"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements is **incorrect**?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Regular exercise can improve your mood.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Poor sleep can negatively affect both mental and physical health.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Mental health has no effect on your physical health.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Eating a balanced diet can support both your body and your mind.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Good physical health can improve resilience and focus.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Changes in our mental health might include ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "feeling particularly tired without explanation",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "experiencing a lack of motivation or sadness",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "getting a good night's sleep",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "continuing to enjoy your daily activities",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "reluctance to spend time with people",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these is **not** a reliable source of mental health advice?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "an online influencer",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a pastoral lead in school",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "recognised and trusted charities",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "NHS services such as CAMHS",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a counsellor",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Warning signs of unreliable advice might include ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the person giving advice is not trained",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "there’s no way to verify where the advice came from",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the support is negative and judgemental",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the advice is backed up by recent research",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the advice comes from a trained professional",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements is **incorrect**?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "A GP can match your needs to the right help.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "A GP can offer confidential advice.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "A GP can only help with physical problems, not mental health.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "A GP can recommend strategies to help mental health.",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

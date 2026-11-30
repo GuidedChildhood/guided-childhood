@@ -1,4 +1,6 @@
 import type { Metadata } from 'next'
+
+import { pageMetadata } from '@/lib/seo/meta'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import SharedLessonStart from '@/components/school/SharedLessonStart'
@@ -40,12 +42,13 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
   const hit = await load(params)
   const title = hit ? `Try a lesson: ${hit.row.title}` : 'Try a lesson'
   const description = 'A real Guided Childhood lesson to go through with your child at home, free, no account.'
-  return {
-    title,
-    description,
-    robots: { index: false, follow: true },
-    openGraph: { title, description, type: 'article', images: [{ url: '/og.png', width: 1200, height: 630, alt: 'Guided Childhood' }] },
-  }
+  // Indexed since 30 November 2026 (Justin): Google flagged these five as
+  // "Excluded by noindex", and a real lesson is what a parent or teacher
+  // searching the topic should find. Only the five ids in try-lessons.ts
+  // resolve, and only the together deck is shown, so nothing private is
+  // opened to search. A module that fails to load stays out of the index.
+  if (!hit) return { title, description, robots: { index: false, follow: true } }
+  return pageMetadata({ title, description, path: `/try/${hit.moduleId}`, type: 'article' })
 }
 
 const card: React.CSSProperties = {

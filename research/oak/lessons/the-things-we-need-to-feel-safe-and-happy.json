@@ -1,0 +1,375 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "communities-who-is-in-my-community",
+ "unitTitle": "Communities: Who is in my community?",
+ "slug": "the-things-we-need-to-feel-safe-and-happy",
+ "title": "The things we need to feel safe and happy",
+ "summary": {
+  "lessonTitle": "The things we need to feel safe and happy",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/the-things-we-need-to-feel-safe-and-happy",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/the-things-we-need-to-feel-safe-and-happy",
+  "units": [
+   {
+    "unitSlug": "communities-who-is-in-my-community",
+    "unitTitle": "Communities: Who is in my community?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "needs",
+    "description": "the important things we must have to live and grow, like food, water, a home, love and care"
+   },
+   {
+    "keyword": "different",
+    "description": "not the same as something else"
+   },
+   {
+    "keyword": "respect",
+    "description": "treating others kindly and valuing their feelings, ideas and boundaries; for example, listening carefully and being polite, even if you disagree"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We all have the same basic needs."
+   },
+   {
+    "keyLearningPoint": "Basic needs are things we must have to feel safe and healthy."
+   },
+   {
+    "keyLearningPoint": "Wants and needs are different."
+   },
+   {
+    "keyLearningPoint": "We can do our best and enjoy school when our needs are met."
+   },
+   {
+    "keyLearningPoint": "We should listen to and respect what people need."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "We should get everything we want all the time.",
+    "response": "Sometimes we don't get what we want, and that's ok as long as we still feel safe."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the different things people need to feel safe and happy.",
+  "teacherTips": [
+   {
+    "teacherTip": "Children may struggle to articulate their needs. This might be something you revisit regularly, to help young people describe their own experience."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to the definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "fair"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when everyone gets what they need"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "important"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that matters a lot"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "learn"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to find out about new things"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Fairness is important at school because...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "it helps everyone feel happy.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "it helps everyone feel sad.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "it helps everyone feel included.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "it helps everyone feel unsafe.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can we treat others fairly at school?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by ignoring people",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by taking turns",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by always doing what we want",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by using kind words and hands",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "For our school to work well and to help everyone, we all have important {{}} to do.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "jobs"
+     },
+     {
+      "type": "text",
+      "content": "tasks"
+     },
+     {
+      "type": "text",
+      "content": "roles"
+     }
+    ]
+   },
+   {
+    "question": "What jobs should children do at school?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "cook the school meals",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "listen to and follow school rules",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "keep the classroom tidy and respect all the things around them",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "teach the children",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What do you need to drink every day to stay healthy?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "water"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "needs"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the important things we must have to live and grow"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "different"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "not the same as something else"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "respect"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating others kindly and valuing their feelings and ideas"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are examples of basic needs?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the latest video game",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "holidays",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a safe place to live and sleep",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "food and water",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "We don't always get what we want sometimes, and that's ok as long as we still feel ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "safe"
+     },
+     {
+      "type": "text",
+      "content": "healthy"
+     },
+     {
+      "type": "text",
+      "content": "happy"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Different people will need different things to do their best at school.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We all need the same things to do well at school.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "When we have everything we want, we can enjoy our time at school.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "When all of our needs are met, we can enjoy our time at school.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How can we respect other people's needs?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by being kind",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by being thoughtful",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by laughing at people",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by ignoring people's needs",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "If your friend says they don't like loud noises, what should you do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "make even louder noises",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "try to be quieter around them",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "tell them they're being silly",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "ignore what they said",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

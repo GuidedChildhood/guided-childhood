@@ -1,0 +1,99 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "communities-how-can-we-show-respect-to-people-of-different-races-and-cultures",
+ "unitTitle": "Communities: How can we show respect to people of different races and cultures?",
+ "slug": "the-arrival-of-the-windrush-generation",
+ "title": "The arrival of the Windrush generation",
+ "summary": {
+  "lessonTitle": "The arrival of the Windrush generation",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/the-arrival-of-the-windrush-generation",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/the-arrival-of-the-windrush-generation",
+  "units": [
+   {
+    "unitSlug": "communities-how-can-we-show-respect-to-people-of-different-races-and-cultures",
+    "unitTitle": "Communities: How can we show respect to people of different races and cultures?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "Windrush generation",
+    "description": "people who migrated to the UK from the Caribbean between 1948 and 1971"
+   },
+   {
+    "keyword": "migrants",
+    "description": "people who move from one country to live in another"
+   },
+   {
+    "keyword": "legacy",
+    "description": "what people leave behind that shapes the future"
+   },
+   {
+    "keyword": "scandal",
+    "description": "wrong or dishonest behaviour by important people that upsets the public"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "The Windrush generation arrived between the 1940s and 1970s to help rebuild Britain after World War Two."
+   },
+   {
+    "keyLearningPoint": "Some of their significant contributions include supporting the NHS, public transport and other essential services."
+   },
+   {
+    "keyLearningPoint": "They faced racism and other challenges, such as housing or job opportunities denied."
+   },
+   {
+    "keyLearningPoint": "The Windrush generation has left a lasting legacy in Britain."
+   },
+   {
+    "keyLearningPoint": "The Windrush Scandal brought to light the unfair treatment of many of the Windrush generation."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Everyone in Britain welcomed the Windrush generation.",
+    "response": "Not everyone in Britain was welcoming. Many migrants from the Windrush generation faced unfair treatment."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain who the Windrush generation were and describe their contributions and the challenges they faced in Britain.",
+  "teacherTips": [
+   {
+    "teacherTip": "Use photos or video clips to help pupils connect with the Windrush story."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Historic or outdated representations of people that may portray inequality or injustice."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of violence or suffering",
+    "contentGuidanceDescription": "Depiction of war, threats of war, death or the aftermath of war."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

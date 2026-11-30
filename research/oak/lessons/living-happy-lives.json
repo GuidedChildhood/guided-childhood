@@ -1,0 +1,396 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "emotions-how-can-we-add-to-our-emotions-toolkit",
+ "unitTitle": "Emotions: How can we add to our emotions toolkit?",
+ "slug": "living-happy-lives",
+ "title": "Living happy lives",
+ "summary": {
+  "lessonTitle": "Living happy lives",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/living-happy-lives",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/living-happy-lives",
+  "units": [
+   {
+    "unitSlug": "emotions-how-can-we-add-to-our-emotions-toolkit",
+    "unitTitle": "Emotions: How can we add to our emotions toolkit?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "emotions",
+    "description": "feelings we have inside, like happiness, sadness or anger"
+   },
+   {
+    "keyword": "physical",
+    "description": "relating to your body"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Being mentally healthy means feeling a range of emotions."
+   },
+   {
+    "keyLearningPoint": "Living a happy life includes meeting your basic needs and looking after your physical health."
+   },
+   {
+    "keyLearningPoint": "Living a happy life includes having people you can talk to and doing things you enjoy and feel good at."
+   },
+   {
+    "keyLearningPoint": "Everyone's happy life will look different as everyone is different."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "The same things will make different people happy.",
+    "response": "Everyone is different, therefore, different things will make different people happy in life."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the features of a happy life.",
+  "teacherTips": [
+   {
+    "teacherTip": "Be mindful that discussions about mental health may bring up personal feelings or experiences for some pupils. Remind them of the adults they can talk to if they are feeling worried."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "mental health"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the health of our minds and emotions"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "grateful"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being thankful for what you have"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "diet"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the kinds of foods a person eats"
+      }
+     }
+    ]
+   },
+   {
+    "question": "{{}} all have mental health.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We"
+     },
+     {
+      "type": "text",
+      "content": "people"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We have to be happy to have good mental health.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We don't have to be happy to have good mental health.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Being mentally healthy means we are able to return to being happy.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Being mentally healthy means we find it difficult to return to being happy.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which strategies are more effective when managing our mental health?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "staying indoors all day",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "finding things to be grateful for",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "exercising",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "keeping our emotions to ourselves",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "talking about our feelings with trusted adults",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Why is it important to spend time outside?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "sunlight makes us taller",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "fresh air helps our brain work better",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "fresh air helps us to run faster",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "sunlight improves our mood",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Why is it important to surround ourselves with people who care and support us?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they can make us feel happy",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they can make us feel alone",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they can make us feel bad about ourselves",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they can make us feel loved",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emotions"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feelings we have inside, like happiness, sadness, or anger"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "physical"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to do with your body"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "exercise"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "moving our bodies to stay strong and healthy"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Being mentally healthy means that we feel all {{}} but that we are able to return to feeling happy.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "emotions"
+     },
+     {
+      "type": "text",
+      "content": "feelings"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Different things will make different people happy.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "The same things will make different people happy.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "There are lots of things we can do to feel happy.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "There are not many things we can do to feel happy.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What can make us happy?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "spending all day indoors",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "exercise",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "doing things we enjoy and are good at",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "eating an unbalanced diet",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "spending time with kind friends and family",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match each example to whether the person is most likely an introvert, extrovert or both.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "introvert"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "I love reading quietly in my room after a busy day at school."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "extrovert"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "I feel excited when I'm playing games with lots of friends."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "both"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "I enjoy group projects but also like working alone sometimes."
+      }
+     }
+    ]
+   },
+   {
+    "question": "What do our basic needs include?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "toys, games, sweets and television",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "money, cars, phones and computers",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "food, water, shelter, safety and love",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "books, pencils, rulers and highlighters",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

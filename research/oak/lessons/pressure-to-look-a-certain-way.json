@@ -1,0 +1,85 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "physical-health-is-it-hard-to-be-healthy",
+ "unitTitle": "Physical health: Is it hard to be healthy?",
+ "slug": "pressure-to-look-a-certain-way",
+ "title": "Pressure to look a certain way",
+ "summary": {
+  "lessonTitle": "Pressure to look a certain way",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/pressure-to-look-a-certain-way",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/pressure-to-look-a-certain-way",
+  "units": [
+   {
+    "unitSlug": "physical-health-is-it-hard-to-be-healthy",
+    "unitTitle": "Physical health: Is it hard to be healthy?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "pressure",
+    "description": "when people try to persuade or force you to do something"
+   },
+   {
+    "keyword": "beauty standard",
+    "description": "expectations of how someone should look"
+   },
+   {
+    "keyword": "genetics",
+    "description": "the traits we inherit from our biological parents"
+   },
+   {
+    "keyword": "body confident",
+    "description": "feeling confident in your body and how it looks"
+   },
+   {
+    "keyword": "mental health",
+    "description": "the health of our minds and emotions"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We can feel pressure to look a certain way."
+   },
+   {
+    "keyLearningPoint": "There are beauty standards for everyone about how they should look."
+   },
+   {
+    "keyLearningPoint": "Everyone's body is different."
+   },
+   {
+    "keyLearningPoint": "It can negatively affect our mental health if we compare ourselves to others."
+   },
+   {
+    "keyLearningPoint": "We can get help from a trusted adult if we feel pressure to look a certain way."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Everyone's body should look the same way.",
+    "response": "Everyone's body is unique and this is something we should celebrate."
+   }
+  ],
+  "pupilLessonOutcome": "I can identify the pressures that we may feel about our appearance.",
+  "teacherTips": [
+   {
+    "teacherTip": "Encourage pupils to think about the amazing things their body allows them to do as opposed to what it looks like."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

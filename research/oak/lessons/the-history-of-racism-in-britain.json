@@ -1,0 +1,424 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "communities-how-can-we-show-respect-to-people-of-different-races-and-cultures",
+ "unitTitle": "Communities: How can we show respect to people of different races and cultures?",
+ "slug": "the-history-of-racism-in-britain",
+ "title": "The history of racism in Britain",
+ "summary": {
+  "lessonTitle": "The history of racism in Britain",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/the-history-of-racism-in-britain",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/the-history-of-racism-in-britain",
+  "units": [
+   {
+    "unitSlug": "communities-how-can-we-show-respect-to-people-of-different-races-and-cultures",
+    "unitTitle": "Communities: How can we show respect to people of different races and cultures?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "ethnicity",
+    "description": "the group you belong to with shared culture, language, history and traditions"
+   },
+   {
+    "keyword": "racism",
+    "description": "being unkind because of the colour of someone's skin or their ethnicity"
+   },
+   {
+    "keyword": "immigrant",
+    "description": "someone who has moved to another country, usually to live there permanently"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Racism has existed in Britain for centuries."
+   },
+   {
+    "keyLearningPoint": "Racist myths have links to Britain's involvement in the Transatlantic Slave Trade and its empire."
+   },
+   {
+    "keyLearningPoint": "Unfortunately, racism still continues in modern Britain."
+   },
+   {
+    "keyLearningPoint": "Immigrants have been part of Britain for thousands of years."
+   },
+   {
+    "keyLearningPoint": "Racism and discrimination should always be reported to a trusted adult."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Immigrants have only arrived in Britain in recent years.",
+    "response": "There have been many immigrant groups throughout British history, not just recently."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe different groups who have immigrated to Britain and explain why racist myths about immigration are wrong.",
+  "teacherTips": [
+   {
+    "teacherTip": "Refer to history lessons, where you may have learned about waves of immigration to Britain. Examples of immigrant groups throughout history include: the Romans, the Anglo-Saxons, the Vikings, the Normans, the Huguenots, Irish people, Jewish people, Roma and Sinti people and the Windrush generation."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Historic or outdated representations of people that may portray inequality or injustice."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of violence or suffering",
+    "contentGuidanceDescription": "Depiction of war, threats of war, death or the aftermath of war."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words with their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "British"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone from the United Kingdom of Great Britain and Northern Ireland"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "discrimination"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating a person unfairly because of their characteristics"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "prejudice"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to think badly of someone because of how they look or who they are"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "hatred"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a strong dislike for somebody"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What does it mean if something is fundamental?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "something very important and basic, like the foundation of something",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "something not very important and basic, like the foundation of something",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "something very important and basic, not like the foundation of something",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the start of each sentence with the correct ending.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "The Equality Act ..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "protects people who are vulnerable."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Prejudice was different in the past ..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "but it still exists."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "We can choose what we want ..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "Britain to be like in the future."
+      }
+     }
+    ]
+   },
+   {
+    "question": "There are {{}} Fundamental British Values.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "4"
+     },
+     {
+      "type": "text",
+      "content": "four"
+     }
+    ]
+   },
+   {
+    "question": "The idea that all boys must like football is an example of a ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "stereotype",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "fact",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "piece of information",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "beauty standard",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the four British values is missing? Individual liberty, democracy, mutual respect and tolerance, and ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "The Rule of Reason",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "The Rule of Law",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "The Rule of Fairness",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words with the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "ethnicity"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the group you belong to with shared culture, language and history"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "racism"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being unkind because of someone's skin colour or their ethnicity"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "immigrant"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone who has moved to another country"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Racist myths have links to Britain's involvement in the Transatlantic Slave Trade and its ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "empire"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Racist ideas were invented a long time ago but some people still believe them.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "No one believes racist ideas anymore.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Immigrants have only arrived in Britain in recent years.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Immigrants have been part of Britain for thousands of years.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Who should racism and discrimination always be reported to?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a younger sibling",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the person who has been racist",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the police",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match the start of each sentence with its correct ending.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "People from all over the world ..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "have immigrated to Britain."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Discrimination and racism are ..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "never ok and everyone deserves to feel safe."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Many people immigrate because ..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "of family and/or work."
+      }
+     }
+    ]
+   },
+   {
+    "question": "Put the events in chronological order (the order of which events happened, starting with the earliest event and finishing with the most recent event).",
+    "questionType": "order",
+    "answers": [
+     {
+      "order": 1,
+      "type": "text",
+      "content": "Romans came to take control of Britain."
+     },
+     {
+      "order": 2,
+      "type": "text",
+      "content": "Anglo-Saxons came to start new lives."
+     },
+     {
+      "order": 3,
+      "type": "text",
+      "content": "Huguenots came to escape danger."
+     },
+     {
+      "order": 4,
+      "type": "text",
+      "content": "Windrush generation came for new opportunities."
+     }
+    ]
+   }
+  ]
+ }
+}

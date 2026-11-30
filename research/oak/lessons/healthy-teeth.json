@@ -1,0 +1,368 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "physical-health-what-makes-a-balanced-lifestyle",
+ "unitTitle": "Physical health: What makes a balanced lifestyle?",
+ "slug": "healthy-teeth",
+ "title": "Healthy teeth",
+ "summary": {
+  "lessonTitle": "Healthy teeth",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/healthy-teeth",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/healthy-teeth",
+  "units": [
+   {
+    "unitSlug": "physical-health-what-makes-a-balanced-lifestyle",
+    "unitTitle": "Physical health: What makes a balanced lifestyle?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "incisors",
+    "description": "teeth at the front of the mouth that are used for cutting food"
+   },
+   {
+    "keyword": "canines",
+    "description": "pointed teeth next to incisors that are used for tearing food"
+   },
+   {
+    "keyword": "molars",
+    "description": "large teeth at the back of the mouth used for grinding food"
+   },
+   {
+    "keyword": "plaque",
+    "description": "a sticky film of bacteria that forms on teeth and can cause cavities"
+   },
+   {
+    "keyword": "flossing",
+    "description": "a method of cleaning between the teeth using a thin thread"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Different types of teeth include incisors, canines, premolars and molars."
+   },
+   {
+    "keyLearningPoint": "Brushing and flossing help remove plaque and prevent cavities."
+   },
+   {
+    "keyLearningPoint": "Sugary foods and drinks can harm teeth."
+   },
+   {
+    "keyLearningPoint": "Healthy habits like regular dental check-ups and avoiding regular sugary snacks promote healthy teeth."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "More toothpaste means cleaner teeth.",
+    "response": "Using too much toothpaste can be harmful to our teeth; a pea-sized amount is sufficient for effective cleaning."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain the importance of healthy teeth and how to maintain good oral hygiene.",
+  "teacherTips": [
+   {
+    "teacherTip": "It may be useful to remind pupils that you do not have to pay for NHS dental treatment if you're under 18, or under 19 and in full-time education."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words with the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "healthy eating"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "eating a range of foods in the right amounts to stay healthy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "exercise"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "physical activities that help keep our bodies healthy and strong"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "energy"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the strength needed to do things, like playing and learning"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We should aim to exercise for 60 minutes a day.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Our skeleton is made up of muscles which help our body to move.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Children should not do strengthening exercises.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "A healthy week should also include plenty of rest and relaxation.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match the food group with how much of our diet it should make up.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "starchy foods"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "large amount"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "fruits and vegetables"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "large amount"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "high fat and sugary foods and drinks"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "small amount"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "dairy/healthy dairy alternative"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "medium amount"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "protein"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "medium amount"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Eggs, meat, fish, tofu and beans belong to the {{}} food group.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "protein"
+     },
+     {
+      "type": "text",
+      "content": "proteins"
+     }
+    ]
+   },
+   {
+    "question": "Healthy foods contain lots of {{}} which are important for good health, development and growth.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "nutrients"
+     },
+     {
+      "type": "text",
+      "content": "vitamins"
+     },
+     {
+      "type": "text",
+      "content": "minerals"
+     }
+    ]
+   },
+   {
+    "question": "Which mineral helps to build strong bones and teeth?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "calcium"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words with the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "incisors"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "teeth at the front of the mouth that are used for cutting food"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "canines"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "pointed teeth next to incisors that are used for tearing food"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "molars"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "large teeth at the back of the mouth used for grinding food"
+      }
+     }
+    ]
+   },
+   {
+    "question": "{{}} is a sticky film of bacteria that forms on teeth and can cause cavities.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "plaque"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We only need to brush our teeth to have healthy teeth.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "More toothpaste means cleaner teeth.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Brushing and flossing helps prevent cavities.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We should brush our teeth with a pea-sized amount of toothpaste.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Visiting the {{}} regularly is a healthy habit for looking after our teeth.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "dentist"
+     },
+     {
+      "type": "text",
+      "content": "dentists"
+     },
+     {
+      "type": "text",
+      "content": "dental practice"
+     }
+    ]
+   },
+   {
+    "question": "Which healthy habit involves cleaning between the teeth using a thin thread?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "using a manual toothpaste",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "using an electric toothbrush",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "flossing",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which substance often found in less healthy snacks and some drinks can be harmful to our teeth?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "sugar"
+     }
+    ]
+   }
+  ]
+ }
+}

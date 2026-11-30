@@ -1,0 +1,382 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "mental-health-how-can-i-talk-about-my-feelings",
+ "unitTitle": "Mental health: How can I talk about my feelings?",
+ "slug": "listening-skills",
+ "title": "Listening skills",
+ "summary": {
+  "lessonTitle": "Listening skills",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/listening-skills",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/listening-skills",
+  "units": [
+   {
+    "unitSlug": "mental-health-how-can-i-talk-about-my-feelings",
+    "unitTitle": "Mental health: How can I talk about my feelings?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "listen",
+    "description": "to hear and try to understand what someone is saying"
+   },
+   {
+    "keyword": "learn",
+    "description": "to understand something new"
+   },
+   {
+    "keyword": "summarise",
+    "description": "stating the key points of what someone has said"
+   },
+   {
+    "keyword": "carefully",
+    "description": "in this context, being attentive and considerate"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Listening is important for building connections with other people and for learning."
+   },
+   {
+    "keyLearningPoint": "Looking at someone speaking is important to show you're listening."
+   },
+   {
+    "keyLearningPoint": "Summarising what someone has said can also show good listening."
+   },
+   {
+    "keyLearningPoint": "Good listening involves listening to what people are saying and how they are saying it, this can reveal how they feel."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Being quiet while someone talks and not interrupting is the only way to show you're being a good listener.",
+    "response": "Being quiet is just the first step. Good listeners also pay attention to what the person is saying, look at them while they talk, and try to understand how they feel."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe good listening skills and explain why this is important.",
+  "teacherTips": [
+   {
+    "teacherTip": "Consider asking pupils how they can tell when someone isn't listening to them and how it makes them feel to highlight the importance of good listening."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words with their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "specific"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that is in precise detail and is clearly defined"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "feelings wheel"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a visual representation of different feelings"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "metaphor"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "describing how we feel as something else, like an object or animal"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Emotions are ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "our thoughts and opinions about things, like feeling proud of our drawing",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "feelings we have inside, like happiness, sadness or anger",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "when something changes or becomes something else",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "feeling worried or nervous about something that may or may not happen",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Being hungry and tired can affect how we feel.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We should be happy all the time.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Our emotions give us information about ourselves.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Only some people get sad and angry.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "There are {{}} good feelings or bad feelings.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "no"
+     },
+     {
+      "type": "text",
+      "content": "not"
+     }
+    ]
+   },
+   {
+    "question": "Which of these is **not** a protected characteristic under the Equality Act 2010?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "having tattoos",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "disability",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "race (ethnicity)",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "sexual orientation",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "sex",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Even though there is still some {{}} around experiencing poor mental health, it is still important to talk about mental health and seek support if we need it.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "stigma"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "learn"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to understand something new"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "summarise"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "stating the key points of what someone has said"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "carefully"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "in this context, being attentive and considerate"
+      }
+     }
+    ]
+   },
+   {
+    "question": "It's important to {{}} to the people around us so that we can build connections.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "listen"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Good listeners look away from the other person when they're speaking.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Good listeners focus on what people say and think about how they feel too.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Good listeners pay attention to how people are speaking.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We cannot tell how someone feels by what they say.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can we be a good listener?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "look at someone when they are speaking",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "look at the floor when someone is speaking",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "summarise what someone has said",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "focus on what we are going to say next",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Sofia and Laura have had an argument. What could stop them from listening to each other?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "focusing on their own feelings",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "taking what each other have said at face value",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "taking time to calm down before listening",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "being open to how the other person could feel",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What makes someone a good listener?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "just staying quiet while someone talks",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "paying attention and understanding feelings too",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "never asking any questions",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only listening to friends who are talking",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

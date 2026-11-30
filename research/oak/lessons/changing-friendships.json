@@ -1,0 +1,313 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "healthy-relationships-how-can-i-build-good-relationships",
+ "unitTitle": "Healthy relationships: How can I build good relationships?",
+ "slug": "changing-friendships",
+ "title": "Changing friendships",
+ "summary": {
+  "lessonTitle": "Changing friendships",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/changing-friendships",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/changing-friendships",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-how-can-i-build-good-relationships",
+    "unitTitle": "Healthy relationships: How can I build good relationships?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "friendship",
+    "description": "a close relationship between two or more people who care about and support each other"
+   },
+   {
+    "keyword": "conflict",
+    "description": "a disagreement between two or more people"
+   },
+   {
+    "keyword": "emotional maturity",
+    "description": "the ability to manage your emotions, and think rationally even if you are upset or angry"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Children change as they grow and develop, this means friendships can change too."
+   },
+   {
+    "keyLearningPoint": "Not all friendships are 'forever'."
+   },
+   {
+    "keyLearningPoint": "It is important to speak to our friends, family or teachers if we are concerned about a friendship."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "If a friend falls out with me or we start to grow apart, I should do whatever it takes to make them my friend again.",
+    "response": "It is natural for people to drift apart and discover different interests or hobbies, particularly as they grow older. It it important to remember that friendships don't last forever, and this is ok, you will experience other friendships in your life."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain why and how friendships change and how I can support myself.",
+  "teacherTips": [
+   {
+    "teacherTip": "Discuss with the class who they can turn to for pastoral support in your setting."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "The word meaning to change or develop is...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "evolve"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are benefits that can come from friendship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "personal growth",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "enjoyment",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "belonging",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "being available at all times",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which is the correct definition of friendship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "A relationship between two or more people who care about and support each other.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Two or more people who see each other all time and never have time apart.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Two or more people who are always available whether it be day or night.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements about friendships changing are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Friendships can change if your interests and hobbies change.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Friendships never change, your friends stay the same forever.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Friendships are fluid, some can get stronger, whilst others fade.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Friendships won't change at different stages of your life.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Cyberbullying is...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "bullying which takes place online",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "bullying which takes place in person",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Complete the sentence: It is not safe to make new friends...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "at school",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "at a youth group",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "online",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "at an exercise class",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Which word describes the ability to manage your emotions, and think rationally even if you are upset or angry?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "emotional maturity"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements is **not** correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "If a friend falls out with me I should do anything to make them my friend again.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It is natural for friends to drift apart and discover different interests.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It is natural for some friendships to fade as I grow older.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements is correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Growing up does not affect friendships.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Growing up can affect friendships.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Growing up means no one has time for friendships.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "The word that means a disagreement between two or more people is a...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "conflict"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are ways to deal with a changing friendship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "make space for new friends",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "stay respectful and kind",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "refuse to see the other person's side of things",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "be rude and mean",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "keep open communication",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Who should we speak to if we are feeling upset by a changing friendship?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a trusted adult"
+     },
+     {
+      "type": "text",
+      "content": "trusted adult"
+     },
+     {
+      "type": "text",
+      "content": "grown up"
+     },
+     {
+      "type": "text",
+      "content": "parent"
+     },
+     {
+      "type": "text",
+      "content": "teacher"
+     }
+    ]
+   }
+  ]
+ }
+}

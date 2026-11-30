@@ -1,0 +1,418 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "healthy-relationships-do-all-families-look-the-same",
+ "unitTitle": "Healthy relationships: Do all families look the same?",
+ "slug": "challenges-for-families",
+ "title": "Challenges for families",
+ "summary": {
+  "lessonTitle": "Challenges for families",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/challenges-for-families",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/challenges-for-families",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-do-all-families-look-the-same",
+    "unitTitle": "Healthy relationships: Do all families look the same?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "challenge",
+    "description": "in this context, a problem that is difficult to solve or overcome"
+   },
+   {
+    "keyword": "break-up",
+    "description": "when two people end or change their relationship"
+   },
+   {
+    "keyword": "separate",
+    "description": "when people, who have been in a relationship for a long time, end their relationship"
+   },
+   {
+    "keyword": "divorce",
+    "description": "when people end their marriage"
+   },
+   {
+    "keyword": "struggling",
+    "description": "when someone is finding it hard to overcome a challenge"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Families can face serious challenges."
+   },
+   {
+    "keyLearningPoint": "We all go through difficult challenges in life."
+   },
+   {
+    "keyLearningPoint": "Many challenges are because of change."
+   },
+   {
+    "keyLearningPoint": "Parents or carers may break-up, separate or divorce."
+   },
+   {
+    "keyLearningPoint": "It is never the children's fault if parents or carers separate."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Children are to blame if their parents or carers break-up.",
+    "response": "This is never the case, although many children carry guilt, shame and regret with regard to parental separation."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain some of the challenges that families can face.",
+  "teacherTips": [
+   {
+    "teacherTip": "This subject matter will be particularly hard for children who have experienced parental separation or the loss of someone close to them. Facilitators should use their professional judgement when deciding how to approach this lesson."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "change"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the way things become different to how they used to be"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "support"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "giving help to someone"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "unique"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being one of a kind or different from others"
+      }
+     }
+    ]
+   },
+   {
+    "question": "How might a family change?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a new baby might be born into the family",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "there might be a death in the family",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a family continues to live in the same house",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Change can be {{}}, especially if we don't feel ready, or if we didn't decide to change.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "challenging"
+     },
+     {
+      "type": "text",
+      "content": "difficult"
+     },
+     {
+      "type": "text",
+      "content": "hard"
+     }
+    ]
+   },
+   {
+    "question": "How might someone feel during change?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "excited",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "hungry",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "worried",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "bored",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "confused",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "over time, change can feel easier to manage",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only some people experience change",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "most people will experience change",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "change is always easy",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which stategies are effective when managing our emotions during change?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "keeping our feelings to ourselves",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "talking to a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "staying indoors all day",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "doing things we enjoy",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "exercising",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "challenge"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a problem that is difficult to solve or overcome"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "break-up"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when two people end or change their relationship"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "divorce"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when people end their marriage"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "struggling"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "finding it hard to overcome a problem or situation"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are examples of challenges a family might face?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a parent or carer might lose their job",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a child might lose their favourite jumper",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "two parents or carers might break-up",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a parent or carer might not be sure what to cook for dinner",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a family member might become seriously ill",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What might happen when two parents or carers break-up?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the children might have to live in two homes",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the children have to live on their own",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "nothing changes",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the children might have to live with one parent or carer",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "It is {{}} the children's fault if two parents or carers break-up.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "never"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "we all go through challenges in life",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "it can be challenging when two parents or carers break-up",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only adults go through challenges in life",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "it's always easy when two parents or carers break-up",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can we get support when we are struggling?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "we can get support from trusted adults",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "we can speak to our younger siblings",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "we can use strategies to help us manage our emotions",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "we should keep our feelings to ourselves",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,385 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "communities-how-are-we-all-different",
+ "unitTitle": "Communities: How are we all different?",
+ "slug": "stereotypes-and-their-impact",
+ "title": "Stereotypes and their impact",
+ "summary": {
+  "lessonTitle": "Stereotypes and their impact",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/stereotypes-and-their-impact",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/stereotypes-and-their-impact",
+  "units": [
+   {
+    "unitSlug": "communities-how-are-we-all-different",
+    "unitTitle": "Communities: How are we all different?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "assumption",
+    "description": "a feeling or belief about something or someone which is not based on evidence"
+   },
+   {
+    "keyword": "stereotype",
+    "description": "an unfair belief about someone based on their characteristics"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Sometimes, people might make assumptions about things."
+   },
+   {
+    "keyLearningPoint": "Stereotypes are assumptions that people make about others based on their characteristics."
+   },
+   {
+    "keyLearningPoint": "If we can identify assumptions, we can challenge stereotypes."
+   },
+   {
+    "keyLearningPoint": "Stereotypes limit what we imagine ourselves and others can achieve."
+   },
+   {
+    "keyLearningPoint": "If we safely challenge stereotypes, the world will be a fairer and better place."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Stereotypes are true because they are based on evidence.",
+    "response": "Stereotypes are not true. They are based on assumptions, which are ideas that people believe to be true, even though there isn't any evidence to support them."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe what stereotypes are, and explain their impact and how to challenge them.",
+  "teacherTips": [
+   {
+    "teacherTip": "Consider looking at role models in the media, such as sports personalities who have disabilities, or those who have overcome gender stereotypes. You may also wish to discuss how pupils can seek support from trusted adults if they experience or witness stereotyping."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Historic or outdated representations of people that may portray inequality or injustice."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Everyone is different and {{}}, and that's what makes us special.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "unique"
+     }
+    ]
+   },
+   {
+    "question": "Which of these is an example of treating someone unfairly because they are different?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "helping a classmate who uses a wheelchair to reach a book",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "learning about different cultures in your class",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "not letting someone join a game because of how they look",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "making friends with someone new at school",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "True or false? It's ok to be curious and ask respectful questions to learn more about people who are different from us.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "True - being curious helps us understand and celebrate differences.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "False - we should never ask questions about differences.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "True - but only if the person looks exactly like us.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What is the name of the law that protects people in Britain from discrimination?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "The Equality Act of 2010"
+     },
+     {
+      "type": "text",
+      "content": "The Equality Act"
+     },
+     {
+      "type": "text",
+      "content": "Equality Act of 2010"
+     },
+     {
+      "type": "text",
+      "content": "The Equality Act 2010"
+     },
+     {
+      "type": "text",
+      "content": "Equality Act"
+     }
+    ]
+   },
+   {
+    "question": "What does it mean if something is 'fair'?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "everyone gets exactly the same thing",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the tallest person always goes first",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "everyone gets what they need to have the same opportunities",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only some people are allowed to join in",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which word means an important trait or feature of a person?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "discrimination",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "characteristic",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "protected",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "illegal",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "assumption"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a belief about something or someone which is not based on evidence"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "stereotype"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an unfair belief about someone based on their characteristics"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "challenge"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to stop something from happening"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Are stereotypes true because they are based on evidence?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Yes, stereotypes are always true and based on facts.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "No, stereotypes are based on assumptions without evidence.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Yes, if lots of people believe them then they must be true.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "No, but only some stereotypes are untrue.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Dan heard someone say \"All children who wear glasses are really good at maths.\" What has this person done?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "described what all children are like",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "given Dan a compliment",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "stated a fact based on research",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "made an assumption without evidence",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How can stereotypes affect people?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they can make people feel left out",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they can make learning easier",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they can make people feel judged",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they can make people feel more confident",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What can happen when we challenge stereotypes?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "people feel more valued and accepted",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "nothing changes and stereotypes stay the same",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "people get upset and things get worse",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the world becomes a fairer and better place",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "When challenging stereotypes, we should stay calm and respectful, and speak to a trusted {{}} if we feel unsafe.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "adult"
+     },
+     {
+      "type": "text",
+      "content": "grown up"
+     },
+     {
+      "type": "text",
+      "content": "grown-up"
+     },
+     {
+      "type": "text",
+      "content": "parent or carer"
+     },
+     {
+      "type": "text",
+      "content": "teacher"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,407 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "communities-how-can-we-show-respect-to-people-of-different-races-and-cultures",
+ "unitTitle": "Communities: How can we show respect to people of different races and cultures?",
+ "slug": "being-british",
+ "title": "Being British",
+ "summary": {
+  "lessonTitle": "Being British",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/being-british",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/being-british",
+  "units": [
+   {
+    "unitSlug": "communities-how-can-we-show-respect-to-people-of-different-races-and-cultures",
+    "unitTitle": "Communities: How can we show respect to people of different races and cultures?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "British",
+    "description": "someone from the United Kingdom of Great Britain and Northern Ireland"
+   },
+   {
+    "keyword": "Britain",
+    "description": "the countries of England, Wales and Scotland"
+   },
+   {
+    "keyword": "fundamental",
+    "description": "something very important and basic, like the foundation of something"
+   },
+   {
+    "keyword": "value",
+    "description": "in this context, something we think is important and should guide how we behave"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "There are many different ways to be British."
+   },
+   {
+    "keyLearningPoint": "Each British person has a different idea of what it means to be British."
+   },
+   {
+    "keyLearningPoint": "The fundamental British values give us something we can all share."
+   },
+   {
+    "keyLearningPoint": "Although we are all different, we can still all be British."
+   },
+   {
+    "keyLearningPoint": "We can choose what we want Britain to be like in the future."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "People can only be British if they were born in Britain.",
+    "response": "There are many stereotypes about being British. In reality, there are many reasons why people may identify as British, and many people have diverse cultures and ancestry."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the many different characteristics that British people can have and how this benefits our country.",
+  "teacherTips": [
+   {
+    "teacherTip": "You may want to create a display in your classroom which links to the topic."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words with their defintion.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "stereotype"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an unfair belief about someone based on their characteristics"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "prejudice"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to think badly of someone because of how they look or who they are"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "discrimination"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating a person unfairly because of their characteristics"
+      }
+     }
+    ]
+   },
+   {
+    "question": "How can we make someone feel welcome?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Listen to them.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Ask them questions.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Invite them to play with us.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Ignore them.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Be unkind to them.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Discrimination because of protected characteristics is illegal.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Feminism only improves the lives of women and girls.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Reducing small acts of prejudice prevents more serious acts of hatred.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "There is nothing that we can do to challenge stereotypes and discrimination.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What is culture?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the way of life for a group of people, including foods and language",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the people who live and work around us",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "important work that someone does for money",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "{{ }} is discrimination against disabled people.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Ableism"
+     }
+    ]
+   },
+   {
+    "question": "What does it mean to be biased?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It means that we challenge stereotypes.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It means that we make assumptions about other people.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It means that we treat everyone fairly.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It means that we don't make assumptions about other people.",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words with their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "fundamental"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something very important and basic, like the foundation of something"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Britain"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the countries of England, Wales and Scotland"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "value"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something we think is important and should guide how we behave"
+      }
+     }
+    ]
+   },
+   {
+    "question": "A British person is someone from the United Kingdom of Great Britain and Northern ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Ireland"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "People can only be British if they were born in Britain.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "There are many reasons why people may identity as British.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Each British person has a different idea of what it means to be British.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Each British person has the same idea of what it means to be British.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "The fundamental British values give us something we can all share. Which is **not** one of the fundamental British values?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "democracy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "rule of law",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "mutual respect and tolerance",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "diversity",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "individual liberty",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the sentences with the correct ending.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Although we are all different..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "we can all still be British."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "We can choose what we want Britain..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to be like in the future."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Everyone who is British..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "should uphold the British values."
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which person does **not** likely identify as British?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "I live in France and have never lived in Britain.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "I live in Scotland and was born here.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "I was born in England, but I moved to Wales when I was little.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Even though I live in Australia now, I grew up in Britain.",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

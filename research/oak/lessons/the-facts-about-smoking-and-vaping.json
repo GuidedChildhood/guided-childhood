@@ -1,0 +1,385 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "risky-substances-why-do-people-get-addicted",
+ "unitTitle": "Risky substances: Why do people get addicted?",
+ "slug": "the-facts-about-smoking-and-vaping",
+ "title": "The facts about smoking and vaping",
+ "summary": {
+  "lessonTitle": "The facts about smoking and vaping",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/the-facts-about-smoking-and-vaping",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/the-facts-about-smoking-and-vaping",
+  "units": [
+   {
+    "unitSlug": "risky-substances-why-do-people-get-addicted",
+    "unitTitle": "Risky substances: Why do people get addicted?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "tobacco",
+    "description": "a plant used in cigarettes that contains nicotine and produces harmful smoke when burned"
+   },
+   {
+    "keyword": "nicotine",
+    "description": "an addictive drug that cigarettes, and some vapes, contain"
+   },
+   {
+    "keyword": "addictive",
+    "description": "if something is addictive, it makes you want to keep using it or doing it, even if it is not good for you"
+   },
+   {
+    "keyword": "vape",
+    "description": "an electronic device that produces a vapour containing chemicals, which is then breathed in"
+   },
+   {
+    "keyword": "vaping",
+    "description": "breathing in vapour from an electronic device that may contain nicotine and other chemicals"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "People under 18 cannot legally buy cigarettes or vapes, and laws have been introduced to create a smoke-free generation."
+   },
+   {
+    "keyLearningPoint": "Smoking can lead to many health conditions. Vaping is considered less harmful, but also carries health risks."
+   },
+   {
+    "keyLearningPoint": "Most adults in the UK do not smoke or vape."
+   },
+   {
+    "keyLearningPoint": "Nicotine pouches contain nicotine, which can be harmful and addictive."
+   },
+   {
+    "keyLearningPoint": "Children should not smoke, vape or use nicotine pouches as they are not safe for them to use."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Vaping is harmless.",
+    "response": "Although vaping is generally considered less harmful than smoking cigarettes, it still has several negative effects, including breathing problems, and its long-term health impacts remain unknown."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the health risks of smoking and vaping and explain why some people choose to smoke and vape.",
+  "teacherTips": [
+   {
+    "teacherTip": "Be sensitive when discussing vaping. Explain that while vaping can help some adults quit smoking, it is not safe or suitable for young people, so pupils understand different expectations for adults and children. This lesson includes new information related to the Tobacco and Vapes Act 2026."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Smoking, vaping or alcohol use."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Matches can start {{}} that can be very dangerous.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "fires"
+     },
+     {
+      "type": "text",
+      "content": "flames"
+     },
+     {
+      "type": "text",
+      "content": "a fire"
+     }
+    ]
+   },
+   {
+    "question": "What is medicine?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a type of sweet that makes us feel good",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "something that can make our bodies better when we are ill",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "something that always damages our body",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "something that makes you more ill",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements about medicine are **true**?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Taking the wrong medicine can be very dangerous.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It is safe to take any medicine.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It is safe to take any amount of medicine.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Medicine can be important for making people feel better when they're ill.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "If we have questions or worries about drugs, smoking or other substances, we should speak to a...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "trusted adult"
+     }
+    ]
+   },
+   {
+    "question": "What is peer pressure?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "when you decide to do something on your own",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "when friends try to persuade or force you to do something",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "when you want to do something your friends haven't done",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements about chemicals are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "All chemicals at home are safe to swallow.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Our eyes and skin can be damaged by chemicals.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Mixing chemicals together is dangerous.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Batteries are never dangerous.",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "__________ adults in the UK do not smoke or vape.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "all",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "some",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "most",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "young",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the word to its correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "tobacco"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a plant used in cigarettes that produces harmful smoke when burned"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "nicotine"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an addictive drug that cigarettes, and some vapes, contain"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "addictive"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that makes you want to keep using it or doing it"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which are reasons why people might smoke or vape?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they have experienced peer pressure",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they think it is healthy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they have an addiction",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they don't know the health risks",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which statements about vaping are **false**?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Vaping is addictive.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Vaping can cause dizziness and feeling sick.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "There are no health risks to vaping.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It is illegal to buy vapes under the age of 18.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We know the long-term effects of vaping.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Why might someone vape, even though the NHS doesn't recommend doing this for a long period of time?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to help them stop smoking cigarettes",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "because vaping has no risks at all",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to try something new for fun",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Children should not smoke, vape or use nicotine {{}} as they are not safe for them to use.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "pouches"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,424 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "communities-who-is-in-my-community",
+ "unitTitle": "Communities: Who is in my community?",
+ "slug": "the-people-in-our-school-community",
+ "title": "The people in our school community",
+ "summary": {
+  "lessonTitle": "The people in our school community",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/the-people-in-our-school-community",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/the-people-in-our-school-community",
+  "units": [
+   {
+    "unitSlug": "communities-who-is-in-my-community",
+    "unitTitle": "Communities: Who is in my community?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "culture",
+    "description": "the way of life for a group of people, including foods, language, music and celebrations"
+   },
+   {
+    "keyword": "celebrate",
+    "description": "to praise someone for who they are or something they have done"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "There are many different cultures in our class."
+   },
+   {
+    "keyLearningPoint": "We might not understand other cultures, but we should be curious and positive about them."
+   },
+   {
+    "keyLearningPoint": "Other schools will have a different range of cultures."
+   },
+   {
+    "keyLearningPoint": "There are many different cultures in our country."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "My culture is normal and the other ones are strange.",
+    "response": "We are all born into a culture. Every culture has interesting and positive things about it. We should be open-minded and curious about the lives and cultures of people around us."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain what culture means and describe different cultures in my class and country.",
+  "teacherTips": [
+   {
+    "teacherTip": "Create time and space to celebrate the cultures of children in your class. Consider holding events where children and their families can explain and share traditions, objects, artworks, clothing and ideas that are important to them."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "respect"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating others kindly and valuing their feelings, ideas & boundaries"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "special"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "unlike anything else"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "tradition"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something special that a family or group does again and again"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Each family is...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "special.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the same.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "different.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "small.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Friends can enjoy different activities.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Friends always enjoy doing the same things.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Friends always look the same.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Friends can look different to each other.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How should we treat other people at school?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "unkindly",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "rudely",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "fairly",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "respectfully",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "People are {{}}, no matter what they look like or who they are.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "important"
+     },
+     {
+      "type": "text",
+      "content": "special"
+     }
+    ]
+   },
+   {
+    "question": "Match these things that might be part of different cultures.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "special food"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "meals that families like to eat together"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "language"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "words people speak to each other"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "music"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "songs and instruments people enjoy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "celebrations"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "special days that are important to families"
+      }
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "culture"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the way of life for a group of people, including foods and music"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "celebrate"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to praise someone for who they are or something they have done"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "family"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the people we live with and may be related to"
+      }
+     }
+    ]
+   },
+   {
+    "question": "There are {{}} cultures in our class.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "many"
+     },
+     {
+      "type": "text",
+      "content": "lots of"
+     },
+     {
+      "type": "text",
+      "content": "different"
+     },
+     {
+      "type": "text",
+      "content": "various"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We are all born into a culture.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Only some people are born into a culture.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Some cultures are better than others.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "No one's culture is strange or better than others.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match these cultures with things that people from these cultures might enjoy.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Chinese"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "might speak Mandarin"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Scottish"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "might wear a kilt"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Jamaican"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "might listen to reggae music"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Irish"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "might practise Irish dancing"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We should ignore other cultures.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We should want to find out about other cultures.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We should be positive about other people's culture.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We should say unkind things about other people's culture.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What should we think about cultures that are different from ours?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they are strange",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they are wrong",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they are not important",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they are interesting",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

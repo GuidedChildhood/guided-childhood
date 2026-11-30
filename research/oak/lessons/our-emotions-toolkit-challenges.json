@@ -1,0 +1,401 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "emotions-how-to-manage-new-emotions",
+ "unitTitle": "Emotions: How can we manage challenges?",
+ "slug": "our-emotions-toolkit-challenges",
+ "title": "Our emotions toolkit: challenges",
+ "summary": {
+  "lessonTitle": "Our emotions toolkit: challenges",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/our-emotions-toolkit-challenges",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/our-emotions-toolkit-challenges",
+  "units": [
+   {
+    "unitSlug": "emotions-how-to-manage-new-emotions",
+    "unitTitle": "Emotions: How can we manage challenges?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "challenge",
+    "description": "in this context, a problem that is difficult to solve or overcome"
+   },
+   {
+    "keyword": "lonely",
+    "description": "sadness from feeling like you're alone or that you don't belong"
+   },
+   {
+    "keyword": "frustrated",
+    "description": "feeling mad or upset when things don't go the way you want them to go"
+   },
+   {
+    "keyword": "self-esteem",
+    "description": "feeling good about yourself, knowing that you're a good person who deserves to be treated well"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We all face different challenges in life."
+   },
+   {
+    "keyLearningPoint": "Different challenges can affect our emotions in different ways."
+   },
+   {
+    "keyLearningPoint": "Our self-esteem and resilience can affect the way we face challenges."
+   },
+   {
+    "keyLearningPoint": "Some people find challenges fun and exciting."
+   },
+   {
+    "keyLearningPoint": "Some people find challenges overwhelming and frustrating."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "It's a bad thing if you find it tricky to overcome a challenge.",
+    "response": "Everybody faces challenges, whether finding something hard to do, or an experience that makes you feel negative."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain that challenges look different for everyone and can impact people in different ways.",
+  "teacherTips": [
+   {
+    "teacherTip": "Try and link this lesson to what you know about your class. Use examples of things that they have found challenging and how the experiences of this were different across the class."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emotions"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the feelings we have inside, like happiness, sadness or anger"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "positive"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "good, encouraging thoughts or comments"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "support"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to provide help and encouragement to others"
+      }
+     }
+    ]
+   },
+   {
+    "question": "How can we build our self-esteem?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by reminding ourselves of the things we can't do",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by reminding ourselves of what we can do",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by thinking about the things that make us special",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by thinking about the things that we don't like about ourselves",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What can we do if we struggle with our self-esteem?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "we can seek support from a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "we can keep our emotions to ourselves",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "we can stay indoors all day",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "we can celebrate our successes, no matter how small they are",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Being mentally healthy means that we feel all {{}} but that we are able to return to feeling happy.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "emotions"
+     },
+     {
+      "type": "text",
+      "content": "feelings"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "The same things will make people happy.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Different things will make different people happy.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It’s important to do things that we enjoy and that we feel we're good at.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We should only do things that other people enjoy doing.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can we improve our mental health?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by eating a balanced diet",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by talking to our friends and family about our emotions",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by spending time with people who make us feel down",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by sleeping all day",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by exercising regularly",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "challenge"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "in this context, a problem that is difficult to solve or overcome"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "frustrated"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feeling mad or upset when things don't go the way you want them to go"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "self-esteem"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feeling good about yourself and knowing that you're a good person"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What challenges might a person face in their life?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "learning or doing something new",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "finding school work easy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "changes at home or school",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "feeling confident in being their true self",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Different challenges can affect our {{}} in different ways.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "emotions"
+     },
+     {
+      "type": "text",
+      "content": "feelings"
+     },
+     {
+      "type": "text",
+      "content": "mental health"
+     }
+    ]
+   },
+   {
+    "question": "What can affect the way we face challenges?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "how intelligent we are",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "our self-esteem",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "how resilient we are",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "our age and height",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "how much we like to sing",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Some people find challenges fun and exciting.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We all deal with challenges in the same way.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Some people find challenges overwhelming and frustrating.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Everyone finds challenges easy.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can we overcome challenges?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by avoiding challenges",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by keeping our emotions to ourselves",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by breaking them down into steps",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by having a positive mindset",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

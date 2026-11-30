@@ -1,0 +1,99 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "our-online-lives-how-can-i-stay-safe",
+ "unitTitle": "Our online lives: How can I stay safe?",
+ "slug": "impact-of-online-bullying",
+ "title": "Impact of online bullying",
+ "summary": {
+  "lessonTitle": "Impact of online bullying",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/impact-of-online-bullying",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/impact-of-online-bullying",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-how-can-i-stay-safe",
+    "unitTitle": "Our online lives: How can I stay safe?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "mental health",
+    "description": "the health of our minds and emotions"
+   },
+   {
+    "keyword": "physical health",
+    "description": "the health of our bodies"
+   },
+   {
+    "keyword": "anxiety",
+    "description": "a state of unease, worry or nervousness about uncertain outcomes, often accompanied by physical sensations"
+   },
+   {
+    "keyword": "depression",
+    "description": "a persistent feeling of sadness and loss of interest that affects how you think and feel; it can make daily activities hard and may include physical symptoms"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Online bullying is just as serious as in-person bullying."
+   },
+   {
+    "keyLearningPoint": "Online bullying can affect people's mental and physical health in numerous ways."
+   },
+   {
+    "keyLearningPoint": "The impacts of online bullying on the victim can be serious and long-lasting."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Online bullying isn't as serious as in-person bullying because the victim can just log out of their digital devices.",
+    "response": "Cyberbullying can have a lasting impact on a person's health and just because you turn off your digital device, doesn’t mean the feelings associated with the bullying go away. Bullying online or in-person is never ok."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain the impact of online bullying.",
+  "teacherTips": [
+   {
+    "teacherTip": "Ensure that students know the school's bullying policy and who they can turn to for support if necessary."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Depiction or discussion of serious mental health issues including eating disorders, self-harm, suicide or attempted suicide, or the aftermath of such an event."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

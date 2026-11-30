@@ -1,0 +1,84 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "our-changing-bodies-how-will-my-body-change-through-puberty",
+ "unitTitle": "Our changing bodies: How will my body change through puberty?",
+ "slug": "changing-emotions",
+ "title": "Changing emotions",
+ "summary": {
+  "lessonTitle": "Changing emotions",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/changing-emotions",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/changing-emotions",
+  "units": [
+   {
+    "unitSlug": "our-changing-bodies-how-will-my-body-change-through-puberty",
+    "unitTitle": "Our changing bodies: How will my body change through puberty?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "emotion",
+    "description": "a feeling such as happiness or sadness which can be caused by a situation, your body or the people who you are with"
+   },
+   {
+    "keyword": "hormones",
+    "description": "chemicals in the body that act like messengers"
+   },
+   {
+    "keyword": "prefrontal cortex",
+    "description": "part of the brain that develops in adolescence and is responsible for decision-making"
+   },
+   {
+    "keyword": "amygdala",
+    "description": "part of the brain associated with emotional impulses, aggression and impulsive behaviour"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Our brains are not fully developed until our 20s."
+   },
+   {
+    "keyLearningPoint": "Our brains change dramatically during our teenage years."
+   },
+   {
+    "keyLearningPoint": "Teenage brains are very sensitive to new emotions."
+   },
+   {
+    "keyLearningPoint": "The increase in hormones in teenage bodies changes teenage emotional responses."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Puberty is about changes to my body; it does not affect my brain.",
+    "response": "Puberty doesn’t just affect your body—it also causes major changes in your brain. As your brain develops, areas like the amygdala and prefrontal cortex grow, which can impact your emotions, decision-making, and how you manage stress."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain that emotions might change during puberty and ways to get support, if required.",
+  "teacherTips": [
+   {
+    "teacherTip": "Localised support and advice can be to the support slide towards the end of the slide deck."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

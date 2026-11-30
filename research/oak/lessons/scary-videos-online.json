@@ -1,0 +1,307 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "media-influence-how-do-i-decide-what-to-do-online",
+ "unitTitle": "Media influence: How do I decide what to do online?",
+ "slug": "scary-videos-online",
+ "title": "Scary videos online",
+ "summary": {
+  "lessonTitle": "Scary videos online",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/scary-videos-online",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/scary-videos-online",
+  "units": [
+   {
+    "unitSlug": "media-influence-how-do-i-decide-what-to-do-online",
+    "unitTitle": "Media influence: How do I decide what to do online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "online",
+    "description": "using the internet"
+   },
+   {
+    "keyword": "scary",
+    "description": "something that makes us feel frightened"
+   },
+   {
+    "keyword": "worried",
+    "description": "thinking about something bad or upsetting"
+   },
+   {
+    "keyword": "trusted adult",
+    "description": "someone we know offline who makes us feel safe and can help us"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "People can use the internet to watch a variety of content."
+   },
+   {
+    "keyLearningPoint": "Some things online are not made for children."
+   },
+   {
+    "keyLearningPoint": "Scary things online might make us worried, upset or angry."
+   },
+   {
+    "keyLearningPoint": "It is not our fault if we see scary things online."
+   },
+   {
+    "keyLearningPoint": "If we see scary things online we should tell an adult we trust."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Filters keep children completely safe.",
+    "response": "Although internet filters can be a useful tool for protecting young people, they cannot block out all harmful material and can give a false sense of security to parents and carers."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain what to do if I see videos that scare or worry me online.",
+  "teacherTips": [
+   {
+    "teacherTip": "Make sure you remain positive about the online world, even when warning against the risks."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Who should we speak to if we are worried about something?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a stranger",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a best friend",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Online means using the ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "internet"
+     }
+    ]
+   },
+   {
+    "question": "Which digital devices can we use to go online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a remote control",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a tablet",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a book",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a smartphone",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "You should come {{}} if your trusted adult tells you to.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "offline"
+     },
+     {
+      "type": "text",
+      "content": "off screeens"
+     }
+    ]
+   },
+   {
+    "question": "Do all children go online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "No, every child is different and has different rules.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Yes, because everyone has a phone or tablet.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Yes, all children have one hour of ICT lessons every day.",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Some people enjoy watching {{}} online.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "videos"
+     },
+     {
+      "type": "text",
+      "content": "content"
+     },
+     {
+      "type": "text",
+      "content": "shows"
+     },
+     {
+      "type": "text",
+      "content": "TV"
+     }
+    ]
+   },
+   {
+    "question": "A {{}} can help you if you see something scary online.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "trusted adult"
+     },
+     {
+      "type": "text",
+      "content": "parent"
+     },
+     {
+      "type": "text",
+      "content": "teacher"
+     },
+     {
+      "type": "text",
+      "content": "carer"
+     }
+    ]
+   },
+   {
+    "question": "Children should {{}} watch everything online.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "not"
+     },
+     {
+      "type": "text",
+      "content": "n't"
+     }
+    ]
+   },
+   {
+    "question": "What should you do if you see something scary online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "show your friend",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "keep it to yourself",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "stop watching",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "tell a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "continue watching",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How might we feel if we watch a scary video online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "excited",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "worried",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "happy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "upset",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What can internet filters do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "turn the sound off digital devices",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "make the internet faster",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "block things online",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

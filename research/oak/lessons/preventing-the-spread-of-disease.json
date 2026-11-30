@@ -1,0 +1,388 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "staying-safe-and-healthy-how-do-i-avoid-getting-ill",
+ "unitTitle": "Staying safe and healthy: How do I avoid getting ill?",
+ "slug": "preventing-the-spread-of-disease",
+ "title": "Preventing the spread of disease",
+ "summary": {
+  "lessonTitle": "Preventing the spread of disease",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/preventing-the-spread-of-disease",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/preventing-the-spread-of-disease",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-how-do-i-avoid-getting-ill",
+    "unitTitle": "Staying safe and healthy: How do I avoid getting ill?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "germs",
+    "description": "tiny living things that can make us ill"
+   },
+   {
+    "keyword": "disease",
+    "description": "when germs get inside your body and make you feel sick"
+   },
+   {
+    "keyword": "airborne",
+    "description": "when something travels through the air"
+   },
+   {
+    "keyword": "vaccine",
+    "description": "a medicine that can prevent some diseases and serious illnesses"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Germs are tiny living things that live on or in our bodies and can cause disease."
+   },
+   {
+    "keyLearningPoint": "Some diseases are spread by coughs and sneezes."
+   },
+   {
+    "keyLearningPoint": "Some diseases enter our body through our mouths and eyes."
+   },
+   {
+    "keyLearningPoint": "Wearing a face mask can reduce the spread of airborne disease."
+   },
+   {
+    "keyLearningPoint": "Vaccines can prevent some diseases and serious illnesses."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "If we cannot see germs, we are clean.",
+    "response": "Germs are so small that we cannot see them. Only soap or hand sanitiser can kill germs."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how diseases are passed on and how to prevent their spread.",
+  "teacherTips": [
+   {
+    "teacherTip": "Remind pupils of the correct handwashing technique, for example, washing hands for at least 20 seconds and making sure to wash in between fingers."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to their correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "germs"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "tiny living things that can make us ill"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "dangerous"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that can cause us harm"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "weight"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "how heavy something is"
+      }
+     }
+    ]
+   },
+   {
+    "question": "We can clean our body and kill germs by using...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "soap"
+     },
+     {
+      "type": "text",
+      "content": "soapy water"
+     },
+     {
+      "type": "text",
+      "content": "warm water and soap"
+     },
+     {
+      "type": "text",
+      "content": "warm soapy water"
+     },
+     {
+      "type": "text",
+      "content": "hand sanitiser"
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Losing weight quickly can be a sign of illness.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Diseases cannot be spread by germs on our hands.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We should tell a trusted adult if our body changes suddenly.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Everyone who is thin is healthy.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How often should we brush our teeth?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "once a day",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "twice a day",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "three times a day",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "every time we eat",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why is it important to brush our teeth regularly?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "so we can eat as many sweets as we like",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to help remove plaque",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to help prevent cavities",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "so we can have bad smelling breath",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Before putting a plaster on a cut or graze, it should be {{}} so that germs are removed from the area.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "cleaned"
+     },
+     {
+      "type": "text",
+      "content": "wiped"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "disease"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when germs get inside your body and make you feel sick"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "airborne"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when something travels through the air"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "vaccine"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a medicine that can prevent some diseases and serious illnesses"
+      }
+     }
+    ]
+   },
+   {
+    "question": "{{}} are tiny living things that live on or in our bodies and can cause disease.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "germs"
+     }
+    ]
+   },
+   {
+    "question": "Why should we cover our mouth and nose if we sneeze or cough?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Some diseases are spread by coughs and sneezes.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It will cause someone else to sneeze after us.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It could cause someone to get upset.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Some diseases enter our body through our mouths and eyes.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "If we cannot see germs, we are clean.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Germs are so small that we cannot see them unless we use a microscope.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Water can kill germs.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Only soap or hand sanitiser can kill germs.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Wearing a {{}} can reduce the spread of airborne disease.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "face mask"
+     },
+     {
+      "type": "text",
+      "content": "facemask"
+     },
+     {
+      "type": "text",
+      "content": "mask"
+     }
+    ]
+   },
+   {
+    "question": "Why are vaccines important?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "They can prevent us from getting ill.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "They makes us less healthy.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "They can prevent others from getting ill.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "They can make us gain weight.",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

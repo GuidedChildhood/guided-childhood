@@ -1,0 +1,347 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "media-influence-whats-a-healthy-way-to-spend-my-time-online",
+ "unitTitle": "Media influence: What's a healthy way to spend my time online?",
+ "slug": "planning-time-online",
+ "title": "Planning time online",
+ "summary": {
+  "lessonTitle": "Planning time online",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/planning-time-online",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/planning-time-online",
+  "units": [
+   {
+    "unitSlug": "media-influence-whats-a-healthy-way-to-spend-my-time-online",
+    "unitTitle": "Media influence: What's a healthy way to spend my time online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "organisation",
+    "description": "the act of planning something so that tasks can be carried out efficiently and effectively"
+   },
+   {
+    "keyword": "prioritise",
+    "description": "to decide which task is most important and requires attention first"
+   },
+   {
+    "keyword": "screen time",
+    "description": "any time spent on a digital device with a screen, for example, a smartphone or laptop"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Using a diary or organiser can help plan time after school or work."
+   },
+   {
+    "keyLearningPoint": "It is important to be offline long enough to sleep, socialise, learn and exercise."
+   },
+   {
+    "keyLearningPoint": "It is better to put activities that benefit our health, wellbeing and learning first."
+   },
+   {
+    "keyLearningPoint": "Using 'Do Not Disturb', setting limits on social media and not using devices at meal times can limit screen time."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Screen time is a relaxing activity and therefore should be prioritised after school or work.",
+    "response": "Screen time can provide respite if we have had a long day at school or work, but we need to balance it alongside sleep, exercise, learning and socialising."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how to plan my time online effectively.",
+  "teacherTips": [
+   {
+    "teacherTip": "Show pupils how to turn on 'Do Not Disturb' mode on common models of smartphones and tablets."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "online persona"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an identity people use online to shape the way people view them"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "attention span"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the length of time a person is able to concentrate"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "self-confidence"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the faith that we have in ourselves and our abilities"
+      }
+     }
+    ]
+   },
+   {
+    "question": "{{}} can suppress the release of melatonin, making it harder to get to sleep.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "screen time"
+     },
+     {
+      "type": "text",
+      "content": "screens"
+     },
+     {
+      "type": "text",
+      "content": "phones"
+     },
+     {
+      "type": "text",
+      "content": "blue light"
+     }
+    ]
+   },
+   {
+    "question": "Once an hour, what should you do look after yourself when using a screen?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "have a screen break and move around",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "start watching a short video for a mind break",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "get a glass of water to give your voice a rest",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How long can it take to refocus after a distraction on a device?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "five minutes",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "20 minutes",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "30 minutes",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Short bursts of content overstimulate the brain's {{}} system which increases our desire to consume more content.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "reward"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are positive impacts of screens on learning?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Lots of screen time can reduce our ability to memorise information.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Some sites allow us to learn in a way that suits our needs.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Excessive screen time can reduce the ability to focus.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Learning apps may provide us with a dopamine hit, making learning more fun.",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "screen time"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "any time spent on a digital device with a screen"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "prioritise"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to decide which task is most important and requires attention first"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Do Not Disturb"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a setting on digital devices that blocks notifications"
+      }
+     }
+    ]
+   },
+   {
+    "question": "A journal or diary can help you to {{}} your time after school.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "organise"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following should be put first when prioritising time?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "fun and social activities",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "health and wellbeing",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "screen time",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "learning",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is **not** a way to limit screen time?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "using 'Do Not Disturb' mode",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "setting limits on social media apps",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "using devices during meal times",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "avoiding devices one hour before bed",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Effective time planning requires three things: organisation, prioritisation and {{}}.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "goal setting"
+     }
+    ]
+   },
+   {
+    "question": "What do we need to include in our lives to achieve a healthy balance?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "enough sleep each night to help us feel rested",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "more time socialising with friends online",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "exercise to keep our bodies fit and healthy",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "more time binge watching our favourite TV series",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "time socialising with friends and family in person",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

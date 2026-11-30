@@ -1,0 +1,348 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "media-influence-what-is-fake-news",
+ "unitTitle": "Media influence: What is fake news?",
+ "slug": "deciding-what-is-real-and-what-is-fake",
+ "title": "Deciding what is real and what is fake",
+ "summary": {
+  "lessonTitle": "Deciding what is real and what is fake",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/deciding-what-is-real-and-what-is-fake",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/deciding-what-is-real-and-what-is-fake",
+  "units": [
+   {
+    "unitSlug": "media-influence-what-is-fake-news",
+    "unitTitle": "Media influence: What is fake news?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "author",
+    "description": "in this context, the person who writes or creates a website or app"
+   },
+   {
+    "keyword": "cross-reference",
+    "description": "checking if other people or websites agree"
+   },
+   {
+    "keyword": "consequence",
+    "description": "the result of something happening"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "It can be hard to tell what is real and what is fake online."
+   },
+   {
+    "keyLearningPoint": "Cross-referencing helps us check if something is real."
+   },
+   {
+    "keyLearningPoint": "Identifying the author can help us decide what is real."
+   },
+   {
+    "keyLearningPoint": "Understanding why something is made can help us decide if it is real."
+   },
+   {
+    "keyLearningPoint": "The consequences of fake news can be serious."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "It is easy to spot fakes.",
+    "response": "It is almost impossible to spot online fakes, but cross-referencing can help us to decide what to trust."
+   }
+  ],
+  "pupilLessonOutcome": "I can identify fake news online and suggest why it is made.",
+  "teacherTips": [
+   {
+    "teacherTip": "Consider using an example of AI-generated content to show pupils, but do check your school's policy or guidance on the use of AI."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of upsetting content",
+    "contentGuidanceDescription": "Depiction of scary, confusing or unsettling events or characters placed in danger, including creation of a scary atmosphere through the use of music and sound."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What is the word for online information that is not true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Fake words",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Fake news",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Bad news",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why might someone create fake news?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "To make money",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "To teach you something",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "To trick you",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "To persuade you",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Why do most websites want you to visit them?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "To help you get rich",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "To stop you getting bored",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "To make money from adverts",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match the words with their meanings.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Fake news"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "Information that is not true but looks real"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Clickbait"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "An image or video created to tempt you to click on it"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Motivation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "The reason why someone does something"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Manipulation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "Influencing someone’s emotions, to make them do something"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Persuade"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "To change someone's mind"
+      }
+     }
+    ]
+   },
+   {
+    "question": "How might a content creator tempt you to click on a link or look at a post?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Boring text",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Surprising stories",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Strange pictures",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Why do people make adverts?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "They are fun to watch",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "To help you learn",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "To persuade you to buy things",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "It is easy to spot an image created by A.I. (artificial intelligence)?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "True",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "False",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Put these consequences of being tricked by fake news in the correct order. Start with the least important.",
+    "questionType": "order",
+    "answers": [
+     {
+      "order": 1,
+      "type": "text",
+      "content": "You buy something you don’t need"
+     },
+     {
+      "order": 2,
+      "type": "text",
+      "content": "You learn something incorrectly"
+     },
+     {
+      "order": 3,
+      "type": "text",
+      "content": "You give away personal information"
+     },
+     {
+      "order": 4,
+      "type": "text",
+      "content": "You start chatting to a stranger"
+     }
+    ]
+   },
+   {
+    "question": "Which of these is a way to tell if something is fake?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Cross-reference with other websites or adults you trust",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Consider why it was made",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Have a guess",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Always trust a website",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these are examples of personal information?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Your phone number",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Your email address",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Your favourite singer",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Your photo",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

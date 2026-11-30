@@ -1,0 +1,405 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "communities-what-does-it-mean-to-be-british",
+ "unitTitle": "Communities: What does it mean to be British?",
+ "slug": "individual-liberty",
+ "title": "Individual liberty",
+ "summary": {
+  "lessonTitle": "Individual liberty",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/individual-liberty",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/individual-liberty",
+  "units": [
+   {
+    "unitSlug": "communities-what-does-it-mean-to-be-british",
+    "unitTitle": "Communities: What does it mean to be British?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "individual liberty",
+    "description": "the freedom to believe, speak and express yourself without hurting others"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Individual liberty is one of the fundamental British values, it means freedom to make choices for ourselves."
+   },
+   {
+    "keyLearningPoint": "It means we are free to choose our activities, friends and beliefs."
+   },
+   {
+    "keyLearningPoint": "Individual liberty is important for many reasons, for example, it allows people to be themselves safely."
+   },
+   {
+    "keyLearningPoint": "These freedoms come with responsibilities towards others."
+   },
+   {
+    "keyLearningPoint": "We should use our freedom in kind and caring ways and not to say or do things that hurt others."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Individual liberty means a person can do anything they like.",
+    "response": "Individual liberty means freedom with responsibility; choices must not harm others. Whilst we all enjoy individual liberty, there can be consequences if we use our freedom to hurt or harm."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain what individual liberty means, why it matters and how to use it kindly.",
+  "teacherTips": [
+   {
+    "teacherTip": "You might want to adapt this lesson to include parts of the behaviour policy for your setting."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What are important rules made by the Government that everyone must follow called?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "laws"
+     },
+     {
+      "type": "text",
+      "content": "a law"
+     }
+    ]
+   },
+   {
+    "question": "What is the main purpose of having laws?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to make life difficult for people",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to give the police something to do",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to keep people safe",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to make lots of money",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to protect their rights",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match what happens without rules.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "no playground guidelines"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "children might get hurt playing"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "no traffic rules"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "car accidents could happen more often"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "no classroom expectations"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "learning becomes difficult and noisy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "no bedtime rules"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "children might feel tired and grumpy"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Who enforces the law in the UK?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the police"
+     },
+     {
+      "type": "text",
+      "content": "police"
+     },
+     {
+      "type": "text",
+      "content": "police officers"
+     },
+     {
+      "type": "text",
+      "content": "policemen"
+     },
+     {
+      "type": "text",
+      "content": "police women"
+     }
+    ]
+   },
+   {
+    "question": "What should you do if you want to play a different game than your friends?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "force everyone to play your game",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "ask politely if they'd like to try your idea",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "walk away and refuse to play anything",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell them their game is silly and boring",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What should you remember when making choices that affect other people?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "you should be kind and not hurt others",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "other people's feelings don't matter",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "you should always do what others want",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only think about yourself",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Which word means the freedom to believe, speak and express yourself?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "individual liberty"
+     },
+     {
+      "type": "text",
+      "content": "liberty"
+     }
+    ]
+   },
+   {
+    "question": "Match each choice you can make with what kind of freedom it shows you have.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "choosing your hobby"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "you can decide what activities you enjoy doing"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "picking your clothes on weekends"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "you can express yourself through what you wear"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sharing your thoughts"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "you can say what you think about things"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "selecting your snack"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "you can make choices about what you eat"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Jack says \"Individual liberty means I can do whatever I want!\" Is Jack right? What would you tell him?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "\"Yes, you can do anything you like.\"",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "\"Yes, but only at home.\"",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "\"No, teachers decide everything.\"",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "\"No, freedom comes with responsibility to others.\"",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Why is individual liberty important? What does it allow people to do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It allows people to be themselves safely.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It lets people break rules whenever they want.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It stops people from having responsibilities.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It means children make all decisions.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Put the following events in chronological order.",
+    "questionType": "order",
+    "answers": [
+     {
+      "order": 1,
+      "type": "text",
+      "content": "Monarchs made all the rules about what people could believe and say."
+     },
+     {
+      "order": 2,
+      "type": "text",
+      "content": "Magna Carta gave some people basic freedoms."
+     },
+     {
+      "order": 3,
+      "type": "text",
+      "content": "The Bill of Rights protected people’s freedoms."
+     },
+     {
+      "order": 4,
+      "type": "text",
+      "content": "The Human Rights Act made sure everyone has individual liberty."
+     }
+    ]
+   },
+   {
+    "question": "How can we use our freedom kindly? We can ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "think about others around us",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "respect other people’s choices",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "make fun of people's differences",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "take turns and share classroom equipment",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignore each other’s opinions",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,395 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "staying-safe-and-healthy-how-can-i-stay-safe-on-a-trip",
+ "unitTitle": "Staying safe and healthy: How can I stay safe while out and about?",
+ "slug": "staying-safe-near-railways",
+ "title": "Staying safe near railways",
+ "summary": {
+  "lessonTitle": "Staying safe near railways",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/staying-safe-near-railways",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/staying-safe-near-railways",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-how-can-i-stay-safe-on-a-trip",
+    "unitTitle": "Staying safe and healthy: How can I stay safe while out and about?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "railway track",
+    "description": "the rails that trains move along"
+   },
+   {
+    "keyword": "electricity",
+    "description": "a form of energy that powers things, such as trains"
+   },
+   {
+    "keyword": "dangerous",
+    "description": "something that can cause us harm"
+   },
+   {
+    "keyword": "level crossing",
+    "description": "a place where a road crosses a railway"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We should never step on a railway track."
+   },
+   {
+    "keyLearningPoint": "The electricity from a railway track can kill."
+   },
+   {
+    "keyLearningPoint": "Trains are very fast and surprisingly quiet."
+   },
+   {
+    "keyLearningPoint": "We need to take care when using level crossings."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "It is easy to tell if a train is coming.",
+    "response": "Trains can be so fast that it is hard to notice them coming until it is too late."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe dangers around railways and explain how to stay safe.",
+  "teacherTips": [
+   {
+    "teacherTip": "Identify any level crossings near your setting and discuss how to stay safe when near them."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word with the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "zebra crossing"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a section of road painted with black and white stripes"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "pelican crossing"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a section of road controlled by traffic lights"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "pedestrian"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a person travelling on foot, including in areas where cars might go"
+      }
+     }
+    ]
+   },
+   {
+    "question": "An {{}} is a dangerous situation which needs immediate help.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "emergency"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Cold and moving water are especially dangerous.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "If the water looks safe, then it is.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It is difficult to drown in water.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We should never go swimming without a trusted adult.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match the statements with whether they are true or false.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "true"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "It is not safe to run across the road.\t"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "false"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "We should wear dark colours at night near roads."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "true"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "Holding a trusted adult's hand keeps us safe when crossing the road."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "false"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "Before crossing, we should only look to the left."
+      }
+     }
+    ]
+   },
+   {
+    "question": "If we call 999, we need to say which service we need, {{}} we are and what the emergency is.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "where"
+     }
+    ]
+   },
+   {
+    "question": "Illnesses are easily spread and are caused by tiny living things called ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "flowers",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "insects",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "germs",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to their correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "railway track"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the rails that trains move along"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "dangerous"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that can cause us harm"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "level crossing"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a place where a road crosses a railway"
+      }
+     }
+    ]
+   },
+   {
+    "question": "We should never step on a railway track because it could be powered by ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "electricity"
+     },
+     {
+      "type": "text",
+      "content": "electric"
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Trains are very fast and surprisingly quiet.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It is easy to tell if a train is coming.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We need to take care when using level crossings.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "If we see or hear a train coming, it's safe to cross at a level crossing.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the level crossing barrier signal with whether it is safe or unsafe to cross.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "barriers are up"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "safe"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "barriers are down"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "unsafe"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "alarm sound"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "unsafe"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "warning lights"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "unsafe"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "no sign of train approaching"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "safe"
+      }
+     }
+    ]
+   },
+   {
+    "question": "We should always stay {{}} the yellow line on a train platform.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "behind"
+     }
+    ]
+   },
+   {
+    "question": "If someone gets into difficulty on a railway track, who should we call?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "our pet",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the emergency services",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "our friend",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

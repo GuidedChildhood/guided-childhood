@@ -1,0 +1,350 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "healthy-relationships-how-can-i-build-good-relationships",
+ "unitTitle": "Healthy relationships: How can I build good relationships?",
+ "slug": "a-healthy-friendship",
+ "title": "A healthy friendship",
+ "summary": {
+  "lessonTitle": "A healthy friendship",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/a-healthy-friendship",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/a-healthy-friendship",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-how-can-i-build-good-relationships",
+    "unitTitle": "Healthy relationships: How can I build good relationships?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "respect",
+    "description": "being considerate of others and the world around you; treating people fairly and how you would like to be treated"
+   },
+   {
+    "keyword": "boundary",
+    "description": "an imaginary line separating what we will and won't allow"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Healthy friendships make us feel happy, confident, safe and positive."
+   },
+   {
+    "keyLearningPoint": "People have boundaries and that they should be respected."
+   },
+   {
+    "keyLearningPoint": "Unhealthy friendships make us feel unsafe, uncomfortable or disrespected."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Friendships only happen in person.",
+    "response": "Friendships can be diverse and can be in person and online."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the features of healthy friendships.",
+  "teacherTips": [
+   {
+    "teacherTip": "You might want to adapt this lesson to add where pupils can access pastoral support in your setting."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Feeling unsafe or being asked to keep secrets."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word with the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "kindness"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the quality of being friendly, generous and considerate"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "honesty"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being truthful and transparent"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "acceptance"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "acknowledging something as it is, without judgement"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements show courtesy?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "taking turns",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "listening attentively ",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "not talking over or interrupting ",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "always doing what your friends tell you",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are not part of the definition of bullying?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "it is repeated over time",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "it intentionally hurts another individual or group",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "it is arguing with friends",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "it is not repeated over time",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Seeking permission means...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "taking something from someone else",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "gaining approval for something",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "taking the advice of others",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Bullying which takes place online is known as...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "cyberbullying"
+     },
+     {
+      "type": "text",
+      "content": "cyber bullying"
+     },
+     {
+      "type": "text",
+      "content": "cyber-bullying"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is the correct definition of an active bystander?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "A person who witnesses bullying, but doesn't get involved",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "A person who witnesses bullying and tries to help",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "A person who intentionally hurts another individual",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "{{}} are imaginary lines separating what we will and won't allow.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Boundaries"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements is correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Friendships only happen in person.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Friendships only happen online.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Friendships can happen both in person and online.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are features of a healthy friendship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "respect",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "safe",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "boundaries",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "honesty",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "trust",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which word means being considerate of others and the world around you, and treating people fairly?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Respect"
+     },
+     {
+      "type": "text",
+      "content": "Respectful"
+     }
+    ]
+   },
+   {
+    "question": "An {{}} friendship might make us feel unsafe, uncomfortable or disrespected.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "unhealthy"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are feelings we might have if we were in a healthy friendship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "positivity",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "happiness",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "confidence",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "boundaries",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

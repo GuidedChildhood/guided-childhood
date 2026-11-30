@@ -1,0 +1,315 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "our-online-lives-what-should-i-do-if-i-feel-unsafe-online",
+ "unitTitle": "Our online lives: What should I do if I feel unsafe online?",
+ "slug": "the-online-world",
+ "title": "The online world",
+ "summary": {
+  "lessonTitle": "The online world",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/the-online-world",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/the-online-world",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-what-should-i-do-if-i-feel-unsafe-online",
+    "unitTitle": "Our online lives: What should I do if I feel unsafe online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "online",
+    "description": "using the internet"
+   },
+   {
+    "keyword": "trusted adult",
+    "description": "someone we know offline who makes us feel safe and can help us"
+   },
+   {
+    "keyword": "worried",
+    "description": "thinking about something bad or upsetting"
+   },
+   {
+    "keyword": "choice",
+    "description": "a decision about what to do or say"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "There are so many different things to do online."
+   },
+   {
+    "keyLearningPoint": "We should make good choices about what we do online."
+   },
+   {
+    "keyLearningPoint": "If we are worried online, we should tell an adult we trust."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Children are all doing the same things online.",
+    "response": "There is a huge variation in how children use the internet. Some don't use it at all and many children may use it to follow their own interests."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe some of the things that happen online and explain what we should not do online.",
+  "teacherTips": [
+   {
+    "teacherTip": "Throughout the school year, keep asking pupils about what they enjoy doing online. Their favourite online activities and interests will likely change as they develop."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "online"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "using the internet"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "digital device"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a phone, tablet, laptop, computer or smartwatch"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "trusted adult"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone we know offline who makes us feel safe and can help us"
+      }
+     }
+    ]
+   },
+   {
+    "question": "{{}} everyone goes online.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Not"
+     }
+    ]
+   },
+   {
+    "question": "What do some people enjoy doing online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "watching videos",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "playing outside",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "giving a friend a hug",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "playing games",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Who should we tell if we see something online that makes us worried or upset?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a friend",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a stranger",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a younger sibling",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "choice"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a decision about what to do or say"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "worried"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "thinking about something bad or upsetting"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "online"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "using the internet"
+      }
+     }
+    ]
+   },
+   {
+    "question": "People do {{}} things online.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "different"
+     }
+    ]
+   },
+   {
+    "question": "What are some of things people enjoy doing online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "buying things",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "speaking to friends and family in person",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "cooking tasty meals",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "learning new things",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "It's important to make {{}} choices online so that we can stay safe.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "good"
+     },
+     {
+      "type": "text",
+      "content": "healthy"
+     },
+     {
+      "type": "text",
+      "content": "safe"
+     }
+    ]
+   },
+   {
+    "question": "What should we **not** do online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "tell a trusted adult if we see something online that makes us worried",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "play games that our trusted adult has agreed on",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "share personal information, like our name and address",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "be unkind to others",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "We must always tell a ________ if we see something online that makes us worried or upset.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "pet",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "younger sibling",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

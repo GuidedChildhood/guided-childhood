@@ -1,0 +1,372 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "our-online-lives-how-do-i-report-and-find-support-for-things-i-see-online",
+ "unitTitle": "Our online lives: How do I report and find support for things I see online?",
+ "slug": "how-to-report-concerns",
+ "title": "How to report concerns",
+ "summary": {
+  "lessonTitle": "How to report concerns",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/how-to-report-concerns",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/how-to-report-concerns",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-how-do-i-report-and-find-support-for-things-i-see-online",
+    "unitTitle": "Our online lives: How do I report and find support for things I see online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "ICT misuse",
+    "description": "the inappropriate use of technology in school, such as sending harmful messages"
+   },
+   {
+    "keyword": "safeguarding",
+    "description": "actions taken to protect pupils from harm or danger"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Reporting issues online differs from reporting in school."
+   },
+   {
+    "keyLearningPoint": "School ICT misuse includes cyberbullying and inappropriate content."
+   },
+   {
+    "keyLearningPoint": "School staff can support pupils experiencing online harm."
+   },
+   {
+    "keyLearningPoint": "Reporting in school is confidential and taken seriously."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "If a pupil reports ICT misue at school, they will get in trouble.",
+    "response": "Reporting misuse of technology in school isn’t about getting people in trouble, it’s about keeping everyone safe."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain the process of reporting online concerns both on digital platforms and in school.",
+  "teacherTips": [
+   {
+    "teacherTip": "You might want to include content in this lesson about your own setting's policies for using ICT."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "If something online feels wrong or upsetting, it is always better to {{}} it.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "report"
+     }
+    ]
+   },
+   {
+    "question": "Match the content to whether it is likely to harmful or not harmful.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "harmful"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a video making fun of someone’s religion"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "not harmful"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a trusted news article about the environment"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "harmful"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a group chat sharing mean rumours about a classmate"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "not harmful"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a game review video that talks about different features of a new game"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "not harmful"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a live-streamed maths tutorial from a teacher in school"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "harmful"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a re-posted clip of a pupil being physically bullied on the school bus"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Joe sees a video online that promotes hate. What should he do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "like it to see what happens",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "comment back to argue",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "report it",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignore it",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why is reporting harmful content important, even if you're not the person being targeted?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It makes you feel powerful.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It makes others like you more.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It helps prevent harm to others too.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It shows you're better than others.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Kai reads cruel posts about a classmate and sees others commenting laughing emojis. What should he do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "stay out of it to avoid drama",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "report it to the platform",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "join in to avoid being left out",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "take screenshots to share with friends",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "support his classmate",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Maya sees a cruel meme about a classmate and reposts it, thinking it’s just a joke. What could happen?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "She avoids trouble because she didn’t make it.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "She could get into trouble for spreading harm.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Nothing - everyone reposts things.",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Which of the following is an example of serious ICT misuse in school?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "using headphones during lunch",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "playing educational games during a lesson",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "sending unkind messages to a classmate through a school device",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Reporting ICT misuse in school isn’t about getting people in trouble, it’s about keeping everyone {{}}.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "safe"
+     },
+     {
+      "type": "text",
+      "content": "secure"
+     },
+     {
+      "type": "text",
+      "content": "happy"
+     }
+    ]
+   },
+   {
+    "question": "Match the term to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "ICT misuse"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "inappropriate use of technology in school"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "safeguarding"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "actions taken to protect pupils from harm or danger"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "confidential"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to be kept private"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What happens when you report something that worries you to a teacher at school?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It is ignored if it happens outside school.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Everyone in class will find out.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It will be taken seriously and handled carefully.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "A friend tells you they’ve been sent upsetting messages online ,but asks you not to tell anyone. They say they don't want to tell a trusted adult themselves. What should you do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "promise to keep it secret no matter what",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell other friends, but not an adult",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "report it to a trusted adult",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

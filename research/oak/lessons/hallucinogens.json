@@ -1,0 +1,439 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "risky-substances-what-do-i-need-to-know-about-illegal-and-prescription-drugs",
+ "unitTitle": "Risky substances: What do I need to know about illegal and prescription drugs?",
+ "slug": "hallucinogens",
+ "title": "Hallucinogens",
+ "summary": {
+  "lessonTitle": "Hallucinogens",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/hallucinogens",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/hallucinogens",
+  "units": [
+   {
+    "unitSlug": "risky-substances-what-do-i-need-to-know-about-illegal-and-prescription-drugs",
+    "unitTitle": "Risky substances: What do I need to know about illegal and prescription drugs?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "hallucinogen",
+    "description": "a type of substance that can change the way people see, hear, taste, smell, think or feel"
+   },
+   {
+    "keyword": "distort",
+    "description": "to change or twist something away from its normal or true form"
+   },
+   {
+    "keyword": "hallucination",
+    "description": "a false experience involving sight, sound, touch, taste and/or smell that seems real"
+   },
+   {
+    "keyword": "flashback",
+    "description": "in this context, when someone re-experiences the effects of a hallucinogen after the effects have worn off"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Hallucinogens are drugs that change the way someone's senses perceive the world."
+   },
+   {
+    "keyLearningPoint": "Hallucinogens have risks, including legal, physical and psychological risks."
+   },
+   {
+    "keyLearningPoint": "Most hallucinogens are Class A drugs, with very serious consequences for possession and supply."
+   },
+   {
+    "keyLearningPoint": "There are different ways to say no to others."
+   },
+   {
+    "keyLearningPoint": "There are organisations and trusted adults who can offer help and support."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Psilocybin is safe because it is natural.",
+    "response": "Just because something is natural, it does not mean it is safe. Magic mushrooms carry serious risks, including paranoia and unpredictable psychological effects. Every person reacts differently, so there is no way to predict what will happen."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe what hallucinogens are, explain their risks and effects, and know how to respond if someone needs help.",
+  "teacherTips": [
+   {
+    "teacherTip": "Before teaching this lesson, you might speak to your school's DSL or RSHE lead about any hallucinogens which are known to be used in your local area."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Smoking, vaping or alcohol use."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Drug, alcohol or substance abuse."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which of the following is the correct definition of inhibition?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a drug which slows down bodily processes",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a feeling that makes a person self-conscious & unable to act in a relaxed way",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a loss of control over doing, taking or using something, even when it is harmful",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a safe way to place an unconscious person to keep their airway open",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these is a good way to say no if someone pressures you to do something you are uncomfortable with?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "go along with it to avoid conflict",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "say no clearly and suggest doing something else instead",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignore the situation and hope it goes away",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "ask someone else to decide for you",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match each drug type to whether it is a stimulant or depressant.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "illegal stimulant"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "ecstasy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "illegal depressant"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "cannabis"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "legal stimulant"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "nicotine"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "legal depressant"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "alcohol"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Where could someone get reliable help or advice if they were worried about drugs?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Childline",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "family doctor / GP",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a trusted adult like a parent, carer or youth worker",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "an internet chatroom",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a younger sibling",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the maximum penalty for possession of an illegal depressant to the correct class.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Class A"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "up to seven years in prison, an unlimited fine or both"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Class B"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "up to five years in prison, an unlimited fine or both"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Class C"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "up to two years in prison, an unlimited fine or both"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these are potential risks from taking depressants?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "impaired coordination",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "reduced inhibitions",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "reduced motivation",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ease in concentrating",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Hallucinogens work by ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "speeding up the central nervous system",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "slowing down the central nervous system",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "changing the way the brain sends and receives messages",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "blocking pain signals in the brain",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the words to the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "hallucination"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a false experience involving the senses that seems real"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "distort"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to change or twist something away from its normal or true form"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "flashback"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when someone re-experiences the effects of a hallucinogen"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these is a psychological risk of taking hallucinogens?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "lower blood pressure",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "increased appetite",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "paranoia",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "improved coordination",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "If a friend offered you an illegal drug, which of these would be an effective way to say no?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Pretend you feel ill to avoid the situation.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Say no clearly and suggest doing something else instead.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Take it once so they don't feel rejected.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Walk away without saying anything.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Most hallucinogens are Class {{}} drugs, meaning possession carries the most serious legal consequences.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "A"
+     }
+    ]
+   },
+   {
+    "question": "Why might someone wrongly think magic mushrooms are safe?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they are sold in supermarkets",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they are always prescribed by doctors",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they are a natural substance",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they are a Class C drug",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

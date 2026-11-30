@@ -2,6 +2,7 @@ import type { MetadataRoute } from 'next'
 
 import { SITE_URL as BASE_URL } from '@/lib/config/site'
 import { GUIDES } from '@/lib/content/guides'
+import { TRY_LESSONS } from '@/lib/content/try-lessons'
 import { listedTasters } from '@/lib/magnets/tasters'
 import { APPS } from '@/lib/app-safety/apps'
 import { agePath, appPath } from '@/lib/app-safety/content'
@@ -38,6 +39,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // land a parent who has no account yet (5 November 2026).
     { path: '/kids-app', priority: 0.6, changeFrequency: 'monthly' },
     { path: '/agreement', priority: 0.6, changeFrequency: 'monthly' },
+    // One real lesson per stage, open to anyone (26 November 2026), indexed
+    // since 30 November so a parent or teacher searching the topic finds it.
+    ...Object.values(TRY_LESSONS).map(id => ({ path: `/try/${id}`, priority: 0.5, changeFrequency: 'monthly' as const })),
     // Every guide, from lib/content/guides.ts, so a new one is listed the day
     // it ships (plans/2026-11-02-guides-plan.md).
     ...GUIDES.map(g => ({ path: `/guides/${g.slug}`, priority: 0.7, changeFrequency: 'monthly' as const, updated: g.updated })),

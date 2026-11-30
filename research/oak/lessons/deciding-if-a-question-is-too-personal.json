@@ -1,0 +1,83 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "our-online-lives-how-can-i-be-kind-and-happy-online",
+ "unitTitle": "Our online lives: How can I be kind and happy online?",
+ "slug": "deciding-if-a-question-is-too-personal",
+ "title": "Deciding if a question is too personal",
+ "summary": {
+  "lessonTitle": "Deciding if a question is too personal",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/deciding-if-a-question-is-too-personal",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/deciding-if-a-question-is-too-personal",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-how-can-i-be-kind-and-happy-online",
+    "unitTitle": "Our online lives: How can I be kind and happy online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "personal",
+    "description": "something about us that is sensitive and private"
+   },
+   {
+    "keyword": "information",
+    "description": "facts about something or someone"
+   },
+   {
+    "keyword": "inappropriate",
+    "description": "when something is not suitable or right"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We should not share personal details online."
+   },
+   {
+    "keyLearningPoint": "Being online should not make us worried or scared."
+   },
+   {
+    "keyLearningPoint": "We should expect people to be kind online."
+   },
+   {
+    "keyLearningPoint": "Some questions are inappropriate and too personal."
+   },
+   {
+    "keyLearningPoint": "If someone is asking inappropriate questions we should tell an adult we trust."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "It is rude to say no to someone if they are being nice to us.",
+    "response": "A good friend would never cross one of our boundaries. Good friends do not demand information from each other."
+   }
+  ],
+  "pupilLessonOutcome": "I can identify online images, questions and comments that are inappropriate.",
+  "teacherTips": [
+   {
+    "teacherTip": "Encourage pupils to practice saying 'no' assertively in different scenarios. It could also be useful for pupils to reflect on their own boundaries with support."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Feeling unsafe or being asked to keep secrets."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

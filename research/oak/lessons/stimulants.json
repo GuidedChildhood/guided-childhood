@@ -1,0 +1,394 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "risky-substances-what-do-i-need-to-know-about-illegal-and-prescription-drugs",
+ "unitTitle": "Risky substances: What do I need to know about illegal and prescription drugs?",
+ "slug": "stimulants",
+ "title": "Stimulants",
+ "summary": {
+  "lessonTitle": "Stimulants",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/stimulants",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/stimulants",
+  "units": [
+   {
+    "unitSlug": "risky-substances-what-do-i-need-to-know-about-illegal-and-prescription-drugs",
+    "unitTitle": "Risky substances: What do I need to know about illegal and prescription drugs?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "stimulant",
+    "description": "a substance that speeds up the brain and body’s functions, increasing alertness and activity levels"
+   },
+   {
+    "keyword": "nervous system",
+    "description": "the body’s command system made up of the brain, spinal cord and nerves"
+   },
+   {
+    "keyword": "dependency",
+    "description": "when a person's body or mind relies on a drug to feel or function normally"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "A stimulant is a drug which speeds up the central nervous system to increase neural activity in the brain."
+   },
+   {
+    "keyLearningPoint": "Stimulants raise blood pressure, heart rate and respiration, and reduce sleepiness and the desire to eat."
+   },
+   {
+    "keyLearningPoint": "There are legal stimulants, such as caffeine and nicotine."
+   },
+   {
+    "keyLearningPoint": "Illegal stimulants include amphetamines, cocaine and ecstasy."
+   },
+   {
+    "keyLearningPoint": "Taking illegal stimulants can have serious physical, psychological and legal consequences."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "All stimulants are illegal.",
+    "response": "Not all stimulants are illegal. Caffeine, found in everyday drinks such as coffee and energy drinks, and nicotine, found in cigarettes and vapes, are both legal. However, even legal stimulants can be harmful if used incorrectly or in large amounts."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe what stimulants are, explain why people might use them, identify the risks involved and know how to help if someone has taken them.",
+  "teacherTips": [
+   {
+    "teacherTip": "The lesson includes organisations which can support people struggling with drug misuse. You may wish to add local charities and organisations specific to the context of your school or setting."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Drug, alcohol or substance abuse."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which of these is a stimulant drink that many people have at breakfast?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "orange juice",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "coffee",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "water",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "milk",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these is a part of the nervous system?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the brain",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the stomach",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the lungs",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the kidneys",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "A drug is a substance that changes how the brain and/or {{}} works.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "body"
+     }
+    ]
+   },
+   {
+    "question": "What are the risks of taking someone else's prescribed medication?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It may cause an allergic reaction.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It could make you taller.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "You may develop a dependency.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "There are no risks.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "You could get a headache.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match the type of drug to its example.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "prescription medicine"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "ADHD medication"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "over-the-counter medicine"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "paracetamol"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "illegal drug"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "cannabis"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Why might taking illegal drugs be more risky than taking prescribed medication?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "you don't know exactly what is in them",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they always taste bad",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they cost more money",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they are harder to swallow",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they haven't been prescribed by a medical professional",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Which of these is an effect that stimulants have on the body?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they lower your heart rate",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they increase your desire to eat",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they raise your blood pressure",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they make you feel sleepy",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statement about stimulants is true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "All stimulants are illegal.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Stimulants are only found in medicines.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Legal stimulants are always safe to use.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Some stimulants are legal, such as caffeine.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What is the most important thing to do if someone is having a bad reaction to a stimulant?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "give them food and lots of water to help them recover",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "leave them to rest somewhere quiet and private",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "stay calm and get help if seriously worried",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "wait and see if they feel better on their own",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these are illegal stimulants?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "caffeine",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "methamphetamine",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "cocaine",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "nicotine",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match each consequence of taking illegal stimulants to its type.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "physical"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "racing heart"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "psychological"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "paranoia"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "legal"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "arrest or prosecution"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

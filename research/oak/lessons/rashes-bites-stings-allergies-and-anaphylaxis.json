@@ -1,0 +1,455 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "staying-safe-and-healthy-what-do-i-need-to-know-about-minor-ailments",
+ "unitTitle": "Staying safe and healthy: What do I need to know about minor ailments?",
+ "slug": "rashes-bites-stings-allergies-and-anaphylaxis",
+ "title": "Rashes, bites, stings, allergies and anaphylaxis",
+ "summary": {
+  "lessonTitle": "Rashes, bites, stings, allergies and anaphylaxis",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/rashes-bites-stings-allergies-and-anaphylaxis",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/rashes-bites-stings-allergies-and-anaphylaxis",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-what-do-i-need-to-know-about-minor-ailments",
+    "unitTitle": "Staying safe and healthy: What do I need to know about minor ailments?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "bite",
+    "description": "a wound caused by fangs, pincers or a sting"
+   },
+   {
+    "keyword": "rash",
+    "description": "an area of irritated or swollen skin, often red, itchy and sometimes painful"
+   },
+   {
+    "keyword": "sting",
+    "description": "an injury caused by the venomous stinger of insects or plants"
+   },
+   {
+    "keyword": "allergy",
+    "description": "a reaction by the immune system to substances that are usually harmless"
+   },
+   {
+    "keyword": "analphylaxis",
+    "description": "a severe allergic reaction that can cause breathing difficulties"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "There are a range of symptoms of rashes, bites, stings and mild allergies."
+   },
+   {
+    "keyLearningPoint": "There are many ways to self-care for rashes, bites, stings, and mild allergic reactions."
+   },
+   {
+    "keyLearningPoint": "Some severe allergic reactions, including anaphylaxis, need medical help."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Allergies are just a mild reaction, they aren't serious.",
+    "response": "Some allergic reactions can be very serious and even life-threatening."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe symptoms of rashes, bites, stings, allergies and anaphylaxis and how to support myself.",
+  "teacherTips": [
+   {
+    "teacherTip": "The NHS has a range of videos explaining some key conditions that can be useful in explaining concepts."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "The best treatment for a cold is ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "rest, hydration and over-the-counter medicines if needed",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a series of prescribed antibiotics",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "exercise and eating healthily",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "late nights and sugary foods",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are correct? The flu virus can be ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "more serious than a cold",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "cured by antibioitics",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "dangerous to older or more vulnerable people",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "not as serious as a cold",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which is the correct definition for 'hydration'?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "maintaining an adequate amount of water in the body to support its functions",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "when the body produces water on its own to stay hydrated",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the absorption of oxygen by the body through drinking water",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the process of drinking any liquid, to quench thirst",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the action to the benefit.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "regular exercise"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "strengthens muscles and improves cardiovascular health"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "getting enough sleep"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "supports brain function and benefits immune system"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "good hygiene"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "prevents the spread of infections"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "eating a balanced diet"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "provides essential nutrients for energy and growth"
+      }
+     }
+    ]
+   },
+   {
+    "question": "You can get advice about non-emergency health conditions by ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "going online to reliable websites, like the NHS",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "calling 111 for help with symptoms",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "making an appointment with a GP",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "calling 999 or visiting accident and emergency",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Order the stages of being infected by the cold virus.",
+    "questionType": "order",
+    "answers": [
+     {
+      "order": 1,
+      "type": "text",
+      "content": "exposure to the virus from a contaminated surface or breathing in airborne germs"
+     },
+     {
+      "order": 2,
+      "type": "text",
+      "content": "incubation where the virus multiplies in the body"
+     },
+     {
+      "order": 3,
+      "type": "text",
+      "content": "early symptoms like a sore throat and tiredness start to develop"
+     },
+     {
+      "order": 4,
+      "type": "text",
+      "content": "symptoms peak with coughing or sneezing"
+     },
+     {
+      "order": 5,
+      "type": "text",
+      "content": "immune system starts to fight back and recovery begins"
+     },
+     {
+      "order": 6,
+      "type": "text",
+      "content": "full recovery when most symptoms disappear"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "bite"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a wound caused by fangs, pincers or a sting"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "rash"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an area of irritated or swollen skin, often red and itchy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sting"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an injury caused by the venomous stinger of insects or plants"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "allergy"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a reaction by the immune system to things that are usually harmless"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Match the condition to the symptoms.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "insect bite"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a small bump that is raised and swollen, it may be red and itchy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "rash"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "swelling or raised bumps that are itching, burning, dry or peeling"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sting"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "very painful, red and swollen bump"
+      }
+     }
+    ]
+   },
+   {
+    "question": "To treat a rash, you can ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "keep the area clean and dry",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "cool the skin to reduce inflammation",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "wear tight clothing to protect it from the sun",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "use a natural moisturiser to soothe the skin",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "scratch the skin to relieve the itchiness",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "You should seek medical help for a bite, rash or sting if ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the bites, sting or rash become infected",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a rash starts to blister or spread",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "you have a very high temperature",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "you are bored of having itchy skin",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "your symptoms start to improve",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these is **not** a symptom of anaphylaxis?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "wheezing or having trouble breathing",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "feeling slightly unwell but generally fine",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "swollen face, mouth or throat or difficulty swallowing",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "feeling faint or dizzy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a fast heart rate",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "An over-the-counter medication that can used to ease symptoms of pain would be ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "paracetamol"
+     }
+    ]
+   }
+  ]
+ }
+}

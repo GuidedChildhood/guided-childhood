@@ -1,0 +1,366 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "risky-substances-what-do-i-need-to-know-about-tobacco-and-vaping",
+ "unitTitle": "Risky substances: What do I need to know about tobacco and vaping?",
+ "slug": "why-smoking-and-vaping-are-risky",
+ "title": "Why smoking and vaping are risky",
+ "summary": {
+  "lessonTitle": "Why smoking and vaping are risky",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/why-smoking-and-vaping-are-risky",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/why-smoking-and-vaping-are-risky",
+  "units": [
+   {
+    "unitSlug": "risky-substances-what-do-i-need-to-know-about-tobacco-and-vaping",
+    "unitTitle": "Risky substances: What do I need to know about tobacco and vaping?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "nicotine",
+    "description": "an addictive drug that cigarettes and some vapes contain"
+   },
+   {
+    "keyword": "tar",
+    "description": "a substance in tobacco smoke that can cause cancer and damage to the lungs"
+   },
+   {
+    "keyword": "illegal vapes",
+    "description": "vapes sold illegally in the UK that may contain banned substances or unsafe levels of nicotine that can seriously harm a person's health"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Smoking introduces harmful and risky substances like tar, nicotine and carbon monoxide into the body."
+   },
+   {
+    "keyLearningPoint": "Vapes contain ingredients found in everyday items, but these can be harmful when inhaled."
+   },
+   {
+    "keyLearningPoint": "Illegal vapes can be extremely dangerous and hard to spot."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Vaping is harmless.",
+    "response": "Vaping is not harmless as vapes contain nicotine and other chemicals that can harm the lungs and cause addiction, especially in young people."
+   }
+  ],
+  "pupilLessonOutcome": "I can identify risky substances in cigarettes, vapes and illegal vapes, explain why they are harmful, and explain how to spot an illegal vape.",
+  "teacherTips": [
+   {
+    "teacherTip": "Add localised support for young people surrounding smoking and vaping to the lesson and emphasise that pupils can speak to a trusted adult if they have concerns about their own or others' vaping or smoking habits."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Smoking, vaping or alcohol use."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What is the definition of 'addictive'?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a roll of shredded tobacco which is lit and smoked",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "something that makes you want to keep using it even though it's harmful",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "an electronic device that simulates smoking",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What is a cigarette?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a thin stick of tobacco wrapped in paper that people smoke",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a highly addictive stimulant substance",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "an electronic device that simulates smoking",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statement about vapes is correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Vapes are not addictive.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Vapes can be addictive, particularly if they contain nicotine.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "All vapes are equally addictive.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Vapes are only addictive for adults.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements about smoking are correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "People might start smoking due to peer pressure.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Vaping can be a way for adults to quit smoking.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Nicotine pouches are healthy alternatives to smoking.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Cigarettes contain around 70 cancer-causing substances.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "At what age is it legal to buy cigarettes or vapes?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "18"
+     },
+     {
+      "type": "text",
+      "content": "18 years old"
+     },
+     {
+      "type": "text",
+      "content": "18 years of age"
+     },
+     {
+      "type": "text",
+      "content": "eighteen"
+     },
+     {
+      "type": "text",
+      "content": "eighteen years old"
+     }
+    ]
+   },
+   {
+    "question": "Like vapes and cigarettes, {{ }} are highly addictive because they contain nicotine.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "nicotine pouches"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "nicotine"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an addictive drug that cigarettes and some vapes contain"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "tar"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a substance in tobacco smoke that can cause cancer"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "illegal vapes"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "vapes sold illegally in the UK that may contain banned substances"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Because they look the same as legal vapes, illegal vapes can be {{ }} to spot.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "hard"
+     },
+     {
+      "type": "text",
+      "content": "difficult"
+     },
+     {
+      "type": "text",
+      "content": "tricky"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is found in vapes?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "flavourings",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "benzene",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tar",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "ammonia",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "carbon monoxide",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "A legal vape in the UK can contain a maximum of {{ }} nicotine.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "1%",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "2%",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "5%",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "10%",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "90%",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why is the statement 'vaping is harmless' incorrect?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Vapes contain nicotine and chemicals that can harm the lungs.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Vaping is only harmful if you do it every day.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Vaping is harmless if you are over 18.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Vapes only harm people who have never smoked before.",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

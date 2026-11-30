@@ -1,0 +1,409 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "healthy-relationships-is-there-such-a-thing-as-a-perfect-family",
+ "unitTitle": "Healthy relationships: Is there such a thing as a perfect family?",
+ "slug": "family-change-and-challenges",
+ "title": "Family change and challenges",
+ "summary": {
+  "lessonTitle": "Family change and challenges",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/family-change-and-challenges",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/family-change-and-challenges",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-is-there-such-a-thing-as-a-perfect-family",
+    "unitTitle": "Healthy relationships: Is there such a thing as a perfect family?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "struggling",
+    "description": "when someone is finding it hard to overcome a challenge"
+   },
+   {
+    "keyword": "boundary",
+    "description": "an imaginary line separating what we will and won't allow"
+   },
+   {
+    "keyword": "respect",
+    "description": "treating others kindly and valuing their feelings, ideas and boundaries; for example, listening carefully and being polite, even if you disagree"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Many young people care for their family members."
+   },
+   {
+    "keyLearningPoint": "Many families will face changes."
+   },
+   {
+    "keyLearningPoint": "We should feel safe with our families."
+   },
+   {
+    "keyLearningPoint": "There is a difference between secrets and surprises."
+   },
+   {
+    "keyLearningPoint": "Family members should respect each other's boundaries."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Only adults having caring responsibilities.",
+    "response": "Some young people are young carers."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe some of the changes and challenges that families may face and explain why it is important for family members to respect boundaries.",
+  "teacherTips": [
+   {
+    "teacherTip": "Please speak to your RSHE lead or DSL before teaching this lesson. Ensure pupils are aware of how to make disclosures in your settings."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "challenge"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a problem that is difficult to solve or overcome"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "support"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to provide help and encouragement to others"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "provide"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to give someone everything they need"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Everyone faces {{}} in their life.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "challenges"
+     },
+     {
+      "type": "text",
+      "content": "problems"
+     },
+     {
+      "type": "text",
+      "content": "difficult situations"
+     },
+     {
+      "type": "text",
+      "content": "changes"
+     }
+    ]
+   },
+   {
+    "question": "How could we support someone who is struggling?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by listening to their feelings",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by ignoring their feelings",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by asking how they want to be supported",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by pressuring them to talk to us",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What could we say to someone who was struggling?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "\"Is there anything I can help you with?\"",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "\"I'd rather play with someone who is happy ...\"",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "\"Why do you look miserable?\"",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "\"Would you like to join our game?\"",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Children should fix big problems in their family.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It is not a child's job to fix big problems in their family.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Only children struggle with things.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Everyone will struggle with things at some point in their life.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What should we do if we are struggling?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "speak to a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "stay inside for long periods of time",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "write down our feelings",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "eat chocolate all day",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "do something we enjoy",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "struggling"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when someone is finding it hard to overcome a challenge"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "boundary"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an imaginary line separating what we will and won't allow"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "respect"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating others kindly and valuing their feelings, ideas & boundaries"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What might a young carer do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "look after someone who is struggling",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "work at a hospital",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "drive cars",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "clean the home",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Everyone has different boundaries.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Only adults' boundaries are important.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Only adults have boundaries.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We should respect each other's boundaries.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Why is it important to respect family members' boundaries?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "it helps people to feel safe",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "it helps people to feel rested",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "it helps people to feel cared for",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "it helps people get better at maths",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Families can face {{}} such as moving home, a new baby or a parent or carer getting a new job.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "changes"
+     },
+     {
+      "type": "text",
+      "content": "challenges"
+     }
+    ]
+   },
+   {
+    "question": "What is the difference between secrets and surprises?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Secrets are meant to feel exciting or special.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Surprises are meant to feel exciting or special.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Secrets can make us feel worried or uncomfortable.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Surprises will always make us feel worried or uncomfortable.",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

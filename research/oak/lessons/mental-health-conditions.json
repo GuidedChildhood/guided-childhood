@@ -1,0 +1,87 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "mental-health-what-are-common-types-of-mental-ill-health",
+ "unitTitle": "What are common types of mental health conditions?",
+ "slug": "mental-health-conditions",
+ "title": "Mental health conditions",
+ "summary": {
+  "lessonTitle": "Mental health conditions",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/mental-health-conditions",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/mental-health-conditions",
+  "units": [
+   {
+    "unitSlug": "mental-health-what-are-common-types-of-mental-ill-health",
+    "unitTitle": "What are common types of mental health conditions?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "anxiety",
+    "description": "a state of unease, worry or nervousness about uncertain outcomes, often accompanied by physical sensations"
+   },
+   {
+    "keyword": "support",
+    "description": "the actions taken to help someone who is in a difficult or dangerous situation, such as providing care and seeking medical attention"
+   },
+   {
+    "keyword": "stigma",
+    "description": "being judged or treated unfairly just because of a particular characteristic, situation or condition, like having a mental health condition"
+   },
+   {
+    "keyword": "depression",
+    "description": "a persistent feeling of sadness and loss of interest that affects how you think and feel; it can make daily activities hard and may include physical symptoms"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Feeling worried and down are normal and not signs of a mental health condition."
+   },
+   {
+    "keyLearningPoint": "Anxiety and depression are common types of mental health conditions."
+   },
+   {
+    "keyLearningPoint": "There are key ways we can spot if we are struggling with a mental health condition."
+   },
+   {
+    "keyLearningPoint": "There are many actions we can take to prevent mental health condition(s)."
+   },
+   {
+    "keyLearningPoint": "There are many ways we can seek support if we feel we are experiencing a mental health condition."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "People who experience mental health conditions do so because they have not looked after themselves properly.",
+    "response": "Anyone can experience mental health conditions. There are some experiences that may influence our mental health, but it is never anyone's fault."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain what a mental health condition is and the factors that may contribute to it.",
+  "teacherTips": [
+   {
+    "teacherTip": "Be aware of your class context and be sensitive if you have young people with experiences of mental health condition(s), either themselves or people around them."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Depiction or discussion of serious mental health issues including eating disorders, self-harm, suicide or attempted suicide, or the aftermath of such an event."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

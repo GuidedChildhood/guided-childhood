@@ -1,0 +1,432 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "power-in-relationships-who-does-my-body-belong-to",
+ "unitTitle": "Power in relationships: Who does my body belong to?",
+ "slug": "amazing-bodies",
+ "title": "Amazing bodies",
+ "summary": {
+  "lessonTitle": "Amazing bodies",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/amazing-bodies",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/amazing-bodies",
+  "units": [
+   {
+    "unitSlug": "power-in-relationships-who-does-my-body-belong-to",
+    "unitTitle": "Power in relationships: Who does my body belong to?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "sensitive",
+    "description": "in this context, something or someone that is quick to notice change"
+   },
+   {
+    "keyword": "poorly",
+    "description": "feeling sick or unwell"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Our bodies help us to do amazing things."
+   },
+   {
+    "keyLearningPoint": "Our bodies are strong and sensitive."
+   },
+   {
+    "keyLearningPoint": "We should look after our bodies."
+   },
+   {
+    "keyLearningPoint": "Our bodies do not always feel good."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Our bodies cannot be strong and sensitive.",
+    "response": "Our bodies can be both strong and sensitive. Even though we are strong, our senses can still pick up the slightest change in the world around us."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain why bodies are so important.",
+  "teacherTips": [
+   {
+    "teacherTip": "You could link this lesson to those about physical health. You could talk about other ways that we can keep ourselves physically healthy, such as eating a balanced diet, exercising and getting lots of sleep."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the following words to the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "health"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "how well your body and mind feel"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "rest"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to relax or sleep to allow your body and mind to take a break"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "trusted adult"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone we know offline who makes us feel safe and can help us"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Our skeleton is made up of ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "skin",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "bones",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "blood",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "hair",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "If we are feeling cold, we might:",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "sweat",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "take off our jumper",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "shiver",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "get goosebumps",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Making {{}} choices helps us to look after our body and mind.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "healthy"
+     },
+     {
+      "type": "text",
+      "content": "good"
+     },
+     {
+      "type": "text",
+      "content": "positive"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are examples of exercise?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "going for a walk",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "watching TV",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "playing tennis",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "reading a book",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "dancing",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We don't need to sleep very much at night.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We should get plenty of sleep each night.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We should take regular breaks when we play on screens.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We don't need to take breaks when we play on screens.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We should drink fizzy drinks instead of water.",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the following words to the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sensitive"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "in this context, something or someone that is quick to notice change"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "poorly"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feeling sick or unwell"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "germs"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "tiny living things that can make us ill"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the statements are correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Our bodies are weak.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Our bodies cannot do very much.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Our bodies are strong.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Our bodies can do amazing things.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match the vital organ to its correct job.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "heart"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "pumps blood and nutrients around our body"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "lungs"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "help us breathe oxygen into our body"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "brain"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "controls everything our body does"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "liver"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "helps in digestion and ‘cleans’ our blood"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "kidneys"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "remove extra water and waste"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Although our bodies are strong, they're also sensitive.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Our five senses are hearing, smell, sight, touch and taste.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Senses can only detect big changes around us.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Senses can detect even small changes around us.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "It's {{}} to get poorly sometimes.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "normal"
+     },
+     {
+      "type": "text",
+      "content": "usual"
+     },
+     {
+      "type": "text",
+      "content": "ok"
+     },
+     {
+      "type": "text",
+      "content": "typical"
+     },
+     {
+      "type": "text",
+      "content": "common"
+     }
+    ]
+   },
+   {
+    "question": "If our bodies feel bad, it's important to tell:",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a friend",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a younger sibling",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a pet",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,421 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "communities-who-is-in-my-community",
+ "unitTitle": "Communities: Who is in my community?",
+ "slug": "the-people-in-our-wider-community",
+ "title": "The people in our wider community",
+ "summary": {
+  "lessonTitle": "The people in our wider community",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/the-people-in-our-wider-community",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/the-people-in-our-wider-community",
+  "units": [
+   {
+    "unitSlug": "communities-who-is-in-my-community",
+    "unitTitle": "Communities: Who is in my community?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "community",
+    "description": "a group of people who live, work or spend time in the same place"
+   },
+   {
+    "keyword": "job",
+    "description": "work that people do to earn money"
+   },
+   {
+    "keyword": "role",
+    "description": "the things we do to help other people"
+   },
+   {
+    "keyword": "volunteer",
+    "description": "someone who gives their time to help others without being paid"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "There are many important roles in our communities."
+   },
+   {
+    "keyLearningPoint": "Roles include looking after children, volunteers and paid jobs."
+   },
+   {
+    "keyLearningPoint": "There are many people who help us in our communities."
+   },
+   {
+    "keyLearningPoint": "A diverse range of people live and work in our communities."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Only paid work is important.",
+    "response": "Most people do unpaid work as well as a paid job. Things like childcare, caring for the elderly and looking after disabled people are often done by unpaid relatives. These roles are just as important as paid work."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the different roles of people in my community.",
+  "teacherTips": [
+   {
+    "teacherTip": "Ensure that any examples of people performing roles show a diverse range of people, for example, show men looking after children or disabled people doing paid work."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "important"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that matters a lot"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "culture"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the way of life for a group of people, including foods and language"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "belong"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to feel like we are a part of something"
+      }
+     }
+    ]
+   },
+   {
+    "question": "There are {{}} different cultures in our school and country.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "many"
+     },
+     {
+      "type": "text",
+      "content": "lots of"
+     },
+     {
+      "type": "text",
+      "content": "multiple"
+     },
+     {
+      "type": "text",
+      "content": "a variety of"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Some cultures are better than others.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "No one’s culture should be seen as strange, or worse than ours.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Some cultures are strange.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We should want to find out about different cultures.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Including others helps everyone....",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "feel unsafe",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "feel happy",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "feel like they belong",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "feel worried",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the helper with what they do.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "doctor"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "helps people feel better when they're sick"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "teacher"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "helps you learn new things at school"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "firefighter"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "puts out fires and keeps people safe"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Who can have important roles in communities?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "only adults",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only women",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only men",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only children",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "all different types of people",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "community"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a group of people who live, work or spend time in the same place"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "job"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "work that people do to earn money"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "role"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the things we do to help other people"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "volunteer"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone who gives their time to help others without being paid"
+      }
+     }
+    ]
+   },
+   {
+    "question": "We might not know everyone in our {{}} community well, but they are still an important part of our community.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "wider"
+     },
+     {
+      "type": "text",
+      "content": "bigger"
+     },
+     {
+      "type": "text",
+      "content": "larger"
+     }
+    ]
+   },
+   {
+    "question": "Match the role to the description.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "lollipop person"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "paid job"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "looking after children at home"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "helper role"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "volunteering at a food bank"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "unpaid"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "There are many people who help us in our communities.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Only police officers help our community.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Only people who get paid to work are important.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Paid work, volunteers and helpers are all important in our community.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these shows someone helping in their community?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a child sharing toys with friends",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "someone throwing litter on the ground",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a person being mean to their neighbour",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why are unpaid roles like caring for children just as important as paid jobs?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they are easier to do",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they don't matter much",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they help keep our community strong",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

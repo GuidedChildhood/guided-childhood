@@ -1,0 +1,268 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "media-influence-is-everything-i-see-online-true",
+ "unitTitle": "Media influence: Is everything I see online true?",
+ "slug": "what-to-do-if-we-see-lies-online",
+ "title": "What to do if we see lies online",
+ "summary": {
+  "lessonTitle": "What to do if we see lies online",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/what-to-do-if-we-see-lies-online",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/what-to-do-if-we-see-lies-online",
+  "units": [
+   {
+    "unitSlug": "media-influence-is-everything-i-see-online-true",
+    "unitTitle": "Media influence: Is everything I see online true?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "truth",
+    "description": "something that is real"
+   },
+   {
+    "keyword": "lie",
+    "description": "something that is not true"
+   },
+   {
+    "keyword": "worried",
+    "description": "thinking about something bad or upsetting"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Online lies can be upsetting and can make us worried."
+   },
+   {
+    "keyLearningPoint": "It’s important to always tell the truth online because lying online can have a big impact."
+   },
+   {
+    "keyLearningPoint": "If we are upset or worried by lies online, we should ask a trusted adult for help."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "It’s ok to lie online if it seems harmless or makes us look better.",
+    "response": "It’s important to help pupils understand that honesty online is just as important as honesty in real life, and even 'harmless' lies can have big effects."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain what to do if someone is lying online.",
+  "teacherTips": [
+   {
+    "teacherTip": "Show pupils examples of appropriate social media posts to demonstrate where to find the report and block buttons."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "internet"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a network connecting digital devices across the world"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "online"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "using the internet"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "reason"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "why something has happened"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "fake"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "not real"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Not everyone tells the {{}} online.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "truth"
+     }
+    ]
+   },
+   {
+    "question": "How might we be tricked online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "clicking on fake links",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "using apps our trusted adults have agreed on",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "clicking on fake pop-ups and adverts",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "using trusted websites",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "It can be {{}} to identify fake information online.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "difficult"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "How might we feel if we see someone lying online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "upset",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "excited",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "happy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "worried",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "confused",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "It is important to tell the {{}} online.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "truth"
+     }
+    ]
+   },
+   {
+    "question": "What should we do if someone is lying online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "tell a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "show your younger brother",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "stay online",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "ask a trusted adult to click the report or block button",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "It is {{}} ok to tell small, harmless lies online.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "not"
+     },
+     {
+      "type": "text",
+      "content": "never"
+     }
+    ]
+   },
+   {
+    "question": "What bad things might happen if someone lies about doing something scary or dangerous online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "someone will believe the lie, copy them and get hurt",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "someone will feel worried",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they will look cool and impress others",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they will make other people laugh",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,381 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "staying-safe-and-healthy-how-do-i-avoid-getting-ill",
+ "unitTitle": "Staying safe and healthy: How do I avoid getting ill?",
+ "slug": "keeping-our-bodies-clean-and-healthy",
+ "title": "Keeping our bodies clean and healthy",
+ "summary": {
+  "lessonTitle": "Keeping our bodies clean and healthy",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/keeping-our-bodies-clean-and-healthy",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/keeping-our-bodies-clean-and-healthy",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-how-do-i-avoid-getting-ill",
+    "unitTitle": "Staying safe and healthy: How do I avoid getting ill?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "germs",
+    "description": "tiny living things that can make us ill"
+   },
+   {
+    "keyword": "soap",
+    "description": "something we use to clean our body and kill germs"
+   },
+   {
+    "keyword": "disease",
+    "description": "when germs get inside your body and make you feel sick"
+   },
+   {
+    "keyword": "weight",
+    "description": "how heavy something is, we can measure it using scales or feel it when we lift things"
+   },
+   {
+    "keyword": "plaque",
+    "description": "a sticky film of bacteria that forms on teeth and can cause cavities"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Some diseases are spread by germs on our hands."
+   },
+   {
+    "keyLearningPoint": "If our body changes or loses weight quickly, we should tell a trusted adult."
+   },
+   {
+    "keyLearningPoint": "We need to wash our whole bodies with warm water and soap to keep them clean and kill germs."
+   },
+   {
+    "keyLearningPoint": "Cuts and grazes need to be cleaned and sometimes a plaster should be used."
+   },
+   {
+    "keyLearningPoint": "We need to brush our teeth twice a day for two minutes to keep our mouth clean."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "We only need to brush our teeth once a day.",
+    "response": "We need to brush our teeth twice a day for two minutes to keep our mouth clean."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain different ways to keep my body clean and healthy and why this is important.",
+  "teacherTips": [
+   {
+    "teacherTip": "You may wish to consult your RSHE lead before delivering this lesson. There is content relating to body image and illness which might be upsetting to some pupils."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words with their correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "dangerous"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that can cause us harm"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "protect"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to stop something from being hurt"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "crossing"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a place where we can safely cross the road"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emergency"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a dangerous situation which needs immediate help"
+      }
+     }
+    ]
+   },
+   {
+    "question": "When is it especially important to wash our hands with soap and warm water?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "before going to the toilet",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "after going to the toilet",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "after waking up",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "before eating",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which would be safer to wear near the road at night?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "image",
+      "content": {
+       "url": "https://cloudinary-res.thenational.academy/image/upload/v1710248467/evhejb9aegzvqtk8ko4h.jpg",
+       "width": 2365,
+       "height": 1500
+      },
+      "distractor": true
+     },
+     {
+      "type": "image",
+      "content": {
+       "url": "https://cloudinary-res.thenational.academy/image/upload/v1740668360/by7kswwmlbycsyifwn8v.png",
+       "width": 960,
+       "height": 558
+      },
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "It is easy to {{}} in water, especially if the water is cold or moving.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "drown"
+     }
+    ]
+   },
+   {
+    "question": "Why should we never step onto a railway track?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We could trip.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We could get a static shock.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We could get an electric shock.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "A train could be coming.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It's better to run across the track.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "A place to cross the road with traffic lights is called a {{}} crossing.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "pelican"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words with the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "soap"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something we use to clean our body and kill germs"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "disease"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when germs get inside your body and make you feel sick"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "weight"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "how heavy something is"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Tiny living things that can make us ill are called ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "germs"
+     },
+     {
+      "type": "text",
+      "content": "bacteria"
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Some diseases are spread by germs on our hands.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Losing weight is always a good thing.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "If my body changes or I quickly lose weight, I should tell an adult I trust.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Being very thin is a sign that we are healthy.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can we keep our body clean?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by washing with warm water",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by washing with warm water and soap",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by brushing our teeth twice a day for two minutes",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by brushing our teeth for 30 seconds every day",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Cuts and grazes need to be cleaned and sometimes a {{}} should be used.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "sticker",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "plaster",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "badge",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tape",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "The sticky film of bacteria that forms on teeth and can cause cavities is called ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "plaque"
+     }
+    ]
+   }
+  ]
+ }
+}

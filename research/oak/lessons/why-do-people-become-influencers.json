@@ -1,0 +1,373 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "media-influence-how-can-i-evaluate-the-truth-online",
+ "unitTitle": "Media influence: How can I evaluate the truth online?",
+ "slug": "why-do-people-become-influencers",
+ "title": "Why do people become influencers?",
+ "summary": {
+  "lessonTitle": "Why do people become influencers?",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/why-do-people-become-influencers",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/why-do-people-become-influencers",
+  "units": [
+   {
+    "unitSlug": "media-influence-how-can-i-evaluate-the-truth-online",
+    "unitTitle": "Media influence: How can I evaluate the truth online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "influencer",
+    "description": "a person who uses social media to influence the behaviour of their followers"
+   },
+   {
+    "keyword": "attention",
+    "description": "when you focus your mind on something or someone"
+   },
+   {
+    "keyword": "financial",
+    "description": "relating to money"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "People become influencers for different reasons."
+   },
+   {
+    "keyLearningPoint": "Influencers can be motivated by financial gains, their interests or their beliefs."
+   },
+   {
+    "keyLearningPoint": "Influencers can create content that is exaggerated or contains lies; there may be financial incentive behind this."
+   },
+   {
+    "keyLearningPoint": "People can be influenced and misled by online content made by influencers."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "All influencers are good role models who encourage healthy habits and sensible choices.",
+    "response": "Many influencers are good role models. However, there are some influencers that are bad role models because they encourage unhealthy habits or dangerous choices. This is often based on the controversial content's potential for financial gain."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain why influencers create content and why some may lie or exaggerate online.",
+  "teacherTips": [
+   {
+    "teacherTip": "If possible and appropriate, share a post from an influencer that is a positive role model. Discuss why this influencer is a positive role model; what message are they trying to convey?"
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to their correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "media"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the ways in which information or entertainment is consumed"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "content creator"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a person who makes something to share online"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "bias"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an assumption that influences how you act"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Everyone has a different {{}} for creating content.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "motivation"
+     },
+     {
+      "type": "text",
+      "content": "motivations"
+     }
+    ]
+   },
+   {
+    "question": "True or false? Every content creator has good motivations for creating content.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "False"
+     },
+     {
+      "type": "text",
+      "content": "F"
+     },
+     {
+      "type": "text",
+      "content": "Incorrect"
+     },
+     {
+      "type": "text",
+      "content": "No"
+     },
+     {
+      "type": "text",
+      "content": "Untrue"
+     }
+    ]
+   },
+   {
+    "question": "If a content creator is promoting a service or product, their content may have ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "prejudice",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "bias",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "motivation",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are considered to be more trustworthy sources of news?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "newspapers",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "social media",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "television",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "True or false? Smart people cannot be fooled by fake news.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "False"
+     },
+     {
+      "type": "text",
+      "content": "F"
+     },
+     {
+      "type": "text",
+      "content": "Incorrect"
+     },
+     {
+      "type": "text",
+      "content": "Untrue"
+     },
+     {
+      "type": "text",
+      "content": "No"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "influencer"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone on social media who influences their followers' behaviour"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "financial"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "relating to money"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "attention"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when you focus your mind on something or someone"
+      }
+     }
+    ]
+   },
+   {
+    "question": "True or false? People become influencers for the same reasons.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "False"
+     },
+     {
+      "type": "text",
+      "content": "F"
+     },
+     {
+      "type": "text",
+      "content": "Incorrect"
+     },
+     {
+      "type": "text",
+      "content": "Untrue"
+     },
+     {
+      "type": "text",
+      "content": "No"
+     }
+    ]
+   },
+   {
+    "question": "What can influencers be motivated by?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "financial gain",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "privacy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "attention",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "listening to other opinions",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "changing opinions",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "__________ promote related content to people online.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "algorithms",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "viruses",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "AI",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "True or false? Influencers can benefit financially from promotions on their social media.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "True"
+     },
+     {
+      "type": "text",
+      "content": "T"
+     },
+     {
+      "type": "text",
+      "content": "Correct"
+     },
+     {
+      "type": "text",
+      "content": "Yes"
+     }
+    ]
+   },
+   {
+    "question": "People can be misled by content creators as they have built __________ with their audience.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "mistrust",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "animosity",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "trust",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

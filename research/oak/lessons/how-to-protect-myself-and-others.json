@@ -1,0 +1,396 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "power-in-relationships-what-does-a-healthy-relationships-feel-like",
+ "unitTitle": "Power in relationships:  What does a healthy relationship feel like?",
+ "slug": "how-to-protect-myself-and-others",
+ "title": "How to protect myself and others",
+ "summary": {
+  "lessonTitle": "How to protect myself and others",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/how-to-protect-myself-and-others",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/how-to-protect-myself-and-others",
+  "units": [
+   {
+    "unitSlug": "power-in-relationships-what-does-a-healthy-relationships-feel-like",
+    "unitTitle": "Power in relationships:  What does a healthy relationship feel like?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "abuse",
+    "description": "to hurt, mistreat or control another person on purpose, either physically, emotionally, or verbally, causing harm or pain"
+   },
+   {
+    "keyword": "stigma",
+    "description": "being judged or treated unfairly just because of a particular characteristic, situation or condition, like having a mental health condition"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "There are many forms of physical and non-physical abuse, and it is never the recipient's fault."
+   },
+   {
+    "keyLearningPoint": "Signs of abuse may include changes in behaviour, appearance or mood."
+   },
+   {
+    "keyLearningPoint": "We can challenge harmful language and actions, safely and respectfully."
+   },
+   {
+    "keyLearningPoint": "Online abuse is just as serious as abuse in person, and it should be reported."
+   },
+   {
+    "keyLearningPoint": "It’s important to speak to a trusted adult if you're worried that someone is in an abusive situation."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "If someone doesn’t tell us directly that they are being abused, it’s not any of our business.",
+    "response": "Abuse often goes unspoken. By noticing the signs and acting with care, we could help someone feel less alone and help them to get the support that they need."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the signs of domestic abuse that others might see, and explain how to challenge unacceptable behaviour and attitudes.",
+  "teacherTips": [
+   {
+    "teacherTip": "Have clear signposting available to local and national organisations that can provide support for pupils and the people that they care about. Consider having printed resources with helpline numbers available for pupils to take discreetly."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "Depiction or discussion of sexual or domestic abuse or violence, including  threats of or the aftermath of."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which of the following is an example of a healthy relationship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "A person checks their partner's phone messages without asking.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "A person respects their partner's opinions even when they disagree.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "A person tells their partner what to wear every day.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "A person gets angry if their partner spends time with friends.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why might it be difficult for someone to leave an abusive relationship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they may fear what will happen if they try to leave",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they may have low self-esteem and feel they deserve it",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they may still care about their partner",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "all of the options are correct",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which term means any individual who experiences abusive treatment?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "recipient of abuse"
+     },
+     {
+      "type": "text",
+      "content": "a recipient of abuse"
+     }
+    ]
+   },
+   {
+    "question": "Abuse is always the fault of the {{}}, never the victim.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "perpetrator"
+     },
+     {
+      "type": "text",
+      "content": "person doing the abuse"
+     }
+    ]
+   },
+   {
+    "question": "The Domestic Abuse Act 2021 recognises which of the following as a crime?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "many forms of abuse, both physical and non-physical",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only physical violence between partners",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only emotional abuse within families",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only abuse that happens in person, not online",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match each form of abuse to its correct description.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "physical abuse"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "using violence or force to cause injury"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emotional abuse"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "using threats, insults or manipulation to harm someone"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "financial abuse"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "controlling someone's money or access to finances"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "coercive control"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "patterns of threatening or controlling behaviour"
+      }
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "abuse"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to hurt, mistreat or control another person on purpose"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "stigma"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being judged unfairly because of a characteristic or situation"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "consent"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "everyone involved clearly agrees to sexual activity without pressure"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following could be warning signs that someone is experiencing abuse?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "suddenly cancelling plans and becoming socially withdrawn",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "wearing long sleeves in hot weather to cover unexplained marks",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "forgetting to reply to one text message",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "constant apologising for small, unimportant things",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Online abuse is just as {{}} as abuse in person, and it should be reported.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "serious"
+     },
+     {
+      "type": "text",
+      "content": "important"
+     },
+     {
+      "type": "text",
+      "content": "significant"
+     },
+     {
+      "type": "text",
+      "content": "impactful"
+     },
+     {
+      "type": "text",
+      "content": "bad"
+     }
+    ]
+   },
+   {
+    "question": "Your friend hasn't directly told you they're being abused, but you've noticed warning signs. What is the most appropriate response?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It's none of your business, so you should ignore it.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Notice the signs, act with care and seek help from a trusted adult.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Wait until they tell you directly before doing anything.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Confront the person you think is abusing them.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements about abuse and seeking help are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Abuse is never the recipient's fault.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Only physical abuse is serious enough to report.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Recipients of abuse are responsible for the perpetrator's actions.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "You should speak to a trusted adult if worried about someone.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "We can challenge harmful language and actions:",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "safely",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "respectfully",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "agressively",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "with violence",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

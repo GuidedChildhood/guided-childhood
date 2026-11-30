@@ -1,0 +1,334 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "media-influence-is-the-internet-a-good-influence-in-our-lives",
+ "unitTitle": "Media influence: Is the internet a good influence in our lives?",
+ "slug": "online-data",
+ "title": "Online data",
+ "summary": {
+  "lessonTitle": "Online data",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/online-data",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/online-data",
+  "units": [
+   {
+    "unitSlug": "media-influence-is-the-internet-a-good-influence-in-our-lives",
+    "unitTitle": "Media influence: Is the internet a good influence in our lives?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "data",
+    "description": "detailed information stored online"
+   },
+   {
+    "keyword": "monitor",
+    "description": "collect information about someone"
+   },
+   {
+    "keyword": "Internet Protocol (IP) address",
+    "description": "a unique set of characters that identifies each computer that communicates over a network"
+   },
+   {
+    "keyword": "app",
+    "description": "abbreviated form of ‘application’, a software program designed to perform a specific function, normally downloaded on to a digital device"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "When we use the Internet, data is often collected about us."
+   },
+   {
+    "keyLearningPoint": "Data includes our name, age, gender, location and photo."
+   },
+   {
+    "keyLearningPoint": "Social media sites monitor what we view, what we like, who we are friends with and which websites we visit."
+   },
+   {
+    "keyLearningPoint": "Our data is worth a lot of money because it can be used to target adverts at us."
+   },
+   {
+    "keyLearningPoint": "We can control how much data is collected about us."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "All websites keep our data safe.",
+    "response": "Some websites are more secure than others, but all data is at risk, up-to-date settings and passwords will help to protect this."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how data is collected, sold and used online and explain how to protect my sensitive data.",
+  "teacherTips": [
+   {
+    "teacherTip": "Encouraging students to look at the settings for their school email account is a useful, real life way to model account settings."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "An online {{}} is someone who uses social media to influence the behaviour of their followers",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "influencer"
+     }
+    ]
+   },
+   {
+    "question": "A reliable influencer will...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "review products honestly",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "give advice only when they have training or experience",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "give advice on any topic they find interesting",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "advertise products without declaring this",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the type of support to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "AI chatbot"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a computer program designed to simulate conversation with human users"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "webinar"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an interactive, web-based event"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "podcast"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a recorded audio file"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "live chat"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an online discussion between two people that involves sending messages"
+      }
+     }
+    ]
+   },
+   {
+    "question": "{{}} is false or inaccurate information, not intended to deceive.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Misinformation"
+     }
+    ]
+   },
+   {
+    "question": "Complete the sentence: You can find out how a website uses your personal data by reading their...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "data protection policy."
+     }
+    ]
+   },
+   {
+    "question": "One way to see if a company or charity is legitimate is by checking their registration with...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "gov.uk."
+     },
+     {
+      "type": "text",
+      "content": "the government website"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Our personal, online data is valuable because companies may {{}} it on.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "sell"
+     },
+     {
+      "type": "text",
+      "content": "forward"
+     }
+    ]
+   },
+   {
+    "question": "A cookie is a...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "type of malware",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "piece of data stored on your device",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "way to monitor online interactions",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "type of hardware",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "The most secure place to download an app is from...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a website",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a link you have been sent",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a secure app store on your device",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match the types of data to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "device data"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "data that can be taken from a computer, laptop, tablet or smartphone"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "personal data"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "data that relates to a specific person"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "behavioural data"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "data that looks at how a user behaves online"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What type of data do social media platforms collect about you?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "only your name and email address",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "what you view, like, and who you're friends with",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only the websites you visit outside of social media",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can we control how much data is collected about us online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "By adjusting privacy settings",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "By being mindful of what we share",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "By only using the internet at night",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

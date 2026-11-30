@@ -1,0 +1,427 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "mental-health-how-can-i-support-my-mental-health",
+ "unitTitle": "Mental health: How can I support my mental health?",
+ "slug": "working-with-my-feelings",
+ "title": "Working with my feelings",
+ "summary": {
+  "lessonTitle": "Working with my feelings",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/working-with-my-feelings",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/working-with-my-feelings",
+  "units": [
+   {
+    "unitSlug": "mental-health-how-can-i-support-my-mental-health",
+    "unitTitle": "Mental health: How can I support my mental health?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "respond",
+    "description": "what we do after something has happened"
+   },
+   {
+    "keyword": "sensation",
+    "description": "a feeling in our bodies or on our skin"
+   },
+   {
+    "keyword": "trigger",
+    "description": "something that leads to a strong emotional response"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Feelings are important."
+   },
+   {
+    "keyLearningPoint": "It's ok to experience a range of feelings but we should think about how we respond to them."
+   },
+   {
+    "keyLearningPoint": "Calming and grounding techniques can help manage strong feelings at the time."
+   },
+   {
+    "keyLearningPoint": "Journaling and other creative methods can help process challenging feelings and situations."
+   },
+   {
+    "keyLearningPoint": "Sometimes, distraction is a good technique to get a break from tricky feelings."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Tricky feelings, such as anger or jealousy, should be ignored.",
+    "response": "It is ok to experience any feelings; however, it's how we respond to them that's important."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain different ways of managing a range of feelings.",
+  "teacherTips": [
+   {
+    "teacherTip": "Create scenarios of fictitious characters where they respond to feelings in an unhelpful way. Challenge the pupils to suggest alternative ways in which the character could have managed their feelings."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the following words to the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "mental health"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the health of our minds and emotions"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "stress"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "your body and mind's response to challenging situations"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "psychological"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "anything related to the mind or emotions"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Only some people have mental health.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Ignoring feelings makes things easier later on.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Mental health can be influenced by lots of factors.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We can make choices to positively influence our mental health.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Choose the word which best completes this sentence: Mental health can be visualised as a spectrum, ranging from healthy to ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "sustaining.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "struggling.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "suffering.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "supporting.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Talking about feelings is a sign of ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "strength"
+     },
+     {
+      "type": "text",
+      "content": "resilience"
+     }
+    ]
+   },
+   {
+    "question": "Aisha is feeling heavy with stress. Which of the following might help her?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "taking her stress and frustrations out on her family",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "practising mindfulness techniques, such as deep breathing",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "sitting on a screen for hours without a break",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "talking to a trusted adult, such as a parent, carer or teacher",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "bottling her feelings up and spending lots of time alone",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Finish the sentence by choosing the best options below: The type of support needed for mental health is ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the same for everyone.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "different for everyone.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "dependent on the things going on at the time.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the same throughout our lives.",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "respond"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "what we do after something has happened"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sensation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a feeling in our bodies or on our skin"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "trigger"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that leads to a strong emotional response"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Match the feelings to the most likely scenario.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "feeling angry"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "friend borrowed your favourite book and it got damaged"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "feeling nervous"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "going on a fast theme park ride for the very first time"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "feeling excited"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "seeing your friends to celebrate your birthday together"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "feeling confident"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "standing in front of the class to give a speech that you've rehearsed"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Becoming aware of {{ }} and what triggers them can help us to make sense of our feelings.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "sensations"
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We all experience feelings in the same way.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We all experience feelings in different ways.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Only some feelings are valid.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Feelings are important.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "There is no right or wrong way to feel about a situation.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Allowing ourselves to 'sit with' and experience feelings can ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "help us to work out what triggers cause us to feel a certain way.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "help us to suppress our feelings.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "help us to be less prepared for similar situations.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "help us to be more prepared for similar situations.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are ways in which we can work with our feelings?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Ignore our feelings.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Name our emotions.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Use calming techniques to deal with strong feelings.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Shout and scream at others to release anger.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Use distraction, such as going for a walk, to take our mind off thoughts.",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

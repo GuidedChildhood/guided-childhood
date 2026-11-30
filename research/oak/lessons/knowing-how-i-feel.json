@@ -1,0 +1,381 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "emotions-how-do-i-feel-today",
+ "unitTitle": "Emotions: How do I feel today?",
+ "slug": "knowing-how-i-feel",
+ "title": "Knowing how I feel",
+ "summary": {
+  "lessonTitle": "Knowing how I feel",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/knowing-how-i-feel",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/knowing-how-i-feel",
+  "units": [
+   {
+    "unitSlug": "emotions-how-do-i-feel-today",
+    "unitTitle": "Emotions: How do I feel today?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "emotions",
+    "description": "feelings we have inside, like happiness, sadness or anger"
+   },
+   {
+    "keyword": "experience",
+    "description": "things that happen to us and how they make us feel"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We can use a range of words to talk about how we feel."
+   },
+   {
+    "keyLearningPoint": "Telling others how we feel is important."
+   },
+   {
+    "keyLearningPoint": "Thinking about why we feel something can help us understand how we feel."
+   },
+   {
+    "keyLearningPoint": "Sometimes we may want help in understanding an emotion."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "We should not show or talk about negative emotions (sadness, anger, worry).",
+    "response": "It is really important to share how we feel as people around us can help us understand this and can help us feel better."
+   }
+  ],
+  "pupilLessonOutcome": "I can name the emotion I am feeling and begin to explain why I feel that way.",
+  "teacherTips": [
+   {
+    "teacherTip": "Model how to use an emotion chart and encourage pupils to use it through out the day."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sensation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a feeling in our bodies or on our skin"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "angry"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feeling annoyed or frustrated"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "worried"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feeling scared or nervous about something that might happen"
+      }
+     }
+    ]
+   },
+   {
+    "question": "We can experience emotions in our {{}}.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "bodies"
+     }
+    ]
+   },
+   {
+    "question": "Which person is feeling happy?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "image",
+      "content": {
+       "url": "https://cloudinary-res.thenational.academy/image/upload/v1747649150/zvs9rwptxuwwc1odh9qb.png",
+       "width": 1181,
+       "height": 2838
+      },
+      "distractor": true
+     },
+     {
+      "type": "image",
+      "content": {
+       "url": "https://cloudinary-res.thenational.academy/image/upload/v1746540761/ibvdvgznoa6fwzurau40.png",
+       "width": 2362,
+       "height": 3543
+      },
+      "distractor": true
+     },
+     {
+      "type": "image",
+      "content": {
+       "url": "https://cloudinary-res.thenational.academy/image/upload/v1729525763/l9jc47vckhf6sdnzl3r0.png",
+       "width": 478,
+       "height": 498
+      },
+      "distractor": true
+     },
+     {
+      "type": "image",
+      "content": {
+       "url": "https://cloudinary-res.thenational.academy/image/upload/v1732791247/cumzbjsku5zez0xhjnzy.png",
+       "width": 478,
+       "height": 498
+      },
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What sensations might someone experience if they were sad?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a warm, fuzzy feeling in their body",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a lump in their throat",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "heart beating faster",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "watery eyes",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "When might someone feel worried?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "when they feel safe",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "when they enjoy what is happening",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "when they feel unsure about something that hasn't happened yet",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Andeep is smiling and laughing with his friends; he feels relaxed and calm. What emotion is he likely feeling?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "happy"
+     },
+     {
+      "type": "text",
+      "content": "happiness"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emotions"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feelings we have inside, like happiness, sadness or anger"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "experience"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "things that happen to us and how they make us feel"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "trusted adult"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone we know offline who makes us feel safe who can help us"
+      }
+     }
+    ]
+   },
+   {
+    "question": "It’s important to name the {{}} we are feeling.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "emotion"
+     },
+     {
+      "type": "text",
+      "content": "emotions"
+     }
+    ]
+   },
+   {
+    "question": "Match the emotion to the sensation.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "happy"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "warm, fuzzy feeling in our tummy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "worried"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "heart beating faster"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sad"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "watery eyes"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Why is important to tell others how we are feeling?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "so that they can understand how we are feeling",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "so that they can ignore us",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "so that they can laugh at us",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "so that they can help us feel better",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How can we tell others how we feel?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by using an emotion chart",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by keeping our emotions to ourselves",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by running away",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by drawing a picture",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Why is important to think about why we feel happy, sad, angry or worried?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It can help us to understand our emotions better.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It helps us to explain how we're feeling to other people.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It makes sure that we are never sad again.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It makes sure that we are never worried again.",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

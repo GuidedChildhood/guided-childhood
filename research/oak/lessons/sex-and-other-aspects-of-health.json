@@ -1,0 +1,345 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "healthy-intimate-relationships-how-can-sex-be-safe",
+ "unitTitle": "Healthy intimate relationships: How can sex be safe?",
+ "slug": "sex-and-other-aspects-of-health",
+ "title": "Sex and other aspects of health",
+ "summary": {
+  "lessonTitle": "Sex and other aspects of health",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/sex-and-other-aspects-of-health",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/sex-and-other-aspects-of-health",
+  "units": [
+   {
+    "unitSlug": "healthy-intimate-relationships-how-can-sex-be-safe",
+    "unitTitle": "Healthy intimate relationships: How can sex be safe?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "confidential",
+    "description": "keeping information private and not sharing it with others without permission"
+   },
+   {
+    "keyword": "sexual health clinic",
+    "description": "a place where people can get advice, testing, and treatment for sexual health issues"
+   },
+   {
+    "keyword": "general practitioner (GP)",
+    "description": "a doctor who provides general medical care and advice"
+   },
+   {
+    "keyword": "reproductive health",
+    "description": "the health of the reproductive system and the ability to have a healthy reproductive life"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Reliable sources of sexual and reproductive health advice include GPs, clinics, and trusted online resources."
+   },
+   {
+    "keyLearningPoint": "Confidential advice and treatment can be accessed through services."
+   },
+   {
+    "keyLearningPoint": "It is understandable to feel nervous or worried about asking for support."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Social media is a good place to find health information.",
+    "response": "Pupils should be cautious to ensure they use trusted and reliable sources of health information, such as the NHS website."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how to access confidential sexual and reproductive health advice and treatment.",
+  "teacherTips": [
+   {
+    "teacherTip": "It is advisable to speak to your RSHE lead or DSL before teaching this lesson. They may be able to provide additional advice on local support services."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which of the following is a barrier method of contraception?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "contraceptive pill",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "condom",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "intrauterine device (IUD)",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Hormonal methods of contraception can sometimes cause side effects, such as changes in {{}}, mood swings, or nausea.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "weight"
+     }
+    ]
+   },
+   {
+    "question": "Match each contraceptive method to its description.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "condoms"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a barrier method that protects against STIs"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "contraceptive pill"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a hormonal method taken daily"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "IUD"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a small T-shaped device inserted into the uterus"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is an advantage of the intrauterine device (IUD)?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It protects against sexually transmitted infections (STIs).",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It can last for several years without needing replacement.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It requires no medical procedure to insert.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It is 100% effective in preventing pregnancy.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why might someone choose condoms over hormonal contraception?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Condoms are more effective than hormonal contraception.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Condoms provide protection against sexually transmitted infections (STIs).",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Condoms have fewer side effects than hormonal contraception.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these are true about natural family planning?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It requires careful tracking and consistency.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It provides protection against sexually transmitted infections (STIs).",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It can be less reliable if not followed accurately.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It is a long-term, hassle-free method.",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "confidential"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "keeping information private and not sharing it with others"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sexual health clinic"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "where people can get advice, testing, and treatment"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "GP"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a doctor who provides general medical care and advice"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are examples of sources of reliable and trustworthy health advice?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "NHS website",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "an unverified social media account",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a medical professional at a sexual health clinic",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What is the term to describe the health of the reproductive system and the ability to have a healthy reproductive life?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "reproductive health"
+     }
+    ]
+   },
+   {
+    "question": "If someone is nervous about a medical appointment, they could:",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "write a list of questions they want to ask before the appointment",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "bring a trusted friend or adult for support",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "arrive late to shorten the time spent there",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "avoid thinking about it altogether",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Where can young people access confidential advice and treatment for health-related concerns?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a social media account",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a pharmacy",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a doctors' surgery",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a sexual health clinic",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

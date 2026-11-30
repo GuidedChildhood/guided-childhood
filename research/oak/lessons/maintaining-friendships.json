@@ -1,0 +1,436 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "healthy-relationships-how-can-i-be-a-great-friend",
+ "unitTitle": "Healthy relationships: How can I be a great friend?",
+ "slug": "maintaining-friendships",
+ "title": "Maintaining friendships",
+ "summary": {
+  "lessonTitle": "Maintaining friendships",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/maintaining-friendships",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/maintaining-friendships",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-how-can-i-be-a-great-friend",
+    "unitTitle": "Healthy relationships: How can I be a great friend?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "friendship",
+    "description": "a relationship between friends, built on trust and care"
+   },
+   {
+    "keyword": "maintain",
+    "description": "in this context, putting in effort to keep a relationship healthy and working"
+   },
+   {
+    "keyword": "effort",
+    "description": "to work hard at something"
+   },
+   {
+    "keyword": "needs",
+    "description": "the things we want to have for us to feel happy and comfortable"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Some life events, such as moving schools, make maintaining friendships hard."
+   },
+   {
+    "keyLearningPoint": "It can be harder to find the time and energy to maintain friendships, especially as we get older."
+   },
+   {
+    "keyLearningPoint": "We all need things from our friends, such as affection and listening when we share our feelings."
+   },
+   {
+    "keyLearningPoint": "Friends will all have different needs, and good friends ask what their friends need if they’re not sure."
+   },
+   {
+    "keyLearningPoint": "We need to make an effort to include people when we want to maintain a friendship."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Friends all have the same needs.",
+    "response": "We all have different social needs, which means that we enjoy spending time with friends in different ways and for different amounts of time. Some people need more time alone, or need time to reflect after spending time with friends."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how to maintain good friendships during difficult times.",
+  "teacherTips": [
+   {
+    "teacherTip": "Consider the life events of pupils in your class. Perhaps they have recently moved to your school, or are about to depart? Perhaps they are already thinking about the transition to secondary school? Be sensitive to the emotions that may come up during this session."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words with the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "compromise"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an agreement where all people are happy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "damaged"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "in this context, a friendship which has been hurt"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "repair"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to fix something"
+      }
+     }
+    ]
+   },
+   {
+    "question": "To repair friendships, we might need to take {{}} and apologise for our actions.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "responsibility"
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "A friendship can be damaged by accident and on purpose.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "A friendship can only be damaged if someone uses unkind words.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "A misunderstanding can damage a friendship.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We can choose to end friendships if they no longer make us happy.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "A friendship being damaged doesn't affect how we feel.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the behaviour with whether it is a green flag or a red flag in a friendship.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "someone listening to how we feel"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "green flag"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "someone not accepting who we are"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "red flag"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "always arguing with each other"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "red flag"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "someone apologising after an argument"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "green flag"
+      }
+     }
+    ]
+   },
+   {
+    "question": "A friend sharing a secret about you without permission is an example of...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "gaining trust",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "breaking trust",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "being kind",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a misunderstanding",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements show someone maintaining a boundary?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "'Okay, I guess we can if you want to.'",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "'No thank you, I don't want to do that.'",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "'I'd prefer to do something else.'",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words with their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "friendship"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a relationship between friends, built on trust and care"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "maintain"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "putting in effort to keep a relationship healthy and working"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "effort"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to work hard at something"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Friends will all have different {{}}, and good friends ask what these are if they're not sure.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "needs"
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It can be harder to maintain friendships as we get older.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Only some people need affection and communication in a friendship.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Everyone needs friends to listen when they share how they feel.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We can only be friends with people with the same social needs as us.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are examples of a friend being included?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "inviting them to a party",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignoring them on the playground",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "playing a game with them at lunchtime",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match the behaviours to whether they show someone is being a good listener.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "talking over their friend"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "not a good listener"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "focusing on what their friend says"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "good listener"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "asking if their friend would like advice"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "good listener"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "making their friend feel guilty"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "not a good listener"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "considering how their friend feels"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "good listener"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are ways to help maintain a friendship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "never talking to the person again",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "keeping in touch with the person",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "including the person where you can",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "sending the person messages online with a trusted adult’s permission",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only speaking to the person when they speak to you",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

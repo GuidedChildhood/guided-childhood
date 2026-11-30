@@ -1,0 +1,392 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "physical-health-why-have-a-healthy-diet",
+ "unitTitle": "Physical health: Why have a healthy diet?",
+ "slug": "the-importance-of-diet-and-exercise",
+ "title": "The importance of diet and exercise",
+ "summary": {
+  "lessonTitle": "The importance of diet and exercise",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/the-importance-of-diet-and-exercise",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/the-importance-of-diet-and-exercise",
+  "units": [
+   {
+    "unitSlug": "physical-health-why-have-a-healthy-diet",
+    "unitTitle": "Physical health: Why have a healthy diet?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "exercise",
+    "description": "an activity that requires physical effort and is done to improve health and fitness"
+   },
+   {
+    "keyword": "moderation",
+    "description": "eating or doing something within reasonable limits and not in excess"
+   },
+   {
+    "keyword": "lifestyle",
+    "description": "the choices people make about the way they live"
+   },
+   {
+    "keyword": "consistency",
+    "description": "maintaining a steady and regular pattern, for example, in diet and exercise"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Regular exercise is crucial for maintaining physical and mental health."
+   },
+   {
+    "keyLearningPoint": "A balanced diet provides the necessary nutrients for the body to function properly."
+   },
+   {
+    "keyLearningPoint": "Consistency in diet and exercise is key to maintaining a healthy lifestyle."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Exercise alone is enough to stay healthy.",
+    "response": "While exercise is important, it must be paired with a balanced diet for overall health."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how to try to maintain a healthy diet and lifestyle effectively.",
+  "teacherTips": [
+   {
+    "teacherTip": "Ask pupils to discuss the sorts of exercise they do in PE lessons as examples."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "nutrients"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "substances in food that the body needs for growth and energy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "vitamins"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "nutrients in food that help you to grow, heal and fight off sickness"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "minerals"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "elements needed by the body for various functions, such as calcium"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "calories"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a unit of energy that we get from food and drinks"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Complete the sentence: A healthy diet should be ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "balanced"
+     }
+    ]
+   },
+   {
+    "question": "True or False? You can't tell if someone is healthy just by their appearance.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "true"
+     },
+     {
+      "type": "text",
+      "content": "correct"
+     },
+     {
+      "type": "text",
+      "content": "T"
+     }
+    ]
+   },
+   {
+    "question": "Starchy foods are a good source of energy because they give us:",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "nutrients",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "vitamins",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "proteins",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "True or false? We should eat more dairy than fruits and vegetables to stay healthy.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "false"
+     },
+     {
+      "type": "text",
+      "content": "wrong"
+     },
+     {
+      "type": "text",
+      "content": "incorrect"
+     },
+     {
+      "type": "text",
+      "content": "F"
+     }
+    ]
+   },
+   {
+    "question": "We can get an overview of the fat, salt and sugar content of a food from the:",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "list of of ingredients",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "front-of-pack label",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the description of the product",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "exercise"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an activity that requires physical effort to improve health"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "moderation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "eating or doing something within reasonable limits"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "lifestyle"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the choices people make about the way they live"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "consistency"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "maintaining a steady and regular way"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Regular exercise strengthens our:",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "heart",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "bones",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "minds",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "eyes",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "hair",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "True or false? Exercising once for a long time has the same benefits as exercising regularly for a shorter amount of time.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "false"
+     },
+     {
+      "type": "text",
+      "content": "wrong"
+     },
+     {
+      "type": "text",
+      "content": "incorrect"
+     },
+     {
+      "type": "text",
+      "content": "F"
+     },
+     {
+      "type": "text",
+      "content": "not true"
+     }
+    ]
+   },
+   {
+    "question": "Ways to make healthy eating more enjoyable could be:",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "helping to prepare meals",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "planning a weekly menu",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "trying new foods",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "buying cheaper foods",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "buying more processed foods",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Having a healthy lifestyle routine is about developing good habits - you can have sweet treats or takeaways, these just need to be in...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "excess",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "moderation",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "consistency",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "True or false? If we eat healthily, then we don't need to exercise.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "false"
+     },
+     {
+      "type": "text",
+      "content": "wrong"
+     },
+     {
+      "type": "text",
+      "content": "F"
+     },
+     {
+      "type": "text",
+      "content": "not true"
+     },
+     {
+      "type": "text",
+      "content": "incorrect"
+     }
+    ]
+   }
+  ]
+ }
+}

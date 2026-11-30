@@ -1,0 +1,85 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "staying-safe-and-healthy-what-do-i-need-to-know-about-minor-ailments",
+ "unitTitle": "Staying safe and healthy: What do I need to know about minor ailments?",
+ "slug": "stomach-illness",
+ "title": "Stomach illness",
+ "summary": {
+  "lessonTitle": "Stomach illness",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/stomach-illness",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/stomach-illness",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-what-do-i-need-to-know-about-minor-ailments",
+    "unitTitle": "Staying safe and healthy: What do I need to know about minor ailments?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "indigestion",
+    "description": "discomfort or pain in the stomach associated with difficulty in digesting food"
+   },
+   {
+    "keyword": "gastroenteritis",
+    "description": "an inflammation of the stomach and intestines, often causing vomiting and diarrhoea"
+   },
+   {
+    "keyword": "hygiene",
+    "description": "practices that help maintain health and prevent the spread of diseases"
+   },
+   {
+    "keyword": "hydration",
+    "description": "maintaining an adequate amount of water in the body to support its functions"
+   },
+   {
+    "keyword": "over-the-counter medication",
+    "description": "medicines available without a prescription to relieve symptoms of common illnesses"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Common stomach illnesses include gastroenteritis, food poisoning and indigestion."
+   },
+   {
+    "keyLearningPoint": "Symptoms of these illnesses can include nausea, vomiting, diarrhoea and stomach pain."
+   },
+   {
+    "keyLearningPoint": "Home treatments may involve rest, hydration and over-the-counter medications."
+   },
+   {
+    "keyLearningPoint": "Maintaining good hygiene can help prevent many common stomach illnesses."
+   },
+   {
+    "keyLearningPoint": "It is important to seek medical help if symptoms are severe or persistent."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "All stomach pain is caused by food poisoning.",
+    "response": "Stomach pain can be caused by various factors, including indigestion, gastroenteritis and stress. It's important to recognise different symptoms and their potential causes."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe symptoms of common stomach illnesses, how to treat myself at home, and when to seek medical help.",
+  "teacherTips": [
+   {
+    "teacherTip": "Establishing prior learning by asking pupils what they have learned in Biology for cross-curricular learning opportunities could be useful here."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

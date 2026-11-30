@@ -1,0 +1,382 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "healthy-relationships-how-can-i-be-a-great-friend",
+ "unitTitle": "Healthy relationships: How can I be a great friend?",
+ "slug": "changing-and-ending-friendships",
+ "title": "Changing and ending friendships",
+ "summary": {
+  "lessonTitle": "Changing and ending friendships",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/changing-and-ending-friendships",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/changing-and-ending-friendships",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-how-can-i-be-a-great-friend",
+    "unitTitle": "Healthy relationships: How can I be a great friend?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "disagreement",
+    "description": "when two or more people have different ideas or opinions about something"
+   },
+   {
+    "keyword": "resolve",
+    "description": "to find a way to fix a problem"
+   },
+   {
+    "keyword": "support network",
+    "description": "the group of people you can trust and go to when you need help, advice or encouragement"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Friendships can naturally change or end over time and this is a normal part of life."
+   },
+   {
+    "keyLearningPoint": "Ending a friendship kindly involves clear, respectful communication – avoiding gossip or hurtful behaviour."
+   },
+   {
+    "keyLearningPoint": "Friendship endings can bring strong emotions, but these feelings are temporary and can be managed in healthy ways."
+   },
+   {
+    "keyLearningPoint": "Resolution is important – resolving disagreements calmly or agreeing to move on can help prevent long-term conflict."
+   },
+   {
+    "keyLearningPoint": "Support networks matter – talking to trusted adults can help manage feelings when friendships change."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "If a friendship ends, it means someone has always done something wrong or is a bad friend.",
+    "response": "Not all friendship endings happen because someone has done something wrong. Friendships can change naturally as people grow and develop new interests. Ending a friendship kindly can be a healthy decision for both people."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain why friendships might change, describe how to end them kindly and how to manage the feelings that endings may bring.",
+  "teacherTips": [
+   {
+    "teacherTip": "Ensure you take time to establish the ground rules for this lesson. It is important pupils do not refer to other people in their class. This prevents discomfort or real-life conflict being brought into the classroom."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "compromise"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an agreement where all people are happy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "friendship"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a relationship between friends, built on trust and care"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "repair"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to fix something"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What traits might a strong friendship have?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "accepting and celebrating each other",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "always agreeing with each other",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "being similar to each other",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "care and effort",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How might a friendship get damaged?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "having different interests",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "misunderstanding each other",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "broken trust",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "having different friends",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can we repair a damaged friendship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by listening to each other",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by blaming each other",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by compromising",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by ignoring each other",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Sometimes we need to walk away from {{ }} friendships.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "unhealthy"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following can make maintaining friendships hard?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "having too many hobbies",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "moving schools",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "when we grow older",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "liking the same music",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "disagreement"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when two or more people have different ideas or opinions"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "resolve"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to find a way to fix a problem"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "support network"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the group of people you can trust and go to when you need help"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Some friendships end or change due to unresolved disagreements.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "All friendships end because someone has done something wrong.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Some friendships end or change due people growing apart.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Friendships always stay the same.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can we end a friendship kindly?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by gossiping about the person",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by communicating calmly and clearly",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by using 'I statements to avoid blaming",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by criticising the person",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Disagreements don’t always mean a friendship has to ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "end"
+     }
+    ]
+   },
+   {
+    "question": "How might someone feel when a friendship ends?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "bored",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "unsafe",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "anxious",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "angry",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What strategies can we use to help us manage our feelings when a friendship ends?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "talking to someone in our support network",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "spending a long time indoors",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "writing our feelings down",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignoring our feelings",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

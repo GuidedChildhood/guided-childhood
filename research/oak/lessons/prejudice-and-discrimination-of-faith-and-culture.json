@@ -1,0 +1,368 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "communities-how-do-we-respect-people-of-different-faiths",
+ "unitTitle": "Communities: How do we respect people of different faiths?",
+ "slug": "prejudice-and-discrimination-of-faith-and-culture",
+ "title": "Prejudice and discrimination of faith and culture",
+ "summary": {
+  "lessonTitle": "Prejudice and discrimination of faith and culture",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/prejudice-and-discrimination-of-faith-and-culture",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/prejudice-and-discrimination-of-faith-and-culture",
+  "units": [
+   {
+    "unitSlug": "communities-how-do-we-respect-people-of-different-faiths",
+    "unitTitle": "Communities: How do we respect people of different faiths?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "prejudice",
+    "description": "when someone judges or dislikes others unfairly, without knowing them, based on things like race, gender or appearance"
+   },
+   {
+    "keyword": "discrimination",
+    "description": "when people are treated unfairly or differently because of things like their race, gender or beliefs"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Prejudice involves preconceived opinions, and is not based on reason or experience."
+   },
+   {
+    "keyLearningPoint": "Discrimination is the unjust treatment of different categories of people."
+   },
+   {
+    "keyLearningPoint": "Faith and culture are personal, and should be respected."
+   },
+   {
+    "keyLearningPoint": "Prejudice and discrimination can have severe impacts on individuals and communities."
+   },
+   {
+    "keyLearningPoint": "Challenging prejudice and discrimination safely is crucial for a fair and equal society."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Only certain faiths and cultures face discrimination.",
+    "response": "All faiths and cultures can face prejudice and discrimination. It is important to recognise that anyone can be targeted."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain the impact of prejudice and discrimination on individuals of different faith and culture.",
+  "teacherTips": [
+   {
+    "teacherTip": "Remind pupils that it is important for us to safely speak out against unfairness or any kind of discrimination, and draw their attention to policies in school to help them report incidents."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Historic or outdated representations of people that may portray inequality or injustice."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What is the term used to describe Britain as a mix of different faiths and cultures living together? A '{{ }} pot'.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "melting"
+     }
+    ]
+   },
+   {
+    "question": "In what ways can diverse cultures and faiths enrich communities?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by making sure everyone celebrates exactly the same festivals",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by creating opportunities to learn new things and share different perspectives",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by bringing innovation through collaborative problem-solving",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by offering diverse foods, music, art and traditions to experience",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match each way that faith can influence culture.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "societal norms"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "shared expectations about how people should behave"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "practices"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "rituals during life events like weddings or funerals"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "art and architecture"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "places of worship, paintings and sculptures"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Modern Britain is home to a diverse range of {{ }} and cultures.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "faiths"
+     }
+    ]
+   },
+   {
+    "question": "Which word means being considerate of others and the world around you?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "respect",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "diverse",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tolerance",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "mutual",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "The value of mutual respect and tolerance helps ensure that ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "everyone is treated fairly and with dignity.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "communities can live together peacefully.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "communities struggle to thrive.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "communities can't learn from each other.",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "What is prejudice?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "treating people unfairly because of their characteristics",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "judging people unfairly without knowing them first",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a law that protects people from discrimination",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "when someone reports unfair treatment",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Discrimination is the unjust {{ }} of different categories of people based on their characteristics.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "treatment"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following can be an impact of prejudice and discrimination on individuals?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "increased confidence and improved mental health",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "more opportunities and social connections",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "reduced self-esteem and social isolation",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "better access to education and employment",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statement about discrimination is true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Only certain faiths and cultures face discrimination.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Culture is a protected characteristic in UK law.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Discrimination only happens in schools and workplaces.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "All faiths and cultures can face prejudice and discrimination.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match each scenario to whether it shows prejudice or discrimination.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "prejudice based on faith"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "assuming someone is strict based on their religion"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "discrimination"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "refusing to hire someone because of their faith"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "prejudice based on culture"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "thinking stereotypes about a culture"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What should someone do if they experience prejudice or discrimination?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Seek advice and support from a trusted adult.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Ignore it and hope it goes away.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Keep it to themselves to avoid causing trouble.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Confront the person alone without any help.",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

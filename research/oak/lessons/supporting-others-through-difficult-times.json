@@ -1,0 +1,379 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "power-in-relationships-what-do-we-need-to-know-about-the-law",
+ "unitTitle": "Power in relationships: What do we need to know about the law?",
+ "slug": "supporting-others-through-difficult-times",
+ "title": "Supporting others through difficult times",
+ "summary": {
+  "lessonTitle": "Supporting others through difficult times",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/supporting-others-through-difficult-times",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/supporting-others-through-difficult-times",
+  "units": [
+   {
+    "unitSlug": "power-in-relationships-what-do-we-need-to-know-about-the-law",
+    "unitTitle": "Power in relationships: What do we need to know about the law?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "harmful sexual behaviour (HSB)",
+    "description": "unwanted sexual actions that hurt, pressure or make others feel unsafe or uncomfortable"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Harmful sexual behaviour (HSB) can happen in person or online and is never acceptable."
+   },
+   {
+    "keyLearningPoint": "It is important to listen, show support, and never blame the person affected."
+   },
+   {
+    "keyLearningPoint": "You should report harmful behaviour, even if it feels difficult."
+   },
+   {
+    "keyLearningPoint": "Trusted adults and services can help keep everyone safe."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "I will get into trouble if I disclose something that someone else has done.",
+    "response": "Telling a trusted adult about something serious someone else has done isn’t about getting anyone in trouble, it’s about keeping yourself and others safe."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how to support others involved in difficult times and when and how to seek help.",
+  "teacherTips": [
+   {
+    "teacherTip": "Make sure pupils know how to report concerns in your setting."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "Grooming, exploitation, coercion, harassment, rape."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "References to forced marriage, violence against women and girls."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Feeling unsafe or being asked to keep secrets."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Who is the best person to speak to first if something online makes you feel uncomfortable?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a stranger on the internet",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "your friends only",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the person who upset you",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "It is illegal to take, share or ask for sexual images or videos of anyone under the age of ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "18"
+     },
+     {
+      "type": "text",
+      "content": "eighteen"
+     }
+    ]
+   },
+   {
+    "question": "Which of these is an example of image-based abuse?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "posting a photo of your pet",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "sharing someone’s private image without permission",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "deleting your own image from a post",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "sending a selfie to a friend",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match each online action with the most appropriate consequence.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Sharing sexual image of an under 18"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "is illegal and could lead to police involvement."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Reporting harmful content to a website\t"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "can help protect yourself and others online."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Ignoring repeated online bullying"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "could allow the behaviour to continue unchecked."
+      }
+     }
+    ]
+   },
+   {
+    "question": "It is important to remember that even if you delete something online, others might have already saved or {{}} it.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "shared"
+     },
+     {
+      "type": "text",
+      "content": "screenshotted"
+     },
+     {
+      "type": "text",
+      "content": ""
+     },
+     {
+      "type": "text",
+      "content": ""
+     },
+     {
+      "type": "text",
+      "content": ""
+     }
+    ]
+   },
+   {
+    "question": "Someone sends Rachel a threat and a private photo that she shared. What should Rachel do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "reply and ask them to stop",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "take a screenshot (if safe)",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "post about it online",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell a trusted adult",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "What does HSB stand for?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "harmful sexual behaviour"
+     }
+    ]
+   },
+   {
+    "question": "If you see or experience harmful sexual behaviour, what should you do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "keep it a secret",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "report it to a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignore it",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the behaviour with the correct action.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "being pressured to share photos"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "report to a trusted adult"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "someone tells you about their experience"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "listen carefully and support them"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "being sent harmful messages online\t"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "save evidence and ask for help from an adult"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Dan sees someone in school touching another pupil in a way that makes them uncomfortable. What is the right thing for Dan to do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "stay quiet and hope it stops",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "laugh along with others",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "report it to a teacher or trusted adult immediately",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Why is it important to tell a trusted adult if you know someone has done something serious?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to get them into trouble",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to keep yourself and others safe",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to make yourself look good",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Noah receives an unwanted and inappropriate message online from a classmate. What should Noah do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "delete it and forget about it",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "reply with a rude message",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "screenshot the message and tell a trusted adult",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

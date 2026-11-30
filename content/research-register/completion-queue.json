@@ -7,27 +7,58 @@
     "No figure may appear that is not already in that post or its first comment.",
     "Set state to COMPLETED once Claude has reviewed the finished pack; the item then leaves START HERE."
   ],
-  "updated": "2026-11-26",
+  "updated": "2026-11-30",
   "items": [
     {
       "gdc": "060",
       "title": "Europe's draft law would give a 13 year old a social media account, capped at one hour a day (EU KIDS Act)",
       "state": "APPROVED",
       "slot": "Mon 30 Nov 08:00",
-      "sourceDoc": "https://docs.google.com/document/d/1egD65BSEctnOKnl9NZb3AjHxgnx7bAIJu5PbxFnu6Sk/edit",
-      "repoPack": "content/packs/2026-11-23-linkedin-week/linkedin.md",
+      "sourceDoc": "https://docs.google.com/document/d/1IlqtRyTleYMzTUSk8x5-fkyraEsmT9eddgZXY7pfL4M/edit",
+      "repoPack": "content/packs/2026-11-26-backlog-authenticity-review/GDC-060-v2.md",
       "needs": [
-        "Instagram caption",
-        "Facebook adaptation",
-        "a visual brief for each platform",
-        "motion requirements"
+        "the carousel and the Facebook card, made from the approved visual brief"
       ],
-      "note": "The feedback window closes 3 December 2026, read off the consultation itself. Say so in each version.",
+      "note": "The feedback window closes 3 December 2026, read off the consultation itself. Say so in each version. The 08:00 Mon 30 Nov slot passed unscheduled; Justin posts v2 by hand before 3 December.",
       "revision": {
         "version": 2,
         "file": "content/packs/2026-11-26-backlog-authenticity-review/GDC-060-v2.md",
-        "state": "AWAITING JUSTIN",
+        "state": "APPROVED by Justin 30 November 2026 (\"approve 060 v2\"); v2 replaces v1",
         "why": "authentic founder writing standard, 26 November 2026; v1 kept and still the approved text until he approves v2"
+      },
+      "v1SourceDoc": "https://docs.google.com/document/d/1egD65BSEctnOKnl9NZb3AjHxgnx7bAIJu5PbxFnu6Sk/edit",
+      "voiceReview": {
+        "verdict": "PASS",
+        "by": "Claude Code, founder voice review",
+        "at": "2026-11-30T10:25:00Z",
+        "version": 2,
+        "notes": "Guard PASS (post and first comment). Meter: mean 15.8 words, spread 65 percent, 2 comma series, both real lists. Openings, endings and house tics: none against the last posts. Ten checks 1 to 10 PASS. Read aloud PASS. Nothing changed."
+      },
+      "updated": "2026-11-30",
+      "familyDraft": {
+        "file": "content/packs/2026-11-30-gdc-060-family/instagram-facebook.md",
+        "state": "APPROVED by Justin 30 November 2026 (\"captions approved\")",
+        "covers": [
+          "Instagram caption",
+          "Facebook adaptation",
+          "a visual brief for each platform",
+          "motion requirements"
+        ],
+        "drive": "https://docs.google.com/document/d/1F52acdyABhuY4fQ1Jvgjs2QqNy3yqN7fMThQ7RY6geQ/edit"
+      },
+      "variants": {
+        "linkedin": {
+          "state": "WRITTEN",
+          "where": "https://docs.google.com/document/d/1IlqtRyTleYMzTUSk8x5-fkyraEsmT9eddgZXY7pfL4M/edit"
+        },
+        "instagram": {
+          "state": "WRITTEN",
+          "where": "https://docs.google.com/document/d/1F52acdyABhuY4fQ1Jvgjs2QqNy3yqN7fMThQ7RY6geQ/edit"
+        },
+        "facebook": {
+          "state": "WRITTEN",
+          "where": "https://docs.google.com/document/d/1F52acdyABhuY4fQ1Jvgjs2QqNy3yqN7fMThQ7RY6geQ/edit"
+        }
       }
     },
     {

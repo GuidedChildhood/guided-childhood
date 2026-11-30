@@ -1,0 +1,87 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "our-online-lives-how-can-i-be-kind-and-happy-online",
+ "unitTitle": "Our online lives: How can I be kind and happy online?",
+ "slug": "the-rules-for-friendship-online",
+ "title": "The rules for friendship online",
+ "summary": {
+  "lessonTitle": "The rules for friendship online",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/the-rules-for-friendship-online",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/the-rules-for-friendship-online",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-how-can-i-be-kind-and-happy-online",
+    "unitTitle": "Our online lives: How can I be kind and happy online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "online",
+    "description": "using the internet"
+   },
+   {
+    "keyword": "risk",
+    "description": "something that could be dangerous"
+   },
+   {
+    "keyword": "pretend",
+    "description": "to say that something is true when it isn’t"
+   },
+   {
+    "keyword": "behave",
+    "description": "the things that someone does and says"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Online we should only be friends with people we know offline."
+   },
+   {
+    "keyLearningPoint": "We should think carefully before posting or sharing something online, especially if we are upset or angry."
+   },
+   {
+    "keyLearningPoint": "It is easy to pretend to be someone we're not online."
+   },
+   {
+    "keyLearningPoint": "People sometimes act differently because they are online."
+   },
+   {
+    "keyLearningPoint": "Online friendships are similar to those offline, but there are some extra steps to keeping friendships healthy online."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Online friendships are not meaningful.",
+    "response": "Increasingly, children's friendships exist both offline and online. It can be safe to have online friendships with people we know offline."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how to be a good friend online.",
+  "teacherTips": [
+   {
+    "teacherTip": "Connect the rules for being a good friend online with the rules from your own school."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of upsetting content",
+    "contentGuidanceDescription": "Immoral behaviour or minor criminal offences, e.g. shoplifting, graffiti."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Feeling unsafe or being asked to keep secrets."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}
