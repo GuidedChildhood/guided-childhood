@@ -1,10 +1,10 @@
 # Newsletter: asking parents for feedback, and the new apps coming for them
 
-27 November 2026. Draft for the Sunday edition. Justin's newsletter, so Claude
+27 November 2026. **APPROVED by Justin, 30 November 2026** ("newsletter approved, ok to mention claude") for Sunday 6 December. Draft for the Sunday edition. Justin's newsletter, so Claude
 drafts and Justin approves. Founder voice review: ai-tells PASS, house tics none
 (see the foot). Every quote is from the deleted Mumsnet thread of 24 November
 as recorded in `plans/2026-11-24-mumsnet-replies-weighed.md`; no usernames.
-Needs Justin's approval before it goes anywhere.
+Approved 30 November; any material change resets the approval.
 
 ## Title, subtitle, preview
 
@@ -77,7 +77,7 @@ If you're building something for parents, ask them, and ask properly. And if you
 ## Sources (for the first comment and the Substack footer)
 
 - Pew Research Center, "How Much of the Internet Is Written With AI?", 20 August 2026: https://www.pewresearch.org/data-labs/2026/08/20/how-much-of-the-internet-is-written-with-ai/ (10 percent of a random sample of 10,000 English web pages, July 2026; Pew's caveat that its detector errs both ways).
-- ICO, Age appropriate design code (the Children's Code): https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/ (link to check before publishing).
+- ICO, Age appropriate design code (the Children's Code): https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/childrens-information/childrens-code-guidance-and-resources/ (link checked, 30 November 2026).
 - Mumsnet, "Declaring AI posts", Site stuff, October 2026, for how readers draw the line between AI as editor and AI as author: https://www.mumsnet.com/talk/site_stuff/5591459-declaring-ai-posts
 
 ## Still to make for the edition

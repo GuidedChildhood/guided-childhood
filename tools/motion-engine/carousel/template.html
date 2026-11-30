@@ -21,8 +21,8 @@
   html, body { width: 1080px; height: 1350px; background: var(--paper); }
   .page { position: relative; width: 1080px; height: 1350px; overflow: hidden; color: var(--ink); font-family: 'GC Nunito', Georgia, serif; }
   /* The crinkle: a lit fractal noise, fixed seed per page so a re-render is identical. */
-  .paper { position: absolute; inset: 0; }
-  .grain { position: absolute; inset: 0; opacity: .16; mix-blend-mode: multiply; }
+  .paper { position: absolute; left: 0; top: 0; }
+  .grain { position: absolute; left: 0; top: 0; opacity: .16; mix-blend-mode: multiply; }
   .brand { position: absolute; top: 84px; left: 96px; font: 600 24px/1 'GC Plex Mono', monospace; letter-spacing: .22em; }
   .body { position: absolute; left: 96px; right: 96px; top: 300px; }
   .kicker { font: 600 30px/1.2 'GC Plex Mono', monospace; letter-spacing: .12em; text-transform: uppercase; color: var(--soft); margin-bottom: 56px; }
@@ -35,26 +35,32 @@
   .foot { position: absolute; left: 96px; right: 96px; bottom: 84px; display: flex; justify-content: space-between;
     font: 600 22px/1 'GC Plex Mono', monospace; letter-spacing: .18em; color: var(--soft); }
   .portrait, .portrait body, .portrait .page { height: 1920px; }
-  .portrait .paper, .portrait .grain { height: 1920px; }
   .portrait .brand { top: 270px; }
   .portrait .body { top: 560px; }
   .portrait .source { bottom: 470px; }
   .portrait .foot { bottom: 380px; }
+  /* Landscape (1920 by 1080): the newsletter cover and teaser. */
+  .landscape, .landscape body, .landscape .page { width: 1920px; height: 1080px; }
+  .landscape .brand { top: 90px; left: 140px; }
+  .landscape .body { left: 140px; right: 140px; top: 250px; }
+  .landscape .line { font-size: 96px; }
+  .landscape .source { left: 140px; right: 140px; bottom: 150px; }
+  .landscape .foot { left: 140px; right: 140px; bottom: 90px; }
 </style>
 </head>
 <body>
 <div class="page" id="page">
-  <svg class="paper" width="1080" height="1920" viewBox="0 0 1080 1920" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+  <svg class="paper" width="1920" height="1920" aria-hidden="true">
     <filter id="crinkle" x="0" y="0" width="100%" height="100%">
       <feTurbulence id="turb" type="fractalNoise" baseFrequency="0.0045 0.0075" numOctaves="5" seed="7" result="n"/>
       <feDiffuseLighting in="n" lighting-color="#fbf9f3" surfaceScale="7.5" result="l"><feDistantLight azimuth="235" elevation="58"/></feDiffuseLighting>
     </filter>
-    <rect width="1080" height="1920" fill="#f3f0e8"/>
-    <rect width="1080" height="1920" filter="url(#crinkle)" opacity=".95"/>
+    <rect width="1920" height="1920" fill="#f3f0e8"/>
+    <rect width="1920" height="1920" filter="url(#crinkle)" opacity=".95"/>
   </svg>
-  <svg class="grain" width="1080" height="1920" aria-hidden="true">
+  <svg class="grain" width="1920" height="1920" aria-hidden="true">
     <filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix type="saturate" values="0"/></filter>
-    <rect width="1080" height="1920" filter="url(#g)"/>
+    <rect width="1920" height="1920" filter="url(#g)"/>
   </svg>
   <div class="brand">GUIDED CHILDHOOD</div>
   <div class="body"><div class="kicker" id="kicker"></div><div id="lines"></div></div>
@@ -82,12 +88,13 @@
   // Portrait (1080 by 1920) for Reels and Stories: the same page, taller, with
   // the brand and footer moved inside the platform safe zones.
   if (p.h === 1920) document.documentElement.classList.add('portrait')
+  if (p.w === 1920) document.documentElement.classList.add('landscape')
   // One size per page: shrink every line together until the longest fits on one
   // line, never below 50px. Below that the line wraps rather than shrinking further.
   document.fonts.ready.then(() => {
     const lines = [...document.querySelectorAll('.line')]
     const box = el('lines').clientWidth
-    let size = 74
+    let size = p.w === 1920 ? 96 : 74
     lines.forEach((l) => l.classList.add('fit'))
     const widest = () => Math.max(0, ...lines.map((l) => l.scrollWidth))
     while (size > 50 && widest() > box) { size -= 2; lines.forEach((l) => { l.style.fontSize = size + 'px' }) }

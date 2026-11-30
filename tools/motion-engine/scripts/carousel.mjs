@@ -25,6 +25,10 @@ if (!specPath) { console.error('usage: node scripts/carousel.mjs <carousel.json>
 const spec = JSON.parse(readFileSync(resolve(specPath), 'utf8'))
 const outIdx = args.indexOf('--out')
 const outDir = resolve(outIdx > -1 ? args[outIdx + 1] : join(dirname(resolve(specPath)), 'carousel'))
+// --landscape renders 1920 by 1080 (a newsletter cover or teaser) instead of 1080 by 1350.
+const LANDSCAPE = args.includes('--landscape')
+const W = LANDSCAPE ? 1920 : 1080
+const H = LANDSCAPE ? 1080 : 1350
 
 /** The text whose figures may appear: cleared figures for a radar story, the approved copy otherwise. */
 export function clearedText(spec) {
@@ -53,23 +57,34 @@ const { chromium } = require('playwright')
 // browser lives at /opt/pw-browsers/chromium. On a laptop Playwright finds its own.
 const PW = '/opt/pw-browsers/chromium'
 const browser = await chromium.launch(existsSync(PW) && !process.env.CAROUSEL_OWN_BROWSER ? { executablePath: PW } : {})
-const page = await browser.newPage({ viewport: { width: 1080, height: 1350 }, deviceScaleFactor: 1 })
-const slug = spec.notForPublication ? 'demo' : `gdc-${spec.gdc}`
+const page = await browser.newPage({ viewport: { width: W, height: H }, deviceScaleFactor: 1 })
+const slug = spec.notForPublication ? 'demo' : spec.gdc ? `gdc-${spec.gdc}` : `newsletter-${spec.edition}`
 const pngs = []
 const jpegs = []
 const total = spec.pages.length
 for (const [i, p] of spec.pages.entries()) {
-  const data = { kicker: p.kicker, lines: p.lines, footer: spec.footer, index: i + 1, total, seed: 7 + i * 11, source: i === total - 1 ? spec.source : '' }
+  const data = { kicker: p.kicker, lines: p.lines, footer: spec.footer, index: i + 1, total, seed: 7 + i * 11, source: i === total - 1 ? spec.source : '', w: W }
   // A query per page forces a fresh load; a hash change alone keeps the old page.
   await page.goto(`${pathToFileURL(TEMPLATE).href}?page=${i + 1}#${encodeURIComponent(JSON.stringify(data))}`)
   await page.waitForSelector('body[data-ready="1"]')
   // JPEG at quality 92: the paper grain makes a PNG about 1.5 MB a slide for no
   // visible gain, and Instagram recompresses to JPEG anyway.
-  const file = join(outDir, `${slug}-slide-${i + 1}.jpg`)
-  await page.screenshot({ path: file, type: 'jpeg', quality: 92, clip: { x: 0, y: 0, width: 1080, height: 1350 } })
+  const file = join(outDir, `${slug}-${LANDSCAPE ? 'landscape' : 'slide'}-${i + 1}.jpg`)
+  await page.screenshot({ path: file, type: 'jpeg', quality: 92, clip: { x: 0, y: 0, width: W, height: H } })
   pngs.push(file)
   jpegs.push(readFileSync(file))
 }
+// A single cover page (spec.cover), landscape, no page count: the newsletter header image.
+if (spec.cover) {
+  await page.setViewportSize({ width: 1920, height: 1080 })
+  const data = { kicker: spec.cover.kicker, lines: spec.cover.lines, footer: spec.cover.footer || '', index: 0, total: 0, seed: 5, source: '', w: 1920 }
+  await page.goto(`${pathToFileURL(TEMPLATE).href}?cover=1#${encodeURIComponent(JSON.stringify(data))}`)
+  await page.waitForSelector('body[data-ready="1"]')
+  const coverFile = join(outDir, `${slug}-cover.jpg`)
+  await page.screenshot({ path: coverFile, type: 'jpeg', quality: 92, clip: { x: 0, y: 0, width: 1920, height: 1080 } })
+  pngs.cover = coverFile
+}
+
 // Portrait pages, rendered at their own size for the portrait motion cut.
 const portrait = []
 if (args.includes('--portrait')) {
@@ -88,7 +103,7 @@ await browser.close()
 // The LinkedIn document: the same slides, one per page, as a PDF, printed by
 // the same browser so nothing else needs installing.
 const pdf = join(outDir, `${slug}-linkedin-carousel.pdf`)
-{
+if (!LANDSCAPE) {
   const b = await chromium.launch(existsSync(PW) && !process.env.CAROUSEL_OWN_BROWSER ? { executablePath: PW } : {})
   const pg = await b.newPage()
   const imgs = jpegs.map((b) => `<img src="data:image/jpeg;base64,${b.toString('base64')}">`).join('')
@@ -99,7 +114,7 @@ const pdf = join(outDir, `${slug}-linkedin-carousel.pdf`)
 
 // The motion version: each page held long enough to read, a soft cross fade,
 // the last page held for the end hold in the settings.
-const outputs = { slides: pngs, pdf, ...(portrait.length ? { portraitSlides: portrait } : {}) }
+const outputs = { slides: [...pngs], ...(LANDSCAPE ? {} : { pdf }), ...(portrait.length ? { portraitSlides: portrait } : {}), ...(pngs.cover ? { cover: pngs.cover } : {}) }
 if (args.includes('--motion')) {
   const settings = JSON.parse(readFileSync(join(ROOT, 'config/content-engine.json'), 'utf8'))
   const endHold = settings.motion?.endHoldSeconds ?? 5
@@ -113,13 +128,13 @@ if (args.includes('--motion')) {
     let chain = frames.map((_, i) => `[${i}:v]format=yuv420p,setsar=1,fps=30[v${i}]`).join(';')
     let last = 'v0'; let offset = 0
     for (let i = 1; i < frames.length; i++) { offset += holds[i - 1]; chain += `;[${last}][v${i}]xfade=transition=fade:duration=${fade}:offset=${offset.toFixed(2)}[x${i}]`; last = `x${i}` }
-    const mp4 = join(outDir, `${slug}-motion${tag}.mp4`)
+    const mp4 = join(outDir, `${slug}-${LANDSCAPE && !tag ? 'teaser-landscape' : tag ? 'teaser-portrait' : 'motion'}.mp4`.replace('teaser-portrait', spec.edition ? 'teaser-portrait' : 'motion-portrait'))
     const ff = spawnSync('ffmpeg', ['-y', '-loglevel', 'error', ...inputs, '-filter_complex', chain, '-map', `[${last}]`, '-c:v', 'libx264', '-crf', process.env.MOTION_CRF || '23', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-an', mp4], { encoding: 'utf8' })
     if (ff.status !== 0) { console.error(ff.stderr); process.exit(1) }
     outputs[`motion${tag}`] = mp4
   }
 }
 writeFileSync(join(outDir, 'carousel-render.json'), JSON.stringify({ renderedAt: new Date().toISOString(), gdc: spec.gdc, outputs: Object.fromEntries(Object.entries(outputs).map(([k, v]) => [k, Array.isArray(v) ? v.map((x) => x.replace(ROOT + '/', '')) : v.replace(ROOT + '/', '')])) }, null, 2) + '\n')
-console.log(`PASS  ${total} slides, the LinkedIn PDF${outputs.motion ? ', the motion version' : ''}${outputs['motion-portrait'] ? ' and the portrait cut' : ''} in ${outDir.replace(ROOT + '/', '')}`)
+console.log(`PASS  ${total} ${LANDSCAPE ? 'landscape pages' : 'slides and the LinkedIn PDF'}${outputs.cover ? ', the cover' : ''}${outputs.motion ? ', the motion version' : ''}${outputs['motion-portrait'] ? ' and the portrait cut' : ''} in ${outDir.replace(ROOT + '/', '')}`)
 for (const f of Object.values(outputs).flat()) console.log(`  ${f.replace(ROOT + '/', '')}  ${Math.round(statSync(f).size / 1024)} KB`)
 
