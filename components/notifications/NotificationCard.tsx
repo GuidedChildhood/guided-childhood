@@ -25,6 +25,7 @@ function ctaLabel(n: Notification): string {
   if (n.kind === 'device' || n.kind === 'screen') return 'See the timer'
   if (n.kind === 'win') return 'Send a well done'
   if (n.kind === 'tell') return 'What to say'
+  if (n.kind === 'digi' && n.cta) return n.cta
   if (n.kind === 'digi') return n.href.includes('/printables') ? 'Open Printables' : n.href.includes('/lessons') ? 'Open Lessons' : 'Talk it through'
   return 'Open'
 }
@@ -70,11 +71,47 @@ function CardShell({ n, children }: { n: Notification; children: React.ReactNode
           </span>
         </span>
       </div>
-      <p style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.62, margin: '0 0 14px' }}>
-        {n.body}
-      </p>
+      <Teaser text={n.body} />
       {children}
     </>
+  )
+}
+
+// A teaser, not the whole thing (Justin, 30 November 2026: "the alert should
+// be shrunk to expand to see all text otherwise too much"). A DiGi news card
+// carried fourteen lines, so one alert filled the phone. Mobbin agrees across
+// Slack, Reddit, Expedia and Luma: two lines of body, then a tap for the rest.
+// Short bodies (a school reminder, "a timer is running") show whole and get no
+// toggle, because a "Read more" that reveals nothing is a broken promise.
+const TEASER_CHARS = 110
+
+function Teaser({ text }: { text: string }) {
+  const [open, setOpen] = useState(false)
+  const long = text.length > TEASER_CHARS
+  const toggle = (e: React.MouseEvent) => {
+    // The card is a link; reading more must not open it.
+    e.preventDefault()
+    e.stopPropagation()
+    setOpen(o => !o)
+  }
+  return (
+    <div style={{ margin: '0 0 14px' }}>
+      <p style={{
+        fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.55, margin: 0, whiteSpace: 'pre-line',
+        ...(long && !open ? { display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical' as const, overflow: 'hidden' } : {}),
+      }}>
+        {text}
+      </p>
+      {long && (
+        <button onClick={toggle} aria-expanded={open} style={{
+          background: 'none', border: 'none', padding: '6px 0', minHeight: 44, cursor: 'pointer',
+          fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)',
+          textDecoration: 'underline', textUnderlineOffset: 3,
+        }}>
+          {open ? 'Show less' : 'Read more'}
+        </button>
+      )}
+    </div>
   )
 }
 
