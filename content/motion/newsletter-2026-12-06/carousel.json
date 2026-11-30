@@ -1,0 +1,17 @@
+{
+  "schema": "gc.evidence-carousel/1.0",
+  "edition": "2026-12-06",
+  "title": "Newsletter, Sunday 6 December 2026: I asked Mumsnet for feedback. Here is what it was worth.",
+  "status": "Words approved by Justin, 30 November 2026 (\"newsletter approved\"). Cover and teasers built from the approved text.",
+  "clearedFrom": ["content/packs/2026-11-27-mumsnet-and-ai/newsletter.md"],
+  "draft": false,
+  "footer": "THE GUIDED CHILDHOOD NEWSLETTER",
+  "source": "This week's newsletter. Sources inside.",
+  "cover": { "kicker": "The Guided Childhood newsletter", "lines": ["I asked Mumsnet for feedback.", "==Rude, and right.=="] },
+  "pages": [
+    { "kicker": "This week", "lines": ["I asked Mumsnet for feedback.", "==It was rude, and it was right.=="] },
+    { "kicker": "What the thread fixed", "lines": ["A bedtime line any child could argue with.", "A page that didn't say what came next."] },
+    { "kicker": "AI and writing", "lines": ["An editor of your words is fine.", "==The author is not.=="] },
+    { "kicker": "Before you trust a new app", "role": "practical", "lines": ["Who is behind it?", "Can you type the address yourself?", "==What happens to what you tell it?=="] }
+  ]
+}
