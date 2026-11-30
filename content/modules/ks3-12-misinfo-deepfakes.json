@@ -184,17 +184,26 @@
       "meta": "3h · Shared 48,200 times",
       "text": "BREAKING: England captain caught on camera saying he is DONE with the national team and wants to play for their biggest rivals. Watch before it gets taken down 👇",
       "type": "scenario",
-      "image": "🎬",
       "label": "Evidence item one",
       "phase": "teach",
       "stats": "❤ 89.2K   ↻ 48.2K   💬 12.4K",
       "avatar": "⚽",
       "handle": "transfer.insider",
       "prompt": "Real or made? Vote now, hands up. Then be honest: how would you actually know?",
-      "script": "Straight in, they do not need a warm up, they have just had one. Run the vote and count the hands both ways, fast. Then the reveal: it does not matter which way the class voted, because nobody in this room can tell by looking. Not you, not me. Let that sit for a second. That discomfort is the lesson starting.",
+      "script": "Straight in, they do not need a warm up, they have just had one. Run the vote and count the hands both ways, fast. Then the reveal: it does not matter which way the class voted, because nobody in this room can tell by looking. Not you, not me. Let that sit for a second. That discomfort is the lesson starting. Play it first and take the vote before anyone is told anything. Then press Show the giveaways, and let the room find each one on the screen.",
       "minutes": 1,
       "platform": "feed",
-      "extension": true
+      "extension": true,
+      "media": {
+        "kind": "video",
+        "src": "https://schools.guidedchildhood.com/clips/fakes/captain.mp4",
+        "alt": "A shaky phone clip of a footballer in a white top in a floodlit stadium tunnel, saying to camera that he is done with the team. He is an invented person, made by a computer for this lesson.",
+        "tells": [
+          "The tunnel walls repeat like a mirror, which a real tunnel does not",
+          "No badge, no club, no name: nothing to check",
+          "No other news site has it"
+        ]
+      }
     },
     {
       "body": "Some of what you see online is real. Some is edited. And some is made entirely by a computer: faces, voices, whole events that never happened. The three look identical at first glance. That is not a reason to panic. It is a reason to check, and checking takes under a minute once you know the three questions.",
@@ -280,7 +289,12 @@
         "Believe",
         "Pause",
         "Do not share"
-      ]
+      ],
+      "voice": {
+        "src": "https://schools.guidedchildhood.com/clips/fakes/orbit-three-checks.mp3",
+        "who": "Orbit",
+        "transcript": "Check one: who made this? And how do they know? A name you can follow, or nothing behind the claim? Check two: what do other places say? One post is a claim. Three places agreeing starts to be evidence. Check three: how is it trying to make me feel? Big instant feelings are the doorway most fakes aim for."
+      }
     },
     {
       "mode": "pairs",
@@ -297,17 +311,27 @@
       "meta": "1d · Public group · Shared 118,000 times",
       "text": "Scientists CONFIRM a common breakfast food is slowly harming children. The mainstream media will not report this. Share so every parent sees it!!",
       "type": "scenario",
-      "image": "🥣",
       "label": "Evidence item two",
       "phase": "teach",
       "stats": "❤ 231K   ↻ 118K   💬 44K",
       "avatar": "🧪",
       "handle": "Wellness Truth Daily",
       "prompt": "Which check fails first? Thirty seconds with your partner, then verdicts with reasons.",
-      "script": "Pair talk, thirty seconds. The answer you are fishing for: check one fails instantly, scientists confirm with no scientist named and no link is a claim with nobody behind it. Bonus if anyone spots the share so every parent sees it line, that is check three firing too. Fakes usually fail more than one check at once.",
+      "script": "Pair talk, thirty seconds. The answer you are fishing for: check one fails instantly, scientists confirm with no scientist named and no link is a claim with nobody behind it. Bonus if anyone spots the share so every parent sees it line, that is check three firing too. Fakes usually fail more than one check at once. Play it first and take the vote before anyone is told anything. Then press Show the giveaways, and let the room find each one on the screen.",
       "minutes": 2,
       "platform": "feed",
-      "extension": true
+      "extension": true,
+      "media": {
+        "kind": "image",
+        "src": "https://schools.guidedchildhood.com/clips/fakes/breakfast.jpg",
+        "alt": "A worried woman in a lab coat holds up a bowl of cereal under a red banner that says CONFIRMED. She is an invented person, made by a computer for this lesson.",
+        "tells": [
+          "The bottle label is nonsense letters",
+          "The name badge is squiggles, so there is no name to check",
+          "The spoon melts into the bowl",
+          "No scientist named, no study linked"
+        ]
+      }
     },
     {
       "type": "choice",
@@ -362,19 +386,28 @@
       "extension": true
     },
     {
-      "meta": "Voice message · 0:42",
+      "meta": "Voice message · 0:14",
       "text": "listen to this 😳 it is DEFINITELY him, you can literally hear his voice, he admits the whole thing",
       "type": "scenario",
-      "image": "🎧",
       "label": "Evidence item three",
       "phase": "teach",
       "avatar": "🏀",
       "handle": "Jay 🏀",
       "prompt": "A voice that sounds exactly right, sent by a friend you trust. Does that change which checks we run?",
-      "script": "The trap here is the trusted friend. Jay is not lying, Jay is fooled, that is misinformation from your keywords. The checks do not care who delivered the claim or what format it arrived in. A voice is now just another thing a computer can make.",
+      "script": "The trap here is the trusted friend. Jay is not lying, Jay is fooled, that is misinformation from your keywords. The checks do not care who delivered the claim or what format it arrived in. A voice is now just another thing a computer can make. Play it first and take the vote before anyone is told anything. Then press Show the giveaways, and let the room find each one on the screen.",
       "minutes": 2,
       "platform": "message",
-      "extension": true
+      "extension": true,
+      "media": {
+        "kind": "audio",
+        "src": "https://schools.guidedchildhood.com/clips/fakes/voice-note.mp3",
+        "alt": "A voice note of a boy saying: \"Yeah, alright. It was me. I took the trophy out of the cabinet. Just, don't tell anyone, yeah?\" The voice was made by a computer for this lesson.",
+        "tells": [
+          "Too clean: no room noise, no phone hiss",
+          "It arrived with nothing to check it against",
+          "A voice can be made now, so ask the person yourself"
+        ]
+      }
     },
     {
       "src": "https://schools.guidedchildhood.com/clips/hf_20260911_091451_ec7ebc00-4417-4e6d-96f9-14bb076596df.mp4",
@@ -540,7 +573,12 @@
       ],
       "script": "Return to the hands up count from the start of the lesson: who thought they could spot a fake by looking? Ask it again now and let the room notice what changed. Then the recap, read by pupils, one point each.",
       "heading": "What to remember",
-      "minutes": 2
+      "minutes": 2,
+      "voice": {
+        "src": "https://schools.guidedchildhood.com/clips/fakes/orbit-recap.mp3",
+        "who": "Orbit",
+        "transcript": "You cannot tell real from made just by looking anymore. The checks do what your eyes cannot."
+      }
     },
     {
       "text": "I check before I share, because I cannot tell by looking.",
