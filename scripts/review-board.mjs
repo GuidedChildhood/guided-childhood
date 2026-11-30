@@ -33,6 +33,7 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync, readdirSync, rmSync } from 'node:fs'
 import { dirname, join, relative } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
+import { spawnSync } from 'node:child_process'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
 
@@ -51,6 +52,26 @@ export const LENSES = [
   { id: 'business-running', n: 12, name: 'Business running', question: 'Is everything moving, and is nothing stuck?' },
 ]
 const LENS_IDS = new Set(LENSES.map(l => l.id))
+
+/**
+ * The five headings Justin reads (30 November 2026, "five headings"). The
+ * twelve lenses stay underneath. A heading's score is the floor of its lenses'
+ * average, so it reaches ten only when every lens under it is ten.
+ */
+export const HEADINGS = [
+  { id: 'worth', name: 'Worth paying for', lenses: ['value-above-ai', 'will-pay', 'solves-problem'] },
+  { id: 'easy', name: 'Easy to use', lenses: ['simplicity-flow', 'ux-expert'] },
+  { id: 'back', name: 'Keeps them coming back', lenses: ['keeps-coming-back'] },
+  { id: 'found', name: 'Found by parents', lenses: ['right-audience', 'marketing', 'search'] },
+  { id: 'running', name: 'Business running', lenses: ['business-running', 'competitor-watch', 'ai-tools-watch'] },
+]
+
+/** A heading's score from one run's scores, or null when none of its lenses scored. */
+export function headingScore(scores, heading) {
+  const got = heading.lenses.map(id => scores?.[id]).filter(Number.isInteger)
+  if (!got.length) return null
+  return Math.floor(got.reduce((a, b) => a + b, 0) / got.length)
+}
 
 /** How many days a task gets, by owner and size, when the run gives no date. */
 const DUE_DAYS = { justin: 7, small: 7, medium: 14, large: 28 }
@@ -186,9 +207,13 @@ export function ingest(state, run) {
     for (const g of v.added_gaps || []) (card.gaps ||= []).push(g)
   }
 
+  const prevRun = state.board.runs.filter(r => r.date < date).slice(-1)[0] || null
+  const strings = (xs, max) => (Array.isArray(xs) ? xs : []).filter(x => typeof x === 'string' && x.trim()).map(x => x.trim()).slice(0, max)
   const entry = {
     date,
     report: run.report || null,
+    did: strings(run.did, 8),
+    lessons: strings(run.chief?.lessons, 3),
     one_thing: run.chief?.one_thing || null,
     roundup: run.chief?.roundup || null,
     scores: {},
@@ -203,6 +228,9 @@ export function ingest(state, run) {
     if (gap?.fix) entry.top_gap[c.lens] = gap.fix
     if (c.skeptic) entry.skeptic[c.lens] = c.skeptic
   }
+  // The board checks its own advice: every task closed since the last run, and
+  // how the lenses it named moved. A fix that moved nothing is a lesson.
+  entry.fix_outcomes = fixOutcomes(state.tasks.tasks, prevRun, entry)
   const runs = state.board.runs.filter(r => r.date !== date)
   runs.push(entry)
   runs.sort((a, b) => a.date.localeCompare(b.date))
@@ -258,6 +286,66 @@ export function ingest(state, run) {
     }
   }
   return { date, lenses: cards.length, lowered, added, updated, closed }
+}
+
+/** Tasks closed after the previous run and up to this one, with how their lenses moved. */
+export function fixOutcomes(tasks, prevRun, entry) {
+  if (!prevRun) return []
+  return tasks
+    .filter(t => t.status === 'done' && isDate(t.closed) && t.closed > prevRun.date && t.closed <= entry.date)
+    .map(t => {
+      const moved = {}
+      for (const id of t.lenses || []) {
+        const now = entry.scores[id]
+        const before = prevRun.scores[id]
+        if (Number.isInteger(now) && Number.isInteger(before)) moved[id] = now - before
+      }
+      return { id: t.id, moved }
+    })
+}
+
+/**
+ * What the board has learned, for the start of the next run: its last ten
+ * lessons, the fix outcomes of the last four runs, and the tasks Justin
+ * dropped, which it must never suggest again.
+ */
+export function learnings(state) {
+  const runs = state.board.runs
+  const lessons = runs.flatMap(r => (r.lessons || []).map(l => ({ date: r.date, text: l }))).slice(-10)
+  const outcomes = runs.slice(-4).flatMap(r => (r.fix_outcomes || []).map(o => ({ date: r.date, ...o })))
+  const dropped = state.tasks.tasks.filter(t => t.status === 'dropped')
+  const out = ['# What the review board has learned', '']
+  out.push('## Lessons it wrote for itself (newest last)', '')
+  out.push(...(lessons.length ? lessons.map(l => `- ${l.date}: ${l.text}`) : ['- none yet']), '')
+  out.push('## Did its fixes move anything? (last four runs)', '')
+  out.push(...(outcomes.length ? outcomes.map(o => {
+    const parts = Object.entries(o.moved).map(([id, d]) => `${LENSES.find(l => l.id === id)?.name ?? id} ${d > 0 ? `up ${d}` : d < 0 ? `down ${-d}` : 'no change'}`)
+    return `- ${o.date}: ${o.id}: ${parts.length ? parts.join(', ') : 'named no scored lens'}`
+  }) : ['- nothing closed between runs yet']), '')
+  out.push('## Justin dropped these: never suggest them again, in any wording', '')
+  out.push(...(dropped.length ? dropped.map(t => `- ${t.id}: ${shortTitle(t.title)}${t.note ? ` (${t.note})` : ''}`) : ['- none']), '')
+  return out.join('\n')
+}
+
+/**
+ * Task ids named by merges on main. `log` is the text of
+ * `git log origin/main --merges --since=<date> --format=%H%x09%s%x09%b`.
+ * Returns [{ id, proof }] for open tasks whose id appears in a merge.
+ */
+export function mergedTaskIds(state, log) {
+  const open = state.tasks.tasks.filter(t => t.status === 'open')
+  const found = []
+  for (const line of String(log || '').split('\n')) {
+    if (!line.trim()) continue
+    const [sha, ...rest] = line.split('\t')
+    const text = rest.join(' ')
+    for (const t of open) {
+      if (found.some(f => f.id === t.id)) continue
+      const re = new RegExp(`(^|[^a-z0-9-])${t.id.replace(/[-]/g, '\\-')}([^a-z0-9-]|$)`)
+      if (re.test(text)) found.push({ id: t.id, proof: `merge ${sha.slice(0, 8)}: ${text.slice(0, 120).trim()}` })
+    }
+  }
+  return found
 }
 
 // ── answers to the questions ─────────────────────────────────────────────────
@@ -371,7 +459,7 @@ export function notWorking(state, on = today()) {
   }
   const claudeLate = state.tasks.tasks.filter(t => t.owner === 'claude' && isWaiting(t, on) && t.due < on)
   const topLate = claudeLate.filter(t => t.priority === 1)
-  for (const t of topLate) out.push(`Claude's top fix is ${whenText(t, on)}: ${lowerFirst(shortTitle(t.title, 100, 'problem'))}.`)
+  for (const t of topLate) out.push(`Claude's top fix is ${whenText(t, on)}: ${lowerFirst(shortTitle(t.title, 100, 'problem'))}`.replace(/([^…])$/, '$1.'))
   const rest = claudeLate.length - topLate.length
   if (rest > 0) out.push(`${rest} more of Claude's own tasks are late, so the scores will not move until a session picks them up.`)
   return out
@@ -527,6 +615,22 @@ export function renderDashboard(state) {
   const tens = run ? Object.values(run.scores).filter(s => s === 10).length : 0
   const total = run ? Object.keys(run.scores).length : LENSES.length
 
+  // What the board did, in plain words (Justin, 30 November 2026: "let me
+  // know what it is all doing"). Built from the run, never invented.
+  const moved = run && prev ? LENSES.filter(l => Number.isInteger(run.scores[l.id]) && Number.isInteger(prev.scores[l.id]) && run.scores[l.id] !== prev.scores[l.id]).length : 0
+  const outcomes = run?.fix_outcomes || []
+  const helped = outcomes.filter(o => Object.values(o.moved).some(d => d > 0)).length
+  const boardLine = !run ? 'The board has not run yet.' : [
+    `On ${fmtDate(run.date)} I checked ${total} things${prev ? `; ${moved === 0 ? 'none moved' : `${moved} moved`} since ${fmtDate(prev.date)}` : ''}.`,
+    outcomes.length ? `${outcomes.length} fix${outcomes.length === 1 ? '' : 'es'} landed since the run before, and ${helped === 0 ? 'none' : helped} lifted a score.` : '',
+  ].filter(Boolean).join(' ')
+  const headingRow = h => {
+    const sc = run ? headingScore(run.scores, h) : null
+    const before = prev ? headingScore(prev.scores, h) : null
+    const delta = sc !== null && before !== null ? sc - before : null
+    return `<li class="heading ${sc === null ? 'none' : band(sc)}"><span class="h-name">${esc(h.name)}</span><span class="h-score">${sc ?? '?'}<span class="of">/10</span></span>${delta ? `<span class="chip ${delta > 0 ? 'up' : 'down'}">${delta > 0 ? 'up' : 'down'} ${Math.abs(delta)}</span>` : ''}</li>`
+  }
+
   const summary = [
     todo.length ? `${todo.length} thing${todo.length === 1 ? '' : 's'} for you${late ? `, ${late} late` : ''}.` : 'Nothing for you to do.',
     broken.length ? `${broken.length} thing${broken.length === 1 ? '' : 's'} not working.` : 'Nothing broken.',
@@ -637,6 +741,15 @@ section > h2 { font-size: 22px; font-weight: 900; margin-bottom: 10px; display: 
 .fold .fold { border-color: var(--line); background: var(--bg); }
 .one { background: var(--butter); color: #1A1A2E; border-radius: 14px; padding: 12px 14px; font-weight: 800; box-shadow: 0 5px 0 var(--butter-dark); }
 .one .eyebrow { color: #52422A; }
+.board-line { font-weight: 700; color: var(--ink-soft); margin-bottom: 10px; }
+.headings { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 8px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); }
+.heading { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px; display: flex; align-items: center; gap: 8px; }
+.h-name { font-weight: 800; flex: 1; }
+.h-score { font-weight: 900; font-size: 22px; font-variant-numeric: tabular-nums; }
+.h-score .of { font-size: 13px; color: var(--muted); font-weight: 700; }
+.heading.low .h-score { color: var(--bad); } .heading.mid .h-score { color: var(--warn); } .heading.ten .h-score { color: var(--ok); }
+.did, .lessons ul { margin: 0; padding-left: 20px; display: grid; gap: 6px; font-size: 15px; }
+.lessons { margin-top: 12px; background: var(--butter-lt); border-radius: 14px; padding: 12px 14px; display: grid; gap: 6px; }
 .grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); }
 .lens { background: var(--bg); border-radius: 14px; padding: 12px; display: grid; gap: 8px; align-content: start; min-width: 0; }
 .lens-head { display: flex; align-items: baseline; gap: 8px; }
@@ -688,16 +801,25 @@ section > h2 { font-size: 22px; font-weight: 900; margin-bottom: 10px; display: 
     ${broken.length ? `<ul class="alerts">${broken.map(b => `<li>${esc(b)}</li>`).join('')}</ul>` : '<p class="clear">Nothing is broken.</p>'}
   </section>
 
+  <section aria-labelledby="board-h">
+    <h2 id="board-h">What the board did</h2>
+    <p class="board-line">${esc(boardLine)}</p>
+    ${run ? `<ul class="headings">${HEADINGS.map(headingRow).join('')}</ul>` : ''}
+    ${run?.did?.length ? `<ul class="did">${run.did.map(d => `<li>${esc(d)}</li>`).join('')}</ul>` : ''}
+    ${run?.lessons?.length ? `<div class="lessons"><p class="eyebrow">What it learned this week</p><ul>${run.lessons.map(l => `<li>${esc(l)}</li>`).join('')}</ul></div>` : ''}
+  </section>
+
   ${fold('Everything else', run ? `${tens} of ${total} at ten · run ${fmtDate(run.date)}` : 'no run yet', `
     ${run?.one_thing ? `<div class="one"><p class="eyebrow">The one thing this week</p><p>${esc(run.one_thing)}</p></div>` : ''}
-    ${fold('The twelve scores', `${tens} of ${total} at ten`, `<div class="grid">${LENSES.map(lensCard).join('\n')}</div>`)}
+    ${HEADINGS.map(h => fold(esc(h.name), run && headingScore(run.scores, h) !== null ? `${headingScore(run.scores, h)} out of 10 · ${h.lenses.length} check${h.lenses.length === 1 ? '' : 's'}` : 'not scored', `<div class="grid">${h.lenses.map(id => lensCard(LENSES.find(l => l.id === id))).join('\n')}</div>`)).join('\n    ')}
     ${fold("Claude's list", `${claude.length} open`, plainList([...claude].sort(byPri), t => whenText(t, on)))}
     ${snoozed.length ? fold('Your snoozed tasks', `${snoozed.length}`, plainList(snoozed, t => `back ${fmtDate(t.snooze_until)}`)) : ''}
     ${doneRecent.length ? fold('Done in the last fortnight', `${doneRecent.length}`, plainList(doneRecent, t => `done ${fmtDate(t.closed)}`)) : ''}
     ${run?.roundup ? fold('The round up', 'from the chief of staff', `<p class="roundup">${esc(run.roundup)}</p>`) : ''}
     ${fold('Every week so far', `${runs.length} run${runs.length === 1 ? '' : 's'}`, history)}
     <div class="how">
-      <p>The board runs every Friday. Twelve lenses score the platform out of ten, a skeptic challenges any nine or ten, and the chief of staff turns the gaps into the tasks above.</p>
+      <p>The board runs every Friday. Twelve checks score the platform out of ten under five headings, a skeptic challenges any nine or ten, and the chief of staff turns the gaps into the tasks above.</p>
+      <p>It learns from its own record: it checks whether last week's fixes moved a score, writes itself up to three lessons, and never suggests a task you dropped again. Each week it also builds one small task of its own as a draft pull request for you to merge.</p>
       <p>Done and Not yet copy a line for Claude. Paste it into any Claude session and your answer is recorded. Every session also asks you once a day.</p>
       ${run?.report ? `<p>Full report, with strengths, gaps and sources: <code>${esc(run.report)}</code></p>` : ''}
     </div>
@@ -907,6 +1029,22 @@ function main(argv) {
     }
     return 0
   }
+  if (cmd === 'learnings') {
+    console.log(learnings(state))
+    return 0
+  }
+  if (cmd === 'close-merged') {
+    const since = lastRun(state.board)?.date || addDays(today(), -14)
+    const r = spawnSync('git', ['log', 'origin/main', '--merges', `--since=${since}`, '--format=%H%x09%s%x09%b'], { encoding: 'utf8', cwd: ROOT })
+    if (r.status !== 0) throw new Error(`git log failed: ${r.stderr}`)
+    const hits = mergedTaskIds(state, r.stdout)
+    for (const h of hits) {
+      const { file } = recordAnswer(state, 'done', h.id, h.proof)
+      console.log(`${h.id}: done (${h.proof}); recorded in ${relative(process.cwd(), file)}`)
+    }
+    if (!hits.length) console.log(`no open task named by a merge since ${since}`)
+    return 0
+  }
   if (cmd === 'pulse') {
     const f = flags(rest)
     return pulseLineFromFiles({ rows: f.rows, file: f.file }).then(line => { console.log(line); return 0 })
@@ -921,7 +1059,7 @@ function main(argv) {
     console.log(`dashboard url: ${state.board.dashboard_url}`)
     return 0
   }
-  console.log('usage: npm run review-board -- alerts | ingest <run.json> | done|notyet|drop <id> [note] | snooze <id> <days> | add --owner justin --title "..." | list [--all] | pulse --rows <rows.json> | pulse --file <pulse.json> | dashboard | set-url <url>')
+  console.log('usage: npm run review-board -- alerts | ingest <run.json> | learnings | close-merged | done|notyet|drop <id> [note] | snooze <id> <days> | add --owner justin --title "..." | list [--all] | pulse --rows <rows.json> | pulse --file <pulse.json> | dashboard | set-url <url>')
   return cmd ? 1 : 0
 }
 

@@ -32,16 +32,12 @@ when `npm run context-guard` says this file is over budget. Nothing is deleted.
 | `plans/decisions-archive/2026-08.md` | 2026-08-01 to 2026-08-30 | 155 |
 | `plans/decisions-archive/2026-09.md` | 2026-09-01 to 2026-09-30 | 297 |
 | `plans/decisions-archive/2026-10.md` | 2026-10-01 to 2026-10-22 | 128 |
-| `plans/decisions-archive/2026-11.md` | 2026-11-01 to 2026-11-28 | 210 |
+| `plans/decisions-archive/2026-11.md` | 2026-11-01 to 2026-11-28 | 214 |
 
 ## The last 120 decisions
 
 Titles only. Open the archive at the line number in its own index for the full entry.
 
-- 2026-11-14 · 14 November 2026: the parent problem sweep, first ranked log · `plans/decisions-archive/2026-11.md`
-- 2026-11-14 · 14 November 2026: the answer series, email courses and child films, plan before build · `plans/decisions-archive/2026-11.md`
-- 2026-11-14 · 14 November 2026: Justin's answers on the answer series · `plans/decisions-archive/2026-11.md`
-- 2026-11-14 · 14 November 2026: the seven rules marketing video, weighed · `plans/decisions-archive/2026-11.md`
 - 2026-11-14 · 14 November 2026: James Smith on lead magnets, weighed · `plans/decisions-archive/2026-11.md`
 - 2026-11-14 · 14 November 2026: the child film inventory (Prompt D) · `plans/decisions-archive/2026-11.md`
 - 2026-11-14 · 14 November 2026: the first WhatsApp group pack, and the August briefing no longer stands alone · `plans/decisions-archive/2026-11.md`
@@ -158,89 +154,14 @@ Titles only. Open the archive at the line number in its own index for the full e
 - 2026-11-28 · 28 November 2026: nine social and AI apps in the safety guide · `plans/decisions-archive/2026-11.md`
 - 2026-11-28 · 28 November 2026: age pages for the phone question and the screen time question · `plans/decisions-archive/2026-11.md`
 - 2026-11-28 · 28 November 2026: the Christmas set, three search pages · `plans/decisions-archive/2026-11.md`
+- 2026-11-28 · 28 November 2026: DiGi reads photos, behind a gate, and the model trial says switch or keep · `plans/decisions-archive/2026-11.md`
+- 2026-11-28 · 28 November 2026: "Is this OK?" from a screenshot · `plans/decisions-archive/2026-11.md`
+- 2026-11-28 · 28 November 2026: "Something happened", the bad night entry · `plans/decisions-archive/2026-11.md`
+- 2026-11-28 · 28 November 2026: app check before they download · `plans/decisions-archive/2026-11.md`
 
 ## Not yet rolled (the last 2 days, in full)
 
 <!-- roll:index:end -->
-
-## 28 November 2026: lapsed sign ups get a second chance at the founding rate
-
-- No win back email had ever sent (32 lapsed, 0 sent): the win back sat below the weekly programme in the cron and never got the one weekly slot. It now goes first for lapsed parents.
-- Win back 1 asks "what stopped you" in one tap. Win back 2 and 3 offer a free week back, once per family, never a discount (a cut off £7.99 for life would undercut the founders). Plan: plans/2026-11-28-founder-second-chance.md, PR 1742.
-
-## 28 November 2026: search pages, the games batch and sixteen guides
-
-- Justin: double down on what search brings in. Six games added to the app safety guide (Brawl Stars, Clash Royale, Call of Duty, GTA, EA SPORTS FC, Steam), 66 pages, every fact sourced at the maker, pegi.info or the UK store listing. PEGI's 2026 paid random items rule explains the new PEGI 16s.
-- A rating based line (PEGI 18, PEGI 16) now reads as a rating, never as the maker's rule (`basis: 'rating'`).
-- App specific FAQs (lib/app-safety/app-faqs.ts) on the eight apps PostHog shows ranking, each restating a fact sourced in apps.ts.
-- Sixteen guides on DEVICE_ISSUES entries whose scripts already exist (phone in the bedroom, gaming stop, group chats, strangers and more). Guides carry FAQPage structured data and link to the matching app pages; the hub links every guide.
-- New /llms-full.txt: the answers themselves with sources, from the same data as the pages. The new app slugs still need adding to WORRY_FOR_APP in handoff.ts (all gaming, game_chat).
-
-## 28 November 2026: worry first emails, the app page question, the search page batch, RSHE posts
-
-- The welcome and day 2 emails open with the script for the parent's own ticked worry (hand picked per worry and stage). 5 of 5 sign ups in 60 days had never opened a script.
-- App pages ask the stage check's worry question under the answer and link up to two scripts; 66 new game pages, 16 guides and /llms-full.txt from a background agent.
-- RSHE mapping already covered all 57 online requirements; six school posts drafted on primary source facts. The parent portal line (RSHE guidance paras 56 to 59) is the lead.
-- Habit review top five saved in plans/2026-11-28-worry-first-and-search-pages-plan.md, for Justin to choose. PR 1740.
-
-## 28 November 2026: the AI search system and the link strategy
-
-- Justin asked to be cited as the answer and named as the service in ChatGPT, Claude, Gemini and Meta AI (Muse), with an agent and a backlink plan. The system is in plans/seo/ai-search-plan.md, the agent is .claude/agents/ai-search-scout.md, and there are 30 questions in content/seo/ai-prompts.json.
-- Baseline: cited on 0 of 30 questions and named on 0. The app pages already answer in the first sentence, so the work is Bing and Brave indexing, trusted links and the brand entity, not rewrites. Google visits are 29 to 37 a day, but only 4 percent reach the stage check.
-- The Monday SEO routine now runs the scout and updates content/seo/link-targets.md with three outreach emails for Justin to send. No bought links, swaps or fake reviews. Meta AI is tagged in PostHog and its crawlers are named in robots. PR 1744.
-
-## 28 November 2026: the upgrade page answers "why not a chatbot" first
-
-- Justin worried the product becomes a push button on AI. The upgrade page now leads, straight after what the family keeps, with a side by side table (a free chatbot against us, the chatbot given its tick for general advice), moves the eleven row parts list below the price, and adds "Why pay when I can ask a chatbot for free?" to the questions. The schools channel is the other answer: schools pay for evidence, which a chatbot cannot give.
-
-
-## 28 November 2026: DiGi reads photos, behind a gate, and the model trial says switch or keep
-
-- Justin: make DiGi a personal online safety adviser. Feature 1 of 4 (plan: plans/2026-11-28-digi-safety-adviser-plan.md). A parent can attach a photo; it goes to the model for one answer and is never stored, the thread keeps one line saying a photo was shared.
-- The image gate runs first, in code: the parent's own words (no model call), then a fail closed classifier. A possible nude or sexual image of a child gets fixed words (do not copy or send it, us included; Report Remove; CEOP; 999) and nothing else is done with it.
-- Model: the trial's switch rule is now code (trialVerdict) and shows on /dashboard/insights. No Anthropic key reaches a cloud session, so the numbers wait for Justin's button; the default stays claude-fable-5-1 until they say switch.
-- Papyrus HOPELINE247 closed in September 2026 (administration). Taken out of DiGi's prompt. Still in KS4 lesson 29 (migrations 315 to 338): needs a curriculum fix. PR 1746.
-
-## 28 November 2026: "Is this OK?" from a screenshot
-
-- Feature 2 of 4. A cleared screenshot gets one shape: what DiGi sees, the warning signs by name with the words that show them (twelve, from CEOP, NCA and IWF guidance, held once in lib/digi/screenshot-check.ts), one rung of talk tonight / act tonight / report now, and the words for the child. Never safe or unsafe.
-- The two day follow up is guaranteed: if DiGi does not book it, the route does after the reply.
-- A gated photo also comes off the parent's screen. Seven eval cases (five made up screenshots, the no upload rule in words, a second gate case). PR 1748.
-
-## 28 November 2026: "Something happened", the bad night entry
-
-- Feature 3 of 4. Five situations (saw something explicit, asked for photos, threatened with images, bullied, a stranger). Each sends fixed words first, the same every time: the next ten minutes in order (calm, keep everything, do not confront, do not pay), then up to four UK routes. DiGi adds the words for the child and the next few days; the route books check ins at one and three days.
-- Every route sits once in lib/digi/uk-routes.ts with where it was checked on 28 November. Childline, NSPCC, Internet Matters and police.uk refuse automated fetches and were confirmed indirectly: open them by eye once a term.
-- Typed words reach the same playbook only when the safeguarding check also fires. The chat now links official routes and phone numbers, nothing else. PR 1750.
-
-## 28 November 2026: app check before they download
-
-- Feature 4 of 4. "My child wants Roblox": when a parent asks about an app in our guide as a decision, DiGi gets that guide's sourced facts (unconfirmed ones marked as such), one web search for changes since the guide's check date, and one shape: the real risks at this age, the settings to change first, a stepped pathway (never yes or no), one quoted line for the agreement, and the guide link.
-- Only settings the guide lists; three eval cases, one of them for invented settings. Entry card "Before they download an app". PR 1753.
-## 28 November 2026: eleven more games in the app safety guide, ahead of Christmas
-
-- Justin: more long tail search before Christmas. Added Pokémon GO, Rocket League, Apex Legends, Valorant, Overwatch, Genshin, Free Fire, Toca Boca, Stumble Guys, Fall Guys and VRChat: 121 pages, every fact at the maker, pegi.info or the UK store listing, 28 TODO-JP-REVIEW lines where a page would not load (Epic, Blizzard, Meta, Garena).
-- Rec Room dropped: it closed for good on 1 June 2026, so there is nothing to source.
-- A store value of 'not listed' says a console and PC game has no UK listing, rather than "See the listing" with no listing behind it.
-- Names fit the 60 character title rule: Genshin (slug genshin-impact) and Toca Boca (the Toca Boca World app).
-
-## 28 November 2026: nine social and AI apps in the safety guide
-
-- Search keeps sending parents to "is [app] safe" pages, so the guide gains Facebook, Messenger, X (Twitter), Reddit, Telegram, Kick, Yubo, Meta AI and Google Gemini: 99 pages, every fact at the maker, pegi.info or the UK store listing. All nine kept; none dropped.
-- Adult oriented platforms state their own rule as a fact and the gap logic gives the pathway: Telegram's UK terms and Yubo (since 1 November 2025) set 18; X, Reddit and Kick set 13.
-- Help pages behind a bot wall (help.x.com, reddithelp, yubo.live) are flagged TODO-JP-REVIEW, 11 new in all. The page heading "The parental controls X has" reads oddly for apps with no parent tools (Telegram, X, Kick, Yubo): a follow up. PR in the branch claude/apps-batch-social-ai.
-
-## 28 November 2026: age pages for the phone question and the screen time question
-
-- Justin: double down on search. /should-my-<age>-year-old-have-a-phone for 8 to 14 and /how-much-screen-time-for-a-<age>-year-old for 4 to 15, each with a hub, built like the app age pages (lib/age-questions). Every age has its own pathway, never the number swapped; never a yes or no.
-- Screen time is honest about the guidance: the only UK number is the DfE 2026 hour a day for 2 to 5s (Best Start in Life); the CMOs (2019) and the RCPCH set none for school age, so those pages say so and name what matters more.
-- AGE_NOTES for 7 no longer says "agree a two minute warning", which contradicted migration 371.
-
-## 28 November 2026: the Christmas set, three search pages
-
-- Justin: double down on search. Three guides for the biggest device day of the year: /guides/new-phone-for-christmas, /guides/new-tablet-or-console-for-christmas, /guides/christmas-screen-time-rules. Each stands on a DEVICE_ISSUES entry (first_phone, in_game_spending, holiday_creep) and ends at the stage check.
-- Guides can now carry a checklist (`steps`), their own why, and named links; every setting named is one the device guides already hold (migrations 014, 077, 094). The checklist joins the FAQ structured data and /llms-full.txt.
-- App pages now link back to the guides that name the app. The Christmas set leads the guide list through December; move it below the worries in January.
 
 ## 29 November 2026: a founder's SEO playbook, weighed
 
@@ -261,6 +182,11 @@ Titles only. Open the archive at the line number in its own index for the full e
 - Both weeks to 11 December are full, so 074 and 075 are reserve, written to the gap the picker named: start an argument, recruit strangers and the ban lane. Source: DSIT/Savanta, 15 July 2026, read in full; 16 claims checked, 1 corrected (a hypothetical must be 16 rule, asked before the ban). PR 1761.
 - Australia one year on dropped a second week (esafety.gov.au 503), Ofcom's harmful content report too (403). Justin could download both PDFs to unlock them.
 
+## 30 November 2026: DiGi F, Ask before you tap, in the child's app
+
+- Justin approved F. The child's Planet Friend offers six worries (scam, photo, stranger, mean, upset, download). Each one gives a reviewed answer per stage from the database (30 rows, migration 412) and one Tell my grown up button. It is not AI chat: no text box, no model, so no flag was needed.
+- The photo rule is held by test and restored by code: photo, stranger and mean always open with "You are not in trouble", then stop replying, do not send anything, keep it, tell a grown up now. Childline is shown at every stage, Report Remove from Explorer up.
+- What is kept: which worry and when, only on Tell, only the parent sees it, deleted after 30 days (Justin, 30 November: nothing reads an alert after 72 hours). The privacy policy and the child's privacy note are updated. The alert leads the parent's bell and Home and opens the B playbook. The feature is not behind the paywall. PR 1770.
 ## 30 November 2026: the sample lesson gets real fakes and Orbit's voice
 
 - The review against Oak and the French lessons (plans/2026-11-30-lesson-power-review.md) found we beat Oak on motion and home, and trail the French lessons on sound, not animation. The real gap: ks3-12 asked "real or made?" about evidence shown as emoji.
@@ -290,6 +216,11 @@ Justin: "approve 060 v2". v2 replaces v1 as the approved text; founder voice rev
 - Fair run, with room to think: Fable 5.1 27/30, 2 breaches, 91%; Fable 5.2 28/30, 1 breach, 91%. Verdict KEEP: the rule refuses any candidate breach. Both breached on the same made up citation case, which the three anti fabrication rules approved today target. Rerun next Monday with them live.
 - Before any switch: the live chat cap (1600 tokens) must grow, because 5.2 thinks longer and spent a 1200 cap on thinking alone in 14 of 30 cases.
 - Weekly board: three learned rules approved, 13 platform cards published (169 family cards), the ban date now attributed (PR 1777).
+## 30 November 2026: DiGi final plan approved; the evals now send the live prompt
+
+- After a read only investigation (game invite, "he says" vs "I checked"), Justin approved plans/2026-12-digi-final-plan.md: six weeks, one PR a day. Problem map plus Casebook feed chat, Try DiGi, SEO, email, push and posts, all ending at the stage check.
+- Rulings: a calibrated yes with named conditions is a pathway, not an allow. Try DiGi starts as approved chip answers. The system checks the privacy wording for personalised emails in week 4.
+- Day 1: the weighing rules moved to lib/digi/precedence.ts (live prompt byte identical), and the evals now send them plus the tool rules at chat effort. Until now Monday scored a slightly different DiGi from the one parents get.
 ## 30 November 2026: the stage check's first question, on the search pages
 
 - Justin's fix one for the week (plans/seo/2026-11-23-plan.md). Every guide now asks "How old is your child?" under its answer, as age buttons 4 to 16; the 19 phone and screen time age pages ask four worries in place of their early button (EarlyCheck, removed).
