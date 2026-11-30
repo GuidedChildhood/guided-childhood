@@ -6,6 +6,10 @@ Built 30 November 2026, approved by Justin ("all needs to be wired in"). PR 1789
 
 Justin asked for one beautiful chart with every job, After school first, all on one page, Apple style, with a print button that works. Now: one A4 star chart per child (coloured title, a coloured pill per day, a drawn picture by every job, stars in each day's colour, Bonus stars, "All done? Screens unlocked"), previewed live at the bottom of the list page exactly as it prints. The page is an iOS style grouped list: After school jobs with the add row inside, then the child's other jobs, then the chart and Print. PR 1792.
 
+## Round 3: stars to cut out, and same as Alma
+
+The print now adds a second A4 after each chart: one happy star for every box the week needs, in that day's colour and cut to the size of the chart's boxes, plus gold Bonus stars. A switch on the page turns it off. "Same as Alma" copies a brother or sister's list across in one tap; take off whatever does not fit. PR 1793. Screenshot: after-school-list/print-stars-a4.png.
+
 ## What it is, in one line
 
 Each child's homework and home jobs for every school day, ticked off before the TV or the tablet goes on, on the phone and on the fridge.

@@ -244,3 +244,7 @@ GDC 081 to 086 claimed. App safety week handoff corrected: automatic publishing 
 
 - Justin: one beautiful chart, every job, After school first, all on one page, Apple style, print that works. One A4 star chart per child in the style of his Pinterest reference (components/quests/AfterSchoolChart.tsx), previewed live on the list page, which is now an iOS grouped list (WHOOP plan overview on Mobbin). PR 1792, no migration.
 - Print: the page link opens the print page with ?print=1, which asks for the dialog once fonts load; inside the installed iPhone app it opens in Safari instead (lib/kid/print-anywhere). Tested: the dialog opens on arrival and from the button, three children print as exactly three A4 pages.
+
+## 30 November 2026: After school stars to cut out, and same as Alma
+
+- The print adds a star sheet after each chart (components/quests/StarCutSheet.tsx): one star per box the week needs, by day colour, sized from the chart's own box (chartSizing, one copy), gold for Bonus. Nothing spare. On by default, ?stars=0 turns it off. "Same as Alma" copies a sibling's list jobs the child does not have, one buzz. PR 1793, no migration.

@@ -19,10 +19,10 @@ import AfterSchoolSheets from '@/components/quests/AfterSchoolSheets'
 export const dynamic = 'force-dynamic'
 export const metadata = { title: 'After school list to print · Guided Childhood' } // design-ok: the site wide page title pattern, not a meta line on the page
 
-export default async function AfterSchoolPrintPage({ searchParams }: { searchParams: Promise<{ child?: string; print?: string }> }) {
+export default async function AfterSchoolPrintPage({ searchParams }: { searchParams: Promise<{ child?: string; print?: string; stars?: string }> }) {
   const supabase = await createClient()
   const user = await sessionUser(supabase)
-  const { child, print } = await searchParams
+  const { child, print, stars } = await searchParams
   if (!user) redirect('/login?next=%2Fdashboard%2Fquests%2Fafter-school')
 
   const [{ data: kids }, { data: quests }] = await Promise.all([
@@ -42,5 +42,5 @@ export default async function AfterSchoolPrintPage({ searchParams }: { searchPar
   }))
   const back = `/dashboard/quests/after-school${child ? `?child=${child}` : ''}`
 
-  return <AfterSchoolSheets sheets={sheets} week={week} back={back} autoPrint={print === '1'} />
+  return <AfterSchoolSheets sheets={sheets} week={week} back={back} autoPrint={print === '1'} stars={stars !== '0'} />
 }

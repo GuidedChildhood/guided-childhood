@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import AfterSchoolChart from '@/components/quests/AfterSchoolChart'
+import StarCutSheet from '@/components/quests/StarCutSheet'
 import PrintChartButton from '@/components/quests/PrintChartButton'
 import type { ChartSection } from '@/lib/quests/after-school'
 
@@ -15,7 +16,7 @@ export type AfterSchoolSheet = {
   qr: string | null
 }
 
-export default function AfterSchoolSheets({ sheets, week, back, autoPrint = false }: { sheets: AfterSchoolSheet[]; week: string; back: string; autoPrint?: boolean }) {
+export default function AfterSchoolSheets({ sheets, week, back, autoPrint = false, stars = true }: { sheets: AfterSchoolSheet[]; week: string; back: string; autoPrint?: boolean; stars?: boolean }) {
   const withJobs = sheets.filter(s => s.sections.some(x => x.key !== 'bonus'))
   return (
     <div className="asl-print-wrap" style={{ maxWidth: 840, margin: '0 auto', padding: '20px 16px 60px' }}>
@@ -28,7 +29,7 @@ export default function AfterSchoolSheets({ sheets, week, back, autoPrint = fals
           body { zoom: 1 !important; }
           .asl-print-wrap { max-width: none !important; padding: 0 !important; margin: 0 !important; }
           .asl-page { width: 210mm; height: 297mm; max-width: none; margin: 0; border: none; border-radius: 0; box-shadow: none; break-after: page; page-break-after: always; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-          .asl-page:last-child { break-after: auto; page-break-after: auto; }
+          .asl-print-wrap > div:last-child > .asl-page:last-child { break-after: auto; page-break-after: auto; }
         }
       `}</style>
 
@@ -38,7 +39,9 @@ export default function AfterSchoolSheets({ sheets, week, back, autoPrint = fals
             ← After school list
           </Link>
           <h1 style={{ fontSize: 'var(--text-2xl)', fontWeight: 900, letterSpacing: '-0.02em', margin: 0 }}>For the fridge</h1>
-          <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink-soft)', margin: '4px 0 0' }}>Plain A4, one sheet each.</p>
+          <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink-soft)', margin: '4px 0 0' }}>
+            {stars ? 'Plain A4: each chart, then its stars to cut out.' : 'Plain A4, one sheet each.'}
+          </p>
         </div>
         {withJobs.length > 0 && <PrintChartButton auto={autoPrint} />}
       </div>
@@ -50,8 +53,15 @@ export default function AfterSchoolSheets({ sheets, week, back, autoPrint = fals
       )}
 
       {withJobs.map(s => (
-        <div key={s.id} className="asl-page">
-          <AfterSchoolChart name={s.name} sections={s.sections} week={week} qr={s.qr} />
+        <div key={s.id}>
+          <div className="asl-page">
+            <AfterSchoolChart name={s.name} sections={s.sections} week={week} qr={s.qr} />
+          </div>
+          {stars && (
+            <div className="asl-page">
+              <StarCutSheet name={s.name} sections={s.sections} />
+            </div>
+          )}
         </div>
       ))}
     </div>

@@ -1,7 +1,7 @@
 // The After school list's pure rules, checked (30 November 2026).
 // Run: node --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs scripts/check-after-school.mjs
 import assert from 'node:assert/strict'
-import { listFor, onList, proposeTicks, parseChartRead, weekdayDates, chartDays, chartSectionsFor } from '../lib/quests/after-school.ts'
+import { listFor, onList, proposeTicks, parseChartRead, weekdayDates, chartDays, chartSectionsFor, starsNeeded } from '../lib/quests/after-school.ts'
 import { objectiveTitleSet, isRealChartJob } from '../lib/quests/chart-jobs.ts'
 
 const A = 'child-a', B = 'child-b'
@@ -45,4 +45,8 @@ const sections = chartSectionsFor(quests, A)
 assert.deepEqual(sections.map(s => s.key), ['after', 'other', 'bonus'])
 assert.deepEqual(sections[0].rows.map(r => r.id), ['q1', 'q2'])
 assert.deepEqual(sections[1].rows.map(r => r.id), ['q3'], 'the other jobs, never the one off School: record')
+// The cut out stars: one per box the week needs, by day; bonus counted apart.
+const need = starsNeeded(sections)
+assert.deepEqual(need.perDay, [3, 3, 3, 3, 3, 1, 1], 'two weekday list jobs plus one daily job, Monday first')
+assert.equal(need.bonus, 7, 'the bonus row is a gold star every day')
 console.log('after school list rules: ok')

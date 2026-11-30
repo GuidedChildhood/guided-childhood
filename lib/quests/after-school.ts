@@ -212,3 +212,29 @@ export function chartSectionsFor(quests: ChartQuest[], childId: string): ChartSe
   sections.push({ key: 'bonus', title: 'Bonus stars', rows: [{ id: 'bonus', title: 'Something kind', emoji: '💛', days: CHART_DAYS.map(() => true) }] })
   return sections
 }
+
+/**
+ * Row height and star box size on the chart, in container widths. One copy, so
+ * the cut out star sheet cuts stars the exact size of the boxes they go in.
+ */
+export function chartSizing(sections: ChartSection[]): { rowH: number; box: number } {
+  const rows = sections.reduce((n, s) => n + s.rows.length, 0)
+  const room = 78 - sections.length * 5.2
+  const rowH = Math.min(9.5, room / Math.max(1, rows))
+  return { rowH, box: Math.max(4, Math.min(rowH - 1.4, 7.6)) }
+}
+
+/**
+ * The stars the week needs, per day, Monday first: one for every box on the
+ * chart that day. Bonus stars are counted apart, because they print gold.
+ */
+export function starsNeeded(sections: ChartSection[]): { perDay: number[]; bonus: number } {
+  const perDay = CHART_DAYS.map(() => 0)
+  let bonus = 0
+  for (const s of sections) for (const r of s.rows) r.days.forEach((due, i) => {
+    if (!due) return
+    if (s.key === 'bonus') bonus += 1
+    else perDay[i] += 1
+  })
+  return { perDay, bonus }
+}

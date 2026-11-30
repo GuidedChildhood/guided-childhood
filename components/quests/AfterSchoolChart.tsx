@@ -1,7 +1,7 @@
 import HappyIcon from '@/components/kid/HappyIcon'
 import { HAPPY, CRAYON } from '@gc/shared/happy-news'
 import { jobIconFor } from '@/lib/quests/job-icon'
-import { CHART_DAYS, type ChartSection } from '@/lib/quests/after-school'
+import { CHART_DAYS, chartSizing, type ChartSection } from '@/lib/quests/after-school'
 import { formatWeekBeginning } from '@/lib/quests/star-week'
 
 // One child's star chart on one A4 sheet (the After school list, round 2,
@@ -16,8 +16,8 @@ import { formatWeekBeginning } from '@/lib/quests/star-week'
 // Colours come from the Happy News palette (shared/happy-news), the crayon
 // set every printable already uses.
 
-const DAY_COLOURS = [HAPPY.coral, HAPPY.sky, HAPPY.butterDark, HAPPY.green, CRAYON.pink, CRAYON.teal, HAPPY.butter]
-const DAY_TEXT = [HAPPY.cream, HAPPY.cream, HAPPY.cream, HAPPY.cream, HAPPY.ink, HAPPY.ink, HAPPY.ink]
+export const DAY_COLOURS = [HAPPY.coral, HAPPY.sky, HAPPY.butterDark, HAPPY.green, CRAYON.pink, CRAYON.teal, HAPPY.butter]
+export const DAY_TEXT = [HAPPY.cream, HAPPY.cream, HAPPY.cream, HAPPY.cream, HAPPY.ink, HAPPY.ink, HAPPY.ink]
 const TITLE_COLOURS = [HAPPY.coral, HAPPY.sky, HAPPY.butterDark, HAPPY.green, HAPPY.ink]
 
 const SECTION_TINT: Record<ChartSection['key'], string> = {
@@ -59,13 +59,10 @@ export type AfterSchoolChartProps = {
 }
 
 export default function AfterSchoolChart({ name, sections, week, qr }: AfterSchoolChartProps) {
-  const rows = sections.reduce((n, s) => n + s.rows.length, 0)
   // Room for the job rows once the title, day pills, section bands and the
   // footer have taken theirs, in container widths. A short list gets big
   // friendly rows; a long one shrinks to fit rather than spill onto page two.
-  const room = 78 - sections.length * 5.2
-  const rowH = Math.min(9.5, room / Math.max(1, rows))
-  const box = Math.max(4, Math.min(rowH - 1.4, 7.6))
+  const { rowH, box } = chartSizing(sections)
   const label = rowH >= 7 ? 3.1 : 2.6
   const title = `${name.toUpperCase()}'S STAR CHART`
 
