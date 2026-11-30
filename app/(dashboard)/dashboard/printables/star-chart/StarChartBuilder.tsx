@@ -6,6 +6,7 @@ import { useRouter } from 'next/navigation'
 import StarChartSheet, { MAX_ROWS, penRows } from '@/components/printables/StarChartSheet'
 import SchoolWeekSheet, { type SchoolItem } from '@/components/printables/SchoolWeekSheet'
 import KidBackLink from '@/components/kid/KidBackLink'
+import HappyIcon from '@/components/kid/HappyIcon'
 import { HAPPY, HappyMasthead, Burst } from '@/components/kid/HappyNewsBits'
 import { printOrOpen, packForUrl, tickPrintableStep, fiveADayHref } from '@/lib/kid/print-anywhere'
 
@@ -262,7 +263,7 @@ export default function StarChartBuilder({
           onChange={e => setChildName(e.target.value)}
           maxLength={20}
           placeholder="Their name (optional)"
-          style={{ width: '100%', maxWidth: 340, padding: '13px 16px', borderRadius: 'var(--radius-tile)', border: 'var(--edge)', background: '#fff', fontFamily: 'var(--font-body)', fontSize: 'var(--text-md)', color: 'var(--ink)', outline: 'none', marginBottom: 26 }}
+          style={{ width: '100%', maxWidth: 340, padding: '13px 16px', borderRadius: 'var(--radius-tile)', border: 'var(--edge)', background: 'var(--white)', fontFamily: 'var(--font-body)', fontSize: 'var(--text-md)', color: 'var(--ink)', outline: 'none', marginBottom: 26 }}
         />
 
         {/* Which child, only when there is more than one named. A single child
@@ -309,6 +310,21 @@ export default function StarChartBuilder({
               })}
             </div>
           </div>
+        )}
+
+        {/* The After school list is its own sheet: the jobs that come before
+            screens, Monday to Friday, with the photo update. Offered here
+            because a parent looking for a fridge chart for homework lands on
+            this builder first. */}
+        {variant !== 'kid' && (
+          <Link href="/dashboard/quests/after-school" style={{ display: 'flex', alignItems: 'center', gap: 12, background: '#fff', border: 'var(--edge)', boxShadow: 'var(--lift)', borderRadius: 'var(--radius-btn)', padding: '13px 16px', marginBottom: 12, textDecoration: 'none', color: 'var(--ink)' }}>
+            <HappyIcon name="lock" size={30} />
+            <span style={{ flex: 1, minWidth: 0 }}>
+              <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-md)' }}>After school list</span>
+              <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', lineHeight: 1.4 }}>Homework and home jobs before screens, one sheet per child</span>
+            </span>
+            <span aria-hidden style={{ fontWeight: 900 }}>›</span>
+          </Link>
         )}
 
         {/* Their real jobs first, before our suggestions. A parent who has set
