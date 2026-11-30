@@ -22,3 +22,7 @@ Approved by Justin, 30 November 2026: "all needs to be wired in".
 
 1. A cut out star sheet printed after each child's chart: one happy star per box the week needs, in that day's colour, the same size as the chart's boxes, plus gold super stars for Bonus stars. On by default, a switch turns it off.
 2. Copy a list from one child to another ("Same as Alma"), then take off what does not fit.
+
+## Round 4 (Justin, 30 November 2026 night): "Yes photo streak works"
+
+A photo streak per child: every week a chart photo is read counts, and next week's sheet shows "N Sundays in a row" beside last week's total. A missed week quietly restarts it, never a telling off. Migration 416 (chart_photo_weeks), applied by the parent session.
