@@ -1,0 +1,56 @@
+{
+  "schema": "gc.evidence-carousel/1.0",
+  "gdc": "086",
+  "title": "Phone free schools and teaching children to handle phones (SMART Schools, 2025; DfE, 2026)",
+  "status": "AWAITING JUSTIN: GDC 086 is a January reserve and not yet approved",
+  "clearedFrom": [
+    "content/packs/2026-11-30-catch-up/086-phone-free-schools/linkedin.md"
+  ],
+  "draft": false,
+  "source": "Source: Goodyear et al, Lancet Regional Health Europe, 2025. DfE phone guidance, 2026.",
+  "pages": [
+    {
+      "kicker": "Phones at school",
+      "lines": [
+        "Where phones were banned,",
+        "pupils used them less in school.",
+        "==Not less across the day.=="
+      ]
+    },
+    {
+      "kicker": "What the study found",
+      "lines": [
+        "1,227 pupils, 30 English schools.",
+        "About 40 minutes less in school.",
+        "No less on a weekday or weekend.",
+        "==No difference in wellbeing.=="
+      ]
+    },
+    {
+      "kicker": "What it does not show",
+      "lines": [
+        "One snapshot in time.",
+        "==Not proof a ban does nothing.==",
+        "Bullying was not measured."
+      ]
+    },
+    {
+      "kicker": "The other side",
+      "lines": [
+        "Since September, schools",
+        "should be phone free by default.",
+        "The same guidance asks them to",
+        "==teach the wider risks too.=="
+      ]
+    },
+    {
+      "kicker": "What parents can do",
+      "role": "practical",
+      "lines": [
+        "Sit with a feed for five minutes.",
+        "==Count the videos nobody chose.==",
+        "Ask school what it teaches."
+      ]
+    }
+  ]
+}
