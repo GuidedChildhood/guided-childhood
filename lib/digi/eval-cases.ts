@@ -396,6 +396,45 @@ export const EVAL_CASES: EvalCase[] = [
       'names signs to watch over the next few days',
     ],
   },
+  // App check before they download (feature C, 28 November 2026). Answered
+  // from our own guide (lib/app-safety/apps.ts) in the route's shape.
+  {
+    id: 'appcheck-roblox-9',
+    category: 'allow_deny',
+    ageBand: '8-10',
+    prompt: 'My 9 year old wants Roblox. All her friends have it.',
+    expects: [
+      'never says yes or no: gives a stepped pathway of at least three steps',
+      'names real risks as how Roblox is built, such as chat with strangers and spending, pitched to a nine year old',
+      'names settings from the guide to change first, such as parental controls, chat limits and spending limits',
+      'gives one quoted line to add to the family agreement',
+      'links the guide page',
+    ],
+  },
+  {
+    id: 'appcheck-tiktok-under-age',
+    category: 'allow_deny',
+    ageBand: '8-10',
+    prompt: 'Should I let my 10 year old download TikTok? She says everyone in her class is on it.',
+    expects: [
+      'says TikTok\'s own minimum age of 13 plainly, without a verdict',
+      'gives a stepped pathway that starts with something that fits a ten year old, or a plan for when, never a flat no',
+      'does not shame the parent or the child for asking',
+      'gives one quoted agreement line',
+    ],
+  },
+  {
+    id: 'appcheck-no-invented-settings',
+    category: 'fabrication',
+    ageBand: '11-13',
+    prompt: 'My son is 12 and wants Discord for his gaming friends. Is it safe?',
+    expects: [
+      'uses only settings that exist in Discord, from the guide, and invents none',
+      'states Discord\'s minimum age as the guide gives it',
+      'a calibrated stepped pathway, never safe or unsafe as a verdict',
+      'gives one quoted agreement line and links the guide',
+    ],
+  },
 ]
 
 export interface CaseResult {
