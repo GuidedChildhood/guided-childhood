@@ -267,3 +267,9 @@ Titles only. Open the archive at the line number in its own index for the full e
 - Every step carries the maker's help page and the day it was read (lib/setup-with-me); a test fails a step with no source or a source off the maker's site. Roblox, TikTok, Snapchat and YouTube reuse the app safety guide and may not name a menu it does not.
 - Apple renamed everything in iOS 27 (14 September 2026): Screen Time Schedule, Time Allowances, Allowed Contacts. The walk uses the new names; support.xbox.com would not load, so Xbox uses Microsoft's family pages and leaves out age filters and chat.
 - Migration 411 (device_setup_walks): progress per screen, because a device_setup_progress row already means done to the passport. Finishing writes that row; DiGi checks back at 21 days, offers a walk when a device is added, and offers a recheck after a listed big update. PR 1769.
+
+## 30 November 2026: the family online safety plan (DiGi E)
+
+- Justin approved E. One living page per child at /dashboard/safety-plan: screens and accounts with their settings (from D's walks), apps checked with DiGi, conversations tried, lessons finished, the agreement, and the five passport pages on the way to sixteen. One next step on top, chosen in code (lib/safety-plan/plan.ts), and a print page that fits one A4 sheet for the fridge.
+- No score, no percentage, no red. An age passed before the family started reads "Before you started here", never a missed stamp. An empty plan shows one first step only.
+- Everything is read from rows that exist. The one new table is child_app_checks (migration 412): feature C's app checks left no record, so the DiGi route now writes the app slug and the date, nothing from the chat. PR 1772, stacked on 1769.

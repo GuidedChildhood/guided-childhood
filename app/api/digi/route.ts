@@ -431,6 +431,16 @@ export async function POST(request: Request) {
   // somebody else's child.
   const child = pickChild(children, typeof childParam === 'string' ? childParam : null)
 
+  // The family online safety plan (feature E) lists the apps checked for this
+  // child, so an app check leaves one row: the app and the day, nothing from the
+  // chat (migration 412). Fire and forget: before 412 the write simply fails.
+  if (appCheck) {
+    void supabase.from('child_app_checks').upsert(
+      { user_id: user.id, child_id: (child?.id as string | undefined) ?? null, app_slug: appCheck.slug, checked_at: new Date().toISOString() },
+      { onConflict: 'user_id,child_id,app_slug' },
+    ).then(() => {}, () => {})
+  }
+
   // THIS child's thread, so the history in DiGi's head belongs to the child
   // the parent has open. One blended family thread meant a question about one
   // child was answered with the other's recent conversation as context, which

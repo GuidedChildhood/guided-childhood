@@ -244,6 +244,9 @@ export default function SetupWalk(props: Props) {
         )}
 
         <Link href="/dashboard/devices" className="btn" style={{ width: '100%', marginTop: 20 }}>Back to devices</Link>
+        <Link href={`/dashboard/safety-plan${childId ? `?child=${childId}` : ''}`} style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', minHeight: 48, marginTop: 6, fontWeight: 800, color: 'var(--ink)' }}>
+          See {childName ? `${childName}\u2019s` : 'your'} online safety plan
+        </Link>
       </section>
     )
   }
