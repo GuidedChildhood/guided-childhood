@@ -136,7 +136,11 @@ non negotiable. Fix the JSON rather than pass a bad list through.
    none, publish a new one with `icon: "chart"` and store the URL with
    `npm run review-board -- set-url <url>`. If the Artifact tool is not
    available, say so in the pull request and the hand over.
-2. Commit to `claude/review-board-<date>`, push, and open a pull request titled
+2. Commit to `claude/review-board-<date>` exactly the way
+   `plans/review-board/routines/weekly-board.md` section 1 says (message in a
+   file, each git command its own call, never `git add -A`; a joined command
+   is refused). If the commit or push is refused, save the run on the
+   dashboard artifact as section 5a says. Push, and open a pull request titled
    `Review board <date>: <n> of 12 at ten`. It touches only
    `plans/review-board/`, so it is quick to merge, and the session alerts
    only see the new tasks once it has merged. Say that in the body.
