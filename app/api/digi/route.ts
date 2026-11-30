@@ -43,6 +43,7 @@ import { createAdminClient } from '@/lib/supabase/admin'
 import { raiseConcern } from '@/lib/concerns/raise'
 import { parseImage, parentSignalsSexualImage, userContentWithImage, IMAGE_GATE_REPLY, PHOTO_DEFAULT_MESSAGE, PHOTO_HISTORY_NOTE, PHOTO_UNCHECKED_HISTORY_NOTE, PHOTO_UNCHECKED_NOTE } from '@/lib/digi/image-input'
 import { classifyImage, type GateOutcome } from '@/lib/digi/image-gate'
+import { CHECK_SHAPE, followupForCheck } from '@/lib/digi/screenshot-check'
 
 const anthropic = new Anthropic({
   apiKey: process.env.ANTHROPIC_API_KEY ?? 'build-placeholder',
@@ -1037,7 +1038,9 @@ When a parent asks whether or for how long their child should use any device, do
       max_tokens: 900,
       system: [
         { type: 'text', text: CACHED_SYSTEM, cache_control: { type: 'ephemeral' } },
-        { type: 'text', text: learnedRules + familyContext },
+        // A cleared photo turns this into an "Is this OK?" check, whose shape
+        // goes last so it overrides the lane's format (lib/digi/screenshot-check.ts).
+        { type: 'text', text: learnedRules + familyContext + (image ? CHECK_SHAPE : '') },
       ],
       messages,
       tools: DIGI_TOOLS,
@@ -1192,6 +1195,21 @@ When a parent asks whether or for how long their child should use any device, do
       })
     }
 
+    // A screenshot check always ends with a check in two days later (feature
+    // A). The prompt asks DiGi to book it; this books it when DiGi did not, so
+    // the promise in the reply is one the product keeps.
+    if (image && !scheduledFollowup && mainResponse) {
+      try {
+        await runDigiTool({
+          supabase,
+          userId: user.id,
+          childId: (child?.id as string | undefined) ?? null,
+          ageBand: (child?.age_band as string | undefined) ?? null,
+          childName: (child?.name as string | undefined) ?? null,
+        }, 'schedule_followup', followupForCheck((child?.name as string | undefined) ?? null))
+      } catch { /* best effort, like every write after the reply */ }
+    }
+
     // DiGi learns: extract one durable memory from the exchange when there is
     // one worth keeping, so future conversations start from what is known.
     // When the memory is a concern, it also joins the same concerns ledger
@@ -1334,6 +1352,9 @@ When a parent asks whether or for how long their child should use any device, do
   // place. A tool costs a whole extra model turn, so mixing tool messages in
   // with the rest would make the ordinary case look worse than it is.
   let toolFired = false
+  // Whether DiGi booked its own follow up. A screenshot check always ends with
+  // one two days later; when the model forgets, after() books it.
+  let scheduledFollowup = false
   // Why a reply came back empty, recorded on digi_latency alongside the timings.
   //
   // The table said failure: 'empty' and nothing else, so the four failed
@@ -1465,6 +1486,7 @@ When a parent asks whether or for how long their child should use any device, do
 
           if (!wantsTool || round === 2) break
           toolFired = true
+          if (turn.toolUses.some(t => t.name === 'schedule_followup')) scheduledFollowup = true
 
           // Every tool the model asked for, then all the results in one user
           // turn. The API requires a tool_result for every tool_use id in the
