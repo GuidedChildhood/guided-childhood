@@ -17,10 +17,7 @@
       "sourceDoc": "https://docs.google.com/document/d/1IlqtRyTleYMzTUSk8x5-fkyraEsmT9eddgZXY7pfL4M/edit",
       "repoPack": "content/packs/2026-11-26-backlog-authenticity-review/GDC-060-v2.md",
       "needs": [
-        "Instagram caption",
-        "Facebook adaptation",
-        "a visual brief for each platform",
-        "motion requirements"
+        "the carousel and the Facebook card, made from the approved visual brief"
       ],
       "note": "The feedback window closes 3 December 2026, read off the consultation itself. Say so in each version. The 08:00 Mon 30 Nov slot passed unscheduled; Justin posts v2 by hand before 3 December.",
       "revision": {
@@ -40,13 +37,28 @@
       "updated": "2026-11-30",
       "familyDraft": {
         "file": "content/packs/2026-11-30-gdc-060-family/instagram-facebook.md",
-        "state": "WRITTEN, awaiting Justin's yes",
+        "state": "APPROVED by Justin 30 November 2026 (\"captions approved\")",
         "covers": [
           "Instagram caption",
           "Facebook adaptation",
           "a visual brief for each platform",
           "motion requirements"
-        ]
+        ],
+        "drive": "https://docs.google.com/document/d/1F52acdyABhuY4fQ1Jvgjs2QqNy3yqN7fMThQ7RY6geQ/edit"
+      },
+      "variants": {
+        "linkedin": {
+          "state": "WRITTEN",
+          "where": "https://docs.google.com/document/d/1IlqtRyTleYMzTUSk8x5-fkyraEsmT9eddgZXY7pfL4M/edit"
+        },
+        "instagram": {
+          "state": "WRITTEN",
+          "where": "https://docs.google.com/document/d/1F52acdyABhuY4fQ1Jvgjs2QqNy3yqN7fMThQ7RY6geQ/edit"
+        },
+        "facebook": {
+          "state": "WRITTEN",
+          "where": "https://docs.google.com/document/d/1F52acdyABhuY4fQ1Jvgjs2QqNy3yqN7fMThQ7RY6geQ/edit"
+        }
       }
     },
     {

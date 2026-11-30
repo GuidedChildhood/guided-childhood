@@ -2,8 +2,8 @@
 
 30 November 2026. Written from GDC 060 v2 (`content/packs/2026-11-26-backlog-authenticity-review/GDC-060-v2.md`),
 approved by Justin 30 November. Family voice ("we", Justin and Natalia). No
-figure here that is not in the approved post or its first comment. Draft for
-Justin's yes; nothing is posted or scheduled.
+figure here that is not in the approved post or its first comment. **APPROVED by Justin, 30 November 2026** ("captions approved"). Drive: https://docs.google.com/document/d/1F52acdyABhuY4fQ1Jvgjs2QqNy3yqN7fMThQ7RY6geQ/edit
+Nothing is posted or scheduled by Claude.
 
 Time sensitive: the EU feedback window closes 3 December 2026. After that date
 the last line of each version comes out (see the foot).
@@ -89,5 +89,5 @@ Changed: new captions, written from approved v2; no new figure
 Scenes: none
 Ten checks: 1 to 10 PASS
 Read aloud: PASS as Natalia at the school gate
-Verdict: PASS, awaiting Justin's yes
+Verdict: PASS; approved by Justin 30 November
 ```
