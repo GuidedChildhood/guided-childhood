@@ -277,6 +277,8 @@ Titles only. Open the archive at the line number in its own index for the full e
 - Justin: "build the map first". /hub/new-curriculum-mapping quotes the DfE's 29 and 30 November announcements word for word (checked on GOV.UK) and answers each line: 3 taught now, 3 part taught with the gap named, 2 for another subject. Every taught claim is held to phrases in the lessons by scripts/check-new-curriculum-map.mjs (in CI).
 - Public like the RSHE matrix, since a head asks "are we covered?" before buying. Linked from the Hub, the subject lead kit, the pricing page and the sitemap. It found that "bias", the government's own word for secondary, is not named in our Year 8 or Year 10 lessons.
 - The health scare fake was remade with real headline text, at Justin's request.
+### 30 November 2026: GDC 060 v2 approved
+Justin: "approve 060 v2". v2 replaces v1 as the approved text; founder voice review PASS stored in the pack and the completion queue; new Drive copy, the v1 doc left as it was. The 08:00 slot today passed unscheduled, so Justin posts it by hand before the consultation closes on 3 December. Instagram, Facebook and visuals still to write.
 ## 30 November 2026: the try lessons opened to Google
 
 - Search Console flagged "Excluded by noindex" on the five try a lesson pages, which were noindex on purpose from 26 November. A check of all 602 sitemap pages found none of them noindex.

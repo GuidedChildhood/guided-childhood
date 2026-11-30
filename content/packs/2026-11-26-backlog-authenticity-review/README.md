@@ -33,7 +33,7 @@ on two posts running (`config/content-engine.json`, `linkedin`).
 | GDC | State | Verdict | What changed | Clearance |
 |---|---|---|---|---|
 | 059 | APPROVED (radar) | v2 | Strawman correction cut, product turn reworded, repost ask and question dropped, first comment reworded | **Justin's renewed approval** |
-| 060 | APPROVED, Mon 30 Nov | v2 | Staccato and signposting cut, product turn reworded, the consultation ask kept (it has a real deadline), question dropped | **Justin's renewed approval** (time sensitive: closes 3 Dec) |
+| 060 | APPROVED, Mon 30 Nov | v2 | Staccato and signposting cut, product turn reworded, the consultation ask kept (it has a real deadline), question dropped | **APPROVED by Justin 30 Nov**, voice review PASS |
 | 061 | APPROVED (radar) | v2 | Invented reflection and fragment cut, repost ask and question dropped, ends on the kitchen table questions | **Justin's renewed approval** |
 | 062 | Slot Mon 7 Dec; pack QA HOLD | v2 | Opens on the finding not an invented reflection, "it makes me think" cut, the missing "source in the comments" line added | **Justin's approval of the copy**; card text and hooks still to fix at the afternoon run |
 | 063 | Slot Wed 9 Dec; pack QA HOLD | v2 | "The striking part" framing cut, missing comments line added, the first comment's date no longer reads as an uncleared figure | **Justin's approval of the copy**; card and hooks at the afternoon run |
