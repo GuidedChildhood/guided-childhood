@@ -170,6 +170,13 @@ Titles only. Open the archive at the line number in its own index for the full e
 - A link check of all 602 pages found 0 broken links; four unlinked pages are now in the home footer.
 - Adapted rather than adopted: paid tools such as SEMrush (public sitemaps instead) and Google Trends (Search Console instead). Bing, structured data and AI drafting with checks were already built.
 
+## 29 November 2026: the RSHE scheme that goes home, Phase 1
+
+- Justin: the schools headline is "The RSHE scheme that goes home". He approved a class level weekly pick that holds no child data, and Phase 1.
+- What was built is simpler than the plan. The 37 lessons already carry parent notes, and teachers already mark lessons delivered with the class names. So a delivered lesson now reaches that school's families on Home the same week: what the class learned, and the question for tea.
+- Migration 410 was applied on "Migrate": share_ref on lesson_records and school_links, plus class_this_week(). A lesson shows only after the class has had it. PR 1758.
+- Also merged: the habit fixes (day 3 "did you try the words", "when will you say it", a first win on setup) and the RSHE posts 068 to 073, all in PR 1743.
+
 ## 30 November 2026: Monday LinkedIn pass, two reserve posts from the government's own children's survey
 
 - Both weeks to 11 December are full, so 074 and 075 are reserve, written to the gap the picker named: start an argument, recruit strangers and the ban lane. Source: DSIT/Savanta, 15 July 2026, read in full; 16 claims checked, 1 corrected (a hypothetical must be 16 rule, asked before the ban). PR 1761.

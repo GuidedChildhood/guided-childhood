@@ -326,6 +326,8 @@ One tall card, 1080 x 1350, cream. Eyebrow INSIDE GUIDED CHILDHOOD. Headline "Fi
 
 ## F3 · Saturday 5 December · Happy News Saturday: the good in the Christmas list
 
+Corrected 29 November 2026 by the Sunday batch after the citation verifier: the Minecraft line (off by default could not be confirmed at source, cut), the Roblox line (a parent setting up every under 18 account was not confirmed, now a parent can link in) and the YouTube line (autoplay off by default is stated for 13 to 17 year olds, not for supervised child accounts). The meaning of the post is unchanged.
+
 ### Instagram caption
 
 The apps on the Christmas list, and the good in them.
@@ -352,11 +354,11 @@ The apps on the Christmas list, and the good in them.
 
 We spend a lot of time on the settings. This one is about why the apps are worth setting up properly at all.
 
-Minecraft is whole worlds, built block by block, alone or with friends. A child account starts with online play and chat switched off, so a younger child can build on their own first.
+Minecraft is whole worlds, built block by block, alone or with friends. On a child account, a parent decides whether online play and chat are switched on, so a younger child can build on their own first.
 
-Roblox is millions of games made by other players, to build, play and chat in. Roblox sorts accounts by age, and under 18s set theirs up with a parent.
+Roblox is millions of games made by other players, to build, play and chat in. Roblox sorts accounts by age, and a parent can link their own account to manage the controls.
 
-YouTube is somewhere to learn almost anything by watching. On a supervised child account, autoplay is off by default, and comments, uploads and live chat are switched off.
+YouTube is somewhere to learn almost anything by watching. On a supervised child account, comments, uploads and live chat are switched off, and a parent can turn autoplay off.
 
 WhatsApp is voice notes, photos and calls with the people they love. One setting, Groups set to My contacts, means only people they know can add them to a group.
 
@@ -375,9 +377,9 @@ One frame, Bloop's soft ground. Headline "The good in the Christmas list." Link 
 Format 1 and 5. Bloop leads (stage 2, 8 to 10, gaming and routines), `public/digi-squad/friends/bloop.png` or an approved Bloop mood still from `CHARACTERS.moods`, on Bloop's soft ground `#E4F0D4`, ink `#3F5E1E` accents. Bloop on cards 1 and 6 only. App names in text only, no app logos and no screenshots of the apps themselves. The gold pathway runs card to card so the swipe feels like travel.
 
 1. Eyebrow THE GOOD SIDE. Headline "The apps on the Christmas list, and the good in them." Bloop.
-2. Eyebrow MINECRAFT. Headline "Whole worlds, built block by block." Body "A child account starts with online play and chat off."
-3. Eyebrow ROBLOX. Headline "Millions of games made by players." Body "Accounts are sorted by age, set up with a parent."
-4. Eyebrow YOUTUBE. Headline "Learn almost anything by watching." Body "Autoplay is off by default on a child account."
+2. Eyebrow MINECRAFT. Headline "Whole worlds, built block by block." Body "On a child account, a parent controls online play and chat."
+3. Eyebrow ROBLOX. Headline "Millions of games made by players." Body "Accounts are sorted by age, and a parent can link in."
+4. Eyebrow YOUTUBE. Headline "Learn almost anything by watching." Body "On a child account, comments, uploads and live chat are off."
 5. Eyebrow WHATSAPP. Headline "Voice notes and calls with the people they love." Body "Groups: My contacts, so only people they know can add them."
 6. Headline "Save this for Christmas morning." Body "The rest of the settings are in the app guide." Bloop, logo mark small at the foot.
 
