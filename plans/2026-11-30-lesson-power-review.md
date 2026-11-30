@@ -80,7 +80,7 @@ already moves every slide. More would read as generic and slow the teacher.
 - **The three fakes**, all of invented people and in `schools/public/clips/fakes`:
   - `captain.mp4`: magi_2, job be24659d, 12.5 credits, converted to H.264. Its giveaway is a tunnel whose walls repeat like a mirror.
   - `breakfast.jpg`: gpt_image_2_6, job 4b9bff60, 2 credits. Its giveaways are a nonsense bottle label, a squiggle name badge and a spoon that melts into the bowl.
-  - `voice-note.mp3`: seed_audio voice Dylan, job ace134c6, about 1 credit.
+  - `voice-note.mp3`: ElevenLabs voice Archie (text2speech_v2), job dcdf8df0, chosen by Justin over two others, with a phone voice note filter and room noise added. It replaces the first take (seed_audio), which sounded machine made.
 - **Orbit's voice**: Juno, chosen by Justin. Jobs 1da4669c, d11239ed, fca01b1b and ca657b26. These are the three checks (joined into one track) and the recap line.
 - **The player**:
   - `shared/components/EvidenceMedia.tsx` shows the item with a "Made for this lesson" badge, and a Show the giveaways button that reveals the giveaways one by one.

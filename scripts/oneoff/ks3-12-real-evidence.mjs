@@ -52,13 +52,13 @@ two.script = two.script + LOOK
 
 const three = at(18, 'label', 'Evidence item three')
 delete three.image
-three.meta = 'Voice message · 0:14'
+three.meta = 'Voice message · 0:10'
 three.media = {
   kind: 'audio',
   src: CLIPS + 'voice-note.mp3',
-  alt: 'A voice note of a boy saying: "Yeah, alright. It was me. I took the trophy out of the cabinet. Just, don\'t tell anyone, yeah?" The voice was made by a computer for this lesson.',
+  alt: 'A voice note of a boy saying: "Yeah, alright. Look, it was me, okay? I took the trophy out the cabinet. Just, don\'t tell anyone, yeah?" The voice was made by a computer for this lesson.',
   tells: [
-    'Too clean: no room noise, no phone hiss',
+    'It sounds exactly like him, and that proves nothing',
     'It arrived with nothing to check it against',
     'A voice can be made now, so ask the person yourself',
   ],
