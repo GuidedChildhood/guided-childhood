@@ -280,3 +280,9 @@ Justin: "approve 081 082 083 v2". The app safety week posts replace v1 (app coun
 
 ### 1 December 2026: everything waiting approved
 Justin: "Complete all waiting" (ticked 084 and 085, 062 and 063 v2, newsletter 13 Dec, 059 061 067 v2), then "OK to all posts now". Radar packs 059, 061, 062, 063 resubmitted as v2: QA PASS, reviewed, Drive byte identical, approved. Queue: 060 (moved to Tue 1 Dec 12:00), 067, 084, 085, 086 (Mon 5 Jan) approved. New creative: 060 carousel and Facebook card, clean 062 and 063 carousels. ChatGPT handoff and the manifest in the Approval Desk. Week of 7 Dec would be four LinkedIn items with the 13 Dec newsletter: Justin decides.
+
+## 1 December 2026: the Roblox search result rewritten, as a test
+
+- The first Search Console data (connected 30 November) showed about 7,500 Google views a day at an average position of 7, but only about 0.4 percent became clicks. The Roblox age pages were seen most and clicked almost never: their result showed the bare question and the sentence "the question is how it is set up rather than whether it is allowed".
+- For Roblox only (lib/app-safety/snippets.ts), the search title now names what the page gives ("Settings, chat, Robux"), and the description gives the age's real rule first (Roblox Kids or Select, chat consent) and then what is on the page. The page itself is unchanged.
+- Read Roblox's click rate on 15 December against the other apps. Extend to the next most viewed apps only if it moved. Justin asked for it and the merge.
