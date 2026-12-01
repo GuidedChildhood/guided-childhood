@@ -393,7 +393,7 @@ export default function HappyIcon({ name, size = 40 }: { name: HappyIconName; si
           <path d="M22 14h20l4 10v30q0 5-5 5H23q-5 0-5-5V24z" fill={CRAYON.teal} />
           <path d="M18 34h28" strokeWidth="2.5" />
           <path d="M18 44h28" strokeWidth="2.5" />
-          <path d="M26 22v6" strokeWidth="2.5" stroke="#fff" />
+          <path d="M26 22v6" strokeWidth="2.5" style={{ stroke: 'var(--white)' }} />
         </svg>
       )
     case 'shoes':
