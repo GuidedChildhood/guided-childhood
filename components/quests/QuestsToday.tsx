@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useState } from 'react'
 import Link from 'next/link'
 import HappyIcon from '@/components/kid/HappyIcon'
+import ShareQrButton from '@/components/quests/ShareQrButton'
 import { questDueToday } from '@/lib/quests/due'
 import { STAR_MINUTES } from '@/lib/quests/templates'
 
@@ -52,6 +53,8 @@ export default function QuestsToday({ timeAsks = 0 }: {
   const [nudged, setNudged] = useState<Record<string, string>>({})
   // Whether there is a chart to print at all: a child, and at least one job.
   const [canPrint, setCanPrint] = useState(false)
+  // Every child by name, for the app code row at the foot of the card.
+  const [family, setFamily] = useState<Child[]>([])
 
   const nudge = useCallback(async (child: Child, left: number, first: string) => {
     setNudged(n => ({ ...n, [child.id]: 'Sending' }))
@@ -154,6 +157,7 @@ export default function QuestsToday({ timeAsks = 0 }: {
           })
         }
         setCanPrint(kids.length > 0 && quests.length > 0)
+        setFamily(kids.filter(k => k.name && k.name !== 'Your child'))
         setRows(out.slice(0, 5))
       })
       .catch(() => { if (live) setRows([]) })
@@ -219,6 +223,24 @@ export default function QuestsToday({ timeAsks = 0 }: {
           </div>
         )
       })}
+      {/* Each child's app code, always in the same place (Justin, 1 December
+          2026: "can't easily find app set up link for Olga"). The handover
+          card above the board only ever names one child and goes once they
+          are linked, so a second phone or a lost link had nowhere to start.
+          One tap per child opens the same code and link as everywhere else. */}
+      {family.length > 0 && (
+        <div style={{ display: 'flex', alignItems: 'center', flexWrap: 'wrap', gap: 8, padding: '10px 16px 12px', borderTop: '1px solid var(--ink-light)', background: 'var(--cream)' }}>
+          <span style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)', marginRight: 2 }}>
+            Their app code
+          </span>
+          {family.map(k => (
+            <ShareQrButton
+              key={k.id} childId={k.id} childName={k.name} label={k.name}
+              style={{ minHeight: 44, padding: '6px 14px', borderRadius: 'var(--radius-tile)', border: 'var(--edge)', background: 'var(--white)', boxShadow: 'none', fontWeight: 800, fontSize: 'var(--text-base)' }}
+            />
+          ))}
+        </div>
+      )}
     </section>
   )
 }

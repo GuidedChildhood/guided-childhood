@@ -424,3 +424,7 @@ Justin: "move 067 to next week", then chose Mon 28 Dec 08:00 (the week of 14 Dec
 ## 1 December 2026: the Safari print page no longer reads as logged out
 
 - /print/chart is opened in real Safari by the installed iPhone app, and Safari has no login. Its back link went to the dashboard, so it landed on the login screen. It is now a "Done, back to the app" button that closes the tab where Safari allows, with a line naming the iPhone's own back arrow. No dashboard link is left on that page. No migration.
+
+## 1 December 2026: every child's app code at the foot of To do today
+
+- "Their app code" row with a button per child, on the Quests To do today card (Justin could not find Olga's set up link). Each opens the same QR and link as Show the code. The handover card only ever names one child and goes once linked. The link call reuses the existing token, so nothing is reset. No migration.
