@@ -323,7 +323,7 @@
       "needs": [],
       "automaticPublishing": false,
       "updated": "2026-12-01",
-      "note": "APPROVED by Justin 1 December 2026 (\"post the mumsnet linkedin post now\", then \"add to engine of posts so goes to drive and chat picks it up\"). LinkedIn only. Wed 2 Dec 08:00 or the next free date under the scheduling rule; never move an existing booking. If Justin has already posted it by hand, do not schedule it; ask him for the link. No link in the body; the first comment carries guidedchildhood.com/v/li-1126-mumsnet. No image required; a real photo only, never a generated person or an invented screen. Automatic publishing OFF.",
+      "note": "APPROVED by Justin 1 December 2026 (\"post the mumsnet linkedin post now\", then \"add to engine of posts so goes to drive and chat picks it up\"). LinkedIn only. Wed 2 Dec 08:00 or the next free date under the scheduling rule; never move an existing booking. If Justin has already posted it by hand, do not schedule it; ask him for the link. No link in the body; the first comment carries guidedchildhood.com/v/li-1126-mumsnet. No image required; a real photo only, never a generated person or an invented screen. Automatic publishing OFF. METRICOOL CLASH, Justin 1 December 2026: Metricool may still hold GDC 059 v1 for Wed 2 Dec 08:00. Keep 087 on Wed 2 Dec 08:00 and move 059 to Wed 6 Jan 2027 08:00 as v2 (Justin approved this move). GDC 061 was NOT posted on 25 November (Justin); it goes out as v2 on Wed 30 Dec 08:00, replacing any v1 booking.",
       "variants": {
         "linkedin": {
           "state": "WRITTEN",
@@ -336,6 +336,31 @@
         "by": "Claude Code, founder voice review",
         "at": "2026-12-01T09:55:00Z",
         "notes": "Guard PASS (post and first comment). Facts checked against the live product 1 December: forty and ten from the Mumsnet visits, the bedroom comebacks (migration 405), the result page next steps (PR 1718), the homepage leading with what children learn (PR 1723), the ks5-20 outcome quoted word for word from stage-outcomes.ts. Tracked link live. Read aloud PASS. Nothing changed."
+      }
+    },
+    {
+      "gdc": "074",
+      "title": "Only 17 percent of the 13 to 15 year olds the ban is written for say they would back it (DSIT children's survey, Savanta)",
+      "state": "APPROVED",
+      "slot": "Fri 4 Dec 08:00",
+      "sourceDoc": "https://docs.google.com/document/d/1PI9QVN-48ezkTkEluAcwyI8O1JobNBciVMP31U32gj8/edit",
+      "repoPack": "content/packs/2026-11-30-linkedin-week/linkedin.md",
+      "needs": [],
+      "automaticPublishing": false,
+      "updated": "2026-12-01",
+      "note": "APPROVED by Justin 1 December 2026 for Fri 4 Dec 08:00, a fourth post that week by his choice (060 Tue, 087 Wed, his own booking Sun 6 Dec 08:30). LinkedIn only. If Fri 4 Dec is booked, the next free date; never move an existing booking for this. Keep it out of the week of 067 (Mon 28 Dec). A simple card is optional; never a generated person or an invented screen. The report link goes in the first comment only. Automatic publishing OFF.",
+      "variants": {
+        "linkedin": {
+          "state": "WRITTEN",
+          "where": "https://docs.google.com/document/d/1PI9QVN-48ezkTkEluAcwyI8O1JobNBciVMP31U32gj8/edit"
+        }
+      },
+      "driveFolder": "https://drive.google.com/drive/folders/1VAk2598afXaJWz2OvCVgd7mAHSaNfmPU",
+      "voiceReview": {
+        "verdict": "CHANGES MADE",
+        "by": "Claude Code, founder voice review",
+        "at": "2026-12-01T10:50:00Z",
+        "notes": "Guard PASS (post and first comment). Meter: mean 12.8 words, spread 80 percent (his 12.8, 79). Openings, endings and house tics: none against the last posts. Cut an opinion he never gave (\"I don't think enough people have read it\") and a line that read as a family scene (\"how we think about it at home\" became \"how we built Guided Childhood\"). Figures checked by the citation verifier 30 November. Ten checks 1 to 10 PASS. Read aloud PASS. Full block in the pack."
       }
     }
   ]
