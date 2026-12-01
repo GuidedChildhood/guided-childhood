@@ -182,6 +182,12 @@ Titles only. Open the archive at the line number in its own index for the full e
 - Both weeks to 11 December are full, so 074 and 075 are reserve, written to the gap the picker named: start an argument, recruit strangers and the ban lane. Source: DSIT/Savanta, 15 July 2026, read in full; 16 claims checked, 1 corrected (a hypothetical must be 16 rule, asked before the ban). PR 1761.
 - Australia one year on dropped a second week (esafety.gov.au 503), Ofcom's harmful content report too (403). Justin could download both PDFs to unlock them.
 
+## 30 November 2026: Set it up with me (DiGi D)
+
+- Justin approved D. DiGi walks a parent through parental controls on ten walks (iPhone and iPad, Android and Family Link, Switch, Xbox, PlayStation, broadband for BT, Sky, Virgin Media and TalkTalk, Roblox, YouTube, TikTok, Snapchat), one step per screen, the exact path, a tick, matched to the age band, quoting the agreement line a step carries out.
+- Every step carries the maker's help page and the day it was read (lib/setup-with-me); a test fails a step with no source or a source off the maker's site. Roblox, TikTok, Snapchat and YouTube reuse the app safety guide and may not name a menu it does not.
+- Apple renamed everything in iOS 27 (14 September 2026): Screen Time Schedule, Time Allowances, Allowed Contacts. The walk uses the new names; support.xbox.com would not load, so Xbox uses Microsoft's family pages and leaves out age filters and chat.
+- Migration 411 (device_setup_walks): progress per screen, because a device_setup_progress row already means done to the passport. Finishing writes that row; DiGi checks back at 21 days, offers a walk when a device is added, and offers a recheck after a listed big update. PR 1769.
 ## 30 November 2026: DiGi F, Ask before you tap, in the child's app
 
 - Justin approved F. The child's Planet Friend offers six worries (scam, photo, stranger, mean, upset, download). Each one gives a reviewed answer per stage from the database (30 rows, migration 412) and one Tell my grown up button. It is not AI chat: no text box, no model, so no flag was needed.
@@ -264,3 +270,6 @@ Justin approved the safer version. A box on Ask before you tap; DIGI_MODEL only 
 
 - Justin: "two versions, over complicated, needs to all be one that matches app appearance". The After school page is now Jobs and star chart, and the chart IS the job list (components/quests/JobsChartBoard.tsx): After school first, then Other jobs, the same rows and day colours as the A4, in the app's cards. Tap a box to mark a day done, tap a dashed one to agree the child's tick, tap a filled one to take it back (new approve decision take_back, this star week only, quiet). Row settings: days, stars, before screens (moves the row between sections), take off. Common after school chips under section one, typed jobs and the age ranked JobPicker ideas under section two. PR 1795, no migration.
 - Folded in: bare /dashboard/quests/manage and /dashboard/printables/star-chart (signed in, with a child) and /dashboard/quests/print redirect here; Manage jobs keeps the two waiting tabs and one off jobs; waiting notifications now open ?tab=agree. A sheet printed mid week shows this week's agreed boxes filled.
+
+### 1 December 2026: GDC 081, 082, 083 v2 approved
+Justin: "approve 081 082 083 v2". The app safety week posts replace v1 (app count 46). Queue APPROVED, manifest draftable and schedulable at 14, 16, 18 Dec 08:00, automatic publishing off. Approved Metricool handoff in the Approval Desk; the HOLD version marked superseded.

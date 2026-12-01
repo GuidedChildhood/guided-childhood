@@ -364,28 +364,28 @@
    "platformVariants": {
     "linkedin": {
      "state": "WRITTEN",
-     "where": "https://docs.google.com/document/d/1y4j77_2CkL7_RNFT99jgHE_gQxyUVOhSO738e4Gm0O0/edit"
+     "where": "https://docs.google.com/document/d/1sUsMtFKFvsUYg33yc0sqYbfiR5tFkmm3fYBMzde5GYo/edit"
     }
    },
    "finalText": null,
    "firstComment": null,
    "sourceReferences": [
-    "https://docs.google.com/document/d/1y4j77_2CkL7_RNFT99jgHE_gQxyUVOhSO738e4Gm0O0/edit"
+    "https://docs.google.com/document/d/1sUsMtFKFvsUYg33yc0sqYbfiR5tFkmm3fYBMzde5GYo/edit"
    ],
    "approvedAssetLocations": [],
    "mediaReviewStatus": "not recorded",
-   "editorialApprovalStatus": "NOT CLEARED",
-   "draftCreationPermission": false,
-   "schedulingPermission": false,
+   "editorialApprovalStatus": "EDITORIALLY CLEARED; approved by Justin",
+   "draftCreationPermission": true,
+   "schedulingPermission": true,
    "automaticPublishingPermission": false,
    "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
-   "lastUpdated": "2026-11-30",
-   "holdReason": "held in reserve until Justin approves it",
+   "lastUpdated": "2026-12-01",
+   "holdReason": null,
    "origin": {
     "kind": "completion queue",
-    "sourceDoc": "https://docs.google.com/document/d/1y4j77_2CkL7_RNFT99jgHE_gQxyUVOhSO738e4Gm0O0/edit",
+    "sourceDoc": "https://docs.google.com/document/d/1sUsMtFKFvsUYg33yc0sqYbfiR5tFkmm3fYBMzde5GYo/edit",
     "slot": "Mon 14 Dec 08:00",
-    "note": "Approved as v1 on 23 Nov; v1 says twenty apps (now 46) and must not go out. v2 needs Justin's renewed approval. Image is in the 23 Nov Approval Desk handoff, unchanged. Corrected Metricool handoff: automatic publishing OFF.",
+    "note": "v2 APPROVED by Justin 1 December 2026 (\"approve 081 082 083 v2\"). Automatic publishing OFF. Image as in the 23 Nov handoff.",
     "textIsIn": "the source document; use it exactly as approved"
    },
    "complete": true
@@ -398,28 +398,28 @@
    "platformVariants": {
     "linkedin": {
      "state": "WRITTEN",
-     "where": "https://docs.google.com/document/d/1y4j77_2CkL7_RNFT99jgHE_gQxyUVOhSO738e4Gm0O0/edit"
+     "where": "https://docs.google.com/document/d/1sUsMtFKFvsUYg33yc0sqYbfiR5tFkmm3fYBMzde5GYo/edit"
     }
    },
    "finalText": null,
    "firstComment": null,
    "sourceReferences": [
-    "https://docs.google.com/document/d/1y4j77_2CkL7_RNFT99jgHE_gQxyUVOhSO738e4Gm0O0/edit"
+    "https://docs.google.com/document/d/1sUsMtFKFvsUYg33yc0sqYbfiR5tFkmm3fYBMzde5GYo/edit"
    ],
    "approvedAssetLocations": [],
    "mediaReviewStatus": "not recorded",
-   "editorialApprovalStatus": "NOT CLEARED",
-   "draftCreationPermission": false,
-   "schedulingPermission": false,
+   "editorialApprovalStatus": "EDITORIALLY CLEARED; approved by Justin",
+   "draftCreationPermission": true,
+   "schedulingPermission": true,
    "automaticPublishingPermission": false,
    "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
-   "lastUpdated": "2026-11-30",
-   "holdReason": "held in reserve until Justin approves it",
+   "lastUpdated": "2026-12-01",
+   "holdReason": null,
    "origin": {
     "kind": "completion queue",
-    "sourceDoc": "https://docs.google.com/document/d/1y4j77_2CkL7_RNFT99jgHE_gQxyUVOhSO738e4Gm0O0/edit",
+    "sourceDoc": "https://docs.google.com/document/d/1sUsMtFKFvsUYg33yc0sqYbfiR5tFkmm3fYBMzde5GYo/edit",
     "slot": "Wed 16 Dec 08:00",
-    "note": "Approved as v1 on 23 Nov; v1 says twenty apps (now 46) and must not go out. v2 needs Justin's renewed approval. Image is in the 23 Nov Approval Desk handoff, unchanged. Corrected Metricool handoff: automatic publishing OFF.",
+    "note": "v2 APPROVED by Justin 1 December 2026 (\"approve 081 082 083 v2\"). Automatic publishing OFF. Image as in the 23 Nov handoff.",
     "textIsIn": "the source document; use it exactly as approved"
    },
    "complete": true
@@ -432,28 +432,28 @@
    "platformVariants": {
     "linkedin": {
      "state": "WRITTEN",
-     "where": "https://docs.google.com/document/d/1y4j77_2CkL7_RNFT99jgHE_gQxyUVOhSO738e4Gm0O0/edit"
+     "where": "https://docs.google.com/document/d/1sUsMtFKFvsUYg33yc0sqYbfiR5tFkmm3fYBMzde5GYo/edit"
     }
    },
    "finalText": null,
    "firstComment": null,
    "sourceReferences": [
-    "https://docs.google.com/document/d/1y4j77_2CkL7_RNFT99jgHE_gQxyUVOhSO738e4Gm0O0/edit"
+    "https://docs.google.com/document/d/1sUsMtFKFvsUYg33yc0sqYbfiR5tFkmm3fYBMzde5GYo/edit"
    ],
    "approvedAssetLocations": [],
    "mediaReviewStatus": "not recorded",
-   "editorialApprovalStatus": "NOT CLEARED",
-   "draftCreationPermission": false,
-   "schedulingPermission": false,
+   "editorialApprovalStatus": "EDITORIALLY CLEARED; approved by Justin",
+   "draftCreationPermission": true,
+   "schedulingPermission": true,
    "automaticPublishingPermission": false,
    "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
-   "lastUpdated": "2026-11-30",
-   "holdReason": "held in reserve until Justin approves it",
+   "lastUpdated": "2026-12-01",
+   "holdReason": null,
    "origin": {
     "kind": "completion queue",
-    "sourceDoc": "https://docs.google.com/document/d/1y4j77_2CkL7_RNFT99jgHE_gQxyUVOhSO738e4Gm0O0/edit",
+    "sourceDoc": "https://docs.google.com/document/d/1sUsMtFKFvsUYg33yc0sqYbfiR5tFkmm3fYBMzde5GYo/edit",
     "slot": "Fri 18 Dec 08:00",
-    "note": "Approved as v1 on 23 Nov; v1 says twenty apps (now 46) and must not go out. v2 needs Justin's renewed approval. Image is in the 23 Nov Approval Desk handoff, unchanged. Corrected Metricool handoff: automatic publishing OFF.",
+    "note": "v2 APPROVED by Justin 1 December 2026 (\"approve 081 082 083 v2\"). Automatic publishing OFF. Image as in the 23 Nov handoff.",
     "textIsIn": "the source document; use it exactly as approved"
    },
    "complete": true
@@ -594,13 +594,13 @@
    "complete": true
   }
  ],
- "version": "d54398d9b8d0",
- "generatedAt": "2026-11-30T17:11:31.613Z",
- "sourceCommit": "179259a9cf8862064e1897acade98f78e9ecdd60",
+ "version": "50587f87ab24",
+ "generatedAt": "2026-12-01T09:08:26.110Z",
+ "sourceCommit": "ba344c2c2e3d5cc554602f9de0e121f724a56785",
  "counts": {
   "posts": 14,
   "complete": 8,
-  "draftable": 0,
-  "schedulable": 0
+  "draftable": 3,
+  "schedulable": 3
  }
 }
