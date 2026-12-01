@@ -9,8 +9,8 @@ import { GUIDES } from '@/lib/content/guides'
 import { PHONE_NOTES, phoneFaqs, phoneStageLine } from '@/lib/age-questions/phone'
 import { PHONE_AGES, PHONE_HUB_PATH, SCREEN_AGES, ageCheckHref, phonePath, phoneTitle, screenPath, screenTitle, type PhoneAge } from '@/lib/age-questions/paths'
 
-import { PAGE_WORRIES } from '@/lib/app-safety/on-page-check'
-import { WorryChips } from '@/components/stage-check/OnPageCheck'
+import StageStart from '@/components/marketing/StageStart'
+import { START_LABELS, worriesForAgePage } from '@/lib/seo/stage-start'
 import { AgeRow, Breadcrumb, Faqs, H1, H2, LEAD, LINK, MoreLinks, NextStep, P, SMALL, ScriptLinks, Sources, Step, WRAP } from './parts'
 
 // /should-my-<age>-year-old-have-a-phone. Server rendered and static: every
@@ -47,9 +47,9 @@ export default function PhoneAgePage({ age }: { age: PhoneAge }) {
       <p style={LEAD}>{n.answer}</p>
       <AgeRow ages={PHONE_AGES} current={age} href={phonePath} label="Other ages" />
 
-      {/* The early check asks the check's next question itself (30 November
-          2026): the age is known here, so the worry, as chips. */}
-      <WorryChips age={age} worries={PAGE_WORRIES.phone} fallback="asking_for_phone" track="phone-age-worry-chip" style={{ marginTop: '22px' }} />
+      {/* The check's worry question, asked here (30 November 2026): the page knows
+          the age, so one tap opens the check on question two with both. */}
+      <StageStart kind="worry" age={age} topic="a phone" worries={worriesForAgePage('phone', age)} track={START_LABELS.phone} />
 
       <section aria-labelledby="ready">
         <h2 id="ready" style={H2}>What {age} year olds are usually ready for</h2>

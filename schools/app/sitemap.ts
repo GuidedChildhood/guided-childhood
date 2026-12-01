@@ -18,6 +18,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/hub/dsl`, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${BASE}/pricing`, changeFrequency: 'monthly', priority: 0.7 },
     { url: `${BASE}/pilot`, changeFrequency: 'monthly', priority: 0.7 },
+    // The Requirement checker's search page. Never its school pages
+    // (/check/<urn>), which are noindex by rule: no school is ranked or named.
+    { url: `${BASE}/check`, changeFrequency: 'weekly', priority: 0.8 },
     { url: `${BASE}/trusts`, changeFrequency: 'monthly', priority: 0.6 },
     // Listed only once workshops launch (lib/workshops.ts): until then the
     // page is noindex and a sitemap row would contradict it.

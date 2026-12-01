@@ -33,6 +33,7 @@ import { consumeStream, type TurnUsage } from '@/lib/digi/stream'
 import { renderHorizons } from '@/lib/digi/horizons'
 import type { AgeBand as HorizonBand } from '@/lib/content/stages'
 import { STATIC_SYSTEM } from '@/lib/digi/system'
+import { PRECEDENCE_RULES } from '@/lib/digi/precedence'
 import { loadLearnedRules } from '@/lib/digi/learned-rules'
 import { schoolSubjectFor, learningContextFor, learningRules } from '@/lib/learning/digi-context'
 import { asksAboutNextTerm, buildTermPreview, previewRules } from '@/lib/learning/term-preview'
@@ -45,6 +46,7 @@ import { parseImage, parentSignalsSexualImage, userContentWithImage, IMAGE_GATE_
 import { classifyImage, type GateOutcome } from '@/lib/digi/image-gate'
 import { CHECK_SHAPE, followupForCheck } from '@/lib/digi/screenshot-check'
 import { inferAppCheck, ageInText, appCheckBlock } from '@/lib/digi/app-check'
+import { inferSetupAsk, setupBlock, setupHref, asBand } from '@/lib/setup-with-me/walk'
 import { isIncidentKey, inferIncident, incidentOpener, incidentShape, incidentFollowups, type IncidentKey } from '@/lib/digi/incident'
 
 const anthropic = new Anthropic({
@@ -139,43 +141,8 @@ export const dynamic = 'force-dynamic'
 // pricing decision, not a line of code. lib/config/trial.ts carries the same
 // number as a fallback, so an unreachable database costs nobody their answer.
 
-// How to weigh everything that follows.
-//
-// Justin: "I want it to use the researchers when answering specific questions,
-// as well as weighting the parent input, what we learn from the platform, and
-// all the data reports from the researchers we agree with. How is this working,
-// and can we make sure it is that clear?"
-//
-// The honest answer was that it was not clear. Thirteen context blocks were
-// concatenated into one flat string and handed over, so the precedence was
-// whatever the model inferred that time. It mostly behaved, but nothing said
-// what should win when a research finding and a family's own history disagree,
-// which is the exact moment a parenting guide either earns trust or loses it.
-//
-// So the order is stated rather than hoped for. It sits FIRST in the context,
-// before any of the material it governs, because an instruction about how to
-// read something has to arrive before the something.
-//
-// The order itself is the product's argument. Safety outranks everything because
-// it must. Research sets the direction, since what is generally true is the
-// honest starting point. This family outranks the research for FIT, because a
-// finding about eleven year olds is not a finding about this eleven year old.
-// Other families come last and never as authority, because "other people do it
-// this way" is social pressure, not evidence, and a parent already gets plenty
-// of that. And when they genuinely conflict, saying so out loud is better than
-// silently picking, because a parent who can see the tension makes a better
-// decision than one handed false certainty.
-const PRECEDENCE_RULES = `
-
-HOW TO WEIGH WHAT FOLLOWS (this ordering overrides the order the sections happen to appear in):
-1. SAFETY FIRST. Anything touching harm, crisis or safeguarding outranks everything else here, always, and the human signpost (GP, NHS 111, Childline 0800 1111) is never replaced by advice.
-2. THE FAMILY'S OWN AGREEMENT outranks your suggestion. If they have written a rule down, work inside it or say plainly why it might be worth revisiting. Never quietly contradict a deal a parent and child signed.
-3. RESEARCH SETS THE DIRECTION. The expert knowledge base is what is generally true, and it is where an answer starts. Cite the source by name when you use one.
-4. THIS FAMILY SETS THE FIT. Their history, what has worked for them before, their child's age and stage decide how the general thing applies here. A finding about eleven year olds is not a finding about THIS eleven year old, so when the family's own record points somewhere else, follow the family and say why.
-5. WHAT HAS WORKED for other families is a starting suggestion only. Offer it, never lean on it, never present it as what people do, and never give numbers.
-6. WHEN THEY CONFLICT, SAY SO. If the research points one way and this family's experience the other, name the tension in one plain sentence and give the parent the choice. Do not pick silently and do not pretend there is more certainty than there is.
-7. IF YOU DO NOT KNOW, SAY YOU DO NOT KNOW. Never invent a study, a statistic, a source or a number. An honest gap is worth more than a confident guess. A subject the knowledge base below happens not to cover is NOT one of those gaps: answer it fully from what you know and simply attach no source. Silence in the bank is never a reason to give a parent less than you have.
-`
+// HOW TO WEIGH WHAT FOLLOWS lives in lib/digi/precedence.ts, so the evals send
+// the same rules the live chat does. The reasoning for the order is there too.
 
 
 // ── WHAT IS CACHED, AND WHAT IS NOT ─────────────────────────────────────────
@@ -246,6 +213,9 @@ export async function POST(request: Request) {
   // "My child wants Roblox" (lib/digi/app-check.ts): an app in our guide,
   // asked about as a decision. Never on a bad night or a screenshot.
   const appCheck = !incident && !image ? inferAppCheck(message) : null
+  // "Help me set up the Switch" (lib/setup-with-me): a walk we have checked at
+  // the maker's own help pages. DiGi gets only those paths and ends on the walk.
+  const setupAsk = !incident && !image && !appCheck ? inferSetupAsk(message) : null
   // One embedding of the message, shared. The family memory search and the
   // expert knowledge search each embedded the same message over HTTP, in
   // series with everything else they did. Now it is started here, once, and
@@ -426,6 +396,16 @@ export async function POST(request: Request) {
   // child answers, exactly as before. No extra read, no way to file against
   // somebody else's child.
   const child = pickChild(children, typeof childParam === 'string' ? childParam : null)
+
+  // The family online safety plan (feature E) lists the apps checked for this
+  // child, so an app check leaves one row: the app and the day, nothing from the
+  // chat (migration 415). Fire and forget: before 415 the write simply fails.
+  if (appCheck) {
+    void supabase.from('child_app_checks').upsert(
+      { user_id: user.id, child_id: (child?.id as string | undefined) ?? null, app_slug: appCheck.slug, checked_at: new Date().toISOString() },
+      { onConflict: 'user_id,child_id,app_slug' },
+    ).then(() => {}, () => {})
+  }
 
   // THIS child's thread, so the history in DiGi's head belongs to the child
   // the parent has open. One blended family thread meant a question about one
@@ -1053,7 +1033,7 @@ When a parent asks whether or for how long their child should use any device, do
         // goes last so it overrides the lane's format (lib/digi/screenshot-check.ts).
         // A bad night outranks a screenshot check: the parent needs the words
         // for tonight, and the steps are already on their screen.
-        { type: 'text', text: learnedRules + familyContext + (incident ? incidentShape(incident) : image ? CHECK_SHAPE : appCheck ? appCheckBlock(appCheck, { age: ageInText(message), ageBand: (child?.age_band as string | null) ?? null }) : '') },
+        { type: 'text', text: learnedRules + familyContext + (incident ? incidentShape(incident) : image ? CHECK_SHAPE : appCheck ? appCheckBlock(appCheck, { age: ageInText(message), ageBand: (child?.age_band as string | null) ?? null }) : setupAsk ? setupBlock(setupAsk, asBand(child?.age_band as string | null), setupHref(setupAsk.key, { child: (child?.id as string | undefined) ?? null })) : '') },
       ],
       messages,
       tools: DIGI_TOOLS,

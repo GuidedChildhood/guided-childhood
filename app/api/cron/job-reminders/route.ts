@@ -2,6 +2,7 @@ import { withHeartbeat } from '@/lib/ops/heartbeat'
 import { NextResponse } from 'next/server'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { pushToChild } from '@/lib/quests/kid-push'
+import { sendPush } from '@/lib/push/send'
 import { bandForQuest, isBand, bandLabelOn, type JobBand } from '@/lib/quests/job-time'
 import { isRegion, DEFAULT_REGION } from '@/lib/learning/region'
 import { questDueToday } from '@/lib/quests/due'
@@ -75,10 +76,11 @@ async function handler(request: Request) {
   if (!links || links.length === 0) return NextResponse.json({ ok: true, sent: 0, reason: 'no linked children' })
 
   const childIds = links.map(l => l.child_id as string)
+  const userIds = [...new Set(links.map(l => l.user_id as string))]
 
   const [{ data: questRows }, { data: tickRows }, { data: kidRows }, { data: profileRows }] = await Promise.all([
-    admin.from('family_quests').select('id, title, user_id, child_id, schedule, schedule_days, band').eq('active', true).in('child_id', childIds),
-    admin.from('quest_ticks').select('quest_id, child_id, status').eq('tick_date', today).in('child_id', childIds),
+    admin.from('family_quests').select('id, title, user_id, child_id, schedule, schedule_days, band').eq('active', true).in('user_id', userIds),
+    admin.from('quest_ticks').select('quest_id, child_id, status, user_id').eq('tick_date', today).in('user_id', userIds),
     admin.from('children').select('id, name').in('id', childIds),
     // The family's own school calendar. Scottish and US terms differ enough
     // that "after school" would be wrong for weeks at a time if we assumed
@@ -91,6 +93,7 @@ async function handler(request: Request) {
   // done their part and is waiting on a grown up, so chasing them would be
   // wrong and would read as us not noticing.
   const handled = new Set((tickRows ?? []).filter(t => t.status !== 'rejected').map(t => `${t.child_id}|${t.quest_id}`))
+  const handledAny = new Set((tickRows ?? []).filter(t => t.status !== 'rejected').map(t => t.quest_id as string))
   const nameOf = new Map((kidRows ?? []).map(k => [k.id as string, (k.name as string) ?? 'you']))
   const regionOf = new Map((profileRows ?? []).map(p => [p.id as string, isRegion(p.school_region) ? p.school_region : DEFAULT_REGION]))
 
@@ -100,12 +103,16 @@ async function handler(request: Request) {
     const userId = link.user_id as string
 
     const outstanding = quests.filter(q =>
-      q.child_id === childId &&
+      // Their own jobs, and the family's jobs set for everyone (child_id
+      // null), which were never read here and so were never reminded.
+      (q.child_id === childId || (q.child_id === null && q.user_id === userId)) &&
       dueToday(q, dow) &&
       // The band the family chose, falling back to the guess from the title
       // for every job written before they could choose.
       bandForQuest(q) === band &&
-      !handled.has(`${childId}|${q.id}`)
+      !handled.has(`${childId}|${q.id}`) &&
+      // A shared job holds one tick a day for the whole family, whoever made it.
+      !(q.child_id === null && handledAny.has(q.id))
     )
     if (outstanding.length === 0) continue
 
@@ -190,7 +197,45 @@ async function handler(request: Request) {
     }
   }
 
-  return NextResponse.json({ ok: true, band, sent, kit })
+  // ── TICKS STILL WAITING FOR A YES, ONCE, IN THE EVENING ───────────────────
+  //
+  // 1 December 2026, from the end to end review of the jobs loop. The parent
+  // gets one push when a child ticks and nothing after it, so a missed buzz
+  // left a child's done job sitting unanswered and their screen time held.
+  // This is NOT the fallback the header rules out: it never lists what a child
+  // has not done. It says their child HAS done something and is waiting on
+  // them. One message per parent per day, evening band only, straight to the
+  // agree tab. Today's ticks only, so yesterday's never pile up into a count.
+  let waiting = 0
+  if (band === 'evening') {
+    const byParent = new Map<string, Set<string>>()
+    const ownerOf = new Map(links.map(l => [l.child_id as string, l.user_id as string]))
+    for (const t of tickRows ?? []) {
+      if (t.status !== 'pending') continue
+      const owner = ownerOf.get(t.child_id as string)
+      if (!owner) continue
+      const kids = byParent.get(owner) ?? new Set<string>()
+      kids.add(t.child_id as string)
+      byParent.set(owner, kids)
+    }
+    const pendingCount = (userId: string) => (tickRows ?? []).filter(t => t.status === 'pending' && ownerOf.get(t.child_id as string) === userId).length
+    for (const [userId, kids] of byParent) {
+      const n = pendingCount(userId)
+      const names = [...kids].map(id => nameOf.get(id)).filter(x => x && x !== 'you' && x !== 'Your child') as string[]
+      const who = names.length === 1 ? names[0] : names.length > 1 ? 'The children' : 'Your child'
+      try {
+        await sendPush({
+          userId,
+          title: n === 1 ? `${who} is waiting for your yes` : `${n} ticks waiting for your yes`,
+          body: n === 1 ? 'One job ticked today. One tap and the star lands.' : `${who} ticked ${n} jobs today. Say yes and the stars land.`,
+          url: '/dashboard/quests/manage?tab=agree',
+        })
+        waiting++
+      } catch { /* push is best effort */ }
+    }
+  }
+
+  return NextResponse.json({ ok: true, band, sent, kit, waiting })
 }
 
 // Three cron entries share this route, separated only by ?band=. Each band

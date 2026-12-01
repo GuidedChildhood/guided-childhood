@@ -84,6 +84,11 @@ async function handler(request: Request) {
     const open = steps.filter(k => !done.has(k))
     if (open.length === 0) continue
 
+    // One buzz, not two (1 December 2026). When "Your jobs" is the only step
+    // left, the evening job reminder at 17:45 named that job 45 minutes ago.
+    // Saying it again reads as nagging, which this route promises not to do.
+    if (open.length === 1 && open[0] === 'jobs') continue
+
     // Name the first one. A number a child learns to swipe away is worth less
     // than one concrete thing they can picture doing, which is the same finding
     // that shaped the job reminder.

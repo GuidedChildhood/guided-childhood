@@ -6,6 +6,7 @@ import { pushToChild } from '@/lib/quests/kid-push'
 import { getChildStarRate } from '@/lib/quests/time-tiers'
 import { recordJobsStreak } from '@/lib/pathway/jobs-streak'
 import { awardDayStarIfComplete, DAY_STAR_STARS } from '@/lib/quests/day-star'
+import { starWeekStart } from '@/lib/quests/star-week'
 
 // After a job is confirmed, see whether it just completed a five day run of
 // every job done on time. If so, the milestone is recorded once, the parent
@@ -146,7 +147,21 @@ export async function POST(req: NextRequest) {
   // shared job, where family_quests.child_id is null and the row alone cannot
   // say who did it. On a job already assigned to one child the quest wins and
   // this is ignored, so a stale param can never redirect somebody's stars.
-  const { tick_id, decision, quest_id, child_id } = await req.json()
+  const body = await req.json().catch(() => ({}))
+  const { tick_id, decision, quest_id, child_id } = body
+
+  // Several days at once, from the photo of the fridge chart (the After school
+  // list, 30 November 2026). The same parent tick as below, with a date, so a
+  // box filled on Tuesday lands on Tuesday. Only this star week up to today:
+  // a photo is of the chart on the fridge now, never a back door into last
+  // month. One push per child for the whole confirm, because a chart of five
+  // jobs over four days is twenty yeses and a phone buzzing twenty times
+  // teaches a child to switch notifications off.
+  if (Array.isArray(body.ticks)) {
+    const result = await approveDatedTicks(supabase, user.id, body.ticks as unknown[], typeof child_id === 'string' ? child_id : null, body.source === 'app' ? 'app' : 'fridge')
+    if ('error' in result) return NextResponse.json({ error: result.error }, { status: result.status })
+    return NextResponse.json({ ok: true, approved: result.approved })
+  }
 
   // Parent ticks directly from the dashboard (printed sheet flow)
   if (quest_id && !tick_id) {
@@ -203,6 +218,36 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ ok: true })
   }
 
+  // Take back a star tapped by mistake on the chart (Justin, 30 November 2026:
+  // one chart, done from the app or the fridge or both). A parent can tap any
+  // box on the live chart, so a slip has to be undoable from the same box.
+  // Only this star week, and only the parent: the child's own app still can
+  // never undo an approved tick (app/api/quests/tick). It goes quietly, with
+  // no note to the child, because it is a correction of a tap, not a "not
+  // yet". The week's bank reads approved ticks, so the star simply leaves it.
+  if (tick_id && decision === 'take_back') {
+    // Removed, never 'rejected': a rejected tick tells the child "your grown up
+    // said not quite yet" (KidTodayList) and sets off a reminder, for a
+    // parent's slip of the thumb. If the delete is refused the old quiet
+    // update still runs, so the star always leaves the bank.
+    const mine = () => supabase.from('quest_ticks')
+    let { data: undone, error: undoError } = await mine()
+      .delete()
+      .eq('id', tick_id).eq('user_id', user.id).eq('status', 'approved')
+      .gte('tick_date', starWeekStart())
+      .select('id')
+    if (undoError || !undone?.length) {
+      const again = await mine()
+        .update({ status: 'rejected', approved_at: null })
+        .eq('id', tick_id).eq('user_id', user.id).eq('status', 'approved')
+        .gte('tick_date', starWeekStart())
+        .select('id')
+      undone = again.data; undoError = again.error
+    }
+    if (undoError) return NextResponse.json({ error: undoError.message }, { status: 500 })
+    return NextResponse.json({ ok: true, undone: undone?.length ?? 0 })
+  }
+
   if (!tick_id || !['approve', 'reject'].includes(decision)) {
     return NextResponse.json({ error: 'tick_id and decision required' }, { status: 400 })
   }
@@ -246,4 +291,96 @@ export async function POST(req: NextRequest) {
     if (tick?.child_id) await celebrateStreakIfComplete(supabase, user.id, tick.child_id)
   }
   return NextResponse.json({ ok: true })
+}
+
+// ── Dated parent ticks, in one go ──────────────────────────────────────────
+//
+// Each tick goes the way a single parent tick goes: promote the child's own
+// pending tick for that day if there is one, otherwise write an approved one.
+// The unique key (quest_id, child_id, tick_date) makes a repeat a no op, so
+// confirming the same photo twice never pays twice.
+async function approveDatedTicks(
+  supabase: Awaited<ReturnType<typeof createClient>>,
+  userId: string,
+  raw: unknown[],
+  namedChildRaw: string | null,
+  // Where the ticks came from, for the child's message only: the fridge photo
+  // ("put your chart in the app") or a tap on the chart in the parent's app.
+  source: 'fridge' | 'app' = 'fridge',
+): Promise<{ approved: number } | { error: string; status: number }> {
+  // The same day key the child's tick and the screen gate use, so a box
+  // confirmed for today is the tick the gate looks for.
+  const today = new Date().toISOString().slice(0, 10)
+  const monday = starWeekStart()
+  const wanted = raw.slice(0, 60).flatMap(t => {
+    const o = t as { quest_id?: unknown; tick_date?: unknown }
+    const qid = typeof o.quest_id === 'string' ? o.quest_id : ''
+    const date = typeof o.tick_date === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(o.tick_date) ? o.tick_date : ''
+    if (!qid || !date || date < monday || date > today) return []
+    return [{ qid, date }]
+  })
+  if (wanted.length === 0) return { error: 'no ticks', status: 400 }
+
+  const { data: quests } = await supabase
+    .from('family_quests').select('id, child_id, title, stars')
+    .eq('user_id', userId).in('id', [...new Set(wanted.map(w => w.qid))])
+  const byId = new Map((quests ?? []).map(q => [q.id as string, q]))
+
+  // A shared job names no child, so the parent's chosen child is used, and only
+  // once it is confirmed to be theirs. The same rule as the single tick above.
+  let namedChild: string | null = null
+  if (namedChildRaw) {
+    const { data: owned } = await supabase
+      .from('children').select('id').eq('id', namedChildRaw).eq('parent_id', userId).maybeSingle()
+    namedChild = owned?.id ?? null
+  }
+
+  const perChild = new Map<string, { count: number; stars: number }>()
+  let approved = 0
+  for (const w of wanted) {
+    const quest = byId.get(w.qid)
+    if (!quest) continue
+    const target = (quest.child_id as string | null) ?? namedChild
+    if (!target) continue
+    const now = new Date().toISOString()
+    const { data: promoted } = await supabase.from('quest_ticks')
+      .update({ status: 'approved', approved_at: now })
+      .eq('quest_id', quest.id).eq('tick_date', w.date).eq('user_id', userId)
+      .eq('child_id', target).neq('status', 'approved')
+      .select('id')
+    let landed = (promoted ?? []).length > 0
+    if (!landed) {
+      const { error } = await supabase.from('quest_ticks').insert({
+        quest_id: quest.id, user_id: userId, child_id: target,
+        tick_date: w.date, status: 'approved', ticked_by: 'parent', approved_at: now,
+      })
+      if (error && !/duplicate/i.test(error.message)) return { error: error.message, status: 500 }
+      landed = !error
+    }
+    if (!landed) continue
+    approved += 1
+    await settleOldestGiftDebt(supabase, userId, target)
+    const familyJob = await isFamilyJobQuest(supabase, quest.id as string)
+    const tally = perChild.get(target) ?? { count: 0, stars: 0 }
+    tally.count += 1
+    tally.stars += familyJob ? 0 : Number(quest.stars ?? 1)
+    perChild.set(target, tally)
+  }
+
+  for (const [childId, tally] of perChild) {
+    try {
+      const who = senderWord(await readCallsGrownUp(createAdminClient(), childId))
+      const minutes = tally.stars * await getChildStarRate(createAdminClient(), userId, childId)
+      await pushToChild(
+        createAdminClient(), userId, childId,
+        source === 'app' ? `${who} ticked your chart ✅` : `${who} put your chart in the app ✅`,
+        tally.stars > 0
+          ? `${tally.count} job${tally.count === 1 ? '' : 's'} ${source === 'app' ? 'on your chart' : 'from the fridge chart'} confirmed. ${tally.stars} star${tally.stars === 1 ? '' : 's'}, that is ${minutes} minutes of device time. Nice one!`
+          : `${tally.count} job${tally.count === 1 ? '' : 's'} ${source === 'app' ? 'on your chart' : 'from the fridge chart'} confirmed. Thank you for doing your bit.`,
+      )
+    } catch { /* the ticks are saved; the push is the happy extra */ }
+    await payDayStarIfComplete(supabase, userId, childId)
+    await celebrateStreakIfComplete(supabase, userId, childId)
+  }
+  return { approved }
 }

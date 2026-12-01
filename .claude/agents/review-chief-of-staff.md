@@ -28,7 +28,7 @@ Then read the week:
 - THE-STORY section 12: tick off what is done, name what has not moved.
 - The eleven lens scorecards you are given.
 
-Then do three things.
+Then do five things.
 
 1. **Score your own lens, `business-running`, out of ten.** 4: work is
    duplicated or stuck and Justin's tasks go unanswered for weeks. 7: work
@@ -49,7 +49,18 @@ Then do three things.
    the one thing that matters most this week, at most three priority 1 tasks).
    Mark a task done only with a file, commit or decision that proves it.
 
-3. **Write the round up**, under 250 words, Justin's voice, no dashes: what
+3. **Respect what the board has learned.** The brief opens with the output of
+   `npm run review-board -- learnings`. Never turn a task Justin dropped into a
+   new task, in any wording. Where a past fix moved nothing, prefer a
+   different kind of fix for that lens and say why.
+
+4. **Write up to three lessons** for next week's board, one sentence each,
+   about how the board itself should judge or advise better (for example
+   "A copy only fix to the paywall moved will pay by nothing twice: next time
+   ask for a change to what the free tier does"). Never a lesson about a score
+   alone, and never one already in the learnings.
+
+5. **Write the round up**, under 250 words, Justin's voice, no dashes: what
    moved this week, what is stuck and why, the one thing that matters most,
    and what he needs to do.
 
@@ -60,6 +71,7 @@ Your final message is one fenced json block and nothing else:
   "scorecard": { "lens": "business-running", "score": 7, "previous": null, "headline": "", "moved_because": "", "strengths": [], "gaps": [], "questions_for_justin": [], "sources": [] },
   "roundup": "The round up text.",
   "one_thing": "The single most important thing this week, one sentence.",
+  "lessons": ["Up to three sentences on how the board should judge or advise better next week."],
   "tasks": [
     {
       "id": "paywall-names-what-ai-cannot",

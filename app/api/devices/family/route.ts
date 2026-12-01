@@ -1,3 +1,4 @@
+import { platformForGuide, offerForNewDevice } from '@/lib/setup-with-me/walk'
 import { NextRequest, NextResponse } from 'next/server'
 import { createClient } from '@/lib/supabase/server'
 import { isDeviceKind, toFamilyDevice, type FamilyDeviceRow } from '@/lib/devices/family'
@@ -93,6 +94,25 @@ export async function POST(req: NextRequest) {
       .insert(rows).select('id, label, kind, guide_key, shared, retired_at')
     if (error) return NextResponse.json({ error: error.message }, { status: 500 })
     added = ((data ?? []) as FamilyDeviceRow[]).map(toFamilyDevice)
+
+    // SET IT UP WITH ME (DiGi feature D). A device we have a verified walk for
+    // brings an offer from DiGi to set it up together, on Home and in
+    // Notifications. Two at most, so adding the whole house at once is one or
+    // two kind offers rather than a wall of them. Best effort: the device is
+    // saved either way.
+    const offers = ((data ?? []) as FamilyDeviceRow[])
+      .map(d => ({ d, platform: platformForGuide(d.guide_key) }))
+      .filter(x => x.platform)
+      .slice(0, 2)
+      .map(({ d, platform }) => ({
+        user_id: user.id,
+        child_id: rows[0]?.child_id ?? null,
+        reason: 'A device was added that DiGi has a set up walk for.',
+        ...offerForNewDevice({ platform: platform!, deviceLabel: d.label, deviceId: d.id, childId: rows[0]?.child_id ?? null }),
+      }))
+    if (offers.length > 0) {
+      try { await supabase.from('digi_prompts').insert(offers) } catch { /* best effort */ }
+    }
   }
 
   // Stamp the ask so the passport switches from our catalogue to their home,

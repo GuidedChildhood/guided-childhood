@@ -160,7 +160,7 @@ export async function POST(req: NextRequest) {
         userId: link.user_id,
         title: who ? `${who} ticked off a job` : 'A quest is ready for your ok',
         body: `${quest.title}${who ? `, waiting for your ok.` : ' was just ticked off.'} One tap to approve and the stars land.`,
-        url: '/dashboard/quests/manage',
+        url: '/dashboard/quests/manage?tab=agree',
       })
   } catch { /* push is best effort */ }
 

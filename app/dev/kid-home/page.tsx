@@ -60,7 +60,7 @@ export default function KidHomeFixture() {
         <KidAskBanner ask={{ id: 'b', device: 'tv', minutes: 30, status: 'approved' }} blockingJobs={[]} outstandingJobs={['Tidy my room']} nudges={[]} hasSession={false} startBusy={false} onStart={noop} onDismissDeclined={noop} onDismissNudge={noop} />
         <StreakBar completedStreaks={run} />
         <div style={{ background: '#fff', borderRadius: 'var(--radius-card)', padding: '16px', marginBottom: 16, display: 'flex', gap: 12, alignItems: 'center' }}><Ribbon>Your five for today</Ribbon><Ribbon tone="green">Today is done! 🎉</Ribbon></div>
-        <KidHomeTiles minutesReady={0} unlocked={false} rule={TIMER_RULE} onUseTime={noop} tiles={tiles} onFriends={noop} tellHref="#" />
+        <KidHomeTiles minutesReady={0} unlocked={false} rule={TIMER_RULE} onUseTime={noop} tiles={tiles} onFriends={noop} tellHref="#" checkHref="/dev/ask-before-tap" checkFriend={{ name: "Bloop", img: "/digi-squad/friends/bloop.png" }} />
         <div style={{ height: 24 }} />
         <KidHomeTiles minutesReady={30} unlocked rule={TIMER_RULE} onUseTime={noop} tiles={tiles.slice(0, 4)} onFriends={noop} tellHref={null} />
       </div>

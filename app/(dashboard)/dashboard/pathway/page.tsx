@@ -56,6 +56,9 @@ import { STAGE_PAGES } from '@gc/shared/stage-map'
 import { STAGE_CHARACTERS } from '@/lib/content/stage-characters'
 import { loadChildLessonPath } from '@/lib/pathway/lesson-path-server'
 import { schoolYearFromDob } from '@/lib/lessons/school-path'
+import PassportMini from '@/components/passport/PassportMini'
+import PassportSteps, { type CatchupPage } from '@/components/passport/PassportSteps'
+import { loadRecordBook, type RecordRow } from '@/lib/pathway/record-book-server'
 
 // ═══ THE PASSPORT, IMAGE FIRST (17 October 2026) ══════════════════════════════
 //
@@ -224,7 +227,7 @@ export default async function PathwayPage({ searchParams }: { searchParams: Prom
   // The stored stamps (migration 378): a page earned once stays earned, and a
   // page the rule reads as earned today is stored on the way through.
   const storedStamps = allStagesProgress
-    ? await stampedStages(createAdminClient(), { userId: user.id, childId: primaryChild?.id ?? null, progress: allStagesProgress, passed: passedStages })
+    ? await stampedStages(createAdminClient(), { userId: user.id, childId: primaryChild?.id ?? null, progress: allStagesProgress, passed: passedStages, currentStage: currentStageNum })
     : new Set<number>()
 
   // Content complete AND this child's check passed, stage by stage: the same
@@ -448,7 +451,9 @@ export default async function PathwayPage({ searchParams }: { searchParams: Prom
       fill: st.status === 'earned' ? 1 : st.status === 'upcoming' ? 0 : (c.total ? c.done / c.total : 0),
       caption: st.status === 'earned' ? 'Stamped'
         : st.status === 'current' ? `${c.done} of ${c.total}`
-        : st.status === 'catchup' ? (c.done > 0 ? `${c.done} of ${c.total}` : 'Earlier')
+        // An earlier page is stamped by its check alone, so its count of
+        // lessons would promise 63 steps that nobody has to do.
+        : st.status === 'catchup' ? 'One check'
         : START_YEAR[st.id],
       href: withChild(`/dashboard/pathway?open=${st.id}#page`, childParam),
     }
@@ -502,11 +507,31 @@ export default async function PathwayPage({ searchParams }: { searchParams: Prom
     // one Home's passport card and the pushes about the page read.
     const today = await loadPassportToday(supabase as never, { userId: user.id, child: primaryChild, paid: isPaid }).catch(() => null)
     nextStep = today?.step ?? null
-  } else if (selectedNum && selStatus === 'catchup') {
-    nextStep = { key: 'clear', chip: 'An earlier page', title: `This page came before ${kidName}'s`, how: `It stays open, and nothing on it holds up the ${currentStageNum ? pageOf(currentStageNum).page : 'current'} page.`, button: null }
+  } else if (primaryChild && selectedNum && selStatus === 'catchup') {
+    // An earlier page is stamped by its check alone (1 December 2026,
+    // lib/pathway/stamped.ts), so its one next step is that check.
+    nextStep = {
+      key: 'catchup', chip: 'For you both',
+      title: `One check together stamps this page`,
+      how: `It is from before ${kidName} joined. Five questions asked out loud, four right earns ${STAGE_CHARACTERS[selectedNum - 1].name}.`,
+      button: { label: 'Do the check together', href: `/dashboard/pathway/check?stage=${selectedNum}&child=${encodeURIComponent(primaryChild.id)}` },
+    }
   } else if (selectedNum && selStatus === 'upcoming') {
     nextStep = { key: 'clear', chip: 'Later', title: `Opens in ${START_YEAR[selectedNum]}`, how: `With ${kidName}'s class. Everything on this page waits until then.`, button: null }
   }
+
+  // WHAT TO DO, IN ORDER (components/passport/PassportSteps.tsx, 1 December
+  // 2026): on the child's own page, the three things that stamp it with the
+  // one to do now lit, and every earlier page still open with its check.
+  const onOwnPage = !!primaryChild && !!currentStageNum && selectedNum === currentStageNum && selStatus === 'current'
+  const catchups: CatchupPage[] = primaryChild
+    ? passportStamps.filter(st => st.status === 'catchup').map(st => ({
+        n: st.id, href: `/dashboard/pathway/check?stage=${st.id}&child=${encodeURIComponent(primaryChild.id)}`,
+      }))
+    : []
+  const stepRows: RecordRow[] = onOwnPage && primaryChild && currentStageNum
+    ? (await loadRecordBook(supabase as never, user.id, primaryChild.id, isPaid, [currentStageNum]).catch(() => []))[0]?.rows ?? []
+    : []
 
   // THE STICKER THIS PAGE EARNS (17 November 2026, plans/2026-11-17-passport-stickers-plan.md).
   // The rule is the stamp rule and nothing else; "along the way" is the
@@ -538,14 +563,31 @@ export default async function PathwayPage({ searchParams }: { searchParams: Prom
         {from && <BackTo from={from} fallback={{ href: '/dashboard#today', label: 'Today' }} />}
 
         {/* Passport everywhere, Road to sixteen the subtitle (15 October 2026). */}
-        <header style={{ marginBottom: 10 }}>
-          <p style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--ink-muted)', margin: '0 0 2px' }}>
-            Road to sixteen
-          </p>
-          <h1 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-2xl)', color: 'var(--ink)', margin: 0, lineHeight: 1.15 }}>
-            {kidName === 'Your child' ? 'The passport' : `${kidName}'s passport`}
-          </h1>
+        <header style={{ marginBottom: 10, display: 'flex', gap: 12, alignItems: 'flex-end', justifyContent: 'space-between' }}>
+          <div style={{ minWidth: 0 }}>
+            <p style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--ink-muted)', margin: '0 0 2px' }}>
+              Road to sixteen
+            </p>
+            <h1 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-2xl)', color: 'var(--ink)', margin: 0, lineHeight: 1.15 }}>
+              {kidName === 'Your child' ? 'The passport' : `${kidName}'s passport`}
+            </h1>
+          </div>
+          {/* The small passport: a page per stage, signed at sixteen. */}
+          {pictureStamps.length > 0 && <PassportMini kid={kidName} stamped={stampedNums} />}
         </header>
+
+        {/* The one thing to do, on the first screen, before the picture. */}
+        {onOwnPage && nextStep && (nextStep.button || nextStep.key === 'week') && (
+          <a href="#steps" data-block="next-strip" data-track="passport-next-strip" style={{
+            display: 'flex', gap: 10, alignItems: 'center', minHeight: 48, boxSizing: 'border-box',
+            padding: '10px 14px', margin: '0 0 12px', textDecoration: 'none',
+            background: 'var(--terracotta-lt)', border: '1.5px solid var(--terracotta)', borderRadius: 'var(--radius-tile)',
+          }}>
+            <span style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--ink)', flexShrink: 0 }}>Next</span>
+            <span style={{ flex: 1, minWidth: 0, fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)', lineHeight: 1.3 }}>{nextStep.title}</span>
+            <span aria-hidden style={{ flexShrink: 0, fontFamily: 'var(--font-display)', fontWeight: 900, color: 'var(--ink)' }}>›</span>
+          </a>
+        )}
 
         {allStagesEarned && <PathwayComplete childName={primaryChild?.name ?? null} />}
 
@@ -555,6 +597,11 @@ export default async function PathwayPage({ searchParams }: { searchParams: Prom
             <div id="the-road" />
             <PassportPicture kid={kidName} stamps={pictureStamps} selected={selectedNum} stampedCount={stampedCount} milestone={milestone} />
           </div>
+        )}
+
+        {/* WHAT TO DO, IN ORDER: the three things that stamp this page. */}
+        {onOwnPage && currentStageNum && (
+          <PassportSteps kid={kidName} n={currentStageNum} count={countOf(currentStageNum)} step={nextStep} catchups={catchups} rows={stepRows} />
         )}
 
         {/* 2 to 4. THE PAGE: how far, the one next step, what was learnt. */}
@@ -567,11 +614,28 @@ export default async function PathwayPage({ searchParams }: { searchParams: Prom
         {selSticker && selectedNum && (selStatus === 'current' || selStatus === 'catchup') && (
           <StageEarnCard s={selSticker} count={countOf(selectedNum)} kid={kidName} along={along} recordHref={recordHref} />
         )}
-        {nextStep && <PassportNextCard step={nextStep} />}
+        {nextStep && !onOwnPage && <PassportNextCard step={nextStep} />}
         {selectedNum && selStatus !== 'upcoming' && <PassportLearnt kid={kidName} lessons={learnt} kept={kept} />}
 
         {/* 5. ON PAPER: the booklet and the sticker sheet, one button. */}
         {primaryChild && <PassportOrderCard kid={kidName} childId={primaryChild.id} stamped={stampedNums} />}
+
+        {/* The family online safety plan (DiGi feature E): the same journey to
+            sixteen, with the screens, apps, conversations and lessons beside
+            the stamps, and a copy for the fridge. */}
+        {primaryChild && (
+          <Link href={`/dashboard/safety-plan?child=${primaryChild.id}&from=passport`} style={{
+            display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 12, marginTop: 16,
+            padding: '14px 16px', background: 'var(--white)', border: 'var(--edge)', boxShadow: 'var(--lift)',
+            borderRadius: 'var(--radius-btn)', color: 'var(--ink)', textDecoration: 'none', minHeight: 56,
+          }}>
+            <span>
+              <span style={{ display: 'block', fontWeight: 900, fontSize: 'var(--text-md)' }}>{kidName === 'Your child' ? 'Your online safety plan' : `${kidName}'s online safety plan`}</span>
+              <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)' }}>Screens, apps, conversations and lessons, on one page</span>
+            </span>
+            <span aria-hidden style={{ fontWeight: 900 }}>›</span>
+          </Link>
+        )}
       </div>
 
       {/* ── THE FULL BOOK AND THE RECORD, folded ─────────────────────────────

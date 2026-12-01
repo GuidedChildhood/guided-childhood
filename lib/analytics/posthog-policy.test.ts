@@ -102,3 +102,14 @@ test('link clicks carry a cleaned destination and a safe label, never text', () 
   // And a click on a private page is still dropped like everything else there.
   assert.equal(cleanEvent(ev('link_click', { $current_url: `https://${HOST}/dashboard`, to: '/' }), HOST), null)
 })
+
+test('a tap on the stage check question on a search page keeps its label, never the age or the worry', async () => {
+  const { START_LABELS, startHref } = await import('../seo/stage-start')
+  const pages: [string, string][] = [['/guides/screen-time-arguments', START_LABELS.guide], ['/should-my-10-year-old-have-a-phone', START_LABELS.phone], ['/how-much-screen-time-for-an-8-year-old', START_LABELS.screen]]
+  for (const [page, label] of pages) {
+    const out = cleanEvent(ev('link_click', { $current_url: `https://${HOST}${page}`, to: `https://${HOST}${startHref(10, 'bedtime_screens')}`, label }), HOST)
+    assert.ok(out, page)
+    assert.equal(out.properties.label, label)
+    assert.equal(out.properties.to, `https://${HOST}/starter-pack`)
+  }
+})

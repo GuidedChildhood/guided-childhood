@@ -337,8 +337,34 @@ export default function SchoolLetterbox() {
         }}>
           {conn.forward_address}
         </div>
+        {/* ── SAVE TO CONTACTS LEADS, AND COPY STEPS BACK. ──────────────────
+            Justin, 1 December 2026, asking for a one tap way in: "can they
+            just not connect their email."
+
+            They cannot, not without handing us their whole mailbox, and the
+            card two lines up promises the opposite. But the friction he is
+            feeling is real and it is not where it looks. A parent is in their
+            mail app, looking at a letter from school, and our address is in
+            another app behind a Copy button. Copy only helps for the few
+            seconds the clipboard survives the walk between the two.
+
+            Saved as a contact it is simply there, for this forward and every
+            one after: hit Forward, type DiGi, tap the name. So it takes the
+            butter button and Copy becomes one of the quiet ones. Copy still
+            earns its place on a laptop, where contacts are not where a
+            parent's hand goes. */}
         <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
-          <button onClick={copyAddress} style={{ ...primaryButton, padding: '9px 18px' }}>
+          {/* A plain anchor, not a fetch and a blob: the browser handing a
+              real text/vcard URL to the phone is what opens the Add Contact
+              sheet. download is a no op on iOS and the hint Android wants. */}
+          <a
+            href="/api/school/contact-card"
+            download="digi-school-letterbox.vcf"
+            style={{ ...primaryButton, padding: '9px 18px', textDecoration: 'none', display: 'inline-block' }}
+          >
+            Save to contacts
+          </a>
+          <button onClick={copyAddress} style={{ ...quietButton, padding: '10px 16px' }}>
             {copied ? 'Copied' : 'Copy'}
           </button>
           <button onClick={emailMe} disabled={busy} style={{ ...quietButton, cursor: busy ? 'wait' : 'pointer' }}>
@@ -362,6 +388,25 @@ export default function SchoolLetterbox() {
         <>
           <p style={bodyStyle}>
             <strong style={{ color: 'var(--ink)' }}>Try it now:</strong> find any email from school, hit forward, and send it to that address. That is the whole test.
+          </p>
+          {/* ── NOTHING TO DO BUT WAIT WAS THE GAP. ───────────────────────
+              Until an email lands this card says "watching" and gives a
+              parent no way to find out whether any of it works. A school
+              email may not arrive for a week, and a setup nobody can prove
+              is a setup nobody trusts.
+
+              mailto cannot forward the school's email, which is why it is
+              not the button above. What it can do is open a compose already
+              addressed and already titled, so sending is one tap, the
+              letterbox catches it, and the line below flips to working
+              within seconds. Proof, not a forward. */}
+          <p style={{ margin: '0 0 14px' }}>
+            <a
+              href={`mailto:${conn.forward_address}?subject=${encodeURIComponent('Test from me')}&body=${encodeURIComponent('Just checking my letterbox works. Send this as it is.')}`}
+              style={{ ...quietButton, padding: '10px 16px', textDecoration: 'none', display: 'inline-block' }}
+            >
+              Or send a test now
+            </a>
           </p>
           <div style={{
             display: 'flex', alignItems: 'center', gap: '10px',

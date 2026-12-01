@@ -13,6 +13,7 @@ import { useRouter } from 'next/navigation'
 import { createClient } from '@/lib/supabase/client'
 import { AGE_BAND_OPTIONS, getStageFromAgeBand, type AgeBand } from '@/lib/content/stages'
 import { bandForAge } from '@/lib/children/age'
+import AskBoxSwitch from '@/components/settings/AskBoxSwitch'
 import { inStarterTrial, trialDaysLeft } from '@/lib/access'
 import Link from 'next/link'
 import SchoolCodeBox from '@/components/school/SchoolCodeBox'
@@ -586,6 +587,9 @@ export default function SettingsPage() {
               {form.saved ? 'Saved' : form.saving ? 'Saving...' : 'Save child details'}
             </button>
           </form>
+          {/* Tell me what is happening (DiGi feature G): per child, off by
+              default, drawn only while the KID_ASK_BOX flag is on. */}
+          <AskBoxSwitch childId={kid.id} childName={kid.name} />
           {/* Outside the form on purpose: removing a child is not a way of
               saving one, and a stray Enter must never reach it. */}
           <RemoveChild

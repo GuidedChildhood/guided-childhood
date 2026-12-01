@@ -891,7 +891,7 @@ export default function KidQuestScreen({
     setAskBusy(true)
     const localId = `local-${Date.now()}`
     setAsks(prev => [{ id: localId, title: clean, emoji, status: 'pending' }, ...prev])
-    setToast('Quest idea sent to your grown up! ⭐')
+    setToast('Job idea sent to your grown up! ⭐')
     setTimeout(() => setToast(null), 3500)
     try {
       const res = await fetch('/api/quests/request', {
@@ -1513,10 +1513,10 @@ export default function KidQuestScreen({
             </p>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '9px', marginBottom: '14px' }}>
               {[
-                'Do a quest in real life, then tap it here. Your grown up gets told straight away.',
+                'Do a job in real life, then tap it here. Your grown up gets told straight away.',
                 'When they tap approve, your stars land and count toward your prize.',
                 'Make it one tap from your Home Screen: in Safari tap Share (the square with the arrow), then Add to Home Screen.',
-                'Tap the 🔔 button below so I can remind you about your quests.',
+                'Tap the 🔔 button below so I can remind you about your jobs.',
               ].map((step, i) => (
                 <div key={i} style={{ display: 'flex', gap: '10px', alignItems: 'flex-start' }}>
                   <span style={{
@@ -1649,7 +1649,7 @@ export default function KidQuestScreen({
                 // "chores first" and shrug at the other eight, so a child whose
                 // yes had already been spent was told to try again in a moment,
                 // for ever. See lib/quests/start-errors.
-                setToast(startErrorMessage(d.error))
+                setToast(startErrorMessage(d.error, d.blocking))
                 // A real reason is worth reading twice. The generic shrug got
                 // three seconds because there was nothing in it.
                 setTimeout(() => setToast(null), 5000)
@@ -2000,6 +2000,8 @@ export default function KidQuestScreen({
               tiles={focusDay ? [] : tiles}
               onFriends={() => { setShowIntro(true); playKidSound('tap') }}
               tellHref={token ? `/k/${token}/tell` : null}
+              checkHref={token ? `/k/${token}/check` : null}
+              checkFriend={(() => { const f = characterForStage(stageId); return f ? { name: f.name, img: f.cutout } : null })()}
             />
           )
         })()}
@@ -2128,6 +2130,7 @@ export default function KidQuestScreen({
             stageId={stageId}
             book={kidBook}
             steps={kidSteps}
+            jobs={bank ? { week: bank.weekEarned ?? 0, ever: bank.earned ?? 0 } : null}
           />
         )}
 
@@ -2403,7 +2406,7 @@ export default function KidQuestScreen({
         {quests.length === 0 && (
           <HappyScene
             headline="All calm for now"
-            sub="No quests today yet. Ask your grown up to send some and start earning stars!"
+            sub="No jobs today yet. Ask your grown up to send some and start earning stars!"
           />
         )}
 
@@ -2421,7 +2424,7 @@ export default function KidQuestScreen({
                 boxShadow: askedMore ? 'none' : '0 4px 0 var(--terracotta-dark)',
               }}
             >
-              {askedMore ? 'Asked ✓ watch this space' : 'Ask for more quests ⭐'}
+              {askedMore ? 'Asked ✓ watch this space' : 'Ask for more jobs ⭐'}
             </button>
           </div>
         )}
@@ -3024,8 +3027,8 @@ export function FamilyDeal({ onClose, recommendedMinutes, goal, bankBalance, goa
     }
   }
   const rows: { icon: KidIconName; iconColor: string; tint: string; title: string; body: string }[] = [
-    { icon: 'jobs', iconColor: 'var(--terracotta-dark)', tint: 'var(--terracotta-lt)', title: 'You do jobs', body: 'Real world jobs and quests your grown up sets, like tidying up or reading.' },
-    { icon: 'star', iconColor: 'var(--terracotta-dark)', tint: 'var(--terracotta-lt)', title: 'Jobs earn stars', body: `Every quest gives you stars. One star is worth ${STAR_MINUTES} minutes of screen time.` },
+    { icon: 'jobs', iconColor: 'var(--terracotta-dark)', tint: 'var(--terracotta-lt)', title: 'You do jobs', body: 'Real world jobs your grown up sets, like tidying up or reading.' },
+    { icon: 'star', iconColor: 'var(--terracotta-dark)', tint: 'var(--terracotta-lt)', title: 'Jobs earn stars', body: `Every job gives you stars. One star is worth ${STAR_MINUTES} minutes of screen time.` },
     { icon: 'time', iconColor: '#2F8F6B', tint: 'var(--tint-sage)', title: 'Stars buy screen time', body: `You choose when to use them. A good amount of screen a day is about ${recommendedMinutes} minutes.` },
   ]
   if (goal?.title && !goalRedeemed) {

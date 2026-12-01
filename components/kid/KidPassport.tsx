@@ -1,5 +1,6 @@
 'use client'
 
+import HappyIcon from '@/components/kid/HappyIcon'
 import KidStickers, { type KidSticker, type DailyStickers } from '@/components/kid/KidStickers'
 import PassportBook from '@/components/pathway/PassportBook'
 import type { Stamp } from '@/components/pathway/PassportStamps'
@@ -28,8 +29,15 @@ import type { KidSteps } from '@/lib/pathway/record-book-server'
 
 export default function KidPassport({
   onClose, token, childName, stickers, celebrateStickers, passportCode = null, stageId = null,
-  book = null, daily = null, steps = null,
+  book = null, daily = null, steps = null, jobs = null,
 }: {
+  /**
+   * Jobs on the passport (1 December 2026). The book's Jobs slot only ever drew
+   * a mark, so a child who ticked jobs all week saw nothing here for it. This
+   * is their own count: stars their grown up said yes to, this week and ever.
+   * Never jobs not done, and nothing a parent wrote.
+   */
+  jobs?: { week: number; ever: number } | null
   /** The child's own page, step by step (plan part 3). Replaces the count box when present. */
   steps?: KidSteps | null
   /** This week's daily stickers and the total, for the Every day page. */
@@ -112,7 +120,7 @@ export default function KidPassport({
             </span>
           </span>
           <button onClick={onClose} aria-label="Close" style={{
-            width: 44, height: 44, borderRadius: '50%', border: 'none', background: '#fff',
+            width: 44, height: 44, borderRadius: '50%', border: 'none', background: 'var(--white)',
             cursor: 'pointer', fontSize: 'var(--text-lg)', color: 'var(--ink-muted)', flexShrink: 0,
           }}>✕</button>
         </div>
@@ -130,6 +138,20 @@ export default function KidPassport({
         }}>
           Your own book. Every sticker says what it takes.
         </p>
+
+        {jobs && jobs.ever > 0 && (
+          <div style={{ display: 'flex', alignItems: 'center', gap: 12, background: '#fff', border: 'var(--edge)', borderRadius: 'var(--radius-btn)', padding: '11px 14px', margin: '0 0 14px' }}>
+            <HappyIcon name="star" size={30} />
+            <span style={{ minWidth: 0 }}>
+              <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.2 }}>
+                {jobs.week > 0 ? `${jobs.week} ${jobs.week === 1 ? 'star' : 'stars'} from jobs this week` : 'Your jobs count here too'}
+              </span>
+              <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)' }}>
+                {jobs.ever} {jobs.ever === 1 ? 'star' : 'stars'} earned so far
+              </span>
+            </span>
+          </div>
+        )}
 
         {steps && <KidPassportSteps steps={steps} />}
 

@@ -516,6 +516,30 @@ function checkSchoolsServerOnly() {
   }
 }
 
+// ── 8b. The checker letterbox is a letterbox ──────────────────────────
+//
+// The free Requirement checker (migration 421, 1 December 2026) collects work
+// emails and, with a ticked box, a wish to hear about rule changes. The
+// schools app holds the service role key, so the database alone cannot stop
+// a page reading the pile back. These two static facts do: the schools app
+// may only INSERT into schools.checker_requests (the parent app's cron empties
+// it), and may never name schools.rules_subscribers at all, because the list
+// of who said yes belongs to the app that sends the email (spec section 4).
+
+function checkCheckerLetterbox() {
+  for (const f of walk(join(ROOT, 'schools'))) {
+    const src = read(f)
+    if (/rules_subscribers/.test(src)) {
+      errors.push(`${rel(f)} names rules_subscribers. The schools app never reads or writes the subscriber list; the parent app owns it (migration 421).`)
+    }
+    for (const m of src.matchAll(/\.from\(['"]checker_requests['"]\)\s*\.(\w+)\(/g)) {
+      if (m[1] !== 'insert') {
+        errors.push(`${rel(f)} calls .${m[1]}() on checker_requests. The schools app may only insert into the letterbox; the parent app's cron reads it.`)
+      }
+    }
+  }
+}
+
 // ── 9. Filters on columns the table does not have ────────────────────
 //
 // board-status.ts asked the children table for user_id. The column is called
@@ -728,6 +752,7 @@ checkSmallPrint()
 checkProductBoundary()
 checkSchoolsSchema()
 checkSchoolsServerOnly()
+checkCheckerLetterbox()
 checkColumnNames()
 
 const line = '─'.repeat(64)

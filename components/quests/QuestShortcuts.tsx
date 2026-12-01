@@ -91,7 +91,7 @@ const TILES: Tile[] = [
     // The page already takes ?tab, so the link now names the tab that HOLDS
     // what the badge counted. With nothing waiting it opens on Add, which is
     // what the tile is called and what a parent with a clear board came for.
-    href: '/dashboard/quests/manage', label: 'Add a job', sub: 'Add, agree and send',
+    href: '/dashboard/quests/after-school', label: 'Jobs and star chart', sub: 'Add jobs, tick the week',
     hrefWithBadge: '/dashboard/quests/manage?tab=agree',
     icon: 'jobs', bg: 'var(--terracotta-lt)', iconBg: 'rgba(255,255,255,0.72)', iconColor: '#C0603A',
     // The one red count on the board. A ticked job is a child standing there
@@ -142,7 +142,7 @@ const TILES: Tile[] = [
     // existed to find it. It sits next to Manage jobs, in the same terracotta,
     // because they are one idea in two places: the jobs on the screen and the
     // same jobs on the fridge.
-    href: '/dashboard/printables/star-chart', label: 'Build your star chart', sub: 'Type the jobs, then print it',
+    href: '/dashboard/quests/after-school#chart', label: 'Print the star chart', sub: 'The same jobs, on the fridge',
     icon: 'star', bg: 'var(--terracotta-lt)', iconBg: 'rgba(255,255,255,0.72)', iconColor: '#B8860B',
     // Two different things this badge can say, and they are not the same
     // question.
@@ -248,9 +248,18 @@ export default function QuestShortcuts({ status }: { status?: BoardStatus }) {
   return (
     <>
       <SectionTiles tiles={tiles.slice(0, ACTIONS)} />
+      {/* Folded (1 December 2026). To do today now answers "what do I do",
+          so this list is the rest of Quests rather than the page itself, and
+          seven rows of it were a screen a parent scrolled past every day. It
+          opens itself when a row has something to say. */}
+      <details open={more.some(t => t.badge)} style={{ marginBottom: 18 }}>
+      <summary style={{ cursor: 'pointer', minHeight: 44, display: 'flex', alignItems: 'center', gap: 8, fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', color: 'var(--ink)', padding: '0 4px' }}>
+        More in Quests
+        <span style={{ fontFamily: 'var(--font-body)', fontWeight: 400, fontSize: 'var(--text-sm)', color: 'var(--ink-soft)' }}>rewards, printables, games, the deal</span>
+      </summary>
       <nav aria-label="More in Quests" style={{
         background: 'var(--white)', border: 'var(--edge)', boxShadow: 'var(--lift)',
-        borderRadius: 'var(--radius-card)', overflow: 'hidden', marginBottom: 18,
+        borderRadius: 'var(--radius-card)', overflow: 'hidden', marginTop: 8,
       }}>
         {more.map((t, i) => (
           <Link
@@ -296,6 +305,7 @@ export default function QuestShortcuts({ status }: { status?: BoardStatus }) {
           </Link>
         ))}
       </nav>
+      </details>
     </>
   )
 }

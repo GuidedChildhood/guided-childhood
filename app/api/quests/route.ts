@@ -1,3 +1,4 @@
+import { ukToday } from '@/lib/kid/five-a-day'
 import { BEST_JOBS } from '@/lib/quests/best-jobs'
 import { NextRequest, NextResponse } from 'next/server'
 import { randomBytes } from 'crypto'
@@ -118,6 +119,20 @@ export async function GET() {
     .gt('ends_at', new Date().toISOString())
   const sessions = sessionRows ?? []
 
+  // Today's five a day per child, for the parent's To do today card (1 December
+  // 2026). Counts only: how many of today's steps are done. A child who has not
+  // opened their app today has no row, and is simply absent here. Fails soft.
+  let fiveADay: { child_id: string; done: number; total: number }[] = []
+  try {
+    const { data: dayRows } = await supabase.from('kid_days')
+      .select('child_id, steps, done').eq('day', ukToday()).in('child_id', children.map(c => c.id as string))
+    fiveADay = (dayRows ?? []).map(d => ({
+      child_id: d.child_id as string,
+      total: Array.isArray(d.steps) ? d.steps.length : 0,
+      done: Array.isArray(d.done) ? d.done.length : 0,
+    })).filter(d => d.total > 0)
+  } catch { /* the card shows without it */ }
+
   return NextResponse.json({
     children,
     quests: questsRes.data ?? [],
@@ -143,6 +158,7 @@ export async function GET() {
     holidayBanks,
     sessions,
     usage,
+    fiveADay,
   })
 }
 
@@ -580,7 +596,21 @@ export async function PATCH(req: NextRequest) {
   const { data: { user } } = await supabase.auth.getUser()
   if (!user) return NextResponse.json({ error: 'Unauthorised' }, { status: 401 })
 
-  const { quest_id, title, stars, schedule, schedule_days, blocks_screens, is_family_job, steps } = await req.json()
+  const { quest_id, title, stars, schedule, schedule_days, blocks_screens, is_family_job, steps, band, order } = await req.json()
+
+  // The parent's order for a child's jobs (migration 417): the ids as they
+  // should be listed, top first. Each takes its place in the list as its
+  // number. Only this family's own jobs are touched, whatever ids arrive.
+  if (Array.isArray(order)) {
+    const ids = [...new Set(order.filter((id: unknown): id is string => typeof id === 'string' && id.length > 0))].slice(0, 60)
+    if (ids.length === 0) return NextResponse.json({ error: 'nothing to order' }, { status: 400 })
+    for (const [i, id] of ids.entries()) {
+      const { error } = await supabase.from('family_quests').update({ sort_order: i }).eq('id', id).eq('user_id', user.id)
+      if (error) return NextResponse.json({ error: error.message }, { status: 500 })
+    }
+    return NextResponse.json({ ok: true, ordered: ids.length })
+  }
+
   if (!quest_id) return NextResponse.json({ error: 'quest_id required' }, { status: 400 })
 
   const patch: Record<string, unknown> = {}
@@ -611,6 +641,10 @@ export async function PATCH(req: NextRequest) {
     patch.schedule_days = null
   }
   if (typeof blocks_screens === 'boolean') patch.blocks_screens = blocks_screens
+  // The part of the day (migration 223's band). The After school list sets it
+  // when a before screens job joins the list, so the job keeps its place there.
+  if (['morning', 'after_school', 'evening'].includes(band)) patch.band = band
+  else if (band === null) patch.band = null
   if (Object.keys(patch).length === 0) return NextResponse.json({ error: 'nothing to update' }, { status: 400 })
 
   let { error } = await supabase

@@ -52,7 +52,7 @@ export default function ChildAppGone({
               phones in the same room, which is where they usually are. */}
           <ShareQrButton childId={childId} childName={childName} label="Show the code" />
           <Link
-            href="/dashboard/quests/manage#hand-it-over"
+            href="/dashboard/quests?tab=share"
             style={{
               display: 'inline-flex', alignItems: 'center', textDecoration: 'none',
               background: '#fff', color: 'var(--ink)', border: 'var(--edge)',

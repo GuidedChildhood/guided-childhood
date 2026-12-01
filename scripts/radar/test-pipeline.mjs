@@ -218,8 +218,12 @@ reg.upsert({ ...reg.get(UNREVIEWED), gdcPostNumber: '054' }, { reason: 'test, a 
 const collide = P.handoff(ID)
 check('two research records carrying one number stops the handoff', isHold(collide) && collide.reasons.some((x) => /Two stories cannot hold one number/.test(x)), collide.reasons[0])
 reg.upsert({ ...reg.get(UNREVIEWED), gdcPostNumber: null }, { reason: 'test, undo', actor: 'test' })
-const rec = C.reconcileNumbers('Today ChatGPT drafted GDC-054 and also claimed GDC-077 for a new idea.')
-check('a number claimed only in a Drive document is reported as a conflict', rec.conflicts.length === 1 && rec.conflicts[0].number === '077')
+// The Drive only number is picked above the highest one the register holds,
+// so a real claim can never collide with the fixture (077 was hard coded until
+// GDC 077 was claimed on 30 November 2026 and this check failed on main).
+const driveOnly = String(Number(C.nextFreeNumber()) + 50).padStart(3, '0')
+const rec = C.reconcileNumbers(`Today ChatGPT drafted GDC-054 and also claimed GDC-${driveOnly} for a new idea.`)
+check('a number claimed only in a Drive document is reported as a conflict', rec.conflicts.length === 1 && rec.conflicts[0].number === driveOnly)
 check('reconciliation confirms the number GitHub does hold', rec.confirmed.some((x) => x.number === '054'))
 check('the next free number is one above the highest, never a gap', rec.nextFree === C.nextFreeNumber() && Number(rec.nextFree) === Math.max(...C.parsePostRegister().map((r) => r.n)) + 1, rec.nextFree)
 

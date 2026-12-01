@@ -183,7 +183,7 @@ export default function KidRemindersPrompt({
           {[
             <>Tap the <strong>Share</strong> button at the bottom of Safari, the square with the arrow pointing up.</>,
             <>Scroll down and tap <strong>Add to Home Screen</strong>, then tap <strong>Add</strong>.</>,
-            <>Open your quests from the <strong>new icon</strong> on your Home Screen.</>,
+            <>Open your jobs from the <strong>new icon</strong> on your Home Screen.</>,
             <>Tap <strong>Yes please</strong> on this same message, and you are set.</>,
           ].map((step, i) => (
             <div key={i} style={{ display: 'flex', gap: '11px', alignItems: 'flex-start', marginBottom: i < 3 ? '11px' : 0 }}>

@@ -47,7 +47,6 @@ export function AgeRow({ ages, current, href, label }: { ages: readonly number[]
   )
 }
 
-/** The stage check near the top: one plain link carrying the age and the worry. */
 /** Two scripts, opened through their public pages. */
 export function ScriptLinks({ keys, track }: { keys: readonly ScriptKey[]; track: string }) {
   return (

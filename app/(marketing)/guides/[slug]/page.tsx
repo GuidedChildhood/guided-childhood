@@ -7,8 +7,8 @@ import { JsonLd, faqPage } from '@/lib/seo/json-ld'
 import { GUIDES, guideBySlug, relatedGuides, STAGE_CHECK_HOOK } from '@/lib/content/guides'
 import { appBySlug } from '@/lib/app-safety/apps'
 import { HUB_PATH, appPageTitle, appPath } from '@/lib/app-safety/content'
-import { WORRY_FOR_ISSUE } from '@/lib/app-safety/on-page-check'
-import { AgeChips } from '@/components/stage-check/OnPageCheck'
+import StageStart from '@/components/marketing/StageStart'
+import { START_LABELS, WORRY_FOR_ISSUE } from '@/lib/seo/stage-start'
 
 // One guide. Everything below the intro comes from the guide's DEVICE_ISSUES
 // entry, so a fix to the advice there reaches DiGi, the dashboard and this
@@ -120,10 +120,10 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         <p style={{ ...P, color: 'var(--ink)', margin: 0 }}>{works}</p>
       </section>
 
-      {/* The stage check's first question, on the page (30 November 2026,
-          Justin's chosen search fix): the age as chips straight under the
-          answer, so the next step is one tap from the part they came for. */}
-      <AgeChips track="guide-age-chip" worry={WORRY_FOR_ISSUE[guide.issueKey]} style={{ marginTop: '16px' }} />
+      {/* The stage check's first question, under the answer (30 November
+          2026): a tap on the age carries it and this guide's worry into the
+          check, which opens on question two (lib/seo/stage-start.ts). */}
+      <StageStart kind="age" worry={WORRY_FOR_ISSUE[issue.key] ?? null} track={START_LABELS.guide} />
 
       {steps && (
         <section aria-labelledby="steps">

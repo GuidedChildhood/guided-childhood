@@ -1,0 +1,17 @@
+{
+  "schema": "gc.evidence-carousel/1.0",
+  "edition": "2026-12-13",
+  "title": "Newsletter, Sunday 13 December 2026: Before the box is opened.",
+  "status": "Words are a DRAFT awaiting Justin's approval (content/packs/2026-11-30-catch-up/newsletter-2026-12-13/newsletter.md). Pages checked by Claude, 30 November 2026; rerender if the approved words change.",
+  "clearedFrom": ["content/packs/2026-11-30-catch-up/newsletter-2026-12-13/newsletter.md"],
+  "draft": false,
+  "footer": "THE GUIDED CHILDHOOD NEWSLETTER",
+  "source": "This week's newsletter. Sources inside.",
+  "cover": { "kicker": "The Guided Childhood newsletter", "lines": ["A first device at Christmas.", "==Before the box is opened.=="] },
+  "pages": [
+    { "kicker": "This week", "lines": ["A phone, tablet or console under the tree?", "==The work comes before the box.=="] },
+    { "kicker": "Decide first", "lines": ["Whose is it?", "Where does it sleep?", "What is on it on day one?"] },
+    { "kicker": "The one most families skip", "lines": ["What happens when something goes wrong?", "==Telling you must be safe.=="] },
+    { "kicker": "Then, together", "role": "practical", "lines": ["One evening of settings on Christmas Eve.", "==An agreement you both sign.==", "A date to look at it again."] }
+  ]
+}

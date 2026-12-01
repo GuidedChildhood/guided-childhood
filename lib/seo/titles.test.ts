@@ -71,3 +71,19 @@ test('every moment guide title and description fits as written', () => {
     assert.ok(g.description.length <= DESC_MAX, `${g.description.length}: ${g.slug}`)
   }
 })
+
+test('the search snippets (Roblox first) fit a search result and carry no dashes', async () => {
+  const { searchSnippet } = await import('../app-safety/snippets')
+  let count = 0
+  for (const app of APPS) {
+    for (const age of [null, ...AGES]) {
+      const s = searchSnippet(app, age)
+      if (!s) continue
+      count++
+      assert.ok(s.title.length <= TITLE_MAX, `${s.title.length}: ${s.title}`)
+      assert.ok(s.description.length <= 155, `${s.description.length}: ${s.description}`)
+      assert.ok(!/[–—]| - /.test(s.title + s.description), `no dashes: ${s.title} ${s.description}`)
+    }
+  }
+  assert.ok(count >= 11, 'Roblox has a snippet for its hub and every age')
+})
