@@ -920,7 +920,12 @@ export default function DigiChat({
         // was understood and refused. Only a server side fault is worth a
         // second go.
         if (res.status >= 500) return 'retry'
-        if (res.status === 429) {
+        if (res.status === 429 && (data as { fairUse?: boolean }).fairUse) {
+          // A member at the hidden fair use ceiling (migration 426). They
+          // already have everything, so there is nothing to sell: just when
+          // DiGi is back, and where to go if a child is not safe right now.
+          setError('You and DiGi have covered a lot today, so DiGi is resting until tomorrow. Your words are kept. If a child is not safe right now, call 999.')
+        } else if (res.status === 429) {
           // The number comes back with the refusal, so this sentence agrees
           // with whatever the limit actually is rather than with what it was
           // when the sentence was written.

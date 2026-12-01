@@ -433,3 +433,9 @@ Justin: "move 067 to next week", then chose Mon 28 Dec 08:00 (the week of 14 Dec
 
 - The DiGi model trial, baseline and compare workflows no longer run on pull requests (Justin). The model trial runs on the 1st of each month instead of every Monday; all three still run by hand from Actions.
 - Why: every push to the DiGi plan branches ran them on half finished work. That was 16 runs on 30 November and 1 December, about 16 million API tokens, the whole spike on the Console. Run them once a DiGi change is finished. PR on branch claude/digi-evals-manual.
+
+## 1 December 2026: a hidden DiGi fair use cap for members, the model trial by hand only
+
+- Paying members had no DiGi cap. Now 50 messages a day per family (platform_config member_digi_daily_limit, migration 426, fallback 50), never shown until reached; the message says back tomorrow and names 999. The allowlist is never capped. Trial (3 a day) and school pass (10 in total) unchanged.
+- The model trial loses its monthly schedule (Justin): by hand every three months from a recurring calendar reminder starting 1 March 2027. Supersedes the monthly line above.
+- No paid tier at 8 questions for now: 2 parents sent 5 DiGi messages in the last 30 days, so there is nothing to price yet. PR 1858.
