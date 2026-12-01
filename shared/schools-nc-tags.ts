@@ -86,8 +86,10 @@ export const NC_TAGS: NcTag[] = [
   T(D + 'the-importance-of-sufficient-good-quality-sleep-for-good-24b6e964', 'ks3-10-mood-and-screens', 'the phone charges outside the bedroom'),
   T(D + 'that-they-have-rights-in-relation-to-sharing-personal-data-cecc7d31', 'ks2-07-privacy-reputation', 'Your information, your say'),
 
+  // Wave 3 (migration 423, 1 December 2026).
+  T(D + 'different-forms-of-media-and-sources-of-news-and-how-these-9069d51f', 'ks1-03-real-pretend-computer', 'Where does news come from?'),
+
   // In our lane, not taught yet. These are the build list.
-  GAP(D + 'different-forms-of-media-and-sources-of-news-and-how-these-9069d51f', 'Citizenship KS1: news and its sources. No KS1 lesson on news yet.'),
   GAP(D + 'what-misinformation-and-disinformation-are-and-how-to-check-74a89983', 'Citizenship KS2: misinformation and checking accuracy. The KS2 news and sources lesson on the plan closes it.'),
   GAP(D + 'how-digital-artefacts-can-be-manipulated-to-mislead-and-the-d623030b', 'Computing KS2: edited and faked media. The same KS2 lesson.'),
 ]
