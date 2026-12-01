@@ -15,7 +15,7 @@ import { starWeekStart } from '@/lib/quests/star-week'
 import { STARTER_JOBS, chartTip, countdownForWeek, themeForWeek } from '@/lib/quests/chart-extras'
 import ChartDecor from '@/components/quests/ChartDecor'
 import {
-  HOMEWORK_CHIPS, HOME_CHIPS, LIST_JOB_STARS, emojiForTitle, listFor, onList, chartSectionsFor, chartSlot, weekDates, norm, chartDays, CHART_DAYS,
+  HOMEWORK_CHIPS, HOME_CHIPS, LIST_JOB_STARS, emojiForTitle, listFor, onList, chartSectionsFor, jobSections, chartSlot, weekDates, norm, chartDays, CHART_DAYS,
   type ChartSlot,
   type ListQuest, type ProposedTick,
 } from '@/lib/quests/after-school'
@@ -81,6 +81,7 @@ const SLOT_CHOICES: { key: ChartSlot; label: string }[] = [
   { key: 'after', label: 'After school' },
   { key: 'evening', label: 'Before bed' },
   { key: 'other', label: 'Any time' },
+  { key: 'bonus', label: 'Bonus' },
 ]
 // The plain rows under "Or pick a common job", in the order of the day.
 const COMMON_JOBS: { title: string; emoji: string; slot: ChartSlot }[] = [
@@ -262,7 +263,9 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
   const child = children.find(c => c.id === active) ?? null
   const name = child?.name && child.name !== 'Your child' ? child.name : 'your child'
   const sections = useMemo(() => (active ? chartSectionsFor(quests, active) : []), [quests, active])
-  const hasJobs = sections.some(sec => sec.key !== 'bonus')
+  // The same sections without the stand in bonus row: what can be ticked.
+  const realSections = useMemo(() => jobSections(sections), [sections])
+  const hasJobs = realSections.length > 0
   const extras: Record<string, BoardRowExtra> = Object.fromEntries(quests.map(q => [q.id, { schedule: q.schedule, scheduleDays: q.schedule_days, blocksScreens: q.blocks_screens }]))
   const today = todayKey()
   const tickFor = (questId: string) => ticks.find(t => t.quest_id === questId && t.tick_date === today && (t.child_id === active || t.child_id === null))
@@ -358,6 +361,8 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
     await patch(q, {
       band: slot === 'morning' ? 'morning' : slot === 'evening' ? 'evening' : slot === 'after' ? 'after_school' : null,
       blocks_screens: slot === 'after',
+      // The pink band at the foot: an extra, never a must, still a real job.
+      is_bonus: slot === 'bonus',
     })
   }
 
@@ -365,7 +370,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
   // top to bottom, so every surface that lists this child's jobs agrees.
   async function move(slot: ChartSlot, rowId: string, dir: -1 | 1) {
     if (busy) return
-    const flat = sections.filter(sec => sec.key !== 'bonus').map(sec => ({ key: sec.key, ids: sec.rows.map(r => r.id) }))
+    const flat = realSections.map(sec => ({ key: sec.key, ids: sec.rows.map(r => r.id) }))
     const sec = flat.find(f => f.key === slot)
     if (!sec) return
     const i = sec.ids.indexOf(rowId)
@@ -446,13 +451,13 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
   // jobs hold screens on school days; the rest are daily and hold nothing.
   async function addJob(title: string, emoji: string | undefined, slot: ChartSlot) {
     if (slot === 'after') { await add(title, emoji); return }
-    await addOther({ title, emoji: emoji ?? emojiForTitle(title), stars: 1, schedule: 'daily', scheduleDays: null, band: slot === 'morning' ? 'morning' : slot === 'evening' ? 'evening' : null })
+    await addOther({ title, emoji: emoji ?? emojiForTitle(title), stars: 1, schedule: 'daily', scheduleDays: null, band: slot === 'morning' ? 'morning' : slot === 'evening' ? 'evening' : null, bonus: slot === 'bonus' })
   }
 
   // Any other job: typed, or picked from the ideas for the child's age. It
   // lands on the chart's second section unless the idea itself belongs after
   // school, and on the child's app the same moment.
-  async function addOther(job: PickerJob): Promise<boolean> {
+  async function addOther(job: PickerJob & { bonus?: boolean }): Promise<boolean> {
     const clean = job.title.trim().replace(/\s+/g, ' ').slice(0, 120)
     if (!clean || !active || busy) return false
     if (quests.some(q => (q.child_id === active || q.child_id === null) && norm(q.title) === norm(clean))) {
@@ -461,7 +466,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
     setBusy('add-other'); setError(null)
     const res = await fetch('/api/quests', {
       method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ title: clean, emoji: job.emoji || emojiForTitle(clean), stars: job.stars || 1, schedule: job.schedule === 'once' ? 'daily' : job.schedule, schedule_days: job.scheduleDays, band: job.band, child_id: active }),
+      body: JSON.stringify({ title: clean, emoji: job.emoji || emojiForTitle(clean), stars: job.stars || 1, schedule: job.schedule === 'once' ? 'daily' : job.schedule, schedule_days: job.scheduleDays, band: job.band, child_id: active, ...(job.bonus ? { is_bonus: true } : {}) }),
     }).catch(() => null)
     await load()
     setBusy(null)
@@ -731,7 +736,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
 
       {/* Start with the basics: offered, never added silently, because the
           after school ones hold the screen timer. */}
-      {active && sections.every(sec => sec.key === 'bonus') && (
+      {active && !hasJobs && (
         <div style={{ ...GROUP, padding: 16, marginTop: 14, background: 'var(--butter-lt)' }}>
           <h2 style={H2}>Start with the basics</h2>
           <p style={{ ...BODY, marginBottom: 10 }}>The jobs most families begin with, in the order the day runs. Add them in one tap, then change anything.</p>
@@ -833,7 +838,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
       {view === 'today' && hasJobs && (
         <>
           {editing && <p style={{ ...GROUP_FOOT, margin: '8px 4px 0' }}>Tap the arrows to move a job, or the cross to take it off. Tap Done when you are happy.</p>}
-          {sections.filter(sec => sec.key !== 'bonus').map(sec => (
+          {realSections.map(sec => (
             <div key={sec.key}>
               <p style={{ ...GROUP_HEAD, margin: '16px 4px 8px' }}>{sec.title}</p>
               <div style={GROUP}>
@@ -912,7 +917,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
         <>
           <div style={{ marginTop: 14 }}>
             <JobsChartBoard
-              sections={sections}
+              sections={realSections}
               live={live}
               todayIdx={todayIdx}
               extras={extras}
