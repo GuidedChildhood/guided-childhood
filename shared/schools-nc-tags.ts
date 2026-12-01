@@ -80,12 +80,14 @@ export const NC_TAGS: NcTag[] = [
   T(D + 'data-rights-privacy-the-law-and-age-verification-including-54c71b76', 'ks3-11-social-workarounds', 'age check'),
   T(D + 'critically-evaluate-how-media-news-and-other-forms-of-3580b7d3', 'ks4-18-radicalisation-misogyny', 'The system that picks your next clip'),
 
+  // Wave 1 (migration 422, 1 December 2026): one new slide each.
+  T(D + 'understand-how-and-why-ai-technology-might-present-false-709af10a', 'ks2-23-when-a-machine-talks-like-a-friend', 'Sure is not the same as right'),
+  T(D + 'understand-how-generative-ai-creates-content-by-making-907701a5', 'ks3-24-is-it-doing-my-thinking', 'It predicts the next likely word'),
+  T(D + 'the-importance-of-sufficient-good-quality-sleep-for-good-24b6e964', 'ks3-10-mood-and-screens', 'the phone charges outside the bedroom'),
+  T(D + 'that-they-have-rights-in-relation-to-sharing-personal-data-cecc7d31', 'ks2-07-privacy-reputation', 'Your information, your say'),
+
   // In our lane, not taught yet. These are the build list.
   GAP(D + 'different-forms-of-media-and-sources-of-news-and-how-these-9069d51f', 'Citizenship KS1: news and its sources. No KS1 lesson on news yet.'),
   GAP(D + 'what-misinformation-and-disinformation-are-and-how-to-check-74a89983', 'Citizenship KS2: misinformation and checking accuracy. The KS2 news and sources lesson on the plan closes it.'),
   GAP(D + 'how-digital-artefacts-can-be-manipulated-to-mislead-and-the-d623030b', 'Computing KS2: edited and faked media. The same KS2 lesson.'),
-  GAP(D + 'understand-how-and-why-ai-technology-might-present-false-709af10a', 'Computing KS2: why AI states false things as fact. Not taught at KS2 yet.'),
-  GAP(D + 'understand-how-generative-ai-creates-content-by-making-907701a5', 'Computing KS3: how generative AI makes content. ks3-24 covers using it, not how it works.'),
-  GAP(D + 'the-importance-of-sufficient-good-quality-sleep-for-good-24b6e964', 'RSHE KS3 and 4: phones out of the bedroom. The parent bedroom script teaches it at home; no secondary slide says it.'),
-  GAP(D + 'that-they-have-rights-in-relation-to-sharing-personal-data-cecc7d31', 'RSHE KS1 and 2: rights over personal data and consent. ks2-07 teaches privacy but never frames it as a right.'),
 ]

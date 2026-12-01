@@ -152,6 +152,15 @@
       ]
     },
     {
+      "type": "concept",
+      "phase": "teach",
+      "emoji": "🔮",
+      "minutes": 2,
+      "heading": "What it is actually doing",
+      "body": "A generative AI tool has not looked anything up, and it does not know your topic the way you will. It predicts the next likely word, or pixel, from patterns in what it was trained on, one step at a time. Nobody can show you exactly why it chose each step, and it cannot show you either. That is why it can be fluent and wrong at once, and why the thinking still has to be yours.",
+      "script": "Keep this one short and exact. Read the body, then ask: so when it sounds confident, what is that confidence based on? Take an answer or two and land it: patterns, not knowing. Then the part that surprises people: it cannot explain its own steps, so asking it why it said something gets you another prediction, not a reason. That is the bridge into the next slide: if it is predicting, the learning only happens when you do the thinking."
+    },
+    {
       "body": "Your memory is not a bucket you pour things into. It is more like a muscle: it changes when it has to work. The moment you are stuck and reaching for something is the moment it changes. Skip that moment and the answer still arrives, it just arrives in your book instead of in you.",
       "type": "concept",
       "emoji": "🏋️",
@@ -412,7 +421,7 @@
       "phase": "practise",
       "script": "This is the transfer and it is the part that leaves the room with them. Circulate. If a pupil cannot name what the task is teaching, that is worth knowing and it is often the more useful conversation.",
       "heading": "Now on your own work",
-      "minutes": 5
+      "minutes": 3
     },
     {
       "mode": "table",
@@ -693,7 +702,7 @@
       {
         "verb": "Notice",
         "title": "The help that costs you something",
-        "minutes": 10,
+        "minutes": 12,
         "outcome": "I can say why the group that got answers did worse once the tool was gone."
       },
       {
@@ -709,7 +718,7 @@
         "outcome": "I can run the explain it back test on myself and read the result honestly."
       }
     ],
-    "timing": "64 minutes: starter 9, cycle one 10, cycle two 10, cycle three 10, practise 16, prove 4, close 5",
+    "timing": "64 minutes: starter 9, cycle one 12, cycle two 10, cycle three 10, practise 14, prove 4, close 5",
     "keywords": [
       {
         "word": "offload",

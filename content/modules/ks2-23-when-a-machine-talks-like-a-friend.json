@@ -199,6 +199,15 @@
       "minutes": 2
     },
     {
+      "type": "concept",
+      "phase": "teach",
+      "emoji": "🎲",
+      "minutes": 2,
+      "heading": "Sure is not the same as right",
+      "body": "A chatbot learns from huge piles of writing and guesses which words usually come next. When the pattern it spots is wrong, or the thing you asked about was missing from what it learned, it still answers, in the same calm and sure voice. So it can tell you something false as if it were a fact. Sounding sure is not proof. Check it with a grown up or a second place.",
+      "script": "Read it through once. Then the key line, and have them say it back: sure is not the same as right. Give one example out loud: if a chatbot never learned about your school, and you ask it what time your school starts, it may still give you a time, and say it nicely. Ask: how would you find out the real answer? Take two answers, and land on the two checks: a grown up, or a second place."
+    },
+    {
       "mode": "pairs",
       "type": "discussion",
       "phase": "teach",
@@ -484,7 +493,7 @@
       "type": "discussion",
       "phase": "practise",
       "prompt": "Machines that talk are genuinely useful. Make the best case you can for having one. Then agree one rule you would give a Year 3 child who was about to start using it.",
-      "script": "Four minutes in groups. The first half is the respectful bit and they will enjoy it. The second half is the real work: writing a rule is much harder than making a complaint. Take three rules only, and write them on the board.",
+      "script": "Three minutes in groups. The first half is the respectful bit and they will enjoy it. The second half is the real work: writing a rule is much harder than making a complaint. Take three rules only, and write them on the board.",
       "lookFor": [
         "It helps with homework",
         "It is patient and never cross",
@@ -492,7 +501,7 @@
         "A rule about secrets",
         "A rule about telling a grown up"
       ],
-      "minutes": 5,
+      "minutes": 3,
       "seconds": 240,
       "extension": true
     },
@@ -518,7 +527,8 @@
           "feedback": "A fine idea about time, but it does not help with the thing that would worry us. A child could follow this rule perfectly and still be keeping a secret."
         }
       ],
-      "question": "Which rule would help a Year 3 child the most?"
+      "question": "Which rule would help a Year 3 child the most?",
+      "extension": true
     },
     {
       "meta": "Saturday",
@@ -786,7 +796,7 @@
       {
         "verb": "Notice",
         "title": "It was made to sound friendly",
-        "minutes": 10,
+        "minutes": 12,
         "outcome": "I can explain that a person chose the friendly words it says."
       },
       {
@@ -802,7 +812,7 @@
         "outcome": "I can say who I would tell if something on a screen worried me."
       }
     ],
-    "timing": "72 minutes: starter 11, cycle one 10, cycle two 11, cycle three 10, practise 16, prove 4, close 6, class interactive 4",
+    "timing": "72 minutes: starter 11, cycle one 12, cycle two 11, cycle three 10, practise 14, prove 4, close 6, class interactive 4",
     "keywords": [
       {
         "word": "programmed",
