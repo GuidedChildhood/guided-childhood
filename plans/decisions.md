@@ -420,3 +420,7 @@ Justin: "move 067 to next week", then chose Mon 28 Dec 08:00 (the week of 14 Dec
 
 - "To do today" has a Print charts button top right (Justin, from his phone). It opens every child's fridge chart with the print sheet up, the same door as Print everyone. Shown only when there is a child and a job.
 - Why: the chart row is last of five, so with three children it was cut off by the cap. No migration.
+
+## 1 December 2026: the Safari print page no longer reads as logged out
+
+- /print/chart is opened in real Safari by the installed iPhone app, and Safari has no login. Its back link went to the dashboard, so it landed on the login screen. It is now a "Done, back to the app" button that closes the tab where Safari allows, with a line naming the iPhone's own back arrow. No dashboard link is left on that page. No migration.

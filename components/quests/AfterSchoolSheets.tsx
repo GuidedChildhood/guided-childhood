@@ -4,6 +4,7 @@ import Link from 'next/link'
 import AfterSchoolChart from '@/components/quests/AfterSchoolChart'
 import StarCutSheet from '@/components/quests/StarCutSheet'
 import PrintChartButton from '@/components/quests/PrintChartButton'
+import BackToAppNote from '@/components/quests/BackToAppNote'
 import type { ChartSection } from '@/lib/quests/after-school'
 
 // The fridge sheets for the After school list, one A4 per child. Rendered by
@@ -35,7 +36,9 @@ export type AfterSchoolSheet = {
 const paper = { page: 'A4', margin: 8 } as const
 
 export default function AfterSchoolSheets({ sheets, week, back, autoPrint = false, stars = true, safariPath = null }: {
-  sheets: AfterSchoolSheet[]; week: string; back: string; autoPrint?: boolean; stars?: boolean
+  sheets: AfterSchoolSheet[]; week: string;
+  /** Where the back link goes. Null on the Safari print page, which has no login to go back to. */
+  back: string | null; autoPrint?: boolean; stars?: boolean
   /** The login free print page for these sheets, for an installed iPhone app that cannot print itself. */
   safariPath?: string | null
 }) {
@@ -80,9 +83,11 @@ export default function AfterSchoolSheets({ sheets, week, back, autoPrint = fals
 
       <div className="no-print" style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 12, flexWrap: 'wrap', marginBottom: 18 }}>
         <div>
-          <Link href={back} style={{ display: 'inline-flex', alignItems: 'center', minHeight: 44, fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', textDecoration: 'none', fontFamily: 'var(--font-mono)', letterSpacing: '0.04em' }}>
-            ← After school list
-          </Link>
+          {back ? (
+            <Link href={back} style={{ display: 'inline-flex', alignItems: 'center', minHeight: 44, fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', textDecoration: 'none', fontFamily: 'var(--font-mono)', letterSpacing: '0.04em' }}>
+              ← After school list
+            </Link>
+          ) : <BackToAppNote />}
           <h1 style={{ fontSize: 'var(--text-2xl)', fontWeight: 900, letterSpacing: '-0.02em', margin: 0 }}>For the fridge</h1>
           <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink-soft)', margin: '4px 0 0' }}>
             {`Plain ${paper.page}${stars ? ': each chart, then its stars to cut out.' : ', one sheet each.'}`}
@@ -93,7 +98,7 @@ export default function AfterSchoolSheets({ sheets, week, back, autoPrint = fals
 
       {withJobs.length === 0 && (
         <p className="no-print" style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)' }}>
-          Nothing on the list yet. <Link href={back} style={{ color: 'var(--terracotta-dark)', fontWeight: 700 }}>Add a few jobs</Link> and the sheet fills itself.
+          Nothing on the list yet. {back ? <Link href={back} style={{ color: 'var(--terracotta-dark)', fontWeight: 700 }}>Add a few jobs</Link> : 'Add a few jobs in the app'} and the sheet fills itself.
         </p>
       )}
 
