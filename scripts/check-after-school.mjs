@@ -61,6 +61,17 @@ assert.deepEqual(reordered[0].rows.map(r => r.id), ['q2', 'q1'], 'a saved order 
 const many = (n, key) => ({ key, title: key, rows: Array.from({ length: n }, (_, i) => ({ id: `${key}${i}`, title: 'x', days: [] })) })
 assert.equal(chartSizing([many(4, 'after'), many(1, 'bonus')]).compact, false)
 assert.equal(chartSizing([many(4, 'morning'), many(4, 'after'), many(2, 'evening'), many(2, 'other'), many(1, 'bonus')]).compact, true)
+// One text size for the whole chart: a long name widens the name column for
+// every row, it never shrinks its own text, and a star box fits its column.
+{
+  const short = chartSizing([{ key: 'after', title: 'After school', rows: [{ id: 'a', title: 'Homework', emoji: '', days: [true, true, true, true, true, false, false] }] }])
+  const long = chartSizing([{ key: 'after', title: 'After school', rows: Array.from({ length: 12 }, (_, i) => ({ id: 'r' + i, title: i === 0 ? 'Help clear the table after dinner' : 'Homework', emoji: '', days: [true, true, true, true, true, false, false] })) }])
+  assert.equal(short.labelCol, 36)
+  assert.ok(long.labelCol > 36 && long.labelCol <= 52, 'a long name widens the column')
+  assert.ok(long.font >= 2, 'and the text stays readable')
+  assert.ok(long.box <= (91 * (100 - long.labelCol) / 100 - 5.6) / 7, 'a star box fits its column')
+}
+
 // The month's decoration and the weekly bubble.
 assert.deepEqual(decorForWeek('2026-12-07'), ['snowflake', 'tree', 'bauble'])
 assert.deepEqual(decorForWeek('2026-11-30'), ['snowflake', 'tree', 'bauble'], 'a week that is mostly December is a December sheet')

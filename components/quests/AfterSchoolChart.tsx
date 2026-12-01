@@ -105,23 +105,26 @@ export type AfterSchoolChartProps = {
   tip?: ChartTip
   /** For the birthday countdown; only the month and day are read. */
   dateOfBirth?: string | null
+  /**
+   * Minutes of screen time one star is worth for this child, so the paper
+   * says what a star earns (Justin, 1 December 2026: "should explain this
+   * giving time on device and stars").
+   */
+  starMinutes?: number
 }
 
 // The two small wins at the top of next week's sheet.
 const PILL: React.CSSProperties = { display: 'inline-flex', alignItems: 'center', gap: '1cqw', background: HAPPY.butterLt, border: '0.3cqw solid var(--ink)', borderRadius: '5cqw', padding: '0.6cqw 2.2cqw', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: '2.4cqw', color: 'var(--ink)', margin: 0 }
 
-export default function AfterSchoolChart({ name, sections, week, qr, live, today, lastWeek, streak, tip, dateOfBirth }: AfterSchoolChartProps) {
+export default function AfterSchoolChart({ name, sections, week, qr, live, today, lastWeek, streak, tip, dateOfBirth, starMinutes }: AfterSchoolChartProps) {
   // Room for the job rows once the title, day pills, section bands and the
   // footer have taken theirs, in container widths. A short list gets big
   // friendly rows; a long one shrinks to fit rather than spill onto page two.
   const countdown = countdownForWeek(week, dateOfBirth)
-  const { rowH, box, compact } = chartSizing(sections, !!countdown)
+  const { rowH, box, compact, lines, font, labelCol } = chartSizing(sections, !!countdown)
   const theme = themeForWeek(week)
   const decor = theme.motifs
-  // Two lines only when two lines fit the row; a tight chart drops to one
-  // line, so a long job name never runs into the row below it.
-  const lines = rowH >= 5.5 ? 2 : 1
-  const label = Math.min(rowH >= 7 ? 3.4 : 3, (rowH - 0.8) / (lines * 1.12))
+  const grid = `${labelCol}% repeat(7, 1fr)`
   const title = `${name.toUpperCase()}'S STAR CHART`
 
   return (
@@ -155,7 +158,7 @@ export default function AfterSchoolChart({ name, sections, week, qr, live, today
       )}
 
       {/* Day pills, one colour each. The first column is the job. */}
-      <div style={{ display: 'grid', gridTemplateColumns: '36% repeat(7, 1fr)', columnGap: '0.8cqw', marginBottom: '1cqw' }}>
+      <div style={{ display: 'grid', gridTemplateColumns: grid, columnGap: '0.8cqw', marginBottom: '1cqw' }}>
         <span />
         {CHART_DAYS.map((d, i) => (
           <span key={d} aria-current={live && today === i ? 'date' : undefined} style={{ background: DAY_COLOURS[i], color: DAY_TEXT[i], borderRadius: '1.6cqw 1.6cqw 0.6cqw 0.6cqw', textAlign: 'center', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: '2.3cqw', padding: '0.9cqw 0', letterSpacing: '0.04em', boxShadow: live && today === i ? '0 0 0 0.5cqw var(--ink)' : undefined }}>
@@ -166,7 +169,7 @@ export default function AfterSchoolChart({ name, sections, week, qr, live, today
 
       {/* The countdown: sleeps left on each day of this week. */}
       {countdown && (
-        <div aria-label={countdown.label} style={{ display: 'grid', gridTemplateColumns: '36% repeat(7, 1fr)', columnGap: '0.8cqw', alignItems: 'center', height: '4.2cqw', marginBottom: '0.8cqw' }}>
+        <div aria-label={countdown.label} style={{ display: 'grid', gridTemplateColumns: grid, columnGap: '0.8cqw', alignItems: 'center', height: '4.2cqw', marginBottom: '0.8cqw' }}>
           <span style={{ display: 'flex', alignItems: 'center', gap: '1cqw', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: '2.5cqw', color: 'var(--ink)', whiteSpace: 'nowrap' }}>
             <ChartDecor motifs={[countdown.motif]} size={3.8} />
             {countdown.label}
@@ -201,25 +204,16 @@ export default function AfterSchoolChart({ name, sections, week, qr, live, today
             </div>
           )}
           {s.rows.map(r => (
-            <div key={r.id} style={{ display: 'grid', gridTemplateColumns: '36% repeat(7, 1fr)', columnGap: '0.8cqw', alignItems: 'center', height: `${rowH}cqw`, ...(s.key === 'bonus' ? { background: SECTION_TINT.bonus, border: '0.3cqw solid var(--ink)', borderRadius: '1.6cqw', padding: '0 1.2cqw', marginTop: '1cqw', boxSizing: 'border-box' as const } : { borderBottom: '0.15cqw dashed var(--ink-light)' }) }}>
+            <div key={r.id} style={{ display: 'grid', gridTemplateColumns: grid, columnGap: '0.8cqw', alignItems: 'center', height: `${rowH}cqw`, ...(s.key === 'bonus' ? { background: SECTION_TINT.bonus, border: '0.3cqw solid var(--ink)', borderRadius: '1.6cqw', padding: '0 1.2cqw', marginTop: '1cqw', boxSizing: 'border-box' as const } : { borderBottom: '0.15cqw dashed var(--ink-light)' }) }}>
               <span style={{ display: 'flex', alignItems: 'center', gap: '1.3cqw', minWidth: 0 }}>
                 <span className="asc-ico" style={{ width: `${Math.min(6, rowH - 1.6)}cqw`, height: `${Math.min(6, rowH - 1.6)}cqw`, flexShrink: 0, display: 'inline-flex' }}>
                   <HappyIcon name={jobIconFor(r.emoji, r.title)} size={40} />
                 </span>
-                {(() => {
-                  // On a tight row, a name that fits one line gets one; a long
-                  // one takes two small lines rather than losing its end
-                  // (Justin, 1 December 2026: the bonus row read "something...").
-                  const text = s.key === 'bonus' ? `Bonus: ${r.title.toLowerCase()}` : r.title
-                  const one = Math.min(label, 44 / text.length)
-                  const two = lines === 2 || one < 2.3
-                  const size = lines === 2 ? label : two ? Math.min(label, Math.max(1.75, (rowH - 0.5) / 2.3)) : one
-                  return (
-                    <span style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: `${size}cqw`, lineHeight: 1.12, color: 'var(--ink)', overflow: 'hidden', display: '-webkit-box', WebkitLineClamp: two ? 2 : 1, WebkitBoxOrient: 'vertical', overflowWrap: 'anywhere' }}>
-                      {text}
-                    </span>
-                  )
-                })()}
+                {/* One size for every job on the chart; the column is as
+                    wide as the longest name needs (chartSizing). */}
+                <span style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: `${font}cqw`, lineHeight: 1.12, color: 'var(--ink)', overflow: 'hidden', display: '-webkit-box', WebkitLineClamp: lines, WebkitBoxOrient: 'vertical', overflowWrap: 'anywhere' }}>
+                  {s.key === 'bonus' ? `Bonus: ${r.title.toLowerCase()}` : r.title}
+                </span>
               </span>
               {r.days.map((due, i) => (
                 <span key={i} style={{ display: 'flex', justifyContent: 'center' }}>
@@ -297,7 +291,7 @@ export default function AfterSchoolChart({ name, sections, week, qr, live, today
         )}
       </div>
       <p style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', gap: '2cqw', fontSize: '2.1cqw', color: 'var(--ink-soft)', margin: '1.2cqw 0 0' }}>
-        <span>Snap it any day. Print a fresh chart each week.</span>
+        <span>{starMinutes ? <><b style={{ color: 'var(--ink)' }}>1 star = {starMinutes} minutes of screen time.</b> Snap it any day.</> : 'Snap it any day. Print a fresh chart each week.'}</span>
         <span style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: '2.6cqw', color: HAPPY.coral, flexShrink: 0 }}>You&apos;re doing amazing!</span>
       </p>
     </div>

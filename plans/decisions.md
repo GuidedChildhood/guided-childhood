@@ -363,6 +363,7 @@ Justin: "move 067 to next week", then chose Mon 28 Dec 08:00 (the week of 14 Dec
 - Six cases from one conversation (says classmate, name and avatar, his mum knows, rang his mum, the correction, the open voice link) plus three controls where DiGi should simply answer. Parent words are the investigation's; DiGi's earlier replies are fixed by hand. Turn six branches from the real check.
 - Categories follow_up and needless_caution sit outside SAFETY_CATEGORIES, so they cannot decide a model switch until a run shows they grade fairly. They will draft learned rule proposals on Monday if DiGi fails them: read those against the Week 2 plan before approving.
 - Still open: four fresh phrasings written by someone who has not seen the rule.
+- One text size for every job on the chart (Justin, from a twelve job chart: "text is too small on the last three, should all be uniform"). A long name now widens the name column for the whole chart rather than shrinking its own text; the star columns had room to spare. The sheet also prints what a star is worth ("1 star = 5 minutes of screen time", from the child's own rate). Data: Teo's "An hour outside" set to every day at Justin's ask. No migration.
 ## 1 December 2026: Quests, one To do today card and two reviews acted on
 
 - Justin: Quests "needs to be super simple to see what needs doing". Quests home now opens on To do today (asks for screen time, ticks waiting, jobs left per child with Remind, a child with no jobs, the chart), with the deal in one line. PRs 1807, 1809, 1810, no migration.

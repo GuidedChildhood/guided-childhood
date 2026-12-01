@@ -26,6 +26,8 @@ export type AfterSchoolSheet = {
   tip?: ChartTip
   /** For the birthday countdown; only the month and day are read. */
   dateOfBirth?: string | null
+  /** Minutes of screen time one star is worth for this child. */
+  starMinutes?: number
 }
 
 // A4 only (Justin, 30 November 2026: "it will have to be A4"). The sheet is
@@ -88,7 +90,7 @@ export default function AfterSchoolSheets({ sheets, week, back, autoPrint = fals
       {withJobs.map(s => (
         <div key={s.id}>
           <div className="asl-page">
-            <AfterSchoolChart name={s.name} sections={s.sections} week={week} qr={s.qr} lastWeek={s.lastWeek} streak={s.streak} live={s.live} tip={s.tip} dateOfBirth={s.dateOfBirth} />
+            <AfterSchoolChart name={s.name} sections={s.sections} week={week} qr={s.qr} lastWeek={s.lastWeek} streak={s.streak} live={s.live} tip={s.tip} dateOfBirth={s.dateOfBirth} starMinutes={s.starMinutes} />
           </div>
           {stars && (
             <div className="asl-page">

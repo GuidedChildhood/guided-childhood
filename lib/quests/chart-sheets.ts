@@ -2,6 +2,7 @@ import QRCode from 'qrcode'
 import type { SupabaseClient } from '@supabase/supabase-js'
 import { APP_ORIGIN } from '@/lib/config/site'
 import { chartTip } from '@/lib/quests/chart-extras'
+import { getChildStarRate } from '@/lib/quests/time-tiers'
 import { chartWeekStart, starWeekStart } from '@/lib/quests/star-week'
 import { chartSectionsFor, photoStreak, weekDates, type ListQuest } from '@/lib/quests/after-school'
 import type { AfterSchoolSheet } from '@/components/quests/AfterSchoolSheets'
@@ -78,7 +79,9 @@ export async function gatherChartSheets(
     const qr = await QRCode.toString(`${APP_ORIGIN}/dashboard/quests/after-school?child=${encodeURIComponent(k.id as string)}#photo`, {
       type: 'svg', margin: 0, errorCorrectionLevel: 'M', color: { dark: '#1A1A2E', light: '#FFFFFF' }, // hex-ok: QR code SVG string, a custom property cannot reach inside it
     }).catch(() => null)
-    return { id: k.id as string, name: (k.name as string) || 'Your child', sections, qr, lastWeek: doneLastWeek.get(k.id as string) ?? 0, streak: photoStreak(photoWeeks.get(k.id as string) ?? [], priorWeek), live: live.get(k.id as string), tip: chartTip(k.age_band as string | null, week), dateOfBirth: (k.date_of_birth as string | null) ?? null }
+    // What one star is worth on this child's timer, printed on the sheet.
+    const starMinutes = await getChildStarRate(supabase, userId, k.id as string).catch(() => 0)
+    return { id: k.id as string, starMinutes: starMinutes > 0 ? starMinutes : undefined, name: (k.name as string) || 'Your child', sections, qr, lastWeek: doneLastWeek.get(k.id as string) ?? 0, streak: photoStreak(photoWeeks.get(k.id as string) ?? [], priorWeek), live: live.get(k.id as string), tip: chartTip(k.age_band as string | null, week), dateOfBirth: (k.date_of_birth as string | null) ?? null }
   }))
   return { sheets, week }
 }
