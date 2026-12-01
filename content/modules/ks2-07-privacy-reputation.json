@@ -127,6 +127,15 @@
       "minutes": 2
     },
     {
+      "type": "concept",
+      "phase": "teach",
+      "emoji": "🔑",
+      "minutes": 2,
+      "heading": "Your information, your say",
+      "body": "Your name, your face, where you live and what you like belong to you, and the law says so. That gives you rights. You can say no when an app or a person asks for them. You can ask for something about you to be taken down, and a grown up can help you do it. And nobody should post a photo of you without asking you first, just as you ask before you post theirs.",
+      "script": "Read the heading, then the body, slowly. This is the one slide today that is about rights rather than tactics, so say the word: rights. Ask the class to finish this sentence with a partner: my information belongs to. Take two answers. Then the three moves, counted on fingers: say no, ask for it to come down, ask before you post someone else. If a pupil asks about a real photo of them online, thank them, say that is exactly the kind of thing a grown up can help with, and follow it up after the lesson rather than in front of the room."
+    },
+    {
       "type": "choice",
       "phase": "teach",
       "script": "Quick one. What does an editor do. I want the word chooses in the room before we look at the private list.",
@@ -452,13 +461,13 @@
       "extension": true
     },
     {
-      "body": "Your teacher has six items on the worksheet: posts, chat messages and quiz questions, all waiting for an editor's decision. Run the share test on each one and give a verdict: share it, think twice, or keep it private. You have fifteen minutes. Every verdict needs a reason from the three questions, a verdict without a reason does not count.",
+      "body": "Your teacher has six items on the worksheet: posts, chat messages and quiz questions, all waiting for an editor's decision. Run the share test on each one and give a verdict: share it, think twice, or keep it private. You have thirteen minutes. Every verdict needs a reason from the three questions, a verdict without a reason does not count.",
       "type": "tryit",
       "label": "Your turn",
       "phase": "practise",
-      "script": "Hand out the worksheets, bookmark strips with the three questions on tables for anyone who wants them in front of them. Fifteen minutes. Support group works items one to three with you, saying the three questions out loud for each item. Stretch question for early finishers: item five could become a share it with one change, what is the change? Circulate and collect one brilliant reason to read out to the class at the end.",
+      "script": "Hand out the worksheets, bookmark strips with the three questions on tables for anyone who wants them in front of them. Thirteen minutes. Support group works items one to three with you, saying the three questions out loud for each item. Stretch question for early finishers: item five could become a share it with one change, what is the change? Circulate and collect one brilliant reason to read out to the class at the end.",
       "heading": "Editor practice, on paper",
-      "minutes": 15
+      "minutes": 13
     },
     {
       "type": "choice",
@@ -641,7 +650,7 @@
       {
         "verb": "Decide",
         "title": "You are the editor of your own story",
-        "minutes": 13,
+        "minutes": 15,
         "outcome": "I can spot when something is risky to share."
       },
       {
@@ -657,7 +666,7 @@
         "outcome": "I can run the share test before I share anything."
       }
     ],
-    "timing": "71 minutes: starter 11, cycle one 13, cycle two 7, cycle three 10, practise 16, prove 4, close 6, class interactive 4",
+    "timing": "71 minutes: starter 11, cycle one 15, cycle two 7, cycle three 10, practise 14, prove 4, close 6, class interactive 4",
     "keywords": [
       {
         "word": "private",
