@@ -10,7 +10,9 @@
 //      its heads up is "read the note first")
 //   4. the next script, the parent's own talk
 //   5. a Remember check due on the child's app
-//   6. nothing this week: the next lesson's day, and the question to ask at
+//   6. an earlier page's catch up check, when this page asks nothing this
+//      week (1 December 2026: an earlier page is stamped by its check alone)
+//   7. nothing this week: the next lesson's day, and the question to ask at
 //      tea from the lesson just passed
 //
 // Pure over its inputs, so the guard runs it on fixtures.
@@ -37,10 +39,12 @@ export type NextInput = {
   lastPass: LastPass | null
   /** Lessons due a Remember check on the child's app (lib/kid/remember-due.ts). */
   rememberDue?: number
+  /** The oldest earlier page with no stamp and no check passed, for a child who joined late. */
+  catchup?: { stageNum: number; page: string; friend: string } | null
 }
 
 export type NextStep = {
-  key: 'stamped' | 'check' | 'note' | 'lesson' | 'script' | 'remember' | 'week' | 'clear'
+  key: 'stamped' | 'check' | 'note' | 'lesson' | 'script' | 'remember' | 'catchup' | 'week' | 'clear'
   /** The mono chip: who it is for. */
   chip: string
   title: string
@@ -107,6 +111,15 @@ export function passportNext(i: NextInput): NextStep {
       title: 'A Remember check is ready',
       how: `${n === 1 ? 'One question' : `${n} questions`} on lessons ${i.kid} passed weeks ago, on their app. It shows what they kept.`,
       button: null,
+    }
+  }
+
+  if (i.catchup) {
+    return {
+      key: 'catchup', chip: 'For you both',
+      title: `Catch up the ${i.catchup.page} page`,
+      how: `It is from before ${i.kid} joined, so one check together stamps it. Five questions asked out loud, four right earns ${i.catchup.friend}.`,
+      button: { label: 'Do the check together', href: `/dashboard/pathway/check?stage=${i.catchup.stageNum}&child=${q(i.childId)}` },
     }
   }
 

@@ -128,6 +128,7 @@
     "digi-model-trial": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs scripts/digi-model-trial.ts",
     "digi-safety-shots": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs scripts/digi-safety-shots.mjs",
     "kid-safety-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/kid/ask-before-tap.test.ts lib/kid/ask-box.test.ts",
+    "passport-catchup-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/pathway/passport-catchup.test.ts",
     "digi-image-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/digi/image-input.test.ts lib/digi/evals.test.ts lib/digi/incident.test.ts lib/digi/app-check.test.ts lib/setup-with-me/setup.test.ts lib/safety-plan/plan.test.ts",
     "app-handoff-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/app-safety/handoff.test.ts lib/seo/stage-start.test.ts"
   },

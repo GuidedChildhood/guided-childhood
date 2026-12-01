@@ -909,7 +909,7 @@ export default async function KidPage({ params }: { params: Promise<{ token: str
       // The stored stamps (migration 378), so a page earned once stays earned
       // on the child's copy too.
       const storedStamps = allProgress
-        ? await stampedStages(supabase, { userId: link.user_id, childId: link.child_id, progress: allProgress, passed })
+        ? await stampedStages(supabase, { userId: link.user_id, childId: link.child_id, progress: allProgress, passed, currentStage: bookStage })
         : new Set<number>()
       const stamps: PassportStamp[] = STAGE_ORDER.map((slug, i) => {
         const id = i + 1
