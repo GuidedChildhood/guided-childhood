@@ -4,7 +4,7 @@ import { createClient } from '@/lib/supabase/server'
 import { DIGI_MODEL, DIGI_MODEL_FALLBACKS } from '@/lib/config/digi'
 import { firstText } from '@/lib/digi/text'
 import { starWeekStart } from '@/lib/quests/star-week'
-import { chartSectionsFor, parseChartRead, photoStreak, proposeTicks, weekDates, type ListQuest } from '@/lib/quests/after-school'
+import { chartSectionsFor, jobSections, parseChartRead, photoStreak, proposeTicks, weekDates, type ListQuest } from '@/lib/quests/after-school'
 
 // Photo of the fridge chart, read into proposed ticks (the After school list,
 // Justin, 30 November 2026).
@@ -69,20 +69,20 @@ export async function POST(req: NextRequest) {
   const { data: quests } = await supabase
     .from('family_quests').select('*')
     .eq('user_id', user.id).eq('active', true)
-  // Every job row on the printed chart, in the order it printed: the After
-  // school section, then the other jobs. The Bonus row is not a job, so a
-  // filled bonus star is the child's to enjoy, not a tick to save.
-  const list = chartSectionsFor((quests ?? []) as (ListQuest & { schedule_days?: number[] | null })[], childId)
-    .filter(s => s.key !== 'bonus')
-    .flatMap(s => s.rows)
+  // Every job row on the printed chart, in the order it printed. A bonus job
+  // is a real job and is read like any other; the stand in row that prints
+  // when a child has no bonus job is not, so a star on it is theirs to enjoy.
+  const sections = jobSections(chartSectionsFor((quests ?? []) as (ListQuest & { schedule_days?: number[] | null })[], childId))
+  const list = sections.flatMap(s => s.rows.map(r => ({ ...r, bonus: s.key === 'bonus' })))
+  const hasBonusJobs = list.some(r => r.bonus)
   if (list.length === 0) return NextResponse.json({ error: 'no list' }, { status: 400 })
 
   const monday = starWeekStart()
   const dates = weekDates(monday)
   const today = new Date().toISOString().slice(0, 10)
 
-  const rows = list.map((q, i) => `${i + 1}. ${q.title}`).join('\n')
-  const system = `You read a printed weekly star chart from a photo. The chart is a grid: one row per job down the left, in sections, and seven columns, Monday to Sunday, each with one star box or a short dash where the job is not due. A box counts as filled when it has been coloured in, ticked, crossed, drawn on, or has a cut out paper star stuck on it. An empty printed star outline is not filled, and a dash is never filled. Ignore the Bonus stars row.
+  const rows = list.map((q, i) => `${i + 1}. ${q.title}${q.bonus ? ` (printed in the pink band at the foot as "Bonus: ${q.title.toLowerCase()}")` : ''}`).join('\n')
+  const system = `You read a printed weekly star chart from a photo. The chart is a grid: one row per job down the left, in sections, and seven columns, Monday to Sunday, each with one star box or a short dash where the job is not due. A box counts as filled when it has been coloured in, ticked, crossed, drawn on, or has a cut out paper star stuck on it. An empty printed star outline is not filled, and a dash is never filled. ${hasBonusJobs ? 'The pink rows at the foot are jobs too, listed below.' : 'Ignore the pink Bonus row at the foot.'}
 
 The jobs printed on this chart, in order, are:
 ${rows}

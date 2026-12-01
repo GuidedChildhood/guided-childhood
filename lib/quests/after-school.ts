@@ -56,6 +56,8 @@ export type ListQuest = {
   child_id: string | null
   band?: string | null
   blocks_screens?: boolean | null
+  /** A bonus job: an extra, in the pink band at the foot of the chart (migration 423). */
+  is_bonus?: boolean | null
   schedule?: string | null
   created_at?: string | null
   /** The parent's own order (migration 417). Unset falls back to date added. */
@@ -212,13 +214,31 @@ export function chartDays(schedule: string | null | undefined, scheduleDays?: nu
 }
 
 export type ChartRow = { id: string; title: string; emoji?: string | null; days: boolean[] }
-export type ChartSlot = 'morning' | 'after' | 'evening' | 'other'
-export type ChartSection = { key: ChartSlot | 'bonus'; title: string; rows: ChartRow[] }
+export type ChartSlot = 'morning' | 'after' | 'evening' | 'other' | 'bonus'
+export type ChartSection = { key: ChartSlot; title: string; rows: ChartRow[] }
+
+/**
+ * The row that stands in the bonus band while a child has no bonus job of
+ * their own. It is not a job, so it cannot be ticked or read off a photo.
+ */
+export const BONUS_PLACEHOLDER_ID = 'bonus'
+
+/** The sections holding real jobs only: what the apps list, tick and reorder. */
+export function jobSections(sections: ChartSection[]): ChartSection[] {
+  return sections
+    .map(s => ({ ...s, rows: s.rows.filter(r => r.id !== BONUS_PLACEHOLDER_ID) }))
+    .filter(s => s.rows.length > 0)
+}
 
 type ChartQuest = ListQuest & { schedule_days?: number[] | null }
 
-/** The most rows one A4 holds and still reads from across a kitchen. */
-export const CHART_MAX_ROWS = 12
+/**
+ * The most rows one A4 holds. Twelve read best, but Justin's own children
+ * reached 13 and 14 the day the starter set grew (1 December 2026: "raise the
+ * chart to 14 rows"), and a chart that drops a child's last jobs on paper is
+ * worse than one with smaller stars.
+ */
+export const CHART_MAX_ROWS = 14
 
 /**
  * The sections, in the order a day runs (Justin, 1 December 2026: "should be
@@ -229,6 +249,10 @@ export const CHART_SLOTS: { key: ChartSlot; title: string }[] = [
   { key: 'after', title: 'After school' },
   { key: 'evening', title: 'Before bed' },
   { key: 'other', title: 'Any time' },
+  // Extras, any day (Justin, 1 December 2026: time outside "could be any day
+  // so bonus I think"). Real jobs like every other row: they tick in both
+  // apps and count to stars, the timer and the passport.
+  { key: 'bonus', title: 'Bonus stars' },
 ]
 
 /**
@@ -236,7 +260,8 @@ export const CHART_SLOTS: { key: ChartSlot; title: string }[] = [
  * A job with no band that holds screens belongs after school, because that is
  * when screens are asked for; anything else is an any time job.
  */
-export function chartSlot(q: Pick<ListQuest, 'band' | 'blocks_screens'>): ChartSlot {
+export function chartSlot(q: Pick<ListQuest, 'band' | 'blocks_screens' | 'is_bonus'>): ChartSlot {
+  if (q.is_bonus === true) return 'bonus'
   if (q.band === 'morning') return 'morning'
   if (q.band === 'evening') return 'evening'
   if (q.band === 'after_school' || q.blocks_screens === true) return 'after'
@@ -261,7 +286,11 @@ export function chartSectionsFor(quests: ChartQuest[], childId: string): ChartSe
     room -= rows.length
     if (rows.length) sections.push({ key: slot.key, title: slot.title, rows })
   }
-  sections.push({ key: 'bonus', title: 'Bonus stars', rows: [{ id: 'bonus', title: 'Kind deed', emoji: '💛', days: CHART_DAYS.map(() => true) }] })
+  // A child with no bonus job of their own still gets the band, as an
+  // invitation: one row that is the child's to enjoy and is never a tick.
+  if (!sections.some(s => s.key === 'bonus')) {
+    sections.push({ key: 'bonus', title: 'Bonus stars', rows: [{ id: BONUS_PLACEHOLDER_ID, title: 'Kind deed', emoji: '💛', days: CHART_DAYS.map(() => true) }] })
+  }
   return sections
 }
 
@@ -280,7 +309,9 @@ export function chartSizing(sections: ChartSection[], countdown = false): { rowH
   // section costs 7. The bonus row has no header of its own.
   const headed = sections.filter(s => s.key !== 'bonus').length
   // A countdown week (sleeps to Christmas) gives a little room to that row.
-  let room = 71.5 - headed * 7 - (countdown ? COUNTDOWN_ROOM : 0)
+  // Each bonus row is its own pink pill with a gap above it.
+  const bonusRows = sections.find(s => s.key === 'bonus')?.rows.length ?? 0
+  let room = 71.5 - headed * 7 - (countdown ? COUNTDOWN_ROOM : 0) - Math.max(0, bonusRows - 1)
   const compact = room / Math.max(1, rows) < 4.6
   if (compact) room += 14
   const rowH = Math.min(9.5, room / Math.max(1, rows))

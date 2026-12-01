@@ -1,4 +1,4 @@
--- 423 WHO MADE THIS, AND WHY? A KS2 LESSON ON NEWS, SOURCES AND EDITED PICTURES.
+-- 424 WHO MADE THIS, AND WHY? A KS2 LESSON ON NEWS, SOURCES AND EDITED PICTURES.
 --
 -- Justin, 1 December 2026: build wave 2 of the draft curriculum gaps
 -- (plans/2026-12-01-curriculum-gaps-plan.md, plans/2026-12-01-ks2-who-made-this-plan.md).
@@ -24,16 +24,16 @@
 
 begin;
 
-create table schools.school_lessons_backup_423 as select * from schools.school_lessons;
-alter table schools.school_lessons_backup_423 enable row level security;
+create table schools.school_lessons_backup_424 as select * from schools.school_lessons;
+alter table schools.school_lessons_backup_424 enable row level security;
 
 do $$
 begin
   if exists (select 1 from schools.school_lessons where module_id = 'ks2-35-who-made-this-and-why') then
-    raise exception '423: ks2-35-who-made-this-and-why already exists, and this migration only ever inserts';
+    raise exception '424: ks2-35-who-made-this-and-why already exists, and this migration only ever inserts';
   end if;
   if (select slides->29->'lines'->>0 from schools.school_lessons where module_id = 'ks5-20-ai-mastery-data-rights') is distinct from 'Thirty three modules, and here is where they were all heading. ⭐' then
-    raise exception '423: ks5-20''s sign off is not the line this was written against';
+    raise exception '424: ks5-20''s sign off is not the line this was written against';
   end if;
 end $$;
 
@@ -111,7 +111,7 @@ begin
   if got_slides is distinct from 36
      or got_n is distinct from 522
      or got_hash is distinct from '938c25f23edd39e52560b188e8d1ab18' then
-    raise exception '423_the_lesson_who_made_this_and_why: ks2-35-who-made-this-and-why is not intact (slides %, strings %, hash %)',
+    raise exception '424_the_lesson_who_made_this_and_why: ks2-35-who-made-this-and-why is not intact (slides %, strings %, hash %)',
       got_slides, got_n, got_hash;
   end if;
 end $$;
@@ -120,23 +120,23 @@ end $$;
 do $$
 declare before_n int; after_n int; moved int;
 begin
-  select count(*) into before_n from schools.school_lessons_backup_423;
+  select count(*) into before_n from schools.school_lessons_backup_424;
   select count(*) into after_n from schools.school_lessons;
   if after_n is distinct from before_n + 1 then
-    raise exception '423: expected one new row, the table went from % to %', before_n, after_n;
+    raise exception '424: expected one new row, the table went from % to %', before_n, after_n;
   end if;
   select count(*) into moved
   from schools.school_lessons l
-  join schools.school_lessons_backup_423 b using (module_id)
+  join schools.school_lessons_backup_424 b using (module_id)
   where l.module_id <> 'ks5-20-ai-mastery-data-rights'
     and row_to_json(l)::text is distinct from row_to_json(b)::text;
   if moved <> 0 then
-    raise exception '423: % other lesson(s) moved', moved;
+    raise exception '424: % other lesson(s) moved', moved;
   end if;
-  if (select count(*) from schools.school_lessons l join schools.school_lessons_backup_423 b using (module_id)
+  if (select count(*) from schools.school_lessons l join schools.school_lessons_backup_424 b using (module_id)
       where l.module_id = 'ks5-20-ai-mastery-data-rights'
         and (l.slides #- '{29,lines,0}')::text is distinct from (b.slides #- '{29,lines,0}')::text) <> 0 then
-    raise exception '423: ks5-20 moved beyond its one sign off line';
+    raise exception '424: ks5-20 moved beyond its one sign off line';
   end if;
 end $$;
 

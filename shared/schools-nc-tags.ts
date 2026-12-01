@@ -31,7 +31,8 @@ export type NcTag =
   | { id: string; verdict: 'GAP'; note: string }
 
 const T = (id: string, module: string, phrase: string): NcTag => ({ id, verdict: 'TAUGHT', module, phrase })
-const GAP = (id: string, note: string): NcTag => ({ id, verdict: 'GAP', note })
+// Exported so it stays in use while no GAP is open; the next release may name one.
+export const GAP = (id: string, note: string): NcTag => ({ id, verdict: 'GAP', note })
 
 const D = 'contentdescriptor-'
 
@@ -86,10 +87,13 @@ export const NC_TAGS: NcTag[] = [
   T(D + 'the-importance-of-sufficient-good-quality-sleep-for-good-24b6e964', 'ks3-10-mood-and-screens', 'the phone charges outside the bedroom'),
   T(D + 'that-they-have-rights-in-relation-to-sharing-personal-data-cecc7d31', 'ks2-07-privacy-reputation', 'Your information, your say'),
 
-  // Wave 2 (migration 423, 1 December 2026): the new KS2 lesson on news and sources.
+  // Wave 3 (migration 423, 1 December 2026).
+  T(D + 'different-forms-of-media-and-sources-of-news-and-how-these-9069d51f', 'ks1-03-real-pretend-computer', 'Where does news come from?'),
+
+  // Wave 2 (migration 424, 1 December 2026): the new KS2 lesson on news and sources.
   T(D + 'what-misinformation-and-disinformation-are-and-how-to-check-74a89983', 'ks2-35-who-made-this-and-why', 'Fact, opinion or false'),
   T(D + 'how-digital-artefacts-can-be-manipulated-to-mislead-and-the-d623030b', 'ks2-35-who-made-this-and-why', 'A picture can be changed to mislead'),
 
-  // In our lane, not taught yet. These are the build list.
-  GAP(D + 'different-forms-of-media-and-sources-of-news-and-how-these-9069d51f', 'Citizenship KS1: news and its sources. No KS1 lesson on news yet.'),
+  // In our lane, not taught yet: none since wave 2 (1 December 2026). A new
+  // release, or a requirement we find we only brush, comes back here as a GAP.
 ]

@@ -62,6 +62,7 @@ const SECTION_LOOK: Record<ChartSlot, { icon: 'sun' | 'lock' | 'bed' | 'star'; t
   after: { icon: 'lock', tint: 'var(--butter-lt)', title: 'After school', sub: 'A lock means screens wait for it', always: true },
   evening: { icon: 'bed', tint: 'var(--tint-sage)', title: 'Before bed', sub: 'The end of the day', always: false },
   other: { icon: 'star', tint: 'var(--cream)', title: 'Any time', sub: 'Stars to earn, whenever it suits', always: true },
+  bonus: { icon: 'star', tint: 'var(--pastel-pink)', title: 'Bonus stars', sub: 'Extras, any day. Real stars, never a must', always: false },
 }
 
 export default function JobsChartBoard({ sections, live, todayIdx, extras, busyKey, openRow, onBox, onOpen, renderSettings, renderFoot, ordering, onOrdering, onMove }: Props) {

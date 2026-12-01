@@ -520,6 +520,9 @@ export async function POST(req: NextRequest) {
     // value is a 400 rather than a constraint error the caller cannot read.
     band: ['morning', 'after_school', 'evening'].includes(body.band) ? body.band : null,
     blocks_screens: Boolean(blocks_screens),
+    // A bonus job (migration 423). Spread, so a database short of the column
+    // keeps creating every other job.
+    ...(body.is_bonus === true ? { is_bonus: true } : {}),
     // Spread so a database still short of migrations 223 and 224 keeps
     // creating quests instead of rejecting every one on an unknown column.
     // family_job_since makes the no stars rule forward only (migration 226):
@@ -601,7 +604,7 @@ export async function PATCH(req: NextRequest) {
   const { data: { user } } = await supabase.auth.getUser()
   if (!user) return NextResponse.json({ error: 'Unauthorised' }, { status: 401 })
 
-  const { quest_id, title, stars, schedule, schedule_days, blocks_screens, is_family_job, steps, band, order } = await req.json()
+  const { quest_id, title, stars, schedule, schedule_days, blocks_screens, is_family_job, steps, band, order, is_bonus } = await req.json()
 
   // The parent's order for a child's jobs (migration 417): the ids as they
   // should be listed, top first. Each takes its place in the list as its
@@ -646,6 +649,8 @@ export async function PATCH(req: NextRequest) {
     patch.schedule_days = null
   }
   if (typeof blocks_screens === 'boolean') patch.blocks_screens = blocks_screens
+  // Into or out of the chart's bonus band (migration 423).
+  if (typeof is_bonus === 'boolean') patch.is_bonus = is_bonus
   // The part of the day (migration 223's band). The After school list sets it
   // when a before screens job joins the list, so the job keeps its place there.
   if (['morning', 'after_school', 'evening'].includes(band)) patch.band = band
@@ -660,6 +665,16 @@ export async function PATCH(req: NextRequest) {
     delete patch.family_job_since
     ;({ error } = await supabase
       .from('family_quests').update(patch).eq('id', quest_id).eq('user_id', user.id))
+  }
+  // Pre migration 423: no bonus column yet. Moving a job between the other
+  // parts of the day still lands; only the bonus band itself has to wait.
+  if (error && 'is_bonus' in patch && /is_bonus/i.test(error.message)) {
+    if (patch.is_bonus === true) return NextResponse.json({ error: 'The bonus band is not switched on yet.' }, { status: 409 })
+    delete patch.is_bonus
+    if (Object.keys(patch).length > 0) {
+      ;({ error } = await supabase
+        .from('family_quests').update(patch).eq('id', quest_id).eq('user_id', user.id))
+    } else error = null
   }
   if (error) return NextResponse.json({ error: error.message }, { status: 500 })
   return NextResponse.json({ ok: true })

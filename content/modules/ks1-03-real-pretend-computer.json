@@ -177,6 +177,15 @@
       "seconds": 60
     },
     {
+      "type": "concept",
+      "phase": "teach",
+      "emoji": "📰",
+      "minutes": 2,
+      "heading": "Where does news come from?",
+      "body": "News tells us what is happening in the world. It can come from the TV, the radio, a newspaper, a website, or a grown up telling us. Some news is made by people whose job is to check it first. Some is just somebody typing. So when we hear news, we use our detective question too: who told us, and how do they know?",
+      "script": "Ask first: where did you last hear some news? Take three answers and point at the matching picture as each one comes up: TV, radio, newspaper, a phone, a grown up. Then the key line: some news is checked by people whose job is checking, and some is just somebody typing. Finish with the two detective words for news, out loud together: who told us, and how do they know? Keep it light: this is about asking, not about being worried by the news."
+    },
+    {
       "type": "interactive",
       "phase": "practise",
       "config": {
@@ -260,7 +269,7 @@
       "phase": "practise",
       "script": "Hand out the worksheets. Read each of the six items aloud, one at a time, giving thinking time before pupils circle. Bookmark strips with the detective question go on every table. Nobody has to be certain: if a child is not sure they put a question mark, and we investigate those together at the end. Support table works with you and does items one to three together out loud. Early finishers get the stretch: draw your own computer made picture idea, the sillier the better. Circulate and collect one brilliant clue to share with the class.",
       "heading": "Detective practice",
-      "minutes": 10
+      "minutes": 8
     },
     {
       "type": "choice",
@@ -447,11 +456,11 @@
       {
         "verb": "Ask",
         "title": "The detective question",
-        "minutes": 7,
+        "minutes": 9,
         "outcome": "I can stop and ask real, pretend, or computer made before I believe it."
       }
     ],
-    "timing": "50 minutes: starter 12, teach cycles 14, practise 11, prove 4, close 5, class interactive 4",
+    "timing": "50 minutes: starter 12, teach cycles 16, practise 9, prove 4, close 5, class interactive 4",
     "keywords": [
       {
         "word": "real",

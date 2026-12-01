@@ -1,8 +1,8 @@
 # KS2 35 "Who made this, and why?" (wave 2 of the curriculum gaps)
 
 1 December 2026. Justin: build wave 2 of plans/2026-12-01-curriculum-gaps-plan.md.
-Claimed in PR 1843: module **ks2-35-who-made-this-and-why**, migration **423**
-(main ends at 421, PR 1829 holds 422). Stacked on PR 1829, which carries
+Claimed in PR 1843: module **ks2-35-who-made-this-and-why**, migration **424**
+(claimed as 423; main then landed two 423s, wave 3 and the quest bonus, so 424). PR 1829, now merged, carried
 shared/schools-nc-tags.ts and the tag guard.
 
 ## What it must close
@@ -79,7 +79,7 @@ evidence base from the draft curriculum and our own ks3-12 sources only.
 1. scripts/oneoff/ks2-35-who-made-this.mjs holds the lesson object and writes
    content/modules/ks2-35-who-made-this-and-why.json, moves ks5-20's sign off
    from thirty three to thirty four modules (check-lesson-counts), and writes
-   migration 423 from the same objects: backup, refuse if the id exists, the
+   migration 424 from the same objects: backup, refuse if the id exists, the
    sign off moved only if it still reads thirty three, the row proved by its
    string hash, the table grew by one and nothing else moved.
 2. Wiring: shared/schools-curriculum.ts, passport-areas.ts,
