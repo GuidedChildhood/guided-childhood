@@ -279,7 +279,7 @@ export default function QrHandoverModal({ token, childName, onClose }: {
             </p>
 
             <Link
-              href="/dashboard/quests/print"
+              href="/dashboard/quests/after-school/print"
               style={{
                 display: 'block', background: 'var(--terracotta)', color: 'var(--ink)', borderRadius: 'var(--radius-btn)',
                 padding: '15px', textDecoration: 'none', fontFamily: 'var(--font-display)',

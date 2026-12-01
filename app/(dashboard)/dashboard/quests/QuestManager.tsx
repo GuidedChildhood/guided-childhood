@@ -1126,7 +1126,7 @@ export default function QuestManager() {
                     right. */}
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(172px, 1fr))', gap: '8px', marginBottom: '10px' }}>
                   {([
-                    ['print', 'Quest sheet', '/dashboard/quests/print'],
+                    ['print', 'Star chart', '/dashboard/quests/after-school/print'],
                     ['deal', 'Device contract', '/dashboard/quests/contract'],
                     ['games', 'Game pack', '/dashboard/quests/crafts'],
                     ['make', 'Printables', '/dashboard/printables'],
@@ -1547,7 +1547,7 @@ export default function QuestManager() {
                 </a>
               )}
               <Link
-                href="/dashboard/quests/print"
+                href="/dashboard/quests/after-school/print"
                 style={{
                   display: 'inline-flex', alignItems: 'center',
                   background: '#fff', color: 'var(--ink)', borderRadius: 'var(--radius-tile)',

@@ -257,3 +257,8 @@ GDC 081 to 086 claimed. App safety week handoff corrected: automatic publishing 
 
 - Justin: "yes photo streak works". Each chart photo that reads records the child's week (chart_photo_weeks, migration 416, RLS and grants). Next week's sheet shows "N Sundays in a row" beside "Last week" once the run is 2 or more; the photo card says it after a read. The week in hand is a grace week, and a missed week restarts quietly with no penalty message. Best effort before 416 is live: no streak, nothing breaks. PR 1794.
 - The bonus star every fourth Sunday was offered and not confirmed, so not built.
+
+## 30 November 2026: one job picker, one chart
+
+- Justin: "two versions, over complicated, needs to all be one that matches app appearance". The After school page is now Jobs and star chart, and the chart IS the job list (components/quests/JobsChartBoard.tsx): After school first, then Other jobs, the same rows and day colours as the A4, in the app's cards. Tap a box to mark a day done, tap a dashed one to agree the child's tick, tap a filled one to take it back (new approve decision take_back, this star week only, quiet). Row settings: days, stars, before screens (moves the row between sections), take off. Common after school chips under section one, typed jobs and the age ranked JobPicker ideas under section two. PR 1795, no migration.
+- Folded in: bare /dashboard/quests/manage and /dashboard/printables/star-chart (signed in, with a child) and /dashboard/quests/print redirect here; Manage jobs keeps the two waiting tabs and one off jobs; waiting notifications now open ?tab=agree. A sheet printed mid week shows this week's agreed boxes filled.

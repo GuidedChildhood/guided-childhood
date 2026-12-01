@@ -144,7 +144,7 @@ export async function POST(req: NextRequest) {
         body: swapQuest
           ? `Instead of "${swapQuest.title}" they would like "${cleanTitle}". One tap to decide.`
           : `"${cleanTitle}" is their idea. One tap to make it a real quest with stars.`,
-        url: '/dashboard/quests/manage',
+        url: '/dashboard/quests/manage?tab=agree',
       })
   } catch { /* push is best effort */ }
 

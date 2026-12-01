@@ -18,6 +18,8 @@ export type AfterSchoolSheet = {
   lastWeek?: number
   /** Sundays in a row the chart came back as a photo, printed when 2 or more. */
   streak?: number
+  /** This week's agreed boxes, filled on a sheet printed mid week. */
+  live?: Record<string, 'approved' | 'pending'>
 }
 
 // A4 only (Justin, 30 November 2026: "it will have to be A4"). The sheet is
@@ -76,7 +78,7 @@ export default function AfterSchoolSheets({ sheets, week, back, autoPrint = fals
       {withJobs.map(s => (
         <div key={s.id}>
           <div className="asl-page">
-            <AfterSchoolChart name={s.name} sections={s.sections} week={week} qr={s.qr} lastWeek={s.lastWeek} streak={s.streak} />
+            <AfterSchoolChart name={s.name} sections={s.sections} week={week} qr={s.qr} lastWeek={s.lastWeek} streak={s.streak} live={s.live} />
           </div>
           {stars && (
             <div className="asl-page">

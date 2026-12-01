@@ -6,12 +6,13 @@ import QRCode from 'qrcode'
 import HappyIcon from '@/components/kid/HappyIcon'
 import AfterSchoolChart from '@/components/quests/AfterSchoolChart'
 import StarCutSheet from '@/components/quests/StarCutSheet'
+import JobsChartBoard, { type BoardRowExtra, type BoxState } from '@/components/quests/JobsChartBoard'
+import JobPicker, { type PickerJob } from '@/components/quests/JobPicker'
 import { jobIconFor } from '@/lib/quests/job-icon'
-import { scheduleLabel } from '@/lib/quests/due'
 import { canPrintHere } from '@/lib/kid/print-anywhere'
 import { starWeekStart } from '@/lib/quests/star-week'
 import {
-  HOMEWORK_CHIPS, HOME_CHIPS, LIST_JOB_STARS, emojiForTitle, listFor, onList, chartSectionsFor, weekDates,
+  HOMEWORK_CHIPS, HOME_CHIPS, LIST_JOB_STARS, emojiForTitle, listFor, onList, chartSectionsFor, weekDates, norm,
   type ListChip, type ListQuest, type ProposedTick,
 } from '@/lib/quests/after-school'
 
@@ -33,7 +34,7 @@ import {
 // gate that already exists lets the timer start once the list is done. Nothing
 // on this page grants or refuses screens itself.
 
-type Child = { id: string; name: string }
+type Child = { id: string; name: string; age_band?: string | null }
 type Tick = { id: string; quest_id: string; child_id: string | null; tick_date: string; status: string }
 type Quest = ListQuest & { stars?: number | null; schedule_days?: number[] | null }
 
@@ -60,6 +61,16 @@ const EYEBROW: React.CSSProperties = {
   fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.12em',
   textTransform: 'uppercase', color: 'var(--terracotta-dark)', margin: '0 0 8px',
 }
+const STEP_BTN: React.CSSProperties = {
+  width: 44, height: 44, borderRadius: '50%', border: 'var(--edge)', background: 'var(--white)', cursor: 'pointer',
+  fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', color: 'var(--ink)', lineHeight: 1,
+}
+type WhenKey = 'weekdays' | 'daily' | 'weekend'
+const WHEN: { key: WhenKey; label: string }[] = [
+  { key: 'weekdays', label: 'School days' },
+  { key: 'daily', label: 'Every day' },
+  { key: 'weekend', label: 'Weekends' },
+]
 const PILL_BTN: React.CSSProperties = {
   minHeight: 40, padding: '7px 14px', borderRadius: 'var(--radius-pill)', border: 'var(--edge)', background: 'var(--white)',
   cursor: 'pointer', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-sm)', color: 'var(--ink)', whiteSpace: 'nowrap',
@@ -77,6 +88,25 @@ function isWeekend(): boolean {
 
 const DAY_SHORT: Record<string, string> = { Monday: 'Mon', Tuesday: 'Tue', Wednesday: 'Wed', Thursday: 'Thu', Friday: 'Fri', Saturday: 'Sat', Sunday: 'Sun' }
 
+/** The Reminders style add row: a plus, one box, Add once something is typed. */
+function AddRow({ id, value, onChange, onSubmit, placeholder, busy }: { id: string; value: string; onChange: (v: string) => void; onSubmit: () => void; placeholder: string; busy: boolean }) {
+  return (
+    <form onSubmit={e => { e.preventDefault(); onSubmit() }} style={ROW}>
+      <span aria-hidden style={{ width: 30, height: 30, borderRadius: '50%', background: 'var(--butter)', border: 'var(--edge)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontWeight: 900, flexShrink: 0, boxSizing: 'border-box' }}>+</span>
+      <label htmlFor={id} style={{ position: 'absolute', width: 1, height: 1, overflow: 'hidden', clip: 'rect(0 0 0 0)' }}>{placeholder}</label>
+      <input
+        id={id} value={value} onChange={e => onChange(e.target.value)} placeholder={placeholder} maxLength={120} autoComplete="off"
+        style={{ flex: 1, minWidth: 0, minHeight: 44, border: 'none', outline: 'none', background: 'transparent', fontFamily: 'var(--font-body)', fontSize: 'var(--text-md)', color: 'var(--ink)' }}
+      />
+      {value.trim() && (
+        <button type="submit" className="btn btn-gold" disabled={busy} style={{ minHeight: 44, padding: '8px 16px', fontSize: 'var(--text-base)' }}>
+          {busy ? 'Adding' : 'Add'}
+        </button>
+      )}
+    </form>
+  )
+}
+
 function Switch({ on, label, onClick, disabled }: { on: boolean; label: string; onClick: () => void; disabled?: boolean }) {
   // The button is the full 44px tap target; the drawn switch sits inside it.
   return (
@@ -91,7 +121,7 @@ function Switch({ on, label, onClick, disabled }: { on: boolean; label: string; 
   )
 }
 
-export default function AfterSchoolList({ initialChild }: { initialChild: string | null }) {
+export default function AfterSchoolList({ initialChild, initialTitle = null }: { initialChild: string | null; initialTitle?: string | null }) {
   const [children, setChildren] = useState<Child[]>([])
   const [quests, setQuests] = useState<Quest[]>([])
   const [ticks, setTicks] = useState<Tick[]>([])
@@ -106,13 +136,21 @@ export default function AfterSchoolList({ initialChild }: { initialChild: string
   const [qr, setQr] = useState<string | null>(null)
   // The cut out star sheet prints after the chart unless this is turned off.
   const [withStars, setWithStars] = useState(true)
+  // A title on the URL (the learning page's Make it a job) waits in the add box.
+  const [typedOther, setTypedOther] = useState(initialTitle ?? '')
+  const [ideas, setIdeas] = useState(false)
+  const [showSheet, setShowSheet] = useState(false)
+  // Which children have the app on their phone, so the ideas list can say
+  // whether an add is a send.
+  const [links, setLinks] = useState<string[]>([])
 
   const load = useCallback(async () => {
     try {
       const res = await fetch('/api/quests', { cache: 'no-store' })
       if (!res.ok) throw new Error('load')
       const d = await res.json()
-      const kids: Child[] = (d.children ?? []).map((c: { id: string; name: string }) => ({ id: c.id, name: c.name }))
+      const kids: Child[] = (d.children ?? []).map((c: Child) => ({ id: c.id, name: c.name, age_band: c.age_band ?? null }))
+      setLinks((d.links ?? []).map((l: { child_id: string }) => l.child_id))
       setChildren(kids)
       setQuests(d.quests ?? [])
       setTicks(d.ticks ?? [])
@@ -147,7 +185,7 @@ export default function AfterSchoolList({ initialChild }: { initialChild: string
   const name = child?.name && child.name !== 'Your child' ? child.name : 'your child'
   const list = useMemo(() => (active ? listFor(quests, active) : []), [quests, active])
   const sections = useMemo(() => (active ? chartSectionsFor(quests, active) : []), [quests, active])
-  const others = sections.find(s => s.key === 'other')?.rows ?? []
+  const extras: Record<string, BoardRowExtra> = Object.fromEntries(quests.map(q => [q.id, { schedule: q.schedule, scheduleDays: q.schedule_days, blocksScreens: q.blocks_screens }]))
   const today = todayKey()
   const tickFor = (questId: string) => ticks.find(t => t.quest_id === questId && t.tick_date === today && (t.child_id === active || t.child_id === null))
   const gated = list.filter(q => q.blocks_screens)
@@ -225,14 +263,75 @@ export default function AfterSchoolList({ initialChild }: { initialChild: string
     flash(`Copied ${ok} job${ok === 1 ? '' : 's'} from ${from.name}. Tap any that do not fit to take them off.`)
   }
 
+  // Before screens is what puts a job in the chart's first section, so the
+  // switch moves the row: on joins After school (band after_school), off goes
+  // to Other jobs. One rule, the same one the printed sheet sorts by.
   async function setGate(q: Quest, on: boolean) {
+    await patch(q, { blocks_screens: on, band: on ? 'after_school' : null })
+  }
+
+  async function setSchedule(q: Quest, when: WhenKey) {
+    await patch(q, { schedule: when, schedule_days: null })
+  }
+
+  async function setStars(q: Quest, stars: number) {
+    await patch(q, { stars: Math.min(10, Math.max(1, stars)) })
+  }
+
+  async function patch(q: Quest, body: Record<string, unknown>) {
     setBusy(q.id)
-    // A job that is on the list only because it was flagged before screens
-    // moves into the after school band as the flag comes off, so the switch
-    // never makes a row vanish under the parent's thumb.
     const res = await fetch('/api/quests', {
       method: 'PATCH', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ quest_id: q.id, blocks_screens: on, ...(q.band !== 'after_school' ? { band: 'after_school' } : {}) }),
+      body: JSON.stringify({ quest_id: q.id, ...body }),
+    }).catch(() => null)
+    if (!res?.ok) setError('That did not save. Try again.')
+    await load()
+    setBusy(null)
+  }
+
+  // Any other job: typed, or picked from the ideas for the child's age. It
+  // lands on the chart's second section unless the idea itself belongs after
+  // school, and on the child's app the same moment.
+  async function addOther(job: PickerJob): Promise<boolean> {
+    const clean = job.title.trim().replace(/\s+/g, ' ').slice(0, 120)
+    if (!clean || !active || busy) return false
+    if (quests.some(q => (q.child_id === active || q.child_id === null) && norm(q.title) === norm(clean))) {
+      flash(`${clean} is already on the chart`); return false
+    }
+    setBusy('add-other'); setError(null)
+    const res = await fetch('/api/quests', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ title: clean, emoji: job.emoji || emojiForTitle(clean), stars: job.stars || 1, schedule: job.schedule === 'once' ? 'daily' : job.schedule, schedule_days: job.scheduleDays, band: job.band, child_id: active }),
+    }).catch(() => null)
+    await load()
+    setBusy(null)
+    if (!res?.ok) { setError('That did not save. Check your connection and try again.'); return false }
+    setTypedOther('')
+    flash(`${clean} added for ${name}`)
+    return true
+  }
+
+  // A box on the chart. Empty: mark that day done (the dated approve, the
+  // same path the photo uses). Dashed: the child ticked it, say yes. Filled:
+  // take it back, for a slip of the thumb.
+  async function tapBox(rowId: string, dayIdx: number, state: BoxState | undefined) {
+    if (!active || busy) return
+    const date = thisWeek[dayIdx]
+    if (!date) return
+    const tick = ticks.find(t => t.quest_id === rowId && t.tick_date === date && (t.child_id === active || t.child_id === null) && (t.status === 'approved' || t.status === 'pending'))
+    const key = `${rowId}|${dayIdx}`
+    setBusy(key); setError(null)
+    const body = state === 'approved' && tick
+      ? { tick_id: tick.id, decision: 'take_back' }
+      : state === 'pending' && tick
+        ? { tick_id: tick.id, decision: 'approve' }
+        : date === today
+          // Today is the ordinary Mark done: the child hears that one job,
+          // a screen gift is paid back, the day star and the streak count.
+          ? { quest_id: rowId, child_id: active }
+          : { child_id: active, source: 'app', ticks: [{ quest_id: rowId, tick_date: date }] }
+    const res = await fetch('/api/quests/approve', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body),
     }).catch(() => null)
     if (!res?.ok) setError('That did not save. Try again.')
     await load()
@@ -251,17 +350,6 @@ export default function AfterSchoolList({ initialChild }: { initialChild: string
     setBusy(null)
   }
 
-  async function approve(q: Quest, tick?: Tick) {
-    setBusy(q.id)
-    const res = await fetch('/api/quests/approve', {
-      method: 'POST', headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(tick ? { tick_id: tick.id, decision: 'approve' } : { quest_id: q.id, child_id: active }),
-    }).catch(() => null)
-    if (!res?.ok) setError('That did not save. Try again.')
-    await load()
-    setBusy(null)
-  }
-
   // The print page asks for the dialog as soon as it opens. Inside an
   // installed iPhone app no dialog can open at all (lib/kid/print-anywhere),
   // so there the same link opens in Safari, which can print.
@@ -276,8 +364,8 @@ export default function AfterSchoolList({ initialChild }: { initialChild: string
   if (children.length === 0) {
     return (
       <div style={{ maxWidth: 620, margin: '0 auto', padding: '22px 16px 48px' }}>
-        <h1 style={{ fontSize: 'clamp(1.8rem, 6vw, 2.3rem)', fontWeight: 900, letterSpacing: '-0.03em', margin: '0 0 8px' }}>After school list</h1>
-        <p style={BODY}>Add a child on Quests first, then their list lives here.</p>
+        <h1 style={{ fontSize: 'clamp(1.8rem, 6vw, 2.3rem)', fontWeight: 900, letterSpacing: '-0.03em', margin: '0 0 8px' }}>Jobs and star chart</h1>
+        <p style={BODY}>Add a child on Quests first, then their chart lives here.</p>
         <Link href="/dashboard/quests" className="btn btn-gold" style={{ marginTop: 16, textDecoration: 'none' }}>Go to Quests</Link>
       </div>
     )
@@ -305,10 +393,10 @@ export default function AfterSchoolList({ initialChild }: { initialChild: string
         ← Quests
       </Link>
       <h1 style={{ fontSize: 'clamp(2rem, 7vw, 2.5rem)', fontWeight: 900, letterSpacing: '-0.03em', lineHeight: 1.05, margin: '0 0 6px' }}>
-        After school list
+        Jobs and star chart
       </h1>
       <p style={{ ...BODY, fontSize: 'var(--text-md)', marginBottom: 16 }}>
-        The jobs that come before screens, and one star chart for the fridge.
+        Every job on one chart, after school first. Tick it here, in the app or on the fridge.
       </p>
 
       {/* The iOS segmented control: one segment per child. */}
@@ -384,164 +472,153 @@ export default function AfterSchoolList({ initialChild }: { initialChild: string
         </a>
       )}
 
-      {/* ── After school, before screens ─────────────────────────────── */}
-      <p style={GROUP_HEAD}>After school, before screens</p>
-      <div style={GROUP}>
-        {list.map((q, i) => {
-          const tick = tickFor(q.id)
-          const done = tick?.status === 'approved'
-          const waiting = tick?.status === 'pending'
-          const isOpen = open === q.id
-          return (
-            <div key={q.id} style={{ borderTop: i === 0 ? 'none' : HAIRLINE, background: done ? 'var(--tint-green)' : 'var(--white)' }}>
-              <div style={ROW}>
-                <button
-                  type="button" onClick={() => setOpen(isOpen ? null : q.id)} aria-expanded={isOpen}
-                  style={{ flex: 1, minWidth: 0, display: 'flex', alignItems: 'center', gap: 12, background: 'none', border: 'none', padding: 0, cursor: 'pointer', textAlign: 'left', minHeight: 44 }}
-                >
-                  <HappyIcon name={jobIconFor(q.emoji, q.title)} size={30} />
-                  <span style={{ minWidth: 0 }}>
-                    <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.25, overflowWrap: 'anywhere' }}>{q.title}</span>
-                    <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-muted)' }}>
-                      {q.blocks_screens ? 'Before screens' : 'Does not hold screens'}
-                    </span>
+      {/* ── The one chart: the jobs and the week together ───────────── */}
+      <div style={{ marginTop: 18 }}>
+        <JobsChartBoard
+          sections={sections}
+          live={live}
+          todayIdx={todayIdx}
+          extras={extras}
+          busyKey={busy}
+          openRow={open}
+          onOpen={setOpen}
+          onBox={tapBox}
+          renderSettings={rowId => {
+            const q = quests.find(x => x.id === rowId)
+            if (!q) return null
+            const days = q.schedule_days?.length ? 'days' : (q.schedule ?? 'daily')
+            return (
+              <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+                <div role="radiogroup" aria-label={`When ${q.title} is due`} style={{ display: 'flex', gap: 4, padding: 4, background: 'var(--white)', border: 'var(--edge)', borderRadius: 'var(--radius-pill)' }}>
+                  {WHEN.map(w => {
+                    const on = days === w.key
+                    return (
+                      <button
+                        key={w.key} type="button" role="radio" aria-checked={on} disabled={busy === q.id}
+                        onClick={() => setSchedule(q, w.key)}
+                        style={{ flex: 1, minHeight: 44, borderRadius: 'var(--radius-pill)', cursor: 'pointer', border: on ? 'var(--edge)' : '2px solid transparent', background: on ? 'var(--butter)' : 'transparent', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-sm)', color: 'var(--ink)' }}
+                      >
+                        {w.label}
+                      </button>
+                    )
+                  })}
+                </div>
+                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10 }}>
+                  <span style={{ fontSize: 'var(--text-base)', color: 'var(--ink)', fontWeight: 700 }}>Before screens</span>
+                  <Switch on={!!q.blocks_screens} label={`${q.title} comes before screens`} onClick={() => setGate(q, !q.blocks_screens)} disabled={busy === q.id} />
+                </div>
+                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10 }}>
+                  <span style={{ fontSize: 'var(--text-base)', color: 'var(--ink)', fontWeight: 700 }}>Stars each time</span>
+                  <span style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}>
+                    <button type="button" aria-label={`One star less for ${q.title}`} disabled={busy === q.id || (q.stars ?? 1) <= 1} onClick={() => setStars(q, (q.stars ?? 1) - 1)} style={STEP_BTN}>−</button>
+                    <span style={{ minWidth: 28, textAlign: 'center', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-md)' }}>{q.stars ?? 1}</span>
+                    <button type="button" aria-label={`One star more for ${q.title}`} disabled={busy === q.id || (q.stars ?? 1) >= 10} onClick={() => setStars(q, (q.stars ?? 1) + 1)} style={STEP_BTN}>+</button>
                   </span>
+                </div>
+                <button
+                  type="button" onClick={() => remove(q)} disabled={busy === q.id}
+                  style={{ alignSelf: 'flex-start', minHeight: 44, background: 'none', border: 'none', padding: 0, cursor: 'pointer', fontFamily: 'var(--font-body)', fontWeight: 700, fontSize: 'var(--text-base)', color: 'var(--coral-dark)' }}
+                >
+                  Take {q.title} off
                 </button>
-                {weekend ? null : done ? (
-                  <span style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-sm)', color: 'var(--retro-green-dark)', whiteSpace: 'nowrap' }}>Done ✓</span>
-                ) : waiting ? (
-                  <button onClick={() => approve(q, tick)} disabled={busy === q.id} style={{ ...PILL_BTN, background: 'var(--butter)' }}>Say yes</button>
-                ) : (
-                  <button onClick={() => approve(q)} disabled={busy === q.id} style={PILL_BTN}>Mark done</button>
-                )}
               </div>
-              {isOpen && (
-                <div style={{ padding: '0 14px 12px 56px', display: 'flex', flexDirection: 'column', gap: 8 }}>
-                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10 }}>
-                    <span style={{ fontSize: 'var(--text-base)', color: 'var(--ink)', fontWeight: 600 }}>Holds screens until done</span>
-                    <Switch on={!!q.blocks_screens} label={`${q.title} holds screens`} onClick={() => setGate(q, !q.blocks_screens)} disabled={busy === q.id} />
+            )
+          }}
+          renderFoot={key => key === 'after' ? (
+            <div style={{ borderTop: 'var(--edge)', background: 'var(--white)' }}>
+              <AddRow id="asl-add" value={typed} onChange={setTyped} busy={busy === 'add'}
+                placeholder={everyone ? 'Add an after school job for everyone' : `Add an after school job for ${name}`}
+                onSubmit={() => add(typed)} />
+              {/* Only the common jobs not already on the chart: once added,
+                  a job is a row above, so its chip has nothing left to do. */}
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, padding: '4px 14px 14px' }}>
+                {[...HOMEWORK_CHIPS, ...HOME_CHIPS].filter(c => !chipOn(c)).map(c => {
+                  const on = false
+                  return (
+                    <button
+                      key={c.title} type="button" onClick={() => add(c.title, c.emoji)} disabled={on || busy === 'add'}
+                      aria-label={on ? `${c.title}, on the chart` : `Add ${c.title}`}
+                      style={{
+                        display: 'inline-flex', alignItems: 'center', gap: 7, minHeight: 44, padding: '8px 14px 8px 10px',
+                        borderRadius: 'var(--radius-pill)', border: 'var(--edge)', cursor: on ? 'default' : 'pointer',
+                        background: on ? 'var(--cream)' : 'var(--white)', opacity: on ? 0.6 : 1,
+                        fontFamily: 'var(--font-body)', fontWeight: 700, fontSize: 'var(--text-sm)', color: 'var(--ink)',
+                      }}
+                    >
+                      <HappyIcon name={jobIconFor(c.emoji, c.title)} size={20} />
+                      {c.title}
+                      <span aria-hidden style={{ fontWeight: 900, color: on ? 'var(--retro-green)' : 'var(--terracotta-dark)' }}>{on ? '✓' : '+'}</span>
+                    </button>
+                  )
+                })}
+              </div>
+              {children.length > 1 && (
+                <div style={{ ...ROW, borderTop: HAIRLINE, justifyContent: 'space-between' }}>
+                  <span style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)' }}>Add for everyone</span>
+                  <Switch on={everyone} label="Add for everyone" onClick={() => setEveryone(v => !v)} />
+                </div>
+              )}
+              {active && children.filter(c => c.id !== active).map(c => {
+                const missing = listFor(quests, c.id).filter(q => q.child_id === c.id && !onList(quests, active, q.title)).length
+                if (missing === 0) return null
+                return (
+                  <div key={c.id} style={{ ...ROW, borderTop: HAIRLINE, justifyContent: 'space-between' }}>
+                    <span style={{ minWidth: 0 }}>
+                      <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)' }}>Same as {c.name}</span>
+                      <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-muted)' }}>{missing} job{missing === 1 ? '' : 's'} {name} does not have yet</span>
+                    </span>
+                    <button type="button" onClick={() => copyFrom(c.id)} disabled={!!busy} style={PILL_BTN}>
+                      {busy === 'copy' ? 'Copying' : 'Copy'}
+                    </button>
                   </div>
-                  <button
-                    type="button" onClick={() => remove(q)} disabled={busy === q.id}
-                    style={{ alignSelf: 'flex-start', minHeight: 44, background: 'none', border: 'none', padding: 0, cursor: 'pointer', fontFamily: 'var(--font-body)', fontWeight: 700, fontSize: 'var(--text-base)', color: 'var(--coral-dark)' }}
-                  >
-                    Take {q.title} off the list
-                  </button>
+                )
+              })}
+            </div>
+          ) : (
+            <div style={{ borderTop: 'var(--edge)', background: 'var(--white)' }}>
+              <AddRow id="asl-add-other" value={typedOther} onChange={setTypedOther} busy={busy === 'add-other'}
+                placeholder={`Add another job for ${name}`}
+                onSubmit={() => addOther({ title: typedOther, emoji: emojiForTitle(typedOther), stars: 1, schedule: 'daily', scheduleDays: null, band: null })} />
+              <button
+                type="button" onClick={() => setIdeas(v => !v)} aria-expanded={ideas}
+                style={{ ...ROW, width: '100%', borderTop: HAIRLINE, borderLeft: 'none', borderRight: 'none', borderBottom: 'none', background: 'var(--white)', cursor: 'pointer', justifyContent: 'space-between', textAlign: 'left' }}
+              >
+                <span style={{ display: 'inline-flex', alignItems: 'center', gap: 10, fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)' }}>
+                  <HappyIcon name="magnifier" size={24} /> Job ideas for {name}&apos;s age
+                </span>
+                <span aria-hidden style={{ fontSize: 'var(--text-lg)', color: 'var(--ink-muted)', transform: ideas ? 'rotate(90deg)' : 'none' }}>›</span>
+              </button>
+              {ideas && child && (
+                <div style={{ padding: '0 12px 12px' }}>
+                  <JobPicker
+                    childName={child.name}
+                    ageBand={child.age_band ?? null}
+                    hasApp={links.includes(child.id)}
+                    onBoard={quests.filter(q => q.child_id === child.id || q.child_id === null).map(q => q.title)}
+                    busy={busy === 'add-other'}
+                    onAdd={addOther}
+                  />
                 </div>
               )}
             </div>
-          )
-        })}
-
-        {/* The Reminders style add row, always the last row of the list. */}
-        <form onSubmit={e => { e.preventDefault(); add(typed) }} style={{ ...ROW, borderTop: list.length ? HAIRLINE : 'none' }}>
-          <span aria-hidden style={{ width: 30, height: 30, borderRadius: '50%', background: 'var(--butter)', border: 'var(--edge)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontWeight: 900, flexShrink: 0, boxSizing: 'border-box' }}>+</span>
-          <label htmlFor="asl-add" style={{ position: 'absolute', width: 1, height: 1, overflow: 'hidden', clip: 'rect(0 0 0 0)' }}>
-            {everyone ? 'Add a job for everyone' : `Add a job for ${name}`}
-          </label>
-          <input
-            id="asl-add" value={typed} onChange={e => setTyped(e.target.value)}
-            placeholder={everyone ? 'Add a job for everyone' : `Add a job for ${name}`}
-            maxLength={120} autoComplete="off"
-            style={{ flex: 1, minWidth: 0, minHeight: 44, border: 'none', outline: 'none', background: 'transparent', fontFamily: 'var(--font-body)', fontSize: 'var(--text-md)', color: 'var(--ink)' }}
-          />
-          {typed.trim() && (
-            <button type="submit" className="btn btn-gold" disabled={busy === 'add'} style={{ minHeight: 40, padding: '8px 16px', fontSize: 'var(--text-base)' }}>
-              {busy === 'add' ? 'Adding' : 'Add'}
-            </button>
           )}
-        </form>
-        {children.length > 1 && (
-          <div style={{ ...ROW, borderTop: HAIRLINE, justifyContent: 'space-between' }}>
-            <span style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)' }}>Add for everyone</span>
-            <Switch on={everyone} label="Add for everyone" onClick={() => setEveryone(v => !v)} />
-          </div>
-        )}
-        {active && children.filter(c => c.id !== active).map(c => {
-          const missing = listFor(quests, c.id).filter(q => q.child_id === c.id && !onList(quests, active, q.title)).length
-          if (missing === 0) return null
-          return (
-            <div key={c.id} style={{ ...ROW, borderTop: HAIRLINE, justifyContent: 'space-between' }}>
-              <span style={{ minWidth: 0 }}>
-                <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)' }}>Same as {c.name}</span>
-                <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-muted)' }}>{missing} job{missing === 1 ? '' : 's'} {name} does not have yet</span>
-              </span>
-              <button type="button" onClick={() => copyFrom(c.id)} disabled={!!busy} style={PILL_BTN}>
-                {busy === 'copy' ? 'Copying' : 'Copy'}
-              </button>
-            </div>
-          )
-        })}
-      </div>
-      <p style={GROUP_FOOT}>Every school day. Tap a job to change it. They land on {everyone ? 'every child' : `${name}'s`} app straight away.</p>
-
-      {/* One tap suggestions, grouped. */}
-      {[{ label: 'Homework', chips: HOMEWORK_CHIPS }, { label: 'Home', chips: HOME_CHIPS }].map(group => (
-        <div key={group.label} style={{ marginTop: 14 }}>
-          <p style={{ ...GROUP_HEAD, margin: '0 4px 8px' }}>{group.label}</p>
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8 }}>
-            {group.chips.map(c => {
-              const on = chipOn(c)
-              return (
-                <button
-                  key={c.title} type="button" onClick={() => add(c.title, c.emoji)} disabled={on || busy === 'add'}
-                  aria-label={on ? `${c.title}, on the list` : `Add ${c.title}`}
-                  style={{
-                    display: 'inline-flex', alignItems: 'center', gap: 7, minHeight: 44, padding: '8px 14px 8px 10px',
-                    borderRadius: 'var(--radius-pill)', border: 'var(--edge)', cursor: on ? 'default' : 'pointer',
-                    background: on ? 'var(--cream)' : 'var(--white)', opacity: on ? 0.65 : 1,
-                    fontFamily: 'var(--font-body)', fontWeight: 700, fontSize: 'var(--text-base)', color: 'var(--ink)',
-                  }}
-                >
-                  <HappyIcon name={jobIconFor(c.emoji, c.title)} size={22} />
-                  {c.title}
-                  <span aria-hidden style={{ fontWeight: 900, color: on ? 'var(--retro-green)' : 'var(--terracotta-dark)' }}>{on ? '✓' : '+'}</span>
-                </button>
-              )
-            })}
-          </div>
-        </div>
-      ))}
-
-      {/* ── Their other jobs ──────────────────────────────────────────── */}
-      <p style={GROUP_HEAD}>{name}&apos;s other jobs</p>
-      <div style={GROUP}>
-        {others.length === 0 ? (
-          <p style={{ ...BODY, padding: '14px 16px' }}>No other jobs yet. Anything you add on Manage jobs shows here and on the chart.</p>
-        ) : others.map((r, i) => {
-          const q = quests.find(x => x.id === r.id)
-          return (
-            <div key={r.id} style={{ ...ROW, borderTop: i === 0 ? 'none' : HAIRLINE }}>
-              <HappyIcon name={jobIconFor(r.emoji, r.title)} size={28} />
-              <span style={{ flex: 1, minWidth: 0, fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)', overflowWrap: 'anywhere' }}>{r.title}</span>
-              <span style={{ fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', whiteSpace: 'nowrap' }}>{q ? scheduleLabel(q.schedule ?? null, q.schedule_days ?? null) : ''}</span>
-            </div>
-          )
-        })}
+        />
       </div>
       <p style={GROUP_FOOT}>
-        These go on the chart after the After school section. <Link href={`/dashboard/quests/manage?child=${active ?? ''}`} style={{ color: 'var(--terracotta-dark)', fontWeight: 700 }}>Change them on Manage jobs</Link>
+        Tap a star to mark a day done, tap it again to take it back. Ticks from {name}&apos;s app and the Sunday photo land here too, and each day only ever counts once.
       </p>
 
-      {/* ── The chart: live here, blank on the printed copy ───────────── */}
-      <p style={GROUP_HEAD}>{name}&apos;s chart this week</p>
-      <div id="chart" style={{ ...GROUP, padding: 16, background: 'var(--cream)' }}>
-        <p style={{ ...BODY, fontSize: 'var(--text-sm)', maxWidth: 420, margin: '0 auto 12px' }}>
-          Live as {name} does the jobs: a coloured star is done and agreed, a dashed one is ticked and waiting for your yes. The printed copy comes out blank for the fridge, with last week’s total at the top.
+      {/* ── Print: the same chart on paper ───────────────────────────── */}
+      <p style={GROUP_HEAD}>For the fridge</p>
+      <div id="chart" style={{ ...GROUP, padding: 16 }}>
+        <p style={{ ...BODY, marginBottom: 12 }}>
+          The same chart on one A4 sheet, with {name}&apos;s jobs in the same order. Colour a star in or stick one on, and photograph it on Sunday.
         </p>
-        <div style={{ maxWidth: 420, margin: '0 auto', border: 'var(--edge)', borderRadius: 12, overflow: 'hidden', boxShadow: 'var(--lift)', background: 'var(--white)' }}>
-          {active && <AfterSchoolChart name={child?.name ?? 'Your child'} sections={sections} week={starWeekStart()} qr={qr} live={live} today={todayIdx >= 0 ? todayIdx : undefined} />}
-        </div>
-        {withStars && active && (
-          <div style={{ maxWidth: 420, margin: '14px auto 0', border: 'var(--edge)', borderRadius: 12, overflow: 'hidden', boxShadow: 'var(--lift)', background: 'var(--white)' }}>
-            <StarCutSheet name={child?.name ?? 'Your child'} sections={sections} />
-          </div>
-        )}
-        <div style={{ ...ROW, maxWidth: 420, margin: '12px auto 0', padding: '6px 4px', justifyContent: 'space-between' }}>
+        <div style={{ ...ROW, padding: '0 2px', justifyContent: 'space-between' }}>
           <span style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)' }}>Add the stars to cut out</span>
           <Switch on={withStars} label="Add the stars to cut out" onClick={() => setWithStars(v => !v)} />
         </div>
-        <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', justifyContent: 'center', marginTop: 16 }}>
+        <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', marginTop: 10 }}>
           <Link href={`/dashboard/quests/after-school/print?child=${active ?? ''}&print=1${withStars ? '' : '&stars=0'}`} onClick={safariIfNeeded} className="btn btn-gold" style={{ textDecoration: 'none', minHeight: 52, padding: '12px 22px', fontSize: 'var(--text-md)' }}>
             Print {name}&apos;s chart
           </Link>
@@ -551,12 +628,25 @@ export default function AfterSchoolList({ initialChild }: { initialChild: string
             </Link>
           )}
         </div>
+        <button
+          type="button" onClick={() => setShowSheet(v => !v)} aria-expanded={showSheet}
+          style={{ marginTop: 10, minHeight: 44, background: 'none', border: 'none', padding: 0, cursor: 'pointer', fontFamily: 'var(--font-body)', fontWeight: 700, fontSize: 'var(--text-base)', color: 'var(--terracotta-dark)' }}
+        >
+          {showSheet ? 'Hide the sheet' : 'See the sheet before printing'}
+        </button>
+        {showSheet && active && (
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 14, marginTop: 8 }}>
+            <div style={{ maxWidth: 420, width: '100%', margin: '0 auto', border: 'var(--edge)', borderRadius: 12, overflow: 'hidden', boxShadow: 'var(--lift)', background: 'var(--white)' }}>
+              <AfterSchoolChart name={child?.name ?? 'Your child'} sections={sections} week={starWeekStart()} qr={qr} live={live} />
+            </div>
+            {withStars && (
+              <div style={{ maxWidth: 420, width: '100%', margin: '0 auto', border: 'var(--edge)', borderRadius: 12, overflow: 'hidden', boxShadow: 'var(--lift)', background: 'var(--white)' }}>
+                <StarCutSheet name={child?.name ?? 'Your child'} sections={sections} />
+              </div>
+            )}
+          </div>
+        )}
       </div>
-      <p style={GROUP_FOOT}>
-        {withStars
-          ? 'Plain A4: the chart, then a sheet of stars cut to fit its boxes, one for every job on every day it is due. Colour the stars in or stick them on, either works. Print a fresh one each Sunday.'
-          : 'One A4 sheet, every job, After school first. Colour each star in when a job is done. Print a fresh one each Sunday.'}
-      </p>
 
       {active && list.length > 0 && <ChartPhoto key={active} childId={active} name={name} onSaved={load} />}
     </div>
