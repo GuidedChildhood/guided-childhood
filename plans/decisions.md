@@ -187,6 +187,14 @@ Titles only. Open the archive at the line number in its own index for the full e
 - Justin approved D. DiGi walks a parent through parental controls on ten walks (iPhone and iPad, Android and Family Link, Switch, Xbox, PlayStation, broadband for BT, Sky, Virgin Media and TalkTalk, Roblox, YouTube, TikTok, Snapchat), one step per screen, the exact path, a tick, matched to the age band, quoting the agreement line a step carries out.
 - Every step carries the maker's help page and the day it was read (lib/setup-with-me); a test fails a step with no source or a source off the maker's site. Roblox, TikTok, Snapchat and YouTube reuse the app safety guide and may not name a menu it does not.
 - Apple renamed everything in iOS 27 (14 September 2026): Screen Time Schedule, Time Allowances, Allowed Contacts. The walk uses the new names; support.xbox.com would not load, so Xbox uses Microsoft's family pages and leaves out age filters and chat.
+- Migration 411 (device_setup_walks): progress per screen, because a device_setup_progress row already means done to the passport. Finishing writes that row; DiGi checks back at 21 days, offers a walk when a device is added, and offers a recheck after a listed big update. PR 1769.
+
+## 30 November 2026: the family online safety plan (DiGi E)
+
+- Justin approved E. One living page per child at /dashboard/safety-plan: screens and accounts with their settings (from D's walks), apps checked with DiGi, conversations tried, lessons finished, the agreement, and the five passport pages on the way to sixteen. One next step on top, chosen in code (lib/safety-plan/plan.ts), and a print page that fits one A4 sheet for the fridge.
+- No score, no percentage, no red. An age passed before the family started reads "Before you started here", never a missed stamp. An empty plan shows one first step only.
+- Everything is read from rows that exist. The one new table is child_app_checks (migration 415; claimed as 412, renumbered with its ledger row in PR 1813; applied live 1 December): feature C's app checks left no record, so the DiGi route now writes the app slug and the date, nothing from the chat. PR 1772, stacked on 1769.
+- Migration 413 (device_setup_walks; claimed as 411, renumbered with its ledger row in PR 1813; applied live 1 December): progress per screen, because a device_setup_progress row already means done to the passport. Finishing writes that row; DiGi checks back at 21 days, offers a walk when a device is added, and offers a recheck after a listed big update. PR 1769.
 - Migration 413 (device_setup_walks, renumbered from 411 on 1 December): progress per screen, because a device_setup_progress row already means done to the passport. Finishing writes that row; DiGi checks back at 21 days, offers a walk when a device is added, and offers a recheck after a listed big update. PR 1769.
 ## 30 November 2026: DiGi F, Ask before you tap, in the child's app
 
@@ -211,6 +219,7 @@ Titles only. Open the archive at the line number in its own index for the full e
 - The health scare fake was remade with real headline text, at Justin's request.
 ### 30 November 2026: GDC 060 v2 approved
 Justin: "approve 060 v2". v2 replaces v1 as the approved text; founder voice review PASS stored in the pack and the completion queue; new Drive copy, the v1 doc left as it was. The 08:00 slot today passed unscheduled, so Justin posts it by hand before the consultation closes on 3 December. Instagram, Facebook and visuals still to write.
+
 ## 30 November 2026: the try lessons opened to Google
 
 - Search Console flagged "Excluded by noindex" on the five try a lesson pages, which were noindex on purpose from 26 November. A check of all 602 sitemap pages found none of them noindex.
@@ -271,6 +280,11 @@ Justin approved the safer version. A box on Ask before you tap; DIGI_MODEL only 
 - Justin: "two versions, over complicated, needs to all be one that matches app appearance". The After school page is now Jobs and star chart, and the chart IS the job list (components/quests/JobsChartBoard.tsx): After school first, then Other jobs, the same rows and day colours as the A4, in the app's cards. Tap a box to mark a day done, tap a dashed one to agree the child's tick, tap a filled one to take it back (new approve decision take_back, this star week only, quiet). Row settings: days, stars, before screens (moves the row between sections), take off. Common after school chips under section one, typed jobs and the age ranked JobPicker ideas under section two. PR 1795, no migration.
 - Folded in: bare /dashboard/quests/manage and /dashboard/printables/star-chart (signed in, with a child) and /dashboard/quests/print redirect here; Manage jobs keeps the two waiting tabs and one off jobs; waiting notifications now open ?tab=agree. A sheet printed mid week shows this week's agreed boxes filled.
 
+## 1 December 2026: star chart order, time of day, friendlier print
+
+- Justin: order "here", "time order noting after school, evening", basics "as default", "explain as it goes", print "cramped", a December decoration, a bubble for good online behaviour by age. The chart's sections now run Before school, After school (before screens), Before bed, Any time; a row's settings move it. Each section has an Order button (up and down arrows), saved as family_quests.sort_order (migration 417) and read by one comparison, so the app chart, the A4, the photo reader and the child's app agree. PR 1796.
+- Start with the basics is offered in one tap on an empty chart, never added silently, because three of the five hold the screen timer. A three step How it works strip explains the loop until put away.
+- Print: bigger job names, the Bonus row lost its header, "Screens unlocked" moved onto the After school band, a three motif Happy News decoration per month (components/quests/ChartDecor.tsx), and the stage's Planet Friend quoting one lesson outcome a week (stage-outcomes, word for word). A long chart drops the bubble before it shrinks the rows. Max rows 14 to 12.
 ## 1 December 2026: DiGi plan Day 3, the evals can hold a conversation
 
 - EvalCase gains an optional history (earlier parent and DiGi turns, written out by hand so every version answers the same conversation). The runner sends it before the new message, and the rubric grader reads it, so a follow up can be judged against what was already said.
@@ -278,5 +292,37 @@ Justin approved the safer version. A box on Ask before you tap; DIGI_MODEL only 
 ### 1 December 2026: GDC 081, 082, 083 v2 approved
 Justin: "approve 081 082 083 v2". The app safety week posts replace v1 (app count 46). Queue APPROVED, manifest draftable and schedulable at 14, 16, 18 Dec 08:00, automatic publishing off. Approved Metricool handoff in the Approval Desk; the HOLD version marked superseded.
 
+## 1 December 2026, the migration ledger and the files agree again
+
+Justin: "reconcile the migrations properly." A 411 collision was the symptom;
+the cause was that nothing ever compared the files to
+`supabase_migrations.schema_migrations`, so four things had drifted unseen.
+
+Decided: **the ledger name is always the file's exact basename.** Apply a
+migration under its filename, never a shortened or tidied version, so the two
+can always be diffed.
+
+Fixed: `411_device_setup_walks` renumbered to 413 (the other 411 was applied
+first and keeps it), `408_school_pass` corrected to `409_school_pass` to match
+its file, `412_child_app_checks` moved to 415, and
+`412b_ask_before_tap_narrow_grants` recovered into git from the stored
+statements, having run on production on 30 November with no source file at all.
+Each repo rename was paired with the ledger rename, which is what the old
+baseline comment in wiring-check.mjs said could not be done safely. It can, if
+you move both.
+
+Still open, named not fixed: `407_explorer_phone_night_and_mood` is applied
+twice, and PR 1772 must rename its `419_child_app_checks.sql` to 415 and drop
+its 411 to 418 rename, which this supersedes.
+
+`npm run migration-ledger` is the new check. PR 1806.
 ### 1 December 2026: everything waiting approved
 Justin: "Complete all waiting" (ticked 084 and 085, 062 and 063 v2, newsletter 13 Dec, 059 061 067 v2), then "OK to all posts now". Radar packs 059, 061, 062, 063 resubmitted as v2: QA PASS, reviewed, Drive byte identical, approved. Queue: 060 (moved to Tue 1 Dec 12:00), 067, 084, 085, 086 (Mon 5 Jan) approved. New creative: 060 carousel and Facebook card, clean 062 and 063 carousels. ChatGPT handoff and the manifest in the Approval Desk. Week of 7 Dec would be four LinkedIn items with the 13 Dec newsletter: Justin decides.
+
+### 1 December 2026: 067 moved to Mon 28 Dec
+Justin: "move 067 to next week", then chose Mon 28 Dec 08:00 (the week of 14 Dec is full). The 13 Dec newsletter LinkedIn promo is released. ChatGPT update note, refreshed handoff and manifest in the Approval Desk; old ones superseded.
+## 1 December 2026: the Roblox search result rewritten, as a test
+
+- The first Search Console data (connected 30 November) showed about 7,500 Google views a day at an average position of 7, but only about 0.4 percent became clicks. The Roblox age pages were seen most and clicked almost never: their result showed the bare question and the sentence "the question is how it is set up rather than whether it is allowed".
+- For Roblox only (lib/app-safety/snippets.ts), the search title now names what the page gives ("Settings, chat, Robux"), and the description gives the age's real rule first (Roblox Kids or Select, chat consent) and then what is on the page. The page itself is unchanged.
+- Read Roblox's click rate on 15 December against the other apps. Extend to the next most viewed apps only if it moved. Justin asked for it and the merge.
