@@ -63,6 +63,20 @@ assert.equal(chartSizing([many(4, 'after'), many(1, 'bonus')]).compact, false)
 assert.equal(chartSizing([many(4, 'morning'), many(4, 'after'), many(2, 'evening'), many(2, 'other'), many(1, 'bonus')]).compact, true)
 // The month's decoration and the weekly bubble.
 assert.deepEqual(decorForWeek('2026-12-07'), ['snowflake', 'tree', 'bauble'])
+assert.deepEqual(decorForWeek('2026-11-30'), ['snowflake', 'tree', 'bauble'], 'a week that is mostly December is a December sheet')
+assert.notDeepEqual(decorForWeek('2026-11-23'), ['snowflake', 'tree', 'bauble'])
+// The print pass: signed, ids only, half an hour, fails closed.
+process.env.CHART_PRINT_SECRET = 'test-secret'
+const { printPass, readPrintPass, PRINT_PASS_TTL_SECONDS } = await import('../lib/quests/print-pass.ts')
+const U = '11111111-1111-4111-8111-111111111111', C = '22222222-2222-4222-8222-222222222222'
+const pass = printPass(U, C, true, 1_000_000)
+assert.deepEqual(readPrintPass(pass, 1_000_000), { userId: U, childId: C, stars: true })
+assert.deepEqual(readPrintPass(printPass(U, null, false, 1_000_000), 1_000_000), { userId: U, childId: null, stars: false })
+assert.equal(readPrintPass(pass, 1_000_000 + (PRINT_PASS_TTL_SECONDS + 1) * 1000), null, 'a pass runs out')
+assert.equal(readPrintPass(pass.replace(U, '33333333-3333-4333-8333-333333333333'), 1_000_000), null, 'another family cannot be swapped in')
+assert.equal(readPrintPass('nonsense'), null)
+assert.equal(printPass('not-an-id', null, true), null)
+assert.equal(/Teo|name/i.test(pass), false, 'no name in the link')
 assert.equal(decorForWeek('2026-07-06').includes('sun'), true)
 const tipA = chartTip('4-7', '2026-12-07'), tipB = chartTip('4-7', '2026-12-14')
 assert.equal(tipA.friend, 'Pebble')

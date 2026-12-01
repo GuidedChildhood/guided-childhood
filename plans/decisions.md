@@ -346,3 +346,8 @@ Justin: "move 067 to next week", then chose Mon 28 Dec 08:00 (the week of 14 Dec
 - Catch up rule (his choice, replaces 17 October decision 9): an earlier page is stamped by passing its big check together, five questions, four right. The certificate at sixteen still needs all five stamps. One rule in lib/pathway/stamped.ts, used by the parent page, the kid app and the check route.
 - The page: a small motion passport top right (plays once, rests closed so it never claims a finished book), a Next strip, and "Three things stamp this page" with the lit step and its button. Catch up is one step in the single next step writer, after the day's own steps.
 - Not yet seen signed in with a real family; previews used fixtures.
+
+## 1 December 2026: chart print from the iPhone app, and December
+
+- Justin, from the installed app on his iPhone: "Print button doesn't work, also where is the December Christmas theme". Print: no dialog can open inside an installed iPhone app, and the old fallback opened the signed in page in Safari, where nobody is signed in. The Print button there now hands Safari a login free page, /print/chart, with a signed pass that names ids only and lasts half an hour (lib/quests/print-pass.ts; no name in a URL, per the pii rule). Older iPhones ignore the Safari link, so the same tap shows Copy the print link and says what to do. Both print pages read the chart through one function (lib/quests/chart-sheets.ts).
+- December: the decoration went by the Monday's month, so the week beginning 30 November printed November's. It now goes by the week's Thursday, the month most of the week is in.

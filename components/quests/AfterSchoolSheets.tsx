@@ -29,7 +29,11 @@ export type AfterSchoolSheet = {
 // the printable area inside the margin.
 const paper = { page: 'A4', margin: 8, w: 194, h: 281 } as const
 
-export default function AfterSchoolSheets({ sheets, week, back, autoPrint = false, stars = true }: { sheets: AfterSchoolSheet[]; week: string; back: string; autoPrint?: boolean; stars?: boolean }) {
+export default function AfterSchoolSheets({ sheets, week, back, autoPrint = false, stars = true, safariPath = null }: {
+  sheets: AfterSchoolSheet[]; week: string; back: string; autoPrint?: boolean; stars?: boolean
+  /** The login free print page for these sheets, for an installed iPhone app that cannot print itself. */
+  safariPath?: string | null
+}) {
   const withJobs = sheets.filter(s => s.sections.some(x => x.key !== 'bonus'))
   return (
     <div className="asl-print-wrap" style={{ maxWidth: 840, margin: '0 auto', padding: '20px 16px 60px' }}>
@@ -69,7 +73,7 @@ export default function AfterSchoolSheets({ sheets, week, back, autoPrint = fals
             {`Plain ${paper.page}${stars ? ': each chart, then its stars to cut out.' : ', one sheet each.'}`}
           </p>
         </div>
-        {withJobs.length > 0 && <PrintChartButton auto={autoPrint} />}
+        {withJobs.length > 0 && <PrintChartButton auto={autoPrint} safariPath={safariPath} />}
       </div>
 
       {withJobs.length === 0 && (

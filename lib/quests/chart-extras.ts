@@ -44,10 +44,17 @@ const MONTH_DECOR: DecorMotif[][] = [
   ['snowflake', 'tree', 'bauble'],      // December
 ]
 
-/** The motifs for the month a chart week (a Monday, YYYY-MM-DD) falls in. */
+/**
+ * The motifs for a chart week (a Monday, YYYY-MM-DD). The month is the one
+ * most of the week falls in, read off its Thursday: the week beginning Monday
+ * 30 November is six days of December, and Justin, looking at that sheet,
+ * asked "where is the December Christmas theme".
+ */
 export function decorForWeek(week: string): DecorMotif[] {
-  const month = Number(week.slice(5, 7))
-  return MONTH_DECOR[(month >= 1 && month <= 12 ? month : 1) - 1]
+  const thursday = new Date(`${week}T12:00:00Z`)
+  if (Number.isNaN(thursday.getTime())) return MONTH_DECOR[0]
+  thursday.setUTCDate(thursday.getUTCDate() + 3)
+  return MONTH_DECOR[thursday.getUTCMonth()]
 }
 
 // ── The Planet Friend's bubble ───────────────────────────────────────────

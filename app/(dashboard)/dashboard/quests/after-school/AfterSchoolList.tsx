@@ -11,7 +11,6 @@ import { HappyMasthead, WavyRule, Ribbon } from '@/components/kid/HappyNewsBits'
 import JobsChartBoard, { type BoardRowExtra, type BoxState } from '@/components/quests/JobsChartBoard'
 import type { PickerJob } from '@/components/quests/JobPicker'
 import { jobIconFor } from '@/lib/quests/job-icon'
-import { canPrintHere } from '@/lib/kid/print-anywhere'
 import { starWeekStart } from '@/lib/quests/star-week'
 import { STARTER_JOBS, chartTip } from '@/lib/quests/chart-extras'
 import {
@@ -452,15 +451,6 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
     setOpen(null)
     await load()
     setBusy(null)
-  }
-
-  // The print page asks for the dialog as soon as it opens. Inside an
-  // installed iPhone app no dialog can open at all (lib/kid/print-anywhere),
-  // so there the same link opens in Safari, which can print.
-  function safariIfNeeded(e: React.MouseEvent<HTMLAnchorElement>) {
-    if (canPrintHere()) return
-    e.preventDefault()
-    window.open(e.currentTarget.href, '_blank', 'noopener')
   }
 
   // A job's settings: time of day, days, before screens, stars, take off.
@@ -910,11 +900,11 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
           <Switch on={withStars} label="Add the stars to cut out" onClick={() => setWithStars(v => !v)} />
         </div>
         <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', marginTop: 10 }}>
-          <Link href={`/dashboard/quests/after-school/print?child=${active ?? ''}&print=1${withStars ? '' : '&stars=0'}`} onClick={safariIfNeeded} className="btn btn-gold" style={{ textDecoration: 'none', minHeight: 52, padding: '12px 22px', fontSize: 'var(--text-md)' }}>
+          <Link href={`/dashboard/quests/after-school/print?child=${active ?? ''}&print=1${withStars ? '' : '&stars=0'}`} className="btn btn-gold" style={{ textDecoration: 'none', minHeight: 52, padding: '12px 22px', fontSize: 'var(--text-md)' }}>
             Print {name}&apos;s chart
           </Link>
           {children.length > 1 && (
-            <Link href={`/dashboard/quests/after-school/print?print=1${withStars ? '' : '&stars=0'}`} onClick={safariIfNeeded} className="btn btn-outline" style={{ textDecoration: 'none', minHeight: 52, padding: '12px 22px', fontSize: 'var(--text-md)' }}>
+            <Link href={`/dashboard/quests/after-school/print?print=1${withStars ? '' : '&stars=0'}`} className="btn btn-outline" style={{ textDecoration: 'none', minHeight: 52, padding: '12px 22px', fontSize: 'var(--text-md)' }}>
               Print everyone
             </Link>
           )}
