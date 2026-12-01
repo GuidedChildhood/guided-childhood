@@ -14,7 +14,7 @@
   {
    "name": "the research ID exists in the register",
    "pass": true,
-   "detail": "found, register version 31"
+   "detail": "found, register version 40"
   },
   {
    "name": "carries a source commit",
@@ -54,7 +54,7 @@
   {
    "name": "LinkedIn character count is within the platform limit",
    "pass": true,
-   "detail": "1679 characters, LinkedIn truncates above 3000"
+   "detail": "1680 characters, LinkedIn truncates above 3000"
   },
   {
    "name": "no dashes anywhere in the copy",
@@ -177,6 +177,6 @@
    "detail": "no publishedUrl claimed"
   }
  ],
- "checkedAt": "2026-12-01T09:22:09.085Z",
+ "checkedAt": "2026-12-01T11:11:17.229Z",
  "ceiling": "This pass checks the pack against the handoff and the house rules. It cannot tell whether a claim is true, cannot see an image, and cannot read LinkedIn."
 }
