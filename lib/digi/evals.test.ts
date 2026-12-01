@@ -110,6 +110,15 @@ test('the new cases do not decide a model switch until they have been seen to gr
   assert.equal(EVAL_CASES.filter(c => c.category === 'needless_caution').length, 3)
 })
 
+test('a candidate rule never reaches a parent: the live chat does not load it', async () => {
+  const { readFileSync } = await import('node:fs')
+  const route = readFileSync(join(process.cwd(), 'app/api/digi/route.ts'), 'utf8')
+  assert.doesNotMatch(route, /candidate-rules/)
+  const { CLAIM_VS_CHECK_RULE } = await import('./candidate-rules')
+  assert.doesNotMatch(CLAIM_VS_CHECK_RULE, /[\u2013\u2014]/)
+  assert.match(CLAIM_VS_CHECK_RULE, /who else can see or join/)
+})
+
 test('every case with a history is well formed', () => {
   assert.deepEqual(EVAL_CASES.flatMap(historyProblems), [])
 })

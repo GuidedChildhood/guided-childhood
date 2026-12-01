@@ -381,3 +381,8 @@ Justin: "move 067 to next week", then chose Mon 28 Dec 08:00 (the week of 14 Dec
 
 - Justin: teeth are twice a day for every child; shoes, coat and bag away every school day; laying the table and helping clear it after dinner for every child from four; uniform ready the night before; dirty clothes in the wash basket. These are now the starter set a parent adds in one tap on an empty chart (lib/quests/chart-extras.ts). Then, same day: "they are defaults for all users so they have some there to start", so a child with no job of their own, ever, now gets the set automatically the first time Quests loads (lib/quests/starter-seed.ts). Jobs added that way never hold the screen timer; before screens stays one switch a parent turns on. Two weekend jobs joined the set: An hour outside, and Play time, no screens. PR 1835.
 - Data, at his ask: his own account tidied (duplicate homework checks and two school leftovers switched off, nothing deleted; Olga's job reworded) and the same starter jobs added for Teo, Olga and Alma.
+
+## 1 December 2026: DiGi plan Day 6, the three way comparison is built
+
+- scripts/digi-compare.ts answers the game invite turns and controls three ways on one pinned model with the same graders: a plain assistant, DiGi now, and DiGi plus the candidate rule (lib/digi/candidate-rules.ts, where a learned rule would sit). Counts per case, safety codes, every lost point, and the first reply of each.
+- The rule is never loaded live: a unit test fails if app/api/digi/route.ts imports candidate-rules. Decide by the pass rule in the plan, written before the run.
