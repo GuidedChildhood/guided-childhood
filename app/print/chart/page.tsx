@@ -1,7 +1,7 @@
-import Link from 'next/link'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { gatherChartSheets } from '@/lib/quests/chart-sheets'
 import { readPrintPass } from '@/lib/quests/print-pass'
+import BackToAppNote from '@/components/quests/BackToAppNote'
 import AfterSchoolSheets from '@/components/quests/AfterSchoolSheets'
 
 // The star chart, printable with no login (Justin, 1 December 2026: "Print
@@ -28,7 +28,8 @@ export default async function ChartPrintPage({ searchParams }: { searchParams: P
         <p style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.5, margin: '0 0 18px' }}>
           Print links last half an hour, to keep your family&apos;s chart private. Open Jobs and star chart in the app and tap Print again.
         </p>
-        <Link href="/dashboard/quests/after-school" className="btn btn-gold" style={{ textDecoration: 'none' }}>Open the chart</Link>
+        {/* No link to the dashboard: Safari has no login, so it read as being logged out. */}
+        <BackToAppNote />
       </main>
     )
   }
@@ -36,7 +37,7 @@ export default async function ChartPrintPage({ searchParams }: { searchParams: P
   const { sheets, week } = await gatherChartSheets(createAdminClient(), allowed.userId, allowed.childId)
   return (
     <div className="gc-shell">
-      <AfterSchoolSheets sheets={sheets} week={week} back="/dashboard/quests/after-school" autoPrint stars={allowed.stars} />
+      <AfterSchoolSheets sheets={sheets} week={week} back={null} autoPrint stars={allowed.stars} />
     </div>
   )
 }
