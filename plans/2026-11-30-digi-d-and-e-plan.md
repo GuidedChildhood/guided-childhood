@@ -5,7 +5,7 @@ Justin, 30 November 2026: "build the next ideas D and E". Follows G, A, B and C
 
 | Feature | Branch | Migration |
 | --- | --- | --- |
-| D, Set it up with me | claude/digi-d-set-it-up-with-me | 411 |
+| D, Set it up with me | claude/digi-d-set-it-up-with-me | 418 |
 | E, The family online safety plan | claude/digi-e-safety-plan | 412 if needed |
 
 ## D, Set it up with me
