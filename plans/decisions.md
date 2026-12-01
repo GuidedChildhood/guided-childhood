@@ -346,3 +346,11 @@ Justin: "move 067 to next week", then chose Mon 28 Dec 08:00 (the week of 14 Dec
 - Catch up rule (his choice, replaces 17 October decision 9): an earlier page is stamped by passing its big check together, five questions, four right. The certificate at sixteen still needs all five stamps. One rule in lib/pathway/stamped.ts, used by the parent page, the kid app and the check route.
 - The page: a small motion passport top right (plays once, rests closed so it never claims a finished book), a Next strip, and "Three things stamp this page" with the lit step and its button. Catch up is one step in the single next step writer, after the day's own steps.
 - Not yet seen signed in with a real family; previews used fixtures.
+
+## 1 December 2026: Quests, one To do today card and two reviews acted on
+
+- Justin: Quests "needs to be super simple to see what needs doing". Quests home now opens on To do today (asks for screen time, ticks waiting, jobs left per child with Remind, a child with no jobs, the chart), with the deal in one line. PRs 1807, 1809, 1810, no migration.
+- Two read only reviews (parent side, child app) ran and their small findings were applied: a refused timer names the job, the child's tab is Jobs, a tick is seen to land, a plain Homework job comes first, the gate count uses the timer's own due today rule.
+- Round 3 (this PR): the long list under the tiles folds behind "More in Quests" and opens itself when a row has a badge; jobs set for everyone are now reminded (they were never read by the reminder job).
+- Left as it is on purpose: the Bonus row on a fridge photo is the child's to enjoy and is not read as a tick.
+- Data: Alma added to Justin's account (the one with Teo and Olga) at his ask, born 15 January 2015.
