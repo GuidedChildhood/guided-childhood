@@ -126,6 +126,9 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
   const [children, setChildren] = useState<Child[]>([])
   const [quests, setQuests] = useState<Quest[]>([])
   const [ticks, setTicks] = useState<Tick[]>([])
+  // This week's spendable stars and minutes per child, the same bank the
+  // child's home and the timer read (lib/quests/bank.ts).
+  const [banks, setBanks] = useState<Record<string, { balance: number; minutes: number }>>({})
   const [active, setActive] = useState<string | null>(null)
   const [loading, setLoading] = useState(true)
   const [typed, setTyped] = useState('')
@@ -155,6 +158,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
       setChildren(kids)
       setQuests(d.quests ?? [])
       setTicks(d.ticks ?? [])
+      setBanks(Object.fromEntries(((d.banks ?? []) as { child_id: string; balance: number; minutes: number }[]).map(b => [b.child_id, { balance: b.balance ?? 0, minutes: b.minutes ?? 0 }])))
       setActive(prev => prev ?? (kids.some(k => k.id === initialChild) ? initialChild : kids[0]?.id ?? null))
       setError(null)
     } catch {
@@ -427,6 +431,26 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
             )
           })}
         </div>
+      )}
+
+      {/* What the stars are worth right now (1 December 2026). The page showed
+          every tick and no total, so a parent had to leave for Quests to see
+          what the week had earned. One line, the child's own numbers. */}
+      {active && banks[active] && (
+        <Link href="/dashboard/quests/timer" style={{ ...GROUP, display: 'flex', alignItems: 'center', gap: 14, padding: '12px 16px', marginBottom: 12, background: 'var(--white)', textDecoration: 'none', color: 'var(--ink)' }}>
+          <span aria-hidden style={{ width: 48, height: 48, borderRadius: 'var(--radius-tile)', background: 'var(--butter)', border: 'var(--edge)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
+            <HappyIcon name="star" size={30} />
+          </span>
+          <span style={{ flex: 1, minWidth: 0 }}>
+            <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', lineHeight: 1.2 }}>
+              {banks[active].balance} {banks[active].balance === 1 ? 'star' : 'stars'} to spend
+            </span>
+            <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', marginTop: 2 }}>
+              {banks[active].minutes} minutes of screen time for {name} this week
+            </span>
+          </span>
+          <span aria-hidden style={{ fontWeight: 900 }}>›</span>
+        </Link>
       )}
 
       {/* The Stoic line: what the gate will do today, said plainly. */}
