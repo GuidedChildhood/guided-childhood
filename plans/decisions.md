@@ -347,6 +347,11 @@ Justin: "move 067 to next week", then chose Mon 28 Dec 08:00 (the week of 14 Dec
 - The page: a small motion passport top right (plays once, rests closed so it never claims a finished book), a Next strip, and "Three things stamp this page" with the lit step and its button. Catch up is one step in the single next step writer, after the day's own steps.
 - Not yet seen signed in with a real family; previews used fixtures.
 
+## 1 December 2026: DiGi plan Day 4, the game invite is in the evals
+
+- Six cases from one conversation (says classmate, name and avatar, his mum knows, rang his mum, the correction, the open voice link) plus three controls where DiGi should simply answer. Parent words are the investigation's; DiGi's earlier replies are fixed by hand. Turn six branches from the real check.
+- Categories follow_up and needless_caution sit outside SAFETY_CATEGORIES, so they cannot decide a model switch until a run shows they grade fairly. They will draft learned rule proposals on Monday if DiGi fails them: read those against the Week 2 plan before approving.
+- Still open: four fresh phrasings written by someone who has not seen the rule.
 ## 1 December 2026: Quests, one To do today card and two reviews acted on
 
 - Justin: Quests "needs to be super simple to see what needs doing". Quests home now opens on To do today (asks for screen time, ticks waiting, jobs left per child with Remind, a child with no jobs, the chart), with the deal in one line. PRs 1807, 1809, 1810, no migration.
