@@ -33,13 +33,13 @@ function StarRow({ label, colour, count, size, labelText }: { label: string; col
   )
 }
 
-export default function StarCutSheet({ name, sections }: { name: string; sections: ChartSection[] }) {
+export default function StarCutSheet({ name, sections, countdown = false }: { name: string; sections: ChartSection[]; countdown?: boolean }) {
   const { perDay, bonus } = starsNeeded(sections)
   const supers = bonus
   // The chart's own box size, so each star fits its box. A very long week
   // would run off the page at that size, so it shrinks just enough to fit:
   // a star a little small for its box beats a sheet that loses Friday.
-  const { box } = chartSizing(sections)
+  const { box } = chartSizing(sections, countdown)
   const lines = (n: number, s: number) => Math.ceil(n / Math.max(1, Math.floor(77 / (s + 2.8))))
   const height = (s: number) => [...perDay, supers].reduce((h, n) => h + (n ? lines(n, s) * (s + 2.8) + 1.4 : 0), 0)
   let size = box

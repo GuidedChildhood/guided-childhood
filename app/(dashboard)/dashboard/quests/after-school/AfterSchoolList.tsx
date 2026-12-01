@@ -11,9 +11,9 @@ import { HappyMasthead, WavyRule, Ribbon } from '@/components/kid/HappyNewsBits'
 import JobsChartBoard, { type BoardRowExtra, type BoxState } from '@/components/quests/JobsChartBoard'
 import type { PickerJob } from '@/components/quests/JobPicker'
 import { jobIconFor } from '@/lib/quests/job-icon'
-import { canPrintHere } from '@/lib/kid/print-anywhere'
 import { starWeekStart } from '@/lib/quests/star-week'
-import { STARTER_JOBS, chartTip } from '@/lib/quests/chart-extras'
+import { STARTER_JOBS, chartTip, countdownForWeek, themeForWeek } from '@/lib/quests/chart-extras'
+import ChartDecor from '@/components/quests/ChartDecor'
 import {
   HOMEWORK_CHIPS, HOME_CHIPS, LIST_JOB_STARS, emojiForTitle, listFor, onList, chartSectionsFor, chartSlot, weekDates, norm, chartDays, CHART_DAYS,
   type ChartSlot,
@@ -38,7 +38,7 @@ import {
 // gate that already exists lets the timer start once the list is done. Nothing
 // on this page grants or refuses screens itself.
 
-type Child = { id: string; name: string; age_band?: string | null }
+type Child = { id: string; name: string; age_band?: string | null; date_of_birth?: string | null }
 type Tick = { id: string; quest_id: string; child_id: string | null; tick_date: string; status: string }
 type Quest = ListQuest & { stars?: number | null; schedule_days?: number[] | null; steps?: string[] | null }
 
@@ -120,6 +120,62 @@ function AddRow({ id, value, onChange, onSubmit, placeholder, busy }: { id: stri
   )
 }
 
+/**
+ * Swipe a row left to take it off, the way Reminders and Mail do it (Justin,
+ * 1 December 2026: "can we have like the Apple UX, swipe to delete task").
+ * Sliding left uncovers a Take off button under the row; tapping it removes
+ * the job. The swipe only uncovers, it never deletes by itself, because a
+ * thumb scrolling the page slides sideways by accident and a job gone from a
+ * child's app is not a small slip. Up and down still scrolls (pan-y). Edit
+ * list stays as the way to do the same thing without a swipe.
+ */
+const SWIPE_OPEN = 104
+function SwipeRow({ label, onRemove, disabled, children }: { label: string; onRemove: () => void; disabled?: boolean; children: React.ReactNode }) {
+  const [x, setX] = useState(0)
+  const [dragging, setDragging] = useState(false)
+  const start = useRef<{ x: number; y: number; from: number; horizontal: boolean | null } | null>(null)
+
+  function onTouchStart(e: React.TouchEvent) {
+    if (disabled) return
+    const t = e.touches[0]
+    start.current = { x: t.clientX, y: t.clientY, from: x, horizontal: null }
+  }
+  function onTouchMove(e: React.TouchEvent) {
+    const s = start.current
+    if (!s) return
+    const t = e.touches[0]
+    const dx = t.clientX - s.x, dy = t.clientY - s.y
+    // Decide once whether this finger is swiping the row or scrolling the page.
+    if (s.horizontal === null && (Math.abs(dx) > 8 || Math.abs(dy) > 8)) s.horizontal = Math.abs(dx) > Math.abs(dy)
+    if (!s.horizontal) return
+    setDragging(true)
+    setX(Math.max(-SWIPE_OPEN - 24, Math.min(0, s.from + dx)))
+  }
+  function onTouchEnd() {
+    if (start.current?.horizontal) setX(prev => (prev < -SWIPE_OPEN / 2 ? -SWIPE_OPEN : 0))
+    start.current = null
+    setDragging(false)
+  }
+  const open = x <= -SWIPE_OPEN / 2
+
+  return (
+    <div style={{ position: 'relative', overflow: 'hidden' }}>
+      <button
+        type="button" onClick={() => { setX(0); onRemove() }} tabIndex={open ? 0 : -1} aria-hidden={!open} aria-label={`Take ${label} off`}
+        style={{ position: 'absolute', top: 0, right: 0, bottom: 0, width: SWIPE_OPEN, minHeight: 44, border: 'none', borderLeft: 'var(--edge)', background: 'var(--coral-dark)', color: 'var(--white)', cursor: 'pointer', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-base)' }}
+      >
+        Take off
+      </button>
+      <div
+        onTouchStart={onTouchStart} onTouchMove={onTouchMove} onTouchEnd={onTouchEnd} onTouchCancel={onTouchEnd}
+        style={{ position: 'relative', background: 'inherit', transform: `translateX(${x}px)`, transition: dragging ? 'none' : 'transform 0.18s ease-out', touchAction: 'pan-y' }}
+      >
+        {children}
+      </div>
+    </div>
+  )
+}
+
 function Switch({ on, label, onClick, disabled }: { on: boolean; label: string; onClick: () => void; disabled?: boolean }) {
   // The button is the full 44px tap target; the drawn switch sits inside it.
   return (
@@ -170,7 +226,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
       const res = await fetch('/api/quests', { cache: 'no-store' })
       if (!res.ok) throw new Error('load')
       const d = await res.json()
-      const kids: Child[] = (d.children ?? []).map((c: Child) => ({ id: c.id, name: c.name, age_band: c.age_band ?? null }))
+      const kids: Child[] = (d.children ?? []).map((c: Child) => ({ id: c.id, name: c.name, age_band: c.age_band ?? null, date_of_birth: c.date_of_birth ?? null }))
       setChildren(kids)
       setQuests(d.quests ?? [])
       setTicks(d.ticks ?? [])
@@ -454,15 +510,6 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
     setBusy(null)
   }
 
-  // The print page asks for the dialog as soon as it opens. Inside an
-  // installed iPhone app no dialog can open at all (lib/kid/print-anywhere),
-  // so there the same link opens in Safari, which can print.
-  function safariIfNeeded(e: React.MouseEvent<HTMLAnchorElement>) {
-    if (canPrintHere()) return
-    e.preventDefault()
-    window.open(e.currentTarget.href, '_blank', 'noopener')
-  }
-
   // A job's settings: time of day, days, before screens, stars, take off.
   // One copy, used under a row in the Today list and on the week grid.
   const settingsFor = (rowId: string) => {
@@ -563,6 +610,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
   const sunday = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', weekday: 'short' }).format(new Date()) === 'Sun'
   const allDone = gated.length > 0 && gatedDone === gated.length
   const tip = chartTip(child?.age_band, starWeekStart())
+  const theme = themeForWeek(starWeekStart())
 
   return (
     <div style={{ maxWidth: 620, margin: '0 auto', padding: '22px 16px 64px' }}>
@@ -577,8 +625,16 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
         kicker="The Star Chart Times"
         title="Jobs and star chart"
         sub="Every job on one chart, after school first. Tick it here, in the app or on the fridge."
-        style={{ margin: '0 0 16px' }}
+        style={{ margin: '0 0 10px' }}
       />
+      {/* This month's Happy News decoration, the same three drawings that
+          print on the chart (Justin, 1 December 2026: "themes for each month
+          on print out and app"). */}
+      <p style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 12, fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.14em', textTransform: 'uppercase', color: 'var(--ink-muted)', margin: '0 0 14px' }}>
+        <ChartDecor motifs={theme.motifs} size={22} unit="px" />
+        <span style={{ whiteSpace: 'nowrap' }}>{theme.name} chart</span>
+        <ChartDecor motifs={theme.motifs} size={22} unit="px" flip />
+      </p>
 
       {/* The iOS segmented control: one segment per child. */}
       {children.length > 1 && (
@@ -642,18 +698,12 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
         </p>
       )}
 
-      {/* Sunday is when the paper week comes back into the app. */}
-      {sunday && hasJobs && (
-        <a href="#photo" style={{ ...GROUP, display: 'flex', alignItems: 'center', gap: 14, padding: '14px 16px', marginTop: 12, background: 'var(--butter)', textDecoration: 'none', color: 'var(--ink)' }}>
-          <span aria-hidden style={{ width: 48, height: 48, borderRadius: 'var(--radius-tile)', background: 'var(--white)', border: 'var(--edge)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
-            <HappyIcon name="camera" size={32} />
-          </span>
-          <span style={{ minWidth: 0 }}>
-            <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', lineHeight: 1.2 }}>It&apos;s Sunday. Snap the fridge chart</span>
-            <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', marginTop: 2 }}>One photo and {name}&apos;s week updates here, then print next week&apos;s.</span>
-          </span>
-        </a>
-      )}
+      {/* The paper chart, back into the app, near the top (Justin, 1 December
+          2026: "if printed, take a picture, upload here and it will update
+          the app and the time to the timer and the passport"). It used to be
+          the last card on a long page, with a Sunday banner pointing down at
+          it. Now it sits under the time it adds to, any day of the week. */}
+      {active && hasJobs && <ChartPhoto key={active} childId={active} name={name} sunday={sunday} onSaved={load} />}
 
       {/* Explains as it goes (Justin, 1 December 2026). Three steps, put
           away with one tap and never shown again on this phone. */}
@@ -797,7 +847,8 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
                   const key = `${r.id}|${todayIdx}`
                   return (
                     <div key={r.id} style={{ borderTop: i === 0 ? 'none' : HAIRLINE, background: state === 'approved' ? 'var(--tint-green)' : 'var(--white)' }}>
-                      <div style={{ ...ROW, gap: 10 }}>
+                      <SwipeRow label={r.title} onRemove={() => remove(q)} disabled={editing || !!busy}>
+                      <div style={{ ...ROW, gap: 10, background: state === 'approved' ? 'var(--tint-green)' : 'var(--white)' }}>
                         {editing ? (
                           <button type="button" aria-label={`Take ${r.title} off`} onClick={() => remove(q)} disabled={!!busy}
                             style={{ flexShrink: 0, width: 44, height: 44, borderRadius: '50%', border: 'var(--edge)', background: 'var(--pastel-pink)', cursor: 'pointer', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1 }}>
@@ -843,6 +894,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
                           )
                         })}
                       </div>
+                      </SwipeRow>
                       {isOpen && !editing && <div style={{ padding: '0 14px 14px' }}>{settingsFor(r.id)}</div>}
                     </div>
                   )
@@ -851,7 +903,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
             </div>
           ))}
           <p style={GROUP_FOOT}>
-            Tap a circle to tick today. Ticks from {name}&apos;s app wait here for your yes, and a photo of the paper chart lands here too. A day only ever counts once.
+            Tap a circle to tick today. Swipe a job left to take it off. Ticks from {name}&apos;s app wait here for your yes, and a photo of the paper chart lands here too. A day only ever counts once.
           </p>
         </>
       )}
@@ -910,11 +962,11 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
           <Switch on={withStars} label="Add the stars to cut out" onClick={() => setWithStars(v => !v)} />
         </div>
         <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', marginTop: 10 }}>
-          <Link href={`/dashboard/quests/after-school/print?child=${active ?? ''}&print=1${withStars ? '' : '&stars=0'}`} onClick={safariIfNeeded} className="btn btn-gold" style={{ textDecoration: 'none', minHeight: 52, padding: '12px 22px', fontSize: 'var(--text-md)' }}>
+          <Link href={`/dashboard/quests/after-school/print?child=${active ?? ''}&print=1${withStars ? '' : '&stars=0'}`} className="btn btn-gold" style={{ textDecoration: 'none', minHeight: 52, padding: '12px 22px', fontSize: 'var(--text-md)' }}>
             Print {name}&apos;s chart
           </Link>
           {children.length > 1 && (
-            <Link href={`/dashboard/quests/after-school/print?print=1${withStars ? '' : '&stars=0'}`} onClick={safariIfNeeded} className="btn btn-outline" style={{ textDecoration: 'none', minHeight: 52, padding: '12px 22px', fontSize: 'var(--text-md)' }}>
+            <Link href={`/dashboard/quests/after-school/print?print=1${withStars ? '' : '&stars=0'}`} className="btn btn-outline" style={{ textDecoration: 'none', minHeight: 52, padding: '12px 22px', fontSize: 'var(--text-md)' }}>
               Print everyone
             </Link>
           )}
@@ -928,18 +980,17 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
         {showSheet && active && (
           <div style={{ display: 'flex', flexDirection: 'column', gap: 14, marginTop: 8 }}>
             <div style={{ maxWidth: 420, width: '100%', margin: '0 auto', border: 'var(--edge)', borderRadius: 12, overflow: 'hidden', boxShadow: 'var(--lift)', background: 'var(--white)' }}>
-              <AfterSchoolChart name={child?.name ?? 'Your child'} sections={sections} week={starWeekStart()} qr={qr} live={live} tip={tip} />
+              <AfterSchoolChart name={child?.name ?? 'Your child'} sections={sections} week={starWeekStart()} qr={qr} live={live} tip={tip} dateOfBirth={child?.date_of_birth} />
             </div>
             {withStars && (
               <div style={{ maxWidth: 420, width: '100%', margin: '0 auto', border: 'var(--edge)', borderRadius: 12, overflow: 'hidden', boxShadow: 'var(--lift)', background: 'var(--white)' }}>
-                <StarCutSheet name={child?.name ?? 'Your child'} sections={sections} />
+                <StarCutSheet name={child?.name ?? 'Your child'} sections={sections} countdown={!!countdownForWeek(starWeekStart(), child?.date_of_birth)} />
               </div>
             )}
           </div>
         )}
       </div>
 
-      {active && hasJobs && <ChartPhoto key={active} childId={active} name={name} onSaved={load} />}
     </div>
   )
 }
@@ -1042,9 +1093,10 @@ function streakLine(n: number, name: string): string {
   return `That's ${n} Sundays in a row. ${name}'s streak prints on next week's chart.`
 }
 
-function ChartPhoto({ childId, name, onSaved }: { childId: string; name: string; onSaved: () => Promise<void> | void }) {
+function ChartPhoto({ childId, name, sunday = false, onSaved }: { childId: string; name: string; sunday?: boolean; onSaved: () => Promise<void> | void }) {
   const input = useRef<HTMLInputElement>(null)
   const [state, setState] = useState<'idle' | 'reading' | 'review' | 'saving' | 'done'>('idle')
+  const [minutes, setMinutes] = useState(0)
   const [proposed, setProposed] = useState<ProposedTick[]>([])
   const [keep, setKeep] = useState<Set<string>>(new Set())
   const [message, setMessage] = useState<string | null>(null)
@@ -1097,6 +1149,7 @@ function ChartPhoto({ childId, name, onSaved }: { childId: string; name: string;
     if (!res?.ok) { setMessage('Those ticks did not save. Try again.'); setState('review'); return }
     const d = await res.json().catch(() => ({}))
     setSaved(Number(d.approved ?? chosen.length))
+    setMinutes(Number(d.minutes ?? 0))
     setProposed([])
     setState('done')
     await onSaved()
@@ -1105,14 +1158,11 @@ function ChartPhoto({ childId, name, onSaved }: { childId: string; name: string;
   const byDay = proposed.reduce<Record<string, ProposedTick[]>>((acc, t) => { (acc[t.day] ??= []).push(t); return acc }, {})
 
   return (
-    <div id="photo" style={{ ...CARD, scrollMarginTop: 20 }}>
-      <p style={EYEBROW}>Paper week into the app</p>
-      <h2 style={H2}>Add a photo of the chart</h2>
-      <p style={{ ...BODY, marginBottom: 6 }}>
-        Take a photo of {name}&apos;s fridge sheet and we will read which stars are filled in. You check them before anything is saved.
-      </p>
-      <p style={{ ...BODY, fontWeight: 700, color: 'var(--ink)', marginBottom: 14 }}>
-        Photograph the chart only, no people in the frame. The photo is read once and thrown away, never saved.
+    <div id="photo" style={{ ...CARD, marginTop: 0, marginBottom: 12, scrollMarginTop: 20 }}>
+      <p style={EYEBROW}>{sunday ? 'It is Sunday: chart photo day' : 'Using the printed chart?'}</p>
+      <h2 style={H2}>Snap the paper chart</h2>
+      <p style={{ ...BODY, marginBottom: 12 }}>
+        Take a photo of {name}&apos;s chart, any day. We read the stars, you check them, and they go straight into the app: minutes on the timer, and {name}&apos;s passport kept up to date. Chart only in the photo, no people. It is read once and never saved.
       </p>
 
       {state === 'review' ? (
@@ -1152,7 +1202,7 @@ function ChartPhoto({ childId, name, onSaved }: { childId: string; name: string;
         <>
           {state === 'done' && (
             <p role="status" style={{ ...BODY, color: 'var(--ink)', fontWeight: 700, background: 'var(--tint-green)', border: 'var(--edge)', borderRadius: 'var(--radius-tile)', padding: '10px 14px', marginBottom: 12 }}>
-              {saved} tick{saved === 1 ? '' : 's'} saved. {name}&apos;s stars are in, and their phone has been told.
+              {saved} star{saved === 1 ? '' : 's'} added from the paper chart. {minutes > 0 ? `${name} has earned ${minutes} minutes of screen time, ready on the timer.` : `The minutes are on ${name}'s timer.`} The passport is up to date and their phone has been told.
             </p>
           )}
           {streak > 0 && (state === 'done' || message) && (

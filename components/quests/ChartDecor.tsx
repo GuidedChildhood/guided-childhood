@@ -86,13 +86,16 @@ const DRAW: Record<DecorMotif, React.ReactNode> = {
   ),
 }
 
-/** A row of the month's motifs. `size` is in container widths, like the chart. */
-export default function ChartDecor({ motifs, size = 4, flip = false }: { motifs: DecorMotif[]; size?: number; flip?: boolean }) {
+/**
+ * A row of the month's motifs. `size` is in container widths, like the chart;
+ * pass `unit="px"` on an app screen, which has no sheet to measure against.
+ */
+export default function ChartDecor({ motifs, size = 4, flip = false, unit = 'cqw' }: { motifs: DecorMotif[]; size?: number; flip?: boolean; unit?: 'cqw' | 'px' }) {
   const order = flip ? [...motifs].reverse() : motifs
   return (
-    <span aria-hidden style={{ display: 'inline-flex', alignItems: 'center', gap: `${size * 0.3}cqw` }}>
+    <span aria-hidden style={{ display: 'inline-flex', alignItems: 'center', gap: `${size * 0.3}${unit}` }}>
       {order.map((m, i) => (
-        <svg key={i} viewBox="0 0 40 40" style={{ width: `${size}cqw`, height: `${size}cqw`, display: 'block', transform: `rotate(${(i - 1) * (flip ? -9 : 9)}deg)` }}>
+        <svg key={i} viewBox="0 0 40 40" style={{ width: `${size}${unit}`, height: `${size}${unit}`, display: 'block', flexShrink: 0, transform: `rotate(${(i - 1) * (flip ? -9 : 9)}deg)` }}>
           {DRAW[m]}
         </svg>
       ))}

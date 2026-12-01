@@ -1,4 +1,5 @@
 import type { ChartTip } from '@/lib/quests/chart-extras'
+import { countdownForWeek } from '@/lib/quests/chart-extras'
 import Link from 'next/link'
 import AfterSchoolChart from '@/components/quests/AfterSchoolChart'
 import StarCutSheet from '@/components/quests/StarCutSheet'
@@ -23,13 +24,19 @@ export type AfterSchoolSheet = {
   live?: Record<string, 'approved' | 'pending'>
   /** The Planet Friend's weekly bubble for this child's stage. */
   tip?: ChartTip
+  /** For the birthday countdown; only the month and day are read. */
+  dateOfBirth?: string | null
 }
 
 // A4 only (Justin, 30 November 2026: "it will have to be A4"). The sheet is
 // the printable area inside the margin.
 const paper = { page: 'A4', margin: 8, w: 194, h: 281 } as const
 
-export default function AfterSchoolSheets({ sheets, week, back, autoPrint = false, stars = true }: { sheets: AfterSchoolSheet[]; week: string; back: string; autoPrint?: boolean; stars?: boolean }) {
+export default function AfterSchoolSheets({ sheets, week, back, autoPrint = false, stars = true, safariPath = null }: {
+  sheets: AfterSchoolSheet[]; week: string; back: string; autoPrint?: boolean; stars?: boolean
+  /** The login free print page for these sheets, for an installed iPhone app that cannot print itself. */
+  safariPath?: string | null
+}) {
   const withJobs = sheets.filter(s => s.sections.some(x => x.key !== 'bonus'))
   return (
     <div className="asl-print-wrap" style={{ maxWidth: 840, margin: '0 auto', padding: '20px 16px 60px' }}>
@@ -69,7 +76,7 @@ export default function AfterSchoolSheets({ sheets, week, back, autoPrint = fals
             {`Plain ${paper.page}${stars ? ': each chart, then its stars to cut out.' : ', one sheet each.'}`}
           </p>
         </div>
-        {withJobs.length > 0 && <PrintChartButton auto={autoPrint} />}
+        {withJobs.length > 0 && <PrintChartButton auto={autoPrint} safariPath={safariPath} />}
       </div>
 
       {withJobs.length === 0 && (
@@ -81,11 +88,11 @@ export default function AfterSchoolSheets({ sheets, week, back, autoPrint = fals
       {withJobs.map(s => (
         <div key={s.id}>
           <div className="asl-page">
-            <AfterSchoolChart name={s.name} sections={s.sections} week={week} qr={s.qr} lastWeek={s.lastWeek} streak={s.streak} live={s.live} tip={s.tip} />
+            <AfterSchoolChart name={s.name} sections={s.sections} week={week} qr={s.qr} lastWeek={s.lastWeek} streak={s.streak} live={s.live} tip={s.tip} dateOfBirth={s.dateOfBirth} />
           </div>
           {stars && (
             <div className="asl-page">
-              <StarCutSheet name={s.name} sections={s.sections} />
+              <StarCutSheet name={s.name} sections={s.sections} countdown={!!countdownForWeek(week, s.dateOfBirth)} />
             </div>
           )}
         </div>

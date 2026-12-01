@@ -2,7 +2,7 @@
 // Run: node --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs scripts/check-after-school.mjs
 import assert from 'node:assert/strict'
 import { listFor, onList, proposeTicks, parseChartRead, weekdayDates, chartDays, chartSectionsFor, chartSlot, chartSizing, byChartOrder, starsNeeded, weekDates, photoStreak } from '../lib/quests/after-school.ts'
-import { decorForWeek, chartTip, STARTER_JOBS } from '../lib/quests/chart-extras.ts'
+import { decorForWeek, chartTip, STARTER_JOBS, countdownForWeek, chartMonth, themeForWeek } from '../lib/quests/chart-extras.ts'
 import { STAGE_OUTCOMES } from '../lib/content/stage-outcomes.ts'
 import { objectiveTitleSet, isRealChartJob } from '../lib/quests/chart-jobs.ts'
 
@@ -63,7 +63,50 @@ assert.equal(chartSizing([many(4, 'after'), many(1, 'bonus')]).compact, false)
 assert.equal(chartSizing([many(4, 'morning'), many(4, 'after'), many(2, 'evening'), many(2, 'other'), many(1, 'bonus')]).compact, true)
 // The month's decoration and the weekly bubble.
 assert.deepEqual(decorForWeek('2026-12-07'), ['snowflake', 'tree', 'bauble'])
+assert.deepEqual(decorForWeek('2026-11-30'), ['snowflake', 'tree', 'bauble'], 'a week that is mostly December is a December sheet')
+assert.notDeepEqual(decorForWeek('2026-11-23'), ['snowflake', 'tree', 'bauble'])
+// The print pass: signed, ids only, half an hour, fails closed.
+process.env.CHART_PRINT_SECRET = 'test-secret'
+const { printPass, readPrintPass, PRINT_PASS_TTL_SECONDS } = await import('../lib/quests/print-pass.ts')
+const U = '11111111-1111-4111-8111-111111111111', C = '22222222-2222-4222-8222-222222222222'
+const pass = printPass(U, C, true, 1_000_000)
+assert.deepEqual(readPrintPass(pass, 1_000_000), { userId: U, childId: C, stars: true })
+assert.deepEqual(readPrintPass(printPass(U, null, false, 1_000_000), 1_000_000), { userId: U, childId: null, stars: false })
+assert.equal(readPrintPass(pass, 1_000_000 + (PRINT_PASS_TTL_SECONDS + 1) * 1000), null, 'a pass runs out')
+assert.equal(readPrintPass(pass.replace(U, '33333333-3333-4333-8333-333333333333'), 1_000_000), null, 'another family cannot be swapped in')
+assert.equal(readPrintPass('nonsense'), null)
+assert.equal(printPass('not-an-id', null, true), null)
+assert.equal(/Teo|name/i.test(pass), false, 'no name in the link')
 assert.equal(decorForWeek('2026-07-06').includes('sun'), true)
+
+// The countdown: sleeps left on each day of the week, only when it is close.
+assert.deepEqual(countdownForWeek('2026-11-30')?.days, [25, 24, 23, 22, 21, 20, 19], 'Monday 30 November is 25 sleeps from Christmas')
+assert.deepEqual(countdownForWeek('2026-12-21')?.days, [4, 3, 2, 1, 0, null, null], 'Christmas Day is 0, the days after are blank')
+assert.equal(countdownForWeek('2026-12-28'), null)
+assert.equal(countdownForWeek('2026-10-26')?.label, 'Sleeps to Halloween')
+assert.equal(countdownForWeek('2026-06-01'), null)
+assert.equal(chartMonth('2026-11-30'), 11)
+// Every month has a theme of its own: a name, three motifs, title colours.
+{
+  const seen = new Set()
+  for (let m = 0; m < 12; m++) {
+    const t = themeForWeek(`2026-${String(m + 1).padStart(2, '0')}-15`.replace(/-15$/, '-10'))
+    assert.equal(t.motifs.length, 3)
+    assert.ok(t.title.length >= 3)
+    seen.add(t.name + t.motifs.join() + t.title.join())
+  }
+  assert.equal(seen.size, 12, 'no two months wear the same theme')
+  assert.equal(themeForWeek('2026-11-30').name, 'December')
+}
+// A countdown week still fits the sheet: the row takes its room from the jobs.
+assert.ok(chartSizing([many(4, 'after'), many(1, 'bonus')], true).rowH <= chartSizing([many(4, 'after'), many(1, 'bonus')]).rowH)
+// A birthday is counted down to like any other day, by month and day only,
+// and the soonest day wins.
+assert.deepEqual(countdownForWeek('2026-06-01', '2015-06-05')?.days, [4, 3, 2, 1, 0, null, null])
+assert.equal(countdownForWeek('2026-06-01', '2015-06-05')?.label, 'Sleeps to your birthday')
+assert.equal(countdownForWeek('2026-12-07', '2015-12-10')?.label, 'Sleeps to your birthday')
+assert.equal(countdownForWeek('2026-12-14', '2015-12-10')?.label, 'Sleeps to Christmas')
+assert.equal(countdownForWeek('2026-12-28', '2015-01-15')?.label, 'Sleeps to your birthday', 'a January birthday is counted from late December')
 const tipA = chartTip('4-7', '2026-12-07'), tipB = chartTip('4-7', '2026-12-14')
 assert.equal(tipA.friend, 'Pebble')
 assert.ok(STAGE_OUTCOMES[1].some(o => o.outcome === tipA.line), 'the bubble quotes a lesson outcome word for word')
