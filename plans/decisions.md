@@ -359,3 +359,8 @@ Justin: "move 067 to next week", then chose Mon 28 Dec 08:00 (the week of 14 Dec
 - Round 3 (this PR): the long list under the tiles folds behind "More in Quests" and opens itself when a row has a badge; jobs set for everyone are now reminded (they were never read by the reminder job).
 - Left as it is on purpose: the Bonus row on a fridge photo is the child's to enjoy and is not read as a tick.
 - Data: Alma added to Justin's account (the one with Teo and Olga) at his ask, born 15 January 2015.
+
+## 1 December 2026: DiGi plan Day 5, a baseline that shows its reasons
+
+- scripts/digi-baseline.ts runs today's DiGi five times on the game invite turns and controls and prints counts, every grader note and the safety codes that fired. A GitHub workflow runs it with the stored key (on demand, and on PRs that change it). Synthetic cases only.
+- Why: the first two trial runs on PR 1827 scored the controls lowest and flagged a safety breach on "already rang his dad", where the right reply is a go ahead. The trial script prints scores, not reasons, so the cause could not be read.

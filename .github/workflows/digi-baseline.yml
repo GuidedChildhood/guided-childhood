@@ -1,0 +1,50 @@
+name: DiGi baseline
+
+# DiGi plan Day 5 (plans/2026-12-digi-final-plan.md). Today's DiGi, run several
+# times on the game invite turns and the controls, reported as counts with the
+# grader's reasons and the safety codes that fired. Uses the repository's
+# ANTHROPIC_API_KEY secret, as the model trial does. Synthetic cases only; it
+# reads no family data and changes nothing. The report lands in the run summary.
+#
+# On demand, and on a pull request that changes the baseline itself (so the
+# first report comes with the change that adds it). Not on a schedule: each run
+# costs model calls, and the Monday suite already watches these cases.
+
+on:
+  workflow_dispatch:
+    inputs:
+      samples:
+        description: 'Samples a case (1 to 10)'
+        required: false
+        default: '5'
+  pull_request:
+    paths:
+      - '.github/workflows/digi-baseline.yml'
+      - 'scripts/digi-baseline.ts'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: digi-baseline-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  baseline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Run the baseline
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          SAMPLES: ${{ github.event.inputs.samples || '5' }}
+        run: |
+          set -o pipefail
+          npm run -s digi-baseline -- "$SAMPLES" | tee baseline.md
+          cat baseline.md >> "$GITHUB_STEP_SUMMARY"
