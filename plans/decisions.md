@@ -464,5 +464,4 @@ against the plain titled apps in Search Console on 15 December.
 
 ## 1 December 2026: the big picture star chart
 
-- A per child switch, "Big pictures for Teo", on the Jobs and star chart page (Justin: Teo is 5 and cannot fully read). The job drawing is up to twice the size, the words about a third bigger, the bubble goes and the three written steps become one line. Eight jobs or fewer keeps it big; the switch says so when there are more.
-- Typed jobs stored with the star emoji now read their words for a drawing, and water bottle has its own. Migration 427 (children.chart_style), null means the standard chart. PR 1867.
+- Per child switch "Big pictures" on the chart page for a child who cannot read yet: bigger drawing and words, one line foot. Migration 427 (children.chart_style, null is standard). PR 1867.
