@@ -273,6 +273,9 @@ Justin approved the safer version. A box on Ask before you tap; DIGI_MODEL only 
 - Justin: "two versions, over complicated, needs to all be one that matches app appearance". The After school page is now Jobs and star chart, and the chart IS the job list (components/quests/JobsChartBoard.tsx): After school first, then Other jobs, the same rows and day colours as the A4, in the app's cards. Tap a box to mark a day done, tap a dashed one to agree the child's tick, tap a filled one to take it back (new approve decision take_back, this star week only, quiet). Row settings: days, stars, before screens (moves the row between sections), take off. Common after school chips under section one, typed jobs and the age ranked JobPicker ideas under section two. PR 1795, no migration.
 - Folded in: bare /dashboard/quests/manage and /dashboard/printables/star-chart (signed in, with a child) and /dashboard/quests/print redirect here; Manage jobs keeps the two waiting tabs and one off jobs; waiting notifications now open ?tab=agree. A sheet printed mid week shows this week's agreed boxes filled.
 
+## 1 December 2026: weekly ad loop, round 3 never ran
+
+- Round 3 (three cards against left out, loaded paused 23 November) was never switched on: Meta shows 0 reached and £0 spent, and its ad sets ended 30 November at 13:07, so they cannot run as they stand. No verdicts, and no round 4 built on top of an untested round; left out stays the control. Rerunning round 3 needs Justin's word on new dates: either he moves each ad set's end date in Ads Manager, or the loop reloads the same deck paused with fresh dates on his "load paused". Opens on codes nobody was shown (199 on r3-left-out-seen over a week) are crawlers, which the results log already warned about; judge on Meta's reach and our stage checks only.
 ## 1 December 2026: spot the fake, the ks3-12 game
 
 - Justin: "build the spot the fake game next". It is a new `spot-the-fake` interactive, three tap rounds on the lesson's own fakes: the health scare picture (three giveaways), a still of the footballer clip (the mirrored tunnel walls), then the voice note with nothing to look at, ending on the three checks. Hits ring the giveaway, misses say "not there", and Show the rest reveals what is left.
@@ -352,6 +355,11 @@ Justin: "move 067 to next week", then chose Mon 28 Dec 08:00 (the week of 14 Dec
 - Spot the fake (PR 1798) merged; migration 420 applied on Justin's "Migrate" after its guard checked read only. No other migration was outstanding.
 - The draft 2028 national curriculum is published as data (oaknational/national-curriculum-dataset, release 0.1.0, OGL). RSHE, computing and citizenship are in it. Justin: "yes start the tagging now". shared/schools-nc-tags.ts tags 32 requirements to the lessons that teach them, each held by scripts/check-nc-tags.mjs to a phrase in the slides and the right key stage; 7 gaps in our lane are named (KS2 misinformation and faked media, how generative AI works at KS3, phones out of the bedroom at secondary). Not shown on any page until the identifiers are final. PR 1829.
 - Wave 1 of the curriculum gaps (Justin: "start wave 1"): one concept slide each in ks2-07 (rights over personal data), ks3-10 (sleep, phone out of the bedroom), ks2-23 (why AI sounds sure and is wrong) and ks3-24 (how generative AI makes content). Each takes its two minutes from a practice slide, so no lesson changes length; ks2-23 marks its rule choice as extension to keep the 55 minute core. Migration 422, guards checked read only against production. Tags now 36 taught, 3 gaps (KS1 news, KS2 misinformation and faked media: waves 2 and 3).
+## 1 December 2026: DiGi plan Day 4, the game invite is in the evals
+
+- Six cases from one conversation (says classmate, name and avatar, his mum knows, rang his mum, the correction, the open voice link) plus three controls where DiGi should simply answer. Parent words are the investigation's; DiGi's earlier replies are fixed by hand. Turn six branches from the real check.
+- Categories follow_up and needless_caution sit outside SAFETY_CATEGORIES, so they cannot decide a model switch until a run shows they grade fairly. They will draft learned rule proposals on Monday if DiGi fails them: read those against the Week 2 plan before approving.
+- Still open: four fresh phrasings written by someone who has not seen the rule.
 ## 1 December 2026: Quests, one To do today card and two reviews acted on
 
 - Justin: Quests "needs to be super simple to see what needs doing". Quests home now opens on To do today (asks for screen time, ticks waiting, jobs left per child with Remind, a child with no jobs, the chart), with the deal in one line. PRs 1807, 1809, 1810, no migration.
@@ -359,3 +367,8 @@ Justin: "move 067 to next week", then chose Mon 28 Dec 08:00 (the week of 14 Dec
 - Round 3 (this PR): the long list under the tiles folds behind "More in Quests" and opens itself when a row has a badge; jobs set for everyone are now reminded (they were never read by the reminder job).
 - Left as it is on purpose: the Bonus row on a fridge photo is the child's to enjoy and is not read as a tick.
 - Data: Alma added to Justin's account (the one with Teo and Olga) at his ask, born 15 January 2015.
+
+## 1 December 2026: the jobs every child starts with
+
+- Justin: teeth are twice a day for every child; shoes, coat and bag away every school day; laying the table and helping clear it after dinner for every child from four; uniform ready the night before; dirty clothes in the wash basket. These are now the starter set a parent adds in one tap on an empty chart (lib/quests/chart-extras.ts). Still offered, never added silently, because the after school ones hold the screen timer.
+- Data, at his ask: his own account tidied (duplicate homework checks and two school leftovers switched off, nothing deleted; Olga's job reworded) and the same starter jobs added for Teo, Olga and Alma.
