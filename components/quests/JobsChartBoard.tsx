@@ -52,8 +52,11 @@ type Props = {
 // Each section is a page of the paper (1 December 2026, "make it happy news"):
 // white stock, a band of colour across the top and the point of the section on
 // a tilted sticker, the same finish as the star chart builder.
-const SECTION_LOOK: Record<'after' | 'other', { icon: 'lock' | 'star'; band: string; accent: 'coral' | 'green'; sticker: string; title: string; sub: string }> = {
-  after: { icon: 'lock', band: HAPPY.coral, accent: 'coral', sticker: 'Before screens', title: 'After school', sub: 'Screens wait for these' },
+const SECTION_LOOK: Record<'after' | 'other', { icon: 'lock' | 'star' | 'jobs'; band: string; accent: 'coral' | 'green'; sticker: string; title: string; sub: string }> = {
+  // The sticker used to say "Before screens" over every row, including a job
+  // whose Before screens switch was off (Justin's screenshot, 1 December 2026).
+  // The section is WHEN, the lock on a row is WHETHER it holds screens.
+  after: { icon: 'jobs', band: HAPPY.coral, accent: 'coral', sticker: 'First jobs', title: 'After school', sub: 'A lock holds screens' },
   other: { icon: 'star', band: HAPPY.green, accent: 'green', sticker: 'Stars to earn', title: 'Other jobs', sub: 'No screens held' },
 }
 
@@ -108,7 +111,13 @@ export default function JobsChartBoard({ sections, live, todayIdx, extras, busyK
                     <span style={{ flex: 1, minWidth: 0 }}>
                       <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.2, overflowWrap: 'anywhere' }}>{r.title}</span>
                       <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-muted)' }}>
-                        {scheduleLabel(extra.schedule ?? null, extra.scheduleDays ?? null)} · {doneCount} of {dueCount} this week{/* design-ok: a middle dot between two facts on one row */}
+                        {extra.blocksScreens && (
+                          <span style={{ display: 'inline-flex', alignItems: 'center', gap: 3, marginRight: 6, verticalAlign: 'middle' }}>
+                            <HappyIcon name="lock" size={14} />
+                            <span style={{ fontWeight: 700, color: 'var(--ink)' }}>before screens</span>
+                          </span>
+                        )}
+                        {scheduleLabel(extra.schedule ?? null, extra.scheduleDays ?? null)} · {doneCount} of {dueCount}{/* design-ok: a middle dot between two facts on one row */}
                       </span>
                     </span>
                     <span aria-hidden style={{ fontSize: 'var(--text-lg)', color: 'var(--ink-muted)', transform: isOpen ? 'rotate(90deg)' : 'none', transition: 'transform 0.15s' }}>›</span>
