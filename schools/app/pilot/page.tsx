@@ -116,7 +116,7 @@ export default async function PilotPage({ searchParams }: { searchParams: Promis
               <source src="/films/teacher-start-h.mp4" type="video/mp4" />
             </video>
             <figcaption style={{ ...body, fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', marginTop: 'var(--space-2)' }}>
-              No sound needed: your code, your year, Teach.
+              A short silent film: enter your school code, choose your year, press Teach.
             </figcaption>
             <style>{`
               .gc-pilot-film video { display: block; border-radius: var(--radius-card); border: 1px solid var(--border); background: var(--white); }
