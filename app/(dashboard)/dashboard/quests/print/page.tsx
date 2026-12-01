@@ -34,6 +34,12 @@ export default async function QuestPrintPage() {
     supabase.from('star_goals').select('child_id, title, stars_needed').eq('user_id', user.id),
   ])
 
+  // One chart (Justin, 30 November 2026: "all one job picker and one chart").
+  // A family with children prints the A4 star chart, the same one the Jobs
+  // and star chart page shows live. This older tick sheet stays only as the
+  // fallback for an account with no child yet.
+  if ((childrenRes.data ?? []).length > 0) redirect('/dashboard/quests/after-school/print')
+
   const children = childrenRes.data ?? []
   const quests = questsRes.data ?? []
   const goals = goalsRes.data ?? []

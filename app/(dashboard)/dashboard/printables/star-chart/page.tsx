@@ -1,3 +1,4 @@
+import { redirect } from 'next/navigation'
 import { createClient } from '@/lib/supabase/server'
 import { sessionUser } from '@/lib/supabase/session'
 import StarChartBuilder from './StarChartBuilder'
@@ -42,6 +43,13 @@ export default async function StarChartPage() {
   // page is a free lead magnet and the Starter Pack links straight at it, so a
   // redirect to login here would close the door the marketing site opens.
   if (!user) return <StarChartBuilder />
+
+  // One chart (Justin, 30 November 2026). A signed in family with a child
+  // builds and prints their chart on Jobs and star chart, where the jobs ARE
+  // the chart. The builder stays for the signed out Starter Pack and the
+  // child's own link (/k/[token]), which have no family jobs to read.
+  const { count: kidCount } = await supabase.from('children').select('id', { count: 'exact', head: true }).eq('parent_id', user.id)
+  if ((kidCount ?? 0) > 0) redirect('/dashboard/quests/after-school')
 
   const [{ data: quests }, { data: kids }, { data: objectives }] = await Promise.all([
     supabase.from('family_quests')

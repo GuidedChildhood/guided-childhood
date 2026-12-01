@@ -9,3 +9,93 @@ Approved by Justin, 30 November 2026: "all needs to be wired in".
 5. Fridge print: one A4 per child, Monday to Friday star boxes, screens unlocked strip, QR to the photo page.
 6. Photo to update: vision call on DIGI_MODEL, structured ticks only, parent confirms, normal approve path, photo never stored.
 7. Bug: curriculum objectives leaking into "Your jobs, already on the board" on the star chart builder.
+
+## Round 2 (Justin, 30 November 2026 evening)
+
+"This all needs to be one beautiful chart... all job just starting with after school section... all on one page for jobs and easy to use... Apple style UX... make sure preview and print button works." Reference: a Pinterest "MY STAR CHART" (coloured title, coloured day pills, a picture per job, rainbow star boxes, bonus stars, a cheerful footer).
+
+1. One chart per child with every job on it, After school (before screens) first, then the rest of their jobs, then bonus stars.
+2. The chart previews live on the same page as the list, with one Print button beside it.
+3. Print works in the installed iPhone app too (printOrOpen falls back to opening the print page in Safari).
+
+## Round 3 (Justin, 30 November 2026 night): "Next build"
+
+1. A cut out star sheet printed after each child's chart: one happy star per box the week needs, in that day's colour, the same size as the chart's boxes, plus gold super stars for Bonus stars. On by default, a switch turns it off.
+2. Copy a list from one child to another ("Same as Alma"), then take off what does not fit.
+
+## Round 4 (Justin, 30 November 2026 night): "Yes photo streak works"
+
+A photo streak per child: every week a chart photo is read counts, and next week's sheet shows "N Sundays in a row" beside last week's total. A missed week quietly restarts it, never a telling off. Migration 416 (chart_photo_weeks), applied by the parent session.
+
+## Round 5 (Justin, 30 November 2026 late): one picker, one chart
+
+> "The after school and jobs should all be in one job picker and one chart
+> combined, making it super intuitive, starting with the common after school
+> jobs then the other jobs, and should update done if they run it by the chart
+> or on the app or both. Plan and organise, totally easy to use, wired on the
+> chart. Best app way to use and best looking printable."
+
+### What exists today (the problem)
+
+A parent can pick jobs in three places and print three different charts:
+
+| Picking jobs | Printing a chart | Marking done off the app |
+| --- | --- | --- |
+| Manage jobs, Add a job tab (JobPicker, age ranked rows) | /dashboard/quests/print (weekly tick sheet) | Approve ticks on the Quests page |
+| After school list (chips, before screens) | /dashboard/printables/star-chart (typed builder, own job list) | fridge-week: type a star total for the paper week |
+| Star chart builder (its own menu of 18) | /dashboard/quests/after-school/print (the new A4 chart) | Photo of the chart (this week's work) |
+
+Each one is fine alone. Together they are the opposite of easy: which do I use?
+
+### The one place: Jobs and star chart
+
+One page, /dashboard/quests/after-school (the URL stays, so no link breaks),
+titled "Jobs and star chart". Per child tab, top to bottom:
+
+1. **The chart, live.** The same chart that prints, with this week laid on.
+   A box fills from whichever way the job got done: the child ticked it in
+   their app (dashed, waiting on you, tap to agree), you tapped it here, or
+   the Sunday photo read it off the fridge. **Tap any box up to today to mark
+   it done**, tap a filled one to take it back. Both ways count once, never
+   twice (the approve path already refuses a second tick for the same job
+   and day).
+2. **Add a job.** One box. Under it the common after school jobs first
+   (Reading record, TTRS, Spelling, Shoes and bag away...), then "More jobs"
+   for this child's age (the JobPicker list, the same ranked ideas Manage
+   jobs uses). The before screens switch is set for you by which list the
+   job came from, and you can flip it.
+3. **The jobs, in two groups**, exactly as the chart prints them:
+   "After school, before screens" then "My other jobs". Tap a row to set its
+   days (school days, every day, weekends), its stars, before screens, or
+   take it off. Flip before screens and the row moves group on the chart.
+4. **Print and photo.** Print this week (A4, chart plus stars to cut out),
+   and on Sundays the photo card leads.
+
+### Folded in, not deleted
+
+- Manage jobs, Add a job tab: becomes a link card to the one page. The two
+  waiting tabs (agree a tick, the child's own asks) stay, they are approvals.
+- /dashboard/quests/print: redirects to the one print.
+- /dashboard/printables/star-chart for a signed in family: redirects to the
+  one page. The builder stays only for the free Starter Pack and the child's
+  link (/k/[token]), where there is no family account to read jobs from.
+- fridge-week (type a total): stays for families with no list yet; the chart
+  card says "or snap the chart" first.
+- Every "Build your star chart" and "Print the sheet" link points here.
+
+### The printable
+
+The A4 chart already shipped is the one chart. Kept: rainbow name, day
+colours, two sections, the three step footer, the QR, the stars to cut out,
+Last week and the photo streak. Added: a tick drawn in a box already done in
+the app when the sheet is printed mid week, so the paper and the app agree
+from the moment it comes off the printer.
+
+### Build order (one PR, after 1794 merges)
+
+1. Tap to mark done on the live chart (approve batch, plus take back).
+2. "More jobs" ideas under the add box, from lib/quests/templates by age.
+3. Row settings: days and stars (PATCH /api/quests already takes them).
+4. Redirects and links; Manage jobs add tab becomes the link card.
+5. Mid week print shows the app's done boxes.
+6. Guards, phone and desktop shots, PDF check, brief, decisions.

@@ -132,7 +132,7 @@ export async function getNotifications(supabase: NotifClient, userId: string): P
       // Done button. The push routes were moved here earlier today and this
       // feed was not, so in the app the same notification still went to the
       // whole board. Same bug, the other half of it.
-      href: '/dashboard/quests/manage', at: String(t.tick_date),
+      href: '/dashboard/quests/manage?tab=agree', at: String(t.tick_date),
     })
   }
 
@@ -161,7 +161,7 @@ export async function getNotifications(supabase: NotifClient, userId: string): P
       body: `${a.emoji ?? '⭐'} ${a.title}`,
       // Manage jobs renders "<name> asked for this" with the turn it into a job
       // control, so this is a decision and belongs there with the ticks.
-      href: '/dashboard/quests/manage', at: String(a.created_at),
+      href: '/dashboard/quests/manage?tab=agree', at: String(a.created_at),
     })
   }
 

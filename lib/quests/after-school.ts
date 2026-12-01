@@ -85,6 +85,17 @@ export function norm(s: string): string {
 // ── The week on the fridge ───────────────────────────────────────────────
 
 export const WEEKDAYS = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'] as const
+/** The whole chart week, Monday first, as the photo reader names the days. */
+export const WEEK_DAYS = [...WEEKDAYS, 'Saturday', 'Sunday'] as const
+
+/** All seven dates of the star week beginning `monday`, Monday first. */
+export function weekDates(monday: string): string[] {
+  return [0, 1, 2, 3, 4, 5, 6].map(i => {
+    const d = new Date(`${monday}T12:00:00Z`)
+    d.setUTCDate(d.getUTCDate() + i)
+    return d.toISOString().slice(0, 10)
+  })
+}
 
 /** The five school day dates of the week beginning `monday` (YYYY-MM-DD). */
 export function weekdayDates(monday: string): string[] {
@@ -131,11 +142,11 @@ export function proposeTicks(
     const job = byTitle ?? (byRow && !used.has(byRow.id) ? byRow : undefined)
     if (!job) continue
     used.add(job.id)
-    r.days.slice(0, 5).forEach((filled, i) => {
+    r.days.slice(0, weekDates.length).forEach((filled, i) => {
       const date = weekDates[i]
       if (!filled || !date || date > today) return
       if (alreadyApproved.has(`${job.id}|${date}`)) return
-      out.push({ quest_id: job.id, title: job.title, date, day: WEEKDAYS[i] })
+      out.push({ quest_id: job.id, title: job.title, date, day: WEEK_DAYS[i] ?? '' })
     })
   }
   return out
@@ -154,11 +165,112 @@ export function parseChartRead(raw: string): ChartRead {
       return [{
         row: Number(o.row),
         title: String(o.title ?? '').slice(0, 120),
-        days: o.days.slice(0, 5).map(d => d === true),
+        days: o.days.slice(0, 7).map(d => d === true),
       }]
     })
     return { readable: true, rows }
   } catch {
     return { readable: false, rows: [] }
   }
+}
+
+// ── The one chart (round 2, Justin, 30 November 2026 evening) ─────────────
+//
+// "This all needs to be one beautiful chart... all job just starting with
+// after school section." Every recurring job the child has, on one A4 sheet:
+// the After school list first, because that is the part screens wait on, then
+// everything else, then a bonus row. Monday first, each column a day.
+
+export const CHART_DAYS = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'] as const
+
+/** Which of Monday to Sunday a job is due on, by the same rule as questDueToday. */
+export function chartDays(schedule: string | null | undefined, scheduleDays?: number[] | null): boolean[] {
+  return CHART_DAYS.map((_, i) => {
+    const js = (i + 1) % 7 // Monday first here, Sunday 0 in Date
+    if (scheduleDays && scheduleDays.length > 0) return scheduleDays.includes(js)
+    if (schedule === 'weekdays') return i < 5
+    if (schedule === 'weekend') return i >= 5
+    return true
+  })
+}
+
+export type ChartRow = { id: string; title: string; emoji?: string | null; days: boolean[] }
+export type ChartSection = { key: 'after' | 'other' | 'bonus'; title: string; rows: ChartRow[] }
+
+type ChartQuest = ListQuest & { schedule_days?: number[] | null }
+
+/** The most rows one A4 holds and still reads from across a kitchen. */
+export const CHART_MAX_ROWS = 14
+
+/**
+ * The child's chart, in sections. After school first, then every other
+ * recurring job, then one bonus row. One offs and "School:" lesson records are
+ * never jobs on a weekly chart (see lib/quests/chart-jobs.ts).
+ */
+export function chartSectionsFor(quests: ChartQuest[], childId: string): ChartSection[] {
+  const after = listFor(quests, childId)
+  const afterIds = new Set(after.map(q => q.id))
+  const others = quests
+    .filter(q => (q.child_id === childId || q.child_id === null) && !afterIds.has(q.id))
+    .filter(q => q.schedule !== 'once' && !/^school:/i.test(q.title.trim()))
+    .sort((a, b) => String(a.created_at ?? '').localeCompare(String(b.created_at ?? '')))
+  const toRow = (q: ChartQuest): ChartRow => ({ id: q.id, title: q.title, emoji: q.emoji, days: chartDays(q.schedule, q.schedule_days) })
+  const afterRows = after.slice(0, CHART_MAX_ROWS).map(toRow)
+  const otherRows = others.slice(0, Math.max(0, CHART_MAX_ROWS - afterRows.length)).map(toRow)
+  const sections: ChartSection[] = []
+  if (afterRows.length) sections.push({ key: 'after', title: 'After school, before screens', rows: afterRows })
+  if (otherRows.length) sections.push({ key: 'other', title: 'My other jobs', rows: otherRows })
+  sections.push({ key: 'bonus', title: 'Bonus stars', rows: [{ id: 'bonus', title: 'Something kind', emoji: '💛', days: CHART_DAYS.map(() => true) }] })
+  return sections
+}
+
+/**
+ * Row height and star box size on the chart, in container widths. One copy, so
+ * the cut out star sheet cuts stars the exact size of the boxes they go in.
+ */
+export function chartSizing(sections: ChartSection[]): { rowH: number; box: number } {
+  const rows = sections.reduce((n, s) => n + s.rows.length, 0)
+  // 74 container widths for job rows once the title, day pills and the three
+  // step footer have theirs (the footer grew on 30 November 2026).
+  const room = 74 - sections.length * 5.2
+  const rowH = Math.min(9.5, room / Math.max(1, rows))
+  return { rowH, box: Math.max(4, Math.min(rowH - 1.4, 7.6)) }
+}
+
+/**
+ * The stars the week needs, per day, Monday first: one for every box on the
+ * chart that day. Bonus stars are counted apart, because they print gold.
+ */
+export function starsNeeded(sections: ChartSection[]): { perDay: number[]; bonus: number } {
+  const perDay = CHART_DAYS.map(() => 0)
+  let bonus = 0
+  for (const s of sections) for (const r of s.rows) r.days.forEach((due, i) => {
+    if (!due) return
+    if (s.key === 'bonus') bonus += 1
+    else perDay[i] += 1
+  })
+  return { perDay, bonus }
+}
+
+// ── The photo streak (round 4, Justin: "yes photo streak works") ──────────
+
+function mondayBefore(week: string, weeks = 1): string {
+  const d = new Date(`${week}T12:00:00Z`)
+  d.setUTCDate(d.getUTCDate() - 7 * weeks)
+  return d.toISOString().slice(0, 10)
+}
+
+/**
+ * Sundays in a row: consecutive star weeks with a chart photo, counted back
+ * from `throughWeek`. The week in hand is a grace week: until it is over, a
+ * photo not yet taken does not break the run, so on a Wednesday the streak
+ * still shows last week's count. A whole week missed restarts it at nothing,
+ * quietly; there is no penalty anywhere for a week without a photo.
+ */
+export function photoStreak(weeks: string[], throughWeek: string): number {
+  const have = new Set(weeks)
+  let week = have.has(throughWeek) ? throughWeek : mondayBefore(throughWeek)
+  let n = 0
+  while (have.has(week)) { n += 1; week = mondayBefore(week) }
+  return n
 }

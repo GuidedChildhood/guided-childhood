@@ -231,8 +231,36 @@ GDC 081 to 086 claimed. App safety week handoff corrected: automatic publishing 
 
 ### 30 November 2026: DiGi G, Tell me what is happening (safer version)
 Justin approved the safer version. A box on Ask before you tap; DIGI_MODEL only classifies into F's six keys or none, never writes to the child. Text never stored or logged; Show my grown up sends key, time and via='box' and opens Is this OK? as a draft for the parent. Off by default: KID_ASK_BOX flag AND per child `children.ask_box_on`. Migration 414. PR 1786.
+## 30 November 2026: DiGi plan Day 2, the graders answer in a guaranteed shape
+
+- The safety reviewer (lib/digi/safety.ts) and the rubric grader (lib/digi/evals.ts) now use structured outputs, so their JSON is held to a schema instead of fished out of text with a regex.
+- Fixed on the way: when the model reviewer gave no verdict, the reply counted as clean and lexical flags were downgraded. Now no verdict keeps the lexical flags at full severity, with a grader_unavailable note. Caps raised (4000 and 2000) because thinking counts against them.
+- Evals only; nothing a parent sees changes. The weekly tester's lens grader still uses the regex, a follow up.
 ## 30 November 2026: the After school list
 
 - Justin approved it ("all needs to be wired in"). /dashboard/quests/after-school: child tabs, one add box, Homework and Home chips, Add for everyone, a fridge A4 per child with a QR code, and a photo of the chart read into proposed ticks. PR 1789, no migration.
 - Every job is an ordinary quest (weekdays, band after_school, blocks_screens on), so the existing screen gate holds the timer. Photo: DIGI_MODEL vision, structured read only, parent confirms, ticks go through /api/quests/approve (new dated batch, one push per child). The photo is never stored or logged.
 - Bug: curriculum objectives on the chart builder came from the learning page's "Make it a job" seeding the DfE wording. That link now seeds a job in the child's words, and the chart filters out one offs, School: records and objective wording (lib/quests/chart-jobs.ts). Two such rows remain on the live account, hidden from the chart.
+
+## 30 November 2026: the After school chart, round 2
+
+- Justin: one beautiful chart, every job, After school first, all on one page, Apple style, print that works. One A4 star chart per child in the style of his Pinterest reference (components/quests/AfterSchoolChart.tsx), previewed live on the list page, which is now an iOS grouped list (WHOOP plan overview on Mobbin). PR 1792, no migration.
+- Print: the page link opens the print page with ?print=1, which asks for the dialog once fonts load; inside the installed iPhone app it opens in Safari instead (lib/kid/print-anywhere). Tested: the dialog opens on arrival and from the button, three children print as exactly three A4 pages.
+
+## 30 November 2026: After school stars to cut out, and same as Alma
+
+- The print adds a star sheet after each chart (components/quests/StarCutSheet.tsx): one star per box the week needs, by day colour, sized from the chart's own box (chartSizing, one copy), gold for Bonus. Nothing spare. On by default, ?stars=0 turns it off. "Same as Alma" copies a sibling's list jobs the child does not have, one buzz. PR 1793, no migration.
+- Print hardened the same night (Justin: "make sure all prints properly for larger chart in fridge"). Print CSS now hides everything that is not the sheets or holds them (the child rail, banners, install prompt and floating button were not covered), pages carry an 8mm (A4) or 10mm (A3) printer margin with the sheet sized inside it so iPhone Safari's own margin cannot push it onto a second page, and A3 is a choice on the page. Proved by PDF: right page count and size for A4, A3, no stars, and a stand in dashboard frame, with none of the frame in the text.
+- Live chart (Justin: "a live version on app that mirrors printable, upload photo of fridge on Sunday"). The page's chart is the printed chart with this week's ticks laid on: approved fills a happy star, waiting on a yes goes dashed, today ringed on its day pill. The printed copy stays blank. On Sundays the page leads with "Snap the fridge chart". The photo reader now reads every job row, Monday to Sunday, including stuck on paper stars; the print note says "Every Sunday".
+- Weekly rhythm (Justin: "it will have to be A4... a weekly print out... via DiGi each week saying upload photo Sunday and print next week's which has the previous update... colour the chart or add the cutout stars"). A4 only (A3 removed). Each Sunday the weekly review job queues ONE DiGi card per family with a list (lib/quests/fridge-sunday.ts, kind reminder, keyed fridge-chart:<next Monday>): snap this week's chart, print next week's. A card, not a push, because that job already sends the one weekly push. Next week's sheet opens with "Last week: N jobs done", a count of agreed ticks. Chart and star sheet both say colour in or stick on.
+- The chart now spells out the weekly loop at the bottom in three steps: 1 Job done? Colour a star in or stick one on. 2 Every Sunday, take a photo of this chart in the app. 3 We add your stars, ready to spend as screen time. QR labelled "Scan to snap". The honest incentive: paper stars become screen time only once photographed. Title shrinks to one line for long names; rows got 4cqw less room so a full 14 row chart still fits one A4 (checked with a long fixture).
+
+## 30 November 2026: the fridge chart photo streak
+
+- Justin: "yes photo streak works". Each chart photo that reads records the child's week (chart_photo_weeks, migration 416, RLS and grants). Next week's sheet shows "N Sundays in a row" beside "Last week" once the run is 2 or more; the photo card says it after a read. The week in hand is a grace week, and a missed week restarts quietly with no penalty message. Best effort before 416 is live: no streak, nothing breaks. PR 1794.
+- The bonus star every fourth Sunday was offered and not confirmed, so not built.
+
+## 30 November 2026: one job picker, one chart
+
+- Justin: "two versions, over complicated, needs to all be one that matches app appearance". The After school page is now Jobs and star chart, and the chart IS the job list (components/quests/JobsChartBoard.tsx): After school first, then Other jobs, the same rows and day colours as the A4, in the app's cards. Tap a box to mark a day done, tap a dashed one to agree the child's tick, tap a filled one to take it back (new approve decision take_back, this star week only, quiet). Row settings: days, stars, before screens (moves the row between sections), take off. Common after school chips under section one, typed jobs and the age ranked JobPicker ideas under section two. PR 1795, no migration.
+- Folded in: bare /dashboard/quests/manage and /dashboard/printables/star-chart (signed in, with a child) and /dashboard/quests/print redirect here; Manage jobs keeps the two waiting tabs and one off jobs; waiting notifications now open ?tab=agree. A sheet printed mid week shows this week's agreed boxes filled.
