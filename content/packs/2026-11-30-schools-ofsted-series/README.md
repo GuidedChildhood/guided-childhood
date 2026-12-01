@@ -27,7 +27,7 @@ Drive: the five posts are in `GDC POSTS, NUMBER ORDER, READY TO POST`, titled
 | GDC 077, phone free by default | SHIP after you read it | nothing |
 | GDC 078, most schools near us have not had a report card | SHIP after you read it | nothing |
 | GDC 079, currently 13 | SHIP after you read it | re-check on the morning whether the regulations have been laid; the checker gate for the last paragraph of the first comment |
-| GDC 080, the pilot | SHIP after you read it | the checker gate for the "One step back" paragraph and the first comment's checker lines. The pilot page now says two local schools this spring, "2 of 2 places left" (read 1 December) |
+| GDC 080, the pilot | SHIP after you read it | the checker gate for the "One step back" paragraph and the first comment's checker lines. The pilot page says two local schools this spring (read 1 December); PR 1861 makes it five places, 4 of 5 left, two kept for local schools. The post never states places left, so it holds either way |
 | Carousel, The Three Places | Draft, 0 errors | your yes to the new name "The three places"; the Instagram account it posts from; Build (images) after approval; the checker gate for the first comment line |
 
 **The checker gate (1 December).** The free requirement checker is deployed at

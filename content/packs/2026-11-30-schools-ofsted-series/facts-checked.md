@@ -158,7 +158,7 @@ have been laid, the line becomes "laid before Parliament on <date>, not yet appr
 
 | ID | Fact | Where |
 |---|---|---|
-| G1 | Free one term pilot, two lessons matched to the phase, no card, no contract, no pupil data. Read 30 November: "4 of 5 places left". Read again 1 December: "Two local schools get two lessons free for a term this spring", local meaning the five areas, and "2 of 2 places left" | schools.guidedchildhood.com/pilot (PR 1805) |
+| G1 | Free one term pilot, two lessons matched to the phase, no card, no contract, no pupil data. Read 30 November: "4 of 5 places left". Read again 1 December: "Two local schools get two lessons free for a term this spring", local meaning the five areas, and "2 of 2 places left". PR 1861 (merged 1 December, 16:53, not yet deployed when read) changes the page to five places, "4 of 5 places left", two kept for local schools this spring (Justin: "lets say 4 of 5 places left") | schools.guidedchildhood.com/pilot; `schools/lib/pilot.ts` (PILOT_PLACES = 5, PILOT_LOCAL_PLACES = 2) |
 | G2 | Founding schools: any primary £195 a year, first 50, "50 of 50 places left", pilot schools included; then from £495 | schools.guidedchildhood.com/pricing |
 | G3 | Every online requirement in the RSHE guidance mapped to the lesson that teaches it, open with no login | schools.guidedchildhood.com/hub/rshe-mapping |
 | G4 | Lessons link to the parents app so families get the home version | `content/linkedin/rshe-2026-school-series.md` (GDC 068), schools site |
@@ -185,8 +185,9 @@ have been laid, the line becomes "laid before Parliament on <date>, not yet appr
 **Pilot offer, decided:** Justin in chat, 30 November 2026: "the pilot is two
 local schools this spring". Posts and the carousel say a free one term pilot for
 two local schools this spring. On 1 December the live pilot page says the same
-(G1), so the posts and the page now agree. Re-read the places left on the
-morning 080 goes out; the posts never state it.
+(G1), and after PR 1861 deploys it keeps "two kept for local schools this spring"
+inside five places, so the posts hold either way. The posts never state the
+places left; re-read the page on the morning 080 goes out.
 
 **Figures approved for the carousel:** Justin in chat, 30 November 2026: "approve
 the six Ofsted figures for the carousel". 3,188, 15%, 95%, 72%, 37% and 99% (A2,
