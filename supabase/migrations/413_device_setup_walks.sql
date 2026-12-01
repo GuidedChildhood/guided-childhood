@@ -1,4 +1,4 @@
--- Guided Childhood, Migration 411
+-- Guided Childhood, Migration 413 (was 411, renumbered: 411 was already on main)
 -- Set it up with me (DiGi feature D, Justin, 30 November 2026).
 -- Plan: plans/2026-11-30-digi-d-and-e-plan.md. PR 1769.
 --
