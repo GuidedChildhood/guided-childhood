@@ -1,7 +1,7 @@
 // The After school list's pure rules, checked (30 November 2026).
 // Run: node --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs scripts/check-after-school.mjs
 import assert from 'node:assert/strict'
-import { listFor, onList, proposeTicks, parseChartRead, weekdayDates, chartDays, chartSectionsFor, chartSlot, chartSizing, byChartOrder, starsNeeded, weekDates, photoStreak } from '../lib/quests/after-school.ts'
+import { listFor, onList, proposeTicks, parseChartRead, weekdayDates, chartDays, chartSectionsFor, chartSlot, chartSizing, byChartOrder, starsNeeded, weekDates, photoStreak, jobSections, BONUS_PLACEHOLDER_ID } from '../lib/quests/after-school.ts'
 import { decorForWeek, chartTip, STARTER_JOBS, countdownForWeek, chartMonth, themeForWeek } from '../lib/quests/chart-extras.ts'
 import { STAGE_OUTCOMES } from '../lib/content/stage-outcomes.ts'
 import { objectiveTitleSet, isRealChartJob } from '../lib/quests/chart-jobs.ts'
@@ -70,6 +70,24 @@ assert.equal(chartSizing([many(4, 'morning'), many(4, 'after'), many(2, 'evening
   assert.ok(long.labelCol > 36 && long.labelCol <= 52, 'a long name widens the column')
   assert.ok(long.font >= 2, 'and the text stays readable')
   assert.ok(long.box <= (91 * (100 - long.labelCol) / 100 - 5.6) / 7, 'a star box fits its column')
+}
+
+// The bonus band holds real jobs. A bonus job leaves its time of day section,
+// keeps its own id (so a tick on it is a tick on the job), and replaces the
+// stand in row; with none, the stand in prints and is never a job.
+{
+  const base = { child_id: 'c', schedule: 'daily', blocks_screens: false }
+  const withBonus = chartSectionsFor([
+    { ...base, id: 'hw', title: 'Homework', band: 'after_school', blocks_screens: true },
+    { ...base, id: 'out', title: 'An hour outside', is_bonus: true },
+  ], 'c')
+  const bonus = withBonus.find(s => s.key === 'bonus')
+  assert.deepEqual(bonus.rows.map(r => r.id), ['out'], 'the bonus job is the bonus row, under its own id')
+  assert.ok(!withBonus.some(s => s.key !== 'bonus' && s.rows.some(r => r.id === 'out')), 'and it is in no other section')
+  assert.deepEqual(jobSections(withBonus).flatMap(s => s.rows.map(r => r.id)), ['hw', 'out'], 'both are jobs the apps can tick')
+  const none = chartSectionsFor([{ ...base, id: 'hw', title: 'Homework', band: 'after_school', blocks_screens: true }], 'c')
+  assert.deepEqual(none.find(s => s.key === 'bonus').rows.map(r => r.id), [BONUS_PLACEHOLDER_ID])
+  assert.deepEqual(jobSections(none).flatMap(s => s.rows.map(r => r.id)), ['hw'], 'the stand in row is never a job')
 }
 
 // The month's decoration and the weekly bubble.
