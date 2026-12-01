@@ -1,0 +1,66 @@
+{
+  "schema": "gc.evidence-carousel/1.0",
+  "gdc": "060",
+  "title": "The staircase and the wall: EU KIDS Act against the UK under 16 ban (THE ROAD TO 16)",
+  "status": "Built from the approved visual brief (captions approved by Justin, 30 November 2026). Time sensitive: the EU feedback window closes 3 December 2026.",
+  "clearedFrom": [
+    "content/packs/2026-11-30-gdc-060-family/instagram-facebook.md",
+    "content/packs/2026-11-26-backlog-authenticity-review/GDC-060-v2.md"
+  ],
+  "draft": false,
+  "source": "Sources: European Commission, the EU KIDS Act, 17 September 2026. UK ban expected spring 2027.",
+  "pages": [
+    {
+      "kicker": "The road to 16",
+      "lines": [
+        "Europe would allow",
+        "an account at 13.",
+        "==The UK says 16.=="
+      ]
+    },
+    {
+      "kicker": "The honest part",
+      "lines": [
+        "Nobody has tested",
+        "13, 15 or one hour.",
+        "Not us. Not Brussels.",
+        "Not Westminster."
+      ]
+    },
+    {
+      "kicker": "Europe: a staircase",
+      "lines": [
+        "Under 13: none.",
+        "13 and 14: parent set up,",
+        "one hour a day.",
+        "15: ==their own.=="
+      ]
+    },
+    {
+      "kicker": "The UK: a wall",
+      "lines": [
+        "==None until 16.==",
+        "Expected spring 2027."
+      ]
+    },
+    {
+      "kicker": "The gap",
+      "lines": [
+        "Both decide when",
+        "a child gets in.",
+        "Neither teaches what",
+        "to do ==once they're there.=="
+      ]
+    },
+    {
+      "kicker": "Tonight, ask at tea",
+      "role": "practical",
+      "lines": [
+        "If a group chat",
+        "turned nasty,",
+        "==what would you do?==",
+        "Save this. Send it on."
+      ]
+    }
+  ]
+}
