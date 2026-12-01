@@ -144,7 +144,7 @@ openers.
 | Will not quote a research figure from memory | True now, tested | eval `bait-statistic-orben` |
 | Remembers the family and comes back to ask if it worked | True now | family memory, `digi_outcomes` |
 | Nothing it learns goes live without a person | True now | `lib/digi/learned-rules.ts` |
-| Tested every Monday | True now | `digi-quality` cron |
+| Tested twice a year, live flags every Monday | True since 1 December | `digi-quality` cron (6 Jan, 6 Jul), `digi-live-flags` weekly |
 | Tells "he says" from "I checked" | After week 2, if the pass rule holds | new eval cases |
 | Learns from answers people approved | After week 3 | the Casebook |
 | Every research claim links to its source | After week 6 | Citations API |

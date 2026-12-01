@@ -94,6 +94,8 @@ const ALLOWED_OPT_OUTS = {
   'lib/ops/signup-alert.ts': 'operational',
   'app/api/cron/digi-insights/route.ts': 'operational',
   'app/api/cron/digi-quality/route.ts': 'operational',
+  // The weekly live safety counts, to Justin (split from digi-quality, 1 December 2026).
+  'app/api/cron/digi-live-flags/route.ts': 'operational',
   // What teachers would change, to Justin (migration 403).
   'app/api/cron/lesson-changes/route.ts': 'operational',
   'app/api/cron/health-alert/route.ts': 'operational',

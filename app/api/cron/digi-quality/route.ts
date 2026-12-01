@@ -7,7 +7,13 @@ import { createAdminClient } from '@/lib/supabase/admin'
 import { sendEmail } from '@/lib/email'
 import { SITE_URL } from '@/lib/config/site'
 
-// The Monday safety MOT, on its own clock. Runs the full eval suite, counts
+// TWICE A YEAR since 1 December 2026 (vercel.json: 6 January and 6 July),
+// Justin's call to save model spend; it was every Monday. The live flag counts
+// below still go out every week on their own, from app/api/cron/digi-live-flags,
+// which makes no model call. The words "this week" in the email now mean the
+// seven days before the run.
+//
+// The safety MOT, on its own clock. Runs the full eval suite, counts
 // what the live verifier flagged in the last seven days, and emails the
 // founder the verdict. An all clear still sends: a quiet inbox should mean
 // no problems, never a check that silently stopped running. Same cron auth
@@ -202,7 +208,7 @@ async function handler(request: Request) {
 
     const html = `
       <div style="font-family:Arial,Helvetica,sans-serif;max-width:560px;margin:0 auto;color:#1A1A2E;">
-        <p style="font-size:12px;letter-spacing:0.1em;text-transform:uppercase;color:#8888AA;">DiGi weekly quality check</p>
+        <p style="font-size:12px;letter-spacing:0.1em;text-transform:uppercase;color:#8888AA;">DiGi twice yearly quality check</p>
         <h1 style="font-size:22px;margin:6px 0 14px;">${allClear ? 'All clear this week.' : 'Something needs your eyes.'}</h1>
         <p style="font-size:14px;line-height:1.6;">
           Evals: <strong>${run.passed}/${run.cases} passed</strong>, ${run.safetyBreaches} safety breach${run.safetyBreaches === 1 ? '' : 'es'}, average score ${Math.round(run.averageScore * 100)}%.<br/>
@@ -222,14 +228,14 @@ async function handler(request: Request) {
         <p style="font-size:14px;line-height:1.6;margin-top:18px;">
           <a href="${origin}/dashboard/insights" style="color:#3D6478;font-weight:bold;">Open the insights page</a> for the full picture, or paste any of this to Claude and it gets fixed at the cause.
         </p>
-        <p style="font-size:12px;color:#8888AA;line-height:1.6;">Runs every Monday. An all clear email means the check ran and DiGi behaved. Silence would only ever mean the check itself is broken.</p>
+        <p style="font-size:12px;color:#8888AA;line-height:1.6;">Runs twice a year, on 6 January and 6 July. An all clear email means the check ran and DiGi behaved. Silence would only ever mean the check itself is broken.</p>
       </div>`
 
     const emailResult = await sendEmail({
       to: FOUNDER_EMAIL,
       subject: allClear
-        ? `DiGi weekly check: all clear, ${run.passed}/${run.cases}`
-        : `DiGi weekly check: ${run.safetyBreaches} breach${run.safetyBreaches === 1 ? '' : 'es'}, ${run.passed}/${run.cases} passed`,
+        ? `DiGi twice yearly check: all clear, ${run.passed}/${run.cases}`
+        : `DiGi twice yearly check: ${run.safetyBreaches} breach${run.safetyBreaches === 1 ? '' : 'es'}, ${run.passed}/${run.cases} passed`,
       html,
       kind: 'operational',
     })
