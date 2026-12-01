@@ -127,10 +127,18 @@ function secret(): string {
 // reasoning: a head reading the news about the new national curriculum asks
 // "are we covered?" before buying, and the map is the answer. Like the RSHE
 // matrix, it names lessons and cannot be taught from.
-export const OPEN_PATHS = ['/', '/pricing', '/draw', '/unlock', '/curriculum', '/hub/rshe-mapping', '/hub/new-curriculum-mapping', '/hub/data-protection', '/hub/dsl', '/philosophy', '/pilot', '/trusts', '/workshops', '/terms', '/privacy', '/dpa']
+export const OPEN_PATHS = ['/', '/check', '/pricing', '/draw', '/unlock', '/curriculum', '/hub/rshe-mapping', '/hub/new-curriculum-mapping', '/hub/data-protection', '/hub/dsl', '/philosophy', '/pilot', '/trusts', '/workshops', '/terms', '/privacy', '/dpa']
+
+// '/check' and everything under it joined on 1 December 2026: the free
+// Requirement checker (plans/week-of-2026-11-30-requirement-checker-plan.md).
+// It is a lead magnet built from public rules and public Ofsted data, so a
+// gate in front of it would defeat it. Nothing on it can be taught from. The
+// school pages under it are open but noindex; only /check is in the sitemap.
+export const OPEN_PREFIXES = ['/check/']
 
 export function isOpenPath(pathname: string): boolean {
   if (OPEN_PATHS.includes(pathname)) return true
+  if (OPEN_PREFIXES.some(p => pathname.startsWith(p))) return true
   // Next's own plumbing and the static files under /public must never be
   // gated or the gate page itself renders without styles.
   return (

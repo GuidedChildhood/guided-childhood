@@ -120,12 +120,22 @@ export async function loadPassportToday(
   }
 
   const remember = await loadRememberDue(db, { userId, childId: child.id })
+  // The oldest earlier page still open for a child who joined late: no stamp
+  // stored and its check not passed. One check together stamps it
+  // (lib/pathway/stamped.ts), so it is offered when this page asks nothing.
+  let catchup: { stageNum: number; page: string; friend: string } | null = null
+  for (let n = 1; n < stageNum; n++) {
+    if (stored.has(n) || passed.has(n)) continue
+    catchup = { stageNum: n, page: STAGE_PAGES[SLUGS[n - 1]].page, friend: STAGE_CHARACTERS[n - 1].name }
+    break
+  }
   const step = passportNext({
     kid, childId: child.id, stageNum, page, count, stamped, rememberDue: remember.length,
     lesson: nextMod ? { id: nextMod.id, title: nextMod.title, heavyWaiting } : null,
     weekOpen, opensOn,
     script: script ? { id: String(script.sort_order), title: script.title } : null,
     lastPass,
+    catchup,
   })
 
   const line = stamped
@@ -135,6 +145,7 @@ export async function loadPassportToday(
     : step.key === 'remember' ? `Next for ${kid}: a Remember check, on their app.`
     : step.key === 'check' ? `Next for ${kid}: the big check.`
     : step.key === 'note' || step.key === 'script' ? `Next for you: ${step.title}.`
+    : step.key === 'catchup' ? `Next for you both: ${step.title.toLowerCase()}, one check together.`
     : step.title
 
   return { stageNum, stageId, page, friend: character.name, img: character.cutout, emailImg: `/digi-squad/friends/email/${character.key}.png`, count, stamped, step, line, nextLine, opensOn: weekOpen ? null : opensOn }

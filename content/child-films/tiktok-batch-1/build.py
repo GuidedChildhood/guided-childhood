@@ -11,6 +11,10 @@ for f in json.loads((H / 'films.json').read_text()):
     while use[-1][1]['t'].rstrip()[-1] not in '.?!':   # end on a full sentence
         use.pop()
     dur = round(use[-1][1]['e'] - s0 + 0.5, 2)
+    # The caption times run early, so the half second tail above can catch the
+    # start of DiGi's next line ("Look at..."). "end" in films.json is the cut,
+    # set inside the pause after the last full sentence (ffmpeg silencedetect).
+    dur, fade = f.get('end', dur), f.get('fade', 0.3)
     src = next(d.glob('*-youtube-16x9.mp4'))
     ins, filt, k = [], '[1:v]scale=900:506[f];[0:v][f]overlay=90:640[b0]', 0
     for j, (i, c) in enumerate(use):
@@ -20,7 +24,7 @@ for f in json.loads((H / 'films.json').read_text()):
     body = W / f"{f['slug']}-body.mp4"
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-loop', '1', '-t', str(dur), '-i', str(W / f"frame-{f['slug']}.png"),
         '-ss', str(V0 + s0), '-t', str(dur), '-i', str(src), *ins, '-filter_complex',
-        filt + f";[1:a]asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,afade=t=in:d=0.1,afade=t=out:st={dur-0.3}:d=0.3[a]",
+        filt + f";[1:a]asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,afade=t=in:d=0.1,afade=t=out:st={round(dur-fade,2)}:d={fade}[a]",
         '-map', f'[b{k}]', '-map', '[a]', '-t', str(dur), '-r', '30', '-c:v', 'libx264', '-crf', '21', '-pix_fmt', 'yuv420p',
         '-c:a', 'aac', '-b:a', '160k', '-ar', '48000', str(body)], check=True)
     out = H / f"tiktok-{f['slug']}-9x16.mp4"

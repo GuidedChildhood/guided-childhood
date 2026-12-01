@@ -1,0 +1,25 @@
+{
+  "_comment": "The free Requirement checker (schools.guidedchildhood.com/check): data files and source hosts for scripts/schools-data/* and the guard. The launch region and the consent wording live in shared/schools-checker.ts (CHECKER_REGION, CONSENT), because both apps render them.",
+  "ofsted_mi": {
+    "title": "Management information: state funded schools, latest inspections as at 31 October 2026",
+    "as_at": "2026-10-31",
+    "collection_url": "https://www.gov.uk/government/statistical-data-sets/monthly-management-information-ofsteds-school-inspections-outcomes",
+    "file_url": "https://assets.publishing.service.gov.uk/media/6af2dfeb8b63641b15a5c8ba/Management_information_-_state-funded_schools_-_latest_inspections_as_at_31_October_2026.csv",
+    "page_updated": "2026-11-11",
+    "local_copy": "data/schools-checker/ofsted-mi-latest-2026-10-31-five-las.csv"
+  },
+  "register": {
+    "csv": "data/schools-checker/requirements-register.csv",
+    "overrides": "data/schools-checker/register-overrides.json",
+    "as_at": "2026-11-30",
+    "reviewed_by": "Justin Phillips"
+  },
+  "allowed_source_hosts": [
+    "www.gov.uk",
+    "assets.publishing.service.gov.uk",
+    "www.legislation.gov.uk",
+    "www.ofcom.org.uk",
+    "educationinspection.blog.gov.uk",
+    "www.ofsted.gov.uk"
+  ]
+}

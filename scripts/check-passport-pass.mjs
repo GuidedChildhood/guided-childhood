@@ -13,7 +13,8 @@
 //   A. The pass rule prints what stamps a page (lib/pathway/stamped.ts): the
 //      lessons, the scripts, the child's check. The check row links to the
 //      check page WITH the stage, so an earlier page's check is reachable.
-//      A page behind says the habits are kept up on the current page and
+//      A page behind says one check together stamps it (1 December 2026),
+//      and that the habits are kept up on the current page and
 //      never asked for twice. A page ahead says the age it opens at.
 //   B. Attention is one reason in order (ready for its check, pages behind,
 //      a few left), nothing before the first check in, nothing when stamped.
@@ -90,8 +91,11 @@ if (r.status !== 0) {
   else ok.push('A: the counts are the stamp\'s own numbers')
   if (!/lessons/.test(out.currentLine) || !/scripts/.test(out.currentLine) || !/check/.test(out.currentLine)) problems.push(`A: the current page line does not name what is left: ${out.currentLine}`)
   else ok.push('A: the current page names what is left')
-  if (!/kept up/.test(out.behindLine) || !/never twice/.test(out.behindLine) || !/One a month/.test(out.behindLine)) problems.push(`A: a page behind does not say the habits are kept up on the current page, never twice, with its pace: ${out.behindLine}`)
-  else ok.push('A: a page behind says catching up is the three, habits never twice, with its pace')
+  // 1 December 2026: an earlier page is stamped by its check alone (Justin's
+  // catch up rule, lib/pathway/stamped.ts), so it must say one check and must
+  // not quote a pace for lessons nobody has to do.
+  if (!/kept up/.test(out.behindLine) || !/never twice/.test(out.behindLine) || !/one check together/.test(out.behindLine) || /One a month/.test(out.behindLine)) problems.push(`A: a page behind does not say one check together stamps it, habits kept up on the current page, never twice: ${out.behindLine}`)
+  else ok.push('A: a page behind says one check together stamps it, habits never twice, no lesson pace')
   if (!/turns 8/.test(out.aheadLine) || out.opens[2] !== 8 || out.opens[5] !== 16) problems.push(`A: a page ahead does not say when it opens: ${out.aheadLine}`)
   else ok.push('A: a page ahead says the age it opens at')
   if (!/^Passed/.test(out.earnedLine)) problems.push(`A: a passed page does not say so: ${out.earnedLine}`)

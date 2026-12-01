@@ -62,9 +62,18 @@ const byNumber = new Map()
 for (const f of files) {
   const n = f.split('_')[0]
   if (!/^\d+[a-z]?$/.test(n)) continue
-  const plain = n.replace(/[a-z]$/, '')
-  if (!byNumber.has(plain)) byNumber.set(plain, [])
-  byNumber.get(plain).push(f)
+  // A LETTER SUFFIX IS NOT A COLLISION, and treating it as one was this
+  // script's own first bug, caught within the hour by 412_ask_before_you_tap
+  // sitting beside 412b_ask_before_tap_narrow_grants.
+  //
+  // 412b is a deliberate follow on: it narrows the grants on the tables 412
+  // had just created, and it has to run after 412 and before 413. The suffix
+  // is how that order is written down. Stripping it to compare numbers turned
+  // an intentional pair into a reported fault, which is worse than not
+  // checking, because a guard that cries wolf gets ignored and then misses a
+  // real one. wiring-check.mjs already had this right; this did not.
+  if (!byNumber.has(n)) byNumber.set(n, [])
+  byNumber.get(n).push(f)
 }
 for (const [n, names] of [...byNumber].sort()) {
   if (names.length < 2) continue

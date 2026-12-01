@@ -1,7 +1,7 @@
 [
- {"dir": "1.1-release", "slug": "filters", "hook": "Nobody tells you how to explain a filter to a five year old."},
- {"dir": "1.5-release", "slug": "pretend", "hook": "How do you tell a five year old a video is pretend?"},
- {"dir": "1.2-release", "slug": "kind-words", "hook": "Your five year old's words land on a real person. Do they know?"},
+ {"dir": "1.1-release", "slug": "filters", "end": 12.35, "hook": "Nobody tells you how to explain a filter to a five year old."},
+ {"dir": "1.5-release", "slug": "pretend", "end": 11.45, "hook": "How do you tell a five year old a video is pretend?"},
+ {"dir": "1.2-release", "slug": "kind-words", "end": 12.38, "hook": "Your five year old's words land on a real person. Do they know?"},
  {"dir": "1.4-release", "slug": "upset", "hook": "What should your little one do when a screen upsets them?"},
- {"dir": "1.3-release-test", "slug": "remembers", "hook": "Nobody tells you when to explain this one: the internet remembers."}
+ {"dir": "1.3-release-test", "slug": "remembers", "end": 12.66, "fade": 0.1, "hook": "Nobody tells you when to explain this one: the internet remembers."}
 ]

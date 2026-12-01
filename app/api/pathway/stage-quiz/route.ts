@@ -2,6 +2,9 @@ import { NextRequest, NextResponse } from 'next/server'
 import { createClient } from '@/lib/supabase/server'
 import { stageQuizFor, STAGE_QUIZ_LENGTH, STAGE_QUIZ_PASS } from '@/lib/content/stage-quizzes'
 import { sanitizeAnswers, recordQuestionAnswers } from '@/lib/lessons/answers'
+import { createAdminClient } from '@/lib/supabase/admin'
+import { awardStampIfEarned } from '@/lib/pathway/stamp-store'
+import { passportStageFor } from '@/lib/lessons/school-path'
 
 // The passport stage quiz result, recorded parent side. This is a grown up
 // surface, so the auth is the logged in parent (auth.uid()), not a kid token,
@@ -69,5 +72,23 @@ export async function POST(req: NextRequest) {
     sanitizeAnswers(answers),
   )
 
-  return NextResponse.json({ ok: true, passed, score: right, total })
+  // THE CATCH UP STAMP (1 December 2026, lib/pathway/stamped.ts). A pass on
+  // a page BELOW the child's own stamps it here, at the pass, so the parent
+  // sees it the moment they are back on the passport. The child's own page
+  // still needs its lessons and talks, and is stamped where it always was.
+  let stamped = false
+  if (passed && child) {
+    try {
+      const { data: row } = await supabase
+        .from('children').select('date_of_birth, age_band').eq('id', child).maybeSingle()
+      const SLUGS = ['foundation', 'builder', 'explorer', 'shaper', 'independent']
+      const own = row ? SLUGS.indexOf(passportStageFor(row as { date_of_birth?: string | null; age_band?: string | null })) + 1 : 0
+      if (own > 0 && stage < own) {
+        await awardStampIfEarned(createAdminClient(), { userId: user.id, childId: child, stageNum: stage, lessonsDone: 0, lessonsTotal: 0 })
+        stamped = true
+      }
+    } catch { /* the passport page stores it on the next open */ }
+  }
+
+  return NextResponse.json({ ok: true, passed, score: right, total, stamped })
 }
