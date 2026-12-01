@@ -213,6 +213,11 @@ Justin: "approve 060 v2". v2 replaces v1 as the approved text; founder voice rev
 - Search Console flagged "Excluded by noindex" on the five try a lesson pages, which were noindex on purpose from 26 November. A check of all 602 sitemap pages found none of them noindex.
 - Justin chose to index them: a real lesson is what a parent or teacher searching the topic should find, and it helps the schools channel. They now use pageMetadata (canonical) and are in the sitemap. A module that fails to load stays noindex.
 
+## 30 November 2026: weekly search, the stage check's first step on the page
+
+- Justin's chosen fix: every guide asks the age as chips (4 to 16), every phone and screen time age page asks the worry; a tap opens /starter-pack past question one. Plain links, nothing stored (components/stage-check/OnPageCheck.tsx).
+- App pages had 221 views and guides 1 this week, so the guide links on app pages moved up from the foot of More on this to their own section.
+- Search sessions reaching /starter-pack rose from 4 to 10 percent after PR 1733. AI: cited 0 of 30, named 0 of 30, as on 28 November. Plan: plans/seo/2026-11-30-plan.md.
 ### 30 November 2026: content catch-up (PR 1779)
 GDC 081 to 086 claimed. App safety week handoff corrected: automatic publishing OFF (the 23 Nov handoff said on), app count twenty to 46, v2 needs Justin's renewed approval; old Drive handoff marked SUPERSEDED. New: 084 Roblox (21 Dec), 085 parental controls (23 Dec), 086 phone free schools (January reserve), 062/063 family captions, newsletter 13 Dec draft, three carousels. Fix: a RESERVE post in the completion queue was draftable once complete; post-manifest now blocks it, with a test.
 
@@ -358,6 +363,11 @@ Justin: "move 067 to next week", then chose Mon 28 Dec 08:00 (the week of 14 Dec
 - The chart photo moved to the top of Jobs and star chart, under the time it adds to (Justin: "if printed, take a picture, upload here and it will update the app and the time to the timer and the passport"). Any day, not a Sunday banner pointing down a long page. The done line now says where the stars went: the timer, the passport, the child's phone. Same PR, 1825.
 - Countdown on the chart (Justin: "in December a countdown to Christmas, only days to go? Also birthday month, Halloween month"). One row under the day pills gives the sleeps left on each day of the week: Christmas, Halloween, and the child's own birthday from the date of birth we already hold (month and day only). The soonest wins, and nothing shows more than a month out. December's title is in Christmas colours with bigger decoration. The bonus row read "something..." on a tight chart: it is now "Bonus: kind deed", and a long job name takes two small lines instead of losing its end. The photo done line names the minutes earned. No migration.
 - A theme for every month, on the print and in both apps (Justin: "themes for each month with happy news type decoration on print out and app"). Each month has a name, three drawings and its own title colours (lib/quests/chart-extras.ts, themeForWeek). The same three drawings sit under the masthead on Jobs and star chart and on a small plate at the top of the child's week and home masthead. A guard holds that no two months look the same. No migration.
+## 1 December 2026: Claude may schedule the ten TikTok shorts in Metricool, auto publish on
+- Justin: "connect metricool to claude and auto publish them". This is the individual approval that `config/content-engine.json` permissions F asks for, for a direct Metricool link other than ChatGPT and for automatic publishing.
+- Scope is the ten DiGi shorts in `content/child-films/tiktok-batch-1` and `tiktok-batch-2`, to the Guided Childhood TikTok and the family Instagram. Everything else in Metricool stays ChatGPT's, and automatic publishing stays off for it.
+- Why: the Higgsfield publish form would not post from Justin's app, and this session has no browser signed in to either account.
+- Not done yet: the Metricool connector has to be installed by Justin in claude.ai before anything can be booked. PR 1823.
 ## 1 December 2026: DiGi plan Day 4, the game invite is in the evals
 
 - Six cases from one conversation (says classmate, name and avatar, his mum knows, rang his mum, the correction, the open voice link) plus three controls where DiGi should simply answer. Parent words are the investigation's; DiGi's earlier replies are fixed by hand. Turn six branches from the real check.
@@ -370,3 +380,8 @@ Justin: "move 067 to next week", then chose Mon 28 Dec 08:00 (the week of 14 Dec
 - Round 3 (this PR): the long list under the tiles folds behind "More in Quests" and opens itself when a row has a badge; jobs set for everyone are now reminded (they were never read by the reminder job).
 - Left as it is on purpose: the Bonus row on a fridge photo is the child's to enjoy and is not read as a tick.
 - Data: Alma added to Justin's account (the one with Teo and Olga) at his ask, born 15 January 2015.
+
+## 1 December 2026: the jobs every child starts with
+
+- Justin: teeth are twice a day for every child; shoes, coat and bag away every school day; laying the table and helping clear it after dinner for every child from four; uniform ready the night before; dirty clothes in the wash basket. These are now the starter set a parent adds in one tap on an empty chart (lib/quests/chart-extras.ts). Still offered, never added silently, because the after school ones hold the screen timer.
+- Data, at his ask: his own account tidied (duplicate homework checks and two school leftovers switched off, nothing deleted; Olga's job reworded) and the same starter jobs added for Teo, Olga and Alma.
