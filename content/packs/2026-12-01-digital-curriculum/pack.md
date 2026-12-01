@@ -31,11 +31,11 @@ First line under 12 words, no link in the body. Image: a real screenshot of
 round 1 of the spot the fake game on the wall, with the "Made for this
 lesson" badge visible. Never a regenerated picture.
 
-> We showed a class a fake. Most of them fell for it.
+> We made a fake on purpose, so children could catch it.
 >
-> It was a health scare post. A worried scientist in a lab coat, a bowl of cereal, a red CONFIRMED banner.
+> It's a health scare post. A worried scientist in a lab coat, a bowl of cereal, a red CONFIRMED banner.
 >
-> We made it ourselves, for a lesson. Then we asked the class to find what gives it away.
+> The lesson puts it on the classroom wall and asks the class to find what gives it away.
 >
 > The bottle label is nonsense letters.
 > The name badge is squiggles.
