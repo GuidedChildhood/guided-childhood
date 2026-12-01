@@ -1,3 +1,4 @@
+import { ukToday } from '@/lib/kid/five-a-day'
 import { BEST_JOBS } from '@/lib/quests/best-jobs'
 import { NextRequest, NextResponse } from 'next/server'
 import { randomBytes } from 'crypto'
@@ -118,6 +119,20 @@ export async function GET() {
     .gt('ends_at', new Date().toISOString())
   const sessions = sessionRows ?? []
 
+  // Today's five a day per child, for the parent's To do today card (1 December
+  // 2026). Counts only: how many of today's steps are done. A child who has not
+  // opened their app today has no row, and is simply absent here. Fails soft.
+  let fiveADay: { child_id: string; done: number; total: number }[] = []
+  try {
+    const { data: dayRows } = await supabase.from('kid_days')
+      .select('child_id, steps, done').eq('day', ukToday()).in('child_id', children.map(c => c.id as string))
+    fiveADay = (dayRows ?? []).map(d => ({
+      child_id: d.child_id as string,
+      total: Array.isArray(d.steps) ? d.steps.length : 0,
+      done: Array.isArray(d.done) ? d.done.length : 0,
+    })).filter(d => d.total > 0)
+  } catch { /* the card shows without it */ }
+
   return NextResponse.json({
     children,
     quests: questsRes.data ?? [],
@@ -143,6 +158,7 @@ export async function GET() {
     holidayBanks,
     sessions,
     usage,
+    fiveADay,
   })
 }
 

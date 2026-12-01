@@ -71,6 +71,9 @@ export default function QuestsToday() {
         const linked = new Set<string>((d.links ?? []).map((l: { child_id: string }) => l.child_id))
         const today = ukToday()
         const out: Row[] = []
+        const five = new Map<string, { done: number; total: number }>(((d.fiveADay ?? []) as { child_id: string; done: number; total: number }[]).map(f => [f.child_id, f]))
+        // Their five a day, said after the job: "2 of 5 done today".
+        const fiveLine = (id: string) => { const f = five.get(id); return f ? ` Five a day: ${f.done} of ${f.total}.` : '' }
 
         const waiting = ticks.filter(t => t.status === 'pending')
         if (waiting.length > 0) {
@@ -96,12 +99,22 @@ export default function QuestsToday() {
           }
           const handled = new Set(ticks.filter(t => t.tick_date === today && t.child_id === k.id && t.status !== 'rejected').map(t => t.quest_id))
           const left = theirs.filter(q => questDueToday(q.schedule ?? 'daily', q.schedule_days) && !handled.has(q.id))
-          if (left.length === 0) continue
+          if (left.length === 0) {
+            const f = five.get(k.id)
+            // Good news is worth one line too: it is why a parent opens this.
+            out.push({
+              key: `done-${k.id}`, icon: 'star',
+              title: `${k.name} has done today's jobs`,
+              sub: f ? `Five a day: ${f.done} of ${f.total} done.` : 'Nothing left on their list today.',
+              action: { label: 'See chart', href: `/dashboard/quests/after-school?child=${k.id}` },
+            })
+            continue
+          }
           const hasApp = linked.has(k.id)
           out.push({
             key: `left-${k.id}`, icon: hasApp ? 'ask' : 'jobs',
             title: left.length === 1 ? `${k.name} has one job left today` : `${k.name} has ${left.length} jobs left today`,
-            sub: left.length === 1 ? left[0].title : `${left[0].title}, then ${left.length - 1} more`,
+            sub: `${left.length === 1 ? left[0].title : `${left[0].title}, then ${left.length - 1} more`}.${fiveLine(k.id)}`,
             action: hasApp
               ? { label: 'Nudge', onClick: () => nudge(k, left.length, left[0].title) }
               : { label: 'Tick with them', href: `/dashboard/quests/after-school?child=${k.id}` },
@@ -133,7 +146,7 @@ export default function QuestsToday() {
   }, [nudge])
 
   if (!rows || rows.length === 0) return null
-  const nothingDue = rows.every(r => r.key === 'chart')
+  const nothingDue = rows.every(r => r.key === 'chart' || r.key.startsWith('done-'))
 
   return (
     <section aria-label="What needs doing today" style={{ background: 'var(--white)', border: 'var(--edge)', borderRadius: 'var(--radius-card)', boxShadow: 'var(--lift-deep)', overflow: 'hidden', marginBottom: 16 }}>
