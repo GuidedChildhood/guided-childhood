@@ -1,0 +1,58 @@
+{
+  "schema": "gc.evidence-carousel/1.0",
+  "gdc": "084",
+  "title": "Roblox at Christmas: how common the risks are (Children's Commissioner, Roblox, Ofcom, 2026)",
+  "status": "AWAITING JUSTIN: drafted 30 November 2026 for the Monday 21 December slot; not approved",
+  "clearedFrom": [
+    "content/packs/2026-11-30-catch-up/084-roblox/linkedin.md"
+  ],
+  "draft": false,
+  "source": "Children's Commissioner, April 2026 poll. Roblox, October 2026. Ofcom, Children's Media Lives.",
+  "pages": [
+    {
+      "kicker": "Roblox at Christmas",
+      "lines": [
+        "Over half of teen gamers",
+        "have had a message",
+        "==from someone they didn't know.=="
+      ]
+    },
+    {
+      "kicker": "UK teen gamers",
+      "lines": [
+        "Had a message from a stranger:",
+        "51 percent of 13 to 17s.",
+        "Of Roblox users who age checked,",
+        "==34 percent== are under 13."
+      ]
+    },
+    {
+      "kicker": "Honestly sized",
+      "lines": [
+        "Chat now needs a face check.",
+        "75 percent of UK users did it.",
+        "One 9 year old's account",
+        "==still said 16 to 17.=="
+      ]
+    },
+    {
+      "kicker": "What it does not show",
+      "lines": [
+        "How often it goes wrong.",
+        "Who sent those messages.",
+        "==96 percent== also play",
+        "with friends and family."
+      ]
+    },
+    {
+      "kicker": "What parents can do",
+      "role": "practical",
+      "lines": [
+        "Link your account. Check together.",
+        "Set a spending limit.",
+        "If anyone asks you to move apps,",
+        "==tell me.== You keep the game."
+      ]
+    }
+  ]
+}
