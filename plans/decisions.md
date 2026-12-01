@@ -262,3 +262,9 @@ GDC 081 to 086 claimed. App safety week handoff corrected: automatic publishing 
 
 - Justin: "two versions, over complicated, needs to all be one that matches app appearance". The After school page is now Jobs and star chart, and the chart IS the job list (components/quests/JobsChartBoard.tsx): After school first, then Other jobs, the same rows and day colours as the A4, in the app's cards. Tap a box to mark a day done, tap a dashed one to agree the child's tick, tap a filled one to take it back (new approve decision take_back, this star week only, quiet). Row settings: days, stars, before screens (moves the row between sections), take off. Common after school chips under section one, typed jobs and the age ranked JobPicker ideas under section two. PR 1795, no migration.
 - Folded in: bare /dashboard/quests/manage and /dashboard/printables/star-chart (signed in, with a child) and /dashboard/quests/print redirect here; Manage jobs keeps the two waiting tabs and one off jobs; waiting notifications now open ?tab=agree. A sheet printed mid week shows this week's agreed boxes filled.
+
+## 1 December 2026: spot the fake, the ks3-12 game
+
+- Justin: "build the spot the fake game next". It is a new `spot-the-fake` interactive, three tap rounds on the lesson's own fakes: the health scare picture (three giveaways), a still of the footballer clip (the mirrored tunnel walls), then the voice note with nothing to look at, ending on the three checks. Hits ring the giveaway, misses say "not there", and Show the rest reveals what is left.
+- It never teaches that a giveaway is always there, because round three has none, which matches the lesson's recap. No real photos and no new credits.
+- It takes 3 of the paper practice's 15 minutes, so ks3-12 stays 75 minutes. Migration 418 needs Migrate once merged. PR 1798.

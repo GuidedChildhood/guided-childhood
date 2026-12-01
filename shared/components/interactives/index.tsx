@@ -780,6 +780,154 @@ function PassportBeat({ config }: { config: { placement?: string; moduleId?: str
 // `kidMode` rides through the registry so a widget can speak to one child
 // rather than a room (plan v10, item 1.4). A widget that ignores it renders
 // exactly as it always has.
+// ── spot-the-fake ─────────────────────────────────────────────────────
+// THE GIVEAWAY HUNT (1 December 2026). Justin: "build the spot the fake game
+// next", the replay the French lessons have and this lesson did not.
+//
+// Each round is one of the lesson's own made up items, badged "Made for this
+// lesson". The class points, the teacher taps the spot (or a child taps it
+// alone): a hit draws a ring and names the giveaway, a miss says "not there",
+// and Show the rest reveals what is left. Spots are fractions of the picture,
+// so they land on the same pixel on a phone and on a wall.
+//
+// The last round has NOTHING to look at: a voice note. That is the lesson's
+// own point, "you cannot tell real from made by looking anymore", so the game
+// never teaches that a giveaway is always there to find. It ends on the three
+// checks, which work when the eyes do not. Every item is invented, so nothing
+// real is ever called fake.
+type TellArea = { x: number; y: number; r: number }
+type Tell = { label: string; areas: TellArea[] }
+type FakeRound = { src: string; alt: string; kind?: 'image' | 'audio'; tells?: Tell[]; heading?: string; prompt?: string; checks?: string[] }
+function SpotTheFake({ config, kidMode = false }: { kidMode?: boolean; config: { heading?: string; rounds?: FakeRound[] } }) {
+  const rounds = config.rounds ?? []
+  const [ri, setRi] = useState(0)
+  const [found, setFound] = useState<number[]>([])
+  const [miss, setMiss] = useState<{ x: number; y: number; n: number } | null>(null)
+  const [aspect, setAspect] = useState(1)
+  const frame = useRef<HTMLDivElement>(null)
+  const round = rounds[ri]
+
+  // A fresh round starts empty, in the same render as the move, so the last
+  // round's finds never point into this round's list.
+  const goTo = (n: number) => { setFound([]); setMiss(null); setRi(n) }
+
+  // Rings and chips land one at a time, never all at once.
+  useEffect(() => {
+    if (!frame.current || prefersReducedMotion() || found.length === 0) return
+    const ring = frame.current.querySelectorAll(`[data-ring="${found[found.length - 1]}"]`)
+    const tl = gsap.timeline()
+    tl.fromTo(ring, { scale: 0.4, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.35, ease: 'power2.out' })
+    return () => { tl.kill() }
+  }, [found])
+
+  if (!round) return null
+  const tells = round.tells ?? []
+  const last = ri === rounds.length - 1
+
+  const tap = (e: React.MouseEvent<HTMLDivElement>) => {
+    const box = e.currentTarget.getBoundingClientRect()
+    const x = (e.clientX - box.left) / box.width
+    const y = (e.clientY - box.top) / box.height
+    // A radius is a fraction of the width; on a tall picture the same circle
+    // is a smaller fraction of the height, so y is scaled before measuring.
+    const hit = tells.findIndex((t, i) => !found.includes(i) && t.areas.some(a => Math.hypot(x - a.x, (y - a.y) * aspect) <= a.r))
+    if (hit >= 0) { setFound(f => [...f, hit]); setMiss(null) }
+    else setMiss(m => ({ x, y, n: (m?.n ?? 0) + 1 }))
+  }
+
+  const next = !last && (
+    <button type="button" onClick={() => goTo(ri + 1)} style={{
+      fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)',
+      background: 'var(--terracotta)', border: 'none', borderRadius: 'var(--radius-btn)', padding: '12px 22px',
+      minHeight: 44, cursor: 'pointer', boxShadow: '0 4px 0 var(--terracotta-dark)',
+    }}>
+      Next one
+    </button>
+  )
+
+  return (
+    <div style={{ textAlign: 'center' }}>
+      <div style={{ ...eyebrow, marginBottom: '8px' }}>
+        {kidMode ? `Spot the fake: ${ri + 1} of ${rounds.length}` : `Spot the fake: ${ri + 1} of ${rounds.length}. Point, then teacher taps`}
+      </div>
+      <h2 style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'clamp(1.1rem, 2.6vw, 1.35rem)', color: 'var(--ink)', lineHeight: 1.3, maxWidth: '460px', margin: '0 auto 12px' }}>
+        {round.heading ?? (round.kind === 'audio' ? 'Nothing to look at this time' : 'Find the giveaways')}
+      </h2>
+
+      {round.kind === 'audio' ? (
+        <div style={{ maxWidth: '420px', margin: '0 auto' }}>
+          <div style={{ background: 'var(--stage-2)', border: '1.5px solid var(--border)', borderRadius: 'var(--radius-tile)', padding: '16px 14px', position: 'relative' }}>
+            <span style={{ position: 'absolute', top: 8, right: 8, padding: '3px 9px', borderRadius: 'var(--radius-pill)', background: 'var(--butter)', fontFamily: 'var(--font-mono)', fontWeight: 700, fontSize: '11px', letterSpacing: '0.08em', textTransform: 'uppercase', color: 'var(--ink)' }}>Made for this lesson</span>
+            <audio src={round.src} controls preload="metadata" aria-label={round.alt} style={{ width: '100%', marginTop: 18 }} />
+          </div>
+          <p style={{ fontFamily: 'var(--font-body)', fontSize: 'var(--text-base)', color: 'var(--ink)', lineHeight: 1.5, margin: '14px auto 10px' }}>
+            {round.prompt ?? 'Your eyes cannot help here. Which check would you run?'}
+          </p>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, justifyContent: 'center' }}>
+            {(round.checks ?? []).map(c => (
+              <span key={c} style={{ fontFamily: 'var(--font-body)', fontWeight: 700, fontSize: 'var(--text-sm)', color: 'var(--ink)', background: 'var(--butter-lt)', border: '1.5px solid var(--butter)', borderRadius: 'var(--radius-pill)', padding: '6px 12px' }}>{c}</span>
+            ))}
+          </div>
+        </div>
+      ) : (
+        <>
+          <div ref={frame} onClick={tap} role="img" aria-label={round.alt} style={{
+            position: 'relative', display: 'inline-block', maxWidth: '100%', cursor: 'crosshair',
+            borderRadius: 'var(--radius-tile)', overflow: 'hidden', border: '1.5px solid var(--border)', lineHeight: 0,
+          }}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={round.src} alt="" draggable={false}
+              onLoad={e => { const im = e.currentTarget; if (im.naturalWidth) setAspect(im.naturalHeight / im.naturalWidth) }}
+              style={{ display: 'block', maxWidth: '100%', maxHeight: '340px', width: 'auto', height: 'auto', userSelect: 'none' }} />
+            <span style={{ position: 'absolute', top: 8, right: 8, padding: '3px 9px', borderRadius: 'var(--radius-pill)', background: 'var(--butter)', fontFamily: 'var(--font-mono)', fontWeight: 700, fontSize: '11px', letterSpacing: '0.08em', textTransform: 'uppercase', color: 'var(--ink)', lineHeight: 1.4 }}>Made for this lesson</span>
+            {found.filter(i => tells[i]).map(i => tells[i].areas.map((a, k) => (
+              <span key={`${i}-${k}`} data-ring={i} aria-hidden style={{
+                position: 'absolute', left: `${(a.x - a.r) * 100}%`, top: `calc(${a.y * 100}% - ${a.r * 100 / aspect}%)`,
+                width: `${a.r * 200}%`, aspectRatio: '1', borderRadius: '50%',
+                border: '4px solid var(--terracotta-dark)', boxShadow: '0 0 0 3px var(--white)', pointerEvents: 'none',
+              }} />
+            )))}
+            {miss && (
+              <span key={miss.n} aria-hidden style={{
+                position: 'absolute', left: `${miss.x * 100}%`, top: `${miss.y * 100}%`, transform: 'translate(-50%, -50%)',
+                fontFamily: 'var(--font-body)', fontWeight: 700, fontSize: '12px', lineHeight: 1.3, color: 'var(--ink)',
+                background: 'var(--white)', borderRadius: 'var(--radius-pill)', padding: '3px 8px', pointerEvents: 'none',
+              }}>not there</span>
+            )}
+          </div>
+          <p role="status" style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, color: 'var(--ink-muted)', margin: '10px 0 8px' }}>
+            {found.length} of {tells.length} found
+          </p>
+          {/* The space is held from the first tap. On a wall the widget zooms to
+              fit the screen, so a row of labels appearing would shrink the
+              picture between one tap and the next, and the next tap would land
+              somewhere else. Nothing on the slide moves while the class plays. */}
+          {(
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, justifyContent: 'center', alignContent: 'flex-start', maxWidth: '620px', minHeight: tells.length > 1 ? 84 : 40, margin: '0 auto 10px' }}>
+              {found.filter(i => tells[i]).map(i => (
+                <span key={i} style={{ fontFamily: 'var(--font-body)', fontWeight: 700, fontSize: 'var(--text-sm)', color: 'var(--ink)', background: 'var(--butter-lt)', border: '1.5px solid var(--butter)', borderRadius: 'var(--radius-pill)', padding: '6px 12px' }}>{tells[i].label}</span>
+              ))}
+            </div>
+          )}
+        </>
+      )}
+
+      <div style={{ display: 'flex', gap: 10, justifyContent: 'center', flexWrap: 'wrap', marginTop: 10 }}>
+        {round.kind !== 'audio' && found.length < tells.length && (
+          <button type="button" onClick={() => setFound(tells.map((_, i) => i))} style={{
+            fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)',
+            background: 'var(--white)', border: '1.5px solid var(--ink)', borderRadius: 'var(--radius-btn)', padding: '12px 20px',
+            minHeight: 44, cursor: 'pointer', boxShadow: '0 4px 0 var(--ink)',
+          }}>
+            Show the rest
+          </button>
+        )}
+        {next}
+      </div>
+    </div>
+  )
+}
+
 type WidgetProps = { config: Record<string, unknown>; kidMode?: boolean }
 const INTERACTIVES: Record<string, React.ComponentType<WidgetProps>> = {
   'verdict-sort': VerdictSort as React.ComponentType<WidgetProps>,
@@ -789,6 +937,7 @@ const INTERACTIVES: Record<string, React.ComponentType<WidgetProps>> = {
   'spread-race': SpreadRace as React.ComponentType<WidgetProps>,
   'class-tally': ClassTally as React.ComponentType<WidgetProps>,
   'passport-page': PassportBeat as React.ComponentType<WidgetProps>,
+  'spot-the-fake': SpotTheFake as React.ComponentType<WidgetProps>,
 }
 
 // PROJECTOR, THE SECOND ATTEMPT, and the first one is worth recording because
