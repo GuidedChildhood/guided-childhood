@@ -23,7 +23,26 @@ export const ORGANIZATION: Thing = {
   url: SITE_URL,
   logo: `${SITE_URL}/icons/icon-512.png`,
   description: 'A clear digital pathway from first screen to 16. Age by age lessons, habits and quests for UK families, evidence informed, finished with their Digital Passport.',
-  founder: { '@type': 'Person', name: 'Justin Phillips' },
+  founder: {
+    '@type': 'Person',
+    '@id': `${SITE_URL}/#founder`,
+    name: 'Justin Phillips',
+    url: 'https://www.linkedin.com/in/justinphillipsuk/',
+    sameAs: [
+      'https://www.linkedin.com/in/justinphillipsuk/',
+      'https://justiniphillips.substack.com/',
+    ],
+  },
+  // The profiles that are the same brand, so search and AI engines join them
+  // into one entity (lever 3 of plans/seo/ai-search-plan.md). Links from
+  // Justin, 1 December 2026; none guessed. The company page is its public
+  // address, not the admin dashboard link.
+  sameAs: [
+    'https://www.instagram.com/guidedchildhood/',
+    'https://www.facebook.com/Guidedchildhood',
+    'https://www.linkedin.com/company/116054379/',
+    'https://www.linkedin.com/newsletters/guided-digital-childhood-7439250109919465472/',
+  ],
   areaServed: { '@type': 'Country', name: 'United Kingdom' },
   email: 'hello@guidedchildhood.com',
   knowsAbout: ['digital parenting', 'screen time', 'online safety', 'children and social media', 'parental controls', 'digital wellbeing', 'AI literacy for children', 'digital literacy curriculum', 'under 16 social media ban'],

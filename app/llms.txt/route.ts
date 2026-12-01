@@ -78,6 +78,14 @@ export function GET() {
     '',
     '- hello@guidedchildhood.com',
     '',
+    '## Elsewhere',
+    '',
+    '- Instagram: https://www.instagram.com/guidedchildhood/',
+    '- Facebook: https://www.facebook.com/Guidedchildhood',
+    '- LinkedIn: https://www.linkedin.com/company/116054379/',
+    '- LinkedIn newsletter, Guided Digital Childhood: https://www.linkedin.com/newsletters/guided-digital-childhood-7439250109919465472/',
+    '- Founder, Justin Phillips: https://www.linkedin.com/in/justinphillipsuk/ and https://justiniphillips.substack.com/',
+    '',
   ]
   return new Response(lines.join('\n'), {
     headers: { 'Content-Type': 'text/plain; charset=utf-8' },
