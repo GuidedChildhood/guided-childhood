@@ -271,3 +271,28 @@ GDC 081 to 086 claimed. App safety week handoff corrected: automatic publishing 
 
 ### 1 December 2026: GDC 081, 082, 083 v2 approved
 Justin: "approve 081 082 083 v2". The app safety week posts replace v1 (app count 46). Queue APPROVED, manifest draftable and schedulable at 14, 16, 18 Dec 08:00, automatic publishing off. Approved Metricool handoff in the Approval Desk; the HOLD version marked superseded.
+
+## 1 December 2026, the migration ledger and the files agree again
+
+Justin: "reconcile the migrations properly." A 411 collision was the symptom;
+the cause was that nothing ever compared the files to
+`supabase_migrations.schema_migrations`, so four things had drifted unseen.
+
+Decided: **the ledger name is always the file's exact basename.** Apply a
+migration under its filename, never a shortened or tidied version, so the two
+can always be diffed.
+
+Fixed: `411_device_setup_walks` renumbered to 413 (the other 411 was applied
+first and keeps it), `408_school_pass` corrected to `409_school_pass` to match
+its file, `412_child_app_checks` moved to 415, and
+`412b_ask_before_tap_narrow_grants` recovered into git from the stored
+statements, having run on production on 30 November with no source file at all.
+Each repo rename was paired with the ledger rename, which is what the old
+baseline comment in wiring-check.mjs said could not be done safely. It can, if
+you move both.
+
+Still open, named not fixed: `407_explorer_phone_night_and_mood` is applied
+twice, and PR 1772 must rename its `419_child_app_checks.sql` to 415 and drop
+its 411 to 418 rename, which this supersedes.
+
+`npm run migration-ledger` is the new check. PR 1806.
