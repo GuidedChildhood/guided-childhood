@@ -361,8 +361,8 @@
    "origin": {
     "kind": "completion queue",
     "sourceDoc": "https://docs.google.com/document/d/18pD122PNFNV3s2PDMTQ_mUuEaL2sgZJkvFa3bTBoIE4/edit",
-    "slot": "Fri 11 Dec 08:00",
-    "note": "Around four in ten, never 38 or 40 percent: YouGov's article and table disagree. Never say the same parents gave both answers.",
+    "slot": "Mon 28 Dec 08:00",
+    "note": "Around four in ten, never 38 or 40 percent: YouGov's article and table disagree. Never say the same parents gave both answers. Moved 1 Dec by Justin from Fri 11 Dec to Mon 28 Dec 08:00 (keeps three a week).",
     "textIsIn": "the source document; use it exactly as approved"
    },
    "complete": true
@@ -605,9 +605,9 @@
    "complete": true
   }
  ],
- "version": "249d86752c5b",
- "generatedAt": "2026-12-01T09:38:50.694Z",
- "sourceCommit": "39ed8b4dd94f85fb6fd5f502d56c3c04290f077f",
+ "version": "918f77389a75",
+ "generatedAt": "2026-12-01T10:00:16.962Z",
+ "sourceCommit": "9f43f3bff01bf8595cfc2d6a195383a0019dab5c",
  "counts": {
   "posts": 14,
   "complete": 12,

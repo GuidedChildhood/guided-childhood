@@ -1,0 +1,7 @@
+UPDATE FOR CHATGPT, 1 DECEMBER 2026 (second note)
+
+Justin moved GDC 067 (YouGov, parents back the ban) from Fri 11 Dec to MON 28 DEC 08:00. Same approved text: https://docs.google.com/document/d/18pD122PNFNV3s2PDMTQ_mUuEaL2sgZJkvFa3bTBoIE4/edit . If you already booked it for 11 Dec, move the booking to 28 Dec 08:00 and keep automatic publishing OFF. Its family Instagram and Facebook versions move to the same week.
+
+The 13 Dec newsletter LinkedIn promo is no longer on hold: the week of 7 Dec is now 062 (Mon), 063 (Wed) and the newsletter (Sun), three in all. Book it with the other promos.
+
+The handoff "HANDOFF FOR CHATGPT 1 Dec" and the manifest are updated to match. Use the newest "GDC HANDOFF MANIFEST, CURRENT.json"; the earlier one is marked SUPERSEDED.
