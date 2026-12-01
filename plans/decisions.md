@@ -352,3 +352,10 @@ Justin: "move 067 to next week", then chose Mon 28 Dec 08:00 (the week of 14 Dec
 - Scope is the ten DiGi shorts in `content/child-films/tiktok-batch-1` and `tiktok-batch-2`, to the Guided Childhood TikTok and the family Instagram. Everything else in Metricool stays ChatGPT's, and automatic publishing stays off for it.
 - Why: the Higgsfield publish form would not post from Justin's app, and this session has no browser signed in to either account.
 - Not done yet: the Metricool connector has to be installed by Justin in claude.ai before anything can be booked. PR 1823.
+## 1 December 2026: Quests, one To do today card and two reviews acted on
+
+- Justin: Quests "needs to be super simple to see what needs doing". Quests home now opens on To do today (asks for screen time, ticks waiting, jobs left per child with Remind, a child with no jobs, the chart), with the deal in one line. PRs 1807, 1809, 1810, no migration.
+- Two read only reviews (parent side, child app) ran and their small findings were applied: a refused timer names the job, the child's tab is Jobs, a tick is seen to land, a plain Homework job comes first, the gate count uses the timer's own due today rule.
+- Round 3 (this PR): the long list under the tiles folds behind "More in Quests" and opens itself when a row has a badge; jobs set for everyone are now reminded (they were never read by the reminder job).
+- Left as it is on purpose: the Bonus row on a fridge photo is the child's to enjoy and is not read as a tick.
+- Data: Alma added to Justin's account (the one with Teo and Olga) at his ask, born 15 January 2015.
