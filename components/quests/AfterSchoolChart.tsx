@@ -3,7 +3,7 @@ import { HAPPY, CRAYON } from '@gc/shared/happy-news'
 import { jobIconFor } from '@/lib/quests/job-icon'
 import { CHART_DAYS, chartSizing, type ChartSection } from '@/lib/quests/after-school'
 import { formatWeekBeginning } from '@/lib/quests/star-week'
-import { decorForWeek, type ChartTip } from '@/lib/quests/chart-extras'
+import { decorForWeek, chartMonth, countdownForWeek, type ChartTip } from '@/lib/quests/chart-extras'
 import ChartDecor from '@/components/quests/ChartDecor'
 
 // One child's star chart on one A4 sheet (the After school list, round 2,
@@ -21,6 +21,9 @@ import ChartDecor from '@/components/quests/ChartDecor'
 export const DAY_COLOURS = [HAPPY.coral, HAPPY.sky, HAPPY.butterDark, HAPPY.green, CRAYON.pink, CRAYON.teal, HAPPY.butter]
 export const DAY_TEXT = [HAPPY.cream, HAPPY.cream, HAPPY.cream, HAPPY.cream, HAPPY.ink, HAPPY.ink, HAPPY.ink]
 const TITLE_COLOURS = [HAPPY.coral, HAPPY.sky, HAPPY.butterDark, HAPPY.green, HAPPY.ink]
+// December's sheet wears Christmas colours on its title (Justin, 1 December
+// 2026: "this is in December so should have Christmas happy news style").
+const FESTIVE_TITLE = [HAPPY.coral, HAPPY.green, HAPPY.butterDark]
 
 const SECTION_ICON: Record<ChartSection['key'], 'sun' | 'lock' | 'bed' | 'star'> = { morning: 'sun', after: 'lock', evening: 'bed', other: 'star', bonus: 'star' }
 
@@ -60,13 +63,13 @@ export function Star({ colour, waiting = false }: { colour: string; waiting?: bo
 }
 
 /** The title, one colour per letter, the way the reference chart does it. */
-function RainbowTitle({ text }: { text: string }) {
+function RainbowTitle({ text, colours = TITLE_COLOURS }: { text: string; colours?: string[] }) {
   let n = 0
   return (
     <>
       {[...text].map((ch, i) => {
         if (ch === ' ') return <span key={i}> </span>
-        const colour = TITLE_COLOURS[n++ % TITLE_COLOURS.length]
+        const colour = colours[n++ % colours.length]
         return <span key={i} style={{ color: colour }}>{ch}</span>
       })}
     </>
@@ -101,17 +104,21 @@ export type AfterSchoolChartProps = {
    * long chart, which needs the room for rows.
    */
   tip?: ChartTip
+  /** For the birthday countdown; only the month and day are read. */
+  dateOfBirth?: string | null
 }
 
 // The two small wins at the top of next week's sheet.
 const PILL: React.CSSProperties = { display: 'inline-flex', alignItems: 'center', gap: '1cqw', background: HAPPY.butterLt, border: '0.3cqw solid var(--ink)', borderRadius: '5cqw', padding: '0.6cqw 2.2cqw', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: '2.4cqw', color: 'var(--ink)', margin: 0 }
 
-export default function AfterSchoolChart({ name, sections, week, qr, live, today, lastWeek, streak, tip }: AfterSchoolChartProps) {
+export default function AfterSchoolChart({ name, sections, week, qr, live, today, lastWeek, streak, tip, dateOfBirth }: AfterSchoolChartProps) {
   // Room for the job rows once the title, day pills, section bands and the
   // footer have taken theirs, in container widths. A short list gets big
   // friendly rows; a long one shrinks to fit rather than spill onto page two.
-  const { rowH, box, compact } = chartSizing(sections)
+  const countdown = countdownForWeek(week, dateOfBirth)
+  const { rowH, box, compact } = chartSizing(sections, !!countdown)
   const decor = decorForWeek(week)
+  const festive = chartMonth(week) === 11
   // Two lines only when two lines fit the row; a tight chart drops to one
   // line, so a long job name never runs into the row below it.
   const lines = rowH >= 5.5 ? 2 : 1
@@ -123,13 +130,13 @@ export default function AfterSchoolChart({ name, sections, week, qr, live, today
       <style>{`.asc-ico svg { width: 100% !important; height: 100% !important; display: block; }`}</style>
 
       <h2 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: `${Math.min(8.6, 140 / title.length)}cqw`, lineHeight: 1, letterSpacing: '-0.02em', textAlign: 'center', margin: '0 0 1.2cqw', whiteSpace: 'nowrap' }}>
-        <RainbowTitle text={title} />
+        <RainbowTitle text={title} colours={festive ? FESTIVE_TITLE : TITLE_COLOURS} />
       </h2>
       {/* The week, with this month's Happy News decoration either side. */}
       <p style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '2.4cqw', fontFamily: 'var(--font-mono)', fontSize: '2.1cqw', fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--ink-soft)', margin: '0 0 2.4cqw' }}>
-        <ChartDecor motifs={decor} size={4.2} />
+        <ChartDecor motifs={decor} size={festive ? 5.4 : 4.2} />
         <span>Week beginning {formatWeekBeginning(week)}</span>
-        <ChartDecor motifs={decor} size={4.2} flip />
+        <ChartDecor motifs={decor} size={festive ? 5.4 : 4.2} flip />
       </p>
       {((lastWeek ?? 0) > 0 || (streak ?? 0) >= 2) && (
         <div style={{ display: 'flex', justifyContent: 'center', flexWrap: 'wrap', gap: '1.2cqw', margin: '-1.2cqw 0 2cqw' }}>
@@ -158,6 +165,25 @@ export default function AfterSchoolChart({ name, sections, week, qr, live, today
         ))}
       </div>
 
+      {/* The countdown: sleeps left on each day of this week. */}
+      {countdown && (
+        <div aria-label={countdown.label} style={{ display: 'grid', gridTemplateColumns: '36% repeat(7, 1fr)', columnGap: '0.8cqw', alignItems: 'center', height: '4.2cqw', marginBottom: '0.8cqw' }}>
+          <span style={{ display: 'flex', alignItems: 'center', gap: '1cqw', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: '2.5cqw', color: 'var(--ink)', whiteSpace: 'nowrap' }}>
+            <ChartDecor motifs={[countdown.motif]} size={3.8} />
+            {countdown.label}
+          </span>
+          {countdown.days.map((n, i) => (
+            <span key={i} style={{ display: 'flex', justifyContent: 'center' }}>
+              {n === null ? null : n === 0 ? (
+                <ChartDecor motifs={[countdown.motif]} size={3.8} />
+              ) : (
+                <span style={{ minWidth: '4.6cqw', textAlign: 'center', border: `0.35cqw solid ${DAY_COLOURS[i]}`, borderRadius: '5cqw', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: '2.4cqw', lineHeight: '3.2cqw', color: 'var(--ink)' }}>{n}</span>
+              )}
+            </span>
+          ))}
+        </div>
+      )}
+
       {sections.map(s => (
         <section key={s.key} aria-label={s.title} style={{ marginBottom: '0.8cqw' }}>
           {s.key !== 'bonus' && (
@@ -181,9 +207,20 @@ export default function AfterSchoolChart({ name, sections, week, qr, live, today
                 <span className="asc-ico" style={{ width: `${Math.min(6, rowH - 1.6)}cqw`, height: `${Math.min(6, rowH - 1.6)}cqw`, flexShrink: 0, display: 'inline-flex' }}>
                   <HappyIcon name={jobIconFor(r.emoji, r.title)} size={40} />
                 </span>
-                <span style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: `${lines === 1 ? Math.min(label, Math.max(2.1, 56 / (r.title.length + (s.key === 'bonus' ? 7 : 0)))) : label}cqw`, lineHeight: 1.12, color: 'var(--ink)', overflow: 'hidden', display: '-webkit-box', WebkitLineClamp: lines, WebkitBoxOrient: 'vertical', overflowWrap: 'anywhere' }}>
-                  {s.key === 'bonus' ? `Bonus: ${r.title.toLowerCase()}` : r.title}
-                </span>
+                {(() => {
+                  // On a tight row, a name that fits one line gets one; a long
+                  // one takes two small lines rather than losing its end
+                  // (Justin, 1 December 2026: the bonus row read "something...").
+                  const text = s.key === 'bonus' ? `Bonus: ${r.title.toLowerCase()}` : r.title
+                  const one = Math.min(label, 44 / text.length)
+                  const two = lines === 2 || one < 2.3
+                  const size = lines === 2 ? label : two ? Math.min(label, Math.max(1.75, (rowH - 0.5) / 2.3)) : one
+                  return (
+                    <span style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: `${size}cqw`, lineHeight: 1.12, color: 'var(--ink)', overflow: 'hidden', display: '-webkit-box', WebkitLineClamp: two ? 2 : 1, WebkitBoxOrient: 'vertical', overflowWrap: 'anywhere' }}>
+                      {text}
+                    </span>
+                  )
+                })()}
               </span>
               {r.days.map((due, i) => (
                 <span key={i} style={{ display: 'flex', justifyContent: 'center' }}>

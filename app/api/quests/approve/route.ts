@@ -160,7 +160,7 @@ export async function POST(req: NextRequest) {
   if (Array.isArray(body.ticks)) {
     const result = await approveDatedTicks(supabase, user.id, body.ticks as unknown[], typeof child_id === 'string' ? child_id : null, body.source === 'app' ? 'app' : 'fridge')
     if ('error' in result) return NextResponse.json({ error: result.error }, { status: result.status })
-    return NextResponse.json({ ok: true, approved: result.approved })
+    return NextResponse.json({ ok: true, approved: result.approved, minutes: result.minutes })
   }
 
   // Parent ticks directly from the dashboard (printed sheet flow)
@@ -307,7 +307,7 @@ async function approveDatedTicks(
   // Where the ticks came from, for the child's message only: the fridge photo
   // ("put your chart in the app") or a tap on the chart in the parent's app.
   source: 'fridge' | 'app' = 'fridge',
-): Promise<{ approved: number } | { error: string; status: number }> {
+): Promise<{ approved: number; minutes: number } | { error: string; status: number }> {
   // The same day key the child's tick and the screen gate use, so a box
   // confirmed for today is the tick the gate looks for.
   const today = new Date().toISOString().slice(0, 10)
@@ -367,10 +367,14 @@ async function approveDatedTicks(
     perChild.set(target, tally)
   }
 
+  // The screen time these ticks earned, for the parent's own confirmation
+  // ("Teo has earned 25 minutes"), counted even if the push below fails.
+  let earned = 0
   for (const [childId, tally] of perChild) {
     try {
       const who = senderWord(await readCallsGrownUp(createAdminClient(), childId))
       const minutes = tally.stars * await getChildStarRate(createAdminClient(), userId, childId)
+      earned += minutes
       await pushToChild(
         createAdminClient(), userId, childId,
         source === 'app' ? `${who} ticked your chart ✅` : `${who} put your chart in the app ✅`,
@@ -382,5 +386,5 @@ async function approveDatedTicks(
     await payDayStarIfComplete(supabase, userId, childId)
     await celebrateStreakIfComplete(supabase, userId, childId)
   }
-  return { approved }
+  return { approved, minutes: earned }
 }

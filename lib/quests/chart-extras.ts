@@ -51,10 +51,63 @@ const MONTH_DECOR: DecorMotif[][] = [
  * asked "where is the December Christmas theme".
  */
 export function decorForWeek(week: string): DecorMotif[] {
+  return MONTH_DECOR[chartMonth(week)]
+}
+
+/** The month a chart week belongs to, January 0, read off its Thursday. */
+export function chartMonth(week: string): number {
   const thursday = new Date(`${week}T12:00:00Z`)
-  if (Number.isNaN(thursday.getTime())) return MONTH_DECOR[0]
+  if (Number.isNaN(thursday.getTime())) return 0
   thursday.setUTCDate(thursday.getUTCDate() + 3)
-  return MONTH_DECOR[thursday.getUTCMonth()]
+  return thursday.getUTCMonth()
+}
+
+// ── The countdown ────────────────────────────────────────────────────────
+//
+// "If in December a countdown to Christmas, only days to go? Halloween month
+// etc." (Justin, 1 December 2026). One small row under the day pills: how many
+// sleeps are left on each day of this week, so the number is right whichever
+// morning a child looks at the fridge. Add a day to this list and its month
+// gets a countdown. The child's own birthday joins them when we hold a date of
+// birth (migration 083): only its month and day are read, and whichever day
+// comes soonest is the one the sheet counts down to.
+const COUNTDOWNS: { month: number; day: number; label: string; motif: DecorMotif }[] = [
+  { month: 9, day: 31, label: 'Sleeps to Halloween', motif: 'pumpkin' },
+  { month: 11, day: 25, label: 'Sleeps to Christmas', motif: 'tree' },
+]
+
+/** Container widths the countdown row takes on the sheet. */
+export const COUNTDOWN_ROOM = 5
+
+export type ChartCountdown = { label: string; motif: DecorMotif; days: (number | null)[] }
+
+/**
+ * Sleeps left on each day of a chart week, Monday first: 0 on the day itself,
+ * null once it has passed. Nothing unless the day falls within the month
+ * before it, so a sheet only counts down to something a child can feel coming.
+ */
+export function countdownForWeek(week: string, dateOfBirth?: string | null): ChartCountdown | null {
+  const monday = Date.parse(`${week}T12:00:00Z`)
+  if (Number.isNaN(monday)) return null
+  const born = /^\d{4}-(\d{2})-(\d{2})/.exec(dateOfBirth ?? '')
+  const all = born
+    ? [...COUNTDOWNS, { month: Number(born[1]) - 1, day: Number(born[2]), label: 'Sleeps to your birthday', motif: 'star' as DecorMotif }]
+    : COUNTDOWNS
+  let best: ChartCountdown | null = null
+  let soonest = Infinity
+  for (const c of all) {
+    // The next time the day comes round, seen from this Monday.
+    const year = new Date(monday).getUTCFullYear()
+    let target = Date.UTC(year, c.month, c.day, 12)
+    if (target < monday) target = Date.UTC(year + 1, c.month, c.day, 12)
+    const days = Array.from({ length: 7 }, (_, i) => {
+      const sleeps = Math.round((target - (monday + i * 86_400_000)) / 86_400_000)
+      return sleeps >= 0 && sleeps <= 31 ? sleeps : null
+    })
+    const first = days.find(d => d !== null)
+    if (first !== undefined && first !== null && first < soonest) { soonest = first; best = { label: c.label, motif: c.motif, days } }
+  }
+  return best
 }
 
 // ── The Planet Friend's bubble ───────────────────────────────────────────

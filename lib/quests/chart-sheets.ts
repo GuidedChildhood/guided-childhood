@@ -19,7 +19,7 @@ export async function gatherChartSheets(
   childId: string | null,
 ): Promise<{ sheets: AfterSchoolSheet[]; week: string }> {
   const [{ data: kids }, { data: quests }] = await Promise.all([
-    supabase.from('children').select('id, name, age_band').eq('parent_id', userId).order('created_at'),
+    supabase.from('children').select('id, name, age_band, date_of_birth').eq('parent_id', userId).order('created_at'),
     supabase.from('family_quests').select('*')
       .eq('user_id', userId).eq('active', true),
   ])
@@ -78,7 +78,7 @@ export async function gatherChartSheets(
     const qr = await QRCode.toString(`${APP_ORIGIN}/dashboard/quests/after-school?child=${encodeURIComponent(k.id as string)}#photo`, {
       type: 'svg', margin: 0, errorCorrectionLevel: 'M', color: { dark: '#1A1A2E', light: '#FFFFFF' }, // hex-ok: QR code SVG string, a custom property cannot reach inside it
     }).catch(() => null)
-    return { id: k.id as string, name: (k.name as string) || 'Your child', sections, qr, lastWeek: doneLastWeek.get(k.id as string) ?? 0, streak: photoStreak(photoWeeks.get(k.id as string) ?? [], priorWeek), live: live.get(k.id as string), tip: chartTip(k.age_band as string | null, week) }
+    return { id: k.id as string, name: (k.name as string) || 'Your child', sections, qr, lastWeek: doneLastWeek.get(k.id as string) ?? 0, streak: photoStreak(photoWeeks.get(k.id as string) ?? [], priorWeek), live: live.get(k.id as string), tip: chartTip(k.age_band as string | null, week), dateOfBirth: (k.date_of_birth as string | null) ?? null }
   }))
   return { sheets, week }
 }

@@ -12,7 +12,7 @@ import JobsChartBoard, { type BoardRowExtra, type BoxState } from '@/components/
 import type { PickerJob } from '@/components/quests/JobPicker'
 import { jobIconFor } from '@/lib/quests/job-icon'
 import { starWeekStart } from '@/lib/quests/star-week'
-import { STARTER_JOBS, chartTip } from '@/lib/quests/chart-extras'
+import { STARTER_JOBS, chartTip, countdownForWeek } from '@/lib/quests/chart-extras'
 import {
   HOMEWORK_CHIPS, HOME_CHIPS, LIST_JOB_STARS, emojiForTitle, listFor, onList, chartSectionsFor, chartSlot, weekDates, norm, chartDays, CHART_DAYS,
   type ChartSlot,
@@ -37,7 +37,7 @@ import {
 // gate that already exists lets the timer start once the list is done. Nothing
 // on this page grants or refuses screens itself.
 
-type Child = { id: string; name: string; age_band?: string | null }
+type Child = { id: string; name: string; age_band?: string | null; date_of_birth?: string | null }
 type Tick = { id: string; quest_id: string; child_id: string | null; tick_date: string; status: string }
 type Quest = ListQuest & { stars?: number | null; schedule_days?: number[] | null; steps?: string[] | null }
 
@@ -225,7 +225,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
       const res = await fetch('/api/quests', { cache: 'no-store' })
       if (!res.ok) throw new Error('load')
       const d = await res.json()
-      const kids: Child[] = (d.children ?? []).map((c: Child) => ({ id: c.id, name: c.name, age_band: c.age_band ?? null }))
+      const kids: Child[] = (d.children ?? []).map((c: Child) => ({ id: c.id, name: c.name, age_band: c.age_band ?? null, date_of_birth: c.date_of_birth ?? null }))
       setChildren(kids)
       setQuests(d.quests ?? [])
       setTicks(d.ticks ?? [])
@@ -970,11 +970,11 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
         {showSheet && active && (
           <div style={{ display: 'flex', flexDirection: 'column', gap: 14, marginTop: 8 }}>
             <div style={{ maxWidth: 420, width: '100%', margin: '0 auto', border: 'var(--edge)', borderRadius: 12, overflow: 'hidden', boxShadow: 'var(--lift)', background: 'var(--white)' }}>
-              <AfterSchoolChart name={child?.name ?? 'Your child'} sections={sections} week={starWeekStart()} qr={qr} live={live} tip={tip} />
+              <AfterSchoolChart name={child?.name ?? 'Your child'} sections={sections} week={starWeekStart()} qr={qr} live={live} tip={tip} dateOfBirth={child?.date_of_birth} />
             </div>
             {withStars && (
               <div style={{ maxWidth: 420, width: '100%', margin: '0 auto', border: 'var(--edge)', borderRadius: 12, overflow: 'hidden', boxShadow: 'var(--lift)', background: 'var(--white)' }}>
-                <StarCutSheet name={child?.name ?? 'Your child'} sections={sections} />
+                <StarCutSheet name={child?.name ?? 'Your child'} sections={sections} countdown={!!countdownForWeek(starWeekStart(), child?.date_of_birth)} />
               </div>
             )}
           </div>
@@ -1086,6 +1086,7 @@ function streakLine(n: number, name: string): string {
 function ChartPhoto({ childId, name, sunday = false, onSaved }: { childId: string; name: string; sunday?: boolean; onSaved: () => Promise<void> | void }) {
   const input = useRef<HTMLInputElement>(null)
   const [state, setState] = useState<'idle' | 'reading' | 'review' | 'saving' | 'done'>('idle')
+  const [minutes, setMinutes] = useState(0)
   const [proposed, setProposed] = useState<ProposedTick[]>([])
   const [keep, setKeep] = useState<Set<string>>(new Set())
   const [message, setMessage] = useState<string | null>(null)
@@ -1138,6 +1139,7 @@ function ChartPhoto({ childId, name, sunday = false, onSaved }: { childId: strin
     if (!res?.ok) { setMessage('Those ticks did not save. Try again.'); setState('review'); return }
     const d = await res.json().catch(() => ({}))
     setSaved(Number(d.approved ?? chosen.length))
+    setMinutes(Number(d.minutes ?? 0))
     setProposed([])
     setState('done')
     await onSaved()
@@ -1190,7 +1192,7 @@ function ChartPhoto({ childId, name, sunday = false, onSaved }: { childId: strin
         <>
           {state === 'done' && (
             <p role="status" style={{ ...BODY, color: 'var(--ink)', fontWeight: 700, background: 'var(--tint-green)', border: 'var(--edge)', borderRadius: 'var(--radius-tile)', padding: '10px 14px', marginBottom: 12 }}>
-              {saved} star{saved === 1 ? '' : 's'} added from the paper chart. The minutes are on {name}&apos;s timer, the passport is up to date, and their phone has been told.
+              {saved} star{saved === 1 ? '' : 's'} added from the paper chart. {minutes > 0 ? `${name} has earned ${minutes} minutes of screen time, ready on the timer.` : `The minutes are on ${name}'s timer.`} The passport is up to date and their phone has been told.
             </p>
           )}
           {streak > 0 && (state === 'done' || message) && (

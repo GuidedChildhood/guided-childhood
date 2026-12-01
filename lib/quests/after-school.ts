@@ -14,6 +14,8 @@
 // photo route need to agree on: the chips, which jobs count as the list, the
 // week's dates, and how a read of the photo is matched back to real jobs.
 
+import { COUNTDOWN_ROOM } from '@/lib/quests/chart-extras'
+
 export type ListChip = { title: string; emoji: string }
 
 /** Homework first, because that is the half that differs child to child. */
@@ -259,7 +261,7 @@ export function chartSectionsFor(quests: ChartQuest[], childId: string): ChartSe
     room -= rows.length
     if (rows.length) sections.push({ key: slot.key, title: slot.title, rows })
   }
-  sections.push({ key: 'bonus', title: 'Bonus stars', rows: [{ id: 'bonus', title: 'Something kind', emoji: '💛', days: CHART_DAYS.map(() => true) }] })
+  sections.push({ key: 'bonus', title: 'Bonus stars', rows: [{ id: 'bonus', title: 'Kind deed', emoji: '💛', days: CHART_DAYS.map(() => true) }] })
   return sections
 }
 
@@ -267,7 +269,7 @@ export function chartSectionsFor(quests: ChartQuest[], childId: string): ChartSe
  * Row height and star box size on the chart, in container widths. One copy, so
  * the cut out star sheet cuts stars the exact size of the boxes they go in.
  */
-export function chartSizing(sections: ChartSection[]): { rowH: number; box: number; compact: boolean } {
+export function chartSizing(sections: ChartSection[], countdown = false): { rowH: number; box: number; compact: boolean } {
   const rows = sections.reduce((n, s) => n + s.rows.length, 0)
   // What is left for job rows once the title, the day pills, a band per
   // section and the footer (the Planet Friend's bubble, then the three steps)
@@ -277,7 +279,8 @@ export function chartSizing(sections: ChartSection[]): { rowH: number; box: numb
   // left after the title, week line, pills, day row and footer; each headed
   // section costs 7. The bonus row has no header of its own.
   const headed = sections.filter(s => s.key !== 'bonus').length
-  let room = 71.5 - headed * 7
+  // A countdown week (sleeps to Christmas) gives a little room to that row.
+  let room = 71.5 - headed * 7 - (countdown ? COUNTDOWN_ROOM : 0)
   const compact = room / Math.max(1, rows) < 4.6
   if (compact) room += 14
   const rowH = Math.min(9.5, room / Math.max(1, rows))

@@ -1,4 +1,5 @@
 import type { ChartTip } from '@/lib/quests/chart-extras'
+import { countdownForWeek } from '@/lib/quests/chart-extras'
 import Link from 'next/link'
 import AfterSchoolChart from '@/components/quests/AfterSchoolChart'
 import StarCutSheet from '@/components/quests/StarCutSheet'
@@ -23,6 +24,8 @@ export type AfterSchoolSheet = {
   live?: Record<string, 'approved' | 'pending'>
   /** The Planet Friend's weekly bubble for this child's stage. */
   tip?: ChartTip
+  /** For the birthday countdown; only the month and day are read. */
+  dateOfBirth?: string | null
 }
 
 // A4 only (Justin, 30 November 2026: "it will have to be A4"). The sheet is
@@ -85,11 +88,11 @@ export default function AfterSchoolSheets({ sheets, week, back, autoPrint = fals
       {withJobs.map(s => (
         <div key={s.id}>
           <div className="asl-page">
-            <AfterSchoolChart name={s.name} sections={s.sections} week={week} qr={s.qr} lastWeek={s.lastWeek} streak={s.streak} live={s.live} tip={s.tip} />
+            <AfterSchoolChart name={s.name} sections={s.sections} week={week} qr={s.qr} lastWeek={s.lastWeek} streak={s.streak} live={s.live} tip={s.tip} dateOfBirth={s.dateOfBirth} />
           </div>
           {stars && (
             <div className="asl-page">
-              <StarCutSheet name={s.name} sections={s.sections} />
+              <StarCutSheet name={s.name} sections={s.sections} countdown={!!countdownForWeek(week, s.dateOfBirth)} />
             </div>
           )}
         </div>
