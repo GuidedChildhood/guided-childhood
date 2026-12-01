@@ -439,3 +439,7 @@ Justin: "move 067 to next week", then chose Mon 28 Dec 08:00 (the week of 14 Dec
 - Paying members had no DiGi cap. Now 50 messages a day per family (platform_config member_digi_daily_limit, migration 426, fallback 50), never shown until reached; the message says back tomorrow and names 999. The allowlist is never capped. Trial (3 a day) and school pass (10 in total) unchanged.
 - The model trial loses its monthly schedule (Justin): by hand every three months from a recurring calendar reminder starting 1 March 2027. Supersedes the monthly line above.
 - No paid tier at 8 questions for now: 2 parents sent 5 DiGi messages in the last 30 days, so there is nothing to price yet. PR 1858.
+
+## 1 December 2026: the DiGi safety MOT twice a year, live flags still weekly
+
+- The Monday eval run (cron digi-quality) now runs on 6 January and 6 July (Justin, to save model spend). Its free half, the count of live conversations the safety checker flagged, moved to a new weekly cron digi-live-flags that makes no model call, so a flagged real conversation still reaches Justin within a week. PR 1858.

@@ -119,6 +119,10 @@
     },
     {
       "path": "/api/cron/digi-quality",
+      "schedule": "30 6 6 1,7 *"
+    },
+    {
+      "path": "/api/cron/digi-live-flags",
       "schedule": "30 6 * * 1"
     },
     {
