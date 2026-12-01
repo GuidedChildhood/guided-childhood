@@ -119,6 +119,62 @@ function AddRow({ id, value, onChange, onSubmit, placeholder, busy }: { id: stri
   )
 }
 
+/**
+ * Swipe a row left to take it off, the way Reminders and Mail do it (Justin,
+ * 1 December 2026: "can we have like the Apple UX, swipe to delete task").
+ * Sliding left uncovers a Take off button under the row; tapping it removes
+ * the job. The swipe only uncovers, it never deletes by itself, because a
+ * thumb scrolling the page slides sideways by accident and a job gone from a
+ * child's app is not a small slip. Up and down still scrolls (pan-y). Edit
+ * list stays as the way to do the same thing without a swipe.
+ */
+const SWIPE_OPEN = 104
+function SwipeRow({ label, onRemove, disabled, children }: { label: string; onRemove: () => void; disabled?: boolean; children: React.ReactNode }) {
+  const [x, setX] = useState(0)
+  const [dragging, setDragging] = useState(false)
+  const start = useRef<{ x: number; y: number; from: number; horizontal: boolean | null } | null>(null)
+
+  function onTouchStart(e: React.TouchEvent) {
+    if (disabled) return
+    const t = e.touches[0]
+    start.current = { x: t.clientX, y: t.clientY, from: x, horizontal: null }
+  }
+  function onTouchMove(e: React.TouchEvent) {
+    const s = start.current
+    if (!s) return
+    const t = e.touches[0]
+    const dx = t.clientX - s.x, dy = t.clientY - s.y
+    // Decide once whether this finger is swiping the row or scrolling the page.
+    if (s.horizontal === null && (Math.abs(dx) > 8 || Math.abs(dy) > 8)) s.horizontal = Math.abs(dx) > Math.abs(dy)
+    if (!s.horizontal) return
+    setDragging(true)
+    setX(Math.max(-SWIPE_OPEN - 24, Math.min(0, s.from + dx)))
+  }
+  function onTouchEnd() {
+    if (start.current?.horizontal) setX(prev => (prev < -SWIPE_OPEN / 2 ? -SWIPE_OPEN : 0))
+    start.current = null
+    setDragging(false)
+  }
+  const open = x <= -SWIPE_OPEN / 2
+
+  return (
+    <div style={{ position: 'relative', overflow: 'hidden' }}>
+      <button
+        type="button" onClick={() => { setX(0); onRemove() }} tabIndex={open ? 0 : -1} aria-hidden={!open} aria-label={`Take ${label} off`}
+        style={{ position: 'absolute', top: 0, right: 0, bottom: 0, width: SWIPE_OPEN, minHeight: 44, border: 'none', borderLeft: 'var(--edge)', background: 'var(--coral-dark)', color: 'var(--white)', cursor: 'pointer', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-base)' }}
+      >
+        Take off
+      </button>
+      <div
+        onTouchStart={onTouchStart} onTouchMove={onTouchMove} onTouchEnd={onTouchEnd} onTouchCancel={onTouchEnd}
+        style={{ position: 'relative', background: 'inherit', transform: `translateX(${x}px)`, transition: dragging ? 'none' : 'transform 0.18s ease-out', touchAction: 'pan-y' }}
+      >
+        {children}
+      </div>
+    </div>
+  )
+}
+
 function Switch({ on, label, onClick, disabled }: { on: boolean; label: string; onClick: () => void; disabled?: boolean }) {
   // The button is the full 44px tap target; the drawn switch sits inside it.
   return (
@@ -787,7 +843,8 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
                   const key = `${r.id}|${todayIdx}`
                   return (
                     <div key={r.id} style={{ borderTop: i === 0 ? 'none' : HAIRLINE, background: state === 'approved' ? 'var(--tint-green)' : 'var(--white)' }}>
-                      <div style={{ ...ROW, gap: 10 }}>
+                      <SwipeRow label={r.title} onRemove={() => remove(q)} disabled={editing || !!busy}>
+                      <div style={{ ...ROW, gap: 10, background: state === 'approved' ? 'var(--tint-green)' : 'var(--white)' }}>
                         {editing ? (
                           <button type="button" aria-label={`Take ${r.title} off`} onClick={() => remove(q)} disabled={!!busy}
                             style={{ flexShrink: 0, width: 44, height: 44, borderRadius: '50%', border: 'var(--edge)', background: 'var(--pastel-pink)', cursor: 'pointer', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1 }}>
@@ -833,6 +890,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
                           )
                         })}
                       </div>
+                      </SwipeRow>
                       {isOpen && !editing && <div style={{ padding: '0 14px 14px' }}>{settingsFor(r.id)}</div>}
                     </div>
                   )
@@ -841,7 +899,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
             </div>
           ))}
           <p style={GROUP_FOOT}>
-            Tap a circle to tick today. Ticks from {name}&apos;s app wait here for your yes, and a photo of the paper chart lands here too. A day only ever counts once.
+            Tap a circle to tick today. Swipe a job left to take it off. Ticks from {name}&apos;s app wait here for your yes, and a photo of the paper chart lands here too. A day only ever counts once.
           </p>
         </>
       )}
