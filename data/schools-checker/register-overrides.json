@@ -5,7 +5,7 @@
     "applies_to: tokens for the applies_to engine (shared/schools-checker.ts). 'context' means it binds platforms or government, not schools; it shows as good to know.",
     "status: only where the rule in lib/schools-data/register.ts would get it wrong.",
     "effective_note: the wording for a row whose date is not a plain date.",
-    "public: false holds a row back until Justin has reviewed it. The five low confidence rows start false (brief, 30 November 2026).",
+    "public: false holds a row back until Justin has reviewed it. The five low confidence rows start false (brief, 30 November 2026). A low confidence row goes public only with an approved line naming who said so and when; the guard refuses it otherwise.",
     "text: replaces a public field. Used for the corrections found when the schools series re-verified the toolkit (handover, 30 November 2026): the line 'inspectors explore how pupils learn about online safety' sits under safeguarding for pupils with SEND, so as a general statement it overstates. The general line is 'leaders ensure that pupils are taught how to stay safe and keep others safe, including online' (toolkit v2.0, management of safeguarding)."
   ],
   "rows": {
@@ -70,7 +70,7 @@
     "OFSTED-04": { "topic": "ofsted", "applies_to": ["all"] },
     "OFSTED-05": { "topic": "ofsted", "applies_to": ["all"] },
 
-    "U16-01": { "topic": "u16_ban", "applies_to": ["context"], "public": false, "effective_note": "Expected spring 2027 (government announcement, 15 June 2026)" },
+    "U16-01": { "topic": "u16_ban", "applies_to": ["context"], "public": true, "approved": "Justin, 1 December 2026: show it, heads will look for the ban", "effective_note": "Expected spring 2027 (government announcement, 15 June 2026)" },
     "U16-02": { "topic": "u16_ban", "applies_to": ["context"], "effective_note": "Government says before Christmas 2026; not laid as at 30 November 2026" },
     "U16-03": { "topic": "u16_ban", "applies_to": ["context"], "public": false, "effective_note": "Within a year of July 2026, government says" },
     "CWSA-01": { "topic": "u16_ban", "applies_to": ["context"] },

@@ -7,7 +7,8 @@ PR 1802. Nothing is live until every box in part 1 and part 2 is ticked.
 - [ ] **ICO fee.** ico.org.uk, "Pay the data protection fee", for Guided Digital Childhood Ltd. About £52 a year, 15 minutes. (Also on the Command Centre as "ICO registration".)
 - [ ] **Mailchimp tracking off.** In every campaign and journey that sends to the schools audience: Settings, untick "Track opens" and "Track clicks". The privacy notice says we do not track opens or clicks, so this has to be true before launch.
 - [ ] **Resend tracking off.** Resend, Domains, guidedchildhood.com: open and click tracking both off.
-- [ ] **Read the register.** `requirements-register.md` in the schools-ofsted folder. Then tell Claude which of the five held rows to show: PHONE-04 (tougher phones wording, announced), U16-01 (the ban, spring 2027), U16-03 (further restrictions), CWSA-04 (the information sharing duty), PARENT-02 (screen time guidance for 5 to 16s). Recommendation: show U16-01, because heads will look for the ban and its wording is safe ("announced, not yet in force, expected spring 2027"); keep the other four hidden until they firm up.
+- [x] **The held rows.** Decided 1 December 2026: the ban row (U16-01, "announced, not yet in force, expected spring 2027") shows; PHONE-04, U16-03, CWSA-04 and PARENT-02 stay hidden until they firm up.
+- [ ] **Read the register.** `requirements-register.md` in the schools-ofsted folder, so the import can say "Reviewed by Justin Phillips on" with the day you read it.
 - [ ] **Read the copy aloud once.** The /check page, one school page, and the three automatic emails (`outreach-email.md` lists them).
 - [ ] **Pilot page.** It says five places, four left. You decided two local schools this spring. Say which is true and Claude will make the page match.
 

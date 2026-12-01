@@ -72,3 +72,4 @@ As planned, with these differences, each for a reason:
 - **Mailchimp off by default** for checker subscribers (`CHECKER_MAILCHIMP_TAG`). The list of record is `schools.rules_subscribers`.
 - **The emailed PDF carries no Ofsted outcome.** It gets forwarded; the panel stays on the page.
 - **Justin's daily note** goes in the 07:00 London quarter hour of the existing 15 minute cron, not a new cron.
+- **Held rows, decided by Justin on 1 December 2026:** U16-01 (the ban, expected spring 2027) is public; PHONE-04, U16-03, CWSA-04 and PARENT-02 stay hidden. A low confidence row can only go public with an `approved` line in the overrides; the guard refuses it otherwise.

@@ -39,6 +39,8 @@ export type RegisterOverride = {
   status?: Status
   effective_note?: string
   public?: boolean
+  /** Who approved a low confidence row going public, and when. */
+  approved?: string
   text?: Partial<Record<'requirement' | 'ofsted_looks_at' | 'evidence_to_show' | 'source_title', string>>
 }
 

@@ -52,7 +52,12 @@ for (const r of rows) {
 }
 
 // The low confidence rows start held back until Justin has reviewed them.
-for (const r of rows) if (r.confidence === 'low' && r.public) fail.push(`${r.id}: low confidence and public. Hold it (public: false) until it is rechecked.`)
+// A row Justin has read and approved may show, and the override says who and when.
+for (const r of rows) {
+  if (r.confidence === 'low' && r.public && !overrides[r.id]?.approved) {
+    fail.push(`${r.id}: low confidence and public with no approval. Hold it (public: false), or record who approved it ("approved" in register-overrides.json).`)
+  }
+}
 
 // The checker's own copy: the shared constants, and every file under the
 // checker's routes, its PDF and its letters.
