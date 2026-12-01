@@ -182,6 +182,12 @@ Titles only. Open the archive at the line number in its own index for the full e
 - Both weeks to 11 December are full, so 074 and 075 are reserve, written to the gap the picker named: start an argument, recruit strangers and the ban lane. Source: DSIT/Savanta, 15 July 2026, read in full; 16 claims checked, 1 corrected (a hypothetical must be 16 rule, asked before the ban). PR 1761.
 - Australia one year on dropped a second week (esafety.gov.au 503), Ofcom's harmful content report too (403). Justin could download both PDFs to unlock them.
 
+## 30 November 2026: Set it up with me (DiGi D)
+
+- Justin approved D. DiGi walks a parent through parental controls on ten walks (iPhone and iPad, Android and Family Link, Switch, Xbox, PlayStation, broadband for BT, Sky, Virgin Media and TalkTalk, Roblox, YouTube, TikTok, Snapchat), one step per screen, the exact path, a tick, matched to the age band, quoting the agreement line a step carries out.
+- Every step carries the maker's help page and the day it was read (lib/setup-with-me); a test fails a step with no source or a source off the maker's site. Roblox, TikTok, Snapchat and YouTube reuse the app safety guide and may not name a menu it does not.
+- Apple renamed everything in iOS 27 (14 September 2026): Screen Time Schedule, Time Allowances, Allowed Contacts. The walk uses the new names; support.xbox.com would not load, so Xbox uses Microsoft's family pages and leaves out age filters and chat.
+- Migration 411 (device_setup_walks): progress per screen, because a device_setup_progress row already means done to the passport. Finishing writes that row; DiGi checks back at 21 days, offers a walk when a device is added, and offers a recheck after a listed big update. PR 1769.
 ## 30 November 2026: DiGi F, Ask before you tap, in the child's app
 
 - Justin approved F. The child's Planet Friend offers six worries (scam, photo, stranger, mean, upset, download). Each one gives a reviewed answer per stage from the database (30 rows, migration 412) and one Tell my grown up button. It is not AI chat: no text box, no model, so no flag was needed.
@@ -268,3 +274,5 @@ GDC 081 to 086 claimed. App safety week handoff corrected: automatic publishing 
 - Justin: "build the spot the fake game next". It is a new `spot-the-fake` interactive, three tap rounds on the lesson's own fakes: the health scare picture (three giveaways), a still of the footballer clip (the mirrored tunnel walls), then the voice note with nothing to look at, ending on the three checks. Hits ring the giveaway, misses say "not there", and Show the rest reveals what is left.
 - It never teaches that a giveaway is always there, because round three has none, which matches the lesson's recap. No real photos and no new credits.
 - It takes 3 of the paper practice's 15 minutes, so ks3-12 stays 75 minutes. Migration 418 needs Migrate once merged. PR 1798.
+### 1 December 2026: GDC 081, 082, 083 v2 approved
+Justin: "approve 081 082 083 v2". The app safety week posts replace v1 (app count 46). Queue APPROVED, manifest draftable and schedulable at 14, 16, 18 Dec 08:00, automatic publishing off. Approved Metricool handoff in the Approval Desk; the HOLD version marked superseded.
