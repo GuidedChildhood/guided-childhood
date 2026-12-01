@@ -6,7 +6,7 @@ Justin, 30 November 2026: "build the next ideas D and E". Follows G, A, B and C
 | Feature | Branch | Migration |
 | --- | --- | --- |
 | D, Set it up with me | claude/digi-d-set-it-up-with-me | 418 |
-| E, The family online safety plan | claude/digi-e-safety-plan | 412 if needed |
+| E, The family online safety plan | claude/digi-e-safety-plan | 419 |
 
 ## D, Set it up with me
 
@@ -22,7 +22,7 @@ Justin, 30 November 2026: "build the next ideas D and E". Follows G, A, B and C
   topic it serves, so the walk says "your agreement says phones charge
   downstairs" beside the Downtime step. A stepped pathway, never lock everything.
 - One step per screen, tick when done, saved per device (new table, migration
-  411, because a device_setup_progress row already means "done" to the passport).
+  418, because a device_setup_progress row already means "done" to the passport).
   Finishing writes the existing done row, so the passport counts it.
 - DiGi checks back: a follow up three weeks after a walk is finished, an offer
   when a device is added, and a recheck offer after a big software update from a

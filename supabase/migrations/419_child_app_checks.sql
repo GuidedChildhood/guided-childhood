@@ -1,4 +1,4 @@
--- Guided Childhood, Migration 412
+-- Guided Childhood, Migration 419 (claimed as 412, renumbered on 1 December 2026 when another 412 landed first)
 -- The family online safety plan (DiGi feature E, Justin, 30 November 2026).
 -- Plan: plans/2026-11-30-digi-d-and-e-plan.md. PR 1772.
 --
