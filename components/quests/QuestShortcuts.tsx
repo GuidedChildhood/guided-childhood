@@ -248,9 +248,18 @@ export default function QuestShortcuts({ status }: { status?: BoardStatus }) {
   return (
     <>
       <SectionTiles tiles={tiles.slice(0, ACTIONS)} />
+      {/* Folded (1 December 2026). To do today now answers "what do I do",
+          so this list is the rest of Quests rather than the page itself, and
+          seven rows of it were a screen a parent scrolled past every day. It
+          opens itself when a row has something to say. */}
+      <details open={more.some(t => t.badge)} style={{ marginBottom: 18 }}>
+      <summary style={{ cursor: 'pointer', minHeight: 44, display: 'flex', alignItems: 'center', gap: 8, fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', color: 'var(--ink)', padding: '0 4px' }}>
+        More in Quests
+        <span style={{ fontFamily: 'var(--font-body)', fontWeight: 400, fontSize: 'var(--text-sm)', color: 'var(--ink-soft)' }}>rewards, printables, games, the deal</span>
+      </summary>
       <nav aria-label="More in Quests" style={{
         background: 'var(--white)', border: 'var(--edge)', boxShadow: 'var(--lift)',
-        borderRadius: 'var(--radius-card)', overflow: 'hidden', marginBottom: 18,
+        borderRadius: 'var(--radius-card)', overflow: 'hidden', marginTop: 8,
       }}>
         {more.map((t, i) => (
           <Link
@@ -296,6 +305,7 @@ export default function QuestShortcuts({ status }: { status?: BoardStatus }) {
           </Link>
         ))}
       </nav>
+      </details>
     </>
   )
 }

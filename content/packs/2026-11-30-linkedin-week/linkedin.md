@@ -50,7 +50,7 @@ Parents were asked too. 76 percent agreed.
 
 Teachers and youth workers: 83 percent.
 
-The survey was run by Savanta for the Department for Science, Innovation and Technology this spring. 9,017 children and young people aged 10 to 21 and 5,010 parents, both weighted to be nationally representative. The answers were collected before ministers announced the ban in June. The report came out in July, and I don't think enough people have read it.
+The survey was run by Savanta for the Department for Science, Innovation and Technology this spring. 9,017 children and young people aged 10 to 21 and 5,010 parents, both weighted to be nationally representative. The answers were collected before ministers announced the ban in June. The report came out in July.
 
 The children weren't saying leave it alone, though.
 
@@ -64,7 +64,7 @@ A child disagreeing with a rule made for them isn't evidence the rule is wrong. 
 
 But they're telling us something useful. They aren't asking for everything. They're describing steps. Some things now, more later, the risky features last.
 
-That's close to how we think about it at home. Our pathway moves a child on by what they can show they can do, not by the date on a birthday card.
+That's close to how we built Guided Childhood. Our pathway moves a child on by what they can show they can do, not by the date on a birthday card.
 
 The ban will set an age. It won't set the steps. That part is still with families and schools.
 
@@ -82,6 +82,24 @@ https://www.gov.uk/government/publications/childrens-wellbeing-online-social-med
 
 The pathway staged by readiness: the stage model and the three question stage
 check at `/starter-pack`, and the passport that records what a child can do.
+
+### VOICE REVIEW
+
+```
+VOICE REVIEW, 1 December 2026, Claude Code
+Voice: Justin
+Guard: PASS (npm run ai-tells, post and first comment)
+Meter: mean 12.8 words, spread 80 percent (his 12.8, 79)
+Changed: "The report came out in July, and I don't think enough people have read it." to "The report came out in July." (an opinion he never gave, check 6)
+         "That's close to how we think about it at home." to "That's close to how we built Guided Childhood." (read as a family scene that is not in founder-context.md)
+Scenes: none
+Ten checks: 1 to 10 PASS (figures checked by the citation verifier 30 Nov, 16 claims, 1 corrected)
+Openings and endings: none like the last posts, no house tics (scripts/radar/openings.mjs)
+Read aloud: PASS
+Verdict: CHANGES MADE
+```
+
+APPROVED by Justin 1 December 2026 for Fri 4 Dec 08:00 (fourth post that week, his choice).
 
 ---
 
