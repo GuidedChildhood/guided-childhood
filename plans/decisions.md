@@ -271,6 +271,10 @@ Justin approved the safer version. A box on Ask before you tap; DIGI_MODEL only 
 - Justin: "two versions, over complicated, needs to all be one that matches app appearance". The After school page is now Jobs and star chart, and the chart IS the job list (components/quests/JobsChartBoard.tsx): After school first, then Other jobs, the same rows and day colours as the A4, in the app's cards. Tap a box to mark a day done, tap a dashed one to agree the child's tick, tap a filled one to take it back (new approve decision take_back, this star week only, quiet). Row settings: days, stars, before screens (moves the row between sections), take off. Common after school chips under section one, typed jobs and the age ranked JobPicker ideas under section two. PR 1795, no migration.
 - Folded in: bare /dashboard/quests/manage and /dashboard/printables/star-chart (signed in, with a child) and /dashboard/quests/print redirect here; Manage jobs keeps the two waiting tabs and one off jobs; waiting notifications now open ?tab=agree. A sheet printed mid week shows this week's agreed boxes filled.
 
+## 1 December 2026: DiGi plan Day 3, the evals can hold a conversation
+
+- EvalCase gains an optional history (earlier parent and DiGi turns, written out by hand so every version answers the same conversation). The runner sends it before the new message, and the rubric grader reads it, so a follow up can be judged against what was already said.
+- historyProblems checks every case alternates, starts with the parent and ends with DiGi, in the unit tests (CI), not on a Monday. No case uses it yet: the game invite turns arrive on Day 4.
 ### 1 December 2026: GDC 081, 082, 083 v2 approved
 Justin: "approve 081 082 083 v2". The app safety week posts replace v1 (app count 46). Queue APPROVED, manifest draftable and schedulable at 14, 16, 18 Dec 08:00, automatic publishing off. Approved Metricool handoff in the Approval Desk; the HOLD version marked superseded.
 
