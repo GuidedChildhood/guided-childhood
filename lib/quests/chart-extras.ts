@@ -12,7 +12,7 @@ import type { JobBand } from '@/lib/quests/job-time'
 // "Have the basic common jobs added as default." Offered in one tap on an
 // empty chart rather than added silently, because the after school ones hold
 // the screen timer and a parent should choose that, not discover it.
-export type StarterJob = { title: string; emoji: string; band: JobBand; blocks_screens: boolean; schedule: 'weekdays' | 'daily'; schedule_days?: number[] }
+export type StarterJob = { title: string; emoji: string; band?: JobBand; blocks_screens: boolean; schedule: 'weekdays' | 'daily' | 'weekend'; schedule_days?: number[] }
 
 export const STARTER_JOBS: StarterJob[] = [
   { title: 'Shoes, coat and bag away', emoji: '👟', band: 'after_school', blocks_screens: true, schedule: 'weekdays' },
@@ -30,6 +30,9 @@ export const STARTER_JOBS: StarterJob[] = [
   // The night before a school day: Sunday to Thursday.
   { title: 'Uniform ready for tomorrow', emoji: '👕', band: 'evening', blocks_screens: false, schedule: 'daily', schedule_days: [0, 1, 2, 3, 4] },
   { title: 'Brush teeth, night', emoji: '🦷', band: 'evening', blocks_screens: false, schedule: 'daily' },
+  // The weekend pair: out of the house, and play that is not a screen.
+  { title: 'An hour outside', emoji: '🌳', blocks_screens: false, schedule: 'weekend' },
+  { title: 'Play time, no screens', emoji: '🧩', blocks_screens: false, schedule: 'weekend' },
 ]
 
 // ── The month's decoration ───────────────────────────────────────────────

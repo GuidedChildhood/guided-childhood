@@ -690,7 +690,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
               <li key={j.title} style={{ display: 'flex', alignItems: 'center', gap: 10, fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)' }}>
                 <HappyIcon name={jobIconFor(j.emoji, j.title)} size={24} />
                 <span style={{ flex: 1, minWidth: 0 }}>{j.title}</span>
-                <span style={{ fontFamily: 'var(--font-body)', fontWeight: 600, fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', whiteSpace: 'nowrap' }}>{j.band === 'evening' ? 'Evening' : j.band === 'morning' ? 'Before school' : 'After school'}</span>
+                <span style={{ fontFamily: 'var(--font-body)', fontWeight: 600, fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', whiteSpace: 'nowrap' }}>{j.schedule === 'weekend' ? 'Weekend' : j.band === 'evening' ? 'Evening' : j.band === 'morning' ? 'Before school' : 'After school'}</span>
               </li>
             ))}
           </ul>
