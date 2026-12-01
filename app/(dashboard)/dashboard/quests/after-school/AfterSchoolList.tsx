@@ -6,6 +6,7 @@ import QRCode from 'qrcode'
 import HappyIcon from '@/components/kid/HappyIcon'
 import AfterSchoolChart from '@/components/quests/AfterSchoolChart'
 import StarCutSheet from '@/components/quests/StarCutSheet'
+import { HappyMasthead, WavyRule, Ribbon } from '@/components/kid/HappyNewsBits'
 import JobsChartBoard, { type BoardRowExtra, type BoxState } from '@/components/quests/JobsChartBoard'
 import JobPicker, { type PickerJob } from '@/components/quests/JobPicker'
 import { jobIconFor } from '@/lib/quests/job-icon'
@@ -392,12 +393,16 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
       <Link href="/dashboard/quests" style={{ display: 'inline-flex', alignItems: 'center', gap: 6, minHeight: 44, fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', textDecoration: 'none', fontFamily: 'var(--font-mono)', letterSpacing: '0.04em', margin: '-10px 0 2px' }}>
         ← Quests
       </Link>
-      <h1 style={{ fontSize: 'clamp(2rem, 7vw, 2.5rem)', fontWeight: 900, letterSpacing: '-0.03em', lineHeight: 1.05, margin: '0 0 6px' }}>
-        Jobs and star chart
-      </h1>
-      <p style={{ ...BODY, fontSize: 'var(--text-md)', marginBottom: 16 }}>
-        Every job on one chart, after school first. Tick it here, in the app or on the fridge.
-      </p>
+      {/* The Happy News front page (Justin, 1 December 2026: "make it happy
+          news"). The same paper masthead as the star chart builder, so the
+          page a parent opens every day wears the look he approved there. */}
+      <HappyMasthead
+        tone="paper"
+        kicker="The Star Chart Times"
+        title="Jobs and star chart"
+        sub="Every job on one chart, after school first. Tick it here, in the app or on the fridge."
+        style={{ margin: '0 0 16px' }}
+      />
 
       {/* The iOS segmented control: one segment per child. */}
       {children.length > 1 && (
@@ -609,7 +614,10 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
       </p>
 
       {/* ── Print: the same chart on paper ───────────────────────────── */}
-      <p style={GROUP_HEAD}>For the fridge</p>
+      <div style={{ margin: '30px 0 12px', textAlign: 'center' }}>
+        <WavyRule style={{ marginBottom: 12 }} />
+        <Ribbon>For the fridge</Ribbon>
+      </div>
       <div id="chart" style={{ ...GROUP, padding: 16 }}>
         <p style={{ ...BODY, marginBottom: 12 }}>
           The same chart on one A4 sheet, with {name}&apos;s jobs in the same order. Colour a star in or stick one on, and photograph it on Sunday.
