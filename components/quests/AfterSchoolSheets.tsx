@@ -32,7 +32,7 @@ export type AfterSchoolSheet = {
 
 // A4 only (Justin, 30 November 2026: "it will have to be A4"). The sheet is
 // the printable area inside the margin.
-const paper = { page: 'A4', margin: 8, w: 194, h: 281 } as const
+const paper = { page: 'A4', margin: 8 } as const
 
 export default function AfterSchoolSheets({ sheets, week, back, autoPrint = false, stars = true, safariPath = null }: {
   sheets: AfterSchoolSheet[]; week: string; back: string; autoPrint?: boolean; stars?: boolean
@@ -62,7 +62,16 @@ export default function AfterSchoolSheets({ sheets, week, back, autoPrint = fals
           html, body { background: var(--white) !important; }
           body { zoom: 1 !important; }
           .asl-print-wrap { max-width: none !important; padding: 0 !important; margin: 0 !important; }
-          .asl-page { width: ${paper.w}mm; height: ${paper.h}mm; max-width: none; margin: 0; border: none; border-radius: 0; box-shadow: none; overflow: hidden; display: flex; align-items: flex-start; justify-content: center; break-inside: avoid; break-after: page; page-break-after: always; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+          /* Sized by the page it lands on, never in millimetres (Justin, 1
+             December 2026, printing from Safari on his iPhone: the chart ran
+             off the right and the bottom and took four pages for two). Safari
+             on iOS ignores the page size and margin above and prints into its
+             own smaller area, so a sheet 194mm wide was simply cut off. The
+             sheet is as wide as whatever area it is given and keeps the A4
+             shape, so it is always whole and always one page. */
+          .asl-page { width: 100%; height: auto; max-width: none; margin: 0 auto; border: none; border-radius: 0; box-shadow: none; overflow: hidden; display: block; break-inside: avoid; page-break-inside: avoid; break-after: page; page-break-after: always; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+          /* iOS also prints its own footer inside the page, so leave it room. */
+          @supports (-webkit-touch-callout: none) { .asl-page { width: 92%; } }
           .asl-page > * { width: 100% !important; }
           .asl-print-wrap > div:last-child > .asl-page:last-child { break-after: auto; page-break-after: auto; }
         }
