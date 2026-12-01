@@ -121,17 +121,30 @@ export default function AfterSchoolChart({ name, sections, week, qr, live, today
   // footer have taken theirs, in container widths. A short list gets big
   // friendly rows; a long one shrinks to fit rather than spill onto page two.
   const countdown = countdownForWeek(week, dateOfBirth)
-  const { rowH, box, compact, lines, font, labelCol } = chartSizing(sections, !!countdown)
+  const { rowH, box, compact, lines, font, labelCol } = chartSizing(sections, !!countdown, (lastWeek ?? 0) > 0 || (streak ?? 0) >= 2)
   const theme = themeForWeek(week)
   const decor = theme.motifs
+  // Six drawings for the corners and the foot, in a fixed order.
+  const corner = Array.from({ length: 6 }, (_, i) => theme.extras[i % theme.extras.length])
   const grid = `${labelCol}% repeat(7, 1fr)`
   const title = `${name.toUpperCase()}'S STAR CHART`
 
   return (
-    <div className="asc-sheet" style={{ containerType: 'inline-size', width: '100%', aspectRatio: '210 / 297', background: 'var(--white)', boxSizing: 'border-box', padding: '4.5cqw 4.5cqw 3.5cqw', display: 'flex', flexDirection: 'column', overflow: 'hidden' }}>
+    <div className="asc-sheet" style={{ containerType: 'inline-size', width: '100%', aspectRatio: '210 / 297', background: 'var(--white)', boxSizing: 'border-box', padding: '4.5cqw 4.5cqw 3.5cqw', display: 'flex', flexDirection: 'column', overflow: 'hidden', position: 'relative' }}>
       <style>{`.asc-ico svg { width: 100% !important; height: 100% !important; display: block; }`}</style>
 
-      <h2 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: `${Math.min(8.6, 140 / title.length)}cqw`, lineHeight: 1, letterSpacing: '-0.02em', textAlign: 'center', margin: '0 0 1.2cqw', whiteSpace: 'nowrap' }}>
+      {/* The month in the top corners, either side of the title: the bigger
+          drawings of the month, tilted, the way the Happy News front page
+          scatters its stars and hearts. They sit in the margin the title
+          leaves, so they cost the chart no room. */}
+      <span aria-hidden style={{ position: 'absolute', left: '2cqw', top: '1.6cqw', display: 'flex', alignItems: 'flex-start', gap: '0.6cqw', transform: 'rotate(-8deg)' }}>
+        <ChartDecor motifs={[corner[0]]} size={8} /><span style={{ marginTop: '4.6cqw' }}><ChartDecor motifs={[corner[2]]} size={4.6} /></span>
+      </span>
+      <span aria-hidden style={{ position: 'absolute', right: '2cqw', top: '1.6cqw', display: 'flex', alignItems: 'flex-start', gap: '0.6cqw', transform: 'rotate(8deg)' }}>
+        <span style={{ marginTop: '4.6cqw' }}><ChartDecor motifs={[corner[3]]} size={4.6} /></span><ChartDecor motifs={[corner[1]]} size={8} />
+      </span>
+
+      <h2 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: `${Math.min(7.6, 112 / title.length)}cqw`, lineHeight: 1, letterSpacing: '-0.02em', textAlign: 'center', margin: '0.6cqw 0 1.4cqw', whiteSpace: 'nowrap' }}>
         <RainbowTitle text={title} colours={theme.title.map(c => THEME_COLOUR[c])} />
       </h2>
       {/* The week, with this month's Happy News decoration either side. */}
@@ -159,7 +172,9 @@ export default function AfterSchoolChart({ name, sections, week, qr, live, today
 
       {/* Day pills, one colour each. The first column is the job. */}
       <div style={{ display: 'grid', gridTemplateColumns: grid, columnGap: '0.8cqw', marginBottom: '1cqw' }}>
-        <span />
+        <span aria-hidden style={{ display: 'flex', alignItems: 'center', paddingLeft: '0.6cqw' }}>
+          <ChartDecor motifs={[corner[4], corner[5], corner[0], corner[1]].slice(0, labelCol > 44 ? 4 : 3)} size={3.4} />
+        </span>
         {CHART_DAYS.map((d, i) => (
           <span key={d} aria-current={live && today === i ? 'date' : undefined} style={{ background: DAY_COLOURS[i], color: DAY_TEXT[i], borderRadius: '1.6cqw 1.6cqw 0.6cqw 0.6cqw', textAlign: 'center', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: '2.3cqw', padding: '0.9cqw 0', letterSpacing: '0.04em', boxShadow: live && today === i ? '0 0 0 0.5cqw var(--ink)' : undefined }}>
             {d.toUpperCase()}
@@ -187,7 +202,7 @@ export default function AfterSchoolChart({ name, sections, week, qr, live, today
       )}
 
       {sections.map(s => (
-        <section key={s.key} aria-label={s.title} style={{ marginBottom: '0.8cqw' }}>
+        <section key={s.key} aria-label={s.title} style={{ marginBottom: '0.8cqw', display: 'flex', flexDirection: 'column', flex: '0 1 auto', minHeight: 0 }}>
           {s.key !== 'bonus' && (
           <div style={{ display: 'flex', alignItems: 'center', gap: '1.4cqw', background: SECTION_TINT[s.key], border: '0.3cqw solid var(--ink)', borderRadius: '1.6cqw', padding: '0.7cqw 1.6cqw', margin: '0.6cqw 0 0.6cqw' }}>
               <span className="asc-ico" style={{ width: '3.6cqw', height: '3.6cqw', display: 'inline-flex', flexShrink: 0 }}><HappyIcon name={SECTION_ICON[s.key]} size={28} /></span>
@@ -204,7 +219,7 @@ export default function AfterSchoolChart({ name, sections, week, qr, live, today
             </div>
           )}
           {s.rows.map(r => (
-            <div key={r.id} style={{ display: 'grid', gridTemplateColumns: grid, columnGap: '0.8cqw', alignItems: 'center', height: `${rowH}cqw`, ...(s.key === 'bonus' ? { background: SECTION_TINT.bonus, border: '0.3cqw solid var(--ink)', borderRadius: '1.6cqw', padding: '0 1.2cqw', marginTop: '1cqw', boxSizing: 'border-box' as const } : { borderBottom: '0.15cqw dashed var(--ink-light)' }) }}>
+            <div key={r.id} style={{ display: 'grid', gridTemplateColumns: grid, columnGap: '0.8cqw', alignItems: 'center', flex: `0 1 ${rowH}cqw`, minHeight: 0, ...(s.key === 'bonus' ? { background: SECTION_TINT.bonus, border: '0.3cqw solid var(--ink)', borderRadius: '1.6cqw', padding: '0 1.2cqw', marginTop: '1cqw', boxSizing: 'border-box' as const } : { borderBottom: '0.15cqw dashed var(--ink-light)' }) }}>
               <span style={{ display: 'flex', alignItems: 'center', gap: '1.3cqw', minWidth: 0 }}>
                 <span className="asc-ico" style={{ width: `${Math.min(6, rowH - 1.6)}cqw`, height: `${Math.min(6, rowH - 1.6)}cqw`, flexShrink: 0, display: 'inline-flex' }}>
                   <HappyIcon name={jobIconFor(r.emoji, r.title)} size={40} />
@@ -290,9 +305,12 @@ export default function AfterSchoolChart({ name, sections, week, qr, live, today
           </span>
         )}
       </div>
-      <p style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', gap: '2cqw', fontSize: '2.1cqw', color: 'var(--ink-soft)', margin: '1.2cqw 0 0' }}>
-        <span>{starMinutes ? <><b style={{ color: 'var(--ink)' }}>1 star = {starMinutes} minutes of screen time.</b> Snap it any day.</> : 'Snap it any day. Print a fresh chart each week.'}</span>
+      {/* The last line, with the month's drawings at both ends of the foot. */}
+      <p style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '1.6cqw', fontSize: '2.1cqw', color: 'var(--ink-soft)', margin: '1.2cqw 0 0' }}>
+        <ChartDecor motifs={[corner[2], corner[4]]} size={3.8} />
+        <span style={{ flex: 1, minWidth: 0 }}>{starMinutes ? <><b style={{ color: 'var(--ink)' }}>1 star = {starMinutes} minutes of screen time.</b> Snap it any day.</> : 'Snap it any day. Print a fresh chart each week.'}</span>
         <span style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: '2.6cqw', color: HAPPY.coral, flexShrink: 0 }}>You&apos;re doing amazing!</span>
+        <ChartDecor motifs={[corner[5], corner[3]]} size={3.8} flip />
       </p>
     </div>
   )

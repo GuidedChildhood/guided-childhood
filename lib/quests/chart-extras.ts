@@ -40,7 +40,7 @@ export const STARTER_JOBS: StarterJob[] = [
 // "The happy news design needs to be there for each week, so if in December
 // some happy news type decoration." Three drawn motifs a month, flanking the
 // week line on the sheet. Drawn in components/quests/ChartDecor.tsx.
-export type DecorMotif = 'snowflake' | 'tree' | 'bauble' | 'heart' | 'flower' | 'drop' | 'sun' | 'lolly' | 'leaf' | 'pencil' | 'pumpkin' | 'sparkle' | 'star'
+export type DecorMotif = 'holly' | 'cane' | 'gift' | 'stocking' | 'snowman' | 'bell' | 'snowflake' | 'tree' | 'bauble' | 'heart' | 'flower' | 'drop' | 'sun' | 'lolly' | 'leaf' | 'pencil' | 'pumpkin' | 'sparkle' | 'star'
 
 const MONTH_DECOR: DecorMotif[][] = [
   ['snowflake', 'star', 'snowflake'],   // January
@@ -76,7 +76,7 @@ export function decorForWeek(week: string): DecorMotif[] {
 // December's is Christmas. The colours are named here and turned into tokens
 // where they are drawn, so this file stays free of the palette.
 export type ThemeColour = 'coral' | 'sky' | 'butterDark' | 'green' | 'ink'
-export type MonthTheme = { name: string; motifs: DecorMotif[]; title: ThemeColour[] }
+export type MonthTheme = { name: string; motifs: DecorMotif[]; title: ThemeColour[]; /** More of the month's drawings, for the corners of the sheet. */ extras: DecorMotif[] }
 
 const MONTH_NAMES = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
 
@@ -95,10 +95,17 @@ const MONTH_TITLE: ThemeColour[][] = [
   ['coral', 'green', 'butterDark'],          // December: Christmas
 ]
 
+// The corners. December has six drawings of its own; every other month
+// dresses its corners in its three motifs and the Happy News standbys.
+const MONTH_EXTRAS: Partial<Record<number, DecorMotif[]>> = {
+  11: ['holly', 'gift', 'cane', 'snowman', 'stocking', 'bell'],
+}
+const STANDBYS: DecorMotif[] = ['star', 'heart', 'sparkle']
+
 /** The theme for a chart week, by the month most of the week falls in. */
 export function themeForWeek(week: string): MonthTheme {
   const m = chartMonth(week)
-  return { name: MONTH_NAMES[m], motifs: MONTH_DECOR[m], title: MONTH_TITLE[m] }
+  return { name: MONTH_NAMES[m], motifs: MONTH_DECOR[m], title: MONTH_TITLE[m], extras: MONTH_EXTRAS[m] ?? [...new Set([...MONTH_DECOR[m], ...STANDBYS])] }
 }
 
 /** The month a chart week belongs to, January 0, read off its Thursday. */

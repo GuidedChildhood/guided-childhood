@@ -81,6 +81,58 @@ const DRAW: Record<DecorMotif, React.ReactNode> = {
       <path d="M20 4l3.5 12.5L36 20l-12.5 3.5L20 36l-3.5-12.5L4 20l12.5-3.5z" fill={HAPPY.butter} />
     </g>
   ),
+  // December's extras (Justin, 1 December 2026: "much more Christmas
+  // decorations around... happy news paper style in corners"). Our own
+  // drawings in the same hand: one ink line, a flat crayon fill.
+  holly: (
+    <g {...line}>
+      <path d="M19 22C12 20 8 14 5 6c8 0 13 2 16 7 1-4 4-7 12-9-1 9-5 14-12 17z" fill={HAPPY.green} />
+      <circle cx="17" cy="27" r="4.2" fill={HAPPY.coral} />
+      <circle cx="25" cy="29" r="4.2" fill={HAPPY.coral} />
+      <circle cx="21" cy="33.5" r="4.2" fill={HAPPY.coral} />
+    </g>
+  ),
+  cane: (
+    <g {...line}>
+      <path d="M14 36V15a8 8 0 0 1 16 0v3h-6v-3a2 2 0 0 0-4 0v21z" fill={HAPPY.cream} />
+      <path d="M14 30l6-4M14 22l6-4M16 11l5 3M26 9l-2 6" fill="none" stroke={HAPPY.coral} strokeWidth={3} />
+      <path d="M14 36V15a8 8 0 0 1 16 0v3h-6v-3a2 2 0 0 0-4 0v21z" fill="none" />
+    </g>
+  ),
+  gift: (
+    <g {...line}>
+      <rect x="6" y="16" width="28" height="19" rx="2" fill={HAPPY.coral} />
+      <rect x="4" y="11" width="32" height="7" rx="2" fill={HAPPY.butter} />
+      <path d="M20 11v24" fill="none" stroke={HAPPY.cream} strokeWidth={4} />
+      <path d="M20 11v24" fill="none" />
+      <path d="M20 11c-3-7-11-6-9-2 1 2 5 2 9 2zM20 11c3-7 11-6 9-2-1 2-5 2-9 2z" fill={HAPPY.green} />
+    </g>
+  ),
+  stocking: (
+    <g {...line}>
+      <path d="M13 9h14v14l5 5a5 5 0 0 1-7 7l-12-9z" fill={HAPPY.coral} />
+      <rect x="11" y="4" width="18" height="7" rx="2.5" fill={HAPPY.cream} />
+      <path d="M13 17h14" fill="none" stroke={HAPPY.cream} />
+    </g>
+  ),
+  snowman: (
+    <g {...line}>
+      <circle cx="20" cy="27" r="10" fill={HAPPY.cream} />
+      <circle cx="20" cy="12" r="7" fill={HAPPY.cream} />
+      <path d="M12 6h16M15 6V1.5h10V6" fill={HAPPY.ink} />
+      <circle cx="17.5" cy="11" r="0.9" fill={INK} /><circle cx="22.5" cy="11" r="0.9" fill={INK} />
+      <path d="M20 13l5 1.5-5 1z" fill={HAPPY.coral} />
+      <path d="M13 18c5 3 9 3 14 0" fill="none" stroke={HAPPY.coral} strokeWidth={3} />
+      <circle cx="20" cy="24" r="1" fill={INK} /><circle cx="20" cy="29" r="1" fill={INK} />
+    </g>
+  ),
+  bell: (
+    <g {...line}>
+      <path d="M20 6c-7 0-9 6-9 13 0 5-3 7-4 9h26c-1-2-4-4-4-9 0-7-2-13-9-13z" fill={HAPPY.butter} />
+      <circle cx="20" cy="31.5" r="3.2" fill={HAPPY.butterDark} />
+      <path d="M17 6c-4-5-9-3-8 0 1 2 5 1 8 0zM23 6c4-5 9-3 8 0-1 2-5 1-8 0z" fill={HAPPY.coral} />
+    </g>
+  ),
   star: (
     <path {...line} d="M20 4.5l4.6 9.6 10.5 1.4-7.7 7.3 1.9 10.4L20 28.2l-9.3 5 1.9-10.4-7.7-7.3 10.5-1.4z" fill={HAPPY.butter} />
   ),
