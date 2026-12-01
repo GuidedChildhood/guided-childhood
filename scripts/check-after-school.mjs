@@ -1,7 +1,7 @@
 // The After school list's pure rules, checked (30 November 2026).
 // Run: node --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs scripts/check-after-school.mjs
 import assert from 'node:assert/strict'
-import { listFor, onList, proposeTicks, parseChartRead, weekdayDates, chartDays, chartSectionsFor, starsNeeded, weekDates } from '../lib/quests/after-school.ts'
+import { listFor, onList, proposeTicks, parseChartRead, weekdayDates, chartDays, chartSectionsFor, starsNeeded, weekDates, photoStreak } from '../lib/quests/after-school.ts'
 import { objectiveTitleSet, isRealChartJob } from '../lib/quests/chart-jobs.ts'
 
 const A = 'child-a', B = 'child-b'
@@ -56,4 +56,9 @@ assert.equal(week[6], '2026-12-06')
 const read7 = parseChartRead('{"readable": true, "rows": [{"row": 1, "title": "Feed the dog", "days": [true, false, false, false, false, true, true]}]}')
 const t7 = proposeTicks(read7, [{ id: 'q3', title: 'Feed the dog' }], week, '2026-12-05', new Set())
 assert.deepEqual(t7.map(t => `${t.day}|${t.date}`), ['Monday|2026-11-30', 'Saturday|2026-12-05'], 'Saturday counts, Sunday is still to come')
+// The photo streak: consecutive weeks, this week a grace week, a gap restarts.
+assert.equal(photoStreak(['2026-11-16', '2026-11-23', '2026-11-30'], '2026-11-30'), 3)
+assert.equal(photoStreak(['2026-11-16', '2026-11-23'], '2026-11-30'), 2, 'no photo yet this week does not break it')
+assert.equal(photoStreak(['2026-11-09', '2026-11-23'], '2026-11-30'), 1, 'a missed week restarts the count')
+assert.equal(photoStreak([], '2026-11-30'), 0)
 console.log('after school list rules: ok')

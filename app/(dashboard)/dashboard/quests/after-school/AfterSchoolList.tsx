@@ -586,6 +586,16 @@ async function shrink(file: File): Promise<string> {
   }
 }
 
+/**
+ * The photo streak, said kindly (round 4, Justin: "yes photo streak works").
+ * The first week is a start, not a one; nothing is ever said about a week
+ * that was missed. The same count prints on next week's sheet.
+ */
+function streakLine(n: number, name: string): string {
+  if (n <= 1) return `Week one collected. Snap ${name}'s chart again next Sunday to start a streak.`
+  return `That's ${n} Sundays in a row. ${name}'s streak prints on next week's chart.`
+}
+
 function ChartPhoto({ childId, name, onSaved }: { childId: string; name: string; onSaved: () => Promise<void> | void }) {
   const input = useRef<HTMLInputElement>(null)
   const [state, setState] = useState<'idle' | 'reading' | 'review' | 'saving' | 'done'>('idle')
@@ -593,6 +603,7 @@ function ChartPhoto({ childId, name, onSaved }: { childId: string; name: string;
   const [keep, setKeep] = useState<Set<string>>(new Set())
   const [message, setMessage] = useState<string | null>(null)
   const [saved, setSaved] = useState(0)
+  const [streak, setStreak] = useState(0)
 
   const keyOf = (t: ProposedTick) => `${t.quest_id}|${t.date}`
 
@@ -608,10 +619,12 @@ function ChartPhoto({ childId, name, onSaved }: { childId: string; name: string;
       const d = await res.json().catch(() => ({}))
       if (!res.ok) throw new Error(String(d.error ?? 'read'))
       if (!d.readable) {
+        setStreak(0)
         setMessage('We could not make out the chart. Try again flat on a table, in good light, with the whole sheet in the photo.')
         setState('idle'); return
       }
       const ticks: ProposedTick[] = d.ticks ?? []
+      setStreak(Number(d.streak) || 0)
       if (ticks.length === 0) {
         setMessage(`No new filled boxes on ${name}'s chart since the last update. Everything already matches.`)
         setState('idle'); return
@@ -694,6 +707,11 @@ function ChartPhoto({ childId, name, onSaved }: { childId: string; name: string;
           {state === 'done' && (
             <p role="status" style={{ ...BODY, color: 'var(--ink)', fontWeight: 700, background: 'var(--tint-green)', border: 'var(--edge)', borderRadius: 'var(--radius-tile)', padding: '10px 14px', marginBottom: 12 }}>
               {saved} tick{saved === 1 ? '' : 's'} saved. {name}&apos;s stars are in, and their phone has been told.
+            </p>
+          )}
+          {streak > 0 && (state === 'done' || message) && (
+            <p role="status" style={{ ...BODY, display: 'flex', alignItems: 'center', gap: 8, color: 'var(--ink)', fontWeight: 700, background: 'var(--butter-lt)', border: 'var(--edge)', borderRadius: 'var(--radius-tile)', padding: '10px 14px', marginBottom: 12 }}>
+              <HappyIcon name="star" size={22} /> {streakLine(streak, name)}
             </p>
           )}
           {message && (

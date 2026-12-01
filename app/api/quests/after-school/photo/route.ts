@@ -4,7 +4,7 @@ import { createClient } from '@/lib/supabase/server'
 import { DIGI_MODEL, DIGI_MODEL_FALLBACKS } from '@/lib/config/digi'
 import { firstText } from '@/lib/digi/text'
 import { starWeekStart } from '@/lib/quests/star-week'
-import { chartSectionsFor, parseChartRead, proposeTicks, weekDates, type ListQuest } from '@/lib/quests/after-school'
+import { chartSectionsFor, parseChartRead, photoStreak, proposeTicks, weekDates, type ListQuest } from '@/lib/quests/after-school'
 
 // Photo of the fridge chart, read into proposed ticks (the After school list,
 // Justin, 30 November 2026).
@@ -124,5 +124,31 @@ Reply with ONLY this JSON, no prose:
   const already = new Set((approvedRows ?? []).map(t => `${t.quest_id}|${t.tick_date}`))
 
   const ticks = proposeTicks(read, list.map(q => ({ id: q.id, title: q.title })), dates, today, already)
-  return NextResponse.json({ readable: true, ticks, alreadyDone: already.size })
+
+  // The week is collected: a chart that was read counts for the photo streak
+  // (migration 416) whether or not it found anything new, because the habit
+  // being rewarded is bringing the paper week back, not how full it was.
+  // Best effort: a database still short of 416 just shows no streak.
+  const streak = await recordPhotoWeek(supabase, user.id, childId, monday)
+  return NextResponse.json({ readable: true, ticks, alreadyDone: already.size, streak })
+}
+
+type Db = Awaited<ReturnType<typeof createClient>>
+
+async function readStreak(supabase: Db, childId: string, throughWeek: string): Promise<number> {
+  try {
+    const { data, error } = await supabase
+      .from('chart_photo_weeks').select('week_start').eq('child_id', childId)
+      .order('week_start', { ascending: false }).limit(60)
+    if (error) return 0
+    return photoStreak((data ?? []).map(r => String(r.week_start)), throughWeek)
+  } catch { return 0 }
+}
+
+async function recordPhotoWeek(supabase: Db, userId: string, childId: string, week: string): Promise<number> {
+  try {
+    await supabase.from('chart_photo_weeks')
+      .upsert({ user_id: userId, child_id: childId, week_start: week }, { onConflict: 'child_id,week_start', ignoreDuplicates: true })
+  } catch { /* the read still counts for the parent; the streak waits for 416 */ }
+  return readStreak(supabase, childId, week)
 }

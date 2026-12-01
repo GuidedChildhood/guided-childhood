@@ -39,10 +39,12 @@ The five o'clock fight: "have you done your reading?" asked six times, then the 
 | One tap to add for every child | app/(dashboard)/dashboard/quests/after-school/AfterSchoolList.tsx |
 | The photo is never kept | app/api/quests/after-school/photo/route.ts: read in memory, nothing stored or logged |
 | The parent confirms before anything is saved | Confirmed ticks go through /api/quests/approve, the normal approve path |
+| "3 Sundays in a row" on next week's sheet | chart_photo_weeks (migration 416), one row per child per week a chart photo was read; counted by photoStreak in lib/quests/after-school.ts |
 
 ## Say / never say
 
 Say: "the timer waits", "before screens", "you check the stars before anything is saved", "photograph the chart only".
+Say about the streak: "Sundays in a row", a small win for bringing the chart back. Never a penalty or a lost streak message.
 Never say: "locks the TV" or "blocks the tablet" (it holds the app's screen timer, nothing on the device), "AI marks your child's homework", or any claim about better grades.
 
 ## Screenshots
@@ -55,5 +57,6 @@ Never say: "locks the TV" or "blocks the tablet" (it holds the app's screen time
 - The chart preview on the page: after-school-list/phone-chart-preview.png
 - Larger text: after-school-list/phone-larger-text.png
 - The A4 sheet: after-school-list/print-a4.png
+- The sheet with the photo streak pill: after-school-list/streak-chart.png
 
 Screenshots use the family's own example (Teo, Alma, Olga) as fixture data on /dev/after-school and /dev/after-school-print, not a live account.
