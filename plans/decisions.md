@@ -182,6 +182,7 @@ Titles only. Open the archive at the line number in its own index for the full e
 - Everything is read from rows that exist. The one new table is child_app_checks (migration 415; claimed as 412, renumbered with its ledger row in PR 1813; applied live 1 December): feature C's app checks left no record, so the DiGi route now writes the app slug and the date, nothing from the chat. PR 1772, stacked on 1769.
 - Migration 413 (device_setup_walks; claimed as 411, renumbered with its ledger row in PR 1813; applied live 1 December): progress per screen, because a device_setup_progress row already means done to the passport. Finishing writes that row; DiGi checks back at 21 days, offers a walk when a device is added, and offers a recheck after a listed big update. PR 1769.
 - Migration 413 (device_setup_walks, renumbered from 411 on 1 December): progress per screen, because a device_setup_progress row already means done to the passport. Finishing writes that row; DiGi checks back at 21 days, offers a walk when a device is added, and offers a recheck after a listed big update. PR 1769.
+
 ## 30 November 2026: DiGi F, Ask before you tap, in the child's app
 
 - Justin approved F. The child's Planet Friend offers six worries (scam, photo, stranger, mean, upset, download). Each one gives a reviewed answer per stage from the database (30 rows, migration 412) and one Tell my grown up button. It is not AI chat: no text box, no model, so no flag was needed.
@@ -236,6 +237,7 @@ GDC 081 to 086 claimed. App safety week handoff corrected: automatic publishing 
 
 ### 30 November 2026: DiGi G, Tell me what is happening (safer version)
 Justin approved the safer version. A box on Ask before you tap; DIGI_MODEL only classifies into F's six keys or none, never writes to the child. Text never stored or logged; Show my grown up sends key, time and via='box' and opens Is this OK? as a draft for the parent. Off by default: KID_ASK_BOX flag AND per child `children.ask_box_on`. Migration 414. PR 1786.
+
 ## 30 November 2026: DiGi plan Day 2, the graders answer in a guaranteed shape
 
 - The safety reviewer (lib/digi/safety.ts) and the rubric grader (lib/digi/evals.ts) now use structured outputs, so their JSON is held to a schema instead of fished out of text with a regex.
@@ -276,6 +278,7 @@ Justin approved the safer version. A box on Ask before you tap; DIGI_MODEL only 
 - Justin: order "here", "time order noting after school, evening", basics "as default", "explain as it goes", print "cramped", a December decoration, a bubble for good online behaviour by age. The chart's sections now run Before school, After school (before screens), Before bed, Any time; a row's settings move it. Each section has an Order button (up and down arrows), saved as family_quests.sort_order (migration 417) and read by one comparison, so the app chart, the A4, the photo reader and the child's app agree. PR 1796.
 - Start with the basics is offered in one tap on an empty chart, never added silently, because three of the five hold the screen timer. A three step How it works strip explains the loop until put away.
 - Print: bigger job names, the Bonus row lost its header, "Screens unlocked" moved onto the After school band, a three motif Happy News decoration per month (components/quests/ChartDecor.tsx), and the stage's Planet Friend quoting one lesson outcome a week (stage-outcomes, word for word). A long chart drops the bubble before it shrinks the rows. Max rows 14 to 12.
+
 ## 1 December 2026: DiGi plan Day 3, the evals can hold a conversation
 
 - EvalCase gains an optional history (earlier parent and DiGi turns, written out by hand so every version answers the same conversation). The runner sends it before the new message, and the rubric grader reads it, so a follow up can be judged against what was already said.
@@ -289,6 +292,7 @@ Justin: "approve 081 082 083 v2". The app safety week posts replace v1 (app coun
 - Built: /check search, /check/<urn> checklist (noindex), neutral Ofsted panel in Ofsted's words, browser only ticks, print, email the PDF through a new letterbox (schools.checker_requests) drained by the invoice-requests cron, double opt in for rule changes. Migration 421. No AI, no monitoring.
 - The register CSV stays verbatim; data/schools-checker/register-overrides.json holds every editorial choice, including the toolkit correction (the SEND line is not a general line). Five low confidence rows are held back until Justin reviews them.
 - Mailchimp is off for checker subscribers unless CHECKER_MAILCHIMP_TAG is set: that audience runs the pilot funnel, which they did not ask for. PR 1802.
+
 ## 1 December 2026, the migration ledger and the files agree again
 
 Justin: "reconcile the migrations properly." A 411 collision was the symptom;
@@ -318,6 +322,7 @@ Justin: "Complete all waiting" (ticked 084 and 085, 062 and 063 v2, newsletter 1
 
 ### 1 December 2026: 067 moved to Mon 28 Dec
 Justin: "move 067 to next week", then chose Mon 28 Dec 08:00 (the week of 14 Dec is full). The 13 Dec newsletter LinkedIn promo is released. ChatGPT update note, refreshed handoff and manifest in the Approval Desk; old ones superseded.
+
 ## 1 December 2026: the Roblox search result rewritten, as a test
 
 - The first Search Console data (connected 30 November) showed about 7,500 Google views a day at an average position of 7, but only about 0.4 percent became clicks. The Roblox age pages were seen most and clicked almost never: their result showed the bare question and the sentence "the question is how it is set up rather than whether it is allowed".
@@ -329,3 +334,10 @@ Justin: "move 067 to next week", then chose Mon 28 Dec 08:00 (the week of 14 Dec
 - Justin, with a screenshot of Quests: "still too complicated and not easy to reorder... just type, add, delete, order, with status... see time allowed". Jobs and star chart now opens on Today, a plain list after Greenlight's Chores: one add box (type, Add, a "goes in" choice), "Or pick a common job" as plain rows, one status circle per job (to do, waiting for your yes, done), and one Edit list button that shows delete and up and down on every row. This week switches to the star grid. The age ideas picker and the chip walls left the page (ideas stay on One off job). One card at the top says the minutes ready and what before screens jobs are doing to the timer. PR 1820, no migration.
 - Timer page: Time allowed for every child first (minutes ready, before screens jobs still to do), the "why" text folded. Same bank and gate reads as the spend and start routes.
 - Data: the curriculum objective job "read, write, order and compare numbers up to 10,000,000" on Justin's account turned off at his ask. A second of the same kind ("round any whole number...") and a "School:" lesson record are still on Teo's list, left for him to decide.
+
+## 1 December 2026: the passport page says what to do, and catching up is one check
+
+- Justin: parents should open the passport and know the steps, see a small burgundy passport open page by page to signed at sixteen, and a child who joins late needs an easy way to catch up. PR 1800, no migration.
+- Catch up rule (his choice, replaces 17 October decision 9): an earlier page is stamped by passing its big check together, five questions, four right. The certificate at sixteen still needs all five stamps. One rule in lib/pathway/stamped.ts, used by the parent page, the kid app and the check route.
+- The page: a small motion passport top right (plays once, rests closed so it never claims a finished book), a Next strip, and "Three things stamp this page" with the lit step and its button. Catch up is one step in the single next step writer, after the day's own steps.
+- Not yet seen signed in with a real family; previews used fixtures.
