@@ -56,14 +56,14 @@ Each day is one PR. "Done" is the line in the table.
 | 2 | Structured outputs on the two graders (`safety.ts` gradeWithModel, `evals.ts` gradeRubric) | **Done, PR 1790.** No "grader returned no json", and a reviewer with no verdict is never read as clean |
 | 3 | A `history` field on `EvalCase`, sent before the message | **Done, PR 1799.** Unit tested; the grader sees the conversation too |
 | 4 | The six game invite turns, three controls, four fresh phrasings written by someone else and kept out of the drafting loop | **Turns and controls done, PR 1827.** The four fresh phrasings still need an author who has not seen the rule |
-| 5 | Run current DiGi, five samples a case | **Built:** `npm run digi-baseline` and the DiGi baseline workflow. Counts, grader reasons, safety codes |
+| 5 | Run current DiGi, five samples a case | **Built, PR 1837:** `npm run digi-baseline` and the DiGi baseline workflow. Counts, grader reasons, safety codes |
 
 ### Week 2: fix and prove
 
 | Day | Do | Done when |
 |---|---|---|
-| 6 | The three way comparison: a plain assistant prompt, DiGi now, DiGi plus one rule. Same pinned model, no fallback ladder, same settings | All three run |
-| 7 | The "who sent it and who can join" rule as a candidate only, plus one line in the memory step: a claim stays a claim | Version C scored |
+| 6 | The three way comparison: a plain assistant prompt, DiGi now, DiGi plus one rule. Same pinned model, no fallback ladder, same settings | **Built:** `npm run digi-compare` and the DiGi compare workflow |
+| 7 | The "who sent it and who can join" rule as a candidate only, plus one line in the memory step: a claim stays a claim | **Rule written** (`lib/digi/candidate-rules.ts`, never loaded live). The memory line still to do |
 | 8 | Blind score 40 replies by hand, count how often the grader agrees | An agreement count |
 | 9 | Decide by the rule written before the run (below) | Shipped, or parked with the reason |
 | 10 | Test before tap: each proposed learned rule is run against the suite and the email shows "fixes X, breaks Y" | Approve shows only when nothing got worse |
