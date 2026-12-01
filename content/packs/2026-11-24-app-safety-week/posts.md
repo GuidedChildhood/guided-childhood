@@ -10,7 +10,7 @@ Note on dates: the week of 23 November was full on both accounts. The family pos
 
 | Day | Platform | Post | Link |
 |---|---|---|---|
-| Mon 30 Nov, 10:00 | Instagram and Facebook, family | F4. Founder Monday: the kitchen table | None. Founder Monday never carries a link or an ask |
+| Mon 7 Dec, 10:00 | Instagram and Facebook, family | F4. Founder Monday: the kitchen table (moved from Mon 30 Nov by Justin on 1 Dec, "not posted, move it to next monday"; text and photo brief unchanged) | None. Founder Monday never carries a link or an ask |
 | Tue 1 Dec | Pinterest | P1. Is Roblox safe for a 9 year old? | https://www.guidedchildhood.com/is-roblox-safe-for-9-year-old?utm_source=pinterest&utm_medium=social&utm_campaign=app-safety-week&utm_content=pin-roblox-9 |
 | Wed 2 Dec, 10:00 | Instagram and Facebook, family | F1. Research Wednesday: 13, 16 and 18 | Instagram: Story link sticker to https://www.guidedchildhood.com/is-tiktok-safe?utm_source=instagram&utm_medium=social&utm_campaign=app-safety-week&utm_content=ig-three-ages. Facebook: in the post, https://www.guidedchildhood.com/is-tiktok-safe?utm_source=facebook&utm_medium=social&utm_campaign=app-safety-week&utm_content=fb-three-ages |
 | Thu 3 Dec | Pinterest | P2. Is Minecraft safe for a 7 year old? | https://www.guidedchildhood.com/is-minecraft-safe-for-7-year-old?utm_source=pinterest&utm_medium=social&utm_campaign=app-safety-week&utm_content=pin-minecraft-7 |

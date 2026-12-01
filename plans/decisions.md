@@ -213,6 +213,11 @@ Justin: "approve 060 v2". v2 replaces v1 as the approved text; founder voice rev
 - Search Console flagged "Excluded by noindex" on the five try a lesson pages, which were noindex on purpose from 26 November. A check of all 602 sitemap pages found none of them noindex.
 - Justin chose to index them: a real lesson is what a parent or teacher searching the topic should find, and it helps the schools channel. They now use pageMetadata (canonical) and are in the sitemap. A module that fails to load stays noindex.
 
+## 30 November 2026: weekly search, the stage check's first step on the page
+
+- Justin's chosen fix: every guide asks the age as chips (4 to 16), every phone and screen time age page asks the worry; a tap opens /starter-pack past question one. Plain links, nothing stored (components/stage-check/OnPageCheck.tsx).
+- App pages had 221 views and guides 1 this week, so the guide links on app pages moved up from the foot of More on this to their own section.
+- Search sessions reaching /starter-pack rose from 4 to 10 percent after PR 1733. AI: cited 0 of 30, named 0 of 30, as on 28 November. Plan: plans/seo/2026-11-30-plan.md.
 ### 30 November 2026: content catch-up (PR 1779)
 GDC 081 to 086 claimed. App safety week handoff corrected: automatic publishing OFF (the 23 Nov handoff said on), app count twenty to 46, v2 needs Justin's renewed approval; old Drive handoff marked SUPERSEDED. New: 084 Roblox (21 Dec), 085 parental controls (23 Dec), 086 phone free schools (January reserve), 062/063 family captions, newsletter 13 Dec draft, three carousels. Fix: a RESERVE post in the completion queue was draftable once complete; post-manifest now blocks it, with a test.
 
@@ -355,6 +360,11 @@ Justin: "move 067 to next week", then chose Mon 28 Dec 08:00 (the week of 14 Dec
 - Spot the fake (PR 1798) merged; migration 420 applied on Justin's "Migrate" after its guard checked read only. No other migration was outstanding.
 - The draft 2028 national curriculum is published as data (oaknational/national-curriculum-dataset, release 0.1.0, OGL). RSHE, computing and citizenship are in it. Justin: "yes start the tagging now". shared/schools-nc-tags.ts tags 32 requirements to the lessons that teach them, each held by scripts/check-nc-tags.mjs to a phrase in the slides and the right key stage; 7 gaps in our lane are named (KS2 misinformation and faked media, how generative AI works at KS3, phones out of the bedroom at secondary). Not shown on any page until the identifiers are final. PR 1829.
 - Wave 1 of the curriculum gaps (Justin: "start wave 1"): one concept slide each in ks2-07 (rights over personal data), ks3-10 (sleep, phone out of the bedroom), ks2-23 (why AI sounds sure and is wrong) and ks3-24 (how generative AI makes content). Each takes its two minutes from a practice slide, so no lesson changes length; ks2-23 marks its rule choice as extension to keep the 55 minute core. Migration 422, guards checked read only against production. Tags now 36 taught, 3 gaps (KS1 news, KS2 misinformation and faked media: waves 2 and 3).
+## 1 December 2026: Claude may schedule the ten TikTok shorts in Metricool, auto publish on
+- Justin: "connect metricool to claude and auto publish them". This is the individual approval that `config/content-engine.json` permissions F asks for, for a direct Metricool link other than ChatGPT and for automatic publishing.
+- Scope is the ten DiGi shorts in `content/child-films/tiktok-batch-1` and `tiktok-batch-2`, to the Guided Childhood TikTok and the family Instagram. Everything else in Metricool stays ChatGPT's, and automatic publishing stays off for it.
+- Why: the Higgsfield publish form would not post from Justin's app, and this session has no browser signed in to either account.
+- Not done yet: the Metricool connector has to be installed by Justin in claude.ai before anything can be booked. PR 1823.
 ## 1 December 2026: DiGi plan Day 4, the game invite is in the evals
 
 - Six cases from one conversation (says classmate, name and avatar, his mum knows, rang his mum, the correction, the open voice link) plus three controls where DiGi should simply answer. Parent words are the investigation's; DiGi's earlier replies are fixed by hand. Turn six branches from the real check.
