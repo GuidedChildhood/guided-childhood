@@ -11,7 +11,7 @@ import LessonOpens from '@/components/home/LessonOpens'
 import SiteNav from '@/components/SiteNav'
 import { navAccess } from '@/lib/licence'
 import { PILOT_PATH } from '@/lib/links'
-import { PILOT_PLACES } from '@/lib/pilot'
+import { PILOT_PLACES, PILOT_ROUND, placesInWords } from '@/lib/pilot'
 import { TASTER_MODULES } from '@/lib/taster'
 import { FLAGGED_MODULES } from '@gc/shared/schools-curriculum'
 
@@ -276,7 +276,7 @@ export default async function SchoolsPage() {
               </Link>
             </div>
             <p style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', color: 'rgba(255,250,240,0.6)' }}>
-              Free one term pilot for the first {PILOT_PLACES} schools. We reply within two working days, usually the same day.
+              Free one term pilot for {placesInWords(PILOT_PLACES)} local schools {PILOT_ROUND}. We reply within two working days, usually the same day.
             </p>
           </Reveal>
           <Reveal delay={0.12} y={34}>
@@ -552,7 +552,7 @@ export default async function SchoolsPage() {
             Be one of the first schools to teach it.
           </h2>
           <p style={{ fontFamily: 'var(--font-body)', fontSize: 'var(--text-lg)', color: 'rgba(255,250,240,0.84)', lineHeight: 1.7, marginBottom: '32px' }}>
-            A free term for {PILOT_PLACES} schools. We reply within two working days.
+            A free term for {placesInWords(PILOT_PLACES)} local schools {PILOT_ROUND}. We reply within two working days.
           </p>
           <div style={{ display: 'flex', gap: 'var(--space-3)', justifyContent: 'center', flexWrap: 'wrap' }}>
             <Link href={PILOT_PATH} className="btn btn-gold" style={{ fontSize: 'var(--text-md)', padding: '17px 36px' }}>

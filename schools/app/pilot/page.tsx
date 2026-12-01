@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { MODULE_COUNT, FLAGGED_MODULES } from '@gc/shared/schools-curriculum'
-import { PILOT_PLACES } from '@/lib/pilot'
+import { PILOT_AREA, PILOT_PLACES, PILOT_ROUND, placesInWords, placesInWordsCap } from '@/lib/pilot'
 import { pilotPlacesLeft } from '@/lib/pilot-places'
 import { TASTER_MODULES } from '@/lib/taster'
 import PilotForm from './PilotForm'
@@ -12,17 +12,18 @@ import { PAGE, PAGE_SHELL } from '@gc/shared/page-scale'
 // on the site goes through (the schools review, decision 2: bring the request
 // into the product). It used to be a Mailchimp form in a new tab.
 //
-// A pilot is two lessons, free, for one term, for the first five schools,
-// matched to the phase the school teaches (Justin, 14 September 2026: the
-// pilot has to make paying customers, not give the scheme away). The five
-// is read from lib/pilot.ts and the places left are counted from the
-// requests themselves, so the page can never claim a place it does not
-// have. When the five are gone the form stays open and says so: the next
-// round starts with whoever asks.
+// A pilot is two lessons, free, for one term, matched to the phase the school
+// teaches (Justin, 14 September 2026: the pilot has to make paying customers,
+// not give the scheme away). The spring round is two places for local schools
+// (Justin, 30 November 2026). The number, the round and the area are read from
+// lib/pilot.ts and the places left are counted from the requests themselves,
+// so the page can never claim a place it does not have. When the places are
+// gone the form stays open and says so: the next round starts with whoever
+// asks.
 
 export const metadata: Metadata = {
   title: 'Request a free pilot',
-  description: 'The online side of RSHE and bringing parents with you, without the extra staff time. Teach two lessons free for one term, with the parent pack. Five places, no card, no contract, no pupil data.',
+  description: `The online side of RSHE and bringing parents with you, without the extra staff time. Teach two lessons free for one term, with the parent pack. ${placesInWordsCap()} places for local schools ${PILOT_ROUND}, no card, no contract, no pupil data.`,
   alternates: { canonical: 'https://schools.guidedchildhood.com/pilot' },
 }
 
@@ -72,7 +73,7 @@ export default async function PilotPage({ searchParams }: { searchParams: Promis
             Two parts of RSHE take far more staff time than they should: teaching the online safety content well when it is not your specialism, and bringing parents with you on phones and social media. This is built for both.
           </p>
           <p style={{ ...body, marginBottom: '14px' }}>
-            The first {PILOT_PLACES} schools get two lessons free for a term, matched to the phase they teach, with every printable and the Hub. No card, no contract, no pupil data.
+            {placesInWordsCap()} local schools get two lessons free for a term {PILOT_ROUND}, matched to the phase they teach, with every printable and the Hub. Local means {PILOT_AREA}. No card, no contract, no pupil data.
           </p>
           <p style={{ ...body, marginBottom: '22px' }}>
             At the end of the term you carry on with a licence or you stop, and either way we will have learned something from you.
@@ -137,7 +138,7 @@ export default async function PilotPage({ searchParams }: { searchParams: Promis
             {left === null
               ? `${PILOT_PLACES} places`
               : full
-                ? `The first ${PILOT_PLACES} places are taken`
+                ? `The ${placesInWords()} places for ${PILOT_ROUND} are taken`
                 : `${left} of ${PILOT_PLACES} places left`}
           </p>
 

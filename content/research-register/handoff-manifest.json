@@ -603,15 +603,49 @@
     "textIsIn": "the source document; use it exactly as approved"
    },
    "complete": true
+  },
+  {
+   "gdcNumber": "087",
+   "title": "Mumsnet tested what I built, and why I use AI to build it",
+   "researchVerificationStatus": "VERIFIED outside the radar; see the source document",
+   "founderVoiceReviewStatus": "PASS, 2026-12-01T09:55:00Z, Claude Code, founder voice review",
+   "platformVariants": {
+    "linkedin": {
+     "state": "WRITTEN",
+     "where": "https://docs.google.com/document/d/1lgg-FrWbSraivuokrGFCv1higETYLMRQqWAd5QNvX1I/edit"
+    }
+   },
+   "finalText": null,
+   "firstComment": null,
+   "sourceReferences": [
+    "https://docs.google.com/document/d/1lgg-FrWbSraivuokrGFCv1higETYLMRQqWAd5QNvX1I/edit"
+   ],
+   "approvedAssetLocations": [],
+   "mediaReviewStatus": "not recorded",
+   "editorialApprovalStatus": "EDITORIALLY CLEARED; approved by Justin",
+   "draftCreationPermission": true,
+   "schedulingPermission": true,
+   "automaticPublishingPermission": false,
+   "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
+   "lastUpdated": "2026-12-01",
+   "holdReason": null,
+   "origin": {
+    "kind": "completion queue",
+    "sourceDoc": "https://docs.google.com/document/d/1lgg-FrWbSraivuokrGFCv1higETYLMRQqWAd5QNvX1I/edit",
+    "slot": "Wed 2 Dec 08:00",
+    "note": "APPROVED by Justin 1 December 2026 (\"post the mumsnet linkedin post now\", then \"add to engine of posts so goes to drive and chat picks it up\"). LinkedIn only. Wed 2 Dec 08:00 or the next free date under the scheduling rule; never move an existing booking. If Justin has already posted it by hand, do not schedule it; ask him for the link. No link in the body; the first comment carries guidedchildhood.com/v/li-1126-mumsnet. No image required; a real photo only, never a generated person or an invented screen. Automatic publishing OFF.",
+    "textIsIn": "the source document; use it exactly as approved"
+   },
+   "complete": true
   }
  ],
- "version": "918f77389a75",
- "generatedAt": "2026-12-01T10:00:16.962Z",
- "sourceCommit": "9f43f3bff01bf8595cfc2d6a195383a0019dab5c",
+ "version": "5ac6365e779d",
+ "generatedAt": "2026-12-01T10:29:41.232Z",
+ "sourceCommit": "ccc08c43fcf0661d1c446ab9bb4ea8c5474858f2",
  "counts": {
-  "posts": 14,
-  "complete": 12,
-  "draftable": 12,
-  "schedulable": 12
+  "posts": 15,
+  "complete": 13,
+  "draftable": 13,
+  "schedulable": 13
  }
 }

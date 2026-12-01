@@ -226,12 +226,24 @@ export async function POST(req: NextRequest) {
   // no note to the child, because it is a correction of a tap, not a "not
   // yet". The week's bank reads approved ticks, so the star simply leaves it.
   if (tick_id && decision === 'take_back') {
-    const { data: undone, error: undoError } = await supabase
-      .from('quest_ticks')
-      .update({ status: 'rejected', approved_at: null })
+    // Removed, never 'rejected': a rejected tick tells the child "your grown up
+    // said not quite yet" (KidTodayList) and sets off a reminder, for a
+    // parent's slip of the thumb. If the delete is refused the old quiet
+    // update still runs, so the star always leaves the bank.
+    const mine = () => supabase.from('quest_ticks')
+    let { data: undone, error: undoError } = await mine()
+      .delete()
       .eq('id', tick_id).eq('user_id', user.id).eq('status', 'approved')
       .gte('tick_date', starWeekStart())
       .select('id')
+    if (undoError || !undone?.length) {
+      const again = await mine()
+        .update({ status: 'rejected', approved_at: null })
+        .eq('id', tick_id).eq('user_id', user.id).eq('status', 'approved')
+        .gte('tick_date', starWeekStart())
+        .select('id')
+      undone = again.data; undoError = again.error
+    }
     if (undoError) return NextResponse.json({ error: undoError.message }, { status: 500 })
     return NextResponse.json({ ok: true, undone: undone?.length ?? 0 })
   }

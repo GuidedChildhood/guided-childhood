@@ -1,18 +1,22 @@
 'use client'
 
+import { questDueToday } from '@/lib/quests/due'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import Link from 'next/link'
 import QRCode from 'qrcode'
 import HappyIcon from '@/components/kid/HappyIcon'
 import AfterSchoolChart from '@/components/quests/AfterSchoolChart'
 import StarCutSheet from '@/components/quests/StarCutSheet'
+import { HappyMasthead, WavyRule, Ribbon } from '@/components/kid/HappyNewsBits'
 import JobsChartBoard, { type BoardRowExtra, type BoxState } from '@/components/quests/JobsChartBoard'
 import JobPicker, { type PickerJob } from '@/components/quests/JobPicker'
 import { jobIconFor } from '@/lib/quests/job-icon'
 import { canPrintHere } from '@/lib/kid/print-anywhere'
 import { starWeekStart } from '@/lib/quests/star-week'
+import { STARTER_JOBS, chartTip } from '@/lib/quests/chart-extras'
 import {
-  HOMEWORK_CHIPS, HOME_CHIPS, LIST_JOB_STARS, emojiForTitle, listFor, onList, chartSectionsFor, weekDates, norm,
+  HOMEWORK_CHIPS, HOME_CHIPS, LIST_JOB_STARS, emojiForTitle, listFor, onList, chartSectionsFor, chartSlot, weekDates, norm, chartDays, CHART_DAYS,
+  type ChartSlot,
   type ListChip, type ListQuest, type ProposedTick,
 } from '@/lib/quests/after-school'
 
@@ -36,7 +40,7 @@ import {
 
 type Child = { id: string; name: string; age_band?: string | null }
 type Tick = { id: string; quest_id: string; child_id: string | null; tick_date: string; status: string }
-type Quest = ListQuest & { stars?: number | null; schedule_days?: number[] | null }
+type Quest = ListQuest & { stars?: number | null; schedule_days?: number[] | null; steps?: string[] | null }
 
 // The iOS grouped list, in our ink and butter: a small header outside the
 // card, rows inside it with hairlines between.
@@ -71,6 +75,14 @@ const WHEN: { key: WhenKey; label: string }[] = [
   { key: 'daily', label: 'Every day' },
   { key: 'weekend', label: 'Weekends' },
 ]
+// Where in the day a job sits. It decides the job's section on the chart.
+const SLOT_CHOICES: { key: ChartSlot; label: string }[] = [
+  { key: 'morning', label: 'Before school' },
+  { key: 'after', label: 'After school' },
+  { key: 'evening', label: 'Before bed' },
+  { key: 'other', label: 'Any time' },
+]
+const HOW_KEY = 'gc-chart-how-seen'
 const PILL_BTN: React.CSSProperties = {
   minHeight: 40, padding: '7px 14px', borderRadius: 'var(--radius-pill)', border: 'var(--edge)', background: 'var(--white)',
   cursor: 'pointer', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-sm)', color: 'var(--ink)', whiteSpace: 'nowrap',
@@ -125,6 +137,9 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
   const [children, setChildren] = useState<Child[]>([])
   const [quests, setQuests] = useState<Quest[]>([])
   const [ticks, setTicks] = useState<Tick[]>([])
+  // This week's spendable stars and minutes per child, the same bank the
+  // child's home and the timer read (lib/quests/bank.ts).
+  const [banks, setBanks] = useState<Record<string, { balance: number; minutes: number }>>({})
   const [active, setActive] = useState<string | null>(null)
   const [loading, setLoading] = useState(true)
   const [typed, setTyped] = useState('')
@@ -140,6 +155,11 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
   const [typedOther, setTypedOther] = useState(initialTitle ?? '')
   const [ideas, setIdeas] = useState(false)
   const [showSheet, setShowSheet] = useState(false)
+  const [ordering, setOrdering] = useState<ChartSlot | null>(null)
+  // The three step explainer shows until a parent puts it away.
+  const [how, setHow] = useState(false)
+  useEffect(() => { try { setHow(window.localStorage.getItem(HOW_KEY) !== '1') } catch { setHow(true) } }, [])
+  function hideHow() { setHow(false); try { window.localStorage.setItem(HOW_KEY, '1') } catch { /* private mode: it shows again next time */ } }
   // Which children have the app on their phone, so the ideas list can say
   // whether an add is a send.
   const [links, setLinks] = useState<string[]>([])
@@ -154,6 +174,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
       setChildren(kids)
       setQuests(d.quests ?? [])
       setTicks(d.ticks ?? [])
+      setBanks(Object.fromEntries(((d.banks ?? []) as { child_id: string; balance: number; minutes: number }[]).map(b => [b.child_id, { balance: b.balance ?? 0, minutes: b.minutes ?? 0 }])))
       setActive(prev => prev ?? (kids.some(k => k.id === initialChild) ? initialChild : kids[0]?.id ?? null))
       setError(null)
     } catch {
@@ -166,8 +187,9 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
 
   // Arriving from the QR code on the fridge print lands on the photo card.
   useEffect(() => {
-    if (!loading && typeof window !== 'undefined' && window.location.hash === '#photo') {
-      document.getElementById('photo')?.scrollIntoView({ block: 'start' })
+    // Any hash, not only #photo: the Print tile points at #chart and landed at the top.
+    if (!loading && typeof window !== 'undefined' && window.location.hash.length > 1) {
+      document.getElementById(window.location.hash.slice(1))?.scrollIntoView({ block: 'start' })
     }
   }, [loading])
 
@@ -183,12 +205,15 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
 
   const child = children.find(c => c.id === active) ?? null
   const name = child?.name && child.name !== 'Your child' ? child.name : 'your child'
-  const list = useMemo(() => (active ? listFor(quests, active) : []), [quests, active])
   const sections = useMemo(() => (active ? chartSectionsFor(quests, active) : []), [quests, active])
+  const hasJobs = sections.some(sec => sec.key !== 'bonus')
   const extras: Record<string, BoardRowExtra> = Object.fromEntries(quests.map(q => [q.id, { schedule: q.schedule, scheduleDays: q.schedule_days, blocksScreens: q.blocks_screens }]))
   const today = todayKey()
   const tickFor = (questId: string) => ticks.find(t => t.quest_id === questId && t.tick_date === today && (t.child_id === active || t.child_id === null))
-  const gated = list.filter(q => q.blocks_screens)
+  // Only the jobs due TODAY, which is the rule the timer itself uses
+  // (time/start/route.ts). Counting every before screens job said "1 of 4"
+  // on a day the timer would start after one.
+  const gated = quests.filter(q => (q.child_id === active || q.child_id === null) && q.schedule !== 'once' && q.blocks_screens && questDueToday(q.schedule ?? 'daily', q.schedule_days))
   const gatedDone = gated.filter(q => tickFor(q.id)?.status === 'approved').length
 
   function flash(msg: string) {
@@ -263,15 +288,87 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
     flash(`Copied ${ok} job${ok === 1 ? '' : 's'} from ${from.name}. Tap any that do not fit to take them off.`)
   }
 
-  // Before screens is what puts a job in the chart's first section, so the
-  // switch moves the row: on joins After school (band after_school), off goes
-  // to Other jobs. One rule, the same one the printed sheet sorts by.
+  // Before screens is only the flag now. Which section a job sits in is its
+  // time of day, set below, so a before bed job can hold screens too.
   async function setGate(q: Quest, on: boolean) {
-    await patch(q, { blocks_screens: on, band: on ? 'after_school' : null })
+    await patch(q, { blocks_screens: on })
+  }
+
+  // Time of day: the job's section on the chart, the print and the child's
+  // reminders. After school turns before screens on, because that is what the
+  // section promises; moving out of it turns it off, and the switch below can
+  // put it back.
+  async function setSlot(q: Quest, slot: ChartSlot) {
+    await patch(q, {
+      band: slot === 'morning' ? 'morning' : slot === 'evening' ? 'evening' : slot === 'after' ? 'after_school' : null,
+      blocks_screens: slot === 'after',
+    })
+  }
+
+  // The parent's own order (migration 417). The whole chart's rows are saved
+  // top to bottom, so every surface that lists this child's jobs agrees.
+  async function move(slot: ChartSlot, rowId: string, dir: -1 | 1) {
+    if (busy) return
+    const flat = sections.filter(sec => sec.key !== 'bonus').map(sec => ({ key: sec.key, ids: sec.rows.map(r => r.id) }))
+    const sec = flat.find(f => f.key === slot)
+    if (!sec) return
+    const i = sec.ids.indexOf(rowId)
+    const j = i + dir
+    if (i < 0 || j < 0 || j >= sec.ids.length) return
+    ;[sec.ids[i], sec.ids[j]] = [sec.ids[j], sec.ids[i]]
+    setBusy('order')
+    const res = await fetch('/api/quests', {
+      method: 'PATCH', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ order: flat.flatMap(f => f.ids) }),
+    }).catch(() => null)
+    if (!res?.ok) setError('The order did not save. Try again.')
+    await load()
+    setBusy(null)
+  }
+
+  // Start with the basics: the common set in one tap, for a child with no
+  // jobs yet. One buzz for the lot.
+  async function addStarters() {
+    if (!active || busy) return
+    setBusy('starters'); setError(null)
+    let ok = 0
+    for (const j of STARTER_JOBS) {
+      const res = await fetch('/api/quests', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ title: j.title, emoji: j.emoji, stars: LIST_JOB_STARS, schedule: j.schedule, band: j.band, blocks_screens: j.blocks_screens, child_id: active, quiet: true }),
+      }).catch(() => null)
+      if (res?.ok) ok += 1
+    }
+    if (ok > 0) {
+      fetch('/api/quests/ping', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ child_id: active, message: `Your star chart is ready with ${ok} jobs. Tick them off as you go.` }),
+      }).catch(() => {})
+    }
+    await load()
+    setBusy(null)
+    if (ok === 0) { setError('That did not save. Check your connection and try again.'); return }
+    flash(`${ok} jobs added. Change the order, add your own or take any off.`)
   }
 
   async function setSchedule(q: Quest, when: WhenKey) {
     await patch(q, { schedule: when, schedule_days: null })
+  }
+
+  // Chosen days (Sunday 0 to Saturday 6), for the jobs that are weekly rather
+  // than daily: rooms checked on Saturday, a project on Tuesday and Thursday.
+  // Emptying the picker goes back to every day, never to a job due on no day.
+  async function toggleDay(q: Quest, dow: number) {
+    const base = q.schedule_days?.length ? q.schedule_days : chartDays(q.schedule, null).map((due, i) => due ? (i + 1) % 7 : -1).filter(d => d >= 0)
+    const next = base.includes(dow) ? base.filter(d => d !== dow) : [...base, dow]
+    await patch(q, next.length === 0 || next.length === 7 ? { schedule: 'daily', schedule_days: null } : { schedule_days: next.sort() })
+  }
+
+  // The little steps a big job is made of (migration 224). The child sees them
+  // as a checklist under the job; the stars stay on the whole job.
+  async function saveSteps(q: Quest, steps: string[]) {
+    const clean = steps.map(x => x.trim().replace(/\s+/g, ' ').slice(0, 60)).filter(Boolean).slice(0, 5)
+    await patch(q, { steps: clean.length ? clean : null })
   }
 
   async function setStars(q: Quest, stars: number) {
@@ -386,18 +483,23 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
   const todayIdx = thisWeek.indexOf(today)
   const sunday = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', weekday: 'short' }).format(new Date()) === 'Sun'
   const allDone = gated.length > 0 && gatedDone === gated.length
+  const tip = chartTip(child?.age_band, starWeekStart())
 
   return (
     <div style={{ maxWidth: 620, margin: '0 auto', padding: '22px 16px 64px' }}>
       <Link href="/dashboard/quests" style={{ display: 'inline-flex', alignItems: 'center', gap: 6, minHeight: 44, fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', textDecoration: 'none', fontFamily: 'var(--font-mono)', letterSpacing: '0.04em', margin: '-10px 0 2px' }}>
         ← Quests
       </Link>
-      <h1 style={{ fontSize: 'clamp(2rem, 7vw, 2.5rem)', fontWeight: 900, letterSpacing: '-0.03em', lineHeight: 1.05, margin: '0 0 6px' }}>
-        Jobs and star chart
-      </h1>
-      <p style={{ ...BODY, fontSize: 'var(--text-md)', marginBottom: 16 }}>
-        Every job on one chart, after school first. Tick it here, in the app or on the fridge.
-      </p>
+      {/* The Happy News front page (Justin, 1 December 2026: "make it happy
+          news"). The same paper masthead as the star chart builder, so the
+          page a parent opens every day wears the look he approved there. */}
+      <HappyMasthead
+        tone="paper"
+        kicker="The Star Chart Times"
+        title="Jobs and star chart"
+        sub="Every job on one chart, after school first. Tick it here, in the app or on the fridge."
+        style={{ margin: '0 0 16px' }}
+      />
 
       {/* The iOS segmented control: one segment per child. */}
       {children.length > 1 && (
@@ -421,8 +523,28 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
         </div>
       )}
 
+      {/* What the stars are worth right now (1 December 2026). The page showed
+          every tick and no total, so a parent had to leave for Quests to see
+          what the week had earned. One line, the child's own numbers. */}
+      {active && banks[active] && (
+        <Link href="/dashboard/quests/timer" style={{ ...GROUP, display: 'flex', alignItems: 'center', gap: 14, padding: '12px 16px', marginBottom: 12, background: 'var(--white)', textDecoration: 'none', color: 'var(--ink)' }}>
+          <span aria-hidden style={{ width: 48, height: 48, borderRadius: 'var(--radius-tile)', background: 'var(--butter)', border: 'var(--edge)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
+            <HappyIcon name="star" size={30} />
+          </span>
+          <span style={{ flex: 1, minWidth: 0 }}>
+            <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', lineHeight: 1.2 }}>
+              {banks[active].balance} {banks[active].balance === 1 ? 'star' : 'stars'} to spend
+            </span>
+            <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', marginTop: 2 }}>
+              {banks[active].minutes} minutes of screen time for {name} this week
+            </span>
+          </span>
+          <span aria-hidden style={{ fontWeight: 900 }}>›</span>
+        </Link>
+      )}
+
       {/* The Stoic line: what the gate will do today, said plainly. */}
-      {list.length > 0 && (
+      {hasJobs && (
         <div role="status" style={{
           ...GROUP, display: 'flex', alignItems: 'center', gap: 14, padding: '14px 16px',
           background: weekend ? 'var(--cream)' : allDone ? 'var(--tint-green)' : 'var(--butter-lt)',
@@ -433,7 +555,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
           </span>
           <div style={{ minWidth: 0 }}>
             <p style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', color: 'var(--ink)', lineHeight: 1.2, margin: 0 }}>
-              {weekend
+              {weekend && gated.length === 0
                 ? 'Weekend. The list is back on Monday.'
                 : gated.length === 0
                   ? `Nothing on ${name}'s list holds screens today.`
@@ -442,7 +564,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
                     : `${gatedDone} of ${gated.length} done today`}
             </p>
             {!weekend && gated.length > 0 && !allDone && (
-              <p style={{ ...BODY, fontSize: 'var(--text-sm)', marginTop: 2 }}>The screen timer waits until each one is ticked and you have said yes.</p>
+              <p style={{ ...BODY, fontSize: 'var(--text-sm)', marginTop: 2 }}>Tick each one and say yes, then screens are good to go.</p>
             )}
           </div>
         </div>
@@ -460,7 +582,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
       )}
 
       {/* Sunday is when the paper week comes back into the app. */}
-      {sunday && list.length > 0 && (
+      {sunday && hasJobs && (
         <a href="#photo" style={{ ...GROUP, display: 'flex', alignItems: 'center', gap: 14, padding: '14px 16px', marginTop: 12, background: 'var(--butter)', textDecoration: 'none', color: 'var(--ink)' }}>
           <span aria-hidden style={{ width: 48, height: 48, borderRadius: 'var(--radius-tile)', background: 'var(--white)', border: 'var(--edge)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
             <HappyIcon name="camera" size={32} />
@@ -470,6 +592,51 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
             <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', marginTop: 2 }}>One photo and {name}&apos;s week updates here, then print next week&apos;s.</span>
           </span>
         </a>
+      )}
+
+      {/* Explains as it goes (Justin, 1 December 2026). Three steps, put
+          away with one tap and never shown again on this phone. */}
+      {how && (
+        <div style={{ ...GROUP, padding: '14px 16px', marginTop: 14, background: 'var(--cream)' }}>
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10, marginBottom: 6 }}>
+            <p style={{ ...EYEBROW, margin: 0 }}>How it works</p>
+            <button type="button" onClick={hideHow} style={{ minHeight: 44, padding: '0 6px', background: 'none', border: 'none', cursor: 'pointer', fontFamily: 'var(--font-body)', fontWeight: 700, fontSize: 'var(--text-sm)', color: 'var(--terracotta-dark)' }}>Got it</button>
+          </div>
+          {[
+            { head: 'Pick the jobs', text: `Tap a common job or type your own. Each one lands on ${name}'s app and on the chart you print.` },
+            { head: 'Tick the stars', text: `${child?.name ?? 'Your child'} ticks a job in their app and you say yes, or you tap the star here, or they colour the paper chart and you snap a photo. Any mix works, and a day only counts once.` },
+            { head: 'Stars become screen time', text: `Every agreed star adds minutes to ${name}'s timer and fills their passport. Before screens jobs hold the timer until they are done.` },
+          ].map((step, i) => (
+            <div key={step.head} style={{ display: 'flex', gap: 12, alignItems: 'flex-start', padding: '8px 0' }}>
+              <span aria-hidden style={{ flexShrink: 0, width: 30, height: 30, borderRadius: '50%', background: 'var(--ink)', color: 'var(--white)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'var(--font-display)', fontWeight: 900 }}>{i + 1}</span>
+              <span style={{ minWidth: 0 }}>
+                <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.2 }}>{step.head}</span>
+                <span style={{ display: 'block', fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.45 }}>{step.text}</span>
+              </span>
+            </div>
+          ))}
+        </div>
+      )}
+
+      {/* Start with the basics: offered, never added silently, because the
+          after school ones hold the screen timer. */}
+      {active && sections.every(sec => sec.key === 'bonus') && (
+        <div style={{ ...GROUP, padding: 16, marginTop: 14, background: 'var(--butter-lt)' }}>
+          <h2 style={H2}>Start with the basics</h2>
+          <p style={{ ...BODY, marginBottom: 10 }}>The jobs most families begin with, in the order the day runs. Add them in one tap, then change anything.</p>
+          <ul style={{ listStyle: 'none', padding: 0, margin: '0 0 12px', display: 'flex', flexDirection: 'column', gap: 6 }}>
+            {STARTER_JOBS.map(j => (
+              <li key={j.title} style={{ display: 'flex', alignItems: 'center', gap: 10, fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)' }}>
+                <HappyIcon name={jobIconFor(j.emoji, j.title)} size={24} />
+                <span style={{ flex: 1, minWidth: 0 }}>{j.title}</span>
+                <span style={{ fontFamily: 'var(--font-body)', fontWeight: 600, fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', whiteSpace: 'nowrap' }}>{j.band === 'evening' ? 'Before bed' : 'After school'}</span>
+              </li>
+            ))}
+          </ul>
+          <button type="button" onClick={addStarters} disabled={!!busy} className="btn btn-gold" style={{ minHeight: 52, padding: '12px 20px', fontSize: 'var(--text-md)' }}>
+            {busy === 'starters' ? 'Adding' : `Add these ${STARTER_JOBS.length} for ${name}`}
+          </button>
+        </div>
       )}
 
       {/* ── The one chart: the jobs and the week together ───────────── */}
@@ -483,12 +650,29 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
           openRow={open}
           onOpen={setOpen}
           onBox={tapBox}
+          ordering={ordering}
+          onOrdering={setOrdering}
+          onMove={move}
           renderSettings={rowId => {
             const q = quests.find(x => x.id === rowId)
             if (!q) return null
             const days = q.schedule_days?.length ? 'days' : (q.schedule ?? 'daily')
             return (
               <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+                <div role="radiogroup" aria-label={`Time of day for ${q.title}`} style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: 6 }}>
+                  {SLOT_CHOICES.map(c => {
+                    const on = chartSlot(q) === c.key
+                    return (
+                      <button
+                        key={c.key} type="button" role="radio" aria-checked={on} disabled={busy === q.id}
+                        onClick={() => { if (!on) setSlot(q, c.key) }}
+                        style={{ minHeight: 44, borderRadius: 'var(--radius-pill)', cursor: 'pointer', border: 'var(--edge)', background: on ? 'var(--butter)' : 'var(--white)', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-sm)', color: 'var(--ink)' }}
+                      >
+                        {c.label}
+                      </button>
+                    )
+                  })}
+                </div>
                 <div role="radiogroup" aria-label={`When ${q.title} is due`} style={{ display: 'flex', gap: 4, padding: 4, background: 'var(--white)', border: 'var(--edge)', borderRadius: 'var(--radius-pill)' }}>
                   {WHEN.map(w => {
                     const on = days === w.key
@@ -503,6 +687,22 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
                     )
                   })}
                 </div>
+                {/* Or just some days: the weekly jobs (1 December 2026). */}
+                <div role="group" aria-label={`Which days ${q.title} is due`} style={{ display: 'grid', gridTemplateColumns: 'repeat(7, 1fr)', gap: 4 }}>
+                  {CHART_DAYS.map((d, i) => {
+                    const on = chartDays(q.schedule, q.schedule_days)[i]
+                    return (
+                      <button
+                        key={d} type="button" aria-pressed={on} aria-label={`${d}, ${on ? 'on' : 'off'}`} disabled={busy === q.id}
+                        onClick={() => toggleDay(q, (i + 1) % 7)}
+                        style={{ minHeight: 44, borderRadius: 12, cursor: 'pointer', border: on ? 'var(--edge)' : '1.5px solid var(--ink-light)', background: on ? 'var(--butter)' : 'var(--white)', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-xs)', color: on ? 'var(--ink)' : 'var(--ink-muted)', padding: 0 }}
+                      >
+                        {d}
+                      </button>
+                    )
+                  })}
+                </div>
+                <StepsEditor key={`${q.id}:${(q.steps ?? []).join('|')}`} steps={q.steps ?? []} title={q.title} busy={busy === q.id} onSave={steps => saveSteps(q, steps)} />
                 <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10 }}>
                   <span style={{ fontSize: 'var(--text-base)', color: 'var(--ink)', fontWeight: 700 }}>Before screens</span>
                   <Switch on={!!q.blocks_screens} label={`${q.title} comes before screens`} onClick={() => setGate(q, !q.blocks_screens)} disabled={busy === q.id} />
@@ -524,7 +724,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
               </div>
             )
           }}
-          renderFoot={key => key === 'after' ? (
+          renderFoot={key => key === 'morning' || key === 'evening' ? null : key === 'after' ? (
             <div style={{ borderTop: 'var(--edge)', background: 'var(--white)' }}>
               <AddRow id="asl-add" value={typed} onChange={setTyped} busy={busy === 'add'}
                 placeholder={everyone ? 'Add an after school job for everyone' : `Add an after school job for ${name}`}
@@ -577,7 +777,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
           ) : (
             <div style={{ borderTop: 'var(--edge)', background: 'var(--white)' }}>
               <AddRow id="asl-add-other" value={typedOther} onChange={setTypedOther} busy={busy === 'add-other'}
-                placeholder={`Add another job for ${name}`}
+                placeholder={`Add an any time job for ${name}`}
                 onSubmit={() => addOther({ title: typedOther, emoji: emojiForTitle(typedOther), stars: 1, schedule: 'daily', scheduleDays: null, band: null })} />
               <button
                 type="button" onClick={() => setIdeas(v => !v)} aria-expanded={ideas}
@@ -605,14 +805,32 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
         />
       </div>
       <p style={GROUP_FOOT}>
-        Tap a star to mark a day done, tap it again to take it back. Ticks from {name}&apos;s app and the Sunday photo land here too, and each day only ever counts once.
+        Tap a star to mark a day done, tap it again to take it back. Ticks from {name}&apos;s app and a photo of the paper chart land here too, and each day only ever counts once.
       </p>
 
+      {/* The Planet Friend's bubble: one "I can" line from this child's own
+          stage of the lessons, new each week. The same one prints on the
+          chart, so the fridge and the app ask the same thing. */}
+      {child && (
+        <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginTop: 18 }}>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={tip.img} alt={tip.friend} width={72} height={72} style={{ objectFit: 'contain', flexShrink: 0 }} />
+          <div style={{ flex: 1, minWidth: 0, background: 'var(--butter-lt)', border: 'var(--edge)', borderRadius: 'var(--radius-card)', padding: '12px 14px' }}>
+            <p style={{ ...EYEBROW, color: 'var(--ink-muted)', margin: '0 0 4px' }}>{tip.friend}&apos;s online challenge this week</p>
+            <p style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.25, margin: 0 }}>&ldquo;{tip.line}&rdquo;</p>
+            <p style={{ ...BODY, fontSize: 'var(--text-sm)', marginTop: 4 }}>From the lesson {tip.lesson}. It prints on {name}&apos;s chart too, so you can ask about it at tea.</p>
+          </div>
+        </div>
+      )}
+
       {/* ── Print: the same chart on paper ───────────────────────────── */}
-      <p style={GROUP_HEAD}>For the fridge</p>
+      <div style={{ margin: '30px 0 12px', textAlign: 'center' }}>
+        <WavyRule style={{ marginBottom: 12 }} />
+        <Ribbon>For the fridge</Ribbon>
+      </div>
       <div id="chart" style={{ ...GROUP, padding: 16 }}>
         <p style={{ ...BODY, marginBottom: 12 }}>
-          The same chart on one A4 sheet, with {name}&apos;s jobs in the same order. Colour a star in or stick one on, and photograph it on Sunday.
+          The same chart on one A4 sheet, with {name}&apos;s jobs in the same order. Colour a star in or stick one on, then snap a photo of it any day and the stars land here.
         </p>
         <div style={{ ...ROW, padding: '0 2px', justifyContent: 'space-between' }}>
           <span style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)' }}>Add the stars to cut out</span>
@@ -637,7 +855,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
         {showSheet && active && (
           <div style={{ display: 'flex', flexDirection: 'column', gap: 14, marginTop: 8 }}>
             <div style={{ maxWidth: 420, width: '100%', margin: '0 auto', border: 'var(--edge)', borderRadius: 12, overflow: 'hidden', boxShadow: 'var(--lift)', background: 'var(--white)' }}>
-              <AfterSchoolChart name={child?.name ?? 'Your child'} sections={sections} week={starWeekStart()} qr={qr} live={live} />
+              <AfterSchoolChart name={child?.name ?? 'Your child'} sections={sections} week={starWeekStart()} qr={qr} live={live} tip={tip} />
             </div>
             {withStars && (
               <div style={{ maxWidth: 420, width: '100%', margin: '0 auto', border: 'var(--edge)', borderRadius: 12, overflow: 'hidden', boxShadow: 'var(--lift)', background: 'var(--white)' }}>
@@ -648,7 +866,72 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
         )}
       </div>
 
-      {active && list.length > 0 && <ChartPhoto key={active} childId={active} name={name} onSaved={load} />}
+      {active && hasJobs && <ChartPhoto key={active} childId={active} name={name} onSaved={load} />}
+    </div>
+  )
+}
+
+// ── Break a job into steps ──────────────────────────────────────────────
+//
+// Justin, 1 December 2026: homework "with ability to break down what they need
+// to do, like daily reading record, maths, spelling". A job has carried up to
+// five steps since migration 224 and the child's app draws them as a checklist
+// under the job, but the page parents use since PR 1795 had no way to set
+// them. Jomo's picker again: suggestions first, type your own, one Save.
+const STEP_IDEAS: { test: RegExp; steps: string[] }[] = [
+  { test: /homework|google classroom/i, steps: ['Reading record', 'Spelling', 'Maths'] },
+  { test: /read/i, steps: ['Read for ten minutes', 'Record signed'] },
+  { test: /bedroom|room/i, steps: ['Clothes away', 'Floor clear', 'Bed made'] },
+  { test: /bag|shoes|coat/i, steps: ['Shoes away', 'Coat on the hook', 'Bag emptied'] },
+]
+
+function StepsEditor({ steps, title, busy, onSave }: { steps: string[]; title: string; busy: boolean; onSave: (steps: string[]) => void }) {
+  const [draft, setDraft] = useState<string[]>(steps)
+  const [typed, setTyped] = useState('')
+  const ideas = (STEP_IDEAS.find(i => i.test.test(title))?.steps ?? []).filter(x => !draft.includes(x))
+  const dirty = draft.join('|') !== steps.join('|')
+  const full = draft.length >= 5
+  const addStep = (x: string) => {
+    const clean = x.trim().replace(/\s+/g, ' ').slice(0, 60)
+    if (!clean || full || draft.includes(clean)) return
+    setDraft(d => [...d, clean]); setTyped('')
+  }
+  return (
+    <div style={{ borderTop: HAIRLINE, paddingTop: 10 }}>
+      <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink)', fontWeight: 700, margin: '0 0 2px' }}>Break it into steps</p>
+      <p style={{ ...BODY, fontSize: 'var(--text-sm)', margin: '0 0 8px' }}>Up to five. They show as a little checklist under the job in the app.</p>
+      {draft.map((x, i) => (
+        <div key={x} style={{ display: 'flex', alignItems: 'center', gap: 8, minHeight: 44 }}>
+          <span aria-hidden style={{ width: 24, height: 24, borderRadius: 12, background: 'var(--butter)', border: 'var(--edge)', display: 'inline-grid', placeItems: 'center', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-xs)', flexShrink: 0 }}>{i + 1}</span>
+          <span style={{ flex: 1, minWidth: 0, fontSize: 'var(--text-base)', fontWeight: 600, color: 'var(--ink)', overflowWrap: 'anywhere' }}>{x}</span>
+          <button type="button" aria-label={`Take the step ${x} off`} onClick={() => setDraft(d => d.filter(y => y !== x))} style={{ minWidth: 44, minHeight: 44, background: 'none', border: 'none', cursor: 'pointer', color: 'var(--ink-muted)', fontWeight: 900, fontSize: 'var(--text-md)' }}>×</button>
+        </div>
+      ))}
+      {!full && ideas.length > 0 && (
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, margin: '4px 0 8px' }}>
+          {ideas.map(x => (
+            <button key={x} type="button" onClick={() => addStep(x)} style={{ ...PILL_BTN, fontFamily: 'var(--font-body)', fontWeight: 700, fontSize: 'var(--text-sm)', color: 'var(--ink)', cursor: 'pointer' }}>
+              {x} <span aria-hidden style={{ fontWeight: 900, color: 'var(--terracotta-dark)' }}>+</span>
+            </button>
+          ))}
+        </div>
+      )}
+      {!full && (
+        <div style={{ display: 'flex', gap: 8 }}>
+          <input
+            value={typed} onChange={e => setTyped(e.target.value)} maxLength={60}
+            onKeyDown={e => { if (e.key === 'Enter') { e.preventDefault(); addStep(typed) } }}
+            placeholder="Add a step" aria-label={`Add a step to ${title}`}
+            style={{ flex: 1, minWidth: 0, minHeight: 44, padding: '8px 12px', borderRadius: 'var(--radius-tile)', border: 'var(--edge)', background: 'var(--white)', fontFamily: 'var(--font-body)', fontSize: 'var(--text-base)', color: 'var(--ink)' }}
+          />
+          <button type="button" onClick={() => addStep(typed)} disabled={!typed.trim()} style={{ ...PILL_BTN, fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-sm)', color: 'var(--ink)', cursor: 'pointer', opacity: typed.trim() ? 1 : 0.5 }}>Add</button>
+        </div>
+      )}
+      {dirty && (
+        <button type="button" className="btn btn-gold" disabled={busy} onClick={() => onSave(draft)} style={{ marginTop: 10, minHeight: 44 }}>
+          {draft.length === 0 ? 'Save with no steps' : `Save ${draft.length} ${draft.length === 1 ? 'step' : 'steps'}`}
+        </button>
+      )}
     </div>
   )
 }
