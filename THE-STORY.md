@@ -342,48 +342,72 @@ Where the product should get simpler, not bigger:
 
 ## 12. Open work, honestly
 
-Checked against the code on main, 16 October 2026. The live list is
-`plans/review-board/tasks.json`; this is the shape of it.
+Checked against the code and the board's task list on main, 1 December 2026.
+The live list is `plans/review-board/tasks.json`; this is the shape of it.
 
 **Built, so not open any more.**
 - Checkout failures return a named error, not a blank 500
   (`app/api/stripe/checkout/route.ts`).
-- The welcome email and walkthrough (13 August, 2 September), the day 7
-  founder, pre charge and back to school emails (`lib/email/templates.ts`).
+- The welcome email and walkthrough, the day 7 founder, pre charge and back to
+  school emails (`lib/email/templates.ts`).
 - The Setup Quest, three steps with the baseline leading the first visit
-  (`lib/setup/steps.ts`, 18 August).
+  (`lib/setup/steps.ts`).
 - The child link is built from `SITE_URL`, not the address bar
   (`components/quests/ChildLinkShare.tsx`).
-- What is working has its own page. The tabbed passport was reversed on
-  15 August and the passport stays one page.
-- Schools is live on `schools.guidedchildhood.com`, indexable, with the
-  pricing page and invoice request form (14 August).
-- Curriculum now runs EYFS to KS5 (`content/modules`).
+- What is working has its own page, and the passport stays one page.
+- Schools is live on `schools.guidedchildhood.com`, with the pricing page and
+  invoice request form. Curriculum runs EYFS to KS5 (`content/modules`).
+- Main is green on Vercel: the Guided Planet tables are granted (migration 377,
+  PRs 1464 and 1465).
+- Stage checks are counted by source, so each post earns its own number
+  (PR 1323, migrations 379 and 388).
+- A second check in and a first visible win inside seven days (PR 1320,
+  `scripts/check-concern-loop.mjs`).
+- The choose screen and upgrade page name what a free chatbot cannot do
+  (PRs 1328, 1329, `components/upgrade/ChatbotCompare.tsx`).
+- A parent can see the hint card being used: hints per child per day, nothing
+  of the homework stored (`HintsThisWeek.tsx`, migration 404, 23 November).
+- Cosmo speaks. He fronts the two KS5 lessons with DiGi
+  (`content/modules/ks5-20`, `ks5-21`).
+- The board closes a task when a merge names it, and the Friday routine pushes
+  its own run (PR 1775, proven 1 December).
+
+**Dropped by Justin, so never open again.** The ICO fee task, the Vercel
+project decision, five real families in a week, the first real paying family,
+the Fable 5.2 compare, gum on the Mac. The reason the paying family task was
+dropped is still to be written down (`say-why-no-family-has-paid`).
+
+**Open, and it matters most.**
+- No day has been finished in the app since 28 September. Until a session
+  with the database says why, every score is a score for code, not for a
+  family (`day-done-why-zero`).
 
 **Open, with Justin.**
-- One live founder checkout on a clean email: card, four day trial, webhook,
-  access flip, seat count (`live-founder-checkout-test`).
-- ICO data protection fee (`confirm-ico-fee-paid`). DPIA and solicitor review
-  are on a 6 November reminder. `plans/go-live-safety-checklist.md`.
-- Decisions waiting: which Vercel project is the parent app; an under four
-  customer or not; the parent's flame and a grace day; the Pathway Session
-  line on the upgrade page; the old CrewAI crew.
-- Cosmo does not speak. The sixth form friend fronts no lesson, so the home
-  page filters him out. He is to be written into the two KS5 lessons once
-  schools are live: `plans/2026-09-14-cosmo-at-sixth-form-spec.md`.
+- The name of the reviewer for the app safety pages
+  (`name-the-app-safety-reviewer`).
+- The Supabase connector on the board routine, so it can read real behaviour
+  (`supabase-connector-on-board-routine`).
+- Whether round 3 of the Left out ads runs (`round-3-numbers-in-results-log`).
+- The indexed page counts from Search Console and Bing
+  (`indexed-count-in-answers`).
+- Not rechecked on 1 December, carried from October: the parent's flame and a
+  grace day, the Pathway Session line on the upgrade page, the old CrewAI crew.
 
 **Open, with Claude.**
-- Main is not green on Vercel until the seven Guided Planet tables are granted
-  to the right roles (`main-green-377-grants`, before 30 October).
-- Count stage checks by source, so each post earns its own number
-  (`count-stage-checks-by-source`).
-- Done: the choose screen and upgrade page are personal and name what a free
-  chatbot cannot do (PRs 1328, 1329); on 28 November the upgrade page put it in
-  a side by side table before the price (`components/upgrade/ChatbotCompare.tsx`).
-- A second check in and a first visible win inside seven days
-  (`first-week-proves-value`).
-- The hint card is not stored, so a parent cannot see it. Either keep a one
-  line record for the parent or stop saying they can.
+- The Wednesday walkthrough has saved nothing since 12 November. It needs the
+  same fix the board had (`ux-walkthrough-report-in-repo`).
+- About 58 branches hold work main lacks. Triage them: merged in substance,
+  stale or live (`open-branches-triaged`).
+- Search is the lowest score on the board, 4 out of 10. Indexing, links and
+  the next guides (`link-listings-drafted`, `next-guides-once-search-console-has`).
+- What a chatbot cannot do is gone from the home page since 25 November
+  (`home-faq-why-not-a-chatbot`), and the first home FAQ answer is still a
+  feature list (`home-page-in-parents-words`).
+- A first week family's Sunday email cannot show where their worry started
+  (`first-48-hours-shows-three`).
+- Checkout is not proven end to end in Stripe test mode
+  (`checkout-proven-in-test-mode`), and no test runs the whole loop on a
+  seeded family (`seeded-family-loop-test`).
 - Still no coaches phase and no mobile wrap in the repo.
 
 ## 13. House rules
