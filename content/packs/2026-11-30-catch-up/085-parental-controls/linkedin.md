@@ -1,5 +1,7 @@
 # GDC 085 · Practical parental controls before Christmas Day
 
+**APPROVED by Justin, 1 December 2026** ("Complete all waiting", ticked "084 and 085").
+
 LinkedIn, Justin. **Wed 23 December 2026, 08:00.** DRAFT, awaiting Justin's approval. Not booked anywhere. Automatic publishing off.
 
 **The argument in one sentence:** every phone and console in the house comes with the maker's own family settings, and the evening before Christmas is the time to set them; they are a seatbelt, a child can get round a setting, so the conversation had while choosing them is the part that goes with the child.

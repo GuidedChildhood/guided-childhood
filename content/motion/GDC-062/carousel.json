@@ -1,0 +1,58 @@
+{
+  "schema": "gc.evidence-carousel/1.0",
+  "gdc": "062",
+  "title": "Do teenagers stop coming to us? (European Commission survey, November 2026)",
+  "status": "AWAITING JUSTIN: clean evidence carousel replacing the Drive research card that prints the GDC number; copy from 062 v2, approved 1 December 2026; slot Mon 7 Dec",
+  "clearedFrom": [
+    "content/packs/2026-11-26-backlog-authenticity-review/GDC-062-v2.md",
+    "content/packs/2026-11-30-catch-up/062-063/062-instagram-facebook.md"
+  ],
+  "draft": false,
+  "source": "Source: European Commission survey, Research Square preprint, November 2026. EU only.",
+  "pages": [
+    {
+      "kicker": "One study, properly explained",
+      "lines": [
+        "Do teenagers stop",
+        "==coming to us?=="
+      ]
+    },
+    {
+      "kicker": "What it found",
+      "lines": [
+        "26,297 teens, 27 EU countries.",
+        "Named talking to an adult:",
+        "13 and 14: 32 percent.",
+        "17 and 18: ==18 percent.=="
+      ]
+    },
+    {
+      "kicker": "The honest caution",
+      "lines": [
+        "Three age groups, asked once.",
+        "Not the same children over time.",
+        "Parents counted with teachers.",
+        "==The UK was not included.=="
+      ]
+    },
+    {
+      "kicker": "What it does not show",
+      "lines": [
+        "That teens stop talking to parents.",
+        "Older teens more often took breaks",
+        "and reported harmful content.",
+        "==Maybe other ways to cope.=="
+      ]
+    },
+    {
+      "kicker": "What parents can do",
+      "role": "practical",
+      "lines": [
+        "Say it while nothing is wrong:",
+        "==You can always come to me.==",
+        "You will never be in trouble",
+        "for telling me."
+      ]
+    }
+  ]
+}

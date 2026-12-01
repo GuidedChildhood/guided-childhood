@@ -1,7 +1,9 @@
 // The After school list's pure rules, checked (30 November 2026).
 // Run: node --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs scripts/check-after-school.mjs
 import assert from 'node:assert/strict'
-import { listFor, onList, proposeTicks, parseChartRead, weekdayDates, chartDays, chartSectionsFor, starsNeeded, weekDates, photoStreak } from '../lib/quests/after-school.ts'
+import { listFor, onList, proposeTicks, parseChartRead, weekdayDates, chartDays, chartSectionsFor, chartSlot, chartSizing, byChartOrder, starsNeeded, weekDates, photoStreak } from '../lib/quests/after-school.ts'
+import { decorForWeek, chartTip, STARTER_JOBS } from '../lib/quests/chart-extras.ts'
+import { STAGE_OUTCOMES } from '../lib/content/stage-outcomes.ts'
 import { objectiveTitleSet, isRealChartJob } from '../lib/quests/chart-jobs.ts'
 
 const A = 'child-a', B = 'child-b'
@@ -42,9 +44,32 @@ assert.deepEqual(chartDays('weekdays'), [true, true, true, true, true, false, fa
 assert.deepEqual(chartDays('weekend'), [false, false, false, false, false, true, true])
 assert.deepEqual(chartDays('daily', [1, 3]), [true, false, true, false, false, false, false], 'chosen days win, Sunday is 0')
 const sections = chartSectionsFor(quests, A)
-assert.deepEqual(sections.map(s => s.key), ['after', 'other', 'bonus'])
+assert.deepEqual(sections.map(s => s.key), ['after', 'evening', 'bonus'], 'sections run in the order of the day, empty ones left out')
 assert.deepEqual(sections[0].rows.map(r => r.id), ['q1', 'q2'])
-assert.deepEqual(sections[1].rows.map(r => r.id), ['q3'], 'the other jobs, never the one off School: record')
+assert.deepEqual(sections[1].rows.map(r => r.id), ['q3'], 'the before bed job, never the one off School: record')
+// Time of day: the band decides; a job with no band that holds screens is
+// after school; anything else is any time.
+assert.equal(chartSlot({ band: 'morning', blocks_screens: true }), 'morning')
+assert.equal(chartSlot({ band: null, blocks_screens: true }), 'after')
+assert.equal(chartSlot({ band: null, blocks_screens: false }), 'other')
+// The parent's order wins, then the date added; unset sorts after any number.
+const ordered = [{ id: 'a', created_at: '1' }, { id: 'b', created_at: '2', sort_order: 0 }, { id: 'c', created_at: '0' }].sort(byChartOrder)
+assert.deepEqual(ordered.map(q => q.id), ['b', 'c', 'a'])
+const reordered = chartSectionsFor(quests.map(q => q.id === 'q2' ? { ...q, sort_order: 0 } : q.id === 'q1' ? { ...q, sort_order: 1 } : q), A)
+assert.deepEqual(reordered[0].rows.map(r => r.id), ['q2', 'q1'], 'a saved order changes the rows on every surface')
+// A long chart keeps readable rows by giving up the bubble, never the page.
+const many = (n, key) => ({ key, title: key, rows: Array.from({ length: n }, (_, i) => ({ id: `${key}${i}`, title: 'x', days: [] })) })
+assert.equal(chartSizing([many(4, 'after'), many(1, 'bonus')]).compact, false)
+assert.equal(chartSizing([many(4, 'morning'), many(4, 'after'), many(2, 'evening'), many(2, 'other'), many(1, 'bonus')]).compact, true)
+// The month's decoration and the weekly bubble.
+assert.deepEqual(decorForWeek('2026-12-07'), ['snowflake', 'tree', 'bauble'])
+assert.equal(decorForWeek('2026-07-06').includes('sun'), true)
+const tipA = chartTip('4-7', '2026-12-07'), tipB = chartTip('4-7', '2026-12-14')
+assert.equal(tipA.friend, 'Pebble')
+assert.ok(STAGE_OUTCOMES[1].some(o => o.outcome === tipA.line), 'the bubble quotes a lesson outcome word for word')
+assert.notEqual(tipA.line, tipB.line, 'a new line each week')
+assert.equal(chartTip(null, '2026-12-07').friend, 'Bloop', 'no age set falls back to the middle of primary')
+assert.equal(STARTER_JOBS.filter(j => j.blocks_screens).every(j => j.band === 'after_school'), true)
 // The cut out stars: one per box the week needs, by day; bonus counted apart.
 const need = starsNeeded(sections)
 assert.deepEqual(need.perDay, [3, 3, 3, 3, 3, 1, 1], 'two weekday list jobs plus one daily job, Monday first')

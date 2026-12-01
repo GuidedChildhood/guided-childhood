@@ -1,5 +1,7 @@
 # Roblox at Christmas, what the numbers say
 
+**APPROVED by Justin, 1 December 2026** ("Complete all waiting", ticked "084 and 085").
+
 STATUS: DRAFT FOR JUSTIN. Slot: Monday 21 December 2026, 08:00 (school's out, new consoles). Not approved, not in Drive, not scheduled.
 Written 30 November 2026 by Claude Code. Every figure read at source on 30 November 2026 (table below).
 
@@ -91,5 +93,5 @@ Ten checks: 1 to 10 PASS
     teacher: the 51 percent is all games, said so; researcher: no harm rate exists, said so, and the 96 percent concession is in.
   10 four things a parent can do before Christmas morning.
 Read aloud: PASS
-Verdict: PASS (awaiting Justin)
+Verdict: PASS; approved by Justin 1 December
 ```
