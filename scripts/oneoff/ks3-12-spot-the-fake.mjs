@@ -4,14 +4,14 @@
 // Inserts the `spot-the-fake` interactive after the spread race, takes its 3
 // minutes from the paper practice (15 to 12), and updates the timing line, so
 // the lesson stays 75 minutes. Writes content/modules (the mirror the guards
-// read) and migration 418 from the same objects, so the file and the live row
+// read) and migration 420 from the same objects, so the file and the live row
 // get the same bytes. Every target is checked before anything is written.
 //
 //   node scripts/oneoff/ks3-12-spot-the-fake.mjs
 import { readFileSync, writeFileSync } from 'node:fs'
 
 const FILE = 'content/modules/ks3-12-misinfo-deepfakes.json'
-const MIG = 'supabase/migrations/418_spot_the_fake.sql'
+const MIG = 'supabase/migrations/420_spot_the_fake.sql'
 const CLIPS = 'https://schools.guidedchildhood.com/clips/fakes/'
 const m = JSON.parse(readFileSync(FILE, 'utf8'))
 const s = m.slides
@@ -77,7 +77,7 @@ m.teacher_notes.timing = OLD_TIMING.replace('spread race 4, paper practice 15,',
 writeFileSync(FILE, JSON.stringify(m, null, 2) + '\n')
 
 const q = v => "'" + v.replace(/'/g, "''") + "'"
-const sql = `-- 418: spot the fake, the ks3-12 game (1 December 2026).
+const sql = `-- 420: spot the fake (claimed as 418, renumbered on 1 December 2026 when another 418 was claimed first), the ks3-12 game (1 December 2026).
 --
 -- Justin: "build the spot the fake game next". A tap game on the lesson's own
 -- made up items (the health scare picture, a still of the footballer clip,
@@ -109,7 +109,7 @@ begin
      and (slides->24->>'minutes')::int = 15
      and teacher_notes->>'timing' = ${q(OLD_TIMING)}
      and not exists (select 1 from jsonb_array_elements(slides) x where x->>'component' = 'spot-the-fake');
-  if n <> 1 then raise exception '418: ks3-12 is not the lesson this was written against'; end if;
+  if n <> 1 then raise exception '420: ks3-12 is not the lesson this was written against'; end if;
 end $$;
 
 update schools.school_lessons

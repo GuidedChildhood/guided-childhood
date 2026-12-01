@@ -1,4 +1,4 @@
--- 418: spot the fake, the ks3-12 game (1 December 2026).
+-- 420: spot the fake (claimed as 418, renumbered on 1 December 2026 when another 418 was claimed first), the ks3-12 game (1 December 2026).
 --
 -- Justin: "build the spot the fake game next". A tap game on the lesson's own
 -- made up items (the health scare picture, a still of the footballer clip,
@@ -30,7 +30,7 @@ begin
      and (slides->24->>'minutes')::int = 15
      and teacher_notes->>'timing' = '75 minutes as scripted: starter 11 with the DiGi welcome, teach cycles 29, half time pause 1 with Orbit, spread race 4, paper practice 15, exit checks 4, close 11 with Orbit’s mission and the passport beat. To fit a 55 minute period: run one discussion instead of two, and give paper practice 10 with items five and six as homework.'
      and not exists (select 1 from jsonb_array_elements(slides) x where x->>'component' = 'spot-the-fake');
-  if n <> 1 then raise exception '418: ks3-12 is not the lesson this was written against'; end if;
+  if n <> 1 then raise exception '420: ks3-12 is not the lesson this was written against'; end if;
 end $$;
 
 update schools.school_lessons

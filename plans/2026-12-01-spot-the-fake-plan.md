@@ -35,7 +35,7 @@ worksheet's items one to three.
 ## Files
 
 - `shared/components/interactives/index.tsx`: the widget, registered as `spot-the-fake`
-- `content/modules/ks3-12-misinfo-deepfakes.json` and migration 418: the
+- `content/modules/ks3-12-misinfo-deepfakes.json` and migration 420: the
   slide, the paper practice minutes (12) and the timing line
 - A still of the clip: `schools/public/clips/fakes/captain-still.jpg`
 

@@ -273,6 +273,6 @@ GDC 081 to 086 claimed. App safety week handoff corrected: automatic publishing 
 
 - Justin: "build the spot the fake game next". It is a new `spot-the-fake` interactive, three tap rounds on the lesson's own fakes: the health scare picture (three giveaways), a still of the footballer clip (the mirrored tunnel walls), then the voice note with nothing to look at, ending on the three checks. Hits ring the giveaway, misses say "not there", and Show the rest reveals what is left.
 - It never teaches that a giveaway is always there, because round three has none, which matches the lesson's recap. No real photos and no new credits.
-- It takes 3 of the paper practice's 15 minutes, so ks3-12 stays 75 minutes. Migration 418 needs Migrate once merged. PR 1798.
+- It takes 3 of the paper practice's 15 minutes, so ks3-12 stays 75 minutes. Migration 420 (renumbered from 418) needs Migrate once merged. PR 1798.
 ### 1 December 2026: GDC 081, 082, 083 v2 approved
 Justin: "approve 081 082 083 v2". The app safety week posts replace v1 (app count 46). Queue APPROVED, manifest draftable and schedulable at 14, 16, 18 Dec 08:00, automatic publishing off. Approved Metricool handoff in the Approval Desk; the HOLD version marked superseded.
