@@ -44,6 +44,7 @@ jobs:
       - run: npm run app-handoff-test
       # The DiGi image gate and the model trial's switch rule (28 November 2026).
       - run: npm run digi-image-test
+      - run: npm run passport-catchup-test
       # Ask before you tap (DiGi feature F, 30 November 2026): the alert keeps
       # only the key and the time, every stage has all six answers, and the
       # photo rule holds on every photo, stranger and mean answer.

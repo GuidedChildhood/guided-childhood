@@ -114,9 +114,11 @@ export function passLine(
     return `Opens when ${them} turns ${at}. Nothing to do on it until then. Have a look at what it builds.`
   }
   if (stamp.status === 'catchup') {
-    const pace = opts.catchupLine ? ` ${opts.catchupLine}.` : ''
-    if (left.length === 0) return `All three done. The stamp lands the moment the book next checks.`
-    return `Catching this page up is ${sayLeft(left)}. The jobs and screen balance are kept up on the page ${them} is on now, never twice.${pace}`
+    // THE CATCH UP CHECK (Justin, 1 December 2026, lib/pathway/stamped.ts):
+    // an earlier page is stamped by its check alone, so this never asks for
+    // the lessons and never quotes a pace for them.
+    if (parts.find(p => p.key === 'check')?.done) return `Check passed. The stamp lands the moment the book next checks.`
+    return `This page is from before ${them} joined, so one check together stamps it: five questions, four right. The jobs and screen balance are kept up on the page ${them} is on now, never twice.`
   }
   // current
   if (left.length === 0) return `All three done. The stamp lands the moment the book next checks.`

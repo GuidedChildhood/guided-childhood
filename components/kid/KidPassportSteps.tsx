@@ -70,7 +70,7 @@ export default function KidPassportSteps({ steps }: { steps: KidSteps }) {
       {steps.catchup.length > 0 && (
         <div data-catchup style={{ marginTop: 10, paddingTop: 10, borderTop: '1.5px dashed var(--border)' }}>
           <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--ink-muted)', marginBottom: 6 }}>
-            Still open from before
+            From before you joined
           </div>
           {steps.catchup.map(c => {
             const cs = STAGE_STICKERS[c.n - 1]
@@ -78,7 +78,7 @@ export default function KidPassportSteps({ steps }: { steps: KidSteps }) {
               <div key={c.n} style={{ display: 'flex', gap: 10, alignItems: 'center', padding: '4px 0' }}>
                 <StageSticker s={cs} earned={false} size={34} showName={false} />
                 <span style={{ fontSize: 'var(--text-base)', color: 'var(--ink)', lineHeight: 1.35 }}>
-                  {cs.friend}&rsquo;s page: {c.left} {c.left === 1 ? 'step' : 'steps'} left. There is no rush, it stays open.
+                  {cs.friend}&rsquo;s page: one check with your grown up earns it. Five questions, no rush.
                 </span>
               </div>
             )
