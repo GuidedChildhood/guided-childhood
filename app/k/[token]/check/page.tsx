@@ -6,6 +6,7 @@ import { getStageFromAgeBand, type AgeBand } from '@/lib/content/stages'
 import { characterForStage } from '@/lib/content/stage-characters'
 import { resolveTheme } from '@/lib/kid/theme'
 import { isSituationKey, stepsWithRule, helpLinesFor } from '@/lib/kid/ask-before-tap'
+import { askBoxFlagOn, askBoxEnabled } from '@/lib/kid/ask-box'
 
 // Ask before you tap (DiGi feature F, approved by Justin 30 November 2026).
 //
@@ -49,6 +50,16 @@ export default async function KidAskBeforeTapPage({ params }: { params: Promise<
     .eq('active', true)
     .order('sort_order', { ascending: true })
 
+  // Tell me what is happening (DiGi feature G): the config flag AND the
+  // parent's toggle for this child. Read on its own so a database without
+  // migration 414 errors here, quietly, and the box stays off.
+  let askBox = false
+  if (askBoxFlagOn()) {
+    const { data: gate, error: gateErr } = await supabase
+      .from('children').select('ask_box_on').eq('id', link.child_id).maybeSingle()
+    askBox = !gateErr && askBoxEnabled(true, gate?.ask_box_on)
+  }
+
   const answers: TapAnswer[] = (rows ?? [])
     .filter(r => isSituationKey(r.situation_key))
     .map(r => {
@@ -71,6 +82,7 @@ export default async function KidAskBeforeTapPage({ params }: { params: Promise<
         childName={childName}
         friend={friend ? { name: friend.name, img: friend.cutout } : { name: 'DiGi', img: '/digi-squad/DiGi-star-3d.png' }}
         answers={answers}
+        askBox={askBox}
         theme={{ bg: theme.bg, ink: theme.ink, inkSoft: theme.inkSoft, inkMuted: theme.inkMuted, panel: theme.panel, panelBorder: theme.panelBorder, shadow: theme.shadow }}
       />
     </KidScreenChrome>

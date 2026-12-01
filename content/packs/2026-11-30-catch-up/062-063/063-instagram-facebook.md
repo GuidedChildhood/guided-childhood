@@ -52,7 +52,7 @@ That doesn't mean 98.4 percent of every young person's feed came from strangers.
 
 What it does show is a gap in the conversation most of us have at home. We ask who they follow. The feed carries another question: why did it choose to show you this?
 
-That's worth teaching before a child has to work it out alone. In our primary curriculum, the lesson on how algorithms work gives children a simple starting point: you don't choose the feed, the algorithm does. The study doesn't prove the lesson changes what a child later sees or believes, though it's a fair reason to teach how recommendation works before the feed becomes ordinary and before anyone needs it. You can open that lesson without an account: guidedchildhood.com/try/ks2-06-how-algorithms-work
+That's worth teaching before a child has to work it out alone. In our primary curriculum, the lesson on how algorithms work gives children a simple starting point: you don't choose the feed, the algorithm does. The study doesn't prove the lesson changes what a child later sees or believes, though it's a fair reason to teach how recommendation works before the feed becomes ordinary and before anyone needs it. You can open that lesson without an account: https://www.guidedchildhood.com/try/ks2-06-how-algorithms-work
 
 Tonight, if you're scrolling together, ask one question: why do you think it showed you that one?
 
