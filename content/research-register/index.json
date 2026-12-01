@@ -8097,11 +8097,11 @@
    },
    "childIsTheSubject": true,
    "studyId": "GDC-RR-9a82e5d5b3",
-   "version": 40,
+   "version": 48,
    "firstFound": "2026-11-17T09:21:23.223Z",
-   "lastChecked": "2026-12-01T09:24:07.986Z",
-   "changeReason": "v2 approved by Justin: \"Complete all waiting\", then ticked \"059, 061, 067 v2\" (1 December 2026)",
-   "changedBy": "justin",
+   "lastChecked": "2026-12-01T11:11:36.659Z",
+   "changeReason": "DRIVE SAVE: PASS",
+   "changedBy": "radar:pipeline",
    "dossier": {
     "studyId": "GDC-RR-9a82e5d5b3",
     "checkedAt": "2026-11-17T09:27:01.529Z",
@@ -8282,7 +8282,7 @@
     "verdict": "PASS",
     "stage": "DRIVE SAVE",
     "reasons": [],
-    "at": "2026-12-01T09:23:58.279Z"
+    "at": "2026-12-01T11:11:36.654Z"
    },
    "gdcPostNumber": "061",
    "handoff": {
@@ -8297,7 +8297,7 @@
    },
    "pack": {
     "file": "content/research-register/packs/pack-GDC-RR-9a82e5d5b3.json",
-    "submittedAt": "2026-12-01T09:22:09.093Z",
+    "submittedAt": "2026-12-01T11:11:17.235Z",
     "sourceCommit": "a1c213acb9a6aa7409d5d5953c210a397514f1bd",
     "gdcPostNumber": "061"
    },
@@ -8306,19 +8306,19 @@
     "checked": 34,
     "failedCount": 0,
     "failures": [],
-    "checkedAt": "2026-12-01T09:22:09.085Z"
+    "checkedAt": "2026-12-01T11:11:17.229Z"
    },
    "packReview": {
     "verdict": "PASS",
-    "notes": "v2 of the approved post: invented reflection and fragment cut, repost ask dropped, ends on the two kitchen table questions with the comments line moved before them so the question is last. No figure changed. QA PASS.",
+    "notes": "v2 of the approved post with one word changed at Justin's request (1 December, \"yes worried you\"): the first kitchen table question now reads \"something that worried you?\" instead of \"worried me?\". No figure, line or order changed. QA PASS.",
     "reviewedBy": "Claude Code, 1 December 2026",
-    "reviewedAt": "2026-12-01T09:23:05.717Z"
+    "reviewedAt": "2026-12-01T11:11:17.274Z"
    },
    "packDrive": {
     "verified": true,
-    "fileId": "18r8u2-kVYykYMwQcE2nvGAcOw9cjfDF-",
+    "fileId": "17kfQdH_bMaxMlskyWJt6gNsZ_FeNY2LF",
     "level": "BYTE IDENTICAL",
-    "at": "2026-12-01T09:23:58.264Z"
+    "at": "2026-12-01T11:11:36.632Z"
    },
    "visualDecision": {
     "choice": "still image",
@@ -8401,10 +8401,10 @@
    },
    "voiceReview": {
     "verdict": "PASS",
-    "notes": "Guard PASS (npm run ai-tells on the v2 post). Openings, endings and house tics: none against the last posts. Ten checks 1 to 10 PASS (backlog review 26 Nov; family captions reviewed 30 Nov). Read aloud PASS. Nothing changed in this pass.",
+    "notes": "Guard PASS on the v2 post. One word changed at Justin's request (\"worried me\" to \"worried you\"), which fixes the question's person. Openings, endings and house tics unchanged from the 1 December review. Ten checks 1 to 10 PASS. Read aloud PASS.",
     "by": "Claude Code, founder voice review",
-    "at": "2026-12-01T09:23:05.745Z",
-    "packVersion": "2026-12-01T09:22:09.093Z"
+    "at": "2026-12-01T11:11:17.301Z",
+    "packVersion": "2026-12-01T11:11:17.235Z"
    }
   },
   "GDC-RR-5577da5988": {

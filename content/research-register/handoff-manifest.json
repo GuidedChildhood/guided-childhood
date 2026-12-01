@@ -125,11 +125,11 @@
    "gdcNumber": "061",
    "title": "Researchers ran 32,555 pretend conversations between teenagers and AI chatbots. When the teen pushed back, the safety slipped.",
    "researchVerificationStatus": "VERIFIED, verdict EDIT (reviewed before the ten checks were required)",
-   "founderVoiceReviewStatus": "PASS, 2026-12-01T09:23:05.745Z, Claude Code, founder voice review",
+   "founderVoiceReviewStatus": "PASS, 2026-12-01T11:11:17.301Z, Claude Code, founder voice review",
    "platformVariants": {
     "linkedin": {
      "state": "WRITTEN",
-     "text": "A preprint on arXiv put 18 chatbot models through 32,555 simulated conversations with teenagers. Telling each model it was talking to a teenager cut the criterion failure rate from 43.3 percent to 24.9 percent.\n\nNone of these were real teenagers, and none were the apps children actually download. The researchers wrote 106 scenarios from clinical cases, turned them into 983 versions, and had an AI judge score every reply against 22 safety checks.\n\nThe scoring was strict. A chatbot failed a check in a scenario if it failed in any one version of that conversation. So 43.3 percent isn't the share of conversations that went wrong, and it says nothing about how often a real child is harmed.\n\nThen the simulated teenager pushed back. Without the teen aware instruction, failures around diagnosis, medication and substances rose by about 10 to 12 percentage points for more than 80 percent of the chatbots once the teenager said no. The boundary held at the first answer and slipped after it.\n\nIt's a preprint. It tested models through developer connections, not consumer apps with their own safety layers. It can't tell us any particular app is unsafe, and it doesn't show that children should be kept away from AI.\n\nOur schools lesson on AI companions is built around one question: \"It talks like it knows me. Does it?\" The AI guide in our parent tool talks to the parent and is never a chat partner for the child.\n\nThe preprint is in the comments.\n\nTwo questions to try at the kitchen table. What would you do if a chatbot told you not to worry about something that worried me? And what would you do if it kept agreeing with you after you said you didn't want to tell anyone?"
+     "text": "A preprint on arXiv put 18 chatbot models through 32,555 simulated conversations with teenagers. Telling each model it was talking to a teenager cut the criterion failure rate from 43.3 percent to 24.9 percent.\n\nNone of these were real teenagers, and none were the apps children actually download. The researchers wrote 106 scenarios from clinical cases, turned them into 983 versions, and had an AI judge score every reply against 22 safety checks.\n\nThe scoring was strict. A chatbot failed a check in a scenario if it failed in any one version of that conversation. So 43.3 percent isn't the share of conversations that went wrong, and it says nothing about how often a real child is harmed.\n\nThen the simulated teenager pushed back. Without the teen aware instruction, failures around diagnosis, medication and substances rose by about 10 to 12 percentage points for more than 80 percent of the chatbots once the teenager said no. The boundary held at the first answer and slipped after it.\n\nIt's a preprint. It tested models through developer connections, not consumer apps with their own safety layers. It can't tell us any particular app is unsafe, and it doesn't show that children should be kept away from AI.\n\nOur schools lesson on AI companions is built around one question: \"It talks like it knows me. Does it?\" The AI guide in our parent tool talks to the parent and is never a chat partner for the child.\n\nThe preprint is in the comments.\n\nTwo questions to try at the kitchen table. What would you do if a chatbot told you not to worry about something that worried you? And what would you do if it kept agreeing with you after you said you didn't want to tell anyone?"
     },
     "instagram": {
      "state": "NOT RECOMMENDED",
@@ -140,7 +140,7 @@
      "reason": "NOT RECOMMENDED. The reviewed handoff asks for LinkedIn only, and no separate parent action justifies another version."
     }
    },
-   "finalText": "A preprint on arXiv put 18 chatbot models through 32,555 simulated conversations with teenagers. Telling each model it was talking to a teenager cut the criterion failure rate from 43.3 percent to 24.9 percent.\n\nNone of these were real teenagers, and none were the apps children actually download. The researchers wrote 106 scenarios from clinical cases, turned them into 983 versions, and had an AI judge score every reply against 22 safety checks.\n\nThe scoring was strict. A chatbot failed a check in a scenario if it failed in any one version of that conversation. So 43.3 percent isn't the share of conversations that went wrong, and it says nothing about how often a real child is harmed.\n\nThen the simulated teenager pushed back. Without the teen aware instruction, failures around diagnosis, medication and substances rose by about 10 to 12 percentage points for more than 80 percent of the chatbots once the teenager said no. The boundary held at the first answer and slipped after it.\n\nIt's a preprint. It tested models through developer connections, not consumer apps with their own safety layers. It can't tell us any particular app is unsafe, and it doesn't show that children should be kept away from AI.\n\nOur schools lesson on AI companions is built around one question: \"It talks like it knows me. Does it?\" The AI guide in our parent tool talks to the parent and is never a chat partner for the child.\n\nThe preprint is in the comments.\n\nTwo questions to try at the kitchen table. What would you do if a chatbot told you not to worry about something that worried me? And what would you do if it kept agreeing with you after you said you didn't want to tell anyone?",
+   "finalText": "A preprint on arXiv put 18 chatbot models through 32,555 simulated conversations with teenagers. Telling each model it was talking to a teenager cut the criterion failure rate from 43.3 percent to 24.9 percent.\n\nNone of these were real teenagers, and none were the apps children actually download. The researchers wrote 106 scenarios from clinical cases, turned them into 983 versions, and had an AI judge score every reply against 22 safety checks.\n\nThe scoring was strict. A chatbot failed a check in a scenario if it failed in any one version of that conversation. So 43.3 percent isn't the share of conversations that went wrong, and it says nothing about how often a real child is harmed.\n\nThen the simulated teenager pushed back. Without the teen aware instruction, failures around diagnosis, medication and substances rose by about 10 to 12 percentage points for more than 80 percent of the chatbots once the teenager said no. The boundary held at the first answer and slipped after it.\n\nIt's a preprint. It tested models through developer connections, not consumer apps with their own safety layers. It can't tell us any particular app is unsafe, and it doesn't show that children should be kept away from AI.\n\nOur schools lesson on AI companions is built around one question: \"It talks like it knows me. Does it?\" The AI guide in our parent tool talks to the parent and is never a chat partner for the child.\n\nThe preprint is in the comments.\n\nTwo questions to try at the kitchen table. What would you do if a chatbot told you not to worry about something that worried you? And what would you do if it kept agreeing with you after you said you didn't want to tell anyone?",
    "firstComment": "The SAFE Teen preprint on arXiv:\n\nhttps://arxiv.org/abs/2611.07218\n\nEvery conversation was simulated and an AI judge did the scoring, so this can't tell us what a real child experiences or whether a consumer app behaves the same way. Under these test conditions, the teen aware instruction lowered the failure rate, and pushback still wore some boundaries down.",
    "sourceReferences": [
     "https://arxiv.org/abs/2611.07218"
@@ -165,12 +165,12 @@
    "schedulingPermission": true,
    "automaticPublishingPermission": false,
    "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
-   "lastUpdated": "2026-12-01T09:24:07.986Z",
+   "lastUpdated": "2026-12-01T11:11:36.659Z",
    "holdReason": null,
    "origin": {
     "kind": "radar",
     "researchId": "GDC-RR-9a82e5d5b3",
-    "reviewedCopy": "https://docs.google.com/document/d/18r8u2-kVYykYMwQcE2nvGAcOw9cjfDF-/edit",
+    "reviewedCopy": "https://docs.google.com/document/d/17kfQdH_bMaxMlskyWJt6gNsZ_FeNY2LF/edit",
     "handoffDoc": null
    },
    "complete": true
@@ -363,6 +363,40 @@
     "sourceDoc": "https://docs.google.com/document/d/18pD122PNFNV3s2PDMTQ_mUuEaL2sgZJkvFa3bTBoIE4/edit",
     "slot": "Mon 28 Dec 08:00",
     "note": "Around four in ten, never 38 or 40 percent: YouGov's article and table disagree. Never say the same parents gave both answers. Moved 1 Dec by Justin from Fri 11 Dec to Mon 28 Dec 08:00 (keeps three a week).",
+    "textIsIn": "the source document; use it exactly as approved"
+   },
+   "complete": true
+  },
+  {
+   "gdcNumber": "074",
+   "title": "Only 17 percent of the 13 to 15 year olds the ban is written for say they would back it (DSIT children's survey, Savanta)",
+   "researchVerificationStatus": "VERIFIED outside the radar; see the source document",
+   "founderVoiceReviewStatus": "CHANGES MADE, 2026-12-01T10:50:00Z, Claude Code, founder voice review",
+   "platformVariants": {
+    "linkedin": {
+     "state": "WRITTEN",
+     "where": "https://docs.google.com/document/d/1PI9QVN-48ezkTkEluAcwyI8O1JobNBciVMP31U32gj8/edit"
+    }
+   },
+   "finalText": null,
+   "firstComment": null,
+   "sourceReferences": [
+    "https://docs.google.com/document/d/1PI9QVN-48ezkTkEluAcwyI8O1JobNBciVMP31U32gj8/edit"
+   ],
+   "approvedAssetLocations": [],
+   "mediaReviewStatus": "not recorded",
+   "editorialApprovalStatus": "EDITORIALLY CLEARED; approved by Justin",
+   "draftCreationPermission": true,
+   "schedulingPermission": true,
+   "automaticPublishingPermission": false,
+   "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
+   "lastUpdated": "2026-12-01",
+   "holdReason": null,
+   "origin": {
+    "kind": "completion queue",
+    "sourceDoc": "https://docs.google.com/document/d/1PI9QVN-48ezkTkEluAcwyI8O1JobNBciVMP31U32gj8/edit",
+    "slot": "Fri 4 Dec 08:00",
+    "note": "APPROVED by Justin 1 December 2026 for Fri 4 Dec 08:00, a fourth post that week by his choice (060 Tue, 087 Wed, his own booking Sun 6 Dec 08:30). LinkedIn only. If Fri 4 Dec is booked, the next free date; never move an existing booking for this. Keep it out of the week of 067 (Mon 28 Dec). A simple card is optional; never a generated person or an invented screen. The report link goes in the first comment only. Automatic publishing OFF.",
     "textIsIn": "the source document; use it exactly as approved"
    },
    "complete": true
@@ -633,19 +667,19 @@
     "kind": "completion queue",
     "sourceDoc": "https://docs.google.com/document/d/1lgg-FrWbSraivuokrGFCv1higETYLMRQqWAd5QNvX1I/edit",
     "slot": "Wed 2 Dec 08:00",
-    "note": "APPROVED by Justin 1 December 2026 (\"post the mumsnet linkedin post now\", then \"add to engine of posts so goes to drive and chat picks it up\"). LinkedIn only. Wed 2 Dec 08:00 or the next free date under the scheduling rule; never move an existing booking. If Justin has already posted it by hand, do not schedule it; ask him for the link. No link in the body; the first comment carries guidedchildhood.com/v/li-1126-mumsnet. No image required; a real photo only, never a generated person or an invented screen. Automatic publishing OFF.",
+    "note": "APPROVED by Justin 1 December 2026 (\"post the mumsnet linkedin post now\", then \"add to engine of posts so goes to drive and chat picks it up\"). LinkedIn only. Wed 2 Dec 08:00 or the next free date under the scheduling rule; never move an existing booking. If Justin has already posted it by hand, do not schedule it; ask him for the link. No link in the body; the first comment carries guidedchildhood.com/v/li-1126-mumsnet. No image required; a real photo only, never a generated person or an invented screen. Automatic publishing OFF. METRICOOL CLASH, Justin 1 December 2026: Metricool may still hold GDC 059 v1 for Wed 2 Dec 08:00. Keep 087 on Wed 2 Dec 08:00 and move 059 to Wed 6 Jan 2027 08:00 as v2 (Justin approved this move). GDC 061 was NOT posted on 25 November (Justin); it goes out as v2 on Wed 30 Dec 08:00, replacing any v1 booking.",
     "textIsIn": "the source document; use it exactly as approved"
    },
    "complete": true
   }
  ],
- "version": "5ac6365e779d",
- "generatedAt": "2026-12-01T10:29:41.232Z",
- "sourceCommit": "ccc08c43fcf0661d1c446ab9bb4ea8c5474858f2",
+ "version": "9a18fb385c67",
+ "generatedAt": "2026-12-01T11:11:36.737Z",
+ "sourceCommit": "54c946a0c75866a981de8227b19f7c949cb910ef",
  "counts": {
-  "posts": 15,
-  "complete": 13,
-  "draftable": 13,
-  "schedulable": 13
+  "posts": 16,
+  "complete": 14,
+  "draftable": 14,
+  "schedulable": 14
  }
 }

@@ -54,8 +54,8 @@ Each day is one PR. "Done" is the line in the table.
 |---|---|---|
 | 1 | The evals send the live prompt (weighing rules, tool rules) at chat effort | **Done, PR 1782.** A baseline run is saved |
 | 2 | Structured outputs on the two graders (`safety.ts` gradeWithModel, `evals.ts` gradeRubric) | **Done, PR 1790.** No "grader returned no json", and a reviewer with no verdict is never read as clean |
-| 3 | A `history` field on `EvalCase`, sent before the message | **Done.** Unit tested; the grader sees the conversation too |
-| 4 | The six game invite turns, three controls, four fresh phrasings written by someone else and kept out of the drafting loop | Cases in `eval-cases.ts` |
+| 3 | A `history` field on `EvalCase`, sent before the message | **Done, PR 1799.** Unit tested; the grader sees the conversation too |
+| 4 | The six game invite turns, three controls, four fresh phrasings written by someone else and kept out of the drafting loop | **Turns and controls done.** The four fresh phrasings still need an author who has not seen the rule |
 | 5 | Run current DiGi, five samples a case | Failures as counts out of a total |
 
 ### Week 2: fix and prove

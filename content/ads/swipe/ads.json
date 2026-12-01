@@ -573,6 +573,34 @@
    "picture": "Not opened; read from the library list",
    "borrow": "One frame, several versions (rule 7)",
    "leave": "Screen time as a category; protect"
+  },
+  {
+   "who": "Qustodio",
+   "library_id": "1813408196666902",
+   "seen": "2026-12-01",
+   "days_live": 28,
+   "several_versions": true,
+   "kind": "video",
+   "proven": "too new",
+   "hook": "A first person list of things a parent wishes they had known (paraphrased); headline in that list shape",
+   "picture": "Not opened; read from the library list",
+   "borrow": "The list as a promise of a few plain things, close to our script",
+   "leave": "Protect and control framing",
+   "brand": "guided-childhood"
+  },
+  {
+   "who": "Qustodio",
+   "library_id": "1654730209575750",
+   "seen": "2026-12-01",
+   "days_live": 28,
+   "several_versions": true,
+   "kind": "video",
+   "proven": "too new",
+   "hook": "Phones framed as a parenting move that builds habits (paraphrased)",
+   "picture": "Not opened; read from the library list",
+   "borrow": "Nothing new; same video template as their August runners",
+   "leave": "Protect and control framing",
+   "brand": "guided-childhood"
   }
  ]
 }
