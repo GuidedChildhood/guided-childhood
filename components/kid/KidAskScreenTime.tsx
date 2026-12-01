@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { HAPPY, Plate, Ribbon, StarShape } from '@/components/kid/HappyNewsBits'
 import HappyIcon from '@/components/kid/HappyIcon'
+import { startErrorMessage } from '@/lib/quests/start-errors'
 import { playKidSound } from '@/lib/sound/kidSounds'
 import { ACTIVITIES, asksActivity, deviceLabel, type ActivityKey } from '@/lib/quests/device-time'
 // Type only, so it is erased and never crosses the client boundary.
@@ -129,7 +130,8 @@ export default function KidAskScreenTime(seed: AskSeed) {
         setStep('sent')
         window.location.assign(`/k/${token}#my-timer`)
       } else {
-        setNote(typeof data.error === 'string' ? data.error : 'That did not send. Have another go in a moment.')
+        // Never the route's raw code: a child was reading "chores first".
+        setNote(typeof data.error === 'string' ? startErrorMessage(data.error, data.blocking) : 'That did not send. Have another go in a moment.')
       }
     } catch {
       setNote('That did not send. Have another go in a moment.')
@@ -151,7 +153,7 @@ export default function KidAskScreenTime(seed: AskSeed) {
         setStarted(true)
         window.location.assign(`/k/${token}#my-timer`)
       } else {
-        setNote(typeof d.error === 'string' ? d.error : 'That did not start. Have another go in a moment.')
+        setNote(typeof d.error === 'string' ? startErrorMessage(d.error, d.blocking) : 'That did not start. Have another go in a moment.')
       }
     } catch { setNote('That did not start. Have another go in a moment.') }
     setBusy(false)

@@ -64,7 +64,14 @@ export const START_RETRY = 'That did not start. Try again in a moment.'
  * back to the retry line, which is right for the case it was always meant for: a
  * 500, or a request that never arrived at all.
  */
-export function startErrorMessage(error: unknown): string {
+export function startErrorMessage(error: unknown, blocking?: unknown): string {
+  // The route names the jobs in the way (`blocking`). "One job comes before
+  // screens" left a child guessing which, and a tick that is still waiting for
+  // a yes looks done to them, so the line says both halves.
+  if (error === 'chores first' && Array.isArray(blocking) && typeof blocking[0] === 'string') {
+    const more = blocking.length - 1
+    return `${blocking[0]}${more > 0 ? ` and ${more} more` : ''} ${more > 0 ? 'come' : 'comes'} before screens. Tick ${more > 0 ? 'them' : 'it'}, and when your grown up says yes this starts.`
+  }
   return (typeof error === 'string' && REASONS[error]) || START_RETRY
 }
 

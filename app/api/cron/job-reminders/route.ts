@@ -2,6 +2,7 @@ import { withHeartbeat } from '@/lib/ops/heartbeat'
 import { NextResponse } from 'next/server'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { pushToChild } from '@/lib/quests/kid-push'
+import { sendPush } from '@/lib/push/send'
 import { bandForQuest, isBand, bandLabelOn, type JobBand } from '@/lib/quests/job-time'
 import { isRegion, DEFAULT_REGION } from '@/lib/learning/region'
 import { questDueToday } from '@/lib/quests/due'
@@ -190,7 +191,45 @@ async function handler(request: Request) {
     }
   }
 
-  return NextResponse.json({ ok: true, band, sent, kit })
+  // ── TICKS STILL WAITING FOR A YES, ONCE, IN THE EVENING ───────────────────
+  //
+  // 1 December 2026, from the end to end review of the jobs loop. The parent
+  // gets one push when a child ticks and nothing after it, so a missed buzz
+  // left a child's done job sitting unanswered and their screen time held.
+  // This is NOT the fallback the header rules out: it never lists what a child
+  // has not done. It says their child HAS done something and is waiting on
+  // them. One message per parent per day, evening band only, straight to the
+  // agree tab. Today's ticks only, so yesterday's never pile up into a count.
+  let waiting = 0
+  if (band === 'evening') {
+    const byParent = new Map<string, Set<string>>()
+    const ownerOf = new Map(links.map(l => [l.child_id as string, l.user_id as string]))
+    for (const t of tickRows ?? []) {
+      if (t.status !== 'pending') continue
+      const owner = ownerOf.get(t.child_id as string)
+      if (!owner) continue
+      const kids = byParent.get(owner) ?? new Set<string>()
+      kids.add(t.child_id as string)
+      byParent.set(owner, kids)
+    }
+    const pendingCount = (userId: string) => (tickRows ?? []).filter(t => t.status === 'pending' && ownerOf.get(t.child_id as string) === userId).length
+    for (const [userId, kids] of byParent) {
+      const n = pendingCount(userId)
+      const names = [...kids].map(id => nameOf.get(id)).filter(x => x && x !== 'you' && x !== 'Your child') as string[]
+      const who = names.length === 1 ? names[0] : names.length > 1 ? 'The children' : 'Your child'
+      try {
+        await sendPush({
+          userId,
+          title: n === 1 ? `${who} is waiting for your yes` : `${n} ticks waiting for your yes`,
+          body: n === 1 ? 'One job ticked today. One tap and the star lands.' : `${who} ticked ${n} jobs today. Say yes and the stars land.`,
+          url: '/dashboard/quests/manage?tab=agree',
+        })
+        waiting++
+      } catch { /* push is best effort */ }
+    }
+  }
+
+  return NextResponse.json({ ok: true, band, sent, kit, waiting })
 }
 
 // Three cron entries share this route, separated only by ?band=. Each band

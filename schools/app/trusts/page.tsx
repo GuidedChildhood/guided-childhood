@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { MODULE_COUNT } from '@gc/shared/schools-curriculum'
-import { PILOT_PLACES } from '@/lib/pilot'
+import { PILOT_PLACES, PILOT_ROUND, placesInWords } from '@/lib/pilot'
 import { PRICING_BANDS } from '@/lib/pricing'
 import { PAGE, PAGE_SHELL } from '@gc/shared/page-scale'
 
@@ -94,7 +94,7 @@ export default function TrustsPage() {
         <section aria-label="How it works for a trust" style={{ marginBottom: 'var(--space-6)' }}>
           <h2 style={{ ...eyebrow, color: 'var(--ink-muted)', marginBottom: 'var(--space-3)' }}>How it works for a trust</h2>
           <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: 'var(--space-3)' }}>
-            <li style={body}><strong style={{ color: 'var(--ink)' }}>Start small.</strong> A free pilot for a term in two of your schools, from the first {PILOT_PLACES} places. Two lessons each, every printable and the Hub.</li>
+            <li style={body}><strong style={{ color: 'var(--ink)' }}>Start small.</strong> A free pilot for a term, from the {placesInWords(PILOT_PLACES)} places for local schools {PILOT_ROUND}. Two lessons each, every printable and the Hub.</li>
             <li style={body}><strong style={{ color: 'var(--ink)' }}>Each school stays in charge.</strong> Its own code, its own record of lessons taught, its own safeguarding lead details on every briefing.</li>
             <li style={body}><strong style={{ color: 'var(--ink)' }}>Nothing to install, no pupil data.</strong> No pupil accounts, and a <Link href="/hub/data-protection" style={{ color: 'var(--terracotta-dark)', fontWeight: 700 }}>data protection pack</Link> written for your DPO.</li>
             <li style={body}><strong style={{ color: 'var(--ink)' }}>Priced per school, not per pupil.</strong> On application for a trust. A single school pays {low} to {high} a year, by invoice with 30 day terms.</li>

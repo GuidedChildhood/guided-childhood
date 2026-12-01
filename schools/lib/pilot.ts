@@ -2,13 +2,34 @@
 //
 // Justin, 13 September 2026: five schools, one code per school, a free term,
 // and the invoice form pre filled when the term ends so a pilot turns into a
-// licence in one click. The five lives here and nowhere else: the pilot page
-// says "the first five", the places left are counted against it
-// (pilot-places.ts), and the home page reads it rather than typing it.
+// licence in one click.
+//
+// THE SPRING ROUND (Justin, 30 November 2026: "the pilot is two local schools
+// this spring"). Two places, for schools in the five local authority areas
+// the schools campaign covers, counted only from requests made on or after
+// PILOT_COUNT_FROM, so a request under the autumn offer does not use up a
+// spring place (that request is still honoured on its own terms). The number,
+// the round and the area live here and nowhere else: the pilot page, the home
+// page, the trusts page and the terms read them rather than typing them, and
+// the places left are counted against them (pilot-places.ts).
 //
 // No runtime imports on purpose: scripts/check-pilot-door.mjs loads this file
 // under plain node, and the database client next door cannot load there.
-export const PILOT_PLACES = 5
+export const PILOT_PLACES = 2
+export const PILOT_ROUND = 'this spring'
+export const PILOT_COUNT_FROM = '2026-12-01'
+export const PILOT_AREA = 'North Somerset, Bristol, Bath and North East Somerset, Somerset and South Gloucestershire'
+
+const WORDS = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten']
+/** The number of places as a word, for copy ("two local schools"). */
+export function placesInWords(n: number = PILOT_PLACES): string {
+  return WORDS[n] ?? String(n)
+}
+/** The same, with a capital, to start a sentence ("Two local schools"). */
+export function placesInWordsCap(n: number = PILOT_PLACES): string {
+  const w = placesInWords(n)
+  return w.charAt(0).toUpperCase() + w.slice(1)
+}
 export const PILOT_TERM_WEEKS = 12
 
 // The letterbox marker for a pilot request (schools.invoice_requests, band).

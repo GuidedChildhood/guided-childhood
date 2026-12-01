@@ -166,8 +166,16 @@ export const PARENT_DIGI_LINE: Record<SituationKey, string> = {
   download: 'My child wants to download an app and asked me first. Help me check it with them.',
 }
 
-export function parentPush(key: SituationKey, childName: string | null): { title: string; body: string } {
+export function parentPush(key: SituationKey, childName: string | null, via: 'tap' | 'box' = 'tap'): { title: string; body: string } {
   const who = childName && childName !== 'Your child' ? childName : 'Your child'
+  // Show my grown up, from the box (DiGi feature G): the same key, never the
+  // words they typed, and the tap opens Is this OK? ready for the screenshot.
+  if (via === 'box') {
+    return {
+      title: `${who} wants to show you something`,
+      body: `${PARENT_LINE[key]} They want to show you what is on their screen. Ask to see it, then check it together with Is this OK?`,
+    }
+  }
   return {
     title: `${who} tapped Tell my grown up`,
     body: `${PARENT_LINE[key]} They chose to tell you, which is the part that matters. Tap for what to say.`,

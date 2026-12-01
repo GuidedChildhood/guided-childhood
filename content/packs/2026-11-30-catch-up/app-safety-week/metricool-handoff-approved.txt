@@ -1,0 +1,133 @@
+METRICOOL HANDOFF, APP SAFETY WEEK, GDC 081 TO 083, APPROVED BY JUSTIN 1 DECEMBER 2026
+
+This replaces "METRICOOL HANDOFF App safety week LinkedIn, 14 to 18 December" (23 November), now marked SUPERSEDED.
+
+WHAT CHANGED AND WHY
+1. Automatic publishing is FALSE for all three. The 23 November handoff said ON. That was wrong: automatic publishing stays off for every post (the standing rule).
+2. GDC numbers assigned: 081 (L1, Mon 14 Dec), 082 (L3, Wed 16 Dec), 083 (L2, Fri 18 Dec).
+3. The v1 text says "twenty apps". The guide now has 46. v1 must not go out as written.
+4. The text below is v2, approved by Justin on 1 December 2026.
+
+STATUS: APPROVED by Justin, 1 December 2026 ("approve 081 082 083 v2"). schedulingPermitted = true at the times below. automaticPublishing = false, always.
+
+IF THESE ARE ALREADY BOOKED IN METRICOOL
+Replace the post text and first comment with the v2 text below exactly, keep the time, and make sure automatic publishing is OFF. Report what you found and what you changed in your result file.
+
+RULES (unchanged)
+Use the text and first comment exactly. Attach only the named image. No second draft for the same post. The link goes in the first comment, never in the post. These are the only three LinkedIn posts in the week of 14 December.
+
+Account: Justin Phillips, personal LinkedIn.
+
+----------------------------------------
+GDC 081 · L1 TikTok's terms have three ages in them
+
+When: Monday 14 December 2026, 08:00 Europe/London. Automatic publishing OFF.
+Image: https://drive.google.com/file/d/12NdUJls2DqDEgZGpaHldcv4qN7H6MB10/view
+
+POST TEXT
+
+TikTok's own UK terms have three ages in them: 13, 16 and 18.
+
+Most parents only ever see the first one.
+
+In under two weeks a lot of new phones and tablets come out of wrapping paper. One of the first things a child asks for is the app their friends already have.
+
+The App Store says 13+. It reads like a single line. Over it, or under it.
+
+The terms draw three. 13 for an account. 16 for direct messages, which are switched off before then. 18 for going LIVE and for virtual items.
+
+None of those is a readiness line. They are the company's rules for what an account can do. A store rating describes the content. Neither one has met your child.
+
+Setting up the controls on our own children's apps was harder than I expected, after years of reading the research.
+
+So we built the page I wanted back then. One for each of the 46 apps children ask for most, and one for each age from 6 to 15. The company's own minimum age, with a link to where we read it. The store ratings. The settings to switch on first, step by step, from the company's own help pages.
+
+Where we could not confirm something at its source, the page says so instead of guessing. I would rather a parent read "see its terms" than a number we made up.
+
+Each page ends with a free check. Three questions, no sign up, nothing saved, and no score.
+
+The TikTok page is in the first comment.
+
+Which app did your child ask for first, and how old were they?
+
+FIRST COMMENT
+
+The TikTok page, with the terms, the ratings, the settings and the sources: https://www.guidedchildhood.com/is-tiktok-safe?utm_source=linkedin&utm_medium=social&utm_campaign=app-safety-week&utm_content=li-three-ages
+
+----------------------------------------
+GDC 082 · L3 The school parent pack
+
+When: Wednesday 16 December 2026, 08:00 Europe/London. Automatic publishing OFF.
+Image: https://drive.google.com/file/d/1ouZMpoP0geuSPA4ovsgNcroQYfPLl0wa/view
+
+POST TEXT
+
+One box, one school name, and a parent guide to 46 apps.
+
+That is the whole set up. I wanted it that small.
+
+Teachers get asked about apps they never chose and have no reason to know inside out. Who can add a child to a WhatsApp group. Whether Roblox chat is on. What a 10 year old should do with TikTok.
+
+So the parent pack does the knowing. A school types its name and the page comes back made for them.
+
+A short piece for the newsletter, ready to copy. A QR code for a poster or a slide at parents' evening. Links to the free guides, starting with Roblox, YouTube, TikTok, WhatsApp, Snapchat and Minecraft.
+
+Nothing to sign up for, for the school or for the families. Visits from the school's own link are counted for that school.
+
+A parent can make one too, for their child's school, and send it to the class rep.
+
+Every app page says where each fact came from and the date it was last checked against the company's own pages. When an app changes, we change the page. The school's link stays the same.
+
+I would rather a school sent home something a parent can do this week than one more warning about screens.
+
+The pack is in the first comment.
+
+If you know a head, a DSL or a class rep, a repost might reach them before the holidays.
+
+If you work in a school, what is the app question parents ask you most?
+
+FIRST COMMENT
+
+The free parent pack for schools. Type your school's name and the page, the text and the QR code are made for you: https://www.guidedchildhood.com/schools/parent-pack?utm_source=linkedin&utm_medium=social&utm_campaign=app-safety-week&utm_content=li-parent-pack
+
+----------------------------------------
+GDC 083 · L2 A check with no score at the end
+
+When: Friday 18 December 2026, 08:00 Europe/London. Automatic publishing OFF.
+Image: https://drive.google.com/file/d/1gJritEOaoF7awXmsq5v8FQfVkoeD2Xsj/view
+
+POST TEXT
+
+Our free app check asks three questions and gives no score.
+
+That was deliberate, and it is written into the code.
+
+Every quiz online ends in a number. Seven out of ten. Mostly ready. It feels like an answer.
+
+Think about where it comes from, though. Three taps from a parent on a phone, added up into one figure. If someone asked me how I got it, I could not defend it. So it does not exist.
+
+A verdict was out too. Ready or not ready is a yes or a no in a nicer font, and we never give one of those.
+
+What the check gives instead is TRUST. Five letters, each with a place to start and one next step, worded from what the parent told it and from that app's own facts.
+
+Timing. The right age, and the right time of day.
+
+Relationships. Would they come to you if something went wrong?
+
+Upstream design. The features built to pull them in, turned down before they start.
+
+Sleep. Nights protected, and the device sleeping outside the bedroom.
+
+Transparency. You both know what is on it, and the rules are agreed out loud.
+
+When two letters are both a place to start, Relationships goes first. That order is a belief and I hold it firmly. A child who will tell you when something goes wrong has a protection no setting can switch on.
+
+It sits at the bottom of every app page. 46 apps, ages 6 to 15, and nothing you tap is saved.
+
+The guide is in the first comment.
+
+If you build anything for parents, I would love you to steal the no score rule.
+
+FIRST COMMENT
+
+The app guide. Pick the app, and the check is at the bottom of its page: https://www.guidedchildhood.com/app-safety-guide?utm_source=linkedin&utm_medium=social&utm_campaign=app-safety-week&utm_content=li-no-score

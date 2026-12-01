@@ -1,5 +1,6 @@
 'use client'
 
+import { bandForQuest, type JobBand } from '@/lib/quests/job-time'
 import { useEffect, useRef, useState } from 'react'
 import KidTickBurst from './KidTickBurst'
 import { playKidSound } from '@/lib/sound/kidSounds'
@@ -87,7 +88,9 @@ function saveDay(rec: DayRecord) {
   try { localStorage.setItem(DAY_STORE_KEY, JSON.stringify(rec)) } catch { /* private mode, the tick still shows now */ }
 }
 
-export type TodayQuest = { id: string; title: string; emoji: string; stars: number; blocks_screens?: boolean; is_family_job?: boolean; steps?: string[] | null }
+export type TodayQuest = { id: string; title: string; emoji: string; stars: number; blocks_screens?: boolean; is_family_job?: boolean; steps?: string[] | null; band?: string | null }
+
+const BAND_ORDER: Record<JobBand, number> = { morning: 0, after_school: 1, evening: 2 }
 
 export default function KidTodayList({
   childName, stageId, buddyName, buddyImg, buddyIsStar,
@@ -245,7 +248,11 @@ export default function KidTodayList({
   // above still includes them, so progress never looks like it went backwards.
   const jobRows: Row[] = [...quests]
     .filter(q => ticks[q.id] !== 'approved')
-    .sort((a, b) => Number(Boolean(b.blocks_screens)) - Number(Boolean(a.blocks_screens)))
+    // Before screens first, then the order of the day: morning, after school,
+    // evening (1 December 2026). A list that reads in the order a day happens
+    // needs no explaining, and teeth no longer sit above the school bag.
+    .sort((a, b) => (Number(Boolean(b.blocks_screens)) - Number(Boolean(a.blocks_screens)))
+      || (BAND_ORDER[bandForQuest(a)] - BAND_ORDER[bandForQuest(b)]))
     .map(q => {
       const st = ticks[q.id]
       const state: Row['state'] = st === 'approved' ? 'done' : st === 'pending' ? 'waiting' : 'todo'
@@ -312,6 +319,14 @@ export default function KidTodayList({
   // count keeps them visible, the tap brings them back for a look.
   const waitingRows = rows.filter(r => r.state === 'waiting')
   const [waitingOpen, setWaitingOpen] = useState(false)
+  // A tick that has just landed must be seen to land. The row used to leave
+  // into a closed drawer, so a child tapped and their job simply vanished.
+  // When the waiting count goes up in this sitting the drawer opens itself.
+  const waitingSeen = useRef(waitingRows.length)
+  useEffect(() => {
+    if (waitingRows.length > waitingSeen.current) setWaitingOpen(true)
+    waitingSeen.current = waitingRows.length
+  }, [waitingRows.length])
 
   // Step ticks are scaffolding, held only on this screen for this sitting:
   // they carry no stars and write nothing, so losing them on a reload costs
@@ -431,8 +446,9 @@ export default function KidTodayList({
                 aria-pressed={on}
                 style={{
                   display: 'inline-flex', alignItems: 'center', gap: 5,
-                  padding: '5px 11px', borderRadius: 'var(--radius-pill)', cursor: 'pointer',
-                  fontSize: 'var(--text-sm)', fontWeight: 700,
+                  // A full 44px target: these are tapped by five year olds.
+                  minHeight: 44, padding: '8px 14px', borderRadius: 'var(--radius-pill)', cursor: 'pointer',
+                  fontSize: 'var(--text-base)', fontWeight: 700,
                   background: on ? 'var(--tint-sage)' : '#fff',
                   color: on ? 'var(--ink-muted)' : 'var(--ink)',
                   border: on ? '1.5px solid transparent' : '1.5px dashed var(--ink-light)',
@@ -443,6 +459,11 @@ export default function KidTodayList({
               </button>
             )
           })}
+          {(stepQuest.steps ?? []).length > 0 && (stepQuest.steps ?? []).every((_, i) => stepTicks[`${stepQuest.id}:${i}`]) && (
+            <span role="status" style={{ flexBasis: '100%', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)', lineHeight: 1.35 }}>
+              All steps done. Now tap the big tick.
+            </span>
+          )}
         </div>
       )}
       {swapQuest && (

@@ -9,6 +9,7 @@ import { SCREEN_NOTES } from '@/lib/age-questions/screen-time'
 import { ageQuestionSegments, parseAgeQuestion, phonePath, phoneTitle, screenPath, screenTitle } from '@/lib/age-questions/paths'
 import { APPS, appBySlug } from '@/lib/app-safety/apps'
 import { agePath, appPageTitle, appPath, directAnswer, parseSegment } from '@/lib/app-safety/content'
+import { searchSnippet } from '@/lib/app-safety/snippets'
 import { AGES, type Age } from '@/lib/app-safety/types'
 import { pageMetadata } from '@/lib/seo/meta'
 
@@ -56,6 +57,18 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const hit = resolve(segment)
   if (!hit) return {}
   const { app, age } = hit
+  // A search result written to be clicked, for the apps lib/app-safety/snippets.ts
+  // lists (Roblox first, 1 December 2026); every other app keeps the question.
+  const snippet = searchSnippet(app, age)
+  if (snippet) {
+    return pageMetadata({
+      title: snippet.title,
+      absoluteTitle: true,
+      description: snippet.description,
+      path: age ? agePath(app.slug, age) : appPath(app.slug),
+      type: 'article',
+    })
+  }
   return pageMetadata({
     // The question a parent types, and nothing after it: with the template's
     // " | Guided Childhood" every app title stays under 60 characters, where

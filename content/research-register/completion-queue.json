@@ -7,19 +7,17 @@
     "No figure may appear that is not already in that post or its first comment.",
     "Set state to COMPLETED once Claude has reviewed the finished pack; the item then leaves START HERE."
   ],
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "items": [
     {
       "gdc": "060",
       "title": "Europe's draft law would give a 13 year old a social media account, capped at one hour a day (EU KIDS Act)",
       "state": "APPROVED",
-      "slot": "Mon 30 Nov 08:00",
+      "slot": "Tue 1 Dec 12:00",
       "sourceDoc": "https://docs.google.com/document/d/1IlqtRyTleYMzTUSk8x5-fkyraEsmT9eddgZXY7pfL4M/edit",
       "repoPack": "content/packs/2026-11-26-backlog-authenticity-review/GDC-060-v2.md",
-      "needs": [
-        "the carousel and the Facebook card, made from the approved visual brief"
-      ],
-      "note": "The feedback window closes 3 December 2026, read off the consultation itself. Say so in each version. The 08:00 Mon 30 Nov slot passed unscheduled; Justin posts v2 by hand before 3 December.",
+      "needs": [],
+      "note": "The feedback window closes 3 December 2026, read off the consultation itself. Say so in each version. The 08:00 Mon 30 Nov slot passed unscheduled; Justin posts v2 by hand before 3 December. Moved 1 Dec to Tue 1 Dec 12:00 (Justin: \"OK to all posts now\"); the EU consultation closes 3 December.",
       "revision": {
         "version": 2,
         "file": "content/packs/2026-11-26-backlog-authenticity-review/GDC-060-v2.md",
@@ -34,7 +32,7 @@
         "version": 2,
         "notes": "Guard PASS (post and first comment). Meter: mean 15.8 words, spread 65 percent, 2 comma series, both real lists. Openings, endings and house tics: none against the last posts. Ten checks 1 to 10 PASS. Read aloud PASS. Nothing changed."
       },
-      "updated": "2026-11-30",
+      "updated": "2026-12-01",
       "familyDraft": {
         "file": "content/packs/2026-11-30-gdc-060-family/instagram-facebook.md",
         "state": "APPROVED by Justin 30 November 2026 (\"captions approved\")",
@@ -59,27 +57,52 @@
           "state": "WRITTEN",
           "where": "https://docs.google.com/document/d/1F52acdyABhuY4fQ1Jvgjs2QqNy3yqN7fMThQ7RY6geQ/edit"
         }
-      }
+      },
+      "assets": [
+        "content/motion/GDC-060/carousel (6 slides, PDF, motion)",
+        "content/motion/GDC-060/facebook/gdc-060-facebook.jpg"
+      ]
     },
     {
       "gdc": "067",
       "title": "77 percent of parents back the ban and only 45 percent expect it to work (YouGov)",
       "state": "APPROVED",
-      "slot": "Fri 11 Dec 08:00",
-      "sourceDoc": "https://docs.google.com/document/d/1x6tFnah3ReawruuFWe9jp4bJp-ko1PvzeQTm_S65FfU/edit",
-      "repoPack": "content/packs/2026-11-23-linkedin-week/linkedin.md",
-      "needs": [
-        "Instagram caption",
-        "Facebook adaptation",
-        "a visual brief for each platform",
-        "motion requirements"
-      ],
-      "note": "Around four in ten, never 38 or 40 percent: YouGov's article and table disagree. Never say the same parents gave both answers.",
+      "slot": "Mon 28 Dec 08:00",
+      "sourceDoc": "https://docs.google.com/document/d/18pD122PNFNV3s2PDMTQ_mUuEaL2sgZJkvFa3bTBoIE4/edit",
+      "repoPack": "content/packs/2026-11-26-backlog-authenticity-review/GDC-067-v2.md",
+      "needs": [],
+      "note": "Around four in ten, never 38 or 40 percent: YouGov's article and table disagree. Never say the same parents gave both answers. Moved 1 Dec by Justin from Fri 11 Dec to Mon 28 Dec 08:00 (keeps three a week).",
       "revision": {
         "version": 2,
         "file": "content/packs/2026-11-26-backlog-authenticity-review/GDC-067-v2.md",
-        "state": "AWAITING JUSTIN",
+        "state": "APPROVED by Justin 1 December 2026: \"Complete all waiting\" (1 December 2026), with the ticked list \"059, 061, 067 v2\"",
         "why": "authentic founder writing standard, 26 November 2026; v1 kept and still the approved text until he approves v2"
+      },
+      "familyDraft": {
+        "file": "content/packs/2026-12-01-gdc-067-family/instagram-facebook.md",
+        "state": "APPROVED by Justin 1 December 2026 (\"OK to all posts now\")",
+        "drive": "https://docs.google.com/document/d/1PhmPyKr8bFP7t4C4nn2Qcx3z_8is8CXNxxKemU8uTus/edit"
+      },
+      "updated": "2026-12-01",
+      "variants": {
+        "linkedin": {
+          "state": "WRITTEN",
+          "where": "https://docs.google.com/document/d/18pD122PNFNV3s2PDMTQ_mUuEaL2sgZJkvFa3bTBoIE4/edit"
+        },
+        "instagram": {
+          "state": "WRITTEN",
+          "where": "https://docs.google.com/document/d/1PhmPyKr8bFP7t4C4nn2Qcx3z_8is8CXNxxKemU8uTus/edit"
+        },
+        "facebook": {
+          "state": "WRITTEN",
+          "where": "https://docs.google.com/document/d/1PhmPyKr8bFP7t4C4nn2Qcx3z_8is8CXNxxKemU8uTus/edit"
+        }
+      },
+      "voiceReview": {
+        "verdict": "CHANGES MADE",
+        "by": "Claude Code, founder voice review",
+        "at": "2026-12-01T09:30:00Z",
+        "notes": "LinkedIn v2: backlog review 26 Nov, guard PASS, ten checks PASS. Family captions 1 Dec: guard PASS, openings and endings none, ten checks PASS. Read aloud PASS."
       }
     },
     {
@@ -125,14 +148,14 @@
     {
       "gdc": "081",
       "title": "TikTok's terms have three ages in them (app safety week L1)",
-      "state": "RESERVE",
+      "state": "APPROVED",
       "slot": "Mon 14 Dec 08:00",
-      "sourceDoc": "https://docs.google.com/document/d/1y4j77_2CkL7_RNFT99jgHE_gQxyUVOhSO738e4Gm0O0/edit",
+      "sourceDoc": "https://docs.google.com/document/d/1sUsMtFKFvsUYg33yc0sqYbfiR5tFkmm3fYBMzde5GYo/edit",
       "repoPack": "content/packs/2026-11-30-catch-up/app-safety-week/linkedin-v2.md",
       "needs": [],
       "automaticPublishing": false,
-      "updated": "2026-11-30",
-      "note": "Approved as v1 on 23 Nov; v1 says twenty apps (now 46) and must not go out. v2 needs Justin's renewed approval. Image is in the 23 Nov Approval Desk handoff, unchanged. Corrected Metricool handoff: automatic publishing OFF.",
+      "updated": "2026-12-01",
+      "note": "v2 APPROVED by Justin 1 December 2026 (\"approve 081 082 083 v2\"). Automatic publishing OFF. Image as in the 23 Nov handoff.",
       "voiceReview": {
         "verdict": "CHANGES MADE",
         "by": "Claude Code, founder voice review",
@@ -144,14 +167,14 @@
     {
       "gdc": "082",
       "title": "The school parent pack (app safety week L3)",
-      "state": "RESERVE",
+      "state": "APPROVED",
       "slot": "Wed 16 Dec 08:00",
-      "sourceDoc": "https://docs.google.com/document/d/1y4j77_2CkL7_RNFT99jgHE_gQxyUVOhSO738e4Gm0O0/edit",
+      "sourceDoc": "https://docs.google.com/document/d/1sUsMtFKFvsUYg33yc0sqYbfiR5tFkmm3fYBMzde5GYo/edit",
       "repoPack": "content/packs/2026-11-30-catch-up/app-safety-week/linkedin-v2.md",
       "needs": [],
       "automaticPublishing": false,
-      "updated": "2026-11-30",
-      "note": "Approved as v1 on 23 Nov; v1 says twenty apps (now 46) and must not go out. v2 needs Justin's renewed approval. Image is in the 23 Nov Approval Desk handoff, unchanged. Corrected Metricool handoff: automatic publishing OFF.",
+      "updated": "2026-12-01",
+      "note": "v2 APPROVED by Justin 1 December 2026 (\"approve 081 082 083 v2\"). Automatic publishing OFF. Image as in the 23 Nov handoff.",
       "voiceReview": {
         "verdict": "CHANGES MADE",
         "by": "Claude Code, founder voice review",
@@ -163,14 +186,14 @@
     {
       "gdc": "083",
       "title": "A check with no score at the end (app safety week L2)",
-      "state": "RESERVE",
+      "state": "APPROVED",
       "slot": "Fri 18 Dec 08:00",
-      "sourceDoc": "https://docs.google.com/document/d/1y4j77_2CkL7_RNFT99jgHE_gQxyUVOhSO738e4Gm0O0/edit",
+      "sourceDoc": "https://docs.google.com/document/d/1sUsMtFKFvsUYg33yc0sqYbfiR5tFkmm3fYBMzde5GYo/edit",
       "repoPack": "content/packs/2026-11-30-catch-up/app-safety-week/linkedin-v2.md",
       "needs": [],
       "automaticPublishing": false,
-      "updated": "2026-11-30",
-      "note": "Approved as v1 on 23 Nov; v1 says twenty apps (now 46) and must not go out. v2 needs Justin's renewed approval. Image is in the 23 Nov Approval Desk handoff, unchanged. Corrected Metricool handoff: automatic publishing OFF.",
+      "updated": "2026-12-01",
+      "note": "v2 APPROVED by Justin 1 December 2026 (\"approve 081 082 083 v2\"). Automatic publishing OFF. Image as in the 23 Nov handoff.",
       "voiceReview": {
         "verdict": "CHANGES MADE",
         "by": "Claude Code, founder voice review",
@@ -182,14 +205,14 @@
     {
       "gdc": "084",
       "title": "Roblox: strangers' messages and what the age checks change",
-      "state": "RESERVE",
+      "state": "APPROVED",
       "slot": "Mon 21 Dec 08:00",
       "sourceDoc": "https://docs.google.com/document/d/1Vah8MttjcRo2HRv1ya_j4oCJBdDKwBPo_MSoGAq1v_A/edit",
       "repoPack": "content/packs/2026-11-30-catch-up/084-roblox/linkedin.md",
       "needs": [],
       "automaticPublishing": false,
-      "updated": "2026-11-30",
-      "note": "New 30 Nov, written and voice reviewed, waiting for Justin's first approval. Family Instagram and Facebook versions and the visual brief are written.",
+      "updated": "2026-12-01",
+      "note": "APPROVED by Justin 1 December 2026: \"Complete all waiting\" (1 December 2026), with the ticked list \"084 and 085\". LinkedIn, Instagram and Facebook as written; carousel, PDF and motion in Drive. Automatic publishing OFF.",
       "variants": {
         "linkedin": {
           "state": "WRITTEN",
@@ -208,19 +231,25 @@
         "https://drive.google.com/file/d/1Q9CV-mteafDSLumMHNuyAbXy0IksdclK/view",
         "https://drive.google.com/file/d/1__RbTBQYDRVIILFRXcc2xYkfnMGKpDO9/view"
       ],
-      "driveFolder": "https://drive.google.com/drive/folders/1li6Sk4IBqe0y3fOhYkXzvOFM7AUKRaAz"
+      "driveFolder": "https://drive.google.com/drive/folders/1li6Sk4IBqe0y3fOhYkXzvOFM7AUKRaAz",
+      "voiceReview": {
+        "verdict": "PASS",
+        "by": "Claude Code, founder voice review",
+        "at": "2026-11-30T15:00:00Z",
+        "notes": "Guard PASS on post and first comment; ten checks 1 to 10 PASS; read aloud PASS. Full block in content/packs/2026-11-30-catch-up/084-roblox/linkedin.md."
+      }
     },
     {
       "gdc": "085",
       "title": "Practical parental controls before Christmas Day",
-      "state": "RESERVE",
+      "state": "APPROVED",
       "slot": "Wed 23 Dec 08:00",
       "sourceDoc": "https://docs.google.com/document/d/1RcSxWvcU5VqZXrC3MI77bLsPZbZI_d7GHJUwaIkYgKc/edit",
       "repoPack": "content/packs/2026-11-30-catch-up/085-parental-controls/linkedin.md",
       "needs": [],
       "automaticPublishing": false,
-      "updated": "2026-11-30",
-      "note": "New 30 Nov, written and voice reviewed, waiting for Justin's first approval. Family Instagram and Facebook versions and the visual brief are written.",
+      "updated": "2026-12-01",
+      "note": "APPROVED by Justin 1 December 2026: \"Complete all waiting\" (1 December 2026), with the ticked list \"084 and 085\". LinkedIn, Instagram and Facebook as written; carousel, PDF and motion in Drive. Automatic publishing OFF.",
       "variants": {
         "linkedin": {
           "state": "WRITTEN",
@@ -239,19 +268,25 @@
         "https://drive.google.com/file/d/1GsZtG9zvfMBfWETnRw7OnRKVH06171Hd/view",
         "https://drive.google.com/file/d/1JgPWWAYu6SfPJcN7A_-vdr06VMoWXYDO/view"
       ],
-      "driveFolder": "https://drive.google.com/drive/folders/1li6Sk4IBqe0y3fOhYkXzvOFM7AUKRaAz"
+      "driveFolder": "https://drive.google.com/drive/folders/1li6Sk4IBqe0y3fOhYkXzvOFM7AUKRaAz",
+      "voiceReview": {
+        "verdict": "CHANGES MADE",
+        "by": "Claude Code, founder voice review",
+        "at": "2026-11-30T15:00:00Z",
+        "notes": "Guard PASS on post and first comment; ten checks 1 to 10 PASS; read aloud PASS. Full block in content/packs/2026-11-30-catch-up/085-parental-controls/linkedin.md."
+      }
     },
     {
       "gdc": "086",
       "title": "Phone free schools and teaching children to handle phones",
-      "state": "RESERVE",
-      "slot": "reserve, early January",
+      "state": "APPROVED",
+      "slot": "Mon 5 Jan 2027 08:00",
       "sourceDoc": "https://docs.google.com/document/d/1t2CdwsGgBpmmZDmRr8G50PrLe4RRdplXP1GR8lFVecw/edit",
       "repoPack": "content/packs/2026-11-30-catch-up/086-phone-free-schools/linkedin.md",
       "needs": [],
       "automaticPublishing": false,
       "updated": "2026-11-30",
-      "note": "New 30 Nov, written and voice reviewed, waiting for Justin's first approval. Family Instagram and Facebook versions and the visual brief are written.",
+      "note": "APPROVED by Justin 1 December 2026 (\"OK to all posts now\"). Held for Mon 5 January 2027 when schools reopen; not before. Automatic publishing OFF.",
       "variants": {
         "linkedin": {
           "state": "WRITTEN",
@@ -270,7 +305,38 @@
         "https://drive.google.com/file/d/1jENkXQ6D4SVxuMkk71Cb3AmT_vGhXOTQ/view",
         "https://drive.google.com/file/d/1xfwSBNyAu4sv2PCKlJFbH565R9uW3k0N/view"
       ],
-      "driveFolder": "https://drive.google.com/drive/folders/1li6Sk4IBqe0y3fOhYkXzvOFM7AUKRaAz"
+      "driveFolder": "https://drive.google.com/drive/folders/1li6Sk4IBqe0y3fOhYkXzvOFM7AUKRaAz",
+      "voiceReview": {
+        "verdict": "CHANGES MADE",
+        "by": "Claude Code, founder voice review",
+        "at": "2026-11-30T15:00:00Z",
+        "notes": "Guard PASS; ten checks 1 to 10 PASS; read aloud PASS. Full block in content/packs/2026-11-30-catch-up/086-phone-free-schools/linkedin.md."
+      }
+    },
+    {
+      "gdc": "087",
+      "title": "Mumsnet tested what I built, and why I use AI to build it",
+      "state": "APPROVED",
+      "slot": "Wed 2 Dec 08:00",
+      "sourceDoc": "https://docs.google.com/document/d/1lgg-FrWbSraivuokrGFCv1higETYLMRQqWAd5QNvX1I/edit",
+      "repoPack": "content/packs/2026-11-26-mumsnet-ai/post.md",
+      "needs": [],
+      "automaticPublishing": false,
+      "updated": "2026-12-01",
+      "note": "APPROVED by Justin 1 December 2026 (\"post the mumsnet linkedin post now\", then \"add to engine of posts so goes to drive and chat picks it up\"). LinkedIn only. Wed 2 Dec 08:00 or the next free date under the scheduling rule; never move an existing booking. If Justin has already posted it by hand, do not schedule it; ask him for the link. No link in the body; the first comment carries guidedchildhood.com/v/li-1126-mumsnet. No image required; a real photo only, never a generated person or an invented screen. Automatic publishing OFF.",
+      "variants": {
+        "linkedin": {
+          "state": "WRITTEN",
+          "where": "https://docs.google.com/document/d/1lgg-FrWbSraivuokrGFCv1higETYLMRQqWAd5QNvX1I/edit"
+        }
+      },
+      "driveFolder": "https://drive.google.com/drive/folders/1VAk2598afXaJWz2OvCVgd7mAHSaNfmPU",
+      "voiceReview": {
+        "verdict": "PASS",
+        "by": "Claude Code, founder voice review",
+        "at": "2026-12-01T09:55:00Z",
+        "notes": "Guard PASS (post and first comment). Facts checked against the live product 1 December: forty and ten from the Mumsnet visits, the bedroom comebacks (migration 405), the result page next steps (PR 1718), the homepage leading with what children learn (PR 1723), the ks5-20 outcome quoted word for word from stage-outcomes.ts. Tracked link live. Read aloud PASS. Nothing changed."
+      }
     }
   ]
 }

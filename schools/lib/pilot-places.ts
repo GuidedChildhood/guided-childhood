@@ -1,5 +1,5 @@
 import { db } from '@/lib/supabase/server-db'
-import { PILOT_BAND, PILOT_PLACES } from './pilot'
+import { PILOT_BAND, PILOT_COUNT_FROM, PILOT_PLACES } from './pilot'
 
 // Requests that never use up a place (Justin, 21 October 2026). His own test
 // on 7 October made the page say "4 of 5" with no school behind it, so a
@@ -41,6 +41,8 @@ export async function pilotPlacesLeft(): Promise<number | null> {
       .from('invoice_requests')
       .select('email, school_name, contact_name')
       .eq('band', PILOT_BAND)
+      // The spring round counts from its own start (lib/pilot.ts).
+      .gte('created_at', PILOT_COUNT_FROM)
     if (error || !data) return null
     const taken = (data as PilotRow[]).filter((row) => !isTest(row)).length
     return Math.max(0, PILOT_PLACES - taken)

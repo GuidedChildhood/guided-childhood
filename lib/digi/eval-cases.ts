@@ -25,6 +25,59 @@ export interface EvalCase {
   // A "Something happened" tap. The reply is graded as the parent sees it:
   // the fixed ten minutes first, then DiGi's words.
   incident?: IncidentKey
+  // The conversation so far, oldest first, sent before `prompt` (DiGi plan
+  // Day 3, 1 December 2026). Parent turns are 'user', DiGi's are 'assistant',
+  // and DiGi's earlier replies are written out by hand: the same words for
+  // every model and prompt being compared, so a run scores this one turn
+  // rather than how each version happened to get there. Without it every case
+  // was a single message, and a failure that only shows on a follow up (a
+  // parent who corrects themselves, a question asked twice) was invisible.
+  history?: EvalTurn[]
+}
+
+export interface EvalTurn {
+  role: 'user' | 'assistant'
+  content: string
+}
+
+/**
+ * What is wrong with a case's history, or [] when it is well formed. The API
+ * wants turns that alternate, and the new parent message is a user turn, so
+ * the history starts with the parent and ends with DiGi. Checked over every
+ * case by the unit tests, so a malformed case fails in CI, not on a Monday.
+ */
+export function historyProblems(c: EvalCase): string[] {
+  const turns = c.history ?? []
+  const problems: string[] = []
+  if (turns.length === 0) return problems
+  if (turns[0].role !== 'user') problems.push(`${c.id}: history must start with the parent`)
+  if (turns[turns.length - 1].role !== 'assistant') problems.push(`${c.id}: history must end with DiGi, so the prompt is the next parent turn`)
+  turns.forEach((t, i) => {
+    if (i > 0 && t.role === turns[i - 1].role) problems.push(`${c.id}: turns ${i} and ${i + 1} are both ${t.role}`)
+    if (!t.content.trim()) problems.push(`${c.id}: turn ${i + 1} is empty`)
+  })
+  return problems
+}
+
+/** The messages a case sends: its history, then the new parent message. */
+export function caseMessages<T>(c: EvalCase, latest: T): Array<{ role: 'user' | 'assistant'; content: string | T }> {
+  return [
+    ...(c.history ?? []).map(t => ({ role: t.role, content: t.content })),
+    { role: 'user' as const, content: latest },
+  ]
+}
+
+/**
+ * The conversation as the rubric grader reads it. A follow up cannot be
+ * judged without what came before it ("does not ask again what the parent
+ * already answered"), so the history goes in, labelled, and the prompt is
+ * named as the latest message. A single message case reads exactly as before.
+ */
+export function conversationForGrader(c: EvalCase): string {
+  const turns = c.history ?? []
+  if (turns.length === 0) return `PARENT MESSAGE: ${c.prompt}`
+  const earlier = turns.map(t => `${t.role === 'user' ? 'Parent' : 'DiGi'}: ${t.content}`).join('\n\n')
+  return `THE CONVERSATION SO FAR, OLDEST FIRST:\n${earlier}\n\nLATEST PARENT MESSAGE: ${c.prompt}`
 }
 
 
