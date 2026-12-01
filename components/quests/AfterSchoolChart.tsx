@@ -228,7 +228,7 @@ export default function AfterSchoolChart({ name, sections, week, qr, live, today
             <div key={r.id} style={{ display: 'grid', gridTemplateColumns: grid, columnGap: '0.8cqw', alignItems: 'center', flex: `0 1 ${rowH}cqw`, minHeight: 0, ...(s.key === 'bonus' ? { background: SECTION_TINT.bonus, border: '0.3cqw solid var(--ink)', borderRadius: '1.6cqw', padding: '0 1.2cqw', marginTop: '1cqw', boxSizing: 'border-box' as const } : { borderBottom: '0.15cqw dashed var(--ink-light)' }) }}>
               <span style={{ display: 'flex', alignItems: 'center', gap: '1.3cqw', minWidth: 0 }}>
                 <span className="asc-ico" style={{ width: `${icon}cqw`, height: `${icon}cqw`, flexShrink: 0, display: 'inline-flex' }}>
-                  <HappyIcon name={jobIconFor(r.emoji, r.title)} size={picture ? 96 : 40} />
+                  <HappyIcon name={jobIconFor(r.emoji, r.title)} size={96} />
                 </span>
                 {/* One size for every job on the chart; the column is as
                     wide as the longest name needs (chartSizing). */}
@@ -286,9 +286,9 @@ export default function AfterSchoolChart({ name, sections, week, qr, live, today
           and we will add results to the app"). Three steps a child can read
           from across the kitchen: few words, big type (1 December 2026, "text
           seems cramped, needs to be super friendly"). */}
-      {picture ? (
-        /* The big picture chart's foot: one line a grown up reads once, and
-           a smaller code, so the rows keep the room. */
+      {compact ? (
+        /* A full chart's foot, and the big picture chart's: one line a grown
+           up reads once and a smaller code, so the rows keep the room. */
         <div style={{ display: 'flex', alignItems: 'center', gap: '1.8cqw', border: '0.3cqw solid var(--ink)', borderRadius: '2cqw', padding: '0.8cqw 1.6cqw', background: HAPPY.butterLt }}>
           <span className="asc-ico" style={{ width: '5cqw', height: '5cqw', display: 'inline-flex', flexShrink: 0 }}><HappyIcon name="star" size={40} /></span>
           <span style={{ flex: 1, minWidth: 0, fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: '2.9cqw', lineHeight: 1.15, color: 'var(--ink)' }}>
