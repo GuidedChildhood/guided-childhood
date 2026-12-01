@@ -1,5 +1,5 @@
 import { COMPANY } from '@gc/shared/legal'
-import { PILOT_AREA, PILOT_PLACES, PILOT_TERM_WEEKS } from '@/lib/pilot'
+import { PILOT_AREA, PILOT_LOCAL_PLACES, PILOT_PLACES, PILOT_TERM_WEEKS } from '@/lib/pilot'
 import { section, LEGAL_VERSION, LEGAL_DATED, type LegalDoc } from './types'
 
 // THE TERMS FOR SCHOOLS, version 1.0, 13 September 2026.
@@ -53,7 +53,7 @@ export const TERMS: LegalDoc = {
       `If, in the first 30 days of a licence, the scheme is not right for your School, tell us and we will cancel the invoice, or refund it in full if it has been paid, and the code will stop. After that the licence fee is not refundable except where these terms or the law say otherwise.`,
     ]),
     section(6, 'pilot', 'The free pilot', [
-      `We offer a free one term pilot to ${PILOT_PLACES} schools in each round, one code per school, for schools in ${PILOT_AREA} unless the pilot page says otherwise. A pilot carries no charge, no purchase order and no obligation to buy.`,
+      `We offer a free one term pilot to the first ${PILOT_PLACES} schools that ask, one code per school, with ${PILOT_LOCAL_PLACES} of those places kept for schools in ${PILOT_AREA} while the pilot page says so. A pilot carries no charge, no purchase order and no obligation to buy.`,
       `The pilot opens two lessons matched to the phase the School teaches, with their printables, and the Hub. The rest of the scheme stays visible on the curriculum map and opens with a licence. When the term ends the code stops unless the School takes a licence, and nothing needs cancelling or returning, because we hold no pupil data and no School data other than your contact details.`,
       `We may end a pilot early if the code is shared outside the School or the materials are used outside section 3.`,
     ]),
