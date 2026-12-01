@@ -1,0 +1,32 @@
+{
+ "schemaVersion": "1.0.0",
+ "date": "2026-12-01",
+ "startedAt": "2026-12-01T13:23:54.919Z",
+ "stages": [
+  {
+   "stage": "PACK QA",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "no pack was waiting in the Stage 2 folder; ChatGPT's 11:00 write status says GDC-062 and GDC-063 already have completed packs and nothing new was written"
+   ],
+   "detail": null,
+   "at": "2026-12-01T13:23:54.919Z",
+   "commit": "d3d1e851",
+   "attempts": 1
+  },
+  {
+   "stage": "FLOW CHECK",
+   "verdict": "HOLD",
+   "by": "claude",
+   "reasons": [
+    "ChatGPT 11:00 step ran but wrote no new pack (both stories already packed); no READY pack this run; 14:30 step not visible from here"
+   ],
+   "detail": null,
+   "at": "2026-12-01T13:23:58.397Z",
+   "commit": "d3d1e851",
+   "attempts": 1
+  }
+ ],
+ "updatedAt": "2026-12-01T13:23:58.428Z"
+}
