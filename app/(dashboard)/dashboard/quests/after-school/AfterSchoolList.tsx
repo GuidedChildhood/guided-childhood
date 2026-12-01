@@ -335,7 +335,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
     for (const j of STARTER_JOBS) {
       const res = await fetch('/api/quests', {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ title: j.title, emoji: j.emoji, stars: LIST_JOB_STARS, schedule: j.schedule, band: j.band, blocks_screens: j.blocks_screens, child_id: active, quiet: true }),
+        body: JSON.stringify({ title: j.title, emoji: j.emoji, stars: LIST_JOB_STARS, schedule: j.schedule, ...(j.schedule_days ? { schedule_days: j.schedule_days } : {}), band: j.band, blocks_screens: j.blocks_screens, child_id: active, quiet: true }),
       }).catch(() => null)
       if (res?.ok) ok += 1
     }
@@ -690,7 +690,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
               <li key={j.title} style={{ display: 'flex', alignItems: 'center', gap: 10, fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)' }}>
                 <HappyIcon name={jobIconFor(j.emoji, j.title)} size={24} />
                 <span style={{ flex: 1, minWidth: 0 }}>{j.title}</span>
-                <span style={{ fontFamily: 'var(--font-body)', fontWeight: 600, fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', whiteSpace: 'nowrap' }}>{j.band === 'evening' ? 'Before bed' : 'After school'}</span>
+                <span style={{ fontFamily: 'var(--font-body)', fontWeight: 600, fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', whiteSpace: 'nowrap' }}>{j.band === 'evening' ? 'Evening' : j.band === 'morning' ? 'Before school' : 'After school'}</span>
               </li>
             ))}
           </ul>

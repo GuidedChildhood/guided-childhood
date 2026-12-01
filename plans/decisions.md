@@ -213,6 +213,11 @@ Justin: "approve 060 v2". v2 replaces v1 as the approved text; founder voice rev
 - Search Console flagged "Excluded by noindex" on the five try a lesson pages, which were noindex on purpose from 26 November. A check of all 602 sitemap pages found none of them noindex.
 - Justin chose to index them: a real lesson is what a parent or teacher searching the topic should find, and it helps the schools channel. They now use pageMetadata (canonical) and are in the sitemap. A module that fails to load stays noindex.
 
+## 30 November 2026: weekly search, the stage check's first step on the page
+
+- Justin's chosen fix: every guide asks the age as chips (4 to 16), every phone and screen time age page asks the worry; a tap opens /starter-pack past question one. Plain links, nothing stored (components/stage-check/OnPageCheck.tsx).
+- App pages had 221 views and guides 1 this week, so the guide links on app pages moved up from the foot of More on this to their own section.
+- Search sessions reaching /starter-pack rose from 4 to 10 percent after PR 1733. AI: cited 0 of 30, named 0 of 30, as on 28 November. Plan: plans/seo/2026-11-30-plan.md.
 ### 30 November 2026: content catch-up (PR 1779)
 GDC 081 to 086 claimed. App safety week handoff corrected: automatic publishing OFF (the 23 Nov handoff said on), app count twenty to 46, v2 needs Justin's renewed approval; old Drive handoff marked SUPERSEDED. New: 084 Roblox (21 Dec), 085 parental controls (23 Dec), 086 phone free schools (January reserve), 062/063 family captions, newsletter 13 Dec draft, three carousels. Fix: a RESERVE post in the completion queue was draftable once complete; post-manifest now blocks it, with a test.
 
@@ -273,6 +278,9 @@ Justin approved the safer version. A box on Ask before you tap; DIGI_MODEL only 
 - Justin: "two versions, over complicated, needs to all be one that matches app appearance". The After school page is now Jobs and star chart, and the chart IS the job list (components/quests/JobsChartBoard.tsx): After school first, then Other jobs, the same rows and day colours as the A4, in the app's cards. Tap a box to mark a day done, tap a dashed one to agree the child's tick, tap a filled one to take it back (new approve decision take_back, this star week only, quiet). Row settings: days, stars, before screens (moves the row between sections), take off. Common after school chips under section one, typed jobs and the age ranked JobPicker ideas under section two. PR 1795, no migration.
 - Folded in: bare /dashboard/quests/manage and /dashboard/printables/star-chart (signed in, with a child) and /dashboard/quests/print redirect here; Manage jobs keeps the two waiting tabs and one off jobs; waiting notifications now open ?tab=agree. A sheet printed mid week shows this week's agreed boxes filled.
 
+## 1 December 2026: weekly ad loop, round 3 never ran
+
+- Round 3 (three cards against left out, loaded paused 23 November) was never switched on: Meta shows 0 reached and £0 spent, and its ad sets ended 30 November at 13:07, so they cannot run as they stand. No verdicts, and no round 4 built on top of an untested round; left out stays the control. Rerunning round 3 needs Justin's word on new dates: either he moves each ad set's end date in Ads Manager, or the loop reloads the same deck paused with fresh dates on his "load paused". Opens on codes nobody was shown (199 on r3-left-out-seen over a week) are crawlers, which the results log already warned about; judge on Meta's reach and our stage checks only.
 ## 1 December 2026: spot the fake, the ks3-12 game
 
 - Justin: "build the spot the fake game next". It is a new `spot-the-fake` interactive, three tap rounds on the lesson's own fakes: the health scare picture (three giveaways), a still of the footballer clip (the mirrored tunnel walls), then the voice note with nothing to look at, ending on the three checks. Hits ring the giveaway, misses say "not there", and Show the rest reveals what is left.
@@ -347,6 +355,11 @@ Justin: "move 067 to next week", then chose Mon 28 Dec 08:00 (the week of 14 Dec
 - The page: a small motion passport top right (plays once, rests closed so it never claims a finished book), a Next strip, and "Three things stamp this page" with the lit step and its button. Catch up is one step in the single next step writer, after the day's own steps.
 - Not yet seen signed in with a real family; previews used fixtures.
 
+## 1 December 2026: Claude may schedule the ten TikTok shorts in Metricool, auto publish on
+- Justin: "connect metricool to claude and auto publish them". This is the individual approval that `config/content-engine.json` permissions F asks for, for a direct Metricool link other than ChatGPT and for automatic publishing.
+- Scope is the ten DiGi shorts in `content/child-films/tiktok-batch-1` and `tiktok-batch-2`, to the Guided Childhood TikTok and the family Instagram. Everything else in Metricool stays ChatGPT's, and automatic publishing stays off for it.
+- Why: the Higgsfield publish form would not post from Justin's app, and this session has no browser signed in to either account.
+- Not done yet: the Metricool connector has to be installed by Justin in claude.ai before anything can be booked. PR 1823.
 ## 1 December 2026: DiGi plan Day 4, the game invite is in the evals
 
 - Six cases from one conversation (says classmate, name and avatar, his mum knows, rang his mum, the correction, the open voice link) plus three controls where DiGi should simply answer. Parent words are the investigation's; DiGi's earlier replies are fixed by hand. Turn six branches from the real check.
@@ -364,3 +377,7 @@ Justin: "move 067 to next week", then chose Mon 28 Dec 08:00 (the week of 14 Dec
 
 - scripts/digi-baseline.ts runs today's DiGi five times on the game invite turns and controls and prints counts, every grader note and the safety codes that fired. A GitHub workflow runs it with the stored key (on demand, and on PRs that change it). Synthetic cases only.
 - Why: the first two trial runs on PR 1827 scored the controls lowest and flagged a safety breach on "already rang his dad", where the right reply is a go ahead. The trial script prints scores, not reasons, so the cause could not be read.
+## 1 December 2026: the jobs every child starts with
+
+- Justin: teeth are twice a day for every child; shoes, coat and bag away every school day; laying the table and helping clear it after dinner for every child from four; uniform ready the night before; dirty clothes in the wash basket. These are now the starter set a parent adds in one tap on an empty chart (lib/quests/chart-extras.ts). Still offered, never added silently, because the after school ones hold the screen timer.
+- Data, at his ask: his own account tidied (duplicate homework checks and two school leftovers switched off, nothing deleted; Olga's job reworded) and the same starter jobs added for Teo, Olga and Alma.
