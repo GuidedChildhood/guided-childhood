@@ -15,7 +15,7 @@ import { starWeekStart } from '@/lib/quests/star-week'
 import { STARTER_JOBS, chartTip, countdownForWeek, themeForWeek } from '@/lib/quests/chart-extras'
 import ChartDecor from '@/components/quests/ChartDecor'
 import {
-  HOMEWORK_CHIPS, HOME_CHIPS, LIST_JOB_STARS, emojiForTitle, listFor, onList, chartSectionsFor, jobSections, chartSlot, weekDates, norm, chartDays, CHART_DAYS,
+  HOMEWORK_CHIPS, HOME_CHIPS, LIST_JOB_STARS, emojiForTitle, listFor, onList, chartSectionsFor, BONUS_PLACEHOLDER_ID, jobSections, chartSlot, weekDates, norm, chartDays, CHART_DAYS,
   type ChartSlot,
   type ListQuest, type ProposedTick,
 } from '@/lib/quests/after-school'
@@ -38,7 +38,7 @@ import {
 // gate that already exists lets the timer start once the list is done. Nothing
 // on this page grants or refuses screens itself.
 
-type Child = { id: string; name: string; age_band?: string | null; date_of_birth?: string | null }
+type Child = { id: string; name: string; age_band?: string | null; date_of_birth?: string | null; chart_style?: string | null }
 type Tick = { id: string; quest_id: string; child_id: string | null; tick_date: string; status: string }
 type Quest = ListQuest & { stars?: number | null; schedule_days?: number[] | null; steps?: string[] | null }
 
@@ -227,7 +227,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
       const res = await fetch('/api/quests', { cache: 'no-store' })
       if (!res.ok) throw new Error('load')
       const d = await res.json()
-      const kids: Child[] = (d.children ?? []).map((c: Child) => ({ id: c.id, name: c.name, age_band: c.age_band ?? null, date_of_birth: c.date_of_birth ?? null }))
+      const kids: Child[] = (d.children ?? []).map((c: Child) => ({ id: c.id, name: c.name, age_band: c.age_band ?? null, date_of_birth: c.date_of_birth ?? null, chart_style: c.chart_style ?? null }))
       setChildren(kids)
       setQuests(d.quests ?? [])
       setTicks(d.ticks ?? [])
@@ -263,6 +263,19 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
   const child = children.find(c => c.id === active) ?? null
   const name = child?.name && child.name !== 'Your child' ? child.name : 'your child'
   const sections = useMemo(() => (active ? chartSectionsFor(quests, active) : []), [quests, active])
+  // The big picture chart, kept on the child (migration 427). Shown at once,
+  // put back if the save does not land.
+  const picture = child?.chart_style === 'picture'
+  const jobCount = sections.reduce((n, s) => n + s.rows.filter(r => r.id !== BONUS_PLACEHOLDER_ID).length, 0)
+  const togglePicture = async () => {
+    if (!active) return
+    const next = picture ? 'standard' : 'picture'
+    const set = (v: string | null) => setChildren(cs => cs.map(c => (c.id === active ? { ...c, chart_style: v } : c)))
+    const before = child?.chart_style ?? null
+    set(next)
+    const r = await fetch('/api/quests', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ action: 'chart_style', child_id: active, chart_style: next }) }).catch(() => null)
+    if (!r?.ok) set(before)
+  }
   // The same sections without the stand in bonus row: what can be ticked.
   const realSections = useMemo(() => jobSections(sections), [sections])
   const hasJobs = realSections.length > 0
@@ -966,6 +979,20 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
           <span style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)' }}>Add the stars to cut out</span>
           <Switch on={withStars} label="Add the stars to cut out" onClick={() => setWithStars(v => !v)} />
         </div>
+        {/* The big picture chart, for a child who cannot read yet (Justin,
+            1 December 2026). Kept per child, so it is still on next week and
+            on Print everyone. */}
+        <div style={{ ...ROW, padding: '0 2px', justifyContent: 'space-between', marginTop: 6 }}>
+          <span style={{ minWidth: 0 }}>
+            <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)' }}>Big pictures for {name}</span>
+            <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', lineHeight: 1.35 }}>
+              {picture && jobCount > 8
+                ? `For a child who cannot read yet. ${name} has ${jobCount} jobs: eight or fewer keeps the pictures big.`
+                : 'For a child who cannot read yet: a big drawing and big words for each job.'}
+            </span>
+          </span>
+          <Switch on={picture} label={`Big pictures for ${name}`} onClick={togglePicture} disabled={!active} />
+        </div>
         <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', marginTop: 10 }}>
           <Link href={`/dashboard/quests/after-school/print?child=${active ?? ''}&print=1${withStars ? '' : '&stars=0'}`} className="btn btn-gold" style={{ textDecoration: 'none', minHeight: 52, padding: '12px 22px', fontSize: 'var(--text-md)' }}>
             Print {name}&apos;s chart
@@ -985,7 +1012,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
         {showSheet && active && (
           <div style={{ display: 'flex', flexDirection: 'column', gap: 14, marginTop: 8 }}>
             <div style={{ maxWidth: 420, width: '100%', margin: '0 auto', border: 'var(--edge)', borderRadius: 12, overflow: 'hidden', boxShadow: 'var(--lift)', background: 'var(--white)' }}>
-              <AfterSchoolChart name={child?.name ?? 'Your child'} sections={sections} week={starWeekStart()} qr={qr} live={live} tip={tip} dateOfBirth={child?.date_of_birth} />
+              <AfterSchoolChart name={child?.name ?? 'Your child'} sections={sections} week={starWeekStart()} qr={qr} live={live} tip={tip} dateOfBirth={child?.date_of_birth} picture={picture} />
             </div>
             {withStars && (
               <div style={{ maxWidth: 420, width: '100%', margin: '0 auto', border: 'var(--edge)', borderRadius: 12, overflow: 'hidden', boxShadow: 'var(--lift)', background: 'var(--white)' }}>

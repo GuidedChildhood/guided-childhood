@@ -158,4 +158,17 @@ assert.equal(photoStreak(['2026-11-16', '2026-11-23', '2026-11-30'], '2026-11-30
 assert.equal(photoStreak(['2026-11-16', '2026-11-23'], '2026-11-30'), 2, 'no photo yet this week does not break it')
 assert.equal(photoStreak(['2026-11-09', '2026-11-23'], '2026-11-30'), 1, 'a missed week restarts the count')
 assert.equal(photoStreak([], '2026-11-30'), 0)
+// The big picture chart (1 December 2026): on a six job chart the drawing and
+// the words are both clearly bigger than the standard chart's, the stars
+// keep nearly half the sheet, and the standard chart is untouched.
+{
+  const six = [{ key: 'after', title: 'After school', rows: Array.from({ length: 6 }, (_, i) => ({ id: 'p' + i, title: i === 0 ? 'Shoes, coat and bag away' : 'Phonics', emoji: '', days: [true, true, true, true, true, false, false] })) }]
+  const std = chartSizing(six)
+  const pic = chartSizing(six, false, false, true)
+  assert.ok(pic.icon >= std.icon * 1.5, 'the job drawing is at least half as big again')
+  assert.ok(pic.font >= std.font * 1.2, 'the words are bigger too')
+  assert.ok(pic.labelCol <= 54, 'the stars keep nearly half the sheet')
+  assert.equal(pic.compact, true, 'no bubble to read on a picture chart')
+  assert.deepEqual(chartSizing(six, false, false, false), std, 'the standard chart is unchanged')
+}
 console.log('after school list rules: ok')

@@ -454,3 +454,8 @@ the next three apps by views, without waiting for the Roblox read. Each states
 the age fact first (Cabined Account, no account under 13, Teen Account) from
 apps.ts, checked 22 November. The pages themselves are unchanged. Read all four
 against the plain titled apps in Search Console on 15 December.
+
+## 1 December 2026: the big picture star chart
+
+- A per child switch, "Big pictures for Teo", on the Jobs and star chart page (Justin: Teo is 5 and cannot fully read). The job drawing is up to twice the size, the words about a third bigger, the bubble goes and the three written steps become one line. Eight jobs or fewer keeps it big; the switch says so when there are more.
+- Typed jobs stored with the star emoji now read their words for a drawing, and water bottle has its own. Migration 427 (children.chart_style), null means the standard chart. PR 1867.
