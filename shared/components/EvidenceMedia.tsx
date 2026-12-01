@@ -80,8 +80,8 @@ export default function EvidenceMedia({ media, projector }: { media: Media; proj
         .gc-postpic .gc-evidence-media { max-height: 44vh; }
         .gc-evidence-frame { position: relative; border-radius: var(--radius-tile); overflow: hidden; background: var(--ink); }
         .gc-evidence-media { display: block; width: 100%; max-height: ${projector ? '52vh' : '420px'}; object-fit: contain; background: var(--ink); }
-        .gc-evidence-voice { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: ${projector ? '28px 20px' : '18px 14px'}; background: var(--stage-2); }
-        .gc-evidence-wave { display: flex; align-items: center; gap: 5px; height: ${projector ? '56px' : '36px'}; }
+        .gc-evidence-voice { display: flex; flex-direction: ${projector ? 'row' : 'column'}; justify-content: center; align-items: center; gap: ${projector ? '18px' : '10px'}; padding: ${projector ? '40px 20px 16px' : '18px 14px'}; background: var(--stage-2); }
+        .gc-evidence-wave { display: flex; align-items: center; gap: 5px; height: ${projector ? '44px' : '36px'}; flex-shrink: 0; }
         .gc-evidence-wave i { display: block; width: ${projector ? '8px' : '5px'}; border-radius: 4px; background: var(--ink); }
         .gc-evidence-voice audio { width: 100%; max-width: 420px; }
         .gc-evidence-badge {
