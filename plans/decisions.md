@@ -428,3 +428,8 @@ Justin: "move 067 to next week", then chose Mon 28 Dec 08:00 (the week of 14 Dec
 ## 1 December 2026: every child's app code at the foot of To do today
 
 - "Their app code" row with a button per child, on the Quests To do today card (Justin could not find Olga's set up link). Each opens the same QR and link as Show the code. The handover card only ever names one child and goes once linked. The link call reuses the existing token, so nothing is reset. No migration.
+
+## 1 December 2026: the DiGi evals run by hand, the model trial monthly
+
+- The DiGi model trial, baseline and compare workflows no longer run on pull requests (Justin). The model trial runs on the 1st of each month instead of every Monday; all three still run by hand from Actions.
+- Why: every push to the DiGi plan branches ran them on half finished work. That was 16 runs on 30 November and 1 December, about 16 million API tokens, the whole spike on the Console. Run them once a DiGi change is finished. PR on branch claude/digi-evals-manual.
