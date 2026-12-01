@@ -1,0 +1,372 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "healthy-intimate-relationships-how-can-sex-be-safe",
+ "unitTitle": "Healthy intimate relationships: How can sex be safe?",
+ "slug": "contraceptive-choices",
+ "title": "Contraceptive choices",
+ "summary": {
+  "lessonTitle": "Contraceptive choices",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/contraceptive-choices",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/contraceptive-choices",
+  "units": [
+   {
+    "unitSlug": "healthy-intimate-relationships-how-can-sex-be-safe",
+    "unitTitle": "Healthy intimate relationships: How can sex be safe?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "contraception",
+    "description": "methods or devices used to prevent pregnancy during sexual intercourse"
+   },
+   {
+    "keyword": "barrier method",
+    "description": "a type of contraception that blocks sperm from reaching the egg, such as condoms and diaphragms"
+   },
+   {
+    "keyword": "hormonal method",
+    "description": "contraceptive methods that use hormones to regulate or stop ovulation, such as contraceptive pills and hormonal IUDs"
+   },
+   {
+    "keyword": "intrauterine device (IUD)",
+    "description": "a small device inserted into the uterus to prevent pregnancy"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Contraceptive methods include barrier methods, hormonal methods, intrauterine devices (IUDs) and natural methods."
+   },
+   {
+    "keyLearningPoint": "The effectiveness of contraceptive methods varies, with some methods being more reliable than others."
+   },
+   {
+    "keyLearningPoint": "Contraceptive methods have different advantages and disadvantages, such as side effects, ease of use and accessibility."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "All contraceptives provide protection against STIs.",
+    "response": "Contraceptives like the pill, implant, or IUD only prevent pregnancy, but only condoms protect against STIs, so relying on non-barrier methods leaves you vulnerable to STIs."
+   }
+  ],
+  "pupilLessonOutcome": "I can evaluate the different methods of contraception available and know when each one might be suitable.",
+  "teacherTips": [
+   {
+    "teacherTip": "Consult your RSHE lead before teaching this lesson."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "{{}} are limits that a person sets in a relationship to protect their wellbeing.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "boundaries"
+     }
+    ]
+   },
+   {
+    "question": "Why is the correct usage of condoms essential?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to increase comfort during use",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to ensure maximum effectiveness",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to make them reusable",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to replace other contraceptive methods",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the words with their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "boundaries"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "limits that a person sets in a relationship to protect their wellbeing"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "STI"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an infection transmitted through sexual contact"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "contraception"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "methods used to prevent pregnancy and reduce the risk of STIs"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Why is it important to educate others on how to correctly use condoms?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to make condoms more comfortable to wear",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to ensure people know where to buy them",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to maximise their effectiveness in preventing pregnancy and STIs",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to eliminate the need for other contraceptive methods",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Condoms can be worn internally and {{}}.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "externally"
+     },
+     {
+      "type": "text",
+      "content": "on the outside"
+     }
+    ]
+   },
+   {
+    "question": "Condoms are likely to be available at which of the following:",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a pharmacy",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a dentist's surgery",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a sexual health clinic",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a supermarket",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Which of the following is a hormonal method of contraception?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "condoms",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the contraceptive pill",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "fertility tracking",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which contraceptive method is most effective at preventing pregnancy when used correctly?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "fertility tracking",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "condoms",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "hormonal contraception (e.g., implant, the pill)",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match each contraceptive method to the correct statement.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "condoms"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "protect against STIs"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "fertility tracking"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "requires sexual partners to monitor fertility"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "IUD"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "long-lasting and does not require daily attention"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Match the word with the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "contraception"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "methods or devices used to prevent pregnancy during sex"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "barrier method"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a type of contraception that blocks sperm from reaching the egg"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "hormonal method"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "contraceptive methods that use hormones to regulate or stop ovulation"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are characteristics of fertility tracking?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "measuring heart rate daily",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tracking menstrual cycle patterns",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "measuring daily blood pressure",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "measuring temperature daily",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Contraceptives like the pill, implant, or IUD prevent pregnancy, but only condoms also protect against {{}}, so relying on non-barrier methods leaves you vulnerable to {{}}.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "STIs"
+     },
+     {
+      "type": "text",
+      "content": "STDs"
+     }
+    ]
+   }
+  ]
+ }
+}

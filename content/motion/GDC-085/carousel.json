@@ -1,0 +1,58 @@
+{
+  "schema": "gc.evidence-carousel/1.0",
+  "gdc": "085",
+  "title": "Set the family controls before it is unwrapped (maker help pages, November 2026)",
+  "status": "AWAITING JUSTIN: GDC 085, Wed 23 December 2026, not yet approved",
+  "clearedFrom": [
+    "content/packs/2026-11-30-catch-up/085-parental-controls/linkedin.md"
+  ],
+  "draft": false,
+  "source": "Sources: Apple, Google, Microsoft, Sony and Nintendo help pages, read 30 November 2026.",
+  "pages": [
+    {
+      "kicker": "Before Christmas morning",
+      "lines": [
+        "Set the family controls",
+        "==before it is unwrapped.==",
+        "Phones and consoles, one by one."
+      ]
+    },
+    {
+      "kicker": "iPhone, iPad and Android",
+      "lines": [
+        "iPhone: a child in Family Sharing,",
+        "with Ask to Buy turned on.",
+        "Android: their account inside",
+        "==Google Family Link==, at setup."
+      ]
+    },
+    {
+      "kicker": "Xbox and PlayStation",
+      "lines": [
+        "Xbox: the Family Settings app.",
+        "PlayStation: make a family, then",
+        "use the PlayStation Family app.",
+        "Spending starts at ==zero==."
+      ]
+    },
+    {
+      "kicker": "Nintendo Switch",
+      "lines": [
+        "The free Parental Controls app.",
+        "Set a daily limit, then turn on",
+        "==Suspend Software==, so the",
+        "console sleeps when time is up."
+      ]
+    },
+    {
+      "kicker": "The honest limit",
+      "role": "practical",
+      "lines": [
+        "Controls are a seatbelt.",
+        "They are not the driving lesson.",
+        "==Agree the rules together.==",
+        "Say: telling me is always safe."
+      ]
+    }
+  ]
+}

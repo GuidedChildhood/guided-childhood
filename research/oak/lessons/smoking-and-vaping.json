@@ -1,0 +1,386 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "risky-substances-what-do-i-need-to-know-about-tobacco-and-vaping",
+ "unitTitle": "Risky substances: What do I need to know about tobacco and vaping?",
+ "slug": "smoking-and-vaping",
+ "title": "Smoking and vaping",
+ "summary": {
+  "lessonTitle": "Smoking and vaping",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/smoking-and-vaping",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/smoking-and-vaping",
+  "units": [
+   {
+    "unitSlug": "risky-substances-what-do-i-need-to-know-about-tobacco-and-vaping",
+    "unitTitle": "Risky substances: What do I need to know about tobacco and vaping?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "cigarette",
+    "description": "a thin stick of tobacco wrapped in paper that people smoke; it's bad for health and can cause many serious diseases"
+   },
+   {
+    "keyword": "tobacco",
+    "description": "a plant used in cigarettes that contains nicotine and produces harmful smoke when burned"
+   },
+   {
+    "keyword": "vape",
+    "description": "an electronic device filled with chemicals that creates an aerosol which is breathed in"
+   },
+   {
+    "keyword": "nicotine",
+    "description": "an addictive drug that cigarettes and some vapes contain"
+   },
+   {
+    "keyword": "addictive",
+    "description": "if something is addictive, it makes you want to keep using it or doing it, even if it is not good for you"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Smoking is the act of burning and inhaling tobacco, usually with cigarettes."
+   },
+   {
+    "keyLearningPoint": "Vapes are devices that allow you to inhale nicotine in a vapour rather than smoke."
+   },
+   {
+    "keyLearningPoint": "Most vapes and all tobacco products contain nicotine, which is a highly addictive substance."
+   },
+   {
+    "keyLearningPoint": "People may begin smoking or vaping due to peer pressure, because they think it looks 'cool' or as a way to relax."
+   },
+   {
+    "keyLearningPoint": "There are multiple UK laws intended to reduce the number of people smoking and vaping."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Many pupils believe that the majority of their peers are smoking or vaping.",
+    "response": "In fact, the majority of young people in the UK don't smoke or vape. In 2023, less than 1% of 11-15 year olds reported regular smoking and less than 9% regularly vape."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain what smoking and vaping are and the laws surrounding them.",
+  "teacherTips": [
+   {
+    "teacherTip": "This lesson has recently been updated to reflect the changes in the law as a result of the Tobacco and Vapes Act 2026."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Smoking, vaping or alcohol use."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What is the addictive substance in cigarettes called?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "nicotine",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "tar",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "carbon monoxide",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tobacco",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "smoke",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "{{}} is when friends try to persuade us to do something.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "peer pressure"
+     },
+     {
+      "type": "text",
+      "content": "pressure"
+     }
+    ]
+   },
+   {
+    "question": "Inhaling smoke is harmful to the ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "lungs"
+     },
+     {
+      "type": "text",
+      "content": "lung"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are **true** about cigarettes?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Cigarettes contain cancer-causing substances.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Cigarettes are made from plastic.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Cigarettes are safe for young people.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Cigarettes contain harmful chemicals.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements about smoking is **inaccurate**?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Smoking can cause heart disease.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Smoking can reduce life expectancy.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Smoking can cause poor dental health.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Smoking can increase life expectancy.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "People can become __________ to cigarettes and vapes because of a chemical substance they contain.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "addicted",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "allergic",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "immune",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "resistant",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "cigarette"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a thin stick of tobacco wrapped in paper that people smoke"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "tobacco"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a plant used in cigarettes that contains nicotine"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "addictive"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that makes you want to keep using it even though it's bad"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "vape"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an electronic device filled with chemicals that creates a vapour"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements about vaping is **incorrect**?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Vaping is an alternative to smoking.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Vaping is not harmful to the lungs.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Most of the UK population does not vape.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Vaping can cause addiction to nicotine.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "The number of disposable vapes is damaging to the ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "environment"
+     },
+     {
+      "type": "text",
+      "content": "planet"
+     },
+     {
+      "type": "text",
+      "content": "Earth"
+     },
+     {
+      "type": "text",
+      "content": "nature"
+     }
+    ]
+   },
+   {
+    "question": "Which statements about the law on smoking and vaping are **correct**?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It is illegal to buy a vape on behalf of anyone under 18.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "All cigarette packets must have graphic health warnings on them.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Only flavoured vapes are banned for anyone under 18.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "In 2023, about __________ of the UK population were regular smokers.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "12%",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "15%",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "18%",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "20%",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

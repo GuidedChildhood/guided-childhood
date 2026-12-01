@@ -91,7 +91,7 @@ const TILES: Tile[] = [
     // The page already takes ?tab, so the link now names the tab that HOLDS
     // what the badge counted. With nothing waiting it opens on Add, which is
     // what the tile is called and what a parent with a clear board came for.
-    href: '/dashboard/quests/manage', label: 'Add a job', sub: 'Add, agree and send',
+    href: '/dashboard/quests/after-school', label: 'Jobs and star chart', sub: 'Add jobs, tick the week',
     hrefWithBadge: '/dashboard/quests/manage?tab=agree',
     icon: 'jobs', bg: 'var(--terracotta-lt)', iconBg: 'rgba(255,255,255,0.72)', iconColor: '#C0603A',
     // The one red count on the board. A ticked job is a child standing there
@@ -142,7 +142,7 @@ const TILES: Tile[] = [
     // existed to find it. It sits next to Manage jobs, in the same terracotta,
     // because they are one idea in two places: the jobs on the screen and the
     // same jobs on the fridge.
-    href: '/dashboard/printables/star-chart', label: 'Build your star chart', sub: 'Type the jobs, then print it',
+    href: '/dashboard/quests/after-school#chart', label: 'Print the star chart', sub: 'The same jobs, on the fridge',
     icon: 'star', bg: 'var(--terracotta-lt)', iconBg: 'rgba(255,255,255,0.72)', iconColor: '#B8860B',
     // Two different things this badge can say, and they are not the same
     // question.

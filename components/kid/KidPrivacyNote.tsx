@@ -42,8 +42,17 @@ export default function KidPrivacyNote() {
           <ul style={{ margin: '0 0 12px', paddingLeft: 20 }}>
             <li style={{ fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.6, marginBottom: 5 }}>the jobs you tick off</li>
             <li style={{ fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.6, marginBottom: 5 }}>the stars you earn and spend</li>
-            <li style={{ fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.6 }}>how long your screen time timer has been running</li>
+            <li style={{ fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.6, marginBottom: 5 }}>how long your screen time timer has been running</li>
+            {/* Ask before you tap (30 November 2026). Only when the child taps
+                Tell my grown up, and only which of the six they picked. */}
+            <li style={{ fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.6 }}>which worry you picked, but only if you tap Tell my grown up or Show my grown up in Ask before you tap</li>
           </ul>
+          {/* Tell me what is happening (DiGi feature G, 30 November 2026). The
+              typed words go to the helper that picks the answer and nowhere
+              else, which the ICO Code says a child must be told plainly. */}
+          <p style={{ fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.6, margin: '0 0 10px' }}>
+            If you write in the Tell me what is happening box, your words are only used to find the right answer for you. They are not saved, nobody reads them, and your grown up cannot see them. Only which worry it was goes to your grown up, and only if you tap Show my grown up.
+          </p>
           <p style={{ fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.6, margin: '0 0 10px' }}>
             That is so they can say well done and send your stars. It is not there to catch you out.
           </p>

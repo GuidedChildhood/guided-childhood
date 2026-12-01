@@ -1,0 +1,390 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "media-influence-how-can-i-look-after-myself",
+ "unitTitle": "Media influence: How can I look after myself?",
+ "slug": "the-laws-and-impacts-of-viewing-pornography",
+ "title": "Pornography and healthy relationships",
+ "summary": {
+  "lessonTitle": "Pornography and healthy relationships",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/the-laws-and-impacts-of-viewing-pornography",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/the-laws-and-impacts-of-viewing-pornography",
+  "units": [
+   {
+    "unitSlug": "media-influence-how-can-i-look-after-myself",
+    "unitTitle": "Media influence: How can I look after myself?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "pornography",
+    "description": "videos or images showing naked or semi-naked people engaging in sexual acts"
+   },
+   {
+    "keyword": "illegal",
+    "description": "when something is against the law"
+   },
+   {
+    "keyword": "unrealistic",
+    "description": "when something is not like real life"
+   },
+   {
+    "keyword": "addictive",
+    "description": "something that can cause a loss of control, making you want to keep doing it even when it becomes harmful to you"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "An adult sharing pornography with a person who is under 18 is illegal."
+   },
+   {
+    "keyLearningPoint": "Creating or sharing sexual images of under-18s is always illegal."
+   },
+   {
+    "keyLearningPoint": "Pornography often shows unrealistic and unhealthy relationship behaviour."
+   },
+   {
+    "keyLearningPoint": "Regular pornography viewing can create harmful expectations about sex and relationships."
+   },
+   {
+    "keyLearningPoint": "Support is available for anyone concerned about their pornography viewing habits from trusted adults and charities."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "The bodies seen in pornography are realistic.",
+    "response": "Pornography often presents highly edited, staged or surgically enhanced bodies."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the laws around pornography and explain how pornography can cause harm.",
+  "teacherTips": [
+   {
+    "teacherTip": "You might want to check your RSHE policy or speak to your RSHE lead before teaching this lesson."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Texts which include sexual content."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "Depiction or discussion of sexual or domestic abuse or violence, including  threats of or the aftermath of."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "References to forced marriage, violence against women and girls."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Personal information that tells people something about us includes ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "name",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "date of birth",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "address",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "email address",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "favourite online games",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "An email with an offer that is too good to be true is often a sign of a ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "scam"
+     },
+     {
+      "type": "text",
+      "content": "phishing"
+     },
+     {
+      "type": "text",
+      "content": "phishing scam"
+     }
+    ]
+   },
+   {
+    "question": "Cybercriminals may use a false {{}} to access someone’s personal information.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "identity"
+     },
+     {
+      "type": "text",
+      "content": "details"
+     },
+     {
+      "type": "text",
+      "content": "data"
+     }
+    ]
+   },
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "targeted advert"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an advert aimed at someone because of what they might like"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "harassment"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when someone repeatedly bothers, bullies or disturbs another person"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "valuable"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when something is worth a lot of money"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Consequences of phishing and scams can include:",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "account hacks",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "online theft",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "exploitation",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "increased online safety",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "In the UK, it is a criminal offence for someone under the age of {{}} to share a nude image of themselves.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "18"
+     },
+     {
+      "type": "text",
+      "content": "18 years old"
+     },
+     {
+      "type": "text",
+      "content": "eighteen"
+     },
+     {
+      "type": "text",
+      "content": "eighteen years old"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Pornography is often {{}} a realistic representation of healthy intimate relationships.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "not"
+     }
+    ]
+   },
+   {
+    "question": "An adult sharing pornography with a person who is under 18 is ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "illegal"
+     }
+    ]
+   },
+   {
+    "question": "A pupil says \"The bodies I see in pornography show me what typical bodies look like.\" What would be the most accurate response?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "\"You're right - pornography shows typical body types.\"",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "\"Pornography often shows edited, staged or surgically enhanced bodies.\"",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "\"Don't worry about this, it doesn't matter as long as you enjoy watching.\"",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Regularly watching unrealistic pornography can be harmful; reliable places to seek advice regarding this include:",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a medical professional",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a relationship charity",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a teenage friend",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the terms to their definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "pornography"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "videos or images showing people engaging in sexual acts"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "illegal"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when something is against the law"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "addictive"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that makes you want to keep doing it even when its harmful"
+      }
+     }
+    ]
+   },
+   {
+    "question": "How can regular viewing of pornography potentially harm someone's understanding of relationships?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It always teaches important relationship skills.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It often creates unrealistic expectations about healthy relationships.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It always helps people communicate better with intimate partners.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It always shows healthy examples of consent.",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

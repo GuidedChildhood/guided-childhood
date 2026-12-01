@@ -1,0 +1,266 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "healthy-relationships-what-does-a-family-look-like",
+ "unitTitle": "Healthy relationships: What does a family look like?",
+ "slug": "families-are-important",
+ "title": "Families are important",
+ "summary": {
+  "lessonTitle": "Families are important",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/families-are-important",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/families-are-important",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-what-does-a-family-look-like",
+    "unitTitle": "Healthy relationships: What does a family look like?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "care",
+    "description": "to be kind to someone"
+   },
+   {
+    "keyword": "safe",
+    "description": "feeling protected and not in danger"
+   },
+   {
+    "keyword": "healthy",
+    "description": "when something is healthy it means it is good for us, our minds and bodies"
+   },
+   {
+    "keyword": "loved",
+    "description": "feeling special and cared for"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Families help keep us safe and healthy."
+   },
+   {
+    "keyLearningPoint": "Home is where we should feel safe and loved."
+   },
+   {
+    "keyLearningPoint": "Families show love by spending time together and caring for us."
+   },
+   {
+    "keyLearningPoint": "Even when families change, their love and support remain."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Families never change.",
+    "response": "Change is inevitable and often leads to us needing extra support. Change is normal and can be both a good thing and a challenging thing."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain why families are important.",
+  "teacherTips": [
+   {
+    "teacherTip": "Lessons about families feeling safe or unsafe could trigger a safeguarding disclosure. Ensure that you direct pupils to people they can talk to if they are worried about something. Try and make time after the lesson so pupils are able to seek support if they need it."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What is a family?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a group of friends at school",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a group of people who care for each other",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a team playing sports together",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Can families look different?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "No, all families only have parents and children.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "No, all families look the same.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Yes, families can look different from one another.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What is a relative?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a brother or sister",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a mother or father",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a person who is part of your family",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What is a key role of a parent or carer?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to be the boss of everyone",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to go on holiday",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to provide care and support",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Why are families important?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they give us toys",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they keep us safe",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they let us stay up late",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they keep us healthy",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How do families show love?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by buying us sweets",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by watching TV alone",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by spending time together",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by giving us hugs",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What makes a family special?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the amount of money they have",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the love and care they provide",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the number of pets they have",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Families love us even when things change.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Families only love us when we are good.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "If we are sick, families take care of us and help us feel better.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We always have to accept hugs.",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

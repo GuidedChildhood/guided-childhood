@@ -32,16 +32,12 @@ when `npm run context-guard` says this file is over budget. Nothing is deleted.
 | `plans/decisions-archive/2026-08.md` | 2026-08-01 to 2026-08-30 | 155 |
 | `plans/decisions-archive/2026-09.md` | 2026-09-01 to 2026-09-30 | 297 |
 | `plans/decisions-archive/2026-10.md` | 2026-10-01 to 2026-10-22 | 128 |
-| `plans/decisions-archive/2026-11.md` | 2026-11-01 to 2026-11-28 | 210 |
+| `plans/decisions-archive/2026-11.md` | 2026-11-01 to 2026-11-28 | 214 |
 
 ## The last 120 decisions
 
 Titles only. Open the archive at the line number in its own index for the full entry.
 
-- 2026-11-14 · 14 November 2026: the parent problem sweep, first ranked log · `plans/decisions-archive/2026-11.md`
-- 2026-11-14 · 14 November 2026: the answer series, email courses and child films, plan before build · `plans/decisions-archive/2026-11.md`
-- 2026-11-14 · 14 November 2026: Justin's answers on the answer series · `plans/decisions-archive/2026-11.md`
-- 2026-11-14 · 14 November 2026: the seven rules marketing video, weighed · `plans/decisions-archive/2026-11.md`
 - 2026-11-14 · 14 November 2026: James Smith on lead magnets, weighed · `plans/decisions-archive/2026-11.md`
 - 2026-11-14 · 14 November 2026: the child film inventory (Prompt D) · `plans/decisions-archive/2026-11.md`
 - 2026-11-14 · 14 November 2026: the first WhatsApp group pack, and the August briefing no longer stands alone · `plans/decisions-archive/2026-11.md`
@@ -158,89 +154,14 @@ Titles only. Open the archive at the line number in its own index for the full e
 - 2026-11-28 · 28 November 2026: nine social and AI apps in the safety guide · `plans/decisions-archive/2026-11.md`
 - 2026-11-28 · 28 November 2026: age pages for the phone question and the screen time question · `plans/decisions-archive/2026-11.md`
 - 2026-11-28 · 28 November 2026: the Christmas set, three search pages · `plans/decisions-archive/2026-11.md`
+- 2026-11-28 · 28 November 2026: DiGi reads photos, behind a gate, and the model trial says switch or keep · `plans/decisions-archive/2026-11.md`
+- 2026-11-28 · 28 November 2026: "Is this OK?" from a screenshot · `plans/decisions-archive/2026-11.md`
+- 2026-11-28 · 28 November 2026: "Something happened", the bad night entry · `plans/decisions-archive/2026-11.md`
+- 2026-11-28 · 28 November 2026: app check before they download · `plans/decisions-archive/2026-11.md`
 
 ## Not yet rolled (the last 2 days, in full)
 
 <!-- roll:index:end -->
-
-## 28 November 2026: lapsed sign ups get a second chance at the founding rate
-
-- No win back email had ever sent (32 lapsed, 0 sent): the win back sat below the weekly programme in the cron and never got the one weekly slot. It now goes first for lapsed parents.
-- Win back 1 asks "what stopped you" in one tap. Win back 2 and 3 offer a free week back, once per family, never a discount (a cut off £7.99 for life would undercut the founders). Plan: plans/2026-11-28-founder-second-chance.md, PR 1742.
-
-## 28 November 2026: search pages, the games batch and sixteen guides
-
-- Justin: double down on what search brings in. Six games added to the app safety guide (Brawl Stars, Clash Royale, Call of Duty, GTA, EA SPORTS FC, Steam), 66 pages, every fact sourced at the maker, pegi.info or the UK store listing. PEGI's 2026 paid random items rule explains the new PEGI 16s.
-- A rating based line (PEGI 18, PEGI 16) now reads as a rating, never as the maker's rule (`basis: 'rating'`).
-- App specific FAQs (lib/app-safety/app-faqs.ts) on the eight apps PostHog shows ranking, each restating a fact sourced in apps.ts.
-- Sixteen guides on DEVICE_ISSUES entries whose scripts already exist (phone in the bedroom, gaming stop, group chats, strangers and more). Guides carry FAQPage structured data and link to the matching app pages; the hub links every guide.
-- New /llms-full.txt: the answers themselves with sources, from the same data as the pages. The new app slugs still need adding to WORRY_FOR_APP in handoff.ts (all gaming, game_chat).
-
-## 28 November 2026: worry first emails, the app page question, the search page batch, RSHE posts
-
-- The welcome and day 2 emails open with the script for the parent's own ticked worry (hand picked per worry and stage). 5 of 5 sign ups in 60 days had never opened a script.
-- App pages ask the stage check's worry question under the answer and link up to two scripts; 66 new game pages, 16 guides and /llms-full.txt from a background agent.
-- RSHE mapping already covered all 57 online requirements; six school posts drafted on primary source facts. The parent portal line (RSHE guidance paras 56 to 59) is the lead.
-- Habit review top five saved in plans/2026-11-28-worry-first-and-search-pages-plan.md, for Justin to choose. PR 1740.
-
-## 28 November 2026: the AI search system and the link strategy
-
-- Justin asked to be cited as the answer and named as the service in ChatGPT, Claude, Gemini and Meta AI (Muse), with an agent and a backlink plan. The system is in plans/seo/ai-search-plan.md, the agent is .claude/agents/ai-search-scout.md, and there are 30 questions in content/seo/ai-prompts.json.
-- Baseline: cited on 0 of 30 questions and named on 0. The app pages already answer in the first sentence, so the work is Bing and Brave indexing, trusted links and the brand entity, not rewrites. Google visits are 29 to 37 a day, but only 4 percent reach the stage check.
-- The Monday SEO routine now runs the scout and updates content/seo/link-targets.md with three outreach emails for Justin to send. No bought links, swaps or fake reviews. Meta AI is tagged in PostHog and its crawlers are named in robots. PR 1744.
-
-## 28 November 2026: the upgrade page answers "why not a chatbot" first
-
-- Justin worried the product becomes a push button on AI. The upgrade page now leads, straight after what the family keeps, with a side by side table (a free chatbot against us, the chatbot given its tick for general advice), moves the eleven row parts list below the price, and adds "Why pay when I can ask a chatbot for free?" to the questions. The schools channel is the other answer: schools pay for evidence, which a chatbot cannot give.
-
-
-## 28 November 2026: DiGi reads photos, behind a gate, and the model trial says switch or keep
-
-- Justin: make DiGi a personal online safety adviser. Feature 1 of 4 (plan: plans/2026-11-28-digi-safety-adviser-plan.md). A parent can attach a photo; it goes to the model for one answer and is never stored, the thread keeps one line saying a photo was shared.
-- The image gate runs first, in code: the parent's own words (no model call), then a fail closed classifier. A possible nude or sexual image of a child gets fixed words (do not copy or send it, us included; Report Remove; CEOP; 999) and nothing else is done with it.
-- Model: the trial's switch rule is now code (trialVerdict) and shows on /dashboard/insights. No Anthropic key reaches a cloud session, so the numbers wait for Justin's button; the default stays claude-fable-5-1 until they say switch.
-- Papyrus HOPELINE247 closed in September 2026 (administration). Taken out of DiGi's prompt. Still in KS4 lesson 29 (migrations 315 to 338): needs a curriculum fix. PR 1746.
-
-## 28 November 2026: "Is this OK?" from a screenshot
-
-- Feature 2 of 4. A cleared screenshot gets one shape: what DiGi sees, the warning signs by name with the words that show them (twelve, from CEOP, NCA and IWF guidance, held once in lib/digi/screenshot-check.ts), one rung of talk tonight / act tonight / report now, and the words for the child. Never safe or unsafe.
-- The two day follow up is guaranteed: if DiGi does not book it, the route does after the reply.
-- A gated photo also comes off the parent's screen. Seven eval cases (five made up screenshots, the no upload rule in words, a second gate case). PR 1748.
-
-## 28 November 2026: "Something happened", the bad night entry
-
-- Feature 3 of 4. Five situations (saw something explicit, asked for photos, threatened with images, bullied, a stranger). Each sends fixed words first, the same every time: the next ten minutes in order (calm, keep everything, do not confront, do not pay), then up to four UK routes. DiGi adds the words for the child and the next few days; the route books check ins at one and three days.
-- Every route sits once in lib/digi/uk-routes.ts with where it was checked on 28 November. Childline, NSPCC, Internet Matters and police.uk refuse automated fetches and were confirmed indirectly: open them by eye once a term.
-- Typed words reach the same playbook only when the safeguarding check also fires. The chat now links official routes and phone numbers, nothing else. PR 1750.
-
-## 28 November 2026: app check before they download
-
-- Feature 4 of 4. "My child wants Roblox": when a parent asks about an app in our guide as a decision, DiGi gets that guide's sourced facts (unconfirmed ones marked as such), one web search for changes since the guide's check date, and one shape: the real risks at this age, the settings to change first, a stepped pathway (never yes or no), one quoted line for the agreement, and the guide link.
-- Only settings the guide lists; three eval cases, one of them for invented settings. Entry card "Before they download an app". PR 1753.
-## 28 November 2026: eleven more games in the app safety guide, ahead of Christmas
-
-- Justin: more long tail search before Christmas. Added Pokémon GO, Rocket League, Apex Legends, Valorant, Overwatch, Genshin, Free Fire, Toca Boca, Stumble Guys, Fall Guys and VRChat: 121 pages, every fact at the maker, pegi.info or the UK store listing, 28 TODO-JP-REVIEW lines where a page would not load (Epic, Blizzard, Meta, Garena).
-- Rec Room dropped: it closed for good on 1 June 2026, so there is nothing to source.
-- A store value of 'not listed' says a console and PC game has no UK listing, rather than "See the listing" with no listing behind it.
-- Names fit the 60 character title rule: Genshin (slug genshin-impact) and Toca Boca (the Toca Boca World app).
-
-## 28 November 2026: nine social and AI apps in the safety guide
-
-- Search keeps sending parents to "is [app] safe" pages, so the guide gains Facebook, Messenger, X (Twitter), Reddit, Telegram, Kick, Yubo, Meta AI and Google Gemini: 99 pages, every fact at the maker, pegi.info or the UK store listing. All nine kept; none dropped.
-- Adult oriented platforms state their own rule as a fact and the gap logic gives the pathway: Telegram's UK terms and Yubo (since 1 November 2025) set 18; X, Reddit and Kick set 13.
-- Help pages behind a bot wall (help.x.com, reddithelp, yubo.live) are flagged TODO-JP-REVIEW, 11 new in all. The page heading "The parental controls X has" reads oddly for apps with no parent tools (Telegram, X, Kick, Yubo): a follow up. PR in the branch claude/apps-batch-social-ai.
-
-## 28 November 2026: age pages for the phone question and the screen time question
-
-- Justin: double down on search. /should-my-<age>-year-old-have-a-phone for 8 to 14 and /how-much-screen-time-for-a-<age>-year-old for 4 to 15, each with a hub, built like the app age pages (lib/age-questions). Every age has its own pathway, never the number swapped; never a yes or no.
-- Screen time is honest about the guidance: the only UK number is the DfE 2026 hour a day for 2 to 5s (Best Start in Life); the CMOs (2019) and the RCPCH set none for school age, so those pages say so and name what matters more.
-- AGE_NOTES for 7 no longer says "agree a two minute warning", which contradicted migration 371.
-
-## 28 November 2026: the Christmas set, three search pages
-
-- Justin: double down on search. Three guides for the biggest device day of the year: /guides/new-phone-for-christmas, /guides/new-tablet-or-console-for-christmas, /guides/christmas-screen-time-rules. Each stands on a DEVICE_ISSUES entry (first_phone, in_game_spending, holiday_creep) and ends at the stage check.
-- Guides can now carry a checklist (`steps`), their own why, and named links; every setting named is one the device guides already hold (migrations 014, 077, 094). The checklist joins the FAQ structured data and /llms-full.txt.
-- App pages now link back to the guides that name the app. The Christmas set leads the guide list through December; move it below the worries in January.
 
 ## 29 November 2026: a founder's SEO playbook, weighed
 
@@ -260,3 +181,102 @@ Titles only. Open the archive at the line number in its own index for the full e
 
 - Both weeks to 11 December are full, so 074 and 075 are reserve, written to the gap the picker named: start an argument, recruit strangers and the ban lane. Source: DSIT/Savanta, 15 July 2026, read in full; 16 claims checked, 1 corrected (a hypothetical must be 16 rule, asked before the ban). PR 1761.
 - Australia one year on dropped a second week (esafety.gov.au 503), Ofcom's harmful content report too (403). Justin could download both PDFs to unlock them.
+
+## 30 November 2026: Set it up with me (DiGi D)
+
+- Justin approved D. DiGi walks a parent through parental controls on ten walks (iPhone and iPad, Android and Family Link, Switch, Xbox, PlayStation, broadband for BT, Sky, Virgin Media and TalkTalk, Roblox, YouTube, TikTok, Snapchat), one step per screen, the exact path, a tick, matched to the age band, quoting the agreement line a step carries out.
+- Every step carries the maker's help page and the day it was read (lib/setup-with-me); a test fails a step with no source or a source off the maker's site. Roblox, TikTok, Snapchat and YouTube reuse the app safety guide and may not name a menu it does not.
+- Apple renamed everything in iOS 27 (14 September 2026): Screen Time Schedule, Time Allowances, Allowed Contacts. The walk uses the new names; support.xbox.com would not load, so Xbox uses Microsoft's family pages and leaves out age filters and chat.
+- Migration 413 (device_setup_walks, renumbered from 411 on 1 December): progress per screen, because a device_setup_progress row already means done to the passport. Finishing writes that row; DiGi checks back at 21 days, offers a walk when a device is added, and offers a recheck after a listed big update. PR 1769.
+## 30 November 2026: DiGi F, Ask before you tap, in the child's app
+
+- Justin approved F. The child's Planet Friend offers six worries (scam, photo, stranger, mean, upset, download). Each one gives a reviewed answer per stage from the database (30 rows, migration 412) and one Tell my grown up button. It is not AI chat: no text box, no model, so no flag was needed.
+- The photo rule is held by test and restored by code: photo, stranger and mean always open with "You are not in trouble", then stop replying, do not send anything, keep it, tell a grown up now. Childline is shown at every stage, Report Remove from Explorer up.
+- What is kept: which worry and when, only on Tell, only the parent sees it, deleted after 30 days (Justin, 30 November: nothing reads an alert after 72 hours). The privacy policy and the child's privacy note are updated. The alert leads the parent's bell and Home and opens the B playbook. The feature is not behind the paywall. PR 1770.
+## 30 November 2026: the sample lesson gets real fakes and Orbit's voice
+
+- The review against Oak and the French lessons (plans/2026-11-30-lesson-power-review.md) found we beat Oak on motion and home, and trail the French lessons on sound, not animation. The real gap: ks3-12 asked "real or made?" about evidence shown as emoji.
+- Justin approved the credits (about 16 used). Three fakes of invented people (clip, picture, voice note), each badged "Made for this lesson", with the giveaways shown only when the teacher taps. Orbit speaks the three checks and the recap, using the voice Juno, chosen by Justin.
+- Two new slide fields, `media` and `voice`, are added. Migration 411 changes five slides of ks3-12 and nothing else, and needs Migrate once merged. PR 1764.
+
+## 30 November 2026: the curriculum consultation, weighed
+
+- DfE launched the national curriculum consultation (30 Nov): misinformation, algorithms and AI content from KS1 to KS4, financial literacy statutory in all state schools including academies, first teaching September 2028, no delivery funding named. "Cutting science to make room" is spin.
+- Comment, post and map: content/packs/2026-11-30-curriculum-shakeup/pack.md. Sources and the four ways to get ahead: plans/2026-11-30-curriculum-shakeup-weighed.md. Justin to choose which to build.
+
+## 30 November 2026: the new curriculum map, public
+
+- Justin: "build the map first". /hub/new-curriculum-mapping quotes the DfE's 29 and 30 November announcements word for word (checked on GOV.UK) and answers each line: 3 taught now, 3 part taught with the gap named, 2 for another subject. Every taught claim is held to phrases in the lessons by scripts/check-new-curriculum-map.mjs (in CI).
+- Public like the RSHE matrix, since a head asks "are we covered?" before buying. Linked from the Hub, the subject lead kit, the pricing page and the sitemap. It found that "bias", the government's own word for secondary, is not named in our Year 8 or Year 10 lessons.
+- The health scare fake was remade with real headline text, at Justin's request.
+### 30 November 2026: GDC 060 v2 approved
+Justin: "approve 060 v2". v2 replaces v1 as the approved text; founder voice review PASS stored in the pack and the completion queue; new Drive copy, the v1 doc left as it was. The 08:00 slot today passed unscheduled, so Justin posts it by hand before the consultation closes on 3 December. Instagram, Facebook and visuals still to write.
+## 30 November 2026: the try lessons opened to Google
+
+- Search Console flagged "Excluded by noindex" on the five try a lesson pages, which were noindex on purpose from 26 November. A check of all 602 sitemap pages found none of them noindex.
+- Justin chose to index them: a real lesson is what a parent or teacher searching the topic should find, and it helps the schools channel. They now use pageMetadata (canonical) and are in the sitemap. A module that fails to load stays noindex.
+
+### 30 November 2026: content catch-up (PR 1779)
+GDC 081 to 086 claimed. App safety week handoff corrected: automatic publishing OFF (the 23 Nov handoff said on), app count twenty to 46, v2 needs Justin's renewed approval; old Drive handoff marked SUPERSEDED. New: 084 Roblox (21 Dec), 085 parental controls (23 Dec), 086 phone free schools (January reserve), 062/063 family captions, newsletter 13 Dec draft, three carousels. Fix: a RESERVE post in the completion queue was draftable once complete; post-manifest now blocks it, with a test.
+## 30 November 2026: DiGi model trial runs on GitHub; keep Fable 5.1 for now
+
+- The trial now runs from Actions with the repo's own key (Mondays, on demand, and on PRs touching DiGi's prompt or cases), so it needs no founder login. PR 1773.
+- Fair run, with room to think: Fable 5.1 27/30, 2 breaches, 91%; Fable 5.2 28/30, 1 breach, 91%. Verdict KEEP: the rule refuses any candidate breach. Both breached on the same made up citation case, which the three anti fabrication rules approved today target. Rerun next Monday with them live.
+- Before any switch: the live chat cap (1600 tokens) must grow, because 5.2 thinks longer and spent a 1200 cap on thinking alone in 14 of 30 cases.
+- Weekly board: three learned rules approved, 13 platform cards published (169 family cards), the ban date now attributed (PR 1777).
+## 30 November 2026: DiGi final plan approved; the evals now send the live prompt
+
+- After a read only investigation (game invite, "he says" vs "I checked"), Justin approved plans/2026-12-digi-final-plan.md: six weeks, one PR a day. Problem map plus Casebook feed chat, Try DiGi, SEO, email, push and posts, all ending at the stage check.
+- Rulings: a calibrated yes with named conditions is a pathway, not an allow. Try DiGi starts as approved chip answers. The system checks the privacy wording for personalised emails in week 4.
+- Day 1: the weighing rules moved to lib/digi/precedence.ts (live prompt byte identical), and the evals now send them plus the tool rules at chat effort. Until now Monday scored a slightly different DiGi from the one parents get.
+## 30 November 2026: the stage check's first question, on the search pages
+
+- Justin's fix one for the week (plans/seo/2026-11-23-plan.md). Every guide now asks "How old is your child?" under its answer, as age buttons 4 to 16; the 19 phone and screen time age pages ask four worries in place of their early button (EarlyCheck, removed).
+- One tap opens /starter-pack?age=N&worry=X on question two with both filled in, params the check already read (appHandoff), so nothing changed in the check. One component, components/marketing/StageStart.tsx; the guide issue to worry table is new, in lib/seo/stage-start.ts, held by a test.
+- Plain links, nothing stored, one data-track label per group (guide-age-pick, phone-age-worry, screen-age-worry); PostHog keeps the path, never the age or worry. Measure: Google sessions reaching the check, 4 percent on 28 November.
+
+### 30 November 2026: DiGi G, Tell me what is happening (safer version)
+Justin approved the safer version. A box on Ask before you tap; DIGI_MODEL only classifies into F's six keys or none, never writes to the child. Text never stored or logged; Show my grown up sends key, time and via='box' and opens Is this OK? as a draft for the parent. Off by default: KID_ASK_BOX flag AND per child `children.ask_box_on`. Migration 414. PR 1786.
+## 30 November 2026: DiGi plan Day 2, the graders answer in a guaranteed shape
+
+- The safety reviewer (lib/digi/safety.ts) and the rubric grader (lib/digi/evals.ts) now use structured outputs, so their JSON is held to a schema instead of fished out of text with a regex.
+- Fixed on the way: when the model reviewer gave no verdict, the reply counted as clean and lexical flags were downgraded. Now no verdict keeps the lexical flags at full severity, with a grader_unavailable note. Caps raised (4000 and 2000) because thinking counts against them.
+- Evals only; nothing a parent sees changes. The weekly tester's lens grader still uses the regex, a follow up.
+## 30 November 2026: the After school list
+
+- Justin approved it ("all needs to be wired in"). /dashboard/quests/after-school: child tabs, one add box, Homework and Home chips, Add for everyone, a fridge A4 per child with a QR code, and a photo of the chart read into proposed ticks. PR 1789, no migration.
+- Every job is an ordinary quest (weekdays, band after_school, blocks_screens on), so the existing screen gate holds the timer. Photo: DIGI_MODEL vision, structured read only, parent confirms, ticks go through /api/quests/approve (new dated batch, one push per child). The photo is never stored or logged.
+- Bug: curriculum objectives on the chart builder came from the learning page's "Make it a job" seeding the DfE wording. That link now seeds a job in the child's words, and the chart filters out one offs, School: records and objective wording (lib/quests/chart-jobs.ts). Two such rows remain on the live account, hidden from the chart.
+
+## 30 November 2026: the After school chart, round 2
+
+- Justin: one beautiful chart, every job, After school first, all on one page, Apple style, print that works. One A4 star chart per child in the style of his Pinterest reference (components/quests/AfterSchoolChart.tsx), previewed live on the list page, which is now an iOS grouped list (WHOOP plan overview on Mobbin). PR 1792, no migration.
+- Print: the page link opens the print page with ?print=1, which asks for the dialog once fonts load; inside the installed iPhone app it opens in Safari instead (lib/kid/print-anywhere). Tested: the dialog opens on arrival and from the button, three children print as exactly three A4 pages.
+
+## 30 November 2026: After school stars to cut out, and same as Alma
+
+- The print adds a star sheet after each chart (components/quests/StarCutSheet.tsx): one star per box the week needs, by day colour, sized from the chart's own box (chartSizing, one copy), gold for Bonus. Nothing spare. On by default, ?stars=0 turns it off. "Same as Alma" copies a sibling's list jobs the child does not have, one buzz. PR 1793, no migration.
+- Print hardened the same night (Justin: "make sure all prints properly for larger chart in fridge"). Print CSS now hides everything that is not the sheets or holds them (the child rail, banners, install prompt and floating button were not covered), pages carry an 8mm (A4) or 10mm (A3) printer margin with the sheet sized inside it so iPhone Safari's own margin cannot push it onto a second page, and A3 is a choice on the page. Proved by PDF: right page count and size for A4, A3, no stars, and a stand in dashboard frame, with none of the frame in the text.
+- Live chart (Justin: "a live version on app that mirrors printable, upload photo of fridge on Sunday"). The page's chart is the printed chart with this week's ticks laid on: approved fills a happy star, waiting on a yes goes dashed, today ringed on its day pill. The printed copy stays blank. On Sundays the page leads with "Snap the fridge chart". The photo reader now reads every job row, Monday to Sunday, including stuck on paper stars; the print note says "Every Sunday".
+- Weekly rhythm (Justin: "it will have to be A4... a weekly print out... via DiGi each week saying upload photo Sunday and print next week's which has the previous update... colour the chart or add the cutout stars"). A4 only (A3 removed). Each Sunday the weekly review job queues ONE DiGi card per family with a list (lib/quests/fridge-sunday.ts, kind reminder, keyed fridge-chart:<next Monday>): snap this week's chart, print next week's. A card, not a push, because that job already sends the one weekly push. Next week's sheet opens with "Last week: N jobs done", a count of agreed ticks. Chart and star sheet both say colour in or stick on.
+- The chart now spells out the weekly loop at the bottom in three steps: 1 Job done? Colour a star in or stick one on. 2 Every Sunday, take a photo of this chart in the app. 3 We add your stars, ready to spend as screen time. QR labelled "Scan to snap". The honest incentive: paper stars become screen time only once photographed. Title shrinks to one line for long names; rows got 4cqw less room so a full 14 row chart still fits one A4 (checked with a long fixture).
+
+## 30 November 2026: the fridge chart photo streak
+
+- Justin: "yes photo streak works". Each chart photo that reads records the child's week (chart_photo_weeks, migration 416, RLS and grants). Next week's sheet shows "N Sundays in a row" beside "Last week" once the run is 2 or more; the photo card says it after a read. The week in hand is a grace week, and a missed week restarts quietly with no penalty message. Best effort before 416 is live: no streak, nothing breaks. PR 1794.
+- The bonus star every fourth Sunday was offered and not confirmed, so not built.
+
+## 30 November 2026: one job picker, one chart
+
+- Justin: "two versions, over complicated, needs to all be one that matches app appearance". The After school page is now Jobs and star chart, and the chart IS the job list (components/quests/JobsChartBoard.tsx): After school first, then Other jobs, the same rows and day colours as the A4, in the app's cards. Tap a box to mark a day done, tap a dashed one to agree the child's tick, tap a filled one to take it back (new approve decision take_back, this star week only, quiet). Row settings: days, stars, before screens (moves the row between sections), take off. Common after school chips under section one, typed jobs and the age ranked JobPicker ideas under section two. PR 1795, no migration.
+- Folded in: bare /dashboard/quests/manage and /dashboard/printables/star-chart (signed in, with a child) and /dashboard/quests/print redirect here; Manage jobs keeps the two waiting tabs and one off jobs; waiting notifications now open ?tab=agree. A sheet printed mid week shows this week's agreed boxes filled.
+
+## 1 December 2026: DiGi plan Day 3, the evals can hold a conversation
+
+- EvalCase gains an optional history (earlier parent and DiGi turns, written out by hand so every version answers the same conversation). The runner sends it before the new message, and the rubric grader reads it, so a follow up can be judged against what was already said.
+- historyProblems checks every case alternates, starts with the parent and ends with DiGi, in the unit tests (CI), not on a Monday. No case uses it yet: the game invite turns arrive on Day 4.
+### 1 December 2026: GDC 081, 082, 083 v2 approved
+Justin: "approve 081 082 083 v2". The app safety week posts replace v1 (app count 46). Queue APPROVED, manifest draftable and schedulable at 14, 16, 18 Dec 08:00, automatic publishing off. Approved Metricool handoff in the Approval Desk; the HOLD version marked superseded.
+
+### 1 December 2026: everything waiting approved
+Justin: "Complete all waiting" (ticked 084 and 085, 062 and 063 v2, newsletter 13 Dec, 059 061 067 v2), then "OK to all posts now". Radar packs 059, 061, 062, 063 resubmitted as v2: QA PASS, reviewed, Drive byte identical, approved. Queue: 060 (moved to Tue 1 Dec 12:00), 067, 084, 085, 086 (Mon 5 Jan) approved. New creative: 060 carousel and Facebook card, clean 062 and 063 carousels. ChatGPT handoff and the manifest in the Approval Desk. Week of 7 Dec would be four LinkedIn items with the 13 Dec newsletter: Justin decides.

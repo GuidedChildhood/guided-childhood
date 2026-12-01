@@ -1,0 +1,384 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "communities-how-can-we-understand-and-respect-different-types-of-relationships",
+ "unitTitle": "Communities: How can we understand and respect different types of relationships?",
+ "slug": "the-equality-act-2010-and-modern-britain",
+ "title": "The Equality Act (2010) and modern Britain",
+ "summary": {
+  "lessonTitle": "The Equality Act (2010) and modern Britain",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/the-equality-act-2010-and-modern-britain",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/the-equality-act-2010-and-modern-britain",
+  "units": [
+   {
+    "unitSlug": "communities-how-can-we-understand-and-respect-different-types-of-relationships",
+    "unitTitle": "Communities: How can we understand and respect different types of relationships?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "Equality Act of 2010",
+    "description": "a UK law passed in 2010 that aims to protect individuals from unjust treatment"
+   },
+   {
+    "keyword": "protected characteristics",
+    "description": "nine specific attributes such as age, disability, and race which are safeguarded by the Equality Act of 2010"
+   },
+   {
+    "keyword": "discrimination",
+    "description": "when people are treated unfairly or differently because of things like their race, gender or beliefs"
+   },
+   {
+    "keyword": "harassment",
+    "description": "when someone repeatedly bothers, bullies or disturbs another person, making them feel unsafe, uncomfortable or upset"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "The Equality Act applies to various areas, including employment, education, access to goods and services, and housing."
+   },
+   {
+    "keyLearningPoint": "There are nine protected characteristics including age, disability, pregnancy and maternity, race and religion."
+   },
+   {
+    "keyLearningPoint": "The Equality Act aims to protect individuals from discrimination, harassment, and victimisation."
+   },
+   {
+    "keyLearningPoint": "Employers and service providers have specific duties under the Act to promote equality and prevent discrimination."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Discrimination is always direct.",
+    "response": "Discrimination can take different forms, including direct, indirect, harassment and victimisation."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the key points of the Equality Act of 2010 and its impact on modern Britain.",
+  "teacherTips": [
+   {
+    "teacherTip": "Before teaching this lesson, you might wish to speak to your RSHE/PSHE lead about policies relating to RSHE and equality in your setting."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What is equality?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "people achieving the same outcome",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "people being treated differently depending on who they are",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "everyone being treated the same regardless of who they are",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is **not** a characteristic?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "eye colour",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "favourite car",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "religion",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "age",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What is inclusivity?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "including people who you are friends with",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "including people who look like you",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "including people from a variety of backgrounds and abilities",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "excluding people you don't like",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the word to its correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "accessibility"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the design of products or services for people with disabilities"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "disability"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the barriers experienced by a person with impairments"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "reasonable adjustment"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "changes made to remove or reduce disadvantages felt by disabled people"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What is ableism?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "discrimination against disabled people",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "treating people with disabilities fairly",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "making reasonable adjustments for people with disabilities",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "an injury or impairment that prevents a person from doing certain things",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Not giving an older person a job because of their age is a form of...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "discrimination"
+     },
+     {
+      "type": "text",
+      "content": "ageism"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Who is protected by the Equality Act?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "everyone"
+     },
+     {
+      "type": "text",
+      "content": "all people"
+     },
+     {
+      "type": "text",
+      "content": "everyone in the UK"
+     },
+     {
+      "type": "text",
+      "content": "people in the UK"
+     },
+     {
+      "type": "text",
+      "content": "everyone in society"
+     }
+    ]
+   },
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Equality Act"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a 2010 UK law that aims to protect individuals from unjust treatment"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "protected characteristics"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "nine specific attributes which are safeguarded by the Equality Act"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "discrimination"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when people are treated unfairly because of their characteristics"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "harassment"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when someone repeatedly bothers, bullies or disturbs another person"
+      }
+     }
+    ]
+   },
+   {
+    "question": "There are four types of discrimination: direct, indirect, harassment and...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "victimisation"
+     },
+     {
+      "type": "text",
+      "content": "victimising"
+     }
+    ]
+   },
+   {
+    "question": "Frank uses a wheelchair, he has arrived for an interview but he cannot enter the building because there is no wheelchair ramp. What type of discrimination is this?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "indirect",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "direct",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "harrassment",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "victimisation",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "{{}} duty encourages public bodies to consider where a person comes from and their background when putting services in place.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "socio-economic"
+     },
+     {
+      "type": "text",
+      "content": "socio economic"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is an impact of the Equality Act?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "The gender pay gap has closed completely.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "The gender pay gap is closing gradually.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "The gender pay gap remains the same.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "The gender pay gap is getting bigger.",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

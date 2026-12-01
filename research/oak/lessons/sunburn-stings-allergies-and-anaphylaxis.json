@@ -1,0 +1,83 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "staying-safe-and-healthy-how-do-i-avoid-getting-ill",
+ "unitTitle": "Staying safe and healthy: How do I avoid getting ill?",
+ "slug": "sunburn-stings-allergies-and-anaphylaxis",
+ "title": "Sunburn, stings, allergies and anaphylaxis",
+ "summary": {
+  "lessonTitle": "Sunburn, stings, allergies and anaphylaxis",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/sunburn-stings-allergies-and-anaphylaxis",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/sunburn-stings-allergies-and-anaphylaxis",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-how-do-i-avoid-getting-ill",
+    "unitTitle": "Staying safe and healthy: How do I avoid getting ill?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "damage",
+    "description": "to injure or cause us harm"
+   },
+   {
+    "keyword": "skin cancer",
+    "description": "a serious illness that can be caused by skin being exposed to too much sun"
+   },
+   {
+    "keyword": "anaphylaxis",
+    "description": "a severe allergic reaction that can cause breathing difficulties"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Small amounts of sunshine are good for us but it is powerful and can damage our skin and eyes."
+   },
+   {
+    "keyLearningPoint": "Too much sun can give us sunburn and could cause cancer."
+   },
+   {
+    "keyLearningPoint": "We should protect ourselves from the sun using hats, clothes, sunglasses and suncream."
+   },
+   {
+    "keyLearningPoint": "Anaphylaxis can be caused by foods, animal bites and stings."
+   },
+   {
+    "keyLearningPoint": "If someone is showing symptoms of anaphylaxis, we need to find an adult quickly and may need to call 999."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "It's good to have a suntan.",
+    "response": "Although people might like the look of a suntan, being in bright sunshine without protection can be damaging for our skin. However, we need some sunshine to produce vitamin D, so a healthy balance is necessary. Using suncream can be a good solution."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe ways to avoid sunburn and explain what to do in the case of anaphylaxis.",
+  "teacherTips": [
+   {
+    "teacherTip": "Show pupils how to check the UV forecast using the internet."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

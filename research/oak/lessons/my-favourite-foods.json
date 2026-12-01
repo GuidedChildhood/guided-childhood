@@ -1,0 +1,63 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "physical-health-how-do-i-eat-a-balanced-diet",
+ "unitTitle": "Physical health: How do I eat a balanced diet?",
+ "slug": "my-favourite-foods",
+ "title": "My favourite foods",
+ "summary": {
+  "lessonTitle": "My favourite foods",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/my-favourite-foods",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/my-favourite-foods",
+  "units": [
+   {
+    "unitSlug": "physical-health-how-do-i-eat-a-balanced-diet",
+    "unitTitle": "Physical health: How do I eat a balanced diet?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "country",
+    "description": "an area of land that has its own government and can be large or small"
+   },
+   {
+    "keyword": "culture",
+    "description": "the way of life for a group of people, including foods, language, music and celebrations"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We all like different types of food."
+   },
+   {
+    "keyLearningPoint": "Different countries and cultures have different food."
+   },
+   {
+    "keyLearningPoint": "We might not like new foods straight away, but the more we eat something, the more we might like it."
+   },
+   {
+    "keyLearningPoint": "Liking lots of different food makes life richer and more fun."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "If you don't like something straight away, you'll never like it.",
+    "response": "Often people learn to love new foods as they try more of the food or other new foods, or the things they like might change as they get older."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe what foods I enjoy eating and explain why different people eat different foods.",
+  "teacherTips": [
+   {
+    "teacherTip": "Celebrate the food that pupils in your class love by giving them the opportunity to bring in their food and share it with the class. This could include cooking together or be part of cultural celebration days. Be mindful of any allergies in the class."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

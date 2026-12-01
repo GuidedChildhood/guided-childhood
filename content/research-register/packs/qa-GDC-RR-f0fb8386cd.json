@@ -2,7 +2,7 @@
  "verdict": "PASS",
  "researchId": "GDC-RR-f0fb8386cd",
  "gdcPostNumber": "059",
- "checked": 29,
+ "checked": 33,
  "failedCount": 0,
  "failures": [],
  "checks": [
@@ -14,7 +14,7 @@
   {
    "name": "the research ID exists in the register",
    "pass": true,
-   "detail": "found, register version 17"
+   "detail": "found, register version 40"
   },
   {
    "name": "carries a source commit",
@@ -49,12 +49,12 @@
   {
    "name": "LinkedIn word count is in band",
    "pass": true,
-   "detail": "371 words, band is 250 to 450"
+   "detail": "297 words, band is 250 to 450"
   },
   {
    "name": "LinkedIn character count is within the platform limit",
    "pass": true,
-   "detail": "2120 characters, LinkedIn truncates above 3000"
+   "detail": "1657 characters, LinkedIn truncates above 3000"
   },
   {
    "name": "no dashes anywhere in the copy",
@@ -67,9 +67,9 @@
    "detail": "none"
   },
   {
-   "name": "the closing question is last with nothing after it",
+   "name": "the closing question, if there is one, is last with nothing after it",
    "pass": true,
-   "detail": "the last sentence is the question"
+   "detail": "no closing question, which is allowed"
   },
   {
    "name": "a first comment is supplied",
@@ -92,7 +92,22 @@
    "detail": "0 other format(s) produced, all asked for"
   },
   {
+   "name": "the pack has its Instagram and Facebook versions",
+   "pass": true,
+   "detail": "present, or declined with a reason"
+  },
+  {
+   "name": "the visual brief covers each platform and the motion",
+   "pass": true,
+   "detail": "LinkedIn, Instagram, Facebook and motion all briefed"
+  },
+  {
    "name": "no dashes in the other formats",
+   "pass": true,
+   "detail": "no other format to check"
+  },
+  {
+   "name": "the other formats pass the ai-tells guard",
    "pass": true,
    "detail": "no other format to check"
   },
@@ -119,12 +134,12 @@
   {
    "name": "the close is not a repeat of an existing post",
    "pass": true,
-   "detail": "closest close is GDC-038 at 8 percent"
+   "detail": "closest close is none at 0 percent"
   },
   {
    "name": "the post as a whole is not a near duplicate",
    "pass": true,
-   "detail": "closest post is GDC-019 at 1 percent. 041 and 046 were 98.6 percent identical and nearly both went out."
+   "detail": "closest post is GDC-047 at 1 percent. 041 and 046 were 98.6 percent identical and nearly both went out."
   },
   {
    "name": "the visual names its approved assets, or says plainly there is none",
@@ -142,6 +157,11 @@
    "detail": "checked the brief wording"
   },
   {
+   "name": "the Evidence Reveal hooks are sound",
+   "pass": true,
+   "detail": "no HOOKS section. From 18 November every pack offers three; flagged for the Claude review"
+  },
+  {
    "name": "the pack does not claim an approval it has not got",
    "pass": true,
    "detail": "status DRAFT, which claims nothing"
@@ -152,6 +172,6 @@
    "detail": "no publishedUrl claimed"
   }
  ],
- "checkedAt": "2026-11-13T15:38:07.239Z",
+ "checkedAt": "2026-12-01T09:22:08.979Z",
  "ceiling": "This pass checks the pack against the handoff and the house rules. It cannot tell whether a claim is true, cannot see an image, and cannot read LinkedIn."
 }

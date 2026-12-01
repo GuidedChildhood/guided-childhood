@@ -1,0 +1,332 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "physical-health-how-can-i-look-after-my-body",
+ "unitTitle": "Physical health: How can I look after my body?",
+ "slug": "sleep-is-important",
+ "title": "Sleep is important",
+ "summary": {
+  "lessonTitle": "Sleep is important",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/sleep-is-important",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/sleep-is-important",
+  "units": [
+   {
+    "unitSlug": "physical-health-how-can-i-look-after-my-body",
+    "unitTitle": "Physical health: How can I look after my body?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "sleep",
+    "description": "a natural state of rest for the body and mind that helps us stay healthy and happy"
+   },
+   {
+    "keyword": "health",
+    "description": "how well your body and mind feel"
+   },
+   {
+    "keyword": "routine",
+    "description": "doing things regularly at a particular time of the day"
+   },
+   {
+    "keyword": "bedtime",
+    "description": "the time when we go to bed to sleep"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Sleep helps our body repair and grow."
+   },
+   {
+    "keyLearningPoint": "Good sleep makes us feel happy and ready to learn."
+   },
+   {
+    "keyLearningPoint": "A bedtime routine can help us sleep better."
+   },
+   {
+    "keyLearningPoint": "Lack of sleep can make us feel tired and grumpy."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "I can catch up on sleep later.",
+    "response": "Children might believe that they can make up for lost sleep on weekends or holidays. Explain that regular, consistent sleep is important for daily health and wellbeing."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain why sleep is important and how it helps keep me healthy.",
+  "teacherTips": [
+   {
+    "teacherTip": "Send Task C home with pupils so that they can refer back to their bedtime routine."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the correct definition:",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "health"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "how well your body and mind feel"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "routine"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "doing things regularly at a particular time of the day"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "energy"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the strength needed to do things, like playing or learning"
+      }
+     }
+    ]
+   },
+   {
+    "question": "How can exercising make us feel?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "sad",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "worried",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "full of energy",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "happy",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How can we include exercise in our daily routine?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "sleeping all day",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "walking to school",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "watching TV all day",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "running in the park",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Exercise and sleep are important for our...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "health"
+     },
+     {
+      "type": "text",
+      "content": "bodies"
+     },
+     {
+      "type": "text",
+      "content": "mind and bodies"
+     },
+     {
+      "type": "text",
+      "content": "bodies and mind"
+     },
+     {
+      "type": "text",
+      "content": "mind"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sleep"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a natural state of rest for the body and mind"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "bedtime"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the time when we go to bed to sleep"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "rest"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to relax or sleep to allow your body and mind to take a break"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Why is sleep important?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "our bodies can repair and grow",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "sleep makes our hair grow faster",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "our bodies can stop working",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "sleep can make us feel happy",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "A good bedtime routine can help us sleep...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "better"
+     },
+     {
+      "type": "text",
+      "content": "faster"
+     },
+     {
+      "type": "text",
+      "content": "more comfortably"
+     }
+    ]
+   },
+   {
+    "question": "What happens if we do not get enough sleep?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "we feel tired",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "we feel happy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "we feel grumpy",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "we feel excited",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "It is {{}} true that if we do not get enough sleep, we can catch up later.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "not"
+     }
+    ]
+   },
+   {
+    "question": "What could we do before bedtime to help us fall asleep?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "read a book",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "exercise",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "listen to calming music",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "play an online game",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

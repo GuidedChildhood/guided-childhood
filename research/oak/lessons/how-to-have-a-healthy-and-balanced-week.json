@@ -1,0 +1,74 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "physical-health-is-it-hard-to-be-healthy",
+ "unitTitle": "Physical health: Is it hard to be healthy?",
+ "slug": "how-to-have-a-healthy-and-balanced-week",
+ "title": "How to have a healthy and balanced week",
+ "summary": {
+  "lessonTitle": "How to have a healthy and balanced week",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/how-to-have-a-healthy-and-balanced-week",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/how-to-have-a-healthy-and-balanced-week",
+  "units": [
+   {
+    "unitSlug": "physical-health-is-it-hard-to-be-healthy",
+    "unitTitle": "Physical health: Is it hard to be healthy?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "healthy",
+    "description": "when something is healthy it means it is good for us, our minds and bodies"
+   },
+   {
+    "keyword": "diet",
+    "description": "the kinds of foods a person eats"
+   },
+   {
+    "keyword": "exercise",
+    "description": "moving our bodies to stay strong and healthy"
+   },
+   {
+    "keyword": "hygiene",
+    "description": "keeping ourselves clean and healthy"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "'The eatwell plate' can help us to make healthy food and drink choices."
+   },
+   {
+    "keyLearningPoint": "Exercising and staying active helps us to stay healthy."
+   },
+   {
+    "keyLearningPoint": "It's important to get between nine to twelve hours of sleep every night."
+   },
+   {
+    "keyLearningPoint": "We can practise good personal hygiene to stay healthy."
+   },
+   {
+    "keyLearningPoint": "A balanced week should also include activities to rest and relax and a healthy screen time balance."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "We only need healthy food and exercise to stay healthy.",
+    "response": "We also need to rest as part of staying healthy. We should also practise personal hygiene, take medicine when needed or visit healthcare professionals to stay healthy."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe healthy choices and explain what a balanced week should look like.",
+  "teacherTips": [
+   {
+    "teacherTip": "Encourage pupils to think about all the choices they make everyday that relate to their health, e.g., bed time, brushing teeth, playing. Remind pupils that good health is built on lots of small positive habits and that our mental health is just as important as our physical health."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

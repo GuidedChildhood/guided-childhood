@@ -1,0 +1,399 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "emotions-what-helps-me-to-be-happy",
+ "unitTitle": "Emotions: What helps me to be happy?",
+ "slug": "managing-change",
+ "title": "Managing change",
+ "summary": {
+  "lessonTitle": "Managing change",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/managing-change",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/managing-change",
+  "units": [
+   {
+    "unitSlug": "emotions-what-helps-me-to-be-happy",
+    "unitTitle": "Emotions: What helps me to be happy?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "change",
+    "description": "the way things become different to how they used to be"
+   },
+   {
+    "keyword": "transition",
+    "description": "when something changes or becomes something else"
+   },
+   {
+    "keyword": "worried",
+    "description": "thinking about something bad or upsetting"
+   },
+   {
+    "keyword": "scared",
+    "description": "feeling afraid or worried about what might happen"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Change happens all the time."
+   },
+   {
+    "keyLearningPoint": "Change can be difficult to handle."
+   },
+   {
+    "keyLearningPoint": "Change can make people feel worried or scared."
+   },
+   {
+    "keyLearningPoint": "There are ways we can handle how change makes us feel."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Change is a bad thing.",
+    "response": "Some types of change can be a really positive thing that we can grow and learn from."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain change and how it makes me feel.",
+  "teacherTips": [
+   {
+    "teacherTip": "Encourage pupils to think about the changes in their life and what they have learned from these changes. They could also consider some future changes and how they will manage them."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words with their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "respond"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "what we do after something has happened"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "mindful"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being aware of what's happening around you and how that makes you feel"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "experience"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "things that happen to us and how they make us feel"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Our emotions can change quickly, and many times, over a day.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "How we feel and what our body needs are not connected.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We can only manage our feelings on our own.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It's important to feel a range of emotions.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Finish each sentence by matching its head (beginning) to its tail (end).",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "We can use a range of words ..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to talk about how we feel."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Thinking about why we feel something ..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "can help us understand how we feel."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "It is important to identify ..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "which emotion we are feeling."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "We can do many things ..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "on our own to manage our feelings."
+      }
+     }
+    ]
+   },
+   {
+    "question": "What does it mean to feel worried?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to feel scared or nervous about something that might happen",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to have a feeling of joy or gladness",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to have a feeling of pride in your work",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to have your feelings hurt by someone else",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Lucas was looking forward to going to the cinema at the weekend, but now he's not able to go. How might he be feeling?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "happy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "sad",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "worried",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "angry",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "disappointed",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Emotions give us {{}} about ourselves and the world around us.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "information"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "change"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the way things become different to how they used to be"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "transition"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when something changes or becomes something else"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "scared"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feeling afraid or worried about what might happen"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Change can make people feel {{}} or scared.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "worried"
+     },
+     {
+      "type": "text",
+      "content": "frightened"
+     },
+     {
+      "type": "text",
+      "content": "upset"
+     },
+     {
+      "type": "text",
+      "content": "anxious"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Change is easy for everyone to handle.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Change can be difficult to handle.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Change is always a bad thing.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Some changes can be a positive thing.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How can we manage change?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by talking to a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by keeping how we feel to ourselves",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by doing things that we enjoy",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by thinking about good things that may come from the change",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "When do we experience change?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "all the time",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only sometimes",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "never",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Everyone has {{}} feelings about change.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "different"
+     }
+    ]
+   }
+  ]
+ }
+}

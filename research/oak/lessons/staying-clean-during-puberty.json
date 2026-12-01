@@ -1,0 +1,346 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "puberty-how-will-i-change-as-i-grow-up",
+ "unitTitle": "Puberty: How will I change as I grow up?",
+ "slug": "staying-clean-during-puberty",
+ "title": "Staying clean during puberty",
+ "summary": {
+  "lessonTitle": "Staying clean during puberty",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/staying-clean-during-puberty",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/staying-clean-during-puberty",
+  "units": [
+   {
+    "unitSlug": "puberty-how-will-i-change-as-i-grow-up",
+    "unitTitle": "Puberty: How will I change as I grow up?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "puberty",
+    "description": "the time when a child’s body starts to change and grow into an adult body"
+   },
+   {
+    "keyword": "hygiene",
+    "description": "keeping ourselves clean and healthy"
+   },
+   {
+    "keyword": "body odour",
+    "description": "the smells created by our body"
+   },
+   {
+    "keyword": "genitals",
+    "description": "the body parts that help with reproduction and other bodily functions; they are important for health, are private and are different for different bodies"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Staying clean is important for our health."
+   },
+   {
+    "keyLearningPoint": "To stay clean we need to wash our bodies and brush our teeth regularly."
+   },
+   {
+    "keyLearningPoint": "During puberty, we sweat more and this can cause increased body odour."
+   },
+   {
+    "keyLearningPoint": "Our genitals need to be cleaned regularly and in the correct way."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "We need special products to keep ourselves clean.",
+    "response": "All we need to stay clean is soap and warm water. It is better to use only warm water when washing genitals, as products can cause irritation."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how to stay clean during puberty.",
+  "teacherTips": [
+   {
+    "teacherTip": "Emphasise that normal soap is enough to stay clean."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What is puberty?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a stage of life that starts at 11 years old",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the time of life involving only physical changes",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the time when a child’s body starts to change and grow into an adult body",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a stage of life involving only emotional changes",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements about sleep are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Teenagers are always lazy.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It is important to get plenty of sleep during puberty.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Puberty means you should sleep less.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Teenagers often sleep and wake up later because their circadian rhythm changes.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Why should we learn the scientific name for our genitals?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It is wrong to use different names for our genitals.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It helps if we need to talk to a doctor.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It helps if we are worried and need to talk to a trusted adult.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Females have a {{}} and a vagina as part of their genitals.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "vulva"
+     }
+    ]
+   },
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "vagina"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the opening in female genitalia between the womb and the vulva"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "menstrual cycle"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the monthly cycle, during which someone ovulates and menstruates"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "menstruation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the time in the cycle when blood comes out of the vagina"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "ovulation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the time in the cycle when an egg is released from the ovaries"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "period"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "another word for menstruation"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Males have a penis and {{}} as part of their genitals.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "testicles"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "How often should we brush our teeth?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "once a day",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "after we've eaten",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "twice a day",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "when we have bad breath",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "puberty"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when a child’s body starts to change and grow into an adult body"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "hygiene"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "keeping ourselves clean and healthy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "body odour"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the smells created by our body"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "genitals"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the private parts of the body used for reproduction"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statements about cleaning our bodies are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "You only need to wash your body with water.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It is important to wash our bodies regularly during puberty.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "You should always use soap to wash your genitals.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Hormone changes can cause increased body odour and greasy hair.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What does the vagina produce which helps keep it clean?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "discharge"
+     }
+    ]
+   }
+  ]
+ }
+}

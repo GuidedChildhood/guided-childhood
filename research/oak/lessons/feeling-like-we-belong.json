@@ -1,0 +1,429 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "communities-how-can-we-show-respect-to-people-of-different-races-and-cultures",
+ "unitTitle": "Communities: How can we show respect to people of different races and cultures?",
+ "slug": "feeling-like-we-belong",
+ "title": "Feeling like we belong",
+ "summary": {
+  "lessonTitle": "Feeling like we belong",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/feeling-like-we-belong",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/feeling-like-we-belong",
+  "units": [
+   {
+    "unitSlug": "communities-how-can-we-show-respect-to-people-of-different-races-and-cultures",
+    "unitTitle": "Communities: How can we show respect to people of different races and cultures?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "belong",
+    "description": "in this context, to feel welcomed and accepted in a group or place"
+   },
+   {
+    "keyword": "community",
+    "description": "a group of people who live, work or spend time in the same place"
+   },
+   {
+    "keyword": "connection",
+    "description": "to feel a positive link with another person"
+   },
+   {
+    "keyword": "discrimination",
+    "description": "treating a person unfairly because of their characteristics"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Humans need to feel like we belong to be happy."
+   },
+   {
+    "keyLearningPoint": "We need connection to other people."
+   },
+   {
+    "keyLearningPoint": "To build connection, people have to see the real us."
+   },
+   {
+    "keyLearningPoint": "We all have the right to feel like we belong."
+   },
+   {
+    "keyLearningPoint": "We can help other people to feel like they belong."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Only people whose family have lived in Britain for a long time 'belong' in this country.",
+    "response": "This is a xenophobic idea. We should make everyone feel like they belong in our communities, regardless of their heritage or nationality."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain why it is important to feel like we belong.",
+  "teacherTips": [
+   {
+    "teacherTip": "Encourage pupils to think of ways that they could support other children to feel like they belong."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words with their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Equality Act of 2010"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the law that protects people in Britain from discrimination"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "characteristic"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an important trait or feature of a person"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "discrimination"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating a person unfairly because of their characteristics"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "diversity"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a variety of different people within a group or community"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We all have things in common.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We can't be friends with people who are different to us.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "When school is inclusive, everyone can join in.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Celebrating each others' identities makes us feel sad.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "A {{}} is a fixed idea about someone that is not fair or true.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "stereotype"
+     }
+    ]
+   },
+   {
+    "question": "What is ethnicity?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the group you belong to with shared culture, language, history and traditions",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "an identity based entirely on your skin colour",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the freedom to believe, speak and express yourself without hurting others",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "whether someone is male or female",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the start of each sentence with the correct ending.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "In Britain, there are fundamental ..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "British values that help everyone to thrive."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Tolerance means allowing people ..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to live their lives how they want to and be themselves."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Celebration means to praise someone ..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "for who they are or something they have done."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "We are all biased, which means that ..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "we all make assumptions about other people."
+      }
+     }
+    ]
+   },
+   {
+    "question": "__________ is when people vote to choose leaders who make laws and decisions for everyone.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "democracy",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "government",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "rule of law",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "individual liberty",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words with their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "belong"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to feel welcomed and accepted in a group or place"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "community"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a group of people who live, work or spend time in the same place"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "connection"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to feel a positive link with another person"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Only people whose family have lived in Britain for a long time belong here.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We should make everyone feel like they belong in our communities.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We need connection to other people to help us feel that we belong.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Feeling like we belong is not a right.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Discrimination is treating a person unfairly because of their ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "characteristics"
+     },
+     {
+      "type": "text",
+      "content": "identity"
+     },
+     {
+      "type": "text",
+      "content": "protected characteristics"
+     }
+    ]
+   },
+   {
+    "question": "How can we build connections with others?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "pretend to be someone that we are not",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "lie about our interests and identity",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "be our real selves",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "make others feel welcome",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How can we help someone feel like they belong?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We can be curious about their needs and experiences.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We can leave them out of games and discussions.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We can challenge discrimination safely.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We can be respectful of their differences.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We can only be friends with them if they are similar to us.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What do we need to feel like we belong?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to have genuine connections with others",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to feel safe to express ourselves",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to never speak to anyone different to us",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to hide how we feel inside",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

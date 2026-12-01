@@ -1,0 +1,391 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "power-in-relationships-what-are-my-boundaries",
+ "unitTitle": "Power in relationships: What are my boundaries?",
+ "slug": "understanding-my-boundaries",
+ "title": "Understanding my boundaries",
+ "summary": {
+  "lessonTitle": "Understanding my boundaries",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/understanding-my-boundaries",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/understanding-my-boundaries",
+  "units": [
+   {
+    "unitSlug": "power-in-relationships-what-are-my-boundaries",
+    "unitTitle": "Power in relationships: What are my boundaries?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "consent",
+    "description": "permission to do something"
+   },
+   {
+    "keyword": "verbally",
+    "description": "talking by using words that come out of your mouth, like saying 'hello' or asking 'how are you?'"
+   },
+   {
+    "keyword": "non-verbally",
+    "description": "talking without using words, like waving hello, pointing at things or making faces"
+   },
+   {
+    "keyword": "body language",
+    "description": "using our faces and bodies to show how we feel or think"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We should get consent before physical touch, sharing private information, and sharing images and videos."
+   },
+   {
+    "keyLearningPoint": "Consent can be given verbally and non-verbally, using body language."
+   },
+   {
+    "keyLearningPoint": "Consent is important online and in person."
+   },
+   {
+    "keyLearningPoint": "Power is an important part of understanding consent."
+   },
+   {
+    "keyLearningPoint": "To gain consent, we need to attune to someone else's needs."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Consent is always given with words.",
+    "response": "Much of our communication is non-verbal, and this includes occasions where consent is very important. For example, people often ask for permission to hug with their body language, rather than with words."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how to give or take back consent.",
+  "teacherTips": [
+   {
+    "teacherTip": "In this lesson we talk about consent in the context of a year six child. For example, gaining consent for hugging another person or sharing a photograph of them. We do not discuss consent in relation to sexual acitivity."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of upsetting content",
+    "contentGuidanceDescription": "Depiction of scary, confusing or unsettling events or characters placed in danger, including creation of a scary atmosphere through the use of music and sound."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "uncomfortable"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feeling anxious, worried or unable to relax"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "respect"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating others kindly, valuing their feelings, ideas and boundaries"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "permission"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "approval to do something"
+      }
+     }
+    ]
+   },
+   {
+    "question": "It’s ok to want {{}} things to our friends and the people around us.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "different"
+     }
+    ]
+   },
+   {
+    "question": "When might we say 'no' to other people?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "when we feel unsafe",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "when we feel relaxed",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "when we feel happy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "when we feel uncomfortable",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which example shows saying 'no' firmly with respect?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "\"No! That’s stupid. Why would you ask that?\"",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "\"No, thanks. I’ll do something else.\"",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "\"I won’t do that. How about this instead?\"",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "\"Stop telling me what to do! You're so bossy.\"",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "\"I'm not too sure about this.\"",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Good friends ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "respect us when we say 'no'.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignore us when we say 'no'.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "try to change our mind when we say 'no'.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "listen to us when we say 'no'.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Who can support us to say 'no' to others?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "our parents and carers",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "teachers and school staff",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "younger siblings",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "younger relatives",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "verbally"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "talking by using words from your mouth, like saying 'hello'"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "non-verbally"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "talking without using words, like waving hello or pointing at things"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "body language"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "using our faces and bodies to show how we feel or think"
+      }
+     }
+    ]
+   },
+   {
+    "question": "We should ask for consent before ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "touching someone else",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "sitting near someone in class",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "liking a photo that someone else has posted online",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "sharing personal information",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which example shows someone giving consent verbally?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "giving a thumbs up",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "saying, 'yes, that's fine'",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "shaking their head",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "staying quiet",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "{{}} is an important part of understanding consent.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Power"
+     }
+    ]
+   },
+   {
+    "question": "How can we keep the power balanced between two people?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by ignoring how the person feels",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by noticing how the person feels",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by listening when they say 'no' or 'stop'",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by pressuring them to do things they don't want to do",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It's ok to change your mind after you’ve given consent.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It's not ok to change your mind after you've given consent.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Consent is always given with words.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Consent can be given verbally and non-verbally.",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

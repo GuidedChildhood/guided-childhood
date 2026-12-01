@@ -45,6 +45,13 @@ const CASES: Notification[] = [
     body: 'Every step done. A well done from you lands on their home.',
     href: '/dashboard/pathway', at: '2026-10-13', childId: '66666666-6666-6666-6666-666666666666', ref: 'day:2026-10-13',
   },
+  {
+    // A long DiGi news card, to show the two line teaser and Read more.
+    id: 'digi-77777777-7777-7777-7777-777777777777', kind: 'digi', icon: '◎', urgent: false,
+    title: 'Meta uses AI worldwide to place more teens in protected Instagram accounts',
+    body: 'Meta is expanding its AI age estimation globally so more teenagers are placed in Instagram Teen Accounts, even if they signed up with an adult birthday. Teen Accounts are private by default and limit who can message them. This week, ask your teen whether their account has moved and look at the protections together.\n\nSource: Meta newsroom.',
+    href: '/dashboard/digi', at: '2026-10-13',
+  },
 ]
 
 export default function Page() {

@@ -1,0 +1,340 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "media-influence-what-is-fake-news",
+ "unitTitle": "Media influence: What is fake news?",
+ "slug": "understanding-what-we-see-online",
+ "title": "Understanding what we see online",
+ "summary": {
+  "lessonTitle": "Understanding what we see online",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/understanding-what-we-see-online",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/understanding-what-we-see-online",
+  "units": [
+   {
+    "unitSlug": "media-influence-what-is-fake-news",
+    "unitTitle": "Media influence: What is fake news?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "website",
+    "description": "an online place; for example, a news page, a gaming site or a video-streaming service"
+   },
+   {
+    "keyword": "link",
+    "description": "a word or picture that takes you to a new place if you click or tap it"
+   },
+   {
+    "keyword": "advertisement",
+    "description": "something designed to sell something to you; this is often shortened to ad or advert"
+   },
+   {
+    "keyword": "app",
+    "description": "an application on a phone or tablet; for example, we can use apps to play games, chat to people, watch videos or explore the online world"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Websites and apps have common features."
+   },
+   {
+    "keyLearningPoint": "Websites and apps have links to other online places."
+   },
+   {
+    "keyLearningPoint": "Websites and apps sometimes have adverts."
+   },
+   {
+    "keyLearningPoint": "Adverts help websites and apps make money."
+   },
+   {
+    "keyLearningPoint": "Websites and apps may contain links to upsetting and annoying content."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Pupils may not realise that websites and apps often link to other sites.",
+    "response": "Remind pupils that it is easy to find ourselves in a new online place and that we can never know what might happen there."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe ways to stay safe when online.",
+  "teacherTips": [
+   {
+    "teacherTip": "Use a reputable website to demonstrate the features outlined during the lesson. Always check the website first to ensure it is appropriate. Safeguarding issues should always be reported to your DSL."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of upsetting content",
+    "contentGuidanceDescription": "Depiction of scary, confusing or unsettling events or characters placed in danger, including creation of a scary atmosphere through the use of music and sound."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "A {{}} adult is someone who you would trust. ",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "trusted"
+     }
+    ]
+   },
+   {
+    "question": "Which of these are possible examples of adults you might trust?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "an online stranger",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a police officer ",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a child in your class ",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is the definition of a website?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "an online place, for example, a news page, a gaming site or a streaming service",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a single web page with information on a particular topic",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a link to another website",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following activities might you do online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "shopping online",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "walking in the park for fresh air",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "visiting a family member in person",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "streaming a television show",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these devices is likely to be online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a fridge",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a laptop",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a toaster",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a smartphone",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "laptop"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a computer which is easy to carry around"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "desktop computer"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a device which is not designed to be carried around"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "mobile phone"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a small device used to make calls and communicate"
+      }
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "What feature would you use to find information on a website?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "search bar"
+     },
+     {
+      "type": "text",
+      "content": "search "
+     }
+    ]
+   },
+   {
+    "question": "Match the word to the definition. ",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "website "
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an online place, for example, a news page or a gaming site"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "link "
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a word or picture that takes you to a new place if you click or tap it"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "advertisement "
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something designed to sell something to you"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "app "
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a programme on a phone or tablet"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What is the main purpose of online advertisements? ",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to make you want to buy things",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to provide entertainment",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to inform the you about current news",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "If you see something online which makes you feel upset or unsafe, you should ... ",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "tell a trusted adult.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "share the link with your friend.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "keep it a secret.",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

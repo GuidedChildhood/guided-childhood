@@ -1,0 +1,38 @@
+HANDOFF FOR CHATGPT, 1 DECEMBER 2026: EVERYTHING APPROVED, READY FOR METRICOOL
+
+Justin approved all of this on 1 December 2026 ("Complete all waiting", the ticked list, and "OK to all posts now"). You have his standing authorisation to schedule editorially cleared posts. AUTOMATIC PUBLISHING STAYS OFF ON EVERY POST. Check each booking after saving and report the time, the text version, the media and the automatic publishing setting in your result file in the METRICOOL HANDOFF folder.
+
+Rules: use the text and first comments exactly, never edit them in Metricool (changes go back through Claude). The link goes in the first comment on LinkedIn, never in the post. No second draft of the same post. Never put a GDC number on any image. Three personal LinkedIn posts a week at most. If a slot is already taken in Metricool, stop and report.
+
+Everything new is in one folder: https://drive.google.com/drive/folders/1li6Sk4IBqe0y3fOhYkXzvOFM7AUKRaAz
+The machine readable list is "GDC HANDOFF MANIFEST, CURRENT" in the Approval Desk (version shown inside). It marks each of these draftable and schedulable, automatic publishing false.
+
+LINKEDIN, JUSTIN (08:00 Europe/London unless stated)
+- 060 Tue 1 Dec 12:00 (today; the EU consultation closes 3 Dec). Post and comment: https://docs.google.com/document/d/1IlqtRyTleYMzTUSk8x5-fkyraEsmT9eddgZXY7pfL4M/edit . Optional PDF carousel: https://drive.google.com/file/d/1lA4Tx-0L3XE7vMjhbrS90sCxfDynz8Yo/view
+- 059 Wed 2 Dec. v2 pack (use linkedin.body and linkedin.firstComment): https://drive.google.com/file/d/1vb77IXfkkHxUcxoJqPlB5rwowwl0UkPP/view . Text only.
+- 062 Mon 7 Dec. v2 pack: https://drive.google.com/file/d/1LMHDyegWO00cEpQBvnGwOtDiI4WhCnDs/view . PDF carousel (replaces the old card, which printed the GDC number): https://drive.google.com/file/d/1LO6-brqmxUQgOvW741IVEK1PEO0YHOBJ/view
+- 063 Wed 9 Dec. v2 pack: https://drive.google.com/file/d/1-OVCcZZAqQrXoMPODxw69CfFniKijwLF/view . PDF carousel: https://drive.google.com/file/d/12u51B9FOonblHbRoYhWjeE34QRDG7oJa/view
+- 067 Fri 11 Dec. v2 post and comment: https://docs.google.com/document/d/18pD122PNFNV3s2PDMTQ_mUuEaL2sgZJkvFa3bTBoIE4/edit
+- 081 Mon 14 Dec, 082 Wed 16 Dec, 083 Fri 18 Dec: the approved app safety week handoff, text and images: https://docs.google.com/document/d/1sUsMtFKFvsUYg33yc0sqYbfiR5tFkmm3fYBMzde5GYo/edit . If the old versions are already booked, replace the text with v2 and switch automatic publishing off.
+- 084 Mon 21 Dec, Roblox: https://docs.google.com/document/d/1Vah8MttjcRo2HRv1ya_j4oCJBdDKwBPo_MSoGAq1v_A/edit . PDF carousel: https://drive.google.com/file/d/1Q9CV-mteafDSLumMHNuyAbXy0IksdclK/view
+- 085 Wed 23 Dec, parental controls: https://docs.google.com/document/d/1RcSxWvcU5VqZXrC3MI77bLsPZbZI_d7GHJUwaIkYgKc/edit . PDF carousel: https://drive.google.com/file/d/1GsZtG9zvfMBfWETnRw7OnRKVH06171Hd/view
+- 086 Mon 5 Jan 2027, phone free schools: https://docs.google.com/document/d/1t2CdwsGgBpmmZDmRr8G50PrLe4RRdplXP1GR8lFVecw/edit . PDF carousel: https://drive.google.com/file/d/1jENkXQ6D4SVxuMkk71Cb3AmT_vGhXOTQ/view
+- 061 is approved (v2 pack https://drive.google.com/file/d/18r8u2-kVYykYMwQcE2nvGAcOw9cjfDF-/view) and has no slot: take the first free slot after 086, or ask Justin.
+
+FAMILY INSTAGRAM AND FACEBOOK (the family account; Instagram gets the slides as a carousel, Facebook gets ONE tall image, never a carousel)
+- 060: captions https://docs.google.com/document/d/1F52acdyABhuY4fQ1Jvgjs2QqNy3yqN7fMThQ7RY6geQ/edit (after 3 Dec cut the last line of each). Instagram slides "060 Instagram slide 1 to 6" in the folder. Facebook card: https://drive.google.com/file/d/1kl2w4mSiUBWSf648-IbHMzIjFYUlBXik/view
+- 062: captions https://docs.google.com/document/d/1geRsyX9eoWZbbCDmS7aGXyi-kR37cKNVbI-ms4Knzus/edit ; slides "062 Instagram slide 1 to 5"; Facebook uses slide 1.
+- 063: captions https://docs.google.com/document/d/1wQM-HRHuztA9N2_l4kUFcF-J-yRQrBCUvnp_DM5h5Xk/edit ; slides "063 Instagram slide 1 to 5"; Facebook uses slide 1.
+- 067: captions https://docs.google.com/document/d/1PhmPyKr8bFP7t4C4nn2Qcx3z_8is8CXNxxKemU8uTus/edit (visual brief inside; build the slides in the house carousel look if you make them, no GDC number).
+- 084: captions https://docs.google.com/document/d/1OnKuWqElBCagUjFtbBNGjbs95Cx_itMwNxrQz2mtEV0/edit ; slides "084 Roblox Instagram slide 1 to 5".
+- 085: captions https://docs.google.com/document/d/1L-cVGMNIGZnpjKOyMa7UIW2R7YFAsSFdz2vStGbIez4/edit ; slides "085 Parental controls Instagram slide 1 to 5".
+- 086: captions https://docs.google.com/document/d/1RjLkBn6M_f1UZzA6FxKBKTkcvRcbFOnVxchPLJsP1Aw/edit ; slides "086 Phone free schools Instagram slide 1 to 5".
+Post each family version on the same day as its LinkedIn post or the nearest family anchor day, at 10:00. Silent motion versions (MP4) for 060, 062, 063, 084, 085 and 086 are in the folder for Reels if wanted.
+
+NEWSLETTERS (Justin publishes the LinkedIn newsletter and Substack issue himself; Metricool carries the promos)
+- Sunday 6 Dec, "I asked Mumsnet for feedback. Here is what it was worth." In READY TO POST: edition https://docs.google.com/document/d/196mOQazHrfXnpdWzs0BbjDf4dCXQhQLXG8rm6pwR0-I/edit , LinkedIn and Substack versions https://docs.google.com/document/d/1vV5rfD97P0ehJNtS80uJ3QoJg7ugguJZP1fKnnQfkuE/edit , promos https://docs.google.com/document/d/1t5_M7x72umkNG81iP9OoOq6PKaywLzg-gACIp4RVEkI/edit , cover https://drive.google.com/file/d/1eMtscb-P8Nri1V-9EkyiLoGJLEKexJPa/view , motion teaser https://drive.google.com/file/d/1aWxQpAwmGvLfvWgFW6-X7uc-2KU_QJSD/view . Book the Instagram and Facebook promos for Sun 6 Dec with the cover or teaser; the LinkedIn promo goes the day the edition is live.
+- Sunday 13 Dec, "Before the box is opened". Edition https://docs.google.com/document/d/1JsmJnVIpL0VEl6jtUh_rgXJNB6WoMZMA3oMYDRmx6_E/edit (figures to recheck on 12 Dec, list inside), editions https://docs.google.com/document/d/1fYujodqy-lmZtY2c2CAf5g0OmKVTAN4aSjy6HkeWMDw/edit , promos https://docs.google.com/document/d/1M4KXPZzj89fMzgaLQrM3809yZJOuvmfXfvxJJwgFx7M/edit , cover https://drive.google.com/file/d/1W_VimDQQTiFuclbPzM7FbD03ACQV7bkh/view , teasers landscape https://drive.google.com/file/d/1z8qNZ9m9yyP_L3Hal3uD6d27wGJrtc2q/view and portrait https://drive.google.com/file/d/1r_ATWwFSeQ39r5jJcb6LrXud-pRikD-H/view . Book the Instagram and Facebook promos for Sun 13 Dec the same way. HOLD the LinkedIn promo for 13 Dec: with 062, 063 and 067 that week would make four personal LinkedIn posts, over the cap of three. Justin decides; until he does, do not book it.
+The motion graphics for both editions already exist (the teasers above). If you build any extra motion, use only words from the approved edition and promos, the house look, and no GDC number; put it in the same folder for Justin to upload by hand.
+
+DO NOT USE: anything titled SUPERSEDED, and "NEWSLETTER 13 Dec cover" (a broken duplicate; the image is "NEWSLETTER 13 Dec cover image.jpg").
+Not ready, do not schedule: 065, 066 (reserve, no visual brief yet), 068 to 080 (other series, their own handoffs).

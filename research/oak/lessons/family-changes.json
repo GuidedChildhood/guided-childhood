@@ -1,0 +1,400 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "healthy-relationships-do-all-families-look-the-same",
+ "unitTitle": "Healthy relationships: Do all families look the same?",
+ "slug": "family-changes",
+ "title": "Family changes",
+ "summary": {
+  "lessonTitle": "Family changes",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/family-changes",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/family-changes",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-do-all-families-look-the-same",
+    "unitTitle": "Healthy relationships: Do all families look the same?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "change",
+    "description": "the way things become different to how they used to be"
+   },
+   {
+    "keyword": "challenging",
+    "description": "when something is difficult to solve"
+   },
+   {
+    "keyword": "support",
+    "description": "to provide help and encouragement to others"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Families can change for a number of reasons."
+   },
+   {
+    "keyLearningPoint": "Change can be good and bad."
+   },
+   {
+    "keyLearningPoint": "Change can be challenging."
+   },
+   {
+    "keyLearningPoint": "We might need support in times of change."
+   },
+   {
+    "keyLearningPoint": "We are sometimes separated from our loved-ones because of illness, death, work-demands or distance."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Change is exceptional.",
+    "response": "Most people experience changes in their lives. These might include losing a loved one, being separated from a family member, being evicted, or moving school. Change may look and feel different for everyone."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain the ways that families can change.",
+  "teacherTips": [
+   {
+    "teacherTip": "Remind pupils of the support in your setting where they might access support with sudden changes."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "unique"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being one of a kind or different from others"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "feature"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something important or interesting about someone"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "religion"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "believing in and worshipping a god or gods"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Every family has many things that make them {{}}.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "special"
+     },
+     {
+      "type": "text",
+      "content": "unique"
+     },
+     {
+      "type": "text",
+      "content": "different"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "All families follow the same religion.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Some families are religious and some are not.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "All families have the same make-up.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Families come in different shapes and sizes.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What does 'ethnicity' refer to?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the foods our family eats and enjoys",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "how many people are in our family",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the countries and cultures we are from",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "whether our parents are together or separated",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the history and traditions we follow",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How should we treat people who have a different ethnicity or culture to us?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "respectfully",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "differently",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "kindly",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "unkindly",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can we learn about different ethnicities and cultures?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by reading factual books",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by watching funny films",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by talking to other people",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by doing science experiments",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "change"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the way things have become different to how they used to be"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "challenging"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when something is difficult to solve"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "support"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to provide help and encouragement to others"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Families can {{}} for a number of reasons.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "change"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Change can be good and bad.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Only adults experience change.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "All change is easy.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Change can be challenging.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are examples of changes in a family?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "someone in the family might die",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "someone in the family grazes their knee",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a family decides to go to the park on a Sunday",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a new baby might be born into a family",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How might someone feel during change?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "bored",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "confused",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "upset",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "excited",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What can we do to help ourselves manage our emotions during times of change?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "speak to our trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "write our feelings down",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "do exercise for eight hours",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only eat chocolate",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "do things we enjoy",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

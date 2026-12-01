@@ -1413,6 +1413,24 @@ export default function DigiChat({
                   Roblox, TikTok, Discord. The real risks at their age, the settings, and a plan in steps.
                 </span>
               </button>
+              {/* Set it up with me (feature D). Starts the sentence; DiGi
+                  answers with the checked steps and the walk link. */}
+              <button
+                type="button"
+                onClick={() => { setInput('Help me set up parental controls on '); requestAnimationFrame(() => { const t = textareaRef.current; if (t) { t.focus(); t.setSelectionRange(t.value.length, t.value.length) } }) }}
+                style={{
+                  padding: '12px 16px', background: 'var(--white)', border: 'var(--edge)',
+                  borderRadius: 'var(--radius-tile)', textAlign: 'left', cursor: 'pointer',
+                  fontFamily: 'var(--font-body)', lineHeight: 1.4,
+                }}
+              >
+                <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', color: 'var(--ink)' }}>
+                  Set up a device with me
+                </span>
+                <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', marginTop: 2 }}>
+                  iPad, Switch, Xbox, TikTok, the broadband. One step at a time, matched to their age.
+                </span>
+              </button>
               {stagePrompts.slice(0, 1).map((prompt, i) => (
                 <button
                   key={i}

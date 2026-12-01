@@ -1,0 +1,378 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "staying-safe-and-healthy-how-can-i-check-my-body-is-healthy",
+ "unitTitle": "Staying safe and healthy: How can I check my body is healthy?",
+ "slug": "water-safety",
+ "title": "Water safety",
+ "summary": {
+  "lessonTitle": "Water safety",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/water-safety",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/water-safety",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-how-can-i-check-my-body-is-healthy",
+    "unitTitle": "Staying safe and healthy: How can I check my body is healthy?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "cold water shock",
+    "description": "a sudden and dangerous reaction of the body to cold water, causing muscle paralysis and difficulty breathing"
+   },
+   {
+    "keyword": "throw rescue",
+    "description": "a method of helping someone in water without entering yourself, using a float or rope"
+   },
+   {
+    "keyword": "current",
+    "description": "moving water that can pull swimmers away from safety"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Understanding water risks helps prevent accidents and drowning."
+   },
+   {
+    "keyLearningPoint": "Cold water shock can happen even in warm weather."
+   },
+   {
+    "keyLearningPoint": "Alcohol and peer pressure increase risks around water."
+   },
+   {
+    "keyLearningPoint": "Lifesaving techniques and emergency services can save lives."
+   },
+   {
+    "keyLearningPoint": "Knowing how to assess a situation is key to staying safe."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Only weak swimmers drown.",
+    "response": "Even strong swimmers can drown; conditions like cold water shock, currents, or fatigue can affect anyone."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how to stay safe around water and how to respond in a water emergency.",
+  "teacherTips": [
+   {
+    "teacherTip": "You may decide to work with your local police service to provide additional assemblies or guidance to families on the topic of water safety."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Drug, alcohol or substance abuse."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "melanoma"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "one of the types of skin cancer, the other being non-melanoma"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "mole"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a common type of skin growth often dark brown in colour"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "antibodies"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "disease-fighting proteins that play a crucial role in an immune system"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Apply sun cream before you go out, every two hours, and after ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "swimming"
+     },
+     {
+      "type": "text",
+      "content": "bathing"
+     },
+     {
+      "type": "text",
+      "content": "washing"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "The sun can only damage my skin in the UK in the summer when it's hot.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "The sun can damage my skin in the UK from March to October.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "The sun can damage my skin even when it does not feel warm.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements about sunbeds are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Sunbeds are safer than natural sunlight.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Sunbeds are legal for people of all ages.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Sunbeds are more dangerous than sunlight.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Sunbeds are recommended for teenagers with a vitamin D deficiency.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Sunbeds are illegal for under 18s.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is **not** typically a sign of skin cancer?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a new or changing mole",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a stable freckle someone has had since childhood",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a new growth or lump",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a mole that changes in colour or shape",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "The word {{}} describes something that continues to happen.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "persistent"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Cold water shock can happen even when the weather is {{}}, and can affect your breathing and movement.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "warm"
+     },
+     {
+      "type": "text",
+      "content": "hot"
+     },
+     {
+      "type": "text",
+      "content": "nice"
+     }
+    ]
+   },
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "current"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "moving water that can carry swimmers away from safety"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "cold water shock"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a sudden and dangerous reaction of the body to cold water"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "throw rescue"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "helping someone in water using a rope or object without going in"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is a safe way to help someone in water?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "swim out to them, even if untrained",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "shout “You’ll be fine!” and walk away",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "use a throw rescue and call 999",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "wait and hope someone else helps",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Conditions at open water sites can change quickly.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Secluded open water sites like canals are the safest places to swim.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Planned and supervised swims are safer swims.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Open water sites are safe when there is no red and yellow flag visible.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statement is true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "strong swimmers are safe in all water conditions",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "cold water shock only affects weak swimmers",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only hot weather makes swimming risky",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "even strong swimmers can drown due to conditions",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Lifesaving techniques and {{}} services can save lives.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "emergency"
+     }
+    ]
+   }
+  ]
+ }
+}

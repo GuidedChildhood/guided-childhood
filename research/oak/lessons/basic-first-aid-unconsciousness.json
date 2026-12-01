@@ -1,0 +1,504 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "staying-safe-and-healthy-what-do-i-need-to-know-about-basic-first-aid",
+ "unitTitle": "Staying safe and healthy: What do I need to know about basic first aid?",
+ "slug": "basic-first-aid-unconsciousness",
+ "title": "Basic first aid: unconsciousness",
+ "summary": {
+  "lessonTitle": "Basic first aid: unconsciousness",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/basic-first-aid-unconsciousness",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/basic-first-aid-unconsciousness",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-what-do-i-need-to-know-about-basic-first-aid",
+    "unitTitle": "Staying safe and healthy: What do I need to know about basic first aid?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "cardiac arrest",
+    "description": "a medical condition where the heart stops beating unexpectedly, requiring immediate medical attention"
+   },
+   {
+    "keyword": "recovery position",
+    "description": "a safe way to lay an unconscious person on their side to keep their airway open"
+   },
+   {
+    "keyword": "casualty",
+    "description": "a person who is in need of medical attention due to injury or illness"
+   },
+   {
+    "keyword": "CPR",
+    "description": "stands for cardiopulmonary resuscitation; a life-saving technique used when someone's breathing or heartbeat has stopped, usually combining chest compressions with artificial ventilation"
+   },
+   {
+    "keyword": "AED",
+    "description": "an Automated External Defibrillator is a portable device that checks heart rhythm and can send an electric shock to the heart to restore a normal rhythm"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Assessing an unconscious casualty involves checking for danger, airways, breathing and circulation (ABC)."
+   },
+   {
+    "keyLearningPoint": "The recovery position helps maintain an open airway for an unconscious casualty."
+   },
+   {
+    "keyLearningPoint": "CPR involves chest compressions and rescue breaths to maintain circulation and breathing."
+   },
+   {
+    "keyLearningPoint": "Defibrillators (AEDs) can restore normal heart rhythm in cases of cardiac arrest."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "The recovery position is used for all unresponsive casualties.",
+    "response": "The recovery position is not suitable for casualties who are gasping for breath or have irregular breathing, which may indicate cardiac arrest."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how to help an unconscious casualty including the recovery position, CPR and AED use.",
+  "teacherTips": [
+   {
+    "teacherTip": "Use the AED websites to demonstrate to pupils how to locate their closest ones and also to suggest doing this when they go to other areas of the UK."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What are the first steps you should take when someone shows signs of anaphylactic shock?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "give them a glass of water",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "help them lie down",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "call the emergency services",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "wait to see if symptoms improve on their own",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "use an adrenaline auto-injector",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these does **not** cause a scald?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "hot steam",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "boiling water",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "radiator",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "open flame",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "hot drinks",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "You should always seek medical attention for a burn if it is ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "smaller than a handprint",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "caused by a chemical or electrics",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "causing signs of shock",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "deep, or the skin is white",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "small and shallow",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following should you never put on a burn?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "cool or lukewarm water",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "ice",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "grease, such as butter",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "one layer of clingfilm",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the words to the definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "immobilise"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to restrict movement to prevent further injury"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sprain"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an injury where ligaments around a joint get overstretched or torn"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "choking"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a blockage of the airway that prevents normal breathing"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "first aid"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "immediate assistance given to someone who is injured or ill"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "heat imbalance"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a condition where the body cannot regulate its temperature properly"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "hygiene"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "practices to maintain health and prevent disease"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Order the steps to manage a cut that is bleeding.",
+    "questionType": "order",
+    "answers": [
+     {
+      "order": 1,
+      "type": "text",
+      "content": "stem the bleeding to ensure it stops"
+     },
+     {
+      "order": 2,
+      "type": "text",
+      "content": "wash hands or put on sterile gloves"
+     },
+     {
+      "order": 3,
+      "type": "text",
+      "content": "clean the wound"
+     },
+     {
+      "order": 4,
+      "type": "text",
+      "content": "apply a sterile dressing"
+     },
+     {
+      "order": 5,
+      "type": "text",
+      "content": "change dressing regularly"
+     },
+     {
+      "order": 6,
+      "type": "text",
+      "content": "seek medical help if it does not start to heal"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "recovery position"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a way to lay an unconscious person on their side to open their airway"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "casualty"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a person who is in need of medical attention due to injury or illness"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "cardiac arrest"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a medical condition where the heart stops beating unexpectedly"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "unconscious"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when someone is not awake and is not responding to their environment"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Put these first aid steps when assessing a casualty into the correct order.",
+    "questionType": "order",
+    "answers": [
+     {
+      "order": 1,
+      "type": "text",
+      "content": "assess for danger"
+     },
+     {
+      "order": 2,
+      "type": "text",
+      "content": "check the airways"
+     },
+     {
+      "order": 3,
+      "type": "text",
+      "content": "check the breathing"
+     },
+     {
+      "order": 4,
+      "type": "text",
+      "content": "check the circulation"
+     }
+    ]
+   },
+   {
+    "question": "What is agonal breathing?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "calm, regular breathing during sleep",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "rapid breathing after exercise",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "deep, steady breaths",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "wheezing caused by asthma",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "abnormal, gasping breaths seen in cardiac arrest",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "The recovery position should be used for ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "all unconscious casualties",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "casualties who are conscious",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "casualties who are unconscious but breathing",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "casualties who are unconscious and not breathing",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "casualties who are conscious but bleeding",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Order the steps for using an AED.",
+    "questionType": "order",
+    "answers": [
+     {
+      "order": 1,
+      "type": "text",
+      "content": "turn the AED on"
+     },
+     {
+      "order": 2,
+      "type": "text",
+      "content": "remove all clothing from patient's chest including anything metal"
+     },
+     {
+      "order": 3,
+      "type": "text",
+      "content": "correctly place the pads on the casualty’s bare chest"
+     },
+     {
+      "order": 4,
+      "type": "text",
+      "content": "follow the AED advice"
+     },
+     {
+      "order": 5,
+      "type": "text",
+      "content": "shout \"stand clear\" and administer shock"
+     },
+     {
+      "order": 6,
+      "type": "text",
+      "content": "continue rescue breaths and CPR"
+     }
+    ]
+   },
+   {
+    "question": "What does AED stand for?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Automated Energy Device",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Advanced Emergency Detector",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Automatic Electric Defibrillator",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Automated External Defibrillator",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

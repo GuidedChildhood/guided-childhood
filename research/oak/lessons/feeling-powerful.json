@@ -1,0 +1,93 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "power-in-relationships-how-do-i-get-help-if-i-dont-feel-safe",
+ "unitTitle": "Power in relationships: How do I get help if I don't feel safe?",
+ "slug": "feeling-powerful",
+ "title": "Feeling powerful",
+ "summary": {
+  "lessonTitle": "Feeling powerful",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/feeling-powerful",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/feeling-powerful",
+  "units": [
+   {
+    "unitSlug": "power-in-relationships-how-do-i-get-help-if-i-dont-feel-safe",
+    "unitTitle": "Power in relationships: How do I get help if I don't feel safe?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "personal power",
+    "description": "the strength to know ourselves and make decisions about our actions"
+   },
+   {
+    "keyword": "self-respect",
+    "description": "being proud of ourselves and valuing who we are"
+   },
+   {
+    "keyword": "popularity",
+    "description": "being well-liked or admired by many people"
+   },
+   {
+    "keyword": "anonymous",
+    "description": "unknown with a hidden identity"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We can all develop personal power and self-respect."
+   },
+   {
+    "keyLearningPoint": "Certain things give people power, such as strength, age, wealth and popularity."
+   },
+   {
+    "keyLearningPoint": "Some people have more power than others and some use it to cause harm."
+   },
+   {
+    "keyLearningPoint": "Being anonymous online can give people the feeling of power."
+   },
+   {
+    "keyLearningPoint": "Rules and laws can protect us from others with power."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Online actions have no consequences.",
+    "response": "Breaking the law online can have real legal consequences. This could include bullying, hate speech and threats, which are all illegal."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain what makes people feel powerful.",
+  "teacherTips": [
+   {
+    "teacherTip": "Take time to talk through the ground rules at the beginning of this lesson."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

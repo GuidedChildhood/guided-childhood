@@ -1,0 +1,97 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "our-online-lives-how-do-i-thrive-online",
+ "unitTitle": "Our online lives: How do I thrive online?",
+ "slug": "dangers-to-watch-out-for-in-the-online-space",
+ "title": "Dangers to watch out for in the online space",
+ "summary": {
+  "lessonTitle": "Dangers to watch out for in the online space",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/dangers-to-watch-out-for-in-the-online-space",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/dangers-to-watch-out-for-in-the-online-space",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-how-do-i-thrive-online",
+    "unitTitle": "Our online lives: How do I thrive online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "relationship",
+    "description": "the connection between people"
+   },
+   {
+    "keyword": "unhealthy",
+    "description": "not good for us"
+   },
+   {
+    "keyword": "behaviour",
+    "description": "the things that someone does and says"
+   },
+   {
+    "keyword": "manipulation",
+    "description": "influencing someone's emotions to make them do something"
+   },
+   {
+    "keyword": "tactic",
+    "description": "the method to achieve something"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Unhealthy behaviour tends to follow certain patterns."
+   },
+   {
+    "keyLearningPoint": "We can identify patterns to avoid unhealthy relationships."
+   },
+   {
+    "keyLearningPoint": "Unhealthy behaviour includes manipulation tactics."
+   },
+   {
+    "keyLearningPoint": "Manipulation tactics can be hard to spot."
+   },
+   {
+    "keyLearningPoint": "Manipulative behaviour sometimes begins with apparently positive actions, such as gift-giving and flattery."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "It is easy to tell if someone is being manipulative.",
+    "response": "Manipulators often begin with behaviour that appears positive - for example, flattery, love-bombing and gift-giving. However, this can lead to controlling behaviour later in the relationship."
+   }
+  ],
+  "pupilLessonOutcome": "I can identify the warning signs of unhealthy behaviour.",
+  "teacherTips": [
+   {
+    "teacherTip": "Link this lesson to those in the units about power and healthy relationships."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Feeling unsafe or being asked to keep secrets."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

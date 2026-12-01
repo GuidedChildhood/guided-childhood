@@ -1,0 +1,344 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "communities-how-can-we-understand-and-respect-different-types-of-relationships",
+ "unitTitle": "Communities: How can we understand and respect different types of relationships?",
+ "slug": "marriage-equality",
+ "title": "Marriage equality",
+ "summary": {
+  "lessonTitle": "Marriage equality",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/marriage-equality",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/marriage-equality",
+  "units": [
+   {
+    "unitSlug": "communities-how-can-we-understand-and-respect-different-types-of-relationships",
+    "unitTitle": "Communities: How can we understand and respect different types of relationships?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "marriage equality",
+    "description": "the legal right, granted in England and Wales in 2013, for same-sex couples to marry on the same terms as opposite-sex couples"
+   },
+   {
+    "keyword": "decriminalised",
+    "description": "when criminal penalties are removed for an action that was previously illegal"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "There were key milestones in the journey to marriage equality in the UK."
+   },
+   {
+    "keyLearningPoint": "In England and Wales, the Marriage (Same Sex Couples) Act was introduced in 2013."
+   },
+   {
+    "keyLearningPoint": "Marriage equality had supporters and opponents, reflecting different perspectives."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Civil partnerships and marriage equality are the same thing.",
+    "response": "Civil partnerships (2004) gave many legal rights but were a separate status. Marriage equality (2013) allowed same-sex couples to marry on the same terms as opposite-sex couples. From 2019, civil partnerships were also open to opposite-sex couples."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain the key legal changes in the UK relating to civil partnerships and marriage equality.",
+  "teacherTips": [
+   {
+    "teacherTip": "Highlight differences between civil partnerships and marriage to avoid confusion. Remind pupils that the Equality Act 2010 protects people from discrimination based on sexual orientation. This lesson explores how laws changed over time to reflect equality principles."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Historic or outdated representations of people that may portray inequality or injustice."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which word means the state of being equal?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "equality"
+     }
+    ]
+   },
+   {
+    "question": "{{}} rights have changed significantly in Britain over the past few decades.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "LGBT"
+     },
+     {
+      "type": "text",
+      "content": "LGBTQ"
+     },
+     {
+      "type": "text",
+      "content": "LGBTQ+"
+     }
+    ]
+   },
+   {
+    "question": "Put the following events in chronological order.",
+    "questionType": "order",
+    "answers": [
+     {
+      "order": 1,
+      "type": "text",
+      "content": "Homosexuality decriminalised in England and Wales."
+     },
+     {
+      "order": 2,
+      "type": "text",
+      "content": "Civil partnerships introduced."
+     },
+     {
+      "order": 3,
+      "type": "text",
+      "content": "Equality Act passed."
+     },
+     {
+      "order": 4,
+      "type": "text",
+      "content": "Same-sex marriage legalised in England and Wales."
+     }
+    ]
+   },
+   {
+    "question": "Match the LGBT individual to their contribution to British society.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Alan Turing"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "codebreaker and computer pioneer"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Nicola Adams"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "Olympic boxer and gold medal winner"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Ruth Davidson"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "politician and former Scottish Conservative Party leader"
+      }
+     }
+    ]
+   },
+   {
+    "question": "If you saw someone being bullied because of their sexual orientation, you should:",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignore the victim as you don't want to get bullied too",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "report it to a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "speak up if it’s safe to do so",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "support the victim by being kind",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Since gaining marriage equality, LGBT people have nothing to worry about.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "LGBT people have rights now in the UK, so they don't face issues.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Some LGBT people still face unfair treatment despite the Equality Act.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Some LGBT people still unfortunately face hate crimes or bullying.",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "In what year was the Marriage (Same Sex Couples) Act introduced in England and Wales?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "2004",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "2010",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "2013",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "2019",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why was the introduction of marriage equality a significant step for LGBT rights?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It gave same-sex couples tax benefits.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It made all marriages free.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It banned civil partnerships.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It recognised same-sex marriages as equal in law.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Put the nations in order of when they legalised same-sex marriage, starting with the earliest.",
+    "questionType": "order",
+    "answers": [
+     {
+      "order": 1,
+      "type": "text",
+      "content": "England and Wales"
+     },
+     {
+      "order": 2,
+      "type": "text",
+      "content": "Scotland"
+     },
+     {
+      "order": 3,
+      "type": "text",
+      "content": "Northern Ireland"
+     }
+    ]
+   },
+   {
+    "question": "What term means when criminal penalties are removed for an action that was previously illegal?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "decriminalised"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements is **false**?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Civil partnerships were introduced in 2004.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Civil partnership rights include inheritance, pensions & next-of-kin decisions.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Civil partnerships were exactly the same as marriages when introduced.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What does it mean that marriage equality had both supporters and opponents?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "everyone agreed it was a good law",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only politicians supported it",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "it was secretly passed with no debate",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "different people had different views about it",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,412 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "healthy-relationships-how-can-we-stop-bullying",
+ "unitTitle": "Healthy relationships: How can we stop bullying?",
+ "slug": "saying-no-kindly",
+ "title": "Saying no kindly",
+ "summary": {
+  "lessonTitle": "Saying no kindly",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/saying-no-kindly",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/saying-no-kindly",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-how-can-we-stop-bullying",
+    "unitTitle": "Healthy relationships: How can we stop bullying?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "uncomfortable",
+    "description": "feeling anxious, worried or unable to relax"
+   },
+   {
+    "keyword": "respect",
+    "description": "treating others kindly and valuing their feelings, ideas and boundaries; for example, listening carefully and being polite, even if you disagree"
+   },
+   {
+    "keyword": "boundary",
+    "description": "an imaginary line separating what we will and won't allow"
+   },
+   {
+    "keyword": "kindness",
+    "description": "being nice, caring and thinking about how others feel"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Friends can sometimes ask us to do things that make us feel uncomfortable."
+   },
+   {
+    "keyLearningPoint": "It is ok to say no to friends if we feel uncomfortable."
+   },
+   {
+    "keyLearningPoint": "If we say no, we can do so with respect and kindness."
+   },
+   {
+    "keyLearningPoint": "It’s good to have healthy boundaries."
+   },
+   {
+    "keyLearningPoint": "Good friends will respect our boundaries and treat us with kindness when we say no."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "It is rude to say no.",
+    "response": "As long as we speak kindly, it is ok to say no to someone else. We might choose to explain the reasons for saying no, as it can help the other person to understand our reasons why, but we don't have to."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how to say no respectfully.",
+  "teacherTips": [
+   {
+    "teacherTip": "You should speak to the lead on anti-bullying or pastoral support in your setting before delivering this lesson."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words with their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "lonely"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "sadness from feeling like you're alone or that you don't belong"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "friend"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone who cares for you, helps you and makes you feel happy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "welcome"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to happily invite someone in and make them feel comfortable"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "disagreement"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when two or more people have different ideas about something"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Friends can make us laugh.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Friends don't care about us.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Friends should look the same.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Friends can have different cultures.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which is an example of being kind?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "looking after someone who has been hurt",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignoring someone who is on their own in the playground",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "laughing at someone who got the answer wrong in class",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "helping someone who is finding classwork tricky",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "To {{}} someone means inviting and welcoming them into a group or situation.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "include"
+     }
+    ]
+   },
+   {
+    "question": "Which of these is an example of a trusted adult?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a teacher",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a friend in our class",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a parent or carer",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a younger sibling",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statement is false?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Everyone at school is important.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Only some people at school are important.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Everyone should be made to feel welcomed.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Feeling welcomed helps us to feel happy.",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words with their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "uncomfortable"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feeling anxious, worried or unable to relax"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "boundary"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an imaginary line separating what we will and won't allow"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "kindness"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being nice, caring and thinking about how others feel"
+      }
+     }
+    ]
+   },
+   {
+    "question": "If we say 'no', we can do so with {{}} and kindness.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "respect"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It is okay to say 'no' to friends if we feel uncomfortable.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It's rude to say 'no'.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We always have to explain our reasons if we say 'no'.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It’s good to have healthy boundaries.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What do good friends do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "respect our boundaries",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignore our boundaries",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "get angry with us when we say 'no'",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "treat us kindly when we say 'no'",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match the example to why the person would say 'no'.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "unkind choice"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "\"Let’s leave Alex out of a game!\""
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "unsafe choice"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "\"Let’s cross, the green person isn’t showing but it looks safe!\""
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "crossing a boundary"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "\"Can you stay up an hour past bedtime to play a game with me?\""
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which examples might a person say 'no' to?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "A friend tells you to say unkind jokes about another friend.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "A friend tells you to use a sharp knife but there is no trusted adult around.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "A friend asks you if you want a hug and you are ok with this person hugging us.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "A friend asks if you want to come to the park and your trusted adult says okay.",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

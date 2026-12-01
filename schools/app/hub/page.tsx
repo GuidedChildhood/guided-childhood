@@ -53,6 +53,7 @@ const JOBS: Job[] = [
     main: { href: '/hub/rshe-mapping', label: 'RSHE mapping' },
     more: [
       { href: '/hub/computing-mapping', label: 'Computing map' },
+      { href: '/hub/new-curriculum-mapping', label: 'New curriculum map' },
       { href: '/hub/coverage', label: 'What has been taught' },
       { href: '/hub/subject-lead', label: 'Subject lead kit' },
     ],

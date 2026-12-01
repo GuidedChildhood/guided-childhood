@@ -1,0 +1,436 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "healthy-relationships-are-all-friends-the-same",
+ "unitTitle": "Healthy relationships: Are all friends the same?",
+ "slug": "stopping-sexism-in-our-school",
+ "title": "Stopping sexism in our school",
+ "summary": {
+  "lessonTitle": "Stopping sexism in our school",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/stopping-sexism-in-our-school",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/stopping-sexism-in-our-school",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-are-all-friends-the-same",
+    "unitTitle": "Healthy relationships: Are all friends the same?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "sexism",
+    "description": "treating people differently or unfairly based on their gender"
+   },
+   {
+    "keyword": "myth",
+    "description": "a story or idea that is not true"
+   },
+   {
+    "keyword": "challenge",
+    "description": "in this context, to stop something from happening"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Sexism is learnt from other people."
+   },
+   {
+    "keyLearningPoint": "Sexism is common in society."
+   },
+   {
+    "keyLearningPoint": "Sexist myths are not true."
+   },
+   {
+    "keyLearningPoint": "We can challenge sexism."
+   },
+   {
+    "keyLearningPoint": "To challenge sexism we must be brave."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Sexism is natural.",
+    "response": "Because sexism is learned, we can challenge it by working together. We can take a whole-school approach to reduce discrimination."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how to reduce sexism.",
+  "teacherTips": [
+   {
+    "teacherTip": "It may be useful to discuss with your class potential strategies for stopping sexism in your setting. This could include a gender equality campaign and posters around the setting or regular assemblies about why sexism is harmful."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Historic or outdated representations of people that may portray inequality or injustice."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "similar"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being almost, but not exactly, the same as something else"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "unique"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being one of a kind or different from others"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "harmful"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that can hurt you or others or make you feel bad"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "different"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "not the same as something else"
+      }
+     }
+    ]
+   },
+   {
+    "question": "A {{}} is a fixed idea about someone that is not fair or true.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "stereotype"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "There are some jobs and careers that only males can do properly.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "All people have many things in common.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Being different is a bad thing.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "People of any gender can do a range of different jobs and careers.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match the characteristics to whether it is the same or different for all humans.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "different"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "skin colour"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "same"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "having feelings"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "same"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "having a body"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "different"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "opinions and ideas"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these is **not** a gender stereotype?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Boys love sport.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Some boys enjoy ballet.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Girls are better at art than boys.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Boys are better at maths than girls.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "An assumption is ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "being unkind because of someone's gender",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a feeling about someone that is not based on evidence",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "being left out of a group",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "an opinion that is always true",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words with their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sexism"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating people differently or unfairly based on their gender"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "myth"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a story or idea that is not true"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "challenge"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "in this context, to stop something from happening"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Sexism is natural.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Sexism is learnt from other people.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Sexist myths are not true.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Children cannot challenge sexism.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "To challenge sexism, we must be ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "brave"
+     },
+     {
+      "type": "text",
+      "content": "strong"
+     },
+     {
+      "type": "text",
+      "content": "courageous"
+     }
+    ]
+   },
+   {
+    "question": "Which are ways we can reduce sexism in school?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignore sexism",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "spread sexist myths",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell a trusted adult if we hear or see sexism",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "challenge the people around us",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match the sexist comment with how it could be challenged.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "\"Girls aren't good at Science.\""
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "\"That's not true! Girls can be good at any subject.\""
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "\"Boys can't have long hair.\""
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "\"That's a sexist myth. Boys can look however they want to look.\""
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "\"Girls always argue with friends.\""
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "\"That's an incorrect stereotype. Everyone argues sometimes.\""
+      }
+     }
+    ]
+   },
+   {
+    "question": "Who is it important to tell if someone keeps being sexist, or they are being sexist on purpose?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "our diary",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "our pet",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "our younger sibling",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

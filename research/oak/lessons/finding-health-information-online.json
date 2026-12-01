@@ -1,0 +1,91 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "media-influence-how-do-i-decide-what-is-true-online",
+ "unitTitle": "Media influence: How do I decide what is true online?",
+ "slug": "finding-health-information-online",
+ "title": "Finding health information online",
+ "summary": {
+  "lessonTitle": "Finding health information online",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/finding-health-information-online",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/finding-health-information-online",
+  "units": [
+   {
+    "unitSlug": "media-influence-how-do-i-decide-what-is-true-online",
+    "unitTitle": "Media influence: How do I decide what is true online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "wellbeing",
+    "description": "our physical and mental health"
+   },
+   {
+    "keyword": "accurate",
+    "description": "when something is exact or correct"
+   },
+   {
+    "keyword": "misinformation",
+    "description": "articles, videos or images that are untrue, designed to confuse or mislead us"
+   },
+   {
+    "keyword": "verify",
+    "description": "to decide if information is accurate and trustworthy"
+   },
+   {
+    "keyword": "vaccine",
+    "description": "a medicine that can prevent some diseases and serious illnesses"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Understanding how to be healthy is important and can affect our wellbeing and life expectancy."
+   },
+   {
+    "keyLearningPoint": "There is a large amount of misinformation about how to stay healthy."
+   },
+   {
+    "keyLearningPoint": "We need to use our verification skills to decide if health information is accurate."
+   },
+   {
+    "keyLearningPoint": "There are untrue conspiracy theories around health information, some suggesting that vaccines are dangerous (not true)."
+   },
+   {
+    "keyLearningPoint": "Following inaccurate health advice can be harmful and even deadly."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "If a website looks scientific then I can trust the health advice that it gives.",
+    "response": "There is a huge amount of misinformation about health online. Some of it is very dangerous and has been linked to deaths. In the UK, the only place we should access health information is the NHS website."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain the importance of accurate health information online and explain how to verify health information.",
+  "teacherTips": [
+   {
+    "teacherTip": "Model how to find out more about a medical issue using the NHS website. Choose a less serious ailment such as dealing with a cold, to avoid distress for young people worried about their own health or that of a loved one."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

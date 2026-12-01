@@ -1,0 +1,365 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "media-influence-what-is-fake-news",
+ "unitTitle": "Media influence: What is fake news?",
+ "slug": "the-problem-with-fake-news",
+ "title": "The problem with fake news",
+ "summary": {
+  "lessonTitle": "The problem with fake news",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/the-problem-with-fake-news",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/the-problem-with-fake-news",
+  "units": [
+   {
+    "unitSlug": "media-influence-what-is-fake-news",
+    "unitTitle": "Media influence: What is fake news?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "fake news",
+    "description": "information that is not true but looks real"
+   },
+   {
+    "keyword": "clickbait",
+    "description": "an image or video created to tempt you to click on it"
+   },
+   {
+    "keyword": "motivation",
+    "description": "the reason why someone does something"
+   },
+   {
+    "keyword": "persuade",
+    "description": "to change someone's mind"
+   },
+   {
+    "keyword": "manipulation",
+    "description": "influencing someone’s emotions to make them do something"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Fake news can look true."
+   },
+   {
+    "keyLearningPoint": "People make fake news for a number of reasons."
+   },
+   {
+    "keyLearningPoint": "Websites and apps make more money if more people visit their site."
+   },
+   {
+    "keyLearningPoint": "Fake news has certain features."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Everything that we read is true.",
+    "response": "Online content can be created by anyone and there is no consequence for lying in the online space. We must check if things are true or not by cross-referencing."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe what fake news is and why it exists.",
+  "teacherTips": [
+   {
+    "teacherTip": "Demonstrate features of online advertising by navigating to a news website and describing the elements. However, always check the site and subsequent links before showing it to the students, as some articles,  images and videos may be inappropriate."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What is a link?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a picture found online",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "some writing on a website",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a word or picture that takes you to a new place if you click it",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match the words and their meaning.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "bias"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a feeling that influences how you respond to a situation or person"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "website"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an online place"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "advert"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something designed to sell something to you"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Adverts {{}} always tell the truth.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "don't"
+     },
+     {
+      "type": "text",
+      "content": "do not"
+     }
+    ]
+   },
+   {
+    "question": "Why do many websites have adverts?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to make money",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to help you learn",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "because people like adverts",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the animal to an assumption.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "pig"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "dirty"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "dog"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "friendly"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "cheetah"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "fast"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "cat"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "hates water"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What are the consequences of bias?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It makes people happy.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It influences how we react to people.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It causes people to make assumptions.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It limits what we imagine we can achieve.",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "What are the purposes of clickbait?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to tempt you to tap on a link",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to teach you something interesting",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to make money from advertising",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these is a tactic for clickbait creators?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "tell the truth",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "use a simple image",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "use interesting headlines",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match the words to the correct meaning.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "fake news"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "information that is not true but looks real"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "motivation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the reason why someone does something"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "manipulation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "influencing someone’s emotions, to make them do something"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "persuade"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to change someone's mind"
+      }
+     }
+    ]
+   },
+   {
+    "question": "How can we tell if something is real or fake?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "if there is a picture this means it must be real",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "we can check it using other trusted websites",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "we can ask a trusted adult for help",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "videos can't be faked, so if we see a video we know it's true",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

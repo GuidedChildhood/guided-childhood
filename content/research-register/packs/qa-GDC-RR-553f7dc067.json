@@ -1,23 +1,10 @@
 {
- "verdict": "HOLD",
+ "verdict": "PASS",
  "researchId": "GDC-RR-553f7dc067",
  "gdcPostNumber": "062",
  "checked": 34,
- "failedCount": 3,
- "failures": [
-  {
-   "check": "the post says the source is in the comments",
-   "why": "the first comment carries a link and the post never says so. One plain line: the paper is in the comments."
-  },
-  {
-   "check": "the CARD TEXT passes the research card gate",
-   "why": "source is 74 characters, the most the card holds is 64; 64 words on the card. The most that can be read in the time is 55"
-  },
-  {
-   "check": "the Evidence Reveal hooks are sound",
-   "why": "2 hook(s) found, three are asked for, one per line as TYPE: the hook; 0 marked CHOSEN, exactly one should be"
-  }
- ],
+ "failedCount": 0,
+ "failures": [],
  "checks": [
   {
    "name": "carries a research ID",
@@ -27,7 +14,7 @@
   {
    "name": "the research ID exists in the register",
    "pass": true,
-   "detail": "found, register version 10"
+   "detail": "found, register version 18"
   },
   {
    "name": "carries a source commit",
@@ -62,12 +49,12 @@
   {
    "name": "LinkedIn word count is in band",
    "pass": true,
-   "detail": "313 words, band is 250 to 450"
+   "detail": "294 words, band is 250 to 450"
   },
   {
    "name": "LinkedIn character count is within the platform limit",
    "pass": true,
-   "detail": "1718 characters, LinkedIn truncates above 3000"
+   "detail": "1639 characters, LinkedIn truncates above 3000"
   },
   {
    "name": "no dashes anywhere in the copy",
@@ -80,7 +67,7 @@
    "detail": "none"
   },
   {
-   "name": "the closing question is last with nothing after it",
+   "name": "the closing question, if there is one, is last with nothing after it",
    "pass": true,
    "detail": "the last sentence is the question"
   },
@@ -91,8 +78,8 @@
   },
   {
    "name": "the post says the source is in the comments",
-   "pass": false,
-   "detail": "the first comment carries a link and the post never says so. One plain line: the paper is in the comments."
+   "pass": true,
+   "detail": "it does"
   },
   {
    "name": "the copy passes the ai-tells guard",
@@ -127,7 +114,7 @@
   {
    "name": "every figure in the copy was cleared by the review",
    "pass": true,
-   "detail": "18 figure(s) checked, all cleared"
+   "detail": "19 figure(s) checked, all cleared"
   },
   {
    "name": "no prohibited claim appears",
@@ -142,7 +129,7 @@
   {
    "name": "the opening is not a repeat of an existing post",
    "pass": true,
-   "detail": "closest opening is GDC-052 at 3 percent"
+   "detail": "closest opening is none at 0 percent"
   },
   {
    "name": "the close is not a repeat of an existing post",
@@ -171,13 +158,13 @@
   },
   {
    "name": "the CARD TEXT passes the research card gate",
-   "pass": false,
-   "detail": "source is 74 characters, the most the card holds is 64; 64 words on the card. The most that can be read in the time is 55"
+   "pass": true,
+   "detail": "53 words, every figure cleared"
   },
   {
    "name": "the Evidence Reveal hooks are sound",
-   "pass": false,
-   "detail": "2 hook(s) found, three are asked for, one per line as TYPE: the hook; 0 marked CHOSEN, exactly one should be"
+   "pass": true,
+   "detail": "3 hooks, one chosen, no causal wording"
   },
   {
    "name": "the pack does not claim an approval it has not got",
@@ -190,6 +177,6 @@
    "detail": "no publishedUrl claimed"
   }
  ],
- "checkedAt": "2026-11-26T09:33:02.385Z",
+ "checkedAt": "2026-12-01T09:22:36.464Z",
  "ceiling": "This pass checks the pack against the handoff and the house rules. It cannot tell whether a claim is true, cannot see an image, and cannot read LinkedIn."
 }

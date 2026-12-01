@@ -1,0 +1,91 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "our-changing-bodies-what-do-i-need-to-know-about-menstruation",
+ "unitTitle": "Our changing bodies: What do I need to know about menstruation?",
+ "slug": "menstrual-health",
+ "title": "Menstrual health",
+ "summary": {
+  "lessonTitle": "Menstrual health",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/menstrual-health",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/menstrual-health",
+  "units": [
+   {
+    "unitSlug": "our-changing-bodies-what-do-i-need-to-know-about-menstruation",
+    "unitTitle": "Our changing bodies: What do I need to know about menstruation?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "endometrium",
+    "description": "the blood-filled lining of the uterus which sheds every month there is no fertilised egg implanted"
+   },
+   {
+    "keyword": "uterus",
+    "description": "an organ, also called a womb, where a fertilised egg can grow into a foetus"
+   },
+   {
+    "keyword": "ovary",
+    "description": "one of two glands that contain and release egg cells"
+   },
+   {
+    "keyword": "fallopian tube",
+    "description": "also called oviduct, one leads from each ovary to the uterus"
+   },
+   {
+    "keyword": "discharge",
+    "description": "fluid made in the cervix or vagina that helps to keep the vagina clean and moist"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "There are four phases in the menstrual cycle; the length of cycle depends on many factors."
+   },
+   {
+    "keyLearningPoint": "Ovaries produce eggs which travel down the fallopian tubes to the womb or the uterus."
+   },
+   {
+    "keyLearningPoint": "The endometrium thickens ready for a fertilised egg; when an egg isn’t fertilised, the endometrium is shed as a period."
+   },
+   {
+    "keyLearningPoint": "Menstruation is different for all individuals and there is no ‘normal’."
+   },
+   {
+    "keyLearningPoint": "People can track their menstrual cycles and that can be helpful for preparation."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Normal cycles last 28 days.",
+    "response": "Cycles can vary in length between 21 and 45 days.  Cycles vary most when someone's periods have just started (the menarche) and when someone is approaching the menopause. Cycles can also vary, for example, because of stress."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the menstrual cycle and explain how to track cycles.",
+  "teacherTips": [
+   {
+    "teacherTip": "Consider discussing one interpretation of the Ishango Bone with the class which suggests it is the earliest known period tracker!"
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

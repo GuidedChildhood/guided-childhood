@@ -1,0 +1,445 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "communities-who-is-in-my-community",
+ "unitTitle": "Communities: Who is in my community?",
+ "slug": "me-and-the-people-around-me",
+ "title": "Me and the people around me",
+ "summary": {
+  "lessonTitle": "Me and the people around me",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/me-and-the-people-around-me",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/me-and-the-people-around-me",
+  "units": [
+   {
+    "unitSlug": "communities-who-is-in-my-community",
+    "unitTitle": "Communities: Who is in my community?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "relationship",
+    "description": "the connection between people"
+   },
+   {
+    "keyword": "community",
+    "description": "a group of people who live, work or spend time in the same place"
+   },
+   {
+    "keyword": "interact",
+    "description": "the way we talk, play and spend time with other people"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We have different relationships with different people."
+   },
+   {
+    "keyLearningPoint": "We have close relationships with people in our family."
+   },
+   {
+    "keyLearningPoint": "We might not have close relationships with the people our wider community, but they are still an important part of it."
+   },
+   {
+    "keyLearningPoint": "We interact with people differently depending on our relationship with them."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "All relationships are the same, and we interact with all people in the same way.",
+    "response": "We form many different relationships with other people throughout our lives. The way we interact with people will depend on the relationship we have with them."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the different ways I interact with people around me.",
+  "teacherTips": [
+   {
+    "teacherTip": "Encourage pupils to share the different relationships in their lives, such as family members, friends, teachers and people in their community. Ask them to explain how they interact with each person and what makes each relationship special."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "respect"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating others kindly and valuing their feelings and ideas"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "important"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that matters a lot"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "polite"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to use good manners, like saying please and thank you"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Who might be in our community?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "our family",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "aliens",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "our school friends",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "bus drivers, doctors, shopkeepers",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "characters on TV",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why do we need communities?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to help us feel like we belong",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to help us become famous",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to help us feel safe",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to help us feel lonely",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can we welcome others in our school community?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by laughing at them",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by asking them questions to find out more about them",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by asking them to play with us",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by ignoring them if they need help",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Who are the people that usually live together in a home?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "family members",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "teachers",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "everyone from school",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "police officers",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match each person to where you would most likely see them.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "teacher"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "at school"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "shopkeeper"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "in a shop"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "neighbour"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "next door"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "friend"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "playing at the park"
+      }
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "relationship"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the connection between people"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "community"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a group of people who live, work or spend time in the same place"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "interact"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the way we talk, play and spend time with other people"
+      }
+     }
+    ]
+   },
+   {
+    "question": "We have different relationships with {{}} people.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "different"
+     },
+     {
+      "type": "text",
+      "content": "other"
+     },
+     {
+      "type": "text",
+      "content": "various"
+     },
+     {
+      "type": "text",
+      "content": "different types of"
+     }
+    ]
+   },
+   {
+    "question": "Who might we form close relationships with?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "people in our wider community",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "our family",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "our friends",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "strangers",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Our relationships with people are only important if we are close to them.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Our relationships with our community are important even if we're not close.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We might feel closer to some friends more than others.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We should feel close to all of our friends.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the person to the way we might interact with them.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "our family"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "hug or cuddle each other goodnight"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "friends"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "be silly and play with each other"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "teacher"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "put our hand up to ask a question"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "bus driver"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "wave or say hello"
+      }
+     }
+    ]
+   },
+   {
+    "question": "How might you behave differently with your teacher compared to your best friend?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "exactly the same way",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "more politely with your teacher",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "more rudely with your teacher",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "you should never speak to teachers",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

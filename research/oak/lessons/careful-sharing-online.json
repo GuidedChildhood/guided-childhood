@@ -1,0 +1,301 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "media-influence-how-do-i-decide-what-to-do-online",
+ "unitTitle": "Media influence: How do I decide what to do online?",
+ "slug": "careful-sharing-online",
+ "title": "Careful sharing online",
+ "summary": {
+  "lessonTitle": "Careful sharing online",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/careful-sharing-online",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/careful-sharing-online",
+  "units": [
+   {
+    "unitSlug": "media-influence-how-do-i-decide-what-to-do-online",
+    "unitTitle": "Media influence: How do I decide what to do online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "digital device",
+    "description": "a smartphone, tablet, laptop, computer or smartwatch"
+   },
+   {
+    "keyword": "online",
+    "description": "using the internet"
+   },
+   {
+    "keyword": "share",
+    "description": "in this context, to share means to post or send something online"
+   },
+   {
+    "keyword": "stranger",
+    "description": "someone we do not know and do not trust"
+   },
+   {
+    "keyword": "accident",
+    "description": "something done by mistake"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Sharing things online is easy."
+   },
+   {
+    "keyLearningPoint": "Some things are private and should not be shared online."
+   },
+   {
+    "keyLearningPoint": "Sharing something on the internet means that strangers might be able to see it."
+   },
+   {
+    "keyLearningPoint": "Photos and videos of us are private and should be shared only with our family."
+   },
+   {
+    "keyLearningPoint": "If we share something by accident we should tell an adult we trust."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Children clearly understand whether they are sharing something online or not.",
+    "response": "At a young age, it is easy for young people to share images and videos by accident. Their understanding of the complexity and vastness of the internet will be limited."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how to carefully share online.",
+  "teacherTips": [
+   {
+    "teacherTip": "Find an article or social media post from someone who lives in a different country. Discuss how easily an image or text can be shared around the world."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "online"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "using the internet"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "trusted adult"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone we know offline who makes us feel safe and can help us"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "worried"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "thinking about something bad or upsetting"
+      }
+     }
+    ]
+   },
+   {
+    "question": "People go online for {{}} reasons.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "different"
+     }
+    ]
+   },
+   {
+    "question": "What can we do online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "play games",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "high five a family member",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "send messages to people we know",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "give a hug to a friend",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What should we do if we see something that worries us online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "tell a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "don't tell anyone",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell a friend",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Which things can be shared online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "videos",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "sweets",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "photos",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "toys",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What is a stranger?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a friend",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a person we do not know and do not trust",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a family member",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "{{}} can see what we post online.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Strangers"
+     },
+     {
+      "type": "text",
+      "content": "Anyone"
+     },
+     {
+      "type": "text",
+      "content": "Everyone"
+     }
+    ]
+   },
+   {
+    "question": "Only trusted {{}} can decide what children share online.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "adults"
+     },
+     {
+      "type": "text",
+      "content": "grown ups"
+     },
+     {
+      "type": "text",
+      "content": "grown-ups"
+     }
+    ]
+   },
+   {
+    "question": "What should you do if you share something online by accident?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "tell a stranger",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell a friend",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell a trusted adult",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Should children share photos and videos of themselves online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Yes, it's fun to share photos with everyone online.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "No, because strangers might see them and we need to stay safe.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Yes, if I look nice in the photo.",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

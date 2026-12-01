@@ -1,0 +1,81 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "physical-health-how-can-i-get-active-and-eat-well-every-day",
+ "unitTitle": "Physical health: How can I get active and eat well every day?",
+ "slug": "keeping-our-bodies-strong",
+ "title": "Keeping our bodies strong",
+ "summary": {
+  "lessonTitle": "Keeping our bodies strong",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/keeping-our-bodies-strong",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/keeping-our-bodies-strong",
+  "units": [
+   {
+    "unitSlug": "physical-health-how-can-i-get-active-and-eat-well-every-day",
+    "unitTitle": "Physical health: How can I get active and eat well every day?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "skeleton",
+    "description": "a set of bones that are connected together"
+   },
+   {
+    "keyword": "calcium",
+    "description": "a mineral that helps to build strong bones and teeth"
+   },
+   {
+    "keyword": "protein",
+    "description": "a nutrient which helps the body to grow and become strong"
+   },
+   {
+    "keyword": "exercise",
+    "description": "moving our bodies to stay strong and healthy"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Our bodies are amazing and can help us do lots of things."
+   },
+   {
+    "keyLearningPoint": "Our skeleton is made up of bones of all shapes and sizes."
+   },
+   {
+    "keyLearningPoint": "Our bones protect organs, provide support and help our bodies to move."
+   },
+   {
+    "keyLearningPoint": "Muscles work together to help us move our bones."
+   },
+   {
+    "keyLearningPoint": "A healthy diet and exercise can help keep our bones and muscles strong."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "All exercise is the same.",
+    "response": "Different exercises have a different impact on the body. For example, weight bearing exercises can strengthen bones, whereas resistance exercises can strengthen muscles."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how bones and muscles make my body strong.",
+  "teacherTips": [
+   {
+    "teacherTip": "Show pupils some examples of simple exercises that they could do to strengthen their bones and muscles."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

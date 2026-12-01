@@ -1,0 +1,378 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "communities-what-does-it-mean-to-be-british",
+ "unitTitle": "Communities: What does it mean to be British?",
+ "slug": "democracy",
+ "title": "Democracy",
+ "summary": {
+  "lessonTitle": "Democracy",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/democracy",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/democracy",
+  "units": [
+   {
+    "unitSlug": "communities-what-does-it-mean-to-be-british",
+    "unitTitle": "Communities: What does it mean to be British?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "democracy",
+    "description": "when people vote to choose leaders who make laws and decisions for everyone"
+   },
+   {
+    "keyword": "vote",
+    "description": "to choose someone or something in an election, like picking who you want to be your leader or what rule you want"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Democracy is an important British value with a long history in Britain."
+   },
+   {
+    "keyLearningPoint": "Democracy means everyone has a voice in decisions."
+   },
+   {
+    "keyLearningPoint": "We use voting to make fair choices as a group, for example, when adults vote for MPs in elections."
+   },
+   {
+    "keyLearningPoint": "Sometimes our choice won’t win, but the process is still fair."
+   },
+   {
+    "keyLearningPoint": "Many countries around the world do not have democracy like Britain does."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Democracy means everyone always gets what they want.",
+    "response": "Democracy means everyone has a chance to share, but the majority decision is followed."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain what democracy means and why it is important.",
+  "teacherTips": [
+   {
+    "teacherTip": "If your school has a School or Student Council, connect their role and decisions to the values introduced in this lesson."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Why is it good to have rules in our classroom?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "so the teacher can be in charge of everything",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to make school a less fun place to be",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "so children can't make any choices",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to help everyone feel safe and learn well together",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are the fundamental British values?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "drinking tea",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "liberty",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "democracy",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "rule of law",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "respect and tolerance",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "When your class needs to choose a game to play, what is the fairest way to decide?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the teacher always chooses",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the loudest person decides",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "everyone votes and the most popular choice wins",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only the oldest children choose",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match each way of behaving with what it helps us do in our community.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "making fair choices together"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "working as a team"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "being kind to others"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "showing respect"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "following rules"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "keeping everyone safe"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "speaking up for yourself"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "having your say"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these shows mutual respect and tolerance in your classroom?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "listening when others share different ideas",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only playing with children who look like you",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "laughing when someone makes a mistake",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only helping your best friends",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Values are things we think are {{}} and should guide how we behave.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "important"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Which word means when people vote to choose leaders who make laws and decisions for everyone?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "democracy"
+     }
+    ]
+   },
+   {
+    "question": "In a democracy, who gets to have a voice in making decisions?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "citizens over the age of 18",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only the smartest people",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only people who are rich",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only people who went to university",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statement is true about democracy?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Everyone always gets exactly what they want.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Everyone gets a chance to share, but most people's choice wins.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Only teachers and parents can make decisions.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "The quietest person always wins.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match each democracy idea with what it means.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "everyone has a voice"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "all people can share their ideas in a decision"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "voting makes fair choices"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "groups pick the most popular option together"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "democracy is a British value"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "voting has a long history in Britain"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statement is true about democracy around the world?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Every country uses democracy.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "All other countries do not have democracy like Britain.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Democracy only works in Britain.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Many countries around the world do not have democracy.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which word means to choose someone or something in an election?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "vote"
+     },
+     {
+      "type": "text",
+      "content": "to vote"
+     },
+     {
+      "type": "text",
+      "content": "voting"
+     }
+    ]
+   }
+  ]
+ }
+}

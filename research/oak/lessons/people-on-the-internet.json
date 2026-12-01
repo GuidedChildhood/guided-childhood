@@ -1,0 +1,344 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "our-online-lives-who-should-i-talk-to-online",
+ "unitTitle": "Our online lives: Who should I talk to online?",
+ "slug": "people-on-the-internet",
+ "title": "People on the internet",
+ "summary": {
+  "lessonTitle": "People on the internet",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/people-on-the-internet",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/people-on-the-internet",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-who-should-i-talk-to-online",
+    "unitTitle": "Our online lives: Who should I talk to online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "post",
+    "description": "in this context, to put something online, such as a video, image or text"
+   },
+   {
+    "keyword": "inappropriate",
+    "description": "when something is not suitable or right"
+   },
+   {
+    "keyword": "behaviour",
+    "description": "the things that someone does and says"
+   },
+   {
+    "keyword": "comments",
+    "description": "the things people write or say about someone or something"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Anyone in the world could go online."
+   },
+   {
+    "keyLearningPoint": "Being kind online is just as important as being kind offline."
+   },
+   {
+    "keyLearningPoint": "Inappropriate behaviour and comments can hurt our feelings."
+   },
+   {
+    "keyLearningPoint": "We should be respectful and kind."
+   },
+   {
+    "keyLearningPoint": "If someone is not being kind, we should stop talking to them and tell a trusted adult."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Children have a clear conception of who uses the online space.",
+    "response": "Children at this age will struggle to understand the enormous size of the internet."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain why it is important to be respectful and know what to do if I see someone being unkind online.",
+  "teacherTips": [
+   {
+    "teacherTip": "Show a map of the world to emphasise how widely spread internet users are."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Feeling unsafe or being asked to keep secrets."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "worried"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "thinking about something bad or upsetting"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "trusted adult"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone we know offline who makes us feel safe and can help us"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "stranger"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone we do not know and do not trust"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Some people enjoy going online. True or false?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "True"
+     },
+     {
+      "type": "text",
+      "content": "T"
+     },
+     {
+      "type": "text",
+      "content": "Correct"
+     },
+     {
+      "type": "text",
+      "content": "Yes"
+     }
+    ]
+   },
+   {
+    "question": "What things can we do online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "we can bake cakes",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "we can chat to offline friends and family",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "we can learn new information",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "we can high five our cousins",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Spending too much time online can be {{}} for us.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "negative"
+     },
+     {
+      "type": "text",
+      "content": "bad"
+     },
+     {
+      "type": "text",
+      "content": "bad for us"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "inappropriate"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when something is not suitable or right"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "behaviour"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the things that someone does or says"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "comments"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the things people write or say about someone or something"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Who can go online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "anyone",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only adults",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "no one",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only children",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "We must always be {{}} and respectful online.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "kind"
+     },
+     {
+      "type": "text",
+      "content": "nice"
+     },
+     {
+      "type": "text",
+      "content": "well behaved"
+     },
+     {
+      "type": "text",
+      "content": "good"
+     }
+    ]
+   },
+   {
+    "question": "What should we do if we see someone saying unkind comments online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "reply to them",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell our trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "show our younger cousin",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "stop talking to them",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Inappropriate behaviour and unkind comments can hurt our ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "feelings"
+     },
+     {
+      "type": "text",
+      "content": "heart"
+     }
+    ]
+   },
+   {
+    "question": "How is being online different to being offline?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "it can be hard to tell what someone means in an online message",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "we might get upset if we see something scary",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "it can be hard to tell if someone is an online stranger",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "we might feel upset if someone is unkind ",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

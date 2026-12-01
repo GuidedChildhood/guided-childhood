@@ -1,0 +1,420 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "staying-safe-and-healthy-how-can-i-avoid-harm",
+ "unitTitle": "Staying safe and healthy: How can I avoid harm?",
+ "slug": "reporting-an-emergency",
+ "title": "Reporting an emergency",
+ "summary": {
+  "lessonTitle": "Reporting an emergency",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/reporting-an-emergency",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/reporting-an-emergency",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-how-can-i-avoid-harm",
+    "unitTitle": "Staying safe and healthy: How can I avoid harm?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "emergency",
+    "description": "a dangerous situation that needs immediate help"
+   },
+   {
+    "keyword": "emergency services",
+    "description": "the people who help us if we are in danger, such as the police, fire fighters or ambulance crew"
+   },
+   {
+    "keyword": "injured",
+    "description": "when someone experiences damage to their body"
+   },
+   {
+    "keyword": "endanger",
+    "description": "to put someone in danger"
+   },
+   {
+    "keyword": "prank",
+    "description": "a joke that tricks someone"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "To report an emergency, we need to know our location."
+   },
+   {
+    "keyLearningPoint": "There are five emergency services."
+   },
+   {
+    "keyLearningPoint": "If someone is injured, we should check for danger before approaching them."
+   },
+   {
+    "keyLearningPoint": "It is important to report incidents rather than filming them."
+   },
+   {
+    "keyLearningPoint": "Prank calls could endanger other people's lives."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "It can be funny to prank call 999.",
+    "response": "Prank calls to the emergency services endanger others because they may attend a prank call instead of a real emergency."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how to report an emergency quickly and accurately.",
+  "teacherTips": [
+   {
+    "teacherTip": "Give pupils the homework task of finding out the key addresses in their life, so they can accurately report emergencies if they ever need to."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "dangerous"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that could cause us harm"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Coastguard"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a service that helps people who are in danger at sea"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "mountain rescue"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a service that helps people who are in danger on hills and mountains"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "operator"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone who handles phone calls"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What are the common hazards outside the home?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "railways",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "animals",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "roads",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "buildings",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What do we need to do as we become more independent?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "be alert to hazards and risks",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "know the answer to everything",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "be on social media",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "know what to do to keep safe around hazards and risks",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "{{}} can be extremely dangerous if used incorrectly.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "fireworks"
+     },
+     {
+      "type": "text",
+      "content": "sparklers"
+     },
+     {
+      "type": "text",
+      "content": "fire"
+     },
+     {
+      "type": "text",
+      "content": "bonfires"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It is safe to swim in open waters without a lifeguard present.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We should wait in a safe place and let others past us on narrow pavements.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It is safe for children to light fireworks.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We must always stand behind the yellow line on a train station platform.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "We may need to call {{}} to report an emergency.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "999"
+     },
+     {
+      "type": "text",
+      "content": "the emergency services"
+     },
+     {
+      "type": "text",
+      "content": ""
+     },
+     {
+      "type": "text",
+      "content": ""
+     },
+     {
+      "type": "text",
+      "content": ""
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emergency services"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the people who help us if we are in danger, such as the police"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "injured"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when someone experiences damage to their body"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "endanger"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to put someone in danger"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "prank"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a joke that tricks someone"
+      }
+     }
+    ]
+   },
+   {
+    "question": "When should we report an emergency?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "if someone has seriously injured themselves",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "if we have lost our school shoes",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "if we have a headache",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "if we are lost in a dangerous place",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What should we do when we report an emergency?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "stay calm",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "panic",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "call 999 and tell them our location and what happened",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "try to help the person before calling 999",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "We should report incidents rather than {{}} them.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "film"
+     },
+     {
+      "type": "text",
+      "content": "record"
+     }
+    ]
+   },
+   {
+    "question": "Why is it wrong to prank call the emergency services?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It wastes time for the emergency services to get to real emergencies.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It puts other people's lives in danger who are in real emergencies.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Our phone might stop working if we make prank calls.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "The emergency service might block our number if we prank call them.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "There are {{}} main emergency services.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "five"
+     },
+     {
+      "type": "text",
+      "content": "5"
+     }
+    ]
+   }
+  ]
+ }
+}

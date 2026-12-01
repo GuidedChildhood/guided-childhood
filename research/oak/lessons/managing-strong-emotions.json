@@ -1,0 +1,392 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "emotions-how-can-i-manage-my-emotions",
+ "unitTitle": "Emotions: How can I manage my emotions?",
+ "slug": "managing-strong-emotions",
+ "title": "Managing strong emotions",
+ "summary": {
+  "lessonTitle": "Managing strong emotions",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/managing-strong-emotions",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/managing-strong-emotions",
+  "units": [
+   {
+    "unitSlug": "emotions-how-can-i-manage-my-emotions",
+    "unitTitle": "Emotions: How can I manage my emotions?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "react",
+    "description": "the way you behave because of how you feel"
+   },
+   {
+    "keyword": "manage",
+    "description": "in this context, to find good ways to handle big emotions without them taking over"
+   },
+   {
+    "keyword": "strong",
+    "description": "when something or someone has power or force"
+   },
+   {
+    "keyword": "support",
+    "description": "to provide help and encouragement to others"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Emotions can influence how we react and behave."
+   },
+   {
+    "keyLearningPoint": "We cannot control what feelings we have."
+   },
+   {
+    "keyLearningPoint": "We can do things that help us react healthily."
+   },
+   {
+    "keyLearningPoint": "Strong emotions can sometimes be difficult to handle."
+   },
+   {
+    "keyLearningPoint": "Everyone experiences emotions differently."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Everyone feels strong emotions about the same things.",
+    "response": "We can feel strong emotions about different things compared to other people."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the range of ways I can respond to strong emotions and explain where to get support.",
+  "teacherTips": [
+   {
+    "teacherTip": "Be mindful that some pupils may struggle to identify trusted adults in their lives. Ensure these children are made aware of the supportive adults available to them within the school community."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emotions"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feelings we have inside, like happiness, sadness or anger"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "experience"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "things that happen to us and how they make us feel"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "trusted adult"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone we know offline who makes us feel safe and can help us"
+      }
+     }
+    ]
+   },
+   {
+    "question": "When do strong feelings happen?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "when something small happens",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "when something affects us in a big way",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only when we're young",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only when we're old",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Strong feelings are normal.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Strong feelings are not normal.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Strong feelings are easy to manage.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Strong feelings can be difficult to manage.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which statements are false?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Deep feelings tell us that we don't care about something.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Deep feelings never last for a long time.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Deep feelings are formed by our experiences in life.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Deep feelings tell us that we really care about something.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Deep feelings can be {{}} to explain.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "difficult"
+     },
+     {
+      "type": "text",
+      "content": "hard"
+     },
+     {
+      "type": "text",
+      "content": "tricky"
+     }
+    ]
+   },
+   {
+    "question": "Who can we get help from if we are struggling with deep feelings?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "our pet",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "younger siblings",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "teachers",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "parents or carers",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "manage"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to find good ways to handle big emotions without them taking over"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "strong"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when something or someone has power or force"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "support"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to provide help and encouragement to others"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Emotions can influence how we behave and ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "react"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We can control our emotions.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We cannot control our emotions.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We can do things that help us react to emotions in a healthy way.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "There is nothing we can do to react to emotions in a healthy way.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How could we manage our emotions in a healthy way if we felt worried?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by talking to a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by keeping our feelings to ourselves",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by taking some deep breaths",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by writing our worries down",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by running away fast",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements are false?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Strong emotions always feel the same.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We can feel the same strong emotion but in different ways.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We can feel strong emotions about different things compared to other people.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Everyone feels strong emotions about the same things.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How might difficult, strong emotions begin to affect our lives?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "we might feel like smiling all the time",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "we might have regular tummy aches",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "we might struggle to sleep at night",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "we might sleep more easily at night",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

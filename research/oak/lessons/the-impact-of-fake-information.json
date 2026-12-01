@@ -1,0 +1,378 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "media-influence-how-can-i-evaluate-the-truth-online",
+ "unitTitle": "Media influence: How can I evaluate the truth online?",
+ "slug": "the-impact-of-fake-information",
+ "title": "The impact of fake information",
+ "summary": {
+  "lessonTitle": "The impact of fake information",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/the-impact-of-fake-information",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/the-impact-of-fake-information",
+  "units": [
+   {
+    "unitSlug": "media-influence-how-can-i-evaluate-the-truth-online",
+    "unitTitle": "Media influence: How can I evaluate the truth online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "disinformation",
+    "description": "articles, videos or images that are untrue and are designed to confuse or mislead us"
+   },
+   {
+    "keyword": "misinformation",
+    "description": "false or inaccurate information shared without intent to deceive; getting the facts wrong by mistake"
+   },
+   {
+    "keyword": "deepfake",
+    "description": "a video, image or sound that has been digitally changed to make it look or sound like someone did or said something they never actually did"
+   },
+   {
+    "keyword": "polarisation",
+    "description": "when opinions or groups become very different or opposite, with little common ground between them"
+   },
+   {
+    "keyword": "echo chamber",
+    "description": "a place or situation where people only hear ideas they already agree with, so their beliefs are repeated and not challenged"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Fake news can lead to acts of hatred."
+   },
+   {
+    "keyLearningPoint": "Fake news can lead to people becoming ill."
+   },
+   {
+    "keyLearningPoint": "Fake news can lead to people voting differently."
+   },
+   {
+    "keyLearningPoint": "It is important to verify information we read online."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Consuming fake news has no impact on real life.",
+    "response": "Fake news can contain harmful and hateful disinformation. This can lead to hatred, health concerns and can influence elections."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe some of the serious dangers caused by fake news.",
+  "teacherTips": [
+   {
+    "teacherTip": "Recommend some legitimate news sites where pupils can access trustworthy information."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "motivation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the reason why someone does something"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "online influencer"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a person who uses social media to influence others"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "financial"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "relating to money"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "content creator"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a person who makes something to share online"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Being an influencer is about {{}} than just wanting attention.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "more"
+     }
+    ]
+   },
+   {
+    "question": "The number of likes or comments can have __________ impact on an influencer's life.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a negative",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a financial",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "no significant",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What might motivate an influencer to appear on TV?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to become less popular online",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to get a bigger audience",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to make more money",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "People __________ influenced and misled by online content made by influencers.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "are always",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "are never",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "can be",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Influencers {{}} make money if their content contains lies or exaggerations.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "can"
+     },
+     {
+      "type": "text",
+      "content": "can still"
+     },
+     {
+      "type": "text",
+      "content": "will"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "disinformation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "articles and more that are untrue and are designed to mislead us"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "misinformation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "false or inaccurate information shared without intent to deceive"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "echo chamber"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a situation where people only hear ideas they already agree with"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "verify"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to check if other people or websites confirm that something is true"
+      }
+     }
+    ]
+   },
+   {
+    "question": "__________ are computer programs that suggest content related to previous searches.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "websites",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "URLs",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "algorithms",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Social media {{}} promotes content that contains disinformation.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "often"
+     },
+     {
+      "type": "text",
+      "content": "frequently"
+     },
+     {
+      "type": "text",
+      "content": "commonly"
+     },
+     {
+      "type": "text",
+      "content": "sometimes"
+     }
+    ]
+   },
+   {
+    "question": "What should you do if you are concerned about a health condition or illness?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "speak to a friend",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "search for information online",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "speak to a medical professional",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Fake news can lead to {{}} and lead people to not listen to others' opinions or viewpoints.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "polarisation"
+     },
+     {
+      "type": "text",
+      "content": "polarised views"
+     },
+     {
+      "type": "text",
+      "content": "polarised opinions"
+     }
+    ]
+   },
+   {
+    "question": "Fake news can impact a whole ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "country"
+     },
+     {
+      "type": "text",
+      "content": "area"
+     }
+    ]
+   }
+  ]
+ }
+}

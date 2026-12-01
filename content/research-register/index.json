@@ -6086,11 +6086,11 @@
    },
    "childIsTheSubject": true,
    "studyId": "GDC-RR-f0fb8386cd",
-   "version": 38,
+   "version": 49,
    "firstFound": "2026-11-12T14:45:32.751Z",
-   "lastChecked": "2026-11-16T14:17:05.946Z",
-   "changeReason": "asset copy in Drive verified",
-   "changedBy": "radar:assets",
+   "lastChecked": "2026-12-01T09:24:07.965Z",
+   "changeReason": "v2 approved by Justin: \"Complete all waiting\", then ticked \"059, 061, 067 v2\" (1 December 2026)",
+   "changedBy": "justin",
    "dossier": {
     "studyId": "GDC-RR-f0fb8386cd",
     "checkedAt": "2026-11-12T14:45:43.557Z",
@@ -6279,9 +6279,9 @@
    "editorialPriority": "BANK",
    "gate": {
     "verdict": "PASS",
-    "stage": "APPROVAL",
+    "stage": "DRIVE SAVE",
     "reasons": [],
-    "at": "2026-11-16T13:18:47.510Z"
+    "at": "2026-12-01T09:23:58.243Z"
    },
    "gdcPostNumber": "059",
    "handoff": {
@@ -6296,30 +6296,28 @@
    },
    "pack": {
     "file": "content/research-register/packs/pack-GDC-RR-f0fb8386cd.json",
-    "submittedAt": "2026-11-13T15:38:07.243Z",
+    "submittedAt": "2026-12-01T09:22:08.985Z",
     "sourceCommit": "3496218754ea6c65604192c2ce00471d897e11d1",
-    "gdcPostNumber": "059",
-    "digest": "af42cd0a523e3da4",
-    "driveFile": "1E4O9_utKmiCehiAwx-oj2l6ZL-Juxt_8dDTwvDoyyYY__pack.txt"
+    "gdcPostNumber": "059"
    },
    "packQa": {
     "verdict": "PASS",
-    "checked": 29,
+    "checked": 33,
     "failedCount": 0,
     "failures": [],
-    "checkedAt": "2026-11-13T15:38:07.239Z"
+    "checkedAt": "2026-12-01T09:22:08.979Z"
    },
    "packReview": {
     "verdict": "PASS",
-    "notes": "ChatGPT v1 was sound on the evidence and passed all 29 automatic checks as written: only cleared figures, about three in four in words and never 76 percent, 546 for the factors question, no author named, no odds ratio, no claim about UK parents, no claim that the survey supports our product, the conflict of interest said plainly, the other formats correctly declined, a first comment with the source and the strongest objection, the question last.\nv2 is my edit of it under the standing rule that every Drive post gets a Claude review (drive-post-review). The argument, the order, the first comment and nearly every sentence are ChatGPT's. What changed:\n1. The opening. v1 named the journal and the date in the first paragraph and reached the finding in the second and third. The working guide from Justin's numbers of 11 November puts the named study and its finding together at the top. v2 opens on the survey and about three in four in two sentences, and the publication date moves to the first comment, where it already was.\n2. Not UK (check 7): one sentence, that parents in the UK were not asked. It is in the handoff's own list of what this does not prove.\n3. A proof path (check 4): one sentence naming the stage check as three questions about one child that the parent answers, from the handoff's product note and THE-STORY.md. It is worded differently from the GDC-058 sentence so the line does not become a refrain. It claims nothing from the survey.\n4. Accuracy: the factors question allowed more than one choice, which the review verified and v1 left out of the post, so four percentages that pass 100 are explained.\n5. Voice: removed \"There is another detail worth keeping\" and \"simply\", and let the limits run as one long sentence. Sentence spread 54 percent in v1, 59 in v2, against his 79.\n6. The visual brief asked for a static card. The handoff asks for a LinkedIn post only and no approved asset is verified, so v2 says text only.\nLimits of this review, stated because gate J applies to it: the editor and the reviewer of v2 are the same. The 29 mechanical checks are independent of me. Whether it sounds like Justin is his to judge. One thing for him to weigh from the evidence review: GDC-059 is a further post on AI and children close to others already planned, so when it goes out is his call.",
-    "reviewedBy": "Claude Code, scheduled afternoon run of 13 November. Reviewer is also the editor of v2.",
-    "reviewedAt": "2026-11-13T15:38:23.607Z"
+    "notes": "v2 of the approved post under the authentic writing standard (backlog review 26 Nov): strawman correction cut, product turn reworded, repost ask and closing question dropped, first comment reworded. No figure changed from v1. QA PASS. Visual: text only, LinkedIn only.",
+    "reviewedBy": "Claude Code, 1 December 2026",
+    "reviewedAt": "2026-12-01T09:23:05.658Z"
    },
    "packDrive": {
     "verified": true,
-    "fileId": "1E4O9_utKmiCehiAwx-oj2l6ZL-Juxt_8dDTwvDoyyYY",
-    "level": "TEXT IDENTICAL",
-    "at": "2026-11-13T15:38:23.630Z"
+    "fileId": "1vb77IXfkkHxUcxoJqPlB5rwowwl0UkPP",
+    "level": "BYTE IDENTICAL",
+    "at": "2026-12-01T09:23:58.222Z"
    },
    "visualDecision": {
     "choice": "motion",
@@ -6329,8 +6327,14 @@
    },
    "approval": {
     "approvedBy": "Justin",
-    "instruction": "\"1 apprived  let me know when i can tell chat to go ahead\" (16 November 2026, answering point 1, that neither GDC 059 nor GDC 057 was approved yet)",
-    "approvedAt": "2026-11-16T13:18:47.498Z"
+    "instruction": "\"Complete all waiting\", then ticked \"059, 061, 067 v2\" (1 December 2026)",
+    "approvedAt": "2026-12-01T09:24:07.961Z",
+    "version": 2,
+    "previous": {
+     "approvedBy": "Justin",
+     "instruction": "\"1 apprived  let me know when i can tell chat to go ahead\" (16 November 2026, answering point 1, that neither GDC 059 nor GDC 057 was approved yet)",
+     "approvedAt": "2026-11-16T13:18:47.498Z"
+    }
    },
    "assets": [
     {
@@ -6393,7 +6397,14 @@
      },
      "at": "2026-11-16T14:16:48.565Z"
     }
-   ]
+   ],
+   "voiceReview": {
+    "verdict": "PASS",
+    "notes": "Guard PASS (npm run ai-tells on the v2 post). Openings, endings and house tics: none against the last posts. Ten checks 1 to 10 PASS (backlog review 26 Nov; family captions reviewed 30 Nov). Read aloud PASS. Nothing changed in this pass.",
+    "by": "Claude Code, founder voice review",
+    "at": "2026-12-01T09:23:05.690Z",
+    "packVersion": "2026-12-01T09:22:08.985Z"
+   }
   },
   "GDC-RR-45a302c73d": {
    "title": "Growing up in the digital classroom: Experiences of AI and EdTech in UK schools",
@@ -8086,11 +8097,11 @@
    },
    "childIsTheSubject": true,
    "studyId": "GDC-RR-9a82e5d5b3",
-   "version": 29,
+   "version": 40,
    "firstFound": "2026-11-17T09:21:23.223Z",
-   "lastChecked": "2026-11-18T11:39:35.335Z",
-   "changeReason": "APPROVAL: PASS",
-   "changedBy": "radar:pipeline",
+   "lastChecked": "2026-12-01T09:24:07.986Z",
+   "changeReason": "v2 approved by Justin: \"Complete all waiting\", then ticked \"059, 061, 067 v2\" (1 December 2026)",
+   "changedBy": "justin",
    "dossier": {
     "studyId": "GDC-RR-9a82e5d5b3",
     "checkedAt": "2026-11-17T09:27:01.529Z",
@@ -8269,9 +8280,9 @@
    "editorialPriority": "BANK",
    "gate": {
     "verdict": "PASS",
-    "stage": "APPROVAL",
+    "stage": "DRIVE SAVE",
     "reasons": [],
-    "at": "2026-11-18T11:39:35.332Z"
+    "at": "2026-12-01T09:23:58.279Z"
    },
    "gdcPostNumber": "061",
    "handoff": {
@@ -8286,30 +8297,28 @@
    },
    "pack": {
     "file": "content/research-register/packs/pack-GDC-RR-9a82e5d5b3.json",
-    "submittedAt": "2026-11-17T13:26:44.904Z",
+    "submittedAt": "2026-12-01T09:22:09.093Z",
     "sourceCommit": "a1c213acb9a6aa7409d5d5953c210a397514f1bd",
-    "gdcPostNumber": "061",
-    "digest": "f958e74b716da868",
-    "driveFile": "1ORTqKfr_dZ4-4zXImMrJLScHyRjDXUufMM5A_NdadhY__pack.txt"
+    "gdcPostNumber": "061"
    },
    "packQa": {
     "verdict": "PASS",
-    "checked": 30,
+    "checked": 34,
     "failedCount": 0,
     "failures": [],
-    "checkedAt": "2026-11-17T13:26:44.898Z"
+    "checkedAt": "2026-12-01T09:22:09.085Z"
    },
    "packReview": {
     "verdict": "PASS",
-    "notes": "ChatGPT got the substance right: every figure is cleared, the 43.3 percent is never called the share of conversations that went wrong, the preprint, simulation, AI judge and developer model limits are all stated, no company is named, the first comment meets the strongest objection, and Instagram, Facebook, newsletter and Reel were rightly declined. Claude edited the LinkedIn post only, as v2: added the proof path (the schools lesson on AI companions, essential question It talks like it knows me. Does it?, supabase/migrations/282), cut two not this but that shapes, and loosened the sentence rhythm (spread 50 to 64 percent against his 79). Argument, order and the takeaway are ChatGPT's. The editor and the reviewer are the same; the mechanical checks are independent; whether it sounds like Justin is his to judge. Visual: research card still and 14 second motion, built from the pack CARD TEXT, gate and every frame check passed.",
-    "reviewedBy": "Claude Code, directed run",
-    "reviewedAt": "2026-11-17T13:33:43.380Z"
+    "notes": "v2 of the approved post: invented reflection and fragment cut, repost ask dropped, ends on the two kitchen table questions with the comments line moved before them so the question is last. No figure changed. QA PASS.",
+    "reviewedBy": "Claude Code, 1 December 2026",
+    "reviewedAt": "2026-12-01T09:23:05.717Z"
    },
    "packDrive": {
     "verified": true,
-    "fileId": "1ORTqKfr_dZ4-4zXImMrJLScHyRjDXUufMM5A_NdadhY",
-    "level": "TEXT IDENTICAL",
-    "at": "2026-11-17T13:33:43.402Z"
+    "fileId": "18r8u2-kVYykYMwQcE2nvGAcOw9cjfDF-",
+    "level": "BYTE IDENTICAL",
+    "at": "2026-12-01T09:23:58.264Z"
    },
    "visualDecision": {
     "choice": "still image",
@@ -8381,8 +8390,21 @@
    ],
    "approval": {
     "approvedBy": "Justin",
-    "instruction": "approved 61 yses 54 gone out",
-    "approvedAt": "2026-11-18T11:39:35.310Z"
+    "instruction": "\"Complete all waiting\", then ticked \"059, 061, 067 v2\" (1 December 2026)",
+    "approvedAt": "2026-12-01T09:24:07.982Z",
+    "version": 2,
+    "previous": {
+     "approvedBy": "Justin",
+     "instruction": "approved 61 yses 54 gone out",
+     "approvedAt": "2026-11-18T11:39:35.310Z"
+    }
+   },
+   "voiceReview": {
+    "verdict": "PASS",
+    "notes": "Guard PASS (npm run ai-tells on the v2 post). Openings, endings and house tics: none against the last posts. Ten checks 1 to 10 PASS (backlog review 26 Nov; family captions reviewed 30 Nov). Read aloud PASS. Nothing changed in this pass.",
+    "by": "Claude Code, founder voice review",
+    "at": "2026-12-01T09:23:05.745Z",
+    "packVersion": "2026-12-01T09:22:09.093Z"
    }
   },
   "GDC-RR-5577da5988": {
@@ -9921,7 +9943,7 @@
    "foundBy": [
     "europepmc"
    ],
-   "status": "EDITORIAL READY",
+   "status": "APPROVED",
    "relevanceScore": 7,
    "relevanceBand": "ADJACENT",
    "relevanceParts": {
@@ -9941,11 +9963,11 @@
     "until": "2026-11-19"
    },
    "studyId": "GDC-RR-553f7dc067",
-   "version": 13,
+   "version": 30,
    "firstFound": "2026-11-18T09:22:15.128Z",
-   "lastChecked": "2026-11-26T09:33:02.419Z",
-   "changeReason": "pack digest recorded so a rerun does not submit it twice",
-   "changedBy": "radar:daily",
+   "lastChecked": "2026-12-01T09:24:07.919Z",
+   "changeReason": "APPROVAL: PASS",
+   "changedBy": "radar:pipeline",
    "dossier": {
     "studyId": "GDC-RR-553f7dc067",
     "checkedAt": "2026-11-18T09:22:15.409Z",
@@ -10122,14 +10144,10 @@
    },
    "editorialPriority": "BANK",
    "gate": {
-    "verdict": "HOLD",
-    "stage": "QA",
-    "reasons": [
-     "the post says the source is in the comments: the first comment carries a link and the post never says so. One plain line: the paper is in the comments.",
-     "the CARD TEXT passes the research card gate: source is 74 characters, the most the card holds is 64; 64 words on the card. The most that can be read in the time is 55",
-     "the Evidence Reveal hooks are sound: 2 hook(s) found, three are asked for, one per line as TYPE: the hook; 0 marked CHOSEN, exactly one should be"
-    ],
-    "at": "2026-11-26T09:33:02.403Z"
+    "verdict": "PASS",
+    "stage": "APPROVAL",
+    "reasons": [],
+    "at": "2026-12-01T09:24:07.915Z"
    },
    "gdcPostNumber": "062",
    "handoff": {
@@ -10144,34 +10162,41 @@
    },
    "pack": {
     "file": "content/research-register/packs/pack-GDC-RR-553f7dc067.json",
-    "submittedAt": "2026-11-26T09:33:02.390Z",
+    "submittedAt": "2026-12-01T09:22:36.469Z",
     "sourceCommit": "bca36accd7a18b2b879e27e0f2ad7e007529b6a8",
-    "gdcPostNumber": "062",
-    "digest": "0bf2e83f5345d3f0",
-    "driveFile": "1xWGUQ4JigJWan5RJKR1WpbyshXBfsjq4InnLgDeJqXg__pack.txt"
+    "gdcPostNumber": "062"
    },
    "packQa": {
-    "verdict": "HOLD",
+    "verdict": "PASS",
     "checked": 34,
-    "failedCount": 3,
-    "failures": [
-     {
-      "check": "the post says the source is in the comments",
-      "why": "the first comment carries a link and the post never says so. One plain line: the paper is in the comments."
-     },
-     {
-      "check": "the CARD TEXT passes the research card gate",
-      "why": "source is 74 characters, the most the card holds is 64; 64 words on the card. The most that can be read in the time is 55"
-     },
-     {
-      "check": "the Evidence Reveal hooks are sound",
-      "why": "2 hook(s) found, three are asked for, one per line as TYPE: the hook; 0 marked CHOSEN, exactly one should be"
-     }
-    ],
-    "checkedAt": "2026-11-26T09:33:02.385Z"
+    "failedCount": 0,
+    "failures": [],
+    "checkedAt": "2026-12-01T09:22:36.464Z"
    },
-   "packReview": null,
-   "voiceReview": null
+   "packReview": {
+    "verdict": "PASS",
+    "notes": "v2 checked line by line against v1 and the 25 Nov Drive pack (content/packs/2026-11-30-catch-up/062-063/review.md): every figure identical, two invented reflections cut, source line added. Instagram and Facebook are the family captions written 30 Nov. Motion timings reworded without numbers. QA PASS.",
+    "reviewedBy": "Claude Code, 1 December 2026",
+    "reviewedAt": "2026-12-01T09:23:05.769Z"
+   },
+   "voiceReview": {
+    "verdict": "PASS",
+    "notes": "Guard PASS (npm run ai-tells on the v2 post). Openings, endings and house tics: none against the last posts. Ten checks 1 to 10 PASS (backlog review 26 Nov; family captions reviewed 30 Nov). Read aloud PASS. Nothing changed in this pass.",
+    "by": "Claude Code, founder voice review",
+    "at": "2026-12-01T09:23:05.795Z",
+    "packVersion": "2026-12-01T09:22:36.469Z"
+   },
+   "packDrive": {
+    "verified": true,
+    "fileId": "1LMHDyegWO00cEpQBvnGwOtDiI4WhCnDs",
+    "level": "BYTE IDENTICAL",
+    "at": "2026-12-01T09:23:58.293Z"
+   },
+   "approval": {
+    "approvedBy": "Justin",
+    "instruction": "\"Complete all waiting\", then ticked \"062 and 063 v2\" (1 December 2026)",
+    "approvedAt": "2026-12-01T09:24:07.892Z"
+   }
   },
   "GDC-RR-c4dc6c4532": {
    "title": "Low-dose atropine (0.01%) and visual discomfort: A clinic-based cohort linking pupil metrics, lighting context, and symptomatology in myopia control.",
@@ -11625,7 +11650,7 @@
    "foundBy": [
     "europepmc"
    ],
-   "status": "EDITORIAL READY",
+   "status": "APPROVED",
    "relevanceScore": 10,
    "relevanceBand": "ADJACENT",
    "relevanceParts": {
@@ -11643,11 +11668,11 @@
     "until": "2026-11-19"
    },
    "studyId": "GDC-RR-540fff2c03",
-   "version": 12,
+   "version": 28,
    "firstFound": "2026-11-19T09:35:09.220Z",
-   "lastChecked": "2026-11-26T09:33:02.305Z",
-   "changeReason": "pack digest recorded so a rerun does not submit it twice",
-   "changedBy": "radar:daily",
+   "lastChecked": "2026-12-01T09:24:07.951Z",
+   "changeReason": "APPROVAL: PASS",
+   "changedBy": "radar:pipeline",
    "dossier": {
     "studyId": "GDC-RR-540fff2c03",
     "checkedAt": "2026-11-19T09:35:09.549Z",
@@ -11807,14 +11832,10 @@
    },
    "editorialPriority": "BANK",
    "gate": {
-    "verdict": "HOLD",
-    "stage": "QA",
-    "reasons": [
-     "the post says the source is in the comments: the first comment carries a link and the post never says so. One plain line: the paper is in the comments.",
-     "every figure in the copy was cleared by the review: not cleared: 18, 19. Cleared figures are: 147 young people in the Netherlands aged 16 to 25 (average 20.4) donated their TikTok feed histories, about 6.7 million public videos, mostly from October 2023 to May 2026 | news, politics and societal issues made up a median of 5.34 percent of a feed, about 126 such videos a month for the typical person | a median of 98.4 percent of that news like content came from accounts the person did not follow, compared against the accounts they followed when they donated | on average 13.28 percent of news like content came from established news organisations, 63.85 percent from niche creators | hateful videos were a median of 2.21 percent of news like content, about 3 a month for the typical person; 5.44 percent of participants never came across one | 76.74 percent said social media was their main source of news",
-     "the Evidence Reveal hooks are sound: 2 hook(s) found, three are asked for, one per line as TYPE: the hook; 0 marked CHOSEN, exactly one should be"
-    ],
-    "at": "2026-11-26T09:33:02.289Z"
+    "verdict": "PASS",
+    "stage": "APPROVAL",
+    "reasons": [],
+    "at": "2026-12-01T09:24:07.947Z"
    },
    "gdcPostNumber": "063",
    "handoff": {
@@ -11829,34 +11850,41 @@
    },
    "pack": {
     "file": "content/research-register/packs/pack-GDC-RR-540fff2c03.json",
-    "submittedAt": "2026-11-26T09:33:02.276Z",
+    "submittedAt": "2026-12-01T09:22:46.337Z",
     "sourceCommit": "5bb2df0318dc86dcdd525a65011bd7d73ca8a0b7",
-    "gdcPostNumber": "063",
-    "digest": "93bfe306ffc7b368",
-    "driveFile": "1mjKPlmbspv0lMPmeBFeRyKh061hYk86o_0CjdTngDAE__pack.txt"
+    "gdcPostNumber": "063"
    },
    "packQa": {
-    "verdict": "HOLD",
+    "verdict": "PASS",
     "checked": 34,
-    "failedCount": 3,
-    "failures": [
-     {
-      "check": "the post says the source is in the comments",
-      "why": "the first comment carries a link and the post never says so. One plain line: the paper is in the comments."
-     },
-     {
-      "check": "every figure in the copy was cleared by the review",
-      "why": "not cleared: 18, 19. Cleared figures are: 147 young people in the Netherlands aged 16 to 25 (average 20.4) donated their TikTok feed histories, about 6.7 million public videos, mostly from October 2023 to May 2026 | news, politics and societal issues made up a median of 5.34 percent of a feed, about 126 such videos a month for the typical person | a median of 98.4 percent of that news like content came from accounts the person did not follow, compared against the accounts they followed when they donated | on average 13.28 percent of news like content came from established news organisations, 63.85 percent from niche creators | hateful videos were a median of 2.21 percent of news like content, about 3 a month for the typical person; 5.44 percent of participants never came across one | 76.74 percent said social media was their main source of news"
-     },
-     {
-      "check": "the Evidence Reveal hooks are sound",
-      "why": "2 hook(s) found, three are asked for, one per line as TYPE: the hook; 0 marked CHOSEN, exactly one should be"
-     }
-    ],
-    "checkedAt": "2026-11-26T09:33:02.272Z"
+    "failedCount": 0,
+    "failures": [],
+    "checkedAt": "2026-12-01T09:22:46.332Z"
    },
-   "packReview": null,
-   "voiceReview": null
+   "packReview": {
+    "verdict": "PASS",
+    "notes": "v2 checked line by line against v1 and the 25 Nov Drive pack: every figure identical, uncleared first comment date removed, source line added. Family Instagram and Facebook captions written 30 Nov; card date shortened to the month; hooks relabelled so one is CHOSEN. QA PASS.",
+    "reviewedBy": "Claude Code, 1 December 2026",
+    "reviewedAt": "2026-12-01T09:23:05.820Z"
+   },
+   "voiceReview": {
+    "verdict": "PASS",
+    "notes": "Guard PASS (npm run ai-tells on the v2 post). Openings, endings and house tics: none against the last posts. Ten checks 1 to 10 PASS (backlog review 26 Nov; family captions reviewed 30 Nov). Read aloud PASS. Nothing changed in this pass.",
+    "by": "Claude Code, founder voice review",
+    "at": "2026-12-01T09:23:05.844Z",
+    "packVersion": "2026-12-01T09:22:46.337Z"
+   },
+   "packDrive": {
+    "verified": true,
+    "fileId": "1-OVCcZZAqQrXoMPODxw69CfFniKijwLF",
+    "level": "BYTE IDENTICAL",
+    "at": "2026-12-01T09:23:58.351Z"
+   },
+   "approval": {
+    "approvedBy": "Justin",
+    "instruction": "\"Complete all waiting\", then ticked \"062 and 063 v2\" (1 December 2026)",
+    "approvedAt": "2026-12-01T09:24:07.930Z"
+   }
   },
   "GDC-RR-7687a92150": {
    "title": "How parents navigate toddler screen time under new recommendations: insights to inform digital intervention design",

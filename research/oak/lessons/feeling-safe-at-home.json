@@ -1,0 +1,442 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "power-in-relationships-when-do-i-feel-safe",
+ "unitTitle": "Power in relationships: When do I feel safe?",
+ "slug": "feeling-safe-at-home",
+ "title": "Feeling safe at home",
+ "summary": {
+  "lessonTitle": "Feeling safe at home",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/feeling-safe-at-home",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/feeling-safe-at-home",
+  "units": [
+   {
+    "unitSlug": "power-in-relationships-when-do-i-feel-safe",
+    "unitTitle": "Power in relationships: When do I feel safe?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "home",
+    "description": "the place or places where we live"
+   },
+   {
+    "keyword": "special",
+    "description": "unlike anything else"
+   },
+   {
+    "keyword": "support",
+    "description": "to provide help and encouragement to others"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "All types of homes are important."
+   },
+   {
+    "keyLearningPoint": "Each home is special and different."
+   },
+   {
+    "keyLearningPoint": "Some children have one home, some have two homes."
+   },
+   {
+    "keyLearningPoint": "Homes can be houses, flats, bungalows, caravans or boats."
+   },
+   {
+    "keyLearningPoint": "The people we live with should support us and keep us safe."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Everyone's home is the same.",
+    "response": "Although all of our homes have something in common, each home is unique."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe my home and explain what makes it special.",
+  "teacherTips": [
+   {
+    "teacherTip": "Avoid using the term 'normal', as the makeup of homes is very different. Many children will share rooms and have multiple adults living with them and this does not mean their home is unsafe or inadequate."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "different"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "not the same as something else"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "safe"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that won't hurt us"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "care"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to be kind to someone"
+      }
+     }
+    ]
+   },
+   {
+    "question": "A safe place is where ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "you can play",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "you feel sad",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "you feel worried",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "you can be yourself",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Who looks after us in safe places?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "strangers",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "teachers",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "parents and carers",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "younger siblings",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We need lots of toys to feel well.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We need lots of clothes to feel safe.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We need support to feel safe and well.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We need healthy food, clean water and rest to feel well.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "When we don't feel safe, we might:",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "have a tummy ache",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "want to play, explore and talk to others",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "sleep well at night",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "feel like crying",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match the example to who it shows is supporting the person.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "friend"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "\"Aisha supports me by helping me solve a Maths problem.\""
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "family"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "\"My dad always cheers me up when I'm feeling down.\""
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "school staff"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "\"My teaching assistant helps me with feeling more confident.\""
+      }
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "home"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the place or places where we live"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "special"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "unlike anything else"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "support"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to provide help and encouragement to others"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Each home is ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "important",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the same",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "special",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "not important",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Where do some people live?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "in flats",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "at school",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "in houses",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "in bungalows",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "in shops",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What makes our homes special?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the people we live with",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the size of our home",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "places in our home that are important to us",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the number of toys we have",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Some children have one home, some have two homes.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "The people we live with should support us and keep us safe.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Everyone's home is the same with no differences.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Everyone only has one place they call home.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the type of home to the correct description.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "house"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "has more than one floor with stairs"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "flat"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "is part of a bigger building"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "bungalow"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "has one floor and no stairs"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "caravan"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "has wheels and can be moved from place to place"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}
