@@ -213,6 +213,11 @@ Justin: "approve 060 v2". v2 replaces v1 as the approved text; founder voice rev
 - Search Console flagged "Excluded by noindex" on the five try a lesson pages, which were noindex on purpose from 26 November. A check of all 602 sitemap pages found none of them noindex.
 - Justin chose to index them: a real lesson is what a parent or teacher searching the topic should find, and it helps the schools channel. They now use pageMetadata (canonical) and are in the sitemap. A module that fails to load stays noindex.
 
+## 30 November 2026: weekly search, the stage check's first step on the page
+
+- Justin's chosen fix: every guide asks the age as chips (4 to 16), every phone and screen time age page asks the worry; a tap opens /starter-pack past question one. Plain links, nothing stored (components/stage-check/OnPageCheck.tsx).
+- App pages had 221 views and guides 1 this week, so the guide links on app pages moved up from the foot of More on this to their own section.
+- Search sessions reaching /starter-pack rose from 4 to 10 percent after PR 1733. AI: cited 0 of 30, named 0 of 30, as on 28 November. Plan: plans/seo/2026-11-30-plan.md.
 ### 30 November 2026: content catch-up (PR 1779)
 GDC 081 to 086 claimed. App safety week handoff corrected: automatic publishing OFF (the 23 Nov handoff said on), app count twenty to 46, v2 needs Justin's renewed approval; old Drive handoff marked SUPERSEDED. New: 084 Roblox (21 Dec), 085 parental controls (23 Dec), 086 phone free schools (January reserve), 062/063 family captions, newsletter 13 Dec draft, three carousels. Fix: a RESERVE post in the completion queue was draftable once complete; post-manifest now blocks it, with a test.
 

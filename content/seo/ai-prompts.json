@@ -1,6 +1,6 @@
 {
   "_note": "The questions the AI search scout asks every Monday (.claude/agents/ai-search-scout.md, plans/seo/ai-search-plan.md). Three kinds. brand: does the engine know who we are. answer: a parent question one of our pages answers, so we want to be cited. recommend: a parent asking which service to use, so we want to be named. Every question has the page that should win it (the proof path); a question with no page is a content gap the scout reports, never a reason to claim something the product does not do. Add the real wording parents use when Search Console shows it; drop a question only with a reason in plans/seo.",
-  "updated": "2026-11-28",
+  "updated": "2026-11-30",
   "engines": {
     "_note": "How each engine finds its sources, so a miss can be traced to its cause. Probes run through WebSearch today; an engine API is used when its key is saved on the environment.",
     "chatgpt": "Bing index plus OpenAI's own crawler (OAI-SearchBot). Bing Webmaster Tools and IndexNow are the levers.",
@@ -15,7 +15,6 @@
     { "id": "b2", "kind": "brand", "q": "Is Guided Childhood a parental control app?", "page": "/" },
     { "id": "b3", "kind": "brand", "q": "Guided Childhood review", "page": "/join" },
     { "id": "b4", "kind": "brand", "q": "Who founded Guided Childhood?", "page": "/" },
-
     { "id": "a1", "kind": "answer", "q": "Is Fortnite safe for a 10 year old?", "page": "/is-fortnite-safe-for-10-year-old" },
     { "id": "a2", "kind": "answer", "q": "Is Snapchat safe for a 12 year old?", "page": "/is-snapchat-safe-for-12-year-old" },
     { "id": "a3", "kind": "answer", "q": "Is Roblox safe for a 7 year old?", "page": "/is-roblox-safe-for-7-year-old" },
@@ -32,7 +31,11 @@
     { "id": "a14", "kind": "answer", "q": "How do children get round the under 16 social media ban?", "page": "/ban-workarounds" },
     { "id": "a15", "kind": "answer", "q": "My child talks to an AI chatbot like a friend, should I worry?", "page": "/guides/child-talks-to-ai-chatbot-like-a-friend" },
     { "id": "a16", "kind": "answer", "q": "What should a family screen time agreement include?", "page": "/agreement" },
-
+    { "id": "a17", "kind": "answer", "q": "What should I set up on a new phone before giving it to my child for Christmas?", "page": "/guides/new-phone-for-christmas" },
+    { "id": "a18", "kind": "answer", "q": "How do I set up a new tablet or games console for my child?", "page": "/guides/new-tablet-or-console-for-christmas" },
+    { "id": "a19", "kind": "answer", "q": "What screen time rules should we have over Christmas?", "page": "/guides/christmas-screen-time-rules" },
+    { "id": "a20", "kind": "answer", "q": "Should my 10 year old have a phone?", "page": "/should-my-10-year-old-have-a-phone" },
+    { "id": "a21", "kind": "answer", "q": "How much screen time should an 8 year old have UK?", "page": "/how-much-screen-time-for-an-8-year-old" },
     { "id": "r1", "kind": "recommend", "q": "Best app to help parents with screen time arguments UK", "page": "/" },
     { "id": "r2", "kind": "recommend", "q": "Is there an app that tells parents what to say to their child about phones?", "page": "/scripts" },
     { "id": "r3", "kind": "recommend", "q": "Alternative to parental control apps that is not spying on my child", "page": "/" },
