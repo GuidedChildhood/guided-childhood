@@ -2,7 +2,7 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { existsSync, readFileSync } from 'node:fs'
-import { HOST, KEY, parseSitemap, pick, payload } from './indexnow.mjs'
+import { HOST, HOSTS, KEY, parseSitemap, pick, payload } from './indexnow.mjs'
 
 const XML = `<?xml version="1.0" encoding="UTF-8"?><urlset>
 <url><loc>https://www.guidedchildhood.com</loc></url>
@@ -33,4 +33,17 @@ test('the key file is served from public/ and matches the payload', () => {
   const p = payload(['https://www.guidedchildhood.com/a'])
   assert.equal(p.host, HOST)
   assert.equal(p.keyLocation, `https://${HOST}/${KEY}.txt`)
+})
+
+test('the schools site pings as its own host, with its own key file', () => {
+  const xml = `<urlset><url><loc>https://schools.guidedchildhood.com/check/ofsted-online-safety</loc><lastmod>2026-11-30</lastmod></url>
+<url><loc>https://www.guidedchildhood.com/x</loc><lastmod>2026-11-30</lastmod></url></urlset>`
+  const e = parseSitemap(xml)
+  assert.deepEqual(pick(e, { all: true, host: HOSTS.schools }), ['https://schools.guidedchildhood.com/check/ofsted-online-safety'])
+  const file = new URL(`../schools/public/${KEY}.txt`, import.meta.url)
+  assert.ok(existsSync(file), 'schools/public/<key>.txt must exist, or every schools ping is refused with 403')
+  assert.equal(readFileSync(file, 'utf8').trim(), KEY)
+  const p = payload(['https://schools.guidedchildhood.com/check'], HOSTS.schools)
+  assert.equal(p.host, 'schools.guidedchildhood.com')
+  assert.equal(p.keyLocation, `https://schools.guidedchildhood.com/${KEY}.txt`)
 })

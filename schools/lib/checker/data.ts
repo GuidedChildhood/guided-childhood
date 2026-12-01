@@ -82,3 +82,26 @@ export async function getRequirements(): Promise<Requirement[]> {
     return (data ?? []) as Requirement[]
   } catch { return [] }
 }
+
+/** For the area pages (app/check/area/[slug]): how many open schools the
+ *  checker holds in one local authority, by phase. Counts only, never a name,
+ *  never an inspection: those pages rank nothing and grade nothing, and
+ *  scripts/check-schools-checker-seo.mjs keeps inspections out of them.
+ *  Null when the directory is empty or the read fails, so the page falls back
+ *  to the sourced figures in lib/checker/guides.ts. */
+export async function countAreaSchools(la: string): Promise<{ total: number; byPhase: { phase: string; count: number }[] } | null> {
+  try {
+    const { data, error } = await db.schema('schools').from('school_directory')
+      .select('phase').eq('la_name', la).eq('is_open', true).limit(1000)
+    if (error) { console.error('[checker] area count:', error.message); return null }
+    const rows = (data ?? []) as { phase: string | null }[]
+    if (rows.length === 0) return null
+    const counts = new Map<string, number>()
+    for (const r of rows) {
+      const p = r.phase || 'Other'
+      counts.set(p, (counts.get(p) ?? 0) + 1)
+    }
+    const byPhase = [...counts.entries()].map(([phase, count]) => ({ phase, count })).sort((a, b) => b.count - a.count)
+    return { total: rows.length, byPhase }
+  } catch { return null }
+}
