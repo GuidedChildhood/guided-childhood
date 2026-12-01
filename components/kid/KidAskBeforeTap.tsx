@@ -244,16 +244,19 @@ function AnswerView({ a, state, onTell, theme, token, fromBox = false }: { a: Ta
         </p>
       )}
 
-      {/* The Friend's first line, as a speech bubble. */}
-      <div style={{ ...EDGE, padding: '16px 18px', marginBottom: '14px' }}>
-        <p style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-lg)', color: INK, lineHeight: 1.35, margin: 0 }}>{a.headline}</p>
-      </div>
-
+      {/* First, before anything else, since 1 December 2026: with the Tell
+          button pinned, the smallest phone has room for one block above it,
+          and "You are not in trouble" is the one a child must not miss. */}
       {lead && (
         <div data-not-in-trouble style={{ background: CRAYON.green, border: `2px solid ${INK}`, borderRadius: 'var(--radius-card)', padding: '14px 18px', marginBottom: '14px' }}>
           <p style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-xl)', color: INK, lineHeight: 1.2, margin: 0 }}>{lead}</p>
         </div>
       )}
+
+      {/* The Friend's first line, as a speech bubble. */}
+      <div style={{ ...EDGE, padding: '16px 18px', marginBottom: '14px' }}>
+        <p style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-lg)', color: INK, lineHeight: 1.35, margin: 0 }}>{a.headline}</p>
+      </div>
 
       <ol style={{ listStyle: 'none', padding: 0, margin: '0 0 18px' }}>
         {rest.map((s, i) => (
@@ -277,18 +280,35 @@ function AnswerView({ a, state, onTell, theme, token, fromBox = false }: { a: Ta
           </p>
         </div>
       ) : (
-        <div style={{ marginBottom: '18px' }}>
+        // PINNED (Justin, 1 December 2026): on a small phone the button sat
+        // under the steps, past the first screen, so a child had to scroll to
+        // find the one thing to do. Sticky, not fixed: it rides just above the
+        // tab bar (--kid-tabs-h, published by KidTabBar) while the steps are
+        // read, then settles into its own place in the page, so it never
+        // covers Childline or Report Remove underneath.
+        // A fragment, not a wrapper: sticky only moves inside its parent, so
+        // the button's parent has to be the whole answer, not this block.
+        <>
           <p style={{ fontSize: 'var(--text-base)', color: theme.inkSoft, lineHeight: 1.5, margin: '0 0 10px', textAlign: 'center' }}>{a.tellHint}</p>
-          <button type="button" data-tell onClick={onTell} disabled={state === 'sending'}
-            style={{ width: '100%', minHeight: 68, background: HAPPY.butter, color: INK, border: `2px solid ${INK}`, borderRadius: 16, boxShadow: `0 5px 0 ${INK}`, fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-xl)', cursor: state === 'sending' ? 'wait' : 'pointer' }}>
-            {state === 'sending' ? 'Telling them…' : fromBox ? 'Show my grown up' : 'Tell my grown up'}
-          </button>
+          {/* Only the button is pinned, so on the smallest phone it takes one
+              thumb's height and leaves the Friend's words and "You are not
+              in trouble" readable above it. */}
+          <div data-tell-bar style={{
+            position: 'sticky', bottom: 'calc(var(--kid-tabs-h, 0px) + 8px)', zIndex: 5,
+            borderRadius: 18, boxShadow: '0 -4px 14px rgba(26, 26, 46, 0.12)',
+          }}>
+            <button type="button" data-tell onClick={onTell} disabled={state === 'sending'}
+              style={{ width: '100%', minHeight: 64, background: HAPPY.butter, color: INK, border: `2px solid ${INK}`, borderRadius: 16, boxShadow: `0 5px 0 ${INK}`, fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-xl)', cursor: state === 'sending' ? 'wait' : 'pointer' }}>
+              {state === 'sending' ? 'Telling them…' : fromBox ? 'Show my grown up' : 'Tell my grown up'}
+            </button>
+          </div>
           {state === 'failed' && (
             <p role="alert" style={{ fontSize: 'var(--text-base)', color: theme.ink, fontWeight: 700, lineHeight: 1.5, margin: '10px 0 0', textAlign: 'center' }}>
               That did not send. Go and find your grown up, or tap again.
             </p>
           )}
-        </div>
+          <div aria-hidden style={{ height: 18 }} />
+        </>
       )}
 
       {a.help.length > 0 && (
