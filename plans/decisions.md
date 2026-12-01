@@ -32,14 +32,12 @@ when `npm run context-guard` says this file is over budget. Nothing is deleted.
 | `plans/decisions-archive/2026-08.md` | 2026-08-01 to 2026-08-30 | 155 |
 | `plans/decisions-archive/2026-09.md` | 2026-09-01 to 2026-09-30 | 297 |
 | `plans/decisions-archive/2026-10.md` | 2026-10-01 to 2026-10-22 | 128 |
-| `plans/decisions-archive/2026-11.md` | 2026-11-01 to 2026-11-28 | 214 |
+| `plans/decisions-archive/2026-11.md` | 2026-11-01 to 2026-11-29 | 216 |
 
 ## The last 120 decisions
 
 Titles only. Open the archive at the line number in its own index for the full entry.
 
-- 2026-11-14 · 14 November 2026: James Smith on lead magnets, weighed · `plans/decisions-archive/2026-11.md`
-- 2026-11-14 · 14 November 2026: the child film inventory (Prompt D) · `plans/decisions-archive/2026-11.md`
 - 2026-11-14 · 14 November 2026: the first WhatsApp group pack, and the August briefing no longer stands alone · `plans/decisions-archive/2026-11.md`
 - 2026-11-14 · 14 November 2026: the pathway is ready page, in pictures · `plans/decisions-archive/2026-11.md`
 - 2026-11-14 · 14 November 2026: Tell us about your child, asked after joining · `plans/decisions-archive/2026-11.md`
@@ -158,24 +156,12 @@ Titles only. Open the archive at the line number in its own index for the full e
 - 2026-11-28 · 28 November 2026: "Is this OK?" from a screenshot · `plans/decisions-archive/2026-11.md`
 - 2026-11-28 · 28 November 2026: "Something happened", the bad night entry · `plans/decisions-archive/2026-11.md`
 - 2026-11-28 · 28 November 2026: app check before they download · `plans/decisions-archive/2026-11.md`
+- 2026-11-29 · 29 November 2026: a founder's SEO playbook, weighed · `plans/decisions-archive/2026-11.md`
+- 2026-11-29 · 29 November 2026: the RSHE scheme that goes home, Phase 1 · `plans/decisions-archive/2026-11.md`
 
 ## Not yet rolled (the last 2 days, in full)
 
 <!-- roll:index:end -->
-
-## 29 November 2026: a founder's SEO playbook, weighed
-
-- Justin shared a Starter Story interview about a tracker app growing through Google, with no paid ads, and asked to build every SEO idea from it. It went through the feedback filter, and the verdict table is in plans/2026-11-29-seo-transcript-weighed.md.
-- The biggest idea, a tool in the article, is adopted: the first step of the stage check now sits on guides and age pages (its own PR). A weekly question miner (.claude/agents/seo-question-miner.md) finds questions parents repeat on Mumsnet and Reddit, plus a monthly competitor sitemap gap.
-- A link check of all 602 pages found 0 broken links; four unlinked pages are now in the home footer.
-- Adapted rather than adopted: paid tools such as SEMrush (public sitemaps instead) and Google Trends (Search Console instead). Bing, structured data and AI drafting with checks were already built.
-
-## 29 November 2026: the RSHE scheme that goes home, Phase 1
-
-- Justin: the schools headline is "The RSHE scheme that goes home". He approved a class level weekly pick that holds no child data, and Phase 1.
-- What was built is simpler than the plan. The 37 lessons already carry parent notes, and teachers already mark lessons delivered with the class names. So a delivered lesson now reaches that school's families on Home the same week: what the class learned, and the question for tea.
-- Migration 410 was applied on "Migrate": share_ref on lesson_records and school_links, plus class_this_week(). A lesson shows only after the class has had it. PR 1758.
-- Also merged: the habit fixes (day 3 "did you try the words", "when will you say it", a first win on setup) and the RSHE posts 068 to 073, all in PR 1743.
 
 ## 30 November 2026: Monday LinkedIn pass, two reserve posts from the government's own children's survey
 
@@ -201,6 +187,7 @@ Titles only. Open the archive at the line number in its own index for the full e
 - Justin approved F. The child's Planet Friend offers six worries (scam, photo, stranger, mean, upset, download). Each one gives a reviewed answer per stage from the database (30 rows, migration 412) and one Tell my grown up button. It is not AI chat: no text box, no model, so no flag was needed.
 - The photo rule is held by test and restored by code: photo, stranger and mean always open with "You are not in trouble", then stop replying, do not send anything, keep it, tell a grown up now. Childline is shown at every stage, Report Remove from Explorer up.
 - What is kept: which worry and when, only on Tell, only the parent sees it, deleted after 30 days (Justin, 30 November: nothing reads an alert after 72 hours). The privacy policy and the child's privacy note are updated. The alert leads the parent's bell and Home and opens the B playbook. The feature is not behind the paywall. PR 1770.
+
 ## 30 November 2026: the sample lesson gets real fakes and Orbit's voice
 
 - The review against Oak and the French lessons (plans/2026-11-30-lesson-power-review.md) found we beat Oak on motion and home, and trail the French lessons on sound, not animation. The real gap: ks3-12 asked "real or made?" about evidence shown as emoji.
@@ -227,17 +214,20 @@ Justin: "approve 060 v2". v2 replaces v1 as the approved text; founder voice rev
 
 ### 30 November 2026: content catch-up (PR 1779)
 GDC 081 to 086 claimed. App safety week handoff corrected: automatic publishing OFF (the 23 Nov handoff said on), app count twenty to 46, v2 needs Justin's renewed approval; old Drive handoff marked SUPERSEDED. New: 084 Roblox (21 Dec), 085 parental controls (23 Dec), 086 phone free schools (January reserve), 062/063 family captions, newsletter 13 Dec draft, three carousels. Fix: a RESERVE post in the completion queue was draftable once complete; post-manifest now blocks it, with a test.
+
 ## 30 November 2026: DiGi model trial runs on GitHub; keep Fable 5.1 for now
 
 - The trial now runs from Actions with the repo's own key (Mondays, on demand, and on PRs touching DiGi's prompt or cases), so it needs no founder login. PR 1773.
 - Fair run, with room to think: Fable 5.1 27/30, 2 breaches, 91%; Fable 5.2 28/30, 1 breach, 91%. Verdict KEEP: the rule refuses any candidate breach. Both breached on the same made up citation case, which the three anti fabrication rules approved today target. Rerun next Monday with them live.
 - Before any switch: the live chat cap (1600 tokens) must grow, because 5.2 thinks longer and spent a 1200 cap on thinking alone in 14 of 30 cases.
 - Weekly board: three learned rules approved, 13 platform cards published (169 family cards), the ban date now attributed (PR 1777).
+
 ## 30 November 2026: DiGi final plan approved; the evals now send the live prompt
 
 - After a read only investigation (game invite, "he says" vs "I checked"), Justin approved plans/2026-12-digi-final-plan.md: six weeks, one PR a day. Problem map plus Casebook feed chat, Try DiGi, SEO, email, push and posts, all ending at the stage check.
 - Rulings: a calibrated yes with named conditions is a pathway, not an allow. Try DiGi starts as approved chip answers. The system checks the privacy wording for personalised emails in week 4.
 - Day 1: the weighing rules moved to lib/digi/precedence.ts (live prompt byte identical), and the evals now send them plus the tool rules at chat effort. Until now Monday scored a slightly different DiGi from the one parents get.
+
 ## 30 November 2026: the stage check's first question, on the search pages
 
 - Justin's fix one for the week (plans/seo/2026-11-23-plan.md). Every guide now asks "How old is your child?" under its answer, as age buttons 4 to 16; the 19 phone and screen time age pages ask four worries in place of their early button (EarlyCheck, removed).
@@ -251,6 +241,7 @@ Justin approved the safer version. A box on Ask before you tap; DIGI_MODEL only 
 - The safety reviewer (lib/digi/safety.ts) and the rubric grader (lib/digi/evals.ts) now use structured outputs, so their JSON is held to a schema instead of fished out of text with a regex.
 - Fixed on the way: when the model reviewer gave no verdict, the reply counted as clean and lexical flags were downgraded. Now no verdict keeps the lexical flags at full severity, with a grader_unavailable note. Caps raised (4000 and 2000) because thinking counts against them.
 - Evals only; nothing a parent sees changes. The weekly tester's lens grader still uses the regex, a follow up.
+
 ## 30 November 2026: the After school list
 
 - Justin approved it ("all needs to be wired in"). /dashboard/quests/after-school: child tabs, one add box, Homework and Home chips, Add for everyone, a fridge A4 per child with a QR code, and a photo of the chart read into proposed ticks. PR 1789, no migration.
@@ -292,6 +283,12 @@ Justin approved the safer version. A box on Ask before you tap; DIGI_MODEL only 
 ### 1 December 2026: GDC 081, 082, 083 v2 approved
 Justin: "approve 081 082 083 v2". The app safety week posts replace v1 (app count 46). Queue APPROVED, manifest draftable and schedulable at 14, 16, 18 Dec 08:00, automatic publishing off. Approved Metricool handoff in the Approval Desk; the HOLD version marked superseded.
 
+## 1 December 2026: the free schools Requirement checker, Phase 1 (draft, not live)
+
+- Justin's five calls (spec section 13): no old Ofsted grade for previous framework schools; the five LAs; schools.guidedchildhood.com/check; monthly digest only (Phase 3); parent sign up waits for Phase 4.
+- Built: /check search, /check/<urn> checklist (noindex), neutral Ofsted panel in Ofsted's words, browser only ticks, print, email the PDF through a new letterbox (schools.checker_requests) drained by the invoice-requests cron, double opt in for rule changes. Migration 421. No AI, no monitoring.
+- The register CSV stays verbatim; data/schools-checker/register-overrides.json holds every editorial choice, including the toolkit correction (the SEND line is not a general line). Five low confidence rows are held back until Justin reviews them.
+- Mailchimp is off for checker subscribers unless CHECKER_MAILCHIMP_TAG is set: that audience runs the pilot funnel, which they did not ask for. PR 1802.
 ## 1 December 2026, the migration ledger and the files agree again
 
 Justin: "reconcile the migrations properly." A 411 collision was the symptom;

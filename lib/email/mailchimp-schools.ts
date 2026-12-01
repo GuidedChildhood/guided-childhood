@@ -103,3 +103,29 @@ export async function addSchoolToFunnel(contact: {
     return { ok: false, error: e instanceof Error ? e.message : 'Mailchimp could not be reached' }
   }
 }
+
+/** Turn one tag on or off for a school contact (the Requirement checker's
+ *  confirm and stop links, 1 December 2026). Turning on writes the member
+ *  first, as addSchoolToFunnel does; turning off never creates anyone, and a
+ *  member Mailchimp does not know is already untagged. Off until configured,
+ *  never throws. */
+export async function setSchoolTag(email: string, tag: string, active: boolean): Promise<FunnelResult> {
+  const key = (process.env.MAILCHIMP_API_KEY ?? '').trim()
+  const list = (process.env.MAILCHIMP_SCHOOLS_AUDIENCE_ID ?? '').trim()
+  if (!key || !list) return { skipped: 'Mailchimp is not configured for schools' }
+  const dc = dataCentre(key)
+  if (!dc) return { ok: false, error: 'MAILCHIMP_API_KEY does not end in a data centre such as -us21' }
+  const base = `https://${dc}.api.mailchimp.com/3.0/lists/${encodeURIComponent(list)}/members/${memberHash(email)}`
+  const headers = { Authorization: `Basic ${Buffer.from(`anystring:${key}`).toString('base64')}`, 'Content-Type': 'application/json' }
+  try {
+    if (active) {
+      const put = await fetch(base, { method: 'PUT', headers, body: JSON.stringify({ email_address: email.trim(), status_if_new: 'subscribed' }) })
+      if (!put.ok) return { ok: false, error: `Mailchimp refused the contact: HTTP ${put.status}` }
+    }
+    const res = await fetch(`${base}/tags`, { method: 'POST', headers, body: JSON.stringify({ tags: [{ name: tag, status: active ? 'active' : 'inactive' }] }) })
+    if (!res.ok && !(res.status === 404 && !active)) return { ok: false, error: `Mailchimp refused the tag: HTTP ${res.status}` }
+    return { ok: true }
+  } catch (e) {
+    return { ok: false, error: e instanceof Error ? e.message : 'Mailchimp could not be reached' }
+  }
+}
