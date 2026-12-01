@@ -87,7 +87,7 @@ export const NC_TAGS: NcTag[] = [
   T(D + 'the-importance-of-sufficient-good-quality-sleep-for-good-24b6e964', 'ks3-10-mood-and-screens', 'the phone charges outside the bedroom'),
   T(D + 'that-they-have-rights-in-relation-to-sharing-personal-data-cecc7d31', 'ks2-07-privacy-reputation', 'Your information, your say'),
 
-  // Wave 3 (migration 423, 1 December 2026).
+  // Wave 3 (migration 425, 1 December 2026; renumbered from 423, which the quest bonus holds).
   T(D + 'different-forms-of-media-and-sources-of-news-and-how-these-9069d51f', 'ks1-03-real-pretend-computer', 'Where does news come from?'),
 
   // Wave 2 (migration 424, 1 December 2026): the new KS2 lesson on news and sources.
