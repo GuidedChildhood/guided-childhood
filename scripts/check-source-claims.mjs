@@ -340,7 +340,7 @@ const CLAIMS = [
 // that matters: the class is told to pick anything they learned this week, and
 // the demonstration then fails in front of them.
 const FIELD_CLAIMS = [
-  [KS3_24, 'Keil', m => m.slides[17].body, null, 'works in steps',
+  [KS3_24, 'Keil', m => m.slides.find(s => s.heading === 'The explain it back test').body, null, 'works in steps',
    'the illusion is weak or absent for facts and procedures, so the pupil facing drill must name a mechanism'],
   // Was 'WORKS IN STEPS', and the note here used to say it was shouted on
   // purpose so seven year olds could not miss the constraint. E34 took the
