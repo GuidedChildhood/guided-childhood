@@ -14,6 +14,9 @@ import { isSituationKey, stepsWithRule, helpLinesFor, type SituationKey } from '
 //   /dev/ask-before-tap?stage=explorer         any stage slug
 //   /dev/ask-before-tap?open=photo             land on one answer
 //   /dev/ask-before-tap?open=photo&told=1      after Tell my grown up
+//   /dev/ask-before-tap?box=1                  with Tell me what is happening (feature G)
+//   /dev/ask-before-tap?box=1&open=photo&from=box   the answer the box found
+//   /dev/ask-before-tap?box=1&none=1           the box could not tell
 //
 // Tell my grown up posts to the real route with a fixture token and fails,
 // which shows the did not send line.
@@ -32,7 +35,7 @@ function answersFor(stage: string): TapAnswer[] {
   })
 }
 
-export default async function AskBeforeTapFixture({ searchParams }: { searchParams: Promise<{ stage?: string; open?: string; told?: string; accent?: string }> }) {
+export default async function AskBeforeTapFixture({ searchParams }: { searchParams: Promise<{ stage?: string; open?: string; told?: string; accent?: string; box?: string; from?: string; none?: string }> }) {
   const q = await searchParams
   const st = STAGES.find(s => s.name.toLowerCase() === q.stage) ?? STAGES[1]
   const slug = st.name.toLowerCase()
@@ -47,6 +50,9 @@ export default async function AskBeforeTapFixture({ searchParams }: { searchPara
       theme={{ bg: t.bg, ink: t.ink, inkSoft: t.inkSoft, inkMuted: t.inkMuted, panel: t.panel, panelBorder: t.panelBorder, shadow: t.shadow }}
       initialOpen={isSituationKey(q.open) ? q.open : null}
       initialTold={q.told === '1'}
+      askBox={q.box === '1'}
+      initialFromBox={q.from === 'box'}
+      initialNone={q.none === '1'}
     />
   )
 }
