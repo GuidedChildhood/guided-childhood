@@ -100,7 +100,7 @@ export default function AddRoutine() {
 
   return (
     <div style={{ maxWidth: 620, margin: '0 auto', padding: '22px 20px 48px' }}>
-      <Link href="/dashboard/quests/manage" style={{ display: 'inline-flex', alignItems: 'center', gap: 6, minHeight: 44, fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', textDecoration: 'none', fontFamily: 'var(--font-mono)', letterSpacing: '0.04em', margin: '-10px 0 6px' }}>
+      <Link href="/dashboard/quests/after-school" style={{ display: 'inline-flex', alignItems: 'center', gap: 6, minHeight: 44, fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', textDecoration: 'none', fontFamily: 'var(--font-mono)', letterSpacing: '0.04em', margin: '-10px 0 6px' }}>
         ← Manage jobs
       </Link>
 
@@ -214,7 +214,7 @@ export default function AddRoutine() {
           adding a job are the same errand, so finishing one offers the other
           rather than leaving a parent to find their own way back. */}
       <Link
-        href="/dashboard/quests/manage"
+        href="/dashboard/quests/after-school"
         className="btn btn-outline"
         style={{ display: 'flex', justifyContent: 'center', marginTop: 22, padding: '15px 20px', fontSize: 'var(--text-md)', textDecoration: 'none' }}
       >
