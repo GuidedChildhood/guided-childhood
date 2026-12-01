@@ -310,13 +310,25 @@ export function chartSizing(sections: ChartSection[], countdown = false, pills =
   // Measured on the sheet, in container widths: 73.5 is what the page has
   // left after the title, week line, pills, day row and footer; each headed
   // section costs 7. The bonus row has no header of its own.
-  const headed = sections.filter(s => s.key !== 'bonus').length
+  // The big picture chart has no section bars: they are words a child who
+  // cannot read walks past, and four of them took a third of the page from
+  // the drawings. A thicker line between the groups does the same job.
+  const groups = sections.filter(s => s.key !== 'bonus').length
+  // In headed sections: a bar is 8.6, the picture chart's line and gap 2.2.
+  const headed = picture ? groups * (2.2 / 8.6) : groups
   // A countdown week (sleeps to Christmas) gives a little room to that row.
   // Each bonus row is its own pink pill with a gap above it.
   const bonusRows = sections.find(s => s.key === 'bonus')?.rows.length ?? 0
-  let room = 71.5 - headed * 7 - (countdown ? COUNTDOWN_ROOM : 0) - Math.max(0, bonusRows - 1)
+  // MEASURED, NOT GUESSED (1 December 2026, evening). Everything on the
+  // sheet that is not a job row was measured across nine charts, in these
+  // same container widths: a headed section costs 8.6, not the 7 written
+  // here before, and the pills under the title 6.6, not 5.5. With four
+  // sections that was over six too generous, so the rows were squeezed
+  // shorter than the size their words were set for and two line names ran
+  // into the row below (Justin's screenshot of a nine job chart).
+  let room = 72 - headed * 8.6 - (countdown ? COUNTDOWN_ROOM : 0) - Math.max(0, bonusRows - 1)
     // The "last week" and photo streak pills under the title take a line.
-    - (pills ? 5.5 : 0)
+    - (pills ? 6.6 : 0)
   // THE BIG PICTURE CHART (Justin, 1 December 2026: "even bigger text, and
   // needs image, as he is 5 and can't fully read"). A child who cannot read
   // yet finds the job by its drawing, so the drawing is the row: up to twice

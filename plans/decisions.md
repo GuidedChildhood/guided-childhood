@@ -425,16 +425,15 @@ Justin: "move 067 to next week", then chose Mon 28 Dec 08:00 (the week of 14 Dec
 
 ## 1 December 2026: Print charts button on the Quests page
 
-- "To do today" has a Print charts button top right (Justin, from his phone). It opens every child's fridge chart with the print sheet up, the same door as Print everyone. Shown only when there is a child and a job.
-- Why: the chart row is last of five, so with three children it was cut off by the cap. No migration.
+- Print charts button top right of To do today, opens everyone's chart to print. PR 1854.
 
 ## 1 December 2026: the Safari print page no longer reads as logged out
 
-- /print/chart is opened in real Safari by the installed iPhone app, and Safari has no login. Its back link went to the dashboard, so it landed on the login screen. It is now a "Done, back to the app" button that closes the tab where Safari allows, with a line naming the iPhone's own back arrow. No dashboard link is left on that page. No migration.
+- /print/chart has no link to the dashboard (Safari has no login). PR 1855.
 
 ## 1 December 2026: every child's app code at the foot of To do today
 
-- "Their app code" row with a button per child, on the Quests To do today card (Justin could not find Olga's set up link). Each opens the same QR and link as Show the code. The handover card only ever names one child and goes once linked. The link call reuses the existing token, so nothing is reset. No migration.
+- A button per child opens their QR and link; the token is reused. PR 1856.
 
 ## 1 December 2026: the DiGi evals run by hand, the model trial monthly
 
@@ -465,3 +464,7 @@ against the plain titled apps in Search Console on 15 December.
 ## 1 December 2026: the big picture star chart
 
 - Per child switch "Big pictures" on the chart page for a child who cannot read yet: bigger drawing and words, one line foot. Migration 427 (children.chart_style, null is standard). PR 1867.
+
+## 1 December 2026: chart rows fit their words
+
+- Row room measured, not guessed; picture chart has a line where its section bars were; Safari print page says tap the top left arrow (no close button). PR 1868.

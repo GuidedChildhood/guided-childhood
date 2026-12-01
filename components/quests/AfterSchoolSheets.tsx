@@ -95,7 +95,7 @@ export default function AfterSchoolSheets({ sheets, week, back, autoPrint = fals
             {`Plain ${paper.page}${stars ? ': each chart, then its stars to cut out.' : ', one sheet each.'}`}
           </p>
         </div>
-        {withJobs.length > 0 && <PrintChartButton auto={autoPrint} safariPath={safariPath} />}
+        {withJobs.length > 0 && <PrintChartButton auto={autoPrint} safariPath={safariPath} shareHint={back === null} />}
       </div>
 
       {withJobs.length === 0 && (

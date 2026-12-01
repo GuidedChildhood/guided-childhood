@@ -6,6 +6,7 @@ import NavTabs from '@/components/dashboard/NavTabs'
 import NotificationsBell from '@/components/dashboard/NotificationsBell'
 import MobileTabBar from '@/components/dashboard/MobileTabBar'
 import OpenAtTheTop from '@/components/dashboard/OpenAtTheTop'
+import FixedBarKeeper from '@/components/dashboard/FixedBarKeeper'
 import RightNowButton from '@/components/rightnow/RightNowButton'
 import InstallPrompt from '@/components/pwa/InstallPrompt'
 import AppBadge from '@/components/pwa/AppBadge'
@@ -111,6 +112,7 @@ export default async function DashboardLayout({ children }: { children: React.Re
           side of Justin's phone. --tab-label-size is defined once in
           globals.css, capped against vw so the dial cannot lift it, and both
           rules now say the same thing. */}
+      <FixedBarKeeper />
       <style>{`
         body { zoom: 1; }
         .gc-dash > main, .gc-dash > header { zoom: 1.07; }
