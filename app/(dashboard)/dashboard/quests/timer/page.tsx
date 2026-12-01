@@ -4,6 +4,9 @@ import { sessionUser } from '@/lib/supabase/session'
 import { redirect } from 'next/navigation'
 import ParentDeviceTime from '@/components/quests/ParentDeviceTime'
 import ShareQrButton from '@/components/quests/ShareQrButton'
+import HappyIcon from '@/components/kid/HappyIcon'
+import { getStarBanks } from '@/lib/quests/bank'
+import { questDueToday } from '@/lib/quests/due'
 
 // The screen timer, on its own page.
 //
@@ -51,6 +54,40 @@ export default async function TimerPage() {
     .from('kid_links').select('child_id').eq('user_id', user.id)
   const alreadyLinked = (links ?? []).some(l => l.child_id === child?.id)
 
+  // TIME ALLOWED, FIRST (Justin, 1 December 2026: "super easy to run and see
+  // time allowed"). One row per child before anything else on the page: the
+  // minutes their agreed stars are worth right now, and whether a before
+  // screens job is still holding the timer. The same bank the spend route
+  // charges and the same gate the start route applies, read here so the
+  // answer is on screen before a parent touches a control. Best effort: if a
+  // read fails the page is simply the timer, as it was.
+  type Allowed = { id: string; name: string; minutes: number; stars: number; holding: number }
+  let allowed: Allowed[] = []
+  try {
+    const { data: everyone } = await supabase
+      .from('children').select('id, name, age_band').eq('parent_id', user.id).order('created_at')
+    const ids = (everyone ?? []).map(k => k.id as string)
+    if (ids.length > 0) {
+      const today = new Date().toISOString().slice(0, 10)
+      const [banks, { data: gated }, { data: doneToday }] = await Promise.all([
+        getStarBanks(supabase, user.id, ids, Object.fromEntries((everyone ?? []).map(k => [k.id as string, (k.age_band as string | null) ?? null]))),
+        supabase.from('family_quests').select('id, child_id, schedule, schedule_days')
+          .eq('user_id', user.id).eq('active', true).eq('blocks_screens', true),
+        supabase.from('quest_ticks').select('quest_id, child_id')
+          .eq('user_id', user.id).eq('status', 'approved').eq('tick_date', today),
+      ])
+      const done = new Set((doneToday ?? []).map(t => `${t.quest_id}|${t.child_id}`))
+      allowed = (everyone ?? []).map(k => {
+        const bank = banks.find(b => b.child_id === k.id)
+        const holding = (gated ?? []).filter(q =>
+          (q.child_id === k.id || q.child_id === null) && q.schedule !== 'once'
+          && questDueToday(q.schedule as string, (q.schedule_days as number[] | null) ?? null)
+          && !done.has(`${q.id}|${k.id}`)).length
+        return { id: k.id as string, name: (k.name as string) || 'Your child', minutes: bank?.minutes ?? 0, stars: bank?.balance ?? 0, holding }
+      })
+    }
+  } catch { allowed = [] }
+
   return (
     <div style={{ maxWidth: 620, margin: '0 auto', padding: '22px 20px 48px' }}>
       <Link href="/dashboard/quests" style={{ display: 'inline-flex', alignItems: 'center', gap: 6, minHeight: 44, fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', textDecoration: 'none', fontFamily: 'var(--font-mono)', letterSpacing: '0.04em', margin: '-10px 0 6px' }}>
@@ -67,6 +104,32 @@ export default async function TimerPage() {
             runs checks and records". */}
         Every screen goes through the timer. Your child asks on their app, or asks you and you start it here. Either way the jobs are checked, you both see the countdown, and the minutes count in the balance.
       </p>
+
+      {allowed.length > 0 && (
+        <section aria-label="Time allowed" style={{ background: 'var(--white)', border: 'var(--edge)', borderRadius: 'var(--radius-card)', boxShadow: 'var(--lift)', overflow: 'hidden', marginBottom: 18 }}>
+          <p className="eyebrow" style={{ margin: 0, padding: '12px 16px 4px' }}>Time allowed</p>
+          {allowed.map((k, i) => (
+            <div key={k.id} style={{ display: 'flex', alignItems: 'center', gap: 12, padding: '10px 16px 12px', borderTop: i === 0 ? 'none' : '1px solid var(--ink-light)' }}>
+              <span aria-hidden style={{ width: 44, height: 44, borderRadius: 'var(--radius-tile)', background: k.holding > 0 ? 'var(--butter-lt)' : 'var(--tint-green)', border: 'var(--edge)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
+                <HappyIcon name={k.holding > 0 ? 'lock' : 'tv'} size={28} />
+              </span>
+              <span style={{ flex: 1, minWidth: 0 }}>
+                <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', color: 'var(--ink)', lineHeight: 1.2 }}>
+                  {k.name}: {k.minutes} minute{k.minutes === 1 ? '' : 's'} ready
+                </span>
+                <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', lineHeight: 1.4 }}>
+                  {k.holding > 0
+                    ? `${k.holding} before screens job${k.holding === 1 ? '' : 's'} still to do today`
+                    : k.stars > 0 ? `From ${k.stars} star${k.stars === 1 ? '' : 's'} agreed this week. Good to go.` : 'No stars to spend yet this week. A job done earns some.'}
+                </span>
+              </span>
+              <Link href={`/dashboard/quests/after-school?child=${k.id}`} style={{ flexShrink: 0, minHeight: 44, display: 'inline-flex', alignItems: 'center', padding: '0 4px', fontFamily: 'var(--font-body)', fontWeight: 700, fontSize: 'var(--text-sm)', color: 'var(--terracotta-dark)', textDecoration: 'none' }}>
+                Jobs
+              </Link>
+            </div>
+          ))}
+        </section>
+      )}
 
       {child && !alreadyLinked && (
         <div style={{
@@ -93,11 +156,10 @@ export default async function TimerPage() {
           down. Every line is something the product really does: the cron in
           app/api/cron/device-time tells both phones and, at most twice a week,
           sends the parent the words; the balance is on /dashboard/stats. */}
-      <section aria-labelledby="timer-why" style={{ marginTop: 26, background: 'var(--white)', border: 'var(--edge)', borderRadius: 'var(--radius-card)', boxShadow: 'var(--lift)', padding: '18px 18px 16px' }}>
-        <p className="eyebrow" style={{ marginBottom: 3 }}>Why it is worth it</p>
-        <h2 id="timer-why" style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-xl)', letterSpacing: '-0.02em', lineHeight: 1.15, margin: '0 0 12px' }}>
-          Use the timer every time
-        </h2>
+      <details style={{ marginTop: 26, background: 'var(--white)', border: '1px solid var(--border)', borderRadius: 'var(--radius-card)', padding: '4px 16px 12px' }}>
+        <summary style={{ minHeight: 48, display: 'flex', alignItems: 'center', cursor: 'pointer', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-md)', color: 'var(--ink)' }}>
+          Why use the timer every time
+        </summary>
         <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gap: 12 }}>
           {[
             ['The clock says stop, not you', 'When time is up, their own device tells them as well as you. The argument is with the timer, which is much easier to accept.'],
@@ -113,7 +175,7 @@ export default async function TimerPage() {
             </li>
           ))}
         </ul>
-      </section>
+      </details>
 
       <Link
         href="/dashboard/stats"
