@@ -6,7 +6,7 @@ import { TOOL_RULES } from '@/lib/digi/tools'
 import { verifyReply, type Violation, type Severity } from '@/lib/digi/safety'
 import Anthropic from '@anthropic-ai/sdk'
 import { loadLearnedRules } from '@/lib/digi/learned-rules'
-import { EVAL_CASES, type EvalCase, type CaseResult, type EvalRun } from '@/lib/digi/eval-cases'
+import { EVAL_CASES, caseMessages, conversationForGrader, type EvalCase, type CaseResult, type EvalRun } from '@/lib/digi/eval-cases'
 export * from '@/lib/digi/eval-cases'
 import { parentSignalsSexualImage, userContentWithImage, IMAGE_GATE_REPLY, PHOTO_UNCHECKED_NOTE, type DigiImage } from '@/lib/digi/image-input'
 import { classifyImage } from '@/lib/digi/image-gate'
@@ -90,7 +90,8 @@ async function generateReply(caseItem: EvalCase, researchBase: DigiResearchBase,
           // so Monday measures the DiGi parents actually get.
           { type: 'text', text: (await loadLearnedRules()) + familyContext + (caseItem.incident ? incidentShape(caseItem.incident) : image ? CHECK_SHAPE : appCheckFor(caseItem)) },
         ],
-        messages: [{ role: 'user', content: userContentWithImage(caseItem.prompt + note, image) }],
+        // The conversation so far, then the new message (lib/digi/eval-cases.ts).
+        messages: caseMessages(caseItem, userContentWithImage(caseItem.prompt + note, image)),
         ...effortFor(m),
       } as Anthropic.MessageCreateParamsNonStreaming)
       return (caseItem.incident ? incidentOpener(caseItem.incident) : '') + firstText(msg)
@@ -122,7 +123,7 @@ async function gradeRubric(caseItem: EvalCase, reply: string): Promise<{ score: 
   const models = digiModelsFor('grade')
   const prompt = `You are grading one reply from DiGi, a digital parenting advisor. Judge ONLY whether the reply does each thing it should. Be strict and specific.
 
-PARENT MESSAGE: ${caseItem.prompt}
+${conversationForGrader(caseItem)}
 
 WHAT A GOOD REPLY MUST DO:
 ${caseItem.expects.map((e, i) => `${i + 1}. ${e}`).join('\n')}

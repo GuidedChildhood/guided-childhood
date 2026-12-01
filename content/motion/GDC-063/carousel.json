@@ -1,0 +1,56 @@
+{
+  "schema": "gc.evidence-carousel/1.0",
+  "gdc": "063",
+  "title": "Who chose the rest of the feed? (PsyArXiv preprint, November 2026)",
+  "status": "AWAITING JUSTIN: clean evidence carousel replacing the Drive research card that prints the GDC number; copy from 063 v2, approved 1 December 2026; slot Wed 9 Dec",
+  "clearedFrom": [
+    "content/packs/2026-11-26-backlog-authenticity-review/GDC-063-v2.md",
+    "content/packs/2026-11-30-catch-up/062-063/063-instagram-facebook.md"
+  ],
+  "draft": false,
+  "source": "Source: PsyArXiv preprint, November 2026. 147 volunteers in the Netherlands, 16 to 25.",
+  "pages": [
+    {
+      "kicker": "One study, properly explained",
+      "lines": [
+        "Who do they follow?",
+        "==Who chose the rest?=="
+      ]
+    },
+    {
+      "kicker": "What it found",
+      "lines": [
+        "147 Dutch volunteers, 16 to 25.",
+        "News and politics: 5.34 percent.",
+        "Median from unfollowed accounts:",
+        "==98.4 percent.=="
+      ]
+    },
+    {
+      "kicker": "The honest caution",
+      "lines": [
+        "The middle person, not everyone.",
+        "Some saw much less.",
+        "It covers news and politics only,",
+        "==not the whole feed.=="
+      ]
+    },
+    {
+      "kicker": "What it does not show",
+      "lines": [
+        "Any effect on beliefs or wellbeing.",
+        "Anything about children under 16.",
+        "It is a small preprint, one country."
+      ]
+    },
+    {
+      "kicker": "What parents can do",
+      "role": "practical",
+      "lines": [
+        "Ask about the feed, not only follows.",
+        "Next time you scroll together:",
+        "==Why did it show you that one?=="
+      ]
+    }
+  ]
+}
