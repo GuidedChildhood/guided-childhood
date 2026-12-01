@@ -202,6 +202,21 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
         )}
       </section>
 
+      {/* The guides for what comes up with this app, moved up from the foot
+          of More on this (30 November 2026). The app pages had 221 views in
+          the week to 30 November and the guides had 1: the links were there,
+          below nearby ages and similar apps, where nobody reached them. */}
+      {guides.length > 0 && (
+        <section aria-labelledby="comes-up">
+          <h2 id="comes-up" style={H2}>When it comes up at home</h2>
+          <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
+            {guides.map(g => (
+              <li key={g.slug}><Link href={`/guides/${g.slug}`} data-track={`app-page-guide-${g.slug}`} style={{ ...ROW, minHeight: '48px', padding: '10px 0', borderTop: '1px solid var(--border)', fontFamily: 'var(--font-display)', fontWeight: 800, lineHeight: 1.35, textDecoration: 'none' }}>{g.question}</Link></li>
+            ))}
+          </ul>
+        </section>
+      )}
+
       <section aria-labelledby="how-it-works">
         <h2 id="how-it-works" style={H2}>How {app.name} is designed</h2>
         <p style={P}>Most of what parents worry about comes from a few design choices. Knowing them tells you which setting matters.</p>
@@ -253,9 +268,6 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
           {age && <li><Link href={appPath(app.slug)} style={ROW}>{app.name} at every age</Link></li>}
           {similar.map(s => (
             <li key={s.slug}><Link href={age ? agePath(s.slug, age) : appPath(s.slug)} style={ROW}>Is {s.name} safe{age ? ` for ${aAge(age)}` : ' for children'}?</Link></li>
-          ))}
-          {guides.map(g => (
-            <li key={g.slug}><Link href={`/guides/${g.slug}`} data-track={`app-page-guide-${g.slug}`} style={ROW}>{g.question}</Link></li>
           ))}
           <li><Link href={HUB_PATH} style={ROW}>Every app in the guide</Link></li>
         </ul>
