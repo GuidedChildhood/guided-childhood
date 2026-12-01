@@ -232,8 +232,13 @@ export function jobSections(sections: ChartSection[]): ChartSection[] {
 
 type ChartQuest = ListQuest & { schedule_days?: number[] | null }
 
-/** The most rows one A4 holds and still reads from across a kitchen. */
-export const CHART_MAX_ROWS = 12
+/**
+ * The most rows one A4 holds. Twelve read best, but Justin's own children
+ * reached 13 and 14 the day the starter set grew (1 December 2026: "raise the
+ * chart to 14 rows"), and a chart that drops a child's last jobs on paper is
+ * worse than one with smaller stars.
+ */
+export const CHART_MAX_ROWS = 14
 
 /**
  * The sections, in the order a day runs (Justin, 1 December 2026: "should be
