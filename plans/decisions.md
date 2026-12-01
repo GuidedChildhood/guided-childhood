@@ -175,6 +175,12 @@ Titles only. Open the archive at the line number in its own index for the full e
 - Apple renamed everything in iOS 27 (14 September 2026): Screen Time Schedule, Time Allowances, Allowed Contacts. The walk uses the new names; support.xbox.com would not load, so Xbox uses Microsoft's family pages and leaves out age filters and chat.
 - Migration 411 (device_setup_walks): progress per screen, because a device_setup_progress row already means done to the passport. Finishing writes that row; DiGi checks back at 21 days, offers a walk when a device is added, and offers a recheck after a listed big update. PR 1769.
 
+## 30 November 2026: the family online safety plan (DiGi E)
+
+- Justin approved E. One living page per child at /dashboard/safety-plan: screens and accounts with their settings (from D's walks), apps checked with DiGi, conversations tried, lessons finished, the agreement, and the five passport pages on the way to sixteen. One next step on top, chosen in code (lib/safety-plan/plan.ts), and a print page that fits one A4 sheet for the fridge.
+- No score, no percentage, no red. An age passed before the family started reads "Before you started here", never a missed stamp. An empty plan shows one first step only.
+- Everything is read from rows that exist. The one new table is child_app_checks (migration 415; claimed as 412, renumbered with its ledger row in PR 1813; applied live 1 December): feature C's app checks left no record, so the DiGi route now writes the app slug and the date, nothing from the chat. PR 1772, stacked on 1769.
+- Migration 413 (device_setup_walks; claimed as 411, renumbered with its ledger row in PR 1813; applied live 1 December): progress per screen, because a device_setup_progress row already means done to the passport. Finishing writes that row; DiGi checks back at 21 days, offers a walk when a device is added, and offers a recheck after a listed big update. PR 1769.
 - Migration 413 (device_setup_walks, renumbered from 411 on 1 December): progress per screen, because a device_setup_progress row already means done to the passport. Finishing writes that row; DiGi checks back at 21 days, offers a walk when a device is added, and offers a recheck after a listed big update. PR 1769.
 ## 30 November 2026: DiGi F, Ask before you tap, in the child's app
 
@@ -309,3 +315,11 @@ its 411 to 418 rename, which this supersedes.
 `npm run migration-ledger` is the new check. PR 1806.
 ### 1 December 2026: everything waiting approved
 Justin: "Complete all waiting" (ticked 084 and 085, 062 and 063 v2, newsletter 13 Dec, 059 061 067 v2), then "OK to all posts now". Radar packs 059, 061, 062, 063 resubmitted as v2: QA PASS, reviewed, Drive byte identical, approved. Queue: 060 (moved to Tue 1 Dec 12:00), 067, 084, 085, 086 (Mon 5 Jan) approved. New creative: 060 carousel and Facebook card, clean 062 and 063 carousels. ChatGPT handoff and the manifest in the Approval Desk. Week of 7 Dec would be four LinkedIn items with the 13 Dec newsletter: Justin decides.
+
+### 1 December 2026: 067 moved to Mon 28 Dec
+Justin: "move 067 to next week", then chose Mon 28 Dec 08:00 (the week of 14 Dec is full). The 13 Dec newsletter LinkedIn promo is released. ChatGPT update note, refreshed handoff and manifest in the Approval Desk; old ones superseded.
+## 1 December 2026: the Roblox search result rewritten, as a test
+
+- The first Search Console data (connected 30 November) showed about 7,500 Google views a day at an average position of 7, but only about 0.4 percent became clicks. The Roblox age pages were seen most and clicked almost never: their result showed the bare question and the sentence "the question is how it is set up rather than whether it is allowed".
+- For Roblox only (lib/app-safety/snippets.ts), the search title now names what the page gives ("Settings, chat, Robux"), and the description gives the age's real rule first (Roblox Kids or Select, chat consent) and then what is on the page. The page itself is unchanged.
+- Read Roblox's click rate on 15 December against the other apps. Extend to the next most viewed apps only if it moved. Justin asked for it and the merge.

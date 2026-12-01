@@ -1,11 +1,13 @@
 'use client'
 
+import { questDueToday } from '@/lib/quests/due'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import Link from 'next/link'
 import QRCode from 'qrcode'
 import HappyIcon from '@/components/kid/HappyIcon'
 import AfterSchoolChart from '@/components/quests/AfterSchoolChart'
 import StarCutSheet from '@/components/quests/StarCutSheet'
+import { HappyMasthead, WavyRule, Ribbon } from '@/components/kid/HappyNewsBits'
 import JobsChartBoard, { type BoardRowExtra, type BoxState } from '@/components/quests/JobsChartBoard'
 import JobPicker, { type PickerJob } from '@/components/quests/JobPicker'
 import { jobIconFor } from '@/lib/quests/job-icon'
@@ -13,7 +15,7 @@ import { canPrintHere } from '@/lib/kid/print-anywhere'
 import { starWeekStart } from '@/lib/quests/star-week'
 import { STARTER_JOBS, chartTip } from '@/lib/quests/chart-extras'
 import {
-  HOMEWORK_CHIPS, HOME_CHIPS, LIST_JOB_STARS, emojiForTitle, listFor, onList, chartSectionsFor, chartSlot, weekDates, norm,
+  HOMEWORK_CHIPS, HOME_CHIPS, LIST_JOB_STARS, emojiForTitle, listFor, onList, chartSectionsFor, chartSlot, weekDates, norm, chartDays, CHART_DAYS,
   type ChartSlot,
   type ListChip, type ListQuest, type ProposedTick,
 } from '@/lib/quests/after-school'
@@ -38,7 +40,7 @@ import {
 
 type Child = { id: string; name: string; age_band?: string | null }
 type Tick = { id: string; quest_id: string; child_id: string | null; tick_date: string; status: string }
-type Quest = ListQuest & { stars?: number | null; schedule_days?: number[] | null }
+type Quest = ListQuest & { stars?: number | null; schedule_days?: number[] | null; steps?: string[] | null }
 
 // The iOS grouped list, in our ink and butter: a small header outside the
 // card, rows inside it with hairlines between.
@@ -135,6 +137,9 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
   const [children, setChildren] = useState<Child[]>([])
   const [quests, setQuests] = useState<Quest[]>([])
   const [ticks, setTicks] = useState<Tick[]>([])
+  // This week's spendable stars and minutes per child, the same bank the
+  // child's home and the timer read (lib/quests/bank.ts).
+  const [banks, setBanks] = useState<Record<string, { balance: number; minutes: number }>>({})
   const [active, setActive] = useState<string | null>(null)
   const [loading, setLoading] = useState(true)
   const [typed, setTyped] = useState('')
@@ -169,6 +174,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
       setChildren(kids)
       setQuests(d.quests ?? [])
       setTicks(d.ticks ?? [])
+      setBanks(Object.fromEntries(((d.banks ?? []) as { child_id: string; balance: number; minutes: number }[]).map(b => [b.child_id, { balance: b.balance ?? 0, minutes: b.minutes ?? 0 }])))
       setActive(prev => prev ?? (kids.some(k => k.id === initialChild) ? initialChild : kids[0]?.id ?? null))
       setError(null)
     } catch {
@@ -181,8 +187,9 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
 
   // Arriving from the QR code on the fridge print lands on the photo card.
   useEffect(() => {
-    if (!loading && typeof window !== 'undefined' && window.location.hash === '#photo') {
-      document.getElementById('photo')?.scrollIntoView({ block: 'start' })
+    // Any hash, not only #photo: the Print tile points at #chart and landed at the top.
+    if (!loading && typeof window !== 'undefined' && window.location.hash.length > 1) {
+      document.getElementById(window.location.hash.slice(1))?.scrollIntoView({ block: 'start' })
     }
   }, [loading])
 
@@ -203,7 +210,10 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
   const extras: Record<string, BoardRowExtra> = Object.fromEntries(quests.map(q => [q.id, { schedule: q.schedule, scheduleDays: q.schedule_days, blocksScreens: q.blocks_screens }]))
   const today = todayKey()
   const tickFor = (questId: string) => ticks.find(t => t.quest_id === questId && t.tick_date === today && (t.child_id === active || t.child_id === null))
-  const gated = quests.filter(q => (q.child_id === active || q.child_id === null) && q.schedule !== 'once' && q.blocks_screens)
+  // Only the jobs due TODAY, which is the rule the timer itself uses
+  // (time/start/route.ts). Counting every before screens job said "1 of 4"
+  // on a day the timer would start after one.
+  const gated = quests.filter(q => (q.child_id === active || q.child_id === null) && q.schedule !== 'once' && q.blocks_screens && questDueToday(q.schedule ?? 'daily', q.schedule_days))
   const gatedDone = gated.filter(q => tickFor(q.id)?.status === 'approved').length
 
   function flash(msg: string) {
@@ -345,6 +355,22 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
     await patch(q, { schedule: when, schedule_days: null })
   }
 
+  // Chosen days (Sunday 0 to Saturday 6), for the jobs that are weekly rather
+  // than daily: rooms checked on Saturday, a project on Tuesday and Thursday.
+  // Emptying the picker goes back to every day, never to a job due on no day.
+  async function toggleDay(q: Quest, dow: number) {
+    const base = q.schedule_days?.length ? q.schedule_days : chartDays(q.schedule, null).map((due, i) => due ? (i + 1) % 7 : -1).filter(d => d >= 0)
+    const next = base.includes(dow) ? base.filter(d => d !== dow) : [...base, dow]
+    await patch(q, next.length === 0 || next.length === 7 ? { schedule: 'daily', schedule_days: null } : { schedule_days: next.sort() })
+  }
+
+  // The little steps a big job is made of (migration 224). The child sees them
+  // as a checklist under the job; the stars stay on the whole job.
+  async function saveSteps(q: Quest, steps: string[]) {
+    const clean = steps.map(x => x.trim().replace(/\s+/g, ' ').slice(0, 60)).filter(Boolean).slice(0, 5)
+    await patch(q, { steps: clean.length ? clean : null })
+  }
+
   async function setStars(q: Quest, stars: number) {
     await patch(q, { stars: Math.min(10, Math.max(1, stars)) })
   }
@@ -464,12 +490,16 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
       <Link href="/dashboard/quests" style={{ display: 'inline-flex', alignItems: 'center', gap: 6, minHeight: 44, fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', textDecoration: 'none', fontFamily: 'var(--font-mono)', letterSpacing: '0.04em', margin: '-10px 0 2px' }}>
         ← Quests
       </Link>
-      <h1 style={{ fontSize: 'clamp(2rem, 7vw, 2.5rem)', fontWeight: 900, letterSpacing: '-0.03em', lineHeight: 1.05, margin: '0 0 6px' }}>
-        Jobs and star chart
-      </h1>
-      <p style={{ ...BODY, fontSize: 'var(--text-md)', marginBottom: 16 }}>
-        Every job on one chart, after school first. Tick it here, in the app or on the fridge.
-      </p>
+      {/* The Happy News front page (Justin, 1 December 2026: "make it happy
+          news"). The same paper masthead as the star chart builder, so the
+          page a parent opens every day wears the look he approved there. */}
+      <HappyMasthead
+        tone="paper"
+        kicker="The Star Chart Times"
+        title="Jobs and star chart"
+        sub="Every job on one chart, after school first. Tick it here, in the app or on the fridge."
+        style={{ margin: '0 0 16px' }}
+      />
 
       {/* The iOS segmented control: one segment per child. */}
       {children.length > 1 && (
@@ -493,6 +523,26 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
         </div>
       )}
 
+      {/* What the stars are worth right now (1 December 2026). The page showed
+          every tick and no total, so a parent had to leave for Quests to see
+          what the week had earned. One line, the child's own numbers. */}
+      {active && banks[active] && (
+        <Link href="/dashboard/quests/timer" style={{ ...GROUP, display: 'flex', alignItems: 'center', gap: 14, padding: '12px 16px', marginBottom: 12, background: 'var(--white)', textDecoration: 'none', color: 'var(--ink)' }}>
+          <span aria-hidden style={{ width: 48, height: 48, borderRadius: 'var(--radius-tile)', background: 'var(--butter)', border: 'var(--edge)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
+            <HappyIcon name="star" size={30} />
+          </span>
+          <span style={{ flex: 1, minWidth: 0 }}>
+            <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', lineHeight: 1.2 }}>
+              {banks[active].balance} {banks[active].balance === 1 ? 'star' : 'stars'} to spend
+            </span>
+            <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', marginTop: 2 }}>
+              {banks[active].minutes} minutes of screen time for {name} this week
+            </span>
+          </span>
+          <span aria-hidden style={{ fontWeight: 900 }}>›</span>
+        </Link>
+      )}
+
       {/* The Stoic line: what the gate will do today, said plainly. */}
       {hasJobs && (
         <div role="status" style={{
@@ -505,7 +555,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
           </span>
           <div style={{ minWidth: 0 }}>
             <p style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', color: 'var(--ink)', lineHeight: 1.2, margin: 0 }}>
-              {weekend
+              {weekend && gated.length === 0
                 ? 'Weekend. The list is back on Monday.'
                 : gated.length === 0
                   ? `Nothing on ${name}'s list holds screens today.`
@@ -514,7 +564,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
                     : `${gatedDone} of ${gated.length} done today`}
             </p>
             {!weekend && gated.length > 0 && !allDone && (
-              <p style={{ ...BODY, fontSize: 'var(--text-sm)', marginTop: 2 }}>The screen timer waits until each one is ticked and you have said yes.</p>
+              <p style={{ ...BODY, fontSize: 'var(--text-sm)', marginTop: 2 }}>Tick each one and say yes, then screens are good to go.</p>
             )}
           </div>
         </div>
@@ -637,6 +687,22 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
                     )
                   })}
                 </div>
+                {/* Or just some days: the weekly jobs (1 December 2026). */}
+                <div role="group" aria-label={`Which days ${q.title} is due`} style={{ display: 'grid', gridTemplateColumns: 'repeat(7, 1fr)', gap: 4 }}>
+                  {CHART_DAYS.map((d, i) => {
+                    const on = chartDays(q.schedule, q.schedule_days)[i]
+                    return (
+                      <button
+                        key={d} type="button" aria-pressed={on} aria-label={`${d}, ${on ? 'on' : 'off'}`} disabled={busy === q.id}
+                        onClick={() => toggleDay(q, (i + 1) % 7)}
+                        style={{ minHeight: 44, borderRadius: 12, cursor: 'pointer', border: on ? 'var(--edge)' : '1.5px solid var(--ink-light)', background: on ? 'var(--butter)' : 'var(--white)', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-xs)', color: on ? 'var(--ink)' : 'var(--ink-muted)', padding: 0 }}
+                      >
+                        {d}
+                      </button>
+                    )
+                  })}
+                </div>
+                <StepsEditor key={`${q.id}:${(q.steps ?? []).join('|')}`} steps={q.steps ?? []} title={q.title} busy={busy === q.id} onSave={steps => saveSteps(q, steps)} />
                 <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10 }}>
                   <span style={{ fontSize: 'var(--text-base)', color: 'var(--ink)', fontWeight: 700 }}>Before screens</span>
                   <Switch on={!!q.blocks_screens} label={`${q.title} comes before screens`} onClick={() => setGate(q, !q.blocks_screens)} disabled={busy === q.id} />
@@ -758,7 +824,10 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
       )}
 
       {/* ── Print: the same chart on paper ───────────────────────────── */}
-      <p style={GROUP_HEAD}>For the fridge</p>
+      <div style={{ margin: '30px 0 12px', textAlign: 'center' }}>
+        <WavyRule style={{ marginBottom: 12 }} />
+        <Ribbon>For the fridge</Ribbon>
+      </div>
       <div id="chart" style={{ ...GROUP, padding: 16 }}>
         <p style={{ ...BODY, marginBottom: 12 }}>
           The same chart on one A4 sheet, with {name}&apos;s jobs in the same order. Colour a star in or stick one on, then snap a photo of it any day and the stars land here.
@@ -798,6 +867,71 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
       </div>
 
       {active && hasJobs && <ChartPhoto key={active} childId={active} name={name} onSaved={load} />}
+    </div>
+  )
+}
+
+// ── Break a job into steps ──────────────────────────────────────────────
+//
+// Justin, 1 December 2026: homework "with ability to break down what they need
+// to do, like daily reading record, maths, spelling". A job has carried up to
+// five steps since migration 224 and the child's app draws them as a checklist
+// under the job, but the page parents use since PR 1795 had no way to set
+// them. Jomo's picker again: suggestions first, type your own, one Save.
+const STEP_IDEAS: { test: RegExp; steps: string[] }[] = [
+  { test: /homework|google classroom/i, steps: ['Reading record', 'Spelling', 'Maths'] },
+  { test: /read/i, steps: ['Read for ten minutes', 'Record signed'] },
+  { test: /bedroom|room/i, steps: ['Clothes away', 'Floor clear', 'Bed made'] },
+  { test: /bag|shoes|coat/i, steps: ['Shoes away', 'Coat on the hook', 'Bag emptied'] },
+]
+
+function StepsEditor({ steps, title, busy, onSave }: { steps: string[]; title: string; busy: boolean; onSave: (steps: string[]) => void }) {
+  const [draft, setDraft] = useState<string[]>(steps)
+  const [typed, setTyped] = useState('')
+  const ideas = (STEP_IDEAS.find(i => i.test.test(title))?.steps ?? []).filter(x => !draft.includes(x))
+  const dirty = draft.join('|') !== steps.join('|')
+  const full = draft.length >= 5
+  const addStep = (x: string) => {
+    const clean = x.trim().replace(/\s+/g, ' ').slice(0, 60)
+    if (!clean || full || draft.includes(clean)) return
+    setDraft(d => [...d, clean]); setTyped('')
+  }
+  return (
+    <div style={{ borderTop: HAIRLINE, paddingTop: 10 }}>
+      <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink)', fontWeight: 700, margin: '0 0 2px' }}>Break it into steps</p>
+      <p style={{ ...BODY, fontSize: 'var(--text-sm)', margin: '0 0 8px' }}>Up to five. They show as a little checklist under the job in the app.</p>
+      {draft.map((x, i) => (
+        <div key={x} style={{ display: 'flex', alignItems: 'center', gap: 8, minHeight: 44 }}>
+          <span aria-hidden style={{ width: 24, height: 24, borderRadius: 12, background: 'var(--butter)', border: 'var(--edge)', display: 'inline-grid', placeItems: 'center', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-xs)', flexShrink: 0 }}>{i + 1}</span>
+          <span style={{ flex: 1, minWidth: 0, fontSize: 'var(--text-base)', fontWeight: 600, color: 'var(--ink)', overflowWrap: 'anywhere' }}>{x}</span>
+          <button type="button" aria-label={`Take the step ${x} off`} onClick={() => setDraft(d => d.filter(y => y !== x))} style={{ minWidth: 44, minHeight: 44, background: 'none', border: 'none', cursor: 'pointer', color: 'var(--ink-muted)', fontWeight: 900, fontSize: 'var(--text-md)' }}>×</button>
+        </div>
+      ))}
+      {!full && ideas.length > 0 && (
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, margin: '4px 0 8px' }}>
+          {ideas.map(x => (
+            <button key={x} type="button" onClick={() => addStep(x)} style={{ ...PILL_BTN, fontFamily: 'var(--font-body)', fontWeight: 700, fontSize: 'var(--text-sm)', color: 'var(--ink)', cursor: 'pointer' }}>
+              {x} <span aria-hidden style={{ fontWeight: 900, color: 'var(--terracotta-dark)' }}>+</span>
+            </button>
+          ))}
+        </div>
+      )}
+      {!full && (
+        <div style={{ display: 'flex', gap: 8 }}>
+          <input
+            value={typed} onChange={e => setTyped(e.target.value)} maxLength={60}
+            onKeyDown={e => { if (e.key === 'Enter') { e.preventDefault(); addStep(typed) } }}
+            placeholder="Add a step" aria-label={`Add a step to ${title}`}
+            style={{ flex: 1, minWidth: 0, minHeight: 44, padding: '8px 12px', borderRadius: 'var(--radius-tile)', border: 'var(--edge)', background: 'var(--white)', fontFamily: 'var(--font-body)', fontSize: 'var(--text-base)', color: 'var(--ink)' }}
+          />
+          <button type="button" onClick={() => addStep(typed)} disabled={!typed.trim()} style={{ ...PILL_BTN, fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-sm)', color: 'var(--ink)', cursor: 'pointer', opacity: typed.trim() ? 1 : 0.5 }}>Add</button>
+        </div>
+      )}
+      {dirty && (
+        <button type="button" className="btn btn-gold" disabled={busy} onClick={() => onSave(draft)} style={{ marginTop: 10, minHeight: 44 }}>
+          {draft.length === 0 ? 'Save with no steps' : `Save ${draft.length} ${draft.length === 1 ? 'step' : 'steps'}`}
+        </button>
+      )}
     </div>
   )
 }

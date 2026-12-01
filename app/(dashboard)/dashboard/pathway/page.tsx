@@ -572,6 +572,23 @@ export default async function PathwayPage({ searchParams }: { searchParams: Prom
 
         {/* 5. ON PAPER: the booklet and the sticker sheet, one button. */}
         {primaryChild && <PassportOrderCard kid={kidName} childId={primaryChild.id} stamped={stampedNums} />}
+
+        {/* The family online safety plan (DiGi feature E): the same journey to
+            sixteen, with the screens, apps, conversations and lessons beside
+            the stamps, and a copy for the fridge. */}
+        {primaryChild && (
+          <Link href={`/dashboard/safety-plan?child=${primaryChild.id}&from=passport`} style={{
+            display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 12, marginTop: 16,
+            padding: '14px 16px', background: 'var(--white)', border: 'var(--edge)', boxShadow: 'var(--lift)',
+            borderRadius: 'var(--radius-btn)', color: 'var(--ink)', textDecoration: 'none', minHeight: 56,
+          }}>
+            <span>
+              <span style={{ display: 'block', fontWeight: 900, fontSize: 'var(--text-md)' }}>{kidName === 'Your child' ? 'Your online safety plan' : `${kidName}'s online safety plan`}</span>
+              <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)' }}>Screens, apps, conversations and lessons, on one page</span>
+            </span>
+            <span aria-hidden style={{ fontWeight: 900 }}>›</span>
+          </Link>
+        )}
       </div>
 
       {/* ── THE FULL BOOK AND THE RECORD, folded ─────────────────────────────
