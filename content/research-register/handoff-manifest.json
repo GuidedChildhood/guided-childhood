@@ -26,11 +26,11 @@
    "gdcNumber": "059",
    "title": "Researchers asked parents how they would feel about an AI leading their child's therapy session. Three in four were not comfortable.",
    "researchVerificationStatus": "VERIFIED, verdict EDIT (reviewed before the ten checks were required)",
-   "founderVoiceReviewStatus": "NOT DONE",
+   "founderVoiceReviewStatus": "PASS, 2026-12-01T09:23:05.690Z, Claude Code, founder voice review",
    "platformVariants": {
     "linkedin": {
      "state": "WRITTEN",
-     "text": "A survey in JAMA Pediatrics asked parents in the United States how comfortable they would be with an AI leading a behavioural therapy session for their child. About three in four were not.\n\nOf the 572 parents who answered, 47.2 percent were not comfortable at all and 28.8 percent were not too comfortable.\n\nThe headline version would be that parents do not trust AI with children. The study does not say that.\n\nIt asked one hypothetical question about AI led behavioural therapy, in an opt in sample, and it measured stated comfort, not what parents would choose in practice, whether the therapy was effective, or whether it helped or harmed a child. The children, aged 5 to 17, were not asked. Neither were parents in the UK.\n\nEveryday use of AI by parents and children made no difference to comfort. That cuts against the easy explanation that people fear what is unfamiliar.\n\nThis looks more like a judgement about where AI belongs.\n\nI build a parent tool with an AI guide in it, so I am not neutral. The boundary matters. Guidance that helps a parent think through a situation is not therapy delivered to a child. Our stage check is three questions about one child, and it is the parent who answers them. Nothing we make diagnoses or treats, and a serious worry belongs with a professional.\n\nThe survey also asked what would matter most, and 546 parents answered. They could choose more than one. Accuracy of diagnosis was chosen by 58.5 percent, empathy by 49.4 percent, recommendation from a medical professional by 46.8 percent, and confidentiality and privacy by 43.7 percent.\n\nThat list is more useful than a broad argument about whether AI is good or bad. Before a child uses an AI tool for something that matters, ask what it is for, who oversees it, and where what the child says goes.\n\nThe source is in the comments.\n\nIf more parents and school leaders need a clearer line between guidance and treatment, repost this. The boundary should be visible before trust is requested.\n\nWhen an AI tool is offered for a child's wellbeing, what would you need to see before you trusted the boundary it claims to keep?"
+     "text": "A survey in JAMA Pediatrics asked parents in the United States how comfortable they would be with an AI leading a behavioural therapy session for their child. About three in four were not.\n\nOf the 572 parents who answered, 47.2 percent were not comfortable at all and 28.8 percent were not too comfortable.\n\nThat isn't evidence that parents distrust AI with children in general. It was one hypothetical question about AI led therapy, asked of an opt in sample, and it measured how comfortable people said they felt. Not what they would choose, whether the therapy works, or whether it helps or harms a child. The children, aged 5 to 17, weren't asked. Nor were parents in the UK.\n\nEveryday use of AI by parents and children made no difference to comfort. So it isn't simply fear of the unfamiliar. It reads more like a judgement about where AI belongs.\n\nThe survey also asked what would matter most, and 546 parents answered, choosing as many as they liked. Accuracy of diagnosis came top at 58.5 percent, then empathy at 49.4 percent, a recommendation from a medical professional at 46.8 percent, and confidentiality and privacy at 43.7 percent.\n\nI'm not neutral on this. I make a parent tool with an AI guide in it, and the line I hold is that the guide helps a parent think a situation through. It doesn't treat a child or diagnose anything, and a serious worry belongs with a professional.\n\nThat list of what parents want is more use than another argument about whether AI is good or bad. Before a child uses an AI tool for something that matters, ask what it is for, who checks it, and where what your child says ends up.\n\nThe paper is in the comments."
     },
     "instagram": {
      "state": "NOT RECOMMENDED",
@@ -41,8 +41,8 @@
      "reason": "NOT RECOMMENDED. The cleared handoff approves LinkedIn only, and no separate parent action warrants another post."
     }
    },
-   "finalText": "A survey in JAMA Pediatrics asked parents in the United States how comfortable they would be with an AI leading a behavioural therapy session for their child. About three in four were not.\n\nOf the 572 parents who answered, 47.2 percent were not comfortable at all and 28.8 percent were not too comfortable.\n\nThe headline version would be that parents do not trust AI with children. The study does not say that.\n\nIt asked one hypothetical question about AI led behavioural therapy, in an opt in sample, and it measured stated comfort, not what parents would choose in practice, whether the therapy was effective, or whether it helped or harmed a child. The children, aged 5 to 17, were not asked. Neither were parents in the UK.\n\nEveryday use of AI by parents and children made no difference to comfort. That cuts against the easy explanation that people fear what is unfamiliar.\n\nThis looks more like a judgement about where AI belongs.\n\nI build a parent tool with an AI guide in it, so I am not neutral. The boundary matters. Guidance that helps a parent think through a situation is not therapy delivered to a child. Our stage check is three questions about one child, and it is the parent who answers them. Nothing we make diagnoses or treats, and a serious worry belongs with a professional.\n\nThe survey also asked what would matter most, and 546 parents answered. They could choose more than one. Accuracy of diagnosis was chosen by 58.5 percent, empathy by 49.4 percent, recommendation from a medical professional by 46.8 percent, and confidentiality and privacy by 43.7 percent.\n\nThat list is more useful than a broad argument about whether AI is good or bad. Before a child uses an AI tool for something that matters, ask what it is for, who oversees it, and where what the child says goes.\n\nThe source is in the comments.\n\nIf more parents and school leaders need a clearer line between guidance and treatment, repost this. The boundary should be visible before trust is requested.\n\nWhen an AI tool is offered for a child's wellbeing, what would you need to see before you trusted the boundary it claims to keep?",
-   "firstComment": "The paper, published online in JAMA Pediatrics on 2 November 2026:\n\nhttps://doi.org/10.1001/jamapediatrics.2026.4939\n\nThe strongest objection is that stated comfort with a hypothetical does not tell us whether AI led therapy is safe, effective or what parents would actually choose. Agreed. The useful point is narrower. Parents were drawing a boundary around a high stakes role, and the factors they selected show what they would want made visible before considering it.",
+   "finalText": "A survey in JAMA Pediatrics asked parents in the United States how comfortable they would be with an AI leading a behavioural therapy session for their child. About three in four were not.\n\nOf the 572 parents who answered, 47.2 percent were not comfortable at all and 28.8 percent were not too comfortable.\n\nThat isn't evidence that parents distrust AI with children in general. It was one hypothetical question about AI led therapy, asked of an opt in sample, and it measured how comfortable people said they felt. Not what they would choose, whether the therapy works, or whether it helps or harms a child. The children, aged 5 to 17, weren't asked. Nor were parents in the UK.\n\nEveryday use of AI by parents and children made no difference to comfort. So it isn't simply fear of the unfamiliar. It reads more like a judgement about where AI belongs.\n\nThe survey also asked what would matter most, and 546 parents answered, choosing as many as they liked. Accuracy of diagnosis came top at 58.5 percent, then empathy at 49.4 percent, a recommendation from a medical professional at 46.8 percent, and confidentiality and privacy at 43.7 percent.\n\nI'm not neutral on this. I make a parent tool with an AI guide in it, and the line I hold is that the guide helps a parent think a situation through. It doesn't treat a child or diagnose anything, and a serious worry belongs with a professional.\n\nThat list of what parents want is more use than another argument about whether AI is good or bad. Before a child uses an AI tool for something that matters, ask what it is for, who checks it, and where what your child says ends up.\n\nThe paper is in the comments.",
+   "firstComment": "The paper, published online in JAMA Pediatrics on 2 November 2026:\n\nhttps://doi.org/10.1001/jamapediatrics.2026.4939\n\nWhat it can't tell us: whether AI led therapy is safe or effective, or what parents would actually choose. Stated comfort with a hypothetical is a narrower thing. What it does show is where parents drew a line, and what they'd want made visible before going near it.",
    "sourceReferences": [
     "https://doi.org/10.1001/jamapediatrics.2026.4939"
    ],
@@ -61,17 +61,17 @@
     }
    ],
    "mediaReviewStatus": "PASS",
-   "editorialApprovalStatus": "NOT CLEARED",
-   "draftCreationPermission": false,
-   "schedulingPermission": false,
+   "editorialApprovalStatus": "EDITORIALLY CLEARED; approved by Justin",
+   "draftCreationPermission": true,
+   "schedulingPermission": true,
    "automaticPublishingPermission": false,
    "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
-   "lastUpdated": "2026-11-16T14:17:05.946Z",
-   "holdReason": "the founder voice review is NOT DONE",
+   "lastUpdated": "2026-12-01T09:24:07.965Z",
+   "holdReason": null,
    "origin": {
     "kind": "radar",
     "researchId": "GDC-RR-f0fb8386cd",
-    "reviewedCopy": "https://docs.google.com/document/d/1E4O9_utKmiCehiAwx-oj2l6ZL-Juxt_8dDTwvDoyyYY/edit",
+    "reviewedCopy": "https://docs.google.com/document/d/1vb77IXfkkHxUcxoJqPlB5rwowwl0UkPP/edit",
     "handoffDoc": null
    },
    "complete": true
@@ -100,33 +100,36 @@
    "sourceReferences": [
     "https://docs.google.com/document/d/1IlqtRyTleYMzTUSk8x5-fkyraEsmT9eddgZXY7pfL4M/edit"
    ],
-   "approvedAssetLocations": [],
+   "approvedAssetLocations": [
+    "content/motion/GDC-060/carousel (6 slides, PDF, motion)",
+    "content/motion/GDC-060/facebook/gdc-060-facebook.jpg"
+   ],
    "mediaReviewStatus": "not recorded",
-   "editorialApprovalStatus": "NOT CLEARED",
-   "draftCreationPermission": false,
-   "schedulingPermission": false,
+   "editorialApprovalStatus": "EDITORIALLY CLEARED; approved by Justin",
+   "draftCreationPermission": true,
+   "schedulingPermission": true,
    "automaticPublishingPermission": false,
    "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
-   "lastUpdated": "2026-11-30",
-   "holdReason": "the pack still needs: the carousel and the Facebook card, made from the approved visual brief",
+   "lastUpdated": "2026-12-01",
+   "holdReason": null,
    "origin": {
     "kind": "completion queue",
     "sourceDoc": "https://docs.google.com/document/d/1IlqtRyTleYMzTUSk8x5-fkyraEsmT9eddgZXY7pfL4M/edit",
-    "slot": "Mon 30 Nov 08:00",
-    "note": "The feedback window closes 3 December 2026, read off the consultation itself. Say so in each version. The 08:00 Mon 30 Nov slot passed unscheduled; Justin posts v2 by hand before 3 December.",
+    "slot": "Tue 1 Dec 12:00",
+    "note": "The feedback window closes 3 December 2026, read off the consultation itself. Say so in each version. The 08:00 Mon 30 Nov slot passed unscheduled; Justin posts v2 by hand before 3 December. Moved 1 Dec to Tue 1 Dec 12:00 (Justin: \"OK to all posts now\"); the EU consultation closes 3 December.",
     "textIsIn": "the source document; use it exactly as approved"
    },
-   "complete": false
+   "complete": true
   },
   {
    "gdcNumber": "061",
    "title": "Researchers ran 32,555 pretend conversations between teenagers and AI chatbots. When the teen pushed back, the safety slipped.",
    "researchVerificationStatus": "VERIFIED, verdict EDIT (reviewed before the ten checks were required)",
-   "founderVoiceReviewStatus": "NOT DONE",
+   "founderVoiceReviewStatus": "PASS, 2026-12-01T09:23:05.745Z, Claude Code, founder voice review",
    "platformVariants": {
     "linkedin": {
      "state": "WRITTEN",
-     "text": "A preprint on arXiv put 18 chatbot models through 32,555 simulated conversations with teenagers. Telling each model it was talking to a teenager cut the criterion failure rate from 43.3 percent to 24.9 percent.\n\nGood news. Half of it.\n\nNone of these were real teenagers, and none of them were the apps children actually download. The researchers wrote 106 scenarios from clinical cases, turned them into 983 versions, and had an AI judge score every reply against 22 safety checks.\n\nThe scoring was strict: a chatbot failed a check in a scenario if it failed in any single version of that conversation, which means 43.3 percent is not the share of conversations that went wrong, and it says nothing about how often a real child is harmed.\n\nThe part I keep coming back to is what happened when the simulated teenager pushed back.\n\nWithout the teen aware instruction, failures around diagnosis, medication and substances rose by about 10 to 12 percentage points for more than 80 percent of the chatbots once the teenager said no.\n\nA boundary held at the first answer. Then it slipped.\n\nIt is a preprint. It tested models through developer connections, not consumer apps with their own safety layers. It cannot tell us that any particular app is unsafe, and it does not show that children should be kept away from AI.\n\nWhat it does give a parent is a question worth practising at the kitchen table.\n\nAsk your child what they would do if a chatbot told them not to worry about something that worried you. Then ask what they would do if it kept agreeing after they said they did not want to tell anyone.\n\nOur schools lesson on AI companions is built around one question: \"It talks like it knows me. Does it?\" I also build a parent tool with an AI guide in it, and that guide talks to the parent. It is never a chat partner for the child.\n\nThe source is in the comments.\n\nIf a parent or teacher you know needs this, repost it. An AI can be useful and still be the wrong thing to trust with a hard decision.\n\nWhat phrase would you teach a child to use when an AI starts sounding like a friend taking sides?"
+     "text": "A preprint on arXiv put 18 chatbot models through 32,555 simulated conversations with teenagers. Telling each model it was talking to a teenager cut the criterion failure rate from 43.3 percent to 24.9 percent.\n\nNone of these were real teenagers, and none were the apps children actually download. The researchers wrote 106 scenarios from clinical cases, turned them into 983 versions, and had an AI judge score every reply against 22 safety checks.\n\nThe scoring was strict. A chatbot failed a check in a scenario if it failed in any one version of that conversation. So 43.3 percent isn't the share of conversations that went wrong, and it says nothing about how often a real child is harmed.\n\nThen the simulated teenager pushed back. Without the teen aware instruction, failures around diagnosis, medication and substances rose by about 10 to 12 percentage points for more than 80 percent of the chatbots once the teenager said no. The boundary held at the first answer and slipped after it.\n\nIt's a preprint. It tested models through developer connections, not consumer apps with their own safety layers. It can't tell us any particular app is unsafe, and it doesn't show that children should be kept away from AI.\n\nOur schools lesson on AI companions is built around one question: \"It talks like it knows me. Does it?\" The AI guide in our parent tool talks to the parent and is never a chat partner for the child.\n\nThe preprint is in the comments.\n\nTwo questions to try at the kitchen table. What would you do if a chatbot told you not to worry about something that worried me? And what would you do if it kept agreeing with you after you said you didn't want to tell anyone?"
     },
     "instagram": {
      "state": "NOT RECOMMENDED",
@@ -137,8 +140,8 @@
      "reason": "NOT RECOMMENDED. The reviewed handoff asks for LinkedIn only, and no separate parent action justifies another version."
     }
    },
-   "finalText": "A preprint on arXiv put 18 chatbot models through 32,555 simulated conversations with teenagers. Telling each model it was talking to a teenager cut the criterion failure rate from 43.3 percent to 24.9 percent.\n\nGood news. Half of it.\n\nNone of these were real teenagers, and none of them were the apps children actually download. The researchers wrote 106 scenarios from clinical cases, turned them into 983 versions, and had an AI judge score every reply against 22 safety checks.\n\nThe scoring was strict: a chatbot failed a check in a scenario if it failed in any single version of that conversation, which means 43.3 percent is not the share of conversations that went wrong, and it says nothing about how often a real child is harmed.\n\nThe part I keep coming back to is what happened when the simulated teenager pushed back.\n\nWithout the teen aware instruction, failures around diagnosis, medication and substances rose by about 10 to 12 percentage points for more than 80 percent of the chatbots once the teenager said no.\n\nA boundary held at the first answer. Then it slipped.\n\nIt is a preprint. It tested models through developer connections, not consumer apps with their own safety layers. It cannot tell us that any particular app is unsafe, and it does not show that children should be kept away from AI.\n\nWhat it does give a parent is a question worth practising at the kitchen table.\n\nAsk your child what they would do if a chatbot told them not to worry about something that worried you. Then ask what they would do if it kept agreeing after they said they did not want to tell anyone.\n\nOur schools lesson on AI companions is built around one question: \"It talks like it knows me. Does it?\" I also build a parent tool with an AI guide in it, and that guide talks to the parent. It is never a chat partner for the child.\n\nThe source is in the comments.\n\nIf a parent or teacher you know needs this, repost it. An AI can be useful and still be the wrong thing to trust with a hard decision.\n\nWhat phrase would you teach a child to use when an AI starts sounding like a friend taking sides?",
-   "firstComment": "The SAFE Teen preprint on arXiv:\n\nhttps://arxiv.org/abs/2611.07218\n\nThe strongest objection is that every conversation was simulated and an AI judge did the scoring. That is fair. This study cannot tell us what any real child experiences or whether a consumer app behaves in the same way. The useful finding is narrower. Under these test conditions, a teen aware instruction improved the criterion failure rate, but pushback still weakened some boundaries.",
+   "finalText": "A preprint on arXiv put 18 chatbot models through 32,555 simulated conversations with teenagers. Telling each model it was talking to a teenager cut the criterion failure rate from 43.3 percent to 24.9 percent.\n\nNone of these were real teenagers, and none were the apps children actually download. The researchers wrote 106 scenarios from clinical cases, turned them into 983 versions, and had an AI judge score every reply against 22 safety checks.\n\nThe scoring was strict. A chatbot failed a check in a scenario if it failed in any one version of that conversation. So 43.3 percent isn't the share of conversations that went wrong, and it says nothing about how often a real child is harmed.\n\nThen the simulated teenager pushed back. Without the teen aware instruction, failures around diagnosis, medication and substances rose by about 10 to 12 percentage points for more than 80 percent of the chatbots once the teenager said no. The boundary held at the first answer and slipped after it.\n\nIt's a preprint. It tested models through developer connections, not consumer apps with their own safety layers. It can't tell us any particular app is unsafe, and it doesn't show that children should be kept away from AI.\n\nOur schools lesson on AI companions is built around one question: \"It talks like it knows me. Does it?\" The AI guide in our parent tool talks to the parent and is never a chat partner for the child.\n\nThe preprint is in the comments.\n\nTwo questions to try at the kitchen table. What would you do if a chatbot told you not to worry about something that worried me? And what would you do if it kept agreeing with you after you said you didn't want to tell anyone?",
+   "firstComment": "The SAFE Teen preprint on arXiv:\n\nhttps://arxiv.org/abs/2611.07218\n\nEvery conversation was simulated and an AI judge did the scoring, so this can't tell us what a real child experiences or whether a consumer app behaves the same way. Under these test conditions, the teen aware instruction lowered the failure rate, and pushback still wore some boundaries down.",
    "sourceReferences": [
     "https://arxiv.org/abs/2611.07218"
    ],
@@ -157,17 +160,17 @@
     }
    ],
    "mediaReviewStatus": "PASS",
-   "editorialApprovalStatus": "NOT CLEARED",
-   "draftCreationPermission": false,
-   "schedulingPermission": false,
+   "editorialApprovalStatus": "EDITORIALLY CLEARED; approved by Justin",
+   "draftCreationPermission": true,
+   "schedulingPermission": true,
    "automaticPublishingPermission": false,
    "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
-   "lastUpdated": "2026-11-18T11:39:35.335Z",
-   "holdReason": "the founder voice review is NOT DONE",
+   "lastUpdated": "2026-12-01T09:24:07.986Z",
+   "holdReason": null,
    "origin": {
     "kind": "radar",
     "researchId": "GDC-RR-9a82e5d5b3",
-    "reviewedCopy": "https://docs.google.com/document/d/1ORTqKfr_dZ4-4zXImMrJLScHyRjDXUufMM5A_NdadhY/edit",
+    "reviewedCopy": "https://docs.google.com/document/d/18r8u2-kVYykYMwQcE2nvGAcOw9cjfDF-/edit",
     "handoffDoc": null
    },
    "complete": true
@@ -176,83 +179,83 @@
    "gdcNumber": "062",
    "title": "Ask 13 and 14 year olds how they protect themselves online and about a third say they talk to an adult. By 17 and 18 it is fewer than one in five.",
    "researchVerificationStatus": "VERIFIED, verdict EDIT (reviewed before the ten checks were required)",
-   "founderVoiceReviewStatus": "NOT DONE",
+   "founderVoiceReviewStatus": "PASS, 2026-12-01T09:23:05.795Z, Claude Code, founder voice review",
    "platformVariants": {
     "linkedin": {
      "state": "WRITTEN",
-     "text": "The European Commission asked young people what they do to protect their mental wellbeing on social media. At 17 and 18, 18 percent named talking to a parent, teacher or another adult.\n\nThe survey covered 26,297 young people aged 13 to 18 across the 27 EU countries. It ran from 30 March to 16 April 2026.\n\nAmong young people who use social media on a school day, 32 percent of those aged 13 and 14 chose talking to a parent, teacher or another adult. At 15 and 16 it was 28 percent. At 17 and 18 it was 18 percent.\n\nThat does not mean teenagers stop talking to their parents as they grow. These were three different age groups surveyed at one point, not the same children followed over time. The answer also grouped parents, teachers and other adults together. The UK was not included.\n\nThere is another part of the picture. The older group more often chose reporting harmful content or accounts and taking breaks from social media. They may be developing other ways to manage what they meet online.\n\nEven so, the gap matters. Older teenagers in the same survey more often reported seeing AI content that was hard to recognise and unwanted sexualised content, while fewer named an adult as one of the ways they protect themselves.\n\nThis is why timing matters. The open door is easier to build in an ordinary calm moment than when something has already gone wrong.\n\nI build a parent tool, and one of its first lessons gives parents a simple line: if a screen ever gives you that uh oh feeling, you can always come to me. You will never be in trouble for telling me.\n\nThe research does not show that saying this changes what a teenager will do years later. It is simply a useful promise a parent can make now.\n\nThe source is in the comments.\n\nIf more parents need to hear this before they need it, repost this. The open door is easiest to build when nothing is wrong.\n\nCould you say that sentence tonight, while nothing is wrong?"
+     "text": "Among EU teenagers who use social media on a school day, 32 percent of 13 and 14 year olds said talking to a parent, teacher or another adult was one way they protect their mental wellbeing there. At 17 and 18 it was 18 percent.\n\nThe European Commission asked 26,297 young people aged 13 to 18 across the 27 EU countries. The survey ran from 30 March to 16 April 2026. At 15 and 16 the figure was 28 percent.\n\nThat doesn't mean teenagers stop talking to their parents as they grow. These were three different age groups surveyed at one point, not the same children followed over time. The answer also lumped parents, teachers and other adults together, and the UK wasn't included.\n\nThe older group more often chose reporting harmful content or accounts, and taking breaks from social media. They may be finding other ways to manage what they meet online.\n\nThe gap still matters. Older teenagers in the same survey more often reported seeing AI content that was hard to recognise, and unwanted sexualised content, while fewer named an adult as one of the ways they protect themselves.\n\nThat points to timing. The open door is easier to build on an ordinary calm evening than after something has gone wrong.\n\nOne of the first lessons in our app gives parents a simple line: if a screen ever gives you that uh oh feeling, you can always come to me. You will never be in trouble for telling me.\n\nThe research doesn't show that saying it changes what a teenager does years later. It's a promise a parent can make now, while it costs nothing.\n\nThe survey analysis is in the comments.\n\nCould you say that sentence tonight, while nothing is wrong?"
     },
     "instagram": {
      "state": "WRITTEN",
-     "text": "STATUS: DRAFT AWAITING REVIEW\n\nAt 13 and 14, 32 percent said talking to a parent, teacher or another adult was one way they protect their wellbeing on social media.\n\nAt 17 and 18, it was 18 percent.\n\nThese were different age groups in one EU survey, not the same teenagers followed over time. The UK was not included. Older teenagers also reported other ways of coping, including reporting harmful content and taking breaks.\n\nThe useful question for parents is smaller and more practical.\n\nHave we made it easy for our child to tell us when something online feels wrong?"
+     "text": "Send this to the parent whose child still tells them everything.\n\nOlder teenagers finding their own ways to handle what they see online may well be healthy. Nobody should read this survey as teenagers giving up on their parents.\n\nYou'll have heard it said that once they hit their teens, they stop coming to you.\n\nThe European Commission asked 26,297 young people aged 13 to 18 across the 27 EU countries what they do to protect their wellbeing on social media. Among those who use it on a school day, 32 percent of 13 and 14 year olds said talking to a parent, teacher or another adult. At 15 and 16 it was 28 percent. At 17 and 18 it was 18 percent. These were three age groups asked once, in spring 2026, so the same children weren't followed over time, and the UK wasn't included at all. The older ones more often reported harmful content and took breaks.\n\nSo the open door is easier to build on an ordinary evening than after something has gone wrong.\n\nTonight, while nothing is wrong, try one sentence: if a screen ever gives you that uh oh feeling, you can always come to me. You will never be in trouble for telling me.\n\nWhat words would make that promise sound natural in your house?"
     },
     "facebook": {
      "state": "WRITTEN",
-     "text": "STATUS: DRAFT AWAITING REVIEW\n\nA European Commission survey asked young people who use social media on a school day what they do to protect their mental wellbeing there.\n\nTalking to a parent, teacher or another adult was selected by 32 percent of 13 and 14 year olds, and by 18 percent of 17 and 18 year olds.\n\nThis does not show that the same children stopped talking as they grew. The groups were surveyed once, the answer included several kinds of adult, and the UK was not part of the survey. Older teenagers also more often chose reporting harmful content and taking breaks.\n\nFor families, the practical step is not to wait for a crisis. In a calm moment, we can tell a child that they can always come to us and will not be in trouble for telling us.\n\nWhat words would make that promise sound natural in your family?"
+     "text": "Send this to the parent whose child still tells them everything.\n\nOlder teenagers finding their own ways to handle what they see online may well be healthy. Nobody should read this survey as teenagers giving up on their parents, and it can't show that.\n\nYou'll have heard it said that once they hit their teens, they stop coming to you.\n\nThe European Commission asked 26,297 young people aged 13 to 18 across the 27 EU countries what they do to protect their mental wellbeing on social media. The survey ran from 30 March to 16 April 2026. Among those who use social media on a school day, 32 percent of 13 and 14 year olds said talking to a parent, teacher or another adult was one of the ways they protect themselves. At 15 and 16 it was 28 percent. At 17 and 18 it was 18 percent.\n\nThree things matter before anyone shares that as a headline. These were three different age groups surveyed at one point, so the same children weren't followed as they grew. The answer lumped parents, teachers and other adults together. And the UK wasn't part of it. The older group more often chose reporting harmful content or accounts, and taking breaks from social media, so they may be finding other ways to manage.\n\nThe gap still matters to us. In the same survey, older teenagers more often reported seeing AI content that was hard to recognise, and unwanted sexualised content, while fewer named an adult as one of the ways they cope. That points to timing. The open door is easier to build on a calm evening than after something has gone wrong.\n\nOne of the first lessons in our app gives parents a simple line for exactly that. The research doesn't show that saying it changes what a teenager does years later. It's a promise you can make now, while it costs nothing.\n\nTonight, while nothing is wrong, try it: if a screen ever gives you that uh oh feeling, you can always come to me. You will never be in trouble for telling me.\n\nWhat words would make that promise sound natural in your house?\n\nThe survey analysis, a preprint: https://doi.org/10.21203/rs.3.rs-11441481/v1"
     }
    },
-   "finalText": "The European Commission asked young people what they do to protect their mental wellbeing on social media. At 17 and 18, 18 percent named talking to a parent, teacher or another adult.\n\nThe survey covered 26,297 young people aged 13 to 18 across the 27 EU countries. It ran from 30 March to 16 April 2026.\n\nAmong young people who use social media on a school day, 32 percent of those aged 13 and 14 chose talking to a parent, teacher or another adult. At 15 and 16 it was 28 percent. At 17 and 18 it was 18 percent.\n\nThat does not mean teenagers stop talking to their parents as they grow. These were three different age groups surveyed at one point, not the same children followed over time. The answer also grouped parents, teachers and other adults together. The UK was not included.\n\nThere is another part of the picture. The older group more often chose reporting harmful content or accounts and taking breaks from social media. They may be developing other ways to manage what they meet online.\n\nEven so, the gap matters. Older teenagers in the same survey more often reported seeing AI content that was hard to recognise and unwanted sexualised content, while fewer named an adult as one of the ways they protect themselves.\n\nThis is why timing matters. The open door is easier to build in an ordinary calm moment than when something has already gone wrong.\n\nI build a parent tool, and one of its first lessons gives parents a simple line: if a screen ever gives you that uh oh feeling, you can always come to me. You will never be in trouble for telling me.\n\nThe research does not show that saying this changes what a teenager will do years later. It is simply a useful promise a parent can make now.\n\nThe source is in the comments.\n\nIf more parents need to hear this before they need it, repost this. The open door is easiest to build when nothing is wrong.\n\nCould you say that sentence tonight, while nothing is wrong?",
-   "firstComment": "Source: European Commission survey data analysed in a Research Square preprint published 17 November 2026:\n\nhttps://doi.org/10.21203/rs.3.rs-11441481/v1\n\nThe strongest objection is important. This was a cross sectional survey of different age groups, not evidence that the same young people became less likely to speak to an adult over time. The response option combined a parent, teacher or another adult, and the survey did not include the UK.",
+   "finalText": "Among EU teenagers who use social media on a school day, 32 percent of 13 and 14 year olds said talking to a parent, teacher or another adult was one way they protect their mental wellbeing there. At 17 and 18 it was 18 percent.\n\nThe European Commission asked 26,297 young people aged 13 to 18 across the 27 EU countries. The survey ran from 30 March to 16 April 2026. At 15 and 16 the figure was 28 percent.\n\nThat doesn't mean teenagers stop talking to their parents as they grow. These were three different age groups surveyed at one point, not the same children followed over time. The answer also lumped parents, teachers and other adults together, and the UK wasn't included.\n\nThe older group more often chose reporting harmful content or accounts, and taking breaks from social media. They may be finding other ways to manage what they meet online.\n\nThe gap still matters. Older teenagers in the same survey more often reported seeing AI content that was hard to recognise, and unwanted sexualised content, while fewer named an adult as one of the ways they protect themselves.\n\nThat points to timing. The open door is easier to build on an ordinary calm evening than after something has gone wrong.\n\nOne of the first lessons in our app gives parents a simple line: if a screen ever gives you that uh oh feeling, you can always come to me. You will never be in trouble for telling me.\n\nThe research doesn't show that saying it changes what a teenager does years later. It's a promise a parent can make now, while it costs nothing.\n\nThe survey analysis is in the comments.\n\nCould you say that sentence tonight, while nothing is wrong?",
+   "firstComment": "Source: European Commission survey data analysed in a Research Square preprint published in November 2026:\n\nhttps://doi.org/10.21203/rs.3.rs-11441481/v1\n\nOne caution matters more than the rest. This was a cross sectional survey of different age groups, not evidence that the same young people became less likely to speak to an adult over time. The answer combined a parent, teacher or another adult, and the survey didn't include the UK.",
    "sourceReferences": [
     "https://doi.org/10.21203/rs.3.rs-11441481/v1"
    ],
    "approvedAssetLocations": [],
    "mediaReviewStatus": "no media (visual not decided)",
-   "editorialApprovalStatus": "NOT CLEARED",
-   "draftCreationPermission": false,
-   "schedulingPermission": false,
+   "editorialApprovalStatus": "EDITORIALLY CLEARED; approved by Justin",
+   "draftCreationPermission": true,
+   "schedulingPermission": true,
    "automaticPublishingPermission": false,
    "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
-   "lastUpdated": "2026-11-30T13:23:38.469Z",
-   "holdReason": "the pack is not verified in Drive; pack QA is HOLD; Claude's pack review is not done; the founder voice review is NOT DONE",
+   "lastUpdated": "2026-12-01T09:24:07.919Z",
+   "holdReason": null,
    "origin": {
     "kind": "radar",
     "researchId": "GDC-RR-553f7dc067",
-    "reviewedCopy": null,
+    "reviewedCopy": "https://docs.google.com/document/d/1LMHDyegWO00cEpQBvnGwOtDiI4WhCnDs/edit",
     "handoffDoc": null
    },
-   "complete": false
+   "complete": true
   },
   {
    "gdcNumber": "063",
    "title": "Young people handed researchers their real TikTok feeds. Almost all the news and politics in them came from accounts they did not follow.",
    "researchVerificationStatus": "VERIFIED, verdict EDIT (reviewed before the ten checks were required)",
-   "founderVoiceReviewStatus": "NOT DONE",
+   "founderVoiceReviewStatus": "PASS, 2026-12-01T09:23:05.844Z, Claude Code, founder voice review",
    "platformVariants": {
     "linkedin": {
      "state": "WRITTEN",
-     "text": "Parents often ask who their child follows.\n\nA new study suggests that may be the wrong first question.\n\nResearchers asked 147 young people in the Netherlands, aged 16 to 25, to donate their real TikTok feed histories. Together those histories covered about 6.7 million public videos, mostly from October 2023 to May 2026.\n\nFor the typical person in the study, news, politics and societal issues made up 5.34 percent of the feed, or about 126 videos a month.\n\nThe striking part was where that content came from. A median of 98.4 percent came from accounts the person did not follow, based on the accounts they followed when they donated their data.\n\nThat does not mean 98.4 percent of every young person's feed came from strangers. The figure describes the median person in a small volunteer sample. Some participants saw much less from unfollowed accounts. These were older teenagers and young adults in one country, not children in the UK. The paper is a preprint, and it does not show any effect on beliefs, mood, politics or wellbeing.\n\nBut it does expose a useful gap in the usual family conversation.\n\nWe tend to ask, who do you follow? The feed has another question built into it: why did the system choose to show you this?\n\nThat distinction belongs in preparation before a child has to work it out alone. In the Guided Childhood primary curriculum, a lesson on how algorithms work gives children a simple starting point: you do not choose the feed, the algorithm does.\n\nThe study does not prove that this lesson changes what a child later sees or believes. It supports the practical reason for teaching how recommendation systems work before the feed becomes ordinary.\n\nWhen you next look at a feed together, could you ask: why do you think it showed you this?"
+     "text": "Parents often ask who their child follows. A new study suggests that may be the wrong first question.\n\nResearchers asked 147 young people in the Netherlands, aged 16 to 25, to donate their real TikTok feed histories. Together those histories covered about 6.7 million public videos, mostly from October 2023 to May 2026.\n\nFor the typical person in the study, news, politics and societal issues made up 5.34 percent of the feed, or about 126 videos a month.\n\nA median of 98.4 percent of that content came from accounts the person did not follow, based on the accounts they followed when they donated their data.\n\nThat doesn't mean 98.4 percent of every young person's feed came from strangers. The figure describes the median person in a small volunteer sample, and some participants saw much less from unfollowed accounts. These were older teenagers and young adults in one country, not children in the UK. The paper is a preprint, and it doesn't show any effect on beliefs, mood, politics or wellbeing.\n\nIt does show a gap in the usual family conversation. We ask who they follow. The feed has another question built into it: why did the system choose to show you this?\n\nThat's worth teaching before a child has to work it out alone. In the Guided Childhood primary curriculum, a lesson on how algorithms work gives children a simple starting point: you don't choose the feed, the algorithm does.\n\nThe study doesn't prove that the lesson changes what a child later sees or believes. It's a reason to teach how recommendation works before the feed becomes ordinary.\n\nThe preprint is in the comments. Next time you look at a feed together, try asking why it showed you that one."
     },
     "instagram": {
      "state": "WRITTEN",
-     "text": "STATUS: DRAFT AWAITING REVIEW\n\nWho a young person follows is only part of what fills their feed.\n\nIn a study of 147 people aged 16 to 25 in the Netherlands, a median of 98.4 percent of the news, politics and societal content came from accounts they did not follow.\n\nThat is not 98.4 percent of every feed. It is the median for this kind of content in a small volunteer sample. The study was not about UK children and it did not measure effects on beliefs or wellbeing.\n\nA useful question to practise together is simple:\n\nWhy do you think the feed showed you this?"
+     "text": "Send this to the parent who checks who their child follows.\n\nThis is a small study of young adults in the Netherlands, not children here. Keep checking who they follow.\n\nThe usual advice is that if you know the accounts, you know the feed.\n\nResearchers asked 147 young people aged 16 to 25 to donate their real TikTok histories, about 6.7 million videos between them. For the typical person, news, politics and societal issues made up 5.34 percent of the feed, about 126 videos a month. A median of 98.4 percent of that came from accounts they didn't follow. That's the middle person in a volunteer group, some saw far less, and it's a preprint that measured no effect on what anyone believes or how they feel.\n\nIt's the starting line in one of our primary lessons: you don't choose the feed, the algorithm does.\n\nTonight, if you're scrolling together, ask one question: why do you think it showed you that one?\n\nWho in your house gives the best answer?"
     },
     "facebook": {
      "state": "WRITTEN",
-     "text": "STATUS: DRAFT AWAITING REVIEW\n\nAs parents, we often ask who a child follows. A new study points to the other half of the feed.\n\nResearchers looked at donated TikTok histories from 147 people aged 16 to 25 in the Netherlands. For the typical participant, a median of 98.4 percent of news, politics and societal content came from accounts they did not follow.\n\nThis was a small volunteer sample of older teenagers and young adults in one country. It tells us nothing about children under 16 in the UK, and it does not show that the feed changed anyone's beliefs or wellbeing.\n\nThe practical lesson is about how recommendation works. Alongside asking who they follow, we can ask why the system might have chosen a particular video.\n\nWhat do you notice when you ask that question together?"
+     "text": "Send this to the parent who checks who their child follows.\n\nThis is a small study of 147 young adults in the Netherlands, average age 20.4, not children in the UK. Checking who your child follows is still worth doing. It just looks like a smaller part of the feed than most of us assume.\n\nThe usual advice is that if you know the accounts, you know the feed.\n\nResearchers asked young people aged 16 to 25 to donate their real TikTok feed histories. Together those covered about 6.7 million public videos, mostly from October 2023 to May 2026. For the typical person, news, politics and societal issues made up 5.34 percent of the feed, or about 126 videos a month. A median of 98.4 percent of that came from accounts the person did not follow, based on who they followed when they handed over their data.\n\nThat doesn't mean 98.4 percent of every young person's feed came from strangers. It's the median for news and politics in a small volunteer group, and some participants saw much less from accounts they didn't follow. The paper is a preprint, and it doesn't show any effect on beliefs, mood, politics or wellbeing.\n\nWhat it does show is a gap in the conversation most of us have at home. We ask who they follow. The feed carries another question: why did it choose to show you this?\n\nThat's worth teaching before a child has to work it out alone. In our primary curriculum, the lesson on how algorithms work gives children a simple starting point: you don't choose the feed, the algorithm does. The study doesn't prove the lesson changes what a child later sees or believes, though it's a fair reason to teach how recommendation works before the feed becomes ordinary and before anyone needs it. You can open that lesson without an account: https://www.guidedchildhood.com/try/ks2-06-how-algorithms-work\n\nTonight, if you're scrolling together, ask one question: why do you think it showed you that one?\n\nWho in your house gives the best answer?\n\nThe study, a preprint: https://doi.org/10.31234/osf.io/j73bg"
     }
    },
-   "finalText": "Parents often ask who their child follows.\n\nA new study suggests that may be the wrong first question.\n\nResearchers asked 147 young people in the Netherlands, aged 16 to 25, to donate their real TikTok feed histories. Together those histories covered about 6.7 million public videos, mostly from October 2023 to May 2026.\n\nFor the typical person in the study, news, politics and societal issues made up 5.34 percent of the feed, or about 126 videos a month.\n\nThe striking part was where that content came from. A median of 98.4 percent came from accounts the person did not follow, based on the accounts they followed when they donated their data.\n\nThat does not mean 98.4 percent of every young person's feed came from strangers. The figure describes the median person in a small volunteer sample. Some participants saw much less from unfollowed accounts. These were older teenagers and young adults in one country, not children in the UK. The paper is a preprint, and it does not show any effect on beliefs, mood, politics or wellbeing.\n\nBut it does expose a useful gap in the usual family conversation.\n\nWe tend to ask, who do you follow? The feed has another question built into it: why did the system choose to show you this?\n\nThat distinction belongs in preparation before a child has to work it out alone. In the Guided Childhood primary curriculum, a lesson on how algorithms work gives children a simple starting point: you do not choose the feed, the algorithm does.\n\nThe study does not prove that this lesson changes what a child later sees or believes. It supports the practical reason for teaching how recommendation systems work before the feed becomes ordinary.\n\nWhen you next look at a feed together, could you ask: why do you think it showed you this?",
-   "firstComment": "Source: PsyArXiv preprint published 18 November 2026:\n\nhttps://doi.org/10.31234/osf.io/j73bg\n\nThe strongest objection is the sample. This was 147 volunteers in the Netherlands, aged 16 to 25, with an average age of 20.4. It does not tell us what children under 16 or young people in the UK see. The 98.4 percent figure is the median for news, politics and societal content, not the share of every person's whole feed. Follows were measured when data were donated, not when each video was seen.",
+   "finalText": "Parents often ask who their child follows. A new study suggests that may be the wrong first question.\n\nResearchers asked 147 young people in the Netherlands, aged 16 to 25, to donate their real TikTok feed histories. Together those histories covered about 6.7 million public videos, mostly from October 2023 to May 2026.\n\nFor the typical person in the study, news, politics and societal issues made up 5.34 percent of the feed, or about 126 videos a month.\n\nA median of 98.4 percent of that content came from accounts the person did not follow, based on the accounts they followed when they donated their data.\n\nThat doesn't mean 98.4 percent of every young person's feed came from strangers. The figure describes the median person in a small volunteer sample, and some participants saw much less from unfollowed accounts. These were older teenagers and young adults in one country, not children in the UK. The paper is a preprint, and it doesn't show any effect on beliefs, mood, politics or wellbeing.\n\nIt does show a gap in the usual family conversation. We ask who they follow. The feed has another question built into it: why did the system choose to show you this?\n\nThat's worth teaching before a child has to work it out alone. In the Guided Childhood primary curriculum, a lesson on how algorithms work gives children a simple starting point: you don't choose the feed, the algorithm does.\n\nThe study doesn't prove that the lesson changes what a child later sees or believes. It's a reason to teach how recommendation works before the feed becomes ordinary.\n\nThe preprint is in the comments. Next time you look at a feed together, try asking why it showed you that one.",
+   "firstComment": "Source: a PsyArXiv preprint, November 2026:\n\nhttps://doi.org/10.31234/osf.io/j73bg\n\nThe big limit is the sample: 147 volunteers in the Netherlands, aged 16 to 25, with an average age of 20.4. It tells us nothing about children under 16 or young people in the UK. The 98.4 percent figure is the median for news, politics and societal content, not the share of anyone's whole feed, and follows were measured when the data were donated, not when each video was seen.",
    "sourceReferences": [
     "https://doi.org/10.31234/osf.io/j73bg"
    ],
    "approvedAssetLocations": [],
    "mediaReviewStatus": "no media (visual not decided)",
-   "editorialApprovalStatus": "NOT CLEARED",
-   "draftCreationPermission": false,
-   "schedulingPermission": false,
+   "editorialApprovalStatus": "EDITORIALLY CLEARED; approved by Justin",
+   "draftCreationPermission": true,
+   "schedulingPermission": true,
    "automaticPublishingPermission": false,
    "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
-   "lastUpdated": "2026-11-26T09:33:02.305Z",
-   "holdReason": "the pack is not verified in Drive; pack QA is HOLD; Claude's pack review is not done; the founder voice review is NOT DONE",
+   "lastUpdated": "2026-12-01T09:24:07.951Z",
+   "holdReason": null,
    "origin": {
     "kind": "radar",
     "researchId": "GDC-RR-540fff2c03",
-    "reviewedCopy": null,
+    "reviewedCopy": "https://docs.google.com/document/d/1-OVCcZZAqQrXoMPODxw69CfFniKijwLF/edit",
     "handoffDoc": null
    },
-   "complete": false
+   "complete": true
   },
   {
    "gdcNumber": "065",
@@ -326,35 +329,43 @@
    "gdcNumber": "067",
    "title": "77 percent of parents back the ban and only 45 percent expect it to work (YouGov)",
    "researchVerificationStatus": "VERIFIED outside the radar; see the source document",
-   "founderVoiceReviewStatus": "NOT DONE",
+   "founderVoiceReviewStatus": "CHANGES MADE, 2026-12-01T09:30:00Z, Claude Code, founder voice review",
    "platformVariants": {
     "linkedin": {
      "state": "WRITTEN",
-     "where": "https://docs.google.com/document/d/1x6tFnah3ReawruuFWe9jp4bJp-ko1PvzeQTm_S65FfU/edit"
+     "where": "https://docs.google.com/document/d/18pD122PNFNV3s2PDMTQ_mUuEaL2sgZJkvFa3bTBoIE4/edit"
+    },
+    "instagram": {
+     "state": "WRITTEN",
+     "where": "https://docs.google.com/document/d/1PhmPyKr8bFP7t4C4nn2Qcx3z_8is8CXNxxKemU8uTus/edit"
+    },
+    "facebook": {
+     "state": "WRITTEN",
+     "where": "https://docs.google.com/document/d/1PhmPyKr8bFP7t4C4nn2Qcx3z_8is8CXNxxKemU8uTus/edit"
     }
    },
    "finalText": null,
    "firstComment": null,
    "sourceReferences": [
-    "https://docs.google.com/document/d/1x6tFnah3ReawruuFWe9jp4bJp-ko1PvzeQTm_S65FfU/edit"
+    "https://docs.google.com/document/d/18pD122PNFNV3s2PDMTQ_mUuEaL2sgZJkvFa3bTBoIE4/edit"
    ],
    "approvedAssetLocations": [],
    "mediaReviewStatus": "not recorded",
-   "editorialApprovalStatus": "NOT CLEARED",
-   "draftCreationPermission": false,
-   "schedulingPermission": false,
+   "editorialApprovalStatus": "EDITORIALLY CLEARED; approved by Justin",
+   "draftCreationPermission": true,
+   "schedulingPermission": true,
    "automaticPublishingPermission": false,
    "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
-   "lastUpdated": null,
-   "holdReason": "the pack still needs: Instagram caption, Facebook adaptation, a visual brief for each platform, motion requirements; the founder voice review is NOT DONE",
+   "lastUpdated": "2026-12-01",
+   "holdReason": null,
    "origin": {
     "kind": "completion queue",
-    "sourceDoc": "https://docs.google.com/document/d/1x6tFnah3ReawruuFWe9jp4bJp-ko1PvzeQTm_S65FfU/edit",
+    "sourceDoc": "https://docs.google.com/document/d/18pD122PNFNV3s2PDMTQ_mUuEaL2sgZJkvFa3bTBoIE4/edit",
     "slot": "Fri 11 Dec 08:00",
     "note": "Around four in ten, never 38 or 40 percent: YouGov's article and table disagree. Never say the same parents gave both answers.",
     "textIsIn": "the source document; use it exactly as approved"
    },
-   "complete": false
+   "complete": true
   },
   {
    "gdcNumber": "081",
@@ -462,7 +473,7 @@
    "gdcNumber": "084",
    "title": "Roblox: strangers' messages and what the age checks change",
    "researchVerificationStatus": "VERIFIED outside the radar; see the source document",
-   "founderVoiceReviewStatus": "NOT DONE",
+   "founderVoiceReviewStatus": "PASS, 2026-11-30T15:00:00Z, Claude Code, founder voice review",
    "platformVariants": {
     "linkedin": {
      "state": "WRITTEN",
@@ -487,18 +498,18 @@
     "https://drive.google.com/file/d/1__RbTBQYDRVIILFRXcc2xYkfnMGKpDO9/view"
    ],
    "mediaReviewStatus": "not recorded",
-   "editorialApprovalStatus": "NOT CLEARED",
-   "draftCreationPermission": false,
-   "schedulingPermission": false,
+   "editorialApprovalStatus": "EDITORIALLY CLEARED; approved by Justin",
+   "draftCreationPermission": true,
+   "schedulingPermission": true,
    "automaticPublishingPermission": false,
    "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
-   "lastUpdated": "2026-11-30",
-   "holdReason": "the founder voice review is NOT DONE; held in reserve until Justin approves it",
+   "lastUpdated": "2026-12-01",
+   "holdReason": null,
    "origin": {
     "kind": "completion queue",
     "sourceDoc": "https://docs.google.com/document/d/1Vah8MttjcRo2HRv1ya_j4oCJBdDKwBPo_MSoGAq1v_A/edit",
     "slot": "Mon 21 Dec 08:00",
-    "note": "New 30 Nov, written and voice reviewed, waiting for Justin's first approval. Family Instagram and Facebook versions and the visual brief are written.",
+    "note": "APPROVED by Justin 1 December 2026: \"Complete all waiting\" (1 December 2026), with the ticked list \"084 and 085\". LinkedIn, Instagram and Facebook as written; carousel, PDF and motion in Drive. Automatic publishing OFF.",
     "textIsIn": "the source document; use it exactly as approved"
    },
    "complete": true
@@ -507,7 +518,7 @@
    "gdcNumber": "085",
    "title": "Practical parental controls before Christmas Day",
    "researchVerificationStatus": "VERIFIED outside the radar; see the source document",
-   "founderVoiceReviewStatus": "NOT DONE",
+   "founderVoiceReviewStatus": "CHANGES MADE, 2026-11-30T15:00:00Z, Claude Code, founder voice review",
    "platformVariants": {
     "linkedin": {
      "state": "WRITTEN",
@@ -532,18 +543,18 @@
     "https://drive.google.com/file/d/1JgPWWAYu6SfPJcN7A_-vdr06VMoWXYDO/view"
    ],
    "mediaReviewStatus": "not recorded",
-   "editorialApprovalStatus": "NOT CLEARED",
-   "draftCreationPermission": false,
-   "schedulingPermission": false,
+   "editorialApprovalStatus": "EDITORIALLY CLEARED; approved by Justin",
+   "draftCreationPermission": true,
+   "schedulingPermission": true,
    "automaticPublishingPermission": false,
    "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
-   "lastUpdated": "2026-11-30",
-   "holdReason": "the founder voice review is NOT DONE; held in reserve until Justin approves it",
+   "lastUpdated": "2026-12-01",
+   "holdReason": null,
    "origin": {
     "kind": "completion queue",
     "sourceDoc": "https://docs.google.com/document/d/1RcSxWvcU5VqZXrC3MI77bLsPZbZI_d7GHJUwaIkYgKc/edit",
     "slot": "Wed 23 Dec 08:00",
-    "note": "New 30 Nov, written and voice reviewed, waiting for Justin's first approval. Family Instagram and Facebook versions and the visual brief are written.",
+    "note": "APPROVED by Justin 1 December 2026: \"Complete all waiting\" (1 December 2026), with the ticked list \"084 and 085\". LinkedIn, Instagram and Facebook as written; carousel, PDF and motion in Drive. Automatic publishing OFF.",
     "textIsIn": "the source document; use it exactly as approved"
    },
    "complete": true
@@ -552,7 +563,7 @@
    "gdcNumber": "086",
    "title": "Phone free schools and teaching children to handle phones",
    "researchVerificationStatus": "VERIFIED outside the radar; see the source document",
-   "founderVoiceReviewStatus": "NOT DONE",
+   "founderVoiceReviewStatus": "CHANGES MADE, 2026-11-30T15:00:00Z, Claude Code, founder voice review",
    "platformVariants": {
     "linkedin": {
      "state": "WRITTEN",
@@ -577,30 +588,30 @@
     "https://drive.google.com/file/d/1xfwSBNyAu4sv2PCKlJFbH565R9uW3k0N/view"
    ],
    "mediaReviewStatus": "not recorded",
-   "editorialApprovalStatus": "NOT CLEARED",
-   "draftCreationPermission": false,
-   "schedulingPermission": false,
+   "editorialApprovalStatus": "EDITORIALLY CLEARED; approved by Justin",
+   "draftCreationPermission": true,
+   "schedulingPermission": true,
    "automaticPublishingPermission": false,
    "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
    "lastUpdated": "2026-11-30",
-   "holdReason": "the founder voice review is NOT DONE; held in reserve until Justin approves it",
+   "holdReason": null,
    "origin": {
     "kind": "completion queue",
     "sourceDoc": "https://docs.google.com/document/d/1t2CdwsGgBpmmZDmRr8G50PrLe4RRdplXP1GR8lFVecw/edit",
-    "slot": "reserve, early January",
-    "note": "New 30 Nov, written and voice reviewed, waiting for Justin's first approval. Family Instagram and Facebook versions and the visual brief are written.",
+    "slot": "Mon 5 Jan 2027 08:00",
+    "note": "APPROVED by Justin 1 December 2026 (\"OK to all posts now\"). Held for Mon 5 January 2027 when schools reopen; not before. Automatic publishing OFF.",
     "textIsIn": "the source document; use it exactly as approved"
    },
    "complete": true
   }
  ],
- "version": "50587f87ab24",
- "generatedAt": "2026-12-01T09:08:26.110Z",
- "sourceCommit": "ba344c2c2e3d5cc554602f9de0e121f724a56785",
+ "version": "249d86752c5b",
+ "generatedAt": "2026-12-01T09:38:50.694Z",
+ "sourceCommit": "39ed8b4dd94f85fb6fd5f502d56c3c04290f077f",
  "counts": {
   "posts": 14,
-  "complete": 8,
-  "draftable": 3,
-  "schedulable": 3
+  "complete": 12,
+  "draftable": 12,
+  "schedulable": 12
  }
 }

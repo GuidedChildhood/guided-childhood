@@ -1,0 +1,81 @@
+<!doctype html>
+<!--
+  GDC 060 Facebook card, 1080 by 1350: the staircase beside the wall, from the
+  approved visual brief in content/packs/2026-11-30-gdc-060-family/instagram-facebook.md.
+  The look is copied from tools/motion-engine/carousel/template.html (crinkled
+  paper, black Nunito, one yellow highlight) because the carousel template sets
+  text only and this card needs the two shapes. Rendered by render-facebook.mjs.
+  No GDC number or production label appears on the card.
+-->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: 'GC Nunito'; src: url('../../../tools/motion-engine/public/fonts/nunito-latin-wght-normal.woff2') format('woff2'); font-weight: 200 1000; }
+  @font-face { font-family: 'GC Plex Mono'; src: url('../../../tools/motion-engine/public/fonts/ibm-plex-mono-latin-600-normal.woff2') format('woff2'); font-weight: 600; }
+  :root { --paper: #f3f0e8; --ink: #111111; --soft: #3a3a3a; --mark: #ffe14d; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1350px; background: var(--paper); }
+  .page { position: relative; width: 1080px; height: 1350px; overflow: hidden; color: var(--ink); font-family: 'GC Nunito', Georgia, serif; }
+  .paper, .grain { position: absolute; left: 0; top: 0; }
+  .grain { opacity: .16; mix-blend-mode: multiply; }
+  .brand { position: absolute; top: 84px; left: 96px; font: 600 24px/1 'GC Plex Mono', monospace; letter-spacing: .22em; }
+  .kicker { position: absolute; top: 200px; left: 96px; font: 600 30px/1.2 'GC Plex Mono', monospace; letter-spacing: .12em; text-transform: uppercase; color: var(--soft); }
+  .head { position: absolute; font: 600 24px/1.2 'GC Plex Mono', monospace; letter-spacing: .12em; text-transform: uppercase; color: var(--soft); }
+  .block { position: absolute; background: var(--mark); border: 6px solid var(--ink); border-bottom: none; border-radius: 6px 6px 0 0; }
+  .ground { position: absolute; left: 72px; right: 72px; height: 6px; background: var(--ink); border-radius: 3px; }
+  .lab { position: absolute; text-align: left; }
+  .age { white-space: nowrap; font-weight: 900; font-size: 34px; line-height: 1.05; letter-spacing: -.01em; }
+  .what { font-weight: 800; font-size: 25px; line-height: 1.15; margin-top: 6px; }
+  .wall .age { font-size: 46px; white-space: normal; }
+  .wall .what { font-size: 28px; }
+  .lines { position: absolute; left: 96px; right: 96px; top: 1010px; }
+  .line { font-weight: 900; font-size: 74px; line-height: 1.12; letter-spacing: -.01em; margin-bottom: 18px; white-space: nowrap; }
+  mark { background: none; color: inherit; position: relative; z-index: 0; padding: 0 .08em; }
+  mark::before { content: ''; position: absolute; z-index: -1; left: -.02em; right: -.02em; top: .52em; bottom: .02em;
+    background: var(--mark); transform: rotate(-1.2deg) skewX(-6deg); border-radius: .08em .3em .12em .25em; opacity: .92; }
+  .foot { position: absolute; left: 96px; right: 96px; bottom: 84px; font: 600 22px/1 'GC Plex Mono', monospace; letter-spacing: .18em; color: var(--soft); }
+</style>
+</head>
+<body>
+<div class="page">
+  <svg class="paper" width="1920" height="1920" aria-hidden="true">
+    <filter id="crinkle" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.0045 0.0075" numOctaves="5" seed="23" result="n"/>
+      <feDiffuseLighting in="n" lighting-color="#fbf9f3" surfaceScale="7.5" result="l"><feDistantLight azimuth="235" elevation="58"/></feDiffuseLighting>
+    </filter>
+    <rect width="1920" height="1920" fill="#f3f0e8"/>
+    <rect width="1920" height="1920" filter="url(#crinkle)" opacity=".95"/>
+  </svg>
+  <svg class="grain" width="1920" height="1920" aria-hidden="true">
+    <filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix type="saturate" values="0"/></filter>
+    <rect width="1920" height="1920" filter="url(#g)"/>
+  </svg>
+
+  <div class="brand">GUIDED CHILDHOOD</div>
+  <div class="kicker">The road to 16</div>
+
+  <!-- Europe: the staircase. Ground at y 900; each step carries its own words. -->
+  <div class="head" style="left:96px; top:300px">Europe</div>
+  <div class="lab" style="left:96px; top:808px; width:180px"><div class="age">Under 13</div><div class="what">None</div></div>
+  <div class="block" style="left:284px; top:690px; width:194px; height:210px"></div>
+  <div class="lab" style="left:304px; top:714px; width:160px"><div class="age" style="font-size:31px">13 and 14</div><div class="what" style="font-size:23px; white-space:nowrap">Parent set up,<br>one hour</div></div>
+  <div class="block" style="left:472px; top:480px; width:194px; height:420px"></div>
+  <div class="lab" style="left:492px; top:504px; width:160px"><div class="age">15</div><div class="what">Their own</div></div>
+
+  <!-- The UK: the wall, one flat block on the same ground. -->
+  <div class="head" style="left:716px; top:300px">The UK</div>
+  <div class="block wall" style="left:716px; top:370px; width:268px; height:530px"></div>
+  <div class="lab wall" style="left:744px; top:396px; width:230px"><div class="age">None<br>until 16</div><div class="what" style="margin-top:18px">Expected<br>spring 2027</div></div>
+
+  <div class="ground" style="top:897px"></div>
+
+  <div class="lines">
+    <div class="line">Both decide when.</div>
+    <div class="line">Neither teaches <mark>how.</mark></div>
+  </div>
+  <div class="foot">EVIDENCE FIRST. CHILDREN FIRST.</div>
+</div>
+<script>document.fonts.ready.then(() => { document.body.dataset.ready = '1' })</script>
+</body>
+</html>

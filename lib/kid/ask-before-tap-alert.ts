@@ -11,6 +11,7 @@
 import {
   isSituationKey, parentPush, ALERT_DEDUPE_MINUTES, ALERT_KEEP_DAYS, type SituationKey,
 } from '@/lib/kid/ask-before-tap'
+import { isAlertVia, type AlertVia } from '@/lib/kid/ask-box'
 
 type Row = Record<string, unknown>
 type Result<T> = { data: T | null; error: { message: string } | null }
@@ -20,7 +21,7 @@ export interface AlertDb {
   linkFor(token: string): Promise<{ user_id: string; child_id: string } | null>
   childName(childId: string): Promise<string | null>
   recentAlert(childId: string, key: SituationKey, sinceIso: string): Promise<boolean>
-  insertAlert(row: { user_id: string; child_id: string; situation_key: SituationKey }): Promise<Result<Row>>
+  insertAlert(row: { user_id: string; child_id: string; situation_key: SituationKey; via?: AlertVia }): Promise<Result<Row>>
   purgeOlderThan(userId: string, beforeIso: string): Promise<void>
 }
 
@@ -38,13 +39,18 @@ export async function recordAskAlert(
   body: unknown,
   now: Date = new Date(),
 ): Promise<AlertOutcome> {
-  const b = (body ?? {}) as { token?: unknown; situation?: unknown }
+  const b = (body ?? {}) as { token?: unknown; situation?: unknown; via?: unknown }
   const token = typeof b.token === 'string' ? b.token : ''
   if (!TOKEN_RE.test(token)) return { ok: false, status: 404, error: 'unknown link' }
   // Only the six fixed keys. Anything else, including any free text, is
   // refused rather than stored.
   if (!isSituationKey(b.situation)) return { ok: false, status: 400, error: 'unknown situation' }
   const key = b.situation
+  // G's Show my grown up (DiGi feature G) sends via 'box'; F's tile sends
+  // nothing. Any other value is refused, and nothing else in the body is read,
+  // so the words typed in the box have no field to arrive in.
+  if (b.via !== undefined && !isAlertVia(b.via)) return { ok: false, status: 400, error: 'unknown source' }
+  const via: AlertVia = b.via === 'box' ? 'box' : 'tap'
 
   const link = await db.linkFor(token)
   if (!link) return { ok: false, status: 404, error: 'unknown link' }
@@ -56,11 +62,13 @@ export async function recordAskAlert(
     return { ok: true, status: 200, told: true, repeat: true }
   }
 
-  const { error } = await db.insertAlert({ user_id: link.user_id, child_id: link.child_id, situation_key: key })
+  // via is only written for the box, so F's tap keeps working on a database
+  // that has not had migration 414.
+  const { error } = await db.insertAlert({ user_id: link.user_id, child_id: link.child_id, situation_key: key, ...(via === 'box' ? { via } : {}) })
   if (error) return { ok: false, status: 500, error: 'could not save' }
 
   const name = await db.childName(link.child_id).catch(() => null)
-  const msg = parentPush(key, name)
+  const msg = parentPush(key, name, via)
   try {
     await push({ userId: link.user_id, title: msg.title, body: msg.body, url: '/dashboard/notifications', urgent: true })
   } catch { /* the row on Home is the record; a push is best effort */ }

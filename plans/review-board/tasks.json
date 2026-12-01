@@ -236,12 +236,12 @@
       ],
       "proof": "plans/go-live-safety-checklist.md",
       "due": "2026-10-20",
-      "status": "open",
+      "status": "dropped",
       "created": "2026-10-13",
-      "asked": "2026-11-22",
-      "snooze_until": "2026-11-25",
-      "closed": null,
-      "note": "Justin, 22 November 2026: still to do."
+      "asked": "2026-11-30",
+      "snooze_until": "2026-12-07",
+      "closed": "2026-11-27",
+      "note": "Justin, 27 Nov: dropped"
     },
     {
       "id": "decide-vercel-project",
@@ -254,12 +254,12 @@
       ],
       "proof": "plans/review-board/tasks.json",
       "due": "2026-10-20",
-      "status": "open",
+      "status": "dropped",
       "created": "2026-10-13",
-      "asked": "2026-11-22",
-      "snooze_until": "2026-11-29",
-      "closed": null,
-      "note": "asked 2 November, not yet"
+      "asked": "2026-11-30",
+      "snooze_until": "2026-12-07",
+      "closed": "2026-11-24",
+      "note": "Justin dropped it 24 Nov"
     },
     {
       "id": "decide-child-side-model-rule",
@@ -498,17 +498,16 @@
     },
     {
       "id": "ux-walkthrough-report-in-repo",
-      "title": "Step to ten for ux expert and ai tools watch: PR 1519 saved one walkthrough by hand, but the Wednesday routine has still never saved its own. Make it push walkthroughs/<date>.md to its branch with git and walk the phone ask, the switch off fight and the bedtime loops with a seeded family at 390 and 1280, screenshots included.",
+      "title": "Once the repository is on the walkthrough routine's authorised list, make the Wednesday run push walkthroughs/<date>.md itself, walking the phone ask, the switch off fight and the bedtime loops with a seeded family at 390 and 1280, with screenshots.",
       "owner": "claude",
       "size": "small",
       "priority": 2,
       "lenses": [
-        "ai-tools-watch",
-        "solves-problem",
         "ux-expert",
+        "ai-tools-watch",
         "business-running"
       ],
-      "proof": "plans/review-board/walkthroughs/2026-11-12.md (a session pass, not the routine); plans/review-board/routines/ux-walkthrough.md",
+      "proof": "plans/review-board/walkthroughs (newest 2026-11-12)",
       "due": "2026-10-20",
       "status": "open",
       "created": "2026-10-13",
@@ -622,25 +621,24 @@
       ],
       "proof": "plans/week-of-2026-11-02-first-20-signups-plan.md lines 138 and 387; product pulse 12 November (day done rate 0%, last completed day 28 September, revenue £0)",
       "due": "2026-11-19",
-      "status": "open",
+      "status": "dropped",
       "created": "2026-11-12",
-      "asked": "2026-11-18",
-      "snooze_until": "2026-11-25",
-      "closed": null,
-      "note": "Corrected 17 November: the earlier done meant the 30 warm ring emails went out on 16 November. Five families are not yet running. First reply in, a contact with a local primary school; Justin to ring."
+      "asked": "2026-11-30",
+      "snooze_until": "2026-12-06",
+      "closed": "2026-11-30",
+      "note": "Justin, 27 Nov: dropped"
     },
     {
       "id": "board-routine-saves-its-run",
-      "title": "Step to ten for business running and ai tools watch: the 13 November Friday run still saved nothing after the PR 1509 runbook, so make the routine's first act write and push a stub runs/<date>.md before any lens runs, put the real behaviour line and stage checks by channel at the top of the run, and check that the 20 November run left a file.",
+      "title": "Rebase the board routine fix branch onto main and open it as a pull request for Justin to merge. When a push is refused, the run saves to the dashboard artifact and says so at the top. Then check that the 4 December run leaves a file on main.",
       "owner": "claude",
       "size": "small",
       "priority": 1,
       "lenses": [
-        "ai-tools-watch",
         "business-running",
-        "marketing"
+        "ai-tools-watch"
       ],
-      "proof": "plans/review-board/runs/ has no 2026-11-13.md; no claude/review-board-2026-11-13 branch on origin; plans/review-board/routines/weekly-board.md",
+      "proof": "branch claude/board-routine-saves-its-run unmerged; plans/review-board/runs (no file after 14 November on origin/main)",
       "due": "2026-11-19",
       "status": "open",
       "created": "2026-11-12",
@@ -707,14 +705,14 @@
     },
     {
       "id": "merged-pr-closes-its-task",
-      "title": "Step to ten for business running: have scripts/review-board.mjs mark a task done, with the PR number as proof, when a merge on origin/main names its id, so built work stops showing as late.",
+      "title": "Have scripts/review-board.mjs mark a task done, with the commit or pull request as proof, when a commit on origin/main names its id, so built work stops showing as late.",
       "owner": "claude",
       "size": "small",
       "priority": 2,
       "lenses": [
         "business-running"
       ],
-      "proof": "scripts/review-board.mjs (no merge closer); seven tasks built 12 November still open on main",
+      "proof": "b5b3ca7c and 1034d64b built six tasks that tasks.json still listed as open and late",
       "due": "2026-11-19",
       "status": "open",
       "created": "2026-11-12",
@@ -725,14 +723,14 @@
     },
     {
       "id": "story-open-work-true-in-november",
-      "title": "Step to ten for business running: rewrite THE STORY section 12 against main today. Move the grants, count by source, the paywall, the first week work and the 12 November plan into built, and list what is really open: finished days, real families, the board and walkthrough routines, the ICO fee and the Vercel project.",
+      "title": "Rewrite THE STORY section 12 against main today. Move what is built into the built list. List what is really open: finished days, a paying family, the board and walkthrough routines saving their runs, the unmerged branches, and indexing and links for search.",
       "owner": "claude",
       "size": "small",
       "priority": 2,
       "lenses": [
         "business-running"
       ],
-      "proof": "THE-STORY.md section 12 (still 'checked 16 October')",
+      "proof": "THE-STORY.md section 12 (checked 16 October 2026)",
       "due": "2026-11-19",
       "status": "open",
       "created": "2026-11-12",
@@ -743,15 +741,14 @@
     },
     {
       "id": "home-page-in-parents-words",
-      "title": "Step to ten for right audience: PR 1514 rewrote the title, the Open Graph text and the FaqAccordion answer, but the home page's own FAQ entry still opens with the fifteen feature inventory, so give it the same answer in the parent's words and put the parts list after it.",
+      "title": "Rewrite the home FAQ answer to 'What is Guided Childhood and how does it work?' as what the parent gets, in her own words, leading with her child's age rather than Stage 2 or Stage 3. Move the feature list to one short closing line, and keep the FAQPage data in step.",
       "owner": "claude",
       "size": "small",
       "priority": 2,
       "lenses": [
-        "right-audience",
-        "competitor-watch"
+        "right-audience"
       ],
-      "proof": "app/page.tsx line 197; components/marketing/FaqAccordion.tsx",
+      "proof": "app/page.tsx (FAQS entry and TRUST section)",
       "due": "2026-11-19",
       "status": "open",
       "created": "2026-11-12",
@@ -762,15 +759,15 @@
     },
     {
       "id": "first-48-hours-shows-three",
-      "title": "Step to ten for value above AI and solves problem: PR 1512 put the starting point on the check in and 'What I remember' on DiGi; still to do, put the start word, the first words tried and 'your next look is Sunday' into the weekly review email when a worry has one or two ratings, show 'Day 1 is your starting point' on Home after the first check in, and tie a 'last time you told me' line to the parent's first DiGi answer.",
+      "title": "For each worry with one or two ratings, pass the start word, the first words tried and the next look date into weeklyReviewEmail, and print where it started and that the next look is Sunday, so a first week family's email is about their worry.",
       "owner": "claude",
-      "size": "medium",
+      "size": "small",
       "priority": 2,
       "lenses": [
         "value-above-ai",
         "solves-problem"
       ],
-      "proof": "app/api/cron/weekly-review/route.ts; lib/email/templates.ts; app/(dashboard)/dashboard/what-is-working/page.tsx; app/api/digi/route.ts",
+      "proof": "app/api/cron/weekly-review/route.ts; lib/email/templates.ts",
       "due": "2026-11-26",
       "status": "open",
       "created": "2026-11-12",
@@ -846,16 +843,16 @@
       ],
       "proof": "content/ads/results-log.md; plans/2026-10-01-marketing-master-plan.md; plans/2026-11-14-stage-check-one-tap.md; content/campaigns/platform-walkthrough",
       "due": "2026-11-21",
-      "status": "open",
+      "status": "done",
       "created": "2026-11-14",
-      "asked": "2026-11-22",
-      "snooze_until": "2026-11-29",
-      "closed": null,
-      "note": "Justin, 22 Nov"
+      "asked": "2026-11-30",
+      "snooze_until": "2026-12-06",
+      "closed": "2026-11-30",
+      "note": "Justin, 30 November: done"
     },
     {
       "id": "day-done-why-zero",
-      "title": "Step to ten for keeps coming back, and the proof every other lens is waiting on: find out why no day has been recorded done since 28 September by ticking Home's lead on a phone and tracing the write the pulse reads, fix it if it is broken, then show tomorrow's next stop and what the child unlocks on the finish screen, logged so the pulse counts it.",
+      "title": "In a session with the Supabase connector, run the read only pulse select and write down which cause holds: no real family uses the app, a family uses it but nothing writes completed_at, or the write fails. Fix the cause. Make the pulse count a day the same way the streak does, or print both numbers.",
       "owner": "claude",
       "size": "medium",
       "priority": 1,
@@ -863,10 +860,9 @@
         "keeps-coming-back",
         "solves-problem",
         "value-above-ai",
-        "will-pay",
         "business-running"
       ],
-      "proof": "product pulse 2026-11-14 (newest session 2026-09-28, day done rate 0%); components/daily/TodayPathBig.tsx; plans/review-board/product-pulse.sql",
+      "proof": "plans/review-board/product-pulse.sql; lib/home/habit-metrics.ts versus lib/pathway/streak.ts",
       "due": "2026-11-28",
       "status": "open",
       "created": "2026-11-14",
@@ -887,12 +883,12 @@
       ],
       "proof": "components/push/PushPrompt.tsx line 572; lib/push/nudge-cap.ts; lib/setup/steps.ts (homeScreen); scripts/check-nudge-cap.mjs",
       "due": "2026-11-21",
-      "status": "open",
+      "status": "done",
       "created": "2026-11-14",
       "asked": null,
       "snooze_until": null,
-      "closed": null,
-      "note": ""
+      "closed": "2026-11-30",
+      "note": "b5b3ca7c on origin/main: PushPrompt.tsx reads DAILY_NUDGE_CAP, with a guard"
     },
     {
       "id": "home-says-follow-the-path",
@@ -906,12 +902,12 @@
       ],
       "proof": "app/page.tsx (We drive section); components/pathway/PathwayIntro.tsx; lib/home/first-run.ts; lib/home/next-up.ts; lib/email/templates.ts",
       "due": "2026-11-21",
-      "status": "open",
+      "status": "done",
       "created": "2026-11-14",
       "asked": null,
       "snooze_until": null,
-      "closed": null,
-      "note": ""
+      "closed": "2026-11-30",
+      "note": "b5b3ca7c: app/(dashboard)/dashboard/page.tsx and lib/email/templates.ts, 'You just follow the path'"
     },
     {
       "id": "child-link-said-plainly",
@@ -925,12 +921,12 @@
       ],
       "proof": "lib/setup/steps.ts (childLink says 'Show them the code'); components/quests/ChildLinkShare.tsx; app/k/[token]; product pulse childLink 8",
       "due": "2026-11-21",
-      "status": "open",
+      "status": "done",
       "created": "2026-11-14",
       "asked": null,
       "snooze_until": null,
-      "closed": null,
-      "note": ""
+      "closed": "2026-11-30",
+      "note": "b5b3ca7c: lib/setup/steps.ts child step says nothing to download, no password; scripts/check-child-link-open.mjs"
     },
     {
       "id": "watch-one-family-day-one",
@@ -945,12 +941,12 @@
       ],
       "proof": "lib/push/flashpoint-heads-up.ts; app/api/push/cron/route.ts; product pulse 2026-11-14 (0 finished days)",
       "due": "2026-11-21",
-      "status": "open",
+      "status": "done",
       "created": "2026-11-14",
-      "asked": "2026-11-22",
+      "asked": "2026-11-30",
       "snooze_until": "2026-11-29",
-      "closed": null,
-      "note": "Justin, 22 Nov"
+      "closed": "2026-11-30",
+      "note": "Justin, 30 November: done"
     },
     {
       "id": "free-tier-line-on-price",
@@ -963,12 +959,12 @@
       ],
       "proof": "app/(dashboard)/dashboard/upgrade/page.tsx; lib/access.ts; THE-STORY.md section 9",
       "due": "2026-11-21",
-      "status": "open",
+      "status": "done",
       "created": "2026-11-14",
       "asked": null,
       "snooze_until": null,
-      "closed": null,
-      "note": ""
+      "closed": "2026-11-30",
+      "note": "b5b3ca7c: upgrade page and ResultScreen.tsx say where free stops"
     },
     {
       "id": "first-real-paying-family",
@@ -1001,23 +997,23 @@
       ],
       "proof": "app/(marketing)/starter-pack/ResultScreen.tsx",
       "due": "2026-11-21",
-      "status": "open",
+      "status": "done",
       "created": "2026-11-14",
       "asked": null,
       "snooze_until": null,
-      "closed": null,
-      "note": ""
+      "closed": "2026-11-30",
+      "note": "1034d64b (#1728): Save the plan shows from the first screen on the stage check result"
     },
     {
       "id": "one-word-for-pathway",
-      "title": "Step to ten for simplicity and flow: apply the 15 October decision (Passport everywhere, Road to sixteen as its subtitle, pathway only DiGi's word and never a page name) to the road and pathway routes and nav labels, keep the old URLs as redirects, and add a guard against pathway as a page name.",
+      "title": "Apply the 15 October decision: Passport only in page copy, move the page to /dashboard/passport with redirects from /dashboard/pathway and /dashboard/road, and add a CI guard against pathway as a page name.",
       "owner": "claude",
       "size": "medium",
       "priority": 3,
       "lenses": [
         "simplicity-flow"
       ],
-      "proof": "app/(dashboard)/dashboard/road/page.tsx; app/(dashboard)/dashboard/pathway/page.tsx; tasks.json decide-journey-page-name note",
+      "proof": "app/(dashboard)/dashboard/pathway/page.tsx",
       "due": "2026-11-28",
       "status": "open",
       "created": "2026-11-14",
@@ -1037,23 +1033,23 @@
       ],
       "proof": "components/starter/InsideBlocks.tsx; scripts/hex-baseline.json",
       "due": "2026-11-21",
-      "status": "open",
+      "status": "done",
       "created": "2026-11-14",
       "asked": null,
       "snooze_until": null,
-      "closed": null,
-      "note": ""
+      "closed": "2026-11-30",
+      "note": "b5b3ca7c: passport foil tokens in shared/tokens.css, InsideBlocks.tsx has no hex, labels at var(--text-xs), hex baseline lowered"
     },
     {
       "id": "result-page-in-walkthrough",
-      "title": "Step to ten for ux expert: walk /starter-pack?preview=result at 390 and 1280 with the webapp testing skill, tap every button, and add it as a ref fixture so the saved walkthrough covers it.",
+      "title": "Walk /starter-pack?preview=result at 390 and 1280, tap every button, and add it as a ref fixture so the saved walkthrough covers it.",
       "owner": "claude",
       "size": "small",
       "priority": 3,
       "lenses": [
         "ux-expert"
       ],
-      "proof": "plans/review-board/walkthroughs/2026-11-12.md does not cover the PR 1546 page",
+      "proof": "app/(marketing)/starter-pack/ResultScreen.tsx",
       "due": "2026-11-21",
       "status": "open",
       "created": "2026-11-14",
@@ -1064,14 +1060,14 @@
     },
     {
       "id": "child-win-on-finish-and-weekly",
-      "title": "Step to ten for keeps coming back: show the child's side of the pull on the parent's finish screen and in the weekly review email (this week's Planet Friends progress and five a day count), so the payoff a parent sees is the child's own.",
+      "title": "Show the child's side of the pull on the parent's finish screen and in the weekly review email: this week's Planet Friends progress and the five a day count.",
       "owner": "claude",
-      "size": "small",
+      "size": "medium",
       "priority": 3,
       "lenses": [
         "keeps-coming-back"
       ],
-      "proof": "components/daily/TodayPathBig.tsx; app/api/cron/weekly-review/route.ts",
+      "proof": "lib/email/templates.ts; app/(dashboard)/dashboard/page.tsx",
       "due": "2026-11-21",
       "status": "open",
       "created": "2026-11-14",
@@ -1082,14 +1078,14 @@
     },
     {
       "id": "competitor-log-tap-ginko",
-      "title": "Step to ten for competitor watch: correct TAP to its free tier and $14.99 a year founding waves and say what our founder rate buys that theirs does not, drop the agreed deal citation that no page renders, and log Ginko against DiGi and the tested words, then sweep the AI parenting assistant field from primary sources.",
+      "title": "Correct TAP to its real price, point the agreed deal citation at components/starter/WhatYouGet.tsx, log Ginko against DiGi and the tested words, and add one dated entry from a primary source sweep of the AI parenting assistant field.",
       "owner": "claude",
       "size": "small",
       "priority": 3,
       "lenses": [
         "competitor-watch"
       ],
-      "proof": "briefings/notes/competitor-sightings.md; components/starter/WhatYouGet.tsx (imported nowhere); https://apps.apple.com/app/id6759011242",
+      "proof": "briefings/notes/competitor-sightings.md",
       "due": "2026-11-21",
       "status": "open",
       "created": "2026-11-14",
@@ -1100,8 +1096,8 @@
     },
     {
       "id": "kairoo-recheck-2-december",
-      "title": "Step to ten for competitor watch: on 2 December reread Kairoo's live Meta ads and App Store notes, log whether the 'Jobs first' ads survived, and add Qustodio's app store notes to the standing watch list.",
-      "owner": "claude",
+      "title": "On 2 December, open Kairoo's live Meta ads in a browser and log whether the 'Jobs first' ads survived, then add Qustodio's App Store notes to the watch list. The Ad Library cannot be read from a session.",
+      "owner": "justin",
       "size": "small",
       "priority": 3,
       "lenses": [
@@ -1136,14 +1132,15 @@
     },
     {
       "id": "pathway-title-and-investor-noindex",
-      "title": "Step to ten for right audience: rewrite the /pathway marketing title and description in the parent's words with the current module count, and confirm /investor, /investor-deck and /connectors are noindex and out of parent navigation.",
+      "title": "Rewrite the /pathway marketing title and description in the parent's words with the current module count, and confirm /investor, /investor-deck and /connectors are noindex and out of parent navigation.",
       "owner": "claude",
       "size": "small",
       "priority": 3,
       "lenses": [
-        "right-audience"
+        "right-audience",
+        "search"
       ],
-      "proof": "app/(marketing)/pathway/page.tsx; app/(marketing)/investor/page.tsx",
+      "proof": "app/(marketing)/pathway",
       "due": "2026-11-21",
       "status": "open",
       "created": "2026-11-14",
@@ -1211,12 +1208,12 @@
       ],
       "proof": "SEO-SETUP-GUIDE.md",
       "due": "2026-11-24",
-      "status": "open",
+      "status": "done",
       "created": "2026-11-23",
-      "asked": null,
+      "asked": "2026-11-23",
       "snooze_until": null,
-      "closed": null,
-      "note": ""
+      "closed": "2026-11-23",
+      "note": "Justin, 23 November: all ten requested; sitemaps Success (276 and 10)."
     },
     {
       "id": "bing-webmaster-tools-sign-in-and",
@@ -1229,12 +1226,12 @@
       ],
       "proof": "SEO-SETUP-GUIDE.md",
       "due": "2026-11-25",
-      "status": "open",
+      "status": "done",
       "created": "2026-11-23",
-      "asked": null,
+      "asked": "2026-11-23",
       "snooze_until": null,
-      "closed": null,
-      "note": ""
+      "closed": "2026-11-23",
+      "note": "Justin, 23 November: imported from Search Console; both sitemaps submitted, processing, no errors."
     },
     {
       "id": "vercel-project-guided-childhood-speed-insights",
@@ -1247,12 +1244,12 @@
       ],
       "proof": "SEO-SETUP-GUIDE.md",
       "due": "2026-11-25",
-      "status": "open",
+      "status": "done",
       "created": "2026-11-23",
-      "asked": null,
+      "asked": "2026-11-23",
       "snooze_until": null,
-      "closed": null,
-      "note": ""
+      "closed": "2026-11-23",
+      "note": "Justin, 23 November: already on. Desktop Real Experience Score 100; / 93, /[slug] 100, /starter-pack 100."
     },
     {
       "id": "ahrefs-webmaster-tools-free-import-from",
@@ -1265,12 +1262,12 @@
       ],
       "proof": "SEO-SETUP-GUIDE.md",
       "due": "2026-11-27",
-      "status": "open",
+      "status": "done",
       "created": "2026-11-23",
-      "asked": null,
+      "asked": "2026-11-23",
       "snooze_until": null,
-      "closed": null,
-      "note": ""
+      "closed": "2026-11-23",
+      "note": "Justin, 23 November: imported from Search Console, verified; site audit crawling. Referring domains 858 at DR 0 (spam and scraper links, no action)."
     },
     {
       "id": "posthog-build-the-search-dashboard-ai",
@@ -1283,12 +1280,12 @@
       ],
       "proof": "SEO-SETUP-GUIDE.md",
       "due": "2026-11-28",
-      "status": "open",
+      "status": "done",
       "created": "2026-11-23",
-      "asked": null,
+      "asked": "2026-11-23",
       "snooze_until": null,
-      "closed": null,
-      "note": ""
+      "closed": "2026-11-23",
+      "note": "Justin 23 Nov: done"
     },
     {
       "id": "gum-on-the-mac-one-time",
@@ -1301,12 +1298,12 @@
       ],
       "proof": "SEO-SETUP-GUIDE.md",
       "due": "2026-12-05",
-      "status": "open",
+      "status": "dropped",
       "created": "2026-11-23",
-      "asked": null,
-      "snooze_until": null,
-      "closed": null,
-      "note": ""
+      "asked": "2026-11-23",
+      "snooze_until": "2026-11-30",
+      "closed": "2026-11-23",
+      "note": "Justin 23 Nov: dropped, PostHog Search Console link replaces it"
     },
     {
       "id": "confirm-the-61-unconfirmed-app-facts",
@@ -1319,11 +1316,11 @@
       ],
       "proof": "SEO-SETUP-GUIDE.md",
       "due": "2026-12-12",
-      "status": "open",
+      "status": "done",
       "created": "2026-11-23",
-      "asked": null,
+      "asked": "2026-11-23",
       "snooze_until": null,
-      "closed": null,
+      "closed": "2026-11-23",
       "note": ""
     },
     {
@@ -1337,11 +1334,11 @@
       ],
       "proof": "SEO-SETUP-GUIDE.md",
       "due": "2026-12-19",
-      "status": "open",
+      "status": "done",
       "created": "2026-11-23",
-      "asked": null,
+      "asked": "2026-11-23",
       "snooze_until": null,
-      "closed": null,
+      "closed": "2026-11-23",
       "note": ""
     },
     {
@@ -1355,23 +1352,23 @@
       ],
       "proof": "SEO-SETUP-GUIDE.md",
       "due": "2026-12-05",
-      "status": "open",
+      "status": "done",
       "created": "2026-11-23",
-      "asked": null,
-      "snooze_until": null,
-      "closed": null,
-      "note": ""
+      "asked": "2026-11-30",
+      "snooze_until": "2026-11-30",
+      "closed": "2026-11-30",
+      "note": "Justin, 30 November: done"
     },
     {
       "id": "next-guides-once-search-console-has",
-      "title": "Next guides: once Search Console has two weeks of queries, build the two guides parents search for most that the product answers (the gum session's 'next guides', SEO-SETUP-GUIDE.md idea 1).",
+      "title": "Once Search Console has two weeks of queries, build the two guides parents search for most that the product answers.",
       "owner": "claude",
       "size": "medium",
       "priority": 2,
       "lenses": [
         "search"
       ],
-      "proof": "SEO-SETUP-GUIDE.md",
+      "proof": "SEO-SETUP-GUIDE.md idea 1",
       "due": "2026-12-07",
       "status": "open",
       "created": "2026-11-23",
@@ -1382,17 +1379,183 @@
     },
     {
       "id": "screen-time-by-age-pages-seo",
-      "title": "Screen time by age pages (SEO-SETUP-GUIDE.md idea 2), only if Search Console shows age questions coming in; each ends at the stage check.",
+      "title": "Screen time by age pages, only if Search Console shows age questions coming in, each ending at the stage check. Check the age question pages branch first so this is not built twice.",
       "owner": "claude",
       "size": "medium",
       "priority": 3,
       "lenses": [
         "search"
       ],
-      "proof": "SEO-SETUP-GUIDE.md",
+      "proof": "SEO-SETUP-GUIDE.md idea 2; branch claude/age-question-pages",
       "due": "2026-12-14",
       "status": "open",
       "created": "2026-11-23",
+      "asked": null,
+      "snooze_until": null,
+      "closed": null,
+      "note": ""
+    },
+    {
+      "id": "routine-repo-in-authorised-list",
+      "title": "In the routine settings for the Friday board and the Wednesday walkthrough, add GuidedChildhood/guided-childhood to the routine's own Repositories list, not only the environment sources, then merge the board routine fix pull request when Claude opens it.",
+      "owner": "justin",
+      "size": "small",
+      "priority": 1,
+      "lenses": [
+        "business-running",
+        "ai-tools-watch",
+        "ux-expert"
+      ],
+      "proof": "Push refused twice on 30 November 2026: repository not in the session's authorised set; plans/review-board/runs has nothing on main after 2026-11-14.md",
+      "due": "2026-12-07",
+      "status": "open",
+      "created": "2026-11-30",
+      "asked": null,
+      "snooze_until": null,
+      "closed": null,
+      "note": ""
+    },
+    {
+      "id": "open-branches-triaged",
+      "title": "List every claude branch with commits main lacks and mark each one merged in substance, stale or live. Delete the stale ones. Open pull requests for the live ones, starting with upgrade-what-ai-cannot and founder-rate-second-chance. Put the list in one file Justin can read in two minutes.",
+      "owner": "claude",
+      "size": "medium",
+      "priority": 2,
+      "lenses": [
+        "business-running",
+        "will-pay"
+      ],
+      "proof": "about 30 claude branches ahead of main; plans/2026-11-28-founder-second-chance.md",
+      "due": "2026-12-14",
+      "status": "open",
+      "created": "2026-11-30",
+      "asked": null,
+      "snooze_until": null,
+      "closed": null,
+      "note": ""
+    },
+    {
+      "id": "say-why-no-family-has-paid",
+      "title": "Tell the board in one line why the first real paying family task was dropped on 30 November, so Claude can write that reason, with its date, into decisions.md and the control room.",
+      "owner": "justin",
+      "size": "small",
+      "priority": 2,
+      "lenses": [
+        "will-pay"
+      ],
+      "proof": "plans/2026-09-30-control-room.md ('No paying sign ups yet'); no reason in plans/decisions.md",
+      "due": "2026-12-07",
+      "status": "open",
+      "created": "2026-11-30",
+      "asked": null,
+      "snooze_until": null,
+      "closed": null,
+      "note": ""
+    },
+    {
+      "id": "round-3-numbers-in-results-log",
+      "title": "Read the round 3 Left out ads into the results log: reach, page loads, stage checks begun, cost per card and checks per 100 landing page views. If they never ran, say so and give a start date.",
+      "owner": "justin",
+      "size": "small",
+      "priority": 2,
+      "lenses": [
+        "marketing"
+      ],
+      "proof": "content/ads/results-log.md (round 3 rows blank; loaded paused 23 November)",
+      "due": "2026-12-07",
+      "status": "open",
+      "created": "2026-11-30",
+      "asked": null,
+      "snooze_until": null,
+      "closed": null,
+      "note": ""
+    },
+    {
+      "id": "indexed-count-in-answers",
+      "title": "Read the indexed page count from the Search Console Pages report and from Bing Webmaster Tools, and put both figures in the answers file.",
+      "owner": "justin",
+      "size": "small",
+      "priority": 2,
+      "lenses": [
+        "search"
+      ],
+      "proof": "plans/review-board/answers/2026-11-23-search-console-request-indexing-for-the-done.json (no count)",
+      "due": "2026-12-07",
+      "status": "open",
+      "created": "2026-11-30",
+      "asked": null,
+      "snooze_until": null,
+      "closed": null,
+      "note": ""
+    },
+    {
+      "id": "link-listings-drafted",
+      "title": "Draft the first three outreach emails from content/seo/link-targets.md and the Crunchbase, Product Hunt and AlternativeTo listings, ready for Justin to send or submit in one sitting.",
+      "owner": "claude",
+      "size": "small",
+      "priority": 3,
+      "lenses": [
+        "search"
+      ],
+      "proof": "content/seo/link-targets.md; content/seo/ai-visibility/2026-11-28.md (cited 0 of 30)",
+      "due": "2026-12-07",
+      "status": "open",
+      "created": "2026-11-30",
+      "asked": null,
+      "snooze_until": null,
+      "closed": null,
+      "note": ""
+    },
+    {
+      "id": "digi-fast-model-current",
+      "title": "Move DIGI_MODEL_FAST from Haiku 4.5 to Haiku 5.5, update the model guard and run the DiGi evals once before merging.",
+      "owner": "claude",
+      "size": "small",
+      "priority": 3,
+      "lenses": [
+        "ai-tools-watch"
+      ],
+      "proof": "lib/config/digi.ts; scripts/check-digi-model.mjs",
+      "due": "2026-12-07",
+      "status": "open",
+      "created": "2026-11-30",
+      "asked": null,
+      "snooze_until": null,
+      "closed": null,
+      "note": ""
+    },
+    {
+      "id": "hex-baseline-locked-and-white",
+      "title": "Lock in the 73 removed colours with hex-guard --update, then replace literal #fff and #ffffff with var(--white), starting with the admin pages and DailyDeckViewer.tsx.",
+      "owner": "claude",
+      "size": "medium",
+      "priority": 3,
+      "lenses": [
+        "ux-expert"
+      ],
+      "proof": "scripts/hex-baseline.json (2,964 recorded against 2,891 today)",
+      "due": "2026-12-14",
+      "status": "open",
+      "created": "2026-11-30",
+      "asked": null,
+      "snooze_until": null,
+      "closed": null,
+      "note": ""
+    },
+    {
+      "id": "seeded-family-loop-test",
+      "title": "Seed one test family with a fortnight of check ins for the three top worries and keep a test that runs each loop end to end: Tonight's words, the day three ask, the weekly review email and What is working.",
+      "owner": "claude",
+      "size": "medium",
+      "priority": 3,
+      "lenses": [
+        "solves-problem",
+        "ux-expert"
+      ],
+      "proof": "app/dev/weekly-review-email/page.tsx; app/dev/what-is-working/page.tsx (previews only)",
+      "due": "2026-12-14",
+      "status": "open",
+      "created": "2026-11-30",
       "asked": null,
       "snooze_until": null,
       "closed": null,
