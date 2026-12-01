@@ -346,3 +346,9 @@ Justin: "move 067 to next week", then chose Mon 28 Dec 08:00 (the week of 14 Dec
 - Catch up rule (his choice, replaces 17 October decision 9): an earlier page is stamped by passing its big check together, five questions, four right. The certificate at sixteen still needs all five stamps. One rule in lib/pathway/stamped.ts, used by the parent page, the kid app and the check route.
 - The page: a small motion passport top right (plays once, rests closed so it never claims a finished book), a Next strip, and "Three things stamp this page" with the lit step and its button. Catch up is one step in the single next step writer, after the day's own steps.
 - Not yet seen signed in with a real family; previews used fixtures.
+
+## 1 December 2026: Claude may schedule the ten TikTok shorts in Metricool, auto publish on
+- Justin: "connect metricool to claude and auto publish them". This is the individual approval that `config/content-engine.json` permissions F asks for, for a direct Metricool link other than ChatGPT and for automatic publishing.
+- Scope is the ten DiGi shorts in `content/child-films/tiktok-batch-1` and `tiktok-batch-2`, to the Guided Childhood TikTok and the family Instagram. Everything else in Metricool stays ChatGPT's, and automatic publishing stays off for it.
+- Why: the Higgsfield publish form would not post from Justin's app, and this session has no browser signed in to either account.
+- Not done yet: the Metricool connector has to be installed by Justin in claude.ai before anything can be booked. PR 1823.
