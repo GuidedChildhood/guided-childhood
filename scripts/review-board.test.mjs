@@ -13,7 +13,7 @@ import { join } from 'node:path'
 import { spawnSync } from 'node:child_process'
 import {
   LENSES, ingest, alerts, answer, addTask, renderDashboard, loadState, saveState, addDays, daysBetween,
-  recordAnswer, readAnswers, shortTitle, HEADINGS, headingScore, learnings, mergedTaskIds, notWorking, justinTodo, pulseLine, pulseFromRows, stageCheckLine, firstWeekLine, renderReport,
+  recordAnswer, readAnswers, shortTitle, HEADINGS, headingScore, learnings, mergedTaskIds, sinceStartOfDay, notWorking, justinTodo, pulseLine, pulseFromRows, stageCheckLine, firstWeekLine, renderReport,
 } from './review-board.mjs'
 
 const SCRIPT = new URL('./review-board.mjs', import.meta.url).pathname
@@ -421,6 +421,26 @@ test('a merge that names a task id closes it, and a longer id is not mistaken fo
     + 'def\tMerge pull request #6\tunrelated'
   assert.deepEqual(mergedTaskIds(state, log).map(h => h.id), ['paywall-copy'])
   assert.match(mergedTaskIds(state, log)[0].proof, /^merge abc12345/)
+})
+
+test('the closer reads the whole day of the last run, so a merge made that morning still closes its task', () => {
+  // Git reads a bare date as that day at the current time of day. A full
+  // timestamp is the only form that means the start of the day.
+  assert.equal(sinceStartOfDay('2026-12-01'), '2026-12-01 00:00:00')
+  // Proven against git itself: a commit dated one second after midnight today
+  // is inside the window whatever time the test runs (UTC on both sides).
+  const day = new Date().toISOString().slice(0, 10)
+  const dir = mkdtempSync(join(tmpdir(), 'board-since-'))
+  const git = (...args) => spawnSync('git', args, {
+    cwd: dir,
+    encoding: 'utf8',
+    env: { ...process.env, TZ: 'UTC', GIT_AUTHOR_DATE: `${day}T00:00:01`, GIT_COMMITTER_DATE: `${day}T00:00:01` },
+  })
+  git('init', '-q')
+  git('-c', 'user.name=t', '-c', 'user.email=t@example.com', '-c', 'commit.gpgsign=false', 'commit', '-q', '--allow-empty', '-m', 'made this morning')
+  const seen = git('log', `--since=${sinceStartOfDay(day)}`, '--format=%s').stdout.trim()
+  fs.rmSync(dir, { recursive: true, force: true })
+  assert.equal(seen, 'made this morning')
 })
 
 test('the dashboard shows the five headings and what the board did, with the twelve folded under them', () => {
