@@ -50,7 +50,7 @@ export default async function SetupWalkPage({
         .eq('user_id', user.id).eq('platform_key', platform.key)
       q = deviceParam ? q.eq('family_device_id', deviceParam) : q.is('family_device_id', null)
       q = child ? q.eq('child_id', child.id) : q.is('child_id', null)
-      // Before migration 418 this errors, and the walk simply starts fresh.
+      // Before migration 413 this errors, and the walk simply starts fresh.
       return q.maybeSingle()
     })(),
   ])

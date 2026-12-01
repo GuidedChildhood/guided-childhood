@@ -399,7 +399,7 @@ export async function POST(request: Request) {
 
   // The family online safety plan (feature E) lists the apps checked for this
   // child, so an app check leaves one row: the app and the day, nothing from the
-  // chat (migration 419). Fire and forget: before 419 the write simply fails.
+  // chat (migration 415). Fire and forget: before 415 the write simply fails.
   if (appCheck) {
     void supabase.from('child_app_checks').upsert(
       { user_id: user.id, child_id: (child?.id as string | undefined) ?? null, app_slug: appCheck.slug, checked_at: new Date().toISOString() },

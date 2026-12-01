@@ -72,6 +72,7 @@
     "cycle-anchors": "node scripts/check-cycle-anchors.mjs",
     "module-contract": "node scripts/check-module-contract.mjs",
     "roll-decisions": "node scripts/roll-decisions.mjs",
+    "migration-ledger": "node scripts/check-migration-ledger.mjs",
     "context-guard": "node scripts/check-context-budget.mjs",
     "rshe-guard": "node scripts/check-rshe-coverage.mjs",
     "computing-guard": "node scripts/check-computing-coverage.mjs",

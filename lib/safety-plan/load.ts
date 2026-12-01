@@ -2,7 +2,7 @@
 //
 //   devices and accounts   family_devices, device_setup_progress (169, 217, 306)
 //   settings done          device_setup_walks (411, feature D)
-//   apps checked           child_app_checks (419, feature C's checks)
+//   apps checked           child_app_checks (415, feature C's checks)
 //   hard conversations     script_completions, titles from scripts
 //   lessons                getJourney (the child's school path) and lesson_completions
 //   agreement              family_agreements (the child's, else the household's)

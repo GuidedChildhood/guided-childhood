@@ -67,7 +67,7 @@ export async function POST(req: NextRequest) {
   if (!child) return NextResponse.json({ error: 'unknown child' }, { status: 404 })
 
   const { data: quests } = await supabase
-    .from('family_quests').select('id, title, emoji, child_id, band, blocks_screens, schedule, schedule_days, created_at')
+    .from('family_quests').select('*')
     .eq('user_id', user.id).eq('active', true)
   // Every job row on the printed chart, in the order it printed: the After
   // school section, then the other jobs. The Bonus row is not a job, so a

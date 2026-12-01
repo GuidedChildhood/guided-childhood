@@ -1,6 +1,6 @@
 # Newsletter: a first device at Christmas, before the box is opened
 
-**DRAFT for Justin's approval.** Drafted 30 November 2026 for Sunday 13 December.
+****APPROVED by Justin, 1 December 2026** ("Complete all waiting", ticked "Newsletter 13 Dec"). Recheck the figures on 12 December before publishing.** Drafted 30 November 2026 for Sunday 13 December.
 Justin's newsletter, so Claude drafts and Justin approves. Nothing here is
 cleared until he says so; any material change after approval resets it. Figures
 read at source on 30 November 2026 and listed under Sources; each one is

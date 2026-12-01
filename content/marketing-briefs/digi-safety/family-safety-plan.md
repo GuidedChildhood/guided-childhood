@@ -1,6 +1,6 @@
 # The family online safety plan (feature E)
 
-**Status:** PR 1772, migration 419 (applied live 1 December 2026). Live once PR 1772 is merged.
+**Status:** PR 1772, migration 415 (applied live 1 December 2026). Live once PR 1772 is merged.
 
 ## What it does, in a parent's words
 
@@ -29,7 +29,7 @@ The made up family is Alma, 9, Builder stage, with an iPad set up, a Switch part
 | --- | --- |
 | One page per child | `/dashboard/safety-plan?child=`, read for the child in view (`lib/safety-plan/load.ts`) |
 | It fills itself in, nothing to type | every part is read from rows the product already writes (`loadSafetyPlan`): `family_devices`, `device_setup_progress`, `device_setup_walks`, `child_app_checks`, `script_completions`, `lesson_completions`, `family_agreements`, `passport_pages` |
-| The apps you checked with DiGi | the DiGi route writes `child_app_checks` when an app check fires (migration 419) |
+| The apps you checked with DiGi | the DiGi route writes `child_app_checks` when an app check fires (migration 415) |
 | The settings you set up | the Set it up with me walks (feature D) |
 | The one next step | `nextStep` in `lib/safety-plan/plan.ts`, unit tested in `plan.test.ts` |
 | On the way to sixteen, tied to the passport | `stageStates` reads stamps from `passport_pages`; a stamp shows only when one is stored |

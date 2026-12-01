@@ -1,6 +1,6 @@
 # Set it up with me (feature D)
 
-**Status:** PR 1769, migration 418 (applied live 1 December 2026). Live once PR 1769 is merged.
+**Status:** PR 1769, migration 413 (applied live 1 December 2026). Live once PR 1769 is merged.
 
 ## What it does, in a parent's words
 
@@ -36,7 +36,7 @@ The made up family is Alma, 9, with Alma's iPad and an agreement that says scree
 | Matched to your child's age | `stepsFor(platform, band)`; steps carry `bands` and `byBand` |
 | It uses your family agreement | `agreementLine` quotes the family's own words; it never invents a rule |
 | Never lock everything | every step has "Not for us yet"; a walk of only skips is recorded as agreed, never as done (`finishStatus`) |
-| It saves as you go, per device | `device_setup_walks`, migration 418 |
+| It saves as you go, per device | `device_setup_walks`, migration 413 |
 | It counts on the passport | finishing writes the existing `device_setup_progress` row (`app/api/devices/walk/route.ts`) |
 | DiGi checks back a few weeks later | `followupForWalk`, 21 days, written to `digi_followups` |
 | DiGi offers when you add a device | `offerForNewDevice`, written to `digi_prompts` by `app/api/devices/family/route.ts` |

@@ -4,7 +4,7 @@ import {
   platformByKey, stepsFor, walkSummary, finishStatus, followupForWalk, asBand, asVariant,
 } from '@/lib/setup-with-me/walk'
 
-// SET IT UP WITH ME: one walk, one screen or account, one child (migration 418).
+// SET IT UP WITH ME: one walk, one screen or account, one child (migration 413).
 //
 // POST { platform, device?, child?, variant?, step, action }
 //   action done | skip | undo  answers one step, or takes the answer back

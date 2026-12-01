@@ -4,7 +4,7 @@ import HappyIcon from '@/components/kid/HappyIcon'
 import { DAY_COLOURS, DAY_TEXT, HappyStar, Star } from '@/components/quests/AfterSchoolChart'
 import { jobIconFor } from '@/lib/quests/job-icon'
 import { scheduleLabel } from '@/lib/quests/due'
-import { CHART_DAYS, type ChartSection } from '@/lib/quests/after-school'
+import { CHART_DAYS, CHART_SLOTS, type ChartSection, type ChartSlot } from '@/lib/quests/after-school'
 
 // The one chart, in the app (Justin, 30 November 2026: "we seem to have two
 // versions, over complicated, needs to all be one that matches app
@@ -44,32 +44,54 @@ type Props = {
   onOpen: (rowId: string | null) => void
   /** The settings for an open row, drawn under it. */
   renderSettings: (rowId: string) => React.ReactNode
-  /** The add row and ideas at the foot of each section. */
-  renderFoot: (key: ChartSection['key']) => React.ReactNode
+  /** The add row and ideas at the foot of a section. */
+  renderFoot: (key: ChartSlot) => React.ReactNode
+  /** The section whose rows are showing their up and down arrows, if any. */
+  ordering: ChartSlot | null
+  onOrdering: (key: ChartSlot | null) => void
+  /** Move a row one place up (-1) or down (1) within its section. */
+  onMove: (key: ChartSlot, rowId: string, dir: -1 | 1) => void
 }
 
-const SECTION_LOOK: Record<'after' | 'other', { icon: 'lock' | 'star'; tint: string; title: string; sub: string }> = {
-  after: { icon: 'lock', tint: 'var(--butter-lt)', title: 'After school, before screens', sub: 'Screens wait until these are done and agreed' },
-  other: { icon: 'star', tint: 'var(--cream)', title: 'Other jobs', sub: 'Stars to earn, no screens held' },
+// In the order a day runs (Justin, 1 December 2026: "should be time order,
+// noting after school, evening"). After school and Any time always show,
+// because they are where jobs are added; the other two appear once they
+// hold a job (a row's settings can move it there).
+const SECTION_LOOK: Record<ChartSlot, { icon: 'sun' | 'lock' | 'bed' | 'star'; tint: string; title: string; sub: string; always: boolean }> = {
+  morning: { icon: 'sun', tint: 'var(--tint-blue)', title: 'Before school', sub: 'The start of the day', always: false },
+  after: { icon: 'lock', tint: 'var(--butter-lt)', title: 'After school, before screens', sub: 'Screens wait until these are done and agreed', always: true },
+  evening: { icon: 'bed', tint: 'var(--tint-sage)', title: 'Before bed', sub: 'The end of the day', always: false },
+  other: { icon: 'star', tint: 'var(--cream)', title: 'Any time', sub: 'Stars to earn, whenever it suits', always: true },
 }
 
-export default function JobsChartBoard({ sections, live, todayIdx, extras, busyKey, openRow, onBox, onOpen, renderSettings, renderFoot }: Props) {
-  const shown = (['after', 'other'] as const).map(key => ({ key, rows: sections.find(s => s.key === key)?.rows ?? [] }))
+export default function JobsChartBoard({ sections, live, todayIdx, extras, busyKey, openRow, onBox, onOpen, renderSettings, renderFoot, ordering, onOrdering, onMove }: Props) {
+  const shown = CHART_SLOTS
+    .map(slot => ({ key: slot.key, rows: sections.find(s => s.key === slot.key)?.rows ?? [] }))
+    .filter(s => s.rows.length > 0 || SECTION_LOOK[s.key].always)
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 18 }}>
       {shown.map(({ key, rows }) => {
         const look = SECTION_LOOK[key]
+        const moving = ordering === key
         return (
           <section key={key} aria-label={look.title} style={{ background: 'var(--white)', border: 'var(--edge)', borderRadius: 'var(--radius-card)', boxShadow: 'var(--lift)', overflow: 'hidden' }}>
             <header style={{ display: 'flex', alignItems: 'center', gap: 12, padding: '12px 14px', background: look.tint, borderBottom: 'var(--edge)' }}>
               <span aria-hidden style={{ width: 40, height: 40, borderRadius: 'var(--radius-tile)', background: 'var(--white)', border: 'var(--edge)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
                 <HappyIcon name={look.icon} size={26} />
               </span>
-              <span style={{ minWidth: 0 }}>
+              <span style={{ flex: 1, minWidth: 0 }}>
                 <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', color: 'var(--ink)', lineHeight: 1.15 }}>{look.title}</span>
-                <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)' }}>{look.sub}</span>
+                <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)' }}>{moving ? 'Use the arrows, then tap Done' : look.sub}</span>
               </span>
+              {rows.length > 1 && (
+                <button
+                  type="button" aria-pressed={moving} onClick={() => onOrdering(moving ? null : key)}
+                  style={{ flexShrink: 0, minHeight: 44, padding: '8px 14px', borderRadius: 'var(--radius-pill)', border: 'var(--edge)', background: moving ? 'var(--butter)' : 'var(--white)', cursor: 'pointer', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-sm)', color: 'var(--ink)', whiteSpace: 'nowrap' }}
+                >
+                  {moving ? 'Done' : 'Order'}
+                </button>
+              )}
             </header>
 
             {rows.length > 0 && (
@@ -86,27 +108,42 @@ export default function JobsChartBoard({ sections, live, todayIdx, extras, busyK
               </div>
             )}
 
-            {rows.map(r => {
+            {rows.map((r, rowIdx) => {
               const extra = extras[r.id] ?? {}
               const isOpen = openRow === r.id
               const doneCount = r.days.reduce((n, due, i) => n + (due && live[`${r.id}|${i}`] === 'approved' ? 1 : 0), 0)
               const dueCount = r.days.filter(Boolean).length
               return (
                 <div key={r.id} style={{ borderTop: '1px solid var(--ink-light)', padding: '8px 12px 12px', background: isOpen ? 'var(--cream)' : 'var(--white)' }}>
-                  <button
-                    type="button" onClick={() => onOpen(isOpen ? null : r.id)} aria-expanded={isOpen}
-                    aria-label={`${r.title}, ${doneCount} of ${dueCount} done this week. Change it`}
-                    style={{ width: '100%', display: 'flex', alignItems: 'center', gap: 10, minHeight: 44, background: 'none', border: 'none', padding: 0, cursor: 'pointer', textAlign: 'left' }}
-                  >
-                    <HappyIcon name={jobIconFor(r.emoji, r.title)} size={28} />
-                    <span style={{ flex: 1, minWidth: 0 }}>
-                      <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.2, overflowWrap: 'anywhere' }}>{r.title}</span>
-                      <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-muted)' }}>
-                        {scheduleLabel(extra.schedule ?? null, extra.scheduleDays ?? null)} · {doneCount} of {dueCount} this week{/* design-ok: a middle dot between two facts on one row */}
+                  <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+                    <button
+                      type="button" onClick={() => onOpen(isOpen ? null : r.id)} aria-expanded={isOpen} disabled={moving}
+                      aria-label={`${r.title}, ${doneCount} of ${dueCount} done this week. Change it`}
+                      style={{ flex: 1, minWidth: 0, display: 'flex', alignItems: 'center', gap: 10, minHeight: 44, background: 'none', border: 'none', padding: 0, cursor: moving ? 'default' : 'pointer', textAlign: 'left' }}
+                    >
+                      <HappyIcon name={jobIconFor(r.emoji, r.title)} size={28} />
+                      <span style={{ flex: 1, minWidth: 0 }}>
+                        <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.2, overflowWrap: 'anywhere' }}>{r.title}</span>
+                        <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-muted)' }}>
+                          {scheduleLabel(extra.schedule ?? null, extra.scheduleDays ?? null)} · {doneCount} of {dueCount} this week{extra.blocksScreens && key !== 'after' ? ' · before screens' : ''}{/* design-ok: a middle dot between facts on one row */}
+                        </span>
                       </span>
-                    </span>
-                    <span aria-hidden style={{ fontSize: 'var(--text-lg)', color: 'var(--ink-muted)', transform: isOpen ? 'rotate(90deg)' : 'none', transition: 'transform 0.15s' }}>›</span>
-                  </button>
+                      {!moving && <span aria-hidden style={{ fontSize: 'var(--text-lg)', color: 'var(--ink-muted)', transform: isOpen ? 'rotate(90deg)' : 'none', transition: 'transform 0.15s' }}>›</span>}
+                    </button>
+                    {moving && ([-1, 1] as const).map(dir => {
+                      const off = dir === -1 ? rowIdx === 0 : rowIdx === rows.length - 1
+                      return (
+                        <button
+                          key={dir} type="button" disabled={off || busyKey === 'order'}
+                          aria-label={`Move ${r.title} ${dir === -1 ? 'up' : 'down'}`}
+                          onClick={() => onMove(key, r.id, dir)}
+                          style={{ flexShrink: 0, width: 44, height: 44, borderRadius: '50%', border: 'var(--edge)', background: off ? 'var(--cream)' : 'var(--butter)', opacity: off ? 0.4 : 1, cursor: off ? 'default' : 'pointer', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1 }}
+                        >
+                          <span aria-hidden>{dir === -1 ? '↑' : '↓'}</span>
+                        </button>
+                      )
+                    })}
+                  </div>
 
                   <div style={{ display: 'grid', gridTemplateColumns: 'repeat(7, 1fr)', gap: 6, marginTop: 6 }}>
                     {r.days.map((due, i) => {
