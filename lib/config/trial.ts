@@ -39,6 +39,12 @@ export type TrialConfig = {
   days: number
   /** DiGi messages a day while the trial is running, on both paths. */
   digiDailyLimit: number
+  /**
+   * DiGi messages a day for a paying member: the hidden fair use ceiling
+   * (migration 426, Justin 1 December 2026). Members never see a counter; this
+   * only stops an account that is not a parent running up the model bill.
+   */
+  memberDigiDailyLimit: number
 }
 
 // The floor under everything. TRIAL_DAYS is imported rather than repeated so
@@ -47,6 +53,7 @@ export type TrialConfig = {
 const FALLBACK: TrialConfig = {
   days: TRIAL_DAYS,
   digiDailyLimit: 3,
+  memberDigiDailyLimit: 50,
 }
 
 const CACHE_MS = 60_000
@@ -69,12 +76,13 @@ export async function getTrialConfig(): Promise<TrialConfig> {
     const { data } = await createAdminClient()
       .from('platform_config')
       .select('key, value')
-      .in('key', ['trial_days', 'trial_digi_daily_limit'])
+      .in('key', ['trial_days', 'trial_digi_daily_limit', 'member_digi_daily_limit'])
 
     const byKey = new Map((data ?? []).map(r => [r.key as string, r.value]))
     value = {
       days: asPositiveInt(byKey.get('trial_days'), FALLBACK.days),
       digiDailyLimit: asPositiveInt(byKey.get('trial_digi_daily_limit'), FALLBACK.digiDailyLimit),
+      memberDigiDailyLimit: asPositiveInt(byKey.get('member_digi_daily_limit'), FALLBACK.memberDigiDailyLimit),
     }
   } catch {
     // Named in the comment above and deliberately silent here: every caller

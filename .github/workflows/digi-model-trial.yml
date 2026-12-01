@@ -6,8 +6,10 @@ name: DiGi model trial
 # It changes nothing: the switch stays DIGI_MODEL in Vercel, by hand, and
 # only on a SWITCH verdict. The table lands in the run summary.
 #
-# Runs on demand, and once a month on the 1st (new models arrive about that
-# often, and the switch rule only needs a fresh number before a decision).
+# By hand only (Justin, 1 December 2026): once every three months, from a
+# calendar reminder, and whenever a new model or a finished DiGi change needs
+# a number. It had a weekly and then a monthly schedule; neither earned its
+# cost when the switch rule only needs a fresh number before a decision.
 # Not on pull requests (Justin, 1 December 2026). On 30 November and
 # 1 December the DiGi plan pushed to these files several times a day, and
 # every push ran the evals on a half finished branch: 16 runs in two days,
@@ -21,8 +23,6 @@ on:
         description: 'Model to trial against the live default (blank uses DIGI_MODEL_CANDIDATE)'
         required: false
         default: ''
-  schedule:
-    - cron: '17 7 1 * *'
 
 permissions:
   contents: read

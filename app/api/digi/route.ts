@@ -481,6 +481,22 @@ export async function POST(request: Request) {
     }
   }
 
+  // THE MEMBER FAIR USE CEILING (migration 426, Justin 1 December 2026). A
+  // paying member had no cap at all, so one account or a script with a stolen
+  // login could send thousands of paid model calls. Fifty a day by default,
+  // far above a real parent's day, counted across the family like the trial
+  // cap. Never shown until it is reached, and the allowlist is never capped.
+  // `fairUse` tells the chat to say "back tomorrow", not "go unlimited".
+  if (isPaid && !limitApplies && !isAllowlisted(user.email)) {
+    const { memberDigiDailyLimit } = await getTrialConfig()
+    if (currentCount >= memberDigiDailyLimit) {
+      return NextResponse.json(
+        { error: 'Daily limit reached', fairUse: true, messagesUsedToday: currentCount, limit: memberDigiDailyLimit },
+        { status: 429 },
+      )
+    }
+  }
+
   const stage = child?.age_band
     ? getStageFromAgeBand(child.age_band as AgeBand)
     : STAGES[2]
