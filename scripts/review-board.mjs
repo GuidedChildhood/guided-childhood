@@ -328,8 +328,18 @@ export function learnings(state) {
 }
 
 /**
+ * The `--since` value for git, from a YYYY-MM-DD date: the start of that day.
+ * Git reads a bare date as that day at the current time of day, so on
+ * 1 December a run at 13:14 asking `--since=2026-12-01` skipped every merge
+ * made that morning, and a task built before lunch still showed as late.
+ */
+export function sinceStartOfDay(date) {
+  return `${date} 00:00:00`
+}
+
+/**
  * Task ids named by merges on main. `log` is the text of
- * `git log origin/main --merges --since=<date> --format=%H%x09%s%x09%b`.
+ * `git log origin/main --merges --since=<start of day> --format=%H%x09%s%x09%b`.
  * Returns [{ id, proof }] for open tasks whose id appears in a merge.
  */
 export function mergedTaskIds(state, log) {
@@ -1035,7 +1045,7 @@ function main(argv) {
   }
   if (cmd === 'close-merged') {
     const since = lastRun(state.board)?.date || addDays(today(), -14)
-    const r = spawnSync('git', ['log', 'origin/main', '--merges', `--since=${since}`, '--format=%H%x09%s%x09%b'], { encoding: 'utf8', cwd: ROOT })
+    const r = spawnSync('git', ['log', 'origin/main', '--merges', `--since=${sinceStartOfDay(since)}`, '--format=%H%x09%s%x09%b'], { encoding: 'utf8', cwd: ROOT })
     if (r.status !== 0) throw new Error(`git log failed: ${r.stderr}`)
     const hits = mergedTaskIds(state, r.stdout)
     for (const h of hits) {
