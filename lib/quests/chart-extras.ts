@@ -12,7 +12,7 @@ import type { JobBand } from '@/lib/quests/job-time'
 // "Have the basic common jobs added as default." Offered in one tap on an
 // empty chart rather than added silently, because the after school ones hold
 // the screen timer and a parent should choose that, not discover it.
-export type StarterJob = { title: string; emoji: string; band: JobBand; blocks_screens: boolean; schedule: 'weekdays' | 'daily'; schedule_days?: number[] }
+export type StarterJob = { title: string; emoji: string; band?: JobBand; blocks_screens: boolean; schedule: 'weekdays' | 'daily' | 'weekend'; schedule_days?: number[] }
 
 export const STARTER_JOBS: StarterJob[] = [
   { title: 'Shoes, coat and bag away', emoji: '👟', band: 'after_school', blocks_screens: true, schedule: 'weekdays' },
@@ -30,6 +30,9 @@ export const STARTER_JOBS: StarterJob[] = [
   // The night before a school day: Sunday to Thursday.
   { title: 'Uniform ready for tomorrow', emoji: '👕', band: 'evening', blocks_screens: false, schedule: 'daily', schedule_days: [0, 1, 2, 3, 4] },
   { title: 'Brush teeth, night', emoji: '🦷', band: 'evening', blocks_screens: false, schedule: 'daily' },
+  // The weekend pair: out of the house, and play that is not a screen.
+  { title: 'An hour outside', emoji: '🌳', blocks_screens: false, schedule: 'weekend' },
+  { title: 'Play time, no screens', emoji: '🧩', blocks_screens: false, schedule: 'weekend' },
 ]
 
 // ── The month's decoration ───────────────────────────────────────────────
@@ -54,10 +57,104 @@ const MONTH_DECOR: DecorMotif[][] = [
   ['snowflake', 'tree', 'bauble'],      // December
 ]
 
-/** The motifs for the month a chart week (a Monday, YYYY-MM-DD) falls in. */
+/**
+ * The motifs for a chart week (a Monday, YYYY-MM-DD). The month is the one
+ * most of the week falls in, read off its Thursday: the week beginning Monday
+ * 30 November is six days of December, and Justin, looking at that sheet,
+ * asked "where is the December Christmas theme".
+ */
 export function decorForWeek(week: string): DecorMotif[] {
-  const month = Number(week.slice(5, 7))
-  return MONTH_DECOR[(month >= 1 && month <= 12 ? month : 1) - 1]
+  return MONTH_DECOR[chartMonth(week)]
+}
+
+// ── The month's theme ────────────────────────────────────────────────────
+//
+// "Make sure themes for each month with happy news type decoration on print
+// out and app" (Justin, 1 December 2026). Every month has its own name, its
+// three motifs and its own run of title colours, all from the Happy News
+// crayon set, so January's sheet is frosty, October's is pumpkin and ink and
+// December's is Christmas. The colours are named here and turned into tokens
+// where they are drawn, so this file stays free of the palette.
+export type ThemeColour = 'coral' | 'sky' | 'butterDark' | 'green' | 'ink'
+export type MonthTheme = { name: string; motifs: DecorMotif[]; title: ThemeColour[] }
+
+const MONTH_NAMES = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
+
+const MONTH_TITLE: ThemeColour[][] = [
+  ['sky', 'ink', 'sky', 'green'],            // January: frost
+  ['coral', 'ink', 'coral', 'butterDark'],   // February: hearts
+  ['green', 'butterDark', 'sky'],            // March: first flowers
+  ['sky', 'green', 'butterDark', 'coral'],   // April: showers
+  ['butterDark', 'green', 'coral'],          // May: blossom
+  ['butterDark', 'coral', 'sky'],            // June: sunshine
+  ['coral', 'butterDark', 'sky'],            // July: ice lollies
+  ['sky', 'coral', 'butterDark'],            // August: holidays
+  ['butterDark', 'green', 'ink'],            // September: back to school
+  ['coral', 'ink', 'butterDark'],            // October: pumpkins
+  ['butterDark', 'coral', 'ink'],            // November: sparklers
+  ['coral', 'green', 'butterDark'],          // December: Christmas
+]
+
+/** The theme for a chart week, by the month most of the week falls in. */
+export function themeForWeek(week: string): MonthTheme {
+  const m = chartMonth(week)
+  return { name: MONTH_NAMES[m], motifs: MONTH_DECOR[m], title: MONTH_TITLE[m] }
+}
+
+/** The month a chart week belongs to, January 0, read off its Thursday. */
+export function chartMonth(week: string): number {
+  const thursday = new Date(`${week}T12:00:00Z`)
+  if (Number.isNaN(thursday.getTime())) return 0
+  thursday.setUTCDate(thursday.getUTCDate() + 3)
+  return thursday.getUTCMonth()
+}
+
+// ── The countdown ────────────────────────────────────────────────────────
+//
+// "If in December a countdown to Christmas, only days to go? Halloween month
+// etc." (Justin, 1 December 2026). One small row under the day pills: how many
+// sleeps are left on each day of this week, so the number is right whichever
+// morning a child looks at the fridge. Add a day to this list and its month
+// gets a countdown. The child's own birthday joins them when we hold a date of
+// birth (migration 083): only its month and day are read, and whichever day
+// comes soonest is the one the sheet counts down to.
+const COUNTDOWNS: { month: number; day: number; label: string; motif: DecorMotif }[] = [
+  { month: 9, day: 31, label: 'Sleeps to Halloween', motif: 'pumpkin' },
+  { month: 11, day: 25, label: 'Sleeps to Christmas', motif: 'tree' },
+]
+
+/** Container widths the countdown row takes on the sheet. */
+export const COUNTDOWN_ROOM = 5
+
+export type ChartCountdown = { label: string; motif: DecorMotif; days: (number | null)[] }
+
+/**
+ * Sleeps left on each day of a chart week, Monday first: 0 on the day itself,
+ * null once it has passed. Nothing unless the day falls within the month
+ * before it, so a sheet only counts down to something a child can feel coming.
+ */
+export function countdownForWeek(week: string, dateOfBirth?: string | null): ChartCountdown | null {
+  const monday = Date.parse(`${week}T12:00:00Z`)
+  if (Number.isNaN(monday)) return null
+  const born = /^\d{4}-(\d{2})-(\d{2})/.exec(dateOfBirth ?? '')
+  const all = born
+    ? [...COUNTDOWNS, { month: Number(born[1]) - 1, day: Number(born[2]), label: 'Sleeps to your birthday', motif: 'star' as DecorMotif }]
+    : COUNTDOWNS
+  let best: ChartCountdown | null = null
+  let soonest = Infinity
+  for (const c of all) {
+    // The next time the day comes round, seen from this Monday.
+    const year = new Date(monday).getUTCFullYear()
+    let target = Date.UTC(year, c.month, c.day, 12)
+    if (target < monday) target = Date.UTC(year + 1, c.month, c.day, 12)
+    const days = Array.from({ length: 7 }, (_, i) => {
+      const sleeps = Math.round((target - (monday + i * 86_400_000)) / 86_400_000)
+      return sleeps >= 0 && sleeps <= 31 ? sleeps : null
+    })
+    const first = days.find(d => d !== null)
+    if (first !== undefined && first !== null && first < soonest) { soonest = first; best = { label: c.label, motif: c.motif, days } }
+  }
+  return best
 }
 
 // ── The Planet Friend's bubble ───────────────────────────────────────────

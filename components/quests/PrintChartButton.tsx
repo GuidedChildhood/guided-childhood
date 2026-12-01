@@ -1,35 +1,68 @@
 'use client'
 
 import { useEffect, useState } from 'react'
-import { printOrOpen } from '@/lib/kid/print-anywhere'
+import { canPrintHere } from '@/lib/kid/print-anywhere'
 
-// Print, and make sure it actually prints (Justin, 30 November 2026: "make
-// sure preview and print button works"). window.print() does nothing inside an
-// installed iPhone app, so printOrOpen opens this same page in Safari instead,
-// with ?print=1, and `auto` asks for the dialog the moment the page has drawn.
+// Print, and make sure it actually prints.
+//
+// Justin, 30 November 2026: "make sure preview and print button works", and
+// then on 1 December, from the installed app on his iPhone: "Print button
+// doesn't work." It did not. window.print() does nothing inside an installed
+// iPhone app, and the old fallback opened this same signed in page in a new
+// window, which either stayed inside the app (still no dialog) or reached
+// Safari with nobody logged in.
+//
+// So where the dialog cannot open, the button now hands real Safari the login
+// free print page (`safariPath`, a short lived signed pass, see
+// lib/quests/print-pass.ts) through the x-safari-https link iOS provides for
+// exactly this. That page prints itself. Older iPhones ignore that link, so
+// the same tap also shows a Copy link button and says what to do with it:
+// a button that might do nothing has to say so.
 
-export default function PrintChartButton({ auto = false, label = 'Print' }: { auto?: boolean; label?: string }) {
-  const [opened, setOpened] = useState(false)
+export default function PrintChartButton({ auto = false, label = 'Print', safariPath = null }: { auto?: boolean; label?: string; safariPath?: string | null }) {
+  const [handed, setHanded] = useState(false)
+  const [copied, setCopied] = useState(false)
 
   useEffect(() => {
-    if (!auto) return
+    if (!auto || !canPrintHere()) return
     // Wait for the fonts, so the sheet prints in Nunito and not a fallback.
     const go = () => window.setTimeout(() => window.print(), 300)
     if (document.fonts?.ready) document.fonts.ready.then(go).catch(go)
     else go()
   }, [auto])
 
+  const safariUrl = () => `${window.location.host}${safariPath ?? ''}`
+
   function onClick() {
-    const target = `${window.location.pathname}${window.location.search ? `${window.location.search}&` : '?'}print=1`
-    if (printOrOpen(target) === 'opened') setOpened(true)
+    if (canPrintHere()) { window.print(); return }
+    setHanded(true)
+    if (safariPath) window.location.href = `x-safari-https://${safariUrl()}`
+  }
+
+  async function copy() {
+    try {
+      await navigator.clipboard.writeText(`https://${safariUrl()}`)
+      setCopied(true)
+    } catch { setCopied(false) }
   }
 
   return (
-    <span style={{ display: 'inline-flex', flexDirection: 'column', gap: 6 }}>
-      <button type="button" onClick={onClick} className="btn btn-gold" style={{ minHeight: 52, padding: '12px 24px', fontSize: 'var(--text-md)' }}>
+    <span style={{ display: 'inline-flex', flexDirection: 'column', gap: 8, maxWidth: 360 }}>
+      <button type="button" onClick={onClick} className="btn btn-gold" style={{ alignSelf: 'flex-start', minHeight: 52, padding: '12px 24px', fontSize: 'var(--text-md)' }}>
         {label}
       </button>
-      {opened && <span role="status" style={{ fontSize: 'var(--text-sm)', color: 'var(--ink-soft)' }}>Opened in Safari to print.</span>}
+      {handed && (
+        <span role="status" style={{ display: 'flex', flexDirection: 'column', gap: 8, background: 'var(--butter-lt)', border: 'var(--edge)', borderRadius: 'var(--radius-tile)', padding: '10px 12px', fontSize: 'var(--text-base)', color: 'var(--ink)', lineHeight: 1.45 }}>
+          {safariPath
+            ? 'Safari should open with the chart ready to print. Nothing happened? Copy the link and paste it into Safari. It works for half an hour.'
+            : 'This app cannot print by itself. Open guidedchildhood.com in Safari, go to Jobs and star chart, and print from there.'}
+          {safariPath && (
+            <button type="button" onClick={copy} className="btn btn-outline" style={{ alignSelf: 'flex-start', minHeight: 44, padding: '8px 16px', fontSize: 'var(--text-base)' }}>
+              {copied ? 'Link copied' : 'Copy the print link'}
+            </button>
+          )}
+        </span>
+      )}
     </span>
   )
 }

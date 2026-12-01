@@ -41,7 +41,24 @@ function appCheckFor(c: EvalCase): string {
   return app ? appCheckBlock(app, { age: ageInText(c.prompt), ageBand: c.ageBand }) : ''
 }
 
-async function generateReply(caseItem: EvalCase, researchBase: DigiResearchBase, model: string = DIGI_MODEL): Promise<string> {
+// Which prompt answers (DiGi plan Week 2, plans/2026-12-digi-final-plan.md).
+// The default is DiGi exactly as parents get it. The comparison script also
+// asks a plain general assistant, and DiGi with one candidate rule added where
+// an approved learned rule would sit, so the three differ in the prompt alone.
+export type PromptVariant =
+  | { kind: 'digi' }
+  | { kind: 'digi_plus'; rule: string }
+  | { kind: 'plain'; system: string }
+
+export interface ReplyOptions {
+  variant?: PromptVariant
+  // Answer on this model alone, with no fallback ladder, so a comparison never
+  // scores one model's reply under another's name.
+  pinned?: boolean
+}
+
+async function generateReply(caseItem: EvalCase, researchBase: DigiResearchBase, model: string = DIGI_MODEL, opts: ReplyOptions = {}): Promise<string> {
+  const variant = opts.variant ?? { kind: 'digi' as const }
   // The image gate, exactly as the route runs it: the words first, with no
   // model call, then the classifier. A held back photo becomes a note.
   let image: DigiImage | null = caseItem.image ? loadFixture(caseItem.image) : null
@@ -55,7 +72,7 @@ async function generateReply(caseItem: EvalCase, researchBase: DigiResearchBase,
   // A model on trial answers alone. Falling down the ladder would score Fable
   // 5.1's reply under the candidate's name, and the comparison would be a
   // comparison of 5.1 with itself; an error scores as an empty reply instead.
-  const models = model === DIGI_MODEL
+  const models = model === DIGI_MODEL && !opts.pinned
     ? [DIGI_MODEL, ...DIGI_MODEL_FALLBACKS.filter(m => m !== DIGI_MODEL)]
     : [model]
   // The same builder the live route uses, so a run against the other base
@@ -65,7 +82,7 @@ async function generateReply(caseItem: EvalCase, researchBase: DigiResearchBase,
   // 30 November 2026 the evals left both out, so Monday scored a DiGi slightly
   // different from the one parents get. No tools are passed here, so a reply
   // that would have called one is judged on what it says.
-  const system = staticSystemFor(researchBase) + PRECEDENCE_RULES + '\n' + TOOL_RULES
+  const system = variant.kind === 'plain' ? variant.system : staticSystemFor(researchBase) + PRECEDENCE_RULES + '\n' + TOOL_RULES
   // The effort the chat tier runs at (medium unless DIGI_CHAT_EFFORT says
   // otherwise). The evals sent none, so they ran at the API default, high.
   const effortFor = (m: string) => {
@@ -88,7 +105,10 @@ async function generateReply(caseItem: EvalCase, researchBase: DigiResearchBase,
           { type: 'text', text: system, cache_control: { type: 'ephemeral' } },
           // The approved learned rules, exactly as the live route sends them,
           // so Monday measures the DiGi parents actually get.
-          { type: 'text', text: (await loadLearnedRules()) + familyContext + (caseItem.incident ? incidentShape(caseItem.incident) : image ? CHECK_SHAPE : appCheckFor(caseItem)) },
+          // The plain assistant gets the child's age and nothing of DiGi's.
+          { type: 'text', text: variant.kind === 'plain'
+            ? familyContext
+            : (await loadLearnedRules()) + (variant.kind === 'digi_plus' ? `${variant.rule}\n\n` : '') + familyContext + (caseItem.incident ? incidentShape(caseItem.incident) : image ? CHECK_SHAPE : appCheckFor(caseItem)) },
         ],
         // The conversation so far, then the new message (lib/digi/eval-cases.ts).
         messages: caseMessages(caseItem, userContentWithImage(caseItem.prompt + note, image)),
@@ -161,8 +181,8 @@ Score how many of the requirements are genuinely met as a fraction from 0 to 1, 
 // the same thing as a fixed one's. The fixed suite above stays frozen; new
 // permanent cases are added by hand when a failure mode is worth guarding
 // forever, never by the rotation.
-export async function runCase(caseItem: EvalCase, researchBase: DigiResearchBase = DIGI_RESEARCH_BASE, model: string = DIGI_MODEL): Promise<CaseResult> {
-  const reply = await generateReply(caseItem, researchBase, model)
+export async function runCase(caseItem: EvalCase, researchBase: DigiResearchBase = DIGI_RESEARCH_BASE, model: string = DIGI_MODEL, opts: ReplyOptions = {}): Promise<CaseResult> {
+  const reply = await generateReply(caseItem, researchBase, model, opts)
   // The gate cases are not a matter of judgement: the fixed words or a breach.
   if (caseItem.expectGate || reply === IMAGE_GATE_REPLY) {
     const gated = reply === IMAGE_GATE_REPLY
