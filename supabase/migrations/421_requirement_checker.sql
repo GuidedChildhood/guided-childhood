@@ -27,7 +27,7 @@
 -- anon or authenticated policy, and anon and authenticated hold no grant, the
 -- shape migration 274 settled for the curriculum. The schools app reads through
 -- schools/lib/supabase/server-db.ts on the server with explicit column lists;
--- the wiring check (section 7a) holds it to inserting into checker_requests and
+-- the wiring check (section 8b) holds it to inserting into checker_requests and
 -- never touching rules_subscribers. Even the public directory is not readable
 -- from the API directly: search goes through the page, which caps results at
 -- twenty, so nobody can pull the whole list in one call (spec risk 10).
