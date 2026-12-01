@@ -1,4 +1,14 @@
--- Guided Childhood, Migration 413 (was 411, renumbered: 411 was already on main)
+-- Guided Childhood, Migration 413 (was 411, renumbered on 1 December 2026: it
+-- collided with 411_the_real_evidence_and_orbits_voice, which was applied
+-- first and keeps the number).
+--
+-- THE LEDGER WAS MOVED WITH IT. This migration had already been applied to
+-- production, at 09:01 that morning, under the name 411_device_setup_walks.
+-- Renaming the file alone would have left the database saying 411 and the
+-- repository saying 413, which is the drift that made the collision hard to
+-- see in the first place. So supabase_migrations.schema_migrations was updated
+-- to 413_device_setup_walks in the same change, and npm run migration-ledger
+-- checks the two lists still agree.
 -- Set it up with me (DiGi feature D, Justin, 30 November 2026).
 -- Plan: plans/2026-11-30-digi-d-and-e-plan.md. PR 1769.
 --
