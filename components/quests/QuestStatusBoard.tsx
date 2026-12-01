@@ -91,7 +91,10 @@ function dueToday(q: Quest, dow: number): boolean {
   return questDueToday(q.schedule ?? 'daily', q.schedule_days, d)
 }
 
-export default function QuestStatusBoard() {
+export default function QuestStatusBoard({ quietWhenClear = false }: {
+  /** On Quests home the To do today card already says all is clear, so this says nothing rather than saying it twice. */
+  quietWhenClear?: boolean
+} = {}) {
   const [data, setData] = useState<{
     children: Child[]; quests: Quest[]; ticks: Tick[]; links: Link[]
   } | null>(null)
@@ -384,6 +387,7 @@ export default function QuestStatusBoard() {
   // homepage: what is outstanding stays open, what is settled folds away. It
   // is one line here, still tappable for the parent who does want the detail,
   // because the information is real and only its size was wrong.
+  if (needsYou === 0 && !openAnyway && quietWhenClear) return null
   if (needsYou === 0 && !openAnyway) {
     const onApp = buckets.sent.length
     // Who still has jobs sitting on their app, once each. These are the only

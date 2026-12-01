@@ -18,6 +18,9 @@ export type ListChip = { title: string; emoji: string }
 
 /** Homework first, because that is the half that differs child to child. */
 export const HOMEWORK_CHIPS: ListChip[] = [
+  // The plain one first. "Homework before TV" is the commonest rule in the
+  // house and it used to need typing.
+  { title: 'Homework', emoji: '📚' },
   { title: 'Reading record', emoji: '📖' },
   { title: 'Times Tables Rock Stars', emoji: '🎸' },
   { title: 'Spelling', emoji: '🔤' },
@@ -221,7 +224,7 @@ export const CHART_MAX_ROWS = 12
  */
 export const CHART_SLOTS: { key: ChartSlot; title: string }[] = [
   { key: 'morning', title: 'Before school' },
-  { key: 'after', title: 'After school, before screens' },
+  { key: 'after', title: 'After school' },
   { key: 'evening', title: 'Before bed' },
   { key: 'other', title: 'Any time' },
 ]

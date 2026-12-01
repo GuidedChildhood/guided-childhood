@@ -59,7 +59,7 @@ type Props = {
 // hold a job (a row's settings can move it there).
 const SECTION_LOOK: Record<ChartSlot, { icon: 'sun' | 'lock' | 'bed' | 'star'; tint: string; title: string; sub: string; always: boolean }> = {
   morning: { icon: 'sun', tint: 'var(--tint-blue)', title: 'Before school', sub: 'The start of the day', always: false },
-  after: { icon: 'lock', tint: 'var(--butter-lt)', title: 'After school, before screens', sub: 'Screens wait until these are done and agreed', always: true },
+  after: { icon: 'lock', tint: 'var(--butter-lt)', title: 'After school', sub: 'A lock means screens wait for it', always: true },
   evening: { icon: 'bed', tint: 'var(--tint-sage)', title: 'Before bed', sub: 'The end of the day', always: false },
   other: { icon: 'star', tint: 'var(--cream)', title: 'Any time', sub: 'Stars to earn, whenever it suits', always: true },
 }
@@ -75,9 +75,10 @@ export default function JobsChartBoard({ sections, live, todayIdx, extras, busyK
         const look = SECTION_LOOK[key]
         const moving = ordering === key
         return (
-          <section key={key} aria-label={look.title} style={{ background: 'var(--white)', border: 'var(--edge)', borderRadius: 'var(--radius-card)', boxShadow: 'var(--lift)', overflow: 'hidden' }}>
-            <header style={{ display: 'flex', alignItems: 'center', gap: 12, padding: '12px 14px', background: look.tint, borderBottom: 'var(--edge)' }}>
-              <span aria-hidden style={{ width: 40, height: 40, borderRadius: 'var(--radius-tile)', background: 'var(--white)', border: 'var(--edge)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
+          <section key={key} aria-label={look.title} style={{ background: 'var(--white)', border: 'var(--edge)', borderRadius: 'var(--radius-card)', boxShadow: 'var(--lift-deep)', overflow: 'hidden' }}>
+            <div aria-hidden style={{ height: 8, background: look.tint, borderBottom: 'var(--edge)' }} />
+            <header style={{ display: 'flex', alignItems: 'center', gap: 12, padding: '12px 14px', borderBottom: '1px solid var(--ink-light)' }}>
+              <span aria-hidden style={{ width: 40, height: 40, borderRadius: 'var(--radius-tile)', background: 'var(--butter-lt)', border: 'var(--edge)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
                 <HappyIcon name={look.icon} size={26} />
               </span>
               <span style={{ flex: 1, minWidth: 0 }}>
@@ -125,7 +126,7 @@ export default function JobsChartBoard({ sections, live, todayIdx, extras, busyK
                       <span style={{ flex: 1, minWidth: 0 }}>
                         <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.2, overflowWrap: 'anywhere' }}>{r.title}</span>
                         <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-muted)' }}>
-                          {scheduleLabel(extra.schedule ?? null, extra.scheduleDays ?? null)} · {doneCount} of {dueCount} this week{extra.blocksScreens && key !== 'after' ? ' · before screens' : ''}{/* design-ok: a middle dot between facts on one row */}
+                          {scheduleLabel(extra.schedule ?? null, extra.scheduleDays ?? null)} · {doneCount} of {dueCount} this week{extra.blocksScreens ? ' · before screens' : ''}{/* design-ok: a middle dot between facts on one row */}
                         </span>
                       </span>
                       {!moving && <span aria-hidden style={{ fontSize: 'var(--text-lg)', color: 'var(--ink-muted)', transform: isOpen ? 'rotate(90deg)' : 'none', transition: 'transform 0.15s' }}>›</span>}

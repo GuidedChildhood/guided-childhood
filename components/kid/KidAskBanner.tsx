@@ -128,7 +128,7 @@ export default function KidAskBanner({
             <div style={{ display: 'flex', alignItems: 'center', gap: 9, background: '#fff', border: 'var(--edge)', borderRadius: 'var(--radius-tile)', padding: '8px 12px' }}>
               <HappyIcon name="sprout" size={26} />
               <span style={{ flex: 1, minWidth: 0, fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)', lineHeight: 1.35 }}>
-                Finish {outstandingJobs[0]}{outstandingJobs.length > 1 ? ` and ${outstandingJobs.length - 1} more` : ''} first
+                Still to do today: {outstandingJobs[0]}{outstandingJobs.length > 1 ? ` and ${outstandingJobs.length - 1} more` : ''}
               </span>
             </div>
           )}
