@@ -1,5 +1,6 @@
 'use client'
 
+import { questDueToday } from '@/lib/quests/due'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import Link from 'next/link'
 import QRCode from 'qrcode'
@@ -171,8 +172,9 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
 
   // Arriving from the QR code on the fridge print lands on the photo card.
   useEffect(() => {
-    if (!loading && typeof window !== 'undefined' && window.location.hash === '#photo') {
-      document.getElementById('photo')?.scrollIntoView({ block: 'start' })
+    // Any hash, not only #photo: the Print tile points at #chart and landed at the top.
+    if (!loading && typeof window !== 'undefined' && window.location.hash.length > 1) {
+      document.getElementById(window.location.hash.slice(1))?.scrollIntoView({ block: 'start' })
     }
   }, [loading])
 
@@ -196,7 +198,10 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
   const extras: Record<string, BoardRowExtra> = Object.fromEntries(quests.map(q => [q.id, { schedule: q.schedule, scheduleDays: q.schedule_days, blocksScreens: q.blocks_screens }]))
   const today = todayKey()
   const tickFor = (questId: string) => ticks.find(t => t.quest_id === questId && t.tick_date === today && (t.child_id === active || t.child_id === null))
-  const gated = list.filter(q => q.blocks_screens)
+  // Only the jobs due TODAY, which is the rule the timer itself uses
+  // (time/start/route.ts). Counting every before screens job said "1 of 4"
+  // on a day the timer would start after one.
+  const gated = list.filter(q => q.blocks_screens && questDueToday(q.schedule ?? 'daily', q.schedule_days))
   const gatedDone = gated.filter(q => tickFor(q.id)?.status === 'approved').length
 
   function flash(msg: string) {
@@ -481,7 +486,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
           </span>
           <div style={{ minWidth: 0 }}>
             <p style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', color: 'var(--ink)', lineHeight: 1.2, margin: 0 }}>
-              {weekend
+              {weekend && gated.length === 0
                 ? 'Weekend. The list is back on Monday.'
                 : gated.length === 0
                   ? `Nothing on ${name}'s list holds screens today.`

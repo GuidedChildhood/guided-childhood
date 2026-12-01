@@ -319,6 +319,14 @@ export default function KidTodayList({
   // count keeps them visible, the tap brings them back for a look.
   const waitingRows = rows.filter(r => r.state === 'waiting')
   const [waitingOpen, setWaitingOpen] = useState(false)
+  // A tick that has just landed must be seen to land. The row used to leave
+  // into a closed drawer, so a child tapped and their job simply vanished.
+  // When the waiting count goes up in this sitting the drawer opens itself.
+  const waitingSeen = useRef(waitingRows.length)
+  useEffect(() => {
+    if (waitingRows.length > waitingSeen.current) setWaitingOpen(true)
+    waitingSeen.current = waitingRows.length
+  }, [waitingRows.length])
 
   // Step ticks are scaffolding, held only on this screen for this sitting:
   // they carry no stars and write nothing, so losing them on a reload costs
@@ -438,8 +446,9 @@ export default function KidTodayList({
                 aria-pressed={on}
                 style={{
                   display: 'inline-flex', alignItems: 'center', gap: 5,
-                  padding: '5px 11px', borderRadius: 'var(--radius-pill)', cursor: 'pointer',
-                  fontSize: 'var(--text-sm)', fontWeight: 700,
+                  // A full 44px target: these are tapped by five year olds.
+                  minHeight: 44, padding: '8px 14px', borderRadius: 'var(--radius-pill)', cursor: 'pointer',
+                  fontSize: 'var(--text-base)', fontWeight: 700,
                   background: on ? 'var(--tint-sage)' : '#fff',
                   color: on ? 'var(--ink-muted)' : 'var(--ink)',
                   border: on ? '1.5px solid transparent' : '1.5px dashed var(--ink-light)',
@@ -450,6 +459,11 @@ export default function KidTodayList({
               </button>
             )
           })}
+          {(stepQuest.steps ?? []).length > 0 && (stepQuest.steps ?? []).every((_, i) => stepTicks[`${stepQuest.id}:${i}`]) && (
+            <span role="status" style={{ flexBasis: '100%', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)', lineHeight: 1.35 }}>
+              All steps done. Now tap the big tick.
+            </span>
+          )}
         </div>
       )}
       {swapQuest && (

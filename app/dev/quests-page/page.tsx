@@ -21,7 +21,7 @@ export default function QuestsPageHarness() {
   return (
     <div style={{ maxWidth: '640px', margin: '0 auto', padding: '24px 20px 40px' }}>
       <QuestsToday />
-      <QuestStatusBoard />
+      <QuestStatusBoard quietWhenClear />
       <StreakRewards streaks={[]} />
       <DealChangeAsks />
       <div id="quest-board"><QuestBoard foldQueue /></div>

@@ -311,9 +311,9 @@ export default async function QuestsPage({ searchParams }: { searchParams: Promi
           across three cards further down, so a parent could not tell whether a
           job had landed. This is the one picture. */}
       {/* What do I do now, before where everything is (1 December 2026). */}
-      <QuestsToday />
+      <QuestsToday timeAsks={boardStatus?.timeAsks ?? 0} />
 
-      <QuestStatusBoard />
+      <QuestStatusBoard quietWhenClear />
 
       {/* A five day jobs streak, done and confirmed on time, waiting on the
           parent to send its reward. Leads the page when there is one. */}

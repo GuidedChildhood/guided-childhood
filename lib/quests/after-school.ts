@@ -18,6 +18,9 @@ export type ListChip = { title: string; emoji: string }
 
 /** Homework first, because that is the half that differs child to child. */
 export const HOMEWORK_CHIPS: ListChip[] = [
+  // The plain one first. "Homework before TV" is the commonest rule in the
+  // house and it used to need typing.
+  { title: 'Homework', emoji: '📚' },
   { title: 'Reading record', emoji: '📖' },
   { title: 'Times Tables Rock Stars', emoji: '🎸' },
   { title: 'Spelling', emoji: '🔤' },
@@ -218,7 +221,7 @@ export function chartSectionsFor(quests: ChartQuest[], childId: string): ChartSe
   const afterRows = after.slice(0, CHART_MAX_ROWS).map(toRow)
   const otherRows = others.slice(0, Math.max(0, CHART_MAX_ROWS - afterRows.length)).map(toRow)
   const sections: ChartSection[] = []
-  if (afterRows.length) sections.push({ key: 'after', title: 'After school, before screens', rows: afterRows })
+  if (afterRows.length) sections.push({ key: 'after', title: 'After school', rows: afterRows })
   if (otherRows.length) sections.push({ key: 'other', title: 'My other jobs', rows: otherRows })
   sections.push({ key: 'bonus', title: 'Bonus stars', rows: [{ id: 'bonus', title: 'Something kind', emoji: '💛', days: CHART_DAYS.map(() => true) }] })
   return sections

@@ -4,6 +4,7 @@ import { useCallback, useEffect, useState } from 'react'
 import Link from 'next/link'
 import HappyIcon from '@/components/kid/HappyIcon'
 import { questDueToday } from '@/lib/quests/due'
+import { STAR_MINUTES } from '@/lib/quests/templates'
 
 // What needs doing, today, in one card.
 //
@@ -43,7 +44,10 @@ function ukToday(): string {
   return new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London' }).format(new Date())
 }
 
-export default function QuestsToday() {
+export default function QuestsToday({ timeAsks = 0 }: {
+  /** Children asking for screen time right now. A person is waiting, so it leads. */
+  timeAsks?: number
+} = {}) {
   const [rows, setRows] = useState<Row[] | null>(null)
   const [nudged, setNudged] = useState<Record<string, string>>({})
 
@@ -55,7 +59,7 @@ export default function QuestsToday() {
     }).catch(() => null)
     const d = res?.ok ? await res.json().catch(() => ({})) : null
     // Said honestly: a nudge that reached no phone must not read as sent.
-    const out = !d ? 'Did not send' : d.reason === 'quiet_hours' ? 'Quiet hours' : d.reason === 'no_subscription' ? 'No phone set up' : 'Nudged'
+    const out = !d ? 'Did not send' : d.reason === 'quiet_hours' ? 'Quiet hours' : d.reason === 'no_subscription' ? 'No phone set up' : 'Reminded'
     setNudged(n => ({ ...n, [child.id]: out }))
   }, [])
 
@@ -75,6 +79,14 @@ export default function QuestsToday() {
         // Their five a day, said after the job: "2 of 5 done today".
         const fiveLine = (id: string) => { const f = five.get(id); return f ? ` Five a day: ${f.done} of ${f.total}.` : '' }
 
+        if (timeAsks > 0) {
+          out.push({
+            key: 'asks', icon: 'ask', tone: 'urgent',
+            title: timeAsks === 1 ? 'Someone is asking for screen time' : `${timeAsks} are asking for screen time`,
+            sub: 'They cannot start until you answer.',
+            action: { label: 'Answer', href: '/dashboard/quests/timer' },
+          })
+        }
         const waiting = ticks.filter(t => t.status === 'pending')
         if (waiting.length > 0) {
           const who = [...new Set(waiting.map(t => kids.find(k => k.id === t.child_id)?.name).filter(Boolean))] as string[]
@@ -82,7 +94,7 @@ export default function QuestsToday() {
             key: 'waiting', icon: 'star', tone: 'urgent',
             title: waiting.length === 1 ? 'One tick is waiting for your yes' : `${waiting.length} ticks are waiting for your yes`,
             sub: who.length === 1 ? `${who[0]} has done their part. One tap and the stars land.` : 'They have done their part. One tap each and the stars land.',
-            action: { label: 'Agree', href: '/dashboard/quests/manage?tab=agree' },
+            action: { label: 'Say yes', href: '/dashboard/quests/manage?tab=agree' },
           })
         }
 
@@ -116,7 +128,7 @@ export default function QuestsToday() {
             title: left.length === 1 ? `${k.name} has one job left today` : `${k.name} has ${left.length} jobs left today`,
             sub: `${left.length === 1 ? left[0].title : `${left[0].title}, then ${left.length - 1} more`}.${fiveLine(k.id)}`,
             action: hasApp
-              ? { label: 'Nudge', onClick: () => nudge(k, left.length, left[0].title) }
+              ? { label: 'Remind', onClick: () => nudge(k, left.length, left[0].title) }
               : { label: 'Tick with them', href: `/dashboard/quests/after-school?child=${k.id}` },
           })
         }
@@ -143,7 +155,7 @@ export default function QuestsToday() {
       })
       .catch(() => { if (live) setRows([]) })
     return () => { live = false }
-  }, [nudge])
+  }, [nudge, timeAsks])
 
   if (!rows || rows.length === 0) return null
   const nothingDue = rows.every(r => r.key === 'chart' || r.key.startsWith('done-'))
@@ -154,6 +166,10 @@ export default function QuestsToday() {
       <h2 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', color: 'var(--ink)', lineHeight: 1.15, margin: 0, padding: '12px 16px 8px' }}>
         {nothingDue ? 'All caught up today' : 'To do today'}
       </h2>
+      {/* The whole exchange, once, where a parent starts. */}
+      <p style={{ fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', lineHeight: 1.4, margin: 0, padding: '0 16px 10px' }}>
+        One star is {STAR_MINUTES} minutes of screen time. Before screens jobs come first.
+      </p>
       {rows.map(r => {
         const id = r.key.startsWith('left-') ? r.key.slice(5) : ''
         const said = id ? nudged[id] : undefined

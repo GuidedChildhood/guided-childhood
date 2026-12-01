@@ -81,7 +81,7 @@ export default function KidTabBar({ current, onSelect, badges, today = null, onT
 }) {
   const waiting = Math.max(0, badges.waiting ?? 0)
   const tabs: [KidTab, string, KidIconName, number][] = [
-    ['quests', 'Quests', 'star', 0],
+    ['quests', 'Jobs', 'star', 0],
     ['lessons', 'Lessons', 'lessons', badges.lessons],
     ['print', 'Printables', 'printables', badges.print],
   ]
