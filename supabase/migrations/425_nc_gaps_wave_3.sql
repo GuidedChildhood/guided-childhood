@@ -1,4 +1,4 @@
--- 423: wave 3 of the draft national curriculum gaps (1 December 2026).
+-- 425: wave 3 of the draft national curriculum gaps (1 December 2026).
 --
 -- Justin: "do wave 3 here". The draft 2028 national curriculum
 -- (oaknational/national-curriculum-dataset, release 0.1.0) sets citizenship
@@ -25,7 +25,7 @@ begin
      and slides->12 = '{"body":"Real, pretend, or computer made? Not sure? Question mark.","type":"tryit","label":"Your turn","phase":"practise","script":"Hand out the worksheets. Read each of the six items aloud, one at a time, giving thinking time before pupils circle. Bookmark strips with the detective question go on every table. Nobody has to be certain: if a child is not sure they put a question mark, and we investigate those together at the end. Support table works with you and does items one to three together out loud. Early finishers get the stretch: draw your own computer made picture idea, the sillier the better. Circulate and collect one brilliant clue to share with the class.","heading":"Detective practice","minutes":10}'::jsonb
      and teacher_notes->>'timing' = '50 minutes: starter 12, teach cycles 14, practise 11, prove 4, close 5, class interactive 4'
      and not exists (select 1 from jsonb_array_elements(slides) x where x->>'heading' = 'Where does news come from?');
-  if n <> 1 then raise exception '423: ks1-03-real-pretend-computer is not the lesson this was written against'; end if;
+  if n <> 1 then raise exception '425: ks1-03-real-pretend-computer is not the lesson this was written against'; end if;
 end $$;
 
 update schools.school_lessons

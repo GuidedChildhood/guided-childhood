@@ -411,3 +411,7 @@ Justin: "move 067 to next week", then chose Mon 28 Dec 08:00 (the week of 14 Dec
 - Closes citizenship KS2 74a89983 and computing KS2 d623030b: both tags now TAUGHT, both GAP rows gone. ks5-20's sign off now counts thirty four modules.
 - Oak checked first: their nearest is a five lesson Year 6 RSHE unit plus Year 4 pieces, video and quiz led, nothing sent home. Nothing of Oak's reused, so no OGL credit owed.
 - Migration 424 (423 went to wave 3 and the quest bonus), written by scripts/oneoff/ks2-35-who-made-this.mjs, dry run in PGlite, not applied until Justin says Migrate. PR 1843.
+
+## 1 December 2026: wave 3's migration renumbered 423 to 425
+
+- Main held two migrations numbered 423, and wiring-check failed every PR. 423_quest_bonus was already applied in production under that name, so the unapplied one moved: 423_nc_gaps_wave_3 is now 425 (424 is the KS2 lesson). Its guard text and the oneoff that writes it say 425. Not applied; it waits on Justin's Migrate like 422 and 424.

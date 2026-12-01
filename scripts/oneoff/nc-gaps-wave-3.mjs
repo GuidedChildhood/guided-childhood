@@ -6,13 +6,13 @@
 // slide in ks1-03, which already teaches the detective question. It takes
 // its two minutes from the paper practice, so the lesson keeps its length.
 // Oak has no KS1 lesson on news (checked through the Oak connector).
-// Writes content/modules and migration 423 from the same objects, guarded
+// Writes content/modules and migration 425 from the same objects (it was 423 until the quest bonus, applied first, was found holding the same number), guarded
 // on the exact live text. Same mechanics as scripts/oneoff/nc-gaps-wave-1.mjs.
 //
 //   node scripts/oneoff/nc-gaps-wave-3.mjs
 import { readFileSync, writeFileSync } from 'node:fs'
 
-const MIG = 'supabase/migrations/423_nc_gaps_wave_3.sql'
+const MIG = 'supabase/migrations/425_nc_gaps_wave_3.sql'
 const must = (cond, msg) => { if (!cond) throw new Error(msg) }
 const q = v => "'" + v.replace(/'/g, "''") + "'"
 
@@ -34,7 +34,7 @@ const CHANGES = [
   },
 ]
 
-let sql = `-- 423: wave 3 of the draft national curriculum gaps (1 December 2026).
+let sql = `-- 425: wave 3 of the draft national curriculum gaps (1 December 2026).
 --
 -- Justin: "do wave 3 here". The draft 2028 national curriculum
 -- (oaknational/national-curriculum-dataset, release 0.1.0) sets citizenship
@@ -101,7 +101,7 @@ begin
      and slides->${d.index - 1} = ${q(oldDonorJson)}::jsonb
      and teacher_notes->>'timing' = ${q(oldTiming)}
      and not exists (select 1 from jsonb_array_elements(slides) x where x->>'heading' = ${q(c.slide.heading)});
-  if n <> 1 then raise exception '423: ${c.module} is not the lesson this was written against'; end if;
+  if n <> 1 then raise exception '425: ${c.module} is not the lesson this was written against'; end if;
 end $$;
 
 update schools.school_lessons
