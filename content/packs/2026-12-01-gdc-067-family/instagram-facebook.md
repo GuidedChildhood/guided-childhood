@@ -1,6 +1,6 @@
 # GDC 067: Instagram and Facebook, family account
 
-**DRAFT for Justin's approval.** 1 December 2026. Written from GDC 067 v2
+**APPROVED by Justin, 1 December 2026 ("OK to all posts now").** 1 December 2026. Written from GDC 067 v2
 (`content/packs/2026-11-26-backlog-authenticity-review/GDC-067-v2.md`),
 approved by Justin 1 December. Family voice ("we", Justin and Natalia). No
 figure here that is not in the approved post or its first comment. Nothing is
