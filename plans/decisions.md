@@ -346,3 +346,8 @@ Justin: "move 067 to next week", then chose Mon 28 Dec 08:00 (the week of 14 Dec
 - Catch up rule (his choice, replaces 17 October decision 9): an earlier page is stamped by passing its big check together, five questions, four right. The certificate at sixteen still needs all five stamps. One rule in lib/pathway/stamped.ts, used by the parent page, the kid app and the check route.
 - The page: a small motion passport top right (plays once, rests closed so it never claims a finished book), a Next strip, and "Three things stamp this page" with the lit step and its button. Catch up is one step in the single next step writer, after the day's own steps.
 - Not yet seen signed in with a real family; previews used fixtures.
+
+## 1 December 2026: spot the fake live, and our lessons tagged against the draft curriculum data
+
+- Spot the fake (PR 1798) merged; migration 420 applied on Justin's "Migrate" after its guard checked read only. No other migration was outstanding.
+- The draft 2028 national curriculum is published as data (oaknational/national-curriculum-dataset, release 0.1.0, OGL). RSHE, computing and citizenship are in it. Justin: "yes start the tagging now". shared/schools-nc-tags.ts tags 32 requirements to the lessons that teach them, each held by scripts/check-nc-tags.mjs to a phrase in the slides and the right key stage; 7 gaps in our lane are named (KS2 misinformation and faked media, how generative AI works at KS3, phones out of the bedroom at secondary). Not shown on any page until the identifiers are final. PR 1829.
