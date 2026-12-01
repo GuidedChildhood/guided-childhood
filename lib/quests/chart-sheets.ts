@@ -20,7 +20,8 @@ export async function gatherChartSheets(
   childId: string | null,
 ): Promise<{ sheets: AfterSchoolSheet[]; week: string }> {
   const [{ data: kids }, { data: quests }] = await Promise.all([
-    supabase.from('children').select('id, name, age_band, date_of_birth').eq('parent_id', userId).order('created_at'),
+    // select('*') so the chart style column (migration 427) is read once it exists and simply absent before.
+    supabase.from('children').select('*').eq('parent_id', userId).order('created_at'),
     supabase.from('family_quests').select('*')
       .eq('user_id', userId).eq('active', true),
   ])
@@ -81,7 +82,7 @@ export async function gatherChartSheets(
     }).catch(() => null)
     // What one star is worth on this child's timer, printed on the sheet.
     const starMinutes = await getChildStarRate(supabase, userId, k.id as string).catch(() => 0)
-    return { id: k.id as string, starMinutes: starMinutes > 0 ? starMinutes : undefined, name: (k.name as string) || 'Your child', sections, qr, lastWeek: doneLastWeek.get(k.id as string) ?? 0, streak: photoStreak(photoWeeks.get(k.id as string) ?? [], priorWeek), live: live.get(k.id as string), tip: chartTip(k.age_band as string | null, week), dateOfBirth: (k.date_of_birth as string | null) ?? null }
+    return { id: k.id as string, starMinutes: starMinutes > 0 ? starMinutes : undefined, name: (k.name as string) || 'Your child', sections, qr, lastWeek: doneLastWeek.get(k.id as string) ?? 0, streak: photoStreak(photoWeeks.get(k.id as string) ?? [], priorWeek), live: live.get(k.id as string), tip: chartTip(k.age_band as string | null, week), dateOfBirth: (k.date_of_birth as string | null) ?? null, picture: (k as { chart_style?: string | null }).chart_style === 'picture' }
   }))
   return { sheets, week }
 }

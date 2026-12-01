@@ -41,6 +41,10 @@ export const HAPPY_ICON_NAMES = [
   // first lesson drawn in this hand rather than in emoji: the glasses, the
   // camera, the crossing, the translation and the eye that says what it sees.
   'glasses', 'camera', 'crossing', 'translate', 'eye',
+  // ── THE BIG PICTURE CHART (1 December 2026) ───────────────────────────
+  // A five year old finds the job by its drawing, so "water bottle by the
+  // sink" cannot wear the same star as three other rows.
+  'bottle',
 ] as const
 
 export type HappyIconName = typeof HAPPY_ICON_NAMES[number]
@@ -379,6 +383,17 @@ export default function HappyIcon({ name, size = 40 }: { name: HappyIconName; si
           <path d="M14 38q18-3 36 0" strokeWidth="2.5" />
           <path d="M24 26q2-10 10-10t8 8" strokeWidth="3" fill={CRAYON.pink} />
           <path d="M30 8q5-4 10 0 4 4 0 8" fill={CRAYON.pink} strokeWidth="2.5" />
+        </svg>
+      )
+    case 'bottle':
+      // A water bottle, out of the bag and by the sink.
+      return (
+        <svg {...s}>
+          <path d="M26 6h12v8H26z" fill={CRAYON.coral} />
+          <path d="M22 14h20l4 10v30q0 5-5 5H23q-5 0-5-5V24z" fill={CRAYON.teal} />
+          <path d="M18 34h28" strokeWidth="2.5" />
+          <path d="M18 44h28" strokeWidth="2.5" />
+          <path d="M26 22v6" strokeWidth="2.5" style={{ stroke: 'var(--white)' }} />
         </svg>
       )
     case 'shoes':

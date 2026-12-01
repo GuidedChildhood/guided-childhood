@@ -111,17 +111,23 @@ export type AfterSchoolChartProps = {
    * giving time on device and stars").
    */
   starMinutes?: number
+  /**
+   * The big picture chart, for a child who cannot read yet: the job's drawing
+   * and its words up to twice the size, and one line at the foot in place of
+   * the three written steps (lib/quests/after-school.ts, chartSizing).
+   */
+  picture?: boolean
 }
 
 // The two small wins at the top of next week's sheet.
 const PILL: React.CSSProperties = { display: 'inline-flex', alignItems: 'center', gap: '1cqw', background: HAPPY.butterLt, border: '0.3cqw solid var(--ink)', borderRadius: '5cqw', padding: '0.6cqw 2.2cqw', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: '2.4cqw', color: 'var(--ink)', margin: 0 }
 
-export default function AfterSchoolChart({ name, sections, week, qr, live, today, lastWeek, streak, tip, dateOfBirth, starMinutes }: AfterSchoolChartProps) {
+export default function AfterSchoolChart({ name, sections, week, qr, live, today, lastWeek, streak, tip, dateOfBirth, starMinutes, picture = false }: AfterSchoolChartProps) {
   // Room for the job rows once the title, day pills, section bands and the
   // footer have taken theirs, in container widths. A short list gets big
   // friendly rows; a long one shrinks to fit rather than spill onto page two.
   const countdown = countdownForWeek(week, dateOfBirth)
-  const { rowH, box, compact, lines, font, labelCol } = chartSizing(sections, !!countdown, (lastWeek ?? 0) > 0 || (streak ?? 0) >= 2)
+  const { rowH, box, compact, lines, font, labelCol, icon } = chartSizing(sections, !!countdown, (lastWeek ?? 0) > 0 || (streak ?? 0) >= 2, picture)
   const theme = themeForWeek(week)
   const decor = theme.motifs
   // Six drawings for the corners and the foot, in a fixed order.
@@ -221,8 +227,8 @@ export default function AfterSchoolChart({ name, sections, week, qr, live, today
           {s.rows.map(r => (
             <div key={r.id} style={{ display: 'grid', gridTemplateColumns: grid, columnGap: '0.8cqw', alignItems: 'center', flex: `0 1 ${rowH}cqw`, minHeight: 0, ...(s.key === 'bonus' ? { background: SECTION_TINT.bonus, border: '0.3cqw solid var(--ink)', borderRadius: '1.6cqw', padding: '0 1.2cqw', marginTop: '1cqw', boxSizing: 'border-box' as const } : { borderBottom: '0.15cqw dashed var(--ink-light)' }) }}>
               <span style={{ display: 'flex', alignItems: 'center', gap: '1.3cqw', minWidth: 0 }}>
-                <span className="asc-ico" style={{ width: `${Math.min(6, rowH - 1.6)}cqw`, height: `${Math.min(6, rowH - 1.6)}cqw`, flexShrink: 0, display: 'inline-flex' }}>
-                  <HappyIcon name={jobIconFor(r.emoji, r.title)} size={40} />
+                <span className="asc-ico" style={{ width: `${icon}cqw`, height: `${icon}cqw`, flexShrink: 0, display: 'inline-flex' }}>
+                  <HappyIcon name={jobIconFor(r.emoji, r.title)} size={96} />
                 </span>
                 {/* One size for every job on the chart; the column is as
                     wide as the longest name needs (chartSizing). */}
@@ -280,6 +286,24 @@ export default function AfterSchoolChart({ name, sections, week, qr, live, today
           and we will add results to the app"). Three steps a child can read
           from across the kitchen: few words, big type (1 December 2026, "text
           seems cramped, needs to be super friendly"). */}
+      {compact ? (
+        /* A full chart's foot, and the big picture chart's: one line a grown
+           up reads once and a smaller code, so the rows keep the room. */
+        <div style={{ display: 'flex', alignItems: 'center', gap: '1.8cqw', border: '0.3cqw solid var(--ink)', borderRadius: '2cqw', padding: '0.8cqw 1.6cqw', background: HAPPY.butterLt }}>
+          <span className="asc-ico" style={{ width: '5cqw', height: '5cqw', display: 'inline-flex', flexShrink: 0 }}><HappyIcon name="star" size={40} /></span>
+          <span style={{ flex: 1, minWidth: 0, fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: '2.9cqw', lineHeight: 1.15, color: 'var(--ink)' }}>
+            Job done? Colour a star.
+            <span style={{ display: 'block', fontFamily: 'var(--font-body)', fontWeight: 600, fontSize: '2.1cqw', color: 'var(--ink-soft)' }}>Grown ups: snap the chart in the app and the stars land.</span>
+          </span>
+          {qr && (
+            <span
+              aria-label="QR code that opens the photo page in the app"
+              style={{ width: '7.5cqw', height: '7.5cqw', display: 'block', flexShrink: 0 }}
+              dangerouslySetInnerHTML={{ __html: qr.replace('<svg', '<svg width="100%" height="100%"') }}
+            />
+          )}
+        </div>
+      ) : (
       <div style={{ display: 'flex', alignItems: 'stretch', gap: '1.4cqw' }}>
         {([
           { icon: 'star', head: 'Job done?', text: 'Colour a star or stick one on' },
@@ -305,6 +329,7 @@ export default function AfterSchoolChart({ name, sections, week, qr, live, today
           </span>
         )}
       </div>
+      )}
       {/* The last line, with the month's drawings at both ends of the foot. */}
       <p style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '1.6cqw', fontSize: '2.1cqw', color: 'var(--ink-soft)', margin: '1.2cqw 0 0' }}>
         <ChartDecor motifs={[corner[2], corner[4]]} size={3.8} />

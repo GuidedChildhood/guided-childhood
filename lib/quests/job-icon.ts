@@ -30,6 +30,7 @@ const BY_EMOJI: Record<string, HappyIconName> = {
   '✏️': 'homework', '📝': 'homework', '✖️': 'maths', '📚': 'read', '📖': 'read',
   '📘': 'read', '🎵': 'music', '🕵️': 'read',
   // Around the house
+  '💧': 'bottle', '🧩': 'teddy', '🗣️': 'letters', '🔤': 'letters', '✍️': 'homework',
   '🧺': 'laundry', '🫧': 'dishes', '🧽': 'dishes', '🍽️': 'plate', '🍱': 'plate',
   '🍳': 'pan', '🥣': 'bowl', '🧃': 'bowl', '🧹': 'tidy', '🧸': 'teddy',
   '🗑️': 'bin', '🪴': 'sprout', '🌿': 'sprout', '🚗': 'car', '🛒': 'bag',
@@ -40,7 +41,11 @@ const BY_EMOJI: Record<string, HappyIconName> = {
   '🌳': 'tree', '☀️': 'sun', '⚽': 'ball', '🚲': 'bike', '🎨': 'paint',
   // Bed, kindness and the rest
   '🛏️': 'bed', '🌙': 'bed', '💛': 'kind', '🤝': 'kind', '🐾': 'paw',
-  '⭐': 'star', '🖨️': 'print', '📅': 'calendar',
+  '🖨️': 'print', '📅': 'calendar',
+  // No entry for the star either (1 December 2026). It is the emoji a typed
+  // job gets when nothing better is known, so it says nothing: "Brush teeth,
+  // morning" wore a star beside the tooth on "Brush teeth, night". The words
+  // are read instead, and a star is still the floor.
   // No entry for the pin. A pin says nothing about the job it is pinned to,
   // so "Pack lunch" is better served by reading its own words below.
 }
@@ -50,6 +55,9 @@ const BY_EMOJI: Record<string, HappyIconName> = {
 // Ordered most specific first: "dishwasher" must beat "wash".
 const BY_WORD: [RegExp, HappyIconName][] = [
   [/dishwash|wash(ing)? up|dishes/i, 'dishes'],
+  [/water bottle|bottle|flask/i, 'bottle'],
+  [/phonics|sounds|letters|alphabet/i, 'letters'],
+  [/handwriting|writing/i, 'homework'],
   [/teeth|tooth|brush/i, 'teeth'],
   [/shower|bath/i, 'shower'],
   [/washing|laundry|clothes in the basket/i, 'laundry'],
@@ -68,7 +76,7 @@ const BY_WORD: [RegExp, HappyIconName][] = [
   [/dinner|cook|meal|breakfast/i, 'pan'],
   [/table|lay the|cutlery/i, 'plate'],
   [/tidy|clean|hoover|vacuum/i, 'tidy'],
-  [/toy|lego|teddy/i, 'teddy'],
+  [/toy|lego|teddy|play/i, 'teddy'],
   [/bed|room|sleep/i, 'bed'],
   [/charge|plug|downstairs/i, 'plug'],
   [/phone|tablet|ipad|device/i, 'phone'],

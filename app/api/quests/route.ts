@@ -284,6 +284,16 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ ok: true })
   }
 
+  // The star chart a child prints: the standard one, or the big picture one
+  // for a child who cannot read yet (migration 427).
+  if (body.action === 'chart_style' && body.child_id) {
+    const style = body.chart_style === 'picture' ? 'picture' : 'standard'
+    const { error } = await supabase
+      .from('children').update({ chart_style: style }).eq('id', body.child_id).eq('parent_id', user.id)
+    if (error) return NextResponse.json({ error: error.message }, { status: 500 })
+    return NextResponse.json({ ok: true, chart_style: style })
+  }
+
   // Save the child's phone number (optional, drives send to phone)
   if (body.action === 'phone' && body.child_id) {
     const phone = String(body.phone ?? '').replace(/[^0-9+ ]/g, '').slice(0, 20)
