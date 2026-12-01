@@ -447,3 +447,10 @@ Justin: "move 067 to next week", then chose Mon 28 Dec 08:00 (the week of 14 Dec
 ## 1 December 2026: migrations 422, 424, 425 and 426 applied
 
 - Applied to production on Justin's "migrate" and "also do migrations": 426 (member DiGi cap), 422 (wave 1), 424 (ks2-35 and the ks5-20 sign off) and 425 (wave 3). Each checked its lesson fingerprints before writing; afterwards all seven changed lessons (ks1-03, ks2-07, ks2-23, ks2-35, ks3-10, ks3-24, ks5-20) match content/modules exactly. Supersedes the "waits on Migrate" lines above. No migration is outstanding.
+
+### 1 December 2026: Fortnite, TikTok and Instagram search results rewritten too
+Justin asked for the same search title and description treatment as Roblox on
+the next three apps by views, without waiting for the Roblox read. Each states
+the age fact first (Cabined Account, no account under 13, Teen Account) from
+apps.ts, checked 22 November. The pages themselves are unchanged. Read all four
+against the plain titled apps in Search Console on 15 December.

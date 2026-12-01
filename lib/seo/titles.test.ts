@@ -72,7 +72,7 @@ test('every moment guide title and description fits as written', () => {
   }
 })
 
-test('the search snippets (Roblox first) fit a search result and carry no dashes', async () => {
+test('the search snippets (Roblox, Fortnite, TikTok, Instagram) fit a search result and carry no dashes', async () => {
   const { searchSnippet } = await import('../app-safety/snippets')
   let count = 0
   for (const app of APPS) {
@@ -85,5 +85,5 @@ test('the search snippets (Roblox first) fit a search result and carry no dashes
       assert.ok(!/[–—]| - /.test(s.title + s.description), `no dashes: ${s.title} ${s.description}`)
     }
   }
-  assert.ok(count >= 11, 'Roblox has a snippet for its hub and every age')
+  assert.ok(count >= 44, 'four apps have a snippet for the hub and every age')
 })
