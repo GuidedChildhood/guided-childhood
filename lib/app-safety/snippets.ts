@@ -18,9 +18,13 @@ import type { AppEntry } from './types'
 // checked 22 November 2026). The page itself, its h1 and its answer, is
 // unchanged: this is only the title and description Google shows.
 //
-// Roblox first, as a test: read its click rate in Search Console on 15
-// December against the other app pages, and extend to the next apps by views
-// only if it moved. The rest keep the plain question and the direct answer.
+// Roblox went first, on 1 December. The same day Justin asked for Fortnite,
+// TikTok and Instagram too, the next apps by views, without waiting for the
+// Roblox read. Facts restate apps.ts (Fortnite's Cabined Account and PEGI 12,
+// TikTok's terms clauses 4.3 and 4.4 and its teen defaults, Instagram's Teen
+// Accounts), all checked 22 November 2026. Read the click rate of these four
+// against the plain titled apps in Search Console on 15 December. The rest keep
+// the plain question and the direct answer.
 
 export type Snippet = { title: string; description: string }
 
@@ -44,7 +48,55 @@ function roblox(age: number | null): Snippet | null {
   }
 }
 
-const BUILDERS: Record<string, (age: number | null) => Snippet | null> = { roblox }
+function fortnite(age: number | null): Snippet | null {
+  if (age === null) {
+    return {
+      title: 'Is Fortnite safe for children? Chat, V Bucks, PEGI 12',
+      description: 'Fortnite is rated PEGI 12, and under 13s get a Cabined Account until a parent says yes. The chat, V Bucks and island settings to change, and what to say.',
+    }
+  }
+  const account = age < 13
+    ? 'Fortnite gives your child a Cabined Account until you consent'
+    : 'Fortnite no longer needs your consent, though PEGI rates it 12'
+  return {
+    title: `${appPageTitle({ name: 'Fortnite' }, age)} Chat, V Bucks, settings`,
+    description: `At ${age}, ${account}. The voice chat, V Bucks and island rating settings to change first, and what to say.`,
+  }
+}
+
+function tiktok(age: number | null): Snippet | null {
+  if (age === null) {
+    return {
+      title: 'Is TikTok safe for children? Age 13, limits, messages',
+      description: 'TikTok allows no account under 13, keeps messages off until 16 and sets a one hour daily limit for teens. Family Pairing, the settings and what to say.',
+    }
+  }
+  const rule = age < 13
+    ? 'TikTok allows no account until 13, so the question is what to do before then'
+    : 'messages stay off until 16 and the daily limit starts at one hour'
+  return {
+    title: `${appPageTitle({ name: 'TikTok' }, age)} Limits, messages, pairing`,
+    description: `At ${age}, ${rule}. Family Pairing, the settings to lock and what to say.`,
+  }
+}
+
+function instagram(age: number | null): Snippet | null {
+  if (age === null) {
+    return {
+      title: 'Is Instagram safe for children? Teen Accounts, settings',
+      description: 'Instagram allows no account under 13 and puts every teen in a Teen Account, which under 16s cannot loosen without a parent. The settings and what to say.',
+    }
+  }
+  const rule = age < 13
+    ? 'Instagram allows no account until 13, so the question is what to do before then'
+    : 'your child is in a Teen Account, and until 16 only you can loosen it'
+  return {
+    title: `${appPageTitle({ name: 'Instagram' }, age)} Teen Account, settings`,
+    description: `At ${age}, ${rule}. Supervision, the daily limit, sleep mode and what to say.`,
+  }
+}
+
+const BUILDERS: Record<string, (age: number | null) => Snippet | null> = { roblox, fortnite, tiktok, instagram }
 
 /** The search title and description for an app page, or null to keep the plain question and direct answer. */
 export function searchSnippet(app: Pick<AppEntry, 'slug'>, age: number | null): Snippet | null {
