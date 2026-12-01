@@ -16,7 +16,7 @@
 import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs'
 import { join } from 'node:path'
 import { buildRegister, PUBLIC_FIELDS } from '../lib/schools-data/register.ts'
-import { londonToday, TOPICS, CHECKER_DISCLAIMER, OFSTED_CAVEAT, OGL_LINE } from '../shared/schools-checker.ts'
+import { londonToday, TOPICS, CHECKER_DISCLAIMER, OFSTED_CAVEAT, OGL_LINE, CONSENT } from '../shared/schools-checker.ts'
 
 const ROOT = new URL('../', import.meta.url).pathname
 const cfg = JSON.parse(readFileSync(join(ROOT, 'config/schools-checker.json'), 'utf8'))
@@ -56,7 +56,7 @@ for (const r of rows) if (r.confidence === 'low' && r.public) fail.push(`${r.id}
 
 // The checker's own copy: the shared constants, and every file under the
 // checker's routes, its PDF and its letters.
-for (const [name, s] of [['TOPICS', TOPICS.map(t => `${t.title} ${t.intro}`).join(' ')], ['disclaimer', CHECKER_DISCLAIMER], ['caveat', OFSTED_CAVEAT], ['OGL', OGL_LINE], ['consent', cfg.consent_text]]) {
+for (const [name, s] of [['TOPICS', TOPICS.map(t => `${t.title} ${t.intro}`).join(' ')], ['disclaimer', CHECKER_DISCLAIMER], ['caveat', OFSTED_CAVEAT], ['OGL', OGL_LINE], ['consent', CONSENT.text]]) {
   const dash = s.match(DASH)
   if (dash) fail.push(`shared/schools-checker.ts ${name}: a dash in the copy ("${dash[0]}")`)
 }

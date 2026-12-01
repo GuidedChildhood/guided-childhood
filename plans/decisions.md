@@ -265,3 +265,10 @@ GDC 081 to 086 claimed. App safety week handoff corrected: automatic publishing 
 
 ### 1 December 2026: GDC 081, 082, 083 v2 approved
 Justin: "approve 081 082 083 v2". The app safety week posts replace v1 (app count 46). Queue APPROVED, manifest draftable and schedulable at 14, 16, 18 Dec 08:00, automatic publishing off. Approved Metricool handoff in the Approval Desk; the HOLD version marked superseded.
+
+## 1 December 2026: the free schools Requirement checker, Phase 1 (draft, not live)
+
+- Justin's five calls (spec section 13): no old Ofsted grade for previous framework schools; the five LAs; schools.guidedchildhood.com/check; monthly digest only (Phase 3); parent sign up waits for Phase 4.
+- Built: /check search, /check/<urn> checklist (noindex), neutral Ofsted panel in Ofsted's words, browser only ticks, print, email the PDF through a new letterbox (schools.checker_requests) drained by the invoice-requests cron, double opt in for rule changes. Migration 421. No AI, no monitoring.
+- The register CSV stays verbatim; data/schools-checker/register-overrides.json holds every editorial choice, including the toolkit correction (the SEND line is not a general line). Five low confidence rows are held back until Justin reviews them.
+- Mailchimp is off for checker subscribers unless CHECKER_MAILCHIMP_TAG is set: that audience runs the pilot funnel, which they did not ask for. PR 1802.

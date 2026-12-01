@@ -13,7 +13,7 @@ Week of 30 November 2026. Schools lane. Full spec: `plans/week-of-2026-11-30-req
 
 ## Claimed
 
-- Migration **419** (411 to 418 are taken or skipped by other open PRs on 1 Dec).
+- Migration **421** (411 to 420 are taken or skipped by other open PRs on 1 Dec; claimed 419 first, then PR 1772 renumbered onto 419, so this moved to 421 rather than contest it).
 - Paths: `schools/app/check/**`, `schools/lib/checker/**`, `scripts/schools-data/**`,
   `scripts/check-requirements-register.mjs`, `lib/checker/**`, `app/api/checker/**`,
   the checker branch of `app/api/cron/invoice-requests`, `config/schools-checker.json`,
@@ -22,7 +22,7 @@ Week of 30 November 2026. Schools lane. Full spec: `plans/week-of-2026-11-30-req
 
 ## Build (Phase 1 only: no AI, no monitoring)
 
-1. **Migration 419**: `schools.school_directory`, `schools.ofsted_inspections`, view
+1. **Migration 421**: `schools.school_directory`, `schools.ofsted_inspections`, view
    `schools.school_latest_inspection`, `schools.search_schools()`, `schools.requirements`,
    `schools.requirement_versions`, `schools.checker_requests`, `schools.rules_subscribers`.
    RLS on, no anon or authenticated policies, service role only.
@@ -61,3 +61,14 @@ log, notifications, `/hub/rules`, parent pages. Phases 2 to 4 of the spec.
 ICO registration; Mailchimp schools audience open and click tracking off; hand check five
 local schools' Ofsted panels against Ofsted's site; approve the five low confidence register
 rows (PHONE-04, U16-01, U16-03, CWSA-04, PARENT-02) before they show.
+
+## What was built (1 December 2026)
+
+As planned, with these differences, each for a reason:
+
+- **One Ofsted file, not two.** The monthly MI file (31 October 2026) carries the directory fields and both frameworks, and is newer than the report card file, so `import-ofsted-mi.mjs` loads both tables and no separate report card importer was needed. GIAS (town names, weekly refresh) moves to Phase 2: search finds a school by name or postcode, not yet by town.
+- **A status the spec did not list:** `inspection_framework`, for what Ofsted says inspectors look at, which is neither law nor guidance. RSHE, KCSIE and phone rows show as "Statutory guidance" rather than "In force", because the duty is "have regard to".
+- **A second letterbox kind:** `area_waitlist`, for a school outside the five LAs (spec 2.1). Justin replies by hand.
+- **Mailchimp off by default** for checker subscribers (`CHECKER_MAILCHIMP_TAG`). The list of record is `schools.rules_subscribers`.
+- **The emailed PDF carries no Ofsted outcome.** It gets forwarded; the panel stays on the page.
+- **Justin's daily note** goes in the 07:00 London quarter hour of the existing 15 minute cron, not a new cron.

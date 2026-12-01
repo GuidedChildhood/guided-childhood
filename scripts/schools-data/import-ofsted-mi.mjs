@@ -11,6 +11,7 @@
 // The parser is lib/schools-data/ofsted-mi.ts, which the Phase 2 cron reuses.
 import { readFileSync } from 'node:fs'
 import { parseMi } from '../../lib/schools-data/ofsted-mi.ts'
+import { CHECKER_REGION } from '../../shared/schools-checker.ts'
 import { args, config, readRepo, upsertSql, writeSql, restUpsert } from './lib.mjs'
 
 const opt = args()
@@ -18,7 +19,7 @@ const cfg = config()
 const text = process.env.MI_FILE ? readFileSync(process.env.MI_FILE, 'utf8') : readRepo(cfg.ofsted_mi.local_copy)
 
 const { directory, inspections } = parseMi(text, {
-  localAuthorities: cfg.region.local_authorities,
+  localAuthorities: CHECKER_REGION.localAuthorities,
   sourceFileUrl: cfg.ofsted_mi.file_url,
   sourcePublished: cfg.ofsted_mi.as_at,
 })
@@ -26,7 +27,7 @@ const { directory, inspections } = parseMi(text, {
 const byLa = {}
 for (const d of directory) byLa[d.la_name] = (byLa[d.la_name] ?? 0) + 1
 const rc = inspections.filter(i => i.framework === 'report_card')
-const missingLa = cfg.region.local_authorities.filter(la => !byLa[la])
+const missingLa = CHECKER_REGION.localAuthorities.filter(la => !byLa[la])
 
 console.log(`Ofsted MI as at ${cfg.ofsted_mi.as_at}`)
 console.log(`  schools: ${directory.length}`, byLa)

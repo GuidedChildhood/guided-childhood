@@ -13,10 +13,10 @@ test('the csv reader handles quotes, commas, newlines and a byte order mark', ()
 
 test('the header check fails closed on a renamed, missing or moved column', () => {
   assert.doesNotThrow(() => checkMiHeader([...MI_HEADER]))
-  const renamed = [...MI_HEADER]; renamed[38] = 'Inclusion (new)'
+  const renamed: string[] = [...MI_HEADER]; renamed[38] = 'Inclusion (new)'
   assert.throws(() => checkMiHeader(renamed), MiHeaderError)
   assert.throws(() => checkMiHeader(MI_HEADER.slice(1)), MiHeaderError)
-  const moved = [...MI_HEADER]; [moved[38], moved[39]] = [moved[39], moved[38]]
+  const moved: string[] = [...MI_HEADER]; [moved[38], moved[39]] = [moved[39], moved[38]]
   assert.throws(() => checkMiHeader(moved), MiHeaderError)
 })
 

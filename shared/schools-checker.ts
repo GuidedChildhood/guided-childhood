@@ -258,6 +258,22 @@ export function looksLikePostcode(q: string): boolean {
   return /^[A-Z]{1,2}[0-9]/i.test(q.replace(/\s/g, ''))
 }
 
+// ── The launch region and the consent wording ───────────────────────
+
+/** Justin, decision 2, 1 December 2026: the five LAs. Adding an area is a line
+ *  here plus a re-import (scripts/schools-data/import-ofsted-mi.mjs). */
+export const CHECKER_REGION = {
+  name: 'the South West',
+  localAuthorities: ['North Somerset', 'Bristol', 'Bath and North East Somerset', 'Somerset', 'South Gloucestershire'],
+}
+
+/** The unticked box. The version is stored with every tick, so what a person
+ *  agreed to can always be shown; change the words, change the version. */
+export const CONSENT = {
+  version: 'checker-updates-2026-12-01',
+  text: 'Also tell me when one of these rules changes. About once a month at most. Stop any time.',
+}
+
 // ── Copy shared by the page, the PDF and the emails ─────────────────
 
 export const CHECKER_DISCLAIMER = 'A guide to the official sources, not legal advice.'

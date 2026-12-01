@@ -1,15 +1,5 @@
 {
-  "_comment": "The free Requirement checker (schools.guidedchildhood.com/check). Read by scripts/schools-data/*, the guard and the pages. Launch region decided by Justin, 1 December 2026: the five LAs. Adding an area is a line here plus a re-import.",
-  "region": {
-    "name": "the South West",
-    "local_authorities": [
-      "North Somerset",
-      "Bristol",
-      "Bath and North East Somerset",
-      "Somerset",
-      "South Gloucestershire"
-    ]
-  },
+  "_comment": "The free Requirement checker (schools.guidedchildhood.com/check): data files and source hosts for scripts/schools-data/* and the guard. The launch region and the consent wording live in shared/schools-checker.ts (CHECKER_REGION, CONSENT), because both apps render them.",
   "ofsted_mi": {
     "title": "Management information: state funded schools, latest inspections as at 31 October 2026",
     "as_at": "2026-10-31",
@@ -31,7 +21,5 @@
     "www.ofcom.org.uk",
     "educationinspection.blog.gov.uk",
     "www.ofsted.gov.uk"
-  ],
-  "consent_text_version": "checker-updates-2026-12-01",
-  "consent_text": "Also tell me when one of these rules changes. About once a month at most. Stop any time."
+  ]
 }

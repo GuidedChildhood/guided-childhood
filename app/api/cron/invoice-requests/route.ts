@@ -4,6 +4,7 @@ import { createAdminClient } from '@/lib/supabase/admin'
 import { sendEmail } from '@/lib/email'
 import { schoolLetter } from '@/lib/email/school-letters'
 import { addSchoolToFunnel } from '@/lib/email/mailchimp-schools'
+import { drainCheckerRequests } from '@/lib/checker/drain'
 
 // The other half of the schools invoice letterbox (migration 195). The
 // schools site has no email code by design, so the form only inserts a row
@@ -23,6 +24,12 @@ import { addSchoolToFunnel } from '@/lib/email/mailchimp-schools'
 // request carries items, counts and a delivery address that the invoice
 // table has no columns for, but the SAME cron, because a second job to
 // forward a second kind of letter would be a second thing to watch.
+//
+// Since 1 December 2026 it empties a THIRD letterbox the same way: the free
+// Requirement checker (schools.checker_requests, migration 421). The checklist
+// PDF to the school, a confirm email only when they ticked the box, and a
+// daily note to Justin. lib/checker/drain.ts holds it; it fails soft, so it can
+// never cost the invoice run.
 
 export const dynamic = 'force-dynamic'
 
@@ -124,7 +131,7 @@ async function handler(request: Request) {
   // a separate table and has to be emptied whether or not anyone bought a
   // licence this quarter hour.
   if (!requests || requests.length === 0) {
-    return NextResponse.json({ ok: true, sent: 0, supplies: await notifySupplies(supabase) })
+    return NextResponse.json({ ok: true, sent: 0, supplies: await notifySupplies(supabase), checker: await drainCheckerRequests(supabase) })
   }
 
   let sent = 0
@@ -198,8 +205,9 @@ async function handler(request: Request) {
   }
 
   const supplies = await notifySupplies(supabase)
+  const checker = await drainCheckerRequests(supabase)
 
-  return NextResponse.json({ ok: true, sent, confirmed, supplies })
+  return NextResponse.json({ ok: true, sent, confirmed, supplies, checker })
 }
 
 // THE SUPPLIES LETTERBOX (migration 302).

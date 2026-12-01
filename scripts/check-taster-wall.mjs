@@ -12,7 +12,7 @@
 
 import { readFileSync } from 'node:fs'
 import { TASTER_MODULES, isTasterModule, isTasterPath, STANDALONE_MODULES, isStandaloneModule, isStandalonePath, standaloneYears } from '../schools/lib/taster.ts'
-import { isOpenPath, OPEN_PATHS } from '../schools/lib/access.ts'
+import { isOpenPath, OPEN_PATHS, OPEN_PREFIXES } from '../schools/lib/access.ts'
 
 // EXACTLY what schools/proxy.ts does to decide whether a request needs a
 // school code. Composed here rather than reimplemented: the permanent open
@@ -171,8 +171,15 @@ for (const path of ['/hub', '/hub/cpd', '/hub/policy', '/print']) {
 // the government's announced new national curriculum onto this scheme. An
 // assurance document like the RSHE matrix: it names lessons and nothing on it
 // can be taught from.
-ok('the open path list is unchanged in size', OPEN_PATHS.length === 16,
+// 16 became 17 on 1 December 2026: /check, the free Requirement checker
+// (migration 421). A lead magnet built from public rules and public Ofsted
+// data; nothing on it can be taught from. Its school pages ride OPEN_PREFIXES
+// ('/check/'), which this count does not see and which is held to that one
+// prefix below.
+ok('the open path list is unchanged in size', OPEN_PATHS.length === 17,
   `OPEN_PATHS has ${OPEN_PATHS.length} entries. The taster is meant to travel through isTasterPath, not by adding routes here. If a page really should be public, change this number on purpose.`)
+ok('the only open prefix is the checker', JSON.stringify(OPEN_PREFIXES) === JSON.stringify(['/check/']),
+  `OPEN_PREFIXES is ${JSON.stringify(OPEN_PREFIXES)}. A prefix opens every page under it, so each one is a decision.`)
 
 // ── The two questions stay separate ─────────────────────────────────
 // access.ts is the permanent open map; taster.ts is the temporary sample.

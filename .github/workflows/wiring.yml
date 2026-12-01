@@ -353,6 +353,12 @@ jobs:
       # The evidence attestation means a coverage claim cannot be edited into
       # existence, it has to be checked against what is really in production.
       - run: node scripts/check-rshe-coverage.mjs
+      # The free Requirement checker (migration 421): the register builds clean
+      # with no dashes or banned claims, and the applies_to engine, the Ofsted
+      # MI parser behave. The PDF and link token tests need pdf-lib, so they
+      # run in the privacy-links job, after its npm ci.
+      - run: npm run checker-guard
+      - run: npm run checker-test
       # The computing map, the same way: the national curriculum for
       # computing's subject content, three statements taught and held to
       # phrases in the lessons, the rest named as the school's own scheme.
@@ -818,6 +824,10 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run privacy-links-test
+      # The Requirement checker's emailed PDF and its confirm and stop links
+      # (migration 421): the PDF lists only the lines that apply, carries no
+      # Ofsted outcome, and a confirm token is never a stop token.
+      - run: npm run checker-pdf-test
       # The free week back (lib/comeback.ts): once per family, never for a
       # paying member, a double tap grants one week, a failed write gives the
       # chance back, and its token is not the stop or ask token.
