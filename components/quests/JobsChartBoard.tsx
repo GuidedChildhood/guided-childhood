@@ -1,6 +1,7 @@
 'use client'
 
 import HappyIcon from '@/components/kid/HappyIcon'
+import { HAPPY, Sticker } from '@/components/kid/HappyNewsBits'
 import { DAY_COLOURS, DAY_TEXT, HappyStar, Star } from '@/components/quests/AfterSchoolChart'
 import { jobIconFor } from '@/lib/quests/job-icon'
 import { scheduleLabel } from '@/lib/quests/due'
@@ -48,9 +49,12 @@ type Props = {
   renderFoot: (key: ChartSection['key']) => React.ReactNode
 }
 
-const SECTION_LOOK: Record<'after' | 'other', { icon: 'lock' | 'star'; tint: string; title: string; sub: string }> = {
-  after: { icon: 'lock', tint: 'var(--butter-lt)', title: 'After school, before screens', sub: 'Screens wait until these are done and agreed' },
-  other: { icon: 'star', tint: 'var(--cream)', title: 'Other jobs', sub: 'Stars to earn, no screens held' },
+// Each section is a page of the paper (1 December 2026, "make it happy news"):
+// white stock, a band of colour across the top and the point of the section on
+// a tilted sticker, the same finish as the star chart builder.
+const SECTION_LOOK: Record<'after' | 'other', { icon: 'lock' | 'star'; band: string; accent: 'coral' | 'green'; sticker: string; title: string; sub: string }> = {
+  after: { icon: 'lock', band: HAPPY.coral, accent: 'coral', sticker: 'Before screens', title: 'After school', sub: 'Screens wait for these' },
+  other: { icon: 'star', band: HAPPY.green, accent: 'green', sticker: 'Stars to earn', title: 'Other jobs', sub: 'No screens held' },
 }
 
 export default function JobsChartBoard({ sections, live, todayIdx, extras, busyKey, openRow, onBox, onOpen, renderSettings, renderFoot }: Props) {
@@ -61,15 +65,17 @@ export default function JobsChartBoard({ sections, live, todayIdx, extras, busyK
       {shown.map(({ key, rows }) => {
         const look = SECTION_LOOK[key]
         return (
-          <section key={key} aria-label={look.title} style={{ background: 'var(--white)', border: 'var(--edge)', borderRadius: 'var(--radius-card)', boxShadow: 'var(--lift)', overflow: 'hidden' }}>
-            <header style={{ display: 'flex', alignItems: 'center', gap: 12, padding: '12px 14px', background: look.tint, borderBottom: 'var(--edge)' }}>
-              <span aria-hidden style={{ width: 40, height: 40, borderRadius: 'var(--radius-tile)', background: 'var(--white)', border: 'var(--edge)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
+          <section key={key} aria-label={`${look.title}, ${look.sticker.toLowerCase()}`} style={{ background: 'var(--white)', border: 'var(--edge)', borderRadius: 'var(--radius-card)', boxShadow: 'var(--lift-deep)', overflow: 'hidden' }}>
+            <div aria-hidden style={{ height: 8, background: look.band, borderBottom: 'var(--edge)' }} />
+            <header style={{ display: 'flex', alignItems: 'center', gap: 12, padding: '12px 14px', borderBottom: '1px solid var(--ink-light)' }}>
+              <span aria-hidden style={{ width: 40, height: 40, borderRadius: 'var(--radius-tile)', background: 'var(--butter-lt)', border: 'var(--edge)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
                 <HappyIcon name={look.icon} size={26} />
               </span>
-              <span style={{ minWidth: 0 }}>
+              <span style={{ flex: 1, minWidth: 0 }}>
                 <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', color: 'var(--ink)', lineHeight: 1.15 }}>{look.title}</span>
                 <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)' }}>{look.sub}</span>
               </span>
+              <Sticker accent={look.accent} rotate={-5} size="sm" style={{ flexShrink: 0 }}>{look.sticker}</Sticker>
             </header>
 
             {rows.length > 0 && (
