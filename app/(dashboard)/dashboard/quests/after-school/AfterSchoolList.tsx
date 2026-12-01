@@ -688,18 +688,12 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
         </p>
       )}
 
-      {/* Sunday is when the paper week comes back into the app. */}
-      {sunday && hasJobs && (
-        <a href="#photo" style={{ ...GROUP, display: 'flex', alignItems: 'center', gap: 14, padding: '14px 16px', marginTop: 12, background: 'var(--butter)', textDecoration: 'none', color: 'var(--ink)' }}>
-          <span aria-hidden style={{ width: 48, height: 48, borderRadius: 'var(--radius-tile)', background: 'var(--white)', border: 'var(--edge)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
-            <HappyIcon name="camera" size={32} />
-          </span>
-          <span style={{ minWidth: 0 }}>
-            <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', lineHeight: 1.2 }}>It&apos;s Sunday. Snap the fridge chart</span>
-            <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', marginTop: 2 }}>One photo and {name}&apos;s week updates here, then print next week&apos;s.</span>
-          </span>
-        </a>
-      )}
+      {/* The paper chart, back into the app, near the top (Justin, 1 December
+          2026: "if printed, take a picture, upload here and it will update
+          the app and the time to the timer and the passport"). It used to be
+          the last card on a long page, with a Sunday banner pointing down at
+          it. Now it sits under the time it adds to, any day of the week. */}
+      {active && hasJobs && <ChartPhoto key={active} childId={active} name={name} sunday={sunday} onSaved={load} />}
 
       {/* Explains as it goes (Justin, 1 December 2026). Three steps, put
           away with one tap and never shown again on this phone. */}
@@ -987,7 +981,6 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
         )}
       </div>
 
-      {active && hasJobs && <ChartPhoto key={active} childId={active} name={name} onSaved={load} />}
     </div>
   )
 }
@@ -1090,7 +1083,7 @@ function streakLine(n: number, name: string): string {
   return `That's ${n} Sundays in a row. ${name}'s streak prints on next week's chart.`
 }
 
-function ChartPhoto({ childId, name, onSaved }: { childId: string; name: string; onSaved: () => Promise<void> | void }) {
+function ChartPhoto({ childId, name, sunday = false, onSaved }: { childId: string; name: string; sunday?: boolean; onSaved: () => Promise<void> | void }) {
   const input = useRef<HTMLInputElement>(null)
   const [state, setState] = useState<'idle' | 'reading' | 'review' | 'saving' | 'done'>('idle')
   const [proposed, setProposed] = useState<ProposedTick[]>([])
@@ -1153,14 +1146,11 @@ function ChartPhoto({ childId, name, onSaved }: { childId: string; name: string;
   const byDay = proposed.reduce<Record<string, ProposedTick[]>>((acc, t) => { (acc[t.day] ??= []).push(t); return acc }, {})
 
   return (
-    <div id="photo" style={{ ...CARD, scrollMarginTop: 20 }}>
-      <p style={EYEBROW}>Paper week into the app</p>
-      <h2 style={H2}>Add a photo of the chart</h2>
-      <p style={{ ...BODY, marginBottom: 6 }}>
-        Take a photo of {name}&apos;s fridge sheet and we will read which stars are filled in. You check them before anything is saved.
-      </p>
-      <p style={{ ...BODY, fontWeight: 700, color: 'var(--ink)', marginBottom: 14 }}>
-        Photograph the chart only, no people in the frame. The photo is read once and thrown away, never saved.
+    <div id="photo" style={{ ...CARD, marginTop: 0, marginBottom: 12, scrollMarginTop: 20 }}>
+      <p style={EYEBROW}>{sunday ? 'It is Sunday: chart photo day' : 'Using the printed chart?'}</p>
+      <h2 style={H2}>Snap the paper chart</h2>
+      <p style={{ ...BODY, marginBottom: 12 }}>
+        Take a photo of {name}&apos;s chart, any day. We read the stars, you check them, and they go straight into the app: minutes on the timer, and {name}&apos;s passport kept up to date. Chart only in the photo, no people. It is read once and never saved.
       </p>
 
       {state === 'review' ? (
@@ -1200,7 +1190,7 @@ function ChartPhoto({ childId, name, onSaved }: { childId: string; name: string;
         <>
           {state === 'done' && (
             <p role="status" style={{ ...BODY, color: 'var(--ink)', fontWeight: 700, background: 'var(--tint-green)', border: 'var(--edge)', borderRadius: 'var(--radius-tile)', padding: '10px 14px', marginBottom: 12 }}>
-              {saved} tick{saved === 1 ? '' : 's'} saved. {name}&apos;s stars are in, and their phone has been told.
+              {saved} star{saved === 1 ? '' : 's'} added from the paper chart. The minutes are on {name}&apos;s timer, the passport is up to date, and their phone has been told.
             </p>
           )}
           {streak > 0 && (state === 'done' || message) && (
