@@ -132,3 +132,34 @@ from the moment it comes off the printer.
 
 Migration 417 only adds a nullable column, so everything works before it is
 applied (order falls back to the date a job was added).
+
+## Round 7 (Justin, 1 December 2026, with a screenshot of Quests): simpler
+
+> "Still too complicated and not easy to reorder, so simplify choosing jobs
+> from list... just type, add, delete, order, with status. Full review this
+> and timer page to make super simple, use most successful app for reference,
+> all wired in to both apps, passport, daily checker... see time allowed."
+
+Reference: Greenlight's Chores (Mobbin). One list, a checkbox per chore, "Add
+your own chore" first and suggestions as plain rows under it. Nothing else on
+the screen.
+
+**Jobs and star chart, default view is now Today, a plain list**
+1. Time allowed, first: "Teo has 25 minutes ready" with Start screen time.
+2. One add box: type, tap Add. A small "goes in" choice (After school is the
+   default). "Pick a common job" opens plain rows, one tap each.
+3. One list, in the day's order. Each row: a big status circle (to do, waiting
+   for your yes, done; tap it to tick or agree), the job, nothing else.
+4. One "Edit list" button: every row shows delete and up and down. The iOS
+   Reminders pattern, instead of an Order button hidden in each section.
+5. "This week" switches to the star grid (unchanged), then print and photo.
+6. Gone from the page: the age ideas picker (it lives on One off job), the two
+   chip walls, the add row per section.
+
+**Timer page**: time allowed for every child at the top (minutes ready, and
+any before screens jobs still to do), the start controls, and the "why" text
+folded away.
+
+**Data**: the curriculum objective job on Teo's account turned off (Justin
+asked). Same writes as before, so the child's app, the passport, the streak
+and the timer need no change.
