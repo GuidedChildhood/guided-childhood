@@ -14,6 +14,8 @@
 // photo route need to agree on: the chips, which jobs count as the list, the
 // week's dates, and how a read of the photo is matched back to real jobs.
 
+import { COUNTDOWN_ROOM } from '@/lib/quests/chart-extras'
+
 export type ListChip = { title: string; emoji: string }
 
 /** Homework first, because that is the half that differs child to child. */
@@ -259,7 +261,7 @@ export function chartSectionsFor(quests: ChartQuest[], childId: string): ChartSe
     room -= rows.length
     if (rows.length) sections.push({ key: slot.key, title: slot.title, rows })
   }
-  sections.push({ key: 'bonus', title: 'Bonus stars', rows: [{ id: 'bonus', title: 'Something kind', emoji: '💛', days: CHART_DAYS.map(() => true) }] })
+  sections.push({ key: 'bonus', title: 'Bonus stars', rows: [{ id: 'bonus', title: 'Kind deed', emoji: '💛', days: CHART_DAYS.map(() => true) }] })
   return sections
 }
 
@@ -267,7 +269,7 @@ export function chartSectionsFor(quests: ChartQuest[], childId: string): ChartSe
  * Row height and star box size on the chart, in container widths. One copy, so
  * the cut out star sheet cuts stars the exact size of the boxes they go in.
  */
-export function chartSizing(sections: ChartSection[]): { rowH: number; box: number; compact: boolean } {
+export function chartSizing(sections: ChartSection[], countdown = false): { rowH: number; box: number; compact: boolean; lines: 1 | 2; font: number; labelCol: number } {
   const rows = sections.reduce((n, s) => n + s.rows.length, 0)
   // What is left for job rows once the title, the day pills, a band per
   // section and the footer (the Planet Friend's bubble, then the three steps)
@@ -277,11 +279,35 @@ export function chartSizing(sections: ChartSection[]): { rowH: number; box: numb
   // left after the title, week line, pills, day row and footer; each headed
   // section costs 7. The bonus row has no header of its own.
   const headed = sections.filter(s => s.key !== 'bonus').length
-  let room = 71.5 - headed * 7
+  // A countdown week (sleeps to Christmas) gives a little room to that row.
+  let room = 71.5 - headed * 7 - (countdown ? COUNTDOWN_ROOM : 0)
   const compact = room / Math.max(1, rows) < 4.6
   if (compact) room += 14
   const rowH = Math.min(9.5, room / Math.max(1, rows))
-  return { rowH, box: Math.max(4, Math.min(rowH - 1.4, 7.6)), compact }
+
+  // ONE TEXT SIZE FOR EVERY JOB (Justin, 1 December 2026, looking at a twelve
+  // job chart: "text is too small on the last three, should all be uniform").
+  // Each row used to shrink its own name to fit, so long names came out small
+  // beside short ones and still lost their ends. Now the chart has one size,
+  // and the name column grows to fit the longest name instead: the star
+  // columns have room to spare on a tight chart, where the boxes are small.
+  // Only if the widest column is still not enough does the one size come down,
+  // for every row together.
+  const lines: 1 | 2 = rowH >= 5.5 ? 2 : 1
+  let font = Math.min(rowH >= 7 ? 3.4 : 3, (rowH - 0.8) / (lines * 1.12))
+  const icon = Math.min(6, rowH - 1.6) + 1.3
+  const longest = Math.max(1, ...sections.flatMap(s => s.rows.map(r => r.title.length + (s.key === 'bonus' ? 7 : 0))))
+  // Nunito at this weight runs about 0.56 of its size a letter; two lines
+  // lose a little to where the words break.
+  const need = (f: number) => (lines === 2 ? (longest * 0.56 * f) / 1.7 : longest * 0.56 * f) + icon + 1
+  const SHEET = 91
+  const MAX_COL = 52
+  while (need(font) > SHEET * MAX_COL / 100 && font > 2) font -= 0.1
+  const labelCol = Math.min(MAX_COL, Math.max(36, Math.ceil((need(font) / SHEET) * 100)))
+  // A star box never wider than its column.
+  const colW = (SHEET * (100 - labelCol) / 100 - 7 * 0.8) / 7
+  const box = Math.max(3, Math.min(rowH - 1.4, 7.6, colW - 0.6))
+  return { rowH, box, compact, lines, font, labelCol }
 }
 
 /**

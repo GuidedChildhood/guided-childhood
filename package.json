@@ -126,6 +126,8 @@
     "seo-titles": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/seo/titles.test.ts lib/age-questions/age-questions.test.ts",
     "awaiting-app-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/handover/awaiting-app.test.ts",
     "digi-model-trial": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs scripts/digi-model-trial.ts",
+    "digi-baseline": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs scripts/digi-baseline.ts",
+    "digi-compare": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs scripts/digi-compare.ts",
     "digi-safety-shots": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs scripts/digi-safety-shots.mjs",
     "kid-safety-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/kid/ask-before-tap.test.ts lib/kid/ask-box.test.ts",
     "passport-catchup-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/pathway/passport-catchup.test.ts",

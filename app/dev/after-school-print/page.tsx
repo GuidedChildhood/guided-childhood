@@ -24,11 +24,12 @@ export default async function DevAfterSchoolPrint({ searchParams }: { searchPara
     lastWeek: ({ teo: 23, alma: 17 } as Record<string, number>)[k.id] ?? 0,
     tip: chartTip(({ teo: '8-10', alma: '4-7', olga: '11-13' } as Record<string, string>)[k.id] ?? null, week),
     streak: ({ teo: 3, alma: 1 } as Record<string, number>)[k.id] ?? 0,
+    starMinutes: 5,
     qr: await QRCode.toString(`https://www.guidedchildhood.com/dashboard/quests/after-school?child=${k.id}#photo`, {
       type: 'svg', margin: 0, errorCorrectionLevel: 'M', color: { dark: '#1A1A2E', light: '#FFFFFF' }, // hex-ok: QR code SVG string, a custom property cannot reach inside it
     }),
   })))
-  const page = <AfterSchoolSheets sheets={sheets} week={week} back="/dev/after-school" autoPrint={print === '1'} stars={stars !== '0'} />
+  const page = <AfterSchoolSheets sheets={sheets} week={week} back="/dev/after-school" autoPrint={print === '1'} stars={stars !== '0'} safariPath="/print/chart?pass=fixture" />
   if (chrome !== '1') return page
   // ?chrome=1 wraps the sheets in stand ins for every piece of the dashboard
   // frame (header, child rail, banner, install prompt, setup bar, tab bar,
