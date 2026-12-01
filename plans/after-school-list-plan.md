@@ -99,3 +99,36 @@ from the moment it comes off the printer.
 4. Redirects and links; Manage jobs add tab becomes the link card.
 5. Mid week print shows the app's done boxes.
 6. Guards, phone and desktop shots, PDF check, brief, decisions.
+
+## Round 6 (Justin, 1 December 2026): order, time of day, friendlier print
+
+> "I like the design but should be able to add or edit order here and should be
+> time order noting after school, evening, and have the basic common jobs added
+> as default but ability to switch order or drag and add or delete... digital
+> and print out work together... explain as it goes so super easy... text on
+> print out seems cramped, needs to be super friendly... happy news design for
+> each week, so if in December some happy news type decoration, also bubble
+> text that encourages good online behaviour based on age."
+
+1. **Time of day sections**, in the order a day runs: Before school (only when
+   it has jobs), After school (before screens), Before bed, Any time. A job's
+   section is its band; a row's settings can move it.
+2. **Your order.** A "Change order" switch on each section shows up and down
+   arrows on every row. The order is saved on the job (migration 417,
+   family_quests.sort_order), so the chart, the A4 print, the photo reader and
+   the child's app all list jobs the same way.
+3. **Start with the basics.** A child with no jobs sees the common set ready
+   to add in one tap (never added silently, because the after school ones
+   hold screens). Add, take off and reorder after.
+4. **Explains as it goes.** A three step "How it works" strip at the top
+   (dismissable), and one plain line under each section.
+5. **Friendlier print.** Bigger job names, more air, a slimmer footer, a
+   seasonal Happy News decoration that changes with the month, and a Planet
+   Friend speech bubble quoting one "I can..." line from the child's own stage
+   of the curriculum (lib/content/stage-outcomes.ts, quoted word for word),
+   changing each week. The same bubble sits under the chart in the app.
+6. **Checked, not assumed**: app tick to agreed to stars to timer minutes;
+   photo any day; passport and streak read the same ticks.
+
+Migration 417 only adds a nullable column, so everything works before it is
+applied (order falls back to the date a job was added).
