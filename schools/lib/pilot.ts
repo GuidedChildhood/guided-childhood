@@ -5,19 +5,17 @@
 // licence in one click.
 //
 // THE SPRING ROUND (Justin, 30 November 2026: "the pilot is two local schools
-// this spring"). Two places, for schools in the five local authority areas
-// the schools campaign covers, counted only from requests made on or after
-// PILOT_COUNT_FROM, so a request under the autumn offer does not use up a
-// spring place (that request is still honoured on its own terms). The number,
-// the round and the area live here and nowhere else: the pilot page, the home
-// page, the trusts page and the terms read them rather than typing them, and
-// the places left are counted against them (pilot-places.ts).
+// this spring"; then 1 December 2026: "lets say 4 of 5 places left"). Five
+// places in all, counted from every real request, so the page reads 4 of 5
+// with the autumn request counted. Two of the five are kept for schools in the
+// five local authority areas the schools campaign covers, this spring. The
+// numbers, the round and the area live here and nowhere else: the pilot page,
+// the home page, the trusts page and the terms read them rather than typing
+// them, and the places left are counted against them (pilot-places.ts).
 //
-// No runtime imports on purpose: scripts/check-pilot-door.mjs loads this file
-// under plain node, and the database client next door cannot load there.
-export const PILOT_PLACES = 2
+export const PILOT_PLACES = 5
+export const PILOT_LOCAL_PLACES = 2
 export const PILOT_ROUND = 'this spring'
-export const PILOT_COUNT_FROM = '2026-12-01'
 export const PILOT_AREA = 'North Somerset, Bristol, Bath and North East Somerset, Somerset and South Gloucestershire'
 
 const WORDS = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten']
