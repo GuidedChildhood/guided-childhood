@@ -76,10 +76,11 @@ async function handler(request: Request) {
   if (!links || links.length === 0) return NextResponse.json({ ok: true, sent: 0, reason: 'no linked children' })
 
   const childIds = links.map(l => l.child_id as string)
+  const userIds = [...new Set(links.map(l => l.user_id as string))]
 
   const [{ data: questRows }, { data: tickRows }, { data: kidRows }, { data: profileRows }] = await Promise.all([
-    admin.from('family_quests').select('id, title, user_id, child_id, schedule, schedule_days, band').eq('active', true).in('child_id', childIds),
-    admin.from('quest_ticks').select('quest_id, child_id, status').eq('tick_date', today).in('child_id', childIds),
+    admin.from('family_quests').select('id, title, user_id, child_id, schedule, schedule_days, band').eq('active', true).in('user_id', userIds),
+    admin.from('quest_ticks').select('quest_id, child_id, status, user_id').eq('tick_date', today).in('user_id', userIds),
     admin.from('children').select('id, name').in('id', childIds),
     // The family's own school calendar. Scottish and US terms differ enough
     // that "after school" would be wrong for weeks at a time if we assumed
@@ -92,6 +93,7 @@ async function handler(request: Request) {
   // done their part and is waiting on a grown up, so chasing them would be
   // wrong and would read as us not noticing.
   const handled = new Set((tickRows ?? []).filter(t => t.status !== 'rejected').map(t => `${t.child_id}|${t.quest_id}`))
+  const handledAny = new Set((tickRows ?? []).filter(t => t.status !== 'rejected').map(t => t.quest_id as string))
   const nameOf = new Map((kidRows ?? []).map(k => [k.id as string, (k.name as string) ?? 'you']))
   const regionOf = new Map((profileRows ?? []).map(p => [p.id as string, isRegion(p.school_region) ? p.school_region : DEFAULT_REGION]))
 
@@ -101,12 +103,16 @@ async function handler(request: Request) {
     const userId = link.user_id as string
 
     const outstanding = quests.filter(q =>
-      q.child_id === childId &&
+      // Their own jobs, and the family's jobs set for everyone (child_id
+      // null), which were never read here and so were never reminded.
+      (q.child_id === childId || (q.child_id === null && q.user_id === userId)) &&
       dueToday(q, dow) &&
       // The band the family chose, falling back to the guess from the title
       // for every job written before they could choose.
       bandForQuest(q) === band &&
-      !handled.has(`${childId}|${q.id}`)
+      !handled.has(`${childId}|${q.id}`) &&
+      // A shared job holds one tick a day for the whole family, whoever made it.
+      !(q.child_id === null && handledAny.has(q.id))
     )
     if (outstanding.length === 0) continue
 
