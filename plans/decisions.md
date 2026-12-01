@@ -355,6 +355,11 @@ Justin: "move 067 to next week", then chose Mon 28 Dec 08:00 (the week of 14 Dec
 - The page: a small motion passport top right (plays once, rests closed so it never claims a finished book), a Next strip, and "Three things stamp this page" with the lit step and its button. Catch up is one step in the single next step writer, after the day's own steps.
 - Not yet seen signed in with a real family; previews used fixtures.
 
+## 1 December 2026: Claude may schedule the ten TikTok shorts in Metricool, auto publish on
+- Justin: "connect metricool to claude and auto publish them". This is the individual approval that `config/content-engine.json` permissions F asks for, for a direct Metricool link other than ChatGPT and for automatic publishing.
+- Scope is the ten DiGi shorts in `content/child-films/tiktok-batch-1` and `tiktok-batch-2`, to the Guided Childhood TikTok and the family Instagram. Everything else in Metricool stays ChatGPT's, and automatic publishing stays off for it.
+- Why: the Higgsfield publish form would not post from Justin's app, and this session has no browser signed in to either account.
+- Not done yet: the Metricool connector has to be installed by Justin in claude.ai before anything can be booked. PR 1823.
 ## 1 December 2026: DiGi plan Day 4, the game invite is in the evals
 
 - Six cases from one conversation (says classmate, name and avatar, his mum knows, rang his mum, the correction, the open voice link) plus three controls where DiGi should simply answer. Parent words are the investigation's; DiGi's earlier replies are fixed by hand. Turn six branches from the real check.
