@@ -298,7 +298,7 @@ export function chartSectionsFor(quests: ChartQuest[], childId: string): ChartSe
  * Row height and star box size on the chart, in container widths. One copy, so
  * the cut out star sheet cuts stars the exact size of the boxes they go in.
  */
-export function chartSizing(sections: ChartSection[], countdown = false): { rowH: number; box: number; compact: boolean; lines: 1 | 2; font: number; labelCol: number } {
+export function chartSizing(sections: ChartSection[], countdown = false, pills = false): { rowH: number; box: number; compact: boolean; lines: 1 | 2; font: number; labelCol: number } {
   const rows = sections.reduce((n, s) => n + s.rows.length, 0)
   // What is left for job rows once the title, the day pills, a band per
   // section and the footer (the Planet Friend's bubble, then the three steps)
@@ -312,8 +312,14 @@ export function chartSizing(sections: ChartSection[], countdown = false): { rowH
   // Each bonus row is its own pink pill with a gap above it.
   const bonusRows = sections.find(s => s.key === 'bonus')?.rows.length ?? 0
   let room = 71.5 - headed * 7 - (countdown ? COUNTDOWN_ROOM : 0) - Math.max(0, bonusRows - 1)
+    // The "last week" and photo streak pills under the title take a line.
+    - (pills ? 5.5 : 0)
   const compact = room / Math.max(1, rows) < 4.6
-  if (compact) room += 14
+  // A full chart gives up the bubble, and the room that frees is measured
+  // on the sheet, not guessed: it was 14, which left a fifth of the page
+  // empty under a thirteen job chart (Justin, 1 December 2026, holding the
+  // print: "could the print out fill the page better").
+  if (compact) room += 29
   const rowH = Math.min(9.5, room / Math.max(1, rows))
 
   // ONE TEXT SIZE FOR EVERY JOB (Justin, 1 December 2026, looking at a twelve

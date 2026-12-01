@@ -70,8 +70,9 @@ export default function AfterSchoolSheets({ sheets, week, back, autoPrint = fals
              sheet is as wide as whatever area it is given and keeps the A4
              shape, so it is always whole and always one page. */
           .asl-page { width: 100%; height: auto; max-width: none; margin: 0 auto; border: none; border-radius: 0; box-shadow: none; overflow: hidden; display: block; break-inside: avoid; page-break-inside: avoid; break-after: page; page-break-after: always; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-          /* iOS also prints its own footer inside the page, so leave it room. */
-          @supports (-webkit-touch-callout: none) { .asl-page { width: 92%; } }
+          /* The whole width on an iPhone too. It was held to 92% in case iOS
+             ran short of height; Justin's real print (1 December 2026) showed
+             a seventh of the page still empty under the sheet. */
           .asl-page > * { width: 100% !important; }
           .asl-print-wrap > div:last-child > .asl-page:last-child { break-after: auto; page-break-after: auto; }
         }
