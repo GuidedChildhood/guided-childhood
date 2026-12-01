@@ -235,6 +235,8 @@ GDC 081 to 086 claimed. App safety week handoff corrected: automatic publishing 
 - One tap opens /starter-pack?age=N&worry=X on question two with both filled in, params the check already read (appHandoff), so nothing changed in the check. One component, components/marketing/StageStart.tsx; the guide issue to worry table is new, in lib/seo/stage-start.ts, held by a test.
 - Plain links, nothing stored, one data-track label per group (guide-age-pick, phone-age-worry, screen-age-worry); PostHog keeps the path, never the age or worry. Measure: Google sessions reaching the check, 4 percent on 28 November.
 
+### 30 November 2026: DiGi G, Tell me what is happening (safer version)
+Justin approved the safer version. A box on Ask before you tap; DIGI_MODEL only classifies into F's six keys or none, never writes to the child. Text never stored or logged; Show my grown up sends key, time and via='box' and opens Is this OK? as a draft for the parent. Off by default: KID_ASK_BOX flag AND per child `children.ask_box_on`. Migration 414. PR 1786.
 ## 30 November 2026: DiGi plan Day 2, the graders answer in a guaranteed shape
 
 - The safety reviewer (lib/digi/safety.ts) and the rubric grader (lib/digi/evals.ts) now use structured outputs, so their JSON is held to a schema instead of fished out of text with a regex.
@@ -269,6 +271,10 @@ GDC 081 to 086 claimed. App safety week handoff corrected: automatic publishing 
 - Justin: "two versions, over complicated, needs to all be one that matches app appearance". The After school page is now Jobs and star chart, and the chart IS the job list (components/quests/JobsChartBoard.tsx): After school first, then Other jobs, the same rows and day colours as the A4, in the app's cards. Tap a box to mark a day done, tap a dashed one to agree the child's tick, tap a filled one to take it back (new approve decision take_back, this star week only, quiet). Row settings: days, stars, before screens (moves the row between sections), take off. Common after school chips under section one, typed jobs and the age ranked JobPicker ideas under section two. PR 1795, no migration.
 - Folded in: bare /dashboard/quests/manage and /dashboard/printables/star-chart (signed in, with a child) and /dashboard/quests/print redirect here; Manage jobs keeps the two waiting tabs and one off jobs; waiting notifications now open ?tab=agree. A sheet printed mid week shows this week's agreed boxes filled.
 
+## 1 December 2026: DiGi plan Day 3, the evals can hold a conversation
+
+- EvalCase gains an optional history (earlier parent and DiGi turns, written out by hand so every version answers the same conversation). The runner sends it before the new message, and the rubric grader reads it, so a follow up can be judged against what was already said.
+- historyProblems checks every case alternates, starts with the parent and ends with DiGi, in the unit tests (CI), not on a Monday. No case uses it yet: the game invite turns arrive on Day 4.
 ### 1 December 2026: GDC 081, 082, 083 v2 approved
 Justin: "approve 081 082 083 v2". The app safety week posts replace v1 (app count 46). Queue APPROVED, manifest draftable and schedulable at 14, 16, 18 Dec 08:00, automatic publishing off. Approved Metricool handoff in the Approval Desk; the HOLD version marked superseded.
 
@@ -296,3 +302,5 @@ twice, and PR 1772 must rename its `419_child_app_checks.sql` to 415 and drop
 its 411 to 418 rename, which this supersedes.
 
 `npm run migration-ledger` is the new check. PR 1806.
+### 1 December 2026: everything waiting approved
+Justin: "Complete all waiting" (ticked 084 and 085, 062 and 063 v2, newsletter 13 Dec, 059 061 067 v2), then "OK to all posts now". Radar packs 059, 061, 062, 063 resubmitted as v2: QA PASS, reviewed, Drive byte identical, approved. Queue: 060 (moved to Tue 1 Dec 12:00), 067, 084, 085, 086 (Mon 5 Jan) approved. New creative: 060 carousel and Facebook card, clean 062 and 063 carousels. ChatGPT handoff and the manifest in the Approval Desk. Week of 7 Dec would be four LinkedIn items with the 13 Dec newsletter: Justin decides.

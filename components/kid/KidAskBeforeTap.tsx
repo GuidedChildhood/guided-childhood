@@ -1,11 +1,12 @@
 'use client'
 
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 import { HAPPY } from '@/components/kid/HappyNewsBits'
 import { CRAYON } from '@/components/printables/drawn/HappyPaper'
 import KidBackLink from '@/components/kid/KidBackLink'
 import { playKidSound } from '@/lib/sound/kidSounds'
 import type { SituationKey, HelpLine } from '@/lib/kid/ask-before-tap'
+import { MAX_WORRY_CHARS } from '@/lib/kid/ask-box'
 
 // Ask before you tap, the child's screen (DiGi feature F). Two views on one
 // page: pick the one that fits, then the answer with Tell my grown up.
@@ -19,6 +20,15 @@ import type { SituationKey, HelpLine } from '@/lib/kid/ask-before-tap'
 // its own band so it is the first thing read), Tell my grown up as the one
 // primary button, then the help lines. Nothing on this screen is a verdict and
 // nothing is a punishment; the steps are what to do, never what they did wrong.
+//
+// TELL ME WHAT IS HAPPENING (DiGi feature G, only when askBox is true, which
+// the page sets only when the KID_ASK_BOX flag AND the parent's toggle are on).
+// A box under the tiles, DoorDash's one soft "Describe the issue" field with
+// Waymo's what happens to this line right under it (Mobbin, 30 November 2026),
+// so the promise sits where the typing happens. The words go to the classify
+// route, a key comes back, and the box is emptied. The key opens F's own
+// reviewed answer with Show my grown up as the button. "none" or any failure
+// keeps the tiles and says so kindly. No file input exists here, by design.
 
 export type TapAnswer = {
   key: SituationKey
@@ -38,7 +48,9 @@ const LABEL: React.CSSProperties = { fontFamily: 'var(--font-mono)', fontSize: '
 
 type Sent = 'idle' | 'sending' | 'told' | 'failed'
 
-export default function KidAskBeforeTap({ token, childName, friend, answers, theme, initialOpen = null, initialTold = false }: {
+type Asked = 'idle' | 'asking' | 'none'
+
+export default function KidAskBeforeTap({ token, childName, friend, answers, theme, initialOpen = null, initialTold = false, askBox = false, initialFromBox = false, initialNone = false }: {
   token: string
   childName: string
   friend: { name: string; img: string }
@@ -47,25 +59,67 @@ export default function KidAskBeforeTap({ token, childName, friend, answers, the
   /** Dev fixture only: land on one answer, or on the told state. */
   initialOpen?: SituationKey | null
   initialTold?: boolean
+  /** Tell me what is happening (feature G). Both switches on, decided server side. */
+  askBox?: boolean
+  /** Dev fixture only: land on an answer as if the box matched it, or on the none state. */
+  initialFromBox?: boolean
+  initialNone?: boolean
 }) {
   const [openKey, setOpenKey] = useState<SituationKey | null>(initialOpen)
   const [sent, setSent] = useState<Record<string, Sent>>(initialOpen && initialTold ? { [initialOpen]: 'told' } : {})
   const open = answers.find(a => a.key === openKey) ?? null
+  // Which answer the box found, so its button says Show my grown up.
+  const [fromBox, setFromBox] = useState<SituationKey | null>(initialOpen && initialFromBox ? initialOpen : null)
+  const [worry, setWorry] = useState('')
+  const [asked, setAsked] = useState<Asked>(initialNone ? 'none' : 'idle')
+  const tilesRef = useRef<HTMLDivElement>(null)
+
+  async function findAnswer() {
+    const text = worry.trim()
+    if (text.length < 2 || asked === 'asking') return
+    playKidSound('tap')
+    setAsked('asking')
+    let key: string = 'none'
+    try {
+      const res = await fetch('/api/kid/ask-box', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ token, text }),
+      })
+      const body = await res.json().catch(() => null)
+      key = typeof body?.key === 'string' ? body.key : 'none'
+    } catch { /* none */ }
+    // The words are not kept, not even on this screen.
+    setWorry('')
+    const match = answers.find(a => a.key === key)
+    if (match) {
+      setAsked('idle')
+      setFromBox(match.key)
+      setOpenKey(match.key)
+      try { window.scrollTo({ top: 0 }) } catch { /* old browsers */ }
+    } else {
+      setAsked('none')
+      try { tilesRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' }) } catch { /* old browsers */ }
+    }
+  }
 
   function choose(key: SituationKey | null) {
     playKidSound('tap')
+    setFromBox(null)
+    setAsked('idle')
     setOpenKey(key)
     try { window.scrollTo({ top: 0 }) } catch { /* old browsers */ }
   }
 
-  async function tell(key: SituationKey) {
+  async function tell(key: SituationKey, via: 'tap' | 'box' = 'tap') {
     if (sent[key] === 'sending' || sent[key] === 'told') return
     playKidSound('tap')
     setSent(s => ({ ...s, [key]: 'sending' }))
     try {
       const res = await fetch('/api/kid/ask-before-tap', {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ token, situation: key }),
+        // Key and time only. Show my grown up adds where it came from, never
+        // the words: they were cleared the moment the box was answered.
+        body: JSON.stringify(via === 'box' ? { token, situation: key, via } : { token, situation: key }),
       })
       const body = await res.json().catch(() => null)
       // Read the body, not the status: "your grown up knows" is only said when
@@ -107,8 +161,16 @@ export default function KidAskBeforeTap({ token, childName, friend, answers, the
               Not sure about something{childName ? `, ${childName}` : ''}? Pick the one that fits. I will tell you what to do, and you can tell your grown up with one tap.
             </p>
 
+            {asked === 'none' && (
+              <div role="status" data-ask-none style={{ ...EDGE, padding: '14px 16px', marginBottom: '14px' }}>
+                <p style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', color: INK, lineHeight: 1.4, margin: 0 }}>
+                  Thank you for telling me. I am not sure which one that is, so pick the closest one below, or go and find your grown up.
+                </p>
+              </div>
+            )}
+
             {answers.length > 0 ? (
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
+              <div ref={tilesRef} style={{ display: 'flex', flexDirection: 'column', gap: '12px', scrollMarginTop: 16 }}>
                 {answers.map(a => (
                   <button key={a.key} type="button" className="kid-tile" data-situation={a.key} onClick={() => choose(a.key)}
                     style={{ ...EDGE, display: 'flex', alignItems: 'center', gap: '14px', width: '100%', minHeight: 72, padding: '12px 14px', cursor: 'pointer', textAlign: 'left', color: INK, boxSizing: 'border-box' }}>
@@ -128,6 +190,30 @@ export default function KidAskBeforeTap({ token, childName, friend, answers, the
               </a>
             )}
 
+            {askBox && answers.length > 0 && (
+              <form data-ask-box onSubmit={e => { e.preventDefault(); findAnswer() }}
+                style={{ ...EDGE, marginTop: '20px', padding: '16px' }}>
+                <label htmlFor="ask-box" style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', color: INK, lineHeight: 1.25, margin: '0 0 4px' }}>
+                  Tell me what is happening
+                </label>
+                <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.5, margin: '0 0 10px' }}>
+                  Cannot find it? Write it in your own words and I will find the right one.
+                </p>
+                <textarea id="ask-box" value={worry} maxLength={MAX_WORRY_CHARS} rows={3}
+                  onChange={e => setWorry(e.target.value)} disabled={asked === 'asking'}
+                  autoComplete="off" autoCorrect="on" spellCheck
+                  placeholder="Someone in my game said..."
+                  style={{ display: 'block', width: '100%', boxSizing: 'border-box', minHeight: 96, resize: 'vertical', padding: '12px 14px', background: CRAYON.paper, color: INK, border: `2px solid ${INK}`, borderRadius: 12, fontFamily: 'var(--font-body)', fontSize: 'var(--text-md)', lineHeight: 1.5 }} />
+                <p data-ask-private style={{ fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', lineHeight: 1.5, margin: '8px 0 12px' }}>
+                  What you write is not saved and nobody reads it, not even your grown up. It is only used to find your answer, then it is gone.
+                </p>
+                <button type="submit" disabled={asked === 'asking' || worry.trim().length < 2}
+                  style={{ width: '100%', minHeight: 56, background: HAPPY.butter, color: INK, border: `2px solid ${INK}`, borderRadius: 16, boxShadow: `0 5px 0 ${INK}`, fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', cursor: asked === 'asking' ? 'wait' : 'pointer', opacity: worry.trim().length < 2 && asked !== 'asking' ? 0.6 : 1 }}>
+                  {asked === 'asking' ? 'Finding it…' : 'Find my answer'}
+                </button>
+              </form>
+            )}
+
             <div style={{ marginTop: '20px', background: theme.panel, border: `1.5px solid ${theme.panelBorder}`, borderRadius: 'var(--radius-card)', padding: '16px' }}>
               <div style={{ ...LABEL, color: theme.inkMuted, marginBottom: '6px' }}>If none of these fit</div>
               <p style={{ fontSize: 'var(--text-md)', color: theme.ink, lineHeight: 1.55, margin: 0 }}>
@@ -138,18 +224,26 @@ export default function KidAskBeforeTap({ token, childName, friend, answers, the
         )}
 
         {open && (
-          <AnswerView a={open} state={sent[open.key] ?? 'idle'} onTell={() => tell(open.key)} theme={theme} token={token} />
+          <AnswerView a={open} state={sent[open.key] ?? 'idle'} onTell={() => tell(open.key, fromBox === open.key ? 'box' : 'tap')} theme={theme} token={token} fromBox={fromBox === open.key} />
         )}
       </div>
     </div>
   )
 }
 
-function AnswerView({ a, state, onTell, theme, token }: { a: TapAnswer; state: Sent; onTell: () => void; theme: Theme; token: string }) {
+function AnswerView({ a, state, onTell, theme, token, fromBox = false }: { a: TapAnswer; state: Sent; onTell: () => void; theme: Theme; token: string; fromBox?: boolean }) {
   const lead = /^you are not in trouble/i.test(a.steps[0] ?? '') ? a.steps[0] : null
   const rest = lead ? a.steps.slice(1) : a.steps
   return (
     <div>
+      {/* From the box: say which one was picked, so a wrong match is one tap
+          from the tiles. */}
+      {fromBox && (
+        <p data-from-box style={{ fontSize: 'var(--text-base)', color: theme.inkSoft, lineHeight: 1.5, margin: '0 0 10px' }}>
+          I think this is the one. If it is not, tap Pick a different one.
+        </p>
+      )}
+
       {/* The Friend's first line, as a speech bubble. */}
       <div style={{ ...EDGE, padding: '16px 18px', marginBottom: '14px' }}>
         <p style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-lg)', color: INK, lineHeight: 1.35, margin: 0 }}>{a.headline}</p>
@@ -176,14 +270,18 @@ function AnswerView({ a, state, onTell, theme, token }: { a: TapAnswer; state: S
       {state === 'told' ? (
         <div role="status" data-told style={{ background: CRAYON.green, border: `2px solid ${INK}`, borderRadius: 16, padding: '18px', marginBottom: '18px', textAlign: 'center' }}>
           <p style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-xl)', color: INK, margin: '0 0 4px' }}>Your grown up knows ✓</p>
-          <p style={{ fontSize: 'var(--text-base)', color: INK, lineHeight: 1.5, margin: 0 }}>They have a message saying what you picked. Go and find them too if you can.</p>
+          <p style={{ fontSize: 'var(--text-base)', color: INK, lineHeight: 1.5, margin: 0 }}>
+            {fromBox
+              ? 'They have a message saying what it is about, not what you wrote. Show them your screen when they come.'
+              : 'They have a message saying what you picked. Go and find them too if you can.'}
+          </p>
         </div>
       ) : (
         <div style={{ marginBottom: '18px' }}>
           <p style={{ fontSize: 'var(--text-base)', color: theme.inkSoft, lineHeight: 1.5, margin: '0 0 10px', textAlign: 'center' }}>{a.tellHint}</p>
           <button type="button" data-tell onClick={onTell} disabled={state === 'sending'}
             style={{ width: '100%', minHeight: 68, background: HAPPY.butter, color: INK, border: `2px solid ${INK}`, borderRadius: 16, boxShadow: `0 5px 0 ${INK}`, fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-xl)', cursor: state === 'sending' ? 'wait' : 'pointer' }}>
-            {state === 'sending' ? 'Telling them…' : 'Tell my grown up'}
+            {state === 'sending' ? 'Telling them…' : fromBox ? 'Show my grown up' : 'Tell my grown up'}
           </button>
           {state === 'failed' && (
             <p role="alert" style={{ fontSize: 'var(--text-base)', color: theme.ink, fontWeight: 700, lineHeight: 1.5, margin: '10px 0 0', textAlign: 'center' }}>
