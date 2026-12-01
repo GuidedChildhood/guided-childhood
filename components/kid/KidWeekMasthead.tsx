@@ -47,7 +47,7 @@ export default function KidWeekMasthead({ title, sub, friend, kicker, corner, jo
           1 December 2026: "themes for each month on print out and app"), on a
           white plate so they read over the rainbow. Top left, clear of the
           home's sound switch. */}
-      <span aria-hidden data-month-decor style={{ position: 'absolute', left: 10, top: 8, display: 'inline-flex', background: '#fff', border: `2px solid ${HAPPY.ink}`, borderRadius: 999, padding: '3px 9px' }}>
+      <span aria-hidden data-month-decor style={{ position: 'absolute', left: 10, top: 8, display: 'inline-flex', background: 'var(--white)', border: `2px solid ${HAPPY.ink}`, borderRadius: 999, padding: '3px 9px' }}>
         <ChartDecor motifs={themeForWeek(starWeekStart()).motifs} size={18} unit="px" />
       </span>
 
