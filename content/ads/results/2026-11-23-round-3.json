@@ -1,0 +1,57 @@
+{
+  "round": "2026-11-23-round-3",
+  "read": "2026-12-01",
+  "rows": [
+    {
+      "code": "r3-left-out-line",
+      "ad_id": "120252535998250152",
+      "reach": 0,
+      "impressions": 0,
+      "link_clicks": 0,
+      "spend": 0,
+      "frequency": 0,
+      "opened": 43,
+      "started": 0,
+      "signups": 0,
+      "paying": 0,
+      "per_thousand": 0,
+      "cost_per_check": null,
+      "enough": false,
+      "verdict": "too early"
+    },
+    {
+      "code": "r3-founder-origin",
+      "ad_id": "120252536000460152",
+      "reach": 0,
+      "impressions": 0,
+      "link_clicks": 0,
+      "spend": 0,
+      "frequency": 0,
+      "opened": 48,
+      "started": 0,
+      "signups": 0,
+      "paying": 0,
+      "per_thousand": 0,
+      "cost_per_check": null,
+      "enough": false,
+      "verdict": "too early"
+    },
+    {
+      "code": "r3-left-out-seen",
+      "ad_id": "120252536002580152",
+      "reach": 0,
+      "impressions": 0,
+      "link_clicks": 0,
+      "spend": 0,
+      "frequency": 0,
+      "opened": 199,
+      "started": 0,
+      "signups": 0,
+      "paying": 0,
+      "per_thousand": 0,
+      "cost_per_check": null,
+      "enough": false,
+      "verdict": "too early"
+    }
+  ]
+}

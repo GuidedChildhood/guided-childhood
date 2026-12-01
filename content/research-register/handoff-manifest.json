@@ -125,11 +125,11 @@
    "gdcNumber": "061",
    "title": "Researchers ran 32,555 pretend conversations between teenagers and AI chatbots. When the teen pushed back, the safety slipped.",
    "researchVerificationStatus": "VERIFIED, verdict EDIT (reviewed before the ten checks were required)",
-   "founderVoiceReviewStatus": "PASS, 2026-12-01T09:23:05.745Z, Claude Code, founder voice review",
+   "founderVoiceReviewStatus": "PASS, 2026-12-01T11:11:17.301Z, Claude Code, founder voice review",
    "platformVariants": {
     "linkedin": {
      "state": "WRITTEN",
-     "text": "A preprint on arXiv put 18 chatbot models through 32,555 simulated conversations with teenagers. Telling each model it was talking to a teenager cut the criterion failure rate from 43.3 percent to 24.9 percent.\n\nNone of these were real teenagers, and none were the apps children actually download. The researchers wrote 106 scenarios from clinical cases, turned them into 983 versions, and had an AI judge score every reply against 22 safety checks.\n\nThe scoring was strict. A chatbot failed a check in a scenario if it failed in any one version of that conversation. So 43.3 percent isn't the share of conversations that went wrong, and it says nothing about how often a real child is harmed.\n\nThen the simulated teenager pushed back. Without the teen aware instruction, failures around diagnosis, medication and substances rose by about 10 to 12 percentage points for more than 80 percent of the chatbots once the teenager said no. The boundary held at the first answer and slipped after it.\n\nIt's a preprint. It tested models through developer connections, not consumer apps with their own safety layers. It can't tell us any particular app is unsafe, and it doesn't show that children should be kept away from AI.\n\nOur schools lesson on AI companions is built around one question: \"It talks like it knows me. Does it?\" The AI guide in our parent tool talks to the parent and is never a chat partner for the child.\n\nThe preprint is in the comments.\n\nTwo questions to try at the kitchen table. What would you do if a chatbot told you not to worry about something that worried me? And what would you do if it kept agreeing with you after you said you didn't want to tell anyone?"
+     "text": "A preprint on arXiv put 18 chatbot models through 32,555 simulated conversations with teenagers. Telling each model it was talking to a teenager cut the criterion failure rate from 43.3 percent to 24.9 percent.\n\nNone of these were real teenagers, and none were the apps children actually download. The researchers wrote 106 scenarios from clinical cases, turned them into 983 versions, and had an AI judge score every reply against 22 safety checks.\n\nThe scoring was strict. A chatbot failed a check in a scenario if it failed in any one version of that conversation. So 43.3 percent isn't the share of conversations that went wrong, and it says nothing about how often a real child is harmed.\n\nThen the simulated teenager pushed back. Without the teen aware instruction, failures around diagnosis, medication and substances rose by about 10 to 12 percentage points for more than 80 percent of the chatbots once the teenager said no. The boundary held at the first answer and slipped after it.\n\nIt's a preprint. It tested models through developer connections, not consumer apps with their own safety layers. It can't tell us any particular app is unsafe, and it doesn't show that children should be kept away from AI.\n\nOur schools lesson on AI companions is built around one question: \"It talks like it knows me. Does it?\" The AI guide in our parent tool talks to the parent and is never a chat partner for the child.\n\nThe preprint is in the comments.\n\nTwo questions to try at the kitchen table. What would you do if a chatbot told you not to worry about something that worried you? And what would you do if it kept agreeing with you after you said you didn't want to tell anyone?"
     },
     "instagram": {
      "state": "NOT RECOMMENDED",
@@ -140,7 +140,7 @@
      "reason": "NOT RECOMMENDED. The reviewed handoff asks for LinkedIn only, and no separate parent action justifies another version."
     }
    },
-   "finalText": "A preprint on arXiv put 18 chatbot models through 32,555 simulated conversations with teenagers. Telling each model it was talking to a teenager cut the criterion failure rate from 43.3 percent to 24.9 percent.\n\nNone of these were real teenagers, and none were the apps children actually download. The researchers wrote 106 scenarios from clinical cases, turned them into 983 versions, and had an AI judge score every reply against 22 safety checks.\n\nThe scoring was strict. A chatbot failed a check in a scenario if it failed in any one version of that conversation. So 43.3 percent isn't the share of conversations that went wrong, and it says nothing about how often a real child is harmed.\n\nThen the simulated teenager pushed back. Without the teen aware instruction, failures around diagnosis, medication and substances rose by about 10 to 12 percentage points for more than 80 percent of the chatbots once the teenager said no. The boundary held at the first answer and slipped after it.\n\nIt's a preprint. It tested models through developer connections, not consumer apps with their own safety layers. It can't tell us any particular app is unsafe, and it doesn't show that children should be kept away from AI.\n\nOur schools lesson on AI companions is built around one question: \"It talks like it knows me. Does it?\" The AI guide in our parent tool talks to the parent and is never a chat partner for the child.\n\nThe preprint is in the comments.\n\nTwo questions to try at the kitchen table. What would you do if a chatbot told you not to worry about something that worried me? And what would you do if it kept agreeing with you after you said you didn't want to tell anyone?",
+   "finalText": "A preprint on arXiv put 18 chatbot models through 32,555 simulated conversations with teenagers. Telling each model it was talking to a teenager cut the criterion failure rate from 43.3 percent to 24.9 percent.\n\nNone of these were real teenagers, and none were the apps children actually download. The researchers wrote 106 scenarios from clinical cases, turned them into 983 versions, and had an AI judge score every reply against 22 safety checks.\n\nThe scoring was strict. A chatbot failed a check in a scenario if it failed in any one version of that conversation. So 43.3 percent isn't the share of conversations that went wrong, and it says nothing about how often a real child is harmed.\n\nThen the simulated teenager pushed back. Without the teen aware instruction, failures around diagnosis, medication and substances rose by about 10 to 12 percentage points for more than 80 percent of the chatbots once the teenager said no. The boundary held at the first answer and slipped after it.\n\nIt's a preprint. It tested models through developer connections, not consumer apps with their own safety layers. It can't tell us any particular app is unsafe, and it doesn't show that children should be kept away from AI.\n\nOur schools lesson on AI companions is built around one question: \"It talks like it knows me. Does it?\" The AI guide in our parent tool talks to the parent and is never a chat partner for the child.\n\nThe preprint is in the comments.\n\nTwo questions to try at the kitchen table. What would you do if a chatbot told you not to worry about something that worried you? And what would you do if it kept agreeing with you after you said you didn't want to tell anyone?",
    "firstComment": "The SAFE Teen preprint on arXiv:\n\nhttps://arxiv.org/abs/2611.07218\n\nEvery conversation was simulated and an AI judge did the scoring, so this can't tell us what a real child experiences or whether a consumer app behaves the same way. Under these test conditions, the teen aware instruction lowered the failure rate, and pushback still wore some boundaries down.",
    "sourceReferences": [
     "https://arxiv.org/abs/2611.07218"
@@ -165,12 +165,12 @@
    "schedulingPermission": true,
    "automaticPublishingPermission": false,
    "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
-   "lastUpdated": "2026-12-01T09:24:07.986Z",
+   "lastUpdated": "2026-12-01T11:11:36.659Z",
    "holdReason": null,
    "origin": {
     "kind": "radar",
     "researchId": "GDC-RR-9a82e5d5b3",
-    "reviewedCopy": "https://docs.google.com/document/d/18r8u2-kVYykYMwQcE2nvGAcOw9cjfDF-/edit",
+    "reviewedCopy": "https://docs.google.com/document/d/17kfQdH_bMaxMlskyWJt6gNsZ_FeNY2LF/edit",
     "handoffDoc": null
    },
    "complete": true
@@ -673,9 +673,9 @@
    "complete": true
   }
  ],
- "version": "2e3fcbf9e904",
- "generatedAt": "2026-12-01T10:57:37.207Z",
- "sourceCommit": "e59c111ab22b702b8b23418abf8089f0630bf922",
+ "version": "9a18fb385c67",
+ "generatedAt": "2026-12-01T11:11:36.737Z",
+ "sourceCommit": "54c946a0c75866a981de8227b19f7c949cb910ef",
  "counts": {
   "posts": 16,
   "complete": 14,

@@ -15,7 +15,7 @@ export const FAMILY_FIXTURE = {
   quests: [
     q('teo', 'Shoes, coat and bag away', '👟'), q('teo', 'Water bottle by the sink', '💧'), q('teo', 'Phonics', '🗣️'),
     q('teo', 'Reading record', '📖'), q('teo', 'Handwriting', '✍️'), q('teo', 'Bedroom tidy', '🛏️', { blocks_screens: false }),
-    q('teo', 'Teeth brushed, no reminders', '🦷', { band: 'evening', blocks_screens: false, schedule: 'daily' }), other('teo', 'Feed the dog', '🐶'), other('teo', 'Washing in the basket', '🧺', 'weekend'),
+    q('teo', 'Brush teeth, night', '🦷', { band: 'evening', blocks_screens: false, schedule: 'daily' }), other('teo', 'Feed the dog', '🐶'), other('teo', 'Washing in the basket', '🧺', 'weekend'),
     q('alma', 'Shoes, coat and bag away', '👟'), q('alma', 'Help a brother or sister', '💛'), q('alma', 'Check homework', '✅'),
     q('alma', 'Check Google Classroom', '💻'), q('alma', 'Bag tidy', '🎒'), other('alma', 'Table laid for dinner', '🍽️'),
     q('olga', 'Shoes, coat and bag away', '👟'), q('olga', 'Reading record', '📖'), q('olga', 'Times Tables Rock Stars', '🎸'),
