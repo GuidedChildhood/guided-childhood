@@ -1,5 +1,7 @@
 # GDC 085 · Family account: set the family controls before it is unwrapped
 
+**APPROVED by Justin, 1 December 2026** ("Complete all waiting", ticked "084 and 085").
+
 Instagram and Facebook, the family account ("we", Justin and Natalia). Service Friday shape: the problem in a parent's words, what we made, the hinge, the soft ask. DRAFT, awaiting Justin's approval. Not booked anywhere.
 
 **Suggested slot:** Service Friday, Fri 18 December, 10:00, if the family calendar has it free (the app safety posts took 30 November to 5 December). It should land before the LinkedIn post of Wed 23 December, while parents are still wrapping.

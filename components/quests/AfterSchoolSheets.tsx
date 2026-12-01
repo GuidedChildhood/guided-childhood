@@ -1,3 +1,4 @@
+import type { ChartTip } from '@/lib/quests/chart-extras'
 import Link from 'next/link'
 import AfterSchoolChart from '@/components/quests/AfterSchoolChart'
 import StarCutSheet from '@/components/quests/StarCutSheet'
@@ -20,6 +21,8 @@ export type AfterSchoolSheet = {
   streak?: number
   /** This week's agreed boxes, filled on a sheet printed mid week. */
   live?: Record<string, 'approved' | 'pending'>
+  /** The Planet Friend's weekly bubble for this child's stage. */
+  tip?: ChartTip
 }
 
 // A4 only (Justin, 30 November 2026: "it will have to be A4"). The sheet is
@@ -78,7 +81,7 @@ export default function AfterSchoolSheets({ sheets, week, back, autoPrint = fals
       {withJobs.map(s => (
         <div key={s.id}>
           <div className="asl-page">
-            <AfterSchoolChart name={s.name} sections={s.sections} week={week} qr={s.qr} lastWeek={s.lastWeek} streak={s.streak} live={s.live} />
+            <AfterSchoolChart name={s.name} sections={s.sections} week={week} qr={s.qr} lastWeek={s.lastWeek} streak={s.streak} live={s.live} tip={s.tip} />
           </div>
           {stars && (
             <div className="asl-page">

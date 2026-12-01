@@ -1,15 +1,10 @@
 {
- "verdict": "HOLD",
+ "verdict": "PASS",
  "researchId": "GDC-RR-553f7dc067",
  "gdcPostNumber": "062",
  "checked": 34,
- "failedCount": 1,
- "failures": [
-  {
-   "check": "every figure in the copy was cleared by the review",
-   "why": "not cleared: 19. Cleared figures are: 26,297 young people aged 13 to 18 across the 27 EU countries, surveyed 30 March to 16 April 2026 | talk to a parent, teacher or another adult: 32 percent at 13 and 14, 28 percent at 15 and 16, 18 percent at 17 and 18, among young people who use social media on a school day | 26 percent across all ages | report harmful content or accounts: 21 percent at 13 and 14, 30 percent at 17 and 18 | take breaks from social media: 28 percent at 13 and 14, 35 percent at 17 and 18 | AI content that was hard to recognise, seen in the past three months: 34 percent at 13 and 14, 47 percent at 17 and 18 | unwanted sexualised content seen in the past three months: 14 percent at 13 and 14, 23 percent at 17 and 18"
-  }
- ],
+ "failedCount": 0,
+ "failures": [],
  "checks": [
   {
    "name": "carries a research ID",
@@ -19,7 +14,7 @@
   {
    "name": "the research ID exists in the register",
    "pass": true,
-   "detail": "found, register version 13"
+   "detail": "found, register version 18"
   },
   {
    "name": "carries a source commit",
@@ -54,12 +49,12 @@
   {
    "name": "LinkedIn word count is in band",
    "pass": true,
-   "detail": "352 words, band is 250 to 450"
+   "detail": "294 words, band is 250 to 450"
   },
   {
    "name": "LinkedIn character count is within the platform limit",
    "pass": true,
-   "detail": "1928 characters, LinkedIn truncates above 3000"
+   "detail": "1639 characters, LinkedIn truncates above 3000"
   },
   {
    "name": "no dashes anywhere in the copy",
@@ -118,8 +113,8 @@
   },
   {
    "name": "every figure in the copy was cleared by the review",
-   "pass": false,
-   "detail": "not cleared: 19. Cleared figures are: 26,297 young people aged 13 to 18 across the 27 EU countries, surveyed 30 March to 16 April 2026 | talk to a parent, teacher or another adult: 32 percent at 13 and 14, 28 percent at 15 and 16, 18 percent at 17 and 18, among young people who use social media on a school day | 26 percent across all ages | report harmful content or accounts: 21 percent at 13 and 14, 30 percent at 17 and 18 | take breaks from social media: 28 percent at 13 and 14, 35 percent at 17 and 18 | AI content that was hard to recognise, seen in the past three months: 34 percent at 13 and 14, 47 percent at 17 and 18 | unwanted sexualised content seen in the past three months: 14 percent at 13 and 14, 23 percent at 17 and 18"
+   "pass": true,
+   "detail": "19 figure(s) checked, all cleared"
   },
   {
    "name": "no prohibited claim appears",
@@ -134,7 +129,7 @@
   {
    "name": "the opening is not a repeat of an existing post",
    "pass": true,
-   "detail": "closest opening is GDC-052 at 3 percent"
+   "detail": "closest opening is none at 0 percent"
   },
   {
    "name": "the close is not a repeat of an existing post",
@@ -182,6 +177,6 @@
    "detail": "no publishedUrl claimed"
   }
  ],
- "checkedAt": "2026-11-30T13:23:38.426Z",
+ "checkedAt": "2026-12-01T09:22:36.464Z",
  "ceiling": "This pass checks the pack against the handoff and the house rules. It cannot tell whether a claim is true, cannot see an image, and cannot read LinkedIn."
 }
