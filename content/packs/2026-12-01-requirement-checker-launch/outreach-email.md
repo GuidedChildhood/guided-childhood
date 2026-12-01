@@ -12,9 +12,8 @@ week of term. One follow up only. Keep a do not contact list and honour it.
 **Link to /check only, never to a school's own page.** School pages stay out of
 emails and marketing (spec 2.3), even though they are open.
 
-**Before the pilot line goes out:** the live pilot page still says five places,
-four left. You decided two local schools this spring. Make the page match first,
-or take the pilot line out of the email.
+**The pilot line is true:** the pilot page says two places for local schools this
+spring (PR 1805, merged 1 December 2026). When both are taken, take the line out.
 
 ---
 

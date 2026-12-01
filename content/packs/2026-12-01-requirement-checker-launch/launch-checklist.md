@@ -10,7 +10,7 @@ PR 1802. Nothing is live until every box in part 1 and part 2 is ticked.
 - [x] **The held rows.** Decided 1 December 2026: the ban row (U16-01, "announced, not yet in force, expected spring 2027") shows; PHONE-04, U16-03, CWSA-04 and PARENT-02 stay hidden until they firm up.
 - [ ] **Read the register.** `requirements-register.md` in the schools-ofsted folder, so the import can say "Reviewed by Justin Phillips on" with the day you read it.
 - [ ] **Read the copy aloud once.** The /check page, one school page, and the three automatic emails (`outreach-email.md` lists them).
-- [ ] **Pilot page.** It says five places, four left. You decided two local schools this spring. Say which is true and Claude will make the page match.
+- [x] **Pilot page.** Two local schools this spring, counted from 1 December 2026 (PR 1805, merged 1 December). The outreach email's pilot line now matches.
 
 ## 2. Claude does these when you say "go"
 
