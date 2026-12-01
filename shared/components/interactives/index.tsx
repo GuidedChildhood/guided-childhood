@@ -878,8 +878,8 @@ function SpotTheFake({ config, kidMode = false }: { kidMode?: boolean; config: {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src={round.src} alt="" draggable={false}
               onLoad={e => { const im = e.currentTarget; if (im.naturalWidth) setAspect(im.naturalHeight / im.naturalWidth) }}
-              style={{ display: 'block', maxWidth: '100%', maxHeight: '340px', width: 'auto', height: 'auto', userSelect: 'none' }} />
-            <span style={{ position: 'absolute', top: 8, right: 8, padding: '3px 9px', borderRadius: 'var(--radius-pill)', background: 'var(--butter)', fontFamily: 'var(--font-mono)', fontWeight: 700, fontSize: '11px', letterSpacing: '0.08em', textTransform: 'uppercase', color: 'var(--ink)', lineHeight: 1.4 }}>Made for this lesson</span>
+              style={{ display: 'block', maxWidth: '100%', maxHeight: 'min(340px, 24vh)', width: 'auto', height: 'auto', userSelect: 'none' }} />
+            <span style={{ position: 'absolute', top: 8, right: 8, padding: '3px 9px', borderRadius: 'var(--radius-pill)', background: 'var(--butter)', fontFamily: 'var(--font-mono)', fontWeight: 700, fontSize: '11px', letterSpacing: '0.08em', textTransform: 'uppercase', color: 'var(--ink)', lineHeight: 1.4, whiteSpace: 'nowrap' }}>Made for this lesson</span>
             {found.filter(i => tells[i]).map(i => tells[i].areas.map((a, k) => (
               <span key={`${i}-${k}`} data-ring={i} aria-hidden style={{
                 position: 'absolute', left: `${(a.x - a.r) * 100}%`, top: `calc(${a.y * 100}% - ${a.r * 100 / aspect}%)`,
@@ -903,7 +903,7 @@ function SpotTheFake({ config, kidMode = false }: { kidMode?: boolean; config: {
               picture between one tap and the next, and the next tap would land
               somewhere else. Nothing on the slide moves while the class plays. */}
           {(
-            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, justifyContent: 'center', alignContent: 'flex-start', maxWidth: '620px', minHeight: tells.length > 1 ? 84 : 40, margin: '0 auto 10px' }}>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, justifyContent: 'center', alignContent: 'flex-start', maxWidth: '620px', minHeight: tells.length > 1 ? 'min(84px, 8vh)' : 40, margin: '0 auto 10px' }}>
               {found.filter(i => tells[i]).map(i => (
                 <span key={i} style={{ fontFamily: 'var(--font-body)', fontWeight: 700, fontSize: 'var(--text-sm)', color: 'var(--ink)', background: 'var(--butter-lt)', border: '1.5px solid var(--butter)', borderRadius: 'var(--radius-pill)', padding: '6px 12px' }}>{tells[i].label}</span>
               ))}

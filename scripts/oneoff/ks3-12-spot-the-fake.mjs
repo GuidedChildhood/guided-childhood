@@ -33,7 +33,6 @@ const game = {
   phase: 'practise',
   component: 'spot-the-fake',
   minutes: 3,
-  caption: 'Point at the giveaway. The last one has nothing to look at.',
   config: {
     rounds: [
       {
