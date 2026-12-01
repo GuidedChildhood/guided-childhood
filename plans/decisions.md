@@ -362,3 +362,8 @@ Justin: "move 067 to next week", then chose Mon 28 Dec 08:00 (the week of 14 Dec
 - Round 3 (this PR): the long list under the tiles folds behind "More in Quests" and opens itself when a row has a badge; jobs set for everyone are now reminded (they were never read by the reminder job).
 - Left as it is on purpose: the Bonus row on a fridge photo is the child's to enjoy and is not read as a tick.
 - Data: Alma added to Justin's account (the one with Teo and Olga) at his ask, born 15 January 2015.
+
+## 1 December 2026: the jobs every child starts with
+
+- Justin: teeth are twice a day for every child; shoes, coat and bag away every school day; laying the table and helping clear it after dinner for every child from four; uniform ready the night before; dirty clothes in the wash basket. These are now the starter set a parent adds in one tap on an empty chart (lib/quests/chart-extras.ts). Still offered, never added silently, because the after school ones hold the screen timer.
+- Data, at his ask: his own account tidied (duplicate homework checks and two school leftovers switched off, nothing deleted; Olga's job reworded) and the same starter jobs added for Teo, Olga and Alma.
