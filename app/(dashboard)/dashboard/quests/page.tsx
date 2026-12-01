@@ -12,6 +12,7 @@ import QuestShortcuts from '@/components/quests/QuestShortcuts'
 import StreakRewards, { type StreakReward } from '@/components/quests/StreakRewards'
 import DealChangeAsks from '@/components/deal/DealChangeAsks'
 import QuestStatusBoard from '@/components/quests/QuestStatusBoard'
+import QuestsToday from '@/components/quests/QuestsToday'
 import HappyIcon from '@/components/kid/HappyIcon'
 import AgreementOffer from '@/components/quests/AgreementOffer'
 import { STAR_MINUTES } from '@/lib/quests/templates'
@@ -309,6 +310,9 @@ export default async function QuestsPage({ searchParams }: { searchParams: Promi
           were already in the data and already correct, they were just spread
           across three cards further down, so a parent could not tell whether a
           job had landed. This is the one picture. */}
+      {/* What do I do now, before where everything is (1 December 2026). */}
+      <QuestsToday />
+
       <QuestStatusBoard />
 
       {/* A five day jobs streak, done and confirmed on time, waiting on the

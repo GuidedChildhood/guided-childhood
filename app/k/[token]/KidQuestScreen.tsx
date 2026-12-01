@@ -2130,6 +2130,7 @@ export default function KidQuestScreen({
             stageId={stageId}
             book={kidBook}
             steps={kidSteps}
+            jobs={bank ? { week: bank.weekEarned ?? 0, ever: bank.earned ?? 0 } : null}
           />
         )}
 

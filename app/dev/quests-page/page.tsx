@@ -7,6 +7,7 @@ import QuestShortcuts from '@/components/quests/QuestShortcuts'
 import StreakRewards from '@/components/quests/StreakRewards'
 import DealChangeAsks from '@/components/deal/DealChangeAsks'
 import QuestStatusBoard from '@/components/quests/QuestStatusBoard'
+import QuestsToday from '@/components/quests/QuestsToday'
 
 // Dev harness for the parent Quests page as a whole.
 //
@@ -19,6 +20,7 @@ import QuestStatusBoard from '@/components/quests/QuestStatusBoard'
 export default function QuestsPageHarness() {
   return (
     <div style={{ maxWidth: '640px', margin: '0 auto', padding: '24px 20px 40px' }}>
+      <QuestsToday />
       <QuestStatusBoard />
       <StreakRewards streaks={[]} />
       <DealChangeAsks />
