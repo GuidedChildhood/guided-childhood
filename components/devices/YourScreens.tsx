@@ -3,7 +3,9 @@
 import { useEffect, useMemo, useState } from 'react'
 import { currentChildId } from '@/lib/children/current'
 import type { DeviceKind } from '@/lib/quests/device-time'
+import Link from 'next/link'
 import GuideBody from './GuideBody'
+import { WALK_KEYS } from '@/lib/setup-with-me/keys'
 import type { DeviceGuide } from '@/app/(dashboard)/dashboard/devices/DeviceList'
 import {
   DEVICE_SUGGESTIONS, deviceIcon, deviceIsDone, KIND_LABEL,
@@ -376,6 +378,23 @@ export default function YourScreens({
                         <span aria-hidden style={{ fontSize: 'var(--text-md)', color: 'var(--ink-light)', flexShrink: 0, transform: open ? 'rotate(180deg)' : 'none', transition: 'transform 0.2s' }}>▾</span>
                       )}
                     </button>
+
+                    {/* SET IT UP WITH ME (DiGi feature D). Where we have a
+                        walk checked at the maker's own help pages, the open
+                        row offers it first: one step per screen, ticked as
+                        they go, saved for this screen. The guide below stays
+                        for the parent who would rather read it all at once. */}
+                    {open && d.guideKey && WALK_KEYS.has(d.guideKey) && (
+                      <div style={{ padding: '12px 14px 0' }}>
+                        <Link
+                          href={`/dashboard/devices/setup/${d.guideKey}?device=${d.id}${currentChildId() ? `&child=${currentChildId()}` : ''}`}
+                          className="btn"
+                          style={{ width: '100%', minHeight: 52 }}
+                        >
+                          {done ? 'Check it step by step with DiGi' : 'Set it up with me, step by step'}
+                        </Link>
+                      </div>
+                    )}
 
                     {open && guide && (
                       <GuideBody
