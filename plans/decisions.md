@@ -353,3 +353,10 @@ Justin: "move 067 to next week", then chose Mon 28 Dec 08:00 (the week of 14 Dec
 - December: the decoration went by the Monday's month, so the week beginning 30 November printed November's. It now goes by the week's Thursday, the month most of the week is in.
 - Swipe to take a job off (Justin: "like the Apple UX, swipe to delete task"). On the Today list a row slides left to uncover Take off; the swipe only uncovers, the tap removes, because a scrolling thumb slides sideways by accident. Edit list stays as the no swipe way. "Cook one family meal a week" turned off on Teo's list at Justin's ask. Same PR, 1825.
 - The chart photo moved to the top of Jobs and star chart, under the time it adds to (Justin: "if printed, take a picture, upload here and it will update the app and the time to the timer and the passport"). Any day, not a Sunday banner pointing down a long page. The done line now says where the stars went: the timer, the passport, the child's phone. Same PR, 1825.
+## 1 December 2026: Quests, one To do today card and two reviews acted on
+
+- Justin: Quests "needs to be super simple to see what needs doing". Quests home now opens on To do today (asks for screen time, ticks waiting, jobs left per child with Remind, a child with no jobs, the chart), with the deal in one line. PRs 1807, 1809, 1810, no migration.
+- Two read only reviews (parent side, child app) ran and their small findings were applied: a refused timer names the job, the child's tab is Jobs, a tick is seen to land, a plain Homework job comes first, the gate count uses the timer's own due today rule.
+- Round 3 (this PR): the long list under the tiles folds behind "More in Quests" and opens itself when a row has a badge; jobs set for everyone are now reminded (they were never read by the reminder job).
+- Left as it is on purpose: the Bonus row on a fridge photo is the child's to enjoy and is not read as a tick.
+- Data: Alma added to Justin's account (the one with Teo and Olga) at his ask, born 15 January 2015.
