@@ -443,3 +443,7 @@ Justin: "move 067 to next week", then chose Mon 28 Dec 08:00 (the week of 14 Dec
 ## 1 December 2026: the DiGi safety MOT twice a year, live flags still weekly
 
 - The Monday eval run (cron digi-quality) now runs on 6 January and 6 July (Justin, to save model spend). Its free half, the count of live conversations the safety checker flagged, moved to a new weekly cron digi-live-flags that makes no model call, so a flagged real conversation still reaches Justin within a week. PR 1858.
+
+## 1 December 2026: migrations 422, 424, 425 and 426 applied
+
+- Applied to production on Justin's "migrate" and "also do migrations": 426 (member DiGi cap), 422 (wave 1), 424 (ks2-35 and the ks5-20 sign off) and 425 (wave 3). Each checked its lesson fingerprints before writing; afterwards all seven changed lessons (ks1-03, ks2-07, ks2-23, ks2-35, ks3-10, ks3-24, ks5-20) match content/modules exactly. Supersedes the "waits on Migrate" lines above. No migration is outstanding.
