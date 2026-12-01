@@ -367,6 +367,10 @@ jobs:
       # The new national curriculum map (consultation, 30 November 2026): every
       # taught claim held to phrases in the named lessons' slides.
       - run: node --experimental-strip-types scripts/check-new-curriculum-map.mjs
+      # The draft 2028 national curriculum as data (release 0.1.0): every lesson
+      # tagged with a requirement's identifier is held to a phrase in its
+      # slides and to the requirement's key stage; a moved identifier fails.
+      - run: node --experimental-strip-types scripts/check-nc-tags.mjs
       # The daily screen guide and the base under it. Both are just numbers, so
       # nothing else can catch a base that climbs above its own ceiling.
       - run: node scripts/check-screen-guide.mjs

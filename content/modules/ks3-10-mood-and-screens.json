@@ -175,6 +175,15 @@
       "question": "The research says raw hours barely predict wellbeing. What does that actually mean?"
     },
     {
+      "type": "concept",
+      "phase": "teach",
+      "emoji": "🌙",
+      "minutes": 2,
+      "heading": "Sleep is the big one",
+      "body": "In the research, sleep had a far bigger link with how young people feel than screen time did. So the move with the biggest payoff is simple: screens off for a while before bed, and the phone charges outside the bedroom overnight. Not as a punishment. A phone in the room is a phone that buzzes, glows and gets checked at two in the morning, and sleep is when your mood resets.",
+      "script": "Link straight back to the last slide: sleep was one of the things with a much bigger link than screens. Ask for hands: who has ever been woken by their phone, or checked it in the night? Most hands go up, and nobody is in trouble for it. Then the two moves, plainly: screens off a while before bed, phone charging outside the bedroom. Frame it as a trade they can test for one week, not a rule from you. If anyone says they need the phone as an alarm, the answer is a cheap alarm clock, and say so without a fuss."
+    },
+    {
       "body": "The same app can do two completely different jobs. Messaging people who know your actual life, planning things, sharing jokes that only your group gets: that is connecting, and it mostly reads better in mood terms. Endlessly scrolling strangers' edited highlights and measuring your unedited Tuesday against them: that is comparing, and it mostly reads worse. Researchers see the same split: messaging people you know tends to lift mood, and feeling others are better off tends to lower it. The app icon tells you nothing. What you were doing inside it tells you almost everything.",
       "type": "concept",
       "emoji": "⚖️",
@@ -366,13 +375,13 @@
       "extension": true
     },
     {
-      "body": "Your teacher has six items on the worksheet: real evenings, real sessions, real closes. Run the audit on each one and give the verdict: better, worse, or nothing. You have fifteen minutes. Every verdict needs a reason, and a verdict without a reason does not count.",
+      "body": "Your teacher has six items on the worksheet: real evenings, real sessions, real closes. Run the audit on each one and give the verdict: better, worse, or nothing. You have thirteen minutes. Every verdict needs a reason, and a verdict without a reason does not count.",
       "type": "tryit",
       "label": "Your turn",
       "phase": "practise",
-      "script": "Hand out the worksheet or booklets. Fifteen minutes, bookmark strips on tables for anyone who needs the audit question in front of them. Support group works items one to three together with you, reading each scenario aloud and voting before writing. Stretch question for early finishers: why might a study of 350,000 people still not tell YOU what your feed does to your mood? Circulate and collect one great reason to read out at the end.",
+      "script": "Hand out the worksheet or booklets. Thirteen minutes, bookmark strips on tables for anyone who needs the audit question in front of them. Support group works items one to three together with you, reading each scenario aloud and voting before writing. Stretch question for early finishers: why might a study of 350,000 people still not tell YOU what your feed does to your mood? Circulate and collect one great reason to read out at the end.",
       "heading": "The mood audit, on paper",
-      "minutes": 15
+      "minutes": 13
     },
     {
       "type": "choice",
@@ -560,7 +569,7 @@
       {
         "verb": "Weigh",
         "title": "What the research actually says",
-        "minutes": 7,
+        "minutes": 9,
         "outcome": "I can describe what the evidence says without overstating it."
       },
       {
@@ -576,7 +585,7 @@
         "outcome": "I can run the mood audit on my own habits for a week and read the pattern."
       }
     ],
-    "timing": "69 minutes: starter 11, cycle one 7, cycle two 6, cycle three 15, practise 16, prove 4, close 6, class interactive 4",
+    "timing": "69 minutes: starter 11, cycle one 9, cycle two 6, cycle three 15, practise 14, prove 4, close 6, class interactive 4",
     "keywords": [
       {
         "word": "evidence",

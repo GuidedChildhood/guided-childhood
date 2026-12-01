@@ -151,27 +151,27 @@
   "ks2-07-privacy-reputation s6": {
     "wall": 47
   },
-  "ks2-07-privacy-reputation s9": {
+  "ks2-07-privacy-reputation s10": {
     "wall": 319,
     "laptop": 278
   },
-  "ks2-07-privacy-reputation s13": {
+  "ks2-07-privacy-reputation s14": {
     "wall": 122,
     "laptop": 159
   },
-  "ks2-07-privacy-reputation s16": {
+  "ks2-07-privacy-reputation s17": {
     "wall": 434,
     "laptop": 320
   },
-  "ks2-07-privacy-reputation s17": {
+  "ks2-07-privacy-reputation s18": {
     "wall": 173,
     "laptop": 135
   },
-  "ks2-07-privacy-reputation s23": {
+  "ks2-07-privacy-reputation s24": {
     "wall": 163,
     "laptop": 62
   },
-  "ks2-07-privacy-reputation s29": {
+  "ks2-07-privacy-reputation s30": {
     "wall": 136,
     "laptop": 99
   },
@@ -292,23 +292,23 @@
     "wall": 146,
     "laptop": 116
   },
-  "ks3-10-mood-and-screens s12": {
+  "ks3-10-mood-and-screens s13": {
     "wall": 88,
     "laptop": 75
   },
-  "ks3-10-mood-and-screens s14": {
+  "ks3-10-mood-and-screens s15": {
     "wall": 309,
     "laptop": 277
   },
-  "ks3-10-mood-and-screens s18": {
+  "ks3-10-mood-and-screens s19": {
     "wall": 271,
     "laptop": 244
   },
-  "ks3-10-mood-and-screens s23": {
+  "ks3-10-mood-and-screens s24": {
     "wall": 163,
     "laptop": 103
   },
-  "ks3-10-mood-and-screens s29": {
+  "ks3-10-mood-and-screens s30": {
     "wall": 74,
     "laptop": 54
   },
@@ -467,7 +467,7 @@
     "wall": 230,
     "laptop": 219
   },
-  "ks3-24-is-it-doing-my-thinking s12": {
+  "ks3-24-is-it-doing-my-thinking s13": {
     "wall": 332,
     "laptop": 293
   },
@@ -926,10 +926,10 @@
   "ks2-06-how-algorithms-work s26": {
     "laptop": 65
   },
-  "ks2-07-privacy-reputation s12": {
+  "ks2-07-privacy-reputation s13": {
     "laptop": 95
   },
-  "ks2-07-privacy-reputation s26": {
+  "ks2-07-privacy-reputation s27": {
     "laptop": 111
   },
   "ks2-08-kind-safe-online s5": {
@@ -956,7 +956,7 @@
   "ks2-09-copyright-ownership s19": {
     "laptop": 42
   },
-  "ks2-23-when-a-machine-talks-like-a-friend s14": {
+  "ks2-23-when-a-machine-talks-like-a-friend s15": {
     "laptop": 42
   },
   "ks2-25-stay-the-maker s10": {
@@ -965,13 +965,13 @@
   "ks2-26-why-thirteen s5": {
     "laptop": 48
   },
-  "ks3-10-mood-and-screens s17": {
+  "ks3-10-mood-and-screens s18": {
     "laptop": 76
   },
-  "ks3-10-mood-and-screens s24": {
+  "ks3-10-mood-and-screens s25": {
     "laptop": 62
   },
-  "ks3-10-mood-and-screens s26": {
+  "ks3-10-mood-and-screens s27": {
     "laptop": 111
   },
   "ks3-11-social-workarounds s5": {
