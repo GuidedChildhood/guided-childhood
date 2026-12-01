@@ -3,6 +3,7 @@ import { redirect } from 'next/navigation'
 import { createClient } from '@/lib/supabase/server'
 import { sessionUser } from '@/lib/supabase/session'
 import { APP_ORIGIN } from '@/lib/config/site'
+import { chartTip } from '@/lib/quests/chart-extras'
 import { chartWeekStart, starWeekStart } from '@/lib/quests/star-week'
 import { chartSectionsFor, photoStreak, weekDates, type ListQuest } from '@/lib/quests/after-school'
 import AfterSchoolSheets from '@/components/quests/AfterSchoolSheets'
@@ -26,8 +27,8 @@ export default async function AfterSchoolPrintPage({ searchParams }: { searchPar
   if (!user) redirect('/login?next=%2Fdashboard%2Fquests%2Fafter-school')
 
   const [{ data: kids }, { data: quests }] = await Promise.all([
-    supabase.from('children').select('id, name').eq('parent_id', user.id).order('created_at'),
-    supabase.from('family_quests').select('id, title, emoji, child_id, band, blocks_screens, schedule, schedule_days, created_at')
+    supabase.from('children').select('id, name, age_band').eq('parent_id', user.id).order('created_at'),
+    supabase.from('family_quests').select('*')
       .eq('user_id', user.id).eq('active', true),
   ])
   const chosen = (kids ?? []).filter(k => !child || k.id === child)
@@ -85,7 +86,7 @@ export default async function AfterSchoolPrintPage({ searchParams }: { searchPar
     const qr = await QRCode.toString(`${APP_ORIGIN}/dashboard/quests/after-school?child=${encodeURIComponent(k.id as string)}#photo`, {
       type: 'svg', margin: 0, errorCorrectionLevel: 'M', color: { dark: '#1A1A2E', light: '#FFFFFF' }, // hex-ok: QR code SVG string, a custom property cannot reach inside it
     }).catch(() => null)
-    return { id: k.id as string, name: (k.name as string) || 'Your child', sections, qr, lastWeek: doneLastWeek.get(k.id as string) ?? 0, streak: photoStreak(photoWeeks.get(k.id as string) ?? [], priorWeek), live: live.get(k.id as string) }
+    return { id: k.id as string, name: (k.name as string) || 'Your child', sections, qr, lastWeek: doneLastWeek.get(k.id as string) ?? 0, streak: photoStreak(photoWeeks.get(k.id as string) ?? [], priorWeek), live: live.get(k.id as string), tip: chartTip(k.age_band as string | null, week) }
   }))
   const back = `/dashboard/quests/after-school${child ? `?child=${child}` : ''}`
 

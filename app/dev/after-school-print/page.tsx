@@ -2,13 +2,16 @@ import QRCode from 'qrcode'
 import AfterSchoolSheets from '@/components/quests/AfterSchoolSheets'
 import { chartWeekStart } from '@/lib/quests/star-week'
 import { chartSectionsFor } from '@/lib/quests/after-school'
+import { chartTip } from '@/lib/quests/chart-extras'
 import { FAMILY_FIXTURE } from '@/app/dev/after-school/fixture'
 
 // The fridge sheets with fixture data, for the A4 screenshot. Justin's own
 // example from 30 November 2026, plus a few everyday jobs so the chart shows
 // every section. ?print=1 asks for the dialog, as the real page does.
-export default async function DevAfterSchoolPrint({ searchParams }: { searchParams: Promise<{ print?: string; stars?: string; chrome?: string; long?: string }> }) {
-  const { print, stars, chrome, long } = await searchParams
+export default async function DevAfterSchoolPrint({ searchParams }: { searchParams: Promise<{ print?: string; stars?: string; chrome?: string; long?: string; week?: string }> }) {
+  const { print, stars, chrome, long, week: weekParam } = await searchParams
+  // ?week=2026-12-07 shows another week's sheet, for the month's decoration.
+  const week = /^\d{4}-\d{2}-\d{2}$/.test(weekParam ?? '') ? weekParam as string : chartWeekStart()
   // ?long=1 adds a child with the most rows a sheet takes (CHART_MAX_ROWS), so
   // the print check proves a full chart still fits one page.
   const longQuests = Array.from({ length: 16 }, (_, i) => ({ ...FAMILY_FIXTURE.quests[i % FAMILY_FIXTURE.quests.length], id: `long${i}`, child_id: 'max', title: `${FAMILY_FIXTURE.quests[i % FAMILY_FIXTURE.quests.length].title} ${i + 1}` }))
@@ -19,12 +22,13 @@ export default async function DevAfterSchoolPrint({ searchParams }: { searchPara
     name: k.name,
     sections: chartSectionsFor(allQuests, k.id),
     lastWeek: ({ teo: 23, alma: 17 } as Record<string, number>)[k.id] ?? 0,
+    tip: chartTip(({ teo: '8-10', alma: '4-7', olga: '11-13' } as Record<string, string>)[k.id] ?? null, week),
     streak: ({ teo: 3, alma: 1 } as Record<string, number>)[k.id] ?? 0,
     qr: await QRCode.toString(`https://www.guidedchildhood.com/dashboard/quests/after-school?child=${k.id}#photo`, {
       type: 'svg', margin: 0, errorCorrectionLevel: 'M', color: { dark: '#1A1A2E', light: '#FFFFFF' }, // hex-ok: QR code SVG string, a custom property cannot reach inside it
     }),
   })))
-  const page = <AfterSchoolSheets sheets={sheets} week={chartWeekStart()} back="/dev/after-school" autoPrint={print === '1'} stars={stars !== '0'} />
+  const page = <AfterSchoolSheets sheets={sheets} week={week} back="/dev/after-school" autoPrint={print === '1'} stars={stars !== '0'} />
   if (chrome !== '1') return page
   // ?chrome=1 wraps the sheets in stand ins for every piece of the dashboard
   // frame (header, child rail, banner, install prompt, setup bar, tab bar,

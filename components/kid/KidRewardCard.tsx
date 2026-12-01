@@ -86,7 +86,7 @@ export default function KidRewardCard({
 
         {unlocked ? (
           <p style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: HAPPY.green, margin: '8px 0 0', lineHeight: 1.35 }}>
-            🔓 All your jobs are done, screen time is unlocked
+            All your jobs are done. Lovely.
           </p>
         ) : dayLine ? (
           <p data-reward-dayline style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 'var(--text-base)', color: 'var(--ink)', margin: '8px 0 0', lineHeight: 1.35 }}>

@@ -143,6 +143,119 @@
           "reason": "The rise rests only on a log edit, and that log gets TAP's price wrong, cites an agreed deal line that no page now renders, and leaves out Ginko, an AI parenting copilot for screen time in the lens's named field."
         }
       }
+    },
+    {
+      "date": "2026-11-30",
+      "report": "plans/review-board/runs/2026-11-30.md",
+      "did": [],
+      "lessons": [],
+      "one_thing": "Put GuidedChildhood/guided-childhood on the board routine's authorised repositories and merge the save fix, so next Friday's run is kept and the board has a memory again.",
+      "roundup": "Big week on the front door. About 75 pull requests merged. The stage check now opens on question one, shows Save the plan from the first screen and ends on a Last step save screen. App pages now send parents into it with their child's age and app already filled in. DiGi got Is this OK from a screenshot, Something happened, and the app check before download. Schools, search and the films all moved. Search scored 4 on its first run, which is honest: nobody has counted what Google has indexed and nobody links to us yet.\n\nWhat is stuck is the board itself. It has saved nothing since 14 November, three Fridays running. Today's push was refused twice because our repository is not on the routine's authorised list, and the fix sits on a branch nobody has merged. A board with no memory cannot tell us what moved. About 30 Claude branches hold work that main lacks, and that is exactly where work gets done twice.\n\nStill no day recorded done since 28 September, and the real behaviour line is unknown again. Six tasks that were built in November were still showing as late, so the list has to start closing its own work.\n\nThe one thing: put the repository on the routine's authorised list and merge the save fix, so next Friday's run lands.\n\nWhat I need from you: that five minute settings change, one line on why the paying family task was dropped, the round 3 ad numbers or a note saying it never ran, and the indexed counts from Search Console and Bing.",
+      "scores": {
+        "value-above-ai": 9,
+        "solves-problem": 8,
+        "right-audience": 8,
+        "will-pay": 7,
+        "simplicity-flow": 7,
+        "keeps-coming-back": 8,
+        "marketing": 8,
+        "ux-expert": 7,
+        "competitor-watch": 8,
+        "ai-tools-watch": 7,
+        "search": 4,
+        "business-running": 6
+      },
+      "headlines": {
+        "value-above-ai": "Everything a free chatbot cannot do is built and named, and the scripts now follow the family into setup and the early emails, but the Sunday email still never says where the worry started or when we look next, and nobody has measured whether a real family feels three of these in week one.",
+        "solves-problem": "A parent can name the worry, get the words for tonight, and now gets asked on day three whether the words helped, but a family in its first week still gets a weekly email with nothing about the worry in it.",
+        "right-audience": "The home page now opens on the parent's problem and the under 4 parent has a real first step, but the FAQ still answers what is Guided Childhood with a long inventory and our own stage and TRUST names.",
+        "will-pay": "The ask is honest, personal and safe and the cap is enforced in code, but no family has paid and nothing on main says why, so it stays a seven.",
+        "simplicity-flow": "Home still has one real picker and one name in the menu, but the parent app has grown to 86 pages, the home page file is over two thousand lines, and the road route still carries the old word.",
+        "keeps-coming-back": "The daily pull is built for parent and child, with a streak, a finish screen that names tomorrow and a capped evening nudge, but nothing can show it holds a family because the real behaviour line is unknown and no day has been traced end to end.",
+        "marketing": "The bet is named with a measure and the funnel is sound, but nobody can see whether round 3 ever ran or whether anyone reads the weekly number, so the score holds.",
+        "ux-expert": "The system and the guards are still sound and the passport gold gap is closed, but the hex debt has barely moved and loading and error screens are thin for a product this size.",
+        "competitor-watch": "A quiet fortnight again and nobody does our core loop, but the log still holds a wrong TAP price, a stale file citation and no Ginko entry, and the Kairoo recheck is due Wednesday.",
+        "ai-tools-watch": "The stack is current and prompt caching is in use, but the cheap tier is still on Haiku 4.5 and the board and walkthrough routines still have not saved a run file.",
+        "search": "The foundations are built and clean, but Google has never been read for an indexed count, nobody trusted links to us, no assistant names us yet and no person is named as reviewer.",
+        "business-running": "The work moves fast and points at the stage check, but the board has had no memory since 14 November, about 30 branches sit unmerged and the open work list is six weeks stale, so it holds at six."
+      },
+      "top_gap": {
+        "value-above-ai": "Pass each worry's first check in date and band, and the next look date, into weeklyReviewEmail, and print where it started and when we look next; for a worry with one check in, say this is your starting point.",
+        "solves-problem": "For each worry with exactly one rating, pass a starting points list to weeklyReviewEmail with the label, start word and first words tried, and render a where you started, the next look is Sunday block.",
+        "right-audience": "Rewrite the home FAQ answer to 'What is Guided Childhood and how does it work?' as what the parent gets, in her words, and move the feature inventory to one short closing line.",
+        "will-pay": "Write the honest named reason nobody has paid as one dated line in the control room and decisions.md.",
+        "simplicity-flow": "Finish the word rename: Passport only in page copy and comments, move the page to /dashboard/passport with a redirect from /dashboard/pathway, and add a one word guard in CI.",
+        "keeps-coming-back": "Run the read only pulse select and write down which cause holds: no real family uses the app, a family uses it but nothing writes completed_at, or the write fails; put the answer in the day-done-why-zero task.",
+        "marketing": "Read round 3 into the results log: reach, page loads, stage checks begun and cost per card, and checks per 100 landing page views; if it never ran, say so and set a date.",
+        "ux-expert": "Lock in the 73 removed colours with hex-guard --update, then replace literal #fff and #ffffff with var(--white), starting with the admin pages and DailyDeckViewer.tsx.",
+        "competitor-watch": "Correct the TAP price, repoint the agreed deal citation to components/starter/WhatYouGet.tsx, and add a Ginko entry.",
+        "ai-tools-watch": "Attach the repository to the Friday board and Wednesday walkthrough routines and merge the board-routine-saves-its-run branch, so each run commits its file.",
+        "search": "Read the Search Console Pages report and the Bing indexed count and put both figures in the answers file.",
+        "business-running": "Add GuidedChildhood/guided-childhood to the authorised repositories of the Friday board and Wednesday walkthrough routines, then merge the board routine fix once it is open as a pull request."
+      },
+      "skeptic": {},
+      "fix_outcomes": [
+        {
+          "id": "post-walkthrough-and-retest-left-out",
+          "moved": {
+            "marketing": 0,
+            "right-audience": 0,
+            "business-running": 0
+          }
+        },
+        {
+          "id": "watch-one-family-day-one",
+          "moved": {
+            "solves-problem": 0,
+            "simplicity-flow": 0,
+            "keeps-coming-back": 0
+          }
+        },
+        {
+          "id": "get-rachel-the-one-live-family",
+          "moved": {}
+        },
+        {
+          "id": "ask-rachel-the-five-short-questions",
+          "moved": {}
+        },
+        {
+          "id": "give-the-friday-board-and-wednesday",
+          "moved": {}
+        },
+        {
+          "id": "search-console-request-indexing-for-the",
+          "moved": {}
+        },
+        {
+          "id": "bing-webmaster-tools-sign-in-and",
+          "moved": {}
+        },
+        {
+          "id": "vercel-project-guided-childhood-speed-insights",
+          "moved": {}
+        },
+        {
+          "id": "ahrefs-webmaster-tools-free-import-from",
+          "moved": {}
+        },
+        {
+          "id": "posthog-build-the-search-dashboard-ai",
+          "moved": {}
+        },
+        {
+          "id": "confirm-the-61-unconfirmed-app-facts",
+          "moved": {}
+        },
+        {
+          "id": "find-one-named-reviewer-for-the",
+          "moved": {}
+        },
+        {
+          "id": "send-the-school-parent-pack-schools",
+          "moved": {}
+        }
+      ]
     }
   ]
 }
