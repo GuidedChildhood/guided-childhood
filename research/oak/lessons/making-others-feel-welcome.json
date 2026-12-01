@@ -1,0 +1,414 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "healthy-relationships-how-can-we-stop-bullying",
+ "unitTitle": "Healthy relationships: How can we stop bullying?",
+ "slug": "making-others-feel-welcome",
+ "title": "Making others feel welcome",
+ "summary": {
+  "lessonTitle": "Making others feel welcome",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/making-others-feel-welcome",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/making-others-feel-welcome",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-how-can-we-stop-bullying",
+    "unitTitle": "Healthy relationships: How can we stop bullying?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "friend",
+    "description": "someone who cares for you, helps you and makes you feel happy"
+   },
+   {
+    "keyword": "include",
+    "description": "to invite or welcome someone or something into a group or situation"
+   },
+   {
+    "keyword": "lonely",
+    "description": "sadness from feeling like you're alone or that you don't belong"
+   },
+   {
+    "keyword": "welcome",
+    "description": "to welcome someone is to happily invite them in and make them feel comfortable and as if they belong"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Good friends help us to feel happy."
+   },
+   {
+    "keyLearningPoint": "People without good friends can feel lonely."
+   },
+   {
+    "keyLearningPoint": "We can help to stop people from being lonely by making everyone feel welcome."
+   },
+   {
+    "keyLearningPoint": "It’s important to include everyone, including people who are different to us."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Being alone means we are lonely.",
+    "response": "Not everyone who is on their own, or who spends time on their own, is lonely. Having time alone is an important part of life. People often need time to themselves to think about things or to do things by themselves."
+   }
+  ],
+  "pupilLessonOutcome": "I can make other people feel welcome and included.",
+  "teacherTips": [
+   {
+    "teacherTip": "You should speak to the anti-bullying or pastoral lead in your setting before delivering this lesson."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words with the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "different"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "not the same as something else"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "kindness"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being nice, caring and thinking about how others feel"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "support"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to provide help and encouragement to others"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "trust"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the belief that someone is reliable and honest"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What does it mean to listen to someone?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to talk over someone when they are saying something",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to hear and try to understand what someone is saying",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to ignore someone when they talk to us",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Friends never argue.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Friends do not always agree.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Friends always disagree with each other.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Friends can argue from time to time.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What can we do if someone is unkind to a friend?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "listen to our friend",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignore our friend",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "shout at the person who has been unkind",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What is culture?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "something that we can do",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "thoughts about something",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the way of life for a group of people, including foods and language",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "treating others kindly and valuing their feelings, ideas and boundaries",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "A good friend {{}} if we say no.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "stops"
+     },
+     {
+      "type": "text",
+      "content": "listens"
+     },
+     {
+      "type": "text",
+      "content": "respects"
+     },
+     {
+      "type": "text",
+      "content": "understands"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words with their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "friend"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone who cares for you, helps you and makes you feel happy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "include"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to invite or welcome someone or something into a group or situation"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "welcome"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to happily invite someone in and make them feel comfortable"
+      }
+     }
+    ]
+   },
+   {
+    "question": "People without good friends can feel ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "lonely"
+     },
+     {
+      "type": "text",
+      "content": "alone"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Being alone always means we are lonely.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Some people need time alone now and then.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We can't do anything to stop people feeling lonely.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We can include people in conversations to help them feel less lonely.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How might we be able to stop people from feeling lonely?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We can introduce ourselves to them.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We can leave people out of our games.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We can invite them to be part of our games.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We can ignore them until they talk to us first.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We can be kind to everyone so that they feel welcome.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which statements are false?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Good friends help us to feel happy.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Good friends always make us feel sad.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It’s important to include everyone, including people who are different to us.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We should not include people who are different to us.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which examples are good ways to make someone new feel welcome?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "\"Hi my name is... what is your name?\"",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "\"Would you like to join in our football game?\"",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "\"I like your glasses, they look cool.\"",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "\"Who are you? We don't like new people joining our class.\"",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "\"Go away. I've got enough friends, I don't need anymore.\"",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

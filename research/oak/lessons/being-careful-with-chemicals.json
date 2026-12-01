@@ -1,0 +1,97 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "risky-substances-how-do-i-stay-safe-at-home",
+ "unitTitle": "Risky substances: How do I stay safe at home?",
+ "slug": "being-careful-with-chemicals",
+ "title": "Being careful with chemicals",
+ "summary": {
+  "lessonTitle": "Being careful with chemicals",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/being-careful-with-chemicals",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/being-careful-with-chemicals",
+  "units": [
+   {
+    "unitSlug": "risky-substances-how-do-i-stay-safe-at-home",
+    "unitTitle": "Risky substances: How do I stay safe at home?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "chemical",
+    "description": "a substance that can change things that it touches"
+   },
+   {
+    "keyword": "battery",
+    "description": "something we put in electronic things to make them work"
+   },
+   {
+    "keyword": "poisonous",
+    "description": "a chemical that can make us very ill if we swallow it or put it on our skin"
+   },
+   {
+    "keyword": "damage",
+    "description": "something that causes damage can hurt or injure us"
+   },
+   {
+    "keyword": "dangerous",
+    "description": "something that can cause us harm"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Some chemicals are poisonous."
+   },
+   {
+    "keyLearningPoint": "Some chemicals damage our skin if we touch them."
+   },
+   {
+    "keyLearningPoint": "Some chemicals can damage our eyes."
+   },
+   {
+    "keyLearningPoint": "Matches can start fires that can be very dangerous."
+   },
+   {
+    "keyLearningPoint": "Batteries are very dangerous and should not be swallowed."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "I can make potions with chemicals.",
+    "response": "Although it can be fun to pretend to make magic potions, doing so with real chemicals could be extremely dangerous."
+   }
+  ],
+  "pupilLessonOutcome": "I can identify dangerous chemicals and items in the home.",
+  "teacherTips": [
+   {
+    "teacherTip": "Use examples from inside your classroom to show everyday examples of chemicals, such as the whiteboard cleaning spray or the battery in the remote control."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of upsetting content",
+    "contentGuidanceDescription": "Depiction of scary, confusing or unsettling events or characters placed in danger, including creation of a scary atmosphere through the use of music and sound."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

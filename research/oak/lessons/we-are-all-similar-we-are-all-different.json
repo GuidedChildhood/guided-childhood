@@ -1,0 +1,71 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "healthy-relationships-are-all-friends-the-same",
+ "unitTitle": "Healthy relationships: Are all friends the same?",
+ "slug": "we-are-all-similar-we-are-all-different",
+ "title": "We are all similar, we are all different",
+ "summary": {
+  "lessonTitle": "We are all similar, we are all different",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/we-are-all-similar-we-are-all-different",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/we-are-all-similar-we-are-all-different",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-are-all-friends-the-same",
+    "unitTitle": "Healthy relationships: Are all friends the same?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "different",
+    "description": "not the same as something else"
+   },
+   {
+    "keyword": "similar",
+    "description": "being almost, but not exactly, the same as something else"
+   },
+   {
+    "keyword": "unique",
+    "description": "being one of a kind or different from others"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Everyone has many things in common; humans are more similar than different."
+   },
+   {
+    "keyLearningPoint": "However, we are still all unique and being different is not a bad thing."
+   },
+   {
+    "keyLearningPoint": "It is never ok to treat someone unfairly because they are different to us."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "People who are different are nothing like me.",
+    "response": "It can be easy to focus on the differences between us. However, all humans have many things in common. Even people who seem to be opposite to us, can have very similar experiences of the world."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe similarities and differences between myself and other people.",
+  "teacherTips": [
+   {
+    "teacherTip": "Refer to characters in books and famous people to point out that many of the people we admire are different to us, but can still be similar and inspirational."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

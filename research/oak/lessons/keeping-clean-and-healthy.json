@@ -1,0 +1,361 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "staying-safe-and-healthy-how-can-i-keep-clean",
+ "unitTitle": "Staying safe and healthy: How can I take responsibility for my health?",
+ "slug": "keeping-clean-and-healthy",
+ "title": "Keeping clean and healthy",
+ "summary": {
+  "lessonTitle": "Keeping clean and healthy",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/keeping-clean-and-healthy",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/keeping-clean-and-healthy",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-how-can-i-keep-clean",
+    "unitTitle": "Staying safe and healthy: How can I take responsibility for my health?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "germs",
+    "description": "tiny living things that can make us ill"
+   },
+   {
+    "keyword": "soap",
+    "description": "something we use to clean our body and kill germs"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Germs can spread easily and cause illness."
+   },
+   {
+    "keyLearningPoint": "Germs can spread through air, surfaces, some foods and dirty water."
+   },
+   {
+    "keyLearningPoint": "Washing our body and hands regularly with soap and warm water keeps us clean and kills germs."
+   },
+   {
+    "keyLearningPoint": "Cuts and grazes need to be cleaned and sometimes a plaster should be used."
+   },
+   {
+    "keyLearningPoint": "We need to brush our teeth twice a day for two minutes each time."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "If we cannot see germs, we are clean.",
+    "response": "Germs are so small that we cannot see them. Only soap or hand sanitiser can kill germs."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how germs are spread and how I can keep myself clean.",
+  "teacherTips": [
+   {
+    "teacherTip": "Play a game where glitter or sand represents germs so pupils can see how easy it is to spread germs around the room and their hands."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Depiction or discussion of household items that could pose a risk."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "To stay healthy, we should try to eat a {{}} diet.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "balanced"
+     }
+    ]
+   },
+   {
+    "question": "Which of these are types of exercise?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "watching TV",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "going for a walk",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "running around in the garden",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "playing computer games",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "doing PE at school",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Decide if the following snacks are 'healthy' or 'less healthy' choices.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "carrot sticks"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "healthy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "a pack of raisins"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "healthy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "a packet of crisps"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "less healthy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "a chocolate bar"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "less healthy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "a small bowl of plain popcorn"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "healthy"
+      }
+     }
+    ]
+   },
+   {
+    "question": "To keep clean, we should {{}} our hands and bodies regularly.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "wash"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following can be dangerous?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "taking medicines a doctor has told us to",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "taking the wrong medicine",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "taking too much medicine from what we have been told to take",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What should you do if you find medicine at home?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "try some",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "give some to your pet",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell your younger sibling",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Germs are tiny living things that can only be seen under a ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "microwave",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "microscope",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "microphone",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "True or false? Germs can spread illnesses.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "true",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "false",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "When we wash our hands, we should wash them for at least {{}} seconds.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "20"
+     },
+     {
+      "type": "text",
+      "content": "twenty"
+     }
+    ]
+   },
+   {
+    "question": "Match the following statements to complete the sentences correctly.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "We must always wash our hands"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "after we go to the toilet and before we eat."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "We should wash our bodies regularly"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "and wear clean underwear each day."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "If we get a cut or graze on our skin"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "it should be cleaned before putting a plaster on."
+      }
+     }
+    ]
+   },
+   {
+    "question": "To keep our teeth clean, how many times should we brush our teeth?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "once a day",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "never",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "twice a day",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "twice a week",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which word means something we use to clean our body and kill germs?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "soap"
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -14,11 +14,21 @@ import { useRouter } from 'next/navigation'
 //
 // Once linked it shows the school's name and whether family access is on, and
 // never offers a second school (the account keeps the first, as the link does).
+//
+// TUCKED AWAY (Justin, 30 November 2026): "let's not show this to all sign ups,
+// as I don't want normal users to see a school fee service". A family whose
+// school pays almost always arrives through the school's link and is linked at
+// sign up, so the box only ever has to catch the few who came through the front
+// door with a letter in hand. For everyone else a whole card asking "does your
+// school pay?" reads as a pitch for a service they have never heard of. So it
+// is one quiet line, "Got a code from your school's letter?", that opens the
+// box on a tap. A linked family still sees their school's name, as before.
 
 type Mine = { linked: string | null; pass: boolean }
 
 export default function SchoolCodeBox({ compact = false }: { compact?: boolean }) {
   const router = useRouter()
+  const [open, setOpen] = useState(false)
   const [mine, setMine] = useState<Mine | null>(null)
   const [code, setCode] = useState('')
   const [busy, setBusy] = useState(false)
@@ -72,10 +82,24 @@ export default function SchoolCodeBox({ compact = false }: { compact?: boolean }
     )
   }
 
+  if (!open) {
+    return (
+      <p style={{ textAlign: 'center', margin: '0 0 20px' }} data-school-code>
+        <button type="button" onClick={() => setOpen(true)} style={{
+          background: 'none', border: 0, padding: '12px 8px', minHeight: 44, cursor: 'pointer',
+          fontFamily: 'var(--font-body)', fontSize: 'var(--text-base)', fontWeight: 600,
+          color: 'var(--ink-soft)', textDecoration: 'underline', textUnderlineOffset: 3,
+        }}>
+          Got a code from your school&rsquo;s letter?
+        </button>
+      </p>
+    )
+  }
+
   return (
     <form onSubmit={save} style={card} data-school-code>
       <label htmlFor="school-code" style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-md)', color: 'var(--ink)' }}>
-        Does your school pay for Guided Childhood?
+        Add your school&rsquo;s code
       </label>
       <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.5, margin: '4px 0 10px' }}>
         Type the code from the school&rsquo;s letter, or paste its link. If your school pays, lessons, homework help and the star chart are free for your family.
@@ -83,6 +107,7 @@ export default function SchoolCodeBox({ compact = false }: { compact?: boolean }
       <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
         <input
           id="school-code"
+          autoFocus
           value={code}
           onChange={e => setCode(e.target.value)}
           placeholder="st-marys-primary"

@@ -1,0 +1,78 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "staying-safe-and-healthy-how-do-i-maintain-physical-health",
+ "unitTitle": "Staying safe and healthy: How do I maintain physical health?",
+ "slug": "feeling-unwell",
+ "title": "Feeling unwell",
+ "summary": {
+  "lessonTitle": "Feeling unwell",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/feeling-unwell",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/feeling-unwell",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-how-do-i-maintain-physical-health",
+    "unitTitle": "Staying safe and healthy: How do I maintain physical health?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "symptom",
+    "description": "a physical or mental feature that indicates a condition or disease"
+   },
+   {
+    "keyword": "self-care",
+    "description": "the practice of taking action to preserve or improve a person's own health"
+   },
+   {
+    "keyword": "hydration",
+    "description": "maintaining an adequate amount of water in the body to support its functions"
+   },
+   {
+    "keyword": "persistent",
+    "description": "continuing to exist or endure over a prolonged period"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Some of the signs of being unwell include physical symptoms like fever, cough and fatigue."
+   },
+   {
+    "keyLearningPoint": "We can use self-care techniques to treat minor illnesses."
+   },
+   {
+    "keyLearningPoint": "Self-care techniques include rest, hydration and over-the-counter medicines."
+   },
+   {
+    "keyLearningPoint": "We should seek advice from a medical professional if symptoms persist or worsen."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Self-diagnosis through internet searches is reliable.",
+    "response": "Internet searches can provide incorrect information. It's better to consult a healthcare professional."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how to treat minor illnesses myself and when it is important to seek further support.",
+  "teacherTips": [
+   {
+    "teacherTip": "Showing how to navigate and get information from the NHS website could be helpful here."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

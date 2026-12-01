@@ -1,0 +1,357 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "communities-what-does-it-mean-to-be-british",
+ "unitTitle": "Communities: What does it mean to be British?",
+ "slug": "fundamental-british-values",
+ "title": "Fundamental British values",
+ "summary": {
+  "lessonTitle": "Fundamental British values",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/fundamental-british-values",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/fundamental-british-values",
+  "units": [
+   {
+    "unitSlug": "communities-what-does-it-mean-to-be-british",
+    "unitTitle": "Communities: What does it mean to be British?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "value",
+    "description": "in this context, something we think is important and should guide how we behave"
+   },
+   {
+    "keyword": "fundamental",
+    "description": "something very important and basic, like the foundation of something"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "British values are shared ideas that guide our society."
+   },
+   {
+    "keyLearningPoint": "They include democracy, rule of law, indvidual liberty, and mutual respect and tolerance."
+   },
+   {
+    "keyLearningPoint": "These ideas have been important in Britain for hundreds of years."
+   },
+   {
+    "keyLearningPoint": "Values help communities work fairly and safely."
+   },
+   {
+    "keyLearningPoint": "Everyone in Britain benefits from these values."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "All the fundamental values were originally British ideas.",
+    "response": "These values were not created in Britain, they are found in many places but are very important in Britain."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain what fundamental British values are and why they are important.",
+  "teacherTips": [
+   {
+    "teacherTip": "Consider using playground scenarios to show how values work daily. You can also adapt the examples of how the values work in schools and classrooms to fit your educational setting."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What word means to have a different opinion from someone else?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "disagree"
+     },
+     {
+      "type": "text",
+      "content": "disagreement"
+     }
+    ]
+   },
+   {
+    "question": "What does it mean when people vote to choose something together?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "everyone gets angry",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "everyone gets what they want",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "people choose what most people want",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the teacher decides everything",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "At school, we have {{}} that everyone must follow to keep us safe.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "rules"
+     },
+     {
+      "type": "text",
+      "content": "rule"
+     }
+    ]
+   },
+   {
+    "question": "Match the feeling words to what they mean.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "calm"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feeling peaceful and relaxed"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "frustrated"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feeling a bit annoyed when things don't go your way"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "respectful"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being kind and polite to others"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What should you do first when you disagree with a friend about which game to play?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "never talk to them again",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "listen to what they want to do",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "shout at them loudly",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell the teacher immediately",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why do communities need people to follow the same basic rules?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "so everyone can do whatever they want",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "so adults can have more power",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "so children don't have any fun",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "so things work fairly and safely for everyone",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "What word means very important and basic, like the foundation of something?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "fundamental"
+     }
+    ]
+   },
+   {
+    "question": "Which of these are the four fundamental British values?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "happy, sad, angry, excited",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "red, blue, green, yellow",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "democracy, rule of law, liberty, mutual respect and tolerance",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "running, jumping, skipping, walking",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the words to their meanings.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "British values"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "shared ideas that guide our society"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "value"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something we think is important and guides our behaviour"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "society"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "all the people who live and work together in our country"
+      }
+     }
+    ]
+   },
+   {
+    "question": "British values help communities work fairly and {{}} for everyone.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "safely"
+     }
+    ]
+   },
+   {
+    "question": "Match the British value to where the idea comes from.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Magna Carta"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "rule of law"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "more people were allowed to vote"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "democracy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Human Rights Act"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "mutual respect and tolerance"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Where do values come from?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "only from Britain",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only from other countries",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "from many places around the world",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "from one special person",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,447 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "power-in-relationships-how-do-i-get-help-if-i-dont-feel-safe",
+ "unitTitle": "Power in relationships: How do I get help if I don't feel safe?",
+ "slug": "understanding-peer-pressure",
+ "title": "Understanding peer pressure",
+ "summary": {
+  "lessonTitle": "Understanding peer pressure",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/understanding-peer-pressure",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/understanding-peer-pressure",
+  "units": [
+   {
+    "unitSlug": "power-in-relationships-how-do-i-get-help-if-i-dont-feel-safe",
+    "unitTitle": "Power in relationships: How do I get help if I don't feel safe?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "motivation",
+    "description": "the reason why someone does something"
+   },
+   {
+    "keyword": "popular",
+    "description": "how liked or admired someone is"
+   },
+   {
+    "keyword": "peer pressure",
+    "description": "when someone tries to persuade or force someone else to do something"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We all have different motivations."
+   },
+   {
+    "keyLearningPoint": "Many of us would like to be popular among our friends, which can make it difficult it we experience peer pressure."
+   },
+   {
+    "keyLearningPoint": "We sometimes want to please our friends, even when it makes us feel uncomfortable or unsafe."
+   },
+   {
+    "keyLearningPoint": "It can be hard to say 'no' to friends, particularly for young people."
+   },
+   {
+    "keyLearningPoint": "Trusted adults can help with issues around peer pressure and we can practise saying 'no' firmly and clearly."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Being popular is more important than being safe.",
+    "response": "Whilst it can feel good to be popular, our safety and feeling comfortable is more important. Good friends will never pressure us to do something unsafe."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain why peer pressure is so powerful and describe ways we can say 'no' to our friends.",
+  "teacherTips": [
+   {
+    "teacherTip": "Friendship issues are often contextual, so make sure that you include scenarios and examples of peer pressure that are most relevant to your setting."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words with their correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "rules"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "expectations to follow that can keep us safe"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "uncomfortable"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feeling anxious, worried or unable to relax"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "boundary"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an imaginary line separating what we will and won't allow"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "unacceptable"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "doing or saying something that is not ok"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Someone we know offline who makes us feel safe and can help us is called a trusted ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "adult"
+     }
+    ]
+   },
+   {
+    "question": "What is a red flag?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a sign that a friendship is healthy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a sign that a friendship is unhealthy",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a sign that a friendship is online",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a sign that we should stay friends",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Good friends accept and celebrate each other.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We need to listen to friends to maintain a friendship.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "A real friendship can never be damaged.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "To repair friendships, we need to prove why our friend is wrong.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Laura wants a hug, but her friend Aisha does not like hugs. What could Laura do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "find someone else who likes hugs and hug them",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "cross Aisha's boundary and hug her",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "ask Aisha for a high-five instead",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "get angry with Aisha and shout at her",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Getting permission to touch someone is called getting ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "respect",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "consent",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "affection",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "emotion",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words with their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "motivation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the reason why someone does something"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "popular"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "how liked or admired someone is"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "peer pressure"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when someone tries to persuade or force someone else to do something"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Being popular is more important than being safe.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Our safety and feeling comfortable is more important than being popular.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Good friends will pressure us to do something unsafe.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It is typical to want to be popular among our friends.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "It can be hard to say no to friends, particularly for {{}} people.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "young"
+     },
+     {
+      "type": "text",
+      "content": "younger"
+     }
+    ]
+   },
+   {
+    "question": "What can we do if we are experiencing peer pressure?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "give in to the peer pressure",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "peer pressure someone else",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "say 'no' firmly and clearly",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "walk away from the situation",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match the start of each sentence with how it should end.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "We might want to please our friends ..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "even when it makes us uncomfortable."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Being popular can mean ..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being thought of as ‘cool’ or ‘fun’."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "We can say ‘no’ to our friends at ..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "any time, but especially if we feel unsafe."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "People who peer pressure us ..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "might make things sound safer than they really are."
+      }
+     }
+    ]
+   },
+   {
+    "question": "Match the motivation to the example.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "money"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "choosing a job that pays well even if we don't like it"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "power"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "choosing to become a team captain in PE"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "popularity"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "learning jokes because we enjoy making our friends laugh"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "learning"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "choosing to read books about interesting topics in our free time"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

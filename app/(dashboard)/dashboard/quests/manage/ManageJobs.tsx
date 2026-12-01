@@ -383,7 +383,7 @@ export default function ManageJobs({
   }
 
   const TABS: { key: TabKey; label: string; count: number; alert: boolean }[] = [
-    { key: 'add', label: 'Add a job', count: 0, alert: false },
+    { key: 'add', label: 'One off job', count: 0, alert: false },
     { key: 'agree', label: 'Waiting for you', count: agreeCount, alert: true },
     { key: 'theirs', label: `Waiting for ${name === 'your child' ? 'them' : name}`, count: mine.length, alert: false },
   ]

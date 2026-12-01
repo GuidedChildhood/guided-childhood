@@ -1,0 +1,433 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "healthy-relationships-how-can-we-have-healthy-boundaries",
+ "unitTitle": "Healthy relationships: How can we have healthy boundaries?",
+ "slug": "respecting-boundaries-in-friendships",
+ "title": "Respecting boundaries in friendships",
+ "summary": {
+  "lessonTitle": "Respecting boundaries in friendships",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/respecting-boundaries-in-friendships",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/respecting-boundaries-in-friendships",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-how-can-we-have-healthy-boundaries",
+    "unitTitle": "Healthy relationships: How can we have healthy boundaries?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "personal",
+    "description": "in this context, something to do with ourselves"
+   },
+   {
+    "keyword": "boundary",
+    "description": "an imaginary line separating what we will and won't allow"
+   },
+   {
+    "keyword": "maintain",
+    "description": "in this context, putting in effort to keep a relationship healthy and working"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We all have personal boundaries."
+   },
+   {
+    "keyLearningPoint": "We should respect other people's boundaries."
+   },
+   {
+    "keyLearningPoint": "In healthy friendships, we should feel free to state our boundaries."
+   },
+   {
+    "keyLearningPoint": "We should expect other people to respect our boundaries."
+   },
+   {
+    "keyLearningPoint": "We should support our friends to maintain their boundaries."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "People who maintain their boundaries are overly sensitive or lack a sense of humour.",
+    "response": "Everyone has personal boundaries, whether they are aware of them or not, and these boundaries vary from person to person. All boundaries are valid and should be respected equally."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how to respect personal boundaries.",
+  "teacherTips": [
+   {
+    "teacherTip": "Use relatable role-play scenarios to help pupils recognise and respect personal boundaries."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words with their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "equality"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating everyone the same and giving them the same opportunities"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "discriminate"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to treat a person unfairly because of their characteristics"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "trait"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a particular part of you"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Who should we ask for help around peer pressure?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a parent/carer",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the person pressuring us",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a trusted adult at school",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a younger sibling",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Our families should respect our boundaries.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Differences among friends are always a negative thing.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Sometimes we need to walk away from unhealthy friendships.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Unhealthy friendship traits are known as green flags.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the behaviour to whether it is a red flag or a green flag.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "respecting our boundaries"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "green flag"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "discriminating against us"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "red flag"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "celebrating differences"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "green flag"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "using kind words"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "green flag"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "putting us under pressure"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "red flag"
+      }
+     }
+    ]
+   },
+   {
+    "question": "There are nine protected {{}} under the Equality Act 2010.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "characteristics"
+     }
+    ]
+   },
+   {
+    "question": "We must always get {{}} before touching someone's body.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "consent"
+     },
+     {
+      "type": "text",
+      "content": "permission"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words with their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "personal"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "in this context, something to do with ourselves"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "boundary"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an imaginary line separating what we will and won't allow"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "maintain"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "in this context, putting in effort to keep a relationship healthy"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statements are false?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Only some people have boundaries.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We all have personal boundaries.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We should respect other people's boundaries.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "People who maintain their boundaries need to be less sensitive.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match the behaviour with whether it is part of a healthy or unhealthy friendship.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "feeling free to state our boundaries"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "healthy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "feeling bad for stating our boundaries"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "unhealthy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "supporting us in maintaining boundaries"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "healthy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "ignoring our boundaries"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "unhealthy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "respecting our boundaries"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "healthy"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Our personal boundaries aren’t able to control how other people {{}} towards us.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "behave"
+     },
+     {
+      "type": "text",
+      "content": "act"
+     },
+     {
+      "type": "text",
+      "content": "are"
+     }
+    ]
+   },
+   {
+    "question": "Which of these is an unhealthy personal boundary?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "\"I don't like hugs, but high fives are ok!\"",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "\"I won't have conversations with someone who talks over me.\"",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "\"If my friend is upset, they must tell me what's wrong.\"",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Who should we tell if someone is ignoring or trying to change our personal boundaries?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "our younger cousin",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "our imaginary friend",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "our pet hamster",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

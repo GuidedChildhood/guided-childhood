@@ -1,0 +1,441 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "mental-health-how-might-my-mental-health-change",
+ "unitTitle": "Mental health: How might my mental health change?",
+ "slug": "biological-influences-on-mental-health",
+ "title": "Biological influences on mental health",
+ "summary": {
+  "lessonTitle": "Biological influences on mental health",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/biological-influences-on-mental-health",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/biological-influences-on-mental-health",
+  "units": [
+   {
+    "unitSlug": "mental-health-how-might-my-mental-health-change",
+    "unitTitle": "Mental health: How might my mental health change?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "biological",
+    "description": "related to living things and life processes"
+   },
+   {
+    "keyword": "stigma",
+    "description": "being judged or treated unfairly just because of a particular characteristic, situation or condition, like having a mental health condition"
+   },
+   {
+    "keyword": "support",
+    "description": "the actions taken to help someone who is in a difficult or dangerous situation, such as providing care and seeking medical attention"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Puberty and menopause can affect mental health."
+   },
+   {
+    "keyLearningPoint": "Infertility and chronic illness can affect mental health for many members of a family unit."
+   },
+   {
+    "keyLearningPoint": "Postnatal depression can affect parents, and it can begin many months after giving birth."
+   },
+   {
+    "keyLearningPoint": "Looking after our bodies cannot always avoid periods of low mental health - this is no one's fault."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Mental health and physical health are not linked.",
+    "response": "Mental health and physical health are closely linked. When our body feels strong, our mind tends to feel strong too."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe a range of physical health factors that may influence mental health.",
+  "teacherTips": [
+   {
+    "teacherTip": "This lesson touches upon many challenging scenarios, including postnatal depression and chronic illness. Ensure that you're aware as far as possible of any triggering circumstances amongst your pupils before delivering the lesson. Provide clear signposting to further support as needed."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Depiction or discussion of serious mental health issues including eating disorders, self-harm, suicide or attempted suicide, or the aftermath of such an event."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the following words to the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "mental health"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the health of our minds and emotions"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "empathy"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the ability to understand and share the feelings of another"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "treatment"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "professional help given to improve someone's physical or mental health"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Mental health is less important than physical health.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Regular exercise and a healthy diet can have a positive effect on mental health.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Mental health is more important than physical health.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Everyone has mental health.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Mental health is just as important as physical health.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Poor mental health can impact a person's ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "quality of life"
+     }
+    ]
+   },
+   {
+    "question": "Complete the following sentence starters with the correct ending.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Poor mental health impacts people and .."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "their family, friends and community."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Support and self-care ..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "can help to improve mental health."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "People with a mental health condition .."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "can live contented, meaningful lives with support and treatment."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "It's important to ..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "talk to a trusted adult if you're concerned about mental health."
+      }
+     }
+    ]
+   },
+   {
+    "question": "It is 'normal' for emotions to ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "fluctuate",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "remain constant",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only change occasionally",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only change in females",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Mental health concerns are never a person's fault.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Substance abuse decreases the risk of poor mental health.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Substance abuse increases the risk of poor mental health.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Mental health can influence the way in which we think, feel or behave.",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the following words to the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "biological"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "related to living things and life processes"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "stigma"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being judged because of a characteristic, situation or condition"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "support"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "actions taken to help someone in a difficult or dangerous situation"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Mental health and physical health are closely linked.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "When our mental health changes, our physical health remains unchanged.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "When our mental health changes, our physical health can be impacted.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Poor mental health can always be avoided.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following biological changes might lead to poor mental health?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "puberty",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "digestion",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "menopause",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "chronic illness",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match the following sentence starters to the correct endings.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Poor mental health can ..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "affect anyone, at any time."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Using carefully considered language ..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "can help to reduce the stigma around mental health."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "When we exercise, our ..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "body produces endorphins which boost mood."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "If our body feels strong, our ..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "mind is likely to feel strong too."
+      }
+     }
+    ]
+   },
+   {
+    "question": "{{}} and chronic illness can affect mental health for many members of a family unit.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Infertility"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are **false**?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Mental health concerns should be kept to ourselves.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Talking about poor mental health can break down barriers around mental health.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "There is no support available for poor mental health.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "If you're concerned about mental health, you should talk to a trusted adult.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "If you're not heard when you ask for support, you should keep quiet.",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

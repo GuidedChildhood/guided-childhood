@@ -1,0 +1,332 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "healthy-intimate-relationships-what-are-my-choices-in-pregnancy",
+ "unitTitle": "Healthy intimate relationships: What are my choices in pregnancy?",
+ "slug": "healthy-pregnancies",
+ "title": "Healthy pregnancies",
+ "summary": {
+  "lessonTitle": "Healthy pregnancies",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/healthy-pregnancies",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/healthy-pregnancies",
+  "units": [
+   {
+    "unitSlug": "healthy-intimate-relationships-what-are-my-choices-in-pregnancy",
+    "unitTitle": "Healthy intimate relationships: What are my choices in pregnancy?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "prenatal care",
+    "description": "medical and health care provided to a pregnant individual to ensure a healthy pregnancy"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "A balanced diet is critical for foetal development and maternal health during pregnancy."
+   },
+   {
+    "keyLearningPoint": "Regular, safe exercise can improve mood, energy and sleep for pregnant women."
+   },
+   {
+    "keyLearningPoint": "Prenatal care includes regular check-ups for monitoring the health of the mother and foetus."
+   },
+   {
+    "keyLearningPoint": "The importance of pelvic floor health."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "During pregnancy, an expectant mother should eat for two.",
+    "response": "Expectant mothers need a balanced diet, not double portions. Extra calories are only needed in later stages of pregnancy, and quality matters more than quantity."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the key elements of maintaining a healthy pregnancy.",
+  "teacherTips": [
+   {
+    "teacherTip": "You could work with your RSHE or careers lead to invite a midwife or health visitor in to speak to the class."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Smoking, vaping or alcohol use."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Drug, alcohol or substance abuse."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which term means a process of introducing sperm into a female's reproductive system by non-natural means?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "artificial insemination"
+     }
+    ]
+   },
+   {
+    "question": "An embryo transfer is the placement of an embryo into the {{}} to establish a pregnancy.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "uterus"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following happens last in the IVF process?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "embryo transfer",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "fertilisation",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "egg retrieval",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "ovarian stimulation",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are common considerations about assisted conception?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ovarian stimulation",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "parental rights",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "societal impact",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "egg retrieval",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What is the process by which an egg is fertilised by sperm outside the body?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "artificial insemination",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "in vitro fertilisation",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "embryo transfer",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is a true statement?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Assisted conception is only for older women.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Assisted conception is only for younger women.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Assisted conception is used for various reasons and is not limited by age.",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match each term to its correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "prenatal care"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "care during pregnancy to ensure the health of the mother and foetus"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "foetal development"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the process of the foetus growing and maturing in the womb"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "nutrients"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "substances in food that help the body grow and stay healthy"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these are key benefits of regular, safe exercise during pregnancy?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "it can improve the mother's mood, energy and sleep",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "it makes the foetus grow faster",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "it completely prevents morning sickness",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "it helps maintain the mother's fitness and strength",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Eating a {{}} diet during pregnancy is important for both the expectant mother's health and foetal development.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "balanced"
+     }
+    ]
+   },
+   {
+    "question": "Which of these nutrients is especially important for foetal development?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "iron",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "sugar",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "salt",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "During pregnancy, regular {{}} appointments help monitor both the mother's and the foetus' health.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "prenatal"
+     }
+    ]
+   },
+   {
+    "question": "If you are pregnant, you should avoid caffeine because ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "it can increase the risk of dehydration",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "it provides extra energy needed during pregnancy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "it makes the foetus grow faster",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "it can affect the foetus' development",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

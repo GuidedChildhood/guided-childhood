@@ -1,0 +1,440 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "healthy-relationships-how-can-we-have-healthy-boundaries",
+ "unitTitle": "Healthy relationships: How can we have healthy boundaries?",
+ "slug": "mapping-our-boundaries",
+ "title": "Mapping our boundaries",
+ "summary": {
+  "lessonTitle": "Mapping our boundaries",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/mapping-our-boundaries",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/mapping-our-boundaries",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-how-can-we-have-healthy-boundaries",
+    "unitTitle": "Healthy relationships: How can we have healthy boundaries?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "boundary",
+    "description": "an imaginary line separating what we will and won't allow"
+   },
+   {
+    "keyword": "physical",
+    "description": "relating to your body"
+   },
+   {
+    "keyword": "emotional",
+    "description": "relating to your feelings and thoughts"
+   },
+   {
+    "keyword": "personal",
+    "description": "in this context, something to do with ourselves"
+   },
+   {
+    "keyword": "affect",
+    "description": "when something has an influence on someone or something"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Boundaries might be physical, emotional, financial or online."
+   },
+   {
+    "keyLearningPoint": "We should know what our own personal boundaries are."
+   },
+   {
+    "keyLearningPoint": "Our boundaries are only about things that happen to us."
+   },
+   {
+    "keyLearningPoint": "Our boundaries should not be used to control other people, when their actions are not directly affecting us."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Everyone else should know my boundaries without me having to tell them.",
+    "response": "It is important to let other people know what we are and are not comfortable with. We have a responsibility to state our boundaries and other people have a responsibility to respect ours."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe what my personal boundaries are.",
+  "teacherTips": [
+   {
+    "teacherTip": "Use the context of your school and local safeguarding issues to create realistic and relevant scenarios for pupils to practise through roleplay and discussions."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "maintain"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "putting in effort to keep a relationship healthy and working"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "boundary"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an imaginary line separating what we will and won't allow"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "personal"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something to do with ourselves"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "equality"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating everyone the same and giving them the same opportunities"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What is peer pressure?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "liking someone for who they are",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "making someone feel like they belong and are welcome",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "persuading or forcing someone to do something they don’t want to do",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "an agreement where both people are happy",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "To repair friendships, we might need to admit fault and apologise.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It is never ok to walk away from a friendship.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Some friendships are unhealthy.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Maintaining friends is always easy.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the sentence with its missing word.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Friends should always use ... touch."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "kind"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Some people have more ... than others."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "power"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Friendships should feel ..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "safe"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "If we fee l.. .we should tell an adult."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "unsafe"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Friends should never {{}} based on the protected characteristics.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "discriminate"
+     }
+    ]
+   },
+   {
+    "question": "A {{}} is an agreement where both people are happy.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "compromise"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words with their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "boundary"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an imaginary line separating what we will and won't allow"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "physical"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "relating to your body"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emotional"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "relating to your feelings and thoughts"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "personal"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something to do with ourselves"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "affect"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when something has an influence on someone or something"
+      }
+     }
+    ]
+   },
+   {
+    "question": "'I won't lend money to people' is an example of a {{}} boundary.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "financial"
+     }
+    ]
+   },
+   {
+    "question": "Match the boundary with whether it is online, emotional or physical.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "not accepting strangers' friend requests"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "online"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "only hugging family"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "physical"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "needing time to calm down"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "emotional"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "needing personal space"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "physical"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Everyone else should know my boundaries without me having to tell them.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Only some people have boundaries.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "If we don't know what our boundaries, we don't have any.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Our boundaries should only be about things that happen to us.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Everyone has boundaries.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these are ways in which we can say 'no' respectfully?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "'No, leave me alone!'",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "'No, I don't feel comfortable doing that.'",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Ask a trusted adult for help.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "'I guess so, if you want to.'",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "It’s important to be kind but {{}} when we say ‘no’ to others.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "firm"
+     },
+     {
+      "type": "text",
+      "content": "clear"
+     }
+    ]
+   }
+  ]
+ }
+}

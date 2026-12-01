@@ -1,0 +1,54 @@
+name: DiGi model trial
+
+# The model trial from GitHub, using the repository's ANTHROPIC_API_KEY
+# secret, so it can run without a founder login on /dashboard/insights.
+# Same cases, same pipeline, same switch rule (trialVerdict) as the button.
+# It changes nothing: the switch stays DIGI_MODEL in Vercel, by hand, and
+# only on a SWITCH verdict. The table lands in the run summary.
+#
+# Runs on demand, every Monday after the safety MOT, and on any pull request
+# that changes DiGi's prompt, cases or the trial itself.
+
+on:
+  workflow_dispatch:
+    inputs:
+      candidate:
+        description: 'Model to trial against the live default (blank uses DIGI_MODEL_CANDIDATE)'
+        required: false
+        default: ''
+  schedule:
+    - cron: '17 7 * * 1'
+  pull_request:
+    paths:
+      - '.github/workflows/digi-model-trial.yml'
+      - 'scripts/digi-model-trial.ts'
+      - 'lib/digi/eval-cases.ts'
+      - 'lib/digi/evals.ts'
+      - 'lib/digi/system.ts'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: digi-model-trial-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  trial:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - name: Run the trial
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CANDIDATE: ${{ github.event.inputs.candidate }}
+        run: |
+          set -o pipefail
+          npm run -s digi-model-trial -- $CANDIDATE | tee trial.md
+          cat trial.md >> "$GITHUB_STEP_SUMMARY"

@@ -1,0 +1,67 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "mental-health-how-can-i-support-my-mental-health",
+ "unitTitle": "Mental health: How can I support my mental health?",
+ "slug": "calming-and-relaxation-techniques",
+ "title": "Calming and relaxation techniques",
+ "summary": {
+  "lessonTitle": "Calming and relaxation techniques",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/calming-and-relaxation-techniques",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/calming-and-relaxation-techniques",
+  "units": [
+   {
+    "unitSlug": "mental-health-how-can-i-support-my-mental-health",
+    "unitTitle": "Mental health: How can I support my mental health?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "stressed",
+    "description": "feeling overwhelmed, anxious or pressured when facing difficult or challenging situations"
+   },
+   {
+    "keyword": "calming",
+    "description": "to reduce feelings of anxiety or worry"
+   },
+   {
+    "keyword": "relaxation",
+    "description": "an activity that helps someone feel calm"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Most of us will get stressed about things at some point in our lives."
+   },
+   {
+    "keyLearningPoint": "Getting stressed too often or for a prolonged period of time can have a negative effect on our wellbeing."
+   },
+   {
+    "keyLearningPoint": "Feeling stressed can impact our emotional health, physical health and our behaviour."
+   },
+   {
+    "keyLearningPoint": "Breathing exercises, visualisation and grounding techniques can reduce the physical signs of stress."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Stress is always unhelpful.",
+    "response": "Although getting stressed too often or prolonged stress can impact our wellbeing, some people thrive on a little stress as it can help them to perform better."
+   }
+  ],
+  "pupilLessonOutcome": "I can evaluate different calming and relaxation techniques to know which ones will work for me.",
+  "teacherTips": [
+   {
+    "teacherTip": "Model and practise a range of mindfulness techniques together. Pupils can then evaluate and feedback as to the effectiveness."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

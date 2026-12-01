@@ -1,0 +1,404 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "healthy-relationships-do-all-families-look-the-same",
+ "unitTitle": "Healthy relationships: Do all families look the same?",
+ "slug": "celebrating-difference-in-our-community",
+ "title": "Celebrating difference in our community",
+ "summary": {
+  "lessonTitle": "Celebrating difference in our community",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/celebrating-difference-in-our-community",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/celebrating-difference-in-our-community",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-do-all-families-look-the-same",
+    "unitTitle": "Healthy relationships: Do all families look the same?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "unique",
+    "description": "being one of a kind or different from others"
+   },
+   {
+    "keyword": "feature",
+    "description": "something important or interesting about someone"
+   },
+   {
+    "keyword": "religion",
+    "description": "believing in and worshipping a god or gods, often with special rules, stories and celebrations"
+   },
+   {
+    "keyword": "ethnicity",
+    "description": "the group you belong to with shared culture, language, history and traditions"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Families have many things that make them special."
+   },
+   {
+    "keyLearningPoint": "Each family is unique."
+   },
+   {
+    "keyLearningPoint": "Families have particular features, such as religion, ethnicity, make-up and size."
+   },
+   {
+    "keyLearningPoint": "We all belong to an ethnic group and culture, with some people belonging to more than one."
+   },
+   {
+    "keyLearningPoint": "Ethnicity and culture are important and should be respected."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "People put makeup on their face.",
+    "response": "It might be worth taking a moment to explain that 'family make-up' refers to a family's structure; a family is 'made up' of different people."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe many different types of family.",
+  "teacherTips": [
+   {
+    "teacherTip": "Let pupils decorate their identity sheet with a flag, symbol, drawing, or colours that represent their background, beliefs, or favourite traditions."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "carer"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone who helps people who can't fully take care of themselves"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "love"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a strong feeling of caring deeply about someone or something"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "relative"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a person in your family"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What makes a healthy family?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "treating each other kindly",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "being disrespectful to each other",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "making each other feel safe and secure",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "making each other feel worried",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Families have {{}} to make things kind and fair.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "rules"
+     },
+     {
+      "type": "text",
+      "content": "boundaries"
+     }
+    ]
+   },
+   {
+    "question": "How can we help our families?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by listening to instructions",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by leaving a mess around the home",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by ignoring instructions",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by doing simple chores such as making our bed or laying the table",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Who can provide children with things that they need?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a television",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "parents and carers",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a fridge",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "younger siblings",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We should ask our family for help if we feel worried or scared.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We should keep our feelings to ourselves.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We should never help our family around the home as we're too young.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We can speak to adults at school if we are worried about our family.",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "unique"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being one of a kind or different from others"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "feature"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something important or interesting about someone"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "religion"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "believing in and worshipping a god or gods"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "ethnicity"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the group you belong to with shared culture, language and history"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What makes a family unique?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "their size and shape",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "how many clothes they have",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "their religion and ethnicity",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "how many friends they have",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements are false?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Some families have a mum and a dad.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Some families have one dad.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "All families have a mum and a dad.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "All families have two children.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Some families have two mums.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Every ethnicity and culture is important and should be {{}}.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "respected"
+     },
+     {
+      "type": "text",
+      "content": "valued"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Everyone belongs to an ethnic group, and some can belong to more than one.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Only some people belong to an ethnic group.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Every school is made up of different ethnicities and cultures.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Only some schools are made up of different ethnicities and cultures.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What does family make-up mean?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "when everyone in a family puts makeup on their faces",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "when everyone in a family goes to buy makeup together",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "what type of structure a family has",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

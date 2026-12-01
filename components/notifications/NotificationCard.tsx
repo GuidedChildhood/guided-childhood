@@ -16,7 +16,7 @@ import type { Notification } from '@/lib/notifications/collect'
 
 const KIND_LABEL: Record<Notification['kind'], string> = {
   approve: 'Approve', ask: 'A request', digi: 'DiGi', school: 'School', device: 'Device time',
-  screen: 'Screen time ask', win: 'A win',
+  screen: 'Screen time ask', win: 'A win', tell: 'Your child told you',
 }
 
 function ctaLabel(n: Notification): string {
@@ -24,8 +24,22 @@ function ctaLabel(n: Notification): string {
   if (n.kind === 'ask') return 'See the request'
   if (n.kind === 'device' || n.kind === 'screen') return 'See the timer'
   if (n.kind === 'win') return 'Send a well done'
+  if (n.kind === 'tell') return 'What to say'
+  if (n.kind === 'digi' && n.cta) return n.cta
   if (n.kind === 'digi') return n.href.includes('/printables') ? 'Open Printables' : n.href.includes('/lessons') ? 'Open Lessons' : 'Talk it through'
   return 'Open'
+}
+
+/** A child's Tell my grown up, opened by the parent. Best effort, keepalive so
+ *  it lands as the page navigates to DiGi. */
+export function markToldSeen(notificationId: string) {
+  try {
+    fetch('/api/notifications/told', {
+      method: 'PATCH', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ id: notificationId.replace(/^tell-/, '') }), keepalive: true,
+    }).catch(() => {})
+    notifsChanged()
+  } catch { /* the link still opens */ }
 }
 
 function notifsChanged() {
@@ -57,11 +71,47 @@ function CardShell({ n, children }: { n: Notification; children: React.ReactNode
           </span>
         </span>
       </div>
-      <p style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.62, margin: '0 0 14px' }}>
-        {n.body}
-      </p>
+      <Teaser text={n.body} />
       {children}
     </>
+  )
+}
+
+// A teaser, not the whole thing (Justin, 30 November 2026: "the alert should
+// be shrunk to expand to see all text otherwise too much"). A DiGi news card
+// carried fourteen lines, so one alert filled the phone. Mobbin agrees across
+// Slack, Reddit, Expedia and Luma: two lines of body, then a tap for the rest.
+// Short bodies (a school reminder, "a timer is running") show whole and get no
+// toggle, because a "Read more" that reveals nothing is a broken promise.
+const TEASER_CHARS = 110
+
+function Teaser({ text }: { text: string }) {
+  const [open, setOpen] = useState(false)
+  const long = text.length > TEASER_CHARS
+  const toggle = (e: React.MouseEvent) => {
+    // The card is a link; reading more must not open it.
+    e.preventDefault()
+    e.stopPropagation()
+    setOpen(o => !o)
+  }
+  return (
+    <div style={{ margin: '0 0 14px' }}>
+      <p style={{
+        fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.55, margin: 0, whiteSpace: 'pre-line',
+        ...(long && !open ? { display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical' as const, overflow: 'hidden' } : {}),
+      }}>
+        {text}
+      </p>
+      {long && (
+        <button onClick={toggle} aria-expanded={open} style={{
+          background: 'none', border: 'none', padding: '6px 0', minHeight: 44, cursor: 'pointer',
+          fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)',
+          textDecoration: 'underline', textUnderlineOffset: 3,
+        }}>
+          {open ? 'Show less' : 'Read more'}
+        </button>
+      )}
+    </div>
   )
 }
 
@@ -220,6 +270,9 @@ export default function NotificationCard({ n }: { n: Notification }) {
   // acted as it opens, so it clears from the bell.
   const isDigi = n.kind === 'digi'
   const onClick = () => {
+    // Ask before you tap: opening it is the parent seeing it, so it leaves
+    // Home and the bell (DiGi feature F).
+    if (n.kind === 'tell') { markToldSeen(n.id); return }
     if (!isDigi) return
     const id = n.id.replace(/^digi-/, '')
     try {

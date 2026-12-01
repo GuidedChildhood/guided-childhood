@@ -238,6 +238,12 @@ check('now it is READY FOR JUSTIN', P.readyForApproval(ID).verdict === 'PASS' &&
   check('a voice review is stored', P.recordVoiceReview(ID, { verdict: 'PASS', notes: 'TEST. Guard pass, meter near his baseline, nothing changed, read aloud pass.' }).verdict === 'PASS')
   check('once cleared, the post may become a draft and, under the standing permission, be scheduled', entry().draftCreationPermission === true && entry().schedulingPermission === true)
   check('automatic publishing stays off', entry().automaticPublishingPermission === false)
+  {
+    const queue = JSON.parse(readFileSync('content/research-register/completion-queue.json', 'utf8')).items
+    const reserve = new Set(queue.filter((i) => i.state === 'RESERVE').map((i) => i.gdc))
+    const leaked = M.buildPostManifest().posts.filter((p) => reserve.has(p.gdcNumber) && (p.draftCreationPermission || p.schedulingPermission))
+    check('a post held in reserve is never draftable or schedulable, however complete', leaked.length === 0, leaked.map((p) => p.gdcNumber).join(', '))
+  }
   check('the manifest version is stable for the same content', M.buildPostManifest().version === M.buildPostManifest().version)
 }
 

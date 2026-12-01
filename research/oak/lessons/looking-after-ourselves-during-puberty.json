@@ -1,0 +1,83 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "our-changing-bodies-how-will-my-body-change-through-puberty",
+ "unitTitle": "Our changing bodies: How will my body change through puberty?",
+ "slug": "looking-after-ourselves-during-puberty",
+ "title": "Looking after ourselves during puberty",
+ "summary": {
+  "lessonTitle": "Looking after ourselves during puberty",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/looking-after-ourselves-during-puberty",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/looking-after-ourselves-during-puberty",
+  "units": [
+   {
+    "unitSlug": "our-changing-bodies-how-will-my-body-change-through-puberty",
+    "unitTitle": "Our changing bodies: How will my body change through puberty?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "puberty",
+    "description": "the process of changing from a child's body to an adult's; it usually starts between the ages of 8-14"
+   },
+   {
+    "keyword": "genitals",
+    "description": "external organs involved in reproduction such as vulva, uterus, clitoris, vagina, ovaries, penis, testicles"
+   },
+   {
+    "keyword": "acne",
+    "description": "when your skin gets spots or pimples because of blocked pores, often during puberty"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "During puberty, bodies change shape, genitals enlarge, body hair grows, voices change, sweat glands become more active."
+   },
+   {
+    "keyLearningPoint": "Using deodorant or antipersperant and changing clothes regularly are important for good hygiene."
+   },
+   {
+    "keyLearningPoint": "Spots and acne are common during puberty and are caused by changing hormones."
+   },
+   {
+    "keyLearningPoint": "A person should regularly wash their genitals."
+   },
+   {
+    "keyLearningPoint": "Body hair, including hair around a person's genitals, is a part of puberty."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "A person going through puberty should not need the support of others.",
+    "response": "During puberty, support is important. A trusted adult or medical professional can help with questions, worries and changes, so no one has to go through it alone."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how to look after myself during puberty.",
+  "teacherTips": [
+   {
+    "teacherTip": "You might want to check if your school is able to provide soap, antiperspirant/deodorants or period products for pupils who might not have access to them."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

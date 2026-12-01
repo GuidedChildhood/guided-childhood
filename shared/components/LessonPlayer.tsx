@@ -19,6 +19,8 @@ import { ROSENSHINE_LABELS, PHASE_LABELS, PHASE_ORDER, kidEyebrow, kidMinutesLef
 import type { CurriculumBadges } from '../curriculum-badges'
 import { slideNamesTheLead, leadLine, type YourSchool } from '../schools-your-school'
 import Interactive from './interactives'
+import EvidenceMedia from './EvidenceMedia'
+import FriendVoice from './FriendVoice'
 import { optionOrder } from '../option-order'
 
 // The cinematic player, v3. One player build lifts every lesson at once
@@ -733,8 +735,13 @@ function ScenarioBlock({ slide, projector }: { slide: ScenarioSlide; projector?:
   // under it is decided by POST_CSS from the actual viewport width, not from
   // here. An emoji standing in for a photo stays stacked everywhere it always
   // was, and the phone player is untouched.
-  const wallPost = !!(projector && slide.picture)
-  const photo = slide.picture
+  // Real evidence (a clip or a picture) takes the photo's place, and sits
+  // beside the text on a wall the same way. A voice note sits under the text.
+  const visual = slide.media && slide.media.kind !== 'audio' ? slide.media : null
+  const wallPost = !!(projector && (slide.picture || visual))
+  const photo = visual
+    ? <EvidenceMedia media={visual} projector={projector} />
+    : slide.picture
     ? <PostPhoto picture={slide.picture} projector={projector} gap={!wallPost && !!slide.stats} />
     : slide.image
       ? (
@@ -784,6 +791,7 @@ function ScenarioBlock({ slide, projector }: { slide: ScenarioSlide; projector?:
               {slide.text}
             </p>
             {!wallPost && photo}
+            {slide.media?.kind === 'audio' && <EvidenceMedia media={slide.media} projector={projector} />}
             {slide.stats && (
               <div style={{ fontFamily: 'var(--font-mono)', fontSize: room(projector, WALL.aside, 'var(--text-sm)'), fontWeight: 600, color: 'var(--ink-muted)', letterSpacing: '0.04em' }}>
                 {slide.stats}
@@ -2423,6 +2431,7 @@ export default function LessonPlayer({
           }}
         >
           <SlideBody key={index} slide={slide} onAnswered={onAnswered} onSettled={onSettledAnswer} projector={projector} seed={runSalt + index * 101} tool={tool} register={register} promise={promise} introEyebrow={introEyebrow} audience={audience} />
+          {slide?.voice?.src && <FriendVoice key={`voice-${index}`} voice={slide.voice} projector={projector} />}
           {schoolLead && slideNamesTheLead(slide) && <LeadOnTheWall lead={schoolLead} projector={projector} />}
           {index === 0 && badges && <BadgeChips badges={badges} projector={projector} />}
         </div>

@@ -1,0 +1,78 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "physical-health-why-stay-active",
+ "unitTitle": "Physical health: Why stay active?",
+ "slug": "the-benefits-of-an-active-lifestyle",
+ "title": "The benefits of an active lifestyle",
+ "summary": {
+  "lessonTitle": "The benefits of an active lifestyle",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/the-benefits-of-an-active-lifestyle",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/the-benefits-of-an-active-lifestyle",
+  "units": [
+   {
+    "unitSlug": "physical-health-why-stay-active",
+    "unitTitle": "Physical health: Why stay active?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "mental wellbeing",
+    "description": "a state of feeling good emotionally"
+   },
+   {
+    "keyword": "energy levels",
+    "description": "the amount of energy a person has"
+   },
+   {
+    "keyword": "cardiovascular health",
+    "description": "the health of the heart and blood vessels"
+   },
+   {
+    "keyword": "chronic disease",
+    "description": "a health condition that lasts a long time, often for life, and can affect how your body or mind works, for example, diabetes or asthma"
+   },
+   {
+    "keyword": "routine",
+    "description": "a set of actions or tasks you do regularly"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Physical activity improves cardiovascular health and strengthens muscles."
+   },
+   {
+    "keyLearningPoint": "Regular exercise can enhance mental wellbeing by reducing stress and anxiety."
+   },
+   {
+    "keyLearningPoint": "Physical activity helps maintain a healthy weight and reduces the risk of chronic diseases."
+   },
+   {
+    "keyLearningPoint": "Exercise promotes better sleep and increases energy levels."
+   },
+   {
+    "keyLearningPoint": "Incorporating physical activity into daily routines can lead to long-term health benefits."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Physical activity solely benefits physical health.",
+    "response": "There are mental, emotional, and social benefits of physical activity."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain why physical activity is important for my health now, and for the future.",
+  "teacherTips": [
+   {
+    "teacherTip": "Give contextual examples of when students could add in exercise to their day in school."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

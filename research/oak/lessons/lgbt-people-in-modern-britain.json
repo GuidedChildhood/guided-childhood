@@ -1,0 +1,370 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "communities-how-can-we-understand-and-respect-different-types-of-relationships",
+ "unitTitle": "Communities: How can we understand and respect different types of relationships?",
+ "slug": "lgbt-people-in-modern-britain",
+ "title": "LGBT people in modern Britain",
+ "summary": {
+  "lessonTitle": "LGBT people in modern Britain",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/lgbt-people-in-modern-britain",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/lgbt-people-in-modern-britain",
+  "units": [
+   {
+    "unitSlug": "communities-how-can-we-understand-and-respect-different-types-of-relationships",
+    "unitTitle": "Communities: How can we understand and respect different types of relationships?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "LGBT",
+    "description": "stands for Lesbian, Gay, Bisexual and Transgender"
+   },
+   {
+    "keyword": "equality",
+    "description": "the state of being equal, especially in status, rights and opportunities"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "LGBT rights have changed significantly in Britain over the past few decades."
+   },
+   {
+    "keyLearningPoint": "LGBT people still face contemporary issues such as discrimination and inequality."
+   },
+   {
+    "keyLearningPoint": "LGBT people have made significant contributions to various fields in British society."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "LGBT rights have always been the same in the UK.",
+    "response": "LGBT rights have evolved significantly over time in the UK, with major milestones in recent decades."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how the law the law and attitudes have changed for LGBT people in the UK and describe the contributions of some LGBT people in modern Britain.",
+  "teacherTips": [
+   {
+    "teacherTip": "You may want to adapt this lesson to include information specific to your setting about how to report bullying."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Historic or outdated representations of people that may portray inequality or injustice."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of violence or suffering",
+    "contentGuidanceDescription": "Depiction of war, threats of war, death or the aftermath of war."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which of these is a protected characteristic under UK equality law?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "height and weight",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "favourite music genre",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "age and disability",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "social media followers",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which word describes aggressive pressure or intimidation?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "harassment"
+     }
+    ]
+   },
+   {
+    "question": "What has happened to rights for different groups in Britain over time?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they have stayed exactly the same",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they only change every 100 years",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they have evolved and improved",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What is the main purpose of equality laws in the UK?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to make everyone exactly the same",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to control what people can say and think",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to decide who can live where in the UK",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to prevent unfair treatment and promote fairness",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match the situation to the area of life it relates to.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "being refused a job interview"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "employment"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "being excluded from a shop"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "access to goods and services"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "unfair treatment at school"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "education"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What does it mean when we say someone has made a 'contribution' to society?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they have donated money to charity",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they have done something positive that benefits others",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they have worked in a government department",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they have written a book or poem",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "When was homosexuality partially decriminalised in England and Wales?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "1945",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "1967",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "2004",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "2010",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What does the Equality Act aim to protect LGBT people from?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "free speech",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "marriage rights",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "discrimination",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these people is known for their role in politics?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Alan Turing",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Ruth Davidson",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Nicola Adams",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match each word to its correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "discrimination"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "unjust treatment of different categories of people"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "equality"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the state of being equal, especially in status, rights & opportunities"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "LGBT"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "Lesbian, Gay, Bisexual and Transgender"
+      }
+     }
+    ]
+   },
+   {
+    "question": "If you witness any form of bullying, including relating to someone who identifies as LGBT, you should ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "report it to a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignore it and walk away",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "re-post or share it, if it's online",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "{{}} helped Britain win World War Two by cracking Germany's secret codes.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Alan Turing"
+     }
+    ]
+   }
+  ]
+ }
+}

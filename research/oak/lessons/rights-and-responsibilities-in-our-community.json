@@ -1,0 +1,395 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "communities-why-is-respect-understanding-and-compassion-important",
+ "unitTitle": "Communities: Why is respect, understanding and compassion important?",
+ "slug": "rights-and-responsibilities-in-our-community",
+ "title": "Rights and responsibilities in our community",
+ "summary": {
+  "lessonTitle": "Rights and responsibilities in our community",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/rights-and-responsibilities-in-our-community",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/rights-and-responsibilities-in-our-community",
+  "units": [
+   {
+    "unitSlug": "communities-why-is-respect-understanding-and-compassion-important",
+    "unitTitle": "Communities: Why is respect, understanding and compassion important?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "rights",
+    "description": "the freedoms and protections everyone is entitled to, like safety, equality and free speech"
+   },
+   {
+    "keyword": "discrimination",
+    "description": "when people are treated unfairly or differently because of things like their race, gender or beliefs"
+   },
+   {
+    "keyword": "responsibilities",
+    "description": "the actions we are expected to take to respect others and follow the law"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Everyone has rights in a community, including safety, free speech, religious belief and freedom from discrimination."
+   },
+   {
+    "keyLearningPoint": "With rights come responsibilities, including following laws, respecting others, and behaving appropriately in public."
+   },
+   {
+    "keyLearningPoint": "Harassment, discrimination and threatening behaviour is never acceptable and can have legal and social consequences."
+   },
+   {
+    "keyLearningPoint": "There are ways to stay safe when crossing the road, using level crossing and around railway tracks."
+   },
+   {
+    "keyLearningPoint": "When feeling unsafe, use practical strategies like staying in lit areas, 'Ask for Angela', and contacting police."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "People can say whatever they want because they have freedom of speech.",
+    "response": "While freedom of speech is a protected right, it comes with legal and social limits, such as not using language that is hateful, discriminatory or threatening."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how rights and responsibilities work together to build a safe community, and describe practical steps to take when I feel unsafe.",
+  "teacherTips": [
+   {
+    "teacherTip": "You may want to adapt this lesson to your local community. For example, you could include the details of specific youth services or community projects which are accessed by pupils in your setting."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What do you think is the most important thing needed for people to live together peacefully in a community?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "everyone having the same opinions and beliefs",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "having strict rules for everything",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "avoiding talking to people who are different",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "people respecting each other's differences",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match each situation with what you think would be the best response.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "someone is bullying your friend"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "tell a trusted adult"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "you see graffiti being sprayed"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "report it to the local council or police"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "a group is blocking the pavement"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "ask them politely to move or find another route"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "someone drops litter nearby"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "pick it up and throw it away if safe to do so"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which word describes when people are treated unfairly or differently because of things like their race, sex or beliefs?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "discrimination"
+     }
+    ]
+   },
+   {
+    "question": "Freedom of {{}} means people can express their opinions, but there are still rules about what they can say.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "speech"
+     }
+    ]
+   },
+   {
+    "question": "Match each scenario with the most appropriate action.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "you feel unsafe walking alone at night"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "stay in well-lit areas and share your location with a trusted adult"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "you see someone being treated unfairly"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "speak up if safe to do so or get help from an adult"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "you see a friend being harassed online"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "support them and report the harassment"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements best describes what it means to live in a community where everyone's rights are protected and responsibilities are shared?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "only popular people get special treatment",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "everyone follows the same strict rules",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "people feel safe and valued equally",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Why might police issue a dispersal order to a group in a public place?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "because they are sitting quietly in a café",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "because they are walking in pairs through a park",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "because they are blocking a shop entrance",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "because they’re waiting at a bus stop after school",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "because they are repeatedly shouting at people passing by",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "The {{}} from Harassment Act makes it illegal to follow, threaten or repeatedly contact someone in a way that causes fear or distress.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Protection"
+     },
+     {
+      "type": "text",
+      "content": "protection"
+     }
+    ]
+   },
+   {
+    "question": "Match each responsibility to the correct example of behaviour.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "respecting public space"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "keeping to one side on a busy pavement"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "de-escalating conflict"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "walking away when someone tries to start an argument"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "following police advice"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "leaving the area calmly when told to by an officer"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is a right we have in our communities?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the right to refuse to work with someone different from you",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the right to feel safe in public spaces",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the right to ignore group rules in public",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the right to say anything you want online",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which behaviour could be classed as harassment in public?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "asking a friend to repeat what they said",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "asking someone for directions",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "making repeated unwanted comments towards someone",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "speaking politely to a shop assistant",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Where can someone report or get support if they witness or experience harassment or feel unsafe in their community?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a social media comment section",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a safeguarding lead",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a group chat",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the police",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

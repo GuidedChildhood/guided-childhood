@@ -199,11 +199,6 @@ export default async function UpgradePage(
         </div>
       )}
 
-      {/* The school pass (27 November 2026): a family whose school pays may
-          not need to pay at all. Shown here because this is where a locked
-          page sends them; it renders nothing until it knows their school. */}
-      <SchoolCodeBox compact />
-
       <div style={{ textAlign: 'center', marginBottom: '40px' }}>
         <p className="eyebrow" style={{ marginBottom: '8px', color: 'var(--terracotta)' }}>Guided Childhood</p>
         <h1 style={{ fontSize: 'clamp(1.9rem, 6vw, 2.6rem)', fontWeight: 900, letterSpacing: '-0.03em', lineHeight: 1.08, marginBottom: '12px' }}>
@@ -402,6 +397,14 @@ export default async function UpgradePage(
             </div>
           ))}
         </div>
+      </div>
+
+      {/* The school pass (27 November 2026), moved to the foot of the page and
+          tucked into one line on 30 November: a family whose school pays may
+          not need to pay at all, but everyone else should not be pitched a
+          school service at the top of the upgrade page. */}
+      <div style={{ marginTop: '28px' }}>
+        <SchoolCodeBox compact />
       </div>
 
       <div style={{ textAlign: 'center', marginTop: '32px' }}>

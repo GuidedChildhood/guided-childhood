@@ -1,0 +1,412 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "power-in-relationships-what-do-we-need-to-know-about-the-law",
+ "unitTitle": "Power in relationships: What do we need to know about the law?",
+ "slug": "harmful-sexual-behaviour",
+ "title": "Harmful sexual behaviour",
+ "summary": {
+  "lessonTitle": "Harmful sexual behaviour",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/harmful-sexual-behaviour",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/harmful-sexual-behaviour",
+  "units": [
+   {
+    "unitSlug": "power-in-relationships-what-do-we-need-to-know-about-the-law",
+    "unitTitle": "Power in relationships: What do we need to know about the law?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "sexual harassment",
+    "description": "unwanted words, actions or behaviours of a sexual nature that make someone uncomfortable, upset or afraid"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Harmful sexual behaviour (HSB) is inappropriate sexual behaviour which is harmful and abusive."
+   },
+   {
+    "keyLearningPoint": "Sexual violence can escalate and begin as sexist jokes or comments."
+   },
+   {
+    "keyLearningPoint": "90% of girls and nearly 50% of boys have been sent explicit pictures or videos of things they did not want to see."
+   },
+   {
+    "keyLearningPoint": "There are laws to protect people from harmful sexual behaviour."
+   },
+   {
+    "keyLearningPoint": "Harmful sexual behaviour can take different forms, including: harassment, upskirting, coercion and manipulation."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "It is acceptable to take, have or share sexual imagery of anyone over the age of 16.",
+    "response": "Whilst the age of consent is 16, it is illegal to take, have or share sexual imagery of anyone under the age of 18."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe what harmful sexual behaviour is, explain the law around it and explain where to get support.",
+  "teacherTips": [
+   {
+    "teacherTip": "You may want to work with your RSHE or DSL lead to adapt this lesson to the needs of your school and community before delivery."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "Grooming, exploitation, coercion, harassment, rape."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "Depiction or discussion of sexual or domestic abuse or violence, including  threats of or the aftermath of."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Feeling unsafe or being asked to keep secrets."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "boundary"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an imaginary line separating what we will and won't allow"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "online safety"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being aware of the dangers or threats you could encounter when online"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Equality Act (2010)"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a law that protects people from discrimination"
+      }
+     }
+    ]
+   },
+   {
+    "question": "If you see harmful behaviour online, what should you do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Ignore it and pretend it didn't happen.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Report the account responsible.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Say something harmful back and hope they stop doing it.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Block the account responsible.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "There can be serious {{}} for making inappropriate, upsetting or harmful comments online.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "consequences"
+     }
+    ]
+   },
+   {
+    "question": "Match the type of person to the role they have in harmful behaviour or bullying.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "passive bystander"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone who does nothing when something bad happens"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "perpetrator"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an individual who has committed a harmful act"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "victim"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone who experiences a harmful act"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "active bystander"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone who takes action when something bad happens"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements about harmful acts online is accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Harmful acts that happen online are no big deal, just log off.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Harmful acts that happen online can have a serious effect on the victim.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "If you commit a harmful act online you can't be punished for it.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "There are laws that protect people from harmful acts online.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements about boundaries are **not** accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We only need boundaries in a romantic relationship.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We should respect other people's boundaries.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "People should respect our boundaries, we don't have to worry about theirs.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Boundaries are important in all our relationships.",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the correct defintion.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sexual harassment"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "unwanted words, actions or behaviours of a sexual nature"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "coercion"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "trying to persuade someone to do something by using threats or force"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "manipulation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when someone influences another's behaviour by exploiting emotions"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements is accurate about the experience of pupils aged 11-18 according to a recent Ofsted study?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "No one is sent sexual images that they don't want to see.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "90% of girls have been sent sexual images against their consent.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Only girls receive sexual content against their consent.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Nearly half of boys have been sent sexual images against their consent.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements about harmful sexual behaviour are accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Sexual violence can escalate and begin as sexist jokes or comments.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Everyone is at equal risk of harmful sexual behaviour.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Upskirting is an example of harmful sexual behaviour.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "If you are concerned for your immediate safety, or feel in danger as a result of harmful sexual behaviour, you should call ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "999"
+     },
+     {
+      "type": "text",
+      "content": "the police"
+     },
+     {
+      "type": "text",
+      "content": "the emergency services"
+     }
+    ]
+   },
+   {
+    "question": "There are {{}} to protect people from harmful sexual behaviour.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "laws"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements is true? It is ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "legal to take, have or share sexual imagery of anyone over the age of 16",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "illegal to take, have or share sexual imagery of anyone under the age of 18",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "illegal to own a smartphone with a camera before the age of 14",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

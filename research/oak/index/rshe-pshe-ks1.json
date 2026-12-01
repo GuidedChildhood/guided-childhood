@@ -1,0 +1,408 @@
+[
+ {
+  "unitSlug": "communities-who-am-i-who-are-you",
+  "unitTitle": "Communities: Who am I? Who are you?",
+  "lessons": [
+   {
+    "lessonSlug": "we-are-all-equal",
+    "lessonTitle": "We are all equal"
+   },
+   {
+    "lessonSlug": "respecting-each-other-at-school",
+    "lessonTitle": "Respecting each other at school"
+   },
+   {
+    "lessonSlug": "we-are-all-unique",
+    "lessonTitle": "We are all unique"
+   },
+   {
+    "lessonSlug": "feeling-safe-at-school",
+    "lessonTitle": "Feeling safe at school"
+   }
+  ]
+ },
+ {
+  "unitSlug": "communities-who-is-in-my-community",
+  "unitTitle": "Communities: Who is in my community?",
+  "lessons": [
+   {
+    "lessonSlug": "celebrating-difference",
+    "lessonTitle": "Celebrating difference"
+   },
+   {
+    "lessonSlug": "the-things-we-need-to-feel-safe-and-happy",
+    "lessonTitle": "The things we need to feel safe and happy"
+   },
+   {
+    "lessonSlug": "me-and-the-people-around-me",
+    "lessonTitle": "Me and the people around me"
+   },
+   {
+    "lessonSlug": "the-people-in-our-wider-community",
+    "lessonTitle": "The people in our wider community"
+   },
+   {
+    "lessonSlug": "helping-others-to-feel-welcome-at-school",
+    "lessonTitle": "Helping others to feel welcome at school"
+   },
+   {
+    "lessonSlug": "the-people-in-our-school-community",
+    "lessonTitle": "The people in our school community"
+   }
+  ]
+ },
+ {
+  "unitSlug": "emotions-how-do-i-feel-today",
+  "unitTitle": "Emotions: How do I feel today?",
+  "lessons": [
+   {
+    "lessonSlug": "our-emotions",
+    "lessonTitle": "Our emotions"
+   },
+   {
+    "lessonSlug": "describing-our-feelings",
+    "lessonTitle": "Describing our feelings"
+   },
+   {
+    "lessonSlug": "managing-our-feelings",
+    "lessonTitle": "Managing our feelings"
+   },
+   {
+    "lessonSlug": "knowing-how-i-feel",
+    "lessonTitle": "Knowing how I feel"
+   }
+  ]
+ },
+ {
+  "unitSlug": "emotions-what-helps-me-to-be-happy",
+  "unitTitle": "Emotions: What helps me to be happy?",
+  "lessons": [
+   {
+    "lessonSlug": "managing-a-range-of-emotions",
+    "lessonTitle": "Managing a range of emotions"
+   },
+   {
+    "lessonSlug": "our-emotions-toolkit-different-feelings",
+    "lessonTitle": "Our emotions toolkit: different feelings"
+   },
+   {
+    "lessonSlug": "managing-change",
+    "lessonTitle": "Managing change"
+   },
+   {
+    "lessonSlug": "things-that-affect-how-we-feel",
+    "lessonTitle": "Things that affect how we feel"
+   }
+  ]
+ },
+ {
+  "unitSlug": "healthy-relationships-how-can-we-stop-bullying",
+  "unitTitle": "Healthy relationships: How can we stop bullying?",
+  "lessons": [
+   {
+    "lessonSlug": "stopping-bullying",
+    "lessonTitle": "Stopping bullying"
+   },
+   {
+    "lessonSlug": "bullying-at-school",
+    "lessonTitle": "Bullying at school"
+   },
+   {
+    "lessonSlug": "making-others-feel-welcome",
+    "lessonTitle": "Making others feel welcome"
+   },
+   {
+    "lessonSlug": "saying-no-kindly",
+    "lessonTitle": "Saying no kindly"
+   }
+  ]
+ },
+ {
+  "unitSlug": "healthy-relationships-what-does-a-family-look-like",
+  "unitTitle": "Healthy relationships: What does a family look like?",
+  "lessons": [
+   {
+    "lessonSlug": "families-around-the-world",
+    "lessonTitle": "Families around the world"
+   },
+   {
+    "lessonSlug": "all-families-are-different",
+    "lessonTitle": "All families are different"
+   },
+   {
+    "lessonSlug": "families-are-important",
+    "lessonTitle": "Families are important"
+   }
+  ]
+ },
+ {
+  "unitSlug": "healthy-relationships-what-makes-a-good-friend",
+  "unitTitle": "Healthy relationships: What makes a good friend?",
+  "lessons": [
+   {
+    "lessonSlug": "friendships-are-important",
+    "lessonTitle": "Friendships are important"
+   },
+   {
+    "lessonSlug": "friends-can-be-different",
+    "lessonTitle": "Friends can be different"
+   },
+   {
+    "lessonSlug": "friends-can-disagree",
+    "lessonTitle": "Friends can disagree"
+   },
+   {
+    "lessonSlug": "being-a-good-friend",
+    "lessonTitle": "Being a good friend"
+   }
+  ]
+ },
+ {
+  "unitSlug": "healthy-relationships-whos-in-my-family",
+  "unitTitle": "Healthy relationships: Who's in my family?",
+  "lessons": [
+   {
+    "lessonSlug": "families-are-special",
+    "lessonTitle": "Families are special"
+   },
+   {
+    "lessonSlug": "different-types-of-families",
+    "lessonTitle": "Different types of families"
+   },
+   {
+    "lessonSlug": "family-connections",
+    "lessonTitle": "Family connections"
+   }
+  ]
+ },
+ {
+  "unitSlug": "media-influence-how-do-i-decide-what-to-do-online",
+  "unitTitle": "Media influence: How do I decide what to do online?",
+  "lessons": [
+   {
+    "lessonSlug": "scary-videos-online",
+    "lessonTitle": "Scary videos online"
+   },
+   {
+    "lessonSlug": "careful-sharing-online",
+    "lessonTitle": "Careful sharing online"
+   },
+   {
+    "lessonSlug": "having-the-right-amount-of-screen-time",
+    "lessonTitle": "Having the right amount of screen time"
+   },
+   {
+    "lessonSlug": "choosing-what-you-do-online",
+    "lessonTitle": "Choosing what you do online"
+   },
+   {
+    "lessonSlug": "getting-a-healthy-balance-online",
+    "lessonTitle": "Getting a healthy balance online"
+   }
+  ]
+ },
+ {
+  "unitSlug": "media-influence-is-everything-i-see-online-true",
+  "unitTitle": "Media influence: Is everything I see online true?",
+  "lessons": [
+   {
+    "lessonSlug": "how-to-search-online",
+    "lessonTitle": "How to search online"
+   },
+   {
+    "lessonSlug": "rules-for-staying-safe-online",
+    "lessonTitle": "Rules for staying safe online"
+   },
+   {
+    "lessonSlug": "understanding-why-people-tell-lies-online",
+    "lessonTitle": "Understanding why people tell lies online"
+   },
+   {
+    "lessonSlug": "what-to-do-if-we-see-lies-online",
+    "lessonTitle": "What to do if we see lies online"
+   },
+   {
+    "lessonSlug": "spotting-fakes",
+    "lessonTitle": "Spotting fakes"
+   }
+  ]
+ },
+ {
+  "unitSlug": "our-online-lives-what-should-i-do-if-i-feel-unsafe-online",
+  "unitTitle": "Our online lives: What should I do if I feel unsafe online?",
+  "lessons": [
+   {
+    "lessonSlug": "feeling-safe-online",
+    "lessonTitle": "Feeling safe online"
+   },
+   {
+    "lessonSlug": "having-fun-online",
+    "lessonTitle": "Having fun online"
+   },
+   {
+    "lessonSlug": "the-online-world",
+    "lessonTitle": "The online world"
+   },
+   {
+    "lessonSlug": "online-worries",
+    "lessonTitle": "Online worries"
+   }
+  ]
+ },
+ {
+  "unitSlug": "our-online-lives-who-should-i-talk-to-online",
+  "unitTitle": "Our online lives: Who should I talk to online?",
+  "lessons": [
+   {
+    "lessonSlug": "talking-to-people-online",
+    "lessonTitle": "Talking to people online"
+   },
+   {
+    "lessonSlug": "people-on-the-internet",
+    "lessonTitle": "People on the internet"
+   },
+   {
+    "lessonSlug": "sharing-photos-and-videos-online",
+    "lessonTitle": "Sharing photos and videos online"
+   },
+   {
+    "lessonSlug": "deciding-what-to-do-online",
+    "lessonTitle": "Deciding what to do online"
+   }
+  ]
+ },
+ {
+  "unitSlug": "physical-health-how-can-i-look-after-my-body",
+  "unitTitle": "Physical health: How can I look after my body?",
+  "lessons": [
+   {
+    "lessonSlug": "my-body-is-important",
+    "lessonTitle": "My body is important"
+   },
+   {
+    "lessonSlug": "sleep-is-important",
+    "lessonTitle": "Sleep is important"
+   },
+   {
+    "lessonSlug": "having-a-healthy-week",
+    "lessonTitle": "Having a healthy week"
+   },
+   {
+    "lessonSlug": "the-importance-of-exercise-21171",
+    "lessonTitle": "Why exercise is important"
+   }
+  ]
+ },
+ {
+  "unitSlug": "physical-health-how-do-i-eat-a-balanced-diet",
+  "unitTitle": "Physical health: How do I eat a balanced diet?",
+  "lessons": [
+   {
+    "lessonSlug": "healthy-foods",
+    "lessonTitle": "Healthy foods"
+   },
+   {
+    "lessonSlug": "my-healthy-food-week",
+    "lessonTitle": "My healthy food week"
+   },
+   {
+    "lessonSlug": "food-is-important",
+    "lessonTitle": "Food is important"
+   },
+   {
+    "lessonSlug": "my-favourite-foods",
+    "lessonTitle": "My favourite foods"
+   }
+  ]
+ },
+ {
+  "unitSlug": "power-in-relationships-should-i-keep-secrets",
+  "unitTitle": "Power in relationships: Should I keep secrets?",
+  "lessons": [
+   {
+    "lessonSlug": "respecting-other-peoples-bodies",
+    "lessonTitle": "Respecting other people's bodies"
+   },
+   {
+    "lessonSlug": "private-parts-of-our-bodies",
+    "lessonTitle": "Private parts of our bodies"
+   },
+   {
+    "lessonSlug": "difference-between-secrets-and-surprises",
+    "lessonTitle": "Difference between secrets and surprises"
+   }
+  ]
+ },
+ {
+  "unitSlug": "power-in-relationships-when-do-i-feel-safe",
+  "unitTitle": "Power in relationships: When do I feel safe?",
+  "lessons": [
+   {
+    "lessonSlug": "feeling-safe-at-home",
+    "lessonTitle": "Feeling safe at home"
+   },
+   {
+    "lessonSlug": "feeling-safe-with-family-and-carers",
+    "lessonTitle": "Feeling safe with family and carers"
+   },
+   {
+    "lessonSlug": "finding-help",
+    "lessonTitle": "Finding help"
+   },
+   {
+    "lessonSlug": "feeling-safe",
+    "lessonTitle": "Feeling safe"
+   }
+  ]
+ },
+ {
+  "unitSlug": "risky-substances-how-do-i-stay-safe-at-home",
+  "unitTitle": "Risky substances: How do I stay safe at home?",
+  "lessons": [
+   {
+    "lessonSlug": "being-careful-with-chemicals",
+    "lessonTitle": "Being careful with chemicals"
+   },
+   {
+    "lessonSlug": "avoiding-dangerous-medicines",
+    "lessonTitle": "Avoiding dangerous medicines"
+   }
+  ]
+ },
+ {
+  "unitSlug": "staying-safe-and-healthy-how-can-i-keep-clean",
+  "unitTitle": "Staying safe and healthy: How can I take responsibility for my health?",
+  "lessons": [
+   {
+    "lessonSlug": "emergencies",
+    "lessonTitle": "Emergencies"
+   },
+   {
+    "lessonSlug": "keeping-clean-and-healthy",
+    "lessonTitle": "Keeping clean and healthy"
+   }
+  ]
+ },
+ {
+  "unitSlug": "staying-safe-and-healthy-how-can-i-look-after-my-body",
+  "unitTitle": "Staying safe and healthy: How can I look after my body?",
+  "lessons": [
+   {
+    "lessonSlug": "road-safety",
+    "lessonTitle": "Road safety"
+   },
+   {
+    "lessonSlug": "dangers-in-the-home",
+    "lessonTitle": "Dangers in the home"
+   },
+   {
+    "lessonSlug": "dangers-outside-the-home",
+    "lessonTitle": "Dangers outside the home"
+   },
+   {
+    "lessonSlug": "sun-safety",
+    "lessonTitle": "Sun safety"
+   }
+  ]
+ }
+]

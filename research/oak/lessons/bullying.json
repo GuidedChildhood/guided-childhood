@@ -1,0 +1,379 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "healthy-relationships-why-should-we-prevent-bullying",
+ "unitTitle": "Healthy relationships: Why should we prevent bullying?",
+ "slug": "bullying",
+ "title": "Bullying",
+ "summary": {
+  "lessonTitle": "Bullying",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/bullying",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/bullying",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-why-should-we-prevent-bullying",
+    "unitTitle": "Healthy relationships: Why should we prevent bullying?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "bullying",
+    "description": "behaviour which is intended to hurt someone emotionally or physically"
+   },
+   {
+    "keyword": "banter",
+    "description": "friendly joking and teasing between people that's meant to be fun, not mean or hurtful"
+   },
+   {
+    "keyword": "compassion",
+    "description": "feeling care for others when they're hurting and wanting to help make them feel better"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Bullying is intentional, repetitive behaviour which is intended to hurt someone emotionally or physically."
+   },
+   {
+    "keyLearningPoint": "Banter can become bullying if it is repetitive and clearly upsets the victim."
+   },
+   {
+    "keyLearningPoint": "The four main types of bullying are emotional, physical, cyber and social."
+   },
+   {
+    "keyLearningPoint": "Bullying can happen anywhere."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Just because someone is upset about banter, it doesn't mean it is bullying.",
+    "response": "Bullying is an act that is intended to upset, banter is a playful exchange. The moment an individual feels hurt or upset by what is said, if the remarks continue it becomes bullying, as the intention is now to cause harm."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain what the difference between bullying and banter are and where bullying can happen.",
+  "teacherTips": [
+   {
+    "teacherTip": "Speak to your pastoral lead before delivering this lesson and keep in mind the context of pupils who may have experience with bullying in your classroom."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of violence or suffering",
+    "contentGuidanceDescription": "Depiction or discussion of violence or fighting, including threats of violence or the aftermath of violence."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "If this is the definition then what is the word? A disagreement between two or more people.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "respect",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "conflict",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "bullying",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements about boundaries are **not** accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Boundaries only exist in romantic relationships.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We should respect other people's boundaries but they don't have to respect ours.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Boundaries exist in every type of relationship we have.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "In any kind of relationship, boundaries should be mutually respected.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "If we encounter harmful content or behaviour online, we should ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "share it with others so they can see it too",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "respond to the person who posted it and call them a hurtful name",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "report and block the account that posted the content",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "speak to a trusted adult at home or school",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is the correct definition of discrimination?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "when people are treated unfairly/differently because of certain characteristics",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the ability to accept and respect different views, practices and beliefs",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "preconceived opinion not based on reason or actual experience",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements about conflict in relationships are accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Conflict only happens in unhealthy relationships.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We have the power to work through conflict in our relationships.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "If we have conflict, we should tell the other person it is their fault.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We should deal with conflict in an emotionally mature way.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Every relationship we have in our lives contains different power ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "dynamics"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "bullying"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "behaviour which is intended to hurt someone emotionally or physically"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "banter"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "friendly joking or teasing between people that's meant to be fun"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "compassion"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feeling care for others when they're hurting"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following best describes emotional bullying?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "it gives people a better sense of purpose and confidence",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "it may involve leaving someone out or giving them the silent treatment",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "it makes people feel more involved and included",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "it can impact a person's self-esteem or sense of safety",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Jake has been receiving lots of nasty messages on social media. They make fun of his appearance and someone even made a social media account pretending to be him. Which form of bullying is this?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "social",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "emotional",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "physical",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "cyber",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "When does banter become bullying?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "when our friends laugh along with us and everyone involved is in on the joke",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "when one person makes fun of another who doesn't find it funny",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "when we continue to tease someone even though it upsets them",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "when the teasing is lighthearted and respects the other person's boundaries",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Bullying can happen ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "anywhere"
+     },
+     {
+      "type": "text",
+      "content": "in different places"
+     },
+     {
+      "type": "text",
+      "content": "in lots of places"
+     }
+    ]
+   },
+   {
+    "question": "What should we do if we ever witness someone else being bullied?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignore it",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "join in and hope we don't get picked on too",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "report it to a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "reach out to the victim to support them",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

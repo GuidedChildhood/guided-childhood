@@ -1,0 +1,83 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "healthy-relationships-how-can-we-stop-bullying",
+ "unitTitle": "Healthy relationships: How can we stop bullying?",
+ "slug": "stopping-bullying",
+ "title": "Stopping bullying",
+ "summary": {
+  "lessonTitle": "Stopping bullying",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/stopping-bullying",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/stopping-bullying",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-how-can-we-stop-bullying",
+    "unitTitle": "Healthy relationships: How can we stop bullying?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "witness",
+    "description": "to see something happen"
+   },
+   {
+    "keyword": "bullying",
+    "description": "when someone repeatedly uses mean words or actions to hurt, scare, or make someone feel bad on purpose"
+   },
+   {
+    "keyword": "victim",
+    "description": "in this context, the person who is being bullied"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Seeing someone be unkind to someone else is not always bullying, but it could be."
+   },
+   {
+    "keyLearningPoint": "We should always do what we can to stop bullying."
+   },
+   {
+    "keyLearningPoint": "We can support the victims of bullying."
+   },
+   {
+    "keyLearningPoint": "If we witness bullying, we can ask a trusted adult for help."
+   },
+   {
+    "keyLearningPoint": "There are lots of things we can do to support the victims of bullying."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "It's ok to ignore bullying if we see it because only the bully is responsible.",
+    "response": "Although a person who is bullying someone else is doing something wrong, it is important to report bullying if we see or hear it. We should use appropriate strategies, such as asking adults for support, to prevent it."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain ways to stop bullying.",
+  "teacherTips": [
+   {
+    "teacherTip": "Ensure that pupils know the rules and policies around bullying in your setting."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of violence or suffering",
+    "contentGuidanceDescription": "Depiction or discussion of violence or fighting, including threats of violence or the aftermath of violence."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

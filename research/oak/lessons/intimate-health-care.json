@@ -1,0 +1,77 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "staying-safe-and-healthy-how-can-i-check-my-body-is-healthy",
+ "unitTitle": "Staying safe and healthy: How can I check my body is healthy?",
+ "slug": "intimate-health-care",
+ "title": "Intimate health care",
+ "summary": {
+  "lessonTitle": "Intimate health care",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/intimate-health-care",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/intimate-health-care",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-how-can-i-check-my-body-is-healthy",
+    "unitTitle": "Staying safe and healthy: How can I check my body is healthy?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "breast self-examination",
+    "description": "an inspection of the appearance and feel of the breast tissue to check for abnormalities"
+   },
+   {
+    "keyword": "testicular self-examination",
+    "description": "an inspection of the appearance and feel of the testicles to check for abnormalities"
+   },
+   {
+    "keyword": "smear test",
+    "description": "a test to check for abnormal cells in the cervix (neck of the uterus)"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Most cancers are more treatable the earlier they're detected, regular examinations are important."
+   },
+   {
+    "keyLearningPoint": "Most abnormalities aren't cancer, but it is important to get them checked."
+   },
+   {
+    "keyLearningPoint": "Breast cancer is most common in people over 50. People of any gender can get breast cancer."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Cancer is just something that affects older people.",
+    "response": "The risk of many cancers does increase in older age. However, testicular cancer and cervical cancer are more prevalent in younger people."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain the importance of health checks and self-examination, and how to conduct one.",
+  "teacherTips": [
+   {
+    "teacherTip": "Normalise regular self-examination by framing it as something everyone can do regularly, like brushing teeth or checking your phone battery."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

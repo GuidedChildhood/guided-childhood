@@ -1,0 +1,437 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "staying-safe-and-healthy-how-do-i-maintain-physical-health",
+ "unitTitle": "Staying safe and healthy: How do I maintain physical health?",
+ "slug": "germs-and-how-to-defeat-them",
+ "title": "Germs and how to defeat them",
+ "summary": {
+  "lessonTitle": "Germs and how to defeat them",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/germs-and-how-to-defeat-them",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/germs-and-how-to-defeat-them",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-how-do-i-maintain-physical-health",
+    "unitTitle": "Staying safe and healthy: How do I maintain physical health?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "bacteria",
+    "description": "microorganisms that can be found in various environments, some of which cause diseases while others are beneficial"
+   },
+   {
+    "keyword": "virus",
+    "description": "a tiny infectious agent that can only replicate inside the living cells of an organism"
+   },
+   {
+    "keyword": "fungi",
+    "description": "a group of organisms that include yeasts, moulds and mushrooms, some of which can cause infections"
+   },
+   {
+    "keyword": "hygiene",
+    "description": "practices that help maintain health and prevent the spread of diseases"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "There are different kinds of germs such as bacteria, viruses and fungi."
+   },
+   {
+    "keyLearningPoint": "Germs can be spread through direct contact, droplets and contaminated surfaces."
+   },
+   {
+    "keyLearningPoint": "Hand-washing, sanitising and proper hygiene practices can limit the transmission of germs."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "All bacteria are harmful.",
+    "response": "Some bacteria can cause illness, but humans need good bacteria for their gut health to aid in digestion."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the different kinds of germs, how they are spread and how to limit their transmission.",
+  "teacherTips": [
+   {
+    "teacherTip": "Referencing pupils' prior learning in biology lessons and asking for recall of this information could be a useful introduction to this topic."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Drinking water is important to keep our bodies ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "hydrated"
+     },
+     {
+      "type": "text",
+      "content": "properly hydrated"
+     },
+     {
+      "type": "text",
+      "content": "hydrated enough"
+     },
+     {
+      "type": "text",
+      "content": "working properly"
+     }
+    ]
+   },
+   {
+    "question": "Which of these is **not** one of the five main food groups?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "fruits and vegetables",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "starchy foods",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "protein",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "water",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "dairy",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can you protect your skin from the sun?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "wear sunscreen",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "avoid being out in the hottest part of the day",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "wear a hat",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "wear protective clothing in the water",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "put on lots of sunscreen once a day",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Getting enough __________ helps your body grow and stay strong.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "junk food",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "screen time",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "sleep",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "sugary drinks",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Brushing your teeth twice a day can help to prevent cavities. A cavity is ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a small piece of food stuck in between teeth",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a gum pain caused by brushing too hard",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a hole in a tooth caused by decay",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "an ulcer caused by accidentally biting the cheek",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the profession to their correct job description.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "dentist"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "diagnoses, treats and advises on dental issues"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "pharmacist"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "prepares, dispenses and advises on medications"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "nurse"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "administers medications, monitors health conditions and provides care"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "doctor"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "diagnoses, treats and helps to prevent illness or injuries"
+      }
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Which of the following are types of germs?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "bacteria",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "dirt",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "viruses",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "fungi",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "proteins",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Bacteria can __________ quickly, which can push out and destroy healthy tissue.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "decrease",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "multiply",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "change",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "disappear",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which are the **correct** statements?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "All bacteria are harmful.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "All bacteria are good for us.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "There are different types of bacteria.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We need good bacteria for gut health.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Some bacteria can cause illness.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these is **not** a method of germ and bacteria transmission?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "direct contact",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "indirect contact",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "airborne",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "online",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "vector-borne",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the clue to the preventative action.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "you should do this for 20 seconds"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "wash hands"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "you should use this to avoid bites"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "use insect repellent"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "you should do this when you cough"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "cover your mouth"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "you should do this to ventilate a room"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "open windows regularly"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Good {{}} is important to stay safe and healthy and to prevent the spread of germs.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "hygiene"
+     }
+    ]
+   }
+  ]
+ }
+}

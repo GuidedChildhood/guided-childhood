@@ -1,0 +1,405 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "our-online-lives-what-should-i-do-if-i-feel-unsafe-online",
+ "unitTitle": "Our online lives: What should I do if I feel unsafe online?",
+ "slug": "online-worries",
+ "title": "Online worries",
+ "summary": {
+  "lessonTitle": "Online worries",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/online-worries",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/online-worries",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-what-should-i-do-if-i-feel-unsafe-online",
+    "unitTitle": "Our online lives: What should I do if I feel unsafe online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "worried",
+    "description": "thinking about something bad or upsetting"
+   },
+   {
+    "keyword": "trusted adult",
+    "description": "someone we know offline who makes us feel safe who can help us"
+   },
+   {
+    "keyword": "safe",
+    "description": "something that won't hurt us"
+   },
+   {
+    "keyword": "dangerous",
+    "description": "something that could hurt or upset us"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We can see and hear upsetting things online."
+   },
+   {
+    "keyLearningPoint": "If we are in danger, our body will often warn us."
+   },
+   {
+    "keyLearningPoint": "We each feel worries in different ways, for example, in our tummy or by feeling hot."
+   },
+   {
+    "keyLearningPoint": "If we get a funny feeling in our tummy, we should tell a trusted adult ."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Children are powerless online.",
+    "response": "Children should know that they have the power to turn off their digital devices, say no and ask for help from a trusted if they are ever scared or worried."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how to identify online worries and how to seek help from a trusted adult.",
+  "teacherTips": [
+   {
+    "teacherTip": "Make a list of trusted adults in school and at home that the pupils can turn to for help."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "digital device"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a smartphone, tablet, computer, laptop or smartwatch"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "trusted adult"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone we know offline who makes us feel safe and can help us"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "online"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "using the internet"
+      }
+     }
+    ]
+   },
+   {
+    "question": "We should feel {{}} online.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "safe"
+     },
+     {
+      "type": "text",
+      "content": "happy"
+     },
+     {
+      "type": "text",
+      "content": "calm"
+     },
+     {
+      "type": "text",
+      "content": "relaxed"
+     }
+    ]
+   },
+   {
+    "question": "What things might make us feel worried online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "scary videos",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "funny photos",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "kind messages",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "loud noises",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What should we do if we see something online that makes us worried?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "keep watching",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "put our device away",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "tell a friend",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "tell a sibling",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What can we do online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "give our family a hug",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "chat to our friends",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "watch videos",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "play games",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How would someone feel if they were playing a game online that their trusted adult had approved?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "happy",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "calm",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "sad",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "worried",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "worried"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "thinking about something bad or upsetting"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "dangerous"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that could hurt or upset us"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "safe"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that won't hurt us"
+      }
+     }
+    ]
+   },
+   {
+    "question": "We might see or hear {{}} things online.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "upsetting"
+     },
+     {
+      "type": "text",
+      "content": "worrying"
+     },
+     {
+      "type": "text",
+      "content": "scary"
+     },
+     {
+      "type": "text",
+      "content": "unsafe"
+     },
+     {
+      "type": "text",
+      "content": "dangerous"
+     }
+    ]
+   },
+   {
+    "question": "How might our body tell us that we are feeling worried?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "we might get a funny feeling in our tummy",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "we might feel calm and relaxed",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "we might want to smile or laugh",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "our heart might beat faster",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What should we do if we get a funny feeling in our tummy when we are online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "stay online",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell a friend",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "put our device away",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "tell a trusted adult",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Children can turn their digital device off and ask for help if they are feeling worried online. True or false?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "True"
+     },
+     {
+      "type": "text",
+      "content": "Yes"
+     },
+     {
+      "type": "text",
+      "content": "T"
+     },
+     {
+      "type": "text",
+      "content": "Correct"
+     }
+    ]
+   },
+   {
+    "question": "How can we stay safe online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "only use websites or apps that our trusted adult has agreed on",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "keep watching if we see something scary online",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "keep it a secret if we feel worried about something online",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "never share photos or videos of ourselves",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

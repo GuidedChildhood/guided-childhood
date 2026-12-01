@@ -1,0 +1,74 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "physical-health-whats-so-important-about-sleep",
+ "unitTitle": "Physical health: What's so important about sleep?",
+ "slug": "the-importance-of-quality-sleep",
+ "title": "The importance of quality sleep",
+ "summary": {
+  "lessonTitle": "The importance of quality sleep",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/the-importance-of-quality-sleep",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/the-importance-of-quality-sleep",
+  "units": [
+   {
+    "unitSlug": "physical-health-whats-so-important-about-sleep",
+    "unitTitle": "Physical health: What's so important about sleep?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "hormones",
+    "description": "chemical substances that help to transport messages around our bodies"
+   },
+   {
+    "keyword": "REM sleep",
+    "description": "short for rapid eye movement sleep; this stage of sleep is when the brain is most active and dreaming occurs"
+   },
+   {
+    "keyword": "sleep/wake homeostasis",
+    "description": "the body’s internal sleep tracker that tells us when we need to sleep"
+   },
+   {
+    "keyword": "sleep deprivation",
+    "description": "not getting enough sleep over a period of time"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Sleep is as important to the body as food and water."
+   },
+   {
+    "keyLearningPoint": "Sleep is important to help us learn and create new memories."
+   },
+   {
+    "keyLearningPoint": "Poor quality sleep increases the risk of chronic conditions."
+   },
+   {
+    "keyLearningPoint": "There are two main kinds of sleep: REM and non-REM sleep. Both types of sleep are needed."
+   },
+   {
+    "keyLearningPoint": "The amount of sleep people need changes over a lifetime."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Teenagers lie in more because they are lazy.",
+    "response": "Teenagers' internal clocks biologically shift so they may sleep later than they did when they were younger."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain why sleep is important and the consequences of too little or too much sleep.",
+  "teacherTips": [
+   {
+    "teacherTip": "If you have concerns about a child and their sleep, please speak to a member of your safeguarding team."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

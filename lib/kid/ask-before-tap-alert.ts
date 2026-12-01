@@ -1,0 +1,73 @@
+// The Tell my grown up tap, as one function with its database and push passed
+// in, so the test drives it with fakes and the route stays a thin wrapper
+// (app/api/kid/ask-before-tap/route.ts).
+//
+// What it keeps: the situation key and the time. That is the whole record.
+// What it does: tells the parent by push (urgent, so it is not held back by the
+// nudge cap) and leaves the row their bell and Home read for ALERT_SHOW_HOURS.
+// What it never does: store anything the child wrote, or fail the child. The
+// child's screen says their grown up has been told only when the row landed;
+// a push that does not arrive is still a row on the parent's Home.
+import {
+  isSituationKey, parentPush, ALERT_DEDUPE_MINUTES, ALERT_KEEP_DAYS, type SituationKey,
+} from '@/lib/kid/ask-before-tap'
+
+type Row = Record<string, unknown>
+type Result<T> = { data: T | null; error: { message: string } | null }
+
+/** The few Supabase calls this needs, so a fake can stand in. */
+export interface AlertDb {
+  linkFor(token: string): Promise<{ user_id: string; child_id: string } | null>
+  childName(childId: string): Promise<string | null>
+  recentAlert(childId: string, key: SituationKey, sinceIso: string): Promise<boolean>
+  insertAlert(row: { user_id: string; child_id: string; situation_key: SituationKey }): Promise<Result<Row>>
+  purgeOlderThan(userId: string, beforeIso: string): Promise<void>
+}
+
+export type PushFn = (input: { userId: string; title: string; body: string; url: string; urgent: boolean }) => Promise<unknown>
+
+export type AlertOutcome =
+  | { ok: true; status: 200; told: true; repeat: boolean }
+  | { ok: false; status: 400 | 404 | 500; error: string }
+
+export const TOKEN_RE = /^[0-9a-f]{18}$/
+
+export async function recordAskAlert(
+  db: AlertDb,
+  push: PushFn,
+  body: unknown,
+  now: Date = new Date(),
+): Promise<AlertOutcome> {
+  const b = (body ?? {}) as { token?: unknown; situation?: unknown }
+  const token = typeof b.token === 'string' ? b.token : ''
+  if (!TOKEN_RE.test(token)) return { ok: false, status: 404, error: 'unknown link' }
+  // Only the six fixed keys. Anything else, including any free text, is
+  // refused rather than stored.
+  if (!isSituationKey(b.situation)) return { ok: false, status: 400, error: 'unknown situation' }
+  const key = b.situation
+
+  const link = await db.linkFor(token)
+  if (!link) return { ok: false, status: 404, error: 'unknown link' }
+
+  // A worried child taps twice. One alert per situation per child in the
+  // window, and the second tap still hears that their grown up knows.
+  const since = new Date(now.getTime() - ALERT_DEDUPE_MINUTES * 60_000).toISOString()
+  if (await db.recentAlert(link.child_id, key, since)) {
+    return { ok: true, status: 200, told: true, repeat: true }
+  }
+
+  const { error } = await db.insertAlert({ user_id: link.user_id, child_id: link.child_id, situation_key: key })
+  if (error) return { ok: false, status: 500, error: 'could not save' }
+
+  const name = await db.childName(link.child_id).catch(() => null)
+  const msg = parentPush(key, name)
+  try {
+    await push({ userId: link.user_id, title: msg.title, body: msg.body, url: '/dashboard/notifications', urgent: true })
+  } catch { /* the row on Home is the record; a push is best effort */ }
+
+  // Housekeeping, never in the child's way.
+  const cutoff = new Date(now.getTime() - ALERT_KEEP_DAYS * 86_400_000).toISOString()
+  await db.purgeOlderThan(link.user_id, cutoff).catch(() => undefined)
+
+  return { ok: true, status: 200, told: true, repeat: false }
+}

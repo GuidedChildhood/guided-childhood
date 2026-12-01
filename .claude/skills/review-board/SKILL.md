@@ -33,7 +33,14 @@ becomes a task, and a normal session builds the task.
 
 1. `git fetch origin main` and work from the latest commit of main.
 2. Read THE-STORY.md sections 1 to 3, 9 and 12, and review.md sections 1 and 2.
-3. `npm run review-board -- list --all` and read `plans/review-board/scorecard.json`
+3. Learn before judging (Justin, 30 November 2026: "self learning, constantly
+   improving"). `npm run review-board -- close-merged` first: it marks done any
+   open task a merge on main names since the last run. Then
+   `npm run review-board -- learnings`, and put its output at the top of the
+   brief every agent reads: the board's own lessons, whether its last fixes
+   moved a score, and the tasks Justin dropped, which no lens and no chief may
+   suggest again in any wording.
+4. `npm run review-board -- list --all` and read `plans/review-board/scorecard.json`
    (last run's scores, headlines and top gaps).
 4. Gather the week once, so ten agents do not each gather it:
    - `git log origin/main --since="7 days ago" --merges --pretty="%h %ad %s" --date=short`
@@ -118,7 +125,11 @@ non negotiable. Fix the JSON rather than pass a bad list through.
 ## Phase 4: write it down
 
 1. Assemble the run file in the scratchpad:
-   `{ "date", "report": "plans/review-board/runs/<date>.md", "pulse_line": "<the line from Phase 0>", "scorecards": [eleven], "skeptic": [...], "chief": {...} }`
+   `{ "date", "report": "plans/review-board/runs/<date>.md", "pulse_line": "<the line from Phase 0>", "did": [...], "scorecards": [eleven], "skeptic": [...], "chief": {...} }`
+   `did` is up to eight plain lines Justin reads on the dashboard under "What
+   the board did": what you read, what you found, what you changed (for
+   example "Read 23 merges since 14 November", "Closed 3 tasks a merge had
+   finished", "The skeptic held value above AI at 9"). Facts only, no dashes.
 2. `npm run review-board -- ingest <run file>`. This writes the scores and the
    tasks, folds in every answer Justin gave this week, writes the full report
    to `plans/review-board/runs/<date>.md` (score table, every lens's strengths,
@@ -136,7 +147,11 @@ non negotiable. Fix the JSON rather than pass a bad list through.
    none, publish a new one with `icon: "chart"` and store the URL with
    `npm run review-board -- set-url <url>`. If the Artifact tool is not
    available, say so in the pull request and the hand over.
-2. Commit to `claude/review-board-<date>`, push, and open a pull request titled
+2. Commit to `claude/review-board-<date>` exactly the way
+   `plans/review-board/routines/weekly-board.md` section 1 says (message in a
+   file, each git command its own call, never `git add -A`; a joined command
+   is refused). If the commit or push is refused, save the run on the
+   dashboard artifact as section 5a says. Push, and open a pull request titled
    `Review board <date>: <n> of 12 at ten`. It touches only
    `plans/review-board/`, so it is quick to merge, and the session alerts
    only see the new tasks once it has merged. Say that in the body.

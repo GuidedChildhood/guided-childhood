@@ -1,0 +1,344 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "healthy-relationships-what-makes-a-good-friend",
+ "unitTitle": "Healthy relationships: What makes a good friend?",
+ "slug": "friends-can-disagree",
+ "title": "Friends can disagree",
+ "summary": {
+  "lessonTitle": "Friends can disagree",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/friends-can-disagree",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/friends-can-disagree",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-what-makes-a-good-friend",
+    "unitTitle": "Healthy relationships: What makes a good friend?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "disagreement",
+    "description": "when two or more people have different ideas or opinions about something"
+   },
+   {
+    "keyword": "resolve",
+    "description": "to find a way to fix a problem"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Friends can have different opinions and that's ok."
+   },
+   {
+    "keyLearningPoint": "Disagreements can cause various emotions."
+   },
+   {
+    "keyLearningPoint": "Discussing disagreements calmly can help resolve them."
+   },
+   {
+    "keyLearningPoint": "There are strategies to help resolve disagreements, like taking turns speaking."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Friends always agree.",
+    "response": "Friends often disagree with each other, but that doesn't mean they can't be friends anymore. If we listen, our friends might have interesting ideas that we never thought of before!"
+   }
+  ],
+  "pupilLessonOutcome": "I can understand that friends may disagree and know ways to resolve disagreements.",
+  "teacherTips": [
+   {
+    "teacherTip": "Give examples of a time when you have tried something new because a friend suggested it."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What is a friend?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "someone who does your homework",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "someone you always agree with",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "someone you like to spend time with",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How do you show you are listening?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "look at the person speaking",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "look away from the person speaking",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "talk over the person speaking",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What does a friend do if they make a mistake?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "say \"I'm sorry\" and try to make it better",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "pretend it didn’t happen",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "blame someone else",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "If you promise to help a friend, what should you do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "do what you said and help them",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignore them and play with someone else",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "say you forgot and walk away",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the words to their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "support"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "providing help and encouragement to others"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "kindness"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being nice, caring and thinking about how others feel"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "trust"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the belief that someone is reliable and honest"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Friends are important because they make us feel {{}}, safe and loved.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "happy"
+     },
+     {
+      "type": "text",
+      "content": "great"
+     },
+     {
+      "type": "text",
+      "content": "excited"
+     },
+     {
+      "type": "text",
+      "content": "amazing"
+     },
+     {
+      "type": "text",
+      "content": "joy"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "What is a good way to solve a problem with a friend?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "get upset",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "ignore it",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "talk about it calmly",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "A {{}} is when two or more people have different ideas or opinions about something.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "disagreement"
+     },
+     {
+      "type": "text",
+      "content": "disagreements"
+     }
+    ]
+   },
+   {
+    "question": "If you and your friend both want the same toy, what’s a fair way to solve it?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "grab it quickly before they do",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "take turns using the toy",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "hide the toy so no one gets it",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Disagreements mean you can’t be friends anymore.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Asking a trusted adult for help is ok if you and your friends can’t agree.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Friends always agree with each other.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which word means to find a way to fix a problem?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "resolve"
+     },
+     {
+      "type": "text",
+      "content": "resolving"
+     },
+     {
+      "type": "text",
+      "content": "resolves"
+     },
+     {
+      "type": "text",
+      "content": "resolved"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are strategies to help resolve disagreements?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "using unkind words",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "taking turns speaking",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "finding a way for both people to be happy",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "using kind words",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "pretending it didn't happen",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

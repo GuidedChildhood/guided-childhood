@@ -1,0 +1,399 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "staying-safe-what-do-i-need-to-know-about-knife-crime",
+ "unitTitle": "Staying safe: what do I need to know about knife crime?",
+ "slug": "knife-crime",
+ "title": "Knife crime",
+ "summary": {
+  "lessonTitle": "Knife crime",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/knife-crime",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/knife-crime",
+  "units": [
+   {
+    "unitSlug": "staying-safe-what-do-i-need-to-know-about-knife-crime",
+    "unitTitle": "Staying safe: what do I need to know about knife crime?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "knife crime",
+    "description": "any crime that involves a knife, including carrying, threatening with, or using it illegally"
+   },
+   {
+    "keyword": "glamorise",
+    "description": "to make something harmful or dangerous seem attractive or exciting, often in media or online"
+   },
+   {
+    "keyword": "distort",
+    "description": "to change or twist something away from its normal or true form"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Knife crime is rare but has serious consequences for individuals and communities."
+   },
+   {
+    "keyLearningPoint": "Most young people do not carry knives."
+   },
+   {
+    "keyLearningPoint": "Carrying a knife often increases the risk of harm to yourself."
+   },
+   {
+    "keyLearningPoint": "Online content can glamorise violence or distort reality, making knife crime appear more common than it is."
+   },
+   {
+    "keyLearningPoint": "There is support and advice available for young people worried about violence or knife crime."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Lots of young people carry knives, so all young people need to carry one to protect themselves.",
+    "response": "Most young people do not carry knives. Carrying a knife makes someone more likely to be harmed, not safer. Professional support and practical safety strategies are available for anyone feeling unsafe."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain what knife crime is, how it is misrepresented online, and where to get help if I’m worried about violence.",
+  "teacherTips": [
+   {
+    "teacherTip": "You should speak to your RSHE lead or DSL before teaching this lesson. Make it clear where pupils can report concerns or seek support in your educational setting and local community."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of serious crime",
+    "contentGuidanceDescription": "Depictions of murder."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of violence or suffering",
+    "contentGuidanceDescription": "Depiction or discussion of violence or fighting, including threats of violence or the aftermath of violence."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of serious crime",
+    "contentGuidanceDescription": "References to gangs, knife crime, Child criminal exploitation, county lines."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What does the word 'glamorise' mean in general terms?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to make something seem boring and uninteresting",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to make something completely disappear",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to make something seem attractive and exciting",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to make something factually accurate",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "If you feel unsafe or worried about violence, the best thing to do is seek help from a {{}} adult.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "trusted"
+     }
+    ]
+   },
+   {
+    "question": "Match each situation with the best response.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "feeling scared walking home"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "ask for help or change your route"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "content showing violence as frequent"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "remember this doesn't reflect real life"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "friend talking about weapons"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "talk to a trusted adult about your concerns"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these is most likely to give you accurate information about crime?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "social media posts from friends",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "music videos and entertainment",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "online news headlines only",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "official police and government statistics",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "If someone carries a weapon \"for protection\", this most likely makes them:",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "more likely to get into serious trouble",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "completely safe from all harm",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "more confident in dangerous situations",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "popular with their friends",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Carrying weapons typically makes conflicts more {{}}, not safer.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "dangerous"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the terms to the definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "knife crime"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "any crime that involves a knife"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "glamorise"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to make something harmful or dangerous seem attractive or exciting"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "distort"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to change or twist something away from its normal or true form"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statement is correct about knife carrying among young people in England?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Most young people carry knives for protection.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Carrying knives is normal for the majority of teenagers.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "A small number of young people carry knives, but it is rare.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "A small number of young people carry knives as they are expensive.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Carrying a knife often {{}} the risk of harm to yourself.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "increases"
+     },
+     {
+      "type": "text",
+      "content": "multiplies"
+     }
+    ]
+   },
+   {
+    "question": "Priya sees several videos on social media showing young people with knives, with comments saying \"Everyone carries one now.\" How might this type of content affect how knife crime is viewed?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It always gives a true picture of knife crime.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It can stop people from worrying about knife crime.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It can glamorise violence or distort reality.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match each concern with an appropriate source of support.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "worried about violence at school"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "Designated Safeguarding Lead (DSL)"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "need confidential advice about safety"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "Childline (0800 1111)"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "want to report something anonymously"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "Fearless (Crimestoppers youth service)"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What are potential consequences of carrying a knife?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "you automatically become safer and more confident in all situations",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "you could receive up to four years in prison even if you never use it",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "other people will respect you more and leave you alone",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "you could get a permanent criminal record affecting future opportunities",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

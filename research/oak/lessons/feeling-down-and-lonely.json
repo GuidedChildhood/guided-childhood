@@ -1,0 +1,384 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "emotions-how-can-we-add-to-our-emotions-toolkit",
+ "unitTitle": "Emotions: How can we add to our emotions toolkit?",
+ "slug": "feeling-down-and-lonely",
+ "title": "Feeling down and lonely",
+ "summary": {
+  "lessonTitle": "Feeling down and lonely",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/feeling-down-and-lonely",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/feeling-down-and-lonely",
+  "units": [
+   {
+    "unitSlug": "emotions-how-can-we-add-to-our-emotions-toolkit",
+    "unitTitle": "Emotions: How can we add to our emotions toolkit?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "sad",
+    "description": "a feeling of being unhappy without joy"
+   },
+   {
+    "keyword": "lonely",
+    "description": "sadness from feeling like you're alone or that you don't belong"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Sadness is when we feel unhappy."
+   },
+   {
+    "keyLearningPoint": "Feeling down is like being a little bit sad."
+   },
+   {
+    "keyLearningPoint": "Sometimes, when people are down, they cry, or they might want to be alone or not doing anything."
+   },
+   {
+    "keyLearningPoint": "People who are lonely can often feel down."
+   },
+   {
+    "keyLearningPoint": "There are different things we can do to help us if we feel down, including speaking to our trusted adults."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "It is a bad sign if you feel sad.",
+    "response": "It is important to feel all emotions because they are all important. Being sad lets us know that we are missing something or need something."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain what it's like to feel down and lonely and what might make me feel that way.",
+  "teacherTips": [
+   {
+    "teacherTip": "Be really clear that you are talking about being 'down' and 'sad', normal emotions, not the extremes of depression."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "self-esteem"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feeling good about yourself"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "positive"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "good, encouraging thoughts or comments"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "negative"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "bad, unkind thoughts or comments"
+      }
+     }
+    ]
+   },
+   {
+    "question": "We might not feel {{}} all the time and that is ok.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "confident"
+     }
+    ]
+   },
+   {
+    "question": "How can we understand how good we feel in ourselves?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by thinking about the things we can't do",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by reflecting on our self-esteem",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by asking our younger siblings",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by asking our pets",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Our self-esteem can change and grow.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Our self-esteem will always stay the same throughout our lives.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Self-esteem is built by positive thoughts and celebrating our successes.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Self-esteem is built by negative thoughts and failure.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What things could we say to ourselves to boost our self-esteem?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "\"I will never get better at things!\"",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "\"I'm rubbish at everything new I try to do!\"",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "\"I am kind and considerate and try my hardest.\"",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "\"My teacher says I’m great at trying new things.\"",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "If we are struggling with our confidence or self-esteem, we should ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "speak to a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "keep our feelings to ourselves",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "say negative things to ourselves",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "surround ourselves with people who support and help us",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sad"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a feeling of being unhappy without joy"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "lonely"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "sadness from feeling like you're alone or that you don't belong"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emotions"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feelings we have inside, like happiness, sadness or anger"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Feeling down is a bit like being ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "sad"
+     },
+     {
+      "type": "text",
+      "content": "upset"
+     },
+     {
+      "type": "text",
+      "content": "unhappy"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Feeling sad or down is not ok.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Feeling sad or down is ok.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "All emotions are important.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Only positive emotions are important.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What things might make someone feel down?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "feeling lonely",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "big changes",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "feeling excited",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "feeling worried",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What could we do to help us feel better if we feel down?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "keep our emotions to ourselves",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "write our feelings down",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "do some exercise",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "shout and scream",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "talk to a trusted adult",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Why might someone who is lonely feel down?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "because they might feel like they don’t have anyone to talk to",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "because they might feel left out or like they don’t belong",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "because they might feel included and welcomed",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "because they might feel like they have too many friends to play with",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

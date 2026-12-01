@@ -334,7 +334,11 @@ export default function LearningYear({
                 At tea, ask {v.childName} to teach you this one. Being the teacher is how you find out if it stuck.
               </p>
               <Link
-                href={`/dashboard/quests/manage?title=${encodeURIComponent(brief.questTitle)}`}
+                // The job in the child's words, never the objective quoted.
+                // Seeding the DfE line here is how "round any whole number to
+                // a required degree of accuracy" became a job on the fridge
+                // chart (lib/quests/chart-jobs.ts, 30 November 2026).
+                href={`/dashboard/quests/manage?title=${encodeURIComponent(`Teach a grown up this week's ${brief.subjectLabel.toLowerCase()}`)}`}
                 style={{
                   display: 'inline-flex', alignItems: 'center', gap: 8, minHeight: 44, textDecoration: 'none',
                   background: 'var(--white)', color: 'var(--ink)', border: 'var(--edge)', boxShadow: '0 3px 0 var(--ink)',

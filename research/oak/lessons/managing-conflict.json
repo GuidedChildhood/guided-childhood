@@ -1,0 +1,371 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "mental-health-how-can-i-talk-about-my-feelings",
+ "unitTitle": "Mental health: How can I talk about my feelings?",
+ "slug": "managing-conflict",
+ "title": "Managing conflict",
+ "summary": {
+  "lessonTitle": "Managing conflict",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/managing-conflict",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/managing-conflict",
+  "units": [
+   {
+    "unitSlug": "mental-health-how-can-i-talk-about-my-feelings",
+    "unitTitle": "Mental health: How can I talk about my feelings?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "conflict",
+    "description": "a disagreement between two or more people"
+   },
+   {
+    "keyword": "relationship",
+    "description": "the way in which two or more people are connected"
+   },
+   {
+    "keyword": "respect",
+    "description": "being considerate of others and the world around you; treating people fairly and how you would like to be treated"
+   },
+   {
+    "keyword": "feelings",
+    "description": "our thoughts and opinions about things, like feeling proud of our drawing or feeling worried about a test"
+   },
+   {
+    "keyword": "resolve",
+    "description": "to find a way to fix a problem"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Conflicts often happen when one person doesn't feel understood."
+   },
+   {
+    "keyLearningPoint": "Its possible to show you understand the other person without agreeing with them."
+   },
+   {
+    "keyLearningPoint": "You can also talk about how you feel and own your emotions in a conflict."
+   },
+   {
+    "keyLearningPoint": "Remember, you can take time to calm down before coming back to resolve a conflict."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "A conflict can only be resolved if we agree with the person we've had conflict with.",
+    "response": "There are lots of different ways that a conflict can be resolved. In some cases, someone could agree with the other. In others, they could agree to disagree or agree to take some time apart from each other."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how I can manage and resolve conflicts with others in a healthy way.",
+  "teacherTips": [
+   {
+    "teacherTip": "Encourage pupils to reflect on a conflict they have experienced, or a conflict they're aware of. Ask them to reflect on their role in the conflict and what they could do differently next time."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words with their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "listen"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to hear and try to understand what someone is saying"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sensation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a feeling in our bodies or on our skin"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "respond"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "what we do after something has happened"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "metaphor"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "describing how we feel as something else, like an object"
+      }
+     }
+    ]
+   },
+   {
+    "question": "When we {{}} what someone has said, we state the key points of what someone has said.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "summarise"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Feelings can help us learn about ourselves and others.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "There are only a few words that can help us to describe how we feel.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We should not share how we feel with others because it can make others unhappy.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "All feelings are valid, no matter whether they're good or bad feelings.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Self-esteem is ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "being thankful for what you have",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "good, encouraging thoughts or comments",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "confidence in your own ability",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "bad, unkind thoughts or comments",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can we look after our mental health?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by looking after our physical health",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by keeping our feelings to ourselves",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by talking to people we trust about our feelings",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by spending hours on a screen",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by feeling grateful for what we have",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "If we feel nervous about something we can take deep {{}}, break it down into smaller steps and talk about it with someone we trust.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "breaths"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words with their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "conflict"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when people have a serious disagreement with each other"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "relationship"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the way in which two or more people are connected"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "feelings"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "different ways that we experience emotions like sadness and happiness"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Conflicts often happen when one person doesn't feel understood.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "A conflict can only be resolved if we agree with the other person.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We can 'agree to disagree' in some conflicts.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It's ok to ignore our feelings during a conflict to make the other person happy.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "In any conflict, it's important that we show {{}} to the other person and that they do the same to us.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "respect"
+     }
+    ]
+   },
+   {
+    "question": "When we resolve a conflict, we...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "win the conflict",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "make the conflict worse",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "find a way to fix the problem",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "end the relationship",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can we deal with a conflict in a healthy way?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "walk away and take time to calm down",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "shout at the other person",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "listen to what the other person says",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "explain how we feel",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "tell them we agree with them, even if this isn't true",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

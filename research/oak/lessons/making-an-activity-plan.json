@@ -1,0 +1,83 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "physical-health-how-can-i-get-active-and-eat-well-every-day",
+ "unitTitle": "Physical health: How can I get active and eat well every day?",
+ "slug": "making-an-activity-plan",
+ "title": "Making an activity plan",
+ "summary": {
+  "lessonTitle": "Making an activity plan",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/making-an-activity-plan",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/making-an-activity-plan",
+  "units": [
+   {
+    "unitSlug": "physical-health-how-can-i-get-active-and-eat-well-every-day",
+    "unitTitle": "Physical health: How can I get active and eat well every day?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "regular",
+    "description": "something that happens often, not just sometimes"
+   },
+   {
+    "keyword": "aerobic",
+    "description": "in this context, an exercise that makes the heart rate rise"
+   },
+   {
+    "keyword": "strengthening",
+    "description": "in this context, making the body stronger to reduce the chance of illness or injury"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We should aim to exercise for 60 minutes a day."
+   },
+   {
+    "keyLearningPoint": "We should do some aerobic exercise to get the heart pumping, e.g., running around the playground."
+   },
+   {
+    "keyLearningPoint": "We should also do some exercise to strengthen bones and muscles, e.g., football or jumping."
+   },
+   {
+    "keyLearningPoint": "Exercise can be spread over the course of a day and can help to break up periods of inactivity."
+   },
+   {
+    "keyLearningPoint": "Exercise doesn't have to cost anything. Being active at playtimes, PE lessons or walking to school are all exercise."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Children are too young to do strengthening exercises.",
+    "response": "Children should be encouraged to do strengthening exercises as well as aerobic, as this will ensure that their body is healthy enough to reduce risk of illness and injury later in life."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how being active keeps my bones and muscles healthy.",
+  "teacherTips": [
+   {
+    "teacherTip": "Encourage pupils to make their own activity plan for themselves."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

@@ -1,0 +1,400 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "media-influence-whats-a-healthy-way-to-spend-my-time-online",
+ "unitTitle": "Media influence: What's a healthy way to spend my time online?",
+ "slug": "time-online-and-body-image",
+ "title": "Time online and body image",
+ "summary": {
+  "lessonTitle": "Time online and body image",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/time-online-and-body-image",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/time-online-and-body-image",
+  "units": [
+   {
+    "unitSlug": "media-influence-whats-a-healthy-way-to-spend-my-time-online",
+    "unitTitle": "Media influence: What's a healthy way to spend my time online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "filter",
+    "description": "an effect used on a photo or video to alter the way you look"
+   },
+   {
+    "keyword": "body image",
+    "description": "how we see, think or feel about our body, including our shape, size and appearance"
+   },
+   {
+    "keyword": "body shame",
+    "description": "to make hurtful comments about a person's appearance, body shape or size"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Many celebrities and influencers use filters to edit their appearance."
+   },
+   {
+    "keyLearningPoint": "Comparing ourselves to people online is comparing ourselves to an impossible ideal."
+   },
+   {
+    "keyLearningPoint": "We should not expect ourselves or others to look like people we see online."
+   },
+   {
+    "keyLearningPoint": "Everybody is different."
+   },
+   {
+    "keyLearningPoint": "Body shaming online or in person is never acceptable."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Influencers always show us reality.",
+    "response": "Many influencers alter their appearance or body shape and might engage in harmful behaviours to achieve a particular body type."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how people online may alter their appearance and why this is not representative of how I should look.",
+  "teacherTips": [
+   {
+    "teacherTip": "Body shaming someone is never ok, and judgements about a person's value and worth should never be based on their physical appearance. When influencers and celebrities use filters, it is often to hide their own insecurities."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Language may offend",
+    "contentGuidanceDescription": "Language which has the power to offend including terms of racist or ethnic abuse, sexual and sexist abuse, abuse relating to sexuality, pejorative terms aimed at illness or disabilities and derogatory or inappropriate use of holy names or religious terms."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Depiction or discussion of serious mental health issues including eating disorders, self-harm, suicide or attempted suicide, or the aftermath of such an event."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "screen time"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "any time spent on a digital device with a screen"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "blue light"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a light from screens that can keep you awake"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "socialise"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to talk, play or spend time with friends, family or new people"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "attention"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "notice taken of someone or something"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Blue light prevents the release of ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "oestrogen",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "testosterone",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "melatonin",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Short videos can cause constant {{}} bursts.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "dopamine"
+     }
+    ]
+   },
+   {
+    "question": "True or false? Everyone uses the internet in the same way.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "False"
+     },
+     {
+      "type": "text",
+      "content": "F"
+     },
+     {
+      "type": "text",
+      "content": "Incorrect"
+     },
+     {
+      "type": "text",
+      "content": "Not true"
+     },
+     {
+      "type": "text",
+      "content": "No"
+     }
+    ]
+   },
+   {
+    "question": "Which of these is a negative impact of long-term internet use?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "improved access to educational resources",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "increased opportunities for social connection",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "potential sleep disruption and reduced focus",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "enhanced career opportunities",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these online activities are productive?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "learning a new language",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "socialising with friends",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "playing games",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "watching a documentatry",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "filter"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an effect used on a photo or video to alter the way you look"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "body image"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "how we see, think or feel about our body, including our shape and size"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "body shaming"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to make hurtful comments about a person's appearance or body shape"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Many celebrities and influencers use filters or editing tools to change their appearance online. Why might this be a problem?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "it helps people feel more confident",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "it creates unrealistic beauty standards",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "it makes everyone look the same",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "it makes social media more entertaining",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What word is used to describe the fact that we all have qualities and features that are individual to us?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "unique"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements about body shaming is accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It is ok to body shame someone if you are showing concern.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It is ok to body shame someone if you don't think someone looks good.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It is ok to body shame someone in person but not online.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It is never ok to body shame someone in person or online.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What is the best way to support a friend who is feeling insecure about their appearance because of social media?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "tell them to use more filters to fit in",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "remind them that online images aren’t always real",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "encourage them to compare themselves to influencers",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "ignore their concerns and change the subject",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements is true about body image?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Everybody is different, and that’s ok.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We should all try to look like influencers online.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "If you don’t look like people online, you should change your appearance.",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

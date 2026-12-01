@@ -1,0 +1,441 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "media-influence-how-can-i-look-after-myself",
+ "unitTitle": "Media influence: How can I look after myself?",
+ "slug": "sharing-personal-information-online",
+ "title": "Sharing personal information online",
+ "summary": {
+  "lessonTitle": "Sharing personal information online",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/sharing-personal-information-online",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/sharing-personal-information-online",
+  "units": [
+   {
+    "unitSlug": "media-influence-how-can-i-look-after-myself",
+    "unitTitle": "Media influence: How can I look after myself?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "personal information",
+    "description": "data that tells people something about us, such as name, D.O.B., address and school name"
+   },
+   {
+    "keyword": "harassment",
+    "description": "when someone repeatedly bothers, bullies or disturbs another person, making them feel unsafe, uncomfortable or upset"
+   },
+   {
+    "keyword": "nudes",
+    "description": "in this context, naked or semi-naked photos or videos of someone"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "People can learn things about our lives and identify us by using social media."
+   },
+   {
+    "keyLearningPoint": "Personal information is valuable to companies and organisations."
+   },
+   {
+    "keyLearningPoint": "It can be harmful to share nudes and semi-nudes online."
+   },
+   {
+    "keyLearningPoint": "Trusted adults and the police can help if under-18s share nudes."
+   },
+   {
+    "keyLearningPoint": "Creating, sending or receiving nude images of under-18s is a criminal offence under UK law."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "If you are under 18, sending or receiving a nude photo or video consensually is not illegal.",
+    "response": "It is a criminal offence under UK law to create, send, receive or share any nude or semi-nude images of anyone under 18, regardless of consent or circumstances."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain the risks of sharing personal information and personal images online.",
+  "teacherTips": [
+   {
+    "teacherTip": "Be mindful that parents and carers may not allow their children to have smartphones or access to social media. Make it clear that parents and children do have a choice to not engage with social media."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "When creating a profile on social media, what type of information is the user usually asked to provide?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "their favourite colour and pet's name",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "their test scores and grades",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "their name, age, location and email address",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "their best friend's phone number",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What does the word 'illegal' mean?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "forbidden by law"
+     },
+     {
+      "type": "text",
+      "content": "against the law"
+     },
+     {
+      "type": "text",
+      "content": "not allowed by law"
+     },
+     {
+      "type": "text",
+      "content": "something against the law"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following would be considered 'personal information'?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "an individual's date of birth",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "information about someone's football team",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the website of the school that someone attends",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "an individual's middle name",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Social media platforms are websites or apps that ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "let you create profiles and share content with others",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "let you send messages to friends and followers",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "are completely private with no sharing features",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only store your information safely without sharing",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these would be the **most** concerning to share in a public social media post?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a photo of your lunch",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "your full name, school and class timetable",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a picture of your artwork",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "your opinion about a movie",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the words to their definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "online users"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "individuals who use the internet"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "website"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an online site that belongs to a company or individual"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "digital"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that involves computer technology"
+      }
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "In the UK, what is the legal situation if two 16-year-olds consensually share nude photos with each other?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It's completely legal because they both consented.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It's legal because they're both over the age of consent.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It's illegal because creating/sharing nudes of under-18s is always a crime.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It's only illegal if their parents or carers find out.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the words to their correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "personal information"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "data that tells people something about us"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "nudes"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "in this context, naked or semi-naked photos or videos of someone"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "harassment"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when someone repeatedly bothers, bullies or disturbs another person"
+      }
+     }
+    ]
+   },
+   {
+    "question": "To keep our personal information safe on social media, it is important we check our ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "settings"
+     },
+     {
+      "type": "text",
+      "content": "security settings"
+     },
+     {
+      "type": "text",
+      "content": "controls"
+     },
+     {
+      "type": "text",
+      "content": "security controls"
+     },
+     {
+      "type": "text",
+      "content": "security"
+     }
+    ]
+   },
+   {
+    "question": "Match each public social media activity with what others can learn about you.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "posting school uniform photos"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "where you go to school and daily routine"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sharing birthday posts"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "your exact date of birth"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "tagging your location"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "your current or frequent locations"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "posting holiday photos"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when you're away from home"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Match the type of support for if a nude has been shared to the place that support can be sought.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "can help you report the nude"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "parents / carers"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "can support having the nude removed"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "children's charities"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "can deliver lessons about sharing nudes"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "schools"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Why is personal information valuable to companies and organisations?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It can be used as part of a scam or fraud.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It leaves a digital footprint which can impact us in the future.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It can be used to inform targeted advertising.",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

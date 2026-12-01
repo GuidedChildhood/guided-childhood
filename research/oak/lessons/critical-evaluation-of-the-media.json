@@ -1,0 +1,75 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "media-influence-how-can-i-evaluate-the-truth-online",
+ "unitTitle": "Media influence: How can I evaluate the truth online?",
+ "slug": "critical-evaluation-of-the-media",
+ "title": "Critical evaluation of the media",
+ "summary": {
+  "lessonTitle": "Critical evaluation of the media",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/critical-evaluation-of-the-media",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/critical-evaluation-of-the-media",
+  "units": [
+   {
+    "unitSlug": "media-influence-how-can-i-evaluate-the-truth-online",
+    "unitTitle": "Media influence: How can I evaluate the truth online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "motivation",
+    "description": "the reason why someone does something"
+   },
+   {
+    "keyword": "media",
+    "description": "the ways in which information or entertainment is consumed, for example, through newspapers, film, television or social media"
+   },
+   {
+    "keyword": "source",
+    "description": "the place in which something comes from"
+   },
+   {
+    "keyword": "content creator",
+    "description": "a person who makes something to share online"
+   },
+   {
+    "keyword": "bias",
+    "description": "an assumption that influences how you act"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "All types of media content are motivated by different things."
+   },
+   {
+    "keyLearningPoint": "All media is biased, some types of media are more biased than others."
+   },
+   {
+    "keyLearningPoint": "There are different ways to help us to decide what might be fake or biased news, like the author’s motivation."
+   },
+   {
+    "keyLearningPoint": "It is easy to fall victim to fake news as anyone can be fooled by misinformation."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Fake news is really easy to spot.",
+    "response": "Anyone can be tricked by fake news, unless they properly check the information that they see."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe motivations for creating online content and explain ways to decide what might be fake or untrustworthy news.",
+  "teacherTips": [
+   {
+    "teacherTip": "Research a news story with the pupils. Use multiple websites to find different versions of the same events. Compare each article and discuss the similarities and differences. Consider why the articles are not the same, including who owns the website and what its political biases might be."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

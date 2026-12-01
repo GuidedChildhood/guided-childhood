@@ -1,0 +1,368 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "healthy-intimate-relationships-what-are-my-choices-in-pregnancy",
+ "unitTitle": "Healthy intimate relationships: What are my choices in pregnancy?",
+ "slug": "unintended-pregnancy",
+ "title": "Unintended pregnancy",
+ "summary": {
+  "lessonTitle": "Unintended pregnancy",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/unintended-pregnancy",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/unintended-pregnancy",
+  "units": [
+   {
+    "unitSlug": "healthy-intimate-relationships-what-are-my-choices-in-pregnancy",
+    "unitTitle": "Healthy intimate relationships: What are my choices in pregnancy?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "unintended pregnancy",
+    "description": "a pregnancy that was not planned or intended at the time of conception"
+   },
+   {
+    "keyword": "abortion",
+    "description": "the termination of a pregnancy by removal or expulsion of an embryo or foetus"
+   },
+   {
+    "keyword": "adoption",
+    "description": "when someone legally becomes the parent of a child who isn't biologically theirs, creating a new family bond with all the same rights and responsibilities as birth parents"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Unintended pregnancies can be managed through various options such as parenting, adoption and abortion."
+   },
+   {
+    "keyLearningPoint": "It is the pregnant woman's choice about what she does with her pregnancy."
+   },
+   {
+    "keyLearningPoint": "Different support systems are available for each option, including medical, emotional and legal support."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "An abortion is the only way to deal with an unintended prgnancy.",
+    "response": "Abortion is one option, but not the only one. People can also consider adoption or parenting, with support available for each choice. Talking to a trusted adult or medical professional can help in making the right decision."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the options and support available for unintended pregnancies.",
+  "teacherTips": [
+   {
+    "teacherTip": "You should speak to your RSHE lead before delivering this lesson. They might be able to advise reputable sources of support for unintended pregnancy in your area to help tailor the lesson to your setting."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Depiction or discussion of abortion, euthanasia, organ donation."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which term means medical and health care provided to a pregnant individual to ensure a healthy pregnancy?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "prenatal care"
+     }
+    ]
+   },
+   {
+    "question": "Complete the sentence: {{}} is the process of growth and maturation of the foetus during pregnancy.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "foetal development"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are important for maintaining a healthy pregnancy?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "only eating what the pregnant person craves and nothing else",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "eating a balanced diet",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "doing safe, regular exercise",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "exercising every day for several hours without breaks",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How many stages of pregnancy are there?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "one",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "two",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "three",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "fourt",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which types of support does a pregnant person receive from healthcare professionals?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "legal support",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "medical support",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "exam support",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "technology support",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "When pregnant, what should a person avoid?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "caffeine",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "smoking",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "drinking alcohol",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "sweets and chocolate",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "foods containing iron",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Which of the following best describes 'parenting'?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the medical termination of a pregnancy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the process of raising and nurturing a child",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the legal process of transferring parental rights to another family",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the process of seeking emotional support",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "unintended pregnancy"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a pregnancy that was not planned or expected at the time of conception"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "contraception"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a way to prevent pregnancy and, in some cases, STIs."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "abortion"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the medical termination of a pregnancy"
+      }
+     }
+    ]
+   },
+   {
+    "question": "One option for managing an unintended pregnancy is {{}}, which involves permanently transferring legal rights for the child to another family.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "adoption"
+     }
+    ]
+   },
+   {
+    "question": "What types of support are available for managing unintended pregnancies?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "medical, emotional and legal support",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "financial, physical and sports support",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only legal support",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only emotional support",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Whose choice is it regarding what to do about an unintended pregnancy?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the person who is pregnant",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the partner of the person who is pregnant",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the friends of the person who is pregnant",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the family of the person who is pregnant",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements is true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Unintended pregnancies can be managed through various options.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "An abortion is the only way to deal with an unintended pregnancy.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Adoption or abortion are the only ways to deal with an unintended pregnancy.",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

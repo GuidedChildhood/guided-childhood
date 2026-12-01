@@ -1,0 +1,403 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "staying-safe-and-healthy-how-can-i-look-after-my-body",
+ "unitTitle": "Staying safe and healthy: How can I look after my body?",
+ "slug": "sun-safety",
+ "title": "Sun safety",
+ "summary": {
+  "lessonTitle": "Sun safety",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/sun-safety",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/sun-safety",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-how-can-i-look-after-my-body",
+    "unitTitle": "Staying safe and healthy: How can I look after my body?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "sunshine",
+    "description": "the light that comes from the sun"
+   },
+   {
+    "keyword": "damage",
+    "description": "to injure or cause harm"
+   },
+   {
+    "keyword": "protect",
+    "description": "to stop something from being hurt"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Small amounts of sunshine are good for us."
+   },
+   {
+    "keyLearningPoint": "Sunshine is very powerful and can hurt us."
+   },
+   {
+    "keyLearningPoint": "Our skin and eyes can get badly damaged by the sun."
+   },
+   {
+    "keyLearningPoint": "We must protect our skin from the sun, using hats, clothes and sun cream."
+   },
+   {
+    "keyLearningPoint": "We must protect our eyes from the sun using hats and sunglasses."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "You cannot get burnt unless the weather is really hot.",
+    "response": "The sun can burn us, even on a cold day, or when there is light cloud."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how to keep my body safe from the sun.",
+  "teacherTips": [
+   {
+    "teacherTip": "Show pupils how to check the weather forecast online or on television. To extend pupils, talk about UV rays and what they mean."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "dangerous"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that can cause us harm"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emergency"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a dangerous situation that needs immediate help"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "crossing"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a place where we can safely cross the road"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Why are roads dangerous?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Drivers may not see children behind parked cars.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It's always easy to know where to cross the road.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Roads are always calm and peaceful.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Vehicles can move very quickly.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How can we cross the road safely?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "we must look both ways and wait for vehicles to stop before crossing",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "we should wear dark clothes at night time",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "we should hold our trusted adult's hand",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "we should run across the road quickly",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "When crossing the road, we should use a {{}} when possible.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "crossing"
+     },
+     {
+      "type": "text",
+      "content": "pelican crossing"
+     },
+     {
+      "type": "text",
+      "content": "zebra crossing"
+     },
+     {
+      "type": "text",
+      "content": "pedestrian crossing"
+     },
+     {
+      "type": "text",
+      "content": "safe crossing"
+     }
+    ]
+   },
+   {
+    "question": "Which of these words can help us cross a road safely?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "stop",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "skip",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "look",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "run",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "listen",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which colour man means it is safe to cross at a pelican crossing?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "green"
+     },
+     {
+      "type": "text",
+      "content": "green man"
+     },
+     {
+      "type": "text",
+      "content": "the green man"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sunshine"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the light that comes from the sun"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "damage"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to injure or cause harm"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "protect"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to stop something from being hurt"
+      }
+     }
+    ]
+   },
+   {
+    "question": "{{}} amounts of sunshine is good for us.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "small"
+     },
+     {
+      "type": "text",
+      "content": "little"
+     },
+     {
+      "type": "text",
+      "content": "some"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Our skin can burn in the sun.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "The sun is weak on very hot days.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Sunshine can't burn us on cloudy or cold days.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Looking at the sun can make our eyes sore and our vision blurry.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "We should put {{}} on our skin to protect it from the sun.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "sun cream"
+     },
+     {
+      "type": "text",
+      "content": "sunscreen"
+     },
+     {
+      "type": "text",
+      "content": "suncream"
+     },
+     {
+      "type": "text",
+      "content": "sun tan lotion"
+     },
+     {
+      "type": "text",
+      "content": "sun lotion"
+     }
+    ]
+   },
+   {
+    "question": "How can we protect our eyes from the sun?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "wear a hat",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "wear sunglasses",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "wear long sleeve clothes",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "wear a scarf",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are ways to protect ourselves from the sun?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "wear long sleeve tops and trousers",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "stay in the shade at the hottest part of the day",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "run around outside at the hottest part of the day",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "eat as many ice creams as possible",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

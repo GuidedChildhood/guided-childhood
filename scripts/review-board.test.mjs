@@ -13,7 +13,7 @@ import { join } from 'node:path'
 import { spawnSync } from 'node:child_process'
 import {
   LENSES, ingest, alerts, answer, addTask, renderDashboard, loadState, saveState, addDays, daysBetween,
-  recordAnswer, readAnswers, shortTitle, notWorking, justinTodo, pulseLine, pulseFromRows, stageCheckLine, firstWeekLine, renderReport,
+  recordAnswer, readAnswers, shortTitle, HEADINGS, headingScore, learnings, mergedTaskIds, notWorking, justinTodo, pulseLine, pulseFromRows, stageCheckLine, firstWeekLine, renderReport,
 } from './review-board.mjs'
 
 const SCRIPT = new URL('./review-board.mjs', import.meta.url).pathname
@@ -373,4 +373,64 @@ test('the report carries the line the run gave it, or says unknown', () => {
   assert.match(renderReport(withLine, state), /## Real behaviour this week\n\nReal behaviour, from the product pulse of 2026-10-16: day done rate 67%\./)
   const without = sampleRun('2026-10-16')
   assert.match(renderReport(without, state), /## Real behaviour this week\n\nReal behaviour: unknown/)
+  const report = renderReport(withLine, state)
+  assert.ok(report.indexOf('## Real behaviour this week') < report.indexOf('| # | Lens |'), 'real behaviour leads, before the scores')
+})
+
+// ── the board learns (30 November 2026) ─────────────────────────────────────
+
+test('the five headings cover every lens once, and a heading is ten only when all its lenses are', () => {
+  const all = HEADINGS.flatMap(h => h.lenses)
+  assert.deepEqual([...all].sort(), LENSES.map(l => l.id).sort())
+  assert.equal(new Set(all).size, all.length)
+  const worth = HEADINGS.find(h => h.id === 'worth')
+  assert.equal(headingScore({ 'value-above-ai': 10, 'will-pay': 10, 'solves-problem': 9 }, worth), 9)
+  assert.equal(headingScore({ 'value-above-ai': 10, 'will-pay': 10, 'solves-problem': 10 }, worth), 10)
+  assert.equal(headingScore({}, worth), null)
+})
+
+test('ingest keeps what the board did, its lessons, and whether closed fixes moved their lenses', () => {
+  const state = loadState()
+  ingest(state, sampleRun('2026-10-09'))
+  answer(state, 'done', 'paywall-copy', 'PR 99', '2026-10-12')
+  const second = sampleRun('2026-10-16', { did: ['Read 14 merges', 'Checked the paywall'] })
+  second.scorecards.find(c => c.lens === 'will-pay').score = 8
+  second.chief.lessons = ['A copy fix moved will pay by two', 'two', 'three', 'four is dropped']
+  ingest(state, second)
+  const run = state.board.runs[1]
+  assert.deepEqual(run.did, ['Read 14 merges', 'Checked the paywall'])
+  assert.equal(run.lessons.length, 3)
+  assert.deepEqual(run.fix_outcomes, [{ id: 'paywall-copy', moved: { 'will-pay': 2 } }])
+  const text = learnings(state)
+  assert.match(text, /A copy fix moved will pay by two/)
+  assert.match(text, /paywall-copy: Will pay over AI up 2/)
+})
+
+test('learnings lists what Justin dropped so it is never suggested again', () => {
+  const state = loadState()
+  ingest(state, sampleRun())
+  answer(state, 'drop', 'ico-registration', 'not needed')
+  assert.match(learnings(state), /never suggest them again[\s\S]*ico-registration: Register with the ICO \(not needed\)/)
+})
+
+test('a merge that names a task id closes it, and a longer id is not mistaken for it', () => {
+  const state = loadState()
+  ingest(state, sampleRun())
+  addTask(state, { owner: 'claude', title: 'paywall copy two' })
+  const log = 'abc123456789\tMerge pull request #5 from x/claude/paywall-copy\tName what a chatbot cannot do (paywall-copy)\n'
+    + 'def\tMerge pull request #6\tunrelated'
+  assert.deepEqual(mergedTaskIds(state, log).map(h => h.id), ['paywall-copy'])
+  assert.match(mergedTaskIds(state, log)[0].proof, /^merge abc12345/)
+})
+
+test('the dashboard shows the five headings and what the board did, with the twelve folded under them', () => {
+  const state = loadState()
+  ingest(state, sampleRun('2026-10-09'))
+  ingest(state, sampleRun('2026-10-16', { did: ['Read the week of merges'] }))
+  const html = renderDashboard(state)
+  const board = html.slice(html.indexOf('id="board-h"'), html.indexOf('<details class="fold"'))
+  for (const h of HEADINGS) assert.ok(board.includes(h.name), `missing ${h.name}`)
+  assert.match(board, /I checked 12 things; none moved since 9 Oct\./)
+  assert.match(board, /Read the week of merges/)
+  for (const l of LENSES) assert.ok(html.indexOf(`id="lens-${l.id}"`) > html.indexOf('<details class="fold"'))
 })

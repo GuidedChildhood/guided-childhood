@@ -1,0 +1,434 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "staying-safe-and-healthy-how-can-i-check-my-body-is-healthy",
+ "unitTitle": "Staying safe and healthy: How can I check my body is healthy?",
+ "slug": "safety-in-the-sun",
+ "title": "Safety in the sun",
+ "summary": {
+  "lessonTitle": "Safety in the sun",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/safety-in-the-sun",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/safety-in-the-sun",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-how-can-i-check-my-body-is-healthy",
+    "unitTitle": "Staying safe and healthy: How can I check my body is healthy?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "melanoma",
+    "description": "a serious type of skin cancer that starts in cells that make skin colour; it can spread to other body parts if not caught early"
+   },
+   {
+    "keyword": "ultraviolet (UV)",
+    "description": "invisible light rays, mainly from the sun, that cause sunburns and can damage skin over time"
+   },
+   {
+    "keyword": "infrared (IR)",
+    "description": "invisible light rays that can be felt as heat; they come from the sun, warm objects, and are used in remote controls and night vision"
+   },
+   {
+    "keyword": "fake tan",
+    "description": "a cosmetic product that temporarily darkens your skin to look tanned without sun exposure"
+   },
+   {
+    "keyword": "mole",
+    "description": "a small, usually dark spot on your skin made of clustered pigment cells; most are harmless, but changes in size or colour need checking"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Never let yourself get sunburnt: remember 'slip, slop, slap': slip on clothing, slop on sun cream, slap on a hat."
+   },
+   {
+    "keyLearningPoint": "Sun damage can occur in the UK from March to October, even when the sun does not feel warm."
+   },
+   {
+    "keyLearningPoint": "Apply sun cream before you go out, every two hours and after swimming."
+   },
+   {
+    "keyLearningPoint": "Sunbeds are more dangerous than sunlight and illegal for under 18s."
+   },
+   {
+    "keyLearningPoint": "Signs of skin cancer include new moles, growths or lumps, or any changes in existing moles or freckles."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "The sun can only damage my skin in the summer when it's hot.",
+    "response": "The sun can damage the skin between March and October in the UK; clouds do not prevent UV rays getting through to our skin."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how to keep myself safe in the sun, what sun damage looks like, and what to do about it.",
+  "teacherTips": [
+   {
+    "teacherTip": "As you teach the lesson, challenge the common misconceptions about sun safety, like the idea that \"you only burn on hot days\" and highlight that UV rays can still be harmful when it’s cloudy."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which of the following is **not** a potential sign of breast cancer?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a new lump or mass in the breast",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "swelling of all or part of the breast",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "breast or nipple pain",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "no discharge from the nipple",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "When carrying out a breast self-examination, you should complete this standing up and ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "lying down"
+     },
+     {
+      "type": "text",
+      "content": "laid down"
+     }
+    ]
+   },
+   {
+    "question": "Testicular cancer is most commonly found in men aged ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "15 - 35",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "35 - 45",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "45 - 60",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "60+",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Men should examine their testicles ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "at least once a month",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "every two to three months",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "twice a year",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "once a year",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only if you think there is a problem",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "If you notice any changes to your body, it’s important to **not** ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "note down details about what you have noticed",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "avoid excess pressing or touching",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell a trusted adult",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "schedule a doctor’s appointment",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "ignore it and see if it gets better in time",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "A biopsy is ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a treatment used to shrink tumours using radiation",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a type of medication that boosts the immune system",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a blood test used to detect infections",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the removal of a small sample of tissue for examination under a microscope",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a non-invasive scan that shows images of internal organs",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Which of the following is a basic sun safety rule?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "get sunburnt slowly to build resistance",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "apply sun cream once and forget it",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "slip on clothing, slop on sun cream, slap on a hat",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only wear sun cream abroad",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "You should apply sun cream every {{}} hours and after swimming.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "2"
+     },
+     {
+      "type": "text",
+      "content": "two"
+     }
+    ]
+   },
+   {
+    "question": "Match each word to its definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "UV"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "invisible light rays from the sun that cause sunburns/skin damage"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "mole"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a small, usually dark spot on skin made of clustered pigment cells"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "fake tan"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a cosmetic product that temporarily makes skin appear tanned"
+      }
+     }
+    ]
+   },
+   {
+    "question": "When can UV rays cause skin damage in the UK?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "only in July and August",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only when the sun feels hot on your skin",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "between March and October, even on cloudy days",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only if you're abroad or near the equator",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following could be a sign of possible skin cancer?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a sunburn that fades after a day",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a new or changing mole",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "dry skin after swimming",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the ABCDE guide with what to look out for when checking moles.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "asymmetry"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the two halves do not match"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "border"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the edge is blurred or irregular"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "colour"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the mole has different shades"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "diameter"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the mole is larger than 6mm"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "evolving"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the mole is changing shape, size or colour"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

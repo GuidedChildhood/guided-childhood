@@ -1,0 +1,71 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "media-influence-is-the-internet-a-good-influence-in-our-lives",
+ "unitTitle": "Media influence: Is the internet a good influence in our lives?",
+ "slug": "work-education-and-the-internet",
+ "title": "Work, education and the internet",
+ "summary": {
+  "lessonTitle": "Work, education and the internet",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/work-education-and-the-internet",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/work-education-and-the-internet",
+  "units": [
+   {
+    "unitSlug": "media-influence-is-the-internet-a-good-influence-in-our-lives",
+    "unitTitle": "Media influence: Is the internet a good influence in our lives?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "interactive",
+    "description": "technology which can respond to the user"
+   },
+   {
+    "keyword": "resource",
+    "description": "something we can use to help us"
+   },
+   {
+    "keyword": "Curriculum Vitae (CV)",
+    "description": "a document used when seeking work or education opportunities; it lists your achievements, skills and experience"
+   },
+   {
+    "keyword": "employer",
+    "description": "the person or business that pays someone to do a job"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "The internet can be a good resource for studying, revising and finding job opportunities."
+   },
+   {
+    "keyLearningPoint": "We can use online tools to complete important tasks like writing a CV."
+   },
+   {
+    "keyLearningPoint": "Potential employers may search our name online to find out more about us when applying for a job."
+   },
+   {
+    "keyLearningPoint": "People can use the internet to advertise their businesses."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "What we write online is private and others will not be able to see or read this.",
+    "response": "Not everything we say online is private, it is important to be mindful of posting online as future employers may look an application up when applying for a job."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how the internet can be used in education, work and business.",
+  "teacherTips": [
+   {
+    "teacherTip": "It could be useful to show pupils real examples of online job sites and local adverts."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

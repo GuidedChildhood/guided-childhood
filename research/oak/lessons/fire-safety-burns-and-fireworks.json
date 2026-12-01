@@ -1,0 +1,373 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "staying-safe-and-healthy-how-can-i-avoid-harm",
+ "unitTitle": "Staying safe and healthy: How can I avoid harm?",
+ "slug": "fire-safety-burns-and-fireworks",
+ "title": "Fire safety, burns and fireworks",
+ "summary": {
+  "lessonTitle": "Fire safety, burns and fireworks",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/fire-safety-burns-and-fireworks",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/fire-safety-burns-and-fireworks",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-how-can-i-avoid-harm",
+    "unitTitle": "Staying safe and healthy: How can I avoid harm?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "dangerous",
+    "description": "something that can cause us harm"
+   },
+   {
+    "keyword": "emergency",
+    "description": "a dangerous situation that needs immediate help"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Lighters, matches and flames can start large fires."
+   },
+   {
+    "keyLearningPoint": "Burns can be serious and must be treated quickly."
+   },
+   {
+    "keyLearningPoint": "Fireworks can be extremely dangerous if used incorrectly."
+   },
+   {
+    "keyLearningPoint": "We may need to call 999 to report a fire."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "It's easy to put out a fire.",
+    "response": "Once a fire has started to spread, it is almost impossible to put it out without the fire services."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe dangers related to fire and fireworks.",
+  "teacherTips": [
+   {
+    "teacherTip": "Review this lesson before Bonfire Night and the New Year, to remind pupils about the dangers of fireworks."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "hazard"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that could lead to a dangerous accident"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "open waters"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "rivers, lakes, ponds, pools and the sea"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emergency services"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the police, firefighters, ambulance, Coastguard and mountain rescue"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What common dangers should we be aware of?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "currents in open water",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "birds nesting in trees",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "people in their homes",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "narrow pavements",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Train tracks are dangerous because of the {{}} that runs through the tracks.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "electricity"
+     }
+    ]
+   },
+   {
+    "question": "How can we avoid serious dangers around open water?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "wear dark clothes when doing water sports",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only swim in open waters with a lifeguard present",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "look out for warning signs that tell us how deep the water is",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "go swimming on your own",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can we avoid danger around roads?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "use a crossing where possible",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "run past pedestrians when pavements are narrow",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "quickly run across roads to avoid vehicles",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Stop, Look, Listen and Think before crossing",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "We can report an emergency by calling ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "999"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emergency"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a dangerous situation that needs immediate help"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "dangerous"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that could cause us harm"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "electrical appliance"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a device or machine that needs electricity to work"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What can start fires?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "lighters",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "cleaning products",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "scissors",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "gas from a stove",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Why are fires dangerous?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "fires can kill people",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "fires can destroy belongings and property",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "fires can electrocute us",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "we can drown in fires",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Burns can be serious and should be {{}} quickly.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "treated"
+     },
+     {
+      "type": "text",
+      "content": "looked after"
+     },
+     {
+      "type": "text",
+      "content": "medically treated"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "children should help with lighting fireworks",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "for garden fireworks, we should stand at least 8 metres away",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "we should stand with a trusted adult who is not lighting fireworks",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "waving sparklers near other people keeps us safe",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What should we do if someone has been burned and the fire is still burning?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "move to a safe space",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "stay put",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "call 999",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "go back into the fire",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

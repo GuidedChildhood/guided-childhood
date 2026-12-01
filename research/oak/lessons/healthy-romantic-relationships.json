@@ -1,0 +1,389 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "healthy-relationships-how-can-we-live-in-harmony",
+ "unitTitle": "Healthy relationships: How can we live in harmony?",
+ "slug": "healthy-romantic-relationships",
+ "title": "Healthy romantic relationships",
+ "summary": {
+  "lessonTitle": "Healthy romantic relationships",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/healthy-romantic-relationships",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/healthy-romantic-relationships",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-how-can-we-live-in-harmony",
+    "unitTitle": "Healthy relationships: How can we live in harmony?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "relationship",
+    "description": "the connection between two people"
+   },
+   {
+    "keyword": "romantic",
+    "description": "the connection between two people who are in love or find each other attractive"
+   },
+   {
+    "keyword": "partner",
+    "description": "a person who is in a long-term romantic relationship"
+   },
+   {
+    "keyword": "respect",
+    "description": "treating others kindly and valuing their feelings, ideas and boundaries; for example, listening carefully and being polite, even if you disagree"
+   },
+   {
+    "keyword": "disrespected",
+    "description": "when a person isn't treated kindly, their feelings and ideas aren't valued, or their boundaries aren't considered"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Healthy romantic relationships should benefit both people."
+   },
+   {
+    "keyLearningPoint": "Good partners will be loving, kind, caring and respectful towards each other."
+   },
+   {
+    "keyLearningPoint": "Good partners should not make each other feel scared, nervous, disrespected or unsafe."
+   },
+   {
+    "keyLearningPoint": "Partners should make each other feel supported and joyful."
+   },
+   {
+    "keyLearningPoint": "Healthy partners should make each other feel loved and liked."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Couples should stay together no matter what.",
+    "response": "Relationships should always feel loving and supportive. Couples can seek help and try strategies to improve their relationship, but abusive behaviour is never justified."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the features of a healthy romantic relationship.",
+  "teacherTips": [
+   {
+    "teacherTip": "Make connections between the features of healthy friendships and healthy romantic relationships. The basic features are the same in all relationships: they should make us feel safe and supported."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "friendship"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a relationship between friends, built on trust and care"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "boundary"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an imaginary line separating what we will and won't allow"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "pressure"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when people try to persuade or force you to do something"
+      }
+     }
+    ]
+   },
+   {
+    "question": "How should friendships feel?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "safe",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "unsafe",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "pressurising",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "respectful",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Sometimes we should say {{}} to friends, especially if it is to do with our boundaries.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "no"
+     },
+     {
+      "type": "text",
+      "content": "stop"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are green flags in a friendship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "accepting and appreciating each other's differences",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "feeling ignored",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "feeling disrespected",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "feeling listened to",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How can we repair friendships?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by listening to the persons's feelings",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by compromising",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by waiting for the other person to make the effort",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by taking responsibility for our actions",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "All friendships require effort.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "A good friendship requires no effort.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We should stay in friendships no matter what.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Sometimes we need to walk away from unhealthy friendships.",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "relationship"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the connection between people"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "partner"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a person who is in a long-term romantic relationship"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "disrespected"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when a person isn't treated kindly & their boundaries aren't valued"
+      }
+     }
+    ]
+   },
+   {
+    "question": "{{}} romantic relationships should make both partners happy.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Healthy"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are traits of a healthy relationship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "feeling nervous",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "feeling safe",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "respecting each other",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "controlling each other",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can we keep a relationship healthy?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "communicate our thoughts, feelings and boundaries",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "stay in the relationship for as long as possible",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "accept and appreciate each other's differences",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "spend as much time as possible together",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Couples should stay in a relationship no matter what.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It's okay to break up if we're not happy in a relationship.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We should leave relationships that make us feel unsafe.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which relationships should we avoid?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "relationships that pressure us to do things we don't want to do",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "relationships where both partners have mutual respect",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "relationships that make us feel bad about ourselves",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "relationships where we feel safe to talk about our feelings",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

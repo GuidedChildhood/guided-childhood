@@ -1,0 +1,87 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "mental-health-how-can-i-talk-about-my-feelings",
+ "unitTitle": "Mental health: How can I talk about my feelings?",
+ "slug": "understanding-my-feelings",
+ "title": "Understanding my feelings",
+ "summary": {
+  "lessonTitle": "Understanding my feelings",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/understanding-my-feelings",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/understanding-my-feelings",
+  "units": [
+   {
+    "unitSlug": "mental-health-how-can-i-talk-about-my-feelings",
+    "unitTitle": "Mental health: How can I talk about my feelings?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "feelings",
+    "description": "our thoughts and opinions about things, like feeling proud of our drawing or feeling worried about a test"
+   },
+   {
+    "keyword": "emotion",
+    "description": "a feeling such as happiness or sadness which can be caused by a situation, your body or the people who you are with"
+   },
+   {
+    "keyword": "sensation",
+    "description": "a feeling in our bodies or on our skin"
+   },
+   {
+    "keyword": "respond",
+    "description": "what we do after something has happened"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Feelings can help us learn about ourselves and others."
+   },
+   {
+    "keyLearningPoint": "Feelings can be experienced as bodily sensations which can help us work out what they are."
+   },
+   {
+    "keyLearningPoint": "All feelings are valid."
+   },
+   {
+    "keyLearningPoint": "It is important to let ourselves feel our feelings, even if they are uncomfortable."
+   },
+   {
+    "keyLearningPoint": "We have a choice about what we do as a result of our feelings."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "It isn't ok to experience bad feelings. We should feel happy all the time.",
+    "response": "There are no good feelings or bad feelings. It's normal to feel difficult feelings from time to time and there are ways that we can manage these feelings."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how my feelings link to bodily sensations and explain that all my feelings are valid.",
+  "teacherTips": [
+   {
+    "teacherTip": "Encourage young people to reflect on what different emotions feel like for them and what helps them to respond to these emotions."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

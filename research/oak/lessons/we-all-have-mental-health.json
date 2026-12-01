@@ -1,0 +1,70 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "emotions-managing-our-emotions-through-periods-of-change",
+ "unitTitle": "Emotions: How can we manage our emotions through periods of change?",
+ "slug": "we-all-have-mental-health",
+ "title": "We all have mental health",
+ "summary": {
+  "lessonTitle": "We all have mental health",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/we-all-have-mental-health",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/we-all-have-mental-health",
+  "units": [
+   {
+    "unitSlug": "emotions-managing-our-emotions-through-periods-of-change",
+    "unitTitle": "Emotions: How can we manage our emotions through periods of change?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "emotions",
+    "description": "feeling we have inside, like happiness, sadness or anger"
+   },
+   {
+    "keyword": "support",
+    "description": "to provide help and encouragement to others"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "There are many choices you can make that look after your mental health."
+   },
+   {
+    "keyLearningPoint": "You may need help if you feel anxious, sad or angry and cannot easily feel better."
+   },
+   {
+    "keyLearningPoint": "Poor mental health can include depression or anxiety."
+   },
+   {
+    "keyLearningPoint": "Everyone is likely to experience low level mental health at some point in their lives."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Poor mental health happens because someone has done something wrong.",
+    "response": "Poor mental health happens for a number of reasons, many of which are out of someone's control. However, we can all take steps to protect our wellbeing. Asking for help when needed is one of the most effective ways to manage mental health."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe ways to look after my mental health by thinking about what my mind needs, and explain when to seek support.",
+  "teacherTips": [
+   {
+    "teacherTip": "This lesson may trigger safeguarding concerns, in which instance, please follow your policy and speak to your DSL. Be aware of any of pupils that have poor mental health experience, either themselves or people they know, and be sensitive to how they may experience or react to this lesson."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

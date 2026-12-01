@@ -1,0 +1,440 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "our-online-lives-how-can-i-stay-safe",
+ "unitTitle": "Our online lives: How can I stay safe?",
+ "slug": "why-people-bully-online",
+ "title": "Why people bully online",
+ "summary": {
+  "lessonTitle": "Why people bully online",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/why-people-bully-online",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/why-people-bully-online",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-how-can-i-stay-safe",
+    "unitTitle": "Our online lives: How can I stay safe?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "motivation",
+    "description": "the reason why someone does something"
+   },
+   {
+    "keyword": "insecure",
+    "description": "feeling unsure about yourself or worried about what others think"
+   },
+   {
+    "keyword": "secure",
+    "description": "feeling confident about yourself"
+   },
+   {
+    "keyword": "passive bystander",
+    "description": "someone who does nothing when something bad happens"
+   },
+   {
+    "keyword": "active bystander",
+    "description": "someone who takes action when something bad happens"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "There are many motivations to take part in online bullying."
+   },
+   {
+    "keyLearningPoint": "Some people are insecure and look to put other people down."
+   },
+   {
+    "keyLearningPoint": "Some people enjoy being hurtful to others."
+   },
+   {
+    "keyLearningPoint": "Some people are passive bystanders, who say nothing when they witness bullying."
+   },
+   {
+    "keyLearningPoint": "Some people don't realise how much they've upset someone if they are unkind online."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "People bully each other online because they are bad people.",
+    "response": "Though some people are unkind online because they want to inflict pain, most do not realise the full consequences of their actions. Because people cannot see the impact they have on others, they can be less sensitive online than they are in person."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain reasons why online bullying happens.",
+  "teacherTips": [
+   {
+    "teacherTip": "Talk further with pupils about the significant role that bystanders have in reducing discrimination, bullying and unhealthy behaviours."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Depiction or discussion of serious mental health issues including eating disorders, self-harm, suicide or attempted suicide, or the aftermath of such an event."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to their correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "discrimination"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when people are treated unfairly because of their characteristics"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "peer pressure"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when you feel pushed by friends to act a certain way"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "bullying"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "behaviour which is intended to hurt someone emotionally or physically"
+      }
+     }
+    ]
+   },
+   {
+    "question": "If we experience online bullying, we should never ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "tell a trusted adult",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "report it",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "retaliate",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "The deliberate and repeated bullying, bothering or disturbing of a person is an example of ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "discrimination",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "harassment",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "cyberstalking",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "impersonation",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statement about bullying is correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It is only the responsibility of the victim to stand up to bullying.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It is the responsibility of everyone to stand up to bullying.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Online bullying is not as bad as in-person bullying.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "The impact of online bullying stops once a device is powered off.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "An {{}} bystander is someone who does something when they witness cyberbullying.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "passive",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "active",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match the examples to the form of bullying.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "repeatedly sending unwanted messages"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "harassment"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "making a fake profile"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "impersonation"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "tracking location through social media"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "cyberstalking"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "leaving someone out of a group chat"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "exclusion"
+      }
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "motivation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the reason why someone does something"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "insecure"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feeling unsure about yourself or worried about what others think"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "passive bystander"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone who does nothing when something bad happens"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are **not** a motivation to engage in online bullying?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "feeling happy, secure and confident in yourself",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "feeling insecure, angry and upset",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "wanting to feel power and control",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "wanting others to feel empowered",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is an example of being a passive bystander?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "reporting and blocking the account responsible for cyberbullying",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "reaching out to the victim experiencing cyberbullying",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "not feeling responsible so just ignoring the cyberbullying",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Why might someone choose to be a passive bystander?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they want to stop online bullying",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they don't know what to do",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they are scared of being bullied themselves",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they feel empathy for the person being bullied",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why might people not realise the impact of online bullying?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the impact on a person can't be seen from behind a screen",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "people might believe that the impact isn't as serious as face-to-face bullying",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "there are no consequences for online bullying",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "people can just log off if they don't like what they see online",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Some people bully online because ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they are insecure",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they are bad people",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they want to feel weak",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they want to generate engagement from others",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

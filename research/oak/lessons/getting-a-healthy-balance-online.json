@@ -1,0 +1,308 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "media-influence-how-do-i-decide-what-to-do-online",
+ "unitTitle": "Media influence: How do I decide what to do online?",
+ "slug": "getting-a-healthy-balance-online",
+ "title": "Getting a healthy balance online",
+ "summary": {
+  "lessonTitle": "Getting a healthy balance online",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/getting-a-healthy-balance-online",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/getting-a-healthy-balance-online",
+  "units": [
+   {
+    "unitSlug": "media-influence-how-do-i-decide-what-to-do-online",
+    "unitTitle": "Media influence: How do I decide what to do online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "healthy",
+    "description": "when something is healthy it means it is good for us, our minds and bodies"
+   },
+   {
+    "keyword": "exercise",
+    "description": "moving our bodies to stay strong and healthy"
+   },
+   {
+    "keyword": "offline",
+    "description": "not using the internet"
+   },
+   {
+    "keyword": "balance",
+    "description": "having balance means making sure you have enough time for work and fun, for example, sharing your time between homework, play, and rest"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Sleep, exercise, healthy food and time with other people are important."
+   },
+   {
+    "keyLearningPoint": "We should try to get a balance of sleep, exercise, healthy food and time with other people to lead a healthy lifestyle."
+   },
+   {
+    "keyLearningPoint": "Online time can be fun but it can take away from important things that keep us healthy."
+   },
+   {
+    "keyLearningPoint": "We must try to find a balance of offline and online time."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "All online time is bad.",
+    "response": "There are many positives of going online for young people, as long as online time does not interfere with a balanced and healthy lifestyle."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain why balancing offline and online time is important.",
+  "teacherTips": [
+   {
+    "teacherTip": "Use a balance scale with one side labeled 'online time' and the other 'offline time.' As you discuss different activities, add counters to each side to show the importance of keeping a healthy balance."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which word describes using the internet?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Online"
+     }
+    ]
+   },
+   {
+    "question": "Which word describes a network connecting digital devices across the world?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "internet",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "online",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "offline",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "digital devices",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Not all videos are made for ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "children"
+     },
+     {
+      "type": "text",
+      "content": "kids"
+     },
+     {
+      "type": "text",
+      "content": "us"
+     },
+     {
+      "type": "text",
+      "content": "young people"
+     },
+     {
+      "type": "text",
+      "content": "everyone"
+     }
+    ]
+   },
+   {
+    "question": "Who should we tell if we see something online that worries us?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "your younger cousin",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "no one",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a trusted adult",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How might we feel if we spend too much time online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "grumpy",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "excited",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tired",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "happy",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "healthy"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that is good for us, our minds and body"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "balance"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "making sure you have enough time for work and fun"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "exercise"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "moving our bodies to stay strong and healthy"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What things can we do to stay healthy?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "exercising regularly",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "watch TV all day",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "eat healthy food",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only stay inside",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "We should have a {{}} between offline and online time.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "balance"
+     },
+     {
+      "type": "text",
+      "content": "break"
+     }
+    ]
+   },
+   {
+    "question": "Who can help us balance offline and online time?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "our friend",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a teacher",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "our pet",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a parent or carer",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Spending time with others offline is ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "important",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "not important",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "boring",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

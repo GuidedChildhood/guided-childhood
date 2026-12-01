@@ -1,0 +1,394 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "risky-substances-what-do-i-need-to-know-about-tobacco-and-vaping",
+ "unitTitle": "Risky substances: What do I need to know about tobacco and vaping?",
+ "slug": "getting-support-to-give-up-smoking-or-vaping",
+ "title": "Getting support to give up smoking or vaping",
+ "summary": {
+  "lessonTitle": "Getting support to give up smoking or vaping",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/getting-support-to-give-up-smoking-or-vaping",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/getting-support-to-give-up-smoking-or-vaping",
+  "units": [
+   {
+    "unitSlug": "risky-substances-what-do-i-need-to-know-about-tobacco-and-vaping",
+    "unitTitle": "Risky substances: What do I need to know about tobacco and vaping?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "nicotine",
+    "description": "an addictive drug that cigarettes and some vapes contain"
+   },
+   {
+    "keyword": "addiction",
+    "description": "a loss of control over doing, taking or using something even when it is harmful"
+   },
+   {
+    "keyword": "support",
+    "description": "the actions taken to help someone who is in a difficult or dangerous situation, such as providing care and seeking medical attention"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Quitting smoking or vaping helps the body recover and feel healthier."
+   },
+   {
+    "keyLearningPoint": "Nicotine addiction can make quitting difficult, but support helps."
+   },
+   {
+    "keyLearningPoint": "Using NHS or local stop-smoking services makes people more likely to quit."
+   },
+   {
+    "keyLearningPoint": "Cravings and mood changes are normal when giving up nicotine."
+   },
+   {
+    "keyLearningPoint": "Trusted adults and professionals can guide and encourage quitting safely."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "People should be able to stop smoking or vaping on their own.",
+    "response": "Nicotine is addictive, which means quitting alone can be very hard. Support from trusted adults, NHS services or community advisers gives people practical help and encouragement, making success much more likely."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe what happens when someone quits smoking or vaping, and explain how support makes it easier to stop.",
+  "teacherTips": [
+   {
+    "teacherTip": "Use positive and supportive language — focus on health and recovery, not blame. Explain that vaping can help adults who already smoke to quit, but it’s not safe or needed for children."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Smoking, vaping or alcohol use."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which word describes a substance in tobacco smoke that can cause cancer and damage to the lungs?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "tar"
+     }
+    ]
+   },
+   {
+    "question": "Making {{}} benefits physical and mental health.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "healthy choices"
+     },
+     {
+      "type": "text",
+      "content": "healthy decisions"
+     },
+     {
+      "type": "text",
+      "content": "healthy changes"
+     },
+     {
+      "type": "text",
+      "content": "a healthy choice"
+     },
+     {
+      "type": "text",
+      "content": "a healthy change"
+     }
+    ]
+   },
+   {
+    "question": "Which statement is correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Saying no assertively can help challenge peer pressure safely and respectfully.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Saying no aggressively can help challenge peer pressure safely and respectfully.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Saying no passively can help challenge peer pressure safely and respectfully.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Starting with the earliest, order the steps to explain how smoking can damage the lungs.",
+    "questionType": "order",
+    "answers": [
+     {
+      "order": 1,
+      "type": "text",
+      "content": "When someone smokes, chemicals are inhaled through cigarette smoke."
+     },
+     {
+      "order": 2,
+      "type": "text",
+      "content": "The chemicals damage cells in the lungs so they cannot work properly."
+     },
+     {
+      "order": 3,
+      "type": "text",
+      "content": "Sometimes the damaged cells divide abnormally."
+     },
+     {
+      "order": 4,
+      "type": "text",
+      "content": "The divided cells can then create a cancerous growth."
+     }
+    ]
+   },
+   {
+    "question": "What is 'passive smoking'?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "when you don't want to smoke a cigarette, but do so anyway",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "when you inhale the smoke of someone else's cigarette",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "when you're peer pressured into trying smoking",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "when you've never smoked a cigarette in your life",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Why might an adult use a vape, even though vaping isn’t safe for young people?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to help them stop smoking cigarettes",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "because vaping has no risks at all",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to try something new for fun",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "because vaping makes you look 'cool'",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the words to their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "nicotine"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an addictive drug that cigarettes and some vapes contain"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "addiction"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a loss of control over doing something even when it is harmful"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "support"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the actions taken to help someone who is in a difficult situation"
+      }
+     }
+    ]
+   },
+   {
+    "question": "A friend says people should be able to quit smoking or vaping on their own without help. Why is support from services like the NHS Quitline or local pharmacies important when quitting?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "support makes quitting unnecessary",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "nicotine is addictive, so support gives practical help",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "support is only needed after many failed attempts",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "people are too weak to quit alone",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the quitting smoking milestone with the health improvement the person is now experiencing.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "24 hours"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "their breathing improves"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "2 weeks"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "their circulation gets better"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "3 months"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "their energy increases"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "1 year"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "their risk of heart disease drops by half"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Jordan has quit vaping and feels irritable and is finding it hard to concentrate. What advice should Jordan's friend give him?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "\"These symptoms mean quitting isn't working- you should go back to vaping.\"",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "\"You should stop trying, and next time - try quitting without support.\"",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "\"Keep going - these feelings are temporary. I believe in you.\"",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "\"Oh well. Better luck next time! Let's share a vape together instead.\"",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which source of support offers free medical advice, quit plans and daily encouragement for those trying to quit smoking, vaping or using nicotine products?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "NHS Smokefree Helpline",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "school nurse",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "local pharmacy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "friends and family",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Childline",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}
