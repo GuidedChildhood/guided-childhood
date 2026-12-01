@@ -19,17 +19,33 @@ import { canPrintHere } from '@/lib/kid/print-anywhere'
 // the same tap also shows a Copy link button and says what to do with it:
 // a button that might do nothing has to say so.
 
-export default function PrintChartButton({ auto = false, label = 'Print', safariPath = null }: { auto?: boolean; label?: string; safariPath?: string | null }) {
+export default function PrintChartButton({ auto = false, label = 'Print', safariPath = null, shareHint = false }: {
+  auto?: boolean; label?: string; safariPath?: string | null
+  /** On the Safari print page: say how to print if the dialog does not open by itself. */
+  shareHint?: boolean
+}) {
   const [handed, setHanded] = useState(false)
   const [copied, setCopied] = useState(false)
 
   useEffect(() => {
-    if (!auto || !canPrintHere()) return
+    if (!auto) return
+    // Inside the installed iPhone app there is no print dialog to ask for, so
+    // a tap on Print in the app goes straight on to Safari, which has one,
+    // without a second Print button to find first (Justin, 1 December 2026:
+    // "when I click print chart it does not print"). If iOS will not follow
+    // the link without a tap, the button and its note are still there.
+    if (!canPrintHere()) {
+      if (safariPath) {
+        setHanded(true)
+        window.location.href = `x-safari-https://${window.location.host}${safariPath}`
+      }
+      return
+    }
     // Wait for the fonts, so the sheet prints in Nunito and not a fallback.
     const go = () => window.setTimeout(() => window.print(), 300)
     if (document.fonts?.ready) document.fonts.ready.then(go).catch(go)
     else go()
-  }, [auto])
+  }, [auto, safariPath])
 
   const safariUrl = () => `${window.location.host}${safariPath ?? ''}`
 
@@ -51,6 +67,11 @@ export default function PrintChartButton({ auto = false, label = 'Print', safari
       <button type="button" onClick={onClick} className="btn btn-gold" style={{ alignSelf: 'flex-start', minHeight: 52, padding: '12px 24px', fontSize: 'var(--text-md)' }}>
         {label}
       </button>
+      {shareHint && (
+        <span style={{ fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', lineHeight: 1.4 }}>
+          No print window? Tap the share button at the bottom of Safari, then Print.
+        </span>
+      )}
       {handed && (
         <span role="status" style={{ display: 'flex', flexDirection: 'column', gap: 8, background: 'var(--butter-lt)', border: 'var(--edge)', borderRadius: 'var(--radius-tile)', padding: '10px 12px', fontSize: 'var(--text-base)', color: 'var(--ink)', lineHeight: 1.45 }}>
           {safariPath

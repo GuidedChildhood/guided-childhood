@@ -209,7 +209,10 @@ export default function AfterSchoolChart({ name, sections, week, qr, live, today
 
       {sections.map(s => (
         <section key={s.key} aria-label={s.title} style={{ marginBottom: '0.8cqw', display: 'flex', flexDirection: 'column', flex: '0 1 auto', minHeight: 0 }}>
-          {s.key !== 'bonus' && (
+          {s.key !== 'bonus' && picture && s !== sections[0] && (
+            <div aria-hidden style={{ height: '0.5cqw', borderRadius: '1cqw', background: 'var(--ink)', opacity: 0.85, margin: '0.5cqw 0 0.3cqw' }} />
+          )}
+          {s.key !== 'bonus' && !picture && (
           <div style={{ display: 'flex', alignItems: 'center', gap: '1.4cqw', background: SECTION_TINT[s.key], border: '0.3cqw solid var(--ink)', borderRadius: '1.6cqw', padding: '0.7cqw 1.6cqw', margin: '0.6cqw 0 0.6cqw' }}>
               <span className="asc-ico" style={{ width: '3.6cqw', height: '3.6cqw', display: 'inline-flex', flexShrink: 0 }}><HappyIcon name={SECTION_ICON[s.key]} size={28} /></span>
               <span style={{ flex: 1, fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: '2.8cqw', color: 'var(--ink)', letterSpacing: '0.01em' }}>

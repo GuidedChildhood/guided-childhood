@@ -465,3 +465,9 @@ against the plain titled apps in Search Console on 15 December.
 ## 1 December 2026: the big picture star chart
 
 - Per child switch "Big pictures" on the chart page for a child who cannot read yet: bigger drawing and words, one line foot. Migration 427 (children.chart_style, null is standard). PR 1867.
+
+## 1 December 2026: chart rows fit their words, picture chart loses its bars, Safari page says how to get back
+
+- Row room is now measured (a headed section costs 8.6, the title pills 6.6). The old sums squeezed a four section chart and two line names ran into the row below.
+- The big picture chart has no section bars, a line between groups instead, so its rows are about half as tall again.
+- Safari print page: the back button is gone (closing the tab left a parent in Safari); it now says to tap the arrow top left. Print in the installed app goes straight on to Safari.

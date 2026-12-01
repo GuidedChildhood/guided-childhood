@@ -8,15 +8,30 @@ import { FAMILY_FIXTURE } from '@/app/dev/after-school/fixture'
 // The fridge sheets with fixture data, for the A4 screenshot. Justin's own
 // example from 30 November 2026, plus a few everyday jobs so the chart shows
 // every section. ?print=1 asks for the dialog, as the real page does.
-export default async function DevAfterSchoolPrint({ searchParams }: { searchParams: Promise<{ print?: string; stars?: string; chrome?: string; long?: string; week?: string; picture?: string }> }) {
-  const { print, stars, chrome, long, week: weekParam, picture } = await searchParams
+export default async function DevAfterSchoolPrint({ searchParams }: { searchParams: Promise<{ print?: string; stars?: string; chrome?: string; long?: string; week?: string; picture?: string; real?: string }> }) {
+  const { print, stars, chrome, long, week: weekParam, picture, real } = await searchParams
   // ?week=2026-12-07 shows another week's sheet, for the month's decoration.
   const week = /^\d{4}-\d{2}-\d{2}$/.test(weekParam ?? '') ? weekParam as string : chartWeekStart()
   // ?long=1 adds a child with the most rows a sheet takes (CHART_MAX_ROWS), so
   // the print check proves a full chart still fits one page.
   const longQuests = Array.from({ length: 16 }, (_, i) => ({ ...FAMILY_FIXTURE.quests[i % FAMILY_FIXTURE.quests.length], id: `long${i}`, child_id: 'max', title: `${FAMILY_FIXTURE.quests[i % FAMILY_FIXTURE.quests.length].title} ${i + 1}` }))
   const kids = long === '1' ? [...FAMILY_FIXTURE.kids, { id: 'max', name: 'Maximilian' }] : FAMILY_FIXTURE.kids
-  const allQuests = long === '1' ? [...FAMILY_FIXTURE.quests, ...longQuests] : FAMILY_FIXTURE.quests
+  // ?real=1 gives the first child the shape that broke on 1 December 2026:
+  // four headed sections, a countdown week and long two line names, which is
+  // where the rows came out shorter than their words.
+  const ev = { band: 'evening', blocks_screens: false, schedule: 'daily' }
+  const realQuests = [
+    { title: 'Brush teeth, morning', emoji: '⭐', band: 'morning', blocks_screens: false, schedule: 'daily' }, // design-ok: fixture data, the emoji a family stored as the job's key, never drawn
+    { title: 'Shoes, coat and bag away', emoji: '👟', band: 'after_school', blocks_screens: true, schedule: 'weekdays' },
+    { title: 'Water bottle by the sink', emoji: '💧', band: 'after_school', blocks_screens: true, schedule: 'weekdays' },
+    { title: 'Reading', emoji: '📖', ...ev }, { title: 'Brush teeth, night', emoji: '🦷', ...ev },
+    { title: 'Uniform ready for tomorrow', emoji: '👕', ...ev, schedule_days: [0, 1, 2, 3, 4] },
+    { title: 'Dirty clothes in the wash basket', emoji: '🧺', ...ev },
+    { title: 'Play time, no screens', emoji: '🧩', band: null, blocks_screens: false, schedule: 'weekend' },
+    { title: 'An hour outside', emoji: '🌳', band: null, blocks_screens: false, schedule: 'daily', schedule_days: [0, 1, 3, 5], is_bonus: true },
+  ].map((q, i) => ({ id: `real${i}`, child_id: 'teo', created_at: String(i).padStart(3, '0'), stars: 1, active: true, ...q }))
+  const base = real === '1' ? [...FAMILY_FIXTURE.quests.filter(q => q.child_id !== 'teo'), ...realQuests] : FAMILY_FIXTURE.quests
+  const allQuests = long === '1' ? [...base, ...longQuests] : base
   const sheets = await Promise.all(kids.map(async k => ({
     id: k.id,
     name: k.name,
