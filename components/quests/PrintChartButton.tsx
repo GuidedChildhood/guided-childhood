@@ -15,7 +15,7 @@ import { canPrintHere } from '@/lib/kid/print-anywhere'
 // So where the dialog cannot open, the button now hands real Safari the login
 // free print page (`safariPath`, a short lived signed pass, see
 // lib/quests/print-pass.ts) through the x-safari-https link iOS provides for
-// exactly this. That page prints itself. Older iPhones ignore that link, so
+// exactly this. That page has one Print button to tap. Older iPhones ignore that link, so
 // the same tap also shows a Copy link button and says what to do with it:
 // a button that might do nothing has to say so.
 
