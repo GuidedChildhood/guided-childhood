@@ -1,3 +1,4 @@
+import { byChartOrder } from '@/lib/quests/after-school'
 import type { SupabaseClient } from '@supabase/supabase-js'
 import { questDueToday } from '@/lib/quests/due'
 import { isPrintableAskTitle } from '@/lib/quests/printable-ask'
@@ -66,7 +67,12 @@ export async function readKidJobs(
 
   // A printable ask that was turned into a job on an older build is not a real
   // job, so it never shows in the child's list as one.
-  const allQuests = ((questsRes.data ?? []) as KidQuestRow[]).filter(q => !isPrintableAskTitle(q.title))
+  // In the parent's own order (migration 417), then the date added, the same
+  // comparison the star chart and the fridge print use, so the child's list
+  // and the paper on the fridge read top to bottom alike.
+  const allQuests = ((questsRes.data ?? []) as (KidQuestRow & { sort_order?: number | null; created_at?: string | null })[])
+    .filter(q => !isPrintableAskTitle(q.title))
+    .sort(byChartOrder)
   const due = allQuests.filter(q => questDueToday(q.schedule, q.schedule_days ?? null))
   const laterQuests = allQuests
     .filter(q => !questDueToday(q.schedule, q.schedule_days ?? null))

@@ -53,6 +53,18 @@ export type ListQuest = {
   blocks_screens?: boolean | null
   schedule?: string | null
   created_at?: string | null
+  /** The parent's own order (migration 417). Unset falls back to date added. */
+  sort_order?: number | null
+}
+
+/**
+ * The order jobs are listed in everywhere: the parent's own order first, then
+ * the date added. One comparison, so the chart in the app, the A4 sheet, the
+ * photo reader and the child's app can never disagree about which row is which.
+ */
+export function byChartOrder(a: Pick<ListQuest, 'sort_order' | 'created_at'>, b: Pick<ListQuest, 'sort_order' | 'created_at'>): number {
+  const d = (a.sort_order ?? 1e9) - (b.sort_order ?? 1e9)
+  return d !== 0 ? d : String(a.created_at ?? '').localeCompare(String(b.created_at ?? ''))
 }
 
 /**
@@ -68,8 +80,8 @@ export function listFor<T extends ListQuest>(quests: T[], childId: string): T[] 
   return quests
     .filter(q => q.child_id === childId || q.child_id === null)
     .filter(q => q.schedule !== 'once')
-    .filter(q => q.band === 'after_school' || q.blocks_screens === true)
-    .sort((a, b) => String(a.created_at ?? '').localeCompare(String(b.created_at ?? '')))
+    .filter(q => chartSlot(q) === 'after')
+    .sort(byChartOrder)
 }
 
 /** Is this title already on the child's list? Case and spacing never double a job. */
@@ -195,31 +207,55 @@ export function chartDays(schedule: string | null | undefined, scheduleDays?: nu
 }
 
 export type ChartRow = { id: string; title: string; emoji?: string | null; days: boolean[] }
-export type ChartSection = { key: 'after' | 'other' | 'bonus'; title: string; rows: ChartRow[] }
+export type ChartSlot = 'morning' | 'after' | 'evening' | 'other'
+export type ChartSection = { key: ChartSlot | 'bonus'; title: string; rows: ChartRow[] }
 
 type ChartQuest = ListQuest & { schedule_days?: number[] | null }
 
 /** The most rows one A4 holds and still reads from across a kitchen. */
-export const CHART_MAX_ROWS = 14
+export const CHART_MAX_ROWS = 12
 
 /**
- * The child's chart, in sections. After school first, then every other
- * recurring job, then one bonus row. One offs and "School:" lesson records are
- * never jobs on a weekly chart (see lib/quests/chart-jobs.ts).
+ * The sections, in the order a day runs (Justin, 1 December 2026: "should be
+ * time order, noting after school, evening"). The title is what prints.
+ */
+export const CHART_SLOTS: { key: ChartSlot; title: string }[] = [
+  { key: 'morning', title: 'Before school' },
+  { key: 'after', title: 'After school, before screens' },
+  { key: 'evening', title: 'Before bed' },
+  { key: 'other', title: 'Any time' },
+]
+
+/**
+ * Which part of the day a job sits in. The band the parent chose decides it.
+ * A job with no band that holds screens belongs after school, because that is
+ * when screens are asked for; anything else is an any time job.
+ */
+export function chartSlot(q: Pick<ListQuest, 'band' | 'blocks_screens'>): ChartSlot {
+  if (q.band === 'morning') return 'morning'
+  if (q.band === 'evening') return 'evening'
+  if (q.band === 'after_school' || q.blocks_screens === true) return 'after'
+  return 'other'
+}
+
+/**
+ * The child's chart, in sections by time of day, each in the parent's order,
+ * then one bonus row. One offs and "School:" lesson records are never jobs on
+ * a weekly chart (see lib/quests/chart-jobs.ts). An empty section is left out.
  */
 export function chartSectionsFor(quests: ChartQuest[], childId: string): ChartSection[] {
-  const after = listFor(quests, childId)
-  const afterIds = new Set(after.map(q => q.id))
-  const others = quests
-    .filter(q => (q.child_id === childId || q.child_id === null) && !afterIds.has(q.id))
+  const mine = quests
+    .filter(q => q.child_id === childId || q.child_id === null)
     .filter(q => q.schedule !== 'once' && !/^school:/i.test(q.title.trim()))
-    .sort((a, b) => String(a.created_at ?? '').localeCompare(String(b.created_at ?? '')))
+    .sort(byChartOrder)
   const toRow = (q: ChartQuest): ChartRow => ({ id: q.id, title: q.title, emoji: q.emoji, days: chartDays(q.schedule, q.schedule_days) })
-  const afterRows = after.slice(0, CHART_MAX_ROWS).map(toRow)
-  const otherRows = others.slice(0, Math.max(0, CHART_MAX_ROWS - afterRows.length)).map(toRow)
   const sections: ChartSection[] = []
-  if (afterRows.length) sections.push({ key: 'after', title: 'After school, before screens', rows: afterRows })
-  if (otherRows.length) sections.push({ key: 'other', title: 'My other jobs', rows: otherRows })
+  let room = CHART_MAX_ROWS
+  for (const slot of CHART_SLOTS) {
+    const rows = mine.filter(q => chartSlot(q) === slot.key).slice(0, room).map(toRow)
+    room -= rows.length
+    if (rows.length) sections.push({ key: slot.key, title: slot.title, rows })
+  }
   sections.push({ key: 'bonus', title: 'Bonus stars', rows: [{ id: 'bonus', title: 'Something kind', emoji: '💛', days: CHART_DAYS.map(() => true) }] })
   return sections
 }
@@ -228,13 +264,21 @@ export function chartSectionsFor(quests: ChartQuest[], childId: string): ChartSe
  * Row height and star box size on the chart, in container widths. One copy, so
  * the cut out star sheet cuts stars the exact size of the boxes they go in.
  */
-export function chartSizing(sections: ChartSection[]): { rowH: number; box: number } {
+export function chartSizing(sections: ChartSection[]): { rowH: number; box: number; compact: boolean } {
   const rows = sections.reduce((n, s) => n + s.rows.length, 0)
-  // 74 container widths for job rows once the title, day pills and the three
-  // step footer have theirs (the footer grew on 30 November 2026).
-  const room = 74 - sections.length * 5.2
+  // What is left for job rows once the title, the day pills, a band per
+  // section and the footer (the Planet Friend's bubble, then the three steps)
+  // have theirs. A long chart gives up the bubble before it gives up
+  // readable rows (Justin, 1 December 2026: the print "seems cramped").
+  // Measured on the sheet, in container widths: 73.5 is what the page has
+  // left after the title, week line, pills, day row and footer; each headed
+  // section costs 7. The bonus row has no header of its own.
+  const headed = sections.filter(s => s.key !== 'bonus').length
+  let room = 71.5 - headed * 7
+  const compact = room / Math.max(1, rows) < 4.6
+  if (compact) room += 14
   const rowH = Math.min(9.5, room / Math.max(1, rows))
-  return { rowH, box: Math.max(4, Math.min(rowH - 1.4, 7.6)) }
+  return { rowH, box: Math.max(4, Math.min(rowH - 1.4, 7.6)), compact }
 }
 
 /**
