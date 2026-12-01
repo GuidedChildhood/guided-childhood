@@ -50,6 +50,8 @@ export default function QuestsToday({ timeAsks = 0 }: {
 } = {}) {
   const [rows, setRows] = useState<Row[] | null>(null)
   const [nudged, setNudged] = useState<Record<string, string>>({})
+  // Whether there is a chart to print at all: a child, and at least one job.
+  const [canPrint, setCanPrint] = useState(false)
 
   const nudge = useCallback(async (child: Child, left: number, first: string) => {
     setNudged(n => ({ ...n, [child.id]: 'Sending' }))
@@ -151,6 +153,7 @@ export default function QuestsToday({ timeAsks = 0 }: {
             action: { label: 'Open', href: '/dashboard/quests/after-school' },
           })
         }
+        setCanPrint(kids.length > 0 && quests.length > 0)
         setRows(out.slice(0, 5))
       })
       .catch(() => { if (live) setRows([]) })
@@ -163,9 +166,26 @@ export default function QuestsToday({ timeAsks = 0 }: {
   return (
     <section aria-label="What needs doing today" style={{ background: 'var(--white)', border: 'var(--edge)', borderRadius: 'var(--radius-card)', boxShadow: 'var(--lift-deep)', overflow: 'hidden', marginBottom: 16 }}>
       <div aria-hidden style={{ height: 8, background: 'var(--butter)', borderBottom: 'var(--edge)' }} />
-      <h2 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', color: 'var(--ink)', lineHeight: 1.15, margin: 0, padding: '12px 16px 8px' }}>
-        {nothingDue ? 'All caught up today' : 'To do today'}
-      </h2>
+      {/* Print, top right, always in reach (Justin, 1 December 2026). The
+          chart row is the last of five, so a family of three with jobs left
+          never saw it: the cap cut it off. One tap opens every child's fridge
+          chart with the print sheet up, the same door as Print everyone. */}
+      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10, padding: '10px 16px 8px' }}>
+        <h2 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', color: 'var(--ink)', lineHeight: 1.15, margin: 0, minWidth: 0 }}>
+          {nothingDue ? 'All caught up today' : 'To do today'}
+        </h2>
+        {canPrint && (
+          <Link href="/dashboard/quests/after-school/print?print=1" aria-label="Print the fridge star charts" style={{
+            flexShrink: 0, minHeight: 44, padding: '6px 12px', borderRadius: 'var(--radius-tile)', textDecoration: 'none',
+            border: 'var(--edge)', background: 'var(--butter)', boxShadow: '0 3px 0 var(--butter-dark)',
+            display: 'inline-flex', alignItems: 'center', gap: 6,
+            fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)',
+          }}>
+            <HappyIcon name="print" size={20} />
+            Print charts
+          </Link>
+        )}
+      </div>
       {/* The whole exchange, once, where a parent starts. */}
       <p style={{ fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', lineHeight: 1.4, margin: 0, padding: '0 16px 10px' }}>
         One star is {STAR_MINUTES} minutes of screen time. Before screens jobs come first.

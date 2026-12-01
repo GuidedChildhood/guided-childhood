@@ -415,3 +415,8 @@ Justin: "move 067 to next week", then chose Mon 28 Dec 08:00 (the week of 14 Dec
 ## 1 December 2026: wave 3's migration renumbered 423 to 425
 
 - Main held two migrations numbered 423, and wiring-check failed every PR. 423_quest_bonus was already applied in production under that name, so the unapplied one moved: 423_nc_gaps_wave_3 is now 425 (424 is the KS2 lesson). Its guard text and the oneoff that writes it say 425. Not applied; it waits on Justin's Migrate like 422 and 424.
+
+## 1 December 2026: Print charts button on the Quests page
+
+- "To do today" has a Print charts button top right (Justin, from his phone). It opens every child's fridge chart with the print sheet up, the same door as Print everyone. Shown only when there is a child and a job.
+- Why: the chart row is last of five, so with three children it was cut off by the cap. No migration.
