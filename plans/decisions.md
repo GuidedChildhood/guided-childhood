@@ -400,3 +400,10 @@ Justin: "move 067 to next week", then chose Mon 28 Dec 08:00 (the week of 14 Dec
 
 - scripts/digi-compare.ts answers the game invite turns and controls three ways on one pinned model with the same graders: a plain assistant, DiGi now, and DiGi plus the candidate rule (lib/digi/candidate-rules.ts, where a learned rule would sit). Counts per case, safety codes, every lost point, and the first reply of each.
 - The rule is never loaded live: a unit test fails if app/api/digi/route.ts imports candidate-rules. Decide by the pass rule in the plan, written before the run.
+
+## 1 December 2026: curriculum gaps wave 2, the KS2 lesson Who made this, and why?
+
+- New lesson ks2-35-who-made-this-and-why for Years 5 and 6 (Bloop opens, DiGi closes): fact, opinion or false; misinformation and disinformation; four reasons a post is made; three ways a picture is changed to mislead and who it hurts; ks3-12's three checks word for word. No deepfakes, they stay ks3-12's. 75 minutes, 55 minute core.
+- Closes citizenship KS2 74a89983 and computing KS2 d623030b: both tags now TAUGHT, both GAP rows gone. ks5-20's sign off now counts thirty four modules.
+- Oak checked first: their nearest is a five lesson Year 6 RSHE unit plus Year 4 pieces, video and quiz led, nothing sent home. Nothing of Oak's reused, so no OGL credit owed.
+- Migration 423, written by scripts/oneoff/ks2-35-who-made-this.mjs, dry run in PGlite, not applied until Justin says Migrate. Stacked on PR 1829. PR 1843.

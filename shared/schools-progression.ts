@@ -68,6 +68,7 @@ export const SUGGESTED_YEAR: Record<string, number> = {
   'ks2-23-when-a-machine-talks-like-a-friend': 5,
   'ks2-25-stay-the-maker': 6,
   'ks2-26-why-thirteen': 6,
+  'ks2-35-who-made-this-and-why': 6,
 
   'ks3-27-when-it-turns-on-you': 7,
   'ks3-10-mood-and-screens': 7,
@@ -110,6 +111,9 @@ export const BUILDS_ON: Record<string, string[]> = {
   'ks2-25-stay-the-maker': ['ks2-09-copyright-ownership'],
   // In words in the lesson: "the privacy lesson" and "the gaming lesson".
   'ks2-26-why-thirteen': ['ks2-05-gaming-time-spend', 'ks2-07-privacy-reputation'],
+  // In words: "the Year 1 lesson Real, pretend, or made by a computer" and
+  // "the KS2 lesson on how algorithms work".
+  'ks2-35-who-made-this-and-why': ['ks1-03-real-pretend-computer', 'ks2-06-how-algorithms-work'],
 
   // In words: "the KS2 lesson on being kind and safe online".
   'ks3-27-when-it-turns-on-you': ['ks2-08-kind-safe-online'],
