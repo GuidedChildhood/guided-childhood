@@ -498,15 +498,16 @@
     },
     {
       "id": "ux-walkthrough-report-in-repo",
-      "title": "Once the repository is on the walkthrough routine's authorised list, make the Wednesday run push walkthroughs/<date>.md itself, walking the phone ask, the switch off fight and the bedtime loops with a seeded family at 390 and 1280, with screenshots.",
+      "title": "Prove the Wednesday walkthrough routine can push walkthroughs/<date>.md itself, as the board routine now does: one fresh fired run, and the exact error written down if it fails. It walks the phone ask, the switch off fight and the bedtime loops with a seeded family at 390 and 1280, with screenshots.",
       "owner": "claude",
       "size": "medium",
       "priority": 2,
       "lenses": [
         "ux-expert",
-        "business-running"
+        "business-running",
+        "ai-tools-watch"
       ],
-      "proof": "newest file is plans/review-board/walkthroughs/2026-11-12.md; blocked by routine-repo-in-authorised-list",
+      "proof": "plans/review-board/walkthroughs (last report 2026-11-12.md)",
       "due": "2026-10-20",
       "status": "open",
       "created": "2026-10-13",
@@ -731,23 +732,23 @@
       ],
       "proof": "THE-STORY.md line 343: section 12 still says 'Checked against the code on main, 16 October 2026' and lists closed and dropped items as open",
       "due": "2026-11-19",
-      "status": "open",
+      "status": "done",
       "created": "2026-11-12",
       "asked": null,
       "snooze_until": null,
-      "closed": null,
-      "note": ""
+      "closed": "2026-12-01",
+      "note": "merge b8a10b60, pull request 1832, 'story-open-work-true-in-november: THE STORY section 12 matches main on 1 December'; THE-STORY.md section 12 reads 'Checked against the code and the board's task list on main, 1 December 2026'"
     },
     {
       "id": "home-page-in-parents-words",
-      "title": "Rewrite the home FAQ answer to 'What is Guided Childhood and how does it work?' as what the parent gets, in her own words, leading with her child's age rather than Stage 2 or Stage 3. Move the feature list to one short closing line, and keep the FAQPage data in step. Same file as home-faq-why-not-a-chatbot, so build both in one pull request.",
+      "title": "Rewrite the home FAQ answer to 'What is Guided Childhood and how does it work?' as what the parent gets, in her own words, leading with her child's age and tonight's worry. Move the feature list to one short closing line, and keep the FAQPage data in step. Same file as home-faq-why-not-a-chatbot, so build both in one pull request.",
       "owner": "claude",
       "size": "small",
       "priority": 2,
       "lenses": [
         "right-audience"
       ],
-      "proof": "app/page.tsx line 148 (FAQS first entry is still the feature inventory)",
+      "proof": "app/page.tsx line 147",
       "due": "2026-11-19",
       "status": "open",
       "created": "2026-11-12",
@@ -767,7 +768,7 @@
         "value-above-ai",
         "keeps-coming-back"
       ],
-      "proof": "lib/email/templates.ts line 788; app/api/cron/weekly-review/route.ts line 145 builds movement only for worries with two or more points",
+      "proof": "lib/email/templates.ts line 788; app/api/cron/weekly-review/route.ts",
       "due": "2026-11-26",
       "status": "open",
       "created": "2026-11-12",
@@ -862,7 +863,7 @@
         "value-above-ai",
         "business-running"
       ],
-      "proof": "plans/review-board/product-pulse.sql; lib/home/habit-metrics.ts versus lib/pathway/streak.ts; real behaviour unknown again on 1 December",
+      "proof": "plans/review-board/product-pulse.sql; lib/pathway/streak.ts",
       "due": "2026-11-28",
       "status": "open",
       "created": "2026-11-14",
@@ -1013,7 +1014,7 @@
       "lenses": [
         "simplicity-flow"
       ],
-      "proof": "app/(dashboard)/dashboard/pathway/page.tsx is the real page and app/(dashboard)/dashboard/passport/page.tsx only redirects to it; 91 internal links still say /dashboard/pathway; no word guard in .github/workflows/wiring.yml",
+      "proof": "app/(dashboard)/dashboard/passport/page.tsx (a redirect); app/(dashboard)/dashboard/pathway/page.tsx (the real page)",
       "due": "2026-11-28",
       "status": "open",
       "created": "2026-11-14",
@@ -1050,7 +1051,7 @@
         "ux-expert",
         "simplicity-flow"
       ],
-      "proof": "plans/review-board/walkthroughs/2026-11-12.md does not cover the result page",
+      "proof": "app/(marketing)/starter-pack",
       "due": "2026-11-21",
       "status": "open",
       "created": "2026-11-14",
@@ -1068,7 +1069,7 @@
       "lenses": [
         "keeps-coming-back"
       ],
-      "proof": "lib/email/templates.ts (weeklyReviewEmail has no child progress)",
+      "proof": "lib/email/templates.ts; components/daily/TodayPathBig.tsx",
       "due": "2026-11-21",
       "status": "open",
       "created": "2026-11-14",
@@ -1086,7 +1087,7 @@
       "lenses": [
         "competitor-watch"
       ],
-      "proof": "briefings/notes/competitor-sightings.md (TAP entry still says 'From $9.99 a month'; no Ginko entry); App Store listing read 1 December 2026",
+      "proof": "briefings/notes/competitor-sightings.md line 22",
       "due": "2026-11-21",
       "status": "open",
       "created": "2026-11-14",
@@ -1369,7 +1370,7 @@
       "lenses": [
         "search"
       ],
-      "proof": "SEO-SETUP-GUIDE.md; waits on indexed-count-in-answers",
+      "proof": "content/seo/ai-visibility/2026-11-30.md",
       "due": "2026-12-07",
       "status": "open",
       "created": "2026-11-23",
@@ -1387,7 +1388,7 @@
       "lenses": [
         "search"
       ],
-      "proof": "SEO-SETUP-GUIDE.md; decision 28 November on age pages",
+      "proof": "origin branch age-question-pages; content/seo/question-bank.md",
       "due": "2026-12-14",
       "status": "open",
       "created": "2026-11-23",
@@ -1418,7 +1419,7 @@
     },
     {
       "id": "open-branches-triaged",
-      "title": "List every claude branch with commits main lacks and mark each one merged in substance, stale or live. Delete the stale ones. Open pull requests for the live ones, starting with upgrade-what-ai-cannot and founder-rate-second-chance. Put the list in one file Justin can read in two minutes, and note which branches collided on migration numbers 411 to 420.",
+      "title": "List every claude branch with commits main lacks and mark each one merged in substance, stale or live. Delete the stale ones. Open pull requests for the live ones, starting with upgrade-what-ai-cannot and founder-rate-second-chance so main holds one version of the ask. Put the list in one file Justin can read in two minutes, and note which branches collided on migration numbers.",
       "owner": "claude",
       "size": "medium",
       "priority": 2,
@@ -1426,7 +1427,7 @@
         "business-running",
         "will-pay"
       ],
-      "proof": "about 58 origin/claude branches from the last seven days hold commits main lacks; founder-rate-second-chance is ahead of main; several migration renumber branches",
+      "proof": "git branch -r (about 58 claude branches from the last seven days)",
       "due": "2026-12-14",
       "status": "open",
       "created": "2026-11-30",
@@ -1444,7 +1445,7 @@
       "lenses": [
         "will-pay"
       ],
-      "proof": "plans/2026-09-30-control-room.md line 25 still says only 'No paying sign ups yet'",
+      "proof": "plans/2026-09-30-control-room.md section 1 (still reads 'No paying sign ups yet' from 30 September)",
       "due": "2026-12-07",
       "status": "open",
       "created": "2026-11-30",
@@ -1455,14 +1456,14 @@
     },
     {
       "id": "round-3-numbers-in-results-log",
-      "title": "Say whether round 3 of the Left out ads runs this month. If it does, give the date you switch on the ad sets in Ads Manager, and afterwards read reach, page loads, stage checks begun and cost per card into the results log. If it does not, say so in one line.",
+      "title": "Say whether round 3 of the Left out ads runs this month. If it does, give the day you move the end dates and switch on the one line card alone in Ads Manager, and afterwards read reach, page loads, stage checks begun and cost into the results log. If it does not, say so in one line.",
       "owner": "justin",
       "size": "small",
       "priority": 2,
       "lenses": [
         "marketing"
       ],
-      "proof": "content/ads/results-log.md (round 3 rows empty); origin/claude/ad-loop-2026-12-01 says the ad sets are past their end date",
+      "proof": "content/ads/results-log.md, line 'Round 3, read 1 December' (facts written, no switch on date)",
       "due": "2026-12-07",
       "status": "open",
       "created": "2026-11-30",
@@ -1473,14 +1474,14 @@
     },
     {
       "id": "indexed-count-in-answers",
-      "title": "Read the indexed page count from the Search Console Pages report and from Bing Webmaster Tools, and put both figures in the answers file.",
+      "title": "Read the indexed page count from the Search Console Pages report and from Bing Webmaster Tools, plus the links figure if it is to hand, and put the figures in the answers file.",
       "owner": "justin",
       "size": "small",
       "priority": 2,
       "lenses": [
         "search"
       ],
-      "proof": "no indexed or Bing figure in plans/review-board/answers/",
+      "proof": "content/seo/ai-visibility/2026-11-30.md; no Search Console pull in content/seo",
       "due": "2026-12-07",
       "status": "open",
       "created": "2026-11-30",
@@ -1498,7 +1499,7 @@
       "lenses": [
         "search"
       ],
-      "proof": "content/seo/link-targets.md; content/seo/ai-visibility/2026-11-28.md (cited 0 of 30, named 0 of 30)",
+      "proof": "content/seo/link-targets.md",
       "due": "2026-12-07",
       "status": "open",
       "created": "2026-11-30",
@@ -1509,14 +1510,14 @@
     },
     {
       "id": "digi-fast-model-current",
-      "title": "Move DIGI_MODEL_FAST from Haiku 4.5 to Haiku 5.5, update the model guard and run the DiGi evals once before merging.",
+      "title": "Move DIGI_MODEL_FAST to the current small model, let supportsEffort allow it, update the model guard, keep the old one as a fallback and run the DiGi evals on the fast tasks once before merging.",
       "owner": "claude",
       "size": "small",
       "priority": 3,
       "lenses": [
         "ai-tools-watch"
       ],
-      "proof": "lib/config/digi.ts; scripts/check-digi-model.mjs",
+      "proof": "lib/config/digi.ts lines 55 and 102; scripts/check-digi-model.mjs",
       "due": "2026-12-07",
       "status": "open",
       "created": "2026-11-30",
@@ -1527,14 +1528,14 @@
     },
     {
       "id": "hex-baseline-locked-and-white",
-      "title": "Lock in the 74 removed colours with hex-guard --update, then replace literal #fff and #ffffff with var(--white), starting with the admin pages and DailyDeckViewer.tsx.",
+      "title": "Lock in the 74 removed colours with hex-guard --update, then replace literal #fff and #ffffff with var(--white), starting with components/quests, the admin pages and DailyDeckViewer.tsx.",
       "owner": "claude",
       "size": "medium",
       "priority": 3,
       "lenses": [
         "ux-expert"
       ],
-      "proof": "scripts/hex-baseline.json (guard reports 74 fewer than the baseline); app/(dashboard)/dashboard/daily/DailyDeckViewer.tsx",
+      "proof": "scripts/check-hex-ratchet.mjs (2890 left, 74 fewer than the baseline, not locked)",
       "due": "2026-12-14",
       "status": "open",
       "created": "2026-11-30",
@@ -1553,7 +1554,7 @@
         "solves-problem",
         "value-above-ai"
       ],
-      "proof": "no end to end test of the loop in the repo",
+      "proof": "lib/concerns/outcome.ts; scripts/check-concern-loop.mjs",
       "due": "2026-12-14",
       "status": "open",
       "created": "2026-11-30",
@@ -1573,7 +1574,7 @@
         "will-pay",
         "right-audience"
       ],
-      "proof": "app/page.tsx has no chatbot line outside the AI literacy FAQ since PR 1719 (commit 5bf6880b9, 25 November); components/upgrade/WhatAChatbotCannot.tsx section variant unused; skeptic lowered value above AI from 9 to 8",
+      "proof": "app/page.tsx; components/upgrade/ChatbotCompare.tsx",
       "due": "2026-12-08",
       "status": "open",
       "created": "2026-12-01",
@@ -1591,7 +1592,7 @@
       "lenses": [
         "business-running"
       ],
-      "proof": "origin/claude/review-board-answers, answers-1118, answers-1130, answers-1201, answers-2026-11-30 and review-board-2026-11-30 are all unmerged; watch-one-family-day-one and send-the-school-parent-pack-schools were answered done, not yet, dropped and snoozed within a day; the alert asked about confirm-ico-fee-paid and decide-vercel-project on 29 November, 30 November and 1 December after they were dropped",
+      "proof": "origin/claude/review-board-answers, answers-1118, answers-1130, answers-1201, answers-2026-10-24, answers-2026-11-30",
       "due": "2026-12-15",
       "status": "open",
       "created": "2026-12-01",
@@ -1602,14 +1603,14 @@
     },
     {
       "id": "app-safety-reviewer-on-page",
-      "title": "Build what Justin has marked done into the app safety pages. Once he gives the reviewer's name, show a byline and review date on each page and add reviewedBy to the Article data, then go through plans/2026-11-22-app-safety-review-list.md and remove each TODO-JP-REVIEW marker he confirmed, so the confirmed points show as fact.",
+      "title": "Once Justin gives the reviewer's name, show a byline and review date on each app safety page and add reviewedBy to the Article data, then go through plans/2026-11-22-app-safety-review-list.md and remove each TODO-JP-REVIEW marker he confirmed, so the confirmed points show as fact.",
       "owner": "claude",
       "size": "medium",
       "priority": 2,
       "lenses": [
         "search"
       ],
-      "proof": "lib/app-safety/apps.ts still holds 112 TODO-JP-REVIEW points; components/app-safety/AppSafetyPage.tsx line 67 names only the Organization as author; find-one-named-reviewer-for-the and confirm-the-61-unconfirmed-app-facts were both closed on 23 November with no name or file on main",
+      "proof": "lib/app-safety/apps.ts (112 TODO-JP-REVIEW markers, no reviewer field)",
       "due": "2026-12-15",
       "status": "open",
       "created": "2026-12-01",
@@ -1629,12 +1630,12 @@
       ],
       "proof": "content/ads/results-log.md on main has empty round 3 cells; origin/claude/ad-loop-2026-12-01 commit 56cf7b77b says round 3 never switched on",
       "due": "2026-12-08",
-      "status": "open",
+      "status": "done",
       "created": "2026-12-01",
       "asked": null,
       "snooze_until": null,
-      "closed": null,
-      "note": ""
+      "closed": "2026-12-01",
+      "note": "content/ads/results-log.md on origin/main: the three round 3 rows read 'not run: never switched on' and the line 'Round 3, read 1 December: it never ran' sits under What we learned"
     },
     {
       "id": "checkout-proven-in-test-mode",
@@ -1645,7 +1646,7 @@
       "lenses": [
         "will-pay"
       ],
-      "proof": "app/api/stripe/checkout/route.ts and app/api/stripe/webhook/route.ts have no end to end test; the only proof is the live test of October",
+      "proof": "app/api/stripe/checkout/route.ts; lib/stripe/index.ts",
       "due": "2026-12-15",
       "status": "open",
       "created": "2026-12-01",
@@ -1663,7 +1664,7 @@
       "lenses": [
         "ux-expert"
       ],
-      "proof": "scripts/check-larger-text.mjs failed with ERR_MODULE_NOT_FOUND in the 1 December run",
+      "proof": "scripts/check-larger-text.mjs",
       "due": "2026-12-08",
       "status": "open",
       "created": "2026-12-01",
@@ -1681,12 +1682,12 @@
       "lenses": [
         "search"
       ],
-      "proof": "find-one-named-reviewer-for-the was marked done on 23 November but no name is in plans/decisions.md, the answers folder or the page",
+      "proof": "plans/review-board/answers/2026-12-01-name-the-app-safety-reviewer-snooze.json (snoozed seven days on 1 December, still open)",
       "due": "2026-12-08",
       "status": "open",
       "created": "2026-12-01",
-      "asked": null,
-      "snooze_until": null,
+      "asked": "2026-12-01",
+      "snooze_until": "2026-12-08",
       "closed": null,
       "note": ""
     },
@@ -1701,7 +1702,43 @@
         "keeps-coming-back",
         "business-running"
       ],
-      "proof": "the 1 December brief: real behaviour unknown, no Supabase connector in this scheduled session; scripts/check-stage-sources.mjs and plans/review-board/product-pulse.sql are built and unread",
+      "proof": "plans/review-board/answers/2026-12-01-supabase-connector-on-board-routine-snooze.json (snoozed seven days on 1 December, still open)",
+      "due": "2026-12-08",
+      "status": "open",
+      "created": "2026-12-01",
+      "asked": "2026-12-01",
+      "snooze_until": "2026-12-08",
+      "closed": null,
+      "note": ""
+    },
+    {
+      "id": "merge-renumber-wave-3-425",
+      "title": "Open the pull request for claude/renumber-wave-3-425 so main stops holding two migrations numbered 423, after checking which number each was applied under in Supabase so the ledger still agrees. Justin merges it.",
+      "owner": "claude",
+      "size": "small",
+      "priority": 1,
+      "lenses": [
+        "business-running"
+      ],
+      "proof": "supabase/migrations/423_nc_gaps_wave_3.sql and supabase/migrations/423_quest_bonus.sql on origin/main; origin/claude/renumber-wave-3-425 commit 1e3106461",
+      "due": "2026-12-08",
+      "status": "open",
+      "created": "2026-12-01",
+      "asked": null,
+      "snooze_until": null,
+      "closed": null,
+      "note": ""
+    },
+    {
+      "id": "close-merged-reads-whole-day",
+      "title": "In scripts/review-board.mjs, make close-merged pass git a full timestamp (the last run date at 00:00) so a merge made earlier on the day of the run still closes its task, and add a test for a same day merge.",
+      "owner": "claude",
+      "size": "small",
+      "priority": 2,
+      "lenses": [
+        "business-running"
+      ],
+      "proof": "scripts/review-board.mjs line 1038; --since=2026-12-01 returns 0 merges and --since='2026-12-01 00:00' returns 75",
       "due": "2026-12-08",
       "status": "open",
       "created": "2026-12-01",

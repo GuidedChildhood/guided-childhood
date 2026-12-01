@@ -259,84 +259,85 @@
     },
     {
       "date": "2026-12-01",
-      "report": "plans/review-board/runs/2026-12-01.md",
+      "report": "plans/review-board/runs/2026-12-01-retest.md",
       "did": [
-        "Read 79 merges on main since 24 November and the decisions of the last seven days",
-        "Closed 2 tasks a merge had finished: the board routine save fix and the task closer itself",
-        "Ran all eleven lenses one day after the last run: none found a change in the product",
-        "The skeptic took value above AI from 9 to 8: the home page lost its line on what a chatbot cannot do on 25 November",
-        "Found open work from branches, not pull requests: about 58 branches hold work main lacks",
-        "The push to GitHub was refused four times, so this run is saved on the dashboard as the backup",
-        "No draft pull request was opened, because the run could not be saved to GitHub",
-        "Real behaviour and the Wednesday walkthrough are both unknown this week"
+        "Second run of 1 December, the retest Justin asked for: the push to GitHub worked first time",
+        "Pushed the started file to claude/review-board-2026-12-01-retest before any lens ran",
+        "Read 127 merges on main in seven days, 18 of them since this morning",
+        "Ran all eleven lenses again: every one held its morning score",
+        "No nine or ten and no rise of two, so the skeptic had nothing to challenge",
+        "Business running went from 6 to 7: the board saves its own run and THE STORY section 12 is true again",
+        "Closed 2 tasks by hand that the closer missed, and found why: it skips merges made earlier the same day",
+        "Real behaviour and the Wednesday walkthrough are both still unknown"
       ],
       "lessons": [
-        "When Justin marks a task done, ask for the thing that proves it (a name, a number or a file) and check main shows it, because the reviewer and the 61 app facts were closed while the page still holds 112 unchecked points and names no person.",
-        "When the same blocker stops the board on a third run after the advised fix was made, stop repeating the instruction and test a different cause, starting with a fresh run after the change and the exact error written down.",
-        "Take one answer per task, the newest, treat a drop as final across every branch, and never let the alert ask twice, because conflicting answers and repeat questions are the board's own bookkeeping failing and they cost Justin's trust in the list."
+        "Before calling a task late, the chair should check it by hand against the whole day's merges, because the script read a bare date as the current time of day and missed a task that was built that morning.",
+        "A lens that says a fact is missing from a file must open the file first, because the round 3 task asked for lines that were already in the results log before the morning run.",
+        "When a task waits on a connector Justin has snoozed for the routine, send it to an ordinary session that has the database, and do not let the top task on the board wait on the snooze."
       ],
-      "one_thing": "In a session with the database, find out why no day has been finished since 28 September, because until we know that every score on this board is a score for code and not for a family.",
-      "roundup": "A big week for building, a flat day for the board. Seventy nine merges in seven days: the stage check opens on question one, DiGi can read a screenshot and help set an app up, the upgrade page answers why not a free chatbot, and the search pages and Christmas set are live. Since yesterday the board closes a task when a merge names it, and keeps a backup when it cannot push.\n\nWhat is stuck. The board still cannot save its own run. The push was refused again today even after the repository was attached, so the change did not take or needs a fresh run. The walkthrough has saved nothing since 12 November. About 58 branches hold unmerged work. Your answers sit on unmerged branches and contradict each other, and the alert kept asking about things you had dropped. That is the board's fault and Claude fixes it. The home page also lost its line on what a chatbot cannot do, so value above AI drops to 8.\n\nThe one thing: find out in a session with the database why no day has been finished since 28 September. Every score here is about code until we know.\n\nFrom you: check the routine's Repositories list saved and start a fresh run, attach the database connector to the board routine if you can, tell me the reviewer's name for the app pages, say whether round 3 runs, and read the two indexed counts.",
+      "one_thing": "Find out, in a session that can read the database, why no family has finished a day in the app since 28 September.",
+      "roundup": "The big one first: the board saved its own run to GitHub today. That has been broken since 17 October, and rechecking the Repositories list and reconnecting GitHub fixed it. THE STORY section 12 is also true again as of this morning.\n\nA huge amount merged this week, 127 merges, 75 of them today. DiGi A to G, the after school list and star chart, simpler Quests, starter jobs for every child, and the stage check's first question on the search pages.\n\nWhat is stuck. Nine tasks are past their date, the oldest from 20 October. The Wednesday walkthrough has saved nothing since 12 November and is not yet proven. Main has two migrations numbered 423, with the fix sitting on a branch. About 58 branches hold work main lacks. Search is still 4 out of 10. And no score moved from any lens this afternoon.\n\nThe one thing that matters most: no family has finished a day in the app since 28 September and we still do not know why. Every score on this board is a score for code until that is traced. It needs a session that can read the database.\n\nWhat I need to do. Open one session with Supabase connected so Claude can trace the finished days. Say in one line why the paying family task was dropped. Say whether round 3 of the ads runs, and the date. Read the indexed page counts from Search Console and Bing. Check Kairoo's ads tomorrow.",
       "scores": {
-        "ai-tools-watch": 7,
-        "competitor-watch": 8,
+        "value-above-ai": 8,
+        "solves-problem": 8,
+        "right-audience": 8,
+        "will-pay": 7,
+        "simplicity-flow": 7,
         "keeps-coming-back": 8,
         "marketing": 8,
-        "right-audience": 8,
-        "search": 4,
-        "simplicity-flow": 7,
-        "solves-problem": 8,
         "ux-expert": 7,
-        "value-above-ai": 8,
-        "will-pay": 7,
-        "business-running": 6
+        "competitor-watch": 8,
+        "ai-tools-watch": 7,
+        "search": 4,
+        "business-running": 7
       },
       "headlines": {
-        "ai-tools-watch": "The stack is current and the fallbacks are right, but the cheap tier is still a generation behind and the board and walkthrough routines still cannot save their own work.",
-        "competitor-watch": "A quiet day with nothing new from competitors, and yesterday's three log fixes are still not made, so the score holds.",
-        "keeps-coming-back": "Parent and child both have a daily task, a streak that counts any real showing up, a capped quiet hours safe nudge and a weekly payoff, but we still cannot say whether any real family comes back.",
-        "marketing": "The funnel, the hook and the measurement are all in place, but the only paid evidence is from 14 to 19 November and round 3 is still blank in the log.",
-        "right-audience": "The customer is the right one and the pages speak to her, but the home page FAQ still answers its first question with a long list of our features.",
-        "search": "The foundations are clean and live, but nobody has yet read how many pages Google or Bing hold, no assistant names us, and no person is named as reviewer, so it stays at four.",
-        "simplicity-flow": "Home still has one clear lead from one picker, but the journey page still has two names and the parent app still has about forty six routes.",
-        "solves-problem": "The loop from naming a worry to words for tonight, a daily check in and a visible change is built, but a family with only one rating still gets a Sunday email that cannot show where they started.",
-        "ux-expert": "The system is consistent and the muted text guard passes, but the colour clean up from yesterday is still not locked in and hand typed white is still everywhere.",
-        "value-above-ai": "A free chatbot cannot remember last week, give your child their own app, score a worry from day one or hand over tested words, and the product does all four, but a first week family's email still does not show where their worry started.",
-        "will-pay": "The upgrade page now answers why not a free chatbot and says what a family keeps, and the founder cap is in code, but nobody has paid and the honest reason is still not written down as a dated line.",
-        "business-running": "A great deal ships and the board has now learned to close its own tasks, but it still cannot save its own run, nine tasks are late and nobody can say whether a real family finished a day."
+        "value-above-ai": "The things a chatbot cannot do (family memory, the child's own app, tracked worries, tested scripts) are built, but the first week email and the home page still do not say so in a parent's words.",
+        "solves-problem": "The loop from naming a worry to words for tonight, a daily check, and a visible change is built, but a first week family with one rating still gets a Sunday email that does not say where their worry started.",
+        "right-audience": "The customer is right and named, and the pages mostly speak to her, but the home FAQ answer to what Guided Childhood is still opens with a feature inventory instead of her child's age and tonight's worry.",
+        "will-pay": "The upgrade page now says what the parent keeps from their own rows and why not a free chatbot, and the founder cap of 50 is enforced in code, but no family has paid and the honest reason is still not written down.",
+        "simplicity-flow": "Home still has one lead from one picker and Quests now opens on one To do today card, but the dashboard has 47 routes and the page is still called Pathway in the URL and Passport on screen.",
+        "keeps-coming-back": "Parent and child both have a small daily task, a streak that forgives a missed day, a path, a weekly payoff and a capped quiet evening nudge, but nobody can yet say from real data why no finished day has been recorded since 28 September.",
+        "marketing": "The funnel and channel order are right and the paid test is honestly logged as never run, but nothing has yet put a first parent through the stage check this month, and no switch on date or measure is set.",
+        "ux-expert": "The system is consistent and the contrast guards pass, but 2,890 hand typed colours remain and the hex baseline is still not locked.",
+        "competitor-watch": "Still a quiet week: nobody does our core loop, and this morning's three log fixes are still not made.",
+        "ai-tools-watch": "DiGi runs on a current ladder with effort control, fast mode and an eval harness, but the cheap mechanical tier is still on Haiku 4.5 when Haiku 5.5 has been out since 7 October.",
+        "search": "The foundations are clean and Google already sends about 160 sessions a week, but no indexed count has been read, 112 app facts are unchecked, no person is named as reviewer, and no AI assistant cites us yet.",
+        "business-running": "The board can save its own work for the first time since 17 October and THE STORY section 12 is true today, but nine tasks are past their date, main holds two migrations numbered 423, and nobody has yet traced why no day has been finished since 28 September."
       },
       "top_gap": {
-        "ai-tools-watch": "Add GuidedChildhood/guided-childhood to the Repositories list in the settings of the Friday board routine and the Wednesday walkthrough routine, so each run commits its file. Today's run still saved only to the dashboard backup.",
-        "competitor-watch": "In the TAP entry, replace 'From $9.99 a month' with the real tiers (free to start with 1 pact and 2 family members; founding family annual from $14.99 rising by wave to $49.99; then $9.99 a month or $59.99 a year), and say what our founder rate buys that theirs does not.",
-        "keeps-coming-back": "In a session with the Supabase connector, run plans/review-board/product-pulse.sql read only and write down which cause holds for no day done since 28 September: no real family uses the app, a family uses it but nothing writes completed_at, or the write fails. Then make the pulse count a day the same way getDailyStreak does, or print both numbers.",
-        "marketing": "Write one dated line under What we learned in the results log. It should say round 3 was loaded paused on 23 November, never switched on, and ended 30 November with 0 reached. It should also set a date to switch on one card, left out one line, with the same hook and a measure of stage checks begun per 100 Meta landing page views, read on a named Friday such as 11 December. Fill the empty round 3 rows with the same fact.",
-        "right-audience": "Rewrite the home FAQ answer to 'What is Guided Childhood and how does it work?' as what the parent gets, in her words, starting from her child's age and the worry she has tonight. Move the feature inventory (160 scripts, 100 lessons, 24 games, wellbeing tracker, agreement builder) to one short closing line. Keep the FAQPage data in step.",
-        "search": "Read the indexed page count from the Search Console Pages report and from Bing Webmaster Tools and put both figures in the answers file. Indexed 0: no Search Console data yet. This is the same open task, so it keeps its id.",
-        "simplicity-flow": "Finish the rename: move the real page to /dashboard/passport, turn /dashboard/pathway (and its check and moments children) into redirects, then update the 91 internal links that still say /dashboard/pathway.",
-        "solves-problem": "Pass a startingPoints list into weeklyReviewEmail for each worry with exactly one rating (label, start word, first words tried, next look date) and render a 'where you started, the next look is Sunday' block, so a first week family's email is about their worry.",
-        "ux-expert": "Run hex-guard --update to lock in the 74 removed colours in the baseline, so the shrink cannot quietly grow back.",
-        "value-above-ai": "For each worry with only one rating, pass the first check in date and band plus the next look date into weeklyReviewEmail, and print a line such as 'You started at really tough on bedtime on 3 November, your next look is Sunday', so a first week email is about their worry.",
-        "will-pay": "Write one dated line in the control room section 1 and in decisions.md that names the honest reason nobody has paid, once Justin has given it.",
-        "business-running": "Check the routine's own Repositories list really saved the repository and start one fresh run, because the push was still refused on 1 December after the change."
+        "value-above-ai": "For a worry with only one rating, pass the first check date and band plus the next look date into weeklyReviewEmail, so the first Sunday email is about their worry and shows where it started.",
+        "solves-problem": "Pass a startingPoints list into weeklyReviewEmail for each worry with exactly one rating (label, start word, first words tried, next look date) and render a 'where you started, the next look is Sunday' block, so a first week email is about their worry.",
+        "right-audience": "Rewrite the home FAQ answer to 'What is Guided Childhood and how does it work?' as what the parent gets, starting from her child's age and tonight's worry, with the feature inventory (160 scripts, 100 lessons, 24 games, builders) cut to one short closing line, and keep the FAQPage structured data in step.",
+        "will-pay": "Once Justin gives the reason, write one dated line in Control Room section 1 and in decisions.md that names why nobody has paid. The last evidence says it is because no family has finished a day since 28 September and the sign up funnel has been quiet. Section 1 still reads 'No paying sign ups yet' from 30 September, so it is two months stale.",
+        "simplicity-flow": "Finish the rename. The Passport redirect at /dashboard/passport was written in August as a forwarding address to Pathway, so reverse it: move the real page to /dashboard/passport, make /dashboard/pathway, /check and /moments redirect there, then update the 94 links across 61 files that still say /dashboard/pathway.",
+        "keeps-coming-back": "In a session with the Supabase connector, run product-pulse.sql read only and write down which cause holds for no finished day since 28 September. Then make the pulse count a day the way getDailyStreak does (daily_sessions, moment_completions, quest ticks and check ins), or print both numbers. The pulse currently reads only daily_sessions with completed_at.",
+        "marketing": "Under What we learned in content/ads/results-log.md, add the decision with a date: move the ad set end dates, switch on ONE card (left out, one line, the control) on a named day, and measure stage checks begun per 100 landing page views read from video_link_counts. Say that round 3's other two cards wait for that result.",
+        "ux-expert": "Run npm run hex-guard -- --update to lock in the 74 removed colours, which the guard still says are not locked. Then replace the literal #fff and #ffffff with var(--white). Start with components/quests, where about 20 files still carry literal hex.",
+        "competitor-watch": "In the TAP entry of the sightings log, replace 'From $9.99 a month' with the real tiers (free to start with 1 pact and 2 family members; founding family annual from $14.99 rising by wave to $49.99; then $9.99 a month or $59.99 a year), repoint the agreed deal citation to components/starter/WhatYouGet.tsx, and add a Ginko entry.",
+        "ai-tools-watch": "Move DIGI_MODEL_FAST from claude-haiku-4-5 to claude-haiku-5-5 (Anthropic says about 75 percent cheaper than Haiku 4.5 and it adds an effort setting). Update supportsEffort, which currently blocks effort for every Haiku, and the pins in check-digi-model.mjs. Run the existing evals on the fast tasks first (extract, feedback, prompts, moment, grade), then keep claude-haiku-4-5 as a fallback. All of these are parent side jobs, so child safety is untouched.",
+        "search": "Indexed 0 and Links 0: read the indexed page count from the Search Console Pages report and from Bing Webmaster Tools, plus the Ahrefs Webmaster Tools or Search Console links figure, and put the numbers in a file in plans/review-board/answers. No Search Console data has been read yet, so Indexed scores 0 even though Google sends about 160 sessions. Mumsnet sends 42 visits, but no link count is known. Google indexing and rankings also take weeks to move.",
+        "business-running": "In an ordinary session that has the database, run the read only pulse and write down why no day has been finished since 28 September, then fix the cause. The routine cannot do this while the connector task is snoozed."
       },
-      "skeptic": {
-        "value-above-ai": {
-          "from": 9,
-          "reason": "The home page stopped saying what a chatbot cannot do on 25 November and no public page says it now, so two lines of the ten row fail, not the one the lens named."
-        }
-      },
+      "skeptic": {},
       "fix_outcomes": [
         {
           "id": "board-routine-saves-its-run",
           "moved": {
-            "business-running": 0,
+            "business-running": 1,
             "ai-tools-watch": 0
+          }
+        },
+        {
+          "id": "merged-pr-closes-its-task",
+          "moved": {
+            "business-running": 1
           }
         },
         {
           "id": "routine-repo-in-authorised-list",
           "moved": {
-            "business-running": 0,
+            "business-running": 1,
             "ai-tools-watch": 0,
             "ux-expert": 0
           }
