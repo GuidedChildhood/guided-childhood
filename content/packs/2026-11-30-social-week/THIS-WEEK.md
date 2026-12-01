@@ -3,7 +3,7 @@
 Rendered from `content/packs/2026-11-30-social-week` by `tools/social-cards/week.mjs`.
 Each post: the files to upload, in order, and the words to paste. Facebook gets card one only.
 
-## Monday 30 November, 10:00
+## Monday 30 November, 10:00 (MOVED to Monday 7 December: not posted; Justin, 1 December)
 
 **Where:** Instagram and Facebook  
 **Files:** 
