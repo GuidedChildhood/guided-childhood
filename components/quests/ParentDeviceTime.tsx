@@ -646,7 +646,7 @@ export function ChildRow({ kid, onChange, onAlarm, deal }: { kid: Kid; onChange:
             </button>
             {/* The other half of Justin's note: the balance is low for a reason,
                 and the fix is jobs rather than a smaller number here. */}
-            <Link href="/dashboard/quests/manage" style={{
+            <Link href="/dashboard/quests/after-school" style={{
               display: 'inline-flex', alignItems: 'center', background: 'var(--white)',
               border: 'var(--edge)', borderRadius: 'var(--radius-tile)', padding: '9px 15px',
               textDecoration: 'none', color: 'var(--ink)',
