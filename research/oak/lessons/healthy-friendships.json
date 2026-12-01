@@ -1,0 +1,393 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "power-in-relationships-what-does-a-healthy-relationships-feel-like-g2780",
+ "unitTitle": "Power in relationships: What does a healthy relationship feel like?",
+ "slug": "healthy-friendships",
+ "title": "Healthy friendships",
+ "summary": {
+  "lessonTitle": "Healthy friendships",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/healthy-friendships",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/healthy-friendships",
+  "units": [
+   {
+    "unitSlug": "power-in-relationships-what-does-a-healthy-relationships-feel-like-g2780",
+    "unitTitle": "Power in relationships: What does a healthy relationship feel like?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "healthy",
+    "description": "when something is healthy it means it is good for us, our minds and bodies"
+   },
+   {
+    "keyword": "equal",
+    "description": "in this context, everyone being treated fairly"
+   },
+   {
+    "keyword": "respect",
+    "description": "treating others kindly and valuing their feelings, ideas and boundaries; for example, listening carefully and being polite, even if you disagree"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Healthy friendships feel safe."
+   },
+   {
+    "keyLearningPoint": "Healthy friendships feel equal and respectful."
+   },
+   {
+    "keyLearningPoint": "In friendships, we need to balance our needs and the needs of others."
+   },
+   {
+    "keyLearningPoint": "It is good to be kind and we also need to stick up for ourselves."
+   },
+   {
+    "keyLearningPoint": "Friendships can be unhealthy when one person has more power than the other."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Being selfless is always a good thing.",
+    "response": "Although it is good to consider others and be generous, we also need to look after ourselves. We need to strike a balance between our own needs and those of others."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how to create healthy friendships.",
+  "teacherTips": [
+   {
+    "teacherTip": "Emphasise that friendship should be an equal and fair balance, where everyone feels important."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words with their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "safe"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that won't hurt us"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "sensitive"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "in this context, when something is delicate or important"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "violate"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to treat someone or something in a way that's wrong"
+      }
+     }
+    ]
+   },
+   {
+    "question": "A {{}} is when someone asks us to not say anything, but it is not fun.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "secret"
+     }
+    ]
+   },
+   {
+    "question": "Laura and Aisha are playing with each other at breaktime. Aisha asks Laura to stop touching her. What should Laura do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "keep touching Aisha",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "stop touching Aisha",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "get angry at Aisha",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "touch her somewhere else",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Our family and carers should...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "keep us safe",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "give us support",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "make us feel unsafe",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "ignore what we need",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these is the best example of being a good friend?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "telling your friend’s secret to others so they laugh",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "sharing your toys and taking turns when playing games",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignoring your friend when they are sad",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only playing with someone when you want something from them",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the start of each sentence with how it should end.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "If we don't feel safe with our family..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "we should get help from an adult we trust."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Trusted adults are..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "adults we know offline who make us feel safe."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "We should always..."
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "use kind hands on other people."
+      }
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words with their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "healthy"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when something is good for us, our minds and bodies"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "equal"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "in this context, everyone being treated fairly"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "respect"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating others kindly, valuing their feelings, ideas and boundaries"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which are qualities of a healthy friendship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We feel that our needs and wants are respected.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We feel like we are treated as an equal.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We always have to do what our friend wants to do.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Our wants and needs are ignored.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Being selfless is always a good thing.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We need to strike a balance between our own needs and those of others.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It is always unkind and disrespectful to not do what our friends want.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It is good to be kind and to stick up for ourselves.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What can we do if we think we are in an unhealthy friendship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "end the friendship",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "stay friends with them",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "hurt our friend",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Friendships can be unhealthy when one person has more {{}} than the other, for example, the person might say friends can only play the games they want to play.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "power"
+     }
+    ]
+   },
+   {
+    "question": "Which are examples of phrases we can use to stick up for ourselves by firmly stating what we feel and what we need?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "I need some time alone, thanks!",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Go away and leave me alone!",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Leave me alone now stupid!",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

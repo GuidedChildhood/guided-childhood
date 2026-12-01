@@ -1,0 +1,436 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "healthy-intimate-relationships-what-influences-risky-sexual-behaviour",
+ "unitTitle": "Healthy intimate relationships: What influences risky sexual behaviour?",
+ "slug": "drugs-and-risky-sexual-behaviour",
+ "title": "Drugs and risky sexual behaviour",
+ "summary": {
+  "lessonTitle": "Drugs and risky sexual behaviour",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/drugs-and-risky-sexual-behaviour",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/drugs-and-risky-sexual-behaviour",
+  "units": [
+   {
+    "unitSlug": "healthy-intimate-relationships-what-influences-risky-sexual-behaviour",
+    "unitTitle": "Healthy intimate relationships: What influences risky sexual behaviour?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "drug",
+    "description": "a substance that changes the way bodies and brains work"
+   },
+   {
+    "keyword": "consent",
+    "description": "in this context, a voluntary agreement to engage in sexual activity which cannot be legally given when someone is heavily under the influence of drugs or alcohol"
+   },
+   {
+    "keyword": "decision-making",
+    "description": "the process of making choices, which can be negatively affected by drugs or alcohol"
+   },
+   {
+    "keyword": "risky sexual behaviour",
+    "description": "sexual activities which could lead to an increased chance of STIs, unintended pregnancy or feelings of regret"
+   },
+   {
+    "keyword": "inhibitions",
+    "description": "the body’s way of regulating words and actions, which are reduced or removed under the influence of drugs or alcohol"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Drugs impair cognitive functions, including decision-making and memory."
+   },
+   {
+    "keyLearningPoint": "Risky sexual behaviours are more likely when under the influence of drugs."
+   },
+   {
+    "keyLearningPoint": "Clear strategies can help avoid risky situations involving drugs and sex."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Drugs and alcohol have no impact on consent.",
+    "response": "Drugs and alcohol can make it hard for people to give clear consent because they affect judgement and lower inhibitions."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain the impact of drugs on decision-making and risky sexual behaviour.",
+  "teacherTips": [
+   {
+    "teacherTip": "Consider discussing: Why might some people feel pressure to use substances in social or intimate situations? How can we challenge the myth that drugs or alcohol are needed to feel confident or have fun? What healthy alternatives exist for managing social anxiety or building genuine confidence?"
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "Grooming, exploitation, coercion, harassment, rape."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Depiction or discussion of serious mental health issues including eating disorders, self-harm, suicide or attempted suicide, or the aftermath of such an event."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Drug, alcohol or substance abuse."
+   },
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "A {{}} is a substance that changes the way bodies and brains work.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "minds"
+     },
+     {
+      "type": "text",
+      "content": "brains"
+     }
+    ]
+   },
+   {
+    "question": "Match the drug to where it might be found.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "nicotine"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "cigarettes"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "caffeine"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "tea, coffee and energy drinks"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "alcohol"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "beer, wine and spirits"
+      }
+     }
+    ]
+   },
+   {
+    "question": "A loss of control over doing, taking or using something, even when it is harmful is an:",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "abduction",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "affliction",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "addiction",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "addition",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "abolition",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Driving under the influence of alcohol or drugs is a dangerous criminal offence because it:",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "leads to poor judgement",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "could slow reactions",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "leaves reactions unaffected",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "improves vision",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "could cause blurred vision",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is an example of peer pressure?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a disagreement about a difference of opinions",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "expressing a personal preference for certain hobbies or interests",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "feeling that you have to behave a certain way because your friends expect it",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "having the confidence to stand up for what you believe",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following might be long-term consequences of alcohol misuse or drug-taking?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "breakdown of relationships",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "improved job prospects",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "dependency",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "better mental health",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "risk-taking behaviour",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the following words to the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "consent"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a voluntary agreement to engage in sexual activity"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "decision-making"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the process of making choices"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "inhibitions"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a protective mechanism to restrain words and actions"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Why might people choose to take illegal drugs?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "peer pressure",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "curiosity",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "prescribed by a doctor",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "escapism",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to improve long-term health",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "The prefrontal cortex of the brain controls {{}} and inhibitions.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "decision-making"
+     },
+     {
+      "type": "text",
+      "content": "decisions"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "During sexual activity, each person must give their full consent.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "A person under the influence of drugs can legally give consent.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Sexual contact with full consent is an example of risky sexual behaviour.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Drug-taking can influence a person's ability to give consent.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Sexual contact without consent is an example of risky sexual behaviour.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Put these phrases in order from the most assertive to the least.",
+    "questionType": "order",
+    "answers": [
+     {
+      "order": 1,
+      "type": "text",
+      "content": "\"Stop! This is not ok.\""
+     },
+     {
+      "order": 2,
+      "type": "text",
+      "content": "\"I don't really agree but will go along with it.\""
+     },
+     {
+      "order": 3,
+      "type": "text",
+      "content": "\"I'll just do whatever you think is best.\""
+     }
+    ]
+   },
+   {
+    "question": "Which of the following can help people to avoid risky sexual behaviour?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "getting consent before engaging in sexual activity",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "having unclear boundaries",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "going out with trusted friends",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "practising assertive language",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

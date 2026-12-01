@@ -1,0 +1,398 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "our-online-lives-how-can-being-online-impact-my-life",
+ "unitTitle": "Our online lives: How can being online impact my life?",
+ "slug": "social-media-and-communities",
+ "title": "Social media and communities",
+ "summary": {
+  "lessonTitle": "Social media and communities",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/social-media-and-communities",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/social-media-and-communities",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-how-can-being-online-impact-my-life",
+    "unitTitle": "Our online lives: How can being online impact my life?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "community",
+    "description": "a group of people brought together by shared beliefs, attitudes, interests or location"
+   },
+   {
+    "keyword": "discrimination",
+    "description": "when people are treated unfairly or differently because of things like their race, gender or beliefs"
+   },
+   {
+    "keyword": "misinformation",
+    "description": "false or inaccurate information shared without intent to deceive; getting the facts wrong by mistake"
+   },
+   {
+    "keyword": "echo chamber",
+    "description": "a place or situation where people only hear ideas they already agree with, so their beliefs are repeated and not challenged"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Social media can be a powerful force to help people organise events and share news quickly."
+   },
+   {
+    "keyLearningPoint": "People are more likely to believe misinformation if it is shared by someone they know and trust."
+   },
+   {
+    "keyLearningPoint": "Online misinformation can lead to discrimination and hatred that affects communities."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Misinformation is easy to spot.",
+    "response": "Misinformation is difficult to spot because it is designed to manipulate our emotions.  It may be produced by sites that look real."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how communities can be affected by social media.",
+  "teacherTips": [
+   {
+    "teacherTip": "Share some appropriate examples of social media content containing misinformation and demonstrate how to check its validity."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "socialise"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to talk or spend time with friends, family or new people"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "distort"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to twist or change something away from its true form"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "comparison"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to look at how similar or different we are to someone else"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Social media helps people to stay ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "connected"
+     },
+     {
+      "type": "text",
+      "content": "in touch"
+     },
+     {
+      "type": "text",
+      "content": "together"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements about social media are **not** accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Social media can distort our view of reality.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Social media gives us an accurate reflection of other people's lives.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Social media can make it easy to compare ourselves to others.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Social media always makes us feel good about ourselves.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match the missing word to the sentence.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Not everything we see online is"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "reality."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "People might post online to make others"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "jealous."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Social media can be part of a"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "balanced life."
+      }
+     }
+    ]
+   },
+   {
+    "question": "If this is the definition, what is the word: trying to change or affect something?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "manipulation",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "influence",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "communication",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can we respond effectively to online bullying?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "respond and retaliate to the bully",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "speak to a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "just log out from our digital device",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "reach out to the victim to offer support",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "report the instance to the site",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "community"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a group of people with something in common"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "discrimination"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "unfair treatment of a person or group based on characteristics"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "misinformation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "false or inaccurate information shared without intent to deceive"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Social media can help people to {{}} quickly and easily.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "organise"
+     }
+    ]
+   },
+   {
+    "question": "How do online communities benefit people?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "They permit and encourage discrimination.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "They help people to raise awareness.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "They allow people to share their experiences.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "They create isolation for people within them.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Misinformation can appear as which of the following?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "photos",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "reels",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "verified documents",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "written posts",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How can misinformation harm communities?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Misinformation can cause fear and panic to spread.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Misinformation stops discrimination in real life.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Misinformation can combat distrust in authority.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can we check for misinformation online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "check the source",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ask your older sibling",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "message the creator to ask",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "check the date",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "share it with others and see what they say",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

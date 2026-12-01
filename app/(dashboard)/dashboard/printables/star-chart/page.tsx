@@ -1,3 +1,4 @@
+import { redirect } from 'next/navigation'
 import { createClient } from '@/lib/supabase/server'
 import { sessionUser } from '@/lib/supabase/session'
 import StarChartBuilder from './StarChartBuilder'
@@ -6,6 +7,7 @@ import { chartWeekStart, starWeekEnd, formatWeekBeginning } from '@/lib/quests/s
 import { getTimeSettings } from '@/lib/quests/time-tiers'
 import { streakCurrency } from '@/lib/pathway/streak-unlock'
 import { schoolItemsForWeek, type SchoolActionRow } from '@/lib/school/week-items'
+import { objectiveTitleSet, isRealChartJob } from '@/lib/quests/chart-jobs'
 
 // The star chart, typed before it is printed.
 //
@@ -42,9 +44,16 @@ export default async function StarChartPage() {
   // redirect to login here would close the door the marketing site opens.
   if (!user) return <StarChartBuilder />
 
-  const [{ data: quests }, { data: kids }] = await Promise.all([
+  // One chart (Justin, 30 November 2026). A signed in family with a child
+  // builds and prints their chart on Jobs and star chart, where the jobs ARE
+  // the chart. The builder stays for the signed out Starter Pack and the
+  // child's own link (/k/[token]), which have no family jobs to read.
+  const { count: kidCount } = await supabase.from('children').select('id', { count: 'exact', head: true }).eq('parent_id', user.id)
+  if ((kidCount ?? 0) > 0) redirect('/dashboard/quests/after-school')
+
+  const [{ data: quests }, { data: kids }, { data: objectives }] = await Promise.all([
     supabase.from('family_quests')
-      .select('title, emoji, stars, child_id')
+      .select('title, emoji, stars, child_id, schedule')
       .eq('user_id', user.id)
       .eq('active', true)
       .order('created_at', { ascending: true }),
@@ -52,7 +61,12 @@ export default async function StarChartPage() {
       .select('id, name, is_primary')
       .eq('parent_id', user.id)
       .order('is_primary', { ascending: false }),
+    // The curriculum wording, so a lesson line that reached the jobs table is
+    // recognised and kept off the chart (lib/quests/chart-jobs.ts). Fails soft
+    // to an empty list, which still drops one offs and School: records.
+    supabase.from('curriculum_objectives').select('objective').limit(2000),
   ])
+  const objectiveTitles = objectiveTitleSet((objectives ?? []).map(o => String(o.objective ?? '')))
 
   const named = (kids ?? []).filter(k => k.name && k.name !== 'Your child')
   const childName = (named[0]?.name as string | undefined) ?? ''
@@ -84,7 +98,9 @@ export default async function StarChartPage() {
 
   // Whole family jobs (child_id null) belong to every child, so they carry a
   // null and the builder shows them whichever child is picked.
-  const yourJobs = (quests ?? []).map(q => ({
+  const yourJobs = (quests ?? [])
+    .filter(q => isRealChartJob({ title: String(q.title ?? ''), schedule: q.schedule as string | null }, objectiveTitles))
+    .map(q => ({
     emoji: (q.emoji as string) || '⭐',
     text: q.title as string,
     stars: Number(q.stars) || 1,

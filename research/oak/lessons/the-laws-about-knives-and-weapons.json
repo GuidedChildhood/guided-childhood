@@ -1,0 +1,393 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "staying-safe-what-do-i-need-to-know-about-knife-crime",
+ "unitTitle": "Staying safe: what do I need to know about knife crime?",
+ "slug": "the-laws-about-knives-and-weapons",
+ "title": "The laws about knives and weapons",
+ "summary": {
+  "lessonTitle": "The laws about knives and weapons",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/the-laws-about-knives-and-weapons",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/the-laws-about-knives-and-weapons",
+  "units": [
+   {
+    "unitSlug": "staying-safe-what-do-i-need-to-know-about-knife-crime",
+    "unitTitle": "Staying safe: what do I need to know about knife crime?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "offence",
+    "description": "a breach of a law or rule; an illegal act"
+   },
+   {
+    "keyword": "possession",
+    "description": "having something that belongs to you or is under your control, such as keeping an item, weapon or other object with you or in your care"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "It is illegal to carry a knife or offensive weapon without a reasonable excuse, even if you don’t intend to use it."
+   },
+   {
+    "keyLearningPoint": "The law covers a wide range of weapons, not just knives (for example, items that are disguised as everyday objects)."
+   },
+   {
+    "keyLearningPoint": "Online sales of knives and weapons are regulated, but attempting to buy or sell illegally is also a crime."
+   },
+   {
+    "keyLearningPoint": "Weapon-related crime and possession carries serious consequences."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "If I carry a knife or weapon but don’t use it, I won’t get in trouble.",
+    "response": "Carrying a knife or weapon in public without lawful reason is a crime regardless of intent. Police can and do take action even if the knife or weapon isn’t used."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain the law on knives and weapons.",
+  "teacherTips": [
+   {
+    "teacherTip": "Emphasise that laws are there to keep everyone safe. Be prepared to signpost pupils to support if they express concerns about their own safety or that of others."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of serious crime",
+    "contentGuidanceDescription": "Depictions of murder."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of violence or suffering",
+    "contentGuidanceDescription": "Depiction or discussion of violence or fighting, including threats of violence or the aftermath of violence."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of serious crime",
+    "contentGuidanceDescription": "References to gangs, knife crime, Child criminal exploitation, county lines."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which word means to change or twist something away from its normal or true form?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "distort"
+     }
+    ]
+   },
+   {
+    "question": "Most young people {{}} carry knives.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "do not"
+     },
+     {
+      "type": "text",
+      "content": "don't"
+     },
+     {
+      "type": "text",
+      "content": "never"
+     }
+    ]
+   },
+   {
+    "question": "What does it mean to 'glamorise' something?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to make something dangerous seem attractive or exciting",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to warn people about potential dangers they should avoid",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to share accurate information via reputable news sources",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to hide something from view to avoid getting into trouble",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Carrying a knife for protection makes you safer. True or false?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "True - it helps defend you.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "True - everyone carries one.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "False - it increases your risk of harm.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "False - but only if you use it.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the scenario to whether it shows reality or glamorisation.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "music video showing weapons as cool"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "glamorisation - makes violence look attractive"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "news report on knife crime victim"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "reality - shows true consequences"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "court record on knife crime sentencing"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "reality - shows true legal consequences"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statement is true about knife crime in the UK?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It happens to most young people.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It is rare but has serious consequences.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It only affects adults.",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "offence"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a breach of a law or rule; an illegal act"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "possession"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "having something that belongs to you or is under your control"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "disguised weapon"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a weapon that is designed to be concealed, e.g., in an everyday object"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements about carrying knives or weapons in the UK is true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It’s only illegal if you use it.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It’s legal if you carry it secretly.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It’s always illegal if you're under 18.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It’s fine if you're under 18.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "If someone carries a knife but never uses it, what could happen under the law?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "nothing – it’s not a problem",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they could still be arrested",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they would get a warning only",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "it’s only illegal if they’re over 18",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What could happen if someone is caught trying to buy a knife illegally online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they won’t be punished",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they could get a reward",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they could face legal consequences",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they would only be punished if they were over 18",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "The purpose of weapon-related laws is to {{}} violence before it happens.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "prevent"
+     },
+     {
+      "type": "text",
+      "content": "stop"
+     },
+     {
+      "type": "text",
+      "content": "deter"
+     }
+    ]
+   },
+   {
+    "question": "A person found guilty of carrying a knife can face a ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "fine",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "celebration",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "prison sentence",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "community sentence",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "sense of respect",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

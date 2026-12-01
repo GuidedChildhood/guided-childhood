@@ -7,7 +7,7 @@
     "No figure may appear that is not already in that post or its first comment.",
     "Set state to COMPLETED once Claude has reviewed the finished pack; the item then leaves START HERE."
   ],
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "items": [
     {
       "gdc": "060",
@@ -17,10 +17,7 @@
       "sourceDoc": "https://docs.google.com/document/d/1IlqtRyTleYMzTUSk8x5-fkyraEsmT9eddgZXY7pfL4M/edit",
       "repoPack": "content/packs/2026-11-26-backlog-authenticity-review/GDC-060-v2.md",
       "needs": [
-        "Instagram caption",
-        "Facebook adaptation",
-        "a visual brief for each platform",
-        "motion requirements"
+        "the carousel and the Facebook card, made from the approved visual brief"
       ],
       "note": "The feedback window closes 3 December 2026, read off the consultation itself. Say so in each version. The 08:00 Mon 30 Nov slot passed unscheduled; Justin posts v2 by hand before 3 December.",
       "revision": {
@@ -37,7 +34,32 @@
         "version": 2,
         "notes": "Guard PASS (post and first comment). Meter: mean 15.8 words, spread 65 percent, 2 comma series, both real lists. Openings, endings and house tics: none against the last posts. Ten checks 1 to 10 PASS. Read aloud PASS. Nothing changed."
       },
-      "updated": "2026-11-30"
+      "updated": "2026-11-30",
+      "familyDraft": {
+        "file": "content/packs/2026-11-30-gdc-060-family/instagram-facebook.md",
+        "state": "APPROVED by Justin 30 November 2026 (\"captions approved\")",
+        "covers": [
+          "Instagram caption",
+          "Facebook adaptation",
+          "a visual brief for each platform",
+          "motion requirements"
+        ],
+        "drive": "https://docs.google.com/document/d/1F52acdyABhuY4fQ1Jvgjs2QqNy3yqN7fMThQ7RY6geQ/edit"
+      },
+      "variants": {
+        "linkedin": {
+          "state": "WRITTEN",
+          "where": "https://docs.google.com/document/d/1IlqtRyTleYMzTUSk8x5-fkyraEsmT9eddgZXY7pfL4M/edit"
+        },
+        "instagram": {
+          "state": "WRITTEN",
+          "where": "https://docs.google.com/document/d/1F52acdyABhuY4fQ1Jvgjs2QqNy3yqN7fMThQ7RY6geQ/edit"
+        },
+        "facebook": {
+          "state": "WRITTEN",
+          "where": "https://docs.google.com/document/d/1F52acdyABhuY4fQ1Jvgjs2QqNy3yqN7fMThQ7RY6geQ/edit"
+        }
+      }
     },
     {
       "gdc": "067",
@@ -99,6 +121,156 @@
         "proposedWeek": "trial week of 13 December 2026",
         "note": "first of the evidence carousel series; portrait cut regenerated on demand"
       }
+    },
+    {
+      "gdc": "081",
+      "title": "TikTok's terms have three ages in them (app safety week L1)",
+      "state": "APPROVED",
+      "slot": "Mon 14 Dec 08:00",
+      "sourceDoc": "https://docs.google.com/document/d/1sUsMtFKFvsUYg33yc0sqYbfiR5tFkmm3fYBMzde5GYo/edit",
+      "repoPack": "content/packs/2026-11-30-catch-up/app-safety-week/linkedin-v2.md",
+      "needs": [],
+      "automaticPublishing": false,
+      "updated": "2026-12-01",
+      "note": "v2 APPROVED by Justin 1 December 2026 (\"approve 081 082 083 v2\"). Automatic publishing OFF. Image as in the 23 Nov handoff.",
+      "voiceReview": {
+        "verdict": "CHANGES MADE",
+        "by": "Claude Code, founder voice review",
+        "at": "2026-11-30T11:00:00Z",
+        "notes": "Guard PASS; twenty apps to 46; invented reflection and repeated endings cut; ten checks PASS."
+      },
+      "driveFolder": "https://drive.google.com/drive/folders/1li6Sk4IBqe0y3fOhYkXzvOFM7AUKRaAz"
+    },
+    {
+      "gdc": "082",
+      "title": "The school parent pack (app safety week L3)",
+      "state": "APPROVED",
+      "slot": "Wed 16 Dec 08:00",
+      "sourceDoc": "https://docs.google.com/document/d/1sUsMtFKFvsUYg33yc0sqYbfiR5tFkmm3fYBMzde5GYo/edit",
+      "repoPack": "content/packs/2026-11-30-catch-up/app-safety-week/linkedin-v2.md",
+      "needs": [],
+      "automaticPublishing": false,
+      "updated": "2026-12-01",
+      "note": "v2 APPROVED by Justin 1 December 2026 (\"approve 081 082 083 v2\"). Automatic publishing OFF. Image as in the 23 Nov handoff.",
+      "voiceReview": {
+        "verdict": "CHANGES MADE",
+        "by": "Claude Code, founder voice review",
+        "at": "2026-11-30T11:00:00Z",
+        "notes": "Guard PASS; twenty apps to 46; invented reflection and repeated endings cut; ten checks PASS."
+      },
+      "driveFolder": "https://drive.google.com/drive/folders/1li6Sk4IBqe0y3fOhYkXzvOFM7AUKRaAz"
+    },
+    {
+      "gdc": "083",
+      "title": "A check with no score at the end (app safety week L2)",
+      "state": "APPROVED",
+      "slot": "Fri 18 Dec 08:00",
+      "sourceDoc": "https://docs.google.com/document/d/1sUsMtFKFvsUYg33yc0sqYbfiR5tFkmm3fYBMzde5GYo/edit",
+      "repoPack": "content/packs/2026-11-30-catch-up/app-safety-week/linkedin-v2.md",
+      "needs": [],
+      "automaticPublishing": false,
+      "updated": "2026-12-01",
+      "note": "v2 APPROVED by Justin 1 December 2026 (\"approve 081 082 083 v2\"). Automatic publishing OFF. Image as in the 23 Nov handoff.",
+      "voiceReview": {
+        "verdict": "CHANGES MADE",
+        "by": "Claude Code, founder voice review",
+        "at": "2026-11-30T11:00:00Z",
+        "notes": "Guard PASS; twenty apps to 46; invented reflection and repeated endings cut; ten checks PASS."
+      },
+      "driveFolder": "https://drive.google.com/drive/folders/1li6Sk4IBqe0y3fOhYkXzvOFM7AUKRaAz"
+    },
+    {
+      "gdc": "084",
+      "title": "Roblox: strangers' messages and what the age checks change",
+      "state": "RESERVE",
+      "slot": "Mon 21 Dec 08:00",
+      "sourceDoc": "https://docs.google.com/document/d/1Vah8MttjcRo2HRv1ya_j4oCJBdDKwBPo_MSoGAq1v_A/edit",
+      "repoPack": "content/packs/2026-11-30-catch-up/084-roblox/linkedin.md",
+      "needs": [],
+      "automaticPublishing": false,
+      "updated": "2026-11-30",
+      "note": "New 30 Nov, written and voice reviewed, waiting for Justin's first approval. Family Instagram and Facebook versions and the visual brief are written.",
+      "variants": {
+        "linkedin": {
+          "state": "WRITTEN",
+          "where": "https://docs.google.com/document/d/1Vah8MttjcRo2HRv1ya_j4oCJBdDKwBPo_MSoGAq1v_A/edit"
+        },
+        "instagram": {
+          "state": "WRITTEN",
+          "where": "https://docs.google.com/document/d/1OnKuWqElBCagUjFtbBNGjbs95Cx_itMwNxrQz2mtEV0/edit"
+        },
+        "facebook": {
+          "state": "WRITTEN",
+          "where": "https://docs.google.com/document/d/1OnKuWqElBCagUjFtbBNGjbs95Cx_itMwNxrQz2mtEV0/edit"
+        }
+      },
+      "assets": [
+        "https://drive.google.com/file/d/1Q9CV-mteafDSLumMHNuyAbXy0IksdclK/view",
+        "https://drive.google.com/file/d/1__RbTBQYDRVIILFRXcc2xYkfnMGKpDO9/view"
+      ],
+      "driveFolder": "https://drive.google.com/drive/folders/1li6Sk4IBqe0y3fOhYkXzvOFM7AUKRaAz"
+    },
+    {
+      "gdc": "085",
+      "title": "Practical parental controls before Christmas Day",
+      "state": "RESERVE",
+      "slot": "Wed 23 Dec 08:00",
+      "sourceDoc": "https://docs.google.com/document/d/1RcSxWvcU5VqZXrC3MI77bLsPZbZI_d7GHJUwaIkYgKc/edit",
+      "repoPack": "content/packs/2026-11-30-catch-up/085-parental-controls/linkedin.md",
+      "needs": [],
+      "automaticPublishing": false,
+      "updated": "2026-11-30",
+      "note": "New 30 Nov, written and voice reviewed, waiting for Justin's first approval. Family Instagram and Facebook versions and the visual brief are written.",
+      "variants": {
+        "linkedin": {
+          "state": "WRITTEN",
+          "where": "https://docs.google.com/document/d/1RcSxWvcU5VqZXrC3MI77bLsPZbZI_d7GHJUwaIkYgKc/edit"
+        },
+        "instagram": {
+          "state": "WRITTEN",
+          "where": "https://docs.google.com/document/d/1L-cVGMNIGZnpjKOyMa7UIW2R7YFAsSFdz2vStGbIez4/edit"
+        },
+        "facebook": {
+          "state": "WRITTEN",
+          "where": "https://docs.google.com/document/d/1L-cVGMNIGZnpjKOyMa7UIW2R7YFAsSFdz2vStGbIez4/edit"
+        }
+      },
+      "assets": [
+        "https://drive.google.com/file/d/1GsZtG9zvfMBfWETnRw7OnRKVH06171Hd/view",
+        "https://drive.google.com/file/d/1JgPWWAYu6SfPJcN7A_-vdr06VMoWXYDO/view"
+      ],
+      "driveFolder": "https://drive.google.com/drive/folders/1li6Sk4IBqe0y3fOhYkXzvOFM7AUKRaAz"
+    },
+    {
+      "gdc": "086",
+      "title": "Phone free schools and teaching children to handle phones",
+      "state": "RESERVE",
+      "slot": "reserve, early January",
+      "sourceDoc": "https://docs.google.com/document/d/1t2CdwsGgBpmmZDmRr8G50PrLe4RRdplXP1GR8lFVecw/edit",
+      "repoPack": "content/packs/2026-11-30-catch-up/086-phone-free-schools/linkedin.md",
+      "needs": [],
+      "automaticPublishing": false,
+      "updated": "2026-11-30",
+      "note": "New 30 Nov, written and voice reviewed, waiting for Justin's first approval. Family Instagram and Facebook versions and the visual brief are written.",
+      "variants": {
+        "linkedin": {
+          "state": "WRITTEN",
+          "where": "https://docs.google.com/document/d/1t2CdwsGgBpmmZDmRr8G50PrLe4RRdplXP1GR8lFVecw/edit"
+        },
+        "instagram": {
+          "state": "WRITTEN",
+          "where": "https://docs.google.com/document/d/1RjLkBn6M_f1UZzA6FxKBKTkcvRcbFOnVxchPLJsP1Aw/edit"
+        },
+        "facebook": {
+          "state": "WRITTEN",
+          "where": "https://docs.google.com/document/d/1RjLkBn6M_f1UZzA6FxKBKTkcvRcbFOnVxchPLJsP1Aw/edit"
+        }
+      },
+      "assets": [
+        "https://drive.google.com/file/d/1jENkXQ6D4SVxuMkk71Cb3AmT_vGhXOTQ/view",
+        "https://drive.google.com/file/d/1xfwSBNyAu4sv2PCKlJFbH565R9uW3k0N/view"
+      ],
+      "driveFolder": "https://drive.google.com/drive/folders/1li6Sk4IBqe0y3fOhYkXzvOFM7AUKRaAz"
     }
   ]
 }

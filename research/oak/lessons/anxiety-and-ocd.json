@@ -1,0 +1,401 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "mental-health-what-are-common-types-of-mental-ill-health",
+ "unitTitle": "What are common types of mental health conditions?",
+ "slug": "anxiety-and-ocd",
+ "title": "Anxiety and OCD",
+ "summary": {
+  "lessonTitle": "Anxiety and OCD",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/anxiety-and-ocd",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/anxiety-and-ocd",
+  "units": [
+   {
+    "unitSlug": "mental-health-what-are-common-types-of-mental-ill-health",
+    "unitTitle": "What are common types of mental health conditions?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "anxiety",
+    "description": "a state of unease, worry or nervousness about uncertain outcomes, often accompanied by physical sensations"
+   },
+   {
+    "keyword": "symptom",
+    "description": "a physical or mental feature that indicates a condition or disease"
+   },
+   {
+    "keyword": "self-care",
+    "description": "the practice of taking action to preserve or improve a person's own health"
+   },
+   {
+    "keyword": "panic attack",
+    "description": "a sudden and debilitating episode of fear and anxiety, often accompanied by physical symptoms, such as increased sweating and hyperventilating"
+   },
+   {
+    "keyword": "OCD",
+    "description": "stands for Obsessive Compulsive Disorder; a mental health condition that features obsessive thoughts and compulsions"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Most people experience anxiety at stressful times, but some people may experience persistent or excessive anxiety."
+   },
+   {
+    "keyLearningPoint": "Anxiety can affect physical, psychological and social wellbeing."
+   },
+   {
+    "keyLearningPoint": "Everyone can experience obsessive thoughts or compulsive behaviours at times but OCD can have a big impact on your life."
+   },
+   {
+    "keyLearningPoint": "Self-care and support from family, friends and professionals, can help manage anxiety and OCD."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "If you have OCD, it means you're just a really tidy person.",
+    "response": "OCD is not about being tidy or liking things a certain way. It's about having no control over negative, intrusive, distressing thoughts which lead to compulsive behaviour(s)."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe what anxiety and OCD are, their common symptoms, and explain how to support someone and seek help.",
+  "teacherTips": [
+   {
+    "teacherTip": "Before teaching this lesson, you should speak to your RSHE lead or DSL. You could also signpost to pastoral support in your setting."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Drug, alcohol or substance abuse."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which of the following are common symptoms of stress?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a sense of peace and feeling calm",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "trouble sleeping and irritability",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "feeling bored and uninterested",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "slow heart rate and calm breathing",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "When you are in a stressful situation, your body releases stress hormones like adrenaline and {{ }} to help you react quickly and stay alert.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "cortisol"
+     }
+    ]
+   },
+   {
+    "question": "Which statement is **not** correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Stress can affect your body, emotions and behaviour.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "A small amount of stress can sometimes help you stay focused.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Ignoring stress will always make it go away on its own.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Exercise, sleep and talking to someone can help reduce stress.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the words to the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "stress"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "your body and mind's response to challenging situations"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "relaxation techniques"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "methods used to reduce stress/anxiety by creating a feeling of calm"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "time management"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the process of organising and planning how to divide your time"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "action plan"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a step-by-step guide to help manage time and reduce stress"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Depression is ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "feeling sad for a few hours after a bad day.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a long-lasting mental health condition that affects daily life.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "when someone wants attention and acts unhappy.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a type of anger that people feel when things don’t go their way.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Symptoms of stress can be physical, emotional and ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "behavioural"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "anxiety"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a state of unease, worry or nervousness about uncertain outcomes"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "panic attack"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a sudden and debilitating episode of fear and anxiety"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "self-care"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "taking action to preserve or improve a person's own health"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "symptom"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a physical or mental feature that indicates a condition or disease"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Most people experience anxiety in challenging situations; it is a natural response to ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "stress"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is a common symptom of OCD?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "being messy and unconcerned with organisation",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "enjoying change and being flexible with routines",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "avoiding all of your routines to reduce stress",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "repeatedly checking things when you know they’re fine",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What is a common impact of living with OCD?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It helps people become more social and relaxed.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It improves focus at school and strengthens relationships.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It only affects people during stressful times, like exams.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It can be time-consuming and emotionally exhausting.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Physical symptoms of a panic attack might include ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a racing heart.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "steady breathing.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "dizziness.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "steady balance.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "feeling in control.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "OCD is just about being tidy.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Everyone has OCD sometimes e.g., when they want things clean.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "OCD is a relatively common mental health condition.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "People with OCD can just stop their habits if they really try.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "OCD involves unwanted thoughts and repetitive behaviours.",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

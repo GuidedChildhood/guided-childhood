@@ -1,0 +1,90 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "our-online-lives-how-can-i-be-kind-and-happy-online",
+ "unitTitle": "Our online lives: How can I be kind and happy online?",
+ "slug": "what-to-do-if-we-feel-uncomfortable-online",
+ "title": "What to do if we feel uncomfortable online",
+ "summary": {
+  "lessonTitle": "What to do if we feel uncomfortable online",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/what-to-do-if-we-feel-uncomfortable-online",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/what-to-do-if-we-feel-uncomfortable-online",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-how-can-i-be-kind-and-happy-online",
+    "unitTitle": "Our online lives: How can I be kind and happy online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "uncomfortable",
+    "description": "feeling anxious, worried or unable to relax"
+   },
+   {
+    "keyword": "online stranger",
+    "description": "someone we do not know offline"
+   },
+   {
+    "keyword": "evidence",
+    "description": "a record of what has happened"
+   },
+   {
+    "keyword": "screenshot",
+    "description": "a picture of the screen of a digital device"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "If we feel uncomfortable online, we should tell an adult we trust."
+   },
+   {
+    "keyLearningPoint": "If we feel upset by someone online, we can ask a trusted adult to help us block them."
+   },
+   {
+    "keyLearningPoint": "If we are worried by someone online, a trusted adult can help us report them to the website or app that we are using."
+   },
+   {
+    "keyLearningPoint": "To record evidence of unkind things online, we can take a screenshot of it."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "If we see something bad online we should turn off the digital device and forget about it.",
+    "response": "It is important to tell a trusted adult about the upsetting content. It is also important to record what happened, as you might need to show someone else."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how to get help if I'm feeling uncomfortable online.",
+  "teacherTips": [
+   {
+    "teacherTip": "It may be useful to familiarise yourself with ways to report and block accounts on popular websites so you can demonstrate how to do this with pupils if appropriate."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of upsetting content",
+    "contentGuidanceDescription": "Depiction of scary, confusing or unsettling events or characters placed in danger, including creation of a scary atmosphere through the use of music and sound."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Feeling unsafe or being asked to keep secrets."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

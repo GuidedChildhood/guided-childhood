@@ -1,0 +1,346 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "healthy-relationships-how-can-i-help-my-family",
+ "unitTitle": "Healthy relationships: How can I help my family?",
+ "slug": "asking-for-help",
+ "title": "Asking for help",
+ "summary": {
+  "lessonTitle": "Asking for help",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/asking-for-help",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/asking-for-help",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-how-can-i-help-my-family",
+    "unitTitle": "Healthy relationships: How can I help my family?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "trusted adult",
+    "description": "someone we know offline who makes us feel safe and can help us"
+   },
+   {
+    "keyword": "support",
+    "description": "to provide help and encouragement to others"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We should ask our family for help if we are upset, worried or sad."
+   },
+   {
+    "keyLearningPoint": "We can also ask trusted adults in school for help."
+   },
+   {
+    "keyLearningPoint": "Sometimes our family needs support."
+   },
+   {
+    "keyLearningPoint": "If we don't receive support the first time we ask for help, we should keep trying until we do."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Families don't need anyone else.",
+    "response": "Families may rely on the support of other people in society to help keep family members safe and well. This is ok and very common."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how to ask for help.",
+  "teacherTips": [
+   {
+    "teacherTip": "Identify specific adults in school who could help if pupils are worried about something."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which word means the actions that we take to show care and respect for others?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "responsibilities"
+     },
+     {
+      "type": "text",
+      "content": "responsibility"
+     }
+    ]
+   },
+   {
+    "question": "When everyone gets what they need, that is being ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "fair"
+     }
+    ]
+   },
+   {
+    "question": "Why do many families have rules at home?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to make children feel bad",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to make things fair and kind",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to make things safe for everyone",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "because parents like being bossy",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match each person to something they might do to help their family.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "child"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "tidying toys away"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "parent"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "cooking dinner for the family"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "grandparent"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "collecting child from school if parents busy"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these is a responsibility that children might have at home?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "putting their dirty clothes in the laundry",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "paying all the family bills",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "cooking all the meals",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these adults at school could you talk to if you were worried about something?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "only your class teacher",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "no adults at school can help with worries",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only lunchtime assistants",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "any trusted adult at school",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Which word means to provide help and encouragement to others?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "support"
+     }
+    ]
+   },
+   {
+    "question": "True or false: Families don't need anyone else - they can do everything alone.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "True - families should manage everything by themselves.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "True - asking for help means a family is weak.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "False - families may need support from other people sometimes.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "False - only families with problems need help.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "If you feel upset, worried or sad, what should you do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ask your trusted adults in your life for help",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "keep it to yourself and don't tell anyone",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only tell your friends who are the same age as you",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "wait until the feelings go away on their own",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "If we don't receive support the first time we ask for help, we should keep {{}} until we do.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "trying"
+     },
+     {
+      "type": "text",
+      "content": "going"
+     },
+     {
+      "type": "text",
+      "content": "asking"
+     }
+    ]
+   },
+   {
+    "question": "Who is a team of people who are there to help children all day, every day?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Childline",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Grownupline",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Supportline",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Trustedadultline",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What is true about our feelings during tricky times?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Strong feelings never affect our bodies.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We can only have one feeling at a time.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Feelings can change from day to day or even hour to hour.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Everyone should feel exactly the same way during tricky times.",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

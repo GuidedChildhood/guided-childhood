@@ -1,0 +1,72 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "healthy-relationships-is-there-such-a-thing-as-a-perfect-family",
+ "unitTitle": "Healthy relationships: Is there such a thing as a perfect family?",
+ "slug": "no-two-families-are-the-same",
+ "title": "No two families are the same",
+ "summary": {
+  "lessonTitle": "No two families are the same",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/no-two-families-are-the-same",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/no-two-families-are-the-same",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-is-there-such-a-thing-as-a-perfect-family",
+    "unitTitle": "Healthy relationships: Is there such a thing as a perfect family?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "unique",
+    "description": "being one of a kind or different from others"
+   },
+   {
+    "keyword": "feature",
+    "description": "something important or interesting about someone"
+   },
+   {
+    "keyword": "religion",
+    "description": "believing in and worshipping a god or gods, often with special rules, stories and celebrations"
+   },
+   {
+    "keyword": "ethnicity",
+    "description": "the group you belong to with shared culture, language, history and traditions"
+   },
+   {
+    "keyword": "culture",
+    "description": "the way of life for a group of people, including foods, language, music and celebrations"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Families can have complex features."
+   },
+   {
+    "keyLearningPoint": "Many families have multiple cultures in their make-up."
+   },
+   {
+    "keyLearningPoint": "The unique nature of our family is part of who we are."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "All families should be the same.",
+    "response": "All families and family members are unique."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the complex range of identities that people in a family may have.",
+  "teacherTips": [
+   {
+    "teacherTip": "You might want to link this lesson to events in your setting which celebrate diversity."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

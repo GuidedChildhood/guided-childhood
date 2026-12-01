@@ -1,0 +1,74 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "media-influence-how-do-i-decide-what-is-true-online",
+ "unitTitle": "Media influence: How do I decide what is true online?",
+ "slug": "recognising-fake-and-ai-generated-images",
+ "title": "Recognising fake and AI-generated images",
+ "summary": {
+  "lessonTitle": "Recognising fake and AI-generated images",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/recognising-fake-and-ai-generated-images",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/recognising-fake-and-ai-generated-images",
+  "units": [
+   {
+    "unitSlug": "media-influence-how-do-i-decide-what-is-true-online",
+    "unitTitle": "Media influence: How do I decide what is true online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "generate",
+    "description": "to create or make something"
+   },
+   {
+    "keyword": "realistic",
+    "description": "in this context, a picture or image that looks like a real photo"
+   },
+   {
+    "keyword": "artificial intelligence (AI)",
+    "description": "computer programs that can learn and think in a way similar to humans"
+   },
+   {
+    "keyword": "identify",
+    "description": "to spot something or see it clearly"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Humans can use artificial intelligence (AI) to generate realistic images and videos."
+   },
+   {
+    "keyLearningPoint": "AI-generated images and videos are common online."
+   },
+   {
+    "keyLearningPoint": "It is very difficult to identify fake images and videos."
+   },
+   {
+    "keyLearningPoint": "People use fake images and videos for many different purposes."
+   },
+   {
+    "keyLearningPoint": "Sometimes fake images are used to trick us."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "We can identify AI-generated images if we look closely.",
+    "response": "Although it is currently difficult to identify an AI image, it will become increasingly hard and eventually will be impossible. Young people, who have less knowledge and experience, will find it even harder to tell real from fake."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain why there are many fake and AI-generated images online and identify ways to recognise them.",
+  "teacherTips": [
+   {
+    "teacherTip": "Try demonstrating how easy it is to fake an image by exploring an AI image generator online and creating pictures using inputs from pupils. Check the software for appropriate pop-ups or adverts beforehand."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

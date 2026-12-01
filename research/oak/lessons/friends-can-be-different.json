@@ -1,0 +1,67 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "healthy-relationships-what-makes-a-good-friend",
+ "unitTitle": "Healthy relationships: What makes a good friend?",
+ "slug": "friends-can-be-different",
+ "title": "Friends can be different",
+ "summary": {
+  "lessonTitle": "Friends can be different",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/friends-can-be-different",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/friends-can-be-different",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-what-makes-a-good-friend",
+    "unitTitle": "Healthy relationships: What makes a good friend?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "friend",
+    "description": "someone who cares for you, helps you and makes you feel happy"
+   },
+   {
+    "keyword": "different",
+    "description": "not the same as something else"
+   },
+   {
+    "keyword": "unique",
+    "description": "being one of a kind or different from others"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Friends can look different and have different interests."
+   },
+   {
+    "keyLearningPoint": "Unique qualities make each friend special."
+   },
+   {
+    "keyLearningPoint": "Appreciating and celebrating differences makes friendships stronger."
+   },
+   {
+    "keyLearningPoint": "By celebrating our friends' unique qualities we can make them feel valued and loved."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Friends should be the same as us.",
+    "response": "Differences make friendships interesting and valuable."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how friends can be different and how to value their unique qualities.",
+  "teacherTips": [
+   {
+    "teacherTip": "Take time to celebrate some of the cultures you have within your school community. Talk about how learning about other cultures can be exciting, fun and fascinating."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

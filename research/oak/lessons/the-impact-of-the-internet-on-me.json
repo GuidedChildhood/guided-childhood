@@ -1,0 +1,407 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "media-influence-is-the-internet-a-good-influence-in-our-lives",
+ "unitTitle": "Media influence: Is the internet a good influence in our lives?",
+ "slug": "the-impact-of-the-internet-on-me",
+ "title": "The impact of the internet on me",
+ "summary": {
+  "lessonTitle": "The impact of the internet on me",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/the-impact-of-the-internet-on-me",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/the-impact-of-the-internet-on-me",
+  "units": [
+   {
+    "unitSlug": "media-influence-is-the-internet-a-good-influence-in-our-lives",
+    "unitTitle": "Media influence: Is the internet a good influence in our lives?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "content",
+    "description": "posts, videos, reels or articles posted online"
+   },
+   {
+    "keyword": "misinformation",
+    "description": "false or inaccurate information shared without intent to deceive; getting the facts wrong by mistake"
+   },
+   {
+    "keyword": "disinformation",
+    "description": "articles, videos or images that are untrue and are designed to confuse or mislead us"
+   },
+   {
+    "keyword": "influence",
+    "description": "the effect that somebody or something has on the way a person thinks or behaves"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "The internet impacts us differently, with both positive and negative effects."
+   },
+   {
+    "keyLearningPoint": "Misinformation spreads easily online and can manipulate people unintentionally."
+   },
+   {
+    "keyLearningPoint": "Disinformation is deliberately false information designed to deceive and influence."
+   },
+   {
+    "keyLearningPoint": "We can identify unreliable sources by checking for bias, clickbait and paid promotions."
+   },
+   {
+    "keyLearningPoint": "Illegal online behaviours carry serious consequences including a criminal record, imprisonment and unlimited fines."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "False information on the internet is always the same type.",
+    "response": "There are different types of false information online, including misinformation and disinformation. Knowing the difference between these can help us to only share and engage with reliable and trustworthy content."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the impacts of the internet, spot false information and explain risks of illegal online behaviours.",
+  "teacherTips": [
+   {
+    "teacherTip": "It could be helpful to use examples of current events and news stories to illustrate the difference between misinformation and disinformation."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Drug, alcohol or substance abuse."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of serious crime",
+    "contentGuidanceDescription": "References to gangs, knife crime, Child criminal exploitation, county lines."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Online content refers to ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "posts, videos, reels and articles posted online.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the opinions of other people commenting online.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the items that you purchase to access the internet.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What does WWW stand for at the start of a URL?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "World Weaving Website",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "World Wide Web",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Web World Wide",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Social media algorithms show you content based on your past ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "behaviour"
+     },
+     {
+      "type": "text",
+      "content": "activity"
+     },
+     {
+      "type": "text",
+      "content": "online activity"
+     },
+     {
+      "type": "text",
+      "content": "engagement"
+     }
+    ]
+   },
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "bias"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an assumption that influences how you act"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "echo chamber"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a situation where people only hear ideas they already agree with"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "clickbait"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "sensationalised headlines designed to attract clicks to a website"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What is an important reason for checking the source of online information?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to ensure it aligns with your personal beliefs",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to confirm it’s accurate and reliable",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to see if it’s popular and has many likes",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why is it important to understand how algorithms work on social media?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to help you go viral by getting the most followers",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to be aware of how content you see may be influenced and tailored to you",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to understand that everything you see is objective and unbiased",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Misinformation refers to ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "false or inaccurate information shared without intent to deceive.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "information that you missed when reading it.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "information found in the wrong place online.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are ways to prevent being shown certain content online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by blocking the content",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by turning on safe search",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by increasing the volume on your digital device",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by adding a comment saying you don't like it",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the word with the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "impact"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to have an effect on something"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "illegal content"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "anything which is against the law to make, engage with or distribute"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "influence"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the effect that something has on the way a person thinks or behaves"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Disinformation is ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "information that is accidentally incorrect.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "false information spread on purpose to mislead people.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a term for confusing information that no one can understand.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "news that is only shared within small, private groups.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "All information that we read online is trustworthy.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Some information we read online is trustworthy.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "False information on the internet is always the same type.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "There are different types of false information online.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are consequences of illegal online behaviours?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "imprisonment",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "unlimited fines",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "improved reputation",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a criminal record",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

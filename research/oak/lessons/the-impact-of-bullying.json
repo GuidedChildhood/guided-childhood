@@ -1,0 +1,392 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "healthy-relationships-why-should-we-prevent-bullying",
+ "unitTitle": "Healthy relationships: Why should we prevent bullying?",
+ "slug": "the-impact-of-bullying",
+ "title": "The impact of bullying",
+ "summary": {
+  "lessonTitle": "The impact of bullying",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/the-impact-of-bullying",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/the-impact-of-bullying",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-why-should-we-prevent-bullying",
+    "unitTitle": "Healthy relationships: Why should we prevent bullying?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "bullying",
+    "description": "behaviour which is intended to hurt someone emotionally or physically"
+   },
+   {
+    "keyword": "victim",
+    "description": "a person who is harmed as a result of another's actions"
+   },
+   {
+    "keyword": "perpetrator",
+    "description": "an individual who has committed a harmful act"
+   },
+   {
+    "keyword": "bystander",
+    "description": "someone who witnesses something"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Bullying can have a long term-impact on a person's mental health."
+   },
+   {
+    "keyLearningPoint": "The perpetrator can experience increased aggression and antisocial behaviour."
+   },
+   {
+    "keyLearningPoint": "Bullying can create a culture of fear for everyone involved."
+   },
+   {
+    "keyLearningPoint": "You should report bullying you see or experience in or outside school to a trusted adult."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Watching someone bully another person doesn't mean I am involved.",
+    "response": "Bystanders, when they accept bullying behaviour and do not intervene or report it, embolden the bully to continue as it creates passive support for their actions and makes the victim feel more isolated."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain the impact of bullying on the victim, the perpetrator, and those around.",
+  "teacherTips": [
+   {
+    "teacherTip": "Before delivering this lesson, you might want to speak to the pastoral or anti-bullying lead in your setting."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Depiction or discussion of serious mental health issues including eating disorders, self-harm, suicide or attempted suicide, or the aftermath of such an event."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "If this is the definition then what is the word? Being considerate of others and the world around you; treating people fairly and how you would like to be treated.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "tolerance",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "cohesion",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "respect",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "friendship",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is an example of an unhealthy power dynamic?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "A teacher having more authority in a classroom than a pupil.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "A parent being able to tell their child what they can't do after school.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "One friend being the boss and telling the other what to do.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Friends having mutual respect for each others boundaries.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "If we encounter or witness bullying online, we shouldn't {{}} to the bully as it can make the situation worse.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "retaliate"
+     },
+     {
+      "type": "text",
+      "content": "reply"
+     },
+     {
+      "type": "text",
+      "content": "respond"
+     }
+    ]
+   },
+   {
+    "question": "Seb and his best friend Jonny have fallen out because Seb didn't invite Jonny to the cinema at the weekend. How should they handle this conflict?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Jonny should end the friendship as healthy relationships don't have conflict.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Jonny should express his feelings to Seb so they can understand each other.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Seb should tell Jonny to get over it and ignore his feelings.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Seb should listen to Jonny and acknowledge his feelings.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How can we show someone that we are listening?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by interrupting them as they speak to comment on what they said",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by looking at someone while they talk",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by asking people questions about what they said",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by avoiding eye contact and looking at your phone",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Respecting others can make them feel ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "upset and isolated",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "seen and heard",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "included and like they belong",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "angry and ignored",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "bullying"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "behaviour which is intended to hurt someone emotionally or physically"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "victim"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a person who is harmed as a result of another's actions"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "perpetrator"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an individual who has committed a harmful act"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these are possible impacts of bullying on the victim?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "withdrawal from friends and family",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "increased socialising with others",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "confidence in making new friends",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "starting to believe harmful things about themselves",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "The impact of bullying can be {{}} and can involve serious mental health conditions such as anxiety and depression.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "long-term"
+     },
+     {
+      "type": "text",
+      "content": "long term"
+     }
+    ]
+   },
+   {
+    "question": "What are some of the potential impacts of bullying on the perpetrator?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they may experience trouble at school or work",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they don't experience an impact, it's only the victim",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they may become involved in more dangerous or aggressive behaviours",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they may find it easier to make friends and gain the trust of others",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following best describes a passive bystander?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "speaking to the victim and offering them support",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "ignoring the bullying and being glad it isn't aimed at them",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "refusing to engage in the bullying alongside the bully",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Bullying can create a culture of fear. If you are worried about speaking out directly about bullying, you should ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "join in and hope the bully doesn't target you",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "not tell a teacher because you don't want to stir up trouble",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "report it to a trusted adult at home or school",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "share the harmful comments the bully has made with others",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

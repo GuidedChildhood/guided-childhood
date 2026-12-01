@@ -1,0 +1,430 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "healthy-relationships-what-is-good-parenting",
+ "unitTitle": "Healthy relationships: What is good parenting?",
+ "slug": "good-parenting",
+ "title": "Good parenting",
+ "summary": {
+  "lessonTitle": "Good parenting",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/good-parenting",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/good-parenting",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-what-is-good-parenting",
+    "unitTitle": "Healthy relationships: What is good parenting?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "attunement",
+    "description": "being aware of and responding to a child’s needs and emotions in a caring and understanding way"
+   },
+   {
+    "keyword": "emotional regulation",
+    "description": "managing your own feelings and reactions, especially when feeling stressed, frustrated or overwhelmed"
+   },
+   {
+    "keyword": "consistency",
+    "description": "when something is done in the same way, in a steady and regular pattern so things are reliable and fair"
+   },
+   {
+    "keyword": "boundary",
+    "description": "an imaginary line separating what we will or won’t allow"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Donald Winnicott developed the 'good enough' parenting theory in 1953."
+   },
+   {
+    "keyLearningPoint": "Winnicott argued that parenting just needs to be 'good enough'; it doesn't need to be perfect."
+   },
+   {
+    "keyLearningPoint": "'Good enough' parenting involves connection, love, support, structure and guidance."
+   },
+   {
+    "keyLearningPoint": "Consistent boundaries help children feel secure."
+   },
+   {
+    "keyLearningPoint": "Parenting adapts to a child’s age and needs."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Good parenting means never getting it wrong or apologising to children.",
+    "response": "Parenting just needs to be 'good enough'. 'Good enough' parents and carers sometimes make mistakes. In these instances, they apologise and repair the relationship with their child."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the qualities and responsibilities of 'good enough' parenting.",
+  "teacherTips": [
+   {
+    "teacherTip": "Use fictional scenarios to spark discussion about parenting challenges and responsibilities."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match each age group with the most appropriate way to handle bedtime.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "three-year-old"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "consistent routine with story and comfort items"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "ten-year-old"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "more independence with agreed guidelines about sleep needs"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "16-year-old"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "set time but allow some flexibility for homework/social activities"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Clear rules help children feel more {{}} and confident.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "safe"
+     },
+     {
+      "type": "text",
+      "content": "secure"
+     },
+     {
+      "type": "text",
+      "content": "stable"
+     },
+     {
+      "type": "text",
+      "content": "protected"
+     },
+     {
+      "type": "text",
+      "content": "comfortable"
+     }
+    ]
+   },
+   {
+    "question": "What do you think is most important for a child's emotional development?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "having the latest toys and gadgets",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "feeling loved and understood by their caregivers",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "being the smartest child in the class",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "having wealthy parents",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "When a parent or carer makes a mistake, what is usually the best response?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "pretend it didn't happen to maintain authority",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "blame the child for causing the mistake",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "acknowledge the mistake and try to do better next time",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "give up trying to be a good parent or carer",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Good parenting should {{}} as children grow older.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "change"
+     },
+     {
+      "type": "text",
+      "content": "adapt"
+     },
+     {
+      "type": "text",
+      "content": "adjust"
+     },
+     {
+      "type": "text",
+      "content": "evolve"
+     },
+     {
+      "type": "text",
+      "content": "develop"
+     }
+    ]
+   },
+   {
+    "question": "Match each parenting action with what it primarily shows.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "really listening to a child's worries"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "shows understanding and responsiveness to needs"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "reading bedtime stories every night"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "creates structure and predictability in daily life"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "giving a hug when a child is crying"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "provides emotional support and validation"
+      }
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to their definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "boundary"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an imaginary line separating what we will or won’t allow"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "consistent"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "usually done in the same way so things are reliable and fair"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "resilience"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the ability to cope with challenging situations"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "repair"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to make something whole and working again"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Good parenting involves structure, emotional regulation and {{}}.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "attunement"
+     }
+    ]
+   },
+   {
+    "question": "In a parent-child relationship, emotional regulation means ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "stopping a child crying.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "helping a child to calm.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the adult keeping themselves calm.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "shouting at a child.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "shaming a child.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why is 'good enough' parenting important?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It allows parents to do whatever they like.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It teaches children to tolerate an imperfect world.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It promotes feelings of guilt in parents.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It allows parents to make mistakes.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It makes children feel insecure.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why are consistent boundaries important?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Boundaries make a parent/carer's job easy.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Boundaries help children feel secure.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Boundaries are only there for children to test.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Boundaries are a form of punishment.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Boundaries can stay the same as a child develops.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Who developed the ‘good enough’ parenting theory?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Brené Brown",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Daniel Siegel",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Donald Winnicott",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Mary Hartzell",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

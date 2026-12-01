@@ -1,0 +1,448 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "media-influence-how-can-i-look-after-myself",
+ "unitTitle": "Media influence: How can I look after myself?",
+ "slug": "trolls-and-harassment",
+ "title": "Trolls and harassment",
+ "summary": {
+  "lessonTitle": "Trolls and harassment",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/trolls-and-harassment",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/trolls-and-harassment",
+  "units": [
+   {
+    "unitSlug": "media-influence-how-can-i-look-after-myself",
+    "unitTitle": "Media influence: How can I look after myself?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "online troll",
+    "description": "someone who deliberately says mean or upsetting things on the internet to get a reaction or cause trouble"
+   },
+   {
+    "keyword": "harass",
+    "description": "to repeatedly annoy, bully or disturb someone in a way that makes them feel unsafe, uncomfortable or upset"
+   },
+   {
+    "keyword": "abuse",
+    "description": "to hurt, mistreat or control another person on purpose, either physically, emotionally, or verbally, causing harm or pain"
+   },
+   {
+    "keyword": "discrimination",
+    "description": "when people are treated unfairly or differently because of things like their race, gender or beliefs"
+   },
+   {
+    "keyword": "hate speech",
+    "description": "illegal language used to insult or attack others based on things like their race, gender or beliefs"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Online trolls are people who deliberately harass or abuse others online in order to cause harm."
+   },
+   {
+    "keyLearningPoint": "Trolls often use hateful and discriminatory language."
+   },
+   {
+    "keyLearningPoint": "Repeated online harassment is illegal and hate speech should be reported to the police."
+   },
+   {
+    "keyLearningPoint": "Online abuse, harassment and trolling can have serious consequences, both for the victim and perpetrator."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Online abuse doesn't have real life consequences.",
+    "response": "Online abuse is serious and can have a range of consequences on mental and physical health."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the harm that online trolls and online harassment can cause and explain ways to manage this.",
+  "teacherTips": [
+   {
+    "teacherTip": "This lesson discusses themes which might be upsetting for some pupils, particularly those who have experienced online abuse. Speak to your RSHE lead or DSL before teaching this lesson and ensure pupils know how to access support if needed."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Depiction or discussion of serious mental health issues including eating disorders, self-harm, suicide or attempted suicide, or the aftermath of such an event."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "You can only gamble in an online casino if you are over...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "16",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "18",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "21",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "True or false? Loot boxes or player packs can be bought in online games but are not legally considered gambling in the UK.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "true"
+     },
+     {
+      "type": "text",
+      "content": "correct"
+     },
+     {
+      "type": "text",
+      "content": "T"
+     },
+     {
+      "type": "text",
+      "content": "yes"
+     }
+    ]
+   },
+   {
+    "question": "Match the words to the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "gamble"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to bet money with the hope of winning more"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "debt"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "money owed to someone else"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "addiction"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a loss of control over doing, taking or using something"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "illegal"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when something is against the law"
+      }
+     }
+    ]
+   },
+   {
+    "question": "True or false? Scratch cards are not considered gambling.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "false"
+     },
+     {
+      "type": "text",
+      "content": "incorrect"
+     },
+     {
+      "type": "text",
+      "content": "not true"
+     },
+     {
+      "type": "text",
+      "content": "F"
+     }
+    ]
+   },
+   {
+    "question": "Why do people gamble?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "because it is exciting",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "for a guaranteed way to make money",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "it is a form of entertainment",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "peer influence",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they are addicted to online gambling",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are potential consequences of an online gambling addiction?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "taking on debt",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "lying to people",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "becoming anxious or depressed",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "improved relationships with friends and family",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the terms to the definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "harass"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to repeatedly annoy, bully or disturb someone"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "abuse"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to hurt, mistreat or control another person on purpose"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "online troll"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone who deliberately says mean or upsetting things on the internet"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "discrimination"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when people are treated unfairly or differently"
+      }
+     }
+    ]
+   },
+   {
+    "question": "The best way to manage online trolling is to…",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "report their comments",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "write the same comments in return",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "join in the argument",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "block the user",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Complete the sentence: Hate speech is a {{}} and can be reported to the police.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "crime"
+     }
+    ]
+   },
+   {
+    "question": "Online trolling is extremely harmful and has real life consequences. These can include:",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "anxiety",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "sleep disruption",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "humiliation",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "banter",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "low self-esteem",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "An example of online trolling could be:",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "mocking or sarcastic comments",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "discrediting someone",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "provoking an argument",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "being insulting",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "'banter' with a friend",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Consequences for online trolls can include:",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "being temporarily suspended from an online platform",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "being permanently banned from an online platform",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "damage to reputation at school or work",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "investigation by the police",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "having their internet removed",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

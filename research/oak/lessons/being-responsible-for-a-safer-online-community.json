@@ -1,0 +1,368 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "our-online-lives-how-do-i-report-and-find-support-for-things-i-see-online",
+ "unitTitle": "Our online lives: How do I report and find support for things I see online?",
+ "slug": "being-responsible-for-a-safer-online-community",
+ "title": "Being responsible for a safer online community",
+ "summary": {
+  "lessonTitle": "Being responsible for a safer online community",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/being-responsible-for-a-safer-online-community",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/being-responsible-for-a-safer-online-community",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-how-do-i-report-and-find-support-for-things-i-see-online",
+    "unitTitle": "Our online lives: How do I report and find support for things I see online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "advocate",
+    "description": "a person who speaks up to protect others"
+   },
+   {
+    "keyword": "bystander",
+    "description": "someone who witnesses something"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Reporting and supporting others makes digital spaces safer."
+   },
+   {
+    "keyLearningPoint": "Positive online behaviour can help prevent harm."
+   },
+   {
+    "keyLearningPoint": "Raising awareness and being an advocate can help others report concerns."
+   },
+   {
+    "keyLearningPoint": "Small actions can make a big difference in online safety."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "It's not my responsibility to make the internet safer; someone else, like an adult, will do it for me.",
+    "response": "Online safety is a shared responsibility for all internet users. Platforms have community guidelines and rules, and moderators work to remove harmful content, but they rely on users to report issues and promote positive behaviour."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain my role in promoting online safety and supporting others in reporting harmful content.",
+  "teacherTips": [
+   {
+    "teacherTip": "You may wish to adapt this lesson to include platforms used in your school setting."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Feeling unsafe or being asked to keep secrets."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "If you report something online, it may be reviewed by a ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "moderator"
+     }
+    ]
+   },
+   {
+    "question": "What can happen after someone is reported for posting harmful content online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "nothing ever happens",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they are always arrested immediately",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the reporter gets punished",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they might get a warning or ban",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Jaffa has reported harmful content online, but nothing has changed. Why is it important Jaffa continues to report harmful content?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "it helps the person who did it",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "it makes the platform more popular",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "it helps create a safer environment for everyone",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "it gets you rewards on all apps",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What else should you do besides reporting harmful behaviour online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "re-post the content to your followers",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "do nothing",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "block the person",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "hope it stops",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "While researching for a project, Amina sees a post spreading false information about a local refugee centre. The comments include insults and threats. Should Amina consider this harmful content?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "yes"
+     },
+     {
+      "type": "text",
+      "content": "true"
+     },
+     {
+      "type": "text",
+      "content": "correct"
+     },
+     {
+      "type": "text",
+      "content": "Y"
+     }
+    ]
+   },
+   {
+    "question": "Match each action to its correct explanation.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "reporting to the platform"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "might lead to the platform issuing bans and warnings"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "telling a trusted adult"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "helps you get support and stay safe"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "blocking an account"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "stops the person from being able to contact you again on the platform"
+      }
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the term to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "bystander"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone who witnesses something"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "advocate"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a person who speaks up to protect others and promote safety"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "community guidelines"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "in this context, rules set by online platforms to keep users safe"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Platforms have rules, and moderators work to remove {{}} content, but they rely on users to report issues and promote positive online behaviours.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "harmful"
+     },
+     {
+      "type": "text",
+      "content": "inappropriate"
+     },
+     {
+      "type": "text",
+      "content": "bad"
+     },
+     {
+      "type": "text",
+      "content": "unsafe"
+     }
+    ]
+   },
+   {
+    "question": "How does reporting harmful content help the wider online community?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "it stops people from ever going online again",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "it gives others permission to be unkind",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "it helps make digital spaces safer for everyone",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "What is one way you can help keep online spaces a safer space?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignore unkind comments and keep scrolling",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "post whatever you like without thinking",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "be respectful and kind in your posts and messages",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Why might sharing advice about reporting harmful content be helpful to others in your online community?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "it pressures others to act exactly like you online",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "it helps others feel more confident and informed about reporting",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "it encourages people to avoid reporting in case they get it wrong",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Clara notices that someone in her online gaming group is repeatedly posting rude comments. She's not sure if reporting it will really help, but she’s thinking about it. What should she remember?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "it’s probably not worth doing anything at all",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "reporting might annoy the person and make things worse",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "taking small actions like reporting can help make the space safer",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

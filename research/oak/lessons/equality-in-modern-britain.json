@@ -1,0 +1,348 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "communities-why-is-respect-understanding-and-compassion-important",
+ "unitTitle": "Communities: Why is respect, understanding and compassion important?",
+ "slug": "equality-in-modern-britain",
+ "title": "Equality in modern Britain",
+ "summary": {
+  "lessonTitle": "Equality in modern Britain",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/equality-in-modern-britain",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/equality-in-modern-britain",
+  "units": [
+   {
+    "unitSlug": "communities-why-is-respect-understanding-and-compassion-important",
+    "unitTitle": "Communities: Why is respect, understanding and compassion important?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "Equality Act of 2010",
+    "description": "a British law passed in 2010 that makes some forms of discrimination unlawful"
+   },
+   {
+    "keyword": "discrimination",
+    "description": "when people are treated differently because of things like their race, sex or beliefs"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "The Equality Act of 2010 sets out a list of protected characteristics that are legally safeguarded from discrimination."
+   },
+   {
+    "keyLearningPoint": "Sex is a protected characteristic."
+   },
+   {
+    "keyLearningPoint": "Gender reassignment is a protected characteristic."
+   },
+   {
+    "keyLearningPoint": "These protections apply in many areas of life, including employment, education and access to public services."
+   },
+   {
+    "keyLearningPoint": "If you witness discrimination of any kind, you should report it to an appropriate person or authority."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "The Equality Act means treating everyone exactly the same.",
+    "response": "The Equality Act can mean adjustments are made to prevent discrimination."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain the Equality Act, how it protects people from discrimination, and what to do if I witness discrimination.",
+  "teacherTips": [
+   {
+    "teacherTip": "Present this content as a factual explanation of the law. Keep the focus on legal rights rather than personal opinion."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Historic or outdated representations of people that may portray inequality or injustice."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which word means the state of being equal, especially in status, rights and opportunities?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "equality"
+     }
+    ]
+   },
+   {
+    "question": "A {{}} is a rule that everyone in a country must follow.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "law"
+     }
+    ]
+   },
+   {
+    "question": "Match each situation to whether it shows fair or unfair treatment.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "refusing job to qualified woman"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "discrimination"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "providing sign language interpreter"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "reasonable adjustment"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "paying different wages for same job"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "equal"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "judging candidates on skills only"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "fair selection"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these is an example of treating someone fairly at work?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "only hiring people who look the same",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "refusing to interview certain groups",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "judging people only on their skills and experience",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "making assumptions based on someone's age",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why do we need laws about treating people fairly?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to protect people from unfair treatment",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to make everyone exactly the same",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to make life more complicated",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to control what people think",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What does it mean to treat someone with respect?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "always agreeing with everything they say",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "giving them whatever they want",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "avoiding talking to them completely",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "valuing them as a person regardless of differences",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "What is the Equality Act of 2010 designed to do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "decide working hours for all jobs",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "protect people with protected characteristics from discrimination",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "set school rules and responsibilities",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "decide pay for every job",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "The Equality Act lists {{}} characteristics that are legally protected from unfair treatment.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "nine"
+     },
+     {
+      "type": "text",
+      "content": "9"
+     },
+     {
+      "type": "text",
+      "content": "protected"
+     },
+     {
+      "type": "text",
+      "content": "nine protected"
+     },
+     {
+      "type": "text",
+      "content": "9 protected"
+     }
+    ]
+   },
+   {
+    "question": "Match the term to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "Equality Act of 2010"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a British law that makes some forms of discrimination unlawful"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "discrimination"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when people are treated unfairly because of their characteristics"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "protected characteristic"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a quality or feature that is legally safeguarded from unfair treatment"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What should you do if you witness serious discrimination?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "tell a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "don’t join in",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignore it",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "share harmful comments online",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

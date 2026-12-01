@@ -1,0 +1,459 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "healthy-relationships-are-friendships-ever-perfect",
+ "unitTitle": "Healthy relationships: Are friendships ever perfect?",
+ "slug": "how-to-be-a-good-friend",
+ "title": "How to be a good friend",
+ "summary": {
+  "lessonTitle": "How to be a good friend",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/how-to-be-a-good-friend",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/how-to-be-a-good-friend",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-are-friendships-ever-perfect",
+    "unitTitle": "Healthy relationships: Are friendships ever perfect?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "care",
+    "description": "to be kind to someone"
+   },
+   {
+    "keyword": "support",
+    "description": "to provide help and encouragement to others"
+   },
+   {
+    "keyword": "celebrate",
+    "description": "to praise someone for who they are or something they have done"
+   },
+   {
+    "keyword": "compromise",
+    "description": "an agreement where all people are happy"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Good friends listen to each other."
+   },
+   {
+    "keyLearningPoint": "Good friends care for and support each other."
+   },
+   {
+    "keyLearningPoint": "Good friends compromise with each other."
+   },
+   {
+    "keyLearningPoint": "Good friends celebrate each other's differences."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Compromise means everyone getting exactly what they want.",
+    "response": "When we compromise, we often accept an imperfect situation. We have to give a little in order to help everyone get something of what they want."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how to be a good friend and explain what a compromise is.",
+  "teacherTips": [
+   {
+    "teacherTip": "After the lesson, try to use the word compromise as many times as possible. It is a difficult piece of vocabulary, but is very useful to help pupils understand how to resolve conflict."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of violence or suffering",
+    "contentGuidanceDescription": "Depiction or discussion of violence or fighting, including threats of violence or the aftermath of violence."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "bullying"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when someone repeatedly uses mean words or actions to hurt or upset"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "victim"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "in this context, the person who is being bullied"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "welcome"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to happily invite someone in and make them feel comfortable"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Bullying is a serious problem.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We should never say no to a friend.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We should make others feel welcome in our class.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Adults can't help if someone is being bullied.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the statements with whether they are true or false.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "true"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "Friends can look different to us."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "false"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "Friends must enjoy the same activities."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "false"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "Friends must always agree."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "true"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "Friends stop when we say no."
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "true"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "Friends care for and support us."
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which are examples of bullying?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "hurting someone in the playground every day",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "being unkind to someone once",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "disagreeing with a friend",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "making multiple unkind comments about how someone looks",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "always leaving the same person out of a game",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Friends should...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignore how we feel",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "respect our opinions",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "listen when we are upset",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "make fun of us",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "make us feel happy",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "A {{}} is an imaginary line separating what we will and won't allow.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "boundary"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words with their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "care"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to be kind to someone"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "support"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to provide help and encouragement to others"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "celebrate"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to praise someone for who they are or something they have done"
+      }
+     }
+    ]
+   },
+   {
+    "question": "A {{}} is an agreement where all people are happy.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "compromise"
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Good friends never listen to each other.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Good friends care for and support each other.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Compromise means everyone getting exactly what they want.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We have to 'give' a little to help everyone get something they want.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How can we celebrate our friends' differences?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "leave them out of games",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "make compromises so that they can be included",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ask questions about how we can support them",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "argue with them if they disagree with us",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "stop being friends with them",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can we show care for our friends?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "be rude to them",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "include them",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "listen to them",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "share with them",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "make unkind jokes about them",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the examples to whether they show being similar or different to friends.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "similar"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "they enjoy the same things"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "different"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "one person is taller than the other"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "similar"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "they are the same gender"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "different"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "one person is from another country"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

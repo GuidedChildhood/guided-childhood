@@ -144,3 +144,11 @@ export function followUpOpener(question: string): string {
   const q = question.replace(/\s+/g, ' ').trim().slice(0, 220)
   return `You said you would check back on this: ${q} Let us pick it up from there.`
 }
+
+/** A news card (a platform change, new research) is something DiGi raised,
+ *  not something the parent flagged, so "You flagged" was wrong for it. The
+ *  opener asks the question a parent actually has: what does this mean for my
+ *  child, and what do I do this week. */
+export function newsOpener(title: string): string {
+  return `I saw this: ${title}. What does it mean for my child, and what should we do this week?`
+}

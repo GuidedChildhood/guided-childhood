@@ -1,0 +1,71 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "physical-health-how-do-i-eat-a-balanced-diet",
+ "unitTitle": "Physical health: How do I eat a balanced diet?",
+ "slug": "healthy-foods",
+ "title": "Healthy foods",
+ "summary": {
+  "lessonTitle": "Healthy foods",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/healthy-foods",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/healthy-foods",
+  "units": [
+   {
+    "unitSlug": "physical-health-how-do-i-eat-a-balanced-diet",
+    "unitTitle": "Physical health: How do I eat a balanced diet?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "starchy foods",
+    "description": "a type of food group including bread, pasta, potatoes and cereal"
+   },
+   {
+    "keyword": "protein",
+    "description": "a type of food group including eggs, meat, fish and beans"
+   },
+   {
+    "keyword": "dairy",
+    "description": "a type of food group including milk, cheese and yoghurt"
+   },
+   {
+    "keyword": "alternative",
+    "description": "something you can choose instead of something else"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Food gives us energy, vitamins and minerals."
+   },
+   {
+    "keyLearningPoint": "Some foods contain a lot of energy (carbohydrates)."
+   },
+   {
+    "keyLearningPoint": "We need a balance of different foods to give us everything we need to stay healthy."
+   },
+   {
+    "keyLearningPoint": "Eating five portions of fruit and vegetables a day will help us to stay healthy."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "All food is equally useful for our bodies.",
+    "response": "We need a range of things to keep our bodies healthy. This means we need a range of food in our diet, especially fruit and vegetables, which contain more nutrients than any other type of food."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the food groups that are good for my body.",
+  "teacherTips": [
+   {
+    "teacherTip": "Show pupils the school canteen's menu for the week to demonstrate more examples from the different food groups."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

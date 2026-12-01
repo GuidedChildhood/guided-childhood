@@ -1,0 +1,341 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "media-influence-how-do-i-keep-myself-safe-online",
+ "unitTitle": "Media influence: How do I keep myself safe online?",
+ "slug": "choosing-what-to-do-online",
+ "title": "Choosing what to do online",
+ "summary": {
+  "lessonTitle": "Choosing what to do online",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/choosing-what-to-do-online",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/choosing-what-to-do-online",
+  "units": [
+   {
+    "unitSlug": "media-influence-how-do-i-keep-myself-safe-online",
+    "unitTitle": "Media influence: How do I keep myself safe online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "positive",
+    "description": "when something is good, wanted or pleasant"
+   },
+   {
+    "keyword": "negative",
+    "description": "when something is bad, unwanted or unpleasant"
+   },
+   {
+    "keyword": "streaming",
+    "description": "playing a video using the internet"
+   },
+   {
+    "keyword": "age rating",
+    "description": "a way of showing whether a game or video is suitable for people of a certain age"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Gaming can be fun but also has risks and negative aspects."
+   },
+   {
+    "keyLearningPoint": "Streaming videos online can be interesting, amusing and useful, but can also be upsetting or annoying."
+   },
+   {
+    "keyLearningPoint": "Not all games and videos are suitable for our age."
+   },
+   {
+    "keyLearningPoint": "Some online content is offensive and / or illegal."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "It is easy to avoid harmful content online.",
+    "response": "It takes knowledge and practice to avoid inappropriate or offensive content online. Young people often lack the skills to make those choices independently. Children need to be guided by positive role models to make healthy choices."
+   }
+  ],
+  "pupilLessonOutcome": "I can choose what to do and not do online.",
+  "teacherTips": [
+   {
+    "teacherTip": "Create space for young people to share their excitement and fascination with the online space to ensure that you open up conversations. Include the positive sides of the online world as well as the negative."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Mental health is the health of our {{}} and emotions.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "minds"
+     },
+     {
+      "type": "text",
+      "content": "brains"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following might help our physical health?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "regular exercise",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "eating unhealthily",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "spending all our spare time on screens",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "getting lots of fresh air",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these are some of the Five Ways to Wellbeing?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "take",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "give",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "correct",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "connect",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "active",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "True or false? In our spare time, it is important to get a balance of screen and non-screen activities.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "true",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "false",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these are using screens in a creative way?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "watching videos of cats doing funny things",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "watching a video to learn football tricks",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "watching a video to learn how to draw cartoons",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "watching a video of people falling over",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "True or false? An example of being mindful is taking a break from screens because your eyes feel tired.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "True"
+     },
+     {
+      "type": "text",
+      "content": "T"
+     },
+     {
+      "type": "text",
+      "content": "Yes"
+     },
+     {
+      "type": "text",
+      "content": "Correct"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "If done healthily, gaming can:",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "help us to relax and unwind",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "get in the way of our sleep",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "learn new skills, like problem-solving",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "stop us from spending time with family and friends",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Streaming online means:",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "having a bad cold",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "water travelling as a stream",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "playing videos over the internet",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "True or false? The internet is a public space.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "True"
+     },
+     {
+      "type": "text",
+      "content": "T"
+     },
+     {
+      "type": "text",
+      "content": "Yes"
+     },
+     {
+      "type": "text",
+      "content": "Correct"
+     }
+    ]
+   },
+   {
+    "question": "Parental controls and settings are there to protect you from {{}} content.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "harmful"
+     },
+     {
+      "type": "text",
+      "content": "bad"
+     },
+     {
+      "type": "text",
+      "content": "upsetting"
+     },
+     {
+      "type": "text",
+      "content": "horrible"
+     },
+     {
+      "type": "text",
+      "content": "nasty"
+     }
+    ]
+   },
+   {
+    "question": "If you come across inappropriate content online, you should:",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "send it to your friends",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "watch it again and again",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell your trusted adult",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Age {{}} are there to show if content suitable for people of a certain age.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ratings"
+     },
+     {
+      "type": "text",
+      "content": "rating"
+     }
+    ]
+   }
+  ]
+ }
+}

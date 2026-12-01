@@ -1,0 +1,380 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "healthy-relationships-how-do-relationships-change",
+ "unitTitle": "Healthy relationships: How do relationships change?",
+ "slug": "marriage",
+ "title": "Marriage",
+ "summary": {
+  "lessonTitle": "Marriage",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/marriage",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/marriage",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-how-do-relationships-change",
+    "unitTitle": "Healthy relationships: How do relationships change?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "marriage",
+    "description": "a legal or formal union between two people as partners in a personal relationship"
+   },
+   {
+    "keyword": "commitment",
+    "description": "a promise or agreement to be loyal and dedicated to a person, cause or activity"
+   },
+   {
+    "keyword": "consent",
+    "description": "in this context, permission for something to happen or an agreement to do something"
+   },
+   {
+    "keyword": "legal rights",
+    "description": "rights recognised and protected by the law"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Marriage is a legally or formally recognised union of two people as partners in a personal relationship."
+   },
+   {
+    "keyLearningPoint": "People choose to marry for various reasons including love, commitment and legal benefits."
+   },
+   {
+    "keyLearningPoint": "Marriage laws in the UK provide legal protections and rights to married couples."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Marriage is only about love.",
+    "response": "While love and commitment are central to marriage, it also involves legal rights and responsibilities that have financial and social implications."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain the importance of marriage, why people choose to marry, and key marriage laws in the UK.",
+  "teacherTips": [
+   {
+    "teacherTip": "This lesson mentions forced marriage. Please be aware of the safeguarding policy and procedures for your setting before teaching this lesson."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "References to forced marriage, violence against women and girls."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What does the word 'commitment' generally mean in everyday life?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a temporary promise that can be easily broken",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "avoiding responsibility in difficult situations",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a dedicated promise to stick with someone or something",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "When two people live together as a couple without being married, this is called ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "cohabitation"
+     }
+    ]
+   },
+   {
+    "question": "Match each relationship term with its meaning.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "respect"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating someone with consideration and care"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "consent"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "freely agreeing to something without pressure"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "partnership"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "working together as equals toward shared goals"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "trust"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "believing someone is honest and reliable"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statement best describes what makes a relationship healthy?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Both people respect each other and communicate openly.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "One person makes all the important decisions.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Only physical attraction matters.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are examples of long-term relationships?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "casual dating",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "marriage",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "civil partnerships",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "cohabitation",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these is a common reason why some couples choose to cohabit rather than marry or enter a civil partnership?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "They prefer to have a wedding ceremony first.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "They want the same legal rights as married couples.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "They want to test their compatibility before making a legal commitment.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "They may not believe in marriage as an institution.",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the term to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "marriage"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a legal or formal union between two people as partners"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "commitment"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a promise or agreement to be loyal and dedicated"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "consent"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "permission for something to happen or an agreement to do something"
+      }
+     }
+    ]
+   },
+   {
+    "question": "{{}} are rights recognised and protected by the law.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Legal rights"
+     }
+    ]
+   },
+   {
+    "question": "Match each reason for marriage with its example.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "love"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "strengthens a couple’s emotional connection"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "commitment"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "promising to support each other always"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "religious reasons"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "connects couples to their faith"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Why is it incorrect to say that \"marriage is only about love\"?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "because love isn't important in marriage",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "marriage involves legal rights and financial responsibilities too",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "only practical benefits matter in marriage",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statement best describes how UK marriage laws protect married couples?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "They provide legal rights like inheritance and tax benefits.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "They only protect couples who have expensive wedding ceremonies.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "They prevent couples from ever getting divorced.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What are the different types of marriage in the UK that are legally recognised?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "civil marriage",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "forced marriage",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "religious marriage",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "same-sex marriage",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,353 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "media-influence-how-do-i-decide-what-is-true-online",
+ "unitTitle": "Media influence: How do I decide what is true online?",
+ "slug": "online-motivations-and-bias",
+ "title": "Online motivations and bias",
+ "summary": {
+  "lessonTitle": "Online motivations and bias",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/online-motivations-and-bias",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/online-motivations-and-bias",
+  "units": [
+   {
+    "unitSlug": "media-influence-how-do-i-decide-what-is-true-online",
+    "unitTitle": "Media influence: How do I decide what is true online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "motivation",
+    "description": "the reason why someone does something"
+   },
+   {
+    "keyword": "post",
+    "description": "in this context, to put something online, such as a video, image or text"
+   },
+   {
+    "keyword": "bias",
+    "description": "a feeling that influences how you respond to a situation or person"
+   },
+   {
+    "keyword": "biased",
+    "description": "a word to describe someone who feels bias towards someone else"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Everyone is motivated by different things."
+   },
+   {
+    "keyLearningPoint": "Everyone is biased in some way, even if they try to be fair and kind."
+   },
+   {
+    "keyLearningPoint": "Understanding people's motivations online can help us decide how to react to them."
+   },
+   {
+    "keyLearningPoint": "We do not always know people's motivations, but we can make a sensible guess."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "I'm not biased because I'm kind to people.",
+    "response": "Bias happens in our unconscious, often without us realising it. Acknowledging that we all have bias is the first step in addressing issues of prejudice. It is our actions in response to bias that determine whether we are kind or not."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain different reasons why people post online and consider how bias can affect this.",
+  "teacherTips": [
+   {
+    "teacherTip": "Allow pupils to discuss biases they are aware of and the impacts of these. Be conscious of any children who may have experienced prejudice and be aware of any safeguarding concerns, such as pupils who report experiencing prejudice or pupils who find it challenging to acknowledge their own biases."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "data"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "detailed information stored online"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "personal data"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "detailed information about us stored online"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "advertise"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to persuade someone to buy something"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We should restrict the number of apps that have access to our location.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We are unable to delete accounts online once we have created them.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Social media companies use our data for advertising.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We should never upload our data to the cloud.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What is an influencer?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the reason why someone does something",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "someone famous or trying to be famous by posting online",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "anyone with a social media account",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Even though many websites are free to access, we often have to give companies our ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "data"
+     },
+     {
+      "type": "text",
+      "content": "personal information"
+     },
+     {
+      "type": "text",
+      "content": "personal data"
+     }
+    ]
+   },
+   {
+    "question": "__________ are tiny files that allow the website to remember your device.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "websites",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "comments",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "passwords",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "cookies",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "An algorithm is a set of rules used or created by a ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "computer program"
+     },
+     {
+      "type": "text",
+      "content": "computer programme"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "motivation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the reason why someone does something"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "post"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "in this context, to put something online, like a video, image or text"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "bias"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a feeling that influences how you respond to a situation or person"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "biased"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a word to describe someone who feels bias towards someone else"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Why might someone be motivated to post online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "They might be paid to post an advert.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "They might want to lose followers.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "They might want to spread a message.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We can't be biased if we're kind to people.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Everyone is biased in some way.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We always know if we are biased.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It is important to recognise our own bias.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are false?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Everyone who posts online is motivated by the same thing.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We should think about a person's motivation when we see their posts online.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We can never guess what someone's motivation is online.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "People can show bias online, especially if they will earn money from it.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "If we are biased without realising it, this is called {{}} bias.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "unconscious"
+     }
+    ]
+   }
+  ]
+ }
+}

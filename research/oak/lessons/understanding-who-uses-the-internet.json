@@ -1,0 +1,399 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "our-online-lives-how-do-i-decide-who-to-trust-online",
+ "unitTitle": "Our online lives: How do I decide who to trust online?",
+ "slug": "understanding-who-uses-the-internet",
+ "title": "Understanding who uses the internet",
+ "summary": {
+  "lessonTitle": "Understanding who uses the internet",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/understanding-who-uses-the-internet",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/understanding-who-uses-the-internet",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-how-do-i-decide-who-to-trust-online",
+    "unitTitle": "Our online lives: How do I decide who to trust online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "online",
+    "description": "using the internet"
+   },
+   {
+    "keyword": "internet",
+    "description": "a network connecting digital devices across the world"
+   },
+   {
+    "keyword": "world wide web",
+    "description": "the websites on the internet"
+   },
+   {
+    "keyword": "identity",
+    "description": "who someone is"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Billions of people around the world are online."
+   },
+   {
+    "keyLearningPoint": "People can use the internet anywhere in the world."
+   },
+   {
+    "keyLearningPoint": "People of all ages can use the internet."
+   },
+   {
+    "keyLearningPoint": "It is impossible to know who someone on the internet really is, unless we know them offline."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "It is easy to find out who someone is online.",
+    "response": "It is very easy for people to disguise their identity online. It can be impossible to tell what is real and what is fake."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain who uses the internet and why it’s difficult to tell who people are online.",
+  "teacherTips": [
+   {
+    "teacherTip": "Visually demonstrate the number of users on the internet (roughly 5.5 billion) using a mathematical model you and the pupils are comfortable with."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of upsetting content",
+    "contentGuidanceDescription": "Immoral behaviour or minor criminal offences, e.g. shoplifting, graffiti."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of upsetting content",
+    "contentGuidanceDescription": "Depiction of scary, confusing or unsettling events or characters placed in danger, including creation of a scary atmosphere through the use of music and sound."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "pretend"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to say something is true when it isn't"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "personal"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something about us that is sensitive and private"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "share"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "send or post words, sounds, images or videos online"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "communicate"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "talk to someone using text, words, images or video"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What is an online stranger?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "someone we know offline",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "someone we do not know offline",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "someone new we meet at school",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these are examples of trusted adults?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "parents/carers",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "someone we've met online",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "teachers",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "friends",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "adult family members",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We should be friends only with people we know offline.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It is safe to share personal details online.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "If we feel uncomfortable online, we should tell an adult we trust.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "People act the same online as they do offline.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "We can ask a trusted adult to report and {{}} people online who upset us.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "block"
+     }
+    ]
+   },
+   {
+    "question": "Smartphones, laptops and tablets are examples of digital ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "devices"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "internet"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a network connecting digital devices across the world"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "World Wide Web"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the websites on the internet"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "online"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "using the internet"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "identity"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "who someone is"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Billions of people around the world are online.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Thousands of people around the world are online.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Most people around the world do not use the internet.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Most people around the world use the internet.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "People can use the internet anywhere in the world.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Who can use the internet?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "only children",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only adults",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "anyone",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "It is {{}} always easy to find out who someone really is online.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "not"
+     }
+    ]
+   },
+   {
+    "question": "What should we do if someone we don't know messages us online?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "message back",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "show their profile to a friend",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "don't message back",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "It is impossible to know who someone on the internet really is, unless we know them...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "offline"
+     },
+     {
+      "type": "text",
+      "content": "in real life"
+     },
+     {
+      "type": "text",
+      "content": "in person"
+     },
+     {
+      "type": "text",
+      "content": "face to face"
+     },
+     {
+      "type": "text",
+      "content": "in the real world"
+     }
+    ]
+   }
+  ]
+ }
+}

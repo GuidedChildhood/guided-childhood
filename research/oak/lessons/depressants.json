@@ -1,0 +1,427 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "risky-substances-what-do-i-need-to-know-about-illegal-and-prescription-drugs",
+ "unitTitle": "Risky substances: What do I need to know about illegal and prescription drugs?",
+ "slug": "depressants",
+ "title": "Depressants",
+ "summary": {
+  "lessonTitle": "Depressants",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/depressants",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/depressants",
+  "units": [
+   {
+    "unitSlug": "risky-substances-what-do-i-need-to-know-about-illegal-and-prescription-drugs",
+    "unitTitle": "Risky substances: What do I need to know about illegal and prescription drugs?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "depressant",
+    "description": "a substance that slows down the brain and body’s functions, reducing alertness and activity levels"
+   },
+   {
+    "keyword": "inhibition",
+    "description": "a feeling that makes a person self-conscious and unable to act in a relaxed and natural way"
+   },
+   {
+    "keyword": "recovery position",
+    "description": "a safe way to place an unconscious person on their side to keep their airway open"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "A depressant is a drug that slows the central nervous system down to decrease the neural activity in the brain."
+   },
+   {
+    "keyLearningPoint": "Depressants lower blood pressure, heart rate and respiration."
+   },
+   {
+    "keyLearningPoint": "Illegal depressants include heroin, nitrous oxide and cannabis."
+   },
+   {
+    "keyLearningPoint": "The recovery position is useful for someone who is unconscious."
+   },
+   {
+    "keyLearningPoint": "There are risks associated with depressants, including physical and mental health effects and legal consequences."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Depressants just slow people down.",
+    "response": "Depressants often affect a person's sense of inhibition first. This means they may do things they would not normally do."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe what depressants are, explain the risks of taking them and know how to respond if someone is having a bad reaction.",
+  "teacherTips": [
+   {
+    "teacherTip": "You should speak to your RSHE lead before delivering this lesson."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Smoking, vaping or alcohol use."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Drug, alcohol or substance abuse."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the term to its correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "nervous system"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the body’s command system made up of the brain, spinal cord and nerves"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "dependency"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when a person's body/mind relies on a drug to feel/function normally"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "stimulant"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a substance that speeds up the brain and body’s functions"
+      }
+     }
+    ]
+   },
+   {
+    "question": "There are legal stimulants, such as {{}} and nicotine.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "caffeine"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is **not** a characteristic of stimulants?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they raise heart rate",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they lower blood pressure",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they increase respiration",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they reduce sleepiness",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Cocaine and methamphetamine are examples of {{}} stimulants.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "illegal"
+     },
+     {
+      "type": "text",
+      "content": "Class A"
+     },
+     {
+      "type": "text",
+      "content": "Class A illegal"
+     }
+    ]
+   },
+   {
+    "question": "Match the type of risk to the potential consequence(s) associated with it.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "legal risks"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "getting a criminal record, spending time in prison"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "financial risks"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "getting into debt due to drug use"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "social risks"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "losing friends because of drug use"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "career risks"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "some jobs cannot be accessed if someone has a criminal record"
+      }
+     }
+    ]
+   },
+   {
+    "question": "If someone is having a bad reaction to a drug, what should you do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "stay calm",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "give them space for the drugs to wear off",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "find out what they have taken",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "get medical help",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "stay with them",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "depressant"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a substance that slows down the brain and body’s functions"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "inhibition"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a feeling that makes a person self-conscious & unable to act naturally"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "recovery position"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a safe way to position an unconscious person"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is an example of a **legal** depressant?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "cannabis",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "alcohol",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "heroin",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "gamma hydroxybutyrate",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these describes the effect depressants have on the body?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they raise blood pressure and heart rate",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they lower blood pressure, heart rate and respiration",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they increase respiration and alertness",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they speed up the central nervous system",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "A depressant that is an example of a Class {{}} drug is cannabis.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "B"
+     }
+    ]
+   },
+   {
+    "question": "If you find someone unconscious and breathing, you should {{}} and ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "put someone in the recovery position",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "let them sleep it off",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "do CPR",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "call for help",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "shake them to wake them up",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Where could someone get reliable help or advice about drugs?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "family doctor or GP",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a random page on the internet",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a friend",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Talk to FRANK",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "NHS website",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

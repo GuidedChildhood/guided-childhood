@@ -1,0 +1,402 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "risky-substances-what-do-i-need-to-know-about-alcohol",
+ "unitTitle": "Risky substances: What do I need to know about alcohol?",
+ "slug": "staying-safe-with-alcohol",
+ "title": "Staying safe with alcohol",
+ "summary": {
+  "lessonTitle": "Staying safe with alcohol",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/staying-safe-with-alcohol",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/staying-safe-with-alcohol",
+  "units": [
+   {
+    "unitSlug": "risky-substances-what-do-i-need-to-know-about-alcohol",
+    "unitTitle": "Risky substances: What do I need to know about alcohol?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "tolerance",
+    "description": "in this context, the body's reduced response to alcohol after repeated use, leading to the need for larger quantities to achieve the same effect"
+   },
+   {
+    "keyword": "intoxicated",
+    "description": "the state of being affected by alcohol to the point where physical and mental control is significantly impaired"
+   },
+   {
+    "keyword": "alcohol poisoning",
+    "description": "a serious and potentially deadly condition caused by consuming large amounts of alcohol in a short period"
+   },
+   {
+    "keyword": "support",
+    "description": "the actions taken to help someone who is in a difficult or dangerous situation, such as providing care and seeking medical attention"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Safe alcohol consumption involves knowing your limits and pacing yourself."
+   },
+   {
+    "keyLearningPoint": "It's important to watch out for signs that someone has drunk too much alcohol."
+   },
+   {
+    "keyLearningPoint": "Support can be provided by staying calm, keeping the person upright, and calling for help if necessary."
+   },
+   {
+    "keyLearningPoint": "Never leave someone who is intoxicated alone, and seek medical attention if they lose consciousness."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "If someone becomes unconscious from drinking, they just need to sleep it off.",
+    "response": "Becoming unconscious can be a sign of alcohol poisoning, which is a medical emergency. Immediate help should be sought to ensure the person's safety."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain ways of staying safe with alcohol and how to support someone who has drunk too much alcohol.",
+  "teacherTips": [
+   {
+    "teacherTip": "This lesson deals with sensitive subjects such as heavy alcohol consumption and how to seek help and support in case of an emergency. If you have any concerns about specific pupils, please discuss this with your DSL in advance of the lesson."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Smoking, vaping or alcohol use."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Drug, alcohol or substance abuse."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to their definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "short-term effects"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "immediate consequences of alcohol consumption"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "long-term effects"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "health issues that arise from prolonged alcohol misuse"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "misuse"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "using something in the wrong way, like alcohol"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "health"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a person's physical and emotional wellbeing"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are **not** examples of short-term effects of alcohol?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "blurred vision",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "slurred speech",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "liver scarring",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "nausea",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "True or false? Alcohol can only impact you if you drink it in large amounts.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "True - only large amounts of alcohol affect your body.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "False - even small amounts of alcohol can impact your brain and body.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "True - your body can handle small amounts without any effects at all.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "False - but only if you're under 18 years old.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Alcohol can __________ a person's judgement and make them engage in risky behaviour.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "impair",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "install",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "improve",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Alcohol is a depressant, so it can have a negative impact on ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "mental health"
+     },
+     {
+      "type": "text",
+      "content": "wellbeing"
+     }
+    ]
+   },
+   {
+    "question": "Which situation best describes someone who might be developing alcohol dependency?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "A person who feels anxious when they can't have their daily drinks.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Someone who drinks only at parties and special occasions.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Someone who tried alcohol once and didn't like the taste.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "A person who chooses not to drink for religious reasons.",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "tolerance"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the body's reduced response to alcohol after repeated use"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "intoxicated"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the state of being affected by alcohol to where control is impaired"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "support"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the actions taken to help someone who is in a difficult situation"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "spiking"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "putting a drug or other harmful substance into someone's drink"
+      }
+     }
+    ]
+   },
+   {
+    "question": "The UK Chief Medical Officer recommends drinking no more than {{}} units of alcohol a week.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "14"
+     },
+     {
+      "type": "text",
+      "content": "fourteen"
+     }
+    ]
+   },
+   {
+    "question": "Your friend becomes unconscious after drinking too much alcohol. What should you do immediately?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Let them sleep it off - they'll be fine in the morning.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Give them more alcohol and cold water to help them wake up.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Call for emergency help - this could be alcohol poisoning.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Put them in a cold shower to shock them awake.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "If you or someone you know is worried about alcohol consumption, what should you do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ignore it and keep drinking lots of alcohol",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "encourage their friends to drink more with them",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "contact organisations like Childline",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "talk to a trusted adult",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Confusion, unconsciousness, vomiting and seizures or fits are all signs a person has ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "alcohol poisoning"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following should you do if someone shows signs of alcohol poisoning?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "leave them alone",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "remain calm",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "lay them in the recovery position",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "panic and start shouting at them",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

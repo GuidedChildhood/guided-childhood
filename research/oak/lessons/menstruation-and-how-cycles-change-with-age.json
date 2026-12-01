@@ -1,0 +1,368 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "our-changing-bodies-what-changes-occur-as-you-age",
+ "unitTitle": "Our changing bodies: When might I need to seek support?",
+ "slug": "menstruation-and-how-cycles-change-with-age",
+ "title": "Menstruation and how cycles change with age",
+ "summary": {
+  "lessonTitle": "Menstruation and how cycles change with age",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/menstruation-and-how-cycles-change-with-age",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/menstruation-and-how-cycles-change-with-age",
+  "units": [
+   {
+    "unitSlug": "our-changing-bodies-what-changes-occur-as-you-age",
+    "unitTitle": "Our changing bodies: When might I need to seek support?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "fertility",
+    "description": "how well a person can produce eggs or sperm and achieve pregnancy"
+   },
+   {
+    "keyword": "menarche",
+    "description": "pronounced men-ar-kee; the time when a female has her first period"
+   },
+   {
+    "keyword": "menopause",
+    "description": "when a female’s monthly periods end and the body stops releasing eggs, typically occurring in their mid-50s"
+   },
+   {
+    "keyword": "perimenopause",
+    "description": "the transition period before menopause when a female's hormone levels change, leading to irregular periods and other symptoms"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Menstruation is often irregular in young females."
+   },
+   {
+    "keyLearningPoint": "Perimenopause is often shown in irregular cycles, sleep difficulties, foggy thoughts, and is caused by hormonal changes."
+   },
+   {
+    "keyLearningPoint": "There is support available if someone is experiencing perimenopausal or menopausal symptoms."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Once menstruation starts, a female will get one period a month until they experience the menopause.",
+    "response": "Most menstruating females experience between 11 - 13 menstrual cycles per year. However, pregnancy, stress, weight fluctuation, holidays and hormone changes can all disrupt cycles and therefore not everyone experiences a period ‘once a month’."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain how menstrual cycles change with age.",
+  "teacherTips": [
+   {
+    "teacherTip": "This lesson looks at menstruation and the changes that occur to the female body during puberty and beyond. This lesson covers general details of the menstrual cycle, but it may be necessary to offer greater depth if this has not been covered previously."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Menstrual cycles last approximately {{}} days.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "28"
+     },
+     {
+      "type": "text",
+      "content": "twenty eight"
+     },
+     {
+      "type": "text",
+      "content": "twenty-eight"
+     }
+    ]
+   },
+   {
+    "question": "Which of these is a good piece of advice for someone experiencing PMS?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "eat lots of comfort food high in sugar",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "drink lots of water to stay hydrated",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "don't exercise; rest your body",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What age range does puberty begin on average?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "10 - 15 years",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "8 - 14 years",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "9 - 16 years",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What is PMOS?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "PMOS is a condition that affects how the ovaries work.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "PMOS is a symptom of puberty.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "PMOS is a condition experienced by every female.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of these are symptoms of endometriosis?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "severe period pain",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "panic attacks",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "pelvic pain",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "insomnia",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "PMDD stands for ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "premenstrual dysphoric disorder",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "premenstrual debilitating disorder",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "premenstrual disorder",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "menopause"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when a female's monthly periods end and the body stops producing eggs"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "perimenopause"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the transition period before menopause"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "menstruation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the period of fertility"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "menarche"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the time when someone has their first period"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Put the four phases of the menstrual cycle in order, starting with the earliest.",
+    "questionType": "order",
+    "answers": [
+     {
+      "order": 1,
+      "type": "text",
+      "content": "pre-menstruation"
+     },
+     {
+      "order": 2,
+      "type": "text",
+      "content": "menstruation"
+     },
+     {
+      "order": 3,
+      "type": "text",
+      "content": "pre-ovulation"
+     },
+     {
+      "order": 4,
+      "type": "text",
+      "content": "ovulation"
+     }
+    ]
+   },
+   {
+    "question": "What forms can hormone replacement therapy (HRT) take during perimenopause?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "tablets",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "gel",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "injection",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "patch",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "{{}} can help relieve many symptoms of perimenopause.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Exercise"
+     },
+     {
+      "type": "text",
+      "content": "A healthy diet"
+     },
+     {
+      "type": "text",
+      "content": "Mindfulness"
+     },
+     {
+      "type": "text",
+      "content": "HRT"
+     },
+     {
+      "type": "text",
+      "content": "A healthy lifestyle"
+     }
+    ]
+   },
+   {
+    "question": "Menstrual cycles can be disrupted by ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "pregnancy"
+     }
+    ]
+   },
+   {
+    "question": "True or False? Menstruation is often irregular in young people.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "True, because cycles take time to regulate after they first start.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "True, because young people don't produce enough hormones.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "False, because all cycles are regular from the very first period.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "False, because irregularity only happens in older people.",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

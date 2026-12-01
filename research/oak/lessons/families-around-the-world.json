@@ -1,0 +1,74 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "healthy-relationships-what-does-a-family-look-like",
+ "unitTitle": "Healthy relationships: What does a family look like?",
+ "slug": "families-around-the-world",
+ "title": "Families around the world",
+ "summary": {
+  "lessonTitle": "Families around the world",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/families-around-the-world",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/families-around-the-world",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-what-does-a-family-look-like",
+    "unitTitle": "Healthy relationships: What does a family look like?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "different",
+    "description": "not the same as something else"
+   },
+   {
+    "keyword": "special",
+    "description": "in this context, something that is important, unique or loved in its own way"
+   },
+   {
+    "keyword": "respect",
+    "description": "treating others kindly and valuing their feelings, ideas and boundaries; for example, listening carefully and being polite, even if you disagree"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Families can vary in size, structure and living arrangements."
+   },
+   {
+    "keyLearningPoint": "What makes a family special is the love, care and support its members share."
+   },
+   {
+    "keyLearningPoint": "Different families may have their own cultural celebrations, food and traditions."
+   },
+   {
+    "keyLearningPoint": "We should show respect, interest and kindness when learning about others’ lives and families."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "We have nothing in common with families that are different.",
+    "response": "\"We have more in common than that which divides us\" - Jo Cox, 2015. There are so many things that are the same between families that we should always talk about what's similar, even when we're learning about differences."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain differences and similarities between families all over the world.",
+  "teacherTips": [
+   {
+    "teacherTip": "Pupils will often make assumptions about families that are different from them. Give them opportunity to share their thoughts in a safe space. If you notice that pupils are sharing stereotypes and prejudice, gently challenge this, giving relevant examples that expand their thinking."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

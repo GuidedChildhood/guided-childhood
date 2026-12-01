@@ -4,16 +4,17 @@
 // then DiGi stepping in, then school and the rest. One shape, newest and
 // most urgent first, each with the one tap that acts on it.
 
-import { followUpOpener } from '@/lib/digi/followup-queue'
+import { followUpOpener, newsOpener } from '@/lib/digi/followup-queue'
 import { deviceLabel } from '@/lib/quests/device-time'
 import { digiPromptHref, resealDigiHref } from '@/lib/digi/prompt-token'
+import { isSituationKey, PARENT_LINE, PARENT_DIGI_LINE, ALERT_SHOW_HOURS } from '@/lib/kid/ask-before-tap'
 import { showFrom, shortDate, toGo, daysBetween } from '@/lib/school/lead-up'
 
 type NotifClient = Pick<import('@supabase/supabase-js').SupabaseClient, 'from'>
 
 export type Notification = {
   id: string
-  kind: 'approve' | 'ask' | 'digi' | 'school' | 'device' | 'screen' | 'win'
+  kind: 'approve' | 'ask' | 'digi' | 'school' | 'device' | 'screen' | 'win' | 'tell'
   icon: string
   title: string
   body: string
@@ -27,6 +28,9 @@ export type Notification = {
   // well done is for), so the card acts in place (13 October 2026).
   childId?: string
   ref?: string
+  // DiGi only: the button's words when the card is news, not a worry the
+  // parent raised (30 November 2026).
+  cta?: string
 }
 
 export type NotificationFeed = {
@@ -39,7 +43,7 @@ export async function getNotifications(supabase: NotifClient, userId: string): P
   const weekAgo = new Date(Date.now() - 7 * 86400000).toISOString().slice(0, 10)
   const twoDaysAgo = new Date(Date.now() - 48 * 3600 * 1000).toISOString()
   const [childrenRes, questsRes, ticksRes, asksRes, schoolRes, digiRes, sessionsRes, printablesRes,
-    screenAsksRes, daysRes, lessonsRes, wellDoneRes] = await Promise.all([
+    screenAsksRes, daysRes, lessonsRes, wellDoneRes, toldRes] = await Promise.all([
     supabase.from('children').select('id, name').eq('parent_id', userId),
     supabase.from('family_quests').select('id, title, emoji').eq('user_id', userId),
     supabase.from('quest_ticks').select('id, quest_id, child_id, tick_date').eq('user_id', userId).eq('status', 'pending').gte('tick_date', weekAgo),
@@ -61,6 +65,12 @@ export async function getNotifications(supabase: NotifClient, userId: string): P
     // The well dones already sent, so an answered win leaves (migration 376;
     // select * so a database without the ref column reads, not errors).
     supabase.from('kid_nudges').select('*').eq('user_id', userId).gte('created_at', twoDaysAgo).limit(50),
+    // Ask before you tap (DiGi feature F, migration 412): a child tapped Tell
+    // my grown up. The row is the situation key and the time, nothing else.
+    // Fails soft to nothing before the migration.
+    supabase.from('ask_before_tap_alerts').select('id, child_id, situation_key, created_at').eq('user_id', userId).is('seen_at', null)
+      .gte('created_at', new Date(Date.now() - ALERT_SHOW_HOURS * 3600 * 1000).toISOString())
+      .order('created_at', { ascending: false }).limit(10),
   ])
 
   const childName = new Map((childrenRes.data ?? []).map(c => [c.id as string, c.name as string]))
@@ -79,6 +89,21 @@ export async function getNotifications(supabase: NotifClient, userId: string): P
 
   const items: Notification[] = []
 
+  // A child chose to tell. Leads the feed: urgent, and the tap opens DiGi with
+  // the situation in the parent's words (for a photo or a stranger, the
+  // "Something happened" playbook), sealed so no words ride in the link.
+  for (const t of toldRes?.data ?? []) {
+    const key = t.situation_key as string
+    if (!isSituationKey(key)) continue
+    items.push({
+      id: `tell-${t.id}`, kind: 'tell', icon: '🙋', urgent: true,
+      title: `${nameOf(t.child_id as string)} tapped Tell my grown up`,
+      body: `${PARENT_LINE[key]} They chose to tell you, which is the part that matters.`,
+      href: digiPromptHref(userId, PARENT_DIGI_LINE[key], { child: t.child_id as string }),
+      at: String(t.created_at),
+    })
+  }
+
   // A child ticked a quest and is waiting on the stars: the most urgent, a
   // child is stood there.
   for (const t of ticksRes.data ?? []) {
@@ -91,7 +116,7 @@ export async function getNotifications(supabase: NotifClient, userId: string): P
       // Done button. The push routes were moved here earlier today and this
       // feed was not, so in the app the same notification still went to the
       // whole board. Same bug, the other half of it.
-      href: '/dashboard/quests/manage', at: String(t.tick_date),
+      href: '/dashboard/quests/manage?tab=agree', at: String(t.tick_date),
     })
   }
 
@@ -120,7 +145,7 @@ export async function getNotifications(supabase: NotifClient, userId: string): P
       body: `${a.emoji ?? '⭐'} ${a.title}`,
       // Manage jobs renders "<name> asked for this" with the turn it into a job
       // control, so this is a decision and belongs there with the ticks.
-      href: '/dashboard/quests/manage', at: String(a.created_at),
+      href: '/dashboard/quests/manage?tab=agree', at: String(a.created_at),
     })
   }
 
@@ -139,9 +164,12 @@ export async function getNotifications(supabase: NotifClient, userId: string): P
       // child and the family's words, so it never rides in the URL as text. A
       // card stored before 7 November 2026 with ?q= words is resealed here.
       href: resealDigiHref(d.href as string | null, userId) || digiPromptHref(userId,
-        d.kind === 'follow_up' ? followUpOpener(String(d.body)) : `You flagged: ${d.title}. Can we talk it through?`,
+        d.kind === 'follow_up' ? followUpOpener(String(d.body))
+          : d.kind === 'new_research' ? newsOpener(String(d.title))
+          : `You flagged: ${d.title}. Can we talk it through?`,
       ),
       at: String(d.created_at),
+      cta: d.kind === 'new_research' ? 'What it means for us' : undefined,
     })
   }
 

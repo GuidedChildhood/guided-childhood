@@ -1,0 +1,87 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "physical-health-is-it-hard-to-be-healthy",
+ "unitTitle": "Physical health: Is it hard to be healthy?",
+ "slug": "differences-in-our-health",
+ "title": "Differences in our health",
+ "summary": {
+  "lessonTitle": "Differences in our health",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/differences-in-our-health",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/differences-in-our-health",
+  "units": [
+   {
+    "unitSlug": "physical-health-is-it-hard-to-be-healthy",
+    "unitTitle": "Physical health: Is it hard to be healthy?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "health",
+    "description": "how well your body and mind feel"
+   },
+   {
+    "keyword": "exercise",
+    "description": "moving our bodies to stay strong and healthy"
+   },
+   {
+    "keyword": "lifestyle",
+    "description": "the way that someone lives"
+   },
+   {
+    "keyword": "nutrients",
+    "description": "substances found in food that help our body to live and grow"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Health looks different for everyone."
+   },
+   {
+    "keyLearningPoint": "Choices around health are personal and determined by various factors, such as cost and lifestyle."
+   },
+   {
+    "keyLearningPoint": "Diets can be diverse due to a variety of reasons, but people need to make sure that they get a range of nutrients."
+   },
+   {
+    "keyLearningPoint": "Exercise is anything that gets the body moving and the heart pumping; children should aim for 60 minutes a day."
+   },
+   {
+    "keyLearningPoint": "Doing things that we enjoy is important for looking after our mental health."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Our health is just about taking enough exercise.",
+    "response": "Exercise is important for health, but it’s not the only thing that matters. Eating a balanced diet, getting enough sleep, drinking water and other factors are also important."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain the different ways that people can look after their health.",
+  "teacherTips": [
+   {
+    "teacherTip": "You may wish to speak to your RSHE lead before delivering this lesson."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

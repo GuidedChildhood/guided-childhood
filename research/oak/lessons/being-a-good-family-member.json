@@ -1,0 +1,367 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "healthy-relationships-how-can-i-help-my-family",
+ "unitTitle": "Healthy relationships: How can I help my family?",
+ "slug": "being-a-good-family-member",
+ "title": "Being a good family member",
+ "summary": {
+  "lessonTitle": "Being a good family member",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/being-a-good-family-member",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/being-a-good-family-member",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-how-can-i-help-my-family",
+    "unitTitle": "Healthy relationships: How can I help my family?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "fair",
+    "description": "when everyone gets what they need"
+   },
+   {
+    "keyword": "responsibilities",
+    "description": "the actions that we take to show care and respect for others"
+   },
+   {
+    "keyword": "role",
+    "description": "the things we do to help other people"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Healthy families have rules to make things fair and kind."
+   },
+   {
+    "keyLearningPoint": "We should listen carefully to what our trusted adults say."
+   },
+   {
+    "keyLearningPoint": "We should contribute to our family life if we can."
+   },
+   {
+    "keyLearningPoint": "Parents and carers should provide the things that children need."
+   },
+   {
+    "keyLearningPoint": "We sometimes need to help our families."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Parents and carers should do everything for a child.",
+    "response": "Children will benefit if they contribute, in a proportionate way, to life at home. This will also often take the pressure off parents and carers, who are often busy."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe what roles and responsibilities people have at home.",
+  "teacherTips": [
+   {
+    "teacherTip": "Make a link between school rules and the rules that pupils have in their own homes. Reinforce that rules should be there to make things fairer and safer for everybody."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Who are the people in your life that you trust to keep you safe and help you when you need it?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "trusted adults",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "school friends",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only teachers",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "strangers",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Healthy families should treat each other with kindness and ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "love"
+     }
+    ]
+   },
+   {
+    "question": "Match the words to their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "safe"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that won't hurt us"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "secure"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feeling protected and safe from harm"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "worried"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feeling scared or nervous about something that might happen"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these is a rule that helps keep children safe at home?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "never wash your hands",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "run down the stairs as fast as you can",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "don't touch cleaning products without an adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "leave toys on the stairs",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why might parents and carers need help from children at home?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "because they are lazy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "because they have a lot to do and could use support",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "because children should do everything",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "because grown-ups can't do anything",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Healthy families should {{}} make each other feel scared or worried.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "not"
+     },
+     {
+      "type": "text",
+      "content": "never"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "fair"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when everyone gets what they need"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "responsibilities"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the actions that we take to show care and respect for others"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "role"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the things we do to help other people"
+      }
+     }
+    ]
+   },
+   {
+    "question": "What are reasons why families have rules at home?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "to make things fair and to keep us safe",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "to make life boring and unfair",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to stop us having fun and to make us unhappy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to make children do all the work and have no time for play",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why should children help with age-appropriate tasks at home?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "because parents and carers should do nothing",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "because children must do everything in the home",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to learn skills and take pressure off busy parents and carers",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "because it's a form of punishment for children",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statement is true about families supporting each other?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Only children should help at home.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Parents and carers provide what children need, and children can contribute too.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Parents and carers should do everything for children.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Children should never help their families.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How might helping our families make us feel?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "bored and unhappy",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "proud and responsible",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "angry and frustrated",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "like an important part of the family",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "We should {{}} carefully to what our trusted adults say.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "listen"
+     },
+     {
+      "type": "text",
+      "content": "always listen"
+     }
+    ]
+   }
+  ]
+ }
+}

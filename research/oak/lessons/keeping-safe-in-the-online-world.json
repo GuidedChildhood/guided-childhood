@@ -1,0 +1,93 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "our-online-lives-how-can-i-be-kind-and-happy-online",
+ "unitTitle": "Our online lives: How can I be kind and happy online?",
+ "slug": "keeping-safe-in-the-online-world",
+ "title": "Keeping safe in the online world",
+ "summary": {
+  "lessonTitle": "Keeping safe in the online world",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/keeping-safe-in-the-online-world",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/keeping-safe-in-the-online-world",
+  "units": [
+   {
+    "unitSlug": "our-online-lives-how-can-i-be-kind-and-happy-online",
+    "unitTitle": "Our online lives: How can I be kind and happy online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "personal",
+    "description": "something about us that is sensitive and private"
+   },
+   {
+    "keyword": "information",
+    "description": "facts about something or someone"
+   },
+   {
+    "keyword": "report",
+    "description": "to tell someone in charge what is happening"
+   },
+   {
+    "keyword": "manipulation",
+    "description": "influencing someone's emotions to make them do something"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We often have to use money or personal information to sign up to an app or website."
+   },
+   {
+    "keyLearningPoint": "We should tell an adult we trust if we feel unsafe online."
+   },
+   {
+    "keyLearningPoint": "We sometimes need to report, block and say no to people online."
+   },
+   {
+    "keyLearningPoint": "People should not ask us for our personal information online."
+   },
+   {
+    "keyLearningPoint": "Friends should be kind to each other online."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "There is no safe way to go online.",
+    "response": "If we follow the rules for staying safe online, not sharing things with strangers and not watching things that upset us, we will be safer online."
+   }
+  ],
+  "pupilLessonOutcome": "I can recap the principles of staying safe online.",
+  "teacherTips": [
+   {
+    "teacherTip": "Encourage pupils to think about what information could be fake online, for example, fake photos and fake names. Reinforce the idea that we cannot know who anyone is online unless we know them offline and a trusted adult has checked that this person is who they say they are."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of upsetting content",
+    "contentGuidanceDescription": "Immoral behaviour or minor criminal offences, e.g. shoplifting, graffiti."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of upsetting content",
+    "contentGuidanceDescription": "Depiction of scary, confusing or unsettling events or characters placed in danger, including creation of a scary atmosphere through the use of music and sound."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Feeling unsafe or being asked to keep secrets."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

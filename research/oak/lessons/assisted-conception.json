@@ -1,0 +1,348 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "healthy-intimate-relationships-what-are-my-choices-in-pregnancy",
+ "unitTitle": "Healthy intimate relationships: What are my choices in pregnancy?",
+ "slug": "assisted-conception",
+ "title": "Assisted conception",
+ "summary": {
+  "lessonTitle": "Assisted conception",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/assisted-conception",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/assisted-conception",
+  "units": [
+   {
+    "unitSlug": "healthy-intimate-relationships-what-are-my-choices-in-pregnancy",
+    "unitTitle": "Healthy intimate relationships: What are my choices in pregnancy?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "IVF",
+    "description": "in vitro fertilisation, a process by which an egg is fertilised by sperm outside the body"
+   },
+   {
+    "keyword": "artificial insemination",
+    "description": "a process of introducing sperm into a female's reproductive system by non-natural means"
+   },
+   {
+    "keyword": "embryo transfer",
+    "description": "the placement of an embryo into the uterus to establish a pregnancy"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Assisted conception includes methods like IVF and artificial insemination."
+   },
+   {
+    "keyLearningPoint": "The IVF process involves stimulating the ovaries, egg retrieval, fertilisation and embryo transfer."
+   },
+   {
+    "keyLearningPoint": "Considerations include the welfare of the child and parental rights."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Assisted conception is only for older women.",
+    "response": "Assisted conception is used for various medical reasons and is not limited by age, though age can be a factor in success rates."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain the methods and considerations of assisted conception.",
+  "teacherTips": [
+   {
+    "teacherTip": "Please consult your RSHE lead or DSL before teaching this lesson as there might be pupils in your classroom who were conceived through assisted conception."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which word means the release of eggs from the ovaries?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "ovulation"
+     }
+    ]
+   },
+   {
+    "question": "Complete the sentence with the missing word: {{}} is when menstruation permanently stops.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "menopause"
+     },
+     {
+      "type": "text",
+      "content": "the menopause"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements is true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "The highest chance of conception occurs during ovulation.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "The highest chance of conception occurs during the follicular phase.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "The highest chance of conception occurs during the luteal phase.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "At approximately what age does a female's fertility begin to decline?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "30",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "35",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "40",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "45",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "50",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are the signs of perimenopause?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "sleeping well",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "having shorter and more irregular menstrual cycles",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "hot flashes",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "mood changes",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "no change to the regular menstrual cycle",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Put the following events in relation to a woman's fertility in order, starting with the earliest.",
+    "questionType": "order",
+    "answers": [
+     {
+      "order": 1,
+      "type": "text",
+      "content": "first menstruation"
+     },
+     {
+      "order": 2,
+      "type": "text",
+      "content": "highest number of eggs and greatest quality"
+     },
+     {
+      "order": 3,
+      "type": "text",
+      "content": "fertility begins to decline"
+     },
+     {
+      "order": 4,
+      "type": "text",
+      "content": "perimenopause"
+     },
+     {
+      "order": 5,
+      "type": "text",
+      "content": "menopause"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "IVF stands for {{}} fertilisation.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "in vitro"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are methods of assisted conception?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "IVF",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "artificial insemination",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "natural fertilisation",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "embryo transfer",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following happens first in the IVF process?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "embryo transfer",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "egg retrieval",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "ovarian stimulation",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match the IVF stage to its correct description.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "ovarian stimulation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "hormones encourage egg production"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "egg retrieval"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "collecting mature eggs from ovaries"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "fertilisation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "sperm and egg are combined in a lab"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "embryo transfer"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "placing the embryo in the uterus"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is a common consideration about assisted conception?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the welfare of the child",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the colour of the child's eyes",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "the type of hospital used",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Success rates for assisted conception can be affected by factors like...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "age"
+     }
+    ]
+   }
+  ]
+ }
+}

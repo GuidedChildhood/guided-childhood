@@ -1,0 +1,355 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "healthy-relationships-how-can-i-build-good-relationships",
+ "unitTitle": "Healthy relationships: How can I build good relationships?",
+ "slug": "the-importance-of-friendships",
+ "title": "The importance of friendships",
+ "summary": {
+  "lessonTitle": "The importance of friendships",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/the-importance-of-friendships",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/the-importance-of-friendships",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-how-can-i-build-good-relationships",
+    "unitTitle": "Healthy relationships: How can I build good relationships?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "friendship",
+    "description": "a relationship between two or more people who care about  and support each other"
+   },
+   {
+    "keyword": "evolve",
+    "description": "to change or develop"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Friends can provide valuable support and bring joy to our lives."
+   },
+   {
+    "keyLearningPoint": "Friendships naturally evolve over time, reflecting personal growth and changing circumstances."
+   },
+   {
+    "keyLearningPoint": "It’s sometimes inevitable to feel lonely, this is normal and nothing to be ashamed of."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "A friend is someone who is always there for you and should be available to you at all times.",
+    "response": "It is important to remember people's personal boundaries and see friends as individuals with personal lives that are not always wholly interlinked with other's."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain why friendships are important and how friendships can change.",
+  "teacherTips": [
+   {
+    "teacherTip": "Encourage pupils to come up with lots of examples of how friendships can provide support, belonging, personal growth and enjoyment."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Feeling unsafe or being asked to keep secrets."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which word describes a relationship between two or more people who care about and support each other?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "friendship"
+     },
+     {
+      "type": "text",
+      "content": "a friendship"
+     },
+     {
+      "type": "text",
+      "content": "friendships"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "You can be friends with people you see frequently.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "You can be friends with people you don't see frequently.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "You can only be friends with people you see frequently.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "You can only be friends with people you don't see frequently.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is **not** a safe place to make new friends?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "school",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "youth centre",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "community group",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "online",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is the correct definition of boundaries?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "being considerate of others and the world around you",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "imaginary lines separating what we will and won't allow",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "treating people fairly and how you would like to be treated",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following describes how we should feel in a healthy friendship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "worried",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "sad",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "confident",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "happy",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "If we feel uncomfortable, unsafe or disrespected in a friendship we should speak to a trusted ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "adult"
+     },
+     {
+      "type": "text",
+      "content": "grown up"
+     },
+     {
+      "type": "text",
+      "content": "grown-up"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "A word that means to change or develop is ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "evolve"
+     },
+     {
+      "type": "text",
+      "content": "evolving"
+     },
+     {
+      "type": "text",
+      "content": "evolved"
+     },
+     {
+      "type": "text",
+      "content": "to evolve"
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "A friend is someone who is available at all times.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "A friend is someone who can provide enjoyment.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We should feel ashamed if we feel lonely.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It’s normal to have times when we feel lonely.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are reasons why friendships are important?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "They can provide support.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "They can provide a sense of belonging.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "They can fade or even come to an end.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "They can help with personal growth.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements about friendships is correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "It's a relationship between two or more people who care about each other.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It's a person who will always be important in your life.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "It's someone who lives close to you and you see frequently.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why might friendships evolve over time?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "if our interests change",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "friendships don't evolve",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "if we attend a new school",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "friendships only evolve if you let them",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "If we are upset or worried about an evolving friendship, who can we go to for support?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a younger sibling",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a trusted adult",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a younger cousin",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

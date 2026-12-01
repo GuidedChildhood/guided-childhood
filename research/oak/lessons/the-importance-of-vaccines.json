@@ -1,0 +1,397 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "staying-safe-and-healthy-how-can-i-avoid-harm",
+ "unitTitle": "Staying safe and healthy: How can I avoid harm?",
+ "slug": "the-importance-of-vaccines",
+ "title": "The importance of vaccines",
+ "summary": {
+  "lessonTitle": "The importance of vaccines",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/the-importance-of-vaccines",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/the-importance-of-vaccines",
+  "units": [
+   {
+    "unitSlug": "staying-safe-and-healthy-how-can-i-avoid-harm",
+    "unitTitle": "Staying safe and healthy: How can I avoid harm?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "disease",
+    "description": "when germs get inside your body and make you feel sick"
+   },
+   {
+    "keyword": "immunisation",
+    "description": "the way our body protects us from disease"
+   },
+   {
+    "keyword": "vaccination",
+    "description": "a medicine that can prevent some diseases and serious illnesses"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Diseases are often caused by germs."
+   },
+   {
+    "keyLearningPoint": "Immunisation can protect us from germs."
+   },
+   {
+    "keyLearningPoint": "Having an illness already can protect us from future disease."
+   },
+   {
+    "keyLearningPoint": "Vaccination can protect us from serious diseases without making us very ill."
+   },
+   {
+    "keyLearningPoint": "Millions of lives have been saved by vaccinations."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Vaccinations do more harm than good.",
+    "response": "Side effects to vaccinations are very rare. They are in no way comparible to the amount of lives that are saved because of them. There are many conspiracy theories and much misinformation about vaccinations online."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain why vaccines are so important.",
+  "teacherTips": [
+   {
+    "teacherTip": "Emphasise that vaccination has been common for over 100 years and has successfully erradicated many diseases (such as smallpox) and saved millions of people from death and serious illness."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of violence or suffering",
+    "contentGuidanceDescription": "Depiction or discussion of famine, disease, natural disasters."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "emergency"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a dangerous situation that needs immediate help"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "endanger"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to put someone in danger"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "airborne"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when something travels through the air"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "germs"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "tiny living things that can make us ill"
+      }
+     }
+    ]
+   },
+   {
+    "question": "How can we kill germs on our body?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "wash our whole body with warm water",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "wash our whole body with cold water",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "use soap",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "use sun cream",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Some diseases are spread by {{}} on our hands.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "germs"
+     },
+     {
+      "type": "text",
+      "content": "bacteria"
+     },
+     {
+      "type": "text",
+      "content": "viruses"
+     }
+    ]
+   },
+   {
+    "question": "Which following statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "some diseases enter our body through our mouths and eyes",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "some diseases are spread online",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "some diseases are spread by coughs and sneezes",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "some diseases are spread through clothes",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "How can we reduce the risk of airborne diseases?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by wearing a hat",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by wearing a face mask",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by staying indoors",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "by covering our mouths and noses when sneezing and coughing",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Germs are so small that we cannot {{}} them.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "see"
+     },
+     {
+      "type": "text",
+      "content": "look at"
+     },
+     {
+      "type": "text",
+      "content": "find"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "disease"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when germs get inside your body and make you feel sick"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "immunisation"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the way our body protects us from diseases"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "vaccination"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a medicine that can prevent some diseases and serious illnesses"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Immunisation can protect us from {{}}.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "germs"
+     },
+     {
+      "type": "text",
+      "content": "toxins"
+     }
+    ]
+   },
+   {
+    "question": "What are the two main ways we can become immune to certain diseases?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "by receiving a vaccination",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by looking at germs",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "through natural immunity",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "by sitting next to someone with a disease",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Vaccination can protect us from serious diseases {{}} making us very ill.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "without"
+     }
+    ]
+   },
+   {
+    "question": "Why are vaccinations so important?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "vaccinations help to stop diseases from spreading to other people",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "vaccinations help nurses and doctors become popular",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "vaccinations have wiped out some diseases like smallpox",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "vaccinations make us intelligent",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "vaccinations have saved millions of lives",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which statements below are false?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "vaccines are harmful",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "vaccines come in small injections or nasal sprays",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "vaccines protect us from diseases",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "vaccines cause people to get sick",
+      "distractor": true
+     }
+    ]
+   }
+  ]
+ }
+}

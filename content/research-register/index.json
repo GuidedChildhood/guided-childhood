@@ -9941,9 +9941,9 @@
     "until": "2026-11-19"
    },
    "studyId": "GDC-RR-553f7dc067",
-   "version": 13,
+   "version": 16,
    "firstFound": "2026-11-18T09:22:15.128Z",
-   "lastChecked": "2026-11-26T09:33:02.419Z",
+   "lastChecked": "2026-11-30T13:23:38.469Z",
    "changeReason": "pack digest recorded so a rerun does not submit it twice",
    "changedBy": "radar:daily",
    "dossier": {
@@ -10125,11 +10125,9 @@
     "verdict": "HOLD",
     "stage": "QA",
     "reasons": [
-     "the post says the source is in the comments: the first comment carries a link and the post never says so. One plain line: the paper is in the comments.",
-     "the CARD TEXT passes the research card gate: source is 74 characters, the most the card holds is 64; 64 words on the card. The most that can be read in the time is 55",
-     "the Evidence Reveal hooks are sound: 2 hook(s) found, three are asked for, one per line as TYPE: the hook; 0 marked CHOSEN, exactly one should be"
+     "every figure in the copy was cleared by the review: not cleared: 19. Cleared figures are: 26,297 young people aged 13 to 18 across the 27 EU countries, surveyed 30 March to 16 April 2026 | talk to a parent, teacher or another adult: 32 percent at 13 and 14, 28 percent at 15 and 16, 18 percent at 17 and 18, among young people who use social media on a school day | 26 percent across all ages | report harmful content or accounts: 21 percent at 13 and 14, 30 percent at 17 and 18 | take breaks from social media: 28 percent at 13 and 14, 35 percent at 17 and 18 | AI content that was hard to recognise, seen in the past three months: 34 percent at 13 and 14, 47 percent at 17 and 18 | unwanted sexualised content seen in the past three months: 14 percent at 13 and 14, 23 percent at 17 and 18"
     ],
-    "at": "2026-11-26T09:33:02.403Z"
+    "at": "2026-11-30T13:23:38.448Z"
    },
    "gdcPostNumber": "062",
    "handoff": {
@@ -10144,34 +10142,27 @@
    },
    "pack": {
     "file": "content/research-register/packs/pack-GDC-RR-553f7dc067.json",
-    "submittedAt": "2026-11-26T09:33:02.390Z",
+    "submittedAt": "2026-11-30T13:23:38.432Z",
     "sourceCommit": "bca36accd7a18b2b879e27e0f2ad7e007529b6a8",
     "gdcPostNumber": "062",
-    "digest": "0bf2e83f5345d3f0",
-    "driveFile": "1xWGUQ4JigJWan5RJKR1WpbyshXBfsjq4InnLgDeJqXg__pack.txt"
+    "digest": "efac402163326ce1",
+    "driveFile": "1k46SXjAviDTqanS4LpqS-vjJLuoTSwuhWGnRkzp9hLE__pack.txt"
    },
    "packQa": {
     "verdict": "HOLD",
     "checked": 34,
-    "failedCount": 3,
+    "failedCount": 1,
     "failures": [
      {
-      "check": "the post says the source is in the comments",
-      "why": "the first comment carries a link and the post never says so. One plain line: the paper is in the comments."
-     },
-     {
-      "check": "the CARD TEXT passes the research card gate",
-      "why": "source is 74 characters, the most the card holds is 64; 64 words on the card. The most that can be read in the time is 55"
-     },
-     {
-      "check": "the Evidence Reveal hooks are sound",
-      "why": "2 hook(s) found, three are asked for, one per line as TYPE: the hook; 0 marked CHOSEN, exactly one should be"
+      "check": "every figure in the copy was cleared by the review",
+      "why": "not cleared: 19. Cleared figures are: 26,297 young people aged 13 to 18 across the 27 EU countries, surveyed 30 March to 16 April 2026 | talk to a parent, teacher or another adult: 32 percent at 13 and 14, 28 percent at 15 and 16, 18 percent at 17 and 18, among young people who use social media on a school day | 26 percent across all ages | report harmful content or accounts: 21 percent at 13 and 14, 30 percent at 17 and 18 | take breaks from social media: 28 percent at 13 and 14, 35 percent at 17 and 18 | AI content that was hard to recognise, seen in the past three months: 34 percent at 13 and 14, 47 percent at 17 and 18 | unwanted sexualised content seen in the past three months: 14 percent at 13 and 14, 23 percent at 17 and 18"
      }
     ],
-    "checkedAt": "2026-11-26T09:33:02.385Z"
+    "checkedAt": "2026-11-30T13:23:38.426Z"
    },
    "packReview": null,
-   "voiceReview": null
+   "voiceReview": null,
+   "packDrive": null
   },
   "GDC-RR-c4dc6c4532": {
    "title": "Low-dose atropine (0.01%) and visual discomfort: A clinic-based cohort linking pupil metrics, lighting context, and symptomatology in myopia control.",

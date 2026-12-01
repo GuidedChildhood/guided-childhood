@@ -1,0 +1,392 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "power-in-relationships-who-does-my-body-belong-to",
+ "unitTitle": "Power in relationships: Who does my body belong to?",
+ "slug": "my-body-belongs-to-me",
+ "title": "My body belongs to me",
+ "summary": {
+  "lessonTitle": "My body belongs to me",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/my-body-belongs-to-me",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/my-body-belongs-to-me",
+  "units": [
+   {
+    "unitSlug": "power-in-relationships-who-does-my-body-belong-to",
+    "unitTitle": "Power in relationships: Who does my body belong to?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "trusted adult",
+    "description": "someone we know offline who makes us feel safe and can help us"
+   },
+   {
+    "keyword": "permission",
+    "description": "approval to do something"
+   },
+   {
+    "keyword": "respect",
+    "description": "treating others kindly and valuing their feelings, ideas and boundaries; for example, listening carefully and being polite, even if you disagree"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Our bodies belong to us alone."
+   },
+   {
+    "keyLearningPoint": "People should treat our bodies with respect."
+   },
+   {
+    "keyLearningPoint": "If someone hurts us, we should tell an adult we trust."
+   },
+   {
+    "keyLearningPoint": "We should keep asking until someone listens and helps us."
+   },
+   {
+    "keyLearningPoint": "We must get permission before touching someone's body."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Our boundaries don't apply to people we know well.",
+    "response": "Everyone should respect our personal boundaries, even people we know well, like family and friends."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how other people should treat my body.",
+  "teacherTips": [
+   {
+    "teacherTip": "Identify a range of adults in school who can support pupils if they are worried or scared about something."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "permission"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being allowed to do something"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "safe"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that won't hurt us"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "uncomfortable"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "feeling anxious, worried or unable to relax"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following are examples of asking permission?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "\"Can I borrow your pen, please?\"",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "\"Could I read that book once you're finished, please?\"",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "\"Give me that pencil sharpener!\"",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "\"I want to read that book!\"",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "\"Please can I sit next to you at lunch?\"",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Although our body is strong, it’s also {{}} which can help our bodies to respond to changes around us.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "sensitive"
+     }
+    ]
+   },
+   {
+    "question": "If our body feels bad in any way, we should...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "tell a younger sibling",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "tell a trusted adult, such as a parent, carer or teacher",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "ignore it and hope the feeling goes away",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "play on screens to distract ourselves",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following might make our body feel bad?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "not eating a balanced diet",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "getting plenty of sleep",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "playing on screens for hours without breaks",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "exercising regularly",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the statements are correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Germs can pass from one person to another and make us feel ill.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Germs cannot pass from one person to another and make us feel ill.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "If we look after ourselves, our body should never feel bad or poorly.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Even if we look after ourselves, our body might feel bad or poorly sometimes.",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to the correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "trusted adult"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone we know offline who makes us feel safe and can help us"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "respect"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating others kindly, valuing their feelings, ideas and boundaries"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "permission"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "approval to do something"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of the following might be signs of feeling uncomfortable?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "slow and steady heartbeat",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "heartbeat getting a little faster",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "feeling calm and relaxed",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "feeling like something isn't right",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "getting a tummy ache",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of the following statements are correct?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Your body is yours alone.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Your body should not be treated with respect.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Everyone should respect our boundaries, including our family and friends.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Anyone can touch your body without permission.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "There are some parts of our body that are ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "private"
+     }
+    ]
+   },
+   {
+    "question": "Andeep feels uncomfortable because a girl in his class keeps trying to hold his hand without his permission. What should he do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Let the girl hold his hand, she's not doing anything unkind.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Run away from the girl so that she can't hold his hand.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Tell a trusted adult that he feels uncomfortable, so they can help.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Keep asking a trusted adult for help until someone listens.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Jun wants to give Sam a hug. What should he do?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Ask Sam if she would like a hug and only hug her if she says 'yes'.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "If Sam says 'no', keep asking her until she changes her mind.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Hug Sam even if she says 'no' because hugging is a nice thing to do.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "If Sam says 'no', respect her boundaries and not give her a hug.",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

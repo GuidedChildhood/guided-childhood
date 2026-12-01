@@ -1,0 +1,79 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "mental-health-what-are-common-types-of-mental-ill-health",
+ "unitTitle": "What are common types of mental health conditions?",
+ "slug": "depression",
+ "title": "Depression",
+ "summary": {
+  "lessonTitle": "Depression",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/depression",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/depression",
+  "units": [
+   {
+    "unitSlug": "mental-health-what-are-common-types-of-mental-ill-health",
+    "unitTitle": "What are common types of mental health conditions?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "depression",
+    "description": "a persistent feeling of sadness and loss of interest that affects how you think and feel; it can make daily activities hard and may include physical symptoms"
+   },
+   {
+    "keyword": "support",
+    "description": "the actions taken to help someone who is in a difficult or dangerous situation, such as providing care and seeking medical attention"
+   },
+   {
+    "keyword": "stigma",
+    "description": "being judged or treated unfairly just because of a particular characteristic, situation or condition, like having a mental health condition"
+   },
+   {
+    "keyword": "empathy",
+    "description": "the ability to understand and share the feelings of another"
+   },
+   {
+    "keyword": "resource",
+    "description": "something we can use to help us"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Depression is a common mental health condition that affects thoughts, feelings and behaviours."
+   },
+   {
+    "keyLearningPoint": "Support strategies for someone with depression include listening, showing empathy and encouraging professional help."
+   },
+   {
+    "keyLearningPoint": "Recognising when to seek help for depression is important, including knowing the signs and available resource options."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Depression is just feeling sad.",
+    "response": "Depression is a serious mental health condition that affects thoughts, feelings, and behaviours, not just a temporary emotion."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe some common features of depression and explain how to support someone and when to get help.",
+  "teacherTips": [
+   {
+    "teacherTip": "Most schools have a senior mental health lead; You should speak with them before delivering this lesson for additional guidance or support."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of mental health issues",
+    "contentGuidanceDescription": "Depiction or discussion of serious mental health issues including eating disorders, self-harm, suicide or attempted suicide, or the aftermath of such an event."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

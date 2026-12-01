@@ -1,0 +1,380 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "healthy-relationships-how-do-relationships-change",
+ "unitTitle": "Healthy relationships: How do relationships change?",
+ "slug": "long-term-relationships",
+ "title": "Long-term relationships",
+ "summary": {
+  "lessonTitle": "Long-term relationships",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/long-term-relationships",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/long-term-relationships",
+  "units": [
+   {
+    "unitSlug": "healthy-relationships-how-do-relationships-change",
+    "unitTitle": "Healthy relationships: How do relationships change?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "cohabitation",
+    "description": "when a couple live together without being married or in a civil partnership"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "There are different types of long-term relationships including marriage, civil partnerships and cohabitation."
+   },
+   {
+    "keyLearningPoint": "A person should only enter a long-term relationship when they feel emotionally ready and there is no pressure."
+   },
+   {
+    "keyLearningPoint": "All healthy long-term relationships are based on mutual respect and consent."
+   },
+   {
+    "keyLearningPoint": "People may choose to enter the different types of long-term relationships for different reasons."
+   },
+   {
+    "keyLearningPoint": "Cohabitation involves living together without being married or in a civil partnership."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Cohabitation provides people with the same legal rights and responsibilities as being married.",
+    "response": "Cohabitation does not provide the same legal rights and responsibilities as marriage or civil partnerships. It's important to understand these differences."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain the different types of long-term relationship, including cohabitation.",
+  "teacherTips": [
+   {
+    "teacherTip": "Reinforce that all choices of long-term relationships are valid if they are freely entered into."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Peer pressure."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "What does the term 'mutual' mean in relationships?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "one person making all the decisions",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "something shared equally by both people",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "keeping secrets from each other",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "only caring about yourself",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Name one thing that helps people communicate well with each other.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "listening"
+     },
+     {
+      "type": "text",
+      "content": "asking questions"
+     },
+     {
+      "type": "text",
+      "content": "listening carefully"
+     },
+     {
+      "type": "text",
+      "content": "active listening"
+     },
+     {
+      "type": "text",
+      "content": "taking turns to speak"
+     }
+    ]
+   },
+   {
+    "question": "Match each word to its meaning.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "respect"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "being considerate of others and the world around you"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "communication"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the exchange of words, either verbal or written, to express thoughts"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "boundary"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "an imaginary line separating what we will and won't allow"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which of these is an example of a long-term relationship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "meeting someone new at a party",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a couple who have been together for three years",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "texting with a classmate about homework",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "going on a first date",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "When should someone enter a long-term relationship?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "when their friends tell them to",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "when they feel emotionally ready themselves",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "as soon as they meet someone they like",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "when their parents want them to",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Trust in a relationship is built by...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "keeping secrets from your partner",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "making all the decisions yourself",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "never disagreeing about anything",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "being honest and reliable over time",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Which of the following is a legally recognised union?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "dating",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "marriage",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "friendship",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "cohabitation",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What does cohabitation mean?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "living alone",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "living together without a legal union",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "getting married",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "being in a civil partnership",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which of the following is a key difference between cohabitation and a marriage or a civil partnership?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "cohabitation involves a wedding ceremony",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "cohabiting couples are always legally protected",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "marriage/civil partnerships give automatic legal rights",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Healthy long-term relationships are based on mutual {{}} and consent.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "respect"
+     }
+    ]
+   },
+   {
+    "question": "A person should only enter into a long-term relationship when...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they feel emotionally ready",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they have been coerced into the relationship",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "there is consent",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match each word to the correct description.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "commitment"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a promise to be dedicated to someone or something"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "responsibilities"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "duties or tasks expected in a relationship"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "consent"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "agreeing freely to something without pressure"
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,345 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "media-influence-how-do-i-keep-myself-safe-online",
+ "unitTitle": "Media influence: How do I keep myself safe online?",
+ "slug": "the-importance-of-wellbeing",
+ "title": "The importance of wellbeing",
+ "summary": {
+  "lessonTitle": "The importance of wellbeing",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/the-importance-of-wellbeing",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/the-importance-of-wellbeing",
+  "units": [
+   {
+    "unitSlug": "media-influence-how-do-i-keep-myself-safe-online",
+    "unitTitle": "Media influence: How do I keep myself safe online?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "physical health",
+    "description": "the health of our bodies"
+   },
+   {
+    "keyword": "mental health",
+    "description": "the health of our minds and emotions"
+   },
+   {
+    "keyword": "socialise",
+    "description": "to spend time with friends and family"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Wellbeing is supported by five key factors."
+   },
+   {
+    "keyLearningPoint": "Each week, we need to try to get a balance of all the factors."
+   },
+   {
+    "keyLearningPoint": "We need to try to create time for the things that support our wellbeing."
+   },
+   {
+    "keyLearningPoint": "Spending time online can be both good and bad for our wellbeing."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Eating healthily and exercising are the only important aspects of wellbeing.",
+    "response": "Doing activities that we enjoy and balancing other aspects, such as sleep, socialising, learning and relaxing are equally important for our wellbeing."
+   }
+  ],
+  "pupilLessonOutcome": "I can plan a healthy and balanced week online.",
+  "teacherTips": [
+   {
+    "teacherTip": "You could give examples from your own week, where you've made healthy choices that allow you to have a balanced lifestyle."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Which of these uses a screen or digital device?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "video calling friends",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "doing a jigsaw puzzle ",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "watching funny videos",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "playing on the swings at the park ",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Screen time is the {{}} of time that we use digital devices for.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "amount"
+     },
+     {
+      "type": "text",
+      "content": "length"
+     },
+     {
+      "type": "text",
+      "content": "measure"
+     }
+    ]
+   },
+   {
+    "question": "Wellbeing is how healthy we feel in our mind and ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "body"
+     },
+     {
+      "type": "text",
+      "content": "physical health"
+     }
+    ]
+   },
+   {
+    "question": "Which of these are part of the Digital 5 A Day?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "connect",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "mindless",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "creative",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "inactive",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Being mindful is being aware of your {{}} and how they are making you feel.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "surroundings"
+     },
+     {
+      "type": "text",
+      "content": "environment"
+     },
+     {
+      "type": "text",
+      "content": "surrounding"
+     }
+    ]
+   },
+   {
+    "question": "Which of these could be caused by spending too much time on screens or digital devices?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "device feels cold",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "headache",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "images look blurred",
+      "distractor": false
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Physical health is the health of our ...",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "bodies"
+     },
+     {
+      "type": "text",
+      "content": "body"
+     }
+    ]
+   },
+   {
+    "question": "Which of these can improve our physical and mental health?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "being really inactive",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "eating a balanced diet",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "getting the right amount of sleep",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match the following examples with the correct word from the Five Ways to Wellbeing.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "creative"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "work on a project, for example, building a model aeroplane"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "mindful"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "switch off a digital device when it begins to feel hot"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "active"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "play in the garden for 30 minutes after school"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "connect"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "ask your family how their day was "
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "give"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "ask if you can help with any chores around the home"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Children between the ages of six to 12 years should get:",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "six to seven hours of sleep each night",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "seven to eight hours of sleep each night",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "nine to twelve hours of sleep each night",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "It is important to get a {{}} of screen and non-screen activities in our spare time.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "balance"
+     },
+     {
+      "type": "text",
+      "content": "equal balance"
+     },
+     {
+      "type": "text",
+      "content": "good balance"
+     },
+     {
+      "type": "text",
+      "content": "right balance"
+     }
+    ]
+   },
+   {
+    "question": "True or false? When we are using screens, it is important that our choices are unhealthy and unkind.",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "true",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "false",
+      "distractor": false
+     }
+    ]
+   }
+  ]
+ }
+}

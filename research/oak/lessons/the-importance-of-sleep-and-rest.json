@@ -1,0 +1,74 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks2",
+ "unit": "physical-health-what-makes-a-balanced-lifestyle",
+ "unitTitle": "Physical health: What makes a balanced lifestyle?",
+ "slug": "the-importance-of-sleep-and-rest",
+ "title": "The importance of sleep and rest",
+ "summary": {
+  "lessonTitle": "The importance of sleep and rest",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/the-importance-of-sleep-and-rest",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/the-importance-of-sleep-and-rest",
+  "units": [
+   {
+    "unitSlug": "physical-health-what-makes-a-balanced-lifestyle",
+    "unitTitle": "Physical health: What makes a balanced lifestyle?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks2",
+  "keyStageTitle": "Key Stage 2",
+  "lessonKeywords": [
+   {
+    "keyword": "sleep",
+    "description": "a natural state of rest for the body and mind that helps us stay healthy and happy"
+   },
+   {
+    "keyword": "healthy",
+    "description": "when something is healthy it means it is good for us, our minds and bodies"
+   },
+   {
+    "keyword": "routine",
+    "description": "doing things regularly at a particular time of the day"
+   },
+   {
+    "keyword": "rest",
+    "description": "to relax or sleep to allow your body and mind to take a break and have more energy"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Sleep is important for our bodies to repair, develop and grow."
+   },
+   {
+    "keyLearningPoint": "We should aim to have between nine and twelve hours of sleep every night."
+   },
+   {
+    "keyLearningPoint": "A bedtime routine is important for getting enough good quality sleep."
+   },
+   {
+    "keyLearningPoint": "We should avoid screens and sugary snacks before going to bed as this can disrupt our sleep."
+   },
+   {
+    "keyLearningPoint": "We should also rest during the week by relaxing and doing what we enjoy."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Children need less sleep than adults as they are younger.",
+    "response": "Children need more sleep than adults because their bodies need to develop and grow. Children are constantly learning and sleep helps them to remember information."
+   }
+  ],
+  "pupilLessonOutcome": "I can explain the importance of a good night's sleep.",
+  "teacherTips": [
+   {
+    "teacherTip": "Remind pupils that creating a healthy bedtime routine is part of gaining responsibility as they get older. You could suggest that pupils complete a 'sleep diary' where they track how much sleep they had and how they feel the next day."
+   }
+  ],
+  "contentGuidance": null,
+  "supervisionLevel": null,
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

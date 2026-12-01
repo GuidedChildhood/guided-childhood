@@ -1,0 +1,420 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "power-in-relationships-when-do-i-feel-safe",
+ "unitTitle": "Power in relationships: When do I feel safe?",
+ "slug": "feeling-safe",
+ "title": "Feeling safe",
+ "summary": {
+  "lessonTitle": "Feeling safe",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/feeling-safe",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/feeling-safe",
+  "units": [
+   {
+    "unitSlug": "power-in-relationships-when-do-i-feel-safe",
+    "unitTitle": "Power in relationships: When do I feel safe?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "safe",
+    "description": "something that won’t hurt us"
+   },
+   {
+    "keyword": "home",
+    "description": "the place or places where we live"
+   },
+   {
+    "keyword": "support",
+    "description": "to provide help and encouragement to others"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "We should feel safe at home and at school."
+   },
+   {
+    "keyLearningPoint": "We need food, water and rest to be safe and well."
+   },
+   {
+    "keyLearningPoint": "We need support to be safe and well."
+   },
+   {
+    "keyLearningPoint": "We all need slightly different things to feel safe and well."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Everyone needs the same thing.",
+    "response": "Although our basic needs are the same, we all need slightly different things to be happy."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe where I feel safe and who I can talk to if I need help.",
+  "teacherTips": [
+   {
+    "teacherTip": "Pupils' expectations around support and safety will vary significantly. However, no child should be regularly worried or anxious about their home life; children that are worried should receive support for them and their family."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Feeling unsafe or being asked to keep secrets."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the word to the correct definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "family"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the people we live with and may be related to"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "safe"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that won't hurt us"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "happy"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a feeling of joy or gladness"
+      }
+     }
+    ]
+   },
+   {
+    "question": "We should be kind to {{}} at school.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "everyone"
+     },
+     {
+      "type": "text",
+      "content": "others"
+     },
+     {
+      "type": "text",
+      "content": "people"
+     },
+     {
+      "type": "text",
+      "content": "friends"
+     },
+     {
+      "type": "text",
+      "content": "teachers"
+     }
+    ]
+   },
+   {
+    "question": "School rules help to keep us ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "safe",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "unsafe",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "sad",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "happy",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Every family is ...",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "the same",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "different",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "special",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "big",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Who keeps us safe?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "our games and toys",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "our clothes and shoes",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "our parents and carers",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "our younger siblings",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the example to whether it shows someone feeling safe at home, at school or at both places.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "at home"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "\"My dad helps me when I'm scared of the dark.\""
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "at school"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "\"When I was upset, one of the teaching assistants helped.\""
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "both"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "\"I can ask trusted adults for support.\""
+      }
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "home"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the place or places where we live"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "support"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to provide help and encouragement to others"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "trusted adult"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone we know offline who makes us feel safe and can help us"
+      }
+     }
+    ]
+   },
+   {
+    "question": "We should feel safe at {{}} and at school.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "home"
+     }
+    ]
+   },
+   {
+    "question": "What do we need to feel safe and well?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "support",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "lots of clothes",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "healthy food and rest",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a safe place to live",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "the latest toys",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "We all need the same things to feel safe and well.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We all need slightly different things to feel safe and well.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "We are all the same.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "We are all different.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "When we feel safe, we might:",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "have a tummy ache",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "smile and laugh easily",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "feel relaxed, calm or happy",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "feel worried or scared",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Match the example to who it shows is supporting the person.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "friend"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "\"Jacob supports me when I'm sad. He tells me jokes to cheer me up.\""
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "family"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "\"My auntie supports me by listening to me about my worries.\""
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "school staff"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "\"My teacher supports me by helping me when I find something tricky.\""
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

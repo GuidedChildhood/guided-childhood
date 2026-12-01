@@ -1,0 +1,20 @@
+{
+  "renderedAt": "2026-11-30T11:13:42.537Z",
+  "outputs": {
+    "slides": [
+      "content/motion/newsletter-2026-12-13/carousel/newsletter-2026-12-13-landscape-1.jpg",
+      "content/motion/newsletter-2026-12-13/carousel/newsletter-2026-12-13-landscape-2.jpg",
+      "content/motion/newsletter-2026-12-13/carousel/newsletter-2026-12-13-landscape-3.jpg",
+      "content/motion/newsletter-2026-12-13/carousel/newsletter-2026-12-13-landscape-4.jpg"
+    ],
+    "portraitSlides": [
+      "content/motion/newsletter-2026-12-13/carousel/newsletter-2026-12-13-portrait-1.jpg",
+      "content/motion/newsletter-2026-12-13/carousel/newsletter-2026-12-13-portrait-2.jpg",
+      "content/motion/newsletter-2026-12-13/carousel/newsletter-2026-12-13-portrait-3.jpg",
+      "content/motion/newsletter-2026-12-13/carousel/newsletter-2026-12-13-portrait-4.jpg"
+    ],
+    "cover": "content/motion/newsletter-2026-12-13/carousel/newsletter-2026-12-13-cover.jpg",
+    "motion": "content/motion/newsletter-2026-12-13/carousel/newsletter-2026-12-13-teaser-landscape.mp4",
+    "motion-portrait": "content/motion/newsletter-2026-12-13/carousel/newsletter-2026-12-13-teaser-portrait.mp4"
+  }
+}

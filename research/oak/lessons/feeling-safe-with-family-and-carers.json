@@ -1,0 +1,390 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks1",
+ "unit": "power-in-relationships-when-do-i-feel-safe",
+ "unitTitle": "Power in relationships: When do I feel safe?",
+ "slug": "feeling-safe-with-family-and-carers",
+ "title": "Feeling safe with family and carers",
+ "summary": {
+  "lessonTitle": "Feeling safe with family and carers",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/feeling-safe-with-family-and-carers",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/feeling-safe-with-family-and-carers",
+  "units": [
+   {
+    "unitSlug": "power-in-relationships-when-do-i-feel-safe",
+    "unitTitle": "Power in relationships: When do I feel safe?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks1",
+  "keyStageTitle": "Key Stage 1",
+  "lessonKeywords": [
+   {
+    "keyword": "carer",
+    "description": "someone who helps people who can't fully take care of themselves due to age, illness or disability"
+   },
+   {
+    "keyword": "trusted adult",
+    "description": "someone we know offline who makes us feel safe and can help us"
+   },
+   {
+    "keyword": "support",
+    "description": "to provide help and encouragement to others"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Our family and carers should help us to feel safe, loved and cared for."
+   },
+   {
+    "keyLearningPoint": "Our trusted adults teach us different rules to help us keep safe."
+   },
+   {
+    "keyLearningPoint": "If we don't feel safe with our family and carers, we should get help from an adult we trust at school."
+   },
+   {
+    "keyLearningPoint": "Trusted adults can help us feel better and make sure we’re safe."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Being safe means being happy all the time.",
+    "response": "Being safe means we are protected from serious harm; it doesn't mean getting what we want all the time."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe how I should feel with my family and carers.",
+  "teacherTips": [
+   {
+    "teacherTip": "You might want to work with your lead teacher or DSL for this lesson. You may also want to speak to parents and carers ahead of delivering this lesson."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Feeling unsafe or being asked to keep secrets."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to the definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "home"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the place or places where we live"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "family"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "the people we live with and may be related to"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "safe"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "something that won't hurt us"
+      }
+     }
+    ]
+   },
+   {
+    "question": "How might we feel when we are safe?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "calm",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "worried",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "scared",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "cared for",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "How would you describe a bungalow?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a bungalow has more than one floor",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a bungalow has only one floor",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a bungalow is part of a bigger building",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a bungalow might have a garden",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Although our homes might look different, they all have things that make them feel {{}}.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "special"
+     },
+     {
+      "type": "text",
+      "content": "important"
+     }
+    ]
+   },
+   {
+    "question": "What is a caravan?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "a home that floats on the water",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "a home on wheels that can be moved from place to place",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "a home that usually has more than one floor with stairs to go up and down",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Is it true that you can only have one home?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Yes, everyone lives in a house or flat.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Yes, you can only live with your family in one place.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "No, some children spend time in two different homes.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Yes, you only get one special home.",
+      "distractor": true
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the word to the definition.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "carer"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone who helps people who can't fully take care of themselves"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "support"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "to provide help and encouragement to others"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "trusted adult"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "someone we know offline who makes us feel safe and can help us"
+      }
+     }
+    ]
+   },
+   {
+    "question": "How should our family and carers make us feel?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "worried",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "scared",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "safe",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "supported",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which statements are true?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Being safe means being happy all the time.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Being safe means being protected from harm and danger.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "To keep us safe, our trusted adults might say 'no' to us.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "It's not ok for our trusted adults to say 'no' to us.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "What should we do if we feel unsafe or uncomfortable around our family or carers?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "tell a trusted adult at school",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "tell another trusted adult if the first one doesn't listen or help",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "tell our younger siblings",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "keep our feelings to ourselves",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which examples show family and carers giving someone support?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "they listen to us and ask us about our day",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they ignore us and tell us to go away",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "they take care of us if we have hurt ourselves",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "they don't help us if we find something tricky",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Our trusted adults teach us different {{}} to help us keep safe.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "rules"
+     },
+     {
+      "type": "text",
+      "content": "rule"
+     },
+     {
+      "type": "text",
+      "content": "ways"
+     },
+     {
+      "type": "text",
+      "content": "things"
+     }
+    ]
+   }
+  ]
+ }
+}

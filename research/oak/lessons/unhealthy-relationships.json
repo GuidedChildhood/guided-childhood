@@ -1,0 +1,103 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks4",
+ "unit": "healthy-intimate-relationships-what-influences-risky-sexual-behaviour",
+ "unitTitle": "Healthy intimate relationships: What influences risky sexual behaviour?",
+ "slug": "unhealthy-relationships",
+ "title": "Unhealthy relationships",
+ "summary": {
+  "lessonTitle": "Unhealthy relationships",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/unhealthy-relationships",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/unhealthy-relationships",
+  "units": [
+   {
+    "unitSlug": "healthy-intimate-relationships-what-influences-risky-sexual-behaviour",
+    "unitTitle": "Healthy intimate relationships: What influences risky sexual behaviour?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks4",
+  "keyStageTitle": "Key Stage 4",
+  "lessonKeywords": [
+   {
+    "keyword": "respect",
+    "description": "being considerate of others and the world around you; treating people fairly and how you would like to be treated"
+   },
+   {
+    "keyword": "boundary",
+    "description": "an imaginary line separating what we will and won't allow"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Unhealthy relationships often leave people feeling anxious, unsafe or emotionally drained."
+   },
+   {
+    "keyLearningPoint": "Blame-shifting and refusal to take responsibility are common warning signs of unhealthy relationships."
+   },
+   {
+    "keyLearningPoint": "A lack of respect for boundaries or opinions can signal controlling behaviour."
+   },
+   {
+    "keyLearningPoint": "Unhealthy relationships can damage self-esteem and isolate someone from others."
+   },
+   {
+    "keyLearningPoint": "Feeling unable to express yourself or connect with others may be a sign something is wrong."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Relationships are healthy as long as no one is physically hurting another person.",
+    "response": "Relationships can be unhealthy without physical harm: emotional and psychological harm can be very damaging."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe possible indicators of unhealthy relationships and explain how this can affect wellbeing.",
+  "teacherTips": [
+   {
+    "teacherTip": "Speak to your RSHE lead or DSL before teaching this lesson. You should also be aware of the procedures for reporting disclosures in your setting."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "Grooming, exploitation, coercion, harassment, rape."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of peer pressure or bullying",
+    "contentGuidanceDescription": "Depiction or discussion of distress or humiliation e.g. bullying."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of violence or suffering",
+    "contentGuidanceDescription": "Depiction or discussion of violence or fighting, including threats of violence or the aftermath of violence."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "Depiction or discussion of sexual or domestic abuse or violence, including  threats of or the aftermath of."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual violence",
+    "contentGuidanceDescription": "References to forced marriage, violence against women and girls."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

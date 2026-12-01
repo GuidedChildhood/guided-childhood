@@ -1,0 +1,71 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "our-changing-bodies-what-changes-occur-as-you-age",
+ "unitTitle": "Our changing bodies: When might I need to seek support?",
+ "slug": "changes-in-puberty-and-when-to-seek-help",
+ "title": "Changes in puberty and when to seek help",
+ "summary": {
+  "lessonTitle": "Changes in puberty and when to seek help",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/changes-in-puberty-and-when-to-seek-help",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/changes-in-puberty-and-when-to-seek-help",
+  "units": [
+   {
+    "unitSlug": "our-changing-bodies-what-changes-occur-as-you-age",
+    "unitTitle": "Our changing bodies: When might I need to seek support?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "puberty",
+    "description": "the process of changing from a child's body to an adult's; it usually starts between the ages of 8-14"
+   },
+   {
+    "keyword": "acne",
+    "description": "when your skin gets spots or pimples because of blocked pores, often during puberty"
+   },
+   {
+    "keyword": "body odour",
+    "description": "a smell that is caused by bacteria on the skin breaking down proteins in sweat; it can become more noticeable in puberty as sweat glands become more active"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Puberty can start at any time from age eight and usually ends in the late teens."
+   },
+   {
+    "keyLearningPoint": "There is a wide range of 'normal' changes that happen to bodies and emotions during puberty."
+   },
+   {
+    "keyLearningPoint": "If struggling with puberty changes, it is important to seek support from trusted adults or medical professionals."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Our changing bodies must match up to the bodies we see in the media to be considered ‘normal’.",
+    "response": "There is a wide range of ‘normal’ changes that take place during puberty. If a person is worried about anything relating to their body at this time, they can talk to a doctor or trusted adult."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe the different changes experienced during puberty and explain when it is best to seek help and support.",
+  "teacherTips": [
+   {
+    "teacherTip": "Speak to your school’s science department to see what pupils have already learned about puberty and the terms that they understand so you can make links to this in your teaching."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Nudity and sex",
+    "supervisionlevel_id": 3,
+    "contentGuidanceLabel": "Depiction or discussion of sexual content",
+    "contentGuidanceDescription": "Depiction or discussion of sex or sexual body parts, including sex education."
+   }
+  ],
+  "supervisionLevel": "Adult supervision required",
+  "downloadsAvailable": false
+ },
+ "quiz": null
+}

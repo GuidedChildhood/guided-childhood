@@ -1,0 +1,393 @@
+{
+ "subject": "rshe-pshe",
+ "keyStage": "ks3",
+ "unit": "communities-how-do-we-respect-people-of-different-faiths",
+ "unitTitle": "Communities: How do we respect people of different faiths?",
+ "slug": "making-the-world-a-more-inclusive-place",
+ "title": "Making the world a more inclusive place",
+ "summary": {
+  "lessonTitle": "Making the world a more inclusive place",
+  "canonicalUrl": "https://www.thenational.academy/teachers/lessons/making-the-world-a-more-inclusive-place",
+  "oakUrl": "https://www.thenational.academy/teachers/lessons/making-the-world-a-more-inclusive-place",
+  "units": [
+   {
+    "unitSlug": "communities-how-do-we-respect-people-of-different-faiths",
+    "unitTitle": "Communities: How do we respect people of different faiths?"
+   }
+  ],
+  "subjectSlug": "rshe-pshe",
+  "subjectTitle": "RSHE (PSHE)",
+  "keyStageSlug": "ks3",
+  "keyStageTitle": "Key Stage 3",
+  "lessonKeywords": [
+   {
+    "keyword": "opportunity",
+    "description": "a time or situation that makes it possible to do something"
+   },
+   {
+    "keyword": "inclusion",
+    "description": "actively making sure everyone belongs, can participate fully and is treated fairly, no matter their differences or backgrounds"
+   },
+   {
+    "keyword": "British values",
+    "description": "ideas about what’s important in Britain that should guide how people behave, like democracy, fairness and respecting different beliefs"
+   }
+  ],
+  "keyLearningPoints": [
+   {
+    "keyLearningPoint": "Every individual is unique, and these differences contribute to a richer, more vibrant community."
+   },
+   {
+    "keyLearningPoint": "Everyone should feel respected, valued and have the same opportunities as others, regardless of their background."
+   },
+   {
+    "keyLearningPoint": "Exclusion can have a negative impact on a person, for instance, poor mental health."
+   },
+   {
+    "keyLearningPoint": "The British values help to promote a more inclusive society."
+   }
+  ],
+  "misconceptionsAndCommonMistakes": [
+   {
+    "misconception": "Inclusion means everyone is treated exactly the same.",
+    "response": "True inclusion means giving everyone equal opportunities. Sometimes this means treating people differently to meet their individual needs."
+   }
+  ],
+  "pupilLessonOutcome": "I can describe what inclusion looks like and explain how we can make the world a more inclusive place.",
+  "teacherTips": [
+   {
+    "teacherTip": "Make sure you are familiar with your setting's safeguarding and disclosure procedures before teaching this lesson."
+   }
+  ],
+  "contentGuidance": [
+   {
+    "contentGuidanceArea": "Language and discrimination",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of discriminatory behaviour",
+    "contentGuidanceDescription": "Discriminatory behaviour or images, whether on the grounds of race, gender, disability, religion or belief or sexual orientation, or otherwise."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Subjects which particular individuals may be sensitive to, eg, adoption, migration, bereavement or death, divorce, poverty, deprivation."
+   },
+   {
+    "contentGuidanceArea": "Upsetting, disturbing and sensitive",
+    "supervisionlevel_id": 2,
+    "contentGuidanceLabel": "Depiction or discussion of sensitive content",
+    "contentGuidanceDescription": "Physical illness or injury, medical procedures, blood."
+   }
+  ],
+  "supervisionLevel": "Adult supervision recommended",
+  "downloadsAvailable": true
+ },
+ "quiz": {
+  "starterQuiz": [
+   {
+    "question": "Match the words to their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "prejudice"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "judging someone unfairly without knowing them, based on stereotypes"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "discrimination"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "treating people unfairly because of their characteristics"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "social inequalities"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "when access to resources is unequally distributed"
+      }
+     }
+    ]
+   },
+   {
+    "question": "How many protected characteristics are there in the Equality Act 2010?",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Nine"
+     },
+     {
+      "type": "text",
+      "content": "9"
+     }
+    ]
+   },
+   {
+    "question": "Which of these is an example of treating someone differently based on their background?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "giving everyone the same homework",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "not inviting someone to a party because of their religion",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "asking someone their favourite colour",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "sharing lunch with a friend",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Why is it important that everyone feels respected and valued in a community?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "so that one group of people has more power than others",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to make sure everyone thinks the same way",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "to help people feel they belong and can reach their potential",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "so that people don't have to talk to each other",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Which statement about differences in communities is most accurate?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "Differences between people make communities more interesting.",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "Differences between people usually cause problems.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Everyone in a community should be exactly the same.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Only some people's differences should be celebrated.",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "Prejudice involves preconceived opinions, and is {{ }} based on reason or experience.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "not"
+     }
+    ]
+   }
+  ],
+  "exitQuiz": [
+   {
+    "question": "Match the words to their correct definitions.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "opportunity"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "a time or situation that makes something possible"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "inclusion"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "making sure everyone belongs and is treated fairly"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "British values"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "ideas about what's important that guide behaviour"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Which British value promotes inclusion by giving everyone a voice so that different people's needs are considered?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "democracy",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "rule of law",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "individual liberty",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "mutual respect and tolerance",
+      "distractor": true
+     }
+    ]
+   },
+   {
+    "question": "A cinema offers subtitled screenings for deaf audiences and audio-described screenings for blind audiences. Is this fair?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "No, because everyone should watch films in exactly the same way.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "No, because only some people get special screenings.",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "Yes, because it gives equal opportunities by meeting different needs.",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Which of these are negative impacts that social exclusion can have on a person?",
+    "questionType": "multiple-choice",
+    "answers": [
+     {
+      "type": "text",
+      "content": "increased sense of belonging",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "improved physical health",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "poor mental health, such as low self-esteem",
+      "distractor": false
+     },
+     {
+      "type": "text",
+      "content": "more employment opportunities",
+      "distractor": true
+     },
+     {
+      "type": "text",
+      "content": "reduced life expectancy",
+      "distractor": false
+     }
+    ]
+   },
+   {
+    "question": "Match each British value with how it promotes inclusion.",
+    "questionType": "match",
+    "answers": [
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "rule of law"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "protects everyone's rights equally"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "mutual respect and tolerance"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "reduces discrimination through understanding"
+      }
+     },
+     {
+      "matchOption": {
+       "type": "text",
+       "content": "individual liberty"
+      },
+      "correctChoice": {
+       "type": "text",
+       "content": "allows freedom to be yourself"
+      }
+     }
+    ]
+   },
+   {
+    "question": "Every individual is {{ }}, and these differences contribute to a richer, more vibrant community.",
+    "questionType": "short-answer",
+    "answers": [
+     {
+      "type": "text",
+      "content": "unique"
+     },
+     {
+      "type": "text",
+      "content": "special"
+     }
+    ]
+   }
+  ]
+ }
+}
