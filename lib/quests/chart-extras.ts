@@ -12,14 +12,27 @@ import type { JobBand } from '@/lib/quests/job-time'
 // "Have the basic common jobs added as default." Offered in one tap on an
 // empty chart rather than added silently, because the after school ones hold
 // the screen timer and a parent should choose that, not discover it.
-export type StarterJob = { title: string; emoji: string; band: JobBand; blocks_screens: boolean; schedule: 'weekdays' | 'daily' }
+export type StarterJob = { title: string; emoji: string; band?: JobBand; blocks_screens: boolean; schedule: 'weekdays' | 'daily' | 'weekend'; schedule_days?: number[] }
 
 export const STARTER_JOBS: StarterJob[] = [
   { title: 'Shoes, coat and bag away', emoji: '👟', band: 'after_school', blocks_screens: true, schedule: 'weekdays' },
   { title: 'Reading record', emoji: '📖', band: 'after_school', blocks_screens: true, schedule: 'weekdays' },
   { title: 'Check homework', emoji: '✅', band: 'after_school', blocks_screens: true, schedule: 'weekdays' },
   { title: 'Bedroom tidy', emoji: '🛏️', band: 'evening', blocks_screens: false, schedule: 'daily' },
-  { title: 'Teeth brushed, no reminders', emoji: '🦷', band: 'evening', blocks_screens: false, schedule: 'daily' },
+  // Justin, 1 December 2026: teeth are twice a day for every child, and laying
+  // and clearing the table belong to every child from four up, which is every
+  // child here. So the starter set carries them rather than leaving a parent
+  // to think of them.
+  { title: 'Brush teeth, morning', emoji: '🦷', band: 'morning', blocks_screens: false, schedule: 'daily' },
+  { title: 'Lay the table', emoji: '🍽️', band: 'evening', blocks_screens: false, schedule: 'daily' },
+  { title: 'Help clear the table after dinner', emoji: '🧽', band: 'evening', blocks_screens: false, schedule: 'daily' },
+  { title: 'Dirty clothes in the wash basket', emoji: '🧺', band: 'evening', blocks_screens: false, schedule: 'daily' },
+  // The night before a school day: Sunday to Thursday.
+  { title: 'Uniform ready for tomorrow', emoji: '👕', band: 'evening', blocks_screens: false, schedule: 'daily', schedule_days: [0, 1, 2, 3, 4] },
+  { title: 'Brush teeth, night', emoji: '🦷', band: 'evening', blocks_screens: false, schedule: 'daily' },
+  // The weekend pair: out of the house, and play that is not a screen.
+  { title: 'An hour outside', emoji: '🌳', blocks_screens: false, schedule: 'weekend' },
+  { title: 'Play time, no screens', emoji: '🧩', blocks_screens: false, schedule: 'weekend' },
 ]
 
 // ── The month's decoration ───────────────────────────────────────────────

@@ -15,6 +15,7 @@ import { scheduleLabel } from '@/lib/quests/due'
 import { getChildStarRate } from '@/lib/quests/time-tiers'
 import { isPrintableAskTitle } from '@/lib/quests/printable-ask'
 import { seedChildBaseline } from '@/lib/concerns/baseline'
+import { seedStarterJobs } from '@/lib/quests/starter-seed'
 
 // The parent's quest manager API. GET returns everything the manager and
 // the board need in one call: children, their quests, today's ticks, the
@@ -85,6 +86,10 @@ export async function GET() {
   const ticks = [...ticksById.values()]
 
   const children = childrenRes.data ?? []
+  // A child with no job of their own, ever, starts with the common ones
+  // (lib/quests/starter-seed.ts). Never fatal: the page loads either way.
+  const seeded = await seedStarterJobs(supabase, user.id, children.map(c => c.id as string), questsRes.data ?? []).catch(() => [])
+  if (seeded.length > 0) questsRes.data = [...(questsRes.data ?? []), ...seeded]
   // Each child's own age band, so the weekly ceiling on the board matches
   // the one the spend route enforces at the till.
   const banks = await getStarBanks(supabase, user.id, children.map(c => c.id), Object.fromEntries(children.map(c => [c.id as string, (c.age_band as string | null) ?? null])))
