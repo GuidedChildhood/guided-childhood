@@ -185,6 +185,9 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
   const name = child?.name && child.name !== 'Your child' ? child.name : 'your child'
   const list = useMemo(() => (active ? listFor(quests, active) : []), [quests, active])
   const sections = useMemo(() => (active ? chartSectionsFor(quests, active) : []), [quests, active])
+  // The photo reads every row on the chart, so a family with only Other jobs
+  // gets the photo card too (the QR on their sheet used to land on nothing).
+  const hasRows = sections.some(sec => sec.rows.length > 0)
   const extras: Record<string, BoardRowExtra> = Object.fromEntries(quests.map(q => [q.id, { schedule: q.schedule, scheduleDays: q.schedule_days, blocksScreens: q.blocks_screens }]))
   const today = todayKey()
   const tickFor = (questId: string) => ticks.find(t => t.quest_id === questId && t.tick_date === today && (t.child_id === active || t.child_id === null))
@@ -442,7 +445,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
                     : `${gatedDone} of ${gated.length} done today`}
             </p>
             {!weekend && gated.length > 0 && !allDone && (
-              <p style={{ ...BODY, fontSize: 'var(--text-sm)', marginTop: 2 }}>The screen timer waits until each one is ticked and you have said yes.</p>
+              <p style={{ ...BODY, fontSize: 'var(--text-sm)', marginTop: 2 }}>Tick each one and say yes, then screens are good to go.</p>
             )}
           </div>
         </div>
@@ -460,7 +463,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
       )}
 
       {/* Sunday is when the paper week comes back into the app. */}
-      {sunday && list.length > 0 && (
+      {sunday && hasRows && (
         <a href="#photo" style={{ ...GROUP, display: 'flex', alignItems: 'center', gap: 14, padding: '14px 16px', marginTop: 12, background: 'var(--butter)', textDecoration: 'none', color: 'var(--ink)' }}>
           <span aria-hidden style={{ width: 48, height: 48, borderRadius: 'var(--radius-tile)', background: 'var(--white)', border: 'var(--edge)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
             <HappyIcon name="camera" size={32} />
@@ -648,7 +651,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
         )}
       </div>
 
-      {active && list.length > 0 && <ChartPhoto key={active} childId={active} name={name} onSaved={load} />}
+      {active && hasRows && <ChartPhoto key={active} childId={active} name={name} onSaved={load} />}
     </div>
   )
 }

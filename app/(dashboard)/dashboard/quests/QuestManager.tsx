@@ -974,8 +974,9 @@ export default function QuestManager() {
             <SettingsList
               groups={[
                 { title: 'Jobs', rows: [
-                  { icon: 'jobs', label: 'Jobs', sub: `${childQuests.length} job${childQuests.length === 1 ? '' : 's'} · add, agree and send`, href: `/dashboard/quests/manage?child=${activeChild ?? ''}` },
-                  { icon: 'lock', label: 'After school list', sub: 'Homework and home jobs before screens, and the fridge sheet', href: `/dashboard/quests/after-school?child=${activeChild ?? ''}` },
+                  // One row, one page (1 December 2026): Jobs and After school
+                  // list both opened Jobs and star chart since PR 1795.
+                  { icon: 'jobs', label: 'Jobs and star chart', sub: `${childQuests.length} job${childQuests.length === 1 ? '' : 's'} · add, tick, agree and print`, href: `/dashboard/quests/after-school?child=${activeChild ?? ''}` },
                   { icon: 'calendar', label: 'Routines', sub: 'School mornings, bedtime, the weekend', href: '/dashboard/quests/routines' },
                   { icon: 'ask', label: 'Do this first and messages', sub: `Put a job at the top, or buzz ${child.name}'s phone`, onClick: () => setTab('messages') },
                 ] },
