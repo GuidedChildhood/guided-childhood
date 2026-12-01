@@ -500,14 +500,13 @@
       "id": "ux-walkthrough-report-in-repo",
       "title": "Once the repository is on the walkthrough routine's authorised list, make the Wednesday run push walkthroughs/<date>.md itself, walking the phone ask, the switch off fight and the bedtime loops with a seeded family at 390 and 1280, with screenshots.",
       "owner": "claude",
-      "size": "small",
+      "size": "medium",
       "priority": 2,
       "lenses": [
         "ux-expert",
-        "ai-tools-watch",
         "business-running"
       ],
-      "proof": "plans/review-board/walkthroughs (newest 2026-11-12)",
+      "proof": "newest file is plans/review-board/walkthroughs/2026-11-12.md; blocked by routine-repo-in-authorised-list",
       "due": "2026-10-20",
       "status": "open",
       "created": "2026-10-13",
@@ -640,12 +639,12 @@
       ],
       "proof": "branch claude/board-routine-saves-its-run unmerged; plans/review-board/runs (no file after 14 November on origin/main)",
       "due": "2026-11-19",
-      "status": "open",
+      "status": "done",
       "created": "2026-11-12",
-      "asked": null,
+      "asked": "2026-12-01",
       "snooze_until": null,
-      "closed": null,
-      "note": ""
+      "closed": "2026-12-01",
+      "note": "merge 7a97875e: Merge pull request #1775 from GuidedChildhood/claude/board-routine-saves-its-run Review board routine saves its run: com"
     },
     {
       "id": "campaign-pieces-end-at-stage-check",
@@ -714,23 +713,23 @@
       ],
       "proof": "b5b3ca7c and 1034d64b built six tasks that tasks.json still listed as open and late",
       "due": "2026-11-19",
-      "status": "open",
+      "status": "done",
       "created": "2026-11-12",
       "asked": null,
       "snooze_until": null,
-      "closed": null,
-      "note": ""
+      "closed": "2026-12-01",
+      "note": "PR 1780 (merge 4f1684852 on origin/main): close-merged in scripts/review-board.mjs line 1036 marks a task done when a merge names its id, and on 1 December it closed board-routine-saves-its-run with PR 1775 as proof (plans/review-board/answers/2026-12-01-board-routine-saves-its-run-done.json)"
     },
     {
       "id": "story-open-work-true-in-november",
-      "title": "Rewrite THE STORY section 12 against main today. Move what is built into the built list. List what is really open: finished days, a paying family, the board and walkthrough routines saving their runs, the unmerged branches, and indexing and links for search.",
+      "title": "Rewrite THE STORY section 12 against main today. Move what is built into the built list. Take out the tasks Justin has dropped. List what is really open: finished days, the board and walkthrough routines saving their runs, the unmerged branches, and indexing and links for search.",
       "owner": "claude",
       "size": "small",
       "priority": 2,
       "lenses": [
         "business-running"
       ],
-      "proof": "THE-STORY.md section 12 (checked 16 October 2026)",
+      "proof": "THE-STORY.md line 343: section 12 still says 'Checked against the code on main, 16 October 2026' and lists closed and dropped items as open",
       "due": "2026-11-19",
       "status": "open",
       "created": "2026-11-12",
@@ -741,14 +740,14 @@
     },
     {
       "id": "home-page-in-parents-words",
-      "title": "Rewrite the home FAQ answer to 'What is Guided Childhood and how does it work?' as what the parent gets, in her own words, leading with her child's age rather than Stage 2 or Stage 3. Move the feature list to one short closing line, and keep the FAQPage data in step.",
+      "title": "Rewrite the home FAQ answer to 'What is Guided Childhood and how does it work?' as what the parent gets, in her own words, leading with her child's age rather than Stage 2 or Stage 3. Move the feature list to one short closing line, and keep the FAQPage data in step. Same file as home-faq-why-not-a-chatbot, so build both in one pull request.",
       "owner": "claude",
       "size": "small",
       "priority": 2,
       "lenses": [
         "right-audience"
       ],
-      "proof": "app/page.tsx (FAQS entry and TRUST section)",
+      "proof": "app/page.tsx line 148 (FAQS first entry is still the feature inventory)",
       "due": "2026-11-19",
       "status": "open",
       "created": "2026-11-12",
@@ -764,10 +763,11 @@
       "size": "small",
       "priority": 2,
       "lenses": [
+        "solves-problem",
         "value-above-ai",
-        "solves-problem"
+        "keeps-coming-back"
       ],
-      "proof": "app/api/cron/weekly-review/route.ts; lib/email/templates.ts",
+      "proof": "lib/email/templates.ts line 788; app/api/cron/weekly-review/route.ts line 145 builds movement only for worries with two or more points",
       "due": "2026-11-26",
       "status": "open",
       "created": "2026-11-12",
@@ -862,7 +862,7 @@
         "value-above-ai",
         "business-running"
       ],
-      "proof": "plans/review-board/product-pulse.sql; lib/home/habit-metrics.ts versus lib/pathway/streak.ts",
+      "proof": "plans/review-board/product-pulse.sql; lib/home/habit-metrics.ts versus lib/pathway/streak.ts; real behaviour unknown again on 1 December",
       "due": "2026-11-28",
       "status": "open",
       "created": "2026-11-14",
@@ -1006,14 +1006,14 @@
     },
     {
       "id": "one-word-for-pathway",
-      "title": "Apply the 15 October decision: Passport only in page copy, move the page to /dashboard/passport with redirects from /dashboard/pathway and /dashboard/road, and add a CI guard against pathway as a page name.",
+      "title": "Apply the 15 October decision: Passport only in page copy, move the real page to /dashboard/passport with redirects from /dashboard/pathway and /dashboard/road, update the internal links, and add a CI guard against pathway as a page name.",
       "owner": "claude",
       "size": "medium",
       "priority": 3,
       "lenses": [
         "simplicity-flow"
       ],
-      "proof": "app/(dashboard)/dashboard/pathway/page.tsx",
+      "proof": "app/(dashboard)/dashboard/pathway/page.tsx is the real page and app/(dashboard)/dashboard/passport/page.tsx only redirects to it; 91 internal links still say /dashboard/pathway; no word guard in .github/workflows/wiring.yml",
       "due": "2026-11-28",
       "status": "open",
       "created": "2026-11-14",
@@ -1047,9 +1047,10 @@
       "size": "small",
       "priority": 3,
       "lenses": [
-        "ux-expert"
+        "ux-expert",
+        "simplicity-flow"
       ],
-      "proof": "app/(marketing)/starter-pack/ResultScreen.tsx",
+      "proof": "plans/review-board/walkthroughs/2026-11-12.md does not cover the result page",
       "due": "2026-11-21",
       "status": "open",
       "created": "2026-11-14",
@@ -1062,12 +1063,12 @@
       "id": "child-win-on-finish-and-weekly",
       "title": "Show the child's side of the pull on the parent's finish screen and in the weekly review email: this week's Planet Friends progress and the five a day count.",
       "owner": "claude",
-      "size": "medium",
+      "size": "small",
       "priority": 3,
       "lenses": [
         "keeps-coming-back"
       ],
-      "proof": "lib/email/templates.ts; app/(dashboard)/dashboard/page.tsx",
+      "proof": "lib/email/templates.ts (weeklyReviewEmail has no child progress)",
       "due": "2026-11-21",
       "status": "open",
       "created": "2026-11-14",
@@ -1078,14 +1079,14 @@
     },
     {
       "id": "competitor-log-tap-ginko",
-      "title": "Correct TAP to its real price, point the agreed deal citation at components/starter/WhatYouGet.tsx, log Ginko against DiGi and the tested words, and add one dated entry from a primary source sweep of the AI parenting assistant field.",
+      "title": "Correct TAP to its real price tiers, point the agreed deal citation at components/starter/WhatYouGet.tsx, log Ginko against DiGi and the tested words, and add one dated entry from a primary source sweep of the AI parenting assistant field.",
       "owner": "claude",
       "size": "small",
       "priority": 3,
       "lenses": [
         "competitor-watch"
       ],
-      "proof": "briefings/notes/competitor-sightings.md",
+      "proof": "briefings/notes/competitor-sightings.md (TAP entry still says 'From $9.99 a month'; no Ginko entry); App Store listing read 1 December 2026",
       "due": "2026-11-21",
       "status": "open",
       "created": "2026-11-14",
@@ -1107,10 +1108,10 @@
       "due": "2026-12-02",
       "status": "open",
       "created": "2026-11-14",
-      "asked": null,
+      "asked": "2026-12-01",
       "snooze_until": null,
       "closed": null,
-      "note": ""
+      "note": "Asked Claude to do it on 1 December. The Meta Ad Library returned 403 from the cloud session, so it still needs a signed in browser."
     },
     {
       "id": "fable-5-2-compare",
@@ -1368,7 +1369,7 @@
       "lenses": [
         "search"
       ],
-      "proof": "SEO-SETUP-GUIDE.md idea 1",
+      "proof": "SEO-SETUP-GUIDE.md; waits on indexed-count-in-answers",
       "due": "2026-12-07",
       "status": "open",
       "created": "2026-11-23",
@@ -1386,7 +1387,7 @@
       "lenses": [
         "search"
       ],
-      "proof": "SEO-SETUP-GUIDE.md idea 2; branch claude/age-question-pages",
+      "proof": "SEO-SETUP-GUIDE.md; decision 28 November on age pages",
       "due": "2026-12-14",
       "status": "open",
       "created": "2026-11-23",
@@ -1408,16 +1409,16 @@
       ],
       "proof": "Push refused twice on 30 November 2026: repository not in the session's authorised set; plans/review-board/runs has nothing on main after 2026-11-14.md",
       "due": "2026-12-07",
-      "status": "open",
+      "status": "done",
       "created": "2026-11-30",
-      "asked": null,
+      "asked": "2026-12-01",
       "snooze_until": null,
-      "closed": null,
+      "closed": "2026-12-01",
       "note": ""
     },
     {
       "id": "open-branches-triaged",
-      "title": "List every claude branch with commits main lacks and mark each one merged in substance, stale or live. Delete the stale ones. Open pull requests for the live ones, starting with upgrade-what-ai-cannot and founder-rate-second-chance. Put the list in one file Justin can read in two minutes.",
+      "title": "List every claude branch with commits main lacks and mark each one merged in substance, stale or live. Delete the stale ones. Open pull requests for the live ones, starting with upgrade-what-ai-cannot and founder-rate-second-chance. Put the list in one file Justin can read in two minutes, and note which branches collided on migration numbers 411 to 420.",
       "owner": "claude",
       "size": "medium",
       "priority": 2,
@@ -1425,7 +1426,7 @@
         "business-running",
         "will-pay"
       ],
-      "proof": "about 30 claude branches ahead of main; plans/2026-11-28-founder-second-chance.md",
+      "proof": "about 58 origin/claude branches from the last seven days hold commits main lacks; founder-rate-second-chance is ahead of main; several migration renumber branches",
       "due": "2026-12-14",
       "status": "open",
       "created": "2026-11-30",
@@ -1443,30 +1444,30 @@
       "lenses": [
         "will-pay"
       ],
-      "proof": "plans/2026-09-30-control-room.md ('No paying sign ups yet'); no reason in plans/decisions.md",
+      "proof": "plans/2026-09-30-control-room.md line 25 still says only 'No paying sign ups yet'",
       "due": "2026-12-07",
       "status": "open",
       "created": "2026-11-30",
-      "asked": null,
-      "snooze_until": null,
+      "asked": "2026-12-01",
+      "snooze_until": "2026-12-08",
       "closed": null,
       "note": ""
     },
     {
       "id": "round-3-numbers-in-results-log",
-      "title": "Read the round 3 Left out ads into the results log: reach, page loads, stage checks begun, cost per card and checks per 100 landing page views. If they never ran, say so and give a start date.",
+      "title": "Say whether round 3 of the Left out ads runs this month. If it does, give the date you switch on the ad sets in Ads Manager, and afterwards read reach, page loads, stage checks begun and cost per card into the results log. If it does not, say so in one line.",
       "owner": "justin",
       "size": "small",
       "priority": 2,
       "lenses": [
         "marketing"
       ],
-      "proof": "content/ads/results-log.md (round 3 rows blank; loaded paused 23 November)",
+      "proof": "content/ads/results-log.md (round 3 rows empty); origin/claude/ad-loop-2026-12-01 says the ad sets are past their end date",
       "due": "2026-12-07",
       "status": "open",
       "created": "2026-11-30",
-      "asked": null,
-      "snooze_until": null,
+      "asked": "2026-12-01",
+      "snooze_until": "2026-12-08",
       "closed": null,
       "note": ""
     },
@@ -1479,12 +1480,12 @@
       "lenses": [
         "search"
       ],
-      "proof": "plans/review-board/answers/2026-11-23-search-console-request-indexing-for-the-done.json (no count)",
+      "proof": "no indexed or Bing figure in plans/review-board/answers/",
       "due": "2026-12-07",
       "status": "open",
       "created": "2026-11-30",
-      "asked": null,
-      "snooze_until": null,
+      "asked": "2026-12-01",
+      "snooze_until": "2026-12-08",
       "closed": null,
       "note": ""
     },
@@ -1492,12 +1493,12 @@
       "id": "link-listings-drafted",
       "title": "Draft the first three outreach emails from content/seo/link-targets.md and the Crunchbase, Product Hunt and AlternativeTo listings, ready for Justin to send or submit in one sitting.",
       "owner": "claude",
-      "size": "small",
+      "size": "medium",
       "priority": 3,
       "lenses": [
         "search"
       ],
-      "proof": "content/seo/link-targets.md; content/seo/ai-visibility/2026-11-28.md (cited 0 of 30)",
+      "proof": "content/seo/link-targets.md; content/seo/ai-visibility/2026-11-28.md (cited 0 of 30, named 0 of 30)",
       "due": "2026-12-07",
       "status": "open",
       "created": "2026-11-30",
@@ -1526,14 +1527,14 @@
     },
     {
       "id": "hex-baseline-locked-and-white",
-      "title": "Lock in the 73 removed colours with hex-guard --update, then replace literal #fff and #ffffff with var(--white), starting with the admin pages and DailyDeckViewer.tsx.",
+      "title": "Lock in the 74 removed colours with hex-guard --update, then replace literal #fff and #ffffff with var(--white), starting with the admin pages and DailyDeckViewer.tsx.",
       "owner": "claude",
       "size": "medium",
       "priority": 3,
       "lenses": [
         "ux-expert"
       ],
-      "proof": "scripts/hex-baseline.json (2,964 recorded against 2,891 today)",
+      "proof": "scripts/hex-baseline.json (guard reports 74 fewer than the baseline); app/(dashboard)/dashboard/daily/DailyDeckViewer.tsx",
       "due": "2026-12-14",
       "status": "open",
       "created": "2026-11-30",
@@ -1550,12 +1551,160 @@
       "priority": 3,
       "lenses": [
         "solves-problem",
-        "ux-expert"
+        "value-above-ai"
       ],
-      "proof": "app/dev/weekly-review-email/page.tsx; app/dev/what-is-working/page.tsx (previews only)",
+      "proof": "no end to end test of the loop in the repo",
       "due": "2026-12-14",
       "status": "open",
       "created": "2026-11-30",
+      "asked": null,
+      "snooze_until": null,
+      "closed": null,
+      "note": ""
+    },
+    {
+      "id": "home-faq-why-not-a-chatbot",
+      "title": "Put what a free chatbot cannot do back in front of a parent before sign up, without a seventh home section: add the question 'Why pay when I can ask a chatbot for free?' to the home page FAQ and its FAQPage data using the lines in CHATBOT_CANNOT, and add one sentence to the DiGi remembers band saying a chatbot starts from zero each night. Name no model.",
+      "owner": "claude",
+      "size": "small",
+      "priority": 1,
+      "lenses": [
+        "value-above-ai",
+        "will-pay",
+        "right-audience"
+      ],
+      "proof": "app/page.tsx has no chatbot line outside the AI literacy FAQ since PR 1719 (commit 5bf6880b9, 25 November); components/upgrade/WhatAChatbotCannot.tsx section variant unused; skeptic lowered value above AI from 9 to 8",
+      "due": "2026-12-08",
+      "status": "open",
+      "created": "2026-12-01",
+      "asked": null,
+      "snooze_until": null,
+      "closed": null,
+      "note": ""
+    },
+    {
+      "id": "board-takes-one-answer-per-task",
+      "title": "Make the board hold one answer per task. Read the answers from every review board answers branch, let the newest answer by time win, treat a drop as final, and stop the session alert asking about any dropped task. Then merge the answers branches and the 30 November run into main in one pull request so main holds the true list.",
+      "owner": "claude",
+      "size": "medium",
+      "priority": 2,
+      "lenses": [
+        "business-running"
+      ],
+      "proof": "origin/claude/review-board-answers, answers-1118, answers-1130, answers-1201, answers-2026-11-30 and review-board-2026-11-30 are all unmerged; watch-one-family-day-one and send-the-school-parent-pack-schools were answered done, not yet, dropped and snoozed within a day; the alert asked about confirm-ico-fee-paid and decide-vercel-project on 29 November, 30 November and 1 December after they were dropped",
+      "due": "2026-12-15",
+      "status": "open",
+      "created": "2026-12-01",
+      "asked": null,
+      "snooze_until": null,
+      "closed": null,
+      "note": ""
+    },
+    {
+      "id": "app-safety-reviewer-on-page",
+      "title": "Build what Justin has marked done into the app safety pages. Once he gives the reviewer's name, show a byline and review date on each page and add reviewedBy to the Article data, then go through plans/2026-11-22-app-safety-review-list.md and remove each TODO-JP-REVIEW marker he confirmed, so the confirmed points show as fact.",
+      "owner": "claude",
+      "size": "medium",
+      "priority": 2,
+      "lenses": [
+        "search"
+      ],
+      "proof": "lib/app-safety/apps.ts still holds 112 TODO-JP-REVIEW points; components/app-safety/AppSafetyPage.tsx line 67 names only the Organization as author; find-one-named-reviewer-for-the and confirm-the-61-unconfirmed-app-facts were both closed on 23 November with no name or file on main",
+      "due": "2026-12-15",
+      "status": "open",
+      "created": "2026-12-01",
+      "asked": null,
+      "snooze_until": null,
+      "closed": null,
+      "note": ""
+    },
+    {
+      "id": "round-3-never-ran-in-results-log",
+      "title": "Merge the 1 December ad loop note into content/ads/results-log.md: one dated line under What we learned saying round 3 was loaded paused on 23 November, never switched on, and passed its end date with nothing reached, and fill the empty round 3 rows with the same fact.",
+      "owner": "claude",
+      "size": "small",
+      "priority": 2,
+      "lenses": [
+        "marketing"
+      ],
+      "proof": "content/ads/results-log.md on main has empty round 3 cells; origin/claude/ad-loop-2026-12-01 commit 56cf7b77b says round 3 never switched on",
+      "due": "2026-12-08",
+      "status": "open",
+      "created": "2026-12-01",
+      "asked": null,
+      "snooze_until": null,
+      "closed": null,
+      "note": ""
+    },
+    {
+      "id": "checkout-proven-in-test-mode",
+      "title": "Add a test that runs the checkout route against Stripe test mode through to the webhook, the access flip and the founder seat count, so checkout stays proven end to end on every change without anyone paying.",
+      "owner": "claude",
+      "size": "medium",
+      "priority": 3,
+      "lenses": [
+        "will-pay"
+      ],
+      "proof": "app/api/stripe/checkout/route.ts and app/api/stripe/webhook/route.ts have no end to end test; the only proof is the live test of October",
+      "due": "2026-12-15",
+      "status": "open",
+      "created": "2026-12-01",
+      "asked": null,
+      "snooze_until": null,
+      "closed": null,
+      "note": ""
+    },
+    {
+      "id": "larger-text-guard-runs-in-checkout",
+      "title": "Make scripts/check-larger-text.mjs run in a clean scheduled checkout, or print plainly which dependency is missing, so the board sees Larger Text pass or fail.",
+      "owner": "claude",
+      "size": "small",
+      "priority": 3,
+      "lenses": [
+        "ux-expert"
+      ],
+      "proof": "scripts/check-larger-text.mjs failed with ERR_MODULE_NOT_FOUND in the 1 December run",
+      "due": "2026-12-08",
+      "status": "open",
+      "created": "2026-12-01",
+      "asked": null,
+      "snooze_until": null,
+      "closed": null,
+      "note": ""
+    },
+    {
+      "id": "name-the-app-safety-reviewer",
+      "title": "Tell a session the name and role of the reviewer you found for the app safety pages, and that they are happy to be shown on the page, so Claude can put the byline and review date on it.",
+      "owner": "justin",
+      "size": "small",
+      "priority": 2,
+      "lenses": [
+        "search"
+      ],
+      "proof": "find-one-named-reviewer-for-the was marked done on 23 November but no name is in plans/decisions.md, the answers folder or the page",
+      "due": "2026-12-08",
+      "status": "open",
+      "created": "2026-12-01",
+      "asked": null,
+      "snooze_until": null,
+      "closed": null,
+      "note": ""
+    },
+    {
+      "id": "supabase-connector-on-board-routine",
+      "title": "In the Friday board routine's settings, attach the Supabase connector if the settings allow it, so the run can read the pulse and the stage checks by channel. Read only.",
+      "owner": "justin",
+      "size": "small",
+      "priority": 2,
+      "lenses": [
+        "marketing",
+        "keeps-coming-back",
+        "business-running"
+      ],
+      "proof": "the 1 December brief: real behaviour unknown, no Supabase connector in this scheduled session; scripts/check-stage-sources.mjs and plans/review-board/product-pulse.sql are built and unread",
+      "due": "2026-12-08",
+      "status": "open",
+      "created": "2026-12-01",
       "asked": null,
       "snooze_until": null,
       "closed": null,

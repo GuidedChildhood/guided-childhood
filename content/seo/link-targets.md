@@ -19,6 +19,14 @@ reply, declined.
 
 ## This week's three, for Justin (about 30 minutes)
 
+**30 November check:** none of last week's three was sent, and no new linking
+site showed up in PostHog (new referrers this week: Mumsnet, 42 views, from
+the ten-parents post; Gemini 8; Bing and Brave 1 each). So the same three stay
+at the top, in the same order. The only change is the app count, now 46 apps
+and games live (sitemap, 30 November). The wording passed founder-voice-review
+on 28 November and only the number moved. No Gmail connector in this session,
+so no drafts were saved there: copy each one from here.
+
 ### 1. Register as a Safer Internet Day 2027 supporter
 
 - **Time:** 10 minutes.
@@ -60,7 +68,7 @@ What to put in the description box:
 > the first phone, and a plan for their child's age.
 >
 > There are free guides at guidedchildhood.com on whether Fortnite, Roblox,
-> Snapchat and 23 other apps and games suit a given age. Each one is checked
+> Snapchat and 43 other apps and games suit a given age. Each one is checked
 > against the maker's own pages.
 >
 > It isn't a blocking app, and it doesn't spy. The aim is simple. Children
@@ -91,7 +99,7 @@ The service text for both:
 > Guided Childhood (online, run from Winscombe, North Somerset). Help for
 > parents of children aged 4 to 16 with screens, phones and games: the words
 > for the hard conversations, a plan for the child's age, and a daily check
-> in. Free: a three question stage check with no sign up, guides on 26
+> in. Free: a three question stage check with no sign up, guides on 46
 > popular apps and games by age, and a free online safety pack schools can
 > send home. The full app is free for 4 days, then £12.99 a month.
 > guidedchildhood.com
