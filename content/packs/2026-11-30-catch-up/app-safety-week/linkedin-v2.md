@@ -15,7 +15,7 @@ three kinds of change and nothing else:
 3. Nothing else. Hooks, the founder scene (L1, GREEN, logged), first comments,
    links and images are as approved.
 
-Because v2 changes approved text, it needs **Justin's renewed approval**. v1 must not
+**v2 APPROVED by Justin, 1 December 2026** ("approve 081 082 083 v2"). It replaces v1. v1 must not
 go out as it stands, because its app count is now wrong. If Justin does not
 take v2, the fallback is v1 with only "twenty" changed to 46.
 
@@ -160,5 +160,5 @@ Changed: twenty apps to 46 apps (all three); 081 invented reflection cut and rep
 Scenes: 081, setting up the controls on our own children's apps, GREEN, already logged
 Ten checks: 1 to 10 PASS (openings, endings and house tics: none against the last posts)
 Read aloud: PASS
-Verdict: CHANGES MADE, needs Justin's renewed approval
+Verdict: CHANGES MADE; v2 approved by Justin 1 December
 ```
