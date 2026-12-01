@@ -2,7 +2,7 @@
 // Run: node --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs scripts/check-after-school.mjs
 import assert from 'node:assert/strict'
 import { listFor, onList, proposeTicks, parseChartRead, weekdayDates, chartDays, chartSectionsFor, chartSlot, chartSizing, byChartOrder, starsNeeded, weekDates, photoStreak } from '../lib/quests/after-school.ts'
-import { decorForWeek, chartTip, STARTER_JOBS, countdownForWeek, chartMonth } from '../lib/quests/chart-extras.ts'
+import { decorForWeek, chartTip, STARTER_JOBS, countdownForWeek, chartMonth, themeForWeek } from '../lib/quests/chart-extras.ts'
 import { STAGE_OUTCOMES } from '../lib/content/stage-outcomes.ts'
 import { objectiveTitleSet, isRealChartJob } from '../lib/quests/chart-jobs.ts'
 
@@ -86,6 +86,18 @@ assert.equal(countdownForWeek('2026-12-28'), null)
 assert.equal(countdownForWeek('2026-10-26')?.label, 'Sleeps to Halloween')
 assert.equal(countdownForWeek('2026-06-01'), null)
 assert.equal(chartMonth('2026-11-30'), 11)
+// Every month has a theme of its own: a name, three motifs, title colours.
+{
+  const seen = new Set()
+  for (let m = 0; m < 12; m++) {
+    const t = themeForWeek(`2026-${String(m + 1).padStart(2, '0')}-15`.replace(/-15$/, '-10'))
+    assert.equal(t.motifs.length, 3)
+    assert.ok(t.title.length >= 3)
+    seen.add(t.name + t.motifs.join() + t.title.join())
+  }
+  assert.equal(seen.size, 12, 'no two months wear the same theme')
+  assert.equal(themeForWeek('2026-11-30').name, 'December')
+}
 // A countdown week still fits the sheet: the row takes its room from the jobs.
 assert.ok(chartSizing([many(4, 'after'), many(1, 'bonus')], true).rowH <= chartSizing([many(4, 'after'), many(1, 'bonus')]).rowH)
 // A birthday is counted down to like any other day, by month and day only,

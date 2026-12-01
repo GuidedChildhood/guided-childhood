@@ -12,7 +12,8 @@ import JobsChartBoard, { type BoardRowExtra, type BoxState } from '@/components/
 import type { PickerJob } from '@/components/quests/JobPicker'
 import { jobIconFor } from '@/lib/quests/job-icon'
 import { starWeekStart } from '@/lib/quests/star-week'
-import { STARTER_JOBS, chartTip, countdownForWeek } from '@/lib/quests/chart-extras'
+import { STARTER_JOBS, chartTip, countdownForWeek, themeForWeek } from '@/lib/quests/chart-extras'
+import ChartDecor from '@/components/quests/ChartDecor'
 import {
   HOMEWORK_CHIPS, HOME_CHIPS, LIST_JOB_STARS, emojiForTitle, listFor, onList, chartSectionsFor, chartSlot, weekDates, norm, chartDays, CHART_DAYS,
   type ChartSlot,
@@ -609,6 +610,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
   const sunday = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', weekday: 'short' }).format(new Date()) === 'Sun'
   const allDone = gated.length > 0 && gatedDone === gated.length
   const tip = chartTip(child?.age_band, starWeekStart())
+  const theme = themeForWeek(starWeekStart())
 
   return (
     <div style={{ maxWidth: 620, margin: '0 auto', padding: '22px 16px 64px' }}>
@@ -623,8 +625,16 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
         kicker="The Star Chart Times"
         title="Jobs and star chart"
         sub="Every job on one chart, after school first. Tick it here, in the app or on the fridge."
-        style={{ margin: '0 0 16px' }}
+        style={{ margin: '0 0 10px' }}
       />
+      {/* This month's Happy News decoration, the same three drawings that
+          print on the chart (Justin, 1 December 2026: "themes for each month
+          on print out and app"). */}
+      <p style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 12, fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.14em', textTransform: 'uppercase', color: 'var(--ink-muted)', margin: '0 0 14px' }}>
+        <ChartDecor motifs={theme.motifs} size={22} unit="px" />
+        <span style={{ whiteSpace: 'nowrap' }}>{theme.name} chart</span>
+        <ChartDecor motifs={theme.motifs} size={22} unit="px" flip />
+      </p>
 
       {/* The iOS segmented control: one segment per child. */}
       {children.length > 1 && (

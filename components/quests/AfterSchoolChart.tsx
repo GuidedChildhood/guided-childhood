@@ -3,7 +3,7 @@ import { HAPPY, CRAYON } from '@gc/shared/happy-news'
 import { jobIconFor } from '@/lib/quests/job-icon'
 import { CHART_DAYS, chartSizing, type ChartSection } from '@/lib/quests/after-school'
 import { formatWeekBeginning } from '@/lib/quests/star-week'
-import { decorForWeek, chartMonth, countdownForWeek, type ChartTip } from '@/lib/quests/chart-extras'
+import { themeForWeek, countdownForWeek, type ChartTip } from '@/lib/quests/chart-extras'
 import ChartDecor from '@/components/quests/ChartDecor'
 
 // One child's star chart on one A4 sheet (the After school list, round 2,
@@ -20,10 +20,9 @@ import ChartDecor from '@/components/quests/ChartDecor'
 
 export const DAY_COLOURS = [HAPPY.coral, HAPPY.sky, HAPPY.butterDark, HAPPY.green, CRAYON.pink, CRAYON.teal, HAPPY.butter]
 export const DAY_TEXT = [HAPPY.cream, HAPPY.cream, HAPPY.cream, HAPPY.cream, HAPPY.ink, HAPPY.ink, HAPPY.ink]
-const TITLE_COLOURS = [HAPPY.coral, HAPPY.sky, HAPPY.butterDark, HAPPY.green, HAPPY.ink]
-// December's sheet wears Christmas colours on its title (Justin, 1 December
-// 2026: "this is in December so should have Christmas happy news style").
-const FESTIVE_TITLE = [HAPPY.coral, HAPPY.green, HAPPY.butterDark]
+// Each month's title wears its own run of crayon colours (Justin, 1 December
+// 2026: "themes for each month"). Which run is in lib/quests/chart-extras.ts.
+const THEME_COLOUR = { coral: HAPPY.coral, sky: HAPPY.sky, butterDark: HAPPY.butterDark, green: HAPPY.green, ink: HAPPY.ink }
 
 const SECTION_ICON: Record<ChartSection['key'], 'sun' | 'lock' | 'bed' | 'star'> = { morning: 'sun', after: 'lock', evening: 'bed', other: 'star', bonus: 'star' }
 
@@ -63,7 +62,7 @@ export function Star({ colour, waiting = false }: { colour: string; waiting?: bo
 }
 
 /** The title, one colour per letter, the way the reference chart does it. */
-function RainbowTitle({ text, colours = TITLE_COLOURS }: { text: string; colours?: string[] }) {
+function RainbowTitle({ text, colours }: { text: string; colours: string[] }) {
   let n = 0
   return (
     <>
@@ -117,8 +116,8 @@ export default function AfterSchoolChart({ name, sections, week, qr, live, today
   // friendly rows; a long one shrinks to fit rather than spill onto page two.
   const countdown = countdownForWeek(week, dateOfBirth)
   const { rowH, box, compact } = chartSizing(sections, !!countdown)
-  const decor = decorForWeek(week)
-  const festive = chartMonth(week) === 11
+  const theme = themeForWeek(week)
+  const decor = theme.motifs
   // Two lines only when two lines fit the row; a tight chart drops to one
   // line, so a long job name never runs into the row below it.
   const lines = rowH >= 5.5 ? 2 : 1
@@ -130,13 +129,13 @@ export default function AfterSchoolChart({ name, sections, week, qr, live, today
       <style>{`.asc-ico svg { width: 100% !important; height: 100% !important; display: block; }`}</style>
 
       <h2 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: `${Math.min(8.6, 140 / title.length)}cqw`, lineHeight: 1, letterSpacing: '-0.02em', textAlign: 'center', margin: '0 0 1.2cqw', whiteSpace: 'nowrap' }}>
-        <RainbowTitle text={title} colours={festive ? FESTIVE_TITLE : TITLE_COLOURS} />
+        <RainbowTitle text={title} colours={theme.title.map(c => THEME_COLOUR[c])} />
       </h2>
       {/* The week, with this month's Happy News decoration either side. */}
       <p style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '2.4cqw', fontFamily: 'var(--font-mono)', fontSize: '2.1cqw', fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--ink-soft)', margin: '0 0 2.4cqw' }}>
-        <ChartDecor motifs={decor} size={festive ? 5.4 : 4.2} />
+        <ChartDecor motifs={decor} size={5.4} />
         <span>Week beginning {formatWeekBeginning(week)}</span>
-        <ChartDecor motifs={decor} size={festive ? 5.4 : 4.2} flip />
+        <ChartDecor motifs={decor} size={5.4} flip />
       </p>
       {((lastWeek ?? 0) > 0 || (streak ?? 0) >= 2) && (
         <div style={{ display: 'flex', justifyContent: 'center', flexWrap: 'wrap', gap: '1.2cqw', margin: '-1.2cqw 0 2cqw' }}>

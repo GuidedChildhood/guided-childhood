@@ -54,6 +54,40 @@ export function decorForWeek(week: string): DecorMotif[] {
   return MONTH_DECOR[chartMonth(week)]
 }
 
+// ── The month's theme ────────────────────────────────────────────────────
+//
+// "Make sure themes for each month with happy news type decoration on print
+// out and app" (Justin, 1 December 2026). Every month has its own name, its
+// three motifs and its own run of title colours, all from the Happy News
+// crayon set, so January's sheet is frosty, October's is pumpkin and ink and
+// December's is Christmas. The colours are named here and turned into tokens
+// where they are drawn, so this file stays free of the palette.
+export type ThemeColour = 'coral' | 'sky' | 'butterDark' | 'green' | 'ink'
+export type MonthTheme = { name: string; motifs: DecorMotif[]; title: ThemeColour[] }
+
+const MONTH_NAMES = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
+
+const MONTH_TITLE: ThemeColour[][] = [
+  ['sky', 'ink', 'sky', 'green'],            // January: frost
+  ['coral', 'ink', 'coral', 'butterDark'],   // February: hearts
+  ['green', 'butterDark', 'sky'],            // March: first flowers
+  ['sky', 'green', 'butterDark', 'coral'],   // April: showers
+  ['butterDark', 'green', 'coral'],          // May: blossom
+  ['butterDark', 'coral', 'sky'],            // June: sunshine
+  ['coral', 'butterDark', 'sky'],            // July: ice lollies
+  ['sky', 'coral', 'butterDark'],            // August: holidays
+  ['butterDark', 'green', 'ink'],            // September: back to school
+  ['coral', 'ink', 'butterDark'],            // October: pumpkins
+  ['butterDark', 'coral', 'ink'],            // November: sparklers
+  ['coral', 'green', 'butterDark'],          // December: Christmas
+]
+
+/** The theme for a chart week, by the month most of the week falls in. */
+export function themeForWeek(week: string): MonthTheme {
+  const m = chartMonth(week)
+  return { name: MONTH_NAMES[m], motifs: MONTH_DECOR[m], title: MONTH_TITLE[m] }
+}
+
 /** The month a chart week belongs to, January 0, read off its Thursday. */
 export function chartMonth(week: string): number {
   const thursday = new Date(`${week}T12:00:00Z`)

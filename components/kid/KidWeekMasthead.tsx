@@ -1,5 +1,8 @@
 import type { ReactNode } from 'react'
-import { HAPPY, RainbowArc, StarShape } from '@/components/kid/HappyNewsBits'
+import { HAPPY, RainbowArc } from '@/components/kid/HappyNewsBits'
+import ChartDecor from '@/components/quests/ChartDecor'
+import { themeForWeek } from '@/lib/quests/chart-extras'
+import { starWeekStart } from '@/lib/quests/star-week'
 
 // The masthead on the child's week page.
 //
@@ -39,9 +42,14 @@ export default function KidWeekMasthead({ title, sub, friend, kicker, corner, jo
       {/* The rainbow, painted across the top and cropped by the card, the way
           the paper's photo crops it. */}
       <RainbowArc painted width={360} style={{ position: 'absolute', left: '-6%', top: -12, width: '112%', height: 'auto' }} />
-      {corner
-        ? <span style={{ position: 'absolute', right: 10, top: 10, zIndex: 1 }}>{corner}</span>
-        : <span aria-hidden style={{ position: 'absolute', right: 12, top: 10 }}><StarShape size={14} color={HAPPY.coral} /></span>}
+      {corner && <span style={{ position: 'absolute', right: 10, top: 10, zIndex: 1 }}>{corner}</span>}
+      {/* This month's drawings, the ones on the printed star chart (Justin,
+          1 December 2026: "themes for each month on print out and app"), on a
+          white plate so they read over the rainbow. Top left, clear of the
+          home's sound switch. */}
+      <span aria-hidden data-month-decor style={{ position: 'absolute', left: 10, top: 8, display: 'inline-flex', background: '#fff', border: `2px solid ${HAPPY.ink}`, borderRadius: 999, padding: '3px 9px' }}>
+        <ChartDecor motifs={themeForWeek(starWeekStart()).motifs} size={18} unit="px" />
+      </span>
 
       <div style={{ position: 'relative', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 10 }}>
         {/* The sheet: white, ink edged, a touch of tilt, the name over the sun. */}
