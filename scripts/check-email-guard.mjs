@@ -150,6 +150,12 @@ const ALLOWED_OPT_OUTS = {
   // added that day without this guard learning the word, so the file opted out
   // invisibly for a week. Listed 23 November 2026.
   'app/api/cron/stalled-ask/route.ts': 'ask',
+  // The Requirement checker letterbox (1 December 2026), drained by the
+  // invoice-requests cron: the checklist PDF the school asked for and the one
+  // double opt in confirm email (transactional), and Justin's daily note of
+  // requests (operational). Nothing in it is marketing; the rule change digest
+  // is Phase 3 and will go to confirmed subscribers only.
+  'lib/checker/drain.ts': 'operational and transactional',
 }
 
 const EXT = new Set(['.ts', '.tsx'])

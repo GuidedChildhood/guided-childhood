@@ -26,7 +26,17 @@ export function isStageStamped(
   passedStages: Set<number>,
   stageNum: number,
   stored?: Set<number> | null,
+  /** The child's own page, 1 to 5. Given, a page BELOW it is a catch up page. */
+  currentStage?: number | null,
 ): boolean {
   if (stored?.has(stageNum)) return true
+  // THE CATCH UP CHECK (Justin, 1 December 2026). A child who joins at nine
+  // has the First steps page behind them, and its 63 steps were written for a
+  // five year old. An earlier page is stamped by passing its big check
+  // together: five questions, four right. It proves the knowledge without the
+  // years, and the certificate at sixteen keeps needing all five stamps. This
+  // replaces "earlier pages are optional" (17 October), which left a late
+  // joiner with a passport that could never be complete.
+  if (currentStage && stageNum < currentStage && passedStages.has(stageNum)) return true
   return !!progress?.contentComplete && passedStages.has(stageNum)
 }

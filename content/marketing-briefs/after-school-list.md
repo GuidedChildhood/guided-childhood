@@ -66,6 +66,8 @@ Never say: "locks the TV" or "blocks the tablet" (it holds the app's screen time
 - The friendlier A4 with December's decoration and the bubble: after-school-list/print-friendly-a4.png
 - Time of day sections and How it works, phone: after-school-list/order-phone.png (desktop: order-desktop.png)
 - Start with the basics: after-school-list/starter-phone.png
+- The simple Today list (type, add, tick, edit): after-school-list/simple-today-phone.png (desktop: simple-today-desktop.png)
+- Edit list, delete and reorder: after-school-list/simple-edit-phone.png
 - The sheet with the photo streak pill: after-school-list/streak-chart.png
 
 Screenshots use the family's own example (Teo, Alma, Olga) as fixture data on /dev/after-school and /dev/after-school-print, not a live account.

@@ -364,7 +364,7 @@
     "wall": 57,
     "laptop": 94
   },
-  "ks3-12-misinfo-deepfakes s26": {
+  "ks3-12-misinfo-deepfakes s27": {
     "wall": 74,
     "laptop": 54
   },
@@ -989,10 +989,13 @@
   "ks3-12-misinfo-deepfakes s12": {
     "laptop": 61
   },
+  "ks3-12-misinfo-deepfakes s19": {
+    "laptop": 46
+  },
   "ks3-12-misinfo-deepfakes s21": {
     "laptop": 71
   },
-  "ks3-12-misinfo-deepfakes s30": {
+  "ks3-12-misinfo-deepfakes s31": {
     "laptop": 89
   },
   "ks3-13-scams-fraud-money s5": {

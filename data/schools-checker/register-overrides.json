@@ -1,0 +1,89 @@
+{
+  "_comment": [
+    "How each row of requirements-register.csv becomes a checklist line. The CSV stays exactly as the research left it (30 November 2026); every editorial choice lives here, so a reviewer can see it.",
+    "topic: which group the line sits in on the page.",
+    "applies_to: tokens for the applies_to engine (shared/schools-checker.ts). 'context' means it binds platforms or government, not schools; it shows as good to know.",
+    "status: only where the rule in lib/schools-data/register.ts would get it wrong.",
+    "effective_note: the wording for a row whose date is not a plain date.",
+    "public: false holds a row back until Justin has reviewed it. The five low confidence rows start false (brief, 30 November 2026). A low confidence row goes public only with an approved line naming who said so and when; the guard refuses it otherwise.",
+    "text: replaces a public field. Used for the corrections found when the schools series re-verified the toolkit (handover, 30 November 2026): the line 'inspectors explore how pupils learn about online safety' sits under safeguarding for pupils with SEND, so as a general statement it overstates. The general line is 'leaders ensure that pupils are taught how to stay safe and keep others safe, including online' (toolkit v2.0, management of safeguarding)."
+  ],
+  "rows": {
+    "RSHE-01": { "topic": "rshe", "applies_to": ["primary", "secondary"] },
+    "RSHE-02": { "topic": "rshe", "applies_to": ["primary", "secondary"] },
+    "RSHE-03": { "topic": "rshe", "applies_to": ["primary", "secondary"] },
+    "RSHE-04": {
+      "topic": "rshe", "applies_to": ["primary"],
+      "text": { "ofsted_looks_at": "Safeguarding: leaders ensure that pupils are taught how to stay safe and keep others safe, including online. Personal development: pupils recognise the dangers of using technology and social media inappropriately." }
+    },
+    "RSHE-05": { "topic": "rshe", "applies_to": ["primary"] },
+    "RSHE-06": {
+      "topic": "rshe", "applies_to": ["secondary"],
+      "text": { "ofsted_looks_at": "Safeguarding: leaders ensure that pupils are taught how to stay safe and keep others safe, including online. Personal development: the dangers of technology and social media." }
+    },
+    "RSHE-07": { "topic": "rshe", "applies_to": ["secondary"] },
+    "RSHE-08": { "topic": "rshe", "applies_to": ["secondary"] },
+    "RSHE-09": { "topic": "rshe", "applies_to": ["secondary"] },
+    "RSHE-10": { "topic": "rshe", "applies_to": ["secondary"] },
+    "RSHE-11": { "topic": "rshe", "applies_to": ["primary", "secondary"] },
+
+    "KCSIE-01": { "topic": "online_safety", "applies_to": ["all"] },
+    "KCSIE-02": { "topic": "online_safety", "applies_to": ["all"] },
+    "KCSIE-03": { "topic": "filtering_monitoring", "applies_to": ["all"] },
+    "KCSIE-04": { "topic": "online_safety", "applies_to": ["all"] },
+    "KCSIE-05": { "topic": "online_safety", "applies_to": ["all"] },
+    "KCSIE-06": { "topic": "online_safety", "applies_to": ["all"] },
+    "KCSIE-07": { "topic": "online_safety", "applies_to": ["all"] },
+    "KCSIE-08": { "topic": "online_safety", "applies_to": ["all"] },
+    "KCSIE-09": { "topic": "online_safety", "applies_to": ["all"] },
+    "KCSIE-10": { "topic": "phones", "applies_to": ["all"] },
+    "KCSIE-11": { "topic": "filtering_monitoring", "applies_to": ["all"] },
+    "KCSIE-12": { "topic": "online_safety", "applies_to": ["all"] },
+    "KCSIE-13": { "topic": "online_safety", "applies_to": ["all"] },
+    "KCSIE-14": { "topic": "online_safety", "applies_to": ["all"] },
+
+    "DFE-FM-01": { "topic": "filtering_monitoring", "applies_to": ["all"] },
+    "DFE-FM-02": { "topic": "filtering_monitoring", "applies_to": ["all"] },
+    "DFE-CY-01": { "topic": "filtering_monitoring", "applies_to": ["all"] },
+    "DFE-DS-01": { "topic": "filtering_monitoring", "applies_to": ["all"], "effective_note": "Work towards them by 2030" },
+    "AI-01": { "topic": "online_safety", "applies_to": ["all"] },
+
+    "PHONE-01": { "topic": "phones", "applies_to": ["all"] },
+    "PHONE-02": { "topic": "phones", "applies_to": ["all"], "applies_to_note": "The same schools as the phone free default above." },
+    "PHONE-03": { "topic": "phones", "applies_to": ["all"] },
+    "PHONE-04": {
+      "topic": "phones", "applies_to": ["all"], "public": false,
+      "applies_to_note": "The same schools as the phone free default, once it is published.",
+      "effective_note": "Announced 10 November 2026; not yet published"
+    },
+    "CWSA-02": { "topic": "phones", "applies_to": ["all"] },
+
+    "OFSTED-01": { "topic": "ofsted", "applies_to": ["all"] },
+    "OFSTED-02": {
+      "topic": "ofsted", "applies_to": ["all"],
+      "text": {
+        "requirement": "Toolkit v2.0 safeguarding: leaders ensure that pupils are taught how to stay safe and keep others safe, including online, and inspectors check that the school's information systems safeguard pupils from online harm.",
+        "ofsted_looks_at": "Leaders' rationale for teaching pupils to stay safe, including online; information systems safeguard pupils effectively from online harm; pupils know who to go to for support."
+      }
+    },
+    "OFSTED-03": { "topic": "ofsted", "applies_to": ["all"] },
+    "OFSTED-04": { "topic": "ofsted", "applies_to": ["all"] },
+    "OFSTED-05": { "topic": "ofsted", "applies_to": ["all"] },
+
+    "U16-01": { "topic": "u16_ban", "applies_to": ["context"], "public": true, "approved": "Justin, 1 December 2026: show it, heads will look for the ban", "effective_note": "Expected spring 2027 (government announcement, 15 June 2026)" },
+    "U16-02": { "topic": "u16_ban", "applies_to": ["context"], "effective_note": "Government says before Christmas 2026; not laid as at 30 November 2026" },
+    "U16-03": { "topic": "u16_ban", "applies_to": ["context"], "public": false, "effective_note": "Within a year of July 2026, government says" },
+    "CWSA-01": { "topic": "u16_ban", "applies_to": ["context"] },
+
+    "OSA-01": { "topic": "other", "applies_to": ["context"] },
+    "OSA-02": { "topic": "other", "applies_to": ["context"] },
+    "OSA-03": { "topic": "other", "applies_to": ["context"], "effective_note": "After the parliamentary process; no date yet" },
+    "CWSA-03": { "topic": "other", "applies_to": ["all"] },
+    "CWSA-04": { "topic": "other", "applies_to": ["all"], "public": false },
+    "CWSA-05": { "topic": "other", "applies_to": ["academy", "free_school"], "effective_note": "In the Act; start date not set yet" },
+    "CURR-01": { "topic": "other", "applies_to": ["primary", "secondary"], "effective_note": "Published summer 2027; first teaching from September 2028" },
+    "EDTECH-01": { "topic": "other", "applies_to": ["all"], "status": "consultation", "effective_note": "Consultation closes 4 February 2027" },
+    "PARENT-01": { "topic": "other", "applies_to": ["context"] },
+    "PARENT-02": { "topic": "other", "applies_to": ["context"], "public": false, "effective_note": "Promised for autumn 2026; not found as at 30 November 2026" }
+  }
+}

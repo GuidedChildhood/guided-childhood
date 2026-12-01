@@ -84,6 +84,8 @@ export async function stampedStages(
     childId: string | null | undefined
     progress: Partial<Record<StageId, StageProgress>>
     passed: Set<number>
+    /** The child's own page, so an earlier page stamps on its check alone (lib/pathway/stamped.ts). */
+    currentStage?: number | null
   },
 ): Promise<Set<number>> {
   const stored = await loadStoredStamps(admin, args.childId)
@@ -93,12 +95,12 @@ export async function stampedStages(
     const n = i + 1
     if (out.has(n)) return
     const p = args.progress[id]
-    if (!isStageStamped(p, args.passed, n)) return
+    if (!isStageStamped(p, args.passed, n, null, args.currentStage)) return
     out.add(n)
-    if (args.childId && p) {
+    if (args.childId) {
       writes.push(awardStampIfEarned(admin, {
         userId: args.userId, childId: args.childId, stageNum: n,
-        lessonsDone: p.lessonsDone, lessonsTotal: p.lessonsTotal,
+        lessonsDone: p?.lessonsDone ?? 0, lessonsTotal: p?.lessonsTotal ?? 0,
       }))
     }
   })
