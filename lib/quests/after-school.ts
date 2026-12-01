@@ -215,8 +215,13 @@ export type ChartSection = { key: ChartSlot | 'bonus'; title: string; rows: Char
 
 type ChartQuest = ListQuest & { schedule_days?: number[] | null }
 
-/** The most rows one A4 holds and still reads from across a kitchen. */
-export const CHART_MAX_ROWS = 12
+/**
+ * The most rows one A4 holds. Twelve read best, but Justin's own children
+ * reached 13 and 14 the day the starter set grew (1 December 2026: "raise the
+ * chart to 14 rows"), and a chart that drops a child's last jobs on paper is
+ * worse than one with smaller stars.
+ */
+export const CHART_MAX_ROWS = 14
 
 /**
  * The sections, in the order a day runs (Justin, 1 December 2026: "should be
@@ -281,7 +286,9 @@ export function chartSizing(sections: ChartSection[]): { rowH: number; box: numb
   const compact = room / Math.max(1, rows) < 4.6
   if (compact) room += 14
   const rowH = Math.min(9.5, room / Math.max(1, rows))
-  return { rowH, box: Math.max(4, Math.min(rowH - 1.4, 7.6)), compact }
+  // The star box never outgrows its row: at 14 rows in four sections the row
+  // is under 4 wide, and a box held at 4 pushed the sheet onto a second page.
+  return { rowH, box: Math.max(Math.min(4, rowH - 0.3), Math.min(rowH - 1.4, 7.6)), compact }
 }
 
 /**
