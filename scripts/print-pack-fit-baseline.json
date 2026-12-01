@@ -1,6 +1,6 @@
 {
   "layout": "b05f27e5441977c3",
-  "measured": "2026-11-24",
+  "measured": "2026-12-01",
   "pageHeight": 1031,
   "lessons": {
     "eyfs-01-screens-kindness": {
@@ -227,6 +227,20 @@
         "spare": 43
       }
     },
+    "ks2-35-who-made-this-and-why": {
+      "teacher": {
+        "chars": 2497,
+        "spare": 177
+      },
+      "cards": {
+        "chars": 680,
+        "spare": 203
+      },
+      "parent": {
+        "chars": 1471,
+        "spare": 19
+      }
+    },
     "ks3-10-mood-and-screens": {
       "teacher": {
         "chars": 2454,
@@ -257,7 +271,7 @@
     },
     "ks3-12-misinfo-deepfakes": {
       "teacher": {
-        "chars": 1646,
+        "chars": 1663,
         "spare": 324
       },
       "cards": {
@@ -412,7 +426,7 @@
     "ks4-19-readiness-at-16": {
       "teacher": {
         "chars": 2128,
-        "spare": 380
+        "spare": 396
       },
       "cards": {
         "chars": 923,

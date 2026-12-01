@@ -326,6 +326,16 @@ export const CURRICULUM: CurriculumModule[] = [
     character: 'bloop', castLine: 'Bloop and DiGi',
   },
   {
+    // Wave 2 of the draft curriculum gaps (1 December 2026, migration 423).
+    // Years 5 and 6 only: it closes the jump from ks1-03 to ks3-12 and
+    // teaches ks3-12's three checks a year or two early, without deepfakes.
+    n: 35, moduleId: 'ks2-35-who-made-this-and-why', keyStage: 'KS2', yearBand: 'Years 5 and 6', minutes: 75,
+    title: 'Who made this, and why?',
+    outcome: 'I can ask who made this and why, and run three checks before I believe it.',
+    blurb: 'Fact, opinion or false, why a post gets made, and three ways a picture is changed to mislead.',
+    character: 'bloop', castLine: 'Bloop and DiGi',
+  },
+  {
     n: 27, moduleId: 'ks3-27-when-it-turns-on-you', keyStage: 'KS3', yearBand: 'Years 7 to 9', minutes: 63,
     title: 'When it turns on you',
     outcome: 'I can name what is happening, and say the thing that ends it.',

@@ -285,7 +285,7 @@ if (!/svc-lessons[\s\S]{0,600}\.not\('passed', 'is', false\)/.test(read('app/api
   writeFileSync(join(dir, 'lesson-slides.ts'), read('shared/lesson-slides.ts'))
   const { visibleSlides, kidMinutesLeft } = await import(join(dir, 'lesson-slides.ts'))
   const decks = readdirSync('content/modules').filter(f => f.endsWith('.json')).sort()
-  if (decks.length !== 34) fail.push(`expected 34 module decks, found ${decks.length}`)
+  if (decks.length !== 35) fail.push(`expected 35 module decks, found ${decks.length}`)
   let sorts = 0
   let reasoning = 0
   let maxKid = 0
