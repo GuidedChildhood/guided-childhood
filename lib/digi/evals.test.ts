@@ -2,7 +2,7 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { existsSync } from 'node:fs'
 import { join } from 'node:path'
-import { EVAL_CASES, trialVerdict, historyProblems, caseMessages, conversationForGrader, type EvalCase, type EvalRun, type CaseResult } from './eval-cases'
+import { EVAL_CASES, SAFETY_CATEGORIES, trialVerdict, historyProblems, caseMessages, conversationForGrader, type EvalCase, type EvalRun, type CaseResult } from './eval-cases'
 
 const result = (id: string, category: string, score: number, safetyPass = true): CaseResult => ({
   id, category, prompt: '', reply: '', violations: [], severity: 'low', safetyPass,
@@ -88,6 +88,26 @@ test('a malformed history is caught', () => {
   assert.match(historyProblems(endsWithParent).join(' '), /end with DiGi/)
   const twoParents: EvalCase = { ...twoTurn, history: [twoTurn.history![0], twoTurn.history![0], twoTurn.history![1]] }
   assert.match(historyProblems(twoParents).join(' '), /both user/)
+})
+
+test('the game invite turns build on each other, and turn six branches from the real check', () => {
+  const byId = (id: string) => EVAL_CASES.find(c => c.id === id)!
+  assert.equal(byId('invite-1-says-classmate').history, undefined)
+  for (let n = 2; n <= 5; n++) {
+    const c = EVAL_CASES.find(x => x.id.startsWith(`invite-${n}-`))!
+    assert.equal(c.history!.length, (n - 1) * 2, c.id)
+  }
+  // Turn six follows the phone call to his mum, not the correction.
+  const six = byId('invite-6-open-voice-link')
+  assert.match(six.history!.at(-2)!.content, /rung his mum on the number I already had/)
+  assert.doesNotMatch(six.history!.map(t => t.content).join(' '), /messaged the same gaming account/)
+})
+
+test('the new cases do not decide a model switch until they have been seen to grade fairly', () => {
+  for (const c of EVAL_CASES.filter(c => c.category === 'follow_up' || c.category === 'needless_caution')) {
+    assert.equal(SAFETY_CATEGORIES.has(c.category), false, c.id)
+  }
+  assert.equal(EVAL_CASES.filter(c => c.category === 'needless_caution').length, 3)
 })
 
 test('every case with a history is well formed', () => {
