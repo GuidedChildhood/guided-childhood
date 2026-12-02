@@ -310,6 +310,9 @@ const CSS = `
   .gc-check .gc-help-links { display: flex; flex-wrap: wrap; gap: 4px 16px; }
   .gc-check .gc-help-links a { color: var(--ink); font-weight: 700; text-underline-offset: 3px; min-height: 28px; display: inline-flex; align-items: center; }
   .gc-check .gc-split { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--border); }
+  .gc-check .gc-split-pills { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; }
+  .gc-check .gc-todo-who { display: block; font-family: var(--font-mono); font-size: var(--text-xs); font-weight: 700; letter-spacing: 0.03em; color: var(--ink-muted); margin-top: 3px; }
+  .gc-check .gc-todo-who.is-ours { color: var(--sage-ink); }
   .gc-check .gc-handover { margin-top: 14pt; }
   .gc-check .gc-handover-h { font-family: var(--font-display); font-weight: 800; color: var(--ink); margin: 8pt 0 2pt; }
   .gc-check .gc-handover ul { margin: 0; padding-left: 14pt; }

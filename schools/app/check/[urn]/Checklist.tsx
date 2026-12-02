@@ -183,7 +183,10 @@ export default function Checklist({
                   {todo.map(r => (
                     <li key={r.id}>
                       <span className={`gc-dot is-${ticks[r.id]}`}>{LABEL[ticks[r.id]]}</span>
-                      <a href={`#line-${r.id}`} onClick={e => jump(e, r.id)}>{r.headline}</a>
+                      <span>
+                        <a href={`#line-${r.id}`} onClick={e => jump(e, r.id)}>{r.headline}</a>
+                        {r.help && <span className={`gc-todo-who is-${r.help.kind}`}>{r.help.kind === 'ours' ? 'Guided Childhood covers this' : r.help.kind === 'part' ? `Guided Childhood helps; ${r.help.owner ?? 'your school'} does the rest` : r.help.owner}</span>}
+                      </span>
                     </li>
                   ))}
                 </ul>
@@ -390,6 +393,11 @@ function GapSplit({ todo }: { todo: ChecklistRow[] }) {
   return (
     <div className="gc-split">
       <p className="gc-eyebrow">Who closes them</p>
+      <div className="gc-split-pills no-print" aria-hidden="true">
+        {ours > 0 && <span className="gc-chip gc-help-chip is-ours">{ours} Guided Childhood covers</span>}
+        {part > 0 && <span className="gc-chip gc-help-chip is-part">{part} we help with</span>}
+        {theirs > 0 && <span className="gc-chip gc-help-chip is-theirs">{theirs} for someone else</span>}
+      </div>
       <p className="gc-stand-p">Of your {todo.length} open {todo.length === 1 ? 'line' : 'lines'}: {said}. Open any line for how.</p>
       {ours + part > 0 && (
         <p className="no-print" style={{ marginTop: '10px' }}>
