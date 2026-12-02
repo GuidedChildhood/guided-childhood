@@ -980,8 +980,8 @@ export const APPS: AppEntry[] = [
     "setupSteps": {
       "sourceUrl": "https://help.minecraft.net/hc/en-us/articles/43411035215373",
       "steps": [
-        "Create a Microsoft family group on the Microsoft Family Safety website or in the Xbox Family Settings app, and add or create your child's account.",
-        "In the Xbox Family Settings app, tap your child's tile, then the Settings cog in the top right.",
+        "Add your child to your Microsoft family group at account.microsoft.com/family, as a Member.",
+        "Then find your child's online safety settings. Minecraft's help page, linked below these steps, shows where they are.",
         "Under online safety, leave join multiplayer games set to Block until you are ready for online play.",
         "When you allow multiplayer, set manage online communication to Friends, and decide whether they can add friends without you.",
         "In Spending, turn on Ask to buy so purchases come to you for approval.",
@@ -2811,7 +2811,7 @@ export const APPS: AppEntry[] = [
     "setupSteps": {
       "sourceUrl": "https://www.playstation.com/en-gb/support/account/psn-safety-parents-guide/",
       "steps": [
-        "Make yourself the family manager on PlayStation, or create a family group in the Xbox Family Settings app.",
+        "Make yourself the family manager on PlayStation, or on Xbox add your child to your Microsoft family group at account.microsoft.com/family.",
         "Give your child their own child account with their real date of birth, so the age limits apply to them.",
         "Set the age rating limit for games, and decide together what happens when a friend's game is above it.",
         "Restrict communication with other players, and set a monthly spending limit.",
