@@ -3,6 +3,7 @@ import { GUIDES } from '@/lib/content/guides'
 import { listedTasters } from '@/lib/magnets/tasters'
 import { APPS } from '@/lib/app-safety/apps'
 import { HUB_PATH, appPath } from '@/lib/app-safety/content'
+import { AGE_TABLE_PATH } from '@/lib/app-safety/age-table'
 import { PHONE_HUB, SCREEN_HUB } from '@/lib/age-questions/hubs'
 import { PHONE_HUB_PATH, SCREEN_HUB_PATH } from '@/lib/age-questions/paths'
 
@@ -51,6 +52,7 @@ export function GET() {
     link('/guides', 'Guides for parents', 'plain answers to the screen and phone questions UK parents ask most'),
     link(PHONE_HUB_PATH, PHONE_HUB.title, 'the phone question answered for each age from 8 to 14, as a pathway rather than a yes or no'),
     link(SCREEN_HUB_PATH, SCREEN_HUB.title, 'what UK guidance does and does not set, and what matters more than minutes, for each age from 4 to 15'),
+    link(AGE_TABLE_PATH, 'How old do you have to be for each app?', `every app in the guide in one table: its own UK minimum age, App Store, Google Play and PEGI ratings, each with its source`),
     link('/scripts', 'Conversation scripts', 'word for word scripts for every stage, ages 4 to 16'),
     link('/pathway', 'The pathway', 'the five stages from first screen to sixteen'),
     link('/passport', 'The Digital Passport', 'how a child earns each stage'),

@@ -12,6 +12,7 @@ import { GUIDES } from '@/lib/content/guides'
 import { AGE_NOTES } from '@/lib/app-safety/ages'
 import { HUB_PATH, agePath, appPath, directAnswer, faqs, gapLabel, leadControl, nearbyAges, notListed, shortRating, stageFor } from '@/lib/app-safety/content'
 import { AGES, aAge, type Age, type AppEntry, type Sourced } from '@/lib/app-safety/types'
+import { AGE_TABLE_PATH } from '@/lib/app-safety/age-table'
 import { CONSOLE_PAGES_FOR_APP, devicePage, devicePath } from '@/lib/device-setup/pages'
 
 // One app page, with or without an age. Server rendered: everything a search
@@ -286,6 +287,7 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
             <li key={s.slug}><Link href={age ? agePath(s.slug, age) : appPath(s.slug)} style={ROW}>Is {s.name} safe{age ? ` for ${aAge(age)}` : ' for children'}?</Link></li>
           ))}
           <li><Link href={HUB_PATH} style={ROW}>Every app in the guide</Link></li>
+          <li><Link href={AGE_TABLE_PATH} style={ROW}>Every app&apos;s minimum age in one table</Link></li>
         </ul>
       </section>
 
