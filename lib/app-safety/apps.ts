@@ -978,14 +978,14 @@ export const APPS: AppEntry[] = [
       }
     ],
     "setupSteps": {
-      "sourceUrl": "https://help.minecraft.net/hc/en-us/articles/43411035215373",
+      "sourceUrl": "https://support.xbox.com/en-GB/help/family-online-safety/online-safety/manage-online-safety-and-privacy-settings-xbox-one",
       "steps": [
         "Add your child to your Microsoft family group at account.microsoft.com/family, as a Member.",
-        "Then find your child's online safety settings. Minecraft's help page, linked below these steps, shows where they are.",
-        "Under online safety, leave join multiplayer games set to Block until you are ready for online play.",
-        "When you allow multiplayer, set manage online communication to Friends, and decide whether they can add friends without you.",
-        "In Spending, turn on Ask to buy so purchases come to you for approval.",
-        "Ask your child to sign out of Minecraft and restart it so the new settings take effect."
+        "Sign in at xbox.com as the organiser, select your gamertag, then the More actions button, Xbox settings, Privacy & online safety, and your child's gamertag.",
+        "On the Online Safety tab, do not allow joining multiplayer games until you are ready for online play.",
+        "When you do allow it, decide who they can talk to and whether they can add friends without you, then select Submit to save.",
+        "Back at account.microsoft.com/family, choose your child's name, then Manage spending, and turn on Require approval for every purchase.",
+        "Ask your child to sign out of their account and back in so the new settings take effect."
       ]
     },
     "underAge": {
@@ -995,7 +995,8 @@ export const APPS: AppEntry[] = [
     "uncertain": [
       "Minecraft's end user licence agreement did not load for reading, so it is not quoted. The age position comes from the Minecraft Parents' Guide and Microsoft's UK age list (13).",
       "help.minecraft.net articles were read through the help centre's article data under the same article numbers, because the pages render by script.",
-      "minAge.value is null on purpose: Minecraft publishes no minimum age, only the Microsoft child account rule."
+      "minAge.value is null on purpose: Minecraft publishes no minimum age, only the Microsoft child account rule.",
+      "Setup steps rechecked on 2 December 2026 at Xbox's own support pages (online safety and privacy settings, and the Minecraft features page) and the verified Microsoft family steps, because help.minecraft.net returned an error that day. Who they can talk to is left as a choice, as the exact options were not confirmed at the page."
     ],
     "similar": [
       "roblox",
