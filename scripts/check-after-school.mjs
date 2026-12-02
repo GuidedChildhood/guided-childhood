@@ -59,17 +59,25 @@ const reordered = chartSectionsFor(quests.map(q => q.id === 'q2' ? { ...q, sort_
 assert.deepEqual(reordered[0].rows.map(r => r.id), ['q2', 'q1'], 'a saved order changes the rows on every surface')
 // A long chart keeps readable rows by giving up the bubble, never the page.
 const many = (n, key) => ({ key, title: key, rows: Array.from({ length: n }, (_, i) => ({ id: `${key}${i}`, title: 'x', days: [] })) })
-assert.equal(chartSizing([many(4, 'after'), many(1, 'bonus')]).compact, false)
+assert.equal(chartSizing([many(2, 'after'), many(1, 'bonus')]).compact, false)
 assert.equal(chartSizing([many(4, 'morning'), many(4, 'after'), many(2, 'evening'), many(2, 'other'), many(1, 'bonus')]).compact, true)
 // One text size for the whole chart: a long name widens the name column for
 // every row, it never shrinks its own text, and a star box fits its column.
 {
   const short = chartSizing([{ key: 'after', title: 'After school', rows: [{ id: 'a', title: 'Homework', emoji: '', days: [true, true, true, true, true, false, false] }] }])
   const long = chartSizing([{ key: 'after', title: 'After school', rows: Array.from({ length: 12 }, (_, i) => ({ id: 'r' + i, title: i === 0 ? 'Help clear the table after dinner' : 'Homework', emoji: '', days: [true, true, true, true, true, false, false] })) }])
-  assert.equal(short.labelCol, 36)
-  assert.ok(long.labelCol > 36 && long.labelCol <= 52, 'a long name widens the column')
+  assert.ok(short.labelCol >= 30 && short.labelCol < long.labelCol, 'a short name leaves the room to the stars')
+  assert.ok(long.labelCol <= 52, 'a long name widens the column, to a limit')
+  // As large as the row allows (1 December 2026): fewer jobs never means
+  // smaller words or smaller stars than more jobs.
+  const sized = [6, 9, 12, 15].map(n => chartSizing([{ key: 'after', title: 'After school', rows: Array.from({ length: n }, (_, i) => ({ id: 's' + i, title: i === 0 ? 'Shoes, coat and bag away' : 'Homework', emoji: '', days: [true, true, true, true, true, false, false] })) }]))
+  for (let i = 1; i < sized.length; i++) {
+    assert.ok(sized[i - 1].font >= sized[i].font - 0.11, 'fewer jobs, words at least as big')
+    assert.ok(sized[i - 1].box >= Math.min(sized[i].box, 6.4), 'fewer jobs, stars at least as big, up to the size a star aims for')
+  }
+  assert.ok(sized[0].font >= 3 && sized[0].box >= 6, 'a six job chart has big words and big stars')
   assert.ok(long.font >= 2, 'and the text stays readable')
-  assert.ok(long.box <= (91 * (100 - long.labelCol) / 100 - 5.6) / 7, 'a star box fits its column')
+  assert.ok(long.box <= (91 * (100 - long.labelCol) / 100 - 5.6) / 7 && short.box <= (91 * (100 - short.labelCol) / 100 - 5.6) / 7, 'a star box fits its column')
 }
 
 // The bonus band holds real jobs. A bonus job leaves its time of day section,
@@ -158,4 +166,17 @@ assert.equal(photoStreak(['2026-11-16', '2026-11-23', '2026-11-30'], '2026-11-30
 assert.equal(photoStreak(['2026-11-16', '2026-11-23'], '2026-11-30'), 2, 'no photo yet this week does not break it')
 assert.equal(photoStreak(['2026-11-09', '2026-11-23'], '2026-11-30'), 1, 'a missed week restarts the count')
 assert.equal(photoStreak([], '2026-11-30'), 0)
+// The big picture chart (1 December 2026): on a six job chart the drawing is
+// clearly bigger than the standard chart's and the words no smaller, the stars
+// keep nearly half the sheet, and the standard chart is untouched.
+{
+  const six = [{ key: 'after', title: 'After school', rows: Array.from({ length: 6 }, (_, i) => ({ id: 'p' + i, title: i === 0 ? 'Shoes, coat and bag away' : 'Phonics', emoji: '', days: [true, true, true, true, true, false, false] })) }]
+  const std = chartSizing(six)
+  const pic = chartSizing(six, false, false, true)
+  assert.ok(pic.icon >= std.icon * 1.3, 'the job drawing is clearly bigger')
+  assert.ok(pic.font >= std.font, 'and the words are never smaller')
+  assert.ok(pic.labelCol <= 52, 'the stars keep nearly half the sheet')
+  assert.equal(pic.compact, true, 'no bubble to read on a picture chart')
+  assert.deepEqual(chartSizing(six, false, false, false), std, 'the standard chart is unchanged')
+}
 console.log('after school list rules: ok')

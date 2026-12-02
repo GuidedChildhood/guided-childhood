@@ -9,7 +9,7 @@ import AfterSchoolSheets from '@/components/quests/AfterSchoolSheets'
 // so the dashboard's Print button hands real Safari a link to this page with
 // a short lived signed pass (lib/quests/print-pass.ts). The pass names the
 // family by id only; the chart is read here, for that family and nobody else,
-// and the page asks for the print dialog as soon as it has drawn.
+// and the page shows the sheets under one Print button.
 //
 // A pass that is forged, malformed or older than half an hour shows nothing
 // but the way back.
@@ -37,7 +37,12 @@ export default async function ChartPrintPage({ searchParams }: { searchParams: P
   const { sheets, week } = await gatherChartSheets(createAdminClient(), allowed.userId, allowed.childId)
   return (
     <div className="gc-shell">
-      <AfterSchoolSheets sheets={sheets} week={week} back={null} autoPrint stars={allowed.stars} />
+      {/* No automatic print here (1 December 2026, Justin: tapping Print in
+          Safari, "nothing happens"). iPhone Safari treats a print asked for
+          by the page itself as unwanted, and once it has turned one away it
+          ignores the Print button on that page too. A print that starts
+          from a tap is always allowed, so the tap is the only way in. */}
+      <AfterSchoolSheets sheets={sheets} week={week} back={null} stars={allowed.stars} />
     </div>
   )
 }
