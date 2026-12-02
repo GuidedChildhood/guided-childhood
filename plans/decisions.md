@@ -461,6 +461,12 @@ the age fact first (Cabined Account, no account under 13, Teen Account) from
 apps.ts, checked 22 November. The pages themselves are unchanged. Read all four
 against the plain titled apps in Search Console on 15 December.
 
+### 1 December 2026: the brand's profiles joined up for search and AI engines
+Justin sent the real profile links. The Instagram, Facebook, LinkedIn company
+page and LinkedIn newsletter go in the Organization `sameAs`, and his LinkedIn
+and Substack go on the founder, so engines read them as one brand (lever 3 of
+the AI search plan). llms.txt lists them too. Bing, 1 December: Copilot cited
+us 30 times from 25 to 28 November, 54 pages indexed, 2 referring domains.
 ## 1 December 2026: the big picture star chart
 
 - Per child switch "Big pictures" on the chart page for a child who cannot read yet: bigger drawing and words, one line foot. Migration 427 (children.chart_style, null is standard). PR 1867.
