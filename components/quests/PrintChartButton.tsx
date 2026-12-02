@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from 'react'
 import { canPrintHere } from '@/lib/kid/print-anywhere'
+import { canShareFiles, sheetsToPdf } from '@/lib/quests/chart-file'
 
 // Print, and make sure it actually prints.
 //
@@ -26,6 +27,28 @@ export default function PrintChartButton({ auto = false, label = 'Print', safari
 }) {
   const [handed, setHanded] = useState(false)
   const [copied, setCopied] = useState(false)
+  // The chart as a PDF, made in the app, for a phone that cannot print from
+  // here (lib/quests/chart-file.ts). 'none' means this phone prints the
+  // ordinary way, or cannot share a file, and the older paths below apply.
+  const [file, setFile] = useState<File | null>(null)
+  const [share, setShare] = useState<'none' | 'making' | 'ready' | 'failed'>('none')
+
+  useEffect(() => {
+    if (canPrintHere() || !canShareFiles()) return
+    let live = true
+    setShare('making')
+    const make = async () => {
+      // After the fonts, so the file is in Nunito and not a fallback.
+      if (document.fonts?.ready) await document.fonts.ready.catch(() => null)
+      const nodes = Array.from(document.querySelectorAll<HTMLElement>('.asl-page'))
+      if (nodes.length === 0) throw new Error('no sheets')
+      return sheetsToPdf(nodes, 'star-chart.pdf')
+    }
+    make()
+      .then(f => { if (live) { setFile(f); setShare('ready') } })
+      .catch(() => { if (live) setShare('failed') })
+    return () => { live = false }
+  }, [])
 
   useEffect(() => {
     if (!auto) return
@@ -35,6 +58,9 @@ export default function PrintChartButton({ auto = false, label = 'Print', safari
     // "when I click print chart it does not print"). If iOS will not follow
     // the link without a tap, the button and its note are still there.
     if (!canPrintHere()) {
+      // The share menu needs a tap, so nothing starts by itself where the
+      // file is being made: the button below is the way.
+      if (canShareFiles()) return
       if (safariPath) {
         setHanded(true)
         window.location.href = `x-safari-https://${window.location.host}${safariPath}`
@@ -49,8 +75,19 @@ export default function PrintChartButton({ auto = false, label = 'Print', safari
 
   const safariUrl = () => `${window.location.host}${safariPath ?? ''}`
 
-  function onClick() {
+  async function onClick() {
     if (canPrintHere()) { window.print(); return }
+    if (share === 'making') return
+    if (share === 'ready' && file) {
+      try {
+        await navigator.share({ files: [file], title: 'Star chart' })
+        return
+      } catch (e) {
+        // Closing the menu is a choice, not a failure.
+        if ((e as { name?: string })?.name === 'AbortError') return
+        setShare('failed')
+      }
+    }
     setHanded(true)
     if (safariPath) window.location.href = `x-safari-https://${safariUrl()}`
   }
@@ -65,11 +102,16 @@ export default function PrintChartButton({ auto = false, label = 'Print', safari
   return (
     <span style={{ display: 'inline-flex', flexDirection: 'column', gap: 8, maxWidth: 360 }}>
       <button type="button" onClick={onClick} className="btn btn-gold" style={{ alignSelf: 'flex-start', minHeight: 52, padding: '12px 24px', fontSize: 'var(--text-md)' }}>
-        {label}
+        {share === 'making' ? 'Getting it ready' : share === 'ready' ? 'Print or save' : label}
       </button>
+      {share === 'ready' && (
+        <span style={{ fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', lineHeight: 1.4 }}>
+          Opens your phone&apos;s share menu, here in the app. Choose Print, or Save to Files to print later.
+        </span>
+      )}
       {shareHint && (
         <span style={{ fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', lineHeight: 1.4 }}>
-          No print window? Tap the share button at the bottom of Safari, then Print.
+          No print window? In Safari, tap the menu beside the address, then Share, then Print.
         </span>
       )}
       {handed && (
