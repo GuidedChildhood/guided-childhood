@@ -416,3 +416,11 @@ Search Console were already there. Verdicts in plans/2026-12-02-muse-seo-check-w
 ## 2 December 2026: the checker is called the free online safety checklist
 
 Justin: "free checker" did not say what it checked. The public name is now "free online safety checklist" (nav: "Online safety checklist"; school page, PDF and email: "online safety checklist"). The URL stays /check and internal code names stay "checker".
+
+## 2 December 2026: LinkedIn posts get shorter and stop pointing at the comments
+
+- Justin asked why LinkedIn views are low. Diagnosis: mostly platform wide, plus our long posts, the "source is in the comments" line and posting too often (`content/linkedin/reach-diagnosis-2026-12-02.md`, PR 1890).
+- He chose: trim the ten queued posts (drafts in `content/linkedin/trim-pass-2026-12-02.md`, not approved until he says so), drop the comments line, and let Claude read Metricool analytics (read only, nothing else there).
+- QA now holds a post that points at the comments, and the length band is 120 to 220 words (`config/content-engine.json`).
+- His idea, adopted: each post ends its review with one question to him, and he writes one sentence over a marked line in his own words. Never invented for him.
+- Open: posting days and time, the first phone age card.
