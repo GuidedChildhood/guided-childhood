@@ -212,9 +212,7 @@ and status, are in `content/seo/link-targets.md`.
 
 ## Needs Justin
 
-1. **Profile links (5 minutes).** Send the links to the LinkedIn company
-   page, Instagram, Facebook, Substack and your LinkedIn, so they go into the
-   site's structured data and the engines connect them as one brand.
+1. **Profile links.** Done 1 December 2026: in the Organization `sameAs` (lib/seo/json-ld.tsx) and llms.txt.
 2. **Engine keys (optional, 10 minutes).** API keys for OpenAI, Gemini and
    Perplexity, saved through the secure form, let the scout ask the real
    engines rather than a stand in. It costs pennies a week.

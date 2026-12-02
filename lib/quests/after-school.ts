@@ -298,7 +298,10 @@ export function chartSectionsFor(quests: ChartQuest[], childId: string): ChartSe
  * Row height and star box size on the chart, in container widths. One copy, so
  * the cut out star sheet cuts stars the exact size of the boxes they go in.
  */
-export function chartSizing(sections: ChartSection[], countdown = false, pills = false): { rowH: number; box: number; compact: boolean; lines: 1 | 2; font: number; labelCol: number } {
+/** What the one line foot of the big picture chart frees for the rows, in container widths. */
+export const PICTURE_FOOT_ROOM = 4
+
+export function chartSizing(sections: ChartSection[], countdown = false, pills = false, picture = false): { rowH: number; box: number; compact: boolean; lines: 1 | 2; font: number; labelCol: number; icon: number } {
   const rows = sections.reduce((n, s) => n + s.rows.length, 0)
   // What is left for job rows once the title, the day pills, a band per
   // section and the footer (the Planet Friend's bubble, then the three steps)
@@ -307,44 +310,86 @@ export function chartSizing(sections: ChartSection[], countdown = false, pills =
   // Measured on the sheet, in container widths: 73.5 is what the page has
   // left after the title, week line, pills, day row and footer; each headed
   // section costs 7. The bonus row has no header of its own.
-  const headed = sections.filter(s => s.key !== 'bonus').length
+  // The big picture chart has no section bars: they are words a child who
+  // cannot read walks past, and four of them took a third of the page from
+  // the drawings. A thicker line between the groups does the same job.
+  const groups = sections.filter(s => s.key !== 'bonus').length
+  // In headed sections: a bar is 8.6, the picture chart's line and gap 2.2.
+  const headed = picture ? groups * (2.2 / 8.6) : groups
   // A countdown week (sleeps to Christmas) gives a little room to that row.
   // Each bonus row is its own pink pill with a gap above it.
   const bonusRows = sections.find(s => s.key === 'bonus')?.rows.length ?? 0
-  let room = 71.5 - headed * 7 - (countdown ? COUNTDOWN_ROOM : 0) - Math.max(0, bonusRows - 1)
+  // MEASURED, NOT GUESSED (1 December 2026, evening). Everything on the
+  // sheet that is not a job row was measured across nine charts, in these
+  // same container widths: a headed section costs 8.6, not the 7 written
+  // here before, and the pills under the title 6.6, not 5.5. With four
+  // sections that was over six too generous, so the rows were squeezed
+  // shorter than the size their words were set for and two line names ran
+  // into the row below (Justin's screenshot of a nine job chart).
+  let room = 72 - headed * 8.6 - (countdown ? COUNTDOWN_ROOM : 0) - Math.max(0, bonusRows - 1)
     // The "last week" and photo streak pills under the title take a line.
-    - (pills ? 5.5 : 0)
-  const compact = room / Math.max(1, rows) < 4.6
+    - (pills ? 6.6 : 0)
+  // THE BIG PICTURE CHART (Justin, 1 December 2026: "even bigger text, and
+  // needs image, as he is 5 and can't fully read"). A child who cannot read
+  // yet finds the job by its drawing, so the drawing is the row: up to twice
+  // the size, with the words big beside it. It always counts as a full
+  // chart, so it never carries the bubble, which is a sentence to read.
+  // The bubble and the three written steps stay only on a chart so short
+  // that its rows are already as tall as they get with them there. Any
+  // longer and the rows take that room: it was a threshold of 4.6, which
+  // left a seven job chart with smaller rows than a ten job one and a gap
+  // under them.
+  const ROW_CAP = picture ? 14 : 12.5
+  const compact = picture || room / Math.max(1, rows) < ROW_CAP
   // A full chart gives up the bubble, and the room that frees is measured
   // on the sheet, not guessed: it was 14, which left a fifth of the page
   // empty under a thirteen job chart (Justin, 1 December 2026, holding the
-  // print: "could the print out fill the page better").
-  if (compact) room += 29
-  const rowH = Math.min(9.5, room / Math.max(1, rows))
+  // print: "could the print out fill the page better"). It gives up the
+  // three written steps too, for one line (the same evening: "for all charts
+  // make as large text and stars as possible to colour in").
+  if (compact) room += 29 + PICTURE_FOOT_ROOM
+  const rowH = Math.min(ROW_CAP, room / Math.max(1, rows))
 
   // ONE TEXT SIZE FOR EVERY JOB (Justin, 1 December 2026, looking at a twelve
   // job chart: "text is too small on the last three, should all be uniform").
   // Each row used to shrink its own name to fit, so long names came out small
   // beside short ones and still lost their ends. Now the chart has one size,
-  // and the name column grows to fit the longest name instead: the star
-  // columns have room to spare on a tight chart, where the boxes are small.
-  // Only if the widest column is still not enough does the one size come down,
-  // for every row together.
-  const lines: 1 | 2 = rowH >= 5.5 ? 2 : 1
-  let font = Math.min(rowH >= 7 ? 3.4 : 3, (rowH - 0.8) / (lines * 1.12))
-  const icon = Math.min(6, rowH - 1.6) + 1.3
+  // and the name column grows to fit the longest name instead.
+  //
+  // AS LARGE AS THE ROW ALLOWS. The size is whichever is bigger of one line
+  // or two: a row tall enough for two lines used to take two small ones even
+  // when one big line fitted, which is how a nine job chart came out with
+  // smaller words than a twelve job one.
+  const iconSize = picture ? Math.min(10, rowH - 0.9) : Math.min(7, rowH - 1.2)
+  const icon = iconSize + 1.3
   const longest = Math.max(1, ...sections.flatMap(s => s.rows.map(r => r.title.length + (s.key === 'bonus' ? 7 : 0))))
+  const SHEET = 91
+  // The words never take more than about half the sheet: the stars are what
+  // a small hand colours in.
+  // So the name column stops where a star could no longer be the size its
+  // row allows, up to 6.5 wide; the words come down to fit, never the stars.
+  // The big picture chart leans the other way: its words and drawing are
+  // the point, so its stars aim a little smaller.
+  const STAR_AIM = Math.min(rowH - 1, picture ? 4.6 : 6.5)
+  const MAX_COL = Math.min(52, Math.floor(((SHEET - 7 * (STAR_AIM + 1.2)) / SHEET) * 100))
+  const CAP = picture ? 4.8 : 4.2
   // Nunito at this weight runs about 0.56 of its size a letter; two lines
   // lose a little to where the words break.
-  const need = (f: number) => (lines === 2 ? (longest * 0.56 * f) / 1.7 : longest * 0.56 * f) + icon + 1
-  const SHEET = 91
-  const MAX_COL = 52
-  while (need(font) > SHEET * MAX_COL / 100 && font > 2) font -= 0.1
-  const labelCol = Math.min(MAX_COL, Math.max(36, Math.ceil((need(font) / SHEET) * 100)))
-  // A star box never wider than its column.
+  const need = (f: number, l: 1 | 2) => (l === 2 ? (longest * 0.56 * f) / 1.7 : longest * 0.56 * f) + icon + 1
+  const best = (l: 1 | 2) => {
+    let f = Math.min(CAP, (rowH - 0.8) / (l * 1.12))
+    while (need(f, l) > SHEET * MAX_COL / 100 && f > 2) f -= 0.1
+    return f
+  }
+  const one = best(1)
+  const two = rowH >= 5.5 ? best(2) : 0
+  const lines: 1 | 2 = two > one + 0.05 ? 2 : 1
+  const font = lines === 2 ? two : one
+  const labelCol = Math.min(MAX_COL, Math.max(30, Math.ceil((need(font, lines) / SHEET) * 100)))
+  // A star box as big as its row and its column allow.
   const colW = (SHEET * (100 - labelCol) / 100 - 7 * 0.8) / 7
-  const box = Math.max(3, Math.min(rowH - 1.4, 7.6, colW - 0.6))
-  return { rowH, box, compact, lines, font, labelCol }
+  const box = Math.max(3, Math.min(rowH - 1, 9, colW - 0.4))
+  return { rowH, box, compact, lines, font, labelCol, icon: iconSize }
 }
 
 /**
