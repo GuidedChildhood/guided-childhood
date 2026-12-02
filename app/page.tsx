@@ -186,7 +186,7 @@ export default function HomePage() {
   return (
     <div className="home-v2" style={{ background: '#fff', overflowX: 'hidden' }}>
 
-      <style>{`html:has(.home-v2){scroll-behavior:smooth} @media(prefers-reduced-motion:reduce){html:has(.home-v2){scroll-behavior:auto}} .home-v2 h2{font-family:var(--font-display);font-size:clamp(1.9rem,3.2vw,2.7rem);font-weight:900;letter-spacing:-.03em;line-height:1.08;color:var(--ink)} .home-v2 .lead{font-size:var(--text-md)} .home-v2 .body-lg{font-size:var(--text-base)} .hero-circle .chip-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px} .hero-circle .chip{position:static;max-width:100%} @media(max-width:819px){.hero-circle .chip-row{flex-direction:column;align-items:stretch} .hero-circle .chip{width:100%} .hero-circle .chip span:last-child{white-space:normal!important} .hero-passport{top:-110px!important;left:2px!important;right:auto!important;transform:rotate(-6deg)!important;padding:9px 11px!important} .hero-passport .hero-passport-word{font-size:.85rem!important}} @media(min-width:820px){.hero-passport{top:26px!important;right:-14px!important} .hero-circle .chip-row{display:contents} .hero-circle .chip{position:absolute} .hero-circle .chip-1{top:26%;left:-7%} .hero-circle .chip-2{top:-3%;right:0} .hero-circle .chip-3{top:52%;right:-8%} .hero-circle .chip-4{bottom:2%;right:6%} .hero-circle .chip-5{bottom:16%;left:-7%}} .home-v2 .faq details{border-bottom:1px solid var(--border)} .home-v2 .faq details:last-child{border-bottom:none} .home-v2 .faq summary{cursor:pointer;font-family:var(--font-display);font-weight:800;font-size:var(--text-md);color:var(--ink);padding:16px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px} .home-v2 .faq summary::-webkit-details-marker{display:none} .home-v2 .faq summary::after{content:"+";font-weight:900;font-size:1.25rem;color:var(--terracotta);flex-shrink:0;transition:transform .18s ease} .home-v2 .faq details[open] summary::after{transform:rotate(45deg)} @media(max-width:430px){.home-v2 .brand-word{display:none}}`}</style>
+      <style>{`html:has(.home-v2){scroll-behavior:smooth} @media(prefers-reduced-motion:reduce){html:has(.home-v2){scroll-behavior:auto}} @media(max-width:640px){.home-v2 .stage-outcomes li:nth-child(n+2){display:none}} .home-v2 h2{font-family:var(--font-display);font-size:clamp(1.9rem,3.2vw,2.7rem);font-weight:900;letter-spacing:-.03em;line-height:1.08;color:var(--ink)} .home-v2 .lead{font-size:var(--text-md)} .home-v2 .body-lg{font-size:var(--text-base)} .hero-circle .chip-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px} .hero-circle .chip{position:static;max-width:100%} @media(max-width:819px){.hero-circle .chip-row{flex-direction:column;align-items:stretch} .hero-circle .chip{width:100%} .hero-circle .chip span:last-child{white-space:normal!important} .hero-passport{top:-110px!important;left:2px!important;right:auto!important;transform:rotate(-6deg)!important;padding:9px 11px!important} .hero-passport .hero-passport-word{font-size:.85rem!important}} @media(min-width:820px){.hero-passport{top:26px!important;right:-14px!important} .hero-circle .chip-row{display:contents} .hero-circle .chip{position:absolute} .hero-circle .chip-1{top:26%;left:-7%} .hero-circle .chip-2{top:-3%;right:0} .hero-circle .chip-3{top:52%;right:-8%} .hero-circle .chip-4{bottom:2%;right:6%} .hero-circle .chip-5{bottom:16%;left:-7%}} .home-v2 .faq details{border-bottom:1px solid var(--border)} .home-v2 .faq details:last-child{border-bottom:none} .home-v2 .faq summary{cursor:pointer;font-family:var(--font-display);font-weight:800;font-size:var(--text-md);color:var(--ink);padding:16px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px} .home-v2 .faq summary::-webkit-details-marker{display:none} .home-v2 .faq summary::after{content:"+";font-weight:900;font-size:1.25rem;color:var(--terracotta);flex-shrink:0;transition:transform .18s ease} .home-v2 .faq details[open] summary::after{transform:rotate(45deg)} @media(max-width:430px){.home-v2 .brand-word{display:none}}`}</style>
 
       <AnnouncementBar />
       <HomeReveals />
@@ -378,7 +378,10 @@ export default function HomePage() {
               ['\uD83D\uDCD8', 'The Passport to 16', 'var(--stage-2-bold)'],
               ['\uD83D\uDCAC', 'What to say tonight', 'var(--stage-2)'],
               ['\uD83D\uDCF1', 'Phone setup by age', 'var(--stage-3-bold)'],
-              ['\u23F1\uFE0F', 'A timer you both see', 'var(--stage-5-bold)'],
+              // Named for what it is (2 December 2026). "A timer you both see" hid the
+              // one piece competitors do not have: a parent skimming the page
+              // could not tell there was a star chart their child fills in.
+              ['\u2B50', 'Jobs, stars and a shared timer', 'var(--stage-5-bold)'],
             ].map((chip, i) => {
               const [icon, label, tint] = chip as [string, string, string]
               return (
@@ -471,7 +474,10 @@ export default function HomePage() {
                     <div style={{ fontFamily: 'var(--font-mono)', fontSize: '.62rem', fontWeight: 700, letterSpacing: '.08em', textTransform: 'uppercase', color: s.text, marginBottom: '10px' }}>
                       By the end, your child can say
                     </div>
-                    <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'flex', flexDirection: 'column', gap: '12px', flex: 1 }}>
+                    {/* On a phone only the first line shows (2 December 2026):
+                        three for each of five ages was two screens of lessons
+                        before anything else on the page. */}
+                    <ul className="stage-outcomes" style={{ listStyle: 'none', margin: 0, padding: 0, display: 'flex', flexDirection: 'column', gap: '12px', flex: 1 }}>
                       {outcomes.map(o => (
                         <li key={o.moduleId}>
                           <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink)', fontWeight: 700, lineHeight: 1.45, margin: '0 0 3px' }}>&ldquo;{o.outcome}&rdquo;</p>
@@ -517,7 +523,7 @@ export default function HomePage() {
               Getting the balance <span style={{ color: 'var(--terracotta)' }}>right</span>
             </h2>
             <p className="fu" style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.75, maxWidth: '560px', margin: '0 auto' }}>
-              Real jobs, outside time and a timer you can both see. Screen time ends because the timer says so, not because you&rsquo;re the bad guy.
+Real jobs, a star chart for the fridge and a timer you can both see. Screen time ends because the timer says so, not because you&rsquo;re the bad guy.
             </p>
           </div>
           <div style={{ marginBottom: '36px' }}>
@@ -535,6 +541,22 @@ export default function HomePage() {
                 <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.7, margin: 0 }}>{body}</p>
               </div>
             ))}
+          </div>
+
+          {/* The star chart, named and shown (2 December 2026, Justin, looking
+              at this page on his phone: "surely we should have quests").
+              The picture is the real print page with a made up family. Every
+              line is something the product does: the chart prints from Jobs
+              and star chart, a tick in the child's app or a photo of the
+              paper adds the stars, and one star is five minutes. */}
+          <div className="fu" style={{ marginTop: '28px', background: '#fff', borderRadius: 'var(--radius-card)', border: '1px solid var(--border)', boxShadow: '0 5px 0 var(--border)', padding: '26px 24px', display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '24px' }}>
+            <div style={{ flex: '1 1 280px', minWidth: 0 }}>
+              <h3 style={{ fontFamily: 'var(--font-display)', fontSize: 'var(--text-lg)', fontWeight: 800, color: 'var(--ink)', letterSpacing: '-.02em', margin: '0 0 8px' }}>A star chart for the fridge</h3>
+              <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.7, margin: 0 }}>
+                Their jobs print on one page, in the order the day runs: shoes away, homework, teeth. It goes on the fridge. They colour a star when a job is done. Tick it in the app or take a photo of the paper, and the stars count towards screen time.
+              </p>
+            </div>
+            <Image src="/marketing/star-chart-fridge.png" alt="A printed weekly star chart: a child's jobs down the side, a star to colour for each day, and a line saying one star is five minutes of screen time" width={1100} height={1554} sizes="(max-width: 640px) 80vw, 300px" loading="lazy" style={{ flex: '0 1 300px', width: '100%', maxWidth: '300px', height: 'auto', margin: '0 auto', borderRadius: 'var(--radius-tile)', border: '1px solid var(--border)' }} />
           </div>
         </div>
       </section>
