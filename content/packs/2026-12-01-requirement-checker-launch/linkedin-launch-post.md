@@ -40,7 +40,7 @@ If you lead safeguarding in a school, where do you keep track of all this today?
 
 ## First comment (post it straight away)
 
-The checker: schools.guidedchildhood.com/check
+The free online safety checklist: schools.guidedchildhood.com/check
 
 Free, no sign up. The five main sources, each linked from its own lines: Keeping children safe in education 2026; the RSHE statutory guidance, in effect from 1 September 2026; Mobile phones in schools, statutory from 29 June 2026; the DfE digital and technology standards; and the Ofsted school inspection toolkit, version 2.0.
 

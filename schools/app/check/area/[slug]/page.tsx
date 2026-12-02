@@ -53,7 +53,7 @@ export default async function AreaPage({ params }: Params) {
   const path = `/check/area/${area.slug}`
 
   const ld = [
-    breadcrumbLd([{ name: 'Requirement checker', path: '/check' }, { name: `Schools in ${area.name}`, path }]),
+    breadcrumbLd([{ name: 'Online safety checklist', path: '/check' }, { name: `Schools in ${area.name}`, path }]),
     {
       '@context': 'https://schema.org',
       '@type': 'WebPage',
@@ -75,7 +75,7 @@ export default async function AreaPage({ params }: Params) {
           What schools in {area.name} need in place for online safety
         </h1>
         <p style={{ ...body, fontSize: PAGE.lead.fontSize, marginBottom: 'var(--space-5)', maxWidth: '640px' }}>
-          The rules are national, so a school in {area.name} answers to the same lines as any school in England. The checker turns them into one plain list for your school, with the date and the official source for every line.
+          The rules are national, so a school in {area.name} answers to the same lines as any school in England. The online safety checklist turns them into one plain list for your school, with the date and the official source for every line.
         </p>
 
         <CheckSearch heading={`Find your school in ${area.name}`} />
@@ -84,14 +84,14 @@ export default async function AreaPage({ params }: Params) {
           <h2 style={h2}>The schools it covers</h2>
           {live ? (
             <p style={{ ...body, color: 'var(--ink)' }}>
-              The checker holds <strong>{live.total}</strong> open state funded schools in {area.name}:{' '}
+              The checklist covers <strong>{live.total}</strong> open state funded schools in {area.name}:{' '}
               {live.byPhase.map((p, i) => (
                 <span key={p.phase}>{i > 0 && (i === live.byPhase.length - 1 ? ' and ' : ', ')}{p.count} {PHASE_WORDS[p.phase] ?? p.phase.toLowerCase()}</span>
               ))}.
             </p>
           ) : (
             <p style={{ ...body, color: 'var(--ink)' }}>
-              Ofsted&rsquo;s data lists <strong>{area.openSchools}</strong> open state funded schools in {area.name}, and the checker is built for every one of them.
+              Ofsted&rsquo;s data lists <strong>{area.openSchools}</strong> open state funded schools in {area.name}, and the checklist is built for every one of them.
             </p>
           )}
           <p style={{ ...body, marginTop: 'var(--space-3)' }}>

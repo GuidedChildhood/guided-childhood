@@ -8,7 +8,7 @@ Drafts in Metricool, not scheduled. Each needs your read.
 
 ---
 
-## FB 1. The checker, for passing on
+## FB 1. The online safety checklist, for passing on
 
 **Gate:** only after PR 1873 is merged, and only if a search on
 schools.guidedchildhood.com/check finds a school that morning.
@@ -17,7 +17,7 @@ If you're a school governor, or you know your child's headteacher, this one is f
 
 Schools are asked a lot on online safety, and it sits in five different documents: the safeguarding guidance, the RSHE guidance, the phones guidance, the DfE's digital standards and what Ofsted inspectors look at.
 
-I've put it on one free page.
+I've put it on one free page: an online safety checklist for each school.
 
 A school finds itself by name or postcode and sees only the lines that apply to it. Each line has its date, what to have ready and a link to the official source. They can mark where they stand, a whole section in one tap, and print it for governors with a list of what's left.
 

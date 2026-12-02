@@ -250,7 +250,7 @@ Inspection toolkit, for use from 7 September 2026: https://assets.publishing.ser
 
 The dates for the ban are the government's expectations, not law. If the regulations are laid before this posts, I'll add the date here.
 
-These sources are also on one free page now, for state funded schools in five areas near us. Our requirement checker shows the lines that apply to a school, each with its date, what to have ready and the official source, including what's coming next: schools.guidedchildhood.com/check. It's a guide to the sources, not legal advice.
+These sources are also on one free page now, for state funded schools in five areas near us. Our free online safety checklist shows the lines that apply to a school, each with its date, what to have ready and the official source, including what's coming next: schools.guidedchildhood.com/check. It's a guide to the sources, not legal advice.
 
 ### VOICE REVIEW
 
@@ -317,7 +317,7 @@ It doesn't say how, and it names no scheme or provider, ours included. That's ri
 
 That's what we built. We count 57 online requirements in the revised RSHE guidance, primary and secondary. Each sits next to the lesson that teaches it, in the guidance's own words, open to read with no login, so you can check our count as well as our match. The lessons come ready to teach, with slides, teacher notes, quizzes and worksheets, though anyone teaching the harder topics should still read the lesson first and talk to their DSL. Each one links to the parents app, so families can carry it on at home in the same words.
 
-One step back from that is what's asked of your school at all. There's a free checker for that now. Find your school by name or postcode and you see only the lines that apply to it, each with its date, what to have ready and a link to the official source, so you can tick what you already have and print it for governors. It covers state funded schools in five areas near us. It's a guide to the sources, not legal advice.
+One step back from that is what's asked of your school at all. There's a free online safety checklist for that now. Find your school by name or postcode and you see only the lines that apply to it, each with its date, what to have ready and a link to the official source, so you can tick what you already have and print it for governors. It covers state funded schools in five areas near us. It's a guide to the sources, not legal advice.
 
 I know how it looks when a founder offers something free. One more thing on a full desk, from someone selling. So here's the deal.
 
@@ -327,7 +327,7 @@ And the limits. It's a lesson taught on the classroom screen, about screens, whi
 
 If you research this area, pull the mapping apart. Tell me where a lesson doesn't teach what it says it does.
 
-The links to the pilot, the mapping and the checker are in the first comment.
+The links to the pilot, the mapping and the checklist are in the first comment.
 
 ### First comment, post immediately
 
@@ -336,7 +336,7 @@ The free pilot, two local schools this spring: schools.guidedchildhood.com/pilot
 The mapping, each online requirement with its lesson, no login: schools.guidedchildhood.com/hub/rshe-mapping
 How we count 57: the 39 items in the guidance's four online strands, plus the 18 items in other strands with a substantial digital element.
 
-The free requirement checker, the lines that apply to your school with their dates and sources: schools.guidedchildhood.com/check
+The free online safety checklist, the lines that apply to your school with their dates and sources: schools.guidedchildhood.com/check
 For now it covers state funded schools in North Somerset, Bristol, Bath and North East Somerset, Somerset and South Gloucestershire.
 
 The toolkit lines I quoted, including "We do not need leaders to produce documents specifically for an Ofsted inspection of their school": https://assets.publishing.service.gov.uk/media/6a915d1c01bbff0bf8f97b51/Schools_inspection_toolkit.pdf

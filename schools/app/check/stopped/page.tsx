@@ -12,9 +12,9 @@ export default function CheckStoppedPage() {
       <div style={{ maxWidth: '620px', margin: '0 auto' }}>
         <h1 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, ...PAGE.page, color: 'var(--ink)', marginBottom: 'var(--space-3)' }}>Done. No more rule change emails.</h1>
         <p style={{ fontFamily: 'var(--font-body)', fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.65, marginBottom: 'var(--space-5)' }}>
-          You are off the list. The checker is still here whenever you want to look something up.
+          You are off the list. The checklist is still here whenever you want to look something up.
         </p>
-        <Link href="/check" className="btn btn-outline">Open the checker</Link>
+        <Link href="/check" className="btn btn-outline">Open the checklist</Link>
       </div>
     </main>
   )

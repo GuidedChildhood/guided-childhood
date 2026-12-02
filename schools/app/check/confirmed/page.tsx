@@ -14,7 +14,7 @@ export default function CheckConfirmedPage() {
         <p style={{ fontFamily: 'var(--font-body)', fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.65, marginBottom: 'var(--space-5)' }}>
           When one of the rules on your checklist changes, we will tell you what changed and where it says so. About once a month at most, and every email has a one click stop link.
         </p>
-        <Link href="/check" className="btn btn-gold">Back to the checker</Link>
+        <Link href="/check" className="btn btn-gold">Back to the checklist</Link>
       </div>
     </main>
   )

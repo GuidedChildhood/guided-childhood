@@ -48,7 +48,7 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
   const urn = parseUrn((await params).urn)
   const school = urn ? await getSchool(urn) : null
   return {
-    title: school ? `${school.name}: requirement checklist` : 'Requirement checklist',
+    title: school ? `${school.name}: online safety checklist` : 'Online safety checklist',
     robots: { index: false, follow: false },
   }
 }
@@ -92,7 +92,7 @@ export default async function CheckSchoolPage({ params }: Params) {
         </p>
 
         {/* ── Your school ─────────────────────────────────────────── */}
-        <p style={{ ...eyebrow, marginBottom: '10px' }}>Requirement checklist</p>
+        <p style={{ ...eyebrow, marginBottom: '10px' }}>Online safety checklist</p>
         <h1 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, ...PAGE.page, color: 'var(--ink)', marginBottom: 'var(--space-3)', textWrap: 'balance' }}>
           {school.name}
         </h1>

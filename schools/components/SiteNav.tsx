@@ -17,11 +17,12 @@ import { PILOT_PATH } from '@/lib/links'
 const OPEN = [
   { href: '/', label: 'Home' },
   { href: '/curriculum', label: 'Curriculum' },
-  // The free Requirement checker (2 December 2026). It was live for a day with
-  // no way in from the site. "Free" is in the label because a head who is not
-  // ready for a pilot will still open something free. Third, not last: on a
-  // phone the row scrolls, and only the first three or four links show.
-  { href: '/check', label: 'Free checker' },
+  // The free online safety checklist (2 December 2026). It was live for a day
+  // with no way in from the site, then went in as "Free checker", which heads
+  // could not read: free what, checking what? Justin renamed it the same day.
+  // The label says what you get; the page says it is free. Third, not last:
+  // on a phone the row scrolls, and only the first three or four links show.
+  { href: '/check', label: 'Online safety checklist' },
   { href: '/philosophy', label: 'Philosophy' },
   { href: '/pricing', label: 'Pricing' },
 ]
