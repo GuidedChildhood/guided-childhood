@@ -352,6 +352,7 @@ page and LinkedIn newsletter go in the Organization `sameAs`, and his LinkedIn
 and Substack go on the founder, so engines read them as one brand (lever 3 of
 the AI search plan). llms.txt lists them too. Bing, 1 December: Copilot cited
 us 30 times from 25 to 28 November, 54 pages indexed, 2 referring domains.
+
 ## 1 December 2026: the big picture star chart
 
 - Per child switch "Big pictures" on the chart page for a child who cannot read yet: bigger drawing and words, one line foot. Migration 427 (children.chart_style, null is standard). PR 1867.
@@ -360,6 +361,13 @@ us 30 times from 25 to 28 November, 54 pages indexed, 2 referring domains.
 
 - Row room measured, not guessed; picture chart has a line where its section bars were; Safari print page says tap the top left arrow (no close button). PR 1868.
 
+### 2 December 2026: backlinks, round two
+Bing shows 2 referring domains, both our own profiles, and flags the lack of
+links from trusted sites; Google has most app questions at positions 8 to 20.
+Safer Internet Day supporter form submitted (Justin approved the wording).
+Six more outreach emails saved as Gmail drafts for Justin to send: one
+roundup, two councils (school parent pack), two podcasts, one local paper.
+Tracked in content/seo/link-targets.md.
 ## 2 December 2026: DiGi's word and step in get room to think
 
 - Health sweep found DiGi's word had run 25 times since 8 September and stored no insight: the 900 token cap went on thinking, the reply was empty, the cron replied ok. Cap now 6000 in word.ts and moment.ts, the evals cure. Draft, unproven against a live call. PR 1870.

@@ -17,82 +17,53 @@ The working list for the link strategy in `plans/seo/ai-search-plan.md`.
 **Status words:** to do, sent (date), landed (date and the linking URL), no
 reply, declined.
 
-## This week's three, for Justin (about 30 minutes)
+## Where links stand, 2 December 2026
 
-**30 November check:** none of last week's three was sent, and no new linking
-site showed up in PostHog (new referrers this week: Mumsnet, 42 views, from
-the ten-parents post; Gemini 8; Bing and Brave 1 each). So the same three stay
-at the top, in the same order. The only change is the app count, now 46 apps
-and games live (sitemap, 30 November). The wording passed founder-voice-review
-on 28 November and only the number moved. No Gmail connector in this session,
-so no drafts were saved there: copy each one from here.
+- **Bing Webmaster Tools (1 December):** 2 referring domains, both our own
+  profiles (LinkedIn 3 links, Substack 1). Bing's one recommendation: "Your
+  site lacks inbound links from high quality domains." 54 pages indexed out of
+  the 607 in the sitemap. Copilot cited us 30 times from 25 to 28 November,
+  so the pages are good enough to cite once they are found.
+- **Google (Search Console, week of 23 November):** about 30,000 impressions,
+  111 clicks, average position 6.8. Most app questions sit at positions 8 to
+  20, the bottom of page one and page two. Links are what move those up.
+- **So the job:** links from trusted UK sites that already write about
+  children and screens. Councils, schools, charities, local press, podcasts.
 
-### 1. Register as a Safer Internet Day 2027 supporter
+## Done
 
-- **Time:** 10 minutes.
-- **Why:** It is free and puts our name on saferinternet.org.uk, a site the AI
-  engines already cite for these questions. The day is 9 February 2027.
-- **Form:** https://saferinternet.org.uk/safer-internet-day/supporters
-- **Status:** to do.
+- **Safer Internet Day 2027 supporter:** registered 2 December (no login
+  needed; submitted by Claude with Justin's go ahead). Public line: "We will
+  share the day's resources with the UK families who use Guided Childhood,
+  and open our app safety guides to every parent, free." Watch for the
+  supporter listing and its link.
+- **North Somerset Times and Mendip Times:** sent 1 December by Justin.
+- **Profiles joined up:** Instagram, Facebook, LinkedIn page and newsletter,
+  Justin's LinkedIn and Substack are now in the site's structured data and
+  llms.txt (PR 1866, 2 December).
 
-What to put in the description box:
+## This week's six, for Justin (about 20 minutes, all drafts in Gmail)
 
-> Guided Childhood helps UK parents of children aged 4 to 16 with the words
-> for screen time and first phone conversations, a plan for their child's
-> age, and free guides on whether popular apps and games suit a given age.
-> On Safer Internet Day we will share the day's resources with the families
-> who use it, and open our app guides to every parent, free.
+Each is a ready draft in Gmail (saved 2 December). Read, change anything that
+does not sound like you, press send. Status: to do.
 
-### 2. Local paper pitch: Mendip Times and North Somerset Times
+1. **AllAboutCookies roundup** (help@allaboutcookies.org, for Kate Quinlan).
+   Asks to be considered beside the controls, never instead of them, and says
+   plainly we do not pay for placements.
+2. **Bristol Local Offer** (bristollocaloffer@bristol.gov.uk). The free school
+   parent pack for their keeping safe online page. A council link.
+3. **Frome Town Council** (info@frometowncouncil.gov.uk). The same pack, for
+   the council site or newsletter.
+4. **The Netmums Podcast** (thenetmumspodcast@netmums.com). Guest pitch: the
+   five o'clock screen fight and what to say instead.
+5. **Teenage Kicks podcast** (helen@actuallymummy.co.uk). The same pitch for
+   parents of teenagers.
+6. **Weston Mercury** (newsdesk@westonmercury.co.uk). The Winscombe dad story
+   with a Christmas hook.
 
-- **Time:** 15 minutes.
-- **Why:** Independent coverage is what AI engines need before they can say
-  who we are, and a local dad founder is an easy story for them.
-- **Send to:**
-  - news@mendiptimes.co.uk (taken from a 2023 issue, so check it on the
-    paper's site first)
-  - nstimes@newsquest.co.uk, or the "Send us your news" form at
-    https://www.northsomersettimes.co.uk/contact-us/
-- **Status:** to do.
-
-> Subject: Winscombe dad builds a free guide to children's phones and games
->
-> Hello,
->
-> I'm Justin Phillips, a dad in Winscombe. Like a lot of parents round here, I
-> had the same row about screens most evenings. I couldn't find anything that
-> told me what to actually say.
->
-> So I built the thing I was looking for. Guided Childhood gives parents of 4
-> to 16 year olds the words for the hard moments, like screen time ending or
-> the first phone, and a plan for their child's age.
->
-> There are free guides at guidedchildhood.com on whether Fortnite, Roblox,
-> Snapchat and 43 other apps and games suit a given age. Each one is checked
-> against the maker's own pages.
->
-> It isn't a blocking app, and it doesn't spy. The aim is simple. Children
-> reach 16 ready for a phone and social media, with their parent alongside
-> them instead of fighting them.
->
-> Phones and under 16s are in the news a lot. I'd be glad to talk about what
-> local parents are asking me.
->
-> Thanks,
-> Justin Phillips
-> Guided Childhood
-
-### 3. North Somerset Online Directory, then Livewell B&NES
-
-- **Time:** 10 minutes.
-- **Why:** These are council directories of family services, linking to a
-  real local service.
-- **North Somerset:** ask the Family Information Service to list us
-  (https://www.n-somerset.gov.uk/fis). The directory is at
-  https://northsomersetonlinedirectory.n-somerset.gov.uk/kb5/northsomerset/directory/about.page
-- **B&NES:** use the "Add your service" form at
-  https://livewell.bathnes.gov.uk/add-service, for its Keeping Safe page.
-- **Status:** to do.
+Still to do from before (no email, a form each):
+- **Livewell B&NES:** https://livewell.bathnes.gov.uk/add-service
+- **North Somerset Family Information Service:** https://www.n-somerset.gov.uk/fis
 
 The service text for both:
 
