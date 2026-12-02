@@ -61,9 +61,11 @@ for replies and record any link that lands.
 6. **Weston Mercury** (newsdesk@westonmercury.co.uk). The Winscombe dad story
    with a Christmas hook.
 
-Still to do from before (no email, a form each):
-- **Livewell B&NES:** https://livewell.bathnes.gov.uk/add-service
-- **North Somerset Family Information Service:** https://www.n-somerset.gov.uk/fis
+From before:
+- **Livewell B&NES:** submitted by Justin 2 December (their team checks within
+  5 working days and emails when live).
+- **North Somerset Family Information Service:** to do. The directory was down
+  (503) on 2 December; try again on the Monday run.
 
 The service text for both:
 
