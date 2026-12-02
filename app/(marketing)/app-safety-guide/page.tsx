@@ -7,6 +7,7 @@ import { SITE_URL } from '@/lib/config/site'
 import { APPS } from '@/lib/app-safety/apps'
 import { GUIDES } from '@/lib/content/guides'
 import { HUB_PATH, agePath, appPath } from '@/lib/app-safety/content'
+import { AGE_TABLE_PATH } from '@/lib/app-safety/age-table'
 import { AGES, aAge, type AppCategory } from '@/lib/app-safety/types'
 import { JsonLd } from '@/lib/seo/json-ld'
 import { pageMetadata } from '@/lib/seo/meta'
@@ -51,6 +52,9 @@ export default function AppSafetyGuide() {
           Most of these apps set their own minimum age, usually 13. That is the company&apos;s rule for an account, not a sign a child is ready. Each page gives the rule and the ratings with their sources, the settings to switch on first, and a free check for your child&apos;s exact age.
         </p>
         <p style={SMALL}>{APPS.length} apps, ages 6 to 15. Checked against each company&apos;s own pages.</p>
+        <p style={{ ...SMALL, margin: '4px 0 0' }}>
+          <Link href={AGE_TABLE_PATH} data-track="app-guide-ages" style={{ ...LINK, display: 'inline-flex', alignItems: 'center', minHeight: '44px', fontWeight: 700 }}>Every app&apos;s minimum age in one table</Link>
+        </p>
 
         {/* Twenty six apps make a long page on a phone; a parent who came for
             one game should not scroll past every social app to reach it. */}

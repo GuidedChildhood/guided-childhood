@@ -383,3 +383,9 @@ and the answers come back as "Where you stand" on screen and at the top of the
 print. Answers still never leave the browser, so the emailed PDF stays blank
 and the page says so. Follow up: drop the boxes from the good to know rows in
 the emailed PDF (parent app, lib/checker/pdf.ts). PR 1873.
+
+## 2 December 2026: one minimum age table for every app
+
+- `/app-age-limits`: all 46 apps in apps.ts, own minimum age, App Store, Google Play, PEGI, source and checked date (teardown move 4). Nothing added or changed in apps.ts.
+- Not confirmed shown as such: `checked: false` shows no value; uncertain lines about a shown age or rating flag it (listed in lib/app-safety/age-table.ts, each tied to its line by a test).
+- UK under 16 section only while `social_media_law` is `partial_ban`, from the GOV.UK release checked in facts-checked.md section F. FAQPage plus Dataset JSON-LD. Linked from the hub, every app page, llms.txt, sitemap.

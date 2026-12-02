@@ -61,3 +61,25 @@ export function faqPage(faqs: { q: string; a: string }[]): Thing {
     })),
   }
 }
+
+/**
+ * A table of facts, for the minimum age page (2 December 2026). A Dataset
+ * tells Google and the AI answer engines the page holds structured facts with
+ * their sources, so the table can be quoted rather than guessed at.
+ */
+export function dataset(d: { name: string; description: string; url: string; dateModified: string; variables: string[]; sources: string[] }): Thing {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    name: d.name,
+    description: d.description,
+    url: d.url,
+    creator: { '@id': `${SITE_URL}/#organization` },
+    dateModified: d.dateModified,
+    isAccessibleForFree: true,
+    inLanguage: 'en-GB',
+    spatialCoverage: { '@type': 'Place', name: 'United Kingdom' },
+    variableMeasured: d.variables,
+    isBasedOn: d.sources,
+  }
+}
