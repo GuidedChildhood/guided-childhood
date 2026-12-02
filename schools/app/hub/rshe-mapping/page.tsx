@@ -244,6 +244,15 @@ export default async function RsheMappingPage() {
           </div>
         </section>
 
+        {/* 5b. THE REST OF WHAT A SCHOOL IS ASKED FOR (2 December 2026). Someone
+            reading this page is already asking what the school is required to
+            do, and RSHE is one document of five. */}
+        <p className="no-print" style={{ ...body, margin: '0 auto var(--space-5)', maxWidth: '560px', textAlign: 'center' }}>
+          RSHE is one part of what a school is asked for on online safety. The{' '}
+          <Link href="/check" style={{ color: 'var(--retro-green-dark)', fontWeight: 700 }}>free requirement checker</Link>{' '}
+          shows the lines that apply to your school across safeguarding, phones, filtering and Ofsted, each with its date and official source.
+        </p>
+
         {/* 6. HOW WE CHECK */}
         <p style={{ ...body, fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', borderTop: '1px solid var(--border)', paddingTop: 'var(--space-4)', margin: 0 }}>
           How we check: a requirement is marked taught only where a named lesson teaches it, and every claim is held to

@@ -19,6 +19,10 @@ const OPEN = [
   { href: '/curriculum', label: 'Curriculum' },
   { href: '/philosophy', label: 'Philosophy' },
   { href: '/pricing', label: 'Pricing' },
+  // The free Requirement checker (2 December 2026). It was live for a day with
+  // no way in from the site. "Free" is in the label because a head who is not
+  // ready for a pilot will still open something free.
+  { href: '/check', label: 'Free checker' },
 ]
 const LICENSED = [
   { href: '/print', label: 'Print room' },
@@ -34,7 +38,7 @@ const LICENSED = [
 // link and fails if it ever stops being conditional.
 export default function SiteNav({ licensed = false, pilot = false, languages = false }: { licensed?: boolean; pilot?: boolean; languages?: boolean }) {
   const pathname = usePathname()
-  const links = licensed ? [OPEN[0], OPEN[1], ...LICENSED, OPEN[2], OPEN[3]] : OPEN
+  const links = licensed ? [OPEN[0], OPEN[1], ...LICENSED, OPEN[2], OPEN[3], OPEN[4]] : OPEN
   const isActive = (href: string) => (href === '/' ? pathname === '/' : pathname.startsWith(href))
   return (
     <nav className="no-print gc-nav" aria-label="Site">
