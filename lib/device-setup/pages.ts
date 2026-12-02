@@ -201,4 +201,5 @@ export const CONSOLE_PAGES_FOR_APP: Record<string, string[]> = {
   fortnite: ['nintendo-switch', 'xbox', 'playstation'],
   minecraft: ['nintendo-switch', 'xbox', 'playstation'],
   roblox: ['xbox', 'playstation'],
+  gta: ['xbox', 'playstation'],
 }
