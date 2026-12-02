@@ -44,8 +44,8 @@ reply, declined.
 
 ## This week's six, for Justin (about 20 minutes, all drafts in Gmail)
 
-Each is a ready draft in Gmail (saved 2 December). Read, change anything that
-does not sound like you, press send. Status: to do.
+Status: sent 2 December, by Claude from Justin's Gmail at his go ahead. Watch
+for replies and record any link that lands.
 
 1. **AllAboutCookies roundup** (help@allaboutcookies.org, for Kate Quinlan).
    Asks to be considered beside the controls, never instead of them, and says
