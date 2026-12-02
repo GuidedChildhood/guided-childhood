@@ -405,6 +405,10 @@ age page is made more distinct instead, and the competitor teardown's move 5
 is reversed. Flagship phone and screen time pages, age-first openings and
 Search Console were already there. Verdicts in plans/2026-12-02-muse-seo-check-weighed.md.
 
+## 2 December 2026: the public home page names the star chart
+
+- Justin, on his phone: lessons lead the page, "surely we should have quests". The 25 November order stays; the star chart is now named and shown. Fifth hero chip reads "Jobs, stars and a shared timer", section 2 has a "A star chart for the fridge" card with a picture of the real print page, and on a phone the lessons block shows one line per age. Plan: plans/2026-12-02-home-names-the-star-chart.md.
+- Print page (PR 1884): the yellow note no longer draws an arrow, because it read as a button; it names the app's icon as the way back.
 ## 2 December 2026: the star chart prints from inside the iPhone app
 
 - Justin, from his iPhone: "nothing happens, it did not print", and "the back button at top does not take you back either". Both came from handing the chart to Safari. The installed app now makes the chart into an A4 PDF itself and opens the phone's share menu over the app (Print, Save to Files), so nobody leaves and there is nothing to come back from. Safari stays as the fallback where a phone cannot share a file. lib/quests/chart-file.ts.
