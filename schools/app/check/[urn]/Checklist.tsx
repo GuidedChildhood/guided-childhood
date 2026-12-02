@@ -185,7 +185,7 @@ export default function Checklist({
                       <span className={`gc-dot is-${ticks[r.id]}`}>{LABEL[ticks[r.id]]}</span>
                       <span>
                         <a href={`#line-${r.id}`} onClick={e => jump(e, r.id)}>{r.headline}</a>
-                        {r.help && <span className={`gc-todo-who is-${r.help.kind}`}>{r.help.kind === 'ours' ? 'Guided Childhood covers this' : r.help.kind === 'part' ? `Guided Childhood helps; ${r.help.owner ?? 'your school'} does the rest` : r.help.owner}</span>}
+                        {r.help && <span className={`gc-todo-who is-${r.help.kind}`}>{r.help.kind === 'ours' ? 'Guided Childhood covers this' : r.help.kind === 'part' ? `Guided Childhood helps; ${(r.help.owner ?? 'your school').replace(/^Your /, 'your ').replace(/^The /, 'the ')} does the rest` : r.help.owner}</span>}
                       </span>
                     </li>
                   ))}
