@@ -5,6 +5,7 @@ heads, DSLs and PSHE leads among them. So every post opens on the evidence and
 carries the schools angle second.
 
 **Status: NOT POSTED YET. Claude Drive review, red team and voice review done 30 November, verdict SHIP after Justin reads each one. Justin approves each one before anything goes out.**
+**Updated 1 December:** the free requirement checker is added to 080 (one paragraph and the first comment) and to the first comment of 079, each behind a gate: it goes out only if a search on schools.guidedchildhood.com/check finds a school that morning (`facts-checked.md` G5 to G6).
 Every fact is in `facts-checked.md` (ID in brackets after each claim below). The
 link goes in the first comment, never the body. The ask is in 080 only.
 
@@ -249,6 +250,8 @@ Inspection toolkit, for use from 7 September 2026: https://assets.publishing.ser
 
 The dates for the ban are the government's expectations, not law. If the regulations are laid before this posts, I'll add the date here.
 
+These sources are also on one free page now, for state funded schools in five areas near us. Our requirement checker shows the lines that apply to a school, each with its date, what to have ready and the official source, including what's coming next: schools.guidedchildhood.com/check. It's a guide to the sources, not legal advice.
+
 ### VOICE REVIEW
 
 ```
@@ -263,6 +266,18 @@ Read aloud: PASS
 Verdict: CHANGES MADE
 ```
 
+```
+VOICE REVIEW, 1 December 2026, Claude (checker update session)
+Voice: Justin (personal LinkedIn), schools register
+Guard: PASS (npm run ai-tells, the first comment)
+Meter: first comment mean 16.5 words, spread 40 percent; mostly source lines, accepted
+Changed: one paragraph added to the first comment pointing to the free checker, in the landing page's own terms; the body is unchanged and never mentions it
+Scenes: none
+Ten checks: 1 to 10 PASS. 9: the sceptical head ("a sales link under a news post") meets a free page with no login and no ask; the sceptical researcher ("rules change") is answered by the dated lines
+Read aloud: PASS
+Verdict: CHANGES MADE, gated (G6)
+```
+
 ### Claims used
 
 | Claim | Source |
@@ -272,8 +287,13 @@ Verdict: CHANGES MADE
 | Year 6 this autumn leave primary July 2027, after spring 2027 | derived from F1 |
 | Five things in force in ten months (framework, phones, RSHE, KCSIE 2026, toolkit update); two annual updates | A1, D1, E1, C cover, KCSIE 2026 page (in force 1 September 2026) |
 | KS2 lesson on the age line teaches why there is an age | `supabase/migrations/312_why_thirteen.sql` |
+| First comment: a free checker showing the lines that apply to a school, each with its date, what to have ready and the official source, including what is coming next; five areas; not legal advice | G5, the live /check landing page, read 1 December 2026. **Gated: G6** |
 
 **Re-check on the morning it goes out:** whether the regulations have been laid (F).
+And the checker gate: the last paragraph of the first comment goes out only if a
+search on schools.guidedchildhood.com/check finds a local school that morning
+(on 1 December it found none, G6). If not, delete that paragraph. The body
+never mentions the checker, so it stands either way.
 
 ---
 
@@ -281,6 +301,13 @@ Verdict: CHANGES MADE
 
 Pillar: direct ask, the solution post. Format: text, or the carousel as a
 LinkedIn PDF. Best slot: last.
+
+**Checker gate (1 December):** the paragraph starting "One step back" and the
+checker lines in the first comment go out only if, that morning, a search on
+schools.guidedchildhood.com/check finds a local school and its page opens. On
+1 December it found none (the school data is not loaded yet, `facts-checked.md`
+G6). If it still finds none, delete those lines, change the closing line back to
+"The link to the pilot and the mapping is in the first comment." and post the rest.
 
 ### The post
 
@@ -290,6 +317,8 @@ It doesn't say how, and it names no scheme or provider, ours included. That's ri
 
 That's what we built. We count 57 online requirements in the revised RSHE guidance, primary and secondary. Each sits next to the lesson that teaches it, in the guidance's own words, open to read with no login, so you can check our count as well as our match. The lessons come ready to teach, with slides, teacher notes, quizzes and worksheets, though anyone teaching the harder topics should still read the lesson first and talk to their DSL. Each one links to the parents app, so families can carry it on at home in the same words.
 
+One step back from that is what's asked of your school at all. There's a free checker for that now. Find your school by name or postcode and you see only the lines that apply to it, each with its date, what to have ready and a link to the official source, so you can tick what you already have and print it for governors. It covers state funded schools in five areas near us. It's a guide to the sources, not legal advice.
+
 I know how it looks when a founder offers something free. One more thing on a full desk, from someone selling. So here's the deal.
 
 A free one term pilot, for two local schools this spring. Two lessons matched to the phase you teach. No card, no contract, no pupil data. At the end of the term you carry on with a licence or you stop, and you owe nothing either way.
@@ -298,7 +327,7 @@ And the limits. It's a lesson taught on the classroom screen, about screens, whi
 
 If you research this area, pull the mapping apart. Tell me where a lesson doesn't teach what it says it does.
 
-The link to the pilot and the mapping is in the first comment.
+The links to the pilot, the mapping and the checker are in the first comment.
 
 ### First comment, post immediately
 
@@ -306,6 +335,9 @@ The free pilot, two local schools this spring: schools.guidedchildhood.com/pilot
 
 The mapping, each online requirement with its lesson, no login: schools.guidedchildhood.com/hub/rshe-mapping
 How we count 57: the 39 items in the guidance's four online strands, plus the 18 items in other strands with a substantial digital element.
+
+The free requirement checker, the lines that apply to your school with their dates and sources: schools.guidedchildhood.com/check
+For now it covers state funded schools in North Somerset, Bristol, Bath and North East Somerset, Somerset and South Gloucestershire.
 
 The toolkit lines I quoted, including "We do not need leaders to produce documents specifically for an Ofsted inspection of their school": https://assets.publishing.service.gov.uk/media/6a915d1c01bbff0bf8f97b51/Schools_inspection_toolkit.pdf
 
@@ -323,6 +355,19 @@ Read aloud: PASS
 Verdict: CHANGES MADE
 ```
 
+```
+VOICE REVIEW, 1 December 2026, Claude (checker update session)
+Voice: Justin (personal LinkedIn), schools register
+Guard: PASS (npm run ai-tells, the post and first comment)
+Meter: mean 13.6 words, spread 68 percent (his 12.8, 79); the new paragraph lets one sentence run long, which lifted the spread from 58
+Changed: the "One step back" paragraph on the free checker, claims limited to the live landing page (G5); the closing line names three links; the first comment adds the checker and its five areas
+Scenes: none
+Openings and endings: none like the last ten (scripts/radar/openings.mjs)
+Ten checks: 1 to 10 PASS. 9: the sceptical head ("is this telling me we're compliant") reads that you tick what you have yourself; the sceptical teacher ("another thing to read") gets only the lines for their school; still one ask, the pilot
+Read aloud: PASS
+Verdict: CHANGES MADE, gated (G6)
+```
+
 ### Claims used
 
 | Claim | Source |
@@ -333,7 +378,8 @@ Verdict: CHANGES MADE
 | Ready to teach: slides, notes, quizzes, worksheets | G, `verified-facts.md` product facts |
 | Links to the parents app | G4 |
 | Free one term pilot, two lessons, no card, no contract, no pupil data | G1 |
-| For two local schools this spring | Justin in chat, 30 November 2026: "the pilot is two local schools this spring". **The live pilot page still says "4 of 5 places left"; it must say two local schools before 080 goes out** |
+| For two local schools this spring | Justin in chat, 30 November 2026: "the pilot is two local schools this spring". The live pilot page says the same from 1 December (G1) |
+| A free checker: find your school by name or postcode, only the lines that apply to it, each with its date, what to have ready and the official source; tick, print for governors; five areas; a guide to the sources, not legal advice | G5, the live /check landing page, read 1 December 2026. **Gated: G6, the search found no school on 1 December** |
 
 ---
 

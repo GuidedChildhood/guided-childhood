@@ -368,3 +368,6 @@ Safer Internet Day supporter form submitted (Justin approved the wording).
 Six more outreach emails saved as Gmail drafts for Justin to send: one
 roundup, two councils (school parent pack), two podcasts, one local paper.
 Tracked in content/seo/link-targets.md.
+## 2 December 2026: DiGi's word and step in get room to think
+
+- Health sweep found DiGi's word had run 25 times since 8 September and stored no insight: the 900 token cap went on thinking, the reply was empty, the cron replied ok. Cap now 6000 in word.ts and moment.ts, the evals cure. Draft, unproven against a live call. PR 1870.

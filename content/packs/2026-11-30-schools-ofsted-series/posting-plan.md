@@ -27,8 +27,12 @@ weeks are its Weeks 1 and 2, with these posts in its slots. Reasons it holds:
   its first ten personal emails to North Somerset heads and DSLs.
 
 The campaign plan's checker posts (its launch post and the "checker results"
-posts) wait until the checker is built. Until then the series leads with the
-free pilot, as here.
+posts) wait until the checker works on the live site. The series still leads
+with the free pilot; since 1 December the checker appears inside 080 and in
+079's first comment, gated on the search finding a school (README). The
+checker's own launch post (`content/packs/2026-12-01-requirement-checker-launch/`)
+suggests Weeks 1 or 2, but Week 2 already has three LinkedIn posts here and the
+series keeps one ask, so it fits better in Week 3. Justin decides.
 
 ## The plan
 

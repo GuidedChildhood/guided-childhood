@@ -286,6 +286,37 @@
    "driveTitle": "1yWb__candidates-1122.json",
    "ingestedAt": "2026-11-24T09:22:16.427Z",
    "results": []
+  },
+  "6ea2c35398a417461c2974f8f4f97e5e223da89612275c6df697d82cf504e6cd": {
+   "batchId": "2026-11-30-chatgpt-0800",
+   "createdBy": "chatgpt-scheduled-0800",
+   "createdAt": "2026-11-30T08:00:00Z",
+   "readAs": "as sent",
+   "driveFileId": "1m_wNAuE1WAveGpIXnfNCzYx7PxyjMzQfrfdCigQOh_U",
+   "driveTitle": "1m_wNAuE1WAveGpIXnfNCzYx7PxyjMzQfrfdCigQOh_U__candidates",
+   "ingestedAt": "2026-12-02T09:21:20.796Z",
+   "results": [
+    {
+     "candidateId": "C-2026-11-30-01",
+     "title": "Teen Social Media Use and Potential Impact of Platform-Based Safety Restrictions",
+     "outcome": "INGESTED",
+     "researchId": "GDC-RR-81d1e55945",
+     "band": "CORE",
+     "score": 12,
+     "reasons": [],
+     "warnings": []
+    },
+    {
+     "candidateId": "C-2026-11-30-02",
+     "title": "Digital media exposure and young children's socio-emotional development: A meta-analysis",
+     "outcome": "INGESTED",
+     "researchId": "GDC-RR-27ae08eb23",
+     "band": "PERIPHERAL",
+     "score": 4,
+     "reasons": [],
+     "warnings": []
+    }
+   ]
   }
  },
  "candidates": {
@@ -453,6 +484,30 @@
    "warnings": [],
    "batchId": "2026-11-20-chatgpt-0800",
    "at": "2026-11-24T09:22:16.426Z"
+  },
+  "2026-11-30-chatgpt-0800/C-2026-11-30-01": {
+   "candidateId": "C-2026-11-30-01",
+   "title": "Teen Social Media Use and Potential Impact of Platform-Based Safety Restrictions",
+   "outcome": "INGESTED",
+   "researchId": "GDC-RR-81d1e55945",
+   "band": "CORE",
+   "score": 12,
+   "reasons": [],
+   "warnings": [],
+   "batchId": "2026-11-30-chatgpt-0800",
+   "at": "2026-12-02T09:21:20.777Z"
+  },
+  "2026-11-30-chatgpt-0800/C-2026-11-30-02": {
+   "candidateId": "C-2026-11-30-02",
+   "title": "Digital media exposure and young children's socio-emotional development: A meta-analysis",
+   "outcome": "INGESTED",
+   "researchId": "GDC-RR-27ae08eb23",
+   "band": "PERIPHERAL",
+   "score": 4,
+   "reasons": [],
+   "warnings": [],
+   "batchId": "2026-11-30-chatgpt-0800",
+   "at": "2026-12-02T09:21:20.796Z"
   }
  }
 }

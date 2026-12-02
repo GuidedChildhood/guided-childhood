@@ -1,0 +1,121 @@
+{
+ "schemaVersion": "1.0.0",
+ "date": "2026-12-02",
+ "startedAt": "2026-12-02T09:21:20.712Z",
+ "stages": [
+  {
+   "stage": "PREFLIGHT",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": null,
+   "at": "2026-12-02T09:21:20.712Z",
+   "commit": "9090d258",
+   "attempts": 1
+  },
+  {
+   "stage": "DISCOVER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "newRecords": 47,
+    "total": 238
+   },
+   "at": "2026-12-02T09:26:51.001Z",
+   "commit": "9090d258",
+   "attempts": 1
+  },
+  {
+   "stage": "DOSSIER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": 10,
+    "confirmed": 10,
+    "unconfirmed": []
+   },
+   "at": "2026-12-02T09:26:53.839Z",
+   "commit": "9090d258",
+   "attempts": 1
+  },
+  {
+   "stage": "REVIEW",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "2 reviewed, both from the 30 Nov inbox batch (never ingested before today): GDC-RR-81d1e55945 JAMA letter HOLD (results table unreadable, figures not cleared), GDC-RR-27ae08eb23 Child Development meta-analysis EDIT, low priority. 38 verified records wait, none reviewed today"
+   ],
+   "detail": null,
+   "at": "2026-12-02T09:27:39.589Z",
+   "commit": "9090d258",
+   "attempts": 2
+  },
+  {
+   "stage": "HANDOFFS",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": [
+     {
+      "researchId": "GDC-RR-27ae08eb23",
+      "gdcPostNumber": "089",
+      "handoffVersion": 2
+     }
+    ],
+    "alreadyCurrent": [],
+    "duplicateCheck": {
+     "GDC-RR-27ae08eb23": "OVERLAP"
+    },
+    "queue": [
+     "GDC-RR-27ae08eb23"
+    ]
+   },
+   "at": "2026-12-02T09:28:25.140Z",
+   "commit": "9090d258",
+   "attempts": 4
+  },
+  {
+   "stage": "DRIVE SYNC",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "manifest, post register mirror and the GDC-089 handoff (json byte identical, people doc text identical) and the start here document (text identical) written to Drive, read back and compared by code; four old copies retitled ZZ SUPERSEDED. The inbox doc CANDIDATES 2026-11-30 could not be retitled ZZ INGESTED: ChatGPT owns it and the connector refuses. The ledger holds its digest so it will not be ingested twice"
+   ],
+   "detail": null,
+   "at": "2026-12-02T09:31:47.078Z",
+   "commit": "05ad4a90",
+   "attempts": 1
+  },
+  {
+   "stage": "APPROVAL DESK",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "Approval sheet [9ab8609b] 2026-12-02 in Drive, text identical. Nothing is READY FOR JUSTIN or CHANGES REQUESTED, 9 approved and waiting to be posted. No pack was put on the Post Desk: none came back today"
+   ],
+   "detail": null,
+   "at": "2026-12-02T09:32:30.124Z",
+   "commit": "9ab8609b",
+   "attempts": 1
+  },
+  {
+   "stage": "INBOX",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "30 Nov batch (2 candidates) taken in today, it had been missed on 30 Nov and 1 Dec. No 1 or 2 Dec candidates file and no daily brief from ChatGPT in Drive this morning. Analytics inbox empty. No CHATGPT FEEDBACK documents. No new packs waiting"
+   ],
+   "detail": null,
+   "at": "2026-12-02T09:33:00.633Z",
+   "commit": "9ab8609b",
+   "attempts": 2
+  }
+ ],
+ "updatedAt": "2026-12-02T09:33:00.671Z",
+ "disagreements": [
+  "ChatGPT's 30 Nov dashboard status says GDC-063 was PUBLISHED on LinkedIn on 30 Nov 08:00 (a ugcPost link), while the register holds it as APPROVED, not posted, and the 1 Dec handoff lists it for 9 Dec. Nothing changed here. Justin to say whether 063 is live and, if so, send the link so the register can be settled before 9 Dec"
+ ]
+}

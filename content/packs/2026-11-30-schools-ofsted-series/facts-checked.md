@@ -154,24 +154,40 @@ fetching), so posts rest on the GOV.UK release only and say "expected" and "not 
 yet". No month. **Re-check the morning any ban post goes out**: if the regulations
 have been laid, the line becomes "laid before Parliament on <date>, not yet approved".
 
-## G. Product and offer (live site, read 30 November 2026)
+## G. Product and offer (live site, read 30 November 2026; G1 and G5 to G7 read again 1 December 2026)
 
 | ID | Fact | Where |
 |---|---|---|
-| G1 | Free one term pilot, two lessons matched to the phase, no card, no contract, no pupil data; "4 of 5 places left" | schools.guidedchildhood.com/pilot; `schools/lib/pilot.ts` (PILOT_PLACES = 5) |
+| G1 | Free one term pilot, two lessons matched to the phase, no card, no contract, no pupil data. Read 30 November: "4 of 5 places left". Read again 1 December: "Two local schools get two lessons free for a term this spring", local meaning the five areas, and "2 of 2 places left". PR 1861 (merged 1 December, 16:53, not yet deployed when read) changes the page to five places, "4 of 5 places left", two kept for local schools this spring (Justin: "lets say 4 of 5 places left") | schools.guidedchildhood.com/pilot; `schools/lib/pilot.ts` (PILOT_PLACES = 5, PILOT_LOCAL_PLACES = 2) |
 | G2 | Founding schools: any primary £195 a year, first 50, "50 of 50 places left", pilot schools included; then from £495 | schools.guidedchildhood.com/pricing |
 | G3 | Every online requirement in the RSHE guidance mapped to the lesson that teaches it, open with no login | schools.guidedchildhood.com/hub/rshe-mapping |
 | G4 | Lessons link to the parents app so families get the home version | `content/linkedin/rshe-2026-school-series.md` (GDC 068), schools site |
+| G5 | The free requirement checker is deployed at schools.guidedchildhood.com/check (PR 1802, merged 1 December 2026). The landing page, read 1 December, says: "Free requirement checker for schools"; "What your school needs in place for online safety, and where it says so."; "Safeguarding, RSHE, phones, filtering and monitoring, what Ofsted looks at, and what is coming next. Every line has its date, what to have ready, and a link to the official source."; search by "School name or postcode"; "Starting with state funded schools in North Somerset, Bristol, Bath and North East Somerset, Somerset and South Gloucestershire."; "A primary sees primary lines, a secondary with a sixth form sees its own. Nothing about another school, ever."; "Each line links to the guidance or the law it comes from, with the date it was last checked."; "Tick what you already have, print it for governors, or have it emailed as a PDF."; "A guide to the official sources, not legal advice." Opens with no login | the live page; `schools/app/check/page.tsx` |
+| G6 | **Not working yet, 1 December.** Every search returned no school: postcodes BS21, BA1, TA1 and names such as Bristol, primary and academy all gave "No school ... yet", and a school page (`/check/<urn>`) showed "That page is not here". The school data and the register are not loaded: the launch checklist's part 2 (migration 421, `checker:import-ofsted` and `checker:import-register` with `--apply`) is not done, and nothing on the site links to /check | the live page, 1 December; `content/packs/2026-12-01-requirement-checker-launch/launch-checklist.md` |
+| G7 | What a school page does once loaded, from the spec and the merged code, not yet seen live: the lines for that kind of school with a status chip (statutory guidance, in force, announced not yet law), the date, what Ofsted looks at, what to have ready, the source and "Checked on"; ticks saved "in this browser only" and "never sent to us"; print; the PDF by email (it carries no Ofsted outcome); an unticked box to hear when a line changes, with double opt in; the school's own latest Ofsted inspection in Ofsted's words, never a grade from the old framework, never ranked, page noindexed | `plans/week-of-2026-11-30-requirement-checker-spec.md` 2.1 to 2.3; `plans/week-of-2026-11-30-requirement-checker-plan.md`; `schools/app/check/[urn]/` |
 
-**Not built, never claimed:** the free requirement checker and the automated
-rules watch ("we track rule changes and tell you"). The carousel draft from the
-earlier session promised both on slides 8 and 10; both are removed here.
+**Rules for the checker in these posts:**
+- Claim only what the landing page says (G5). Nothing from G7 until it has been
+  seen on a live school page.
+- **The gate:** a checker line goes out only once a search on /check finds a
+  local school and its page opens. Re-check the morning the post goes out. If it
+  still finds none, delete the checker lines and post the rest as it stood on
+  30 November.
+- Never show, name or screenshot a school's page or its Ofsted panel; the spec
+  keeps both out of marketing (2.3).
+- Never "compliant", never "we check your school": the school ticks its own lines.
+- **Still not built, never claimed:** the automated rules watch ("we track rule
+  changes and tell you"), the public changes log and any AI. The carousel draft
+  from the earlier session promised the watch on slide 8; it stays out. The
+  checker the same draft put on slide 10 is now in the caption plan, not on a
+  slide (see the carousel draft, Flag 9).
 
 **Pilot offer, decided:** Justin in chat, 30 November 2026: "the pilot is two
 local schools this spring". Posts and the carousel say a free one term pilot for
-two local schools this spring. The live pilot page still says five places with
-"4 of 5 places left", so the page must be changed to match before 080 or the
-carousel goes out (`schools/lib/pilot.ts`, `PILOT_PLACES`).
+two local schools this spring. On 1 December the live pilot page says the same
+(G1), and after PR 1861 deploys it keeps "two kept for local schools this spring"
+inside five places, so the posts hold either way. The posts never state the
+places left; re-read the page on the morning 080 goes out.
 
 **Figures approved for the carousel:** Justin in chat, 30 November 2026: "approve
 the six Ofsted figures for the carousel". 3,188, 15%, 95%, 72%, 37% and 99% (A2,

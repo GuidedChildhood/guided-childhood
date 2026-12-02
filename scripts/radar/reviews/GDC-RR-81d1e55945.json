@@ -1,0 +1,83 @@
+{
+  "studyId": "GDC-RR-81d1e55945",
+  "reviewedAt": "2026-12-02T09:28:00Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 2 December 2026",
+  "verdict": "HOLD",
+  "editorialPriority": "LOW",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "verifiedStatistics": [],
+  "recommendedPlatforms": [],
+  "urgency": "None until the results table is read. The letter is a week old and the policy subject is live, so it is worth a second look if Justin leaves the PDF in Drive.",
+  "reviewBasis": "The JAMA article page and abstract page, the PDF address, and the Crossref record for DOI 10.1001/jama.2026.22864, all read in this run. They give the title, the type (research letter), the date (25 November 2026), three authors, the data source (passively logged app data from the ABCD study) and the framing (the August 2026 multistate settlement default limits on Meta apps, and a hypothetical five platform version). None of them carries the results table, the sample size, the age range or the limitations. The two percentages the candidate offers, 7.7 and 63.1, were therefore not read in the source.",
+  "claims": [
+    {
+      "claim": "The estimated proportion affected by a combined daily limit on Instagram and Facebook was smaller than for the equivalent limit across five platforms.",
+      "status": "REQUIRES SOURCE",
+      "basis": "The direction is consistent with the framing the page does give (Meta apps against all five settlement named platforms), but the figures 7.7 percent and 63.1 percent with their intervals and the sample of 1,803 sit in the table, which was not reachable. A figure we did not read is not cleared."
+    },
+    {
+      "claim": "The 120 minute a day cumulative limit is the limit the table reports.",
+      "status": "REQUIRES SOURCE",
+      "basis": "The page says the settlement includes daily access limits, night time restrictions and notification shutoff but gives no thresholds. The 120 minute row is the candidate's word and is unconfirmed."
+    },
+    {
+      "claim": "This shows what would happen if platforms adopted restrictions.",
+      "status": "UNSUPPORTED",
+      "basis": "The page says the population level impact is unknown and depends on how companies implement the provisions and how teenagers respond. The letter estimates who would be reached by a threshold, not what the threshold does."
+    }
+  ],
+  "notQuotable": [
+    "7.7 percent, 63.1 percent, the intervals and the 1,803: not read in the source",
+    "any statement that the limits work, protect teenagers or improve mental health",
+    "any statement about substitution between apps or about UK teenagers"
+  ],
+  "evidenceConfidence": "NONE for the figures: the table was not read. HIGH only that the letter exists with this title, date, journal and data source.",
+  "limitations": [
+    "The results table and the authors' limitations were not reachable by any route tried, so they are unread.",
+    "The ABCD study is a US cohort, so this is not a UK estimate.",
+    "App logs measure time on an app, not mental health or any outcome, and say nothing about what a limit would change.",
+    "The five platform scenario is hypothetical: the page says the stricter provisions apply only if the other platforms adopt them and that YouTube has indicated it will not."
+  ],
+  "contradictoryEvidence": [
+    "The page itself says the population level impact is unknown, which cuts against any reading of the figures as evidence that limits work.",
+    "Our own cleared position is that a deadline is not a plan and that a limit on time alone is not the same as readiness. A reach estimate for time limits neither supports nor refutes that, and it must not be bent to do either.",
+    "No outside source was searched in this run."
+  ],
+  "whatThisDoesNotProve": [
+    "That default limits improve any outcome for a teenager.",
+    "That a time limit is the right design for a platform.",
+    "Anything about UK teenagers.",
+    "That Guided Childhood changes any of this."
+  ],
+  "mediaMisrepresentation": "Coverage was not searched in this run. A reach figure is easily reported as an effect, which is the risk for this letter.",
+  "gdcBeliefs": [
+    "Evidence or silence: a figure we have not read in the source is not a figure we use.",
+    "We are ban neutral. A story about who a limit would touch must not become a story that limits work."
+  ],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "recommendedAudience": "Nobody yet.",
+  "unresolvedQuestions": [
+    "The results table: total N, age range, the limit thresholds and the percentages with their intervals. If Justin leaves the PDF in Drive, the review is redone from the letter.",
+    "The authors' own limitations paragraph."
+  ],
+  "verification": {
+    "originalSource": "Found the JAMA research letter by DOI and read its article page, abstract page and the Crossref record in this run. The full text and the results table were behind the publisher and not reachable, so the figures were not read at source.",
+    "publicationDate": "Published online 25 November 2026 on the JAMA page, and Crossref indexes it on 25 November 2026. Read on the page in this run.",
+    "statisticsAndDenominators": "None cleared. The candidate gives 7.7 percent and 63.1 percent with 1,803 as the total, but the table was not read, so the denominator and the definition of affected are unconfirmed.",
+    "sampleAndPopulation": "Passively logged app data from the Adolescent Brain Cognitive Development study, a US cohort. The page does not state the age range, dates or sample size, and the candidate's 2020 to 2025 is unconfirmed.",
+    "researchDesign": "A research letter that estimates how many adolescents a threshold would reach, from past app logs. It does not test any restriction and is not an evaluation.",
+    "correlationOrCausation": "No outcome was measured, so there is nothing to call an association or a cause. It must never be worded as showing that limits help or harm.",
+    "counterEvidence": "The page says the population level impact is unknown and depends on implementation and teenage adherence, and that the stricter provisions depend on other platforms joining. No outside source was run in this run.",
+    "strongestObjection": "A careful sceptic would say that how many teenagers a limit touches tells a parent nothing about whether the limit helps, and that US app logs from a research cohort say little about UK families.",
+    "practicalImplications": "Nothing specific for a parent at present. If the table is read later, the most it could support is a plain point about how far default limits on one company's apps reach, and that point should not be dressed as advice.",
+    "claimsNotToMake": "Do not say limits work, that they protect teenagers, that 63 or 8 percent of teenagers are affected until the table is read, or that this describes UK children. Do not name the authors without checking the page."
+  },
+  "storedAt": "scripts/radar/reviews/GDC-RR-81d1e55945.json"
+}

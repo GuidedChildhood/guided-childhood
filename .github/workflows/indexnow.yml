@@ -13,6 +13,8 @@ on:
       - 'lib/content/guides.ts'
       - 'app/sitemap.ts'
       - 'app/(marketing)/**'
+      - 'schools/lib/checker/guides.ts'
+      - 'schools/app/sitemap.ts'
   # Once a day as well: a deploy that took longer than the wait below is
   # caught here, since the script sends anything whose lastmod is recent.
   schedule:
@@ -49,3 +51,7 @@ jobs:
           done
           sleep 600
       - run: node scripts/indexnow.mjs ${{ inputs.all && '--all' || '--days 2' }}
+      # The schools site is its own host with its own key file (1 December
+      # 2026). Its sitemap dates the checker guides by when their facts were
+      # re-read, so moving GUIDES_CHECKED is what sends them.
+      - run: node scripts/indexnow.mjs --host schools ${{ inputs.all && '--all' || '--days 2' }}
