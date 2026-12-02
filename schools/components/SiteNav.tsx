@@ -17,6 +17,11 @@ import { PILOT_PATH } from '@/lib/links'
 const OPEN = [
   { href: '/', label: 'Home' },
   { href: '/curriculum', label: 'Curriculum' },
+  // The free Requirement checker (2 December 2026). It was live for a day with
+  // no way in from the site. "Free" is in the label because a head who is not
+  // ready for a pilot will still open something free. Third, not last: on a
+  // phone the row scrolls, and only the first three or four links show.
+  { href: '/check', label: 'Free checker' },
   { href: '/philosophy', label: 'Philosophy' },
   { href: '/pricing', label: 'Pricing' },
 ]
@@ -34,7 +39,7 @@ const LICENSED = [
 // link and fails if it ever stops being conditional.
 export default function SiteNav({ licensed = false, pilot = false, languages = false }: { licensed?: boolean; pilot?: boolean; languages?: boolean }) {
   const pathname = usePathname()
-  const links = licensed ? [OPEN[0], OPEN[1], ...LICENSED, OPEN[2], OPEN[3]] : OPEN
+  const links = licensed ? [OPEN[0], OPEN[1], ...LICENSED, OPEN[3], OPEN[4], OPEN[2]] : OPEN
   const isActive = (href: string) => (href === '/' ? pathname === '/' : pathname.startsWith(href))
   return (
     <nav className="no-print gc-nav" aria-label="Site">
