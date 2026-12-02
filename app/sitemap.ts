@@ -8,6 +8,7 @@ import { APPS } from '@/lib/app-safety/apps'
 import { agePath, appPath } from '@/lib/app-safety/content'
 import { AGES } from '@/lib/app-safety/types'
 import { PHONE_AGES, SCREEN_AGES, phonePath, screenPath } from '@/lib/age-questions/paths'
+import { DEVICE_PAGES, checkedOn, devicePath, platformFor } from '@/lib/device-setup/pages'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   // lastModified only where we know it. Every entry used to say "changed
@@ -66,6 +67,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/how-much-screen-time-should-a-child-have', priority: 0.8, changeFrequency: 'monthly', updated: '2026-11-28' },
     ...PHONE_AGES.map(age => ({ path: phonePath(age), priority: 0.7, changeFrequency: 'monthly' as const, updated: '2026-11-28' })),
     ...SCREEN_AGES.map(age => ({ path: screenPath(age), priority: 0.7, changeFrequency: 'monthly' as const, updated: '2026-11-28' })),
+    // The device setup pages (2 December 2026): the hub, written out so the
+    // sitemap guard sees it, and one page per device with verified steps, each
+    // dated by the day its steps were read at the maker's help pages.
+    { path: '/parental-controls', priority: 0.8, changeFrequency: 'monthly' },
+    ...DEVICE_PAGES.map(p => ({ path: devicePath(p.slug), priority: 0.8, changeFrequency: 'monthly' as const, updated: checkedOn(platformFor(p)) })),
     ...APPS.flatMap(a => [
       { path: appPath(a.slug), priority: 0.8, changeFrequency: 'monthly' as const, updated: a.checked },
       ...AGES.map(age => ({ path: agePath(a.slug, age), priority: 0.6, changeFrequency: 'monthly' as const, updated: a.checked })),

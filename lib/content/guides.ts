@@ -80,7 +80,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 9 to 13',
     intro: 'Set the phone up as your child\'s phone before it goes under the tree: a child account linked to yours, every download asked for first, and only the essentials on the first day. Then, before the box is opened, agree together what the phone is for and where it sleeps at night. A phone that starts small can open up a step at a time as trust grows, which lands far better than taking things away in January.',
     issueKey: 'first_phone',
-    updated: '2026-11-28',
+    updated: '2026-12-02',
     apps: ['whatsapp', 'snapchat', 'tiktok', 'youtube'],
     why: {
       q: 'Why set it up before Christmas morning?',
@@ -93,11 +93,15 @@ export const GUIDES: Guide[] = [
         { title: 'Every download asks you first', body: 'Turn on Ask to Buy on an iPhone, or approval for every download in Family Link. Nothing new arrives without a conversation, and saying yes often to fair asks is what keeps the gate trusted.' },
         { title: 'Start with the essentials only', body: 'Calls, messages, maps, the camera and a couple of learning apps, with SafeSearch on and the browser kept to approved sites. Nothing else on the first day. Social media stays last, until the readiness is built.' },
         { title: 'A Screen Time passcode they do not know', body: 'On an iPhone, use a Screen Time passcode that is different from the unlock code. If your child knows both, the controls do nothing.' },
-        { title: 'A bedtime for the phone', body: 'Set Downtime on an iPhone, or a bedtime in Family Link, so the phone locks at night on its own. Then choose where it charges overnight, outside the bedroom, grown ups\' phones included.' },
+        { title: 'A bedtime for the phone', body: 'On an iPhone, set a Screen Time Schedule for the night, which is Apple\'s new name for Downtime. On Android, set a bedtime in Family Link. Either way the phone locks at night on its own. Then choose where it charges overnight, outside the bedroom, grown ups\' phones included.' },
         { title: 'Three things agreed before the box is opened', body: 'What the phone is for, where it charges at night, and a promise said out loud: telling you about something bad online will never cost them the phone.' },
       ],
     },
+    // The device pages (2 December 2026) carry the exact menus for the steps
+    // above, read at Apple's and Google's own help pages.
     links: [
+      { href: '/parental-controls/iphone', label: 'How to set up parental controls on an iPhone' },
+      { href: '/parental-controls/android', label: 'How to set up parental controls on an Android phone' },
       { href: '/guides/when-should-my-child-get-a-phone', label: 'When should my child get their first phone?' },
       { href: '/guides/phone-in-bedroom-at-night', label: 'Should my child have their phone in their bedroom at night?' },
       { href: '/guides/christmas-screen-time-rules', label: 'Christmas Day screen time rules: a family agreement' },
@@ -111,7 +115,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 6 to 13',
     intro: 'Set it up before it is wrapped, on a child account linked to yours, with four things sorted: the age level, a daily play limit and bedtime, who they can talk to online, and whether it can spend money. Nintendo, Xbox, PlayStation and Amazon each have family settings, run from your own phone or account. The last thing is a conversation rather than a setting: how much Christmas money can go on the game, agreed before the first ask.',
     issueKey: 'in_game_spending',
-    updated: '2026-11-28',
+    updated: '2026-12-02',
     apps: ['fortnite', 'roblox', 'minecraft', 'ea-sports-fc', 'call-of-duty'],
     why: {
       q: 'Why sort the spending before the first game?',
@@ -121,14 +125,20 @@ export const GUIDES: Guide[] = [
       q: 'What should I set up before Christmas Day?',
       items: [
         { title: 'A child account with their real birthday', body: 'Set the console up with a child account under your family, and give it your child\'s real date of birth. Many protections switch on by age, so an older age quietly turns them off.' },
-        { title: 'Your family app, linked to the device', body: 'Nintendo Switch: the Parental Controls app, linked with a code. Xbox: the Xbox Family Settings app. PlayStation 5: Family Management on your PlayStation account. Amazon Fire tablet: an Amazon Kids profile and the Parent Dashboard.' },
+        { title: 'Your family app, linked to the device', body: 'Nintendo Switch: the Parental Controls app, linked with a code. Xbox: add them to your Microsoft family group at account.microsoft.com/family. PlayStation 5: Family Management on your PlayStation account. Amazon Fire tablet: an Amazon Kids profile and the Parent Dashboard.' },
         { title: 'The age level, a daily limit and a bedtime', body: 'Set the content level to their age, then a daily play time and a bedtime. The console locks or signs out when time is up, so the device calls time rather than you. Inside Guided Childhood the timer holds the daily guide for their age, and a longer session you choose to give goes down as a treat, never a rule broken.' },
         { title: 'Chat off, or friends only', body: 'For younger children, turn online chat off, or keep it to friends only, and look at friend requests together. Online friends should be people they know in real life.' },
         { title: 'No card saved on the account', body: 'Ask for approval on every purchase, set a monthly spending limit where the console offers one, and do not save a card. A gift card bought together, for an amount you agreed first, does the rest.' },
         { title: 'The game rules agreed together', body: 'The tablet and gaming agreement covers it on one page: when screens go off, where devices sleep, asking before anything new, and spending in games.' },
       ],
     },
+    // The device pages (2 December 2026) carry the exact menus for each
+    // console and tablet, read at the makers' own help pages.
     links: [
+      { href: '/parental-controls/nintendo-switch', label: 'How to set up parental controls on a Nintendo Switch' },
+      { href: '/parental-controls/xbox', label: 'How to set up parental controls on an Xbox' },
+      { href: '/parental-controls/playstation', label: 'How to set up parental controls on a PlayStation' },
+      { href: '/parental-controls/ipad', label: 'How to set up parental controls on an iPad' },
       { href: '/guides/roblox-robux-spending', label: 'How do I stop my child spending money on Roblox?' },
       { href: '/guides/child-cannot-stop-gaming', label: 'How do I get my child off the console without a fight?' },
       { href: '/guides/christmas-screen-time-rules', label: 'Christmas Day screen time rules: a family agreement' },

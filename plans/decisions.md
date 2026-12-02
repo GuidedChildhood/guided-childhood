@@ -372,6 +372,14 @@ Tracked in content/seo/link-targets.md.
 
 - Health sweep found DiGi's word had run 25 times since 8 September and stored no insight: the 900 token cap went on thinking, the reply was empty, the cron replied ok. Cap now 6000 in word.ts and moment.ts, the evals cure. Draft, unproven against a live call. PR 1870.
 
+### 2 December 2026: public device setup pages, phase 1
+Teardown move 3, approved by Justin. /parental-controls plus seven pages
+(iPhone, iPad, Android, Switch, Xbox, PlayStation, home broadband), static.
+The steps are the verified walks in lib/setup-with-me/verified.ts, rendered as
+they are with source and checked date; lib/device-setup/pages.ts holds only the
+page words, and its test fails on any step not in verified.ts. Linked from the
+two Christmas guides, the Fortnite, Minecraft and Roblox pages and the app hub.
+Fire tablet, Samsung, Steam and smartwatches wait on a verification pass. PR 1874.
 ### 2 December 2026: requirement checker, quick fill
 Justin after using the live checker: too long to ask a status on every line, and
 the answers did nothing (browser only, blank boxes on the print). Decided here:
@@ -389,3 +397,10 @@ the emailed PDF (parent app, lib/checker/pdf.ts). PR 1873.
 - `/app-age-limits`: all 46 apps in apps.ts, own minimum age, App Store, Google Play, PEGI, source and checked date (teardown move 4). Nothing added or changed in apps.ts.
 - Not confirmed shown as such: `checked: false` shows no value; uncertain lines about a shown age or rating flag it (listed in lib/app-safety/age-table.ts, each tied to its line by a test).
 - UK under 16 section only while `social_media_law` is `partial_ban`, from the GOV.UK release checked in facts-checked.md section F. FAQPage plus Dataset JSON-LD. Linked from the hub, every app page, llms.txt, sitemap.
+### 2 December 2026: outside SEO check weighed; the age pages stay
+An outside SEO check called the ~200 age pages duplicates and suggested
+canonicalising them to the hubs. Search Console says no: the age pages earned
+87 percent of app page impressions in 14 days (30,522 against 4,406). So each
+age page is made more distinct instead, and the competitor teardown's move 5
+is reversed. Flagship phone and screen time pages, age-first openings and
+Search Console were already there. Verdicts in plans/2026-12-02-muse-seo-check-weighed.md.

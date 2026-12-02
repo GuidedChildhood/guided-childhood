@@ -10,6 +10,7 @@ import { HUB_PATH, agePath, appPath } from '@/lib/app-safety/content'
 import { AGE_TABLE_PATH } from '@/lib/app-safety/age-table'
 import { AGES, aAge, type AppCategory } from '@/lib/app-safety/types'
 import { JsonLd } from '@/lib/seo/json-ld'
+import { DEVICE_PAGES, HUB as DEVICES_HUB, devicePath } from '@/lib/device-setup/pages'
 import { pageMetadata } from '@/lib/seo/meta'
 
 // THE HUB: every app in the guide, grouped the way a parent thinks about them,
@@ -96,6 +97,21 @@ export default function AppSafetyGuide() {
             </section>
           )
         })}
+
+        {/* The device underneath the app (2 December 2026): a game's own
+            settings sit on top of the phone's or the console's, so the hub
+            links the device setup pages too. */}
+        <section aria-labelledby="g-devices">
+          <h2 id="g-devices" style={H2}>Setting up the device itself</h2>
+          <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(220px, 1fr))', columnGap: '24px' }}>
+            {DEVICE_PAGES.map(p => (
+              <li key={p.slug} style={{ borderTop: '1px solid var(--border)' }}>
+                <Link href={devicePath(p.slug)} data-track={`app-guide-device-${p.slug}`} style={{ ...LINK, display: 'flex', alignItems: 'center', minHeight: '48px', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)' }}>{p.device}</Link>
+              </li>
+            ))}
+          </ul>
+          <p style={{ ...SMALL, margin: '8px 0 0' }}><Link href={DEVICES_HUB} style={LINK}>Every device, step by step</Link></p>
+        </section>
 
         {/* The guides, so a parent who came for one app finds the worry
             underneath it, and a crawler finds every guide from the hub

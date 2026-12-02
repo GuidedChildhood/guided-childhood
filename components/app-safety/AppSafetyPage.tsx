@@ -13,6 +13,7 @@ import { AGE_NOTES } from '@/lib/app-safety/ages'
 import { HUB_PATH, agePath, appPath, directAnswer, faqs, gapLabel, leadControl, nearbyAges, notListed, shortRating, stageFor } from '@/lib/app-safety/content'
 import { AGES, aAge, type Age, type AppEntry, type Sourced } from '@/lib/app-safety/types'
 import { AGE_TABLE_PATH } from '@/lib/app-safety/age-table'
+import { CONSOLE_PAGES_FOR_APP, devicePage, devicePath } from '@/lib/device-setup/pages'
 
 // One app page, with or without an age. Server rendered: everything a search
 // engine or an AI tool reads is in the HTML; only the free check runs in the
@@ -58,6 +59,9 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
   // The guides that already name this app (Guide.apps), so the link runs both
   // ways. List order decides, which puts the Christmas set first in December.
   const guides = GUIDES.filter(g => g.apps?.includes(app.slug)).slice(0, 3)
+  // The console it is played on has its own settings (2 December 2026): the
+  // device setup pages, for the games lib/device-setup/pages.ts lists.
+  const consoles = (CONSOLE_PAGES_FOR_APP[app.slug] ?? []).map(devicePage).filter(p => p !== null)
 
   return (
     <main style={WRAP}>
@@ -187,6 +191,18 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
           ))}
         </ol>
         <p style={SMALL}>From <a href={app.setupSteps.sourceUrl} rel="noopener" target="_blank" style={LINK}>{app.maker}&apos;s own help pages</a>. Menus move after updates, so the names may differ slightly.</p>
+
+        {consoles.length > 0 && (
+          <>
+            <h3 style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-lg)', color: 'var(--ink)', margin: '30px 0 4px' }}>On a console, the console&apos;s settings too</h3>
+            <p style={{ ...P, margin: '0 0 6px' }}>The console has its own settings for play time and spending, set from your phone or the maker&apos;s website:</p>
+            <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
+              {consoles.map(c => (
+                <li key={c.slug}><Link href={devicePath(c.slug)} data-track={`app-page-device-${c.slug}`} style={ROW}>{c.h1}</Link></li>
+              ))}
+            </ul>
+          </>
+        )}
 
         {app.controls.length > 0 && (
           <>
