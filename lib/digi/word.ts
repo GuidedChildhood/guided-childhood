@@ -64,9 +64,19 @@ async function callModel(system: string, user: string): Promise<string> {
   for (const model of models) {
     try {
       const msg = await anthropic.messages.create({
-        model, max_tokens: 900, system,
+        // Room for the thinking as well as the reply. The chat model always
+        // thinks before it writes, and at the old cap of 900 it spent the lot
+        // thinking: all 25 runs from 8 September to 1 December
+        // 2026 came back "model returned nothing usable" for every family, and
+        // the insight table held no rows at all. The same fault and the same
+        // cure as the evals (lib/digi/evals.ts). A ceiling, not a target: the
+        // insight itself is still under 110 words.
+        model, max_tokens: 6000, system,
         messages: [{ role: 'user', content: user }],
       })
+      // Say so when the cap is what stopped it, so the cron body names the
+      // real cause instead of a reply that merely looks unusable.
+      if (msg.stop_reason === 'max_tokens' && !firstText(msg)) throw new Error('hit the token cap before writing a word')
       return firstText(msg)
     } catch (err) {
       const isModelError = err instanceof Anthropic.APIError && (err.status === 404 || err.status === 400)
