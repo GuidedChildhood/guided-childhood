@@ -34,7 +34,7 @@ print out?", "needs to be clearer and easy to fill out, then marketed", and
    count. The first is open; the rest show a title, a count and a bar.
 4. **Short rows.** The first clause of the line as the headline, the full
    wording with what to have ready and the source inside the fold. Nothing is
-   cut: print opens every fold and shows every word.
+   cut: the print shows every line in full.
 5. **The answers now do something.** A "Where you stand" card: in place,
    working on it, not yet, with one bar and a "Still to do" list. The print
    carries it at the top as the governors' summary, and each printed line shows
@@ -42,9 +42,9 @@ print out?", "needs to be clearer and easy to fill out, then marketed", and
 6. **Say plainly what happens to the answers.** Saved in this browser only,
    never sent to us; they print on the checklist; the emailed copy is blank for
    that reason, so "Print, then Save as PDF" keeps a filled copy.
-7. **Finish.** A sticky progress strip while scrolling, a segmented control
-   with 44px targets, bars that move with transform only, reduced motion
-   honoured, tokens only.
+7. **Finish.** A floating count while scrolling, a segmented control with 44px
+   targets, bars that move with transform only, reduced motion honoured,
+   tokens only.
 
 ## References (Mobbin, 2 December)
 

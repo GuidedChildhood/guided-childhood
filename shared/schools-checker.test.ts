@@ -2,7 +2,7 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import {
   schoolTokens, applies, buildChecklist, statusChip, dateLine, longDate, concernWords, outwardCode,
-  looksLikePostcode, schoolKindWords, type Requirement,
+  looksLikePostcode, schoolKindWords, asksStatus, headlineOf, type Requirement,
 } from './schools-checker'
 
 const school = (o: Partial<Parameters<typeof schoolTokens>[0]>) => schoolTokens({
@@ -93,4 +93,32 @@ test('small helpers', () => {
   assert.equal(concernWords('NULL'), null)
   assert.equal(outwardCode('bs48 3ab'), 'BS48')
   assert.ok(looksLikePostcode('BS48') && looksLikePostcode('bs4 8') && !looksLikePostcode('Backwell'))
+})
+
+test('a line asks for a status only where there is something to have in place today', () => {
+  const today = '2026-12-02'
+  const ask = (o: Partial<Requirement>, a: 'yes' | 'context' | 'check' = 'yes') => asksStatus({ req: req(o), applies: a }, today)
+  assert.equal(ask({ status: 'statutory_guidance', effective_date: '2026-09-01' }), true)
+  assert.equal(ask({ status: 'in_force', effective_date: '2026-06-29' }), true)
+  assert.equal(ask({ status: 'non_statutory', effective_date: null }), true)
+  assert.equal(ask({ status: 'statutory_guidance' }, 'check'), true, 'a line to check still asks')
+  assert.equal(ask({ status: 'inspection_framework', effective_date: '2026-09-07' }), false, 'what inspectors look at is not a thing to have')
+  assert.equal(ask({ status: 'in_force_from', effective_date: '2027-01-31' }), false, 'not in force yet')
+  assert.equal(ask({ status: 'in_force_from', effective_date: null }), false, 'passed with no start date')
+  assert.equal(ask({ status: 'announced_not_law', effective_date: null }), false)
+  assert.equal(ask({ status: 'consultation', effective_date: null }), false)
+  assert.equal(ask({ status: 'in_force' }, 'context'), false, 'binds platforms, not the school')
+})
+
+test('a headline is the first clause of the line, word for word, and never empty', () => {
+  assert.equal(headlineOf('Have robust cover arrangements for when the DSL is unavailable, for example a confidential shared mailbox.'), 'Have robust cover arrangements for when the DSL is unavailable, for example a confidential shared mailbox')
+  const policy = 'Have an up to date written policy for Relationships Education (primary) or RSE (secondary). Proactively engage and consult parents when developing and reviewing it. Publish it on the school website.'
+  assert.equal(headlineOf(policy), 'Have an up to date written policy for Relationships Education (primary) or RSE (secondary)')
+  const standard = 'Filtering and monitoring standard 1 and 2: governors assign an SLT member and a governor to make sure the standards are met; roles of SLT, DSL and IT support are clear; review at least once every academic year.'
+  assert.equal(headlineOf(standard), 'Filtering and monitoring standard 1 and 2')
+  const toolkit = 'Toolkit v2.0 safeguarding: leaders ensure that pupils are taught how to stay safe and keep others safe, including online, and inspectors check the systems.'
+  assert.equal(headlineOf(toolkit), 'Toolkit v2.0 safeguarding', 'the full stop inside v2.0 is not a sentence end')
+  const long = 'Primary pupils learn online safety and awareness, including that there is a minimum age for joining social media sites (currently 13), privacy and location settings, that images once shared cannot be deleted everywhere.'
+  assert.equal(headlineOf(long), 'Primary pupils learn online safety and awareness')
+  for (const line of [policy, standard, toolkit, long]) assert.ok(line.startsWith(headlineOf(line)), 'never rewrites a word')
 })
