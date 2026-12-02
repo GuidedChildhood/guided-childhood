@@ -1,6 +1,6 @@
 # Google Search Console: the checker pages
 
-Do this only after the switch is on and the deploy has finished (see README.md, step 1). Your Domain property `guidedchildhood.com` was connected on 30 November and already covers the schools site, so nothing needs verifying.
+Do this only after PR 1862 is merged and the schools deploy has finished. Your Domain property `guidedchildhood.com` was connected on 30 November and already covers the schools site, so nothing needs verifying.
 
 ## 1. Check the switch is live
 

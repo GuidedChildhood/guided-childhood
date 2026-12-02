@@ -17,23 +17,22 @@ The area pages show counts only: how many open schools there are and how many ha
 
 Each page has its own search title, description, canonical link, share card and structured data (breadcrumb, article, and the questions with their answers). Bing gets told through IndexNow, which now covers the schools site too.
 
-## What is held, and why
+## Live from this PR (2 December 2026)
 
-On 1 December the checker's tables were still empty (0 schools, 0 inspections, 0 requirement lines), so every search said "no school yet". Sending a head from Google to that would waste the visit. So the pages are built but **held**: they are hidden from search (noindex) and left out of the sitemap, and nothing has been pinged, submitted or posted.
+On 1 December the checker's tables were empty, so the pages were built held (noindex, out of the sitemap). On 2 December the import landed: 697 open schools across the five areas, 761 inspections and 50 public requirement lines, and a search on the live checker returns schools. So the switch (`CHECKER_GUIDES_LIVE` in `schools/lib/checker/guides.ts`) is now on in this PR: merging it makes the eight pages indexable and adds them to the schools sitemap.
 
-## When the data is in: three steps
+## After you merge: two steps
 
-1. **Say "the checker data is loaded"** to any Claude session. It turns on one switch (`CHECKER_GUIDES_LIVE` in `schools/lib/checker/guides.ts`), which lifts the noindex and adds the eight sitemap rows, then checks a real search returns a school before merging.
-2. **Bing.** After that deploy, run this once (or the IndexNow action in GitHub with "Send every URL" ticked):
+1. **Bing.** Once the schools deploy has finished, run this once (or the IndexNow action in GitHub with "Send every URL" ticked):
 
    ```bash
    npm run indexnow -- --host schools --all
    ```
 
    After that the daily IndexNow run picks up any page whose facts are re-checked.
-3. **Google.** Ten minutes in Search Console: `search-console-steps.md` in this folder. Nothing in your account changes without you.
+2. **Google.** Ten minutes in Search Console: `search-console-steps.md` in this folder. Nothing in your account changes without you.
 
-Then the mentions in `marketing-plan.md` can go out.
+Then the mentions in `marketing-plan.md` can go out, as drafts for you to send.
 
 ## One thing to decide
 

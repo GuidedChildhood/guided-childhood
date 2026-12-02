@@ -23,8 +23,11 @@
  *  so every search said "no school yet". Until Justin confirms the import is
  *  in, these pages stay noindex and out of the sitemap, and nothing sends
  *  traffic to them (no IndexNow ping, no Search Console, no posts). Turning
- *  this on is the launch: it lifts the noindex and adds the sitemap rows. */
-export const CHECKER_GUIDES_LIVE = false
+ *  this on is the launch: it lifts the noindex and adds the sitemap rows.
+ *  On, 2 December 2026: the import is in (697 open schools, matching facts B1
+ *  area by area, 761 inspections, 50 public register lines) and a search on
+ *  the live /check returns schools, checked before this flip. */
+export const CHECKER_GUIDES_LIVE = true
 
 export const SCHOOLS_BASE = 'https://schools.guidedchildhood.com'
 

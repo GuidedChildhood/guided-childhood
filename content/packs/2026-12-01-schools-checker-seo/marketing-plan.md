@@ -1,6 +1,6 @@
 # Where the checker gets mentioned (plan, 1 December 2026)
 
-**Status: held.** Nothing here goes out until the checker's data is loaded and a real search returns a school (README.md). Nothing is posted, sent or scheduled by a session: drafts only, Justin presses the button.
+**Status: ready once PR 1862 is merged.** The checker's data was loaded on 2 December and a real search returns a school (README.md). Nothing is posted, sent or scheduled by a session: drafts only, Justin presses the button.
 
 The idea is simple. Every place a head already meets us gets one plain line and one link: the checker for "what applies to my school", a guide for "what does this rule say", and the area page for "is this for schools near me". No ad budget, so the links do the work, and every link back from a school or a trust site helps the pages rank.
 
