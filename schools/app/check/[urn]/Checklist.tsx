@@ -350,6 +350,8 @@ export default function Checklist({
 // plans/week-of-2026-11-30-checklist-gap-help-plan.md. Three answers only:
 // ours, part, or someone else's with a free official route. The words come
 // from shared/schools-checker-help.ts, held by scripts/check-checker-help.mjs.
+// Layout after Mobbin: the owner on each task row (incident.io) and the
+// open count as pills (Searchable), in our own chips.
 
 function HelpLinks({ links }: { links: ResolvedHelp['links'] }) {
   if (!links.length) return null
