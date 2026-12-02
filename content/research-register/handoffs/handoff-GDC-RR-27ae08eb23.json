@@ -1,0 +1,190 @@
+{
+ "schemaVersion": "1.1.0",
+ "researchId": "GDC-RR-27ae08eb23",
+ "registerVersion": 13,
+ "handoffVersion": 2,
+ "sourceCommit": "9090d2582ca978727869805210ca39dcb15cbdec",
+ "createdAt": "2026-12-02T09:28:25.063Z",
+ "stage": "EDITORIAL READY",
+ "productionStatus": "EDITORIAL READY",
+ "proposedTitle": "A meta-analysis of 82 studies of children under six found small links between screen time and socio-emotional difficulties. The experiments did not find one.",
+ "proposedAngle": "Open on the journal, the date and the two findings side by side, with their numbers: a small association across the observational studies, and no statistically significant effect across the experiments. Then be exact about what that does and does not mean. Observational studies cannot show cause, and the experiments were few and mostly tested prosocial content, so the null result is not a clean bill of health for screens. The honest reading is that the question is content and context, not minutes, which is the line we already hold. Say plainly that we build a parent tool, and that this is evidence about children under six, which is below the age our stage check starts at. Close on what a parent can do with it: look at what the child is watching and who is with them, not only for how long.",
+ "oneStory": null,
+ "oneTension": null,
+ "oneBelief": null,
+ "oneTakeaway": null,
+ "research": {
+  "title": "Digital media exposure and young children's socio-emotional development: A meta-analysis",
+  "authors": "Gemma Taylor, Giovanni Sala, Joanna Kolak, Peter Gerhardstein, Victoria Hackert, Anna Vernacchio, Rachel Barr",
+  "journal": "Child Development",
+  "doi": "10.1093/chidev/aacag215",
+  "pmid": "43070798",
+  "primaryUrl": "https://academic.oup.com/chidev/advance-article/doi/10.1093/chidev/aacag215/9116341",
+  "publishedDate": "2026-11-23",
+  "indexedDate": "2026-11-23",
+  "peerReviewed": true,
+  "isPreprint": false,
+  "design": "meta-analysis",
+  "sampleSize": null,
+  "ageRange": null,
+  "country": null,
+  "followUp": null,
+  "funding": [
+   "Eunice Kennedy Shriver National Institute of Child Health and Human Development"
+  ],
+  "preregistered": false,
+  "streams": [
+   "inbox"
+  ],
+  "foundBy": [
+   "chatgpt-inbox"
+  ]
+ },
+ "sourceUrls": [
+  {
+   "url": "https://academic.oup.com/chidev/advance-article/doi/10.1093/chidev/aacag215/9116341",
+   "kind": "primary",
+   "verifiedAt": "2026-12-02T09:27:28.307Z",
+   "how": "DOI resolved through Crossref"
+  },
+  {
+   "url": "https://doi.org/10.1093/chidev/aacag215",
+   "kind": "doi",
+   "verifiedAt": "2026-12-02T09:27:28.307Z",
+   "how": "resolves"
+  }
+ ],
+ "verification": {
+  "originalSource": "Read the Child Development article page on Oxford Academic by DOI 10.1093/chidev/aacag215 in this run: the abstract, the results for both models and the limitations. The first 100,000 characters were read, which held every figure used here.",
+  "publicationDate": "Published online as an advance article on 23 November 2026, read on the article page in this run.",
+  "statisticsAndDenominators": "82 studies and 61,571 children, split into 71 observational studies with 59,963 children and 12 experimental studies with 1,658 children, one study in both. Correlation r = 0.112, SE 0.015, p below .001, k = 328 effect sizes. Experimental g = 0.122, SE 0.100, p = .250, k = 91. The k is effect sizes and the m is studies, and copy must not mix them up.",
+  "sampleAndPopulation": "Children from birth to six who are developing typically, from many countries but mostly Western, educated, industrialised, rich and democratic samples, English language studies only. Not a UK estimate. More than 100 studies could not be included because their data were not obtainable.",
+  "researchDesign": "A meta-analysis with separate models for observational and experimental studies, so two different questions. The observational studies describe a link and the experiments test a manipulation. Most exposure measures were parent report.",
+  "correlationOrCausation": "The significant result is an association from observational studies. Copy must say 'was linked to' or 'was associated with', never 'caused'. The experimental result is not significant and must be described as not significant, never as proof of no effect.",
+  "counterEvidence": "Within the paper the two designs disagree on significance and the experimental set is small. The authors say measurement error may hide a larger true association. No outside source was run in this run.",
+  "strongestObjection": "A careful sceptic would say that a correlation of about 0.11 from parent reported screen time is tiny and open to confounding by family circumstances, and that the experiments were too few and too narrow to say anything, so the paper moves nobody's view. The honest answer is to concede it and say that is why we frame the question as content and context.",
+  "practicalImplications": "A parent of a young child can look at what is on the screen and who is watching with them, not only the minutes. The paper does not set a time limit, and none should be implied.",
+  "claimsNotToMake": "Do not say screens harm young children, that screens are safe, or that the experiments cleared them. Do not give a time threshold. Do not apply it to children over six or to UK children. Do not claim any outcome for a child, and do not name the authors."
+ },
+ "verifiedStatistics": [
+  "82 studies of children from birth to six, 61,571 children in total",
+  "71 observational studies, 59,963 children, correlation r = 0.112, p below .001, small",
+  "12 experimental studies, 1,658 children, g = 0.122, p = .250, not statistically significant",
+  "one study contributed to both designs",
+  "association stronger for difficulties than for strengths"
+ ],
+ "notQuotable": [
+  "the sample size, which could not be extracted from the available text",
+  "the size of the effect, since no effect size was found",
+  "any claim of precision, since no confidence interval was found",
+  "any wording that screens cause difficulties in young children",
+  "any wording that screens are harmless, or that the experiments cleared them",
+  "the outlier removed estimates as headline figures",
+  "any UK figure: the studies are mostly Western and English language",
+  "the names of the authors"
+ ],
+ "clearedFigures": [
+  "82 studies of children from birth to six, 61,571 children in total",
+  "71 observational studies, 59,963 children, correlation r = 0.112, p below .001, small",
+  "12 experimental studies, 1,658 children, g = 0.122, p = .250, not statistically significant",
+  "one study contributed to both designs",
+  "association stronger for difficulties than for strengths"
+ ],
+ "prohibitedClaims": [
+  "any wording that screens cause difficulties in young children",
+  "any wording that screens are harmless, or that the experiments cleared them",
+  "the outlier removed estimates as headline figures",
+  "any UK figure: the studies are mostly Western and English language",
+  "the names of the authors"
+ ],
+ "evidenceConfidence": "MODERATE for the pooled associations, because the studies are many and the figures were read at source. LOW for any practical conclusion, because exposure was mostly parent reported, the experiments were few, and over a hundred studies could not be included because their data could not be obtained.",
+ "limitations": [
+  "Effect sizes are small, and the authors partly put that down to inconsistent methods and variable study quality.",
+  "Exposure was measured mostly by parent report, and few studies report that the measure was reliable or valid. The authors say measurement error may push the estimates toward zero.",
+  "Over 100 studies could not be included because their data were not obtainable, and the publication bias tests cannot show whether they differ from the included ones.",
+  "Most studies did not separate prosocial from violent content or device type, which limited tests of content and age.",
+  "Most samples are Western, educated, industrialised, rich and democratic, and the search was limited to English language literature.",
+  "Only 12 experimental studies, so the experimental estimate is imprecise."
+ ],
+ "contradictoryEvidence": [
+  "Inside the paper: the observational association is significant and the experimental one is not, so the two designs do not agree on whether there is an effect, and neither is strong.",
+  "Our own register already holds screen time stories whose message is that small average effects hide a minority who are affected, which is consistent with this paper, and a cleared story that a decisive experiment on harm has not been run. Neither is contradicted.",
+  "No outside source was searched in this run."
+ ],
+ "whatThisDoesNotProve": [
+  "That screens cause socio-emotional difficulties in young children.",
+  "That screens are harmless for young children.",
+  "That any amount of time is a safe or unsafe threshold.",
+  "Anything about children over six, UK children or any individual child.",
+  "That Guided Childhood changes any of this."
+ ],
+ "mediaMisrepresentation": "Coverage was not searched in this run. The likely misreadings are in both directions: a headline saying screens harm toddlers, or one saying the experiments prove they do not.",
+ "claimVerification": [
+  {
+   "claim": "The review included observational and experimental studies of children from birth to six, 82 studies and 61,571 children.",
+   "status": "VERIFIED",
+   "basis": "Article page, abstract and results: 82 studies, 61,571 children, of which 71 observational studies with 59,963 children and 12 experimental studies with 1,658 children, with one study contributing to both."
+  },
+  {
+   "claim": "The overall correlational estimate was small and statistically significant.",
+   "status": "VERIFIED",
+   "basis": "Results, correlation models: r = 0.112, SE = 0.015, p below .001, k = 328 effect sizes from m = 71 studies. After removing outliers r = 0.102, SE = 0.012, k = 302, m = 59. The authors call the association small and stronger for difficulties than for strengths."
+  },
+  {
+   "claim": "The experimental estimate was not statistically significant.",
+   "status": "VERIFIED",
+   "basis": "Results, standardised mean difference models: g = 0.122, SE = 0.100, p = .250, k = 91, m = 11. After removing outliers g = 0.159, SE = 0.105, p = .163, k = 84, m = 10. The abstract says experimental studies found no significant association."
+  },
+  {
+   "claim": "The null experimental result shows media exposure is harmless.",
+   "status": "UNSUPPORTED",
+   "basis": "Eleven experiments is few, and the candidate itself notes that they mostly tested strengths and prosocial content. The authors list the small number of experiments as a limit. Not significant is not the same as no effect."
+  },
+  {
+   "claim": "Digital media exposure causes socio-emotional difficulties in young children.",
+   "status": "UNSUPPORTED",
+   "basis": "The significant result comes from observational studies only. The authors state that correlational findings cannot establish causation."
+  }
+ ],
+ "claudeReview": {
+  "status": "CLAUDE REVIEWED",
+  "reviewedAt": "2026-12-02T09:29:00Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 2 December 2026",
+  "verdict": "EDIT",
+  "unresolvedQuestions": [
+   "Whether a story about children under six is close enough to our ages four to sixteen to be worth a slot this month.",
+   "Whether the moderator results on content type are worth a second look once the full text is open."
+  ],
+  "storedAt": "scripts/radar/reviews/GDC-RR-27ae08eb23.json"
+ },
+ "gdcBeliefs": [
+  "Don't dismiss the risks. Don't exaggerate the evidence.",
+  "The question is content and context before minutes, which this paper does not contradict. It does not prove it either, and we say so."
+ ],
+ "productImplications": {
+  "digitalPathwayOS": "No change.",
+  "schoolLesson": "No change.",
+  "parentTool": "The proof path is thin: our stage check starts at age four and this is evidence about birth to six, so it supports a general line about looking at content and company, and no product claim. It must not be used to imply that the stage check or any lesson improves a child's development.",
+  "digi": "DiGi may keep answering the screen time question in terms of content and context. It must not cite this paper as evidence that our approach works.",
+  "historyChecker": "No change."
+ },
+ "gdcPostNumber": "089",
+ "gdcPostNumberNote": "This number already exists in content/gdc-post-register.md. Stage 1 never assigns one.",
+ "recommendedAudience": "Parents of young children, and early years and school leads.",
+ "recommendedPlatforms": [
+  "LinkedIn post"
+ ],
+ "recommendedFormats": [
+  "LinkedIn post"
+ ],
+ "editorialAngle": "Open on the journal, the date and the two findings side by side, with their numbers: a small association across the observational studies, and no statistically significant effect across the experiments. Then be exact about what that does and does not mean. Observational studies cannot show cause, and the experiments were few and mostly tested prosocial content, so the null result is not a clean bill of health for screens. The honest reading is that the question is content and context, not minutes, which is the line we already hold. Say plainly that we build a parent tool, and that this is evidence about children under six, which is below the age our stage check starts at. Close on what a parent can do with it: look at what the child is watching and who is with them, not only for how long.",
+ "editorialPriority": "LOW",
+ "urgency": "Low to moderate. Published 23 November 2026, current for a few weeks, and a bank story rather than a lead.",
+ "supportingFiles": [
+  "content/research-register/handoffs/handoff-GDC-RR-27ae08eb23.json"
+ ],
+ "history": {
+  "registerJsonl": "content/research-register/studies.jsonl",
+  "studyVersions": 13
+ }
+}
