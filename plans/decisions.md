@@ -474,3 +474,11 @@ us 30 times from 25 to 28 November, 54 pages indexed, 2 referring domains.
 ## 1 December 2026: chart rows fit their words
 
 - Row room measured, not guessed; picture chart has a line where its section bars were; Safari print page says tap the top left arrow (no close button). PR 1868.
+
+### 2 December 2026: backlinks, round two
+Bing shows 2 referring domains, both our own profiles, and flags the lack of
+links from trusted sites; Google has most app questions at positions 8 to 20.
+Safer Internet Day supporter form submitted (Justin approved the wording).
+Six more outreach emails saved as Gmail drafts for Justin to send: one
+roundup, two councils (school parent pack), two podcasts, one local paper.
+Tracked in content/seo/link-targets.md.
