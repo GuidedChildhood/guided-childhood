@@ -76,7 +76,7 @@
     "context-guard": "node scripts/check-context-budget.mjs",
     "rshe-guard": "node scripts/check-rshe-coverage.mjs",
     "checker-seo-guard": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs scripts/check-schools-checker-seo.mjs",
-    "checker-guard": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs scripts/check-requirements-register.mjs",
+    "checker-guard": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs scripts/check-requirements-register.mjs && node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs scripts/check-checker-help.mjs",
     "checker-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test shared/schools-checker.test.ts lib/schools-data/ofsted-mi.test.ts",
     "checker-pdf-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/checker/checker.test.ts",
     "checker:import-ofsted": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs scripts/schools-data/import-ofsted-mi.mjs",
