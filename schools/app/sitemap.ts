@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next'
 import { WORKSHOPS_LAUNCHED } from '@/lib/workshops'
+import { CHECKER_GUIDES_LIVE, GUIDES_CHECKED, checkerSeoPaths } from '@/lib/checker/guides'
 
 // Only the open pages belong in the sitemap: everything else redirects to
 // /unlock (which sets noindex), so listing gated routes would just hand
@@ -21,6 +22,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // The Requirement checker's search page. Never its school pages
     // (/check/<urn>), which are noindex by rule: no school is ranked or named.
     { url: `${BASE}/check`, changeFrequency: 'weekly', priority: 0.8 },
+    // The checker's plain guides and its five area pages (lib/checker/guides.ts).
+    // Listed only once the checker's data is loaded: until then they are
+    // noindex and a sitemap row would contradict it. lastmod is the day their
+    // facts were re-read at source, so re-checking a fact and moving that
+    // date is what sends them to IndexNow (npm run indexnow -- --host schools).
+    ...(CHECKER_GUIDES_LIVE
+      ? checkerSeoPaths().map(p => ({ url: `${BASE}${p}`, lastModified: GUIDES_CHECKED, changeFrequency: 'monthly' as const, priority: p.startsWith('/check/area/') ? 0.6 : 0.7 }))
+      : []),
     { url: `${BASE}/trusts`, changeFrequency: 'monthly', priority: 0.6 },
     // Listed only once workshops launch (lib/workshops.ts): until then the
     // page is noindex and a sitemap row would contradict it.

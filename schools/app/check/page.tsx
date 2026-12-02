@@ -4,6 +4,7 @@ import { PAGE, PAGE_SHELL } from '@gc/shared/page-scale'
 import { CHECKER_REGION, CHECKER_DISCLAIMER, OGL_LINE, outwardCode, looksLikePostcode } from '@gc/shared/schools-checker'
 import { searchSchools } from '@/lib/checker/data'
 import AreaWaitlist from './AreaWaitlist'
+import { CHECKER_AREAS, CHECKER_GUIDES, CHECKER_GUIDES_LIVE } from '@/lib/checker/guides'
 
 // THE REQUIREMENT CHECKER, THE DOOR (Phase 1, 1 December 2026).
 //
@@ -134,6 +135,22 @@ export default async function CheckPage({ searchParams }: { searchParams: Promis
               </div>
             ))}
           </section>
+        )}
+
+        {/* The plain guides and the area pages (lib/checker/guides.ts), linked
+            from here once the data gate opens, so search engines and readers
+            can walk from the checker to every one of them. */}
+        {!searched && CHECKER_GUIDES_LIVE && (
+          <nav aria-label="Plain guides" style={{ marginBottom: 'var(--space-6)' }}>
+            <p style={{ ...eyebrow, marginBottom: 'var(--space-2)' }}>Plain guides</p>
+            <ul style={{ ...body, fontSize: 'var(--text-base)', margin: '0 0 var(--space-3)', paddingLeft: 'var(--space-4)', display: 'grid', gap: 'var(--space-1)' }}>
+              {CHECKER_GUIDES.map(g => <li key={g.slug}><Link href={`/check/${g.slug}`} style={{ color: 'var(--ink)', fontWeight: 700 }}>{g.h1}</Link></li>)}
+            </ul>
+            <p style={{ ...body, fontSize: 'var(--text-sm)' }}>
+              By area:{' '}
+              {CHECKER_AREAS.map((a, i) => <span key={a.slug}>{i > 0 && ', '}<Link href={`/check/area/${a.slug}`} style={{ color: 'var(--ink)', fontWeight: 700 }}>{a.name}</Link></span>)}
+            </p>
+          </nav>
         )}
 
         <p style={{ ...body, fontSize: 'var(--text-sm)', color: 'var(--ink-muted)' }}>

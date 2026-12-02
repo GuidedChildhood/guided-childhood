@@ -360,6 +360,10 @@ jobs:
       # run in the privacy-links job, after its npm ci.
       - run: npm run checker-guard
       - run: npm run checker-test
+      # The checker's search pages (plain guides and the five area pages): every
+      # source and quote in the series facts file, no dashes, no banned claims,
+      # counts only on the area pages, and the data gate on sitemap and index.
+      - run: npm run checker-seo-guard
       # The computing map, the same way: the national curriculum for
       # computing's subject content, three statements taught and held to
       # phrases in the lessons, the rest named as the school's own scheme.
