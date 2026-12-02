@@ -20,9 +20,11 @@ const OPEN = [
   // The free online safety checklist (2 December 2026). It was live for a day
   // with no way in from the site, then went in as "Free checker", which heads
   // could not read: free what, checking what? Justin renamed it the same day.
-  // The label says what you get; the page says it is free. Third, not last:
+  // "Online safety checklist" pushed Pricing off the row at 1200px, so the
+  // nav says "Safety checklist" and the page, the footer and every link say
+  // the full name. The page says it is free. Third, not last:
   // on a phone the row scrolls, and only the first three or four links show.
-  { href: '/check', label: 'Online safety checklist' },
+  { href: '/check', label: 'Safety checklist' },
   { href: '/philosophy', label: 'Philosophy' },
   { href: '/pricing', label: 'Pricing' },
 ]
