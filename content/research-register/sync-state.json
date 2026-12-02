@@ -50,30 +50,28 @@
   },
   "stage2Brief": {
    "role": "stage2Brief",
-   "fileId": "1rd-v2xvS3YiwkFF0MqZDfSWqrj2tSbGCoBhUT_Vt-AQ",
-   "title": "GDC STAGE 2 START HERE [b03c6a1b] 2026-11-26 13:21, CURRENT",
+   "fileId": "1vIID1QrhefN-7fe0n-0kTp3Y3ljRiOcXTGWMgY87Qs4",
+   "title": "GDC STAGE 2 START HERE [05ad4a90] 2026-12-02 09:31, CURRENT",
    "links": {
-    "manifest": "1fc2oPfY_3wtAn51SeJhmtuRoem6sLk_Q",
-    "postRegister": "1_oidbarUxmweLqhHHtaVPyKzhoHyPo_x",
+    "manifest": "15CRPUOPAHePj7N9y5LpADzerNh5iK6WU",
+    "postRegister": "1vLx9fU2sRLQPjnLrGATh5XdtBCxJwh7k",
     "handoffJsons": {
-     "GDC-RR-553f7dc067": "1lFyHAjqaEgdpIDvnk7TYmBH-UI6hwKRo",
-     "GDC-RR-540fff2c03": "13JuFsCW596ltICFIqBYtrf_ZcJBCMYJC"
+     "GDC-RR-27ae08eb23": "1XO-MU5TvXD7N44rLkZhDCfVaIBN1IhWp"
     },
     "handoffDocs": {
-     "GDC-RR-553f7dc067": "1xbE-LA0YlTeQZm69lJQM5nQxwh5QqDmIMkpSw8UxnCc",
-     "GDC-RR-540fff2c03": "1vhKpmzcMd7gq8f6pfyez-i7UuHlnxAiRO6DBfzWRzm8"
+     "GDC-RR-27ae08eb23": "1kg-X4Re0cvNvYMIIch1wVxPla-rOa9PekvH7dcZz04o"
     }
    },
-   "commit": "b03c6a1b1e29d584a1fc669221c694ea3797ef14",
-   "factsSha256": "67e222c9e87a5f72e4c48f370e12cc99418ee7c3bc6f8b15cd194fcd4ff7f520",
-   "sha256": "cc62505a73a6fbe497cc158960401e7ea5924b680ef31ccfd409bea87a4d11de",
+   "commit": "05ad4a9048bcd56699235966c8b76a0f5f2bff0b",
+   "factsSha256": "1d93ee45ef4b72e242297f4a4ff14ddabb85784a70688bd92c9bb3908a85ae46",
+   "sha256": "7d14edec35f558ebc6c4407d45941a83c7a65f303b3b588011c6baed21d0dc61",
    "verification": {
     "ok": true,
     "level": "TEXT IDENTICAL",
     "problems": [],
     "note": "Every line of the document matches the text it was made from. Only the byte order mark, line endings and blank line spacing differ, which Drive changes on every Doc."
    },
-   "at": "2026-11-26T13:21:47.904Z"
+   "at": "2026-12-02T09:31:27.958Z"
   },
   "handoff:GDC-RR-3d31eb1683": {
    "role": "handoff",
@@ -173,7 +171,7 @@
   }
  },
  "failures": [],
- "lastSuccessAt": "2026-12-02T09:30:23.305Z",
+ "lastSuccessAt": "2026-12-02T09:31:27.958Z",
  "approvalDesk": {
   "fileId": "1HILBiAzMzObFv-5RalnbEpcyi6fu70_ZUWs-o3hhQ54",
   "title": "GDC APPROVAL DESK [427fa677] 2026-11-17 14:10, CURRENT, for Justin",
