@@ -97,7 +97,11 @@ export const GUIDES: Guide[] = [
         { title: 'Three things agreed before the box is opened', body: 'What the phone is for, where it charges at night, and a promise said out loud: telling you about something bad online will never cost them the phone.' },
       ],
     },
+    // The device pages (2 December 2026) carry the exact menus for the steps
+    // above, read at Apple's and Google's own help pages.
     links: [
+      { href: '/parental-controls/iphone', label: 'How to set up parental controls on an iPhone' },
+      { href: '/parental-controls/android', label: 'How to set up parental controls on an Android phone' },
       { href: '/guides/when-should-my-child-get-a-phone', label: 'When should my child get their first phone?' },
       { href: '/guides/phone-in-bedroom-at-night', label: 'Should my child have their phone in their bedroom at night?' },
       { href: '/guides/christmas-screen-time-rules', label: 'Christmas Day screen time rules: a family agreement' },
@@ -128,7 +132,13 @@ export const GUIDES: Guide[] = [
         { title: 'The game rules agreed together', body: 'The tablet and gaming agreement covers it on one page: when screens go off, where devices sleep, asking before anything new, and spending in games.' },
       ],
     },
+    // The device pages (2 December 2026) carry the exact menus for each
+    // console and tablet, read at the makers' own help pages.
     links: [
+      { href: '/parental-controls/nintendo-switch', label: 'How to set up parental controls on a Nintendo Switch' },
+      { href: '/parental-controls/xbox', label: 'How to set up parental controls on an Xbox' },
+      { href: '/parental-controls/playstation', label: 'How to set up parental controls on a PlayStation' },
+      { href: '/parental-controls/ipad', label: 'How to set up parental controls on an iPad' },
       { href: '/guides/roblox-robux-spending', label: 'How do I stop my child spending money on Roblox?' },
       { href: '/guides/child-cannot-stop-gaming', label: 'How do I get my child off the console without a fight?' },
       { href: '/guides/christmas-screen-time-rules', label: 'Christmas Day screen time rules: a family agreement' },
