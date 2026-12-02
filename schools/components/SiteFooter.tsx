@@ -14,7 +14,7 @@ const LINKS: [string, string][] = [
   ['/curriculum', 'The curriculum map'],
   ['/philosophy', 'Our philosophy'],
   ['/hub/rshe-mapping', 'The statutory mapping'],
-  ['/check', 'Free requirement checker'],
+  ['/check', 'Free online safety checklist'],
   ['/hub/data-protection', 'Data protection'],
   ['/pricing', 'Pricing'],
   ['/terms', 'Terms for schools'],

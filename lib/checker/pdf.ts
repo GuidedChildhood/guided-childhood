@@ -51,7 +51,7 @@ export async function buildChecklistPdf(school: CheckerSchool, register: Require
   const { groups } = buildChecklist(register, tokens)
 
   const pdf = await PDFDocument.create()
-  pdf.setTitle(`${pdfSafe(school.name)}: requirement checklist`)
+  pdf.setTitle(`${pdfSafe(school.name)}: online safety checklist`)
   pdf.setAuthor('Guided Childhood Schools')
   const bold = await pdf.embedFont(StandardFonts.HelveticaBold)
   const body = await pdf.embedFont(StandardFonts.Helvetica)
@@ -73,7 +73,7 @@ export async function buildChecklistPdf(school: CheckerSchool, register: Require
 
   // Header
   page.drawRectangle({ x: M, y: y - 14, width: 14, height: 14, color: GOLD })
-  page.drawText('GUIDED CHILDHOOD SCHOOLS  |  REQUIREMENT CHECKLIST', { x: M + 22, y: y - 11, size: 8, font: bold, color: GOLD_DARK })
+  page.drawText('GUIDED CHILDHOOD SCHOOLS  |  ONLINE SAFETY CHECKLIST', { x: M + 22, y: y - 11, size: 8, font: bold, color: GOLD_DARK })
   y -= 32
   text(school.name, bold, 20, INK, 1.25)
   y -= 2

@@ -19,7 +19,7 @@ import { CHECKER_AREAS, CHECKER_GUIDES, CHECKER_GUIDES_LIVE } from '@/lib/checke
 // out of it in one go (spec risk 10).
 
 export const metadata: Metadata = {
-  title: 'Requirement checker: what your school needs in place for online safety',
+  title: 'Free online safety checklist for schools: what your school needs in place',
   description: 'Find your school and get a plain checklist of what it needs in place for online safety, RSHE, phones, filtering and monitoring, with the date and the official source for every line. Free, no sign up.',
   alternates: { canonical: 'https://schools.guidedchildhood.com/check' },
 }
@@ -53,7 +53,7 @@ export default async function CheckPage({ searchParams }: { searchParams: Promis
   return (
     <main style={{ minHeight: '70vh', background: 'var(--cream)', padding: PAGE_SHELL }}>
       <div style={{ maxWidth: '760px', margin: '0 auto' }}>
-        <p style={{ ...eyebrow, marginBottom: '12px' }}>Free requirement checker for schools</p>
+        <p style={{ ...eyebrow, marginBottom: '12px' }}>Free online safety checklist for your school</p>
         <h1 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, ...PAGE.hero, color: 'var(--ink)', marginBottom: 'var(--space-4)', textWrap: 'balance' }}>
           What your school needs in place for online safety, and where it says so.
         </h1>

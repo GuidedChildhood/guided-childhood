@@ -15,7 +15,7 @@ export function guideMetadata(g: Guide) {
 export default function GuidePage({ guide: g }: { guide: Guide }) {
   const path = `/check/${g.slug}`
   const ld = [
-    breadcrumbLd([{ name: 'Requirement checker', path: '/check' }, { name: g.h1, path }]),
+    breadcrumbLd([{ name: 'Online safety checklist', path: '/check' }, { name: g.h1, path }]),
     {
       '@context': 'https://schema.org',
       '@type': 'Article',

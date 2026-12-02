@@ -141,7 +141,7 @@ export const CHECKER_GUIDES: Guide[] = [
       },
       {
         q: 'What should we have ready?',
-        answer: 'Where online safety is taught in each year group, how your phone policy is shared with pupils and parents, and how you know pupils understand it. The free checker lists every line that applies to your school with what to have ready and the official source.',
+        answer: 'Where online safety is taught in each year group, how your phone policy is shared with pupils and parents, and how you know pupils understand it. The free online safety checklist lists every line that applies to your school with what to have ready and the official source.',
         blocks: [],
         sources: [],
       },

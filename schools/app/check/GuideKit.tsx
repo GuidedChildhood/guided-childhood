@@ -73,7 +73,7 @@ export function Breadcrumb({ here }: { here: string }) {
   return (
     <nav aria-label="Breadcrumb" style={{ marginBottom: 'var(--space-4)' }}>
       <ol style={{ ...eyebrow, listStyle: 'none', margin: 0, padding: 0, display: 'flex', flexWrap: 'wrap', gap: 'var(--space-1)', alignItems: 'center' }}>
-        <li><Link href="/check" style={{ color: 'var(--ink-muted)', textDecoration: 'underline', textUnderlineOffset: '3px' }}>Requirement checker</Link></li>
+        <li><Link href="/check" style={{ color: 'var(--ink-muted)', textDecoration: 'underline', textUnderlineOffset: '3px' }}>Online safety checklist</Link></li>
         <li aria-hidden>›</li>
         <li aria-current="page" style={{ color: 'var(--ink)' }}>{here}</li>
       </ol>

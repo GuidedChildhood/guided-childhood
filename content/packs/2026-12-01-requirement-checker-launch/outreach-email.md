@@ -57,7 +57,7 @@ Justin
 These are in `lib/checker/letters.ts` and go out automatically. Read them
 before launch; any wording change is a code change.
 
-1. **The checklist** (to anyone who asks): "Your requirement checklist for [school]", with the PDF attached, the link to the live page, and one line about the pilot.
+1. **The checklist** (to anyone who asks): "Your online safety checklist for [school]", with the PDF attached, the link to the live page, and one line about the pilot.
 2. **The confirm** (only if they ticked the box): one link to confirm rule change emails. Nothing else is sent until they click.
 3. **Your daily note** (07:00): who asked, their role, PDF only or ticked updates, and anyone outside the five areas waiting for a reply from you.
 

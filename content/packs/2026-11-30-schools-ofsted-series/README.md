@@ -84,3 +84,9 @@ posts stand as they were on 30 November.
   here: KCSIE 2026's annual filtering and monitoring review (overlaps GDC 073),
   and schools becoming designated safeguarding agencies from 31 January 2027
   (medium confidence in the register: the designation regulations are still in draft).
+
+**Name change (2 December 2026).** Justin renamed the "free requirement checker" the
+"free online safety checklist", because "free checker" did not say what it checked.
+The site, the PDF, the emails and every line meant for publishing now use the new
+name. Notes and tables in these packs still say "the checker" as shorthand; that
+is fine, they are never posted.

@@ -412,3 +412,7 @@ Search Console were already there. Verdicts in plans/2026-12-02-muse-seo-check-w
 ## 2 December 2026: the star chart prints from inside the iPhone app
 
 - Justin, from his iPhone: "nothing happens, it did not print", and "the back button at top does not take you back either". Both came from handing the chart to Safari. The installed app now makes the chart into an A4 PDF itself and opens the phone's share menu over the app (Print, Save to Files), so nobody leaves and there is nothing to come back from. Safari stays as the fallback where a phone cannot share a file. lib/quests/chart-file.ts.
+
+## 2 December 2026: the checker is called the free online safety checklist
+
+Justin: "free checker" did not say what it checked. The public name is now "free online safety checklist" (nav: "Online safety checklist"; school page, PDF and email: "online safety checklist"). The URL stays /check and internal code names stay "checker".

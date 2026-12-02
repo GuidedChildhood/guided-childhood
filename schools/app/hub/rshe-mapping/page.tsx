@@ -249,7 +249,7 @@ export default async function RsheMappingPage() {
             do, and RSHE is one document of five. */}
         <p className="no-print" style={{ ...body, margin: '0 auto var(--space-5)', maxWidth: '560px', textAlign: 'center' }}>
           RSHE is one part of what a school is asked for on online safety. The{' '}
-          <Link href="/check" style={{ color: 'var(--retro-green-dark)', fontWeight: 700 }}>free requirement checker</Link>{' '}
+          <Link href="/check" style={{ color: 'var(--retro-green-dark)', fontWeight: 700 }}>free online safety checklist</Link>{' '}
           shows the lines that apply to your school across safeguarding, phones, filtering and Ofsted, each with its date and official source.
         </p>
 

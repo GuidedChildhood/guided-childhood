@@ -24,7 +24,7 @@ The idea is simple. Every place a head already meets us gets one plain line and 
 >
 > Since September there are three sets of rules to keep track of for online safety: the revised RSHE guidance, the mobile phones guidance, and Ofsted's new school inspection toolkit. Each one lives in a different document.
 >
-> I have built a free checker that puts them on one page for your school. Type in your school's name or postcode and you get the lines that apply to you, with the date and a link to the official source for each. Tick what you already have, print it for governors, or have it emailed as a PDF.
+> I have built a free online safety checklist that puts them on one page for your school. Type in your school's name or postcode and you get the lines that apply to you, with the date and a link to the official source for each. Tick what you already have, print it for governors, or have it emailed as a PDF.
 >
 > **Check your school:** schools.guidedchildhood.com/check
 >
@@ -49,7 +49,7 @@ The idea is simple. Every place a head already meets us gets one plain line and 
 > The mobile phones guidance became statutory on 29 June, and schools follow it from 1 September.
 > Ofsted's school inspection toolkit, version 2.0, is in use from 7 September.
 >
-> So I built something small and free. Type in your school and you get the lines that apply to it, each with its date and a link to the official source. Tick what you have. Print it for governors.
+> So I built a free online safety checklist. Type in your school and you get the lines that apply to it, each with its date and a link to the official source. Tick what you have. Print it for governors.
 >
 > It starts with state funded schools in North Somerset, Bristol, Bath and North East Somerset, Somerset and South Gloucestershire.
 >

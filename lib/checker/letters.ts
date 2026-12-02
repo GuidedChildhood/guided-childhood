@@ -29,7 +29,7 @@ function wrap(paragraphs: string[]): string {
 export function checklistLetter(r: { urn: number; school_name: string; wants_updates: boolean }): { subject: string; html: string } {
   const school = esc(r.school_name)
   return {
-    subject: `Your requirement checklist for ${r.school_name}`,
+    subject: `Your online safety checklist for ${r.school_name}`,
     html: wrap([
       'Hello,',
       `Here is the checklist for ${school}, attached as a PDF: what needs to be in place for online safety, RSHE, phones, filtering and monitoring, and what Ofsted looks at, with the date and the official source for every line.`,
@@ -49,7 +49,7 @@ export function confirmLetter(subscriberId: string): { subject: string; html: st
     subject: 'Confirm: tell me when the rules change',
     html: wrap([
       'Hello,',
-      `On the requirement checker you ticked: "${esc(CONSENT.text)}"`,
+      `On the online safety checklist you ticked: "${esc(CONSENT.text)}"`,
       `To start, <a href="${esc(confirm)}" style="${LINK}">confirm here</a>. One click and you are on.`,
       'If that was not you, or you have changed your mind, do nothing. You will not hear from us about it again.',
       'Justin Phillips<br>Guided Childhood Schools',
@@ -68,9 +68,9 @@ export function founderDigest(rows: DigestRow[]): { subject: string; html: strin
   const waitlist = rows.filter(r => r.kind === 'area_waitlist')
   const row = (r: DigestRow) => `<tr><td style="padding:4px 14px 4px 0">${esc(r.school_name)}</td><td style="padding:4px 14px 4px 0">${esc(r.email)}</td><td style="padding:4px 14px 4px 0;color:#888">${esc(r.role ? ROLE_WORDS[r.role] ?? r.role : '')}</td><td style="padding:4px 0;color:#888">${r.kind === 'checklist' ? (r.wants_updates ? 'ticked updates' : 'PDF only') : 'outside the region'}</td></tr>`
   return {
-    subject: `Requirement checker: ${checklists.length} checklist${checklists.length === 1 ? '' : 's'}${waitlist.length ? `, ${waitlist.length} outside the region` : ''}`,
+    subject: `Online safety checklist: ${checklists.length} checklist${checklists.length === 1 ? '' : 's'}${waitlist.length ? `, ${waitlist.length} outside the region` : ''}`,
     html: `
-      <h2 style="margin:0 0 12px">Requirement checker requests</h2>
+      <h2 style="margin:0 0 12px">Online safety checklist requests</h2>
       <table style="border-collapse:collapse;font-size:14px;line-height:1.6">${rows.map(row).join('')}</table>
       <p style="margin-top:16px">Each checklist school has had its PDF. A ticked box means a confirm email went too; nobody joins the rule change list until they click it. ${waitlist.length ? 'The outside the region rows are waiting for one reply from you when their area is in.' : ''}</p>
       <p style="margin-top:8px;color:#888">Never use these schools in marketing or posts (the checker rules, plans/week-of-2026-11-30-requirement-checker-plan.md).</p>

@@ -276,12 +276,12 @@ export default async function SchoolsPage() {
               </Link>
             </div>
             {/* The second way in (2 December 2026): most heads are not ready for
-                a pilot on a first visit, and the free checker gives them
+                a pilot on a first visit, and the free online safety checklist gives them
                 something to do that is not leaving. A link, not a third button,
                 so the pilot stays the one gold thing on the first screen. */}
             <p style={{ marginBottom: '18px' }}>
               <Link href="/check" style={{ display: 'inline-flex', alignItems: 'center', minHeight: '44px', fontFamily: 'var(--font-body)', fontWeight: 700, fontSize: 'var(--text-base)', color: '#fff', textDecoration: 'underline', textDecorationColor: GOLD, textDecorationThickness: '2px', textUnderlineOffset: '5px' }}>
-                Not ready for a pilot? Check what your school needs in place, free&nbsp;›
+                Not ready for a pilot? Get your school&rsquo;s free online safety checklist&nbsp;›
               </Link>
             </p>
             <p style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', color: 'rgba(255,250,240,0.6)' }}>
