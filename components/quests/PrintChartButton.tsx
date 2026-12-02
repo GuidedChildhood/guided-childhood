@@ -69,7 +69,7 @@ export default function PrintChartButton({ auto = false, label = 'Print', safari
       </button>
       {shareHint && (
         <span style={{ fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', lineHeight: 1.4 }}>
-          No print window? Tap the share button at the bottom of Safari, then Print.
+          No print window? In Safari, tap the menu beside the address, then Share, then Print.
         </span>
       )}
       {handed && (

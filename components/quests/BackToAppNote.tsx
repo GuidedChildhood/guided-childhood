@@ -14,18 +14,22 @@
 // which iOS shows whenever one app has opened another. So this is no longer
 // a button. It is that instruction, drawn to be seen, and nothing to tap
 // that could take anyone somewhere worse.
+// 2 December 2026, Justin, with a screenshot of this note on his phone: "the
+// back button at top still not working". Two things were wrong. The note drew
+// a big arrow, so it read as a button and got tapped. And the iPhone's own
+// arrow is not always there: his screenshot shows the status bar without it,
+// a minute after he arrived. So the note has no arrow of its own now, and it
+// names the way back that is always there, the app's own icon, before the
+// arrow that only sometimes is.
 export default function BackToAppNote() {
   return (
     <p style={{
-      display: 'flex', alignItems: 'center', gap: 10, margin: '0 0 12px', padding: '10px 14px', maxWidth: 420,
+      margin: '0 0 12px', padding: '10px 14px', maxWidth: 420,
       background: 'var(--butter-lt)', border: 'var(--edge)', borderRadius: 'var(--radius-tile)',
       fontSize: 'var(--text-base)', color: 'var(--ink)', lineHeight: 1.4,
     }}>
-      <span aria-hidden style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-xl)', lineHeight: 1 }}>◀</span>
-      <span>
-        <b style={{ fontFamily: 'var(--font-display)', fontWeight: 800 }}>Finished? Tap the small arrow at the very top left of your screen.</b>{' '}
-        It takes you back to the app, still signed in.
-      </span>
+      <b style={{ fontFamily: 'var(--font-display)', fontWeight: 800 }}>Finished? Go back to the Guided Childhood app on your Home Screen.</b>{' '}
+      You are still signed in there. This page is Safari, so there is no back button here. If a small arrow shows at the very top left of your phone, that goes straight back too.
     </p>
   )
 }
