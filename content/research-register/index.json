@@ -17811,16 +17811,19 @@
    },
    "childIsTheSubject": true,
    "studyId": "GDC-RR-27ae08eb23",
-   "version": 16,
+   "version": 19,
    "firstFound": "2026-12-02T09:21:20.789Z",
-   "lastChecked": "2026-12-02T09:28:25.119Z",
-   "changeReason": "handoff tied to the review it was built from",
+   "lastChecked": "2026-12-02T13:21:21.413Z",
+   "changeReason": "pack digest recorded so a rerun does not submit it twice",
    "changedBy": "radar:daily",
    "gate": {
-    "verdict": "PASS",
-    "stage": "HANDOFF",
-    "reasons": [],
-    "at": "2026-12-02T09:28:25.095Z"
+    "verdict": "HOLD",
+    "stage": "QA",
+    "reasons": [
+     "every figure in the copy was cleared by the review: not cleared: 23, 4. Cleared figures are: 82 studies of children from birth to six, 61,571 children in total | 71 observational studies, 59,963 children, correlation r = 0.112, p below .001, small | 12 experimental studies, 1,658 children, g = 0.122, p = .250, not statistically significant | one study contributed to both designs | association stronger for difficulties than for strengths",
+     "the Evidence Reveal hooks are sound: 2 hook(s) found, three are asked for, one per line as TYPE: the hook; 0 marked CHOSEN, exactly one should be"
+    ],
+    "at": "2026-12-02T13:21:21.392Z"
    },
    "dossier": {
     "studyId": "GDC-RR-27ae08eb23",
@@ -17997,7 +18000,33 @@
     "builtAt": "2026-12-02T09:28:25.063Z",
     "reviewDigest": "04b70dfafef665ff",
     "gdcPostNumber": "089"
-   }
+   },
+   "pack": {
+    "file": "content/research-register/packs/pack-GDC-RR-27ae08eb23.json",
+    "submittedAt": "2026-12-02T13:21:21.376Z",
+    "sourceCommit": "9090d2582ca978727869805210ca39dcb15cbdec",
+    "gdcPostNumber": "089",
+    "digest": "d43bd5fda7ac61d4",
+    "driveFile": "1PLbFe2SIBkGgVzIMiwZ1bg99ClCElFULLT13AoWJr0c__pack.txt"
+   },
+   "packQa": {
+    "verdict": "HOLD",
+    "checked": 34,
+    "failedCount": 2,
+    "failures": [
+     {
+      "check": "every figure in the copy was cleared by the review",
+      "why": "not cleared: 23, 4. Cleared figures are: 82 studies of children from birth to six, 61,571 children in total | 71 observational studies, 59,963 children, correlation r = 0.112, p below .001, small | 12 experimental studies, 1,658 children, g = 0.122, p = .250, not statistically significant | one study contributed to both designs | association stronger for difficulties than for strengths"
+     },
+     {
+      "check": "the Evidence Reveal hooks are sound",
+      "why": "2 hook(s) found, three are asked for, one per line as TYPE: the hook; 0 marked CHOSEN, exactly one should be"
+     }
+    ],
+    "checkedAt": "2026-12-02T13:21:21.369Z"
+   },
+   "packReview": null,
+   "voiceReview": null
   },
   "GDC-RR-5581c185b8": {
    "title": "Qualitative development of the daily identity-related stress and resilience model using daily diaries from LGBTQ+ youth in the southeastern United States.",

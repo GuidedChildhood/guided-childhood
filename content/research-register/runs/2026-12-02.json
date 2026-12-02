@@ -112,9 +112,44 @@
    "at": "2026-12-02T09:33:00.633Z",
    "commit": "9ab8609b",
    "attempts": 2
+  },
+  {
+   "stage": "PACK QA",
+   "verdict": "HOLD",
+   "by": "script",
+   "reasons": [
+    "GDC-RR-27ae08eb23: every figure in the copy was cleared by the review: not cleared: 23, 4. Cleared figures are: 82 studies of children from birth to six, 61,571 children in total | 71 observational studies, 59,963 children, correlation r = 0.112, p below .001, small | 12 experimental studies, 1,658 children, g = 0.122, p = .250, not statistically significant | one study contributed to both designs | association stronger for difficulties than for strengths | the Evidence Reveal hooks are sound: 2 hook(s) found, three are asked for, one per line as TYPE: the hook; 0 marked CHOSEN, exactly one should be"
+   ],
+   "detail": {
+    "packs": 1,
+    "results": [
+     {
+      "file": "1PLbFe2SIBkGgVzIMiwZ1bg99ClCElFULLT13AoWJr0c__pack.txt",
+      "researchId": "GDC-RR-27ae08eb23",
+      "verdict": "HOLD",
+      "failed": 2,
+      "checked": 34
+     }
+    ]
+   },
+   "at": "2026-12-02T13:21:21.420Z",
+   "commit": "bad8e490",
+   "attempts": 1
+  },
+  {
+   "stage": "PACK REVIEW",
+   "verdict": "HOLD",
+   "by": "claude",
+   "reasons": [
+    "GDC-089 pack v1 not reviewed or edited: breach of the handoff goes back to ChatGPT (uncleared figures 23 and 4, no CHOSEN hook line, two hooks not three)"
+   ],
+   "detail": null,
+   "at": "2026-12-02T13:21:29.707Z",
+   "commit": "bad8e490",
+   "attempts": 1
   }
  ],
- "updatedAt": "2026-12-02T09:33:00.671Z",
+ "updatedAt": "2026-12-02T13:21:29.745Z",
  "disagreements": [
   "ChatGPT's 30 Nov dashboard status says GDC-063 was PUBLISHED on LinkedIn on 30 Nov 08:00 (a ugcPost link), while the register holds it as APPROVED, not posted, and the 1 Dec handoff lists it for 9 Dec. Nothing changed here. Justin to say whether 063 is live and, if so, send the link so the register can be settled before 9 Dec"
  ]
