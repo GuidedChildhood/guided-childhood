@@ -22,11 +22,11 @@ Keeping children safe in education, the RSHE guidance, the phones guidance, the 
 
 A head or a DSL who wants the whole picture has to read all five and build their own list. I have put it on one page instead. It is free.
 
-You find your school by name or postcode and get only the lines that apply to it. A primary sees 38. A secondary with a sixth form sees 41. Each line tells you whether it is law, statutory guidance or something inspectors look at, and the date it applies from. Then what to have ready. Then the exact source.
+You find your school by name or postcode and get only the lines that apply to it. A primary academy sees 38, and 28 of those are things to have in place. A secondary academy with a sixth form sees 41, with 31 to have in place. Each line tells you whether it is law, statutory guidance or something inspectors look at, and the date it applies from. Then what to have ready. Then the exact source.
 
 Two examples. KCSIE 2026 asks for filtering and monitoring to be reviewed at least once every academic year, led by the senior leader responsible with the DSL and IT, with checks that the filtering works on every connected device in every relevant location and a record kept of what was checked. The phones guidance means phone free by default for the whole day, breaks and lunch included, with the head deciding how.
 
-What it does not do matters as much. It does not tell you whether you are compliant: you tick each line yourself, and those ticks stay in your browser, so we never see them. It never compares one school with another. And the under 16 social media ban is shown as what it is, announced and expected in spring 2027, not yet law.
+What it does not do matters as much. It does not tell you whether you are compliant: you mark each line yourself, a whole section in one tap if it is all in place, and it prints for governors with a list of what is left. Those answers stay in your browser, so we never see them. It never compares one school with another. And the under 16 social media ban is shown as what it is, announced and expected in spring 2027, not yet law.
 
 It is a guide to the official sources, not legal advice. If a line looks wrong for your school, tell me and I will answer within two working days.
 
@@ -52,10 +52,10 @@ Free, no sign up. The five main sources, each linked from its own lines: Keeping
 |---|---|
 | Five documents, four DfE and one Ofsted | The register's sources (data/schools-checker/requirements-register.csv): 35 of the 49 public lines come from these five |
 | All five changed or came into force during 2026 | KCSIE 2026 in force 1 Sep 2026; RSHE in effect 1 Sep 2026; phones statutory 29 Jun 2026; DfE standards updated 16 Sep 2026; toolkit v2.0 from 7 Sep 2026 (verified-facts.md and the register) |
-| A primary sees 38, a secondary with a sixth form 41 | Counted from the live engine (shared/schools-checker.ts) on the public register, 1 Dec 2026. Recount if the five held rows go public |
+| A primary academy sees 38 with 28 to have in place; a secondary academy with a sixth form 41 with 31 | Counted from the engine (shared/schools-checker.ts, `asksStatus`) on the public register, 2 Dec 2026. A maintained school sees one fewer line (37 and 40). Recount if the held rows go public. True only once PR 1873 is merged |
 | The filtering line | KCSIE-03, KCSIE 2026, "new wording for 2026" |
 | The phones line | PHONE-01, Mobile phones in schools, statutory guidance |
-| Ticks stay in your browser; never compares schools | schools/app/check/[urn]/SelfTick.tsx; spec 2.3 |
+| Answers stay in your browser and print with what is left; never compares schools | schools/app/check/[urn]/Checklist.tsx (PR 1873); spec 2.3 |
 | The ban: announced, expected spring 2027, not yet law | U16-01 and verified-facts.md (GOV.UK, 15 June 2026). Never "March" |
 | Answer within two working days | The promise printed on every checklist page and in the checklist email |
 | Every state funded school in the five LAs | 697 schools from Ofsted's MI file as at 31 Oct 2026 (open state funded schools) |
