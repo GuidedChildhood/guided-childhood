@@ -215,6 +215,44 @@ export function dateLine(req: Pick<Requirement, 'status' | 'effective_date' | 'e
   return req.effective_date > today ? `From ${longDate(req.effective_date)}` : `Since ${longDate(req.effective_date)}`
 }
 
+// ── What the page asks, and how short a row can be (quick fill, 2 December 2026) ──
+
+/** Does this line ask the school where it stands? Only where there is something
+ *  to have in place today: the line applies, it is in force, and it is law or
+ *  guidance. "What inspectors look at" is the same duty seen from the other
+ *  side, and a line that is announced, out for consultation or dated in the
+ *  future has nothing to tick yet. Those stay on the page as good to know rows
+ *  with no question (Justin, 2 December 2026: "way too long to ask for status
+ *  on each"). */
+export function asksStatus(item: ChecklistItem, today: string): boolean {
+  if (item.applies === 'context') return false
+  const { status } = item.req
+  if (status === 'inspection_framework' || status === 'announced_not_law' || status === 'consultation' || status === 'withdrawn') return false
+  return statusChip(item.req, today).tone !== 'coming'
+}
+
+/** The first clause of a register line, as the row's headline. The register's
+ *  sentences run to 450 characters, so a row leads with the opening clause and
+ *  the fold carries the line in full; print opens every fold. Cuts at the first
+ *  sentence end, colon or semicolon that leaves at least 24 characters, then,
+ *  if that is still long, at a comma. Never rewrites a word. Returns the whole
+ *  line when it is already short. */
+export function headlineOf(requirement: string): string {
+  const t = requirement.trim()
+  if (t.length <= 110) return t.replace(/[.]$/, '')
+  let cut = -1
+  const stops = /[.:;](?=\s)/g
+  for (let m = stops.exec(t); m; m = stops.exec(t)) {
+    if (m.index >= 24) { cut = m.index; break }
+  }
+  if (cut === -1 || cut > 130) {
+    const comma = t.indexOf(', ', 40)
+    if (comma !== -1 && comma <= 130) cut = comma
+  }
+  if (cut === -1 || cut > 170) return t.replace(/[.]$/, '')
+  return t.slice(0, cut)
+}
+
 // ── The Ofsted panel (spec 2.3) ─────────────────────────────────────
 
 /** Report card evaluation areas, in the order Ofsted publishes them. */

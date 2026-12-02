@@ -371,3 +371,15 @@ Tracked in content/seo/link-targets.md.
 ## 2 December 2026: DiGi's word and step in get room to think
 
 - Health sweep found DiGi's word had run 25 times since 8 September and stored no insight: the 900 token cap went on thinking, the reply was empty, the cron replied ok. Cap now 6000 in word.ts and moment.ts, the evals cure. Draft, unproven against a live call. PR 1870.
+
+### 2 December 2026: requirement checker, quick fill
+Justin after using the live checker: too long to ask a status on every line, and
+the answers did nothing (browser only, blank boxes on the print). Decided here:
+a line asks for a status only where there is something to have in place today
+(law or guidance, in force, applies to the school); "what inspectors look at"
+and lines not yet in force are good to know rows with no question. A primary
+goes from 38 questions to 28. One tap marks a section in place, sections fold,
+and the answers come back as "Where you stand" on screen and at the top of the
+print. Answers still never leave the browser, so the emailed PDF stays blank
+and the page says so. Follow up: drop the boxes from the good to know rows in
+the emailed PDF (parent app, lib/checker/pdf.ts). PR 1873.
