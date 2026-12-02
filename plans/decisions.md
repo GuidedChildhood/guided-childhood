@@ -383,3 +383,11 @@ and the answers come back as "Where you stand" on screen and at the top of the
 print. Answers still never leave the browser, so the emailed PDF stays blank
 and the page says so. Follow up: drop the boxes from the good to know rows in
 the emailed PDF (parent app, lib/checker/pdf.ts). PR 1873.
+
+### 2 December 2026: outside SEO check weighed; the age pages stay
+An outside SEO check called the ~200 age pages duplicates and suggested
+canonicalising them to the hubs. Search Console says no: the age pages earned
+87 percent of app page impressions in 14 days (30,522 against 4,406). So each
+age page is made more distinct instead, and the competitor teardown's move 5
+is reversed. Flagship phone and screen time pages, age-first openings and
+Search Console were already there. Verdicts in plans/2026-12-02-muse-seo-check-weighed.md.
