@@ -70,7 +70,11 @@ async function callModel(system: string, user: string): Promise<string> {
   let lastError: unknown
   for (const model of models) {
     try {
-      const msg = await anthropic.messages.create({ model, max_tokens: 700, system, messages: [{ role: 'user', content: user }] })
+      // Room for the thinking as well as the reply, the same cure as DiGi's
+      // word (lib/digi/word.ts). At 700 the model spent the cap thinking and
+      // every decision it was asked for in October came back with no text.
+      const msg = await anthropic.messages.create({ model, max_tokens: 6000, system, messages: [{ role: 'user', content: user }] })
+      if (msg.stop_reason === 'max_tokens' && !firstText(msg)) throw new Error('hit the token cap before writing a word')
       return firstText(msg)
     } catch (err) {
       const isModelError = err instanceof Anthropic.APIError && (err.status === 404 || err.status === 400)
