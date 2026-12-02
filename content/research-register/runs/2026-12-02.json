@@ -78,30 +78,6 @@
    "attempts": 4
   },
   {
-   "stage": "DRIVE SYNC",
-   "verdict": "PASS",
-   "by": "claude",
-   "reasons": [
-    "manifest, post register mirror and the GDC-089 handoff (json byte identical, people doc text identical) and the start here document (text identical) written to Drive, read back and compared by code; four old copies retitled ZZ SUPERSEDED. The inbox doc CANDIDATES 2026-11-30 could not be retitled ZZ INGESTED: ChatGPT owns it and the connector refuses. The ledger holds its digest so it will not be ingested twice"
-   ],
-   "detail": null,
-   "at": "2026-12-02T09:31:47.078Z",
-   "commit": "05ad4a90",
-   "attempts": 1
-  },
-  {
-   "stage": "APPROVAL DESK",
-   "verdict": "PASS",
-   "by": "claude",
-   "reasons": [
-    "Approval sheet [9ab8609b] 2026-12-02 in Drive, text identical. Nothing is READY FOR JUSTIN or CHANGES REQUESTED, 9 approved and waiting to be posted. No pack was put on the Post Desk: none came back today"
-   ],
-   "detail": null,
-   "at": "2026-12-02T09:32:30.124Z",
-   "commit": "9ab8609b",
-   "attempts": 1
-  },
-  {
    "stage": "INBOX",
    "verdict": "PASS",
    "by": "claude",
@@ -147,9 +123,45 @@
    "at": "2026-12-02T13:21:29.707Z",
    "commit": "bad8e490",
    "attempts": 1
+  },
+  {
+   "stage": "DRIVE SYNC",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "13:23 UTC afternoon: start here document refreshed (carries the GDC-089 hold reasons), TEXT IDENTICAL, old one retitled ZZ SUPERSEDED. Approval sheet unchanged, nothing READY FOR JUSTIN."
+   ],
+   "detail": null,
+   "at": "2026-12-02T13:23:09.097Z",
+   "commit": "73515c15",
+   "attempts": 2
+  },
+  {
+   "stage": "APPROVAL DESK",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "afternoon: nothing new. 0 ready for Justin, 9 approved waiting to be posted; GDC-089 pack held at QA and sent back to ChatGPT"
+   ],
+   "detail": null,
+   "at": "2026-12-02T13:23:09.170Z",
+   "commit": "73515c15",
+   "attempts": 2
+  },
+  {
+   "stage": "FLOW CHECK",
+   "verdict": "HOLD",
+   "by": "claude",
+   "reasons": [
+    "1 no CANDIDATES file for 2 Dec in the inbox and no daily brief (ChatGPT, 08:00). 2 yes, morning stages ran and a start here dated today exists. 3 yes, GDC-089 pack written. 4 pack checked, held, so no handoff owed. 5 yesterday 14:30 ChatGPT step cannot be seen from here."
+   ],
+   "detail": null,
+   "at": "2026-12-02T13:23:09.234Z",
+   "commit": "73515c15",
+   "attempts": 1
   }
  ],
- "updatedAt": "2026-12-02T13:21:29.745Z",
+ "updatedAt": "2026-12-02T13:23:09.263Z",
  "disagreements": [
   "ChatGPT's 30 Nov dashboard status says GDC-063 was PUBLISHED on LinkedIn on 30 Nov 08:00 (a ugcPost link), while the register holds it as APPROVED, not posted, and the 1 Dec handoff lists it for 9 Dec. Nothing changed here. Justin to say whether 063 is live and, if so, send the link so the register can be settled before 9 Dec"
  ]
