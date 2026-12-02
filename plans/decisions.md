@@ -380,3 +380,14 @@ they are with source and checked date; lib/device-setup/pages.ts holds only the
 page words, and its test fails on any step not in verified.ts. Linked from the
 two Christmas guides, the Fortnite, Minecraft and Roblox pages and the app hub.
 Fire tablet, Samsung, Steam and smartwatches wait on a verification pass. PR 1874.
+### 2 December 2026: requirement checker, quick fill
+Justin after using the live checker: too long to ask a status on every line, and
+the answers did nothing (browser only, blank boxes on the print). Decided here:
+a line asks for a status only where there is something to have in place today
+(law or guidance, in force, applies to the school); "what inspectors look at"
+and lines not yet in force are good to know rows with no question. A primary
+goes from 38 questions to 28. One tap marks a section in place, sections fold,
+and the answers come back as "Where you stand" on screen and at the top of the
+print. Answers still never leave the browser, so the emailed PDF stays blank
+and the page says so. Follow up: drop the boxes from the good to know rows in
+the emailed PDF (parent app, lib/checker/pdf.ts). PR 1873.

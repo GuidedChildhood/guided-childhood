@@ -4,22 +4,27 @@ import { notFound } from 'next/navigation'
 import { PAGE, PAGE_SHELL } from '@gc/shared/page-scale'
 import {
   schoolTokens, buildChecklist, schoolKindWords, statusChip, dateLine, longDate, londonToday,
-  areaLabel, concernWords, CONSENT, CHECKER_DISCLAIMER, OGL_LINE, OFSTED_CAVEAT,
-  type ChecklistItem, type Tone,
+  areaLabel, concernWords, asksStatus, headlineOf, CONSENT, CHECKER_DISCLAIMER, OGL_LINE, OFSTED_CAVEAT,
+  type ChecklistItem,
 } from '@gc/shared/schools-checker'
 import { RSHE_2026 } from '@gc/shared/schools-rshe-2026'
 import PrintButton from '@/components/PrintButton'
 import OpenFoldsOnPrint from '@/components/OpenFoldsOnPrint'
 import { getSchool, getLatestInspection, getRequirements, type Inspection, type School } from '@/lib/checker/data'
-import SelfTick from './SelfTick'
-import Tally from './Tally'
+import Checklist, { type ChecklistRow, type ChecklistSection } from './Checklist'
 import EmailForm from './EmailForm'
 
 // ONE SCHOOL'S CHECKLIST (Requirement checker, Phase 1, 1 December 2026).
 //
 // Top to bottom (spec 2.1): the school, its latest Ofsted inspection stated
-// neutrally, what needs to be in place grouped by topic, how Guided Childhood
-// helps (computed, only where a mapping exists), the actions, the small print.
+// neutrally, where the school stands by its own answers, what needs to be in
+// place in folding sections, how Guided Childhood helps (computed, only where
+// a mapping exists), the actions, the small print.
+//
+// QUICK FILL (2 December 2026, plans/week-of-2026-11-30-checker-quick-fill-plan.md).
+// The checklist body is one client component, Checklist.tsx. This page picks
+// the fields each row needs and hands them over; a database row never crosses
+// to the browser whole.
 //
 // NEVER INDEXED, NEVER IN THE SITEMAP, NEVER IN MARKETING (spec 2.3, the brief:
 // never rank or shame schools). robots noindex below; app/sitemap.ts lists
@@ -58,11 +63,6 @@ const body: React.CSSProperties = {
 const card: React.CSSProperties = {
   background: 'var(--white)', border: '1px solid var(--border)', borderRadius: 'var(--radius-card)', padding: '22px',
 }
-const CHIP: Record<Tone, React.CSSProperties> = {
-  firm: { background: 'var(--tint-sage)', color: 'var(--sage-ink)', borderColor: 'var(--sage-ink)' },
-  soft: { background: 'var(--tint-blue)', color: 'var(--ink)', borderColor: 'transparent' },
-  coming: { background: 'var(--tint-butter)', color: 'var(--stage-1-text)', borderColor: 'var(--terracotta)' },
-}
 const PHASE_WORDS: Record<string, string> = {
   Primary: 'Primary', Secondary: 'Secondary', Special: 'Special school', Nursery: 'Nursery school', 'Alternative provision': 'Alternative provision',
 }
@@ -77,7 +77,9 @@ export default async function CheckSchoolPage({ params }: Params) {
   const tokens = schoolTokens(school)
   const { groups, notForYou } = buildChecklist(register, tokens)
   const today = londonToday()
-  const tickable = groups.flatMap(g => g.items).filter(i => i.applies !== 'context').map(i => i.req.id)
+  const sections: ChecklistSection[] = groups.map(g => ({
+    topic: g.topic, title: g.title, intro: g.intro, rows: g.items.map(item => toRow(item, today)),
+  }))
   const lastChecked = register.map(r => r.last_checked).filter(Boolean).sort().pop() ?? null
 
   return (
@@ -99,39 +101,43 @@ export default async function CheckSchoolPage({ params }: Params) {
         {/* ── Your latest Ofsted inspection ───────────────────────── */}
         <OfstedPanel inspection={inspection} />
 
-        {/* ── Actions ─────────────────────────────────────────────── */}
-        <div className="no-print" style={{ display: 'flex', flexWrap: 'wrap', gap: 'var(--space-2)', alignItems: 'center', margin: 'var(--space-6) 0 var(--space-3)' }}>
-          <PrintButton label="Print the checklist" />
-          <a href="#email" className="btn btn-outline">Email it to me</a>
-          <Link href="/pilot?src=checker" className="btn btn-outline">Start the free pilot</Link>
-        </div>
-        <Tally urn={urn} ids={tickable} />
-
-        {/* ── What needs to be in place ───────────────────────────── */}
-        <h2 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, ...PAGE.section, color: 'var(--ink)', margin: 'var(--space-6) 0 var(--space-2)' }}>
-          What needs to be in place
-        </h2>
         {register.length === 0 ? (
-          <p style={body}>The checklist did not load just now. Refresh in a minute, or email hello@guidedchildhood.com and we will send it by hand.</p>
+          <>
+            <h2 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, ...PAGE.section, color: 'var(--ink)', margin: 'var(--space-6) 0 var(--space-2)' }}>
+              What needs to be in place
+            </h2>
+            <p style={body}>The checklist did not load just now. Refresh in a minute, or email hello@guidedchildhood.com and we will send it by hand.</p>
+          </>
         ) : (
-          <p style={{ ...body, marginBottom: 'var(--space-5)' }}>
-            Lines for {schoolKindWords(tokens)}, from the official sources{lastChecked ? `, last checked on ${longDate(lastChecked)}` : ''}. Open any line for what to have ready, what Ofsted looks at and the source.
-          </p>
+          <Checklist
+            urn={urn}
+            sections={sections}
+            printedOn={longDate(today)}
+            // Keys on the three passed in elements: they cross from the server as
+            // lazy references, and React asks for a key when one lands among siblings.
+            after={{ rshe: <RsheHelp key="rshe-help" tokens={tokens} /> }}
+            actions={
+              <div key="actions" className="no-print" style={{ display: 'flex', flexWrap: 'wrap', gap: 'var(--space-2)', alignItems: 'center', margin: '0 0 var(--space-5)' }}>
+                <PrintButton label="Print the checklist" />
+                <a href="#email" className="btn btn-outline">Email it to me</a>
+                <Link href="/pilot?src=checker" className="btn btn-outline">Start the free pilot</Link>
+              </div>
+            }
+            lead={
+              <div key="lead">
+                <h2 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, ...PAGE.section, color: 'var(--ink)', margin: '0 0 var(--space-2)' }}>
+                  What needs to be in place
+                </h2>
+                <p style={{ ...body, marginBottom: 'var(--space-4)' }}>
+                  Lines for {schoolKindWords(tokens)}, from the official sources{lastChecked ? `, last checked on ${longDate(lastChecked)}` : ''}.<span className="no-print"> Open any line for what to have ready and the source.</span>
+                </p>
+              </div>
+            }
+          />
         )}
 
-        {groups.map(g => (
-          <section key={g.topic} aria-labelledby={`g-${g.topic}`} style={{ marginBottom: 'var(--space-6)' }}>
-            <h3 id={`g-${g.topic}`} style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-xl)', color: 'var(--ink)', marginBottom: '4px' }}>{g.title}</h3>
-            <p style={{ ...body, fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', marginBottom: 'var(--space-3)' }}>{g.intro}</p>
-            <ol style={{ listStyle: 'none', margin: 0, padding: 0, display: 'flex', flexDirection: 'column', gap: 'var(--space-3)' }}>
-              {g.items.map(item => <Item key={item.req.id} item={item} urn={urn} today={today} />)}
-            </ol>
-            {g.topic === 'rshe' && <RsheHelp tokens={tokens} />}
-          </section>
-        ))}
-
         {notForYou.length > 0 && (
-          <details className="gc-check-fold no-print" style={{ ...card, marginBottom: 'var(--space-6)' }}>
+          <details className="gc-check-fold no-print" style={{ ...card, margin: 'var(--space-4) 0 var(--space-6)' }}>
             <summary style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', color: 'var(--ink)', cursor: 'pointer', minHeight: '28px' }}>
               {notForYou.length} {notForYou.length === 1 ? 'line does' : 'lines do'} not apply to {schoolKindWords(tokens)}
             </summary>
@@ -239,41 +245,27 @@ function OfstedPanel({ inspection }: { inspection: Inspection | null }) {
   )
 }
 
-function Item({ item, urn, today }: { item: ChecklistItem; urn: number; today: string }) {
+/** One register line as the browser needs it: words and dates only, each
+ *  field picked by name. */
+function toRow(item: ChecklistItem, today: string): ChecklistRow {
   const { req, applies } = item
-  const chip = statusChip(req, today)
-  const when = dateLine(req, today)
-  return (
-    <li className="gc-print-card" style={{ ...card, padding: '18px 20px' }}>
-      <div style={{ display: 'flex', flexWrap: 'wrap', gap: 'var(--space-2)', alignItems: 'center', marginBottom: '10px' }}>
-        <span className="gc-chip" style={CHIP[chip.tone]}>{chip.label}</span>
-        {when && <span style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 600, color: 'var(--ink-soft)' }}>{when}</span>}
-        {applies === 'context' && <span className="gc-chip" style={{ background: 'var(--app-bg)', color: 'var(--ink-soft)', borderColor: 'var(--border)' }}>For platforms or government, good to know</span>}
-        {applies === 'check' && <span className="gc-chip" style={{ background: 'var(--app-bg)', color: 'var(--ink-soft)', borderColor: 'var(--border)' }}>Check whether this applies to your school</span>}
-      </div>
-      <p style={{ fontFamily: 'var(--font-body)', fontSize: 'var(--text-md)', fontWeight: 600, color: 'var(--ink)', lineHeight: 1.5 }}>{req.requirement}</p>
-
-      <details className="gc-check-fold" style={{ marginTop: '10px' }}>
-        <summary style={{ fontFamily: 'var(--font-body)', fontSize: 'var(--text-sm)', fontWeight: 800, color: 'var(--ink)', cursor: 'pointer', minHeight: '28px' }}>
-          What to have ready, and the source
-        </summary>
-        <dl className="gc-detail">
-          {req.evidence_to_show && <><dt>What to have ready</dt><dd>{req.evidence_to_show}</dd></>}
-          {req.ofsted_looks_at && <><dt className="gc-screen-only">What Ofsted looks at</dt><dd className="gc-screen-only">{req.ofsted_looks_at}</dd></>}
-          {req.applies_to_note && <><dt className="gc-screen-only">Who it applies to</dt><dd className="gc-screen-only">{req.applies_to_note}</dd></>}
-          <dt>Source</dt>
-          <dd><a href={req.source_url} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--ink)', fontWeight: 700 }}>{req.source_title} ↗</a></dd>
-          <dt className="gc-screen-only">Checked</dt>
-          <dd className="gc-screen-only">
-            {req.last_checked ? `Checked on ${longDate(req.last_checked)}` : 'Not checked yet'}
-            {req.last_verified ? `. Reviewed by Justin Phillips on ${longDate(req.last_verified)}` : ''}.
-          </dd>
-        </dl>
-      </details>
-
-      {applies !== 'context' && <SelfTick urn={urn} id={req.id} />}
-    </li>
-  )
+  const headline = headlineOf(req.requirement)
+  const whole = req.requirement.trim()
+  return {
+    id: req.id,
+    headline,
+    full: whole.replace(/[.]$/, '') === headline ? null : whole,
+    chip: statusChip(req, today),
+    when: dateLine(req, today),
+    tag: applies === 'context' ? 'For platforms or government' : applies === 'check' ? 'Check whether this applies to your school' : null,
+    asks: asksStatus(item, today),
+    evidence: req.evidence_to_show,
+    ofsted: req.ofsted_looks_at,
+    appliesNote: req.applies_to_note,
+    sourceTitle: req.source_title,
+    sourceUrl: req.source_url,
+    checked: `${req.last_checked ? `Checked on ${longDate(req.last_checked)}` : 'Not checked yet'}${req.last_verified ? `. Reviewed by Justin Phillips on ${longDate(req.last_verified)}` : ''}.`,
+  }
 }
 
 /** How Guided Childhood helps with the RSHE lines: computed from the guarded
@@ -287,7 +279,7 @@ function RsheHelp({ tokens }: { tokens: Set<string> }) {
     return `${taught} of the ${items.length} online ${p} items`
   })
   return (
-    <aside className="no-print" style={{ ...card, background: 'var(--tint-butter)', borderColor: 'var(--terracotta)', marginTop: 'var(--space-3)' }}>
+    <aside className="no-print" style={{ ...card, background: 'var(--tint-butter)', borderColor: 'var(--terracotta)', marginTop: 'var(--space-4)' }}>
       <p style={{ ...body, color: 'var(--ink)' }}>
         <strong>How Guided Childhood helps.</strong> Our lessons teach {lines.join(' and ')} in the RSHE guidance, each mapped line by line. <Link href="/hub/rshe-mapping" style={{ color: 'var(--ink)', fontWeight: 800 }}>See the mapping</Link>.
       </p>
@@ -296,31 +288,130 @@ function RsheHelp({ tokens }: { tokens: Set<string> }) {
 }
 
 const CSS = `
-  .gc-check .gc-chip { display: inline-block; font-family: var(--font-mono); font-size: var(--text-xs); font-weight: 700; letter-spacing: 0.04em; padding: 4px 10px; border-radius: var(--radius-pill); border: 1.5px solid; line-height: 1.4; }
+  .gc-check .gc-eyebrow { font-family: var(--font-mono); font-size: var(--text-xs); font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-muted); margin: 0 0 8px; }
+  .gc-check .gc-print-only-inline { display: none; }
+  .gc-check .gc-chip { display: inline-block; font-family: var(--font-mono); font-size: var(--text-xs); font-weight: 700; letter-spacing: 0.04em; padding: 3px 9px; border-radius: var(--radius-pill); border: 1.5px solid; line-height: 1.4; }
+  .gc-check .gc-chip.is-firm { background: var(--tint-sage); color: var(--sage-ink); border-color: var(--sage-ink); }
+  .gc-check .gc-chip.is-soft { background: var(--tint-blue); color: var(--ink); border-color: transparent; }
+  .gc-check .gc-chip.is-coming { background: var(--tint-butter); color: var(--stage-1-text); border-color: var(--terracotta); }
+  .gc-check .gc-chip.is-plain { background: var(--app-bg); color: var(--ink-soft); border-color: var(--border); }
+  .gc-check .gc-when { font-family: var(--font-mono); font-size: var(--text-xs); font-weight: 600; color: var(--ink-soft); }
+
   .gc-check .gc-areas { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0 24px; margin: 0; }
   .gc-check .gc-areas > div { display: flex; justify-content: space-between; gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--border); }
   .gc-check .gc-areas dt { font-family: var(--font-body); font-size: var(--text-sm); color: var(--ink-soft); }
   .gc-check .gc-areas dd { margin: 0; font-family: var(--font-body); font-size: var(--text-sm); font-weight: 700; color: var(--ink); text-align: right; }
-  .gc-check .gc-detail { display: grid; grid-template-columns: minmax(8rem, 11rem) 1fr; gap: 8px 16px; margin: 12px 0 0; font-family: var(--font-body); font-size: var(--text-sm); line-height: 1.55; }
+
+  /* Where you stand */
+  .gc-check .gc-stand { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-card); padding: 24px; margin: var(--space-5) 0 var(--space-4); box-shadow: 0 18px 40px -30px color-mix(in srgb, var(--ink) 45%, transparent); scroll-margin-top: 84px; }
+  .gc-check .gc-stand-h { font-family: var(--font-display); font-weight: 900; font-size: var(--text-2xl); line-height: 1.15; color: var(--ink); margin: 0 0 8px; text-wrap: balance; }
+  .gc-check .gc-stand-p { font-family: var(--font-body); font-size: var(--text-base); color: var(--ink-soft); line-height: 1.6; margin: 0; max-width: 58ch; }
+  .gc-check .gc-stand-note { font-family: var(--font-body); font-size: var(--text-sm); color: var(--ink-muted); line-height: 1.55; margin: 16px 0 0; padding-top: 14px; border-top: 1px solid var(--border); max-width: 68ch; }
+  .gc-check .gc-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-2); margin: 14px 0 12px; }
+  .gc-check .gc-stat { border-radius: var(--radius-tile); padding: 14px 16px; background: var(--app-bg); color: var(--ink); }
+  .gc-check .gc-stat b { display: block; font-family: var(--font-display); font-weight: 900; font-size: var(--text-3xl); line-height: 1; font-variant-numeric: tabular-nums; }
+  .gc-check .gc-stat span { display: block; margin-top: 6px; font-family: var(--font-mono); font-size: var(--text-xs); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+  .gc-check .gc-stat.is-have { background: var(--tint-sage); color: var(--sage-ink); }
+  .gc-check .gc-stat.is-working { background: var(--tint-butter); color: var(--stage-1-text); }
+  .gc-check .gc-bar3, .gc-check .gc-bar1 { position: relative; display: block; height: 8px; border-radius: var(--radius-pill); background: var(--app-bg); overflow: hidden; }
+  .gc-check .gc-bar3 i, .gc-check .gc-bar1 i { position: absolute; inset: 0; transform-origin: left center; transform: scaleX(0); transition: transform 0.55s var(--ease); background: var(--sage-ink); }
+  .gc-check .gc-bar3 i.is-working { background: var(--terracotta-dark); }
+  .gc-check .gc-bar3 i.is-not { background: var(--ink-light); }
+  .gc-check .gc-todo { margin-top: 18px; }
+  .gc-check .gc-todo ul { list-style: none; margin: 0; padding: 0; }
+  .gc-check .gc-todo li { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: 12px; align-items: baseline; padding: 9px 0; border-top: 1px solid var(--border); }
+  .gc-check .gc-todo a { font-family: var(--font-body); font-size: var(--text-base); font-weight: 600; color: var(--ink); text-decoration: none; line-height: 1.45; }
+  .gc-check .gc-todo a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  .gc-check .gc-dot { font-family: var(--font-mono); font-size: var(--text-xs); font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-soft); }
+  .gc-check .gc-dot.is-working { color: var(--stage-1-text); }
+  .gc-check .gc-dot::before { content: ''; display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 8px; background: var(--ink-light); }
+  .gc-check .gc-dot.is-working::before { background: var(--terracotta-dark); }
+
+  /* A section */
+  .gc-check .gc-sec { background: var(--white); border: 1px solid var(--border); border-radius: var(--radius-card); margin-bottom: var(--space-3); scroll-margin-top: 84px; transition: box-shadow 0.35s var(--ease), border-color 0.35s var(--ease); }
+  .gc-check .gc-sec[open] { border-color: var(--ink-light); box-shadow: 0 22px 44px -32px color-mix(in srgb, var(--ink) 50%, transparent); }
+  .gc-check .gc-sec > summary { list-style: none; cursor: pointer; padding: 18px 22px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 16px; align-items: center; border-radius: var(--radius-card); }
+  .gc-check .gc-sec > summary::-webkit-details-marker { display: none; }
+  .gc-check .gc-sec > summary:focus-visible { outline: 3px solid var(--terracotta-dark); outline-offset: 2px; }
+  .gc-check .gc-sec-title { font-family: var(--font-display); font-weight: 900; font-size: var(--text-lg); color: var(--ink); margin: 0; line-height: 1.25; }
+  .gc-check .gc-sec-count { display: inline-flex; align-items: center; gap: 12px; font-family: var(--font-mono); font-size: var(--text-xs); font-weight: 700; letter-spacing: 0.04em; color: var(--ink-soft); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .gc-check .gc-sec.is-done .gc-sec-count { color: var(--sage-ink); }
+  .gc-check .gc-chev { width: 9px; height: 9px; border-right: 2.5px solid var(--ink-soft); border-bottom: 2.5px solid var(--ink-soft); transform: translateY(-2px) rotate(45deg); transition: transform 0.3s var(--ease); }
+  .gc-check .gc-sec[open] .gc-chev { transform: translateY(2px) rotate(-135deg); }
+  .gc-check .gc-sec-intro { grid-column: 1 / -1; font-family: var(--font-body); font-size: var(--text-sm); color: var(--ink-muted); line-height: 1.5; margin: 0; max-width: 62ch; }
+  .gc-check .gc-sec > summary .gc-bar1 { grid-column: 1 / -1; height: 5px; margin-top: 10px; }
+  .gc-check .gc-sec-body { padding: 0 22px 22px; }
+  .gc-check .gc-fill { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; padding: 12px 14px; background: var(--cream); border-radius: var(--radius-tile); margin-bottom: 4px; }
+  .gc-check .gc-fill p, .gc-check .gc-know { font-family: var(--font-body); font-size: var(--text-sm); color: var(--ink-soft); margin: 0; line-height: 1.5; }
+  .gc-check .gc-know { padding: 0 0 6px; }
+  .gc-check .gc-fill-btn { min-height: 44px; background: var(--white); }
+  .gc-check .gc-text-btn { font-family: var(--font-body); font-size: var(--text-sm); font-weight: 800; color: var(--ink); background: none; border: 0; padding: 0 4px; min-height: 44px; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+  .gc-check .gc-next { margin-top: var(--space-4); display: flex; justify-content: flex-end; }
+
+  /* A line */
+  .gc-check .gc-rows { list-style: none; margin: 0; padding: 0; }
+  .gc-check .gc-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 24px; align-items: center; padding: 16px 0; border-top: 1px solid var(--border); scroll-margin-top: 84px; }
+  .gc-check .gc-rows > .gc-row:first-child { border-top: 0; }
+  .gc-check .gc-row-meta { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; margin-bottom: 7px; }
+  .gc-check .gc-row-head { font-family: var(--font-body); font-size: var(--text-md); font-weight: 700; color: var(--ink); line-height: 1.45; margin: 0; transition: color 0.3s var(--ease); }
+  .gc-check .gc-row.is-have .gc-row-head { color: var(--ink-soft); }
+  .gc-check .gc-seg { display: inline-grid; grid-template-columns: repeat(3, auto); gap: 2px; padding: 3px; background: var(--app-bg); border-radius: 14px; }
+  .gc-check .gc-seg button { min-height: 44px; padding: 0 14px; border: 0; border-radius: 11px; background: transparent; font-family: var(--font-body); font-size: var(--text-sm); font-weight: 700; color: var(--ink-soft); cursor: pointer; white-space: nowrap; transition: background 0.18s var(--ease), color 0.18s var(--ease), box-shadow 0.18s var(--ease), transform 0.12s var(--ease); }
+  .gc-check .gc-seg button:hover { color: var(--ink); }
+  .gc-check .gc-seg button:active { transform: scale(0.96); }
+  .gc-check .gc-seg button:focus-visible { outline: 3px solid var(--terracotta-dark); outline-offset: 1px; }
+  .gc-check .gc-seg button[aria-pressed='true'] { color: var(--ink); background: var(--white); box-shadow: inset 0 0 0 1.5px var(--ink-soft); }
+  .gc-check .gc-seg button.is-have[aria-pressed='true'] { color: var(--sage-ink); background: var(--tint-sage); box-shadow: inset 0 0 0 1.5px var(--sage-ink); }
+  .gc-check .gc-seg button.is-working[aria-pressed='true'] { color: var(--stage-1-text); background: var(--tint-butter); box-shadow: inset 0 0 0 1.5px var(--terracotta-dark); }
+  .gc-check .gc-line-fold { grid-column: 1 / -1; }
+  .gc-check .gc-line-fold > summary { display: inline-block; font-family: var(--font-body); font-size: var(--text-sm); font-weight: 800; color: var(--ink-soft); cursor: pointer; min-height: 28px; list-style: none; }
+  .gc-check .gc-line-fold > summary::-webkit-details-marker { display: none; }
+  .gc-check .gc-line-fold > summary::after { content: ''; display: inline-block; width: 6px; height: 6px; margin-left: 9px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-3px) rotate(45deg); transition: transform 0.25s var(--ease); }
+  .gc-check .gc-line-fold[open] > summary::after { transform: translateY(0) rotate(-135deg); }
+  .gc-check .gc-line-fold > summary:hover { color: var(--ink); }
+  .gc-check .gc-detail { display: grid; grid-template-columns: minmax(8rem, 11rem) 1fr; gap: 8px 16px; margin: 10px 0 2px; padding: 14px 16px; background: var(--cream); border-radius: var(--radius-tile); font-family: var(--font-body); font-size: var(--text-sm); line-height: 1.55; }
   .gc-check .gc-detail dt { font-family: var(--font-mono); font-size: var(--text-xs); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-muted); padding-top: 2px; }
   .gc-check .gc-detail dd { margin: 0; color: var(--ink-soft); }
-  @media (max-width: 560px) { .gc-check .gc-detail { grid-template-columns: 1fr; gap: 2px; } .gc-check .gc-detail dd { margin-bottom: 8px; } }
-  .gc-check .gc-ticks { display: grid; grid-template-columns: repeat(3, minmax(0, max-content)); gap: var(--space-2); margin-top: 14px; }
-  @media (max-width: 420px) { .gc-check .gc-ticks { grid-template-columns: repeat(3, 1fr); } .gc-check .gc-tick { padding: 8px 6px; } }
-  .gc-check .gc-tick { font-family: var(--font-body); font-size: var(--text-sm); font-weight: 700; color: var(--ink); background: var(--white); border: 1.5px solid var(--border); border-radius: var(--radius-pill); padding: 8px 14px; min-height: 44px; cursor: pointer; }
-  .gc-check .gc-tick:hover { border-color: var(--ink-light); }
-  .gc-check .gc-tick.is-have { background: var(--tint-sage); border-color: var(--sage-ink); color: var(--sage-ink); }
-  .gc-check .gc-tick.is-working { background: var(--tint-butter); border-color: var(--terracotta-dark); color: var(--stage-1-text); }
-  .gc-check .gc-tick.is-not { background: var(--app-bg); border-color: var(--ink-soft); }
+  .gc-check .gc-detail a { color: var(--ink); font-weight: 700; }
+
+  /* The floating count */
+  .gc-check .gc-pill { position: fixed; left: 50%; bottom: max(16px, env(safe-area-inset-bottom)); z-index: 200; display: flex; align-items: center; gap: 12px; padding: 8px 8px 8px 18px; border-radius: var(--radius-pill); border: 1px solid var(--border); background: color-mix(in srgb, var(--white) 84%, transparent); -webkit-backdrop-filter: saturate(1.6) blur(14px); backdrop-filter: saturate(1.6) blur(14px); box-shadow: 0 16px 36px -14px color-mix(in srgb, var(--ink) 45%, transparent); transform: translate(-50%, 160%); opacity: 0; pointer-events: none; transition: transform 0.5s var(--ease), opacity 0.3s var(--ease); }
+  .gc-check .gc-pill.is-on { transform: translate(-50%, 0); opacity: 1; pointer-events: auto; }
+  .gc-check .gc-pill-n { font-family: var(--font-mono); font-size: var(--text-xs); font-weight: 700; letter-spacing: 0.04em; color: var(--ink); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .gc-check .gc-pill .gc-bar1 { width: 84px; height: 6px; }
+  .gc-check .gc-pill button { min-height: 40px; padding: 0 16px; border: 0; border-radius: var(--radius-pill); background: var(--ink); color: var(--white); font-family: var(--font-body); font-size: var(--text-sm); font-weight: 800; cursor: pointer; }
+
+  @media (max-width: 680px) {
+    .gc-check .gc-stand { padding: 20px 18px; }
+    .gc-check .gc-sec > summary { padding: 16px 18px; }
+    .gc-check .gc-sec-body { padding: 0 18px 18px; }
+    .gc-check .gc-row { grid-template-columns: minmax(0, 1fr); }
+    .gc-check .gc-seg { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .gc-check .gc-seg button { padding: 0 4px; }
+    .gc-check .gc-detail { grid-template-columns: 1fr; gap: 2px; }
+    .gc-check .gc-detail dd { margin-bottom: 8px; }
+    .gc-check .gc-todo li { grid-template-columns: 1fr; gap: 2px; }
+    .gc-check .gc-next .btn { width: 100%; }
+    .gc-check .gc-stat { padding: 12px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .gc-check .gc-bar3 i, .gc-check .gc-bar1 i, .gc-check .gc-sec, .gc-check .gc-chev, .gc-check .gc-seg button, .gc-check .gc-pill, .gc-check .gc-row-head { transition: none; }
+  }
   @media print {
     .gc-check { background: var(--white) !important; padding: 0 !important; }
     .gc-check .gc-screen-only { display: none !important; }
-    .gc-check ol > li { padding: 5pt 0 !important; border: none !important; border-bottom: 0.5pt solid var(--border) !important; border-radius: 0 !important; }
-    .gc-check ol { gap: 0 !important; }
-    .gc-check details > summary { display: none; }
-    .gc-check .gc-detail { grid-template-columns: 7rem 1fr; gap: 1pt 8pt; margin-top: 3pt; }
-    .gc-check section { margin-bottom: 14pt !important; }
-    .gc-check details > summary { list-style: none; }
-    .gc-check { --text-xs: 7.5pt; --text-sm: 9pt; --text-base: 10pt; --text-md: 10.5pt; --text-lg: 12pt; --text-xl: 14pt; }
+    .gc-check .gc-print-only-inline { display: inline; }
+    .gc-check .gc-stand { box-shadow: none; border: 0.75pt solid var(--ink-light); padding: 10pt 12pt; margin: 10pt 0; }
+    .gc-check .gc-stats { margin: 6pt 0; }
+    .gc-check .gc-stat { padding: 4pt 6pt; border: 0.5pt solid var(--border); }
+    .gc-check .gc-todo li { padding: 3pt 0; grid-template-columns: 7rem 1fr; }
+    .gc-check .gc-sec { border: none !important; box-shadow: none !important; margin-bottom: 12pt !important; }
+    .gc-check .gc-sec > summary { padding: 0 0 2pt; display: block; }
+    .gc-check .gc-sec-body { padding: 0; }
+    .gc-check .gc-row { display: block; padding: 5pt 0 !important; break-inside: avoid; }
+    .gc-check .gc-line-fold > summary { display: none; }
+    .gc-check .gc-detail { grid-template-columns: 7rem 1fr; gap: 1pt 8pt; margin-top: 3pt; padding: 0; background: none; }
+    .gc-check .gc-print-status { font-family: var(--font-mono); font-size: 9pt; color: var(--ink-soft); margin: 3pt 0 0; }
+    .gc-check { --text-xs: 7.5pt; --text-sm: 9pt; --text-base: 10pt; --text-md: 10.5pt; --text-lg: 12pt; --text-xl: 14pt; --text-2xl: 15pt; --text-3xl: 15pt; }
   }
 `
