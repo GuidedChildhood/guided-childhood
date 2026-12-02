@@ -416,3 +416,7 @@ Search Console were already there. Verdicts in plans/2026-12-02-muse-seo-check-w
 ## 2 December 2026: the checker is called the free online safety checklist
 
 Justin: "free checker" did not say what it checked. The public name is now "free online safety checklist" (nav: "Online safety checklist"; school page, PDF and email: "online safety checklist"). The URL stays /check and internal code names stay "checker".
+
+## 2 December 2026: every checklist gap says who closes it
+
+Justin: cover our gaps in the best way possible, and decide how to handle the ones we cannot fix. Each line a school can mark says Guided Childhood covers it, helps with part (and what stays with the school), or it is not ours, naming the owner and the best free official route. Rules: we claim "covers" only where the RSHE mapping proves it; we never say compliant; for gaps that are not ours we name no product and take no paid placement. A vetted partner list may come later, clearly labelled. The AI gap plan helper lives in the licensed Hub and sends line ids only. Plan: plans/week-of-2026-11-30-checklist-gap-help-plan.md.
