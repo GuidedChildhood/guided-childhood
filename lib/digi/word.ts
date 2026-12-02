@@ -66,7 +66,7 @@ async function callModel(system: string, user: string): Promise<string> {
       const msg = await anthropic.messages.create({
         // Room for the thinking as well as the reply. The chat model always
         // thinks before it writes, and at the old cap of 900 it spent the lot
-        // thinking: every run from the first one on 6 October to 1 December
+        // thinking: all 25 runs from 8 September to 1 December
         // 2026 came back "model returned nothing usable" for every family, and
         // the insight table held no rows at all. The same fault and the same
         // cure as the evals (lib/digi/evals.ts). A ceiling, not a target: the

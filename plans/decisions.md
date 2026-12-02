@@ -468,3 +468,7 @@ against the plain titled apps in Search Console on 15 December.
 ## 1 December 2026: chart rows fit their words
 
 - Row room measured, not guessed; picture chart has a line where its section bars were; Safari print page says tap the top left arrow (no close button). PR 1868.
+
+## 2 December 2026: DiGi's word and step in get room to think
+
+- Health sweep found DiGi's word had run 25 times since 8 September and stored no insight: the 900 token cap went on thinking, the reply was empty, the cron replied ok. Cap now 6000 in word.ts and moment.ts, the evals cure. Draft, unproven against a live call. PR 1870.
