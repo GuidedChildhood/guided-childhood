@@ -166,7 +166,7 @@ idea rather than refreshing it as the news.
 - 1,300 to 2,500 characters for the body. Short paragraphs, air between them.
 - Series line on its own if the series is running that week.
 - Never two posts in a day.
-- No link in the body. It goes in the first comment and the body says so.
+- No link in the body. It goes in the first comment, and the body never points at the comments (2 December 2026: that line costs reach). The body names the source itself.
 
 ## 10. The filing and the number
 

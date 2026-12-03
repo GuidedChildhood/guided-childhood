@@ -301,11 +301,13 @@ export function checkPack(pack, { record = null, corpus = null, postRegisterPath
     add('a first comment is supplied', !!pack?.linkedin?.firstComment,
       pack?.linkedin?.firstComment ? 'present' : 'no first comment. The link and the pre empted objection live there, and it has to go up the moment the post does.')
 
-    // drive-post-review, check 9: the link goes in the first comment "and the
-    // body says so". A reader who wants the paper has to know where it is.
-    const commentHasLink = /https?:\/\//.test(pack?.linkedin?.firstComment || '')
-    add('the post says the source is in the comments', !commentHasLink || /\bcomments?\b/i.test(li),
-      commentHasLink ? (/\bcomments?\b/i.test(li) ? 'it does' : 'the first comment carries a link and the post never says so. One plain line: the paper is in the comments.') : 'no link in the first comment, so nothing to point at')
+    // The link still goes in the first comment, but the post no longer says so
+    // (Justin, 2 December 2026). A line pointing at the comments is measured at
+    // about 13 percent less reach, so the source is named in the post and on the
+    // card instead. See content/linkedin/reach-diagnosis-2026-12-02.md.
+    const pointsAtComments = /\b(in|see|check|read) the (first )?comments?\b|\bcomments? below\b/i.test(li)
+    add('the post does not point at the comments', !pointsAtComments,
+      pointsAtComments ? 'the post tells the reader to look in the comments. Name the source in the post instead and leave the link in the first comment unannounced.' : 'no pointer to the comments')
 
     const tells = aiTells([li, pack?.linkedin?.firstComment].filter(Boolean).join('\n\n'))
     add('the copy passes the ai-tells guard', tells.ok, tells.ok ? 'no dash, no stock phrase, no correction shape' : tells.findings.join(' | '))

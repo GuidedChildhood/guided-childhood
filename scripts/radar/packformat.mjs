@@ -103,7 +103,7 @@ export function packTemplate({ researchId, gdcPostNumber, handoffVersion, source
     'STATUS: DRAFT',
     '',
     '=== LINKEDIN POST ===',
-    '(250 to 450 words. End on a real question only if there is one, and then it is the last sentence. No link. No dashes.)',
+    '(120 to 220 words. End on a real question only if there is one, and then it is the last sentence. No link. No dashes.)',
     '',
     '=== FIRST COMMENT ===',
     '(The link to the source, and the strongest objection answered.)',
@@ -325,7 +325,7 @@ export function stage2Brief({ links = {} } = {}) {
   line(`  LinkedIn post: ${LIMITS.linkedinWordsMin} to ${LIMITS.linkedinWordsMax} words.`)
   line('  A closing question only when there is a real one to ask, and then it is the last sentence. Never a question by reflex.')
   line('  No link in the post. The source link goes in the first comment.')
-  line('  The post says, in one plain line, that the source is in the comments.')
+  line('  The post never points at the comments. It names the source itself; the link sits in the first comment unannounced.')
   line('  A repost ask only when the post truly calls for one, and never on two posts running. No follow ask. Vary the ending: compare it with the last ten posts.')
   line('  If there is a question, it is one a parent or a teacher answers from experience, not "do you agree".')
   line('  Vary the sentences. One that runs long, one of five words or fewer. A post where every sentence is the same length reads as machine written.')

@@ -214,6 +214,18 @@ Search Console were already there. Verdicts in plans/2026-12-02-muse-seo-check-w
 
 Justin: "free checker" did not say what it checked. The public name is now "free online safety checklist" (nav: "Online safety checklist"; school page, PDF and email: "online safety checklist"). The URL stays /check and internal code names stay "checker".
 
+## 2 December 2026: LinkedIn posts get shorter and stop pointing at the comments
+
+- Justin asked why LinkedIn views are low. Diagnosis: mostly platform wide, plus our long posts, the "source is in the comments" line and posting too often (`content/linkedin/reach-diagnosis-2026-12-02.md`, PR 1890).
+- He chose: trim the ten queued posts (drafts in `content/linkedin/trim-pass-2026-12-02.md`, not approved until he says so), drop the comments line, and let Claude read Metricool analytics (read only, nothing else there).
+- QA now holds a post that points at the comments, and the length band is 120 to 220 words (`config/content-engine.json`).
+- His idea, adopted: each post ends its review with one question to him, and he writes one sentence over a marked line in his own words. Never invented for him.
+- Open: posting days and time, the first phone age card.
+
+## 3 December 2026: the short LinkedIn versions are approved, and the week is Tue Wed Thu 12:30
+
+- Justin approved the ten short versions ("1 approve") and set GDC 061 for Thursday 10 December. Handoff for ChatGPT: `content/packs/2026-11-30-catch-up/chatgpt-handoff-short-versions-2026-12-03.txt`. Figures cut from a post sit in its first comment in his approved words.
+- LinkedIn days are Tuesday, Wednesday, Thursday at 12:30 plus the Sunday newsletter. One call to action per post. DiGi is live and described as live. No series numbers. PR 1890.
 ## 2 December 2026, every checklist gap says who closes it
 
 Justin: cover our gaps in the best way possible, and decide how to handle the ones we cannot fix. Each line a school can mark says Guided Childhood covers it, helps with part (and what stays with the school), or it is not ours, naming the owner and the best free official route. Rules: we claim "covers" only where the RSHE mapping proves it; we never say compliant; for gaps that are not ours we name no product and take no paid placement. A vetted partner list may come later, clearly labelled. The AI gap plan helper lives in the licensed Hub and sends line ids only. Plan: plans/week-of-2026-11-30-checklist-gap-help-plan.md.
