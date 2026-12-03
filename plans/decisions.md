@@ -251,3 +251,7 @@ against the plain titled apps on 15 December.
 
 - Justin: "easily seen on passport that quests are being done". A "Jobs this week" strip sits under the passport picture: a happy star on each day a job was done and agreed, the count that day, the week's total, a door to Quests. Same approved quest_ticks as everywhere, so app ticks and chart photos both land. Not part of the stamp rule.
 - The small flipping passport in the header is a third bigger, each page shows its name, and each Planet Friend pops up in colour on its stage colour. Stamped or not is now told by the ring and a tick, not by grey. No migration.
+
+## 3 December 2026: bigger job pictures on the day sheet, drawn by us
+
+- Justin asked whether Higgsfield could make a better looking chart. The account had no credits, and of the three ways on he chose "go with your pick": draw them ourselves. Nine jobs get a small scene in the Happy News hand (the tooth with its brush, shoes by the bag and coat, the bottle by the tap), in `components/quests/JobPicture.tsx`. Day sheet only; any other job keeps its small icon. Nothing generated, no migration.
