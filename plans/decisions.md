@@ -220,3 +220,9 @@ Justin: "free checker" did not say what it checked. The public name is now "free
 ## 3 December 2026: sun and moon on the big picture chart
 
 - Before school jobs wear a small sun, before bed jobs a small moon, and each time of day has its own row colour, so a child who cannot read tells the two teeth jobs apart. New moon drawing. Picture chart only. No migration.
+
+### 3 December 2026: four more apps get search results written to be clicked
+Pinterest, YouTube, Among Us and Snapchat, the next apps by Google impressions,
+get the same age-first search title and description as Roblox, Fortnite,
+TikTok and Instagram. Facts from apps.ts, checked 22 November. Read all eight
+against the plain titled apps on 15 December.
