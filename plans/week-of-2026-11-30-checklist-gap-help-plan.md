@@ -144,3 +144,22 @@ existing gc-chip styles; no new colours.
 4. Desktop and phone check on the preview; console clean.
 
 Claimed in draft PR "Checklist: how to close each gap". No migration.
+
+## 3 December 2026: the later phases, built (Justin: "build")
+
+- **Filtering review record** at /check/filtering-review: the yearly review KCSIE
+  2026 paragraph 173 asks for, as eight short sections a senior leader can
+  finish and print. Prompts come from register lines KCSIE-03, DFE-FM-01 and
+  DFE-FM-02. Saved in the browser only. Open, never indexed. Linked from the
+  filtering lines as a free route; filtering stays "not something we do".
+- **Your next steps**: every gap line now has a first step, and the school's
+  open lines show it with who does it, on screen and on the printed handover.
+  This is the gap plan, worked out in the browser from the school's own ticks.
+- **The AI version is NOT built, on purpose.** The schools app may not call a
+  model: scripts/wiring-check.mjs fails the build if it imports the Anthropic
+  SDK, and the DPA and privacy notice name five providers
+  (scripts/check-schools-legal.mjs). An AI helper needs Justin's decision to add
+  a sub processor, a DPA and privacy notice change, and an email to every
+  licensed school. Until then the plan is computed, not generated.
+- **One gap a week posts**: eight drafts in
+  content/packs/2026-12-03-one-gap-a-week/. Drafts only.

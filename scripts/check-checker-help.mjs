@@ -12,10 +12,11 @@
 //      or a line with items does not print the computed count
 //   5. a link is not an open page of ours or https on an allowed official host
 //   6. any text says compliant, or carries a dash
+//   7. a line has no first step for the plan
 //
 // Runs inside `npm run checker-guard` (wiring.yml), after the register guard.
 //   node --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs scripts/check-checker-help.mjs
-import { readFileSync } from 'node:fs'
+import { readFileSync, existsSync } from 'node:fs'
 import { join } from 'node:path'
 import { buildRegister } from '../lib/schools-data/register.ts'
 import { londonToday, asksStatus } from '../shared/schools-checker.ts'
@@ -33,6 +34,8 @@ const { rows } = buildRegister(readFileSync(join(ROOT, cfg.register.csv), 'utf8'
 // The open pages of the schools site, read from the gate itself.
 const access = readFileSync(join(ROOT, 'schools/lib/access.ts'), 'utf8')
 const openPaths = JSON.parse(access.match(/export const OPEN_PATHS = (\[[^\]]*\])/)[1].replace(/'/g, '"'))
+const openPrefixes = JSON.parse(access.match(/export const OPEN_PREFIXES = (\[[^\]]*\])/)[1].replace(/'/g, '"'))
+const isOpen = href => openPaths.includes(href) || (openPrefixes.some(p => href.startsWith(p)) && existsSync(join(ROOT, 'schools/app', href, 'page.tsx')))
 
 // Official and charity hosts a free route may point at (plans/research/
 // 2026-12-02-online-safety-providers.md, section 5), plus the register's own.
@@ -63,7 +66,8 @@ const rsheById = new Map(RSHE_2026.map(r => [r.id, r]))
 const DASH = /\s[-–—]\s|[–—]/
 
 for (const [id, h] of Object.entries(CHECKER_HELP)) {
-  const words = [h.text, h.stays ?? '', ...h.links.map(l => l.label)].join(' ')
+  const words = [h.first ?? '', h.text, h.stays ?? '', ...h.links.map(l => l.label)].join(' ')
+  if (!h.first || !/[.]$/.test(h.first) || h.first.length > 130) fail(`${id}: needs a first step, one sentence of at most 130 characters`)
   // 2 and 3.
   if (h.kind === 'part' && !h.stays) fail(`${id}: "part" must say what stays with the school`)
   if (h.kind === 'theirs') {
@@ -85,7 +89,7 @@ for (const [id, h] of Object.entries(CHECKER_HELP)) {
   // 5.
   for (const l of h.links) {
     if (l.href.startsWith('/')) {
-      if (!openPaths.includes(l.href)) fail(`${id}: ${l.href} is not an open page (schools/lib/access.ts OPEN_PATHS)`)
+      if (!isOpen(l.href)) fail(`${id}: ${l.href} is not an open page that exists (schools/lib/access.ts)`)
     } else {
       let host = null
       try { const u = new URL(l.href); host = u.protocol === 'https:' ? u.hostname : null } catch { /* bad url */ }

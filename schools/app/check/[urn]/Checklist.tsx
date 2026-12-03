@@ -178,13 +178,14 @@ export default function Checklist({
             </div>
             {todo.length > 0 && (
               <div className="gc-todo">
-                <p className="gc-eyebrow">Still to do</p>
+                <p className="gc-eyebrow">Your next steps</p>
                 <ul>
                   {todo.map(r => (
                     <li key={r.id}>
                       <span className={`gc-dot is-${ticks[r.id]}`}>{LABEL[ticks[r.id]]}</span>
                       <span>
                         <a href={`#line-${r.id}`} onClick={e => jump(e, r.id)}>{r.headline}</a>
+                        {r.help && <span className="gc-todo-first">First: {r.help.first}</span>}
                         {r.help && <span className={`gc-todo-who is-${r.help.kind}`}>{r.help.kind === 'ours' ? 'Guided Childhood covers this' : r.help.kind === 'part' ? `Guided Childhood helps; ${(r.help.owner ?? 'your school').replace(/^Your /, 'your ').replace(/^The /, 'the ')} does the rest` : r.help.owner}</span>}
                       </span>
                     </li>
@@ -373,6 +374,7 @@ function HelpNote({ help }: { help: ResolvedHelp }) {
   return (
     <div className={`gc-help is-${help.kind}`}>
       <span className={`gc-chip gc-help-chip is-${help.kind}`}>{help.kindLabel}</span>
+      <p className="gc-help-first"><strong>First step.</strong> {help.first}</p>
       <p>{help.text}{help.stays ? <> {help.stays}</> : null}</p>
       {help.kind !== 'ours' && help.owner && <p className="gc-help-owner">Who: {help.owner}</p>}
       <HelpLinks links={help.links} />
@@ -428,10 +430,10 @@ function Handover({ todo, ticks }: { todo: ChecklistRow[]; ticks: Record<string,
           <ul>
             {groups.get(k)!.map(r => (
               <li key={r.id}>
-                <strong>{r.headline}</strong> ({LABEL[ticks[r.id]]})
+                <strong>{r.headline}</strong> ({LABEL[ticks[r.id]]}){r.help ? <> First step: {r.help.first}</> : null}
                 {r.help && r.help.kind !== 'ours' && r.help.stays ? <> {r.help.stays}</> : null}
-                {r.help?.links.filter(l => l.href.startsWith('https://')).map(l => (
-                  <span key={l.href} className="gc-handover-link"> {l.label}: {l.href.replace('https://', '')}</span>
+                {r.help?.links.filter(l => r.help!.kind !== 'ours' || l.href.startsWith('https://')).map(l => (
+                  <span key={l.href} className="gc-handover-link"> {l.label}: {l.href.startsWith('https://') ? l.href.replace('https://', '') : `schools.guidedchildhood.com${l.href}`}</span>
                 ))}
               </li>
             ))}
