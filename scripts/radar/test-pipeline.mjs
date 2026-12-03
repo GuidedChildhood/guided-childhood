@@ -250,7 +250,7 @@ const parsed = F.parsePackText(packDoc)
 check('a pack document parses into its research ID, number, version and commit',
   parsed.researchId === ID && parsed.gdcPostNumber === '054' && parsed.handoffVersion === gp.handoffVersion && parsed.sourceCommit === gp.sourceCommit)
 check('the post body survives the trip word for word', parsed.linkedin?.body === gp.linkedin.body)
-check('template guidance left in brackets is not read as copy', !/250 to 450 words/.test(parsed.linkedin?.body || ''))
+check('template guidance left in brackets is not read as copy', !/120 to 220 words/.test(parsed.linkedin?.body || ''))
 check('an empty section is absent rather than an empty string', parsed.newsletter === undefined)
 check('the parsed pack passes the same QA as the object did', Q.checkPack(parsed).verdict === 'PASS', Q.checkPack(parsed).failures.map((f) => f.check).join(' | '))
 // The same document as Drive hands it back: bold labels, escaped punctuation.
@@ -312,7 +312,8 @@ check('a visual brief with no MOTION line is held, and the reason names it',
 }
 check('a visual with no assets and no statement that there are none still fails',
   Q.checkPack({ ...gp, visual: { brief: 'A card.', assetsUsed: [] } }).failures.some((f) => /names its approved assets/.test(f.check)))
-check('the real pack is held for never saying the source is in the comments', realCheck(/source is in the comments/).pass === false)
+check('the real pack passes the no pointer to the comments check', realCheck(/does not point at the comments/).pass === true)
+check('a post that points at the comments is held', Q.checkPack({ ...gp, linkedin: { ...gp.linkedin, body: (gp.linkedin?.body || '') + '\n\nThe paper is in the comments.' } }).failures.some((f) => /point at the comments/.test(f.check)))
 check('the real pack passes the repo ai-tells guard', realCheck(/ai-tells guard/).pass === true, realCheck(/ai-tells guard/).detail)
 check('copy with a dash or a stock phrase fails the ai-tells guard, by name',
   (() => { const r = Q.aiTells('It is worth noting that this \u2014 frankly \u2014 matters.'); return !r.ok && r.findings.length >= 1 })())

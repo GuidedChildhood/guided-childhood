@@ -195,7 +195,7 @@ on the first real pack, GDC-054.
   go in the start here document and ChatGPT writes the next version.
 - **Voice and house style are edited by Claude.** Rhythm, the shapes the
   ai-tells guard cannot see, the proof path, the repost ask, the closing
-  question, a missing "the source is in the comments". This is the standing
+  question, a line pointing at the comments (dropped 2 December 2026). This is the standing
   rule in `.claude/skills/content-engine/drive-post-review.md`: every post in
   Drive gets a Claude review and, where it is a fix, a rewrite. The edit is
   saved as the next version, titled `... DRAFT v2, Claude edit of v1`, the
