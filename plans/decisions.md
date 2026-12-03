@@ -424,3 +424,8 @@ Justin: "free checker" did not say what it checked. The public name is now "free
 - QA now holds a post that points at the comments, and the length band is 120 to 220 words (`config/content-engine.json`).
 - His idea, adopted: each post ends its review with one question to him, and he writes one sentence over a marked line in his own words. Never invented for him.
 - Open: posting days and time, the first phone age card.
+
+## 3 December 2026: the short LinkedIn versions are approved, and the week is Tue Wed Thu 12:30
+
+- Justin approved the ten short versions ("1 approve") and set GDC 061 for Thursday 10 December. Handoff for ChatGPT: `content/packs/2026-11-30-catch-up/chatgpt-handoff-short-versions-2026-12-03.txt`. Figures cut from a post sit in its first comment in his approved words.
+- LinkedIn days are Tuesday, Wednesday, Thursday at 12:30 plus the Sunday newsletter. One call to action per post. DiGi is live and described as live. No series numbers. PR 1890.
