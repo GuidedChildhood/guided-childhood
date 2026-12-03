@@ -82,7 +82,7 @@ export async function gatherChartSheets(
     }).catch(() => null)
     // What one star is worth on this child's timer, printed on the sheet.
     const starMinutes = await getChildStarRate(supabase, userId, k.id as string).catch(() => 0)
-    return { id: k.id as string, starMinutes: starMinutes > 0 ? starMinutes : undefined, name: (k.name as string) || 'Your child', sections, qr, lastWeek: doneLastWeek.get(k.id as string) ?? 0, streak: photoStreak(photoWeeks.get(k.id as string) ?? [], priorWeek), live: live.get(k.id as string), tip: chartTip(k.age_band as string | null, week), dateOfBirth: (k.date_of_birth as string | null) ?? null, picture: (k as { chart_style?: string | null }).chart_style === 'picture' }
+    return { id: k.id as string, starMinutes: starMinutes > 0 ? starMinutes : undefined, name: (k.name as string) || 'Your child', sections, qr, lastWeek: doneLastWeek.get(k.id as string) ?? 0, streak: photoStreak(photoWeeks.get(k.id as string) ?? [], priorWeek), live: live.get(k.id as string), tip: chartTip(k.age_band as string | null, week), dateOfBirth: (k.date_of_birth as string | null) ?? null, picture: (k as { chart_style?: string | null }).chart_style === 'picture', day: (k as { chart_style?: string | null }).chart_style === 'day' }
   }))
   return { sheets, week }
 }

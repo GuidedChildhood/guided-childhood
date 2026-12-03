@@ -8,8 +8,8 @@ import { FAMILY_FIXTURE } from '@/app/dev/after-school/fixture'
 // The fridge sheets with fixture data, for the A4 screenshot. Justin's own
 // example from 30 November 2026, plus a few everyday jobs so the chart shows
 // every section. ?print=1 asks for the dialog, as the real page does.
-export default async function DevAfterSchoolPrint({ searchParams }: { searchParams: Promise<{ print?: string; stars?: string; chrome?: string; long?: string; week?: string; picture?: string; real?: string }> }) {
-  const { print, stars, chrome, long, week: weekParam, picture, real } = await searchParams
+export default async function DevAfterSchoolPrint({ searchParams }: { searchParams: Promise<{ print?: string; stars?: string; chrome?: string; long?: string; week?: string; picture?: string; real?: string; day?: string }> }) {
+  const { print, stars, chrome, long, week: weekParam, picture, real, day } = await searchParams
   // ?week=2026-12-07 shows another week's sheet, for the month's decoration.
   const week = /^\d{4}-\d{2}-\d{2}$/.test(weekParam ?? '') ? weekParam as string : chartWeekStart()
   // ?long=1 adds a child with the most rows a sheet takes (CHART_MAX_ROWS), so
@@ -43,6 +43,8 @@ export default async function DevAfterSchoolPrint({ searchParams }: { searchPara
     starMinutes: 5,
     // ?picture=1 shows the big picture chart; ?picture=8 trims each child to eight jobs first.
     picture: !!picture,
+    // ?day=1 shows the day sheet.
+    day: day === '1',
     qr: await QRCode.toString(`https://www.guidedchildhood.com/dashboard/quests/after-school?child=${k.id}#photo`, {
       type: 'svg', margin: 0, errorCorrectionLevel: 'M', color: { dark: '#1A1A2E', light: '#FFFFFF' }, // hex-ok: QR code SVG string, a custom property cannot reach inside it
     }),

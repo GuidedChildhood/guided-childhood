@@ -180,3 +180,33 @@ assert.equal(photoStreak([], '2026-11-30'), 0)
   assert.deepEqual(chartSizing(six, false, false, false), std, 'the standard chart is unchanged')
 }
 console.log('after school list rules: ok')
+
+// ── The day sheet (3 December 2026) ──────────────────────────────────────
+{
+  const { dueLabel, daySizing, dayRowFont, DAY_SHEET_H } = await import('../lib/quests/after-school.ts')
+  // A day sheet's done circles are ticks for today and for no other day.
+  const dayRead = parseChartRead('{"readable": true, "layout": "day", "rows": [{"row": 1, "title": "Feed the dog", "done": true}, {"row": 2, "title": "Reading record", "done": false}]}', 3)
+  assert.deepEqual(dayRead.rows[0].days, [false, false, false, true, false, false, false])
+  assert.equal(dayRead.rows[1].days.some(Boolean), false)
+  const wk = weekDates('2026-11-30')
+  const dayTicks = proposeTicks(dayRead, [{ id: 'q3', title: 'Feed the dog' }, { id: 'q1', title: 'Reading record' }], wk, '2026-12-03', new Set())
+  assert.deepEqual(dayTicks.map(t => `${t.quest_id}|${t.date}`), ['q3|2026-12-03'], 'the day sheet ticks today only')
+  assert.equal(proposeTicks(dayRead, [{ id: 'q3', title: 'Feed the dog' }], wk, '2026-12-03', new Set(['q3|2026-12-03'])).length, 0, 'a second photo the same day changes nothing')
+  assert.equal(parseChartRead('{"readable": true, "layout": "day", "rows": [{"row": 1, "title": "x", "done": true}]}').readable, false, 'a day sheet with no known today is never guessed')
+  // The weekly chart reads as before, with or without the layout word.
+  assert.deepEqual(parseChartRead('{"readable": true, "layout": "week", "rows": [{"row": 1, "title": "x", "days": [true]}]}', 3).rows[0].days, [true])
+  assert.equal(dueLabel([true, true, true, true, true, true, true]), null)
+  assert.equal(dueLabel([true, true, true, true, true, false, false]), 'School days')
+  assert.equal(dueLabel([false, false, false, false, false, true, true]), 'Weekends')
+  assert.equal(dueLabel([true, false, true, false, true, false, true]), 'Mon Wed Fri Sun')
+  // Fewer jobs, bigger rows; the sheet never asks for more than its height.
+  const mk = n => chartSectionsFor(Array.from({ length: n }, (_, i) => ({ id: `d${i}`, title: `Job number ${i}`, child_id: A, band: ['morning', 'after_school', 'evening'][i % 3], blocks_screens: false, schedule: 'daily', created_at: String(i) })), A)
+  const few = daySizing(mk(5)), many = daySizing(mk(14))
+  assert.ok(few.rowH > many.rowH && few.cap >= many.cap, 'fewer jobs print bigger')
+  assert.ok(many.rowH * 14.8 + 29 + 5 * 1.6 <= DAY_SHEET_H + 0.01, 'fourteen jobs still fit one sheet')
+  assert.ok(dayRowFont('Shoes, coat and bag away', false, many).font >= 2.6, 'a full day sheet is still readable')
+  const long = dayRowFont('Dirty clothes in the wash basket', false, few), short = dayRowFont('Reading', false, few)
+  assert.equal(short.font, few.cap, 'a short name prints at the cap')
+  assert.ok(long.lines === 2 && long.font * 2.25 <= few.rowH, 'a long name wraps and still fits its row')
+  assert.ok(dayRowFont('Uniform ready for tomorrow', true, few).font * 2.25 + 2.4 <= few.rowH, 'two lines and a tag fit the row')
+}

@@ -2,6 +2,7 @@ import type { ChartTip } from '@/lib/quests/chart-extras'
 import { countdownForWeek } from '@/lib/quests/chart-extras'
 import Link from 'next/link'
 import AfterSchoolChart from '@/components/quests/AfterSchoolChart'
+import DayChart from '@/components/quests/DayChart'
 import StarCutSheet from '@/components/quests/StarCutSheet'
 import PrintChartButton from '@/components/quests/PrintChartButton'
 import BackToAppNote from '@/components/quests/BackToAppNote'
@@ -31,6 +32,8 @@ export type AfterSchoolSheet = {
   starMinutes?: number
   /** The big picture chart, for a child who cannot read yet (children.chart_style). */
   picture?: boolean
+  /** The day sheet: one day, one circle a job, no stars to cut out (chart_style 'day'). */
+  day?: boolean
 }
 
 // A4 only (Justin, 30 November 2026: "it will have to be A4"). The sheet is
@@ -107,9 +110,11 @@ export default function AfterSchoolSheets({ sheets, week, back, autoPrint = fals
       {withJobs.map(s => (
         <div key={s.id}>
           <div className="asl-page">
-            <AfterSchoolChart name={s.name} sections={s.sections} week={week} qr={s.qr} lastWeek={s.lastWeek} streak={s.streak} live={s.live} tip={s.tip} dateOfBirth={s.dateOfBirth} starMinutes={s.starMinutes} picture={s.picture} />
+            {s.day
+              ? <DayChart name={s.name} sections={s.sections} qr={s.qr} />
+              : <AfterSchoolChart name={s.name} sections={s.sections} week={week} qr={s.qr} lastWeek={s.lastWeek} streak={s.streak} live={s.live} tip={s.tip} dateOfBirth={s.dateOfBirth} starMinutes={s.starMinutes} picture={s.picture} />}
           </div>
-          {stars && (
+          {stars && !s.day && (
             <div className="asl-page">
               <StarCutSheet name={s.name} sections={s.sections} countdown={!!countdownForWeek(week, s.dateOfBirth)} />
             </div>
