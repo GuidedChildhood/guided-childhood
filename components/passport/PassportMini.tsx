@@ -63,7 +63,7 @@ export default function PassportMini({ kid, stamped, titles = FALLBACK_TITLES }:
       t.to(leaf, { rotateY: -180, duration: i === 0 ? 0.6 : 0.42 }, i === 0 ? 0 : '+=0.62')
       const friend = el.querySelector<HTMLElement>(`[data-friend="${i + 1}"]`)
       const name = el.querySelector<HTMLElement>(`[data-title="${i + 1}"]`)
-      if (friend) t.fromTo(friend, { scale: 0.4, rotate: -14 }, { scale: 1, rotate: 0, duration: 0.5, ease: 'back.out(2.4)' }, '<0.12')
+      if (friend) t.fromTo(friend, { scale: 0.4, rotate: -14 }, { scale: 1, rotate: 0, duration: 0.42, ease: 'power3.out' }, '<0.12')
       if (name) t.fromTo(name, { y: 6, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: 'power2.out' }, '<0.15')
     })
     if (sign) t.to(sign, { strokeDashoffset: 0, duration: 0.7, ease: 'power1.out' }, '+=0.1')
