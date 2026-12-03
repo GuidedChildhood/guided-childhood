@@ -280,7 +280,7 @@ const CSS = `
   }
   @media print {
     @page { size: A4 portrait; margin: 12mm; }
-    body { background: #fff !important; }
+    body { background: var(--white) !important; }
     .gc-fr-card { border: 0; border-top: 1pt solid var(--ink-muted); border-radius: 0; padding: 8pt 0; margin: 0; }
     .gc-fr-card h2 { font-size: 12pt; margin-bottom: 4pt; }
     .gc-fr-p, .gc-fr-qs li p { font-size: 9.5pt; }
