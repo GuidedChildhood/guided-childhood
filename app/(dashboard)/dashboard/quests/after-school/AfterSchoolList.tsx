@@ -1028,7 +1028,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
           <div style={{ display: 'flex', flexDirection: 'column', gap: 14, marginTop: 8 }}>
             <div style={{ maxWidth: 420, width: '100%', margin: '0 auto', border: 'var(--edge)', borderRadius: 12, overflow: 'hidden', boxShadow: 'var(--lift)', background: 'var(--white)' }}>
               {day
-                ? <DayChart name={child?.name ?? 'Your child'} sections={sections} qr={qr} live={live} today={(new Date().getDay() + 6) % 7} />
+                ? <DayChart name={child?.name ?? 'Your child'} sections={sections} qr={qr} live={live} today={(new Date().getDay() + 6) % 7} week={starWeekStart()} friend={tip ? { name: tip.friend, img: tip.img } : undefined} />
                 : <AfterSchoolChart name={child?.name ?? 'Your child'} sections={sections} week={starWeekStart()} qr={qr} live={live} tip={tip} dateOfBirth={child?.date_of_birth} picture={picture} />}
             </div>
             {withStars && !day && (

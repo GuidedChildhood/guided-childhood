@@ -460,14 +460,14 @@ export function dueLabel(days: boolean[]): string | null {
  *
  * A container width is the sheet's CONTENT width, inside its padding, so an
  * A4 sheet is 155 of them tall, not 141 (the mistake the weekly chart made
- * once). The padding, the title and the foot take 29, and a 1.6 gap sits
- * round every group. The screens bar counts as most of a row.
+ * once). The padding, the title and the foot take 32, and a 2.4 gap sits
+ * round every group (1.6 of air and the group's 0.8 ink shadow). The screens bar counts as most of a row.
  */
 export const DAY_SHEET_H = 155.4
 export function daySizing(sections: ChartSection[]): { rowH: number; cap: number; textW: number; icon: number; circle: number } {
   const real = jobSections(sections)
   const rows = real.reduce((n, s) => n + s.rows.length, 0) + (real.some(s => s.key === 'after') ? 0.8 : 0)
-  const room = DAY_SHEET_H - 29 - (real.length + 2) * 1.6
+  const room = DAY_SHEET_H - 32 - (real.length + 2) * 2.4
   const rowH = Math.min(17, room / Math.max(1, rows))
   const icon = Math.min(10, rowH * 0.8)
   const circle = Math.min(10, rowH * 0.78)
@@ -483,7 +483,8 @@ export function daySizing(sections: ChartSection[]): { rowH: number; cap: number
 export function dayRowFont(title: string, tag: boolean, z: { rowH: number; cap: number; textW: number }): { font: number; lines: 1 | 2 } {
   const W = 0.6 // a Nunito 900 letter, as a share of its size
   const one = Math.min(z.cap, z.textW / (Math.max(1, title.length) * W))
-  const tall = (z.rowH - (tag ? 3.2 : 0.8)) / 2.25
+  const tall = (z.rowH - (tag ? 4.4 : 1.6)) / 2.3
   const two = Math.min(z.cap, tall, z.textW / ((Math.ceil(title.length / 2) + 4) * W))
-  return two > one + 0.2 ? { font: two, lines: 2 } : { font: one, lines: 1 }
+  // Two lines only when they are clearly bigger: one line reads faster.
+  return two > one * 1.2 ? { font: two, lines: 2 } : { font: one, lines: 1 }
 }

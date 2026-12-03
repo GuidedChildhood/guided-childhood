@@ -22,7 +22,7 @@ export const DAY_COLOURS = [HAPPY.coral, HAPPY.sky, HAPPY.butterDark, HAPPY.gree
 export const DAY_TEXT = [HAPPY.cream, HAPPY.cream, HAPPY.cream, HAPPY.cream, HAPPY.ink, HAPPY.ink, HAPPY.ink]
 // Each month's title wears its own run of crayon colours (Justin, 1 December
 // 2026: "themes for each month"). Which run is in lib/quests/chart-extras.ts.
-const THEME_COLOUR = { coral: HAPPY.coral, sky: HAPPY.sky, butterDark: HAPPY.butterDark, green: HAPPY.green, ink: HAPPY.ink }
+export const THEME_COLOUR = { coral: HAPPY.coral, sky: HAPPY.sky, butterDark: HAPPY.butterDark, green: HAPPY.green, ink: HAPPY.ink }
 
 const SECTION_ICON: Record<ChartSection['key'], 'sun' | 'lock' | 'bed' | 'star'> = { morning: 'sun', after: 'lock', evening: 'bed', other: 'star', bonus: 'star' }
 
@@ -70,7 +70,7 @@ export function Star({ colour, waiting = false }: { colour: string; waiting?: bo
 }
 
 /** The title, one colour per letter, the way the reference chart does it. */
-function RainbowTitle({ text, colours }: { text: string; colours: string[] }) {
+export function RainbowTitle({ text, colours }: { text: string; colours: string[] }) {
   let n = 0
   return (
     <>

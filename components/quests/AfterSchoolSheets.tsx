@@ -111,7 +111,7 @@ export default function AfterSchoolSheets({ sheets, week, back, autoPrint = fals
         <div key={s.id}>
           <div className="asl-page">
             {s.day
-              ? <DayChart name={s.name} sections={s.sections} qr={s.qr} />
+              ? <DayChart name={s.name} sections={s.sections} qr={s.qr} week={week} friend={s.tip ? { name: s.tip.friend, img: s.tip.img } : undefined} />
               : <AfterSchoolChart name={s.name} sections={s.sections} week={week} qr={s.qr} lastWeek={s.lastWeek} streak={s.streak} live={s.live} tip={s.tip} dateOfBirth={s.dateOfBirth} starMinutes={s.starMinutes} picture={s.picture} />}
           </div>
           {stars && !s.day && (
