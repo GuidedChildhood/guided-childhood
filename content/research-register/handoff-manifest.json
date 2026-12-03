@@ -6,7 +6,7 @@
   "paused": false,
   "schedulingPaused": false,
   "schedulingRule": "next_free_date_then_every_other_day",
-  "time": "08:00 Europe/London",
+  "time": "12:30 Europe/London",
   "automaticPublishing": "off",
   "weeklyLimit": {
    "min": 3,
@@ -361,7 +361,7 @@
    "origin": {
     "kind": "completion queue",
     "sourceDoc": "https://docs.google.com/document/d/18pD122PNFNV3s2PDMTQ_mUuEaL2sgZJkvFa3bTBoIE4/edit",
-    "slot": "Mon 28 Dec 08:00",
+    "slot": "Tue 29 Dec 12:30",
     "note": "Around four in ten, never 38 or 40 percent: YouGov's article and table disagree. Never say the same parents gave both answers. Moved 1 Dec by Justin from Fri 11 Dec to Mon 28 Dec 08:00 (keeps three a week).",
     "textIsIn": "the source document; use it exactly as approved"
    },
@@ -429,7 +429,7 @@
    "origin": {
     "kind": "completion queue",
     "sourceDoc": "https://docs.google.com/document/d/1sUsMtFKFvsUYg33yc0sqYbfiR5tFkmm3fYBMzde5GYo/edit",
-    "slot": "Mon 14 Dec 08:00",
+    "slot": "Tue 15 Dec 12:30",
     "note": "v2 APPROVED by Justin 1 December 2026 (\"approve 081 082 083 v2\"). Automatic publishing OFF. Image as in the 23 Nov handoff.",
     "textIsIn": "the source document; use it exactly as approved"
    },
@@ -463,7 +463,7 @@
    "origin": {
     "kind": "completion queue",
     "sourceDoc": "https://docs.google.com/document/d/1sUsMtFKFvsUYg33yc0sqYbfiR5tFkmm3fYBMzde5GYo/edit",
-    "slot": "Wed 16 Dec 08:00",
+    "slot": "Wed 16 Dec 12:30",
     "note": "v2 APPROVED by Justin 1 December 2026 (\"approve 081 082 083 v2\"). Automatic publishing OFF. Image as in the 23 Nov handoff.",
     "textIsIn": "the source document; use it exactly as approved"
    },
@@ -497,7 +497,7 @@
    "origin": {
     "kind": "completion queue",
     "sourceDoc": "https://docs.google.com/document/d/1sUsMtFKFvsUYg33yc0sqYbfiR5tFkmm3fYBMzde5GYo/edit",
-    "slot": "Fri 18 Dec 08:00",
+    "slot": "Thu 17 Dec 12:30",
     "note": "v2 APPROVED by Justin 1 December 2026 (\"approve 081 082 083 v2\"). Automatic publishing OFF. Image as in the 23 Nov handoff.",
     "textIsIn": "the source document; use it exactly as approved"
    },
@@ -542,7 +542,7 @@
    "origin": {
     "kind": "completion queue",
     "sourceDoc": "https://docs.google.com/document/d/1Vah8MttjcRo2HRv1ya_j4oCJBdDKwBPo_MSoGAq1v_A/edit",
-    "slot": "Mon 21 Dec 08:00",
+    "slot": "Tue 22 Dec 12:30",
     "note": "APPROVED by Justin 1 December 2026: \"Complete all waiting\" (1 December 2026), with the ticked list \"084 and 085\". LinkedIn, Instagram and Facebook as written; carousel, PDF and motion in Drive. Automatic publishing OFF.",
     "textIsIn": "the source document; use it exactly as approved"
    },
@@ -587,7 +587,7 @@
    "origin": {
     "kind": "completion queue",
     "sourceDoc": "https://docs.google.com/document/d/1RcSxWvcU5VqZXrC3MI77bLsPZbZI_d7GHJUwaIkYgKc/edit",
-    "slot": "Wed 23 Dec 08:00",
+    "slot": "Wed 23 Dec 12:30",
     "note": "APPROVED by Justin 1 December 2026: \"Complete all waiting\" (1 December 2026), with the ticked list \"084 and 085\". LinkedIn, Instagram and Facebook as written; carousel, PDF and motion in Drive. Automatic publishing OFF.",
     "textIsIn": "the source document; use it exactly as approved"
    },
@@ -632,7 +632,7 @@
    "origin": {
     "kind": "completion queue",
     "sourceDoc": "https://docs.google.com/document/d/1t2CdwsGgBpmmZDmRr8G50PrLe4RRdplXP1GR8lFVecw/edit",
-    "slot": "Mon 5 Jan 2027 08:00",
+    "slot": "Tue 5 Jan 2027 12:30",
     "note": "APPROVED by Justin 1 December 2026 (\"OK to all posts now\"). Held for Mon 5 January 2027 when schools reopen; not before. Automatic publishing OFF.",
     "textIsIn": "the source document; use it exactly as approved"
    },
@@ -671,13 +671,54 @@
     "textIsIn": "the source document; use it exactly as approved"
    },
    "complete": true
+  },
+  {
+   "gdcNumber": "089",
+   "title": "A meta-analysis of 82 studies of children under six found small links between screen time and socio-emotional difficulties. The experiments did not find one.",
+   "researchVerificationStatus": "VERIFIED, ten checks answered, verdict EDIT",
+   "founderVoiceReviewStatus": "NOT DONE",
+   "platformVariants": {
+    "linkedin": {
+     "state": "WRITTEN",
+     "text": "Child Development has published a meta analysis of 82 studies covering 61,571 children from birth to six.\n\nThe 71 observational studies found a small association between digital media exposure and social and emotional difficulties. The estimate was r = 0.112, with p below .001.\n\nThe 12 experimental studies did not find a statistically significant effect. Their estimate was g = 0.122, with p = .250.\n\nThat difference matters.\n\nThe observational result tells us that two things appeared together across the studies. It cannot tell us that screens caused the difficulties.\n\nThe experiments do not settle the question in the other direction. There were few of them, and their result is not proof that screens have no effect.\n\nA sceptical reading is fair. The association is small. Exposure was mostly reported by parents, family circumstances may explain part of it, and the studies did not consistently separate content or device type. Most samples were Western, and the review was limited to English language research.\n\nSo this is not a verdict on screens. It does not set a safe or unsafe number of minutes, and it says nothing about any individual child.\n\nIt does make the usual screen time question look incomplete.\n\nGuided Childhood treats content and context as part of the question. What is the child watching? Why are they watching it? Is somebody watching with them? Our parent stage check starts at four, while this review covers birth to six, so I would not use the paper to claim that our tool changes these outcomes.\n\nFor a parent, the useful step is simple. Look at the content and the company as well as the clock.\n\nThe source is in the first comment.\n\nWhen you think about screen use at home, what do you look at besides time?"
+    },
+    "instagram": {
+     "state": "WRITTEN",
+     "text": "DRAFT AWAITING REVIEW\n\n82 studies. Two different answers.\n\nAcross 71 observational studies, digital media exposure had a small association with social and emotional difficulties in children from birth to six.\n\nAcross 12 experimental studies, the effect was not statistically significant.\n\nThat does not prove harm. It does not prove safety either.\n\nThe useful question for parents is wider than minutes alone.\n\nWhat is the child watching?\n\nWhy are they watching it?\n\nWho is with them?\n\nThe review does not set a safe amount of screen time, and it cannot tell us what will happen to an individual child.\n\nSource text for the first comment:\n\nChild Development, published 23 November 2026.\n\nhttps://academic.oup.com/chidev/advance-article/doi/10.1093/chidev/aacag215/9116341"
+    },
+    "facebook": {
+     "state": "WRITTEN",
+     "text": "DRAFT AWAITING REVIEW\n\nChild Development has brought together 82 studies of digital media exposure and the social and emotional development of children from birth to six.\n\nThe observational studies found a small association with difficulties. The experiments did not find a statistically significant effect.\n\nNeither result settles the argument.\n\nThe association cannot show that screens caused the difficulties. The experimental result does not prove that screens have no effect. The review also does not give families a safe or unsafe number of minutes.\n\nFor parents, the practical value is in widening the question. Time matters, but so do the content, the reason for watching and whether somebody is there with the child.\n\nWhat do you tend to notice first at home: the clock, the programme, or how your child seems afterwards?\n\nSource text for the first comment:\n\nChild Development, published 23 November 2026.\n\nhttps://academic.oup.com/chidev/advance-article/doi/10.1093/chidev/aacag215/9116341"
+    }
+   },
+   "finalText": "Child Development has published a meta analysis of 82 studies covering 61,571 children from birth to six.\n\nThe 71 observational studies found a small association between digital media exposure and social and emotional difficulties. The estimate was r = 0.112, with p below .001.\n\nThe 12 experimental studies did not find a statistically significant effect. Their estimate was g = 0.122, with p = .250.\n\nThat difference matters.\n\nThe observational result tells us that two things appeared together across the studies. It cannot tell us that screens caused the difficulties.\n\nThe experiments do not settle the question in the other direction. There were few of them, and their result is not proof that screens have no effect.\n\nA sceptical reading is fair. The association is small. Exposure was mostly reported by parents, family circumstances may explain part of it, and the studies did not consistently separate content or device type. Most samples were Western, and the review was limited to English language research.\n\nSo this is not a verdict on screens. It does not set a safe or unsafe number of minutes, and it says nothing about any individual child.\n\nIt does make the usual screen time question look incomplete.\n\nGuided Childhood treats content and context as part of the question. What is the child watching? Why are they watching it? Is somebody watching with them? Our parent stage check starts at four, while this review covers birth to six, so I would not use the paper to claim that our tool changes these outcomes.\n\nFor a parent, the useful step is simple. Look at the content and the company as well as the clock.\n\nThe source is in the first comment.\n\nWhen you think about screen use at home, what do you look at besides time?",
+   "firstComment": "Source: Child Development, published 23 November 2026.\n\nhttps://academic.oup.com/chidev/advance-article/doi/10.1093/chidev/aacag215/9116341\n\nThe strongest objection is that the observed association is very small and the experiments were few and narrow. I agree. That is why I have treated this as a reason to examine content and context, rather than proof of harm or proof of safety.",
+   "sourceReferences": [
+    "https://academic.oup.com/chidev/advance-article/doi/10.1093/chidev/aacag215/9116341"
+   ],
+   "approvedAssetLocations": [],
+   "mediaReviewStatus": "no media (visual not decided)",
+   "editorialApprovalStatus": "NOT CLEARED",
+   "draftCreationPermission": false,
+   "schedulingPermission": false,
+   "automaticPublishingPermission": false,
+   "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
+   "lastUpdated": "2026-12-02T13:21:21.413Z",
+   "holdReason": "the pack is not verified in Drive; pack QA is HOLD; Claude's pack review is not done; the founder voice review is NOT DONE",
+   "origin": {
+    "kind": "radar",
+    "researchId": "GDC-RR-27ae08eb23",
+    "reviewedCopy": null,
+    "handoffDoc": null
+   },
+   "complete": false
   }
  ],
- "version": "9a18fb385c67",
- "generatedAt": "2026-12-01T11:11:36.737Z",
- "sourceCommit": "54c946a0c75866a981de8227b19f7c949cb910ef",
+ "version": "b091618be141",
+ "generatedAt": "2026-12-03T09:56:53.171Z",
+ "sourceCommit": "839426e54c60e7566854d0be2edb855e05078323",
  "counts": {
-  "posts": 16,
+  "posts": 17,
   "complete": 14,
   "draftable": 14,
   "schedulable": 14

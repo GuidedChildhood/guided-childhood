@@ -58,7 +58,8 @@
 
   "linkedin": {
     "personalPostsPerWeek": { "min": 3, "max": 4 },
-    "time": "08:00",
+    "time": "12:30",
+    "days": ["Tuesday", "Wednesday", "Thursday"],
     "timezone": "Europe/London",
     "words": { "min": 120, "max": 220 },
     "characters": { "min": 700, "max": 1400, "hard": 3000 },
