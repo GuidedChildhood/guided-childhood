@@ -1,6 +1,9 @@
 'use client'
 
 import { bandForQuest, type JobBand } from '@/lib/quests/job-time'
+import { byChartOrder } from '@/lib/quests/after-school'
+import { jobIconFor } from '@/lib/quests/job-icon'
+import HappyIcon, { type HappyIconName } from '@/components/kid/HappyIcon'
 import { useEffect, useRef, useState } from 'react'
 import KidTickBurst from './KidTickBurst'
 import { playKidSound } from '@/lib/sound/kidSounds'
@@ -88,7 +91,7 @@ function saveDay(rec: DayRecord) {
   try { localStorage.setItem(DAY_STORE_KEY, JSON.stringify(rec)) } catch { /* private mode, the tick still shows now */ }
 }
 
-export type TodayQuest = { id: string; title: string; emoji: string; stars: number; blocks_screens?: boolean; is_family_job?: boolean; steps?: string[] | null; band?: string | null }
+export type TodayQuest = { id: string; title: string; emoji: string; stars: number; blocks_screens?: boolean; is_family_job?: boolean; steps?: string[] | null; band?: string | null; sort_order?: number | null; created_at?: string | null; is_bonus?: boolean | null }
 
 const BAND_ORDER: Record<JobBand, number> = { morning: 0, after_school: 1, evening: 2 }
 
@@ -231,6 +234,8 @@ export default function KidTodayList({
     key: string
     kind: string
     emoji: string
+    /** A job's own drawing, the same one the parent's list and the chart show. */
+    icon?: HappyIconName
     title: string
     sub: string
     state: 'todo' | 'waiting' | 'done'
@@ -248,11 +253,16 @@ export default function KidTodayList({
   // above still includes them, so progress never looks like it went backwards.
   const jobRows: Row[] = [...quests]
     .filter(q => ticks[q.id] !== 'approved')
-    // Before screens first, then the order of the day: morning, after school,
-    // evening (1 December 2026). A list that reads in the order a day happens
-    // needs no explaining, and teeth no longer sit above the school bag.
-    .sort((a, b) => (Number(Boolean(b.blocks_screens)) - Number(Boolean(a.blocks_screens)))
-      || (BAND_ORDER[bandForQuest(a)] - BAND_ORDER[bandForQuest(b)]))
+    // THE SAME ORDER AS THE CHART (3 December 2026). Justin, with the child's
+    // list beside the parent's: "seems a clash here". There was. This list put
+    // every before screens job first, so at half past nine in the morning a
+    // child saw five after school jobs and no morning one, while the fridge
+    // chart and the parent's Quests both start with the morning. Now it is
+    // the order of the day, then the parent's own order inside each part of
+    // it, then a bonus job last: one order on all three.
+    .sort((a, b) => (Number(Boolean(a.is_bonus)) - Number(Boolean(b.is_bonus)))
+      || (BAND_ORDER[bandForQuest(a)] - BAND_ORDER[bandForQuest(b)])
+      || byChartOrder(a, b))
     .map(q => {
       const st = ticks[q.id]
       const state: Row['state'] = st === 'approved' ? 'done' : st === 'pending' ? 'waiting' : 'todo'
@@ -267,6 +277,10 @@ export default function KidTodayList({
         key: q.id,
         kind: familyJob ? 'Family job' : 'Job',
         emoji: q.emoji,
+        // The drawn icon, never the phone's own emoji: the parent's list and
+        // the chart draw this job this way, and a trainer that is grey on one
+        // screen and coral on the other reads as two different jobs.
+        icon: jobIconFor(q.emoji, q.title),
         title: q.title,
         sub: state === 'done' ? (familyJob ? 'Done! Thank you for doing your bit ❤️' : 'Done! Stars landed ⭐')
           : state === 'waiting' ? 'With your grown up now, nothing to do'
@@ -385,7 +399,7 @@ export default function KidTodayList({
           animation: r.burst ? 'kid-pop 0.5s ease' : done ? 'kid-done-leave 1.9s ease forwards' : undefined,
         }}
       >
-        <span style={{ fontSize: 'var(--text-2xl)', flexShrink: 0, opacity: waiting ? 0.85 : 1 }}>{r.emoji}</span>
+        <span style={{ fontSize: 'var(--text-2xl)', flexShrink: 0, opacity: waiting ? 0.85 : 1, display: 'inline-flex' }}>{r.icon ? <HappyIcon name={r.icon} size={36} /> : r.emoji}</span>
         <span style={{ flex: 1, minWidth: 0 }}>
           <span style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.14em', textTransform: 'uppercase', color: done ? 'var(--ink-muted)' : 'var(--terracotta-dark)' }}>
             {r.kind}
@@ -502,7 +516,7 @@ export default function KidTodayList({
         boxShadow: '0 4px 0 rgba(0,0,0,0.12)',
       }}
     >
-      <span style={{ fontSize: 'var(--text-xl)', flexShrink: 0 }}>{r.emoji}</span>
+      <span style={{ fontSize: 'var(--text-xl)', flexShrink: 0, display: 'inline-flex' }}>{r.icon ? <HappyIcon name={r.icon} size={30} /> : r.emoji}</span>
       <span style={{ flex: 1, minWidth: 0 }}>
         {/* Two lines before anything is cut. A one line chop turned "Shoes on
             and by the door" into "Shoes on and by th…" on a phone, and a child

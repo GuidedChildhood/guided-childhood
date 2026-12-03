@@ -416,3 +416,7 @@ Search Console were already there. Verdicts in plans/2026-12-02-muse-seo-check-w
 ## 2 December 2026: the checker is called the free online safety checklist
 
 Justin: "free checker" did not say what it checked. The public name is now "free online safety checklist" (nav: "Online safety checklist"; school page, PDF and email: "online safety checklist"). The URL stays /check and internal code names stay "checker".
+
+## 3 December 2026: the child's job list reads like the chart
+
+- Child Jobs tab: order of the day then the parent's order (was before screens first), jobs for the current part of the day never fold away, drawn icons in place of phone emoji. Same jobs, ticks and stars as before. No migration.

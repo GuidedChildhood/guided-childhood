@@ -3,6 +3,9 @@
 import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import KidTodayList, { type TodayQuest } from '@/components/kid/KidTodayList'
+import { bandForQuest } from '@/lib/quests/job-time'
+import { jobIconFor } from '@/lib/quests/job-icon'
+import HappyIcon from '@/components/kid/HappyIcon'
 import KidSwapSheet from './KidSwapSheet'
 import HappyNews, { type HappyNewsItem, type CharacterKey } from '@/components/celebrate/HappyNews'
 import { playKidSound } from '@/lib/sound/kidSounds'
@@ -63,7 +66,13 @@ export default function KidJobsScreen({
   // and approval are exactly as before. The fold is how the list is read.
   const [promoted, setPromoted] = useState<Set<string>>(new Set())
   const maxToday = assessJobLoad(ageBand, quests.map(q => ({ title: q.title, stars: q.stars }))).maxJobs
-  const pinned = quests.filter(q => ticks[q.id] || q.blocks_screens || promoted.has(q.id))
+  // And a job whose time of day is NOW (3 December 2026): in the morning the
+  // morning jobs are today's first business, so they cannot be the ones that
+  // fold away under "if you fancy more" while five after school jobs show.
+  // London time, so the server and the phone agree on which part of the day it is.
+  const hour = Number(new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', hour: 'numeric', hour12: false }).format(new Date()))
+  const nowBand = hour < 12 ? 'morning' : hour < 18 ? 'after_school' : 'evening'
+  const pinned = quests.filter(q => ticks[q.id] || q.blocks_screens || promoted.has(q.id) || bandForQuest(q) === nowBand)
   const room = Math.max(0, maxToday - pinned.length)
   const filler = quests.filter(q => !pinned.includes(q)).slice(0, room)
   const todayQuests = quests.length > maxToday ? quests.filter(q => pinned.includes(q) || filler.includes(q)) : quests
@@ -330,7 +339,7 @@ export default function KidJobsScreen({
             </p>
             {moreQuests.map(q => (
               <div key={q.id} style={{ display: 'flex', alignItems: 'center', gap: 10, padding: '8px 0', borderTop: '2px dotted rgba(26,26,46,0.15)' }}>
-                <span aria-hidden style={{ fontSize: 'var(--text-xl)', lineHeight: 1, flexShrink: 0 }}>{q.emoji}</span>
+                <span aria-hidden style={{ lineHeight: 1, flexShrink: 0, display: 'inline-flex' }}><HappyIcon name={jobIconFor(q.emoji, q.title)} size={30} /></span>
                 <span style={{ flex: 1, minWidth: 0, fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.25 }}>
                   {q.title}
                   {/* The space lives outside the nowrap span so the suffix can
