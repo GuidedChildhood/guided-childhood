@@ -214,6 +214,9 @@ Search Console were already there. Verdicts in plans/2026-12-02-muse-seo-check-w
 
 Justin: "free checker" did not say what it checked. The public name is now "free online safety checklist" (nav: "Online safety checklist"; school page, PDF and email: "online safety checklist"). The URL stays /check and internal code names stay "checker".
 
+## 3 December 2026: the child's job list reads like the chart
+
+- Child Jobs tab: order of the day then the parent's order (was before screens first), jobs for the current part of the day never fold away, drawn icons in place of phone emoji. Same jobs, ticks and stars as before. No migration.
 ## 3 December 2026: sun and moon on the big picture chart
 
 - Before school jobs wear a small sun, before bed jobs a small moon, and each time of day has its own row colour, so a child who cannot read tells the two teeth jobs apart. New moon drawing. Picture chart only. No migration.
