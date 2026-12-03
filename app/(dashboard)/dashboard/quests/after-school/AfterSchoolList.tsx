@@ -6,6 +6,7 @@ import Link from 'next/link'
 import QRCode from 'qrcode'
 import HappyIcon from '@/components/kid/HappyIcon'
 import AfterSchoolChart from '@/components/quests/AfterSchoolChart'
+import DayChart from '@/components/quests/DayChart'
 import StarCutSheet from '@/components/quests/StarCutSheet'
 import { HappyMasthead, WavyRule, Ribbon } from '@/components/kid/HappyNewsBits'
 import JobsChartBoard, { type BoardRowExtra, type BoxState } from '@/components/quests/JobsChartBoard'
@@ -267,15 +268,18 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
   // put back if the save does not land.
   const picture = child?.chart_style === 'picture'
   const jobCount = sections.reduce((n, s) => n + s.rows.filter(r => r.id !== BONUS_PLACEHOLDER_ID).length, 0)
-  const togglePicture = async () => {
+  // The day sheet (migration 428): the same field, so a child has one style.
+  const day = child?.chart_style === 'day'
+  const setStyle = async (next: 'standard' | 'picture' | 'day') => {
     if (!active) return
-    const next = picture ? 'standard' : 'picture'
     const set = (v: string | null) => setChildren(cs => cs.map(c => (c.id === active ? { ...c, chart_style: v } : c)))
     const before = child?.chart_style ?? null
     set(next)
     const r = await fetch('/api/quests', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ action: 'chart_style', child_id: active, chart_style: next }) }).catch(() => null)
     if (!r?.ok) set(before)
   }
+  const togglePicture = () => setStyle(picture ? 'standard' : 'picture')
+  const toggleDaySheet = () => setStyle(day ? 'standard' : 'day')
   // The same sections without the stand in bonus row: what can be ticked.
   const realSections = useMemo(() => jobSections(sections), [sections])
   const hasJobs = realSections.length > 0
@@ -993,6 +997,17 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
           </span>
           <Switch on={picture} label={`Big pictures for ${name}`} onClick={togglePicture} disabled={!active} />
         </div>
+        {/* The day sheet (Justin, 3 December 2026): one day on the page and
+            one circle a job. Either this or big pictures, never both. */}
+        <div style={{ ...ROW, padding: '0 2px', justifyContent: 'space-between', marginTop: 6 }}>
+          <span style={{ minWidth: 0 }}>
+            <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)' }}>One day at a time for {name}</span>
+            <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', lineHeight: 1.35 }}>
+              Morning, home from school, bedtime: one sheet for today, one circle for each job. Wipe it clean and use it again. A photo still fills in the app.
+            </span>
+          </span>
+          <Switch on={day} label={`One day at a time for ${name}`} onClick={toggleDaySheet} disabled={!active} />
+        </div>
         <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', marginTop: 10 }}>
           <Link href={`/dashboard/quests/after-school/print?child=${active ?? ''}&print=1${withStars ? '' : '&stars=0'}`} className="btn btn-gold" style={{ textDecoration: 'none', minHeight: 52, padding: '12px 22px', fontSize: 'var(--text-md)' }}>
             Print {name}&apos;s chart
@@ -1012,9 +1027,11 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
         {showSheet && active && (
           <div style={{ display: 'flex', flexDirection: 'column', gap: 14, marginTop: 8 }}>
             <div style={{ maxWidth: 420, width: '100%', margin: '0 auto', border: 'var(--edge)', borderRadius: 12, overflow: 'hidden', boxShadow: 'var(--lift)', background: 'var(--white)' }}>
-              <AfterSchoolChart name={child?.name ?? 'Your child'} sections={sections} week={starWeekStart()} qr={qr} live={live} tip={tip} dateOfBirth={child?.date_of_birth} picture={picture} />
+              {day
+                ? <DayChart name={child?.name ?? 'Your child'} sections={sections} qr={qr} live={live} today={(new Date().getDay() + 6) % 7} week={starWeekStart()} friend={tip ? { name: tip.friend, img: tip.img } : undefined} />
+                : <AfterSchoolChart name={child?.name ?? 'Your child'} sections={sections} week={starWeekStart()} qr={qr} live={live} tip={tip} dateOfBirth={child?.date_of_birth} picture={picture} />}
             </div>
-            {withStars && (
+            {withStars && !day && (
               <div style={{ maxWidth: 420, width: '100%', margin: '0 auto', border: 'var(--edge)', borderRadius: 12, overflow: 'hidden', boxShadow: 'var(--lift)', background: 'var(--white)' }}>
                 <StarCutSheet name={child?.name ?? 'Your child'} sections={sections} countdown={!!countdownForWeek(starWeekStart(), child?.date_of_birth)} />
               </div>

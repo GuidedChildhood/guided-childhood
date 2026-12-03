@@ -171,20 +171,30 @@ export function proposeTicks(
   return out
 }
 
-/** Defensive parse of the model's JSON. Anything off shape reads as unreadable. */
-export function parseChartRead(raw: string): ChartRead {
+/**
+ * Defensive parse of the model's JSON. Anything off shape reads as unreadable.
+ *
+ * Two sheets can be in the photo. The weekly chart gives seven days a row.
+ * The day sheet (children.chart_style 'day') has one circle a job, so its
+ * rows carry `done`, and a done job is a tick for today and no other day:
+ * `todayIndex` is Monday 0. Either way what comes out is the same shape, so
+ * proposeTicks and the parent's confirm never know which paper it was.
+ */
+export function parseChartRead(raw: string, todayIndex = -1): ChartRead {
   try {
     const match = raw.match(/\{[\s\S]*\}/)
     if (!match) return { readable: false, rows: [] }
-    const j = JSON.parse(match[0]) as { readable?: unknown; rows?: unknown }
+    const j = JSON.parse(match[0]) as { readable?: unknown; rows?: unknown; layout?: unknown }
     if (j.readable !== true || !Array.isArray(j.rows)) return { readable: false, rows: [] }
+    const day = j.layout === 'day'
+    if (day && (todayIndex < 0 || todayIndex > 6)) return { readable: false, rows: [] }
     const rows = j.rows.slice(0, 20).flatMap(r => {
-      const o = r as { row?: unknown; title?: unknown; days?: unknown }
-      if (!Array.isArray(o.days)) return []
+      const o = r as { row?: unknown; title?: unknown; days?: unknown; done?: unknown }
+      if (!day && !Array.isArray(o.days)) return []
       return [{
         row: Number(o.row),
         title: String(o.title ?? '').slice(0, 120),
-        days: o.days.slice(0, 7).map(d => d === true),
+        days: day ? [0, 1, 2, 3, 4, 5, 6].map(i => i === todayIndex && o.done === true) : (o.days as unknown[]).slice(0, 7).map(d => d === true),
       }]
     })
     return { readable: true, rows }
@@ -428,4 +438,53 @@ export function photoStreak(weeks: string[], throughWeek: string): number {
   let n = 0
   while (have.has(week)) { n += 1; week = mondayBefore(week) }
   return n
+}
+
+// ── The day sheet (Justin, 3 December 2026) ──────────────────────────────
+//
+// One day on one sheet for a child who cannot read yet: a row a job, one
+// circle each, no week grid. The same jobs in the same order as the weekly
+// chart, so the photo reader's row numbers mean the same thing on both.
+
+/** When a job is due, in two words, or null when it is every day. */
+export function dueLabel(days: boolean[]): string | null {
+  if (days.every(Boolean)) return null
+  const key = days.map(d => (d ? '1' : '0')).join('')
+  if (key === '1111100') return 'School days'
+  if (key === '0000011') return 'Weekends'
+  return CHART_DAYS.filter((_, i) => days[i]).join(' ')
+}
+
+/**
+ * Row height, words and drawing on the day sheet, in container widths.
+ *
+ * A container width is the sheet's CONTENT width, inside its padding, so an
+ * A4 sheet is 155 of them tall, not 141 (the mistake the weekly chart made
+ * once). The padding, the title and the foot take 32, and a 2.4 gap sits
+ * round every group (1.6 of air and the group's 0.8 ink shadow). The screens bar counts as most of a row.
+ */
+export const DAY_SHEET_H = 155.4
+export function daySizing(sections: ChartSection[]): { rowH: number; cap: number; textW: number; icon: number; circle: number } {
+  const real = jobSections(sections)
+  const rows = real.reduce((n, s) => n + s.rows.length, 0) + (real.some(s => s.key === 'after') ? 0.8 : 0)
+  const room = DAY_SHEET_H - 32 - (real.length + 2) * 2.4
+  const rowH = Math.min(17, room / Math.max(1, rows))
+  const icon = Math.min(10, rowH * 0.8)
+  const circle = Math.min(10, rowH * 0.78)
+  // Words get what the rail, the drawing, the circle and the gaps leave.
+  return { rowH, cap: Math.min(5.8, rowH * 0.46), textW: 100 - 13 - icon - circle - 10.5, icon, circle }
+}
+
+/**
+ * The size of one job's words. Short names all print at the cap, so the sheet
+ * reads as one size; a long name wraps onto two lines rather than shrink to
+ * fit one. `tag` is the small "School days" line, which takes a line's room.
+ */
+export function dayRowFont(title: string, tag: boolean, z: { rowH: number; cap: number; textW: number }): { font: number; lines: 1 | 2 } {
+  const W = 0.6 // a Nunito 900 letter, as a share of its size
+  const one = Math.min(z.cap, z.textW / (Math.max(1, title.length) * W))
+  const tall = (z.rowH - (tag ? 4.4 : 1.6)) / 2.3
+  const two = Math.min(z.cap, tall, z.textW / ((Math.ceil(title.length / 2) + 4) * W))
+  // Two lines only when they are clearly bigger: one line reads faster.
+  return two > one * 1.2 ? { font: two, lines: 2 } : { font: one, lines: 1 }
 }

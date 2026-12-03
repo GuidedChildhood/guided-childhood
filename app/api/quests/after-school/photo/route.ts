@@ -81,20 +81,34 @@ export async function POST(req: NextRequest) {
   const dates = weekDates(monday)
   const today = new Date().toISOString().slice(0, 10)
 
-  const rows = list.map((q, i) => `${i + 1}. ${q.title}${q.bonus ? ` (printed in the pink band at the foot as "Bonus: ${q.title.toLowerCase()}")` : ''}`).join('\n')
-  const system = `You read a printed weekly star chart from a photo. The chart is a grid: one row per job down the left, in sections, and seven columns, Monday to Sunday, each with one star box or a short dash where the job is not due. A box counts as filled when it has been coloured in, ticked, crossed, drawn on, or has a cut out paper star stuck on it. An empty printed star outline is not filled, and a dash is never filled. ${hasBonusJobs ? 'The pink rows at the foot are jobs too, listed below.' : 'Ignore the pink Bonus row at the foot.'}
+  const rows = list.map((q, i) => `${i + 1}. ${q.title}${q.bonus ? ` (on the weekly chart, printed in the pink band at the foot as "Bonus: ${q.title.toLowerCase()}")` : ''}`).join('\n')
+  // Monday 0, for a day sheet: its circles are today's and nobody else's.
+  const todayIndex = dates.indexOf(today)
+  // Two sheets print (children.chart_style), and a parent can switch between
+  // them while last week's paper is still on the fridge. So the reader is
+  // told about both and says which one it sees, rather than being told which
+  // to expect and reading the wrong grid into the right jobs.
+  const system = `You read a printed children's job chart from a photo. It is one of two sheets.
+
+WEEK: a weekly star chart. A grid with one row per job down the left, in sections, and seven columns, Monday to Sunday, each with one star box or a short dash where the job is not due. ${hasBonusJobs ? 'The pink rows at the foot are jobs too, listed below.' : 'Ignore the pink Bonus row at the foot.'}
+
+DAY: a day sheet, titled with the child's name and the word "day". One row per job with a drawing, the job's name and ONE circle at the right. No day columns. A wide yellow bar about screen time is not a job.
+
+A box or circle counts as filled when it has been coloured in, ticked, crossed, drawn on, or has a sticker or cut out paper star on it. An empty printed outline is not filled, and a dash is never filled.
 
 The jobs printed on this chart, in order, are:
 ${rows}
 
 Rules:
-1. Report only what you can see. If you cannot make out the grid, set readable to false.
+1. Report only what you can see. If you cannot make out the rows, set readable to false.
 2. One entry per job row you can see, using the row number and the job title as printed.
-3. days is exactly seven true or false values, Monday first.
+3. For WEEK, days is exactly seven true or false values, Monday first. For DAY, done is true or false.
 4. Describe nothing else in the photo. If there is anything other than the chart, ignore it.
 
-Reply with ONLY this JSON, no prose:
-{"readable": true, "rows": [{"row": 1, "title": "Reading record", "days": [true, false, false, false, false, false, false]}]}`
+Reply with ONLY this JSON, no prose. For WEEK:
+{"readable": true, "layout": "week", "rows": [{"row": 1, "title": "Reading record", "days": [true, false, false, false, false, false, false]}]}
+For DAY:
+{"readable": true, "layout": "day", "rows": [{"row": 1, "title": "Reading record", "done": true}]}`
 
   let raw = ''
   try {
@@ -105,7 +119,7 @@ Reply with ONLY this JSON, no prose:
         role: 'user',
         content: [
           { type: 'image', source: { type: 'base64', media_type: mediaType, data: image } },
-          { type: 'text', text: 'Which star boxes are filled?' },
+          { type: 'text', text: 'Which boxes or circles are filled?' },
         ],
       }],
     })
@@ -114,7 +128,7 @@ Reply with ONLY this JSON, no prose:
     return NextResponse.json({ error: 'could not read' }, { status: 502 })
   }
 
-  const read = parseChartRead(raw)
+  const read = parseChartRead(raw, todayIndex)
   if (!read.readable) return NextResponse.json({ readable: false, ticks: [] })
 
   const { data: approvedRows } = await supabase

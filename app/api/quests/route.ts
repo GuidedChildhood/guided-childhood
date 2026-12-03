@@ -285,9 +285,9 @@ export async function POST(req: NextRequest) {
   }
 
   // The star chart a child prints: the standard one, or the big picture one
-  // for a child who cannot read yet (migration 427).
+  // for a child who cannot read yet (migration 427), or the day sheet (428).
   if (body.action === 'chart_style' && body.child_id) {
-    const style = body.chart_style === 'picture' ? 'picture' : 'standard'
+    const style = body.chart_style === 'picture' ? 'picture' : body.chart_style === 'day' ? 'day' : 'standard'
     const { error } = await supabase
       .from('children').update({ chart_style: style }).eq('id', body.child_id).eq('parent_id', user.id)
     if (error) return NextResponse.json({ error: error.message }, { status: 500 })
