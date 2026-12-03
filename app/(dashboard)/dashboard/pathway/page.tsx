@@ -57,6 +57,7 @@ import { STAGE_CHARACTERS } from '@/lib/content/stage-characters'
 import { loadChildLessonPath } from '@/lib/pathway/lesson-path-server'
 import { schoolYearFromDob } from '@/lib/lessons/school-path'
 import PassportMini from '@/components/passport/PassportMini'
+import JobsThisWeek from '@/components/passport/JobsThisWeek'
 import PassportSteps, { type CatchupPage } from '@/components/passport/PassportSteps'
 import { loadRecordBook, type RecordRow } from '@/lib/pathway/record-book-server'
 
@@ -390,6 +391,13 @@ export default async function PathwayPage({ searchParams }: { searchParams: Prom
     const iso = d.toISOString().slice(0, 10)
     return { kept: keptDates.has(iso), today: iso === todayStr, future: iso > todayStr }
   })
+  // The same week as stars a day, for the strip under the passport picture.
+  const jobsWeek = dayDots.map((d, i) => {
+    const day = new Date(`${monday}T00:00:00Z`)
+    day.setUTCDate(day.getUTCDate() + i)
+    const iso = day.toISOString().slice(0, 10)
+    return { count: childTicks.filter(t => t.tick_date === iso).length, today: d.today, future: d.future }
+  })
   let inARow = 0
   for (let i = dayDots.findIndex(d => d.today); i >= 0; i--) {
     if (dayDots[i].kept) inARow++
@@ -573,7 +581,7 @@ export default async function PathwayPage({ searchParams }: { searchParams: Prom
             </h1>
           </div>
           {/* The small passport: a page per stage, signed at sixteen. */}
-          {pictureStamps.length > 0 && <PassportMini kid={kidName} stamped={stampedNums} />}
+          {pictureStamps.length > 0 && <PassportMini kid={kidName} stamped={stampedNums} titles={pictureStamps.map(st => st.page)} />}
         </header>
 
         {/* The one thing to do, on the first screen, before the picture. */}
@@ -597,6 +605,11 @@ export default async function PathwayPage({ searchParams }: { searchParams: Prom
             <div id="the-road" />
             <PassportPicture kid={kidName} stamps={pictureStamps} selected={selectedNum} stampedCount={stampedCount} milestone={milestone} />
           </div>
+        )}
+
+        {/* THE WEEK'S JOBS, where a parent can see them land. */}
+        {primaryChild && (
+          <JobsThisWeek kid={kidName} days={jobsWeek} inARow={inARow} href={withChild('/dashboard/quests', childParam)} />
         )}
 
         {/* WHAT TO DO, IN ORDER: the three things that stamp this page. */}

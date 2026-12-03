@@ -20,15 +20,26 @@ import { STAGE_COLOURS } from '@/lib/pathway/passport-print-style'
 //
 // HONEST AT REST. It plays once when the page opens, then closes back to the
 // cover. Resting open on the signed page would say the passport is complete,
-// and for nearly every child it is not yet. A friend is in colour only on a
-// page that is really stamped. Tap to watch it again.
+// and for nearly every child it is not yet. Tap to watch it again.
+//
+// BIGGER, NAMED AND IN COLOUR (Justin, 3 December 2026: "can be just a bit
+// bigger and title of each stage as flips through with coloured animation of
+// each planet friend"). Each page now carries its name ("First steps", "Good
+// habits"), and its Planet Friend pops up in full colour on the stage's own
+// colour as the page lands. The friends are the approved cutouts. What is
+// stamped is still told truthfully, by the ring and the tick: a solid ring
+// and a tick on a page that is really stamped, a dashed ring on one that is
+// not. Colour no longer carries that meaning here, so nothing is greyed.
 //
 // Still for anyone who asks for less motion: the cover, and nothing moves.
 
-const W = 76
-const H = 103
+const W = 98
+const H = 133
+const FALLBACK_TITLES = ['First steps', 'Good habits', 'Asking questions', 'Making choices', 'Ready at sixteen']
 
-export default function PassportMini({ kid, stamped }: { kid: string; stamped: number[] }) {
+export default function PassportMini({ kid, stamped, titles = FALLBACK_TITLES }: { kid: string; stamped: number[]
+  /** The five page names, stage 1 first (shared/stage-map STAGE_PAGES). */
+  titles?: string[] }) {
   const root = useRef<HTMLButtonElement | null>(null)
   const tl = useRef<gsap.core.Timeline | null>(null)
   const [still, setStill] = useState(false)
@@ -46,8 +57,14 @@ export default function PassportMini({ kid, stamped }: { kid: string; stamped: n
     const t = gsap.timeline({ delay: 0.5, defaults: { ease: 'power2.inOut' } })
     // The cover, then a page per stage. Each leaf turns on the spine; past
     // ninety degrees its back is hidden, so the page beneath is what shows.
+    // As a leaf turns away the page under it is seen for the first time: its
+    // friend pops up, then its name settles, and it holds long enough to read.
     leaves.forEach((leaf, i) => {
-      t.to(leaf, { rotateY: -180, duration: i === 0 ? 0.6 : 0.42 }, i === 0 ? 0 : '+=0.34')
+      t.to(leaf, { rotateY: -180, duration: i === 0 ? 0.6 : 0.42 }, i === 0 ? 0 : '+=0.62')
+      const friend = el.querySelector<HTMLElement>(`[data-friend="${i + 1}"]`)
+      const name = el.querySelector<HTMLElement>(`[data-title="${i + 1}"]`)
+      if (friend) t.fromTo(friend, { scale: 0.4, rotate: -14 }, { scale: 1, rotate: 0, duration: 0.42, ease: 'power3.out' }, '<0.12')
+      if (name) t.fromTo(name, { y: 6, opacity: 0 }, { y: 0, opacity: 1, duration: 0.3, ease: 'power2.out' }, '<0.15')
     })
     if (sign) t.to(sign, { strokeDashoffset: 0, duration: 0.7, ease: 'power1.out' }, '+=0.1')
     // Hold on the signed page, then close back to the cover.
@@ -59,7 +76,7 @@ export default function PassportMini({ kid, stamped }: { kid: string; stamped: n
   }, [])
 
   const done = stamped.length
-  const label = `${kid === 'Your child' ? 'The' : `${kid}'s`} passport: a page for each of the five stages, signed at sixteen. ${done} of 5 stamped so far.${still ? '' : ' Tap to watch it open.'}`
+  const label = `${kid === 'Your child' ? 'The' : `${kid}'s`} passport: a page for each of the five stages, ${titles.join(', ')}, signed at sixteen. ${done} of 5 stamped so far.${still ? '' : ' Tap to watch it open.'}`
 
   return (
     <button
@@ -76,11 +93,11 @@ export default function PassportMini({ kid, stamped }: { kid: string; stamped: n
       {/* The last page: sixteen, signed. It lies under everything. */}
       <span aria-hidden style={{ ...leafBase, background: 'var(--cream)', zIndex: 1, flexDirection: 'column', gap: 4 }}>
         <span style={{
-          width: 40, height: 40, borderRadius: '50%', border: '2px solid var(--terracotta-dark)', background: 'var(--terracotta-lt)',
+          width: 52, height: 52, borderRadius: '50%', border: '2px solid var(--terracotta-dark)', background: 'var(--terracotta-lt)',
           display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
-          fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 19, color: 'var(--ink)', lineHeight: 1,
+          fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 24, color: 'var(--ink)', lineHeight: 1,
         }}>16</span>
-        <svg width="46" height="16" viewBox="0 0 46 16" fill="none">
+        <svg width="60" height="21" viewBox="0 0 46 16" fill="none">
           <path data-sign d="M3 11c4-8 7-8 8-2s3 5 6-1 5-5 6 0 3 5 6 0 4-5 6 0 3 4 8 1" stroke="var(--ink)" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
           <path d="M3 14.5h40" stroke="var(--border)" strokeWidth="1" />
         </svg>
@@ -91,17 +108,21 @@ export default function PassportMini({ kid, stamped }: { kid: string; stamped: n
         const n = c.stageId
         const on = stamped.includes(n)
         return (
-          <span key={c.key} data-leaf={n} aria-hidden style={{ ...leafBase, ...turning, background: 'var(--cream)', zIndex: 2 + r, flexDirection: 'column' }}>
-            <span style={{
-              width: 50, height: 50, borderRadius: '50%', overflow: 'hidden',
-              border: on ? `2px solid ${STAGE_COLOURS[n - 1]}` : '2px dashed var(--ink-muted)',
-              background: on ? 'var(--white)' : 'var(--cream)',
+          <span key={c.key} data-leaf={n} aria-hidden style={{ ...leafBase, ...turning, background: 'var(--cream)', zIndex: 2 + r, flexDirection: 'column', gap: 5, padding: '0 5px 12px', boxSizing: 'border-box' }}>
+            <span data-friend={n} style={{
+              position: 'relative', width: 62, height: 62, borderRadius: '50%', flexShrink: 0,
+              border: on ? `3px solid ${STAGE_COLOURS[n - 1]}` : '2px dashed var(--ink-muted)',
+              background: `var(--stage-${n}-bold)`, boxSizing: 'border-box',
               display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
             }}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={c.cutout} alt="" width={50} height={50} style={{ width: '100%', height: '100%', objectFit: 'contain', filter: on ? 'none' : 'grayscale(1) opacity(0.5)' }} />
+              <img src={c.cutout} alt="" width={62} height={62} style={{ width: '88%', height: '88%', objectFit: 'contain' }} />
+              {on && (
+                <span style={{ position: 'absolute', right: -3, bottom: -3, width: 20, height: 20, borderRadius: '50%', background: STAGE_COLOURS[n - 1], border: '2px solid var(--cream)', boxSizing: 'border-box', color: 'var(--white)', fontSize: 11, fontWeight: 900, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>✓</span>
+              )}
             </span>
-            <span style={{ position: 'absolute', left: 0, right: 0, bottom: 0, height: 9, background: STAGE_COLOURS[n - 1], opacity: on ? 1 : 0.45 }} />
+            <span data-title={n} style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 12, lineHeight: 1.08, textAlign: 'center', color: 'var(--ink)' }}>{titles[n - 1] ?? FALLBACK_TITLES[n - 1]}</span>
+            <span style={{ position: 'absolute', left: 0, right: 0, bottom: 0, height: 9, background: STAGE_COLOURS[n - 1] }} />
           </span>
         )
       })}

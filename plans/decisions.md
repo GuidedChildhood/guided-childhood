@@ -246,3 +246,8 @@ against the plain titled apps on 15 December.
 - Justin, after two mock ups: "Build best option you think works the best". A third chart style, `day` (migration 428): one A4 for today, a sun, a school bag and a moon down the side, one drawing, big words and one circle a job, a screen time bar after the home from school jobs. No week grid, no stars to cut out.
 - The photo reader is told about both sheets and says which it sees, so a day sheet's circles become today's ticks through the same confirm and approve path. Both apps and the passport update as before.
 - Evidence is guidance, not trials, for typically developing young children, so nothing claims an outcome. PR 1893.
+
+## 3 December 2026: jobs seen on the passport, and a bigger small passport
+
+- Justin: "easily seen on passport that quests are being done". A "Jobs this week" strip sits under the passport picture: a happy star on each day a job was done and agreed, the count that day, the week's total, a door to Quests. Same approved quest_ticks as everywhere, so app ticks and chart photos both land. Not part of the stamp rule.
+- The small flipping passport in the header is a third bigger, each page shows its name, and each Planet Friend pops up in colour on its stage colour. Stamped or not is now told by the ring and a tick, not by grey. No migration.

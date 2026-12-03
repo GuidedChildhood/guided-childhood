@@ -1,3 +1,4 @@
+import JobsThisWeek from '@/components/passport/JobsThisWeek'
 import PassportMini from '@/components/passport/PassportMini'
 import PassportSteps from '@/components/passport/PassportSteps'
 import PassportPicture, { type PictureStamp } from '@/components/passport/PassportPicture'
@@ -52,7 +53,7 @@ export default async function DevPassportHowTo({ searchParams }: { searchParams:
             <p style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--ink-muted)', margin: '0 0 2px' }}>Road to sixteen</p>
             <h1 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-2xl)', color: 'var(--ink)', margin: 0, lineHeight: 1.15 }}>{kid}&rsquo;s passport</h1>
           </div>
-          <PassportMini kid={kid} stamped={[]} />
+          <PassportMini kid={kid} stamped={[1]} />
         </header>
         <a href="#steps" style={{
           display: 'flex', gap: 10, alignItems: 'center', minHeight: 48, boxSizing: 'border-box', padding: '10px 14px', margin: '0 0 12px', textDecoration: 'none',
@@ -63,6 +64,7 @@ export default async function DevPassportHowTo({ searchParams }: { searchParams:
           <span aria-hidden style={{ flexShrink: 0, fontFamily: 'var(--font-display)', fontWeight: 900, color: 'var(--ink)' }}>›</span>
         </a>
         <PassportPicture kid={kid} stamps={stamps} selected={n} stampedCount={0} milestone={null} />
+        <JobsThisWeek kid={kid} inARow={3} href="#" days={[3, 4, 2, 0, 0, 0, 0].map((count, i) => ({ count, today: i === 3, future: i > 3 }))} />
         <PassportSteps
           kid={kid} n={n} count={count} step={step} rows={rows}
           catchups={late ? [{ n: 1, href: '#' }] : []}
