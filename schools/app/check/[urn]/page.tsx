@@ -311,6 +311,8 @@ const CSS = `
   .gc-check .gc-help-links a { color: var(--ink); font-weight: 700; text-underline-offset: 3px; min-height: 28px; display: inline-flex; align-items: center; }
   .gc-check .gc-split { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--border); }
   .gc-check .gc-split-pills { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; }
+  .gc-check .gc-todo-first { display: block; font-family: var(--font-body); font-size: var(--text-sm); color: var(--ink-soft); line-height: 1.5; margin-top: 3px; }
+  .gc-check .gc-help-first { color: var(--ink); }
   .gc-check .gc-todo-who { display: block; font-family: var(--font-mono); font-size: var(--text-xs); font-weight: 700; letter-spacing: 0.03em; color: var(--ink-muted); margin-top: 3px; }
   .gc-check .gc-todo-who.is-ours { color: var(--sage-ink); }
   .gc-check .gc-handover { margin-top: 14pt; }
