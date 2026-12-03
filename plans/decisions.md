@@ -217,6 +217,15 @@ Justin: "free checker" did not say what it checked. The public name is now "free
 ## 2 December 2026, every checklist gap says who closes it
 
 Justin: cover our gaps in the best way possible, and decide how to handle the ones we cannot fix. Each line a school can mark says Guided Childhood covers it, helps with part (and what stays with the school), or it is not ours, naming the owner and the best free official route. Rules: we claim "covers" only where the RSHE mapping proves it; we never say compliant; for gaps that are not ours we name no product and take no paid placement. A vetted partner list may come later, clearly labelled. The AI gap plan helper lives in the licensed Hub and sends line ids only. Plan: plans/week-of-2026-11-30-checklist-gap-help-plan.md.
+## 3 December 2026: the child's job list reads like the chart
+
+- Child Jobs tab: order of the day then the parent's order (was before screens first), jobs for the current part of the day never fold away, drawn icons in place of phone emoji. Same jobs, ticks and stars as before. No migration.
 ## 3 December 2026: sun and moon on the big picture chart
 
 - Before school jobs wear a small sun, before bed jobs a small moon, and each time of day has its own row colour, so a child who cannot read tells the two teeth jobs apart. New moon drawing. Picture chart only. No migration.
+
+### 3 December 2026: four more apps get search results written to be clicked
+Pinterest, YouTube, Among Us and Snapchat, the next apps by Google impressions,
+get the same age-first search title and description as Roblox, Fortnite,
+TikTok and Instagram. Facts from apps.ts, checked 22 November. Read all eight
+against the plain titled apps on 15 December.
