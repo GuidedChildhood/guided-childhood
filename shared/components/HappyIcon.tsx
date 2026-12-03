@@ -45,6 +45,9 @@ export const HAPPY_ICON_NAMES = [
   // A five year old finds the job by its drawing, so "water bottle by the
   // sink" cannot wear the same star as three other rows.
   'bottle',
+  // Night, for the star chart's before bed jobs (3 December 2026): the sun
+  // already says morning, and a five year old needs the other half.
+  'moon',
 ] as const
 
 export type HappyIconName = typeof HAPPY_ICON_NAMES[number]
@@ -383,6 +386,16 @@ export default function HappyIcon({ name, size = 40 }: { name: HappyIconName; si
           <path d="M14 38q18-3 36 0" strokeWidth="2.5" />
           <path d="M24 26q2-10 10-10t8 8" strokeWidth="3" fill={CRAYON.pink} />
           <path d="M30 8q5-4 10 0 4 4 0 8" fill={CRAYON.pink} strokeWidth="2.5" />
+        </svg>
+      )
+    case 'moon':
+      // A night sky in a disc: a butter crescent and two small stars.
+      return (
+        <svg {...s}>
+          <circle cx="32" cy="32" r="26" fill={INK} />
+          <path d="M40 16a17 17 0 1 0 8 26a14 14 0 0 1-8-26z" fill={CRAYON.butter} strokeWidth="2.5" />
+          <path d="M18 20l1.6 3.2 3.4.5-2.5 2.4.6 3.4-3.1-1.6-3.1 1.6.6-3.4-2.5-2.4 3.4-.5z" fill={CRAYON.butter} stroke="none" />
+          <circle cx="24" cy="42" r="1.8" fill={CRAYON.butter} stroke="none" />
         </svg>
       )
     case 'bottle':
