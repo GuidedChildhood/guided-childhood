@@ -24,6 +24,7 @@ export default async function DevAfterSchoolPrint({ searchParams }: { searchPara
     { title: 'Brush teeth, morning', emoji: '⭐', band: 'morning', blocks_screens: false, schedule: 'daily' }, // design-ok: fixture data, the emoji a family stored as the job's key, never drawn
     { title: 'Shoes, coat and bag away', emoji: '👟', band: 'after_school', blocks_screens: true, schedule: 'weekdays' },
     { title: 'Water bottle by the sink', emoji: '💧', band: 'after_school', blocks_screens: true, schedule: 'weekdays' },
+    { title: 'Handwriting', emoji: '✍️', band: 'after_school', blocks_screens: true, schedule: 'weekdays' }, // design-ok: fixture data, the emoji a family stored as the job's key, never drawn
     { title: 'Reading', emoji: '📖', ...ev }, { title: 'Brush teeth, night', emoji: '🦷', ...ev },
     { title: 'Uniform ready for tomorrow', emoji: '👕', ...ev, schedule_days: [0, 1, 2, 3, 4] },
     { title: 'Dirty clothes in the wash basket', emoji: '🧺', ...ev },
