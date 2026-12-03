@@ -63,7 +63,7 @@ export default function DayChart({ name, sections, qr, live, today }: DayChartPr
           <div style={{ flex: 1, minWidth: 0, display: 'flex', flexDirection: 'column' }}>
             {s.rows.map((r, i) => {
               const state = today === undefined ? undefined : live?.[`${r.id}|${today}`]
-              const due = rowH >= 7.5 ? dueLabel(r.days) : null
+              const due = rowH >= 9 ? dueLabel(r.days) : null
               const { font, lines } = dayRowFont(r.title, !!due, z)
               return (
                 <div key={r.id} style={{ flex: 1, minHeight: 0, display: 'flex', alignItems: 'center', gap: '2.2cqw', padding: '0 2.6cqw', borderTop: i ? '0.25cqw dashed var(--ink)' : 'none' }}>

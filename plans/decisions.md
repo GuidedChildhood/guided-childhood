@@ -217,3 +217,9 @@ Justin: "free checker" did not say what it checked. The public name is now "free
 ## 3 December 2026: sun and moon on the big picture chart
 
 - Before school jobs wear a small sun, before bed jobs a small moon, and each time of day has its own row colour, so a child who cannot read tells the two teeth jobs apart. New moon drawing. Picture chart only. No migration.
+
+## 3 December 2026: the day sheet, one day at a time
+
+- Justin, after two mock ups: "Build best option you think works the best". A third chart style, `day` (migration 428): one A4 for today, a sun, a school bag and a moon down the side, one drawing, big words and one circle a job, a screen time bar after the home from school jobs. No week grid, no stars to cut out.
+- The photo reader is told about both sheets and says which it sees, so a day sheet's circles become today's ticks through the same confirm and approve path. Both apps and the passport update as before.
+- Evidence is guidance, not trials, for typically developing young children, so nothing claims an outcome. PR 1893.
