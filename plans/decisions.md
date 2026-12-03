@@ -214,6 +214,18 @@ Search Console were already there. Verdicts in plans/2026-12-02-muse-seo-check-w
 
 Justin: "free checker" did not say what it checked. The public name is now "free online safety checklist" (nav: "Online safety checklist"; school page, PDF and email: "online safety checklist"). The URL stays /check and internal code names stay "checker".
 
+## 2 December 2026: LinkedIn posts get shorter and stop pointing at the comments
+
+- Justin asked why LinkedIn views are low. Diagnosis: mostly platform wide, plus our long posts, the "source is in the comments" line and posting too often (`content/linkedin/reach-diagnosis-2026-12-02.md`, PR 1890).
+- He chose: trim the ten queued posts (drafts in `content/linkedin/trim-pass-2026-12-02.md`, not approved until he says so), drop the comments line, and let Claude read Metricool analytics (read only, nothing else there).
+- QA now holds a post that points at the comments, and the length band is 120 to 220 words (`config/content-engine.json`).
+- His idea, adopted: each post ends its review with one question to him, and he writes one sentence over a marked line in his own words. Never invented for him.
+- Open: posting days and time, the first phone age card.
+
+## 3 December 2026: the short LinkedIn versions are approved, and the week is Tue Wed Thu 12:30
+
+- Justin approved the ten short versions ("1 approve") and set GDC 061 for Thursday 10 December. Handoff for ChatGPT: `content/packs/2026-11-30-catch-up/chatgpt-handoff-short-versions-2026-12-03.txt`. Figures cut from a post sit in its first comment in his approved words.
+- LinkedIn days are Tuesday, Wednesday, Thursday at 12:30 plus the Sunday newsletter. One call to action per post. DiGi is live and described as live. No series numbers. PR 1890.
 ## 3 December 2026: the child's job list reads like the chart
 
 - Child Jobs tab: order of the day then the parent's order (was before screens first), jobs for the current part of the day never fold away, drawn icons in place of phone emoji. Same jobs, ticks and stars as before. No migration.
@@ -221,6 +233,11 @@ Justin: "free checker" did not say what it checked. The public name is now "free
 
 - Before school jobs wear a small sun, before bed jobs a small moon, and each time of day has its own row colour, so a child who cannot read tells the two teeth jobs apart. New moon drawing. Picture chart only. No migration.
 
+### 3 December 2026: four more apps get search results written to be clicked
+Pinterest, YouTube, Among Us and Snapchat, the next apps by Google impressions,
+get the same age-first search title and description as Roblox, Fortnite,
+TikTok and Instagram. Facts from apps.ts, checked 22 November. Read all eight
+against the plain titled apps on 15 December.
 ## 3 December 2026: the day sheet, one day at a time
 
 - Justin, after two mock ups: "Build best option you think works the best". A third chart style, `day` (migration 428): one A4 for today, a sun, a school bag and a moon down the side, one drawing, big words and one circle a job, a screen time bar after the home from school jobs. No week grid, no stars to cut out.

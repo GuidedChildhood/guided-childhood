@@ -58,10 +58,12 @@
 
   "linkedin": {
     "personalPostsPerWeek": { "min": 3, "max": 4 },
-    "time": "08:00",
+    "time": "12:30",
+    "days": ["Tuesday", "Wednesday", "Thursday"],
     "timezone": "Europe/London",
-    "words": { "min": 250, "max": 450 },
-    "characters": { "min": 1300, "max": 2500, "hard": 3000 },
+    "words": { "min": 120, "max": 220 },
+    "characters": { "min": 700, "max": 1400, "hard": 3000 },
+    "sourceLine": "never point at the comments in the post; name the source in the post and on the card, link plainly in the first comment (Justin, 2 December 2026, the reach diagnosis)",
     "opening": "the named study or body and its finding, in one complete sentence (Justin's numbers of 11 November)",
     "closingQuestion": "optional: only a real question a parent or teacher answers from experience, and then the last sentence; never by reflex (Justin, 24 and 26 November 2026)",
     "repostAsk": "optional: only when the post truly calls for one, never on two posts running",

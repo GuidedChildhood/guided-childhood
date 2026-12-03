@@ -23,8 +23,10 @@ import type { AppEntry } from './types'
 // Roblox read. Facts restate apps.ts (Fortnite's Cabined Account and PEGI 12,
 // TikTok's terms clauses 4.3 and 4.4 and its teen defaults, Instagram's Teen
 // Accounts), all checked 22 November 2026. Read the click rate of these four
-// against the plain titled apps in Search Console on 15 December. The rest keep
-// the plain question and the direct answer.
+// against the plain titled apps in Search Console on 15 December. On 3
+// December Pinterest, YouTube, Among Us and Snapchat followed, the next apps by
+// impressions, after Search Console showed the age pages earn most app views.
+// The rest keep the plain question and the direct answer.
 
 export type Snippet = { title: string; description: string }
 
@@ -96,7 +98,75 @@ function instagram(age: number | null): Snippet | null {
   }
 }
 
-const BUILDERS: Record<string, (age: number | null) => Snippet | null> = { roblox, fortnite, tiktok, instagram }
+function pinterest(age: number | null): Snippet | null {
+  if (age === null) {
+    return {
+      title: 'Is Pinterest safe for children? Age 13, private by default',
+      description: 'Pinterest allows no account under 13. Teen profiles are private, comments are off and a parental passcode locks the settings. What to set and what to say.',
+    }
+  }
+  const rule = age < 13
+    ? 'Pinterest allows no account until 13, so the question is what to do before then'
+    : age < 16
+      ? 'their profile stays private and they can message mutual followers only'
+      : 'they could make their profile public unless a parental passcode is set'
+  return {
+    title: `${appPageTitle({ name: 'Pinterest' }, age)} Passcode, privacy`,
+    description: `At ${age}, ${rule}. The parental passcode, the settings to check and what to say.`,
+  }
+}
+
+function youtube(age: number | null): Snippet | null {
+  if (age === null) {
+    return {
+      title: 'Is YouTube safe for children? Kids, supervised, teen',
+      description: 'YouTube sets 13, but a parent can set up YouTube Kids or a supervised account before then. Autoplay, Shorts limits, comments and what to say.',
+    }
+  }
+  const rule = age < 13
+    ? 'YouTube means YouTube Kids or a supervised account you set up, with comments and uploads off'
+    : 'they can have their own account, and you can link it to set a Shorts limit and bedtime'
+  return {
+    title: `${appPageTitle({ name: 'YouTube' }, age)} Shorts, autoplay`,
+    description: `At ${age}, ${rule}. The settings to change first and what to say.`,
+  }
+}
+
+function amongUs(age: number | null): Snippet | null {
+  if (age === null) {
+    return {
+      title: 'Is Among Us safe for children? Chat, PEGI 7, settings',
+      description: 'Among Us is rated PEGI 7, and under 13s stay in Quick Chat until a parent allows Free Chat. Public lobbies, Stars, private games and what to say.',
+    }
+  }
+  const rule = age < 13
+    ? 'Among Us keeps your child in Quick Chat until you verify and allow Free Chat'
+    : 'Free Chat with strangers in public lobbies is open to them'
+  return {
+    title: `${appPageTitle({ name: 'Among Us' }, age)} Chat, lobbies, settings`,
+    description: `At ${age}, ${rule}. Private games, the Parent Portal and what to say.`,
+  }
+}
+
+function snapchat(age: number | null): Snippet | null {
+  if (age === null) {
+    return {
+      title: 'Is Snapchat safe for children? Age 13, Snap Map, chats',
+      description: 'Snapchat allows no account under 13, and teens get stricter defaults they cannot turn off. Snap Map, disappearing chats, Family Centre and what to say.',
+    }
+  }
+  const rule = age < 13
+    ? 'Snapchat allows no account until 13, so the question is what to do before then'
+    : 'your child gets stricter teen defaults, and Family Centre shows you who they talk to'
+  return {
+    title: `${appPageTitle({ name: 'Snapchat' }, age)} Snap Map, chats`,
+    description: `At ${age}, ${rule}. The settings to check first and what to say.`,
+  }
+}
+
+const BUILDERS: Record<string, (age: number | null) => Snippet | null> = {
+  roblox, fortnite, tiktok, instagram, pinterest, youtube, 'among-us': amongUs, snapchat,
+}
 
 /** The search title and description for an app page, or null to keep the plain question and direct answer. */
 export function searchSnippet(app: Pick<AppEntry, 'slug'>, age: number | null): Snippet | null {

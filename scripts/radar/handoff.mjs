@@ -253,7 +253,7 @@ export function handoffDoc(h) {
   line('  Posting Pack and the GDC POST REGISTER mirror in this folder.')
   line('  (An earlier version of this template also named a Story Bible. The audit')
   line('  on 10 November found no such document in Drive, so it is not listed.)')
-  line('  Normal LinkedIn length is 250 to 450 words. The question goes last with')
+  line('  Normal LinkedIn length is 120 to 220 words. The question goes last with')
   line('  nothing after it. No link in the post body: it belongs in the first')
   line('  comment. No dashes anywhere. Nothing publishes without Justin.')
   line()
