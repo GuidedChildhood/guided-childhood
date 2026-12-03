@@ -8,6 +8,7 @@ import {
   type ChecklistItem,
 } from '@gc/shared/schools-checker'
 import { RSHE_2026 } from '@gc/shared/schools-rshe-2026'
+import { helpFor } from '@gc/shared/schools-checker-help'
 import PrintButton from '@/components/PrintButton'
 import OpenFoldsOnPrint from '@/components/OpenFoldsOnPrint'
 import { getSchool, getLatestInspection, getRequirements, type Inspection, type School } from '@/lib/checker/data'
@@ -77,8 +78,9 @@ export default async function CheckSchoolPage({ params }: Params) {
   const tokens = schoolTokens(school)
   const { groups, notForYou } = buildChecklist(register, tokens)
   const today = londonToday()
+  const phases = (['primary', 'secondary'] as const).filter(p => tokens.has(p))
   const sections: ChecklistSection[] = groups.map(g => ({
-    topic: g.topic, title: g.title, intro: g.intro, rows: g.items.map(item => toRow(item, today)),
+    topic: g.topic, title: g.title, intro: g.intro, rows: g.items.map(item => toRow(item, today, phases)),
   }))
   const lastChecked = register.map(r => r.last_checked).filter(Boolean).sort().pop() ?? null
 
@@ -247,7 +249,7 @@ function OfstedPanel({ inspection }: { inspection: Inspection | null }) {
 
 /** One register line as the browser needs it: words and dates only, each
  *  field picked by name. */
-function toRow(item: ChecklistItem, today: string): ChecklistRow {
+function toRow(item: ChecklistItem, today: string, phases: ('primary' | 'secondary')[]): ChecklistRow {
   const { req, applies } = item
   const headline = headlineOf(req.requirement)
   const whole = req.requirement.trim()
@@ -264,6 +266,9 @@ function toRow(item: ChecklistItem, today: string): ChecklistRow {
     appliesNote: req.applies_to_note,
     sourceTitle: req.source_title,
     sourceUrl: req.source_url,
+    // How to close it (shared/schools-checker-help.ts). None for lines that
+    // bind platforms or government: there is nothing for a school to close.
+    help: applies === 'context' ? null : helpFor(req.id, phases),
     checked: `${req.last_checked ? `Checked on ${longDate(req.last_checked)}` : 'Not checked yet'}${req.last_verified ? `. Reviewed by Justin Phillips on ${longDate(req.last_verified)}` : ''}.`,
   }
 }
@@ -295,6 +300,24 @@ const CSS = `
   .gc-check .gc-chip.is-soft { background: var(--tint-blue); color: var(--ink); border-color: transparent; }
   .gc-check .gc-chip.is-coming { background: var(--tint-butter); color: var(--stage-1-text); border-color: var(--terracotta); }
   .gc-check .gc-chip.is-plain { background: var(--app-bg); color: var(--ink-soft); border-color: var(--border); }
+  .gc-check .gc-help { display: grid; gap: 6px; }
+  .gc-check .gc-help p { margin: 0; }
+  .gc-check .gc-help-chip { justify-self: start; }
+  .gc-check .gc-help-chip.is-ours { background: var(--tint-sage); color: var(--sage-ink); border-color: var(--sage-ink); }
+  .gc-check .gc-help-chip.is-part { background: var(--tint-butter); color: var(--stage-1-text); border-color: var(--terracotta); }
+  .gc-check .gc-help-chip.is-theirs { background: var(--app-bg); color: var(--ink-soft); border-color: var(--border); }
+  .gc-check .gc-help-owner { font-family: var(--font-mono); font-size: var(--text-xs); font-weight: 700; letter-spacing: 0.04em; color: var(--ink-muted); }
+  .gc-check .gc-help-links { display: flex; flex-wrap: wrap; gap: 4px 16px; }
+  .gc-check .gc-help-links a { color: var(--ink); font-weight: 700; text-underline-offset: 3px; min-height: 28px; display: inline-flex; align-items: center; }
+  .gc-check .gc-split { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--border); }
+  .gc-check .gc-split-pills { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; }
+  .gc-check .gc-todo-who { display: block; font-family: var(--font-mono); font-size: var(--text-xs); font-weight: 700; letter-spacing: 0.03em; color: var(--ink-muted); margin-top: 3px; }
+  .gc-check .gc-todo-who.is-ours { color: var(--sage-ink); }
+  .gc-check .gc-handover { margin-top: 14pt; }
+  .gc-check .gc-handover-h { font-family: var(--font-display); font-weight: 800; color: var(--ink); margin: 8pt 0 2pt; }
+  .gc-check .gc-handover ul { margin: 0; padding-left: 14pt; }
+  .gc-check .gc-handover li { font-family: var(--font-body); font-size: 9.5pt; line-height: 1.45; color: var(--ink); margin: 2pt 0; }
+  .gc-check .gc-handover-link { color: var(--ink-soft); }
   .gc-check .gc-when { font-family: var(--font-mono); font-size: var(--text-xs); font-weight: 600; color: var(--ink-soft); }
 
   .gc-check .gc-areas { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 0 24px; margin: 0; }
