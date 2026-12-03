@@ -26,6 +26,14 @@ const THEME_COLOUR = { coral: HAPPY.coral, sky: HAPPY.sky, butterDark: HAPPY.but
 
 const SECTION_ICON: Record<ChartSection['key'], 'sun' | 'lock' | 'bed' | 'star'> = { morning: 'sun', after: 'lock', evening: 'bed', other: 'star', bonus: 'star' }
 
+// THE TIME OF DAY, IN A PICTURE (Justin, 3 December 2026: "make images so
+// he knows morning jobs, day and night clear"). On the big picture chart a
+// child who cannot read has two tooth drawings and no way to tell them
+// apart. So every job before school wears a small sun on its drawing and
+// every job before bed a small moon, and each group sits on its own colour:
+// sky for the morning, butter for after school, a deeper teal for night.
+const TIME_BADGE: Partial<Record<ChartSection['key'], 'sun' | 'moon'>> = { morning: 'sun', evening: 'moon' }
+
 const SECTION_TINT: Record<ChartSection['key'], string> = {
   morning: `color-mix(in srgb, ${CRAYON.sky} 32%, white)`,
   after: HAPPY.butterLt,
@@ -210,7 +218,7 @@ export default function AfterSchoolChart({ name, sections, week, qr, live, today
       {sections.map(s => (
         <section key={s.key} aria-label={s.title} style={{ marginBottom: '0.8cqw', display: 'flex', flexDirection: 'column', flex: '0 1 auto', minHeight: 0 }}>
           {s.key !== 'bonus' && picture && s !== sections[0] && (
-            <div aria-hidden style={{ height: '0.5cqw', borderRadius: '1cqw', background: 'var(--ink)', opacity: 0.85, margin: '0.5cqw 0 0.3cqw' }} />
+            <div aria-hidden style={{ height: '0.5cqw', margin: '0.5cqw 0 0.3cqw' }} />
           )}
           {s.key !== 'bonus' && !picture && (
           <div style={{ display: 'flex', alignItems: 'center', gap: '1.4cqw', background: SECTION_TINT[s.key], border: '0.3cqw solid var(--ink)', borderRadius: '1.6cqw', padding: '0.7cqw 1.6cqw', margin: '0.6cqw 0 0.6cqw' }}>
@@ -228,10 +236,17 @@ export default function AfterSchoolChart({ name, sections, week, qr, live, today
             </div>
           )}
           {s.rows.map(r => (
-            <div key={r.id} style={{ display: 'grid', gridTemplateColumns: grid, columnGap: '0.8cqw', alignItems: 'center', flex: `0 1 ${rowH}cqw`, minHeight: 0, ...(s.key === 'bonus' ? { background: SECTION_TINT.bonus, border: '0.3cqw solid var(--ink)', borderRadius: '1.6cqw', padding: '0 1.2cqw', marginTop: '1cqw', boxSizing: 'border-box' as const } : { borderBottom: '0.15cqw dashed var(--ink-light)' }) }}>
+            <div key={r.id} style={{ display: 'grid', gridTemplateColumns: grid, columnGap: '0.8cqw', alignItems: 'center', flex: `0 1 ${rowH}cqw`, minHeight: 0, ...(s.key === 'bonus' ? { background: SECTION_TINT.bonus, border: '0.3cqw solid var(--ink)', borderRadius: '1.6cqw', padding: '0 1.2cqw', marginTop: '1cqw', boxSizing: 'border-box' as const } : picture
+                ? { background: SECTION_TINT[s.key], borderRadius: '1.6cqw', padding: '0 1cqw 0 2.2cqw', marginBottom: '0.3cqw', boxSizing: 'border-box' as const }
+                : { borderBottom: '0.15cqw dashed var(--ink-light)' }) }}>
               <span style={{ display: 'flex', alignItems: 'center', gap: '1.3cqw', minWidth: 0 }}>
-                <span className="asc-ico" style={{ width: `${icon}cqw`, height: `${icon}cqw`, flexShrink: 0, display: 'inline-flex' }}>
+                <span className="asc-ico" style={{ position: 'relative', width: `${icon}cqw`, height: `${icon}cqw`, flexShrink: 0, display: 'inline-flex' }}>
                   <HappyIcon name={jobIconFor(r.emoji, r.title)} size={96} />
+                  {picture && TIME_BADGE[s.key] && (
+                    <span aria-hidden className="asc-ico" style={{ position: 'absolute', top: '-6%', left: '-16%', width: '62%', height: '62%', display: 'inline-flex', background: 'var(--white)', borderRadius: '50%' }}>
+                      <HappyIcon name={TIME_BADGE[s.key] as 'sun' | 'moon'} size={48} />
+                    </span>
+                  )}
                 </span>
                 {/* One size for every job on the chart; the column is as
                     wide as the longest name needs (chartSizing). */}

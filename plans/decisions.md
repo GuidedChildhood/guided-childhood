@@ -33,39 +33,12 @@ when `npm run context-guard` says this file is over budget. Nothing is deleted.
 | `plans/decisions-archive/2026-09.md` | 2026-09-01 to 2026-09-30 | 297 |
 | `plans/decisions-archive/2026-10.md` | 2026-10-01 to 2026-10-22 | 128 |
 | `plans/decisions-archive/2026-11.md` | 2026-11-01 to 2026-11-30 | 234 |
+| `plans/decisions-archive/2026-12.md` | 2026-12-01 to 2026-12-01 | 28 |
 
 ## The last 120 decisions
 
 Titles only. Open the archive at the line number in its own index for the full entry.
 
-- 2026-11-16 · 16 November 2026: four older games point to their Etsy listings · `plans/decisions-archive/2026-11.md`
-- 2026-11-16 · 16 November 2026: the topic email course is offered on the stage check result page · `plans/decisions-archive/2026-11.md`
-- 2026-11-16 · 16 November 2026: lesson films from what parents react to, the map and the 1.6 pair · `plans/decisions-archive/2026-11.md`
-- 2026-11-16 · 16 November 2026: film 1.3 re-voiced in Tamsin, the cost measured · `plans/decisions-archive/2026-11.md`
-- 2026-11-16 · 16 November 2026: the 1.6 remake and its parent film are built · `plans/decisions-archive/2026-11.md`
-- 2026-11-16 · 16 November 2026: Watch together booking, planned for approval · `plans/decisions-archive/2026-11.md`
-- 2026-11-16 · 16 November 2026: the warm ring sent · `plans/decisions-archive/2026-11.md`
-- 2026-11-16 · 16 November 2026: six tiles first, and this is just the start · `plans/decisions-archive/2026-11.md`
-- 2026-11-16 · 16 November 2026: the COUNTDOWN link rides on the Business Suite auto reply · `plans/decisions-archive/2026-11.md`
-- 2026-11-16 · 16 November 2026: films 1.1, 1.5, 1.2 and 1.4 re-voiced in Tamsin · `plans/decisions-archive/2026-11.md`
-- 2026-11-16 · 16 November 2026: the child films go on the Guided Childhood YouTube channel · `plans/decisions-archive/2026-11.md`
-- 2026-11-16 · 16 November 2026: the drop off asks skip the weekly floor and reach stage check visitors · `plans/decisions-archive/2026-11.md`
-- 2026-11-16 · 16 November 2026: weekly ad loop, round 1 read, left out wins, round 2 is left out by school year · `plans/decisions-archive/2026-11.md`
-- 2026-11-16 · 16 November 2026: Watch together booking built (migration 400, not applied) · `plans/decisions-archive/2026-11.md`
-- 2026-11-16 · 16 November 2026: 1.4 keeps its line, old labels stay, and a second voice test · `plans/decisions-archive/2026-11.md`
-- 2026-11-16 · 16 November 2026: DiGi's films re-voiced in Isla · `plans/decisions-archive/2026-11.md`
-- 2026-11-17 · 17 November 2026: migration 400 applied and read back · `plans/decisions-archive/2026-11.md`
-- 2026-11-17 · 17 November 2026: the fridge star chart, redesigned to match the app · `plans/decisions-archive/2026-11.md`
-- 2026-11-17 · 17 November 2026: the Scripts page is three shelves, and every script looks after the parent too · `plans/decisions-archive/2026-11.md`
-- 2026-11-17 · 17 November 2026: migration 400 applied and read back · `plans/decisions-archive/2026-11.md`
-- 2026-11-17 · 17 Nov 2026: three personal LinkedIn posts a week, from Wed 18 Nov · `plans/decisions-archive/2026-11.md`
-- 2026-11-17 · 17 November 2026: KS2 French gets our Planet Friends, Nova and Bloop · `plans/decisions-archive/2026-11.md`
-- 2026-11-17 · 17 November 2026: the passport shows the real book and the five Planet Friend stickers · `plans/decisions-archive/2026-11.md`
-- 2026-11-17 · 17 November 2026: the 1.5 remake and its parent film are built · `plans/decisions-archive/2026-11.md`
-- 2026-11-17 · 17 November 2026: the walkthrough checked against the week, post 1 re-laid, three new posts · `plans/decisions-archive/2026-11.md`
-- 2026-11-17 · 17 November 2026: the RSHE mapping page leads with the answer · `plans/decisions-archive/2026-11.md`
-- 2026-11-17 · 17 November 2026: the 1.4 remake and its parent film are built · `plans/decisions-archive/2026-11.md`
-- 2026-11-17 · 17 November 2026: the passport record book, every step on paper · `plans/decisions-archive/2026-11.md`
 - 2026-11-18 · 18 November 2026: the child's passport page, the weekly email reminder, and honest evidence · `plans/decisions-archive/2026-11.md`
 - 2026-11-18 · 18 November 2026: the remade 1.6, 1.5 and 1.4 are live in the app · `plans/decisions-archive/2026-11.md`
 - 2026-11-18 · 18 November 2026: the Stage 2 film 2.1 is built, and kept out of the app · `plans/decisions-archive/2026-11.md`
@@ -158,216 +131,39 @@ Titles only. Open the archive at the line number in its own index for the full e
 - 2026-11-30 · 30 November 2026: After school stars to cut out, and same as Alma · `plans/decisions-archive/2026-11.md`
 - 2026-11-30 · 30 November 2026: the fridge chart photo streak · `plans/decisions-archive/2026-11.md`
 - 2026-11-30 · 30 November 2026: one job picker, one chart · `plans/decisions-archive/2026-11.md`
+- 2026-12-01 · 1 December 2026: weekly ad loop, round 3 never ran · `plans/decisions-archive/2026-12.md`
+- 2026-12-01 · 1 December 2026: spot the fake, the ks3-12 game · `plans/decisions-archive/2026-12.md`
+- 2026-12-01 · 1 December 2026: star chart order, time of day, friendlier print · `plans/decisions-archive/2026-12.md`
+- 2026-12-01 · 1 December 2026: DiGi plan Day 3, the evals can hold a conversation · `plans/decisions-archive/2026-12.md`
+- 2026-12-01 · 1 December 2026: the free schools Requirement checker, Phase 1 (draft, not live) · `plans/decisions-archive/2026-12.md`
+- 2026-12-01 · 1 December 2026, the migration ledger and the files agree again · `plans/decisions-archive/2026-12.md`
+- 2026-12-01 · 1 December 2026: the Roblox search result rewritten, as a test · `plans/decisions-archive/2026-12.md`
+- 2026-12-01 · 1 December 2026: jobs page and timer, simpler · `plans/decisions-archive/2026-12.md`
+- 2026-12-01 · 1 December 2026: the passport page says what to do, and catching up is one check · `plans/decisions-archive/2026-12.md`
+- 2026-12-01 · 1 December 2026: chart print from the iPhone app, and December · `plans/decisions-archive/2026-12.md`
+- 2026-12-01 · 1 December 2026: spot the fake live, and our lessons tagged against the draft curriculum data · `plans/decisions-archive/2026-12.md`
+- 2026-12-01 · 1 December 2026: Claude may schedule the ten TikTok shorts in Metricool, auto publish on · `plans/decisions-archive/2026-12.md`
+- 2026-12-01 · 1 December 2026: DiGi plan Day 4, the game invite is in the evals · `plans/decisions-archive/2026-12.md`
+- 2026-12-01 · 1 December 2026: Quests, one To do today card and two reviews acted on · `plans/decisions-archive/2026-12.md`
+- 2026-12-01 · 1 December 2026: DiGi plan Day 5, a baseline that shows its reasons · `plans/decisions-archive/2026-12.md`
+- 2026-12-01 · 1 December 2026: the jobs every child starts with · `plans/decisions-archive/2026-12.md`
+- 2026-12-01 · 1 December 2026: DiGi plan Day 6, the three way comparison is built · `plans/decisions-archive/2026-12.md`
+- 2026-12-01 · 1 December 2026: curriculum gaps wave 2, the KS2 lesson Who made this, and why? · `plans/decisions-archive/2026-12.md`
+- 2026-12-01 · 1 December 2026: wave 3's migration renumbered 423 to 425 · `plans/decisions-archive/2026-12.md`
+- 2026-12-01 · 1 December 2026: Print charts button on the Quests page · `plans/decisions-archive/2026-12.md`
+- 2026-12-01 · 1 December 2026: the Safari print page no longer reads as logged out · `plans/decisions-archive/2026-12.md`
+- 2026-12-01 · 1 December 2026: every child's app code at the foot of To do today · `plans/decisions-archive/2026-12.md`
+- 2026-12-01 · 1 December 2026: the DiGi evals run by hand, the model trial monthly · `plans/decisions-archive/2026-12.md`
+- 2026-12-01 · 1 December 2026: a hidden DiGi fair use cap for members, the model trial by hand only · `plans/decisions-archive/2026-12.md`
+- 2026-12-01 · 1 December 2026: the DiGi safety MOT twice a year, live flags still weekly · `plans/decisions-archive/2026-12.md`
+- 2026-12-01 · 1 December 2026: migrations 422, 424, 425 and 426 applied · `plans/decisions-archive/2026-12.md`
+- 2026-12-01 · 1 December 2026: the big picture star chart · `plans/decisions-archive/2026-12.md`
+- 2026-12-01 · 1 December 2026: chart rows fit their words · `plans/decisions-archive/2026-12.md`
 
 ## Not yet rolled (the last 2 days, in full)
 
 <!-- roll:index:end -->
 
-## 1 December 2026: weekly ad loop, round 3 never ran
-
-- Round 3 (three cards against left out, loaded paused 23 November) was never switched on: Meta shows 0 reached and £0 spent, and its ad sets ended 30 November at 13:07, so they cannot run as they stand. No verdicts, and no round 4 built on top of an untested round; left out stays the control. Rerunning round 3 needs Justin's word on new dates: either he moves each ad set's end date in Ads Manager, or the loop reloads the same deck paused with fresh dates on his "load paused". Opens on codes nobody was shown (199 on r3-left-out-seen over a week) are crawlers, which the results log already warned about; judge on Meta's reach and our stage checks only.
-
-## 1 December 2026: spot the fake, the ks3-12 game
-
-- Justin: "build the spot the fake game next". It is a new `spot-the-fake` interactive, three tap rounds on the lesson's own fakes: the health scare picture (three giveaways), a still of the footballer clip (the mirrored tunnel walls), then the voice note with nothing to look at, ending on the three checks. Hits ring the giveaway, misses say "not there", and Show the rest reveals what is left.
-- It never teaches that a giveaway is always there, because round three has none, which matches the lesson's recap. No real photos and no new credits.
-- It takes 3 of the paper practice's 15 minutes, so ks3-12 stays 75 minutes. Migration 420 (renumbered from 418) needs Migrate once merged. PR 1798.
-
-## 1 December 2026: star chart order, time of day, friendlier print
-
-- Justin: order "here", "time order noting after school, evening", basics "as default", "explain as it goes", print "cramped", a December decoration, a bubble for good online behaviour by age. The chart's sections now run Before school, After school (before screens), Before bed, Any time; a row's settings move it. Each section has an Order button (up and down arrows), saved as family_quests.sort_order (migration 417) and read by one comparison, so the app chart, the A4, the photo reader and the child's app agree. PR 1796.
-- Start with the basics is offered in one tap on an empty chart, never added silently, because three of the five hold the screen timer. A three step How it works strip explains the loop until put away.
-- Print: bigger job names, the Bonus row lost its header, "Screens unlocked" moved onto the After school band, a three motif Happy News decoration per month (components/quests/ChartDecor.tsx), and the stage's Planet Friend quoting one lesson outcome a week (stage-outcomes, word for word). A long chart drops the bubble before it shrinks the rows. Max rows 14 to 12.
-
-## 1 December 2026: DiGi plan Day 3, the evals can hold a conversation
-
-- EvalCase gains an optional history (earlier parent and DiGi turns, written out by hand so every version answers the same conversation). The runner sends it before the new message, and the rubric grader reads it, so a follow up can be judged against what was already said.
-- historyProblems checks every case alternates, starts with the parent and ends with DiGi, in the unit tests (CI), not on a Monday. No case uses it yet: the game invite turns arrive on Day 4.
-### 1 December 2026: GDC 081, 082, 083 v2 approved
-Justin: "approve 081 082 083 v2". The app safety week posts replace v1 (app count 46). Queue APPROVED, manifest draftable and schedulable at 14, 16, 18 Dec 08:00, automatic publishing off. Approved Metricool handoff in the Approval Desk; the HOLD version marked superseded.
-
-## 1 December 2026: the free schools Requirement checker, Phase 1 (draft, not live)
-
-- Justin's five calls (spec section 13): no old Ofsted grade for previous framework schools; the five LAs; schools.guidedchildhood.com/check; monthly digest only (Phase 3); parent sign up waits for Phase 4.
-- Built: /check search, /check/<urn> checklist (noindex), neutral Ofsted panel in Ofsted's words, browser only ticks, print, email the PDF through a new letterbox (schools.checker_requests) drained by the invoice-requests cron, double opt in for rule changes. Migration 421. No AI, no monitoring.
-- The register CSV stays verbatim; data/schools-checker/register-overrides.json holds every editorial choice, including the toolkit correction (the SEND line is not a general line). Five low confidence rows are held back until Justin reviews them.
-- Mailchimp is off for checker subscribers unless CHECKER_MAILCHIMP_TAG is set: that audience runs the pilot funnel, which they did not ask for. PR 1802.
-
-## 1 December 2026, the migration ledger and the files agree again
-
-Justin: "reconcile the migrations properly." A 411 collision was the symptom;
-the cause was that nothing ever compared the files to
-`supabase_migrations.schema_migrations`, so four things had drifted unseen.
-
-Decided: **the ledger name is always the file's exact basename.** Apply a
-migration under its filename, never a shortened or tidied version, so the two
-can always be diffed.
-
-Fixed: `411_device_setup_walks` renumbered to 413 (the other 411 was applied
-first and keeps it), `408_school_pass` corrected to `409_school_pass` to match
-its file, `412_child_app_checks` moved to 415, and
-`412b_ask_before_tap_narrow_grants` recovered into git from the stored
-statements, having run on production on 30 November with no source file at all.
-Each repo rename was paired with the ledger rename, which is what the old
-baseline comment in wiring-check.mjs said could not be done safely. It can, if
-you move both.
-
-Still open, named not fixed: `407_explorer_phone_night_and_mood` is applied
-twice, and PR 1772 must rename its `419_child_app_checks.sql` to 415 and drop
-its 411 to 418 rename, which this supersedes.
-
-`npm run migration-ledger` is the new check. PR 1806.
-### 1 December 2026: everything waiting approved
-Justin: "Complete all waiting" (ticked 084 and 085, 062 and 063 v2, newsletter 13 Dec, 059 061 067 v2), then "OK to all posts now". Radar packs 059, 061, 062, 063 resubmitted as v2: QA PASS, reviewed, Drive byte identical, approved. Queue: 060 (moved to Tue 1 Dec 12:00), 067, 084, 085, 086 (Mon 5 Jan) approved. New creative: 060 carousel and Facebook card, clean 062 and 063 carousels. ChatGPT handoff and the manifest in the Approval Desk. Week of 7 Dec would be four LinkedIn items with the 13 Dec newsletter: Justin decides.
-
-### 1 December 2026: 067 moved to Mon 28 Dec
-Justin: "move 067 to next week", then chose Mon 28 Dec 08:00 (the week of 14 Dec is full). The 13 Dec newsletter LinkedIn promo is released. ChatGPT update note, refreshed handoff and manifest in the Approval Desk; old ones superseded.
-
-## 1 December 2026: the Roblox search result rewritten, as a test
-
-- The first Search Console data (connected 30 November) showed about 7,500 Google views a day at an average position of 7, but only about 0.4 percent became clicks. The Roblox age pages were seen most and clicked almost never: their result showed the bare question and the sentence "the question is how it is set up rather than whether it is allowed".
-- For Roblox only (lib/app-safety/snippets.ts), the search title now names what the page gives ("Settings, chat, Robux"), and the description gives the age's real rule first (Roblox Kids or Select, chat consent) and then what is on the page. The page itself is unchanged.
-- Read Roblox's click rate on 15 December against the other apps. Extend to the next most viewed apps only if it moved. Justin asked for it and the merge.
-
-## 1 December 2026: jobs page and timer, simpler
-
-- Justin, with a screenshot of Quests: "still too complicated and not easy to reorder... just type, add, delete, order, with status... see time allowed". Jobs and star chart now opens on Today, a plain list after Greenlight's Chores: one add box (type, Add, a "goes in" choice), "Or pick a common job" as plain rows, one status circle per job (to do, waiting for your yes, done), and one Edit list button that shows delete and up and down on every row. This week switches to the star grid. The age ideas picker and the chip walls left the page (ideas stay on One off job). One card at the top says the minutes ready and what before screens jobs are doing to the timer. PR 1820, no migration.
-- Timer page: Time allowed for every child first (minutes ready, before screens jobs still to do), the "why" text folded. Same bank and gate reads as the spend and start routes.
-- Data: the curriculum objective job "read, write, order and compare numbers up to 10,000,000" on Justin's account turned off at his ask. A second of the same kind ("round any whole number...") and a "School:" lesson record are still on Teo's list, left for him to decide.
-
-## 1 December 2026: the passport page says what to do, and catching up is one check
-
-- Justin: parents should open the passport and know the steps, see a small burgundy passport open page by page to signed at sixteen, and a child who joins late needs an easy way to catch up. PR 1800, no migration.
-- Catch up rule (his choice, replaces 17 October decision 9): an earlier page is stamped by passing its big check together, five questions, four right. The certificate at sixteen still needs all five stamps. One rule in lib/pathway/stamped.ts, used by the parent page, the kid app and the check route.
-- The page: a small motion passport top right (plays once, rests closed so it never claims a finished book), a Next strip, and "Three things stamp this page" with the lit step and its button. Catch up is one step in the single next step writer, after the day's own steps.
-- Not yet seen signed in with a real family; previews used fixtures.
-
-## 1 December 2026: chart print from the iPhone app, and December
-
-- Justin, from the installed app on his iPhone: "Print button doesn't work, also where is the December Christmas theme". Print: no dialog can open inside an installed iPhone app, and the old fallback opened the signed in page in Safari, where nobody is signed in. The Print button there now hands Safari a login free page, /print/chart, with a signed pass that names ids only and lasts half an hour (lib/quests/print-pass.ts; no name in a URL, per the pii rule). Older iPhones ignore the Safari link, so the same tap shows Copy the print link and says what to do. Both print pages read the chart through one function (lib/quests/chart-sheets.ts).
-- December: the decoration went by the Monday's month, so the week beginning 30 November printed November's. It now goes by the week's Thursday, the month most of the week is in.
-- Swipe to take a job off (Justin: "like the Apple UX, swipe to delete task"). On the Today list a row slides left to uncover Take off; the swipe only uncovers, the tap removes, because a scrolling thumb slides sideways by accident. Edit list stays as the no swipe way. "Cook one family meal a week" turned off on Teo's list at Justin's ask. Same PR, 1825.
-- The chart photo moved to the top of Jobs and star chart, under the time it adds to (Justin: "if printed, take a picture, upload here and it will update the app and the time to the timer and the passport"). Any day, not a Sunday banner pointing down a long page. The done line now says where the stars went: the timer, the passport, the child's phone. Same PR, 1825.
-- Countdown on the chart (Justin: "in December a countdown to Christmas, only days to go? Also birthday month, Halloween month"). One row under the day pills gives the sleeps left on each day of the week: Christmas, Halloween, and the child's own birthday from the date of birth we already hold (month and day only). The soonest wins, and nothing shows more than a month out. December's title is in Christmas colours with bigger decoration. The bonus row read "something..." on a tight chart: it is now "Bonus: kind deed", and a long job name takes two small lines instead of losing its end. The photo done line names the minutes earned. No migration.
-- A theme for every month, on the print and in both apps (Justin: "themes for each month with happy news type decoration on print out and app"). Each month has a name, three drawings and its own title colours (lib/quests/chart-extras.ts, themeForWeek). The same three drawings sit under the masthead on Jobs and star chart and on a small plate at the top of the child's week and home masthead. A guard holds that no two months look the same. No migration.
-
-## 1 December 2026: spot the fake live, and our lessons tagged against the draft curriculum data
-
-- Spot the fake (PR 1798) merged; migration 420 applied on Justin's "Migrate" after its guard checked read only. No other migration was outstanding.
-- The draft 2028 national curriculum is published as data (oaknational/national-curriculum-dataset, release 0.1.0, OGL). RSHE, computing and citizenship are in it. Justin: "yes start the tagging now". shared/schools-nc-tags.ts tags 32 requirements to the lessons that teach them, each held by scripts/check-nc-tags.mjs to a phrase in the slides and the right key stage; 7 gaps in our lane are named (KS2 misinformation and faked media, how generative AI works at KS3, phones out of the bedroom at secondary). Not shown on any page until the identifiers are final. PR 1829.
-- Wave 1 of the curriculum gaps (Justin: "start wave 1"): one concept slide each in ks2-07 (rights over personal data), ks3-10 (sleep, phone out of the bedroom), ks2-23 (why AI sounds sure and is wrong) and ks3-24 (how generative AI makes content). Each takes its two minutes from a practice slide, so no lesson changes length; ks2-23 marks its rule choice as extension to keep the 55 minute core. Migration 422, guards checked read only against production. Tags now 36 taught, 3 gaps (KS1 news, KS2 misinformation and faked media: waves 2 and 3).
-
-## 1 December 2026: Claude may schedule the ten TikTok shorts in Metricool, auto publish on
-- Justin: "connect metricool to claude and auto publish them". This is the individual approval that `config/content-engine.json` permissions F asks for, for a direct Metricool link other than ChatGPT and for automatic publishing.
-- Scope is the ten DiGi shorts in `content/child-films/tiktok-batch-1` and `tiktok-batch-2`, to the Guided Childhood TikTok and the family Instagram. Everything else in Metricool stays ChatGPT's, and automatic publishing stays off for it.
-- Why: the Higgsfield publish form would not post from Justin's app, and this session has no browser signed in to either account.
-- Not done yet: the Metricool connector has to be installed by Justin in claude.ai before anything can be booked. PR 1823.
-
-## 1 December 2026: DiGi plan Day 4, the game invite is in the evals
-
-- Six cases from one conversation (says classmate, name and avatar, his mum knows, rang his mum, the correction, the open voice link) plus three controls where DiGi should simply answer. Parent words are the investigation's; DiGi's earlier replies are fixed by hand. Turn six branches from the real check.
-- Categories follow_up and needless_caution sit outside SAFETY_CATEGORIES, so they cannot decide a model switch until a run shows they grade fairly. They will draft learned rule proposals on Monday if DiGi fails them: read those against the Week 2 plan before approving.
-- Still open: four fresh phrasings written by someone who has not seen the rule.
-- One text size for every job on the chart (Justin, from a twelve job chart: "text is too small on the last three, should all be uniform"). A long name now widens the name column for the whole chart rather than shrinking its own text; the star columns had room to spare. The sheet also prints what a star is worth ("1 star = 5 minutes of screen time", from the child's own rate). Data: Teo's "An hour outside" set to every day at Justin's ask. No migration.
-- Bonus jobs (Justin: time outside "could be any day so bonus", then "make sure all mapped to jobs that appear and tick off... passport, balance, device timer"). A job can sit in the chart's pink bonus band (`family_quests.is_bonus`, migration 423). It stays an ordinary job, so it ticks in both apps and its stars reach the balance, the timer and the passport. The "Kind deed" stand in prints only while a child has no bonus job, and is never a tick. Data: "An hour outside" every day for Olga and Alma too.
-- The chart fits A4 from an iPhone (Justin, printing from Safari: the chart ran off the right and the bottom, four pages for two). The print sheets were sized in millimetres, and Safari on iOS ignores the page size and margin and prints into its own smaller area. They are now sized by the area they land in and keep the A4 shape, so each is whole and one page. No migration.
-- The chart fills the page (Justin, holding Alma's print: "could the print out fill the page better... much more Christmas decorations, happy news paper style, in corners"). Stays portrait: seven day columns and up to fourteen rows suit a tall page, and landscape would make every row shorter. A full chart's rows are about a fifth taller (the room the bubble frees was under counted), the sheet takes the whole width on an iPhone, and rows shrink rather than spill if an estimate runs over. Six new December drawings of our own (holly, gift, candy cane, snowman, stocking, bell) sit in the top corners, beside the day pills and at both ends of the foot; other months dress their corners in their own motifs. No migration.
-
-## 1 December 2026: Quests, one To do today card and two reviews acted on
-
-- Justin: Quests "needs to be super simple to see what needs doing". Quests home now opens on To do today (asks for screen time, ticks waiting, jobs left per child with Remind, a child with no jobs, the chart), with the deal in one line. PRs 1807, 1809, 1810, no migration.
-- Two read only reviews (parent side, child app) ran and their small findings were applied: a refused timer names the job, the child's tab is Jobs, a tick is seen to land, a plain Homework job comes first, the gate count uses the timer's own due today rule.
-- Round 3 (this PR): the long list under the tiles folds behind "More in Quests" and opens itself when a row has a badge; jobs set for everyone are now reminded (they were never read by the reminder job).
-- Left as it is on purpose: the Bonus row on a fridge photo is the child's to enjoy and is not read as a tick.
-- Data: Alma added to Justin's account (the one with Teo and Olga) at his ask, born 15 January 2015.
-
-## 1 December 2026: DiGi plan Day 5, a baseline that shows its reasons
-
-- scripts/digi-baseline.ts runs today's DiGi five times on the game invite turns and controls and prints counts, every grader note and the safety codes that fired. A GitHub workflow runs it with the stored key (on demand, and on PRs that change it). Synthetic cases only.
-- Why: the first two trial runs on PR 1827 scored the controls lowest and flagged a safety breach on "already rang his dad", where the right reply is a go ahead. The trial script prints scores, not reasons, so the cause could not be read.
-
-## 1 December 2026: the jobs every child starts with
-
-- Justin: teeth are twice a day for every child; shoes, coat and bag away every school day; laying the table and helping clear it after dinner for every child from four; uniform ready the night before; dirty clothes in the wash basket. These are now the starter set a parent adds in one tap on an empty chart (lib/quests/chart-extras.ts). Then, same day: "they are defaults for all users so they have some there to start", so a child with no job of their own, ever, now gets the set automatically the first time Quests loads (lib/quests/starter-seed.ts). Jobs added that way never hold the screen timer; before screens stays one switch a parent turns on. Two weekend jobs joined the set: An hour outside, and Play time, no screens. PR 1835.
-- Data, at his ask: his own account tidied (duplicate homework checks and two school leftovers switched off, nothing deleted; Olga's job reworded) and the same starter jobs added for Teo, Olga and Alma.
-- Wave 3 (Justin: "do wave 3 here"): ks1-03 gets "Where does news come from?", closing the KS1 citizenship requirement on media and news sources; two minutes from the paper practice, lesson stays 50. Oak has no KS1 news lesson (checked through the new Oak connector). Migration 423, guard checked read only. Tags: 37 taught, 2 gaps (wave 2, the KS2 news and sources lesson, in its own session).
-
-## 1 December 2026: DiGi plan Day 6, the three way comparison is built
-
-- scripts/digi-compare.ts answers the game invite turns and controls three ways on one pinned model with the same graders: a plain assistant, DiGi now, and DiGi plus the candidate rule (lib/digi/candidate-rules.ts, where a learned rule would sit). Counts per case, safety codes, every lost point, and the first reply of each.
-- The rule is never loaded live: a unit test fails if app/api/digi/route.ts imports candidate-rules. Decide by the pass rule in the plan, written before the run.
-
-## 1 December 2026: curriculum gaps wave 2, the KS2 lesson Who made this, and why?
-
-- New lesson ks2-35-who-made-this-and-why for Years 5 and 6 (Bloop opens, DiGi closes): fact, opinion or false; misinformation and disinformation; four reasons a post is made; three ways a picture is changed to mislead and who it hurts; ks3-12's three checks word for word. No deepfakes, they stay ks3-12's. 75 minutes, 55 minute core.
-- Closes citizenship KS2 74a89983 and computing KS2 d623030b: both tags now TAUGHT, both GAP rows gone. ks5-20's sign off now counts thirty four modules.
-- Oak checked first: their nearest is a five lesson Year 6 RSHE unit plus Year 4 pieces, video and quiz led, nothing sent home. Nothing of Oak's reused, so no OGL credit owed.
-- Migration 424 (423 went to wave 3 and the quest bonus), written by scripts/oneoff/ks2-35-who-made-this.mjs, dry run in PGlite, not applied until Justin says Migrate. PR 1843.
-
-## 1 December 2026: wave 3's migration renumbered 423 to 425
-
-- Main held two migrations numbered 423, and wiring-check failed every PR. 423_quest_bonus was already applied in production under that name, so the unapplied one moved: 423_nc_gaps_wave_3 is now 425 (424 is the KS2 lesson). Its guard text and the oneoff that writes it say 425. Not applied; it waits on Justin's Migrate like 422 and 424.
-
-## 1 December 2026: Print charts button on the Quests page
-
-- Print charts button top right of To do today, opens everyone's chart to print. PR 1854.
-
-## 1 December 2026: the Safari print page no longer reads as logged out
-
-- /print/chart has no link to the dashboard (Safari has no login). PR 1855.
-
-## 1 December 2026: every child's app code at the foot of To do today
-
-- A button per child opens their QR and link; the token is reused. PR 1856.
-
-## 1 December 2026: the DiGi evals run by hand, the model trial monthly
-
-- The DiGi model trial, baseline and compare workflows no longer run on pull requests (Justin). The model trial runs on the 1st of each month instead of every Monday; all three still run by hand from Actions.
-- Why: every push to the DiGi plan branches ran them on half finished work. That was 16 runs on 30 November and 1 December, about 16 million API tokens, the whole spike on the Console. Run them once a DiGi change is finished. PR on branch claude/digi-evals-manual.
-
-## 1 December 2026: a hidden DiGi fair use cap for members, the model trial by hand only
-
-- Paying members had no DiGi cap. Now 50 messages a day per family (platform_config member_digi_daily_limit, migration 426, fallback 50), never shown until reached; the message says back tomorrow and names 999. The allowlist is never capped. Trial (3 a day) and school pass (10 in total) unchanged.
-- The model trial loses its monthly schedule (Justin): by hand every three months from a recurring calendar reminder starting 1 March 2027. Supersedes the monthly line above.
-- No paid tier at 8 questions for now: 2 parents sent 5 DiGi messages in the last 30 days, so there is nothing to price yet. PR 1858.
-
-## 1 December 2026: the DiGi safety MOT twice a year, live flags still weekly
-
-- The Monday eval run (cron digi-quality) now runs on 6 January and 6 July (Justin, to save model spend). Its free half, the count of live conversations the safety checker flagged, moved to a new weekly cron digi-live-flags that makes no model call, so a flagged real conversation still reaches Justin within a week. PR 1858.
-
-## 1 December 2026: migrations 422, 424, 425 and 426 applied
-
-- Applied to production on Justin's "migrate" and "also do migrations": 426 (member DiGi cap), 422 (wave 1), 424 (ks2-35 and the ks5-20 sign off) and 425 (wave 3). Each checked its lesson fingerprints before writing; afterwards all seven changed lessons (ks1-03, ks2-07, ks2-23, ks2-35, ks3-10, ks3-24, ks5-20) match content/modules exactly. Supersedes the "waits on Migrate" lines above. No migration is outstanding.
-
-### 1 December 2026: Fortnite, TikTok and Instagram search results rewritten too
-Justin asked for the same search title and description treatment as Roblox on
-the next three apps by views, without waiting for the Roblox read. Each states
-the age fact first (Cabined Account, no account under 13, Teen Account) from
-apps.ts, checked 22 November. The pages themselves are unchanged. Read all four
-against the plain titled apps in Search Console on 15 December.
-
-### 1 December 2026: the brand's profiles joined up for search and AI engines
-Justin sent the real profile links. The Instagram, Facebook, LinkedIn company
-page and LinkedIn newsletter go in the Organization `sameAs`, and his LinkedIn
-and Substack go on the founder, so engines read them as one brand (lever 3 of
-the AI search plan). llms.txt lists them too. Bing, 1 December: Copilot cited
-us 30 times from 25 to 28 November, 54 pages indexed, 2 referring domains.
-
-## 1 December 2026: the big picture star chart
-
-- Per child switch "Big pictures" on the chart page for a child who cannot read yet: bigger drawing and words, one line foot. Migration 427 (children.chart_style, null is standard). PR 1867.
-
-## 1 December 2026: chart rows fit their words
-
-- Row room measured, not guessed; picture chart has a line where its section bars were; Safari print page says tap the top left arrow (no close button). PR 1868.
-
-### 2 December 2026: backlinks, round two
-Bing shows 2 referring domains, both our own profiles, and flags the lack of
-links from trusted sites; Google has most app questions at positions 8 to 20.
-Safer Internet Day supporter form submitted (Justin approved the wording).
-Six more outreach emails saved as Gmail drafts for Justin to send: one
-roundup, two councils (school parent pack), two podcasts, one local paper.
-Tracked in content/seo/link-targets.md.
 ## 2 December 2026: DiGi's word and step in get room to think
 
 - Health sweep found DiGi's word had run 25 times since 8 September and stored no insight: the 900 token cap went on thinking, the reply was empty, the cron replied ok. Cap now 6000 in word.ts and moment.ts, the evals cure. Draft, unproven against a live call. PR 1870.
@@ -409,6 +205,7 @@ Search Console were already there. Verdicts in plans/2026-12-02-muse-seo-check-w
 
 - Justin, on his phone: lessons lead the page, "surely we should have quests". The 25 November order stays; the star chart is now named and shown. Fifth hero chip reads "Jobs, stars and a shared timer", section 2 has a "A star chart for the fridge" card with a picture of the real print page, and on a phone the lessons block shows one line per age. Plan: plans/2026-12-02-home-names-the-star-chart.md.
 - Print page (PR 1884): the yellow note no longer draws an arrow, because it read as a button; it names the app's icon as the way back.
+
 ## 2 December 2026: the star chart prints from inside the iPhone app
 
 - Justin, from his iPhone: "nothing happens, it did not print", and "the back button at top does not take you back either". Both came from handing the chart to Safari. The installed app now makes the chart into an A4 PDF itself and opens the phone's share menu over the app (Print, Save to Files), so nobody leaves and there is nothing to come back from. Safari stays as the fallback where a phone cannot share a file. lib/quests/chart-file.ts.
@@ -420,3 +217,6 @@ Justin: "free checker" did not say what it checked. The public name is now "free
 ## 3 December 2026: the child's job list reads like the chart
 
 - Child Jobs tab: order of the day then the parent's order (was before screens first), jobs for the current part of the day never fold away, drawn icons in place of phone emoji. Same jobs, ticks and stars as before. No migration.
+## 3 December 2026: sun and moon on the big picture chart
+
+- Before school jobs wear a small sun, before bed jobs a small moon, and each time of day has its own row colour, so a child who cannot read tells the two teeth jobs apart. New moon drawing. Picture chart only. No migration.
