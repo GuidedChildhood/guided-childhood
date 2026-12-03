@@ -3,6 +3,7 @@ import { HAPPY, CRAYON } from '@gc/shared/happy-news'
 import { jobIconFor } from '@/lib/quests/job-icon'
 import { dayRowFont, daySizing, dueLabel, jobSections, type ChartSection } from '@/lib/quests/after-school'
 import { HappyStar, RainbowTitle, THEME_COLOUR } from '@/components/quests/AfterSchoolChart'
+import JobPicture from '@/components/quests/JobPicture'
 import ChartDecor from '@/components/quests/ChartDecor'
 import { themeForWeek } from '@/lib/quests/chart-extras'
 
@@ -97,7 +98,7 @@ export default function DayChart({ name, sections, qr, live, today, week, friend
               const ring = RING[n++ % RING.length]
               return (
                 <div key={r.id} style={{ flex: 1, minHeight: 0, display: 'flex', alignItems: 'center', gap: '2.2cqw', padding: '0 2.6cqw', borderTop: i ? '0.25cqw dashed var(--ink)' : 'none' }}>
-                  <span className="asc-ico" style={{ width: `${icon}cqw`, height: `${icon}cqw`, flexShrink: 0, display: 'inline-flex' }}><HappyIcon name={jobIconFor(r.emoji, r.title)} size={96} /></span>
+                  <span className="asc-ico" style={{ width: `${icon}cqw`, height: `${icon}cqw`, flexShrink: 0, display: 'inline-flex' }}><JobPicture name={jobIconFor(r.emoji, r.title)} /></span>
                   <span style={{ flex: 1, minWidth: 0 }}>
                     <span style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: `${font}cqw`, lineHeight: 1.1, color: 'var(--ink)', overflow: 'hidden', display: '-webkit-box', WebkitLineClamp: lines, WebkitBoxOrient: 'vertical', overflowWrap: 'anywhere' }}>{r.title}</span>
                     {due && (

@@ -469,7 +469,9 @@ export function daySizing(sections: ChartSection[]): { rowH: number; cap: number
   const rows = real.reduce((n, s) => n + s.rows.length, 0) + (real.some(s => s.key === 'after') ? 0.8 : 0)
   const room = DAY_SHEET_H - 32 - (real.length + 2) * 2.4
   const rowH = Math.min(17, room / Math.max(1, rows))
-  const icon = Math.min(10, rowH * 0.8)
+  // A job's picture is a small scene now (components/quests/JobPicture.tsx),
+  // so it takes nearly the whole row.
+  const icon = Math.min(12.5, rowH * 0.86)
   const circle = Math.min(10, rowH * 0.78)
   // Words get what the rail, the drawing, the circle and the gaps leave.
   return { rowH, cap: Math.min(5.8, rowH * 0.46), textW: 100 - 13 - icon - circle - 10.5, icon, circle }
