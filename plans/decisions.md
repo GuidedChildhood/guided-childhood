@@ -226,6 +226,15 @@ Justin: "free checker" did not say what it checked. The public name is now "free
 
 - Justin approved the ten short versions ("1 approve") and set GDC 061 for Thursday 10 December. Handoff for ChatGPT: `content/packs/2026-11-30-catch-up/chatgpt-handoff-short-versions-2026-12-03.txt`. Figures cut from a post sit in its first comment in his approved words.
 - LinkedIn days are Tuesday, Wednesday, Thursday at 12:30 plus the Sunday newsletter. One call to action per post. DiGi is live and described as live. No series numbers. PR 1890.
+## 3 December 2026: the child's job list reads like the chart
+
+- Child Jobs tab: order of the day then the parent's order (was before screens first), jobs for the current part of the day never fold away, drawn icons in place of phone emoji. Same jobs, ticks and stars as before. No migration.
 ## 3 December 2026: sun and moon on the big picture chart
 
 - Before school jobs wear a small sun, before bed jobs a small moon, and each time of day has its own row colour, so a child who cannot read tells the two teeth jobs apart. New moon drawing. Picture chart only. No migration.
+
+### 3 December 2026: four more apps get search results written to be clicked
+Pinterest, YouTube, Among Us and Snapchat, the next apps by Google impressions,
+get the same age-first search title and description as Roblox, Fortnite,
+TikTok and Instagram. Facts from apps.ts, checked 22 November. Read all eight
+against the plain titled apps on 15 December.

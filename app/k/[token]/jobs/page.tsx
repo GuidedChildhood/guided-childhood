@@ -108,6 +108,12 @@ export default async function KidJobsPage({ params }: { params: Promise<{ token:
       ageBand={ageBand ?? null}
       quests={jobs.dueQuests.map(q => ({
         id: q.id, title: q.title, emoji: q.emoji, stars: q.stars, blocks_screens: q.blocks_screens,
+        // The time of day and the order the parent set, so this list reads in
+        // the same order as the chart on the fridge and the parent's Quests.
+        band: (q as { band?: string | null }).band ?? null,
+        sort_order: (q as { sort_order?: number | null }).sort_order ?? null,
+        created_at: (q as { created_at?: string | null }).created_at ?? null,
+        is_bonus: Boolean((q as { is_bonus?: boolean | null }).is_bonus),
         // The flag rides through, so a family job says thank you rather than
         // pricing itself in stars on this list (the main list already did).
         is_family_job: Boolean((q as { is_family_job?: boolean | null }).is_family_job),
