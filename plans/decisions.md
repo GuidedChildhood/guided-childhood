@@ -255,3 +255,10 @@ against the plain titled apps on 15 December.
 ## 3 December 2026: bigger job pictures on the day sheet, drawn by us
 
 - Justin asked whether Higgsfield could make a better looking chart. The account had no credits, and of the three ways on he chose "go with your pick": draw them ourselves. Nine jobs get a small scene in the Happy News hand (the tooth with its brush, shoes by the bag and coat, the bottle by the tap), in `components/quests/JobPicture.tsx`. Day sheet only; any other job keeps its small icon. Nothing generated, no migration.
+
+## 5 December 2026, Muse's build list weighed
+
+- Justin pasted a four part build list from Muse (linked chart and app, a real app, device locking, why people pay). Weighed through the feedback filter; nothing built.
+- Most of it already exists: the child record and star bank, the fridge chart with its QR and photo sync, the PWA, the Play package, the Muse guidance endpoint and its free limit, the chatbot comparison.
+- Declined: one fixed rate of 10 minutes a star, three age bands, a named child's data through Muse, in app purchase, the claim that our timer stops a device. Parked: the iPhone wrap. Device locking declined as written because it makes us parental controls; the question is with Justin.
+- Table and the four questions: plans/2026-12-05-muse-build-list-weighed.md.
