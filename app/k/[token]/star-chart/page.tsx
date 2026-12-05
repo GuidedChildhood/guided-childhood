@@ -2,32 +2,31 @@ import { notFound } from 'next/navigation'
 import { createAdminClient } from '@/lib/supabase/admin'
 import KidScreenChrome from '@/components/kid/KidScreenChrome'
 import { readTodayState } from '@/lib/kid/today-state'
-import { chartWeekStart, starWeekEnd, formatWeekBeginning } from '@/lib/quests/star-week'
-import StarChartBuilder from '@/app/(dashboard)/dashboard/printables/star-chart/StarChartBuilder'
-import { getTimeSettings } from '@/lib/quests/time-tiers'
+import AfterSchoolSheets from '@/components/quests/AfterSchoolSheets'
+import { gatherChartSheets } from '@/lib/quests/chart-sheets'
+import { printPass } from '@/lib/quests/print-pass'
 
-// The child's own star chart builder.
+// THE CHILD'S STAR CHART IS THE FAMILY'S STAR CHART (Justin, 5 December 2026:
+// "Alma's for example is not using the same chart, so quests, jobs and charts
+// need to be the same").
 //
-// Justin, 10 August 2026, twice. First, from Teo's printables tab: "Where is
-// the star chart on child's app, this is a key printable." Then, on the first
-// cut of this page being a fixed sheet: "This is not right as we create a
-// custom version where they add the tasks... make sure we revert back to
-// custom version on both parents and child's."
+// This page ran the older custom builder (10 August 2026): a child ticked
+// jobs off a menu, wrote their own, and printed a sheet of their own making.
+// That was right while it was the only chart. Since 30 November the parent
+// prints the Jobs and star chart sheet, built from the real job list, read
+// back by a photo, and tied to the timer and the passport. Two charts meant
+// the one on the fridge and the one on the child's phone could disagree about
+// what the jobs even were, and a photo of the child's own sheet matched
+// nothing.
 //
-// So this is the SAME StarChartBuilder the parent dashboard runs, the whole
-// custom version: their real jobs ticked to start, the suggestion menu, the
-// write your own box, the week chips, then print. One component on both
-// phones, so the two experiences can never drift.
-//
-// The starting jobs are filtered IN SQL to the whole family ones plus this
-// child's own, so a sibling's jobs never leave the database. The print
-// record posts to the token authed kid route (the builder's default route
-// needs a parent session this app does not have), writing the same
-// star_chart_prints row, so a child's print quiets the parent quest board's
-// To print badge exactly like a parent's.
+// So this is now the same sheet from the same reader the parent's print page
+// uses (lib/quests/chart-sheets.ts): this child's jobs, in the family's
+// order, in the style the parent chose for them (weekly, big pictures or one
+// day at a time), with this week's agreed stars filled in. A child can look
+// at it or print it; changing the jobs stays with the grown up.
 //
 // Same trust model as the rest of the child app: the link token scopes
-// everything to one child.
+// everything to one child, and the reader is given that one child's id.
 
 export const dynamic = 'force-dynamic'
 
@@ -42,44 +41,11 @@ export default async function KidStarChartPage({ params }: { params: Promise<{ t
     .from('kid_links').select('user_id, child_id').eq('token', token).maybeSingle()
   if (!link) notFound()
 
-  const { data: child } = await supabase
-    .from('children').select('name').eq('id', link.child_id).maybeSingle()
-  const name = child?.name && child.name !== 'Your child' ? (child.name as string) : ''
-
-  const { data: quests } = await supabase
-    .from('family_quests')
-    .select('title, emoji, stars, child_id')
-    .eq('user_id', link.user_id)
-    .eq('active', true)
-    .or(`child_id.is.null,child_id.eq.${link.child_id}`)
-    .order('created_at', { ascending: true })
-
-  // childId null on every row: the SQL filter already scoped the list to this
-  // child, and the builder's own child switcher never shows (childOptions is
-  // empty), so the rows just need to all be visible.
-  const yourJobs = (quests ?? []).map(q => ({
-    emoji: (q.emoji as string) || '⭐',
-    text: q.title as string,
-    stars: Number(q.stars) || 1,
-    childId: null,
-  }))
-
-  // This child's own star rate (migration 225), so their printed deal says
-  // what their stars actually buy. Fails soft to the default.
-  let kidRate = 5
-  try {
-    const settings = await getTimeSettings(supabase, link.user_id as string, [{ id: link.child_id as string }])
-    kidRate = settings.get(link.child_id as string)?.starMinutes ?? 5
-  } catch { /* deployment default */ }
-
-  // The same two weeks, named the same honest way, as the parent's builder.
-  const first = chartWeekStart()
-  const second = starWeekEnd(first)
-  const startsTomorrow = first > new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London' }).format(new Date())
-  const weeks = [
-    { start: first, label: formatWeekBeginning(first), name: startsTomorrow ? 'The week ahead' : 'This week' },
-    { start: second, label: formatWeekBeginning(second), name: startsTomorrow ? 'The one after' : 'Next week' },
-  ]
+  // One child's sheet, never a sibling's: the reader is scoped to this id.
+  const { sheets, week } = await gatherChartSheets(supabase, link.user_id as string, link.child_id as string)
+  // An installed iPhone app cannot open the print dialog, so the same signed,
+  // short lived pass the parent's page uses hands the sheet to Safari.
+  const pass = printPass(link.user_id as string, link.child_id as string, false)
 
   const todayState = await readTodayState(supabase, link.child_id)
   const todayTab = {
@@ -94,17 +60,10 @@ export default async function KidStarChartPage({ params }: { params: Promise<{ t
     // A light surface, because the sheet is white paper and the anthracite
     // child background would swallow its edges.
     <div style={{ minHeight: '100dvh', background: 'var(--cream)', fontFamily: 'var(--font-body)', paddingBottom: 'calc(96px + env(safe-area-inset-bottom, 0px))' }}>
-      <StarChartBuilder
-        variant="kid"
-        yourJobs={yourJobs}
-        defaultChildName={name}
-        weeks={weeks}
-        recordUrl="/api/kid/star-chart-print"
-        recordBody={{ token }}
-        backHref={`/k/${token}?tab=print`}
-        backLabel="Printables"
-        kidToken={token}
-        defaultRate={kidRate}
+      <AfterSchoolSheets
+        sheets={sheets} week={week} stars={false}
+        back={`/k/${token}?tab=print`} backLabel="Printables"
+        safariPath={pass ? `/print/chart?pass=${pass}` : null}
       />
     </div>
     </KidScreenChrome>
