@@ -255,3 +255,7 @@ against the plain titled apps on 15 December.
 ## 3 December 2026: bigger job pictures on the day sheet, drawn by us
 
 - Justin asked whether Higgsfield could make a better looking chart. The account had no credits, and of the three ways on he chose "go with your pick": draw them ourselves. Nine jobs get a small scene in the Happy News hand (the tooth with its brush, shoes by the bag and coat, the bottle by the tap), in `components/quests/JobPicture.tsx`. Day sheet only; any other job keeps its small icon. Nothing generated, no migration.
+
+## 5 December 2026: owed stars are a real ledger (migration 429)
+
+- Justin: the timer "does not seem to deduct time used". Teo's 30 gifted minutes on 3 December took no stars and the next single job cleared the debt (080's "gesture, never a ledger"). Reversed on his ask: what stars cannot cover is owed, and each approved job pays its own stars back before anything is spendable. Covers a gift, a yes without enough stars, and the new Add time on a running timer. An early stop owes only the minutes used. Plan: plans/2026-12-05-owed-stars-plan.md.

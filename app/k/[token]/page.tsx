@@ -1,3 +1,4 @@
+import { starsStillOwed, type DebtRow } from '@/lib/quests/debt'
 import { notFound } from 'next/navigation'
 import { ukToday } from '@/lib/kid/five-a-day'
 import type { DrawnKey } from '@/components/printables/drawn'
@@ -267,7 +268,7 @@ export default async function KidPage({ params }: { params: Promise<{ token: str
     supabase
       .from('kid_links').select('agreed_at').eq('token', token).maybeSingle(),
     supabase
-      .from('gift_debts').select('stars_owed')
+      .from('gift_debts').select('*')
       .eq('child_id', link.child_id).eq('settled', false),
 
     // The latest screen time ask (last twelve hours, so a stale answer never
@@ -833,7 +834,7 @@ export default async function KidPage({ params }: { params: Promise<{ token: str
     contractAgreedAt = (contractRes.data?.agreed_at as string | null) ?? null
   }
   let giftStarsOwed = 0
-  if (!giftRes.error) giftStarsOwed = (giftRes.data ?? []).reduce((sum, d) => sum + (Number(d.stars_owed) || 0), 0)
+  if (!giftRes.error) giftStarsOwed = starsStillOwed((giftRes.data ?? []) as DebtRow[])
 
   // Who starts the timer for this child, unset reading as ask. Read with the
   // child row in wave one, see the note there.

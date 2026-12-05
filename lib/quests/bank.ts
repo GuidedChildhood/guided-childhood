@@ -2,6 +2,7 @@ import { STAR_MINUTES } from './templates'
 import { starWeekStart, starWeekEnd, londonMidnightIso, weeklyStarCap } from './star-week'
 import type { Region } from '@/lib/learning/holidays'
 import { missionPaidAt } from './mission-paid'
+import { isDebtRepayNote } from './debt'
 
 // The star bank: what a child has earned all time, what has been spent
 // as agreed screen time, and what is left. Earned means approved by the
@@ -121,7 +122,7 @@ export async function getStarBanks(
     supabase.from('family_quests').select('id, stars, child_id').eq('user_id', userId),
     supabase.from('quest_ticks').select('quest_id, child_id, status, tick_date').eq('user_id', userId),
     supabase.from('kid_lesson_missions').select('child_id, stars, status, completed_at, paid_at').eq('user_id', userId),
-    supabase.from('star_spends').select('child_id, stars, minutes, created_at').eq('user_id', userId),
+    supabase.from('star_spends').select('child_id, stars, minutes, created_at, note').eq('user_id', userId),
     // Watch together lessons (parent_lessons): stars_awarded carries the
     // running total per lesson (10 first completion, +2 per redo), written
     // only by the completion API. The table has no user_id column; the
@@ -242,7 +243,11 @@ export async function getStarBanks(
         // would mean cashing in a saved up reward silently wiped that week's
         // screen time, which is a punishment for using the feature. Lifetime still
         // counts them, because a goal genuinely does consume stars.
-        .filter(s => !inWeek || (Number(s.minutes) || 0) > 0)
+        // Stars paid back towards owed screen time (lib/quests/debt.ts) carry no
+        // minutes either, because the block they pay for was counted when it
+        // ran, but unlike a goal they ARE this week's screen time being paid
+        // for. Without this a child in debt would keep every star they earned.
+        .filter(s => !inWeek || (Number(s.minutes) || 0) > 0 || isDebtRepayNote((s as { note?: unknown }).note))
         .reduce((sum, s) => sum + (Number(s.stars) || 0), 0)
       return { earned, spent }
     }

@@ -1,3 +1,4 @@
+import { starsStillOwed, type DebtRow } from '@/lib/quests/debt'
 import { notFound } from 'next/navigation'
 import { createAdminClient } from '@/lib/supabase/admin'
 import KidScreenChrome from '@/components/kid/KidScreenChrome'
@@ -80,9 +81,9 @@ export default async function KidJobsPage({ params }: { params: Promise<{ token:
   let giftStarsOwed = 0
   {
     const { data, error } = await supabase
-      .from('gift_debts').select('stars_owed')
+      .from('gift_debts').select('*')
       .eq('child_id', link.child_id).eq('settled', false)
-    if (!error) giftStarsOwed = (data ?? []).reduce((sum, d) => sum + (Number(d.stars_owed) || 0), 0)
+    if (!error) giftStarsOwed = starsStillOwed((data ?? []) as DebtRow[])
   }
 
   const ageBand = childRes.data?.age_band as AgeBand | undefined

@@ -8,6 +8,7 @@ import { getMinutesUsedToday } from '@/lib/quests/usage'
 import { wouldExceedGuide } from '@/lib/quests/daily-guide'
 import { getTimeSettings, getCoreUsedToday, checkProtectedWindow, planTieredSpend } from '@/lib/quests/time-tiers'
 import { pushToChild } from '@/lib/quests/kid-push'
+import { recordDebt } from '@/lib/quests/debt'
 
 // The parent grants device time to a child from their own dashboard. Same
 // countdown both sides watch, but started by the parent. By default it spends
@@ -58,9 +59,9 @@ export async function POST(req: NextRequest) {
   const screenName = homeDevice?.label ?? deviceLabel(device)
   const onScreen = homeDevice ? screenName : `the ${screenName.toLowerCase()}`
 
-  // A gift starts the block without spending stars, like a bonus, but it
-  // records a debt of jobs to do later: the pay back is saying thanks. The
-  // next approved quest tick settles the oldest open debt by itself.
+  // A gift starts the block without spending stars, like a bonus, but the
+  // stars it would have cost are owed (lib/quests/debt.ts): the child's next
+  // approved jobs pay them back before anything is spendable again.
   const isGift = gift === true
   const isBonus = bonus === true || isGift
 
@@ -153,15 +154,18 @@ export async function POST(req: NextRequest) {
   }).select('id, device, minutes, stars, ends_at, started_at, treat').single()
   if (sessionError) return NextResponse.json({ error: sessionError.message }, { status: 500 })
 
+  // A gifted block owes its whole length (migration 429). Written after the
+  // insert and best effort, so a database still short of the column keeps
+  // starting timers.
+  if (isGift) {
+    await supabase.from('device_sessions').update({ debt_minutes: mins }).eq('id', session.id)
+  }
+
   // Record the gift's pay back: the stars these minutes would have cost,
   // owed in jobs. Fails soft before migration 080: the time still starts,
   // because a gift is a gift either way.
   if (isGift) {
-    await supabase.from('gift_debts').insert({
-      user_id: user.id, child_id: childId, minutes: mins,
-      stars_owed: minutesToStars(mins, childRate),
-      note: `Gifted device time: ${screenName}`,
-    })
+    await recordDebt(supabase, { userId: user.id, childId, minutes: mins, rate: childRate, note: `Gifted device time: ${screenName}`, sessionId: session.id })
   }
 
   // Tell the child their time has started, best effort, using the admin
@@ -173,7 +177,7 @@ export async function POST(req: NextRequest) {
       isGift ? `A gift: ${mins} minutes on ${onScreen} 💛`
         : isBonus ? `${mins} bonus minutes on ${onScreen} 🎁`
         : `${mins} minutes on ${onScreen} ⏱️`,
-      isGift ? 'From your grown up, no stars spent. Do a job later to say thanks!'
+      isGift ? `From your grown up. It is ${minutesToStars(mins, childRate)} star${minutesToStars(mins, childRate) === 1 ? '' : 's'} to pay back: your next jobs do that first.`
         : isBonus ? 'A treat from your grown up. Open to start the timer.'
         : 'Your grown up set your screen time. Open to see the countdown.',
     )
