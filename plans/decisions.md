@@ -255,3 +255,7 @@ against the plain titled apps on 15 December.
 ## 3 December 2026: bigger job pictures on the day sheet, drawn by us
 
 - Justin asked whether Higgsfield could make a better looking chart. The account had no credits, and of the three ways on he chose "go with your pick": draw them ourselves. Nine jobs get a small scene in the Happy News hand (the tooth with its brush, shoes by the bag and coat, the bottle by the tap), in `components/quests/JobPicture.tsx`. Day sheet only; any other job keeps its small icon. Nothing generated, no migration.
+
+## 5 December 2026: the five a day's jobs row ticks when the jobs are agreed
+
+- Justin asked whether the child's five to do fits the daily quests, syncs across both apps and updates from a chart photo. It fitted (the jobs row is the same job list) but only the child's own open app noticed the jobs were done. The approval now ticks it (lib/kid/jobs-step.ts, run from the one step every approval path shares), so a tap or a fridge photo updates both Homes at once. Bonus jobs never hold the day up. No migration.
