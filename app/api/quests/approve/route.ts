@@ -3,6 +3,7 @@ import { createClient } from '@/lib/supabase/server'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { readCallsGrownUp, senderWord } from '@/lib/kid/calls-grown-up'
 import { pushToChild } from '@/lib/quests/kid-push'
+import { syncJobsStep } from '@/lib/kid/jobs-step'
 import { payOwedStars } from '@/lib/quests/debt'
 import { getChildStarRate } from '@/lib/quests/time-tiers'
 import { recordJobsStreak } from '@/lib/pathway/jobs-streak'
@@ -41,6 +42,9 @@ async function payDayStarIfComplete(
   childId: string | null,
 ) {
   if (!childId) return
+  // The five a day's jobs row, ticked here so both Homes agree the moment the
+  // jobs are agreed, whichever door they came through (lib/kid/jobs-step.ts).
+  await syncJobsStep(createAdminClient(), userId, childId)
   try {
     const paid = await awardDayStarIfComplete(supabase, userId, childId)
     if (!paid) return
