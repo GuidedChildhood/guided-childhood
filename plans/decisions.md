@@ -266,3 +266,7 @@ against the plain titled apps on 15 December.
 
 - Justin: "Alma's is not using the same chart, so quests, jobs and charts need to be the same". The child's My star chart page ran the August custom builder; it now shows the same sheet the parent prints (same reader, same jobs and order, the style the parent chose, this week's agreed stars), to look at or print. Changing jobs stays with the grown up.
 - Not changed: the parent's older builder at /dashboard/printables/star-chart still exists. Flagged to Justin.
+
+## 6 December 2026: the parent tabs measure themselves back to the bottom
+
+- Justin, with a screenshot of the Passport page after coming back from Safari: the tabs floating mid screen again. The 1 December nudge (a one pixel scroll on return) had run and the iPhone kept its stale, shorter screen. Now the keeper also rewrites the viewport tag on return and, in the installed iPhone app, measures the bar against the tallest screen height it has seen and moves it down by the gap (--gc-bar-shift). Simulated only: it cannot be proven without his phone.
