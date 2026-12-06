@@ -27,7 +27,12 @@
      compositor hints that used to sit here (translateZ, will-change) were
      compensating for the same fault and are gone. */
   position: fixed;
-  bottom: 0;
+  /* --gc-bar-shift is 0 except when an iPhone comes back from Safari holding
+     a stale, shorter screen (see components/dashboard/FixedBarKeeper.tsx),
+     when it is the measured gap between this bar and the real bottom. On
+     bottom rather than a transform, so the bar never becomes the containing
+     block for the NOW button inside it. */
+  bottom: calc(-1 * var(--gc-bar-shift, 0px));
   left: 0;
   right: 0;
   /* THE HOME INDICATOR WAS EATING THE TABS.
