@@ -18,7 +18,8 @@
           386,
           342,
           262
-        ]
+        ],
+        "maxWidth": 560
       },
       "ad": {
         "text": "Every parent knows the line. Just one more video.\n\nOn YouTube there is always one more, because the next one is already lined up before this one finishes.\n\nHere you set the length before they press play. When the playlist ends, nothing follows it. So the answer to one more is already on the screen, and it isn't you saying no.",
@@ -27,7 +28,11 @@
       },
       "pill": "Create your first playlist &rarr;",
       "small": "Free on one playlist. No card.",
-      "h": 84
+      "h": 84,
+      "scene": {
+        "image": "content/ads/scenes/tsb-night-sky-square.png",
+        "x": 0.5
+      }
     },
     {
       "name": "after-school",
