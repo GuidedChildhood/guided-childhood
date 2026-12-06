@@ -39,7 +39,7 @@ import {
 // gate that already exists lets the timer start once the list is done. Nothing
 // on this page grants or refuses screens itself.
 
-type Child = { id: string; name: string; age_band?: string | null; date_of_birth?: string | null; chart_style?: string | null }
+type Child = { id: string; name: string; age_band?: string | null; date_of_birth?: string | null; chart_style?: string | null; no_phone?: boolean | null }
 type Tick = { id: string; quest_id: string; child_id: string | null; tick_date: string; status: string }
 type Quest = ListQuest & { stars?: number | null; schedule_days?: number[] | null; steps?: string[] | null }
 
@@ -200,6 +200,8 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
   // child's home and the timer read (lib/quests/bank.ts).
   const [banks, setBanks] = useState<Record<string, { balance: number; minutes: number }>>({})
   const [active, setActive] = useState<string | null>(null)
+  // Child ids whose phone can be buzzed. Null until known, or if the read failed.
+  const [alerts, setAlerts] = useState<string[] | null>(null)
   const [loading, setLoading] = useState(true)
   // A title on the URL (the learning page's Make it a job) waits in the add box.
   const [typed, setTyped] = useState(initialTitle ?? '')
@@ -228,7 +230,8 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
       const res = await fetch('/api/quests', { cache: 'no-store' })
       if (!res.ok) throw new Error('load')
       const d = await res.json()
-      const kids: Child[] = (d.children ?? []).map((c: Child) => ({ id: c.id, name: c.name, age_band: c.age_band ?? null, date_of_birth: c.date_of_birth ?? null, chart_style: c.chart_style ?? null }))
+      const kids: Child[] = (d.children ?? []).map((c: Child) => ({ id: c.id, name: c.name, age_band: c.age_band ?? null, date_of_birth: c.date_of_birth ?? null, chart_style: c.chart_style ?? null, no_phone: c.no_phone ?? null }))
+      setAlerts(Array.isArray(d.alerts) ? d.alerts : null)
       setChildren(kids)
       setQuests(d.quests ?? [])
       setTicks(d.ticks ?? [])
@@ -636,7 +639,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
 
   return (
     <div style={{ maxWidth: 620, margin: '0 auto', padding: '22px 16px 64px' }}>
-      <Link href="/dashboard/quests" style={{ display: 'inline-flex', alignItems: 'center', gap: 6, minHeight: 44, fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', textDecoration: 'none', fontFamily: 'var(--font-mono)', letterSpacing: '0.04em', margin: '-10px 0 2px' }}>
+      <Link href={`/dashboard/quests${active ? `?child=${active}` : ''}`} style={{ display: 'inline-flex', alignItems: 'center', gap: 6, minHeight: 44, fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', textDecoration: 'none', fontFamily: 'var(--font-mono)', letterSpacing: '0.04em', margin: '-10px 0 2px' }}>
         ← Quests
       </Link>
       {/* The Happy News front page (Justin, 1 December 2026: "make it happy
@@ -666,7 +669,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
             return (
               <button
                 key={c.id} role="tab" aria-selected={on}
-                onClick={() => { setActive(c.id); setOpen(null) }}
+                onClick={() => { setActive(c.id); setOpen(null); try { const u = new URL(window.location.href); u.searchParams.set('child', c.id); window.history.replaceState(null, '', u) } catch { /* the tab still switched */ } }}
                 style={{
                   flex: '1 0 auto', minHeight: 44, padding: '8px 16px', borderRadius: 'var(--radius-pill)', cursor: 'pointer',
                   border: on ? 'var(--edge)' : '2px solid transparent', background: on ? 'var(--butter)' : 'transparent',
@@ -685,7 +688,7 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
           and what the before screens jobs are doing to the timer today. It
           opens the timer. Two cards said this in two halves before. */}
       {active && hasJobs && (
-        <Link href="/dashboard/quests/timer" role="status" style={{
+        <Link href={`/dashboard/quests/timer?child=${active}`} role="status" style={{
           ...GROUP, display: 'flex', alignItems: 'center', gap: 14, padding: '14px 16px', marginBottom: 12, textDecoration: 'none', color: 'var(--ink)',
           background: allDone || gated.length === 0 ? 'var(--tint-green)' : 'var(--butter-lt)',
         }}>
@@ -707,6 +710,16 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
           </span>
           <span aria-hidden style={{ fontWeight: 900 }}>›</span>
         </Link>
+      )}
+
+      {/* A yes that cannot buzz, said out loud. The alert to a child's phone
+          only works once that phone has turned alerts on, and until now a
+          parent had no way to know it had not. Never for a child with no
+          phone of their own. */}
+      {active && child && !child.no_phone && alerts && !alerts.includes(active) && (
+        <p data-alerts-off role="note" style={{ ...BODY, fontSize: 'var(--text-sm)', color: 'var(--ink)', background: 'var(--butter-lt)', border: 'var(--edge)', borderRadius: 'var(--radius-tile)', padding: '10px 14px', margin: '0 0 12px' }}>
+          <strong>Alerts are off on {name}&apos;s phone,</strong> so your yes will not buzz there. Open {name}&apos;s app on their phone, scroll to the bottom, tap Turn on alerts and choose Allow. Alerts stay quiet from 7pm to 7am.
+        </p>
       )}
 
       {note && (
