@@ -270,3 +270,6 @@ against the plain titled apps on 15 December.
 ## 6 December 2026: the parent tabs measure themselves back to the bottom
 
 - Justin, with a screenshot of the Passport page after coming back from Safari: the tabs floating mid screen again. The 1 December nudge (a one pixel scroll on return) had run and the iPhone kept its stale, shorter screen. Now the keeper also rewrites the viewport tag on return and, in the installed iPhone app, measures the bar against the tallest screen height it has seen and moves it down by the gap (--gc-bar-shift). Simulated only: it cannot be proven without his phone.
+## 6 December 2026: today's jobs tick on the child's home, time card straight under them
+
+- Justin: "make sure child's app has simple day tasks now on day to do and that it shows time earned and timer is there quickly". The home only named the jobs and sent a child to the jobs page to tick. Now each job due today is a simple tick row inside the five's jobs step, with its minutes. My time moves up to sit right under the day, says what was earned today, and its button reads Ask for screen time when the bank is empty. The jobs page is unchanged.
