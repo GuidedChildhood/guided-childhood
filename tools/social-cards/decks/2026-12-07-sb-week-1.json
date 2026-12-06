@@ -41,7 +41,8 @@
           200,
           394.3,
           220
-        ]
+        ],
+        "maxWidth": 500
       },
       "ad": {
         "text": "After school they want to switch off for a bit. Fair enough.\n\nYou choose how long, and you tell us it is for after school. We build a playlist to match, and you see every video before they press play.\n\nTwenty minutes that you chose, then tea.",
@@ -50,7 +51,11 @@
       },
       "pill": "Create your first playlist &rarr;",
       "small": "Free on one playlist. No card.",
-      "h": 80
+      "h": 80,
+      "scene": {
+        "image": "content/ads/scenes/left-out-hallway.jpg",
+        "x": 0.74
+      }
     },
     {
       "name": "the-feed",
@@ -110,7 +115,8 @@
           300,
           342,
           349
-        ]
+        ],
+        "maxWidth": 440
       },
       "ad": {
         "text": "You need twenty minutes to get dinner on the table.\n\nSet the length to twenty minutes and that is what they get. The playlist ends and nothing follows it, so dinner doesn't start with an argument about turning it off.",
@@ -119,7 +125,11 @@
       },
       "pill": "Create your first playlist &rarr;",
       "small": "Free on one playlist. No card.",
-      "h": 84
+      "h": 84,
+      "scene": {
+        "image": "content/ads/scenes/control-kitchen-table.jpg",
+        "x": 0.76
+      }
     }
   ]
 }

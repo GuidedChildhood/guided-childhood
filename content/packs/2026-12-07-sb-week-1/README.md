@@ -19,6 +19,8 @@ Nothing here has been posted, scheduled, uploaded or spent on.
 
 **What is different from round 1 and the launch set.** Every headline opens on a moment a parent has had (the line at the end of a video, after school, dinner) where the earlier cards opened on the product. Every card carries one real screen at full size. No card repeats a round 1 hook.
 
+**Version two, 6 December: a photograph of the moment behind the screen.** Justin asked for something better. The long runners all lead with a picture, so Tuesday and Friday now carry a photograph of an ordinary home (a hallway after school, a kitchen table at dinner time) with the real screen sitting on it. Both photographs were already in `content/ads/scenes/` (generated rooms, no people, made for Guided Childhood's round 1 and never shown on a Social Billboard post). The other three wait on Justin's yes to the credit cost of three new rooms.
+
 **The sweep is three weeks old for this niche.** The Ad Library cannot be read from a cloud session. A fresh look needs Justin's screenshots from the links in `content/ads/brands/social-billboard-watchlist.md`; anything new past 30 days becomes next week's structures.
 
 ## Captions
