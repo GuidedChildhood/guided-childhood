@@ -263,7 +263,9 @@ export default function ParentDeviceTime({ userId }: { userId?: string }) {
         {/* A child asking for time pops to the top, then a child with a timer
             running, so the thing that needs the parent is always first. */}
         {[...kids]
-          .sort((a, b) => (b.request ? 2 : b.session ? 1 : 0) - (a.request ? 2 : a.session ? 1 : 0))
+          // Then the child whose page you came from (?child=), so opening
+          // the timer from Olga's jobs shows Olga first, not the eldest.
+          .sort((a, b) => ((b.request ? 4 : b.session ? 2 : 0) + (b.id === currentChildId() ? 1 : 0)) - ((a.request ? 4 : a.session ? 2 : 0) + (a.id === currentChildId() ? 1 : 0)))
           .map(k => (
             <ChildRow key={k.id} kid={k} onChange={load} onAlarm={alarm} deal={deal} />
           ))}

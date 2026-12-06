@@ -1011,6 +1011,29 @@ export default function KidQuestScreen({
   //
   // lib/push/enable.ts now owns the order, shared with the parent's card, and
   // a failure comes back as a sentence the child can read instead of silence.
+  // ── ALERTS THAT SAY ON BUT ARE NOT (Justin, 6 December 2026) ─────────────
+  // "Ok to Olga's jobs did not alert on her android phone." No child in the
+  // family had a phone the server could buzz. Two holes:
+  //
+  //   A phone that said yes once keeps its permission, but its row can go
+  //   (the push service retires an address, a clean up removes it). The home
+  //   then read the permission, called it on, and never signed up again. So:
+  //   permission granted and the server knows no phone for this child means
+  //   sign up again now, quietly. No tap is needed once permission is held.
+  //
+  //   A child who has never said yes was only offered alerts after a finished
+  //   day, with a three day snooze. So there is also one quiet row at the foot
+  //   of the home that is always there until alerts are on.
+  const [alertsOff, setAlertsOff] = useState(false)
+  useEffect(() => {
+    if (hasReminders) return
+    if (!('serviceWorker' in navigator) || !('PushManager' in window) || !('Notification' in window)) return
+    if (Notification.permission === 'granted') { void enableReminders(); return }
+    setAlertsOff(true)
+    // enableReminders is recreated every render; this runs once on arrival.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [hasReminders])
+
   async function enableReminders() {
     setRemindError(null)
     const result = await enablePush(
@@ -1032,6 +1055,7 @@ export default function KidQuestScreen({
     if (result.ok) {
       localStorage.setItem('gc_kid_reminders', '1')
       setRemindState('on')
+      setAlertsOff(false)
       return
     }
     // An iPhone that has not been installed yet is not a failure, it is the
@@ -2859,6 +2883,27 @@ export default function KidQuestScreen({
           <p style={{ textAlign: 'center', fontSize: 'var(--text-md)', color: 'var(--ink-soft)', marginTop: '18px' }}>
             🔔 Reminders on. Morning and after school nudges, never at bedtime.
           </p>
+        )}
+
+        {onToday && alertsOff && (
+          <div data-alerts-row style={{ marginTop: 18, background: 'var(--white)', border: 'var(--edge)', borderRadius: 'var(--radius-card)', padding: '14px 16px' }}>
+            <p style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', color: 'var(--ink)', margin: '0 0 10px', lineHeight: 1.3 }}>
+              Want a buzz when {grownUp} says yes to your jobs?
+            </p>
+            <button
+              onClick={() => { playKidSound('tap'); enableReminders() }}
+              style={{
+                width: '100%', minHeight: 48, padding: '12px', cursor: 'pointer',
+                background: 'var(--butter)', color: 'var(--ink)', border: 'var(--edge)', borderRadius: 16,
+                boxShadow: '0 5px 0 var(--ink)', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-md)',
+              }}
+            >
+              Turn on alerts
+            </button>
+            {remindError && (
+              <p role="alert" style={{ fontFamily: 'var(--font-body)', fontSize: 'var(--text-base)', color: 'var(--ink)', margin: '10px 0 0', lineHeight: 1.4 }}>{remindError}</p>
+            )}
+          </div>
         )}
 
         <button

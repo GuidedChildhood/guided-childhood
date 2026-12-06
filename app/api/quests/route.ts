@@ -138,8 +138,20 @@ export async function GET() {
     })).filter(d => d.total > 0)
   } catch { /* the card shows without it */ }
 
+  // Which children have a phone that can be buzzed (Justin, 6 December 2026:
+  // saying yes to Olga's jobs "did not alert on her android phone". It could
+  // not: her phone had never turned alerts on, and nothing told the parent).
+  // Ids only. Null when the read fails, so a failure is never read as "off".
+  let alerts: string[] | null = null
+  try {
+    const { data: subRows, error: subErr } = await supabase.from('push_subscriptions')
+      .select('child_id').eq('user_id', user.id).not('child_id', 'is', null)
+    if (!subErr) alerts = [...new Set((subRows ?? []).map(r => r.child_id as string))]
+  } catch { /* the page shows without the line */ }
+
   return NextResponse.json({
     children,
+    alerts,
     quests: questsRes.data ?? [],
     recentApproved: approvedRes.data ?? [],
     // Deduped by title per child, because a job added and removed three times

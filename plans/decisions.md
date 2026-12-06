@@ -266,3 +266,8 @@ against the plain titled apps on 15 December.
 
 - Justin: "Alma's is not using the same chart, so quests, jobs and charts need to be the same". The child's My star chart page ran the August custom builder; it now shows the same sheet the parent prints (same reader, same jobs and order, the style the parent chose, this week's agreed stars), to look at or print. Changing jobs stays with the grown up.
 - Not changed: the parent's older builder at /dashboard/printables/star-chart still exists. Flagged to Justin.
+
+## 6 December 2026: the parent pages keep the child you chose, and a child's alerts can always be turned on
+
+- Justin: "Olga's tab on parents shows some Teo's stuff". The data is separate (checked: every job and tick sits on the right child). The links between the parent pages dropped the child, so Quests, the timer, stats and the print fell back to the first child or to everyone. They carry ?child= now, Quests opens on the child in the address, and tapping a child's tab updates the address.
+- Justin: saying yes to Olga's jobs "did not alert on her android phone". No child in the family had a phone signed up for alerts. The child app only offered them after a finished day, and a phone that had said yes but lost its sign up still read as on. Now a phone with permission signs up again by itself, a Turn on alerts row is always at the foot of the child's home until alerts are on, and the parent's jobs page says when a child's alerts are off.
