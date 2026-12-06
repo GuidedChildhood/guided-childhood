@@ -18,8 +18,7 @@
           386,
           342,
           262
-        ],
-        "maxWidth": 560
+        ]
       },
       "ad": {
         "text": "Every parent knows the line. Just one more video.\n\nOn YouTube there is always one more, because the next one is already lined up before this one finishes.\n\nHere you set the length before they press play. When the playlist ends, nothing follows it. So the answer to one more is already on the screen, and it isn't you saying no.",
@@ -28,11 +27,7 @@
       },
       "pill": "Create your first playlist &rarr;",
       "small": "Free on one playlist. No card.",
-      "h": 84,
-      "scene": {
-        "image": "content/ads/scenes/tsb-night-sky-square.png",
-        "x": 0.5
-      }
+      "h": 84
     },
     {
       "name": "after-school",
@@ -47,7 +42,7 @@
           394.3,
           220
         ],
-        "maxWidth": 500
+        "maxWidth": 470
       },
       "ad": {
         "text": "After school they want to switch off for a bit. Fair enough.\n\nYou choose how long, and you tell us it is for after school. We build a playlist to match, and you see every video before they press play.\n\nTwenty minutes that you chose, then tea.",
@@ -58,8 +53,8 @@
       "small": "Free on one playlist. No card.",
       "h": 80,
       "scene": {
-        "image": "content/ads/scenes/left-out-hallway.jpg",
-        "x": 0.74
+        "image": "content/ads/scenes/tsb-hallway-light.jpg",
+        "x": 0.72
       }
     },
     {
@@ -121,7 +116,7 @@
           342,
           349
         ],
-        "maxWidth": 440
+        "maxWidth": 430
       },
       "ad": {
         "text": "You need twenty minutes to get dinner on the table.\n\nSet the length to twenty minutes and that is what they get. The playlist ends and nothing follows it, so dinner doesn't start with an argument about turning it off.",
@@ -132,9 +127,10 @@
       "small": "Free on one playlist. No card.",
       "h": 84,
       "scene": {
-        "image": "content/ads/scenes/control-kitchen-table.jpg",
-        "x": 0.76
+        "image": "content/ads/scenes/tsb-kitchen-table-light.jpg",
+        "x": 0.74
       }
     }
-  ]
+  ],
+  "light": true
 }

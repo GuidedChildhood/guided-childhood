@@ -21,6 +21,20 @@ Nothing here has been posted, scheduled, uploaded or spent on.
 
 **Version two, 6 December: a photograph of the moment behind the screen.** Justin asked for something better. The long runners all lead with a picture, so Tuesday and Friday now carry a photograph of an ordinary home (a hallway after school, a kitchen table at dinner time) with the real screen sitting on it. Both photographs were already in `content/ads/scenes/` (generated rooms, no people, made for Guided Childhood's round 1 and never shown on a Social Billboard post). Monday's sits on the Social Billboard's own night sky, since one more video is a bedtime line. Justin said yes to three new rooms for the rest, but the Higgsfield account was out of credits on 6 December, so nothing was made or spent: Wednesday and Thursday stay plain until it is topped up (about 0.75 credits an image at today's quote).
 
+**Version three, 6 December: lighter, and what the research says.** Justin: "Lighter more real images. Research what is proven to work." The cards are now white with black words and the same yellow (the brand's three colours; `"light": true` on the deck), and the two photographs are brightened copies. They are still generated rooms. Real photographs can only come from Justin's phone; the five to take are listed at the foot of this page.
+
+What the research supports, weakest claims left out:
+
+| Finding | Source | How strong | What we do with it |
+| :-- | :-- | :-- | :-- |
+| Lighter images drew 24 percent more likes than dark ones | Curalate, 8 million Instagram photos, 2013 | Old, a vendor, likes not sign ups, a link not a cause | White cards, daylight photographs |
+| Photographs with a face were 38 percent more likely to be liked | Georgia Tech and Yahoo Labs, 1.1 million photos, 2014 | Peer reviewed, old | Justin's face on the founder post. Never a child's |
+| Carousels earn the most engagement, single images the least (0.50, 0.48 Reels, 0.33 percent) | Socialinsider, Q2 2026; Buffer agrees (about twice a single image) | Strong and current | Week 2 should be carousels, not five single cards |
+| Reels reach furthest | Buffer 2026, Metricool 2026 | Strong and current | The video round still matters most |
+| Unpolished, shot on a phone beats studio polish | Agency and vendor reports only | Weak: no controlled test exists | Consistent with our own swipe file (nothing past 180 days is polished). Phone photographs, not generated ones |
+
+Nothing here is proven for us until our own posts are counted.
+
 **The sweep is three weeks old for this niche.** The Ad Library cannot be read from a cloud session. A fresh look needs Justin's screenshots from the links in `content/ads/brands/social-billboard-watchlist.md`; anything new past 30 days becomes next week's structures.
 
 ## Captions
@@ -130,3 +144,13 @@ Alt text: Black card from The Social Billboard. Headline: Twenty minutes to cook
 2. Post one a day, Monday to Friday. Monday's is the control: it is the child's own words, the structure with the longest run behind it.
 3. After seven days, send each post's reach, sends and profile visits (a screenshot of the insights is enough). The Social Billboard's Instagram is not connected to Metricool, so the numbers cannot be read from here.
 4. If there is time, screenshots of the watchlist adverts with their start dates, for week 2.
+
+## Five photographs to take on your phone (daylight, landscape, no child's face)
+
+1. The sofa with the tablet face down on it, a blanket beside it.
+2. The hallway after the school run: bags and shoes where they landed.
+3. Your hand holding your phone with the real playlist page open.
+4. You at your desk or kitchen table, looking at the camera (for Thursday).
+5. The kitchen worktop mid dinner: a pan, a chopping board.
+
+Leave the right hand side of each picture plain (a wall, a worktop) so the screen has somewhere to sit.
