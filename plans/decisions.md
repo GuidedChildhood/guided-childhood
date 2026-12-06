@@ -263,3 +263,7 @@ against the plain titled apps on 15 December.
 
 - Justin: "Alma's is not using the same chart, so quests, jobs and charts need to be the same". The child's My star chart page ran the August custom builder; it now shows the same sheet the parent prints (same reader, same jobs and order, the style the parent chose, this week's agreed stars), to look at or print. Changing jobs stays with the grown up.
 - Not changed: the parent's older builder at /dashboard/printables/star-chart still exists. Flagged to Justin.
+
+## 6 December 2026: today's jobs tick on the child's home, time card straight under them
+
+- Justin: "make sure child's app has simple day tasks now on day to do and that it shows time earned and timer is there quickly". The home only named the jobs and sent a child to the jobs page to tick. Now each job due today is a simple tick row inside the five's jobs step, with its minutes. My time moves up to sit right under the day, says what was earned today, and its button reads Ask for screen time when the bank is empty. The jobs page is unchanged.

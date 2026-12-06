@@ -23,13 +23,16 @@ import { CRAYON } from '@/components/printables/drawn/crayon'
 // in place underneath, exactly as the balance card's did.
 
 export default function KidRewardCard({
-  minutesReady, stars, pendingMinutes, grownUp, healthy, balanceMsg, rule, dayLine, unlocked, live,
+  minutesReady, stars, pendingMinutes, earnedTodayMinutes = 0, grownUp, healthy, balanceMsg, rule, dayLine, unlocked, live,
   open, onUse, onToggle, children,
 }: {
   minutesReady: number
   stars: number
   /** Minutes still waiting on a yes. */
   pendingMinutes: number
+  /** Minutes a grown up has already said yes to today, so a child sees what
+   *  today's jobs added (Justin, 6 December 2026: "shows time earned"). */
+  earnedTodayMinutes?: number
   grownUp: string
   healthy: boolean
   balanceMsg: string
@@ -77,6 +80,12 @@ export default function KidRewardCard({
           </span>
         </div>
 
+        {earnedTodayMinutes > 0 && (
+          <p data-reward-today style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: HAPPY.green, margin: '10px 0 0', lineHeight: 1.35 }}>
+            {earnedTodayMinutes} min earned today
+          </p>
+        )}
+
         {/* The parent link, on the money: what is still with the grown up. */}
         {pendingMinutes > 0 && (
           <p data-reward-pending style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--terracotta-dark)', margin: '10px 0 0', lineHeight: 1.35 }}>
@@ -104,7 +113,7 @@ export default function KidRewardCard({
               boxShadow: `0 5px 0 ${HAPPY.ink}`,
             }}
           >
-            {live ? 'Back to my timer' : 'Use my time'}
+            {live ? 'Back to my timer' : minutesReady > 0 ? 'Use my time' : 'Ask for screen time'}
           </button>
           <button
             onClick={onToggle}

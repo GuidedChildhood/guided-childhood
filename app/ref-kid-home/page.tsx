@@ -19,7 +19,11 @@ export const dynamic = 'force-dynamic'
 const TOKEN = '000000000000000000'
 const steps = pickDay('fixture-child', '2026-08-03')
 
-export default function RefKidHome() {
+// ?done=N sets how many of the five are ticked (default 2). ?done=0 leaves
+// the jobs step live, which is the state that shows today's jobs as rows.
+export default async function RefKidHome({ searchParams }: { searchParams: Promise<{ done?: string }> }) {
+  const sp = await searchParams
+  const doneN = Math.max(0, Math.min(steps.length, Number(sp.done ?? 2) || 0))
   return (
     <KidQuestScreen
       token={TOKEN}
@@ -32,7 +36,7 @@ export default function RefKidHome() {
         { id: 'b', title: 'Feed the dog before school', emoji: '🐕', stars: 3, schedule: 'daily', blocks_screens: true },
         { id: 'c', title: 'One hour of outside play', emoji: '⚽', stars: 5, schedule: 'daily' },
       ]}
-      todayTicks={[{ quest_id: 'a', status: 'pending' }]}
+      todayTicks={[{ quest_id: 'a', status: 'approved' }, { quest_id: 'b', status: 'pending' }]}
       weekStars={24}
       goal={null}
       streakDays={3}
@@ -47,7 +51,7 @@ export default function RefKidHome() {
       ]}
       schoolWeekCount={4}
       weekChart={[]}
-      fiveADayInitial={{ day: '2026-08-03', steps, done: steps.slice(0, 2), complete: false, streak: 4 }}
+      fiveADayInitial={{ day: '2026-08-03', steps, done: steps.slice(0, doneN), complete: false, streak: 4 }}
       // The parent link (13 October 2026): one tick waiting above, and two
       // yeses from last night for Since you last looked.
       requests={[{ id: 'r1', title: 'Wash the car', emoji: '🚗', status: 'pending' }]}
