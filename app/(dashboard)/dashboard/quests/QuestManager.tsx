@@ -401,7 +401,13 @@ export default function QuestManager() {
       setSpends(data.spends ?? [])
       setSessions(data.sessions ?? [])
       setUsage(data.usage ?? {})
-      if (!activeChild && data.children?.length) setActiveChild(data.children[0].id)
+      // The child named in the address wins (Justin, 6 December 2026: "Olga's
+      // tab on parents shows some Teo's stuff"). Coming back from a child's
+      // own page used to land on the first child whoever you had been on.
+      if (!activeChild && data.children?.length) {
+        const asked = currentChildId()
+        setActiveChild((data.children as { id: string }[]).some(c => c.id === asked) ? asked : data.children[0].id)
+      }
     } catch { /* retry on next action */ } finally { setLoading(false) }
   }, [activeChild])
 
@@ -773,7 +779,12 @@ export default function QuestManager() {
         {children.map(c => (
           <button
             key={c.id}
-            onClick={() => setActiveChild(c.id)}
+            onClick={() => {
+              setActiveChild(c.id)
+              // Keep the address in step, so a refresh, a back and every
+              // link that reads ?child= stay on the child just chosen.
+              try { const u = new URL(window.location.href); u.searchParams.set('child', c.id); window.history.replaceState(null, '', u) } catch { /* the tab still switched */ }
+            }}
             style={{
               padding: '9px 18px', borderRadius: 'var(--radius-pill)', cursor: 'pointer',
               border: 'var(--edge)',
@@ -917,7 +928,7 @@ export default function QuestManager() {
                   window.location.href = `/dashboard/quests/manage?child=${activeChild ?? ''}`
                 }}
                 onTodo={() => { window.location.href = `/dashboard/quests/manage?child=${activeChild ?? ''}` }}
-                onScreenTime={() => { window.location.href = '/dashboard/stats' }}
+                onScreenTime={() => { window.location.href = `/dashboard/stats?child=${activeChild ?? ''}` }}
                 onShare={() => setTab('share')}
               />
             )
@@ -982,7 +993,7 @@ export default function QuestManager() {
                 ] },
                 { title: 'Stars and rewards', rows: [
                   { icon: 'wins', label: 'Rewards and stars', sub: goals.find(g => g.child_id === activeChild && !g.achieved_at)?.title ? `Saving for ${goals.find(g => g.child_id === activeChild && !g.achieved_at)!.title}` : 'Set something to save for', onClick: () => setTab('rewards') },
-                  { icon: 'balance', label: 'Balance and stats', sub: 'Screen time this week, and the off screen wins', href: '/dashboard/stats' },
+                  { icon: 'balance', label: 'Balance and stats', sub: 'Screen time this week, and the off screen wins', href: `/dashboard/stats?child=${activeChild ?? ''}` },
                   { icon: 'games', label: 'Learning games', sub: 'Play together and earn stars', onClick: () => setTab('games') },
                 ] },
                 { title: `${child.name}'s side`, rows: [
@@ -1127,7 +1138,7 @@ export default function QuestManager() {
                     right. */}
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(172px, 1fr))', gap: '8px', marginBottom: '10px' }}>
                   {([
-                    ['print', 'Star chart', '/dashboard/quests/after-school/print'],
+                    ['print', 'Star chart', `/dashboard/quests/after-school/print?child=${activeChild ?? ''}`],
                     ['deal', 'Device contract', '/dashboard/quests/contract'],
                     ['games', 'Game pack', '/dashboard/quests/crafts'],
                     ['make', 'Printables', '/dashboard/printables'],
@@ -1548,7 +1559,7 @@ export default function QuestManager() {
                 </a>
               )}
               <Link
-                href="/dashboard/quests/after-school/print"
+                href={`/dashboard/quests/after-school/print?child=${activeChild ?? ''}`}
                 style={{
                   display: 'inline-flex', alignItems: 'center',
                   background: '#fff', color: 'var(--ink)', borderRadius: 'var(--radius-tile)',
