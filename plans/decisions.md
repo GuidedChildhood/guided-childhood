@@ -189,3 +189,8 @@ Titles only. Open the archive at the line number in its own index for the full e
 ## 6 December 2026: today's jobs tick on the child's home, time card straight under them
 
 - Justin: "make sure child's app has simple day tasks now on day to do and that it shows time earned and timer is there quickly". The home only named the jobs and sent a child to the jobs page to tick. Now each job due today is a simple tick row inside the five's jobs step, with its minutes. My time moves up to sit right under the day, says what was earned today, and its button reads Ask for screen time when the bank is empty. The jobs page is unchanged.
+
+## 6 December 2026: Social Billboard Instagram week 1, built on the longest running adverts
+
+- Justin asked for better Social Billboard Instagram posts: study the best performing Meta adverts in the niche and copy the structure. Five cards in the round 1 stacked treatment, each opening on a parent's moment and carrying one real screen, each structure taken from an advert in the swipe file that has run 364 days or more (or 244 for the time of day one). Pack: content/packs/2026-12-07-sb-week-1. Nothing posted.
+- The reason worth knowing: the launch set opened on the product, and every long runner opens on the moment. The sweep for this niche is from 12 November; a fresh one needs Justin's screenshots.
