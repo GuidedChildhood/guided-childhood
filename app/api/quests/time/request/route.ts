@@ -129,7 +129,7 @@ export async function PATCH(req: NextRequest) {
         createAdminClient(), user.id, String(reqRow.child_id),
         status === 'approved' ? `${senderWord(await readCallsGrownUp(createAdminClient(), String(reqRow.child_id)))} said yes! ⭐` : 'Not right now 💛',
         status === 'approved'
-          ? `${charged.stars > 0 ? `${charged.stars} star${charged.stars === 1 ? '' : 's'} taken from your bank${charged.shortMinutes > 0 ? ', and your grown up covered the rest' : ''}. ` : charged.shortMinutes > 0 ? 'Your grown up covered it. ' : ''}${jobsLeft > 0
+          ? `${charged.stars > 0 ? `${charged.stars} star${charged.stars === 1 ? '' : 's'} taken from your bank${charged.shortMinutes > 0 ? ', and the rest is owed, so your next jobs pay it back' : ''}. ` : charged.shortMinutes > 0 ? 'It is owed, so your next jobs pay it back. ' : ''}${jobsLeft > 0
             ? `First finish your ${jobsLeft} job${jobsLeft === 1 ? '' : 's'} for today, then tap Start for your ${mins} minutes on the ${dev}.`
             : `Tap Start on your page when you are at the ${dev} for your ${mins} minutes.`}`
           : 'Your stars are safe. Ask again another time.',

@@ -40,10 +40,12 @@ export type AfterSchoolSheet = {
 // the printable area inside the margin.
 const paper = { page: 'A4', margin: 8 } as const
 
-export default function AfterSchoolSheets({ sheets, week, back, autoPrint = false, stars = true, safariPath = null }: {
+export default function AfterSchoolSheets({ sheets, week, back, backLabel = 'After school list', autoPrint = false, stars = true, safariPath = null }: {
   sheets: AfterSchoolSheet[]; week: string;
   /** Where the back link goes. Null on the Safari print page, which has no login to go back to. */
   back: string | null; autoPrint?: boolean; stars?: boolean
+  /** What the back link is called. The child's app goes back to its Printables. */
+  backLabel?: string
   /** The login free print page for these sheets, for an installed iPhone app that cannot print itself. */
   safariPath?: string | null
 }) {
@@ -90,7 +92,7 @@ export default function AfterSchoolSheets({ sheets, week, back, autoPrint = fals
         <div>
           {back ? (
             <Link href={back} style={{ display: 'inline-flex', alignItems: 'center', minHeight: 44, fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', textDecoration: 'none', fontFamily: 'var(--font-mono)', letterSpacing: '0.04em' }}>
-              ← After school list
+              ← {backLabel}
             </Link>
           ) : <BackToAppNote />}
           <h1 style={{ fontSize: 'var(--text-2xl)', fontWeight: 900, letterSpacing: '-0.02em', margin: 0 }}>For the fridge</h1>
@@ -103,7 +105,9 @@ export default function AfterSchoolSheets({ sheets, week, back, autoPrint = fals
 
       {withJobs.length === 0 && (
         <p className="no-print" style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)' }}>
-          Nothing on the list yet. {back ? <Link href={back} style={{ color: 'var(--terracotta-dark)', fontWeight: 700 }}>Add a few jobs</Link> : 'Add a few jobs in the app'} and the sheet fills itself.
+          {backLabel !== 'After school list'
+            ? 'No jobs on your chart yet. Ask your grown up to add a few and it fills itself.'
+            : <>Nothing on the list yet. {back ? <Link href={back} style={{ color: 'var(--terracotta-dark)', fontWeight: 700 }}>Add a few jobs</Link> : 'Add a few jobs in the app'} and the sheet fills itself.</>}
         </p>
       )}
 

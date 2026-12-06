@@ -4,6 +4,8 @@ import { deviceLabel, type DeviceKey } from '@/lib/quests/device-time'
 import { refundToHolidayBank } from '@/lib/quests/holiday-spend'
 import { planTieredRefund, getTimeSettings } from '@/lib/quests/time-tiers'
 import { sendPush } from '@/lib/push/send'
+import { debtAfterStop } from '@/lib/quests/debt'
+import { STAR_MINUTES } from '@/lib/quests/templates'
 
 // The child stops their device time early, or their app calls this when the
 // countdown hits zero. Either way the session closes and the recorded spend
@@ -71,16 +73,44 @@ export async function POST(req: NextRequest) {
   // same way the start did. Fails open to the deployment default.
   const childRate = await getTimeSettings(supabase, link.user_id, [{ id: link.child_id }])
     .then(m => m.get(link.child_id)?.starMinutes).catch(() => undefined)
-  const refund = planTieredRefund(planned, usedMinutes, holidayDrawn, coreDrawn, childRate)
+  // The part of the block nothing paid for (migration 429): a gift, minutes
+  // added to a running timer, or the shortfall on a yes. Read apart and best
+  // effort like the pockets above. The refund below is worked out on the PAID
+  // part only, with paid minutes counted as used first. Treating owed minutes
+  // as star minutes is how an early stop on a short block used to charge MORE
+  // stars than the start had taken.
+  let debtMinutes = 0
+  {
+    const { data, error } = await supabase
+      .from('device_sessions').select('debt_minutes').eq('id', session.id).maybeSingle()
+    if (!error) debtMinutes = Math.min(planned, Math.max(0, Number((data as { debt_minutes?: number } | null)?.debt_minutes) || 0))
+  }
+  const owedNow = debtAfterStop(planned, debtMinutes, usedMinutes, childRate ?? STAR_MINUTES)
+  const refund = planTieredRefund(owedNow.paidPlanned, owedNow.paidUsed, holidayDrawn, coreDrawn, childRate)
   const usedStars = refund.starCost
+  if (debtMinutes > 0 && owedNow.debtUsedMinutes < debtMinutes) {
+    // Handed back before the owed minutes were used up: owe only what ran.
+    try {
+      const { data: debt } = await supabase
+        .from('gift_debts').select('id, stars_paid').eq('session_id', session.id).eq('settled', false)
+        .order('created_at', { ascending: true }).limit(1).maybeSingle()
+      if (debt?.id) {
+        await supabase.from('gift_debts').update({
+          minutes: owedNow.debtUsedMinutes, stars_owed: owedNow.starsOwed,
+          settled: owedNow.starsOwed <= (Number((debt as { stars_paid?: number }).stars_paid) || 0),
+        }).eq('id', debt.id)
+      }
+      await supabase.from('device_sessions').update({ debt_minutes: owedNow.debtUsedMinutes }).eq('id', session.id)
+    } catch { /* the debt stays as booked; never blocks a stop */ }
+  }
   if (refund.holidayRefund > 0) {
     await refundToHolidayBank(supabase, link.user_id, link.child_id, refund.holidayRefund)
   }
 
   // Trim the spend to what was used, refunding the rest to the bank.
-  if (session.spend_id && !refund.unchanged) {
+  if (session.spend_id && !refund.unchanged && usedStars > 0) {
     await supabase.from('star_spends')
-      .update({ minutes: usedMinutes, stars: usedStars })
+      .update({ minutes: owedNow.paidUsed, stars: usedStars })
       .eq('id', session.spend_id)
   }
   // And correct the session to what the holiday bank and the core baseline

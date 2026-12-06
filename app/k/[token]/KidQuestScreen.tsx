@@ -1779,7 +1779,7 @@ export default function KidQuestScreen({
                 coreMinutesLeft={coreMinutesLeft} protectedLine={protectedLine}
                 starMinutes={bank?.starMinutes ?? STAR_MINUTES}
                 usedWeekMinutes={usedWeekMinutes}
-                onSessionChange={setLiveSession}
+                onSessionChange={setLiveSession} liveSession={liveSession}
                 familyDevices={familyDevices}
                 outstandingJobs={[...new Set(quests.filter(q => !isTicked(q.id)).map(q => q.title))]}
                 outstandingMinutes={quests.filter(q => !isTicked(q.id)).reduce((n, q) => n + q.stars * STAR_MINUTES, 0)}

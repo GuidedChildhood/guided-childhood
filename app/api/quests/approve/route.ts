@@ -4,6 +4,7 @@ import { createAdminClient } from '@/lib/supabase/admin'
 import { readCallsGrownUp, senderWord } from '@/lib/kid/calls-grown-up'
 import { pushToChild } from '@/lib/quests/kid-push'
 import { syncJobsStep } from '@/lib/kid/jobs-step'
+import { payOwedStars } from '@/lib/quests/debt'
 import { getChildStarRate } from '@/lib/quests/time-tiers'
 import { recordJobsStreak } from '@/lib/pathway/jobs-streak'
 import { awardDayStarIfComplete, DAY_STAR_STARS } from '@/lib/quests/day-star'
@@ -64,23 +65,12 @@ async function payDayStarIfComplete(
 // The child hears the yes on their own phone: the task is confirmed and
 // the stars are now minutes to spend. Best effort, silent if their phone
 // is not set up (the quest page shows the same on next open).
-// A gift of screen time is paid back by doing a job: every approved tick
-// settles the oldest open gift debt for that child, marking it settled. One
-// job says thanks for one gift, however big either was, because the pay
-// back is a gesture, never a ledger. Fails soft before migration 080.
+// Owed stars (lib/quests/debt.ts, migration 429): an approved job pays its
+// own stars towards what the child owes for screen time nothing paid for,
+// oldest debt first. A family job pays nothing, because it earns nothing.
 type OwnerClient = Pick<import('@supabase/supabase-js').SupabaseClient, 'from'>
-async function settleOldestGiftDebt(supabase: OwnerClient, userId: string, childId: string) {
-  try {
-    const { data: debt, error } = await supabase
-      .from('gift_debts')
-      .select('id')
-      .eq('user_id', userId).eq('child_id', childId).eq('settled', false)
-      .order('created_at', { ascending: true })
-      .limit(1)
-      .maybeSingle()
-    if (error || !debt?.id) return
-    await supabase.from('gift_debts').update({ settled: true }).eq('id', debt.id)
-  } catch { /* the debt stays open for the next approved job */ }
+async function settleOldestGiftDebt(supabase: OwnerClient, userId: string, childId: string, stars = 1) {
+  return payOwedStars(supabase, userId, childId, stars)
 }
 
 // Is this quest a family job (no stars, contribution is belonging)? Read
@@ -94,7 +84,7 @@ async function isFamilyJobQuest(supabase: Awaited<ReturnType<typeof createClient
   } catch { return false }
 }
 
-async function tellChildConfirmed(userId: string, childId: string, title: string, stars: number, familyJob = false) {
+async function tellChildConfirmed(userId: string, childId: string, title: string, stars: number, familyJob = false, owed: { paid: number; stillOwed: number } = { paid: 0, stillOwed: 0 }) {
   // Priced at THIS child's rate (migration 225), so the yes message promises
   // the minutes the timer will actually give.
   const minutes = stars * await getChildStarRate(createAdminClient(), userId, childId)
@@ -107,7 +97,11 @@ async function tellChildConfirmed(userId: string, childId: string, title: string
     // would price the exact thing the flag exists to keep unpriced.
     familyJob
       ? `"${title}" is confirmed. Thank you for doing your bit for the family. Nice one!`
-      : `"${title}" is confirmed. You earned ${stars} star${stars === 1 ? '' : 's'}, that is ${minutes} minutes of device time to use. Nice one!`
+      : owed.paid > 0
+        // Said plainly, so the child sees the job counted even when its
+        // stars went to screen time already had.
+        ? `"${title}" is confirmed. ${owed.paid >= stars ? `Your ${stars === 1 ? 'star' : `${stars} stars`} paid back` : `${owed.paid} of your ${stars} stars paid back`} screen time you already had. ${owed.stillOwed > 0 ? `${owed.stillOwed} still to pay back, then your stars are yours again.` : 'All paid back now. Your next stars are yours to spend!'}`
+        : `"${title}" is confirmed. You earned ${stars} star${stars === 1 ? '' : 's'}, that is ${minutes} minutes of device time to use. Nice one!`
   )
 }
 
@@ -214,8 +208,9 @@ export async function POST(req: NextRequest) {
       }
     }
     if (targetChild) {
-      await settleOldestGiftDebt(supabase, user.id, targetChild)
-      await tellChildConfirmed(user.id, targetChild, quest.title, quest.stars ?? 1, await isFamilyJobQuest(supabase, quest.id))
+      const famJob = await isFamilyJobQuest(supabase, quest.id)
+      const owed = await settleOldestGiftDebt(supabase, user.id, targetChild, famJob ? 0 : Number(quest.stars ?? 1))
+      await tellChildConfirmed(user.id, targetChild, quest.title, quest.stars ?? 1, famJob, owed)
       await payDayStarIfComplete(supabase, user.id, targetChild)
       await celebrateStreakIfComplete(supabase, user.id, quest.child_id)
     }
@@ -285,11 +280,12 @@ export async function POST(req: NextRequest) {
   if (decision === 'approve') {
     const { data: tick } = await supabase
       .from('quest_ticks').select('quest_id, child_id').eq('id', tick_id).eq('user_id', user.id).maybeSingle()
-    if (tick?.child_id) await settleOldestGiftDebt(supabase, user.id, tick.child_id)
     if (tick?.child_id && tick.quest_id) {
       const { data: quest } = await supabase
         .from('family_quests').select('title, stars').eq('id', tick.quest_id).maybeSingle()
-      if (quest) await tellChildConfirmed(user.id, tick.child_id, quest.title, quest.stars ?? 1, await isFamilyJobQuest(supabase, tick.quest_id as string))
+      const famJob = await isFamilyJobQuest(supabase, tick.quest_id as string)
+      const owed = await settleOldestGiftDebt(supabase, user.id, tick.child_id, famJob ? 0 : Number(quest?.stars ?? 1))
+      if (quest) await tellChildConfirmed(user.id, tick.child_id, quest.title, quest.stars ?? 1, famJob, owed)
     }
     if (tick?.child_id) await payDayStarIfComplete(supabase, user.id, tick.child_id)
     if (tick?.child_id) await celebrateStreakIfComplete(supabase, user.id, tick.child_id)
@@ -339,7 +335,7 @@ async function approveDatedTicks(
     namedChild = owned?.id ?? null
   }
 
-  const perChild = new Map<string, { count: number; stars: number }>()
+  const perChild = new Map<string, { count: number; stars: number; paidBack: number; stillOwed: number }>()
   let approved = 0
   for (const w of wanted) {
     const quest = byId.get(w.qid)
@@ -363,11 +359,13 @@ async function approveDatedTicks(
     }
     if (!landed) continue
     approved += 1
-    await settleOldestGiftDebt(supabase, userId, target)
     const familyJob = await isFamilyJobQuest(supabase, quest.id as string)
-    const tally = perChild.get(target) ?? { count: 0, stars: 0 }
+    const owed = await settleOldestGiftDebt(supabase, userId, target, familyJob ? 0 : Number(quest.stars ?? 1))
+    const tally = perChild.get(target) ?? { count: 0, stars: 0, paidBack: 0, stillOwed: 0 }
     tally.count += 1
     tally.stars += familyJob ? 0 : Number(quest.stars ?? 1)
+    tally.paidBack += owed.paid
+    tally.stillOwed = owed.stillOwed
     perChild.set(target, tally)
   }
 
@@ -377,13 +375,18 @@ async function approveDatedTicks(
   for (const [childId, tally] of perChild) {
     try {
       const who = senderWord(await readCallsGrownUp(createAdminClient(), childId))
-      const minutes = tally.stars * await getChildStarRate(createAdminClient(), userId, childId)
+      const rate = await getChildStarRate(createAdminClient(), userId, childId)
+      // What the child can spend from these jobs, after anything paid back.
+      const keep = Math.max(0, tally.stars - tally.paidBack)
+      const minutes = keep * rate
       earned += minutes
       await pushToChild(
         createAdminClient(), userId, childId,
         source === 'app' ? `${who} ticked your chart ✅` : `${who} put your chart in the app ✅`,
         tally.stars > 0
-          ? `${tally.count} job${tally.count === 1 ? '' : 's'} ${source === 'app' ? 'on your chart' : 'from the fridge chart'} confirmed. ${tally.stars} star${tally.stars === 1 ? '' : 's'}, that is ${minutes} minutes of device time. Nice one!`
+          ? `${tally.count} job${tally.count === 1 ? '' : 's'} ${source === 'app' ? 'on your chart' : 'from the fridge chart'} confirmed. ${tally.paidBack > 0
+              ? `${tally.paidBack} star${tally.paidBack === 1 ? '' : 's'} paid back screen time you already had${keep > 0 ? `, and ${keep} to spend: ${minutes} minutes` : ''}. ${tally.stillOwed > 0 ? `${tally.stillOwed} still to pay back.` : 'All paid back now!'}`
+              : `${tally.stars} star${tally.stars === 1 ? '' : 's'}, that is ${minutes} minutes of device time. Nice one!`}`
           : `${tally.count} job${tally.count === 1 ? '' : 's'} ${source === 'app' ? 'on your chart' : 'from the fridge chart'} confirmed. Thank you for doing your bit.`,
       )
     } catch { /* the ticks are saved; the push is the happy extra */ }
