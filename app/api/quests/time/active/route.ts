@@ -1,3 +1,4 @@
+import { starsStillOwed, type DebtRow } from '@/lib/quests/debt'
 import { NextResponse } from 'next/server'
 import { createClient } from '@/lib/supabase/server'
 import { readTrust } from '@/lib/quests/device-time'
@@ -71,12 +72,12 @@ export async function GET() {
   const giftOwedBy = new Map<string, number>()
   {
     const { data: debts, error } = await supabase
-      .from('gift_debts').select('child_id, stars_owed')
+      .from('gift_debts').select('*')
       .eq('user_id', user.id).eq('settled', false)
     if (!error) {
       for (const d of debts ?? []) {
         const cid = String(d.child_id)
-        giftOwedBy.set(cid, (giftOwedBy.get(cid) ?? 0) + (Number(d.stars_owed) || 0))
+        giftOwedBy.set(cid, (giftOwedBy.get(cid) ?? 0) + starsStillOwed([d as DebtRow]))
       }
     }
   }
