@@ -255,3 +255,8 @@ against the plain titled apps on 15 December.
 ## 3 December 2026: bigger job pictures on the day sheet, drawn by us
 
 - Justin asked whether Higgsfield could make a better looking chart. The account had no credits, and of the three ways on he chose "go with your pick": draw them ourselves. Nine jobs get a small scene in the Happy News hand (the tooth with its brush, shoes by the bag and coat, the bottle by the tap), in `components/quests/JobPicture.tsx`. Day sheet only; any other job keeps its small icon. Nothing generated, no migration.
+
+## 5 December 2026: the child's star chart is the family's star chart
+
+- Justin: "Alma's is not using the same chart, so quests, jobs and charts need to be the same". The child's My star chart page ran the August custom builder; it now shows the same sheet the parent prints (same reader, same jobs and order, the style the parent chose, this week's agreed stars), to look at or print. Changing jobs stays with the grown up.
+- Not changed: the parent's older builder at /dashboard/printables/star-chart still exists. Flagged to Justin.
