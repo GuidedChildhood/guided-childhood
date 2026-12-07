@@ -232,7 +232,7 @@ branch adding).
 
 Updated 7 December.
 
-1. Watch the five. Say which go out, or change a line.
+1. Done: Justin, 7 December, "yes use all five". All five go out as built.
 2. Tell the carousel session on the Mac to book them within its three a week. Nothing is booked from here.
 3. Record one phone screen recording of building a playlist and of a playlist ending (about a minute), for version two.
 4. Say yes or no to the "twenty parents" ask, and to the day after email. Both go out in your words, not these drafts.
