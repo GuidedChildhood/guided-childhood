@@ -189,3 +189,12 @@ Titles only. Open the archive at the line number in its own index for the full e
 ## 6 December 2026: today's jobs tick on the child's home, time card straight under them
 
 - Justin: "make sure child's app has simple day tasks now on day to do and that it shows time earned and timer is there quickly". The home only named the jobs and sent a child to the jobs page to tick. Now each job due today is a simple tick row inside the five's jobs step, with its minutes. My time moves up to sit right under the day, says what was earned today, and its button reads Ask for screen time when the bank is empty. The jobs page is unchanged.
+
+## 7 December 2026: age pages say what the app itself does at that age
+
+Google began folding the age pages into the hub as near copies (Roblox age
+pages 3,385 impressions over 25 to 27 November, about 230 by 3 and 4 December;
+hubs rose). Roblox and Fortnite age pages now carry what the app does at that
+age, what to set, and what changes next and when (lib/app-safety/age-rules.ts),
+every fact from a source already on the app's entry. Roblox and Fortnite first
+because they lost the most; other apps follow if impressions return by 21 December.

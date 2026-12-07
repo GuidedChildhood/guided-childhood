@@ -10,6 +10,7 @@ import { JsonLd, faqPage } from '@/lib/seo/json-ld'
 import { appBySlug } from '@/lib/app-safety/apps'
 import { GUIDES } from '@/lib/content/guides'
 import { AGE_NOTES } from '@/lib/app-safety/ages'
+import { ageRuleFor, nextChangeLine } from '@/lib/app-safety/age-rules'
 import { HUB_PATH, agePath, appPath, directAnswer, faqs, gapLabel, leadControl, nearbyAges, notListed, shortRating, stageFor } from '@/lib/app-safety/content'
 import { AGES, aAge, type Age, type AppEntry, type Sourced } from '@/lib/app-safety/types'
 import { AGE_TABLE_PATH } from '@/lib/app-safety/age-table'
@@ -52,6 +53,8 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
   const qa = faqs(app, age)
   const note = age ? AGE_NOTES[age] : null
   const stage = age ? stageFor(age) : null
+  const rule = age ? ageRuleFor(app.slug, age) : null
+  const nextLine = age && rule ? nextChangeLine(app, age) : null
   const pageScripts = scriptsForAppPage(app.slug, app.category, stage?.id ?? null)
   const under = age !== null && age < app.minAge.gapAge
   const url = `${SITE_URL}${age ? agePath(app.slug, age) : appPath(app.slug)}`
@@ -141,6 +144,28 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
           <p style={P}>{note.changes}</p>
           <p style={P}><strong style={{ color: 'var(--ink)' }}>This month:</strong> {note.thisMonth}</p>
           <p style={SMALL}>Most {age} year olds are in {note.years}. In Guided Childhood that is Stage {stage.id}, {stage.name}: {lowerFirst(stage.focus)}.</p>
+        </section>
+      )}
+
+      {/* What the app itself does at this age (lib/app-safety/age-rules.ts),
+          7 December 2026. Google had started folding the age pages into the
+          hub page as near copies; the apps change at set ages, so the page
+          says what changes at this one, what to set, and what comes next. */}
+      {rule && age && (
+        <section aria-labelledby="app-at-age">
+          <h2 id="app-at-age" style={H2}>{app.name} at {age}: what is different</h2>
+          <p style={P}>{rule.does} <a href={rule.sourceUrl} rel="noopener" target="_blank" style={{ ...LINK, ...SMALL }}>Source</a></p>
+          {rule.set.length > 0 && (
+            <>
+              <h3 style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-lg)', color: 'var(--ink)', margin: '22px 0 8px' }}>What to set for {aAge(age)}</h3>
+              <ul style={{ listStyle: 'none', margin: 0, padding: 0, maxWidth: '64ch' }}>
+                {rule.set.map(item => (
+                  <li key={item} style={{ ...P, margin: 0, padding: '10px 0', borderTop: '1px solid var(--border)' }}>{item}</li>
+                ))}
+              </ul>
+            </>
+          )}
+          {nextLine && <p style={{ ...SMALL, marginTop: '14px' }}>{nextLine}</p>}
         </section>
       )}
 
