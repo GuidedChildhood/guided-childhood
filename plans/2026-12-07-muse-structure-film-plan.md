@@ -67,3 +67,15 @@ settings guide per screen and says nothing about DiGi changing one. DiGi's
 wave is the approved star tilting, not a new drawing. The music is our own
 track, not matched to theirs. At 83 seconds the ask lands late, so a short cut
 is still owed.
+
+## The 30 second cut and the music, same day
+
+`cuts/one-plan-30.json`, 30.5 seconds: Meet DiGi, the guilt question, the
+reply, the Say this card, one swap line, the jobs board, the timer, the grid of
+screens, the stage check.
+
+Music, measured not heard: theirs runs at about 77 beats a minute. Of our four
+tracks the one already in use is the nearest (84, and the closest in
+brightness); the other three run at 96, 147 and 156. So the 30 second cut uses
+the same track slowed 8 percent to 77 (`assets/music-leberch-77.mp3`, pitch
+kept). A track chosen by ear would be nearer still; that is Justin's pick.
