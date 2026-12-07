@@ -11,10 +11,13 @@ import { appBySlug } from '@/lib/app-safety/apps'
 import { GUIDES } from '@/lib/content/guides'
 import { AGE_NOTES } from '@/lib/app-safety/ages'
 import { ageRuleFor, nextChangeLine } from '@/lib/app-safety/age-rules'
-import { HUB_PATH, agePath, appPath, directAnswer, faqs, gapLabel, leadControl, nearbyAges, notListed, shortRating, stageFor } from '@/lib/app-safety/content'
-import { AGES, aAge, type Age, type AppEntry, type Sourced } from '@/lib/app-safety/types'
+import { ageBands } from '@/lib/app-safety/age-bands'
+import { HUB_PATH, agePath, appPath, directAnswer, faqs, leadAnswer, leadControl, notListed, shortRating, stageFor } from '@/lib/app-safety/content'
+import { aAge, type Age, type AppEntry, type Sourced } from '@/lib/app-safety/types'
 import { AGE_TABLE_PATH } from '@/lib/app-safety/age-table'
 import { CONSOLE_PAGES_FOR_APP, devicePage, devicePath } from '@/lib/device-setup/pages'
+
+import css from './AppSafetyPage.module.css'
 
 // One app page, with or without an age. Server rendered: everything a search
 // engine or an AI tool reads is in the HTML; only the free check runs in the
@@ -49,7 +52,11 @@ function rating(r: Sourced<string>): ReactNode {
 
 export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | null }) {
   const title = age ? `Is ${app.name} safe for ${aAge(age)}?` : `Is ${app.name} safe for children?`
+  // The page opens on what the app does at this age where it has a rule for
+  // it; the structured data keeps the general answer, which names the setting.
   const answer = directAnswer(app, age)
+  const lead = leadAnswer(app, age)
+  const bands = ageBands(app)
   const qa = faqs(app, age)
   const note = age ? AGE_NOTES[age] : null
   const stage = age ? stageFor(age) : null
@@ -94,7 +101,7 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
       <h1 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'clamp(2rem, 6vw, 3rem)', letterSpacing: '-0.035em', lineHeight: 1.08, color: 'var(--ink)', margin: '0 0 18px', maxWidth: '20ch' }}>{title}</h1>
       {/* A step smaller on a phone so the worry question below reaches the
           first screen (7 December 2026); full size from about 600px wide. */}
-      <p style={{ ...P, fontSize: 'clamp(var(--text-md), 0.6rem + 2vw, var(--text-lg))', lineHeight: 1.6, color: 'var(--ink)' }}>{answer}</p>
+      <p style={{ ...P, fontSize: 'clamp(var(--text-md), 0.6rem + 2vw, var(--text-lg))', lineHeight: 1.6, color: 'var(--ink)' }}>{lead}</p>
       {/* THE PLAN, NEAR THE TOP (27 November 2026). The only way into the
           stage check was a button at the very foot of a long page, and from 24
           to 27 November 51 visits to these pages reached it zero times. This
@@ -145,51 +152,65 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
         <Fact label="PEGI" value={rating(app.ratings.pegi)} url={app.ratings.pegi.url || undefined} />
       </dl>
 
+      {/* WHAT TO SET AT THIS AGE (lib/app-safety/age-rules.ts). The page now
+          opens on what the app does at this age, so this section goes straight
+          to what to set and what comes next (7 December 2026 rebuild). */}
+      {rule && age && rule.set.length > 0 && (
+        <section aria-labelledby="app-at-age">
+          <h2 id="app-at-age" style={{ ...H2, marginTop: '8px' }}>What to set on {app.name} for {aAge(age)}</h2>
+          <ul className={css.setList}>
+            {rule.set.map(item => (
+              <li key={item}><span aria-hidden className={css.box} /><span>{item}</span></li>
+            ))}
+          </ul>
+          {nextLine && <p style={{ ...P, margin: '16px 0 0' }}><strong style={{ color: 'var(--ink)' }}>{nextLine.slice(0, nextLine.indexOf(':') + 1)}</strong>{nextLine.slice(nextLine.indexOf(':') + 1)}</p>}
+          <p style={{ ...SMALL, margin: '12px 0 0' }}>What {app.name} does at {age} is from <a href={rule.sourceUrl} rel="noopener" target="_blank" style={LINK}>{app.maker}&apos;s own pages</a>. The settings to choose are our guidance.</p>
+        </section>
+      )}
+
+      {/* THE APP'S AGES ON ONE CARD (lib/app-safety/age-bands.ts). Parents
+          ask about their child's age, and the apps change at set ages, so
+          every page lays the ages out in the app's own bands, marks this one
+          and links the rest. It replaces the grid of ten age tiles on the
+          app's main page and the nearby age links at the foot of an age page. */}
+      <section aria-labelledby="by-age">
+        <h2 id="by-age" style={rule && age && rule.set.length > 0 ? H2 : { ...H2, marginTop: '8px' }}>{app.name}, age by age</h2>
+        <p style={P}>{age ? `Your child is ${age}. Tap another age to see what changes.` : 'Tap your child\'s age for the page written for that year.'}</p>
+        <ol className={css.rail}>
+          {bands.map(b => {
+            const here = age !== null && b.ages.includes(age)
+            return (
+              <li key={`${b.label}-${b.range}`} className={here ? `${css.band} ${css.bandOn}` : css.band}>
+                <div className={css.bandText}>
+                  <span className={css.bandName}>{b.label}</span>
+                  {/* The line only on the app's main page: on an age page the
+                      first lines and the section above already say it. */}
+                  {b.line && !age && <p className={css.bandLine}>{b.line}</p>}
+                  {!b.ages.length && (age || !b.line) && <p className={css.bandLine}>{b.range}</p>}
+                </div>
+                {b.ages.length > 0 && (
+                  <ul className={css.chips} aria-label={`${b.label}, ages`}>
+                    {b.ages.map(a => (
+                      <li key={a}>
+                        {a === age
+                          ? <span aria-current="page" aria-label={`Age ${a}, this page`} className={`${css.chip} ${css.chipOn}`}>{a}</span>
+                          : <Link href={agePath(app.slug, a)} aria-label={`${app.name} at age ${a}`} data-track="app-page-age" className={css.chip}>{a}</Link>}
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </li>
+            )
+          })}
+        </ol>
+      </section>
+
       {note && stage && age && (
         <section aria-labelledby="this-age">
-          <h2 id="this-age" style={{ ...H2, marginTop: '8px' }}>What changes at {age}</h2>
+          <h2 id="this-age" style={H2}>What changes at {age}</h2>
           <p style={P}>{note.changes}</p>
           <p style={P}><strong style={{ color: 'var(--ink)' }}>This month:</strong> {note.thisMonth}</p>
           <p style={SMALL}>Most {age} year olds are in {note.years}. In Guided Childhood that is Stage {stage.id}, {stage.name}: {lowerFirst(stage.focus)}.</p>
-        </section>
-      )}
-
-      {/* What the app itself does at this age (lib/app-safety/age-rules.ts),
-          7 December 2026. The age pages shared almost every line with the hub
-          page; the apps change at set ages, so the page
-          says what changes at this one, what to set, and what comes next. */}
-      {rule && age && (
-        <section aria-labelledby="app-at-age">
-          <h2 id="app-at-age" style={H2}>{app.name} at {age}: what is different</h2>
-          <p style={P}>{rule.does} <a href={rule.sourceUrl} rel="noopener" target="_blank" style={{ ...LINK, ...SMALL }}>Source</a></p>
-          {rule.set.length > 0 && (
-            <>
-              <h3 style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-lg)', color: 'var(--ink)', margin: '22px 0 8px' }}>What to set for {aAge(age)}</h3>
-              <ul style={{ listStyle: 'none', margin: 0, padding: 0, maxWidth: '64ch' }}>
-                {rule.set.map(item => (
-                  <li key={item} style={{ ...P, margin: 0, padding: '10px 0', borderTop: '1px solid var(--border)' }}>{item}</li>
-                ))}
-              </ul>
-            </>
-          )}
-          {nextLine && <p style={{ ...SMALL, marginTop: '14px' }}>{nextLine}</p>}
-        </section>
-      )}
-
-      {!age && (
-        <section aria-labelledby="by-age">
-          <h2 id="by-age" style={{ ...H2, marginTop: '8px' }}>{app.name} by age</h2>
-          <p style={P}>Pick your child&apos;s age for advice written for that year.</p>
-          <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(150px, 1fr))', gap: '8px' }}>
-            {AGES.map(a => (
-              <li key={a}>
-                <Link href={agePath(app.slug, a)} style={{ display: 'block', minHeight: '64px', padding: '12px 14px', background: 'var(--white)', border: '1.5px solid var(--border)', borderRadius: '14px', textDecoration: 'none' }}>
-                  <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', color: 'var(--ink)' }}>Age {a}</span>
-                  <span style={{ ...SMALL, fontSize: 'var(--text-xs)' }}>{gapLabel(app, a)}</span>
-                </Link>
-              </li>
-            ))}
-          </ul>
         </section>
       )}
 
@@ -279,13 +300,17 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
         </dl>
       </section>
 
+      {/* One card of rows that open, with where the answers come from said
+          once under the heading (7 December 2026 rebuild). The questions are
+          the ones parents ask on Mumsnet, from the weekly question sweep. */}
       <section aria-labelledby="faq">
-        <h2 id="faq" style={H2}>Questions parents ask</h2>
-        <div>
+        <h2 id="faq" style={H2}>Questions parents ask about {app.name}</h2>
+        <p style={{ ...SMALL, margin: '0 0 14px' }}>Answered from {app.maker}&apos;s own pages, checked on {formatDate(app.checked)}.</p>
+        <div className={css.faq}>
           {qa.map(f => (
-            <details key={f.q} style={{ borderTop: '1px solid var(--border)', padding: '4px 0' }}>
-              <summary style={{ cursor: 'pointer', fontWeight: 700, fontSize: 'var(--text-md)', lineHeight: 1.4, color: 'var(--ink)', padding: '12px 0', minHeight: '48px', boxSizing: 'border-box' }}>{f.q}</summary>
-              <p style={{ ...P, margin: '0 0 14px' }}>{f.a}</p>
+            <details key={f.q}>
+              <summary>{f.q}</summary>
+              <p className={css.faqAnswer}>{f.a}</p>
             </details>
           ))}
         </div>
@@ -311,9 +336,6 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
       <section aria-labelledby="more" style={{ marginTop: '48px' }}>
         <h2 id="more" style={{ ...H2, fontSize: 'var(--text-xl)', margin: '0 0 12px' }}>More on this</h2>
         <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', columnGap: '24px' }}>
-          {age && nearbyAges(age).map(a => (
-            <li key={a}><Link href={agePath(app.slug, a)} style={ROW}>Is {app.name} safe for {aAge(a)}?</Link></li>
-          ))}
           {age && <li><Link href={appPath(app.slug)} style={ROW}>{app.name} at every age</Link></li>}
           {similar.map(s => (
             <li key={s.slug}><Link href={age ? agePath(s.slug, age) : appPath(s.slug)} style={ROW}>Is {s.name} safe{age ? ` for ${aAge(age)}` : ' for children'}?</Link></li>
