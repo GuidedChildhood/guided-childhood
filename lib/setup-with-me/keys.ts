@@ -4,4 +4,5 @@
 export const WALK_KEYS = new Set([
   'iphone', 'android', 'switch', 'xbox', 'playstation', 'home_broadband',
   'roblox', 'tiktok', 'snapchat', 'youtube',
+  'instagram', 'whatsapp', 'minecraft', 'fortnite', 'discord',
 ])
