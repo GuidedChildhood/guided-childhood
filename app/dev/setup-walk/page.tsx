@@ -11,7 +11,7 @@ import { platformByKey, stepsFor, agreementLine, longDate, asBand } from '@/lib/
 //   /dev/setup-walk                    the iPad walk, Alma, 8 to 10
 //   /dev/setup-walk?p=switch&band=11-13
 //   /dev/setup-walk?p=iphone&done=1    a finished walk, with the iOS 27 recheck
-export default async function SetupWalkFixture({ searchParams }: { searchParams: Promise<{ p?: string; band?: string; done?: string }> }) {
+export default async function SetupWalkFixture({ searchParams }: { searchParams: Promise<{ p?: string; band?: string; done?: string; photo?: string }> }) {
   if (process.env.NEXT_PUBLIC_VERCEL_ENV === 'production') notFound()
   const q = await searchParams
   const platform = platformByKey(q.p ?? 'iphone')
@@ -33,10 +33,12 @@ export default async function SetupWalkFixture({ searchParams }: { searchParams:
     <div style={{ maxWidth: '640px', margin: '0 auto', padding: '20px 20px 48px' }}>
       <SetupWalk
         demo
+        // ?photo=right|not_quite|cannot_tell: the answer a made up photo gets.
+        demoPhoto={q.photo === 'not_quite' || q.photo === 'cannot_tell' ? q.photo : 'right'}
         platform={{ key: platform.key, name: platform.name, maker: platform.maker, youNeed: platform.youNeed, minutes: platform.minutes, limits: platform.limits }}
         variants={platform.variants ?? null}
         stepsByVariant={stepsByVariant}
-        initial={finished ? { done: all.slice(0, -1).map(s => s.id), skipped: all.slice(-1).map(s => s.id), finished: true, variant: platform.variants ? platform.variants[0].key : '' } : null}
+        initial={finished ? { done: all.slice(0, -1).map(s => s.id), checked: all.slice(0, 2).map(s => s.id), skipped: all.slice(-1).map(s => s.id), finished: true, variant: platform.variants ? platform.variants[0].key : '' } : null}
         recheck={false}
         update={finished && platform.key === 'iphone' ? { name: 'iOS 27', source: 'https://support.apple.com/en-gb/100100' } : null}
         device={label ? { id: 'demo-device', label } : null}
