@@ -1,0 +1,143 @@
+{
+ "schemaVersion": "1.0.0",
+ "date": "2026-12-07",
+ "startedAt": "2026-12-07T09:20:20.028Z",
+ "stages": [
+  {
+   "stage": "PREFLIGHT",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": null,
+   "at": "2026-12-07T09:20:20.028Z",
+   "commit": "7672022f",
+   "attempts": 1
+  },
+  {
+   "stage": "INBOX",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "documents": 1,
+    "batches": [
+     {
+      "file": "1E0P_VUATGZZ7z1IKMOn7uhD9YlK_bO6B9mlHfxmRs0I__candidates.txt",
+      "verdict": "PASS",
+      "batchId": "2026-12-06-chatgpt-0800",
+      "alreadyIngested": false,
+      "results": [
+       {
+        "candidateId": "C-2026-12-06-01",
+        "outcome": "INGESTED",
+        "researchId": "GDC-RR-a6c06651b9",
+        "reasons": []
+       }
+      ]
+     }
+    ],
+    "postingPackRead": true
+   },
+   "at": "2026-12-07T09:20:20.095Z",
+   "commit": "7672022f",
+   "attempts": 1
+  },
+  {
+   "stage": "DISCOVER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "newRecords": 16,
+    "total": 255
+   },
+   "at": "2026-12-07T09:29:49.843Z",
+   "commit": "7672022f",
+   "attempts": 1
+  },
+  {
+   "stage": "DOSSIER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": 10,
+    "confirmed": 10,
+    "unconfirmed": []
+   },
+   "at": "2026-12-07T09:29:52.203Z",
+   "commit": "7672022f",
+   "attempts": 1
+  },
+  {
+   "stage": "REVIEW",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "2 of 3 slots used: GDC-RR-a6c06651b9 (inbox, BMC Pediatrics AI divide) HOLD, abstract only; GDC-RR-0526acab5c (screen use, ADHD, learning) HOLD, abstract only, paywalled. GDC-RR-75686e12c7 waits (Wiley blocked, 403)."
+   ],
+   "detail": null,
+   "at": "2026-12-07T09:31:44.797Z",
+   "commit": "7672022f",
+   "attempts": 2
+  },
+  {
+   "stage": "HANDOFFS",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": [],
+    "alreadyCurrent": [
+     "GDC-RR-27ae08eb23"
+    ],
+    "duplicateCheck": {
+     "GDC-RR-27ae08eb23": "OVERLAP"
+    },
+    "queue": [
+     "GDC-RR-27ae08eb23"
+    ]
+   },
+   "at": "2026-12-07T09:31:48.980Z",
+   "commit": "7672022f",
+   "attempts": 1
+  },
+  {
+   "stage": "DRIVE SYNC",
+   "verdict": "HOLD",
+   "by": "claude",
+   "reasons": [
+    "Not done this run. The queue, numbers and start here document in Drive are marked stale only because the register moved (2 reviews, 1 inbox record); no story was cleared and no handoff changed, so ChatGPT's instructions are unchanged in substance. The byte verified copy is left for the next run. Inbox document CANDIDATES 2026-12-06 not retitled ZZ (the connector gives no edit right on it)."
+   ],
+   "detail": null,
+   "at": "2026-12-07T09:32:01.458Z",
+   "commit": "7672022f",
+   "attempts": 1
+  },
+  {
+   "stage": "APPROVAL DESK",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "No new approval; nothing cleared today."
+   ],
+   "detail": null,
+   "at": "2026-12-07T09:32:01.540Z",
+   "commit": "7672022f",
+   "attempts": 1
+  },
+  {
+   "stage": "PACK QA",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "Morning run: pack GDC-089 v2 (3 December) was handled by the checking run; none new."
+   ],
+   "detail": null,
+   "at": "2026-12-07T09:32:01.607Z",
+   "commit": "7672022f",
+   "attempts": 1
+  }
+ ],
+ "updatedAt": "2026-12-07T09:32:01.639Z"
+}

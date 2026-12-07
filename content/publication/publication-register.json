@@ -1,7 +1,7 @@
 {
   "schema": "gdc.publication-register/1.0",
-  "generatedAt": "2026-11-24T09:31:38.620Z",
-  "sourceCommit": "34fd281a8b8d864007731972c3e27608a1c1b27f",
+  "generatedAt": "2026-12-07T09:31:48.678Z",
+  "sourceCommit": "7672022f87135d29540b65f38ca192e1bfea64fe",
   "scheduleObservedAt": "2026-11-12",
   "scheduleStanding": "Reported by Justin. Claude cannot read LinkedIn or Metricool.",
   "rows": [
@@ -277,7 +277,7 @@
         "by": "Justin",
         "at": null
       },
-      "reviewedPack": "https://docs.google.com/document/d/1E4O9_utKmiCehiAwx-oj2l6ZL-Juxt_8dDTwvDoyyYY/edit",
+      "reviewedPack": "https://docs.google.com/document/d/1vb77IXfkkHxUcxoJqPlB5rwowwl0UkPP/edit",
       "visual": "motion",
       "liveUrl": null,
       "postRegisterState": "CLAIMED",
@@ -300,7 +300,7 @@
         "by": "Justin",
         "at": null
       },
-      "reviewedPack": "https://docs.google.com/document/d/1ORTqKfr_dZ4-4zXImMrJLScHyRjDXUufMM5A_NdadhY/edit",
+      "reviewedPack": "https://docs.google.com/document/d/17kfQdH_bMaxMlskyWJt6gNsZ_FeNY2LF/edit",
       "visual": "still image",
       "liveUrl": null,
       "postRegisterState": "CLAIMED",
@@ -314,13 +314,16 @@
       "title": "Ask 13 and 14 year olds how they protect themselves online and about a third say they talk to an adult. By 17 and 18 it is fewer than one in five.",
       "researchId": "GDC-RR-553f7dc067",
       "account": "Justin Phillips, personal LinkedIn profile",
-      "status": "EDITORIAL READY",
+      "status": "APPROVED",
       "slotOwner": "NONE",
       "scheduledFor": null,
       "metricoolDraftId": null,
       "metricoolDraft": "none recorded",
-      "approval": null,
-      "reviewedPack": null,
+      "approval": {
+        "by": "Justin",
+        "at": null
+      },
+      "reviewedPack": "https://docs.google.com/document/d/1LMHDyegWO00cEpQBvnGwOtDiI4WhCnDs/edit",
       "visual": "not recorded",
       "liveUrl": null,
       "postRegisterState": "CLAIMED",
@@ -333,6 +336,29 @@
       "gdcPostNumber": "063",
       "title": "Young people handed researchers their real TikTok feeds. Almost all the news and politics in them came from accounts they did not follow.",
       "researchId": "GDC-RR-540fff2c03",
+      "account": "Justin Phillips, personal LinkedIn profile",
+      "status": "APPROVED",
+      "slotOwner": "NONE",
+      "scheduledFor": null,
+      "metricoolDraftId": null,
+      "metricoolDraft": "none recorded",
+      "approval": {
+        "by": "Justin",
+        "at": null
+      },
+      "reviewedPack": "https://docs.google.com/document/d/1-OVCcZZAqQrXoMPODxw69CfFniKijwLF/edit",
+      "visual": "not recorded",
+      "liveUrl": null,
+      "postRegisterState": "CLAIMED",
+      "registerMatchNote": null,
+      "scheduleObservedAt": null,
+      "acceptedByJustin": null,
+      "issues": []
+    },
+    {
+      "gdcPostNumber": "089",
+      "title": "A meta-analysis of 82 studies of children under six found small links between screen time and socio-emotional difficulties. The experiments did not find one.",
+      "researchId": "GDC-RR-27ae08eb23",
       "account": "Justin Phillips, personal LinkedIn profile",
       "status": "EDITORIAL READY",
       "slotOwner": "NONE",

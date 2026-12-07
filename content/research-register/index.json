@@ -18400,7 +18400,7 @@
    "foundBy": [
     "europepmc"
    ],
-   "status": "DISCOVERED",
+   "status": "VERIFIED",
    "relevanceScore": 6,
    "relevanceBand": "ADJACENT",
    "relevanceParts": {
@@ -18421,11 +18421,69 @@
     "until": "2026-12-02"
    },
    "studyId": "GDC-RR-ea44f36493",
-   "version": 1,
+   "version": 2,
    "firstFound": "2026-12-02T09:26:50.528Z",
-   "lastChecked": "2026-12-02T09:26:50.528Z",
-   "changeReason": "discovery run, streams 01,07,08,15,22",
-   "changedBy": "radar:discover"
+   "lastChecked": "2026-12-07T09:29:50.950Z",
+   "changeReason": "automatic dossier: RECORD CONFIRMED",
+   "changedBy": "radar:dossier",
+   "dossier": {
+    "studyId": "GDC-RR-ea44f36493",
+    "checkedAt": "2026-12-07T09:29:50.703Z",
+    "doi": "10.1111/sltb.70149",
+    "doiResolves": true,
+    "canonicalTitle": "Variability and Influencing Factors of Suicidal Ideation in Adolescents-An Ecological Momentary Assessment Study.",
+    "indexedDate": "2026-12-01",
+    "crossrefOnlineDate": "2026-11-08",
+    "datesAgree": false,
+    "peerReviewed": true,
+    "isPreprint": false,
+    "journal": "Suicide & life-threatening behavior",
+    "sampleSize": null,
+    "ageRange": "12 to 18",
+    "country": null,
+    "design": null,
+    "followUp": null,
+    "exposureStated": null,
+    "statistics": {
+     "hasConfidenceInterval": false,
+     "hasPValue": false,
+     "hasEffectSize": false,
+     "hasAbsoluteRisk": false,
+     "quotedNumbers": []
+    },
+    "limitationsStated": false,
+    "attritionStated": false,
+    "funding": [
+     "German Federal Ministry of Research, Technology and Space 01GY2104"
+    ],
+    "conflictsStated": false,
+    "preregistered": false,
+    "abstractClaimsCause": false,
+    "abstractHedges": true,
+    "abstractAvailable": true,
+    "fullTextChecked": false,
+    "automaticChecks": [
+     "DOI resolved through Crossref",
+     "a dated, identifiable primary record exists"
+    ],
+    "requiresClaude": [
+     "C. whether the causal inference is justified",
+     "D. the strongest contradictory or null study",
+     "E. whether media coverage overstates the finding",
+     "G. UK relevance, policy status and safeguarding implications",
+     "H. a claim by claim VERIFIED / QUALIFIED / UNSUPPORTED / REQUIRES SOURCE verdict"
+    ],
+    "claudeStatus": "PENDING",
+    "notes": [
+     "date disagreement: index says 2026-12-01, Crossref online date is 2026-11-08",
+     "sample size not extractable: do not quote an N",
+     "no effect size found in the available text: do not describe the size of the finding",
+     "no confidence interval found: do not present the estimate as precise"
+    ],
+    "citedBy": 0,
+    "automaticVerdict": "RECORD CONFIRMED"
+   },
+   "claudeStatus": "PENDING"
   },
   "GDC-RR-46f32fa83c": {
    "title": "Smartphone Addiction and Classroom Bans to Reduce School Refusal, Their Effect on Children’s Health, and Reasons for School Refusal Increases Since 2025—A Narrative Review of Relevant Peer-Reviewed Journal Publications",
@@ -18452,7 +18510,7 @@
    "foundBy": [
     "europepmc"
    ],
-   "status": "DISCOVERED",
+   "status": "VERIFIED",
    "relevanceScore": 5,
    "relevanceBand": "ADJACENT",
    "relevanceParts": {
@@ -18470,11 +18528,67 @@
     "until": "2026-12-02"
    },
    "studyId": "GDC-RR-46f32fa83c",
-   "version": 1,
+   "version": 2,
    "firstFound": "2026-12-02T09:26:50.537Z",
-   "lastChecked": "2026-12-02T09:26:50.537Z",
-   "changeReason": "discovery run, streams 01,05,08,23",
-   "changedBy": "radar:discover"
+   "lastChecked": "2026-12-07T09:29:51.446Z",
+   "changeReason": "automatic dossier: RECORD CONFIRMED",
+   "changedBy": "radar:dossier",
+   "dossier": {
+    "studyId": "GDC-RR-46f32fa83c",
+    "checkedAt": "2026-12-07T09:29:51.207Z",
+    "doi": "10.20944/preprints202611.3150.v1",
+    "doiResolves": true,
+    "canonicalTitle": "Smartphone Addiction and Classroom Bans to Reduce School Refusal, Their Effect on Children’s Health, and Reasons for School Refusal Increases Since 2025—A Narrative Review of Relevant Peer-Reviewed Journal Publications",
+    "indexedDate": "2026-11-30",
+    "crossrefOnlineDate": "2026-11-30",
+    "datesAgree": true,
+    "peerReviewed": false,
+    "isPreprint": true,
+    "journal": "Preprints.org",
+    "sampleSize": null,
+    "ageRange": null,
+    "country": null,
+    "design": "longitudinal cohort",
+    "followUp": null,
+    "exposureStated": null,
+    "statistics": {
+     "hasConfidenceInterval": false,
+     "hasPValue": false,
+     "hasEffectSize": false,
+     "hasAbsoluteRisk": false,
+     "quotedNumbers": []
+    },
+    "limitationsStated": false,
+    "attritionStated": false,
+    "funding": [],
+    "conflictsStated": false,
+    "preregistered": false,
+    "abstractClaimsCause": false,
+    "abstractHedges": true,
+    "abstractAvailable": true,
+    "fullTextChecked": false,
+    "automaticChecks": [
+     "DOI resolved through Crossref",
+     "a dated, identifiable primary record exists"
+    ],
+    "requiresClaude": [
+     "C. whether the causal inference is justified",
+     "D. the strongest contradictory or null study",
+     "E. whether media coverage overstates the finding",
+     "G. UK relevance, policy status and safeguarding implications",
+     "H. a claim by claim VERIFIED / QUALIFIED / UNSUPPORTED / REQUIRES SOURCE verdict"
+    ],
+    "claudeStatus": "PENDING",
+    "notes": [
+     "sample size not extractable: do not quote an N",
+     "no effect size found in the available text: do not describe the size of the finding",
+     "no confidence interval found: do not present the estimate as precise",
+     "PREPRINT, not peer reviewed. Say so in any copy that uses it."
+    ],
+    "citedBy": 0,
+    "automaticVerdict": "RECORD CONFIRMED"
+   },
+   "claudeStatus": "PENDING"
   },
   "GDC-RR-17dda0f6be": {
    "title": "Current practice in paediatric occupational therapy in Australia: A descriptive study.",
@@ -18503,7 +18617,7 @@
    "foundBy": [
     "europepmc"
    ],
-   "status": "DISCOVERED",
+   "status": "VERIFIED",
    "relevanceScore": 5,
    "relevanceBand": "ADJACENT",
    "relevanceParts": {
@@ -18519,11 +18633,82 @@
     "until": "2026-12-02"
    },
    "studyId": "GDC-RR-17dda0f6be",
-   "version": 1,
+   "version": 2,
    "firstFound": "2026-12-02T09:26:50.547Z",
-   "lastChecked": "2026-12-02T09:26:50.547Z",
-   "changeReason": "discovery run, streams 08,19,20,22",
-   "changedBy": "radar:discover"
+   "lastChecked": "2026-12-07T09:29:51.698Z",
+   "changeReason": "automatic dossier: RECORD CONFIRMED",
+   "changedBy": "radar:dossier",
+   "dossier": {
+    "studyId": "GDC-RR-17dda0f6be",
+    "checkedAt": "2026-12-07T09:29:51.454Z",
+    "doi": "10.1111/1440-1630.70144",
+    "doiResolves": true,
+    "canonicalTitle": "Current practice in paediatric occupational therapy in Australia: A descriptive study.",
+    "indexedDate": "2026-12-01",
+    "crossrefOnlineDate": "2026-11-17",
+    "datesAgree": false,
+    "peerReviewed": true,
+    "isPreprint": false,
+    "journal": "Australian occupational therapy journal",
+    "sampleSize": null,
+    "ageRange": null,
+    "country": "Australia",
+    "design": "survey",
+    "followUp": null,
+    "exposureStated": null,
+    "statistics": {
+     "hasConfidenceInterval": false,
+     "hasPValue": false,
+     "hasEffectSize": false,
+     "hasAbsoluteRisk": false,
+     "quotedNumbers": [
+      "56.41%",
+      "71.15%",
+      "84.62%",
+      "80.00%",
+      "66.67%",
+      "81.15%",
+      "71.23%",
+      "77.93%",
+      "69.66%",
+      "68.28%",
+      "41.67%",
+      "90.38%"
+     ]
+    },
+    "limitationsStated": false,
+    "attritionStated": false,
+    "funding": [
+     "Australian Catholic University"
+    ],
+    "conflictsStated": false,
+    "preregistered": false,
+    "abstractClaimsCause": false,
+    "abstractHedges": false,
+    "abstractAvailable": true,
+    "fullTextChecked": false,
+    "automaticChecks": [
+     "DOI resolved through Crossref",
+     "a dated, identifiable primary record exists"
+    ],
+    "requiresClaude": [
+     "C. whether the causal inference is justified",
+     "D. the strongest contradictory or null study",
+     "E. whether media coverage overstates the finding",
+     "G. UK relevance, policy status and safeguarding implications",
+     "H. a claim by claim VERIFIED / QUALIFIED / UNSUPPORTED / REQUIRES SOURCE verdict"
+    ],
+    "claudeStatus": "PENDING",
+    "notes": [
+     "date disagreement: index says 2026-12-01, Crossref online date is 2026-11-17",
+     "sample size not extractable: do not quote an N",
+     "no effect size found in the available text: do not describe the size of the finding",
+     "no confidence interval found: do not present the estimate as precise"
+    ],
+    "citedBy": 0,
+    "automaticVerdict": "RECORD CONFIRMED"
+   },
+   "claudeStatus": "PENDING"
   },
   "GDC-RR-5d259e7c73": {
    "title": "Longitudinal patterns of depression and anxiety symptoms in Spanish children and adolescents over 2 years: associations with family and peer difficulties and problematic social media use.",
@@ -19408,7 +19593,7 @@
     "europepmc",
     "pubmed"
    ],
-   "status": "DISCOVERED",
+   "status": "VERIFIED",
    "relevanceScore": 7,
    "relevanceBand": "ADJACENT",
    "relevanceParts": {
@@ -19425,11 +19610,66 @@
     "until": "2026-12-02"
    },
    "studyId": "GDC-RR-7d40499e56",
-   "version": 1,
+   "version": 2,
    "firstFound": "2026-12-02T09:26:50.677Z",
-   "lastChecked": "2026-12-02T09:26:50.677Z",
-   "changeReason": "discovery run, streams 04,19,23",
-   "changedBy": "radar:discover"
+   "lastChecked": "2026-12-07T09:29:50.191Z",
+   "changeReason": "automatic dossier: RECORD CONFIRMED",
+   "changedBy": "radar:dossier",
+   "dossier": {
+    "studyId": "GDC-RR-7d40499e56",
+    "checkedAt": "2026-12-07T09:29:50.040Z",
+    "doi": "10.4103/aam.aam_897_26",
+    "doiResolves": true,
+    "canonicalTitle": "Screen Time, Sleep Quality, and Behavioral Outcomes in School-age Children: A Mixed-Methods Study Integrating Parent-report Questionnaires with Child Interviews and Activity Monitoring.",
+    "indexedDate": "2026-11-30",
+    "crossrefOnlineDate": "2026-11-30",
+    "datesAgree": true,
+    "peerReviewed": true,
+    "isPreprint": false,
+    "journal": "Annals of African medicine",
+    "sampleSize": null,
+    "ageRange": "6 to 12",
+    "country": null,
+    "design": "qualitative",
+    "followUp": null,
+    "exposureStated": "Parent-report",
+    "statistics": {
+     "hasConfidenceInterval": true,
+     "hasPValue": true,
+     "hasEffectSize": true,
+     "hasAbsoluteRisk": false,
+     "quotedNumbers": [
+      "95%"
+     ]
+    },
+    "limitationsStated": false,
+    "attritionStated": false,
+    "funding": [],
+    "conflictsStated": false,
+    "preregistered": false,
+    "abstractClaimsCause": false,
+    "abstractHedges": true,
+    "abstractAvailable": true,
+    "fullTextChecked": false,
+    "automaticChecks": [
+     "DOI resolved through Crossref",
+     "a dated, identifiable primary record exists"
+    ],
+    "requiresClaude": [
+     "C. whether the causal inference is justified",
+     "D. the strongest contradictory or null study",
+     "E. whether media coverage overstates the finding",
+     "G. UK relevance, policy status and safeguarding implications",
+     "H. a claim by claim VERIFIED / QUALIFIED / UNSUPPORTED / REQUIRES SOURCE verdict"
+    ],
+    "claudeStatus": "PENDING",
+    "notes": [
+     "sample size not extractable: do not quote an N"
+    ],
+    "citedBy": 0,
+    "automaticVerdict": "RECORD CONFIRMED"
+   },
+   "claudeStatus": "PENDING"
   },
   "GDC-RR-ec16b0b12d": {
    "title": "Agreement between smartphone-based mobile sensing and actigraphy sleep metrics in young people with bipolar disorder.",
@@ -19450,7 +19690,7 @@
    "foundBy": [
     "pubmed"
    ],
-   "status": "DISCOVERED",
+   "status": "VERIFIED",
    "relevanceScore": 6,
    "relevanceBand": "ADJACENT",
    "relevanceParts": {
@@ -19467,11 +19707,69 @@
     "until": "2026-12-02"
    },
    "studyId": "GDC-RR-ec16b0b12d",
-   "version": 1,
+   "version": 2,
    "firstFound": "2026-12-02T09:26:50.686Z",
-   "lastChecked": "2026-12-02T09:26:50.686Z",
-   "changeReason": "discovery run, streams 04",
-   "changedBy": "radar:discover"
+   "lastChecked": "2026-12-07T09:29:51.200Z",
+   "changeReason": "automatic dossier: RECORD CONFIRMED",
+   "changedBy": "radar:dossier",
+   "dossier": {
+    "studyId": "GDC-RR-ec16b0b12d",
+    "checkedAt": "2026-12-07T09:29:50.960Z",
+    "doi": "10.1016/j.psychres.2026.117434",
+    "doiResolves": true,
+    "canonicalTitle": "Agreement between smartphone-based mobile sensing and actigraphy sleep metrics in young people with bipolar disorder.",
+    "indexedDate": "2026-12-01",
+    "crossrefOnlineDate": "2026-12",
+    "datesAgree": true,
+    "peerReviewed": true,
+    "isPreprint": false,
+    "journal": "Psychiatry research",
+    "sampleSize": null,
+    "ageRange": null,
+    "country": null,
+    "design": null,
+    "followUp": null,
+    "exposureStated": null,
+    "statistics": {
+     "hasConfidenceInterval": false,
+     "hasPValue": false,
+     "hasEffectSize": false,
+     "hasAbsoluteRisk": false,
+     "quotedNumbers": []
+    },
+    "limitationsStated": false,
+    "attritionStated": false,
+    "funding": [
+     "National Institute of Mental Health"
+    ],
+    "conflictsStated": false,
+    "preregistered": false,
+    "abstractClaimsCause": false,
+    "abstractHedges": false,
+    "abstractAvailable": false,
+    "fullTextChecked": false,
+    "automaticChecks": [
+     "DOI resolved through Crossref",
+     "a dated, identifiable primary record exists"
+    ],
+    "requiresClaude": [
+     "C. whether the causal inference is justified",
+     "D. the strongest contradictory or null study",
+     "E. whether media coverage overstates the finding",
+     "G. UK relevance, policy status and safeguarding implications",
+     "H. a claim by claim VERIFIED / QUALIFIED / UNSUPPORTED / REQUIRES SOURCE verdict"
+    ],
+    "claudeStatus": "PENDING",
+    "notes": [
+     "no usable abstract reached this container, so sample size, design and statistics could not be extracted. Full text needed before any figure is quoted.",
+     "sample size not extractable: do not quote an N",
+     "no effect size found in the available text: do not describe the size of the finding",
+     "no confidence interval found: do not present the estimate as precise"
+    ],
+    "citedBy": 0,
+    "automaticVerdict": "RECORD CONFIRMED"
+   },
+   "claudeStatus": "PENDING"
   },
   "GDC-RR-7442d74fae": {
    "title": "Sleep Deprivation, Social Media Addiction, and Associated Factors in Children After Natural Disasters.",
@@ -19493,7 +19791,7 @@
    "foundBy": [
     "pubmed"
    ],
-   "status": "DISCOVERED",
+   "status": "VERIFIED",
    "relevanceScore": 7,
    "relevanceBand": "ADJACENT",
    "relevanceParts": {
@@ -19510,11 +19808,68 @@
     "until": "2026-12-02"
    },
    "studyId": "GDC-RR-7442d74fae",
-   "version": 1,
+   "version": 2,
    "firstFound": "2026-12-02T09:26:50.696Z",
-   "lastChecked": "2026-12-02T09:26:50.696Z",
-   "changeReason": "discovery run, streams 04,21",
-   "changedBy": "radar:discover"
+   "lastChecked": "2026-12-07T09:29:50.440Z",
+   "changeReason": "automatic dossier: RECORD CONFIRMED",
+   "changedBy": "radar:dossier",
+   "dossier": {
+    "studyId": "GDC-RR-7442d74fae",
+    "checkedAt": "2026-12-07T09:29:50.201Z",
+    "doi": "10.1080/24694193.2026.2724184",
+    "doiResolves": true,
+    "canonicalTitle": "Sleep Deprivation, Social Media Addiction, and Associated Factors in Children After Natural Disasters.",
+    "indexedDate": "2026-12-01",
+    "crossrefOnlineDate": "2026-08-26",
+    "datesAgree": false,
+    "peerReviewed": true,
+    "isPreprint": false,
+    "journal": "Comprehensive child and adolescent nursing",
+    "sampleSize": null,
+    "ageRange": null,
+    "country": null,
+    "design": null,
+    "followUp": null,
+    "exposureStated": null,
+    "statistics": {
+     "hasConfidenceInterval": false,
+     "hasPValue": false,
+     "hasEffectSize": false,
+     "hasAbsoluteRisk": false,
+     "quotedNumbers": []
+    },
+    "limitationsStated": false,
+    "attritionStated": false,
+    "funding": [],
+    "conflictsStated": false,
+    "preregistered": false,
+    "abstractClaimsCause": false,
+    "abstractHedges": true,
+    "abstractAvailable": false,
+    "fullTextChecked": false,
+    "automaticChecks": [
+     "DOI resolved through Crossref",
+     "a dated, identifiable primary record exists"
+    ],
+    "requiresClaude": [
+     "C. whether the causal inference is justified",
+     "D. the strongest contradictory or null study",
+     "E. whether media coverage overstates the finding",
+     "G. UK relevance, policy status and safeguarding implications",
+     "H. a claim by claim VERIFIED / QUALIFIED / UNSUPPORTED / REQUIRES SOURCE verdict"
+    ],
+    "claudeStatus": "PENDING",
+    "notes": [
+     "date disagreement: index says 2026-12-01, Crossref online date is 2026-08-26",
+     "no usable abstract reached this container, so sample size, design and statistics could not be extracted. Full text needed before any figure is quoted.",
+     "sample size not extractable: do not quote an N",
+     "no effect size found in the available text: do not describe the size of the finding",
+     "no confidence interval found: do not present the estimate as precise"
+    ],
+    "citedBy": 0,
+    "automaticVerdict": "RECORD CONFIRMED"
+   },
+   "claudeStatus": "PENDING"
   },
   "GDC-RR-8cb80d806e": {
    "title": "HABITUATION-BASED RELIGIOUS CHARACTER FORMATION: A MODEL FOR IMPLEMENTING THE 7 HABITS OF GREAT INDONESIAN CHILDREN MOVEMENT IN ISLAMIC EDUCATION",
@@ -19585,7 +19940,7 @@
    "foundBy": [
     "crossref"
    ],
-   "status": "DISCOVERED",
+   "status": "VERIFIED",
    "relevanceScore": 5,
    "relevanceBand": "ADJACENT",
    "relevanceParts": {
@@ -19603,11 +19958,65 @@
     "until": "2026-12-02"
    },
    "studyId": "GDC-RR-a9696254c7",
-   "version": 1,
+   "version": 2,
    "firstFound": "2026-12-02T09:26:50.718Z",
-   "lastChecked": "2026-12-02T09:26:50.718Z",
-   "changeReason": "discovery run, streams 03,08,19,20,21,22,23",
-   "changedBy": "radar:discover"
+   "lastChecked": "2026-12-07T09:29:51.950Z",
+   "changeReason": "automatic dossier: RECORD CONFIRMED",
+   "changedBy": "radar:dossier",
+   "dossier": {
+    "studyId": "GDC-RR-a9696254c7",
+    "checkedAt": "2026-12-07T09:29:51.705Z",
+    "doi": "10.1108/yc-01-2026-2915",
+    "doiResolves": true,
+    "canonicalTitle": "Do I see myself in this ad? Racial cues, brand perceptions and food cravings among black adolescents",
+    "indexedDate": "2026-12-02",
+    "crossrefOnlineDate": "2026-12-02",
+    "datesAgree": true,
+    "peerReviewed": true,
+    "isPreprint": false,
+    "journal": "Young Consumers",
+    "sampleSize": null,
+    "ageRange": "13 to 17",
+    "country": "USA",
+    "design": "survey",
+    "followUp": null,
+    "exposureStated": null,
+    "statistics": {
+     "hasConfidenceInterval": false,
+     "hasPValue": false,
+     "hasEffectSize": true,
+     "hasAbsoluteRisk": false,
+     "quotedNumbers": []
+    },
+    "limitationsStated": true,
+    "attritionStated": false,
+    "funding": [],
+    "conflictsStated": false,
+    "preregistered": false,
+    "abstractClaimsCause": false,
+    "abstractHedges": true,
+    "abstractAvailable": true,
+    "fullTextChecked": false,
+    "automaticChecks": [
+     "DOI resolved through Crossref",
+     "a dated, identifiable primary record exists"
+    ],
+    "requiresClaude": [
+     "C. whether the causal inference is justified",
+     "D. the strongest contradictory or null study",
+     "E. whether media coverage overstates the finding",
+     "G. UK relevance, policy status and safeguarding implications",
+     "H. a claim by claim VERIFIED / QUALIFIED / UNSUPPORTED / REQUIRES SOURCE verdict"
+    ],
+    "claudeStatus": "PENDING",
+    "notes": [
+     "sample size not extractable: do not quote an N",
+     "no confidence interval found: do not present the estimate as precise"
+    ],
+    "citedBy": 0,
+    "automaticVerdict": "RECORD CONFIRMED"
+   },
+   "claudeStatus": "PENDING"
   },
   "GDC-RR-ce06362f67": {
    "title": "An internet-delivered intervention to reduce psychological distress in parents of children with ADHD: a randomized clinical trial.",
@@ -20570,7 +20979,7 @@
    "foundBy": [
     "pubmed"
    ],
-   "status": "DISCOVERED",
+   "status": "VERIFIED",
    "relevanceScore": 5,
    "relevanceBand": "ADJACENT",
    "relevanceParts": {
@@ -20586,11 +20995,67 @@
     "until": "2026-12-02"
    },
    "studyId": "GDC-RR-9453707b45",
-   "version": 1,
+   "version": 2,
    "firstFound": "2026-12-02T09:26:50.938Z",
-   "lastChecked": "2026-12-02T09:26:50.938Z",
-   "changeReason": "discovery run, streams 08",
-   "changedBy": "radar:discover"
+   "lastChecked": "2026-12-07T09:29:52.196Z",
+   "changeReason": "automatic dossier: RECORD CONFIRMED",
+   "changedBy": "radar:dossier",
+   "dossier": {
+    "studyId": "GDC-RR-9453707b45",
+    "checkedAt": "2026-12-07T09:29:51.957Z",
+    "doi": "10.1176/appi.ajp.20260929",
+    "doiResolves": true,
+    "canonicalTitle": "A Call to Action: We Must Consider More Than Minutes of Social Media Use When Examining Linkages to Youth Substance Use.",
+    "indexedDate": "2026-12-01",
+    "crossrefOnlineDate": "2026-12-01",
+    "datesAgree": true,
+    "peerReviewed": true,
+    "isPreprint": false,
+    "journal": "The American journal of psychiatry",
+    "sampleSize": null,
+    "ageRange": null,
+    "country": null,
+    "design": null,
+    "followUp": null,
+    "exposureStated": null,
+    "statistics": {
+     "hasConfidenceInterval": false,
+     "hasPValue": false,
+     "hasEffectSize": false,
+     "hasAbsoluteRisk": false,
+     "quotedNumbers": []
+    },
+    "limitationsStated": false,
+    "attritionStated": false,
+    "funding": [],
+    "conflictsStated": false,
+    "preregistered": false,
+    "abstractClaimsCause": false,
+    "abstractHedges": false,
+    "abstractAvailable": false,
+    "fullTextChecked": false,
+    "automaticChecks": [
+     "DOI resolved through Crossref",
+     "a dated, identifiable primary record exists"
+    ],
+    "requiresClaude": [
+     "C. whether the causal inference is justified",
+     "D. the strongest contradictory or null study",
+     "E. whether media coverage overstates the finding",
+     "G. UK relevance, policy status and safeguarding implications",
+     "H. a claim by claim VERIFIED / QUALIFIED / UNSUPPORTED / REQUIRES SOURCE verdict"
+    ],
+    "claudeStatus": "PENDING",
+    "notes": [
+     "no usable abstract reached this container, so sample size, design and statistics could not be extracted. Full text needed before any figure is quoted.",
+     "sample size not extractable: do not quote an N",
+     "no effect size found in the available text: do not describe the size of the finding",
+     "no confidence interval found: do not present the estimate as precise"
+    ],
+    "citedBy": 1,
+    "automaticVerdict": "RECORD CONFIRMED"
+   },
+   "claudeStatus": "PENDING"
   },
   "GDC-RR-355aec37ba": {
    "title": "'The Excellent Evaluators': Co-Producing an Evaluation of the Hertfordshire Young People's Research Advisory Group (Herts YPAG).",
@@ -20691,7 +21156,7 @@
    "foundBy": [
     "europepmc"
    ],
-   "status": "DISCOVERED",
+   "status": "VERIFIED",
    "relevanceScore": 7,
    "relevanceBand": "ADJACENT",
    "relevanceParts": {
@@ -20709,11 +21174,98 @@
     "until": "2026-12-02"
    },
    "studyId": "GDC-RR-3796336d86",
-   "version": 1,
+   "version": 2,
    "firstFound": "2026-12-02T09:26:50.958Z",
-   "lastChecked": "2026-12-02T09:26:50.958Z",
-   "changeReason": "discovery run, streams 01,03,08,09,19",
-   "changedBy": "radar:discover"
+   "lastChecked": "2026-12-07T09:29:50.695Z",
+   "changeReason": "automatic dossier: RECORD CONFIRMED",
+   "changedBy": "radar:dossier",
+   "dossier": {
+    "studyId": "GDC-RR-3796336d86",
+    "checkedAt": "2026-12-07T09:29:50.446Z",
+    "doi": "10.1111/eip.70304",
+    "doiResolves": true,
+    "canonicalTitle": "Characterizing Transdiagnostic Stages of Mental Health Problems in a Community-Based Youth Cohort.",
+    "indexedDate": "2026-12-01",
+    "crossrefOnlineDate": "2026-11-29",
+    "datesAgree": false,
+    "peerReviewed": true,
+    "isPreprint": false,
+    "journal": "Early intervention in psychiatry",
+    "sampleSize": 1288,
+    "ageRange": "not stated, described as adolescents",
+    "country": null,
+    "design": null,
+    "followUp": null,
+    "exposureStated": null,
+    "statistics": {
+     "hasConfidenceInterval": false,
+     "hasPValue": false,
+     "hasEffectSize": true,
+     "hasAbsoluteRisk": true,
+     "quotedNumbers": [
+      "1.9%",
+      "7.7%",
+      "8.2%",
+      "12.0%",
+      "26.6%",
+      "25.4%",
+      "49.0%",
+      "42.6%"
+     ]
+    },
+    "limitationsStated": false,
+    "attritionStated": false,
+    "funding": [
+     "Fundação de Amparo à Pesquisa do Estado de São Paulo 2008/57896‐8",
+     "Conselho Nacional de Desenvolvimento Científico e Tecnológico 573974/2008‐0",
+     "Fundação de Amparo à Pesquisa do Estado de São Paulo 2008/57896-8",
+     "Fundação de Amparo à Pesquisa do Estado de São Paulo 2021/05332-8",
+     "Fundação de Amparo à Pesquisa do Estado de São Paulo 2021/05332‐8",
+     "European Research Council 337673",
+     "Conselho Nacional de Desenvolvimento Científico e Tecnológico 465550/2014‐2",
+     "Ministério da Saúde 888379/2019",
+     "Intramural NIH HHS ZIA MH002782",
+     "Conselho Nacional de Desenvolvimento Científico e Tecnológico 573974/2008-0",
+     "Fundação de Amparo à Pesquisa do Estado de São Paulo 2013/08531‐5",
+     "Fundação de Amparo à Pesquisa do Estado de São Paulo 2021/12901-9",
+     "Conselho Nacional de Desenvolvimento Científico e Tecnológico 465550/2014-2",
+     "Fundação de Amparo à Pesquisa do Estado de São Paulo 2021/12901‐9",
+     "Intramural NIH HHS Z01 MH002782",
+     "Fundação de Amparo à Pesquisa do Estado de São Paulo 2014/50917-0",
+     "Fundação de Amparo à Pesquisa do Estado de São Paulo 2020/06172‐1",
+     "Medical Research Council MR/R022763/1",
+     "NIMH NIH HHS R01 MH120482",
+     "European Research Council 101057390",
+     "Fundação de Amparo à Pesquisa do Estado de São Paulo 2013/08531-5",
+     "Fundação de Amparo à Pesquisa do Estado de São Paulo 2014/50917‐0",
+     "Fundação de Amparo à Pesquisa do Estado de São Paulo 2020/06172-1"
+    ],
+    "conflictsStated": false,
+    "preregistered": false,
+    "abstractClaimsCause": false,
+    "abstractHedges": true,
+    "abstractAvailable": true,
+    "fullTextChecked": false,
+    "automaticChecks": [
+     "DOI resolved through Crossref",
+     "a dated, identifiable primary record exists"
+    ],
+    "requiresClaude": [
+     "C. whether the causal inference is justified",
+     "D. the strongest contradictory or null study",
+     "E. whether media coverage overstates the finding",
+     "G. UK relevance, policy status and safeguarding implications",
+     "H. a claim by claim VERIFIED / QUALIFIED / UNSUPPORTED / REQUIRES SOURCE verdict"
+    ],
+    "claudeStatus": "PENDING",
+    "notes": [
+     "date disagreement: index says 2026-12-01, Crossref online date is 2026-11-29",
+     "no confidence interval found: do not present the estimate as precise"
+    ],
+    "citedBy": 0,
+    "automaticVerdict": "RECORD CONFIRMED"
+   },
+   "claudeStatus": "PENDING"
   },
   "GDC-RR-61186d6647": {
    "title": "Assessing intention of linking to HIV services among female youth with diverse risk-taking profiles after interacting with an AI-powered tool in Gauteng",
@@ -20756,6 +21308,1154 @@
    "firstFound": "2026-12-02T09:26:50.979Z",
    "lastChecked": "2026-12-02T09:26:50.979Z",
    "changeReason": "discovery run, streams 01,08,22",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-a6c06651b9": {
+   "title": "Adolescents’ AI use and the digital divide: rapid survey evidence following the release of ChatGPT",
+   "doi": "10.1186/s12887-026-08124-3",
+   "url": "https://doi.org/10.1186/s12887-026-08124-3",
+   "journal": "BMC Pediatrics",
+   "published": "2026-12-03",
+   "authors": "Kelli L. Dickerson, Aehong Min, Sohyeon Park, Gillian R. Hayes, Candice L. Odgers",
+   "abstract": "Two US surveys conducted between November 2023 and August 2024 examined socioeconomic differences in AI engagement. The accepted peer reviewed article is available early and may be edited before the final version. The primary survey included children aged 9 to 17. Among children aged 9 to 12, those whose parents had lower education had lower odds of ever using generative AI. The corresponding differences were not found among children aged 13 to 17, and perceived benefits and harms varied little by socioeconomic status.",
+   "isPreprint": false,
+   "peerReviewed": null,
+   "isOfficial": false,
+   "streams": [
+    "inbox"
+   ],
+   "foundBy": [
+    "chatgpt-inbox"
+   ],
+   "status": "HOLD",
+   "candidate": {
+    "candidateId": "C-2026-12-06-01",
+    "batchId": "2026-12-06-chatgpt-0800",
+    "sentBy": "chatgpt-scheduled-0800",
+    "sentAt": "2026-12-06T08:02:32Z",
+    "sourceType": "journal-article",
+    "otherUrls": [],
+    "claims": [
+     {
+      "claim": "The primary survey included children aged 9 to 17.",
+      "figure": "1,510",
+      "whereInSource": "Abstract, Methods"
+     },
+     {
+      "claim": "Among children aged 9 to 12, those whose parents had lower education had lower odds of ever using generative AI.",
+      "figure": "29% vs. 42%; OR = 0.55",
+      "whereInSource": "Abstract, Results"
+     },
+     {
+      "claim": "The corresponding differences were not found among children aged 13 to 17, and perceived benefits and harms varied little by socioeconomic status.",
+      "figure": null,
+      "whereInSource": "Abstract, Results"
+     }
+    ],
+    "limitations": [
+     "The surveys cannot establish that AI access improves learning or that parental education causes the differences.",
+     "Data from 2023 and 2024 do not establish current prevalence in 2026. Subgroup denominators and confidence intervals require full paper review."
+    ],
+    "whyItMatters": "Schools could check whether pupils have equitable opportunities to learn about AI without requiring home access or encouraging premature independent use.",
+    "ukRelevance": "US evidence, not a UK prevalence estimate.",
+    "suggestedFormats": [
+     "linkedin",
+     "image",
+     "newsletter"
+    ],
+    "standing": "UNVERIFIED. These are the sender's claims about the source. None may be quoted until the directed review has checked it against the source itself."
+   },
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "childIsTheSubject": true,
+   "studyId": "GDC-RR-a6c06651b9",
+   "version": 5,
+   "firstFound": "2026-12-07T09:20:20.086Z",
+   "lastChecked": "2026-12-07T09:31:44.632Z",
+   "changeReason": "REVIEW: PASS",
+   "changedBy": "radar:pipeline",
+   "gate": {
+    "verdict": "PASS",
+    "stage": "REVIEW",
+    "reasons": [],
+    "at": "2026-12-07T09:31:44.626Z"
+   },
+   "dossier": {
+    "studyId": "GDC-RR-a6c06651b9",
+    "checkedAt": "2026-12-07T09:31:41.519Z",
+    "doi": "10.1186/s12887-026-08124-3",
+    "doiResolves": true,
+    "canonicalTitle": "Adolescents’ AI use and the digital divide: rapid survey evidence following the release of ChatGPT",
+    "indexedDate": "2026-12-03",
+    "crossrefOnlineDate": "2026-12-03",
+    "datesAgree": true,
+    "peerReviewed": null,
+    "isPreprint": false,
+    "journal": "BMC Pediatrics",
+    "sampleSize": null,
+    "ageRange": "9 to 17",
+    "country": "US",
+    "design": "survey",
+    "followUp": null,
+    "exposureStated": null,
+    "statistics": {
+     "hasConfidenceInterval": false,
+     "hasPValue": false,
+     "hasEffectSize": false,
+     "hasAbsoluteRisk": false,
+     "quotedNumbers": []
+    },
+    "limitationsStated": false,
+    "attritionStated": false,
+    "funding": [
+     "Google Award for Inclusion Research",
+     "National Science Foundation RAPID",
+     "Jacobs Foundation Research Award"
+    ],
+    "conflictsStated": false,
+    "preregistered": false,
+    "abstractClaimsCause": false,
+    "abstractHedges": false,
+    "abstractAvailable": true,
+    "fullTextChecked": false,
+    "automaticChecks": [
+     "DOI resolved through Crossref",
+     "a dated, identifiable primary record exists"
+    ],
+    "requiresClaude": [
+     "C. whether the causal inference is justified",
+     "D. the strongest contradictory or null study",
+     "E. whether media coverage overstates the finding",
+     "G. UK relevance, policy status and safeguarding implications",
+     "H. a claim by claim VERIFIED / QUALIFIED / UNSUPPORTED / REQUIRES SOURCE verdict"
+    ],
+    "claudeStatus": "PENDING",
+    "notes": [
+     "this record came through the candidate inbox. Its summary and claims are the sender's wording, not the source's, so nothing extracted from them above is a fact about the source.",
+     "sample size not extractable: do not quote an N",
+     "no effect size found in the available text: do not describe the size of the finding",
+     "no confidence interval found: do not present the estimate as precise"
+    ],
+    "citedBy": 0,
+    "automaticVerdict": "RECORD CONFIRMED"
+   },
+   "claudeStatus": "CLAUDE REVIEWED",
+   "claudeReview": {
+    "studyId": "GDC-RR-a6c06651b9",
+    "reviewedAt": "2026-12-07T09:29:00Z",
+    "reviewedBy": "Claude Code, scheduled morning run, 7 December 2026",
+    "verdict": "HOLD",
+    "editorialPriority": "LOW",
+    "proposedTitle": null,
+    "proposedAngle": null,
+    "reviewBasis": "The article page on link.springer.com (reached through the DOI) was read in this run. It carries the full abstract and the declarations only. The accepted manuscript is an early online version, and the body of the paper, the tables, the confidence intervals and the supplementary file were not available. So the abstract was checked claim by claim and nothing below it was read.",
+    "claims": [
+     {
+      "claim": "The primary sample included 1,510 children aged 9 to 17 in the United States.",
+      "status": "VERIFIED",
+      "basis": "Abstract, Methods: 'The primary sample included 1,510 middle to high school aged adolescents ages 9 to 17 across the United States.' Read in this run."
+     },
+     {
+      "claim": "Among 9 to 12 year olds, lower parental education went with lower odds of ever using generative AI (29 percent vs 42 percent, OR 0.55).",
+      "status": "VERIFIED",
+      "basis": "Abstract, Results gives exactly 29% vs. 42%; OR = 0.55 for ever using generative AI among 9 to 12 year olds. It also gives past month ChatGPT style use at 61% vs 75%, OR 0.48. The denominators for each group and the confidence intervals sit in the body and were not read."
+     },
+     {
+      "claim": "The differences were not found among 13 to 17 year olds, and perceived benefits and harms varied little by socioeconomic status.",
+      "status": "VERIFIED",
+      "basis": "Abstract, Results and Conclusions say both. The authors also call the effect sizes modest."
+     },
+     {
+      "claim": "This shows AI access is a fairness problem schools should fix.",
+      "status": "UNSUPPORTED",
+      "basis": "Not claimed by the paper. The authors call the disparities limited in scope and ask for longitudinal research. Our own stage by stage readiness position would be tempted to read more into it than they do."
+     }
+    ],
+    "verifiedStatistics": [
+     {
+      "figure": "1,510",
+      "meaning": "adolescents aged 9 to 17 in the primary US sample",
+      "where": "Abstract, Methods"
+     },
+     {
+      "figure": "29% vs 42%, OR 0.55",
+      "meaning": "ever used generative AI, 9 to 12 year olds, lower vs higher parental education",
+      "where": "Abstract, Results"
+     },
+     {
+      "figure": "61% vs 75%, OR 0.48",
+      "meaning": "past month use of ChatGPT style platforms, 9 to 12 year olds, lower vs higher parental education",
+      "where": "Abstract, Results"
+     }
+    ],
+    "notQuotable": [
+     "any subgroup denominator or confidence interval, none was read",
+     "anything from the body of the paper",
+     "UK prevalence of children using AI",
+     "the secondary college age sample as evidence about children",
+     "that lower income children are falling behind, the authors do not say so"
+    ],
+    "recommendedPlatforms": [],
+    "urgency": "None. Early online article, and the data are from November 2023 to August 2024.",
+    "evidenceConfidence": "MODERATE for the abstract figures as reported, LOW for anything a post would build on them: the body, the denominators and the intervals were not read, the data are two years old and American.",
+    "limitations": [
+     "Abstract only, the full text was not reachable in this run.",
+     "US surveys from November 2023 to August 2024, before most of what children now do with AI.",
+     "Cross sectional, so no order and no cause.",
+     "The authors call effect sizes modest.",
+     "The college aged sample was drawn from one North Carolina study and is not children.",
+     "Early online version that may be edited before the final one."
+    ],
+    "contradictoryEvidence": [
+     "The authors' own conclusion is that disparities were limited in scope and that perceived benefits and harms did not differ consistently by background.",
+     "No outside study was searched in this run, so none is named."
+    ],
+    "whatThisDoesNotProve": [
+     "That AI access improves learning.",
+     "That parental education causes the differences.",
+     "That any gap exists in 2026 or in the UK.",
+     "That a readiness pathway closes a gap. Nothing in the paper tests that."
+    ],
+    "mediaMisrepresentation": "Coverage was not searched in this run. The risk to name is a headline of an AI divide for poorer children, which the authors themselves call limited.",
+    "gdcBeliefs": [
+     "Evidence or silence.",
+     "The finding is about who had used AI, not about whether it helped, so it gives us no proof path to the stage check."
+    ],
+    "productImplications": {
+     "digitalPathwayOS": "No change.",
+     "schoolLesson": "No change. A school could note that home access differs for the youngest, but the paper does not tell us what to teach.",
+     "parentTool": "No change.",
+     "digi": "No change.",
+     "historyChecker": "No change."
+    },
+    "recommendedAudience": "Nobody yet.",
+    "unresolvedQuestions": [
+     "The full text, once the final version is out, for the denominators and intervals.",
+     "Whether any UK survey of children's AI use by household background exists, which would be the only version we could use."
+    ],
+    "verification": {
+     "originalSource": "Read the article page at doi.org/10.1186/s12887-026-08124-3 (BMC Pediatrics, Springer) in this run. It carries the abstract, funding and declarations. The body was not available, so the candidate's three claims are checked against the abstract only.",
+     "publicationDate": "Published online 3 December 2026 as an early version, per the Crossref record and the page. The surveys ran between November 2023 and August 2024.",
+     "statisticsAndDenominators": "1,510 children aged 9 to 17 (primary) and 457 college aged adolescents (secondary). 29% vs 42% ever used generative AI and 61% vs 75% past month use, both among 9 to 12 year olds by parental education. Group sizes and intervals were not read.",
+     "sampleAndPopulation": "US adolescents, surveyed 2023 to 2024, with parental consent and assent. The secondary sample is college aged students from a North Carolina longitudinal study. Not UK families and recruitment detail was not read.",
+     "researchDesign": "Two cross sectional surveys analysed with regression models, controlling for demographics and correcting for multiple comparisons. It can show differences at one time and cannot show order or cause.",
+     "correlationOrCausation": "Association only. Copy must say 'were less likely to have used', never 'because' or 'held back by'. The authors do not claim a cause.",
+     "counterEvidence": "Within the paper, no difference among 13 to 17 year olds and little difference in perceived benefits and harms. No outside search was run in this run.",
+     "strongestObjection": "A careful sceptic would say these are two year old American surveys, the gap is modest and confined to under thirteens, and the authors themselves call it limited in scope.",
+     "practicalImplications": "Nothing specific for a parent. At most, a school could avoid assuming every young pupil has met these tools at home.",
+     "claimsNotToMake": "Do not say poorer children are being left behind, that AI use helps or harms learning, that any gap exists in the UK or now, or that our product closes one. Do not claim any outcome for a child."
+    },
+    "storedAt": "scripts/radar/reviews/GDC-RR-a6c06651b9.json"
+   },
+   "editorialPriority": "LOW"
+  },
+  "GDC-RR-0526acab5c": {
+   "title": "Screen Use and Academic Problems in Early Adolescence: Moderating Roles of ADHD and Sex.",
+   "doi": "10.1007/s10802-026-01521-3",
+   "pmid": "43133056",
+   "pmcid": null,
+   "url": "https://doi.org/10.1007/s10802-026-01521-3",
+   "journal": "Research on child and adolescent psychopathology",
+   "published": "2026-12-04",
+   "authors": "Tucker AJ, Dvorsky MR, Kronthal EE, Matteis AJ, Becker SP.",
+   "abstract": "There is substantial interest in understanding the role of screen time for adolescents, including youth with neurodevelopmental conditions. High screen use is associated with increased learning problems, and youth with attention-deficit/hyperactivity disorder (ADHD), who use screens more and already face learning difficulties, may be particularly at risk. Sex differences are also important given the varied forms of screen use. However, it remains unclear how ADHD status and sex shape the association between screen use and learning problems. This study examines whether ADHD diagnosis and sex moderate the associations between forms of daily screen use and teacher-rated learning problems in early adolescents. Participants were 256 youth aged 10-12. Caregivers reported adolescents' use of computers, video games, television, and smartphones. Regression models indicated significant three-way interactions (screen use × sex × ADHD) in relation to learning problems. More screen use was associated with higher learning problems for males with ADHD across all forms (ps < .004). Conversely, for females with ADHD, higher computer use was linked to fewer learning problems (p = .021). No significant associations emerged for youth without ADHD, aside from higher smartphone use being associated with greater learning problems for females without ADHD (p = .002). These findings suggest that relations between screen use and academic outcomes differ by ADHD status, sex, and form of screen use. If findings are supported by longitudinal and experimental studies, targeted interventions may be warranted for males with ADHD, for whom higher screen use was consistently associated with greater learning problems.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "Journal Article",
+   "grants": [
+    "National Center for Advancing Translational Sciences 5UL1TR001425-04",
+    "NCATS NIH HHS 5UL1TR001425-04",
+    "NIMH NIH HHS R01MH122415",
+    "National Institute of Mental Health R01MH122415"
+   ],
+   "citedBy": 0,
+   "openAccess": false,
+   "streams": [
+    "01",
+    "05",
+    "08",
+    "09",
+    "10",
+    "20",
+    "21",
+    "22"
+   ],
+   "foundBy": [
+    "europepmc"
+   ],
+   "status": "HOLD",
+   "relevanceScore": 15,
+   "relevanceBand": "CORE",
+   "relevanceParts": {
+    "core": [
+     "+5 \\bscreen time\\b",
+     "+4 \\bsmartphone|mobile phone\\b",
+     "+3 \\bgaming|video game|loot box\\b"
+    ],
+    "method": [
+     "+3 \\blongitudinal|cohort|prospective|"
+    ],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-04",
+    "until": "2026-12-07"
+   },
+   "studyId": "GDC-RR-0526acab5c",
+   "version": 5,
+   "firstFound": "2026-12-07T09:29:49.677Z",
+   "lastChecked": "2026-12-07T09:31:44.738Z",
+   "changeReason": "REVIEW: PASS",
+   "changedBy": "radar:pipeline",
+   "dossier": {
+    "studyId": "GDC-RR-0526acab5c",
+    "checkedAt": "2026-12-07T09:29:49.887Z",
+    "doi": "10.1007/s10802-026-01521-3",
+    "doiResolves": true,
+    "canonicalTitle": "Screen Use and Academic Problems in Early Adolescence: Moderating Roles of ADHD and Sex.",
+    "indexedDate": "2026-12-04",
+    "crossrefOnlineDate": "2026-12-04",
+    "datesAgree": true,
+    "peerReviewed": true,
+    "isPreprint": false,
+    "journal": "Research on child and adolescent psychopathology",
+    "sampleSize": null,
+    "ageRange": "10 to 12",
+    "country": null,
+    "design": "longitudinal cohort",
+    "followUp": null,
+    "exposureStated": null,
+    "statistics": {
+     "hasConfidenceInterval": false,
+     "hasPValue": true,
+     "hasEffectSize": false,
+     "hasAbsoluteRisk": false,
+     "quotedNumbers": []
+    },
+    "limitationsStated": false,
+    "attritionStated": false,
+    "funding": [
+     "National Center for Advancing Translational Sciences 5UL1TR001425-04",
+     "NCATS NIH HHS 5UL1TR001425-04",
+     "NIMH NIH HHS R01MH122415",
+     "National Institute of Mental Health R01MH122415"
+    ],
+    "conflictsStated": false,
+    "preregistered": false,
+    "abstractClaimsCause": false,
+    "abstractHedges": true,
+    "abstractAvailable": true,
+    "fullTextChecked": false,
+    "automaticChecks": [
+     "DOI resolved through Crossref",
+     "a dated, identifiable primary record exists"
+    ],
+    "requiresClaude": [
+     "C. whether the causal inference is justified",
+     "D. the strongest contradictory or null study",
+     "E. whether media coverage overstates the finding",
+     "G. UK relevance, policy status and safeguarding implications",
+     "H. a claim by claim VERIFIED / QUALIFIED / UNSUPPORTED / REQUIRES SOURCE verdict"
+    ],
+    "claudeStatus": "PENDING",
+    "notes": [
+     "sample size not extractable: do not quote an N",
+     "no effect size found in the available text: do not describe the size of the finding",
+     "no confidence interval found: do not present the estimate as precise"
+    ],
+    "citedBy": 0,
+    "automaticVerdict": "RECORD CONFIRMED"
+   },
+   "claudeStatus": "CLAUDE REVIEWED",
+   "gate": {
+    "verdict": "PASS",
+    "stage": "REVIEW",
+    "reasons": [],
+    "at": "2026-12-07T09:31:44.732Z"
+   },
+   "claudeReview": {
+    "studyId": "GDC-RR-0526acab5c",
+    "reviewedAt": "2026-12-07T09:30:00Z",
+    "reviewedBy": "Claude Code, scheduled morning run, 7 December 2026",
+    "verdict": "HOLD",
+    "editorialPriority": "LOW",
+    "proposedTitle": null,
+    "proposedAngle": null,
+    "reviewBasis": "The Springer article page for DOI 10.1007/s10802-026-01521-3 was read in this run. It is behind a subscription, so only the abstract and the page furniture were available. The methods, measures, effect sizes and limitations sections were not read.",
+    "claims": [
+     {
+      "claim": "The study had 256 youth aged 10 to 12.",
+      "status": "VERIFIED",
+      "basis": "Abstract: 'Participants were 256 youth aged 10 to 12.' Read in this run."
+     },
+     {
+      "claim": "More screen use went with more teacher rated learning problems for boys with ADHD across all four forms of screen use.",
+      "status": "VERIFIED",
+      "basis": "Abstract: significant three way interactions, and for males with ADHD all forms with p values below .004. Effect sizes and group sizes were not read."
+     },
+     {
+      "claim": "For girls with ADHD, more computer use went with fewer learning problems (p = .021), and smartphone use went with more for girls without ADHD (p = .002).",
+      "status": "VERIFIED",
+      "basis": "Both stated in the abstract. They run against a simple screens harm learning story."
+     },
+     {
+      "claim": "Screen use harms learning in early adolescence.",
+      "status": "UNSUPPORTED",
+      "basis": "Cross sectional design from the abstract, caregiver reported use and teacher rated outcomes. The authors say longitudinal and experimental work is needed."
+     }
+    ],
+    "verifiedStatistics": [
+     {
+      "figure": "256",
+      "meaning": "youth aged 10 to 12",
+      "where": "Abstract"
+     },
+     {
+      "figure": "p < .004",
+      "meaning": "screen use and learning problems, males with ADHD",
+      "where": "Abstract"
+     }
+    ],
+    "notQuotable": [
+     "any effect size or subgroup count, none was read",
+     "that screens cause learning problems",
+     "a sex or ADHD specific recommendation",
+     "anything from the body of the paper"
+    ],
+    "recommendedPlatforms": [],
+    "urgency": "None.",
+    "evidenceConfidence": "LOW. A small sample cut into four sex by ADHD groups, with several interactions tested, and only the abstract read.",
+    "limitations": [
+     "Abstract only, the paper is paywalled.",
+     "256 children split by sex and ADHD status leaves small groups, which were not read.",
+     "Caregiver reported screen use.",
+     "Several interactions were tested and whether the p values were corrected was not read.",
+     "One sample, not UK as far as the abstract says."
+    ],
+    "contradictoryEvidence": [
+     "Within the abstract, a negative association for girls with ADHD and computer use, and no association for most children without ADHD.",
+     "No outside work was searched in this run."
+    ],
+    "whatThisDoesNotProve": [
+     "That screens cause learning problems.",
+     "That boys with ADHD should be given less screen time.",
+     "Anything about a child in our product."
+    ],
+    "mediaMisrepresentation": "Coverage was not searched in this run.",
+    "gdcBeliefs": [
+     "Evidence or silence.",
+     "A subgroup finding in a small sample is the kind of result that changes in the next study."
+    ],
+    "productImplications": {
+     "digitalPathwayOS": "No change.",
+     "schoolLesson": "No change.",
+     "parentTool": "No change.",
+     "digi": "No change.",
+     "historyChecker": "No change."
+    },
+    "recommendedAudience": "Nobody yet.",
+    "unresolvedQuestions": [
+     "The full text, if Justin leaves the PDF in Drive, for group sizes, corrections and the country of the sample."
+    ],
+    "verification": {
+     "originalSource": "Read the Springer page at doi.org/10.1007/s10802-026-01521-3 in this run. Only the abstract is open, the article is behind a subscription, so the paper itself was not read.",
+     "publicationDate": "The page shows the paper as a 2026 online article in a Springer journal. The exact day was not read from the page in this run.",
+     "statisticsAndDenominators": "256 youth aged 10 to 12. p values only: below .004 for males with ADHD, .021 for computer use in females with ADHD, .002 for smartphone use in females without ADHD. No effect sizes, group counts or intervals were read.",
+     "sampleAndPopulation": "256 early adolescents aged 10 to 12, with caregiver reports of use and teacher ratings of learning problems. The country and recruitment were not read, so UK relevance is unknown.",
+     "researchDesign": "Regression models with three way interactions, apparently cross sectional from the abstract. It can show an association at one time and cannot show order or cause.",
+     "correlationOrCausation": "Association only. Copy must say 'was linked to', never 'caused' or 'led to'. The authors call for longitudinal and experimental studies.",
+     "counterEvidence": "Within the abstract, a negative association for girls with ADHD and computer use and none for most children without ADHD. No outside search was run in this run.",
+     "strongestObjection": "A careful sceptic would say 256 children split four ways, many interactions and parent reported screen time make a subgroup result fragile.",
+     "practicalImplications": "Nothing a parent should act on from an abstract of one small study.",
+     "claimsNotToMake": "Do not say screens harm learning, that boys with ADHD should have less screen time, that computers help girls with ADHD, or claim any outcome for a child."
+    },
+    "storedAt": "scripts/radar/reviews/GDC-RR-0526acab5c.json"
+   },
+   "editorialPriority": "LOW"
+  },
+  "GDC-RR-4198084eae": {
+   "title": "Sexual and reproductive health screening in an Australian child and youth mental health service: a cluster randomised controlled trial",
+   "doi": "10.1071/sh26202",
+   "pmid": null,
+   "url": "https://doi.org/10.1071/sh26202",
+   "journal": "Sexual Health",
+   "published": "2026-12-07",
+   "authors": "Julie A. Blake, Shuohui Rao, Joseph Debattista, Isabella Andersen, Elena Swift, Nicole Gorden, Emma Hart, Scott Harden, Meenakshi Sundaram Shanmugam, Mia Molan, Dallas Pitt, James G. Scott",
+   "abstract": "Background Adolescents with serious mental illness are at increased risk of adverse sexual and reproductive health (SRH) outcomes. However, mental health clinicians do not consistently screen for SRH concerns and report insufficient education and training in this area. Methods This pragmatic cluster randomised controlled trial developed a purpose-designed educational intervention to support clinicians to conduct brief SRH screening with adolescents (12–17 years) attending a child and youth mental health service (CYMHS). Training included when and how to refer patients for a nurse-led SRH consultation. The number of referrals made by clinicians who received the education (Arm 1) compared with clinicians who did not (Arm 2) over 6 months was the primary descriptive implementation outcome. Secondary exploratory outcomes were changes in clinicians’ SRH self-rated knowledge, skills, and confidence, assessed via anonymous online surveys at baseline (T1), 1 week post-intervention (T2), and 3 months post-intervention (T3). Results Seventeen referrals were made by clinicians in Arm 1, compared with none in Arm 2. Most referrals were for females aged 16–17 years, and were for contraception or sexually transmitted infection concerns. In total, 72 clinicians completed the baseline survey; 36 (50.0%) completed T2, and 18 (25.0%) completed T3. Self-rated knowledge, skills, and confidence significantly increased from baseline to T2 and T3. Conclusion Following the intervention, clinicians’ self-rated SRH knowledge, skills, and confidence increased, and referrals of adolescents for nurse-led SRH consultations were observed. Integrating SRH education and clinical referral pathways within mental health settings may improve access to SRH care for adolescents with complex mental health needs.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [
+    "Australasian Society for HIV, Viral Hepatitis and Sexual Health Medicine"
+   ],
+   "citedBy": 0,
+   "streams": [
+    "03",
+    "16",
+    "22"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [
+     "+4 \\brandomis(ed|ation)|randomiz(ed|a"
+    ],
+    "penalty": [
+     "-4 \\bprimary care|clinician|physician"
+    ],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-04",
+    "until": "2026-12-07"
+   },
+   "studyId": "GDC-RR-4198084eae",
+   "version": 1,
+   "firstFound": "2026-12-07T09:29:49.692Z",
+   "lastChecked": "2026-12-07T09:29:49.692Z",
+   "changeReason": "discovery run, streams 03,16,22",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-9ec351a585": {
+   "title": "Development and Validation of Perception-Based Versus Performance-Based Measures of Digital Resilience Among Rural Children: A Two-Wave Assessment",
+   "doi": "10.1007/s10566-026-10003-y",
+   "pmid": null,
+   "url": "https://doi.org/10.1007/s10566-026-10003-y",
+   "journal": "Child &amp; Youth Care Forum",
+   "published": "2026-12-07",
+   "authors": "Wei Ren, Rong Huang",
+   "abstract": "",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [
+    "the National Natural Science Foundation of China"
+   ],
+   "citedBy": 0,
+   "streams": [
+    "01"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-04",
+    "until": "2026-12-07"
+   },
+   "studyId": "GDC-RR-9ec351a585",
+   "version": 1,
+   "firstFound": "2026-12-07T09:29:49.701Z",
+   "lastChecked": "2026-12-07T09:29:49.701Z",
+   "changeReason": "discovery run, streams 01",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-dd6128e321": {
+   "title": "The SKILLS Psychoeducational Programme for Children and Adolescents With ADHD and Their Social Network: Development, Implementation, and Feasibility Findings From Pre-Diagnostic and Digital Versions.",
+   "doi": "10.1111/sjop.70167",
+   "pmid": "43144931",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43144931/",
+   "journal": "Scandinavian journal of psychology",
+   "published": "2026-12-06",
+   "authors": "Isaksson J, Martinsen EH, Mjøsund NH, Isaksson M, Astenvald R, Savander S, Lööf M",
+   "abstract": "",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "Journal Article",
+   "grants": [],
+   "streams": [
+    "05",
+    "20",
+    "22"
+   ],
+   "foundBy": [
+    "pubmed"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-04",
+    "until": "2026-12-07"
+   },
+   "studyId": "GDC-RR-dd6128e321",
+   "version": 1,
+   "firstFound": "2026-12-07T09:29:49.711Z",
+   "lastChecked": "2026-12-07T09:29:49.711Z",
+   "changeReason": "discovery run, streams 05,20,22",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-756b8fefb2": {
+   "title": "A randomised controlled trial testing the efficacy of a theory-based online physical activity promotion intervention for inactive parent-child dyads",
+   "doi": "10.1080/1612197x.2026.2769288",
+   "pmid": null,
+   "url": "https://doi.org/10.1080/1612197x.2026.2769288",
+   "journal": "International Journal of Sport and Exercise Psychology",
+   "published": "2026-12-07",
+   "authors": "Daniel J. Phipps, Weldon T. Green, Eeva Kettunen, Reetta Aho, Sara K. Walsh, Hanna-Mari Toivonen, Malin Ekholm, Milla Saarinen, Hanna-Kaisa Raninen, Maija Halonen, Arto Laukkanen, Kyra Hamilton, Stuart Biddle, Taru Lintunen, Martin Hagger, Keegan Knittle",
+   "abstract": "",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [
+    "Finnish Ministry of Education, Science and Culture’s Sport Science Fund"
+   ],
+   "citedBy": 0,
+   "streams": [
+    "07",
+    "19",
+    "22"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 4,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [
+     "+4 \\brandomis(ed|ation)|randomiz(ed|a"
+    ],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-04",
+    "until": "2026-12-07"
+   },
+   "studyId": "GDC-RR-756b8fefb2",
+   "version": 1,
+   "firstFound": "2026-12-07T09:29:49.720Z",
+   "lastChecked": "2026-12-07T09:29:49.720Z",
+   "changeReason": "discovery run, streams 07,19,22",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-512ca13524": {
+   "title": "Exploring Early Digital Citizenship Through Relational Family Digital Play",
+   "doi": "10.1177/18369391261513886",
+   "pmid": null,
+   "url": "https://doi.org/10.1177/18369391261513886",
+   "journal": "Australasian Journal of Early Childhood",
+   "published": "2026-12-06",
+   "authors": "Lisa Kilgariff, Tamara Gulic Phoenix, Dana Trenaman, Irina Silva",
+   "abstract": "Digital technologies can offer young children creative, educational, and social opportunities, yet families often feel uncertain about how to safely support children’s early experiences with these tools. Amid international debate about restricting children’s access to online spaces, a more focused discussion considers how shared and supported use of digital technologies can help children develop thoughtful and critical digital practices. Through a five-week workshop series across two Australian technology play spaces, families engaged in creative, play-based digital activities. The study was informed by children’s rights-based methodologies and Parental Mediation Theory. As families balance the desire to protect young children and support their participation in digital environments, this research explored how young children (aged 15 months to 5 years) and adults can engage together in practices associated with early digital citizenship. The findings highlight the potential of family digital play as a context for developing early digital citizenship practices.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [
+    "Australian Research Council Centre of Excellence for the Digital Child"
+   ],
+   "citedBy": 0,
+   "streams": [
+    "19"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-04",
+    "until": "2026-12-07"
+   },
+   "studyId": "GDC-RR-512ca13524",
+   "version": 1,
+   "firstFound": "2026-12-07T09:29:49.730Z",
+   "lastChecked": "2026-12-07T09:29:49.730Z",
+   "changeReason": "discovery run, streams 19",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-ad0d122827": {
+   "title": "ENGLISH–UZBEK CODE-SWITCHING AMONG YOUNG PEOPLE",
+   "doi": "10.47390/spr1342v6si10y2026n09",
+   "pmid": null,
+   "url": "https://doi.org/10.47390/spr1342v6si10y2026n09",
+   "journal": "Ижтимоий-гуманитар фанларнинг долзарб муаммолари / Актуальные проблемы социально-гуманитарных наук / Actual Problems of Humanities and Social Sciences.",
+   "published": "2026-12-07",
+   "authors": "Feruza Jalolova",
+   "abstract": "This article examines English–Uzbek code-switching among young people as a sociolinguistic practice influenced by education, digital communication, peer interaction, and identity. Using a qualitative analytical approach, the study explores lexical insertion, intra- and inter-sentential switching, and discourse switching. It also considers the integration of English words into Uzbek morphology and the distinction between code-switching, borrowing, code-mixing, and translanguaging. The findings show that young speakers use code-switching for lexical efficiency, emphasis, academic precision, humor, solidarity, and identity expression. Digital platforms further encourage these multilingual practices. The study concludes that English–Uzbek code-switching is a meaningful and context-sensitive communicative resource rather than a sign of linguistic deficiency.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "08"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-04",
+    "until": "2026-12-07"
+   },
+   "studyId": "GDC-RR-ad0d122827",
+   "version": 1,
+   "firstFound": "2026-12-07T09:29:49.739Z",
+   "lastChecked": "2026-12-07T09:29:49.739Z",
+   "changeReason": "discovery run, streams 08",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-b3b0769c82": {
+   "title": "investigate the factors affecting Internet addiction among young people",
+   "doi": "10.64394/jss.v21i3.120",
+   "pmid": null,
+   "url": "https://doi.org/10.64394/jss.v21i3.120",
+   "journal": "Payam Marafat Journal of Social Sciences",
+   "published": "2026-12-07",
+   "authors": "Abdul Habib Hikmat, Ghulamuddin Wahidi",
+   "abstract": "The Internet, as one of the most significant achievements of information and communication technology, plays an extensive role in the individual and social lives of young people. However, excessive and uncontrolled use of the Internet may lead to Internet dependency and addiction, resulting in psychological, family, and social consequences. This study aims to investigate the factors affecting Internet addiction among young people (Case study: Fourth District of Kabul City). The research is applied in terms of purpose and quantitative in terms of methodology, and it was conducted using a survey research method. The statistical population of the study consisted of young people in the Fourth District of Kabul City, and the sample size was determined as 210 participants. Data were collected through a standardized questionnaire based on a five-point Likert scale and analyzed using SPSS software. Descriptive statistics and inferential statistical tests, including Pearson correlation, independent t-test, analysis of variance (ANOVA), and multiple regression analysis, were used for data analysis.The findings of the study revealed that there are significant relationships between the examined factors and Internet addiction among young people. The results of Pearson correlation analysis showed a significant relationship between parental monitoring of Internet use and Internet addiction among young people (r=0.471, Sig=0.000). Furthermore, a positive and significant relationship was found between the influence of friends and peers and Internet addiction (r=0.340, Sig=0.000). In addition, loneliness was also positively and significantly associated with Internet addiction among young people (r=0.470, Sig=0.000). The results of multiple regression analysis indicated that loneliness, parental monitoring, and friends and peers have the ability to predict Internet addiction. Among these factors, loneliness with a standardized beta coefficient (β=0.517) was identified as the strongest predictor of Internet addiction.Based on the findings, it can be concluded that Internet addiction among young people is a multidimensional phenomenon influenced by psychological, family, and social factors. Therefore, increasing young people’s awareness regarding healthy Internet use, strengthening real social relationships, promoting appropriate parental monitoring strategies, and providing opportunities for social participation can play an effective role in reducing excessive Internet use.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "08",
+    "19"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 4,
+   "relevanceBand": "ADJACENT",
+   "relevanceParts": {
+    "core": [
+     "+4 \\bparental control|parental monito"
+    ],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-04",
+    "until": "2026-12-07"
+   },
+   "studyId": "GDC-RR-b3b0769c82",
+   "version": 1,
+   "firstFound": "2026-12-07T09:29:49.749Z",
+   "lastChecked": "2026-12-07T09:29:49.749Z",
+   "changeReason": "discovery run, streams 08,19",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-d6e093ecfc": {
+   "title": "Associations Between Mealtime Screen Use and Dietary Intake Among Young Children in NYC",
+   "doi": "10.1177/21532176261512415",
+   "pmid": null,
+   "url": "https://doi.org/10.1177/21532176261512415",
+   "journal": "Childhood Obesity",
+   "published": "2026-12-06",
+   "authors": "Dara E. Gleeson, Carol Duh-Leong, Bonnie D. Kerker, Elizabeth B. Miller, Lerzan Z. Coskun, Laura Palacio Mazo, Caitlin Canfield",
+   "abstract": "Background: Mealtime television use is associated with less healthy diet and obesity risk among young children. While children’s portable screen use and ownership escalate, few studies have examined associations of portable screen use during meals and dietary outcomes. Furthermore, immigrants and families with low incomes are understudied populations, despite greater risk of poor dietary intake. Methods: We analyzed cross-sectional data from the Children, Caregivers, and Community study, an observational study of parent–child dyads (2–6 years) in a diverse, predominantly immigrant, lower-income community in New York City. Parents reported indicators of children’s weekly dietary consumption, mealtime screen use, and whether children have a tablet. Results: We conducted adjusted linear regression analyses to assess associations between screen usage and weekly dietary consumption for 314 parent–child dyads. Mealtime screen use was associated with lower consumption of fruits and vegetables [ β = −0.5 (95% confidence interval or CI: −0.9, −0.02), p = 0.041; β = −1.6 (95% CI: −2.7, −0.5), p = 0.004, respectively] and higher consumption of sweets and sugar-sweetened beverages [ β = 0.7 (95% CI: 0.1, 1.3), p = 0.018; β = 0.7 (95% CI: 0.2, 1.2), p = 0.005, respectively]. Having a tablet was associated with lower vegetable consumption and higher snack consumption [ β = −1.5 (95% CI: −2.7, −0.3), p = 0.012; β = 0.6 (95% CI: 0.1, 1.0), p = 0.024, respectively]. Conclusions: Findings suggest that family centered solutions would be beneficial toward promoting healthy screen use and diet among young children, supporting healthier families, and reducing childhood obesity risks.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [
+    "Private family foundation donation to NYU Langone Health",
+    "Sala Elbaum Pediatric Research Scholars Program"
+   ],
+   "citedBy": 0,
+   "streams": [
+    "07",
+    "08",
+    "18",
+    "19"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": -4,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [
+     "-4 \\bcheckout policy|food marketing|d"
+    ],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-04",
+    "until": "2026-12-07"
+   },
+   "studyId": "GDC-RR-d6e093ecfc",
+   "version": 1,
+   "firstFound": "2026-12-07T09:29:49.760Z",
+   "lastChecked": "2026-12-07T09:29:49.760Z",
+   "changeReason": "discovery run, streams 07,08,18,19",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-fe9cab515e": {
+   "title": "Gender differences in physical activity during early childhood education and care",
+   "doi": "10.58955/jecer.154636",
+   "pmid": null,
+   "url": "https://doi.org/10.58955/jecer.154636",
+   "journal": "Journal of Early Childhood Education Research",
+   "published": "2026-12-06",
+   "authors": "Anette Mehtälä, Arja Sääkslahti, Harto Hakonen, Tuomas Kukko, Janne Kulmala, Tuija Tammelin",
+   "abstract": "Physically active play and physical activity (PA) has shown to benefit development, learning and overall well-being in early childhood. This study investigated the gender differences in PA during early childhood education and care (ECEC) and the factors explaining them. The data were collected among 4–6-year-olds in Finland in 2023 as a part of nationwide JOYPAM study monitoring the joy of motion, PA, and motor skills of young children. Children's PA was measured with a wrist-worn accelerometer, and parents' views on PA were collected using a questionnaire. Data from 1,399 children and their families were analysed using multilevel linear models in order to examine the associations of individual, family, and environmental variables with device-based moderate-to-vigorous intensity PA during ECEC time. Both boys and girls had more PA during ECEC than during leisure time. Boys were physically more active than girls, and this gender difference was more pronounced during ECEC, even after adjusting for various individual, socio-cultural, behavioural, psychological, and environmental factors. While ECEC settings appear to be equal in terms of children's support needs and social background, more research is needed, how to optimize environmental factors to support PA for all children and increase gender equity in ECEC.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "03",
+    "07",
+    "08",
+    "19",
+    "21"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-04",
+    "until": "2026-12-07"
+   },
+   "studyId": "GDC-RR-fe9cab515e",
+   "version": 1,
+   "firstFound": "2026-12-07T09:29:49.769Z",
+   "lastChecked": "2026-12-07T09:29:49.769Z",
+   "changeReason": "discovery run, streams 03,07,08,19,21",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-b49525c14c": {
+   "title": "Large Language Models in Developmental-Behavioral Pediatrics: Failure Modes and a Framework.",
+   "doi": "10.1542/peds.2026-078032",
+   "pmid": "43132106",
+   "pmcid": null,
+   "url": "https://doi.org/10.1542/peds.2026-078032",
+   "journal": "Pediatrics",
+   "published": "2026-12-04",
+   "authors": "James V, Sklar J, Silverman M.",
+   "abstract": "Developmental and behavioral pediatrics (DBP) has entered the era of general-purpose artificial intelligence (AI) \"foundation models\" largely without preparation. This review addresses the clinician's side of that encounter: a gap left by prior reviews that organized the AI landscape for DBP, surveyed early-identification technologies for autism and related conditions, and described how families use generative AI across childhood: families now arrive with chatbot-generated diagnoses, consumer large language models (LLMs) are entering adolescent mental-health spaces without controlled evidence, and these models reason unreliably under realistic clinical inputs. This narrative review synthesizes the contemporary LLM-in-medicine evidence base with national polling data and primary findings on how input structure destabilizes LLM clinical reasoning, defining 5 failure modes pediatricians and trainees should be able to name: input-structure instability, sycophancy, hallucinated criteria, differential collapse, and bias amplification. It also proposes a practical clinical framework for screening, counseling, and evidence-based response, and contrasts consumer LLMs with the 3 Food and Drug Administration (FDA) authorized DBP devices (Canvas Dx, EarliPoint, EndeavorRx) to show why the 2 categories warrant categorically different clinical responses. LLMs have already become a standard part of the clinical environment; routine clinical training should therefore explicitly include instruction on known failure patterns, awareness of input design, and an evidence-based clinical approach tailored to pediatric populations.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "Journal Article",
+   "grants": [],
+   "citedBy": 0,
+   "openAccess": false,
+   "streams": [
+    "06",
+    "11",
+    "20"
+   ],
+   "foundBy": [
+    "europepmc"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": -3,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [
+     "+4 \\bAI companion|chatbot|conversatio"
+    ],
+    "method": [],
+    "penalty": [
+     "-4 \\bprimary care|clinician|physician",
+     "-3 \\bteacher training|lesson plan sof"
+    ],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-04",
+    "until": "2026-12-07"
+   },
+   "studyId": "GDC-RR-b49525c14c",
+   "version": 1,
+   "firstFound": "2026-12-07T09:29:49.778Z",
+   "lastChecked": "2026-12-07T09:29:49.778Z",
+   "changeReason": "discovery run, streams 06,11,20",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-d72cc1e376": {
+   "title": "Adaptation and psychometric validation of an AI-TPACK instrument for early childhood STEAM teachers in China.",
+   "doi": "10.1371/journal.pone.0364103",
+   "pmid": "43138279",
+   "pmcid": null,
+   "url": "https://doi.org/10.1371/journal.pone.0364103",
+   "journal": "PloS one",
+   "published": "2026-12-04",
+   "authors": "Wu H, Balakrishnan V, Wen W, Sun K.",
+   "abstract": "The rapid advancement of artificial intelligence (AI) is reshaping educational practice and highlighting the need for reliable instruments to assess teachers' AI-related knowledge. This study adapted and psychometrically validated an AI-TPACK instrument designed to assess early childhood STEAM teachers' technological, pedagogical, content, and ethical knowledge related to AI integration in China. Following contextual adaptation and expert review, exploratory factor analysis was conducted with a pilot sample (n = 185), followed by confirmatory factor analysis with a non-overlapping formal validation sample (N = 421) of early childhood STEAM teachers. The results supported a five-factor structure comprising AI-TK, AI-TPK, AI-TCK, AI-TPACK, and Ethics, with satisfactory internal consistency and satisfactory convergent validity, while HTMT ratios and bias-corrected bootstrap confidence intervals provided support for discriminant validity. The validated instrument provides a contextually relevant measure of teachers' self-reported AI-related knowledge and may support research examining professional learning needs and AI integration in early childhood STEAM education. The findings contribute to measurement-focused AI-TPACK research by providing empirical evidence for the contextual adaptation and psychometric validation of an existing instrument that incorporates ethical knowledge within AI-supported teaching.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "Journal Article",
+   "grants": [],
+   "citedBy": 0,
+   "openAccess": false,
+   "streams": [
+    "08"
+   ],
+   "foundBy": [
+    "europepmc"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 2,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [
+     "+2 \\bparent(al)? report|self-?report|"
+    ],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-04",
+    "until": "2026-12-07"
+   },
+   "studyId": "GDC-RR-d72cc1e376",
+   "version": 1,
+   "firstFound": "2026-12-07T09:29:49.787Z",
+   "lastChecked": "2026-12-07T09:29:49.787Z",
+   "changeReason": "discovery run, streams 08",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-2bc0c905e1": {
+   "title": "Cosmetocracy: A Conceptual Framework for Dermatology in the Age of Digital Self-Correction.",
+   "doi": "10.1007/s13555-026-01988-4",
+   "pmid": "43137899",
+   "pmcid": null,
+   "url": "https://doi.org/10.1007/s13555-026-01988-4",
+   "journal": "Dermatology and therapy",
+   "published": "2026-12-04",
+   "authors": "Stefana A, Novelli C, Damiani G.",
+   "abstract": "Cosmetocracy refers to a sociocultural order in which personal, relational, and social value is increasingly mediated by aesthetic appearance, its modification, and its public visibility. This framework situates appearance-related concerns within social, digital, commercial, and clinical contexts. Appearance-focused social media activities are associated with body image concerns, although causal pathways to harmful skincare practices remain unclear. Children and adolescents warrant particular attention because developmentally inappropriate routines may expose young skin to irritants and allergens. Clinical considerations include excessive or compulsive skincare use, sometimes described as cosmeticorexia, which is not a formal diagnosis, and concerns associated with body dysmorphic disorder. When affected individuals present to dermatology, assessing distress, functional impairment, and product-related harm may support appropriate care. The framework also highlights dermatology's role in appearance norms and the need for research and age-appropriate guidance.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "Review; Journal Article",
+   "grants": [],
+   "citedBy": 0,
+   "openAccess": false,
+   "streams": [
+    "03",
+    "04",
+    "05",
+    "14"
+   ],
+   "foundBy": [
+    "europepmc"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 4,
+   "relevanceBand": "ADJACENT",
+   "relevanceParts": {
+    "core": [
+     "+5 \\bsocial media\\b",
+     "+3 \\bbody image|social comparison\\b"
+    ],
+    "method": [],
+    "penalty": [
+     "-4 \\bveterinar|dental|dermatolog|opht"
+    ],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-04",
+    "until": "2026-12-07"
+   },
+   "studyId": "GDC-RR-2bc0c905e1",
+   "version": 1,
+   "firstFound": "2026-12-07T09:29:49.797Z",
+   "lastChecked": "2026-12-07T09:29:49.797Z",
+   "changeReason": "discovery run, streams 03,04,05,14",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-81f0cf0db9": {
+   "title": "\"It Feels Like a Lot is About the Inner Labia\" - A Qualitative Study About Young Women's Reflections on Vulvar Beauty Ideals.",
+   "doi": "10.1080/0092623x.2026.2772004",
+   "pmid": "43142308",
+   "pmcid": null,
+   "url": "https://doi.org/10.1080/0092623x.2026.2772004",
+   "journal": "Journal of sex & marital therapy",
+   "published": "2026-12-05",
+   "authors": "Amin E, Jansson J, Andersson E, Granhagen Jungner J.",
+   "abstract": "The vulva has natural functions and varies in appearance, yet women's perceptions are shaped by societal beauty standards and limited knowledge about normal variation. In Sweden, schools and youth clinic midwives provide education on sex, relationships, and the vulva, but young people often turn to the Internet, where the media, especially pornography, presents a narrow and unrealistic view of vulval appearance. The aim of the study was to explore young women's experiences of today's beauty ideals regarding the vulva. A qualitative design was used, involving semistructured interviews with 15 women aged 20-29. Data were analyzed inductively using qualitative content analysis. The analysis resulted in three main categories: Societal and cultural norms shaping vulvar beauty ideals; the influence of sources of knowledge on vulvar beauty ideals; and the importance of secure relationships as resilience against vulvar beauty ideals. Participants described both positive and negative experiences of the vulva. Certain sources of knowledge had a detrimental impact, and several gaps in knowledge were noted. Among these participants, perceptions of genital esthetics appeared fluid and shaped by social and relational contexts. Societal norms, particularly around pubic hair, influenced self-esteem and behavior, and supportive relationships promoted body acceptance.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "Journal Article",
+   "grants": [],
+   "citedBy": 0,
+   "openAccess": false,
+   "streams": [
+    "03",
+    "14",
+    "16"
+   ],
+   "foundBy": [
+    "europepmc"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-04",
+    "until": "2026-12-07"
+   },
+   "studyId": "GDC-RR-81f0cf0db9",
+   "version": 1,
+   "firstFound": "2026-12-07T09:29:49.805Z",
+   "lastChecked": "2026-12-07T09:29:49.805Z",
+   "changeReason": "discovery run, streams 03,14,16",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-316b8b1447": {
+   "title": "Family experiences and perspectives of 'family concern' as a component of the paediatric ESCALATION System: An explanatory sequential mixed methods study.",
+   "doi": "10.1371/journal.pone.0363881",
+   "pmid": "43138174",
+   "pmcid": null,
+   "url": "https://doi.org/10.1371/journal.pone.0363881",
+   "journal": "PloS one",
+   "published": "2026-12-04",
+   "authors": "Zgambo M, Adama E, Boyle E, Nelson HJ, Zhou H, Wood M, Harris T, Leslie GD, Gill FJ.",
+   "abstract": "<h4>Background</h4>ESCALATION is a paediatric early warning system with an integrated family concern component. ESCALATION was implemented throughout West Australian health facilities.<h4>Objective</h4>To explore families' experiences being involved in the ESCALATION System and understand barriers and facilitators to the family concern component being used as intended.<h4>Design</h4>A sequential mixed-methods design using a purposively developed (and concurrently validated) survey and individual interviews.<h4>Participants and setting</h4>Families with experience being with their child in an Emergency Department or admitted to a West Australian paediatric hospital.<h4>Methods</h4>The 3-phase survey development involved 1) co-design of a \"Did you feel heard?\" survey, 2) testing for clarity, apparent internal consistency, content validity, 3) assessment of construct validity (Exploratory Factor Analysis). Recruitment was in-person and using health service social media strategies. Individual interviews were in-person, online or telephone. Descriptive and inferential approaches were used to analyse survey data. Interviews were inductively analysed following Braun and Clarke's thematic analysis approach.<h4>Results</h4>Survey Exploratory Factor Analysis identified a 3-factor model. Of 364 survey responses, nearly all reported they had knowledge to recognise when their child is sick (96.5%) and when they are well (97.5%). Most (93.5%) often or always felt comfortable telling a health-professional when their child was getting sicker. Two hundred and twenty-five (60%) reported they were often or always asked if they were worried about their child. Fifteen families were interviewed. Two themes were identified Empowering families (three sub-themes) and Environment influences escalation of care (four sub-themes). Inviting families to share their views about their child's condition and acknowledging families' emotional stress were important facilitators. Health-professionals' communication and interactions influenced the ease with which families voiced concerns.<h4>Conclusion</h4>The ESCALATION system family concern component is integrated in clinical practice. Health-professionals' communication behaviours were either facilitators or barriers to families being able to voice their concerns.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "Journal Article",
+   "grants": [
+    "Stan Perron Charitable Foundation"
+   ],
+   "citedBy": 0,
+   "openAccess": false,
+   "streams": [
+    "19"
+   ],
+   "foundBy": [
+    "europepmc"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 1,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [
+     "+5 \\bsocial media\\b"
+    ],
+    "method": [],
+    "penalty": [
+     "-4 \\bprimary care|clinician|physician"
+    ],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-04",
+    "until": "2026-12-07"
+   },
+   "studyId": "GDC-RR-316b8b1447",
+   "version": 1,
+   "firstFound": "2026-12-07T09:29:49.817Z",
+   "lastChecked": "2026-12-07T09:29:49.817Z",
+   "changeReason": "discovery run, streams 19",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-e766d78a5b": {
+   "title": "Distributional Substance and Justificatory Framing: Testing Social Investment and Rights Frames on Child Poverty Policy Preferences in Japan.",
+   "doi": "10.1111/1468-4446.70199",
+   "pmid": "43140044",
+   "pmcid": null,
+   "url": "https://doi.org/10.1111/1468-4446.70199",
+   "journal": "The British journal of sociology",
+   "published": "2026-12-04",
+   "authors": "Tanaka Y.",
+   "abstract": "How far does the elite contest over how to justify the welfare state reach the preferences of ordinary citizens? For child poverty, intervention is justified either as a social investment yielding future returns or as the fulfillment of children's rights. Combining a between-subjects framing experiment (social investment vs. rights-based vs. control) with a within-subjects conjoint over child poverty policy packages in an online survey of Japanese residents (1572 respondents; 13,518 profile observations), I test whether brief justificatory texts change the relative weight citizens place on concrete policy attributes. Choices are strongly structured by distributional design: aversion to tax financing, a preference for targeting lower-income households, and support for broader eligibility. I find no clear evidence that the investment or rights texts changed these attribute weights: no contrast survives multiple-comparison adjustment, and joint tests are null. Equivalence tests rule out framing effects larger than about 5 percentage points on the marginal means of most attribute levels, though not the smaller effects reported in related Japanese experiments; for the predicted changes in the gaps between levels, only effects larger than about five to nine points can be ruled out. The results bound one channel through which elite justification might shape mass preferences, the weighting of policy design in comparative choice, while leaving open effects on overall support, spending priorities, and long-run norms.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "Journal Article",
+   "grants": [
+    "Japan Society for the Promotion of Science 24K22688"
+   ],
+   "citedBy": 0,
+   "openAccess": false,
+   "streams": [
+    "11",
+    "19",
+    "21",
+    "22",
+    "23",
+    "24"
+   ],
+   "foundBy": [
+    "europepmc"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-04",
+    "until": "2026-12-07"
+   },
+   "studyId": "GDC-RR-e766d78a5b",
+   "version": 1,
+   "firstFound": "2026-12-07T09:29:49.828Z",
+   "lastChecked": "2026-12-07T09:29:49.828Z",
+   "changeReason": "discovery run, streams 11,19,21,22,23,24",
    "changedBy": "radar:discover"
   }
  },
@@ -21593,6 +23293,65 @@
   "title:characterizing transdiagnostic stages of mental health problems in a community based youth cohort": "GDC-RR-3796336d86",
   "doi:10.64898/2026.11.27.26369061": "GDC-RR-61186d6647",
   "url:doi.org/10.64898/2026.11.27.26369061": "GDC-RR-61186d6647",
-  "title:assessing intention of linking to hiv services among female youth with diverse risk taking": "GDC-RR-61186d6647"
+  "title:assessing intention of linking to hiv services among female youth with diverse risk taking": "GDC-RR-61186d6647",
+  "doi:10.1186/s12887-026-08124-3": "GDC-RR-a6c06651b9",
+  "url:doi.org/10.1186/s12887-026-08124-3": "GDC-RR-a6c06651b9",
+  "title:adolescents ai use and the digital divide rapid survey evidence following the release of": "GDC-RR-a6c06651b9",
+  "doi:10.1007/s10802-026-01521-3": "GDC-RR-0526acab5c",
+  "pmid:43133056": "GDC-RR-0526acab5c",
+  "url:doi.org/10.1007/s10802-026-01521-3": "GDC-RR-0526acab5c",
+  "title:screen use and academic problems in early adolescence moderating roles of adhd and sex": "GDC-RR-0526acab5c",
+  "doi:10.1071/sh26202": "GDC-RR-4198084eae",
+  "url:doi.org/10.1071/sh26202": "GDC-RR-4198084eae",
+  "title:sexual and reproductive health screening in an australian child and youth mental health service": "GDC-RR-4198084eae",
+  "doi:10.1007/s10566-026-10003-y": "GDC-RR-9ec351a585",
+  "url:doi.org/10.1007/s10566-026-10003-y": "GDC-RR-9ec351a585",
+  "title:development and validation of perception based versus performance based measures of digital resilience among": "GDC-RR-9ec351a585",
+  "doi:10.1111/sjop.70167": "GDC-RR-dd6128e321",
+  "pmid:43144931": "GDC-RR-dd6128e321",
+  "url:pubmed.ncbi.nlm.nih.gov/43144931": "GDC-RR-dd6128e321",
+  "title:the skills psychoeducational programme for children and adolescents with adhd and their social network": "GDC-RR-dd6128e321",
+  "doi:10.1080/1612197x.2026.2769288": "GDC-RR-756b8fefb2",
+  "url:doi.org/10.1080/1612197x.2026.2769288": "GDC-RR-756b8fefb2",
+  "title:a randomised controlled trial testing the efficacy of a theory based online physical activity": "GDC-RR-756b8fefb2",
+  "doi:10.1177/18369391261513886": "GDC-RR-512ca13524",
+  "url:doi.org/10.1177/18369391261513886": "GDC-RR-512ca13524",
+  "title:exploring early digital citizenship through relational family digital play": "GDC-RR-512ca13524",
+  "doi:10.47390/spr1342v6si10y2026n09": "GDC-RR-ad0d122827",
+  "url:doi.org/10.47390/spr1342v6si10y2026n09": "GDC-RR-ad0d122827",
+  "title:english uzbek code switching among young people": "GDC-RR-ad0d122827",
+  "doi:10.64394/jss.v21i3.120": "GDC-RR-b3b0769c82",
+  "url:doi.org/10.64394/jss.v21i3.120": "GDC-RR-b3b0769c82",
+  "title:investigate the factors affecting internet addiction among young people": "GDC-RR-b3b0769c82",
+  "doi:10.1177/21532176261512415": "GDC-RR-d6e093ecfc",
+  "url:doi.org/10.1177/21532176261512415": "GDC-RR-d6e093ecfc",
+  "title:associations between mealtime screen use and dietary intake among young children in nyc": "GDC-RR-d6e093ecfc",
+  "doi:10.58955/jecer.154636": "GDC-RR-fe9cab515e",
+  "url:doi.org/10.58955/jecer.154636": "GDC-RR-fe9cab515e",
+  "title:gender differences in physical activity during early childhood education and care": "GDC-RR-fe9cab515e",
+  "doi:10.1542/peds.2026-078032": "GDC-RR-b49525c14c",
+  "pmid:43132106": "GDC-RR-b49525c14c",
+  "url:doi.org/10.1542/peds.2026-078032": "GDC-RR-b49525c14c",
+  "title:large language models in developmental behavioral pediatrics failure modes and a framework": "GDC-RR-b49525c14c",
+  "doi:10.1371/journal.pone.0364103": "GDC-RR-d72cc1e376",
+  "pmid:43138279": "GDC-RR-d72cc1e376",
+  "url:doi.org/10.1371/journal.pone.0364103": "GDC-RR-d72cc1e376",
+  "title:adaptation and psychometric validation of an ai tpack instrument for early childhood steam teachers": "GDC-RR-d72cc1e376",
+  "doi:10.1007/s13555-026-01988-4": "GDC-RR-2bc0c905e1",
+  "pmid:43137899": "GDC-RR-2bc0c905e1",
+  "url:doi.org/10.1007/s13555-026-01988-4": "GDC-RR-2bc0c905e1",
+  "title:cosmetocracy a conceptual framework for dermatology in the age of digital self correction": "GDC-RR-2bc0c905e1",
+  "doi:10.1080/0092623x.2026.2772004": "GDC-RR-81f0cf0db9",
+  "pmid:43142308": "GDC-RR-81f0cf0db9",
+  "url:doi.org/10.1080/0092623x.2026.2772004": "GDC-RR-81f0cf0db9",
+  "title:it feels like a lot is about the inner labia a qualitative study about": "GDC-RR-81f0cf0db9",
+  "doi:10.1371/journal.pone.0363881": "GDC-RR-316b8b1447",
+  "pmid:43138174": "GDC-RR-316b8b1447",
+  "url:doi.org/10.1371/journal.pone.0363881": "GDC-RR-316b8b1447",
+  "title:family experiences and perspectives of family concern as a component of the paediatric escalation": "GDC-RR-316b8b1447",
+  "doi:10.1111/1468-4446.70199": "GDC-RR-e766d78a5b",
+  "pmid:43140044": "GDC-RR-e766d78a5b",
+  "url:doi.org/10.1111/1468-4446.70199": "GDC-RR-e766d78a5b",
+  "title:distributional substance and justificatory framing testing social investment and rights frames on child poverty": "GDC-RR-e766d78a5b"
  }
 }

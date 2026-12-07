@@ -317,6 +317,27 @@
      "warnings": []
     }
    ]
+  },
+  "8cc1c8410cf7b2eed481382caf1f25fe967785d857e72318d9ff37d8330fa405": {
+   "batchId": "2026-12-06-chatgpt-0800",
+   "createdBy": "chatgpt-scheduled-0800",
+   "createdAt": "2026-12-06T08:02:32Z",
+   "readAs": "as sent",
+   "driveFileId": "1E0P_VUATGZZ7z1IKMOn7uhD9YlK_bO6B9mlHfxmRs0I",
+   "driveTitle": "1E0P_VUATGZZ7z1IKMOn7uhD9YlK_bO6B9mlHfxmRs0I__candidates.txt",
+   "ingestedAt": "2026-12-07T09:20:20.094Z",
+   "results": [
+    {
+     "candidateId": "C-2026-12-06-01",
+     "title": "Adolescents’ AI use and the digital divide: rapid survey evidence following the release of ChatGPT",
+     "outcome": "INGESTED",
+     "researchId": "GDC-RR-a6c06651b9",
+     "band": "PERIPHERAL",
+     "score": 0,
+     "reasons": [],
+     "warnings": []
+    }
+   ]
   }
  },
  "candidates": {
@@ -508,6 +529,18 @@
    "warnings": [],
    "batchId": "2026-11-30-chatgpt-0800",
    "at": "2026-12-02T09:21:20.796Z"
+  },
+  "2026-12-06-chatgpt-0800/C-2026-12-06-01": {
+   "candidateId": "C-2026-12-06-01",
+   "title": "Adolescents’ AI use and the digital divide: rapid survey evidence following the release of ChatGPT",
+   "outcome": "INGESTED",
+   "researchId": "GDC-RR-a6c06651b9",
+   "band": "PERIPHERAL",
+   "score": 0,
+   "reasons": [],
+   "warnings": [],
+   "batchId": "2026-12-06-chatgpt-0800",
+   "at": "2026-12-07T09:20:20.094Z"
   }
  }
 }
