@@ -237,3 +237,10 @@ against the plain titled apps on 15 December.
 - Most of it already exists: the child record and star bank, the fridge chart with its QR and photo sync, the PWA, the Play package, the Muse guidance endpoint and its free limit, the chatbot comparison.
 - Declined: one fixed rate of 10 minutes a star, three age bands, a named child's data through Muse, in app purchase, the claim that our timer stops a device. Parked: the iPhone wrap. Device locking declined as written because it makes us parental controls; the question is with Justin.
 - Table and the four questions: plans/2026-12-05-muse-build-list-weighed.md.
+
+## 7 December 2026, Justin's answers on Muse's list, and two small builds
+
+- Justin: locking a child's apps at zero is a no. The 24 November building pause is lifted ("don't pause, let's keep going"). A named child's data through Muse: never. Meta's review is still open, so the connector is untouched.
+- The timer now tells the child "Five minutes left" once, by push, so zero is not the first they hear of it. Child only, the parent already gets the end. Migration 431 (`device_sessions.five_min_warned_at`); the cron skips it quietly until 431 is run.
+- "Why pay when I can ask a chatbot for free?" is back on the home page as a tenth FAQ and in the FAQPage data, built from CHATBOT_CANNOT, with one sentence in the DiGi band (board task home-faq-why-not-a-chatbot).
+- Not done: Muse's three example questions read through `/api/muse/ask`, which needs a model key this session did not have. Plan: plans/2026-12-07-muse-follow-ups-plan.md. PR 1899.
