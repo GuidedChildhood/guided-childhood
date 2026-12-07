@@ -204,7 +204,9 @@ export default function KidAskScreenTime(seed: AskSeed) {
             <p data-ready-line style={{ margin: '10px 0 0', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', color: HAPPY.ink, lineHeight: 1.3 }}>
               {readyMinutes > 0
                 ? `You have ${readyMinutes} minutes ready${coreMinutesLeft > 0 ? `, ${coreMinutesLeft} of them free` : ''}.`
-                : 'No minutes ready yet. You can still ask, your grown up decides.'}
+                : jobsLeft.length > 0
+                  ? `No minutes ready yet. ${jobsLeft[0].title} would earn ${jobsLeft[0].minutes}. You can still ask, and a yes is paid back with your next jobs.`
+                  : 'No minutes ready yet. You can still ask, and a yes is paid back with your next jobs.'}
             </p>
             {recommendedMinutes > 0 && (
               <p data-guide style={{ margin: '4px 0 0', fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, color: 'var(--ink-muted)' }}>
@@ -296,7 +298,7 @@ export default function KidAskScreenTime(seed: AskSeed) {
             </div>
             <p data-cost style={{ margin: '0 0 12px', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: short ? '#B93B3F' : HAPPY.ink, lineHeight: 1.35 }}>
               {short
-                ? `That is ${costStars} stars and you have ${balanceStars}. You can still ask, your grown up decides.`
+                ? `That is ${costStars} stars and you have ${balanceStars}. You can still ask. If your grown up says yes, your next jobs pay the rest back.`
                 : costStars === 0
                   ? 'That is free time, no stars needed.'
                   : `That is ${costStars} star${costStars === 1 ? '' : 's'} of your ${balanceStars}.`}

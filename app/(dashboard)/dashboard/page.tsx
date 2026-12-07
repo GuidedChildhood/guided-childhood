@@ -73,6 +73,7 @@ import HomeRows from '@/components/home/HomeRows'
 import TodayCard from '@/components/home/TodayCard'
 import TrialCountdown from '@/components/home/TrialCountdown'
 import HomeLive from '@/components/home/HomeLive'
+import ParentScreenTimeButton from '@/components/home/ParentScreenTimeButton'
 import HomeMain from '@/components/home/HomeMain'
 import MomentsToday from '@/components/home/MomentsToday'
 import { investedMinutes } from '@/lib/pathway/task-minutes'
@@ -1283,6 +1284,9 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
       <HomeLive
         childName={child?.name ?? null}
       />
+
+      {/* Screen time, one tap from Home (7 December 2026). */}
+      {child?.id && <ParentScreenTimeButton childId={child.id} />}
 
       {/* DiGi's word. The knock on the door while an insight is unread, right
           under whoever is waiting and above the road, because it is the one
