@@ -38,8 +38,8 @@ What should be chosen: ${step.detail}${forAge ? `\nFor this child's age: ${forAg
 
 Answer one of three ways.
 "right": the picture clearly shows this exact setting, and it is set as the step asks.
-"not_quite": the picture clearly shows this exact setting, and it is NOT set as the step asks.
-"cannot_tell": anything else. A different screen, a different setting, a blurred or cropped picture, or any doubt at all. Never guess. If you are not sure, it is cannot_tell.
+"not_quite": the picture clearly shows this exact setting, set differently from what the step asks.
+"cannot_tell": anything else. A different screen, a different setting, a blurred or cropped picture, or any doubt at all. Never guess. When unsure, answer cannot_tell.
 
 Rules:
 1. Judge only this one setting. Ignore everything else in the picture.

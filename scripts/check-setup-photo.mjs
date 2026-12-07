@@ -36,7 +36,7 @@ for (const p of PLATFORMS) {
       assert.ok(sys.includes(step.title) && sys.includes(step.detail), `${p.key}/${step.id} carries its own step`)
       for (const label of step.path) assert.ok(sys.includes(label), `${p.key}/${step.id} carries its path`)
       if (step.byBand?.[band]) assert.ok(sys.includes(step.byBand[band]), `${p.key}/${step.id} carries the choice for ${band}`)
-      assert.match(sys, /If you are not sure, it is cannot_tell/)
+      assert.match(sys, /When unsure, answer cannot_tell/)
     }
   }
 }
