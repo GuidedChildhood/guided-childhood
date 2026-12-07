@@ -59,7 +59,7 @@
     "booklet-level-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test schools/lib/booklet-level.test.ts",
     "lesson-changes-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/school/lesson-changes.test.ts",
     "school-pack-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/school/parent-pack.test.ts",
-    "app-safety-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/app-safety/trust.test.ts",
+    "app-safety-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/app-safety/trust.test.ts lib/app-safety/age-rules.test.ts",
     "typed-worry-guard": "node --experimental-strip-types scripts/check-worry-normalise.mjs",
     "digi-setup-guard": "node scripts/check-digi-drives-setup.mjs",
     "starter-order-guard": "node scripts/check-starter-order.mjs",
