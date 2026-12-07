@@ -49,9 +49,12 @@ reply, declined.
   and 4 December). Position held at about 8. The age pages lost almost all of
   it (Roblox age pages 3,385 to about 230, Fortnite 2,693 to about 40) while
   the hub pages rose (/is-pinterest-safe 351 to about 1,000, /is-tiktok-safe
-  277 to about 520). That pattern says Google is treating the age pages as
-  near duplicates of the hub. Justin to check Search Console, Pages, for
-  "Duplicate, Google chose different canonical". Links remain the main lever.
+  277 to about 520). The coverage export the same day has no duplicate rows,
+  and indexed pages held at 247 throughout, so it reads as a new site with few
+  links settling after its first week, and links remain the main lever. URL
+  Inspection on /is-roblox-safe-for-7-year-old: indexed, Google's chosen
+  canonical is the page itself, last crawled 24 November (before the 1 December
+  titles). Still to check: which 28 pages are "Crawled, currently not indexed".
 - **Replies:** none yet in hello@ beyond the Worle Community School auto
   reply and Livewell's account email. The 2 December six went from
   justin@thesocialbillboard.com, so their replies land there.
