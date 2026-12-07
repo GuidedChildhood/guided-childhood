@@ -15,16 +15,21 @@
 
 import type { AppCategory } from './types'
 
-/** Four worries per kind of app, the commonest first. */
+/**
+ * Four worries per kind of app, the commonest first. The labels are the words
+ * parents use on Mumsnet (the question sweep of 7 December 2026: "strangers",
+ * "spent hundreds without me knowing", "the class group chat", "doom
+ * scrolling"); the ids are unchanged, so each still lands on the same plan.
+ */
 export const WORRIES_FOR_CATEGORY: Record<AppCategory, { id: string; label: string }[]> = {
   social: [
     { id: 'social_media', label: 'What the feed does to them' },
     { id: 'seen_something', label: 'What they might come across' },
     { id: 'bedtime_screens', label: 'It keeps them up at night' },
-    { id: 'wont_put_down', label: 'They cannot put it down' },
+    { id: 'wont_put_down', label: 'They cannot stop scrolling' },
   ],
   messaging: [
-    { id: 'group_chats', label: 'The group chats' },
+    { id: 'group_chats', label: 'The class group chat' },
     { id: 'seen_something', label: 'What gets sent to them' },
     { id: 'bedtime_screens', label: 'Messages late at night' },
     { id: 'getting_round', label: 'They get round the rules' },
@@ -36,9 +41,9 @@ export const WORRIES_FOR_CATEGORY: Record<AppCategory, { id: string; label: stri
     { id: 'bedtime_screens', label: 'It keeps them up at night' },
   ],
   gaming: [
-    { id: 'game_chat', label: 'Who they talk to' },
+    { id: 'game_chat', label: 'Strangers talking to them' },
     { id: 'wont_put_down', label: 'Stopping is a fight' },
-    { id: 'game_spending', label: 'Spending money in it' },
+    { id: 'game_spending', label: 'Spending without me knowing' },
     { id: 'getting_round', label: 'They get round the rules' },
   ],
   ai: [
