@@ -6,6 +6,7 @@ import type { CSSProperties, ReactNode } from 'react'
 
 import ReadinessCheck from '@/components/app-safety/ReadinessCheck'
 import { DigiWalkAsk, DigiWalkCard } from '@/components/setup-with-me/DigiWalk'
+import { MAKER_VIDEOS, videoForStep } from '@/lib/app-safety/maker-videos'
 import MagnetGate from '@/components/marketing/MagnetGate'
 import { SITE_URL } from '@/lib/config/site'
 import { JsonLd, faqPage } from '@/lib/seo/json-ld'
@@ -80,6 +81,7 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
   // the page has not just shown: the same steps, one screen at a time.
   const walk = walkHref(app.slug, age)
   const walkPlatform = walk ? platformByKey(app.slug) : null
+  const makerVideos = MAKER_VIDEOS[app.slug] ?? null
 
   return (
     <main style={WRAP}>
@@ -248,10 +250,27 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
           {app.setupSteps.steps.map((s, i) => (
             <li key={i} style={{ display: 'grid', gridTemplateColumns: '30px 1fr', columnGap: '12px', alignItems: 'start', margin: '0 0 12px' }}>
               <span aria-hidden style={{ width: '28px', height: '28px', marginTop: '1px', borderRadius: '50%', background: 'var(--ink)', color: 'var(--white)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-sm)' }}>{i + 1}</span>
-              <span style={{ ...P, margin: 0 }}>{s}</span>
+              <span style={{ ...P, margin: 0 }}>
+                {s}
+                {(() => {
+                  // The maker's own film of this step, where one exists
+                  // (lib/app-safety/maker-videos.ts). A link out, never a
+                  // copy: the film and the screens in it are theirs.
+                  const film = videoForStep(app.slug, s)
+                  return film && (
+                    <a href={film.url} rel="noopener" target="_blank" aria-label={`${film.title}, a video by ${makerVideos!.by} on YouTube`} data-track="app-page-maker-video" className={css.film}>
+                      <span aria-hidden className={css.filmPlay} />
+                      Watch {makerVideos!.by}&apos;s own video
+                    </a>
+                  )
+                })()}
+              </span>
             </li>
           ))}
         </ol>
+        {makerVideos?.page && (
+          <p style={P}>{makerVideos.page.line} <a href={makerVideos.page.url} rel="noopener" target="_blank" data-track="app-page-maker-video" style={LINK}>{makerVideos.page.label}</a>.</p>
+        )}
         <p style={SMALL}>From <a href={app.setupSteps.sourceUrl} rel="noopener" target="_blank" style={LINK}>{app.maker}&apos;s own help pages</a>. Menus move after updates, so the names may differ slightly.</p>
 
         {walk && walkPlatform && <DigiWalkCard href={walk} walkKey={app.slug} name={app.name} minutes={walkPlatform.minutes} track="app-page-walk" />}
