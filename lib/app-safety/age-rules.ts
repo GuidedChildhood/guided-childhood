@@ -22,6 +22,16 @@ import type { AppEntry } from './types'
 // app's entry in apps.ts, and its sourceUrl must be one of that entry's own
 // source links (age-rules.test.ts checks it). `set` is our guidance, in our
 // voice, naming only controls the entry lists.
+//
+// 7 December 2026, the next seven apps: TikTok, Instagram, Snapchat, WhatsApp,
+// YouTube, Minecraft and Discord. The same rule decided the bands. A new rule
+// starts only where the entry says the app itself changes: 13 for all of them,
+// 9 and 16 for YouTube's content settings, 16 for TikTok messages and for
+// Instagram's parent permission. Where the entry gives a band of 13 to 17 and
+// nothing at 16 (Snapchat, WhatsApp) the last rule is 18. Minecraft and Discord
+// have nothing sourced after 13, so their 13 rule runs on and the page shows no
+// "Coming up" line. Under 13 on an app with no younger version, `set` is the
+// plan for 13, because there is no setting to choose yet.
 
 export type AgeRule = {
   /** First age the rule covers, inclusive. */
@@ -41,6 +51,19 @@ const ROBLOX_PARENTAL = 'https://en.help.roblox.com/hc/en-us/articles/3042831012
 const ROBLOX_KIDS = 'https://en.help.roblox.com/hc/en-us/articles/48163847200532-What-are-Roblox-Kids-and-Roblox-Select'
 const EPIC_CABINED = 'https://dev.epicgames.com/documentation/en-us/fortnite/cabined-account'
 const EPIC_IARC = 'https://dev.epicgames.com/documentation/en-us/fortnite/iarc-overview-and-faqs-in-fortnite-creative'
+const TIKTOK_TERMS = 'https://www.tiktok.com/legal/page/eea/terms-of-service/en'
+const TIKTOK_PAIRING = 'https://www.tiktok.com/support/faq_detail?id=7543604781667867142'
+const INSTAGRAM_TERMS = 'https://help.instagram.com/581066165581870'
+const INSTAGRAM_TEEN = 'https://about.fb.com/news/2024/09/instagram-teen-accounts/'
+const SNAP_TERMS = 'https://snap.com/en-GB/terms'
+const SNAP_TEENS = 'https://parents.snapchat.com/safeguards-for-teens?lang=en-GB'
+const WHATSAPP_MANAGED = 'https://faq.whatsapp.com/899820539143195'
+const WHATSAPP_TEENS = 'https://faq.whatsapp.com/1343233450663117'
+const YOUTUBE_CHILD = 'https://support.google.com/youtube/answer/10314074?hl=en-GB'
+const YOUTUBE_SETTINGS = 'https://support.google.com/youtube/answer/10315420?hl=en-GB'
+const MINECRAFT_GUIDE = 'https://www.minecraft.net/en-us/article/parents--guide-minecraft'
+const DISCORD_TERMS = 'https://discord.com/terms'
+const DISCORD_TEENS = 'https://discord.com/safety/360044153831-helping-your-teen-stay-safe-on-discord'
 
 export const AGE_RULES: Record<string, AgeRule[]> = {
   roblox: [
@@ -112,6 +135,190 @@ export const AGE_RULES: Record<string, AgeRule[]> = {
       from: 16, to: 99, name: 'the PEGI 16 island rating', sourceUrl: EPIC_IARC,
       does: 'At 16 your child reaches PEGI 16, the highest rating an island can carry in the UK.',
       set: [],
+    },
+  ],
+  tiktok: [
+    {
+      from: 6, to: 12, name: 'under TikTok\'s minimum age of 13', sourceUrl: TIKTOK_TERMS,
+      does: 'Under 13 TikTok does not offer an account. Its terms set the minimum age at 13, with higher ages for some features: 16 for direct messages, and 18 for TikTok LIVE and virtual items.',
+      set: [
+        'The rule said plainly at home: TikTok itself sets 13.',
+        'A plan for 13 agreed together, with Family Pairing linked from your own phone on the first day.',
+        'Their real date of birth used when the account is opened, since TikTok sets direct messages, screen time and notifications by age.',
+      ],
+    },
+    {
+      from: 13, to: 15, name: 'a TikTok account, direct messages off', sourceUrl: TIKTOK_PAIRING,
+      does: 'At 13 TikTok allows an account, with direct messages switched off until 16. From 13 to 15 it also sets a daily screen time limit of one hour by default and mutes push notifications from 9pm to 8am. Through Family Pairing you can set and lock their safety settings, which they can make stricter but cannot loosen.',
+      set: [
+        'Family Pairing linked from your own phone, so the settings you choose together stay locked.',
+        'The daily screen time limit looked at together. It starts at one hour.',
+        'Schedule time away for school hours and overnight.',
+        'Restricted Mode on, the account kept private, and Suggest account to others turned off.',
+      ],
+    },
+    {
+      from: 16, to: 99, name: 'direct messages from 16', sourceUrl: TIKTOK_PAIRING,
+      does: 'At 16 TikTok opens direct messages, so other people can send messages and message requests unless the settings say otherwise. Others can also Duet, Stitch or make stickers from your child\'s videos unless this is limited.',
+      set: [],
+    },
+  ],
+  instagram: [
+    {
+      from: 6, to: 12, name: 'under Instagram\'s minimum age of 13', sourceUrl: INSTAGRAM_TERMS,
+      does: 'Under 13 Instagram does not offer an account: its terms set the minimum age at 13. From 13, everyone under 18 is placed in a Teen Account with stricter settings.',
+      set: [
+        'The rule said plainly at home: Instagram itself sets 13.',
+        'A plan for 13 agreed together, with Supervision in Family Centre linked from the first day.',
+        'Their real date of birth used when the account is opened, because the Teen Account settings depend on it.',
+      ],
+    },
+    {
+      from: 13, to: 15, name: 'an Instagram Teen Account', sourceUrl: INSTAGRAM_TEEN,
+      does: 'At 13 Instagram allows an account and places your child in a Teen Account, with its settings on automatically. The account is private, with the strictest messaging and sensitive content settings, a reminder after 60 minutes and Sleep mode from 10pm to 7am. Until 16 they need your permission to make those settings less strict, or to use Live.',
+      set: [
+        'Their real date of birth on the account, so it is a Teen Account.',
+        'Supervision in Family Centre linked, so requests to loosen a setting come to you.',
+        'A daily limit and sleep hours chosen together, and whether time up means a reminder or a block.',
+        'A look together at Limited Content, the stricter setting that filters more and turns off comments.',
+      ],
+    },
+    {
+      from: 16, to: 99, name: 'a Teen Account from 16', sourceUrl: INSTAGRAM_TEEN,
+      does: 'At 16 your child stays in a Teen Account, which Instagram keeps for everyone under 18. The rules that a parent must agree before its settings are made less strict, and before Live is used, cover under 16s only.',
+      set: [],
+    },
+  ],
+  snapchat: [
+    {
+      from: 6, to: 12, name: 'under Snapchat\'s minimum age of 13', sourceUrl: SNAP_TERMS,
+      does: 'Under 13 Snapchat does not offer an account. Its terms set the minimum age at 13, and Snap says it terminates accounts it finds belong to under 13s.',
+      set: [
+        'The rule said plainly at home: Snapchat itself sets 13, and Snap closes under 13 accounts it finds.',
+        'A plan for 13 agreed together, with Family Centre linked from the first day.',
+        'Their real date of birth used when the account is opened, because the teen default settings are for 13 to 17 year olds.',
+      ],
+    },
+    {
+      from: 13, to: 17, name: 'Snapchat\'s teen default settings', sourceUrl: SNAP_TEENS,
+      does: 'At 13 Snapchat allows an account, with stricter default settings for 13 to 17 year olds that cannot be turned off. Only accepted friends or phone contacts can contact them, and they see a warning when messaging someone with no mutual friends. Location sharing is off by default.',
+      set: [
+        'Family Centre linked, so you can see their friends and who they have been chatting with, without the messages.',
+        'Hide Sensitive Content turned on in Family Centre.',
+        'Ghost Mode set to until turned off, chosen together on the Snap Map.',
+        'A decision together on Restrict My AI, which stops the chatbot replying to their chats.',
+      ],
+    },
+    {
+      from: 18, to: 99, name: 'the end of the teen default settings', sourceUrl: SNAP_TERMS,
+      does: 'At 18 your child is past the ages Snapchat\'s teen default settings cover, which are 13 to 17.',
+      set: [],
+    },
+  ],
+  whatsapp: [
+    {
+      from: 6, to: 12, name: 'a parent managed account', sourceUrl: WHATSAPP_MANAGED,
+      does: 'Under 13 your child is below WhatsApp\'s UK minimum age of 13. The one route WhatsApp gives a younger child is a parent managed account, where only saved contacts can message or call and you approve unknown contacts and group invites. WhatsApp says these accounts are rolling out gradually and may not be available in your region.',
+      set: [
+        'A parent managed account, if WhatsApp offers one where you live, so unknown contacts and group invites come to you first.',
+        'If WhatsApp is already on their phone, Privacy Checkup done together, with Silence unknown callers on.',
+        'In the same case, Groups set to My contacts, so only saved contacts can add them to a group.',
+      ],
+    },
+    {
+      from: 13, to: 17, name: 'WhatsApp\'s minimum age of 13', sourceUrl: WHATSAPP_TEENS,
+      does: 'At 13 your child reaches WhatsApp\'s UK minimum age. From 13 to 17 Parental controls for teens are optional: you link to their account, loosening their privacy settings needs your parent PIN, and you get alerts such as when they add a contact. You cannot read their messages, and WhatsApp says the controls are rolling out gradually.',
+      set: [
+        'Privacy Checkup done together on their phone.',
+        'Groups set to My contacts, so only saved contacts can add them to a group.',
+        'Silence unknown callers on, and the default message timer checked as off.',
+        'Parental controls linked with a parent PIN, if it appears in Settings.',
+      ],
+    },
+    {
+      from: 18, to: 99, name: 'the end of Parental controls for teens', sourceUrl: WHATSAPP_TEENS,
+      does: 'At 18 your child is past the ages WhatsApp\'s Parental controls for teens cover, which are 13 to 17.',
+      set: [],
+    },
+  ],
+  youtube: [
+    {
+      from: 6, to: 8, name: 'YouTube Kids or a supervised child account', sourceUrl: YOUTUBE_SETTINGS,
+      does: 'Under 13 YouTube is open to your child only if you enable it, through YouTube Kids or through a supervised child account you set up on YouTube itself. The first content setting on a supervised account, Older children, is generally for 9 and over.',
+      set: [
+        'YouTube Kids, or a supervised child account set up from Family Centre in the YouTube app or from Family Link.',
+        'Autoplay checked as off on their account.',
+        'Their own account chosen on the Who\'s watching page, so they are not watching on yours.',
+        'On a supervised account, Block channel for children used on any channel you would rather they skipped.',
+      ],
+    },
+    {
+      from: 9, to: 12, name: 'the Older children content setting', sourceUrl: YOUTUBE_CHILD,
+      does: 'At 9 your child reaches the age YouTube gives for Older children, the first content setting on a supervised child account. Until 13 a supervised account limits what they watch to the setting you pick, with comments, uploads, live chat and purchases switched off.',
+      set: [
+        'A supervised child account, set up from Family Centre in the YouTube app or from Family Link.',
+        'The Older children content setting, moved up only after you have watched at the next level together.',
+        'A daily Shorts feed limit set in Family Centre.',
+        'Block channel for children used on any channel you would rather they skipped.',
+      ],
+    },
+    {
+      from: 13, to: 15, name: 'the Teens content setting', sourceUrl: YOUTUBE_SETTINGS,
+      does: 'At 13 your child reaches the minimum age in YouTube\'s terms. A supervised teen account is an optional link between you and their account: it places them in the Teens content setting from 13 to 15, and you manage screen time and a Shorts feed limit through Family Centre. Autoplay is off by default from 13 to 17.',
+      set: [
+        'A supervised teen account linked, so you manage screen time and the Shorts feed limit from Family Centre.',
+        'A daily Shorts feed limit you chose together.',
+        'Autoplay looked at together, since they can switch it back on unless you have turned it off.',
+        'Bedtime and Take a Break reminders set to times you both agreed.',
+      ],
+    },
+    {
+      from: 16, to: 99, name: 'the Older teens content setting', sourceUrl: YOUTUBE_SETTINGS,
+      does: 'At 16 a supervised teen account moves your child from Teens to Older teens, the content setting YouTube gives for 16 and 17 year olds.',
+      set: [],
+    },
+  ],
+  minecraft: [
+    {
+      from: 6, to: 12, name: 'a Microsoft child account', sourceUrl: MINECRAFT_GUIDE,
+      does: 'Under 13 in the UK, your child must play on a Microsoft child account that you manage in a family group. Minecraft sets no minimum age of its own, and a child account starts with online multiplayer and chat off, so a younger child can play offline.',
+      set: [
+        'Your child added to your Microsoft family group, so only you can change their settings.',
+        'Join multiplayer games left blocked until you are ready for online play.',
+        'When you do allow it, Manage online communication set to Friends, and a decision on whether they can add friends without you.',
+        'Ask to buy on, so each purchase comes to you first.',
+      ],
+    },
+    {
+      from: 13, to: 99, name: 'the end of the child account rule', sourceUrl: MINECRAFT_GUIDE,
+      does: 'At 13 the UK rule that your child must have a child account managed by a parent no longer covers them. Minecraft applies it to under 13s, and sets no minimum age of its own.',
+      set: [
+        'The Join multiplayer games setting looked at together, since it covers multiplayer games, Realms and other servers.',
+        'Manage online communication chosen together, with Friends limiting chat to their friends list.',
+        'Cross network play decided together, since it opens play with people on other platforms.',
+        'Ask to buy looked at again, with a balance you top up and both know.',
+      ],
+    },
+  ],
+  discord: [
+    {
+      from: 6, to: 12, name: 'under Discord\'s minimum age of 13', sourceUrl: DISCORD_TERMS,
+      does: 'Under 13 Discord does not offer an account. Its terms set a minimum age of 13, and there is no version for younger children.',
+      set: [
+        'The rule said plainly at home: Discord itself sets 13.',
+        'A plan for 13 agreed together, with Family Center linked on both accounts from the first day.',
+        'The first settings to change agreed now: Allow direct messages from server members switched off, and Everyone unticked under Friend Requests.',
+      ],
+    },
+    {
+      from: 13, to: 99, name: 'a Discord account from 13', sourceUrl: DISCORD_TEENS,
+      does: 'At 13 Discord allows an account, and for teens it blurs sensitive images and video in direct messages from friends and blocks them from people who are not friends by default. Members of a shared server can send direct messages and friend requests unless the settings are changed.',
+      set: [
+        'Family Center linked on both accounts, so you see who they message and call most, without the messages.',
+        'Allow direct messages from server members switched off, and applied to existing servers too.',
+        'Everyone unticked under Friend Requests, or all three options unticked.',
+        'The direct message spam filter set to Filter all direct messages.',
+      ],
     },
   ],
 }

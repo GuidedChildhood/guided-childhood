@@ -37,13 +37,18 @@ export function minAgeLine(app: AppEntry): string {
   return `${possessive(app.name)} own minimum age in the UK is ${app.minAge.value}.${note}`
 }
 
-/** The two sentence direct answer at the top of the page. */
-export function directAnswer(app: AppEntry, age: number | null): string {
+/** What to have in place before the app, named from the app's own first control. */
+export function inPlaceLine(app: AppEntry): string {
   const control = leadControl(app)
   // "in place" once, not twice: the answer read "what is in place: Family
   // Pairing in place" (28 November 2026 quality pass).
   const first = control ? `${control} set up` : 'the strictest privacy settings on'
-  const rest = `${first}, agreed times for using it, and a promise that telling you about a problem will never cost them the device.`
+  return `${first}, agreed times for using it, and a promise that telling you about a problem will never cost them the device.`
+}
+
+/** The two sentence direct answer: the app's own rule, where this age sits, what to have in place. */
+export function directAnswer(app: AppEntry, age: number | null): string {
+  const rest = inPlaceLine(app)
   if (age === null) {
     const unconfirmed = app.minAge.checked ? '' : ', though we could not yet confirm this in its UK terms'
     return `${app.minAge.rule}${unconfirmed}. Whether it suits your child depends on their age and on what is in place before they start: ${rest}`
@@ -52,6 +57,18 @@ export function directAnswer(app: AppEntry, age: number | null): string {
   return underIt
     ? `${gapSentence(app, age)} If it comes into their life before then, what matters most is what is in place: ${rest}`
     : `${gapSentence(app, age)} Whether it suits your child depends less on the app than on what is in place first: ${rest}`
+}
+
+/**
+ * The first lines of the page. Parents ask "is it OK for my 8 year old"
+ * (the question sweep of 7 December 2026: Roblox chat at 8 or 9, Fortnite at
+ * 7 to 9, Snapchat at 11 or 12), and the general answer read the same at
+ * every age. Where the app has a rule for this age the page opens on what the
+ * app itself does at it; the general answer stays for every other page.
+ */
+export function leadAnswer(app: AppEntry, age: number | null): string {
+  const rule = age === null ? null : ageRuleFor(app.slug, age)
+  return rule ? rule.does : directAnswer(app, age)
 }
 
 /** The ratings as one plain sentence, leaving out any not confirmed at the source. */

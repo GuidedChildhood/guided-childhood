@@ -206,9 +206,58 @@ because they lost the most; other apps follow if impressions return by 21 Decemb
 ## 7 December 2026, the school terms let a school show parents every lesson
 
 Justin said yes to a new last clause in section 3 of the school terms: a School may show any lesson or material to parents and carers of its pupils. The Hub policy text and the checklist already claimed it; the terms did not say it. Legal version 1.3. It only widens what a school may do, so no mid licence school loses anything.
+- Child Jobs tab: order of the day then the parent's order (was before screens first), jobs for the current part of the day never fold away, drawn icons in place of phone emoji. Same jobs, ticks and stars as before. No migration.
+## 3 December 2026: sun and moon on the big picture chart
+
+- Before school jobs wear a small sun, before bed jobs a small moon, and each time of day has its own row colour, so a child who cannot read tells the two teeth jobs apart. New moon drawing. Picture chart only. No migration.
+
+### 3 December 2026: four more apps get search results written to be clicked
+Pinterest, YouTube, Among Us and Snapchat, the next apps by Google impressions,
+get the same age-first search title and description as Roblox, Fortnite,
+TikTok and Instagram. Facts from apps.ts, checked 22 November. Read all eight
+against the plain titled apps on 15 December.
+## 3 December 2026: the day sheet, one day at a time
+
+- Justin, after two mock ups: "Build best option you think works the best". A third chart style, `day` (migration 428): one A4 for today, a sun, a school bag and a moon down the side, one drawing, big words and one circle a job, a screen time bar after the home from school jobs. No week grid, no stars to cut out.
+- The photo reader is told about both sheets and says which it sees, so a day sheet's circles become today's ticks through the same confirm and approve path. Both apps and the passport update as before.
+- Evidence is guidance, not trials, for typically developing young children, so nothing claims an outcome. PR 1893.
+
+## 3 December 2026: jobs seen on the passport, and a bigger small passport
+
+- Justin: "easily seen on passport that quests are being done". A "Jobs this week" strip sits under the passport picture: a happy star on each day a job was done and agreed, the count that day, the week's total, a door to Quests. Same approved quest_ticks as everywhere, so app ticks and chart photos both land. Not part of the stamp rule.
+- The small flipping passport in the header is a third bigger, each page shows its name, and each Planet Friend pops up in colour on its stage colour. Stamped or not is now told by the ring and a tick, not by grey. No migration.
+
+## 3 December 2026: bigger job pictures on the day sheet, drawn by us
+
+- Justin asked whether Higgsfield could make a better looking chart. The account had no credits, and of the three ways on he chose "go with your pick": draw them ourselves. Nine jobs get a small scene in the Happy News hand (the tooth with its brush, shoes by the bag and coat, the bottle by the tap), in `components/quests/JobPicture.tsx`. Day sheet only; any other job keeps its small icon. Nothing generated, no migration.
+
+## 5 December 2026, Muse's build list weighed
+
+- Justin pasted a four part build list from Muse (linked chart and app, a real app, device locking, why people pay). Weighed through the feedback filter; nothing built.
+- Most of it already exists: the child record and star bank, the fridge chart with its QR and photo sync, the PWA, the Play package, the Muse guidance endpoint and its free limit, the chatbot comparison.
+- Declined: one fixed rate of 10 minutes a star, three age bands, a named child's data through Muse, in app purchase, the claim that our timer stops a device. Parked: the iPhone wrap. Device locking declined as written because it makes us parental controls; the question is with Justin.
+- Table and the four questions: plans/2026-12-05-muse-build-list-weighed.md.
+
+## 7 December 2026, Justin's answers on Muse's list, and two small builds
+
+- Justin: locking a child's apps at zero is a no. The 24 November building pause is lifted ("don't pause, let's keep going"). A named child's data through Muse: never. Meta's review is still open, so the connector is untouched.
+- The timer now tells the child "Five minutes left" once, by push, so zero is not the first they hear of it. Child only, the parent already gets the end. Migration 431 (`device_sessions.five_min_warned_at`); the cron skips it quietly until 431 is run.
+- "Why pay when I can ask a chatbot for free?" is back on the home page as a tenth FAQ and in the FAQPage data, built from CHATBOT_CANNOT, with one sentence in the DiGi band (board task home-faq-why-not-a-chatbot).
+- Not done: Muse's three example questions read through `/api/muse/ask`, which needs a model key this session did not have. Plan: plans/2026-12-07-muse-follow-ups-plan.md. PR 1899.
 ## 7 December 2026: Set it up with me can check a step by photo (migration 430)
 
 - Built from plans/week-of-2026-12-07-setup-photo-check-plan.md on Justin's "build route 1". Each step of the setup walk gains Check with a photo: DiGi reads a screenshot against that one verified step and answers looks right, not quite or cannot tell. Only looks right ticks the step, through the same code a tap uses, and marks it checked. Doubt always falls to cannot tell. The picture is read once and never stored. Not yet done from the plan: the checked count on the devices page and passport, and a daily cap on checks.
+
+## 7 December 2026: app pages rebuilt around what parents ask (part 1)
+
+Justin: "review and add more Mumsnet and Reddit and AI common questions to build
+better pages, make the pages super UX style". The top answer now leads with what
+the app does at that age. Age rules added for TikTok, Instagram, Snapchat,
+WhatsApp, YouTube, Minecraft and Discord, each from a source already on the
+entry. One "age by age" card replaces the old list of ages, the questions sit in
+one card of rows that open, and the worry buttons use parents' own words. Facts
+the entries could not answer are listed in the plan for sourcing, not written.
+Plan: plans/week-of-2026-12-07-app-pages-v2-plan.md. PR 1919.
 ## 7 December 2026: weekly ad loop, round 3 still not run, first chatbot check
 
 - Round 3 has now sat unswitched for two weeks: 0 reached, £0 spent, ad sets ended 30 November. Nothing was built on top of it and nothing was loaded. The choice is Justin's and it is one of two: run it (he says "load paused" and the loop reloads the same three cards with fresh dates, £10 a card over 7 days, then he switches them on), or say drop paid for now and the loop goes back to free posts only.
