@@ -260,6 +260,16 @@ through the starter pack with ?next=, so a new parent lands in the walk for
 that app. Only the four apps that have a walk show it. The card names the photo
 check, which merged the same day (PR 1915).
 
+## 7 December 2026: real app footage, filmed by Justin on test accounts
+
+Justin: "show footage of the actual app interface so we can show them video of
+actually doing it". Claude cannot film another app and must not fake its
+screens, so Justin screen records each step on a test account (never a child's)
+and Claude trims, blurs and places the clips beside the step on the page and in
+the walk. TikTok first as the test, then Roblox and Snapchat. Nothing is built
+until the first clips arrive. Plan and shot lists:
+plans/week-of-2026-12-07-real-app-footage-plan.md.
+
 ## 7 December 2026: the tick box list asks DiGi to walk you through it
 
 Justin, on the empty boxes of "What to set": link them to "ask DiGi to walk
