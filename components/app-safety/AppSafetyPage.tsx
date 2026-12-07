@@ -148,8 +148,8 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
       )}
 
       {/* What the app itself does at this age (lib/app-safety/age-rules.ts),
-          7 December 2026. Google had started folding the age pages into the
-          hub page as near copies; the apps change at set ages, so the page
+          7 December 2026. The age pages shared almost every line with the hub
+          page; the apps change at set ages, so the page
           says what changes at this one, what to set, and what comes next. */}
       {rule && age && (
         <section aria-labelledby="app-at-age">

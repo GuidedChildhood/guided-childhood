@@ -3,11 +3,13 @@ import type { AppEntry } from './types'
 // WHAT THE APP ITSELF DOES AT EACH AGE.
 //
 // Justin, 7 December 2026: "go on the age pages". Search Console showed the
-// age pages losing their impressions to the app's hub page from 28 November
-// (Roblox age pages 3,385 impressions over 25 to 27 November, about 230 by 3
-// and 4 December, while /is-pinterest-safe and /is-tiktok-safe rose). Google
-// was treating them as near copies: apart from the age note and one sentence,
-// every age page carried the same risks, controls and steps.
+// age pages losing impressions from 28 November (Roblox age pages 3,385 over
+// 25 to 27 November, about 230 by 3 and 4 December) while the hub pages rose.
+// The 7 December coverage export showed no duplicate rows and indexed pages
+// holding at 247, so they were not dropped as duplicates; the likelier cause
+// is a new site with few links settling after its first week. But apart from the age note and
+// one sentence, every age page carried the same risks, controls and steps,
+// which gives Google little reason to show one over the hub.
 //
 // The real difference is that the apps themselves change at set ages. Roblox
 // moves a child from Roblox Kids to Roblox Select at 9 and to a standard
