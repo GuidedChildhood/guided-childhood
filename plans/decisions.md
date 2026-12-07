@@ -193,6 +193,11 @@ because they lost the most; other apps follow if impressions return by 21 Decemb
 ## 7 December 2026, the school terms let a school show parents every lesson
 
 Justin said yes to a new last clause in section 3 of the school terms: a School may show any lesson or material to parents and carers of its pupils. The Hub policy text and the checklist already claimed it; the terms did not say it. Legal version 1.3. It only widens what a school may do, so no mid licence school loses anything.
+## 7 December 2026: weekly search, Spotify and WhatsApp results name the minimum age
+
+- Search Console: "spotify age rating" was the most seen search of the week (150 views, position 7, no clicks). The title now carries "Age 13" and the description opens with the age the app sets, for Spotify and WhatsApp, hub and age pages (lib/app-safety/snippets.ts). PR 1911.
+- Google is letting the age pages go: shown 7,500 times a day on 25 to 27 November, 1,950 on 3 and 4 December; age pages shown 180 to 72. It began 28 November, before our changes. The 2 December "keep the age pages" decision stands until Justin sends Search Console's "Why pages are not indexed"; nothing is removed without his yes.
+- AI scout: cited 0 of 35, named 0 of 35. First earned link landed: Livewell B&NES. Plan: plans/seo/2026-12-07-plan.md.
 ## 7 December 2026: Monday radar found nothing it could stand behind
 
 - Swept all six domains for 23 November to 7 December. Nothing survived, so no pack and no post. The row is in `content/research-radar-log.md`.
@@ -239,3 +244,23 @@ against the plain titled apps on 15 December.
 ## 7 December 2026: Set it up with me can check a step by photo (migration 430)
 
 - Built from plans/week-of-2026-12-07-setup-photo-check-plan.md on Justin's "build route 1". Each step of the setup walk gains Check with a photo: DiGi reads a screenshot against that one verified step and answers looks right, not quite or cannot tell. Only looks right ticks the step, through the same code a tap uses, and marks it checked. Doubt always falls to cannot tell. The picture is read once and never stored. Not yet done from the plan: the checked count on the devices page and passport, and a daily cap on checks.
+
+## 7 December 2026: five more apps have a Set it up with me walk
+
+- Justin: DiGi should walk a parent through everything we give settings advice on. Instagram, WhatsApp, Minecraft, Fortnite and Discord join Roblox, TikTok, Snapchat and YouTube (lib/setup-with-me/from-guide.ts). Same rule: only the steps and labels already in our app guide, each with the maker's page. DiGi offers the walk when a parent asks how to set one up, and the photo check works on them. The other 35 apps in the guide have no walk yet. No migration.
+## 7 December 2026: app pages rebuilt around what parents ask (part 1)
+
+Justin: "review and add more Mumsnet and Reddit and AI common questions to build
+better pages, make the pages super UX style". The top answer now leads with what
+the app does at that age. Age rules added for TikTok, Instagram, Snapchat,
+WhatsApp, YouTube, Minecraft and Discord, each from a source already on the
+entry. One "age by age" card replaces the old list of ages, the questions sit in
+one card of rows that open, and the worry buttons use parents' own words. Facts
+the entries could not answer are listed in the plan for sourcing, not written.
+Plan: plans/week-of-2026-12-07-app-pages-v2-plan.md. PR 1919.
+## 7 December 2026: weekly ad loop, round 3 still not run, first chatbot check
+
+- Round 3 has now sat unswitched for two weeks: 0 reached, £0 spent, ad sets ended 30 November. Nothing was built on top of it and nothing was loaded. The choice is Justin's and it is one of two: run it (he says "load paused" and the loop reloads the same three cards with fresh dates, £10 a card over 7 days, then he switches them on), or say drop paid for now and the loop goes back to free posts only.
+- Competitor sweep: Qustodio relaunched about 80 adverts on 1 and 2 December, some now about arguments rather than danger; all under 30 days so none are in the swipe file yet. Two Balance Phone adverts added (49 and 119 days). No card of ours needs a rewrite.
+- First monthly chatbot check, asked signed out: ChatGPT and Gemini name NSPCC, Internet Matters and Ofcom for getting ready, and Qustodio, Apple Screen Time and Family Link for arguments. Guided Childhood is not named. Claude was not asked, because the only way in is Justin's own account, which knows us.
+

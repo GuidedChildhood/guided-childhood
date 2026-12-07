@@ -601,6 +601,34 @@
    "borrow": "Nothing new; same video template as their August runners",
    "leave": "Protect and control framing",
    "brand": "guided-childhood"
+  },
+  {
+   "who": "Balance Phone",
+   "library_id": "1634134381433389",
+   "seen": "2026-12-07",
+   "days_live": 49,
+   "several_versions": true,
+   "kind": "image",
+   "proven": "probable",
+   "hook": "A best of the year claim for a children's phone, then a first phone the parent does not have to police (paraphrased)",
+   "picture": "Not opened; read from the library list",
+   "borrow": "Police is the parents' own word for the nightly job, and it is now being paid for. We can say it of the plan, never of a device",
+   "leave": "A best of claim with no named source. A phone that does the parenting, which is allow or deny built into the handset",
+   "brand": "guided-childhood"
+  },
+  {
+   "who": "Balance Phone",
+   "library_id": "3196391340547826",
+   "seen": "2026-12-07",
+   "days_live": 119,
+   "several_versions": false,
+   "kind": "video",
+   "proven": "proven",
+   "hook": "The perfect first phone, said in four words (paraphrased)",
+   "picture": "Not opened; a 32 second video, read from the library list",
+   "borrow": "The first phone moment named flat in the first line, nothing else before it",
+   "leave": "Perfect as a promise; what the phone removes as the whole answer",
+   "brand": "guided-childhood"
   }
  ]
 }
