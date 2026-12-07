@@ -255,3 +255,4 @@ against the plain titled apps on 15 December.
 ## 7 December 2026: Set it up with me can check a step by photo (migration 430)
 
 - Built from plans/week-of-2026-12-07-setup-photo-check-plan.md on Justin's "build route 1". Each step of the setup walk gains Check with a photo: DiGi reads a screenshot against that one verified step and answers looks right, not quite or cannot tell. Only looks right ticks the step, through the same code a tap uses, and marks it checked. Doubt always falls to cannot tell. The picture is read once and never stored. Not yet done from the plan: the checked count on the devices page and passport, and a daily cap on checks.
+- 7 December, Justin: yes to the Social Billboard "twenty parents" ask and the day after "One question" email, in the wording stored with its voice review in the week 1 pack README. The ask waits until that email exists and replies reach him.

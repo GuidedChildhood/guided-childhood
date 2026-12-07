@@ -194,18 +194,32 @@ other sessions already hold.
 6. **Count sign ups per post.** Without it none of this can be judged. The
    links in this pack carry a code each; the site needs to record it.
 
-### Drafts for Justin to put in his own words
-
-Not checked for voice yet. They are here so there is something to correct.
+### The approved wording (Justin, 7 December: "yes use those versions")
 
 - Last frame and bio: "Create your first playlist. Free. No card."
-- Founder ask (caption or letter): "I built this for my own children. I am
-  looking for twenty parents to try it this month and tell me what is wrong
-  with it. One playlist is free and there is no card. Reply to the email you
-  get and it comes to me."
+- The founder ask (caption or letter): "I built this for my own children,
+  because choosing every video by hand took too long. I'm looking for twenty
+  parents to try it this month and tell me what's wrong with it. One playlist
+  is free and there's no card. Reply to the email you get and it comes
+  straight to me."
 - The day after email, subject "One question": "You built a playlist
-  yesterday. What did your child watch, and what would you change? Press
-  reply. It comes to me. Justin"
+  yesterday. What did your child watch, and what would you change? Just press
+  reply, it comes to me. Justin"
+
+The ask promises that a reply reaches Justin. It only goes out once the day
+after email exists on the Social Billboard side and replies land in his inbox.
+
+```
+VOICE REVIEW, 7 December 2026, Claude
+Voice: Justin
+Guard: PASS (npm run ai-tells)
+Meter: first draft mean 7.6 words, spread 73 percent, triads 0 (his 12.8, 79, 1.6)
+Changed: sentences joined and contractions used, so it reads less clipped; the reason for building it added from his own story
+Scenes: choosing every video by hand, GREEN (Social Billboard origin, founder-context.md)
+Ten checks: 2, 5 and 9 do not apply to a two line ask; the rest PASS
+Read aloud: PASS
+Verdict: CHANGES MADE, approved by Justin
+```
 
 ## The five silent Reels (7 December, Justin: "yes turn them into silent reels")
 
@@ -235,7 +249,7 @@ Updated 7 December.
 1. Done: Justin, 7 December, "yes use all five". All five go out as built.
 2. Tell the carousel session on the Mac to book them within its three a week. Nothing is booked from here.
 3. Record one phone screen recording of building a playlist and of a playlist ending (about a minute), for version two.
-4. Say yes or no to the "twenty parents" ask, and to the day after email. Both go out in your words, not these drafts.
+4. Done: yes to the "twenty parents" ask and the day after email, wording above. Still needed: the developer to say whether the site can send that email the day after a first playlist.
 5. Ask the developer where sign ups are counted and to record the link code on each one. Until then no post can be judged.
 6. Connect the Social Billboard's Instagram to Metricool so the numbers can be read from here.
 
