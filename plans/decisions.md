@@ -251,6 +251,12 @@ one card of rows that open, and the worry buttons use parents' own words. Facts
 the entries could not answer are listed in the plan for sourcing, not written.
 Plan: plans/week-of-2026-12-07-app-pages-v2-plan.md. PR 1919.
 
+## 7 December 2026: 428, 429 and 430 were live but unrecorded; no real conflicts open
+
+- Repo holds 400 to 431 (418 and 419 were never used). The ledger held every one except 428, 429 and 430, all three of which are already live. Rows written, nothing applied.
+- Each was checked by its own object: the `children_chart_style_check` constraint now takes `day`, `gift_debts.stars_paid` and `.session_id` and `device_sessions.debt_minutes` all exist with the partial index, and `device_setup_walks.steps_checked` exists. 431 was applied before 428 to 430, which is how the gap showed up.
+- No open PR adds a migration, so nothing is waiting to be applied.
+- Conflicts: GitHub reported 1921 and 1907 as conflicted, but a real three way merge of current main into every one of the seven open branches succeeds. GitHub's field was stale, so nothing was pushed to another session's branch to "fix" a conflict that does not exist.
 ## 7 December 2026: app pages hand a parent to DiGi's settings walk
 
 Justin: "we are building DiGi to talk through the settings, maybe we can
