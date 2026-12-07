@@ -244,3 +244,6 @@ against the plain titled apps on 15 December.
 - The timer now tells the child "Five minutes left" once, by push, so zero is not the first they hear of it. Child only, the parent already gets the end. Migration 431 (`device_sessions.five_min_warned_at`); the cron skips it quietly until 431 is run.
 - "Why pay when I can ask a chatbot for free?" is back on the home page as a tenth FAQ and in the FAQPage data, built from CHATBOT_CANNOT, with one sentence in the DiGi band (board task home-faq-why-not-a-chatbot).
 - Not done: Muse's three example questions read through `/api/muse/ask`, which needs a model key this session did not have. Plan: plans/2026-12-07-muse-follow-ups-plan.md. PR 1899.
+## 7 December 2026: Set it up with me can check a step by photo (migration 430)
+
+- Built from plans/week-of-2026-12-07-setup-photo-check-plan.md on Justin's "build route 1". Each step of the setup walk gains Check with a photo: DiGi reads a screenshot against that one verified step and answers looks right, not quite or cannot tell. Only looks right ticks the step, through the same code a tap uses, and marks it checked. Doubt always falls to cannot tell. The picture is read once and never stored. Not yet done from the plan: the checked count on the devices page and passport, and a daily cap on checks.
