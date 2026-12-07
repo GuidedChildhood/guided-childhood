@@ -1,0 +1,79 @@
+{
+  "name": "2026-12-07-wed-how-much-do-screens-matter",
+  "size": "portrait",
+  "lead": "pebble",
+  "wordmark": "Guided Childhood",
+  "cards": [
+    {
+      "name": "hook",
+      "type": "hook",
+      "eyebrow": "One study. Properly explained.",
+      "headline": "How much do<br>screens <mark>matter?</mark>",
+      "body": "One big study put a number on it."
+    },
+    {
+      "name": "fair-point",
+      "type": "big",
+      "eyebrow": "First, the fair point",
+      "headline": "The number<br>is not zero.",
+      "body": "More screen use went with slightly lower wellbeing."
+    },
+    {
+      "name": "the-number",
+      "type": "stat",
+      "eyebrow": "What they found",
+      "value": "0.4%",
+      "body": "At most. That is how much of the variation in teenagers' wellbeing screen use accounted for.<span class=\"label\" style=\"display:block;margin-top:36px\">Source: Orben and Przybylski, Nature Human Behaviour, 2019</span>"
+    },
+    {
+      "name": "potatoes",
+      "type": "big",
+      "eyebrow": "For scale",
+      "headline": "Nearly as big<br>as the link<br>with <mark>potatoes.</mark>",
+      "body": "In one US survey, eating potatoes regularly. In the UK one, wearing glasses had a bigger link than screens."
+    },
+    {
+      "name": "bullying",
+      "type": "big",
+      "tone": "ink",
+      "eyebrow": "What was bigger",
+      "headline": "Being bullied.<br>Four to five<br>times bigger.",
+      "body": "In the two surveys that asked. Sleep and breakfast had bigger links too, in the good direction."
+    },
+    {
+      "name": "not-a-cause",
+      "type": "quote",
+      "eyebrow": "The honest reading",
+      "quote": "A link is not a cause. And an average is not your child.",
+      "attrib": "The study cannot say screens cause it, or rule it out."
+    },
+    {
+      "name": "tonight",
+      "type": "script",
+      "eyebrow": "Say it tonight",
+      "headline": "Ask about the day, not the minutes",
+      "not": "How long have you been on that?",
+      "say": "What was the best thing you did on it today?"
+    },
+    {
+      "name": "ask",
+      "type": "ask",
+      "eyebrow": "Before you go",
+      "headline": "Keep this one",
+      "save": "Save it for the next headline that scares you.",
+      "send": "Send it to the parent with a tablet under the tree."
+    }
+  ],
+  "post": {
+    "date": "2026-12-09",
+    "day": "Wednesday 9 December",
+    "time": "10:00",
+    "channels": [
+      "Instagram",
+      "Facebook"
+    ],
+    "instagram": "Send this to the parent with a tablet under the tree and a knot in their stomach.\n\nFair point first: the number is not zero. In the biggest study of its kind, more screen use did go with slightly lower wellbeing. If you worry, you are not making it up.\n\nYou have probably heard that screens are behind the whole thing.\n\nTwo researchers looked at three large surveys, two in the US and one in the UK, more than 355,000 teenagers in all. Screen use accounted for at most 0.4% of the variation in their wellbeing.\n\nFor scale, that link was nearly as big as the one with eating potatoes. Being bullied was linked four to five times more strongly. Sleep and breakfast had bigger links too, in the good direction.\n\nIt is a link, not a cause, and an average is not your child. Other researchers have argued it underestimates the harm, and that argument is still going.\n\nTonight, ask about the day, not the minutes. \"What was the best thing you did on it today?\"\n\nWhat tells you more about how your child is doing, the minutes or the mood?\n\nSource: Orben and Przybylski, Nature Human Behaviour, 2019.",
+    "facebook": "Send this to the parent with a tablet under the tree and a knot in their stomach.\n\nFair point first: the number is not zero. In the biggest study of its kind, more screen use did go with slightly lower wellbeing. If you worry, you are not making it up.\n\nYou have probably heard that screens are behind the whole thing. It is the version most of us have absorbed from the headlines.\n\nIn 2019 two researchers, Amy Orben and Andrew Przybylski, looked at three large surveys, two in the US and one in the UK, more than 355,000 teenagers in all. Screen use accounted for at most 0.4% of the variation in their wellbeing.\n\nThey put that next to other things in the same surveys. In one US survey, the link with eating potatoes regularly was nearly as big. In the UK one, wearing glasses had a bigger link than screens. Being bullied was linked four to five times more strongly, in the two surveys that asked about it. Sleep and breakfast had bigger links too, in the good direction.\n\nWhat it cannot tell us: this is a link, not a cause. The study cannot say screens cause lower wellbeing, and it cannot rule it out. An average across hundreds of thousands of teenagers is not your child. Other researchers have argued it underestimates the harm, and that argument is still going.\n\nSo tonight, ask about the day, not the minutes. \"What was the best thing you did on it today?\" The answer will tell you more than the clock does.\n\nWhat tells you more about how your child is doing, the minutes or the mood?\n\nSource: Orben and Przybylski, The association between adolescent well-being and digital technology use, Nature Human Behaviour, 2019.",
+    "alt": "Card one of eight. A soft yellow card with Pebble, the yellow planet friend, and the headline How much do screens matter? The next cards give one finding from a 2019 study of more than 355,000 teenagers, that screen use accounted for at most 0.4% of the variation in wellbeing, compare it with other things in the same surveys, say what the study cannot show, and end on one question to ask tonight."
+  }
+}

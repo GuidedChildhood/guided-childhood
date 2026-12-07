@@ -10,6 +10,7 @@ import { JsonLd, faqPage } from '@/lib/seo/json-ld'
 import { appBySlug } from '@/lib/app-safety/apps'
 import { GUIDES } from '@/lib/content/guides'
 import { AGE_NOTES } from '@/lib/app-safety/ages'
+import { ageRuleFor, nextChangeLine } from '@/lib/app-safety/age-rules'
 import { HUB_PATH, agePath, appPath, directAnswer, faqs, gapLabel, leadControl, nearbyAges, notListed, shortRating, stageFor } from '@/lib/app-safety/content'
 import { AGES, aAge, type Age, type AppEntry, type Sourced } from '@/lib/app-safety/types'
 import { AGE_TABLE_PATH } from '@/lib/app-safety/age-table'
@@ -52,6 +53,8 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
   const qa = faqs(app, age)
   const note = age ? AGE_NOTES[age] : null
   const stage = age ? stageFor(age) : null
+  const rule = age ? ageRuleFor(app.slug, age) : null
+  const nextLine = age && rule ? nextChangeLine(app, age) : null
   const pageScripts = scriptsForAppPage(app.slug, app.category, stage?.id ?? null)
   const under = age !== null && age < app.minAge.gapAge
   const url = `${SITE_URL}${age ? agePath(app.slug, age) : appPath(app.slug)}`
@@ -81,7 +84,7 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
         },
       ]} />
 
-      <nav aria-label="Breadcrumb" style={{ ...SMALL, marginBottom: '22px' }}>
+      <nav aria-label="Breadcrumb" style={{ ...SMALL, marginBottom: '16px' }}>
         <Link href={HUB_PATH} style={LINK}>App safety guide</Link>
         <span aria-hidden style={{ margin: '0 8px' }}>/</span>
         {age ? <Link href={appPath(app.slug)} style={LINK}>{app.name}</Link> : <span>{app.name}</span>}
@@ -89,8 +92,9 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
       </nav>
 
       <h1 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'clamp(2rem, 6vw, 3rem)', letterSpacing: '-0.035em', lineHeight: 1.08, color: 'var(--ink)', margin: '0 0 18px', maxWidth: '20ch' }}>{title}</h1>
-      <p style={{ ...P, fontSize: 'var(--text-lg)', color: 'var(--ink)' }}>{answer}</p>
-      <p style={SMALL}>{app.whatItIs} Checked against {app.maker}&apos;s own pages on {formatDate(app.checked)}.</p>
+      {/* A step smaller on a phone so the worry question below reaches the
+          first screen (7 December 2026); full size from about 600px wide. */}
+      <p style={{ ...P, fontSize: 'clamp(var(--text-md), 0.6rem + 2vw, var(--text-lg))', lineHeight: 1.6, color: 'var(--ink)' }}>{answer}</p>
       {/* THE PLAN, NEAR THE TOP (27 November 2026). The only way into the
           stage check was a button at the very foot of a long page, and from 24
           to 27 November 51 visits to these pages reached it zero times. This
@@ -103,7 +107,7 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
           question here, and each answer carries the app, the age and the
           worry in (lib/app-safety/handoff.ts), landing them one tap from
           their plan. Plain links: no script, nothing for Google to wait on. */}
-      <section aria-labelledby="worry-q" style={{ margin: '22px 0 0', background: 'var(--cream)', border: '1.5px solid var(--border)', borderRadius: 'var(--radius-card)', padding: 'clamp(18px, 4vw, 24px)' }}>
+      <section aria-labelledby="worry-q" style={{ margin: '18px 0 0', background: 'var(--cream)', border: '1.5px solid var(--border)', borderRadius: 'var(--radius-card)', padding: 'clamp(18px, 4vw, 24px)' }}>
         <h2 id="worry-q" style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-xl)', lineHeight: 1.25, color: 'var(--ink)', margin: '0 0 6px' }}>
           What worries you most about {app.name}{age ? ` at ${age}` : ''}?
         </h2>
@@ -122,6 +126,12 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
           ))}
         </ul>
       </section>
+      {/* What the app is and when it was checked, moved under the worry
+          question (7 December 2026). On a phone the question started 72px
+          below the first screen, so most parents never saw the one step that
+          works: in the 14 days to 7 December it took 21 of the 32 tracked
+          clicks on these pages, the header button 5. */}
+      <p style={{ ...SMALL, margin: '18px 0 0' }}>{app.whatItIs} Checked against {app.maker}&apos;s own pages on {formatDate(app.checked)}.</p>
 
       {/* Two across on a phone, four on a desktop: one column spent about 360px
           of the phone's height on four short facts (28 November 2026). */}
@@ -141,6 +151,28 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
           <p style={P}>{note.changes}</p>
           <p style={P}><strong style={{ color: 'var(--ink)' }}>This month:</strong> {note.thisMonth}</p>
           <p style={SMALL}>Most {age} year olds are in {note.years}. In Guided Childhood that is Stage {stage.id}, {stage.name}: {lowerFirst(stage.focus)}.</p>
+        </section>
+      )}
+
+      {/* What the app itself does at this age (lib/app-safety/age-rules.ts),
+          7 December 2026. The age pages shared almost every line with the hub
+          page; the apps change at set ages, so the page
+          says what changes at this one, what to set, and what comes next. */}
+      {rule && age && (
+        <section aria-labelledby="app-at-age">
+          <h2 id="app-at-age" style={H2}>{app.name} at {age}: what is different</h2>
+          <p style={P}>{rule.does} <a href={rule.sourceUrl} rel="noopener" target="_blank" style={{ ...LINK, ...SMALL }}>Source</a></p>
+          {rule.set.length > 0 && (
+            <>
+              <h3 style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-lg)', color: 'var(--ink)', margin: '22px 0 8px' }}>What to set for {aAge(age)}</h3>
+              <ul style={{ listStyle: 'none', margin: 0, padding: 0, maxWidth: '64ch' }}>
+                {rule.set.map(item => (
+                  <li key={item} style={{ ...P, margin: 0, padding: '10px 0', borderTop: '1px solid var(--border)' }}>{item}</li>
+                ))}
+              </ul>
+            </>
+          )}
+          {nextLine && <p style={{ ...SMALL, marginTop: '14px' }}>{nextLine}</p>}
         </section>
       )}
 

@@ -190,6 +190,22 @@ Titles only. Open the archive at the line number in its own index for the full e
 
 - Justin: "make sure child's app has simple day tasks now on day to do and that it shows time earned and timer is there quickly". The home only named the jobs and sent a child to the jobs page to tick. Now each job due today is a simple tick row inside the five's jobs step, with its minutes. My time moves up to sit right under the day, says what was earned today, and its button reads Ask for screen time when the bank is empty. The jobs page is unchanged.
 
+## 7 December 2026: age pages say what the app itself does at that age
+
+Age page impressions fell from 28 November (Roblox 3,385 over 25 to 27
+November, about 230 by 3 and 4 December) while hubs rose. No duplicate rows in
+the coverage export and 247 indexed throughout, so likelier a new site with few
+links settling than duplicates (URL Inspection 7 December: Roblox 7 page is its own canonical, last crawled 24 November). Roblox and Fortnite age pages now carry what the app does at that
+age, what to set, and what changes next and when (lib/app-safety/age-rules.ts),
+every fact from a source already on the app's entry. Roblox and Fortnite first
+because they lost the most; other apps follow if impressions return by 21 December.
+## 6 December 2026: DiGi cannot change a phone's settings from the web, so it will check them by photo
+
+- Justin asked whether DiGi could change settings on a child's phone like an agent. Not from a web app. Planned instead: a photo check on the existing Set it up with me walk (DiGi reads a screenshot against the one step and says looks right, not quite or cannot tell). Our own iPhone app with Apple's Screen Time permission is the only way to set limits on the phone itself; noted as route 3, not started. Plan: plans/week-of-2026-12-07-setup-photo-check-plan.md.
+
+## 7 December 2026, the school terms let a school show parents every lesson
+
+Justin said yes to a new last clause in section 3 of the school terms: a School may show any lesson or material to parents and carers of its pupils. The Hub policy text and the checklist already claimed it; the terms did not say it. Legal version 1.3. It only widens what a school may do, so no mid licence school loses anything.
 ## 6 December 2026: Social Billboard Instagram week 1, built on the longest running adverts
 
 - Justin asked for better Social Billboard Instagram posts: study the best performing Meta adverts in the niche and copy the structure. Five cards in the round 1 stacked treatment, each opening on a parent's moment and carrying one real screen, each structure taken from an advert in the swipe file that has run 364 days or more (or 244 for the time of day one). Pack: content/packs/2026-12-07-sb-week-1. Nothing posted.
