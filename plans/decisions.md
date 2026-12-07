@@ -206,6 +206,11 @@ Justin said yes to a new last clause in section 3 of the school terms: a School 
 - Search Console: "spotify age rating" was the most seen search of the week (150 views, position 7, no clicks). The title now carries "Age 13" and the description opens with the age the app sets, for Spotify and WhatsApp, hub and age pages (lib/app-safety/snippets.ts). PR 1911.
 - Google is letting the age pages go: shown 7,500 times a day on 25 to 27 November, 1,950 on 3 and 4 December; age pages shown 180 to 72. It began 28 November, before our changes. The 2 December "keep the age pages" decision stands until Justin sends Search Console's "Why pages are not indexed"; nothing is removed without his yes.
 - AI scout: cited 0 of 35, named 0 of 35. First earned link landed: Livewell B&NES. Plan: plans/seo/2026-12-07-plan.md.
+## 7 December 2026: Monday radar found nothing it could stand behind
+
+- Swept all six domains for 23 November to 7 December. Nothing survived, so no pack and no post. The row is in `content/research-radar-log.md`.
+- The reason worth knowing: the three strongest items (Ofcom's children and AI chatbot survey, Odgers on teenagers' AI use, the ABCD twin study) are blocked in this container and were not read. Justin to put the PDFs in Drive.
+- Researcher watch: four items reviewed, digest copied to the Stage 2 folder.
 - Child Jobs tab: order of the day then the parent's order (was before screens first), jobs for the current part of the day never fold away, drawn icons in place of phone emoji. Same jobs, ticks and stars as before. No migration.
 ## 3 December 2026: sun and moon on the big picture chart
 
