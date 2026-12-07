@@ -193,6 +193,14 @@ because they lost the most; other apps follow if impressions return by 21 Decemb
 ## 7 December 2026, the school terms let a school show parents every lesson
 
 Justin said yes to a new last clause in section 3 of the school terms: a School may show any lesson or material to parents and carers of its pupils. The Hub policy text and the checklist already claimed it; the terms did not say it. Legal version 1.3. It only widens what a school may do, so no mid licence school loses anything.
+## 6 December 2026: Social Billboard Instagram week 1, built on the longest running adverts
+
+- Justin asked for better Social Billboard Instagram posts: study the best performing Meta adverts in the niche and copy the structure. Five cards in the round 1 stacked treatment, each opening on a parent's moment and carrying one real screen, each structure taken from an advert in the swipe file that has run 364 days or more (or 244 for the time of day one). Pack: content/packs/2026-12-07-sb-week-1. Nothing posted.
+- The reason worth knowing: the launch set opened on the product, and every long runner opens on the moment. The sweep for this niche is from 12 November; a fresh one needs Justin's screenshots.
+- Later the same day, Justin: "Lighter more real images. Research what is proven to work." The cards are now white (`"light": true`, new in the ad template for the tsb theme). The research table is in the pack README: carousels and Reels beat single images, lighter and faces have old evidence, "unpolished wins" has no controlled test. Real photographs need Justin's phone; Higgsfield was out of credits.
+- 7 December, Justin: the goal is an ask that gets parents to sign up, try it free and give feedback. Decided: the five week 1 cards do not go out as single images. Our own Instagram gives carousels a median of 35 views against 257 for Reels (carousel session, turnaround plan of 2 December), and single images are weaker still, so the lines become silent Reels ending on "Create your first playlist. Free. No card." Feedback is asked for by Justin after the first playlist, never in the advert. Research and drafts in the pack README. Nothing posted.
+- 7 December, Justin: "yes turn them into silent reels". Five 14 second silent Reels built from the week 1 lines (new `tools/tsb-playlist-card/reels.mjs`, deck `reels-02-sb-week-1`): the hook, one real screen scrolling, then the same offer frame on all five so the hook is the only thing under test. They end on the free playlist, not the stage check, because this is The Social Billboard. Version one uses screenshots; a real screen recording replaces them when Justin sends one. Nothing booked.
+- 7 December, Justin: "yes use all five, merge the PR". All five Social Billboard Reels are approved as built (PR 1907). Booking is still the carousel session's, within its three a week; nothing is booked from this session.
 ## 7 December 2026: weekly search, Spotify and WhatsApp results name the minimum age
 
 - Search Console: "spotify age rating" was the most seen search of the week (150 views, position 7, no clicks). The title now carries "Age 13" and the description opens with the age the app sets, for Spotify and WhatsApp, hub and age pages (lib/app-safety/snippets.ts). PR 1911.
@@ -239,6 +247,7 @@ against the plain titled apps on 15 December.
 ## 7 December 2026: Set it up with me can check a step by photo (migration 430)
 
 - Built from plans/week-of-2026-12-07-setup-photo-check-plan.md on Justin's "build route 1". Each step of the setup walk gains Check with a photo: DiGi reads a screenshot against that one verified step and answers looks right, not quite or cannot tell. Only looks right ticks the step, through the same code a tap uses, and marks it checked. Doubt always falls to cannot tell. The picture is read once and never stored. Not yet done from the plan: the checked count on the devices page and passport, and a daily cap on checks.
+- 7 December, Justin: yes to the Social Billboard "twenty parents" ask and the day after "One question" email, in the wording stored with its voice review in the week 1 pack README. The ask waits until that email exists and replies reach him.
 
 ## 7 December 2026: five more apps have a Set it up with me walk
 
