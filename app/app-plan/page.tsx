@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 export default function AppPlanPage() {
   return (
     <main style={{ minHeight: '100dvh', background: 'var(--cream)', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '32px 20px' }}>
-      <div style={{ width: '100%', maxWidth: '460px', background: '#fff', border: 'var(--edge)', borderRadius: 'var(--radius-card)', boxShadow: 'var(--lift)', padding: '28px 24px', textAlign: 'center' }}>
+      <div style={{ width: '100%', maxWidth: '460px', background: 'var(--white)', border: 'var(--edge)', borderRadius: 'var(--radius-card)', boxShadow: 'var(--lift)', padding: '28px 24px', textAlign: 'center' }}>
         {/* Says nothing about where this parent is in their free days: a push
             or an old link can land a family here on day two, and telling them
             their days have finished would be untrue. */}
