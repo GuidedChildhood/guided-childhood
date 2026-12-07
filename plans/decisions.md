@@ -206,6 +206,11 @@ Justin said yes to a new last clause in section 3 of the school terms: a School 
 - Search Console: "spotify age rating" was the most seen search of the week (150 views, position 7, no clicks). The title now carries "Age 13" and the description opens with the age the app sets, for Spotify and WhatsApp, hub and age pages (lib/app-safety/snippets.ts). PR 1911.
 - Google is letting the age pages go: shown 7,500 times a day on 25 to 27 November, 1,950 on 3 and 4 December; age pages shown 180 to 72. It began 28 November, before our changes. The 2 December "keep the age pages" decision stands until Justin sends Search Console's "Why pages are not indexed"; nothing is removed without his yes.
 - AI scout: cited 0 of 35, named 0 of 35. First earned link landed: Livewell B&NES. Plan: plans/seo/2026-12-07-plan.md.
+## 7 December 2026: Monday radar found nothing it could stand behind
+
+- Swept all six domains for 23 November to 7 December. Nothing survived, so no pack and no post. The row is in `content/research-radar-log.md`.
+- The reason worth knowing: the three strongest items (Ofcom's children and AI chatbot survey, Odgers on teenagers' AI use, the ABCD twin study) are blocked in this container and were not read. Justin to put the PDFs in Drive.
+- Researcher watch: four items reviewed, digest copied to the Stage 2 folder.
 - Child Jobs tab: order of the day then the parent's order (was before screens first), jobs for the current part of the day never fold away, drawn icons in place of phone emoji. Same jobs, ticks and stars as before. No migration.
 ## 3 December 2026: sun and moon on the big picture chart
 
@@ -271,6 +276,9 @@ pages now carry a "Set it up with DiGi" card under their setup steps. It goes
 through the starter pack with ?next=, so a new parent lands in the walk for
 that app. Only the four apps that have a walk show it. The card names the photo
 check, which merged the same day (PR 1915).
+## 7 December 2026: every app in the guide has a Set it up with me walk
+
+- Justin: "do the other 35". All 45 apps in the app safety guide now have a walk (YouTube Kids inside YouTube's). The 35 new ones take each step's words straight from the guide's own setup steps (lib/setup-with-me/from-guide-more.ts adds only a title, the labels and the grouping), so a walk cannot say more than the guide. Guide steps that are only a conversation are left out where the app has settings to stand on. Paths are as read on 22 and 28 November, not re-read today. No migration.
 ## 7 December 2026: weekly ad loop, round 3 still not run, first chatbot check
 
 - Round 3 has now sat unswitched for two weeks: 0 reached, £0 spent, ad sets ended 30 November. Nothing was built on top of it and nothing was loaded. The choice is Justin's and it is one of two: run it (he says "load paused" and the loop reloads the same three cards with fresh dates, £10 a card over 7 days, then he switches them on), or say drop paid for now and the loop goes back to free posts only.
