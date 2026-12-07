@@ -193,3 +193,7 @@ Titles only. Open the archive at the line number in its own index for the full e
 ## 6 December 2026: DiGi cannot change a phone's settings from the web, so it will check them by photo
 
 - Justin asked whether DiGi could change settings on a child's phone like an agent. Not from a web app. Planned instead: a photo check on the existing Set it up with me walk (DiGi reads a screenshot against the one step and says looks right, not quite or cannot tell). Our own iPhone app with Apple's Screen Time permission is the only way to set limits on the phone itself; noted as route 3, not started. Plan: plans/week-of-2026-12-07-setup-photo-check-plan.md.
+
+## 7 December 2026: Set it up with me can check a step by photo (migration 430)
+
+- Built from plans/week-of-2026-12-07-setup-photo-check-plan.md on Justin's "build route 1". Each step of the setup walk gains Check with a photo: DiGi reads a screenshot against that one verified step and answers looks right, not quite or cannot tell. Only looks right ticks the step, through the same code a tap uses, and marks it checked. Doubt always falls to cannot tell. The picture is read once and never stored. Not yet done from the plan: the checked count on the devices page and passport, and a daily cap on checks.

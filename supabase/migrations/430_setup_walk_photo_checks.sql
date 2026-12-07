@@ -1,0 +1,13 @@
+-- 430: which steps of a setup walk were checked by photo (Justin, 7 December 2026).
+--
+-- "Is it possible to get DiGi to actually change settings on the phone?" Not
+-- from a web app. What it can do is look: the parent takes a screenshot of the
+-- setting, DiGi reads it against the one step, and a step it could see was
+-- right is marked here. steps_done still holds every done step, by the
+-- parent's word or by photo; this is the subset a photo backed, so "checked"
+-- is only ever said where a picture was read.
+--
+-- The picture itself is never stored. Only the step id is.
+--
+-- Additive and defaulted: every existing walk reads as nothing checked.
+alter table public.device_setup_walks add column if not exists steps_checked text[] not null default '{}';
