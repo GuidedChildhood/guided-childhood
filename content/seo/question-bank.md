@@ -1,69 +1,94 @@
-# Question bank, 30 November 2026
+# Question bank, 7 December 2026
 
 What UK parents ask over and over about screens, phones, games and apps. The
 seo-question-miner agent replaces this file every Monday
 (.claude/agents/seo-question-miner.md). Counts are distinct Mumsnet Talk threads
-seen in search titles and snippets, so they are a floor. Reddit returned no
-threads to search from here this week. First run, so every row is new and there
-is no movement yet.
+seen in search titles and snippets, so they are a floor, and a different query
+set from last week can move a count by a few either way. Reddit returned nothing
+to search from here again (the r/UKParenting search gave no Reddit results), so
+every count is Mumsnet only. NEW means not in last week's bank, UP or DOWN
+compares with the 30 November count.
 
 ## 1. Top questions this week
 
 | # | Question as a parent types it | Threads | Example thread | Answered by |
 |---|---|---|---|---|
-| 1 | What age should my child get a phone? Is Year 7 too early? | 14 | mumsnet.com/talk/parenting/5589199-what-age-to-give-child-a-phone | /should-my-child-have-a-phone, the age pages, guide when-should-my-child-get-a-phone |
-| 2 | What age for a games console, PS5 or Switch? | 14 | mumsnet.com/talk/am_i_being_unreasonable/5466277-to-think-8-is-too-young-for-a-ps5 | Christmas console guide only. GAP (the age question) |
-| 3 | Is Roblox safe? Should I delete it? | 10 | mumsnet.com/talk/video_games_chat/5503173-roblox-chat-changes-and-in-game-text-signs-how-safe-is-it-it-seems-more-dangerous-now | /is-roblox-safe, guide roblox-robux-spending |
-| 4 | Is my 11 or 12 year old allowed Snapchat, TikTok or YouTube? | 9 | mumsnet.com/talk/am_i_being_unreasonable/5166976-aibu-to-not-allow-snapchat-for-a-12-year-old | the Snapchat, TikTok and YouTube age pages |
-| 5 | My child has a meltdown when the game ends, is it addiction? | 9 | mumsnet.com/talk/parenting/5554605-fortnight-addiction | guides child-cannot-stop-gaming, meltdown-when-screen-time-ends |
-| 6 | How much screen time is normal? | 9 | mumsnet.com/talk/am_i_being_unreasonable/5479682-to-think-current-concerns-over-screen-time-is-bordering-hysteria | the screen time age pages and hub |
-| 7 | What do I set up on my child's first phone? | 8 | mumsnet.com/talk/_chat/5479631-first-phone-for-dd-what-do-i-need-to-restrict | guide new-phone-for-christmas |
-| 8 | What will the under 16 social media ban cover? | 8 | mumsnet.com/talk/_chat/5542578-todays-social-media-ban-announcement-discussion | /ban-workarounds. Partial GAP |
-| 9 | Basic phone or smartphone at Year 7? | 5 | mumsnet.com/talk/parenting/5486940-smartphone-free-at-year-7 | phone hub FAQ |
-| 10 | My child uses ChatGPT for all their homework | 5 | mumsnet.com/talk/am_i_being_unreasonable/5481198-my-dc-goes-to-school-and-uses-chatgpt-for-everything | /is-chatgpt-safe. GAP (the homework angle) |
-| 11 | What do I do about the school phone ban? | 6 | mumsnet.com/talk/parenting/5530499-secondary-school-mobilesmart-device-ban-how-are-you-handling-this-with-dc | no proof path |
-| 12 | Where should the phone sleep at night? | 3 | mumsnet.com/talk/teenagers/5134289-what-age-do-you-stop-no-phones-overnight | guide phone-in-bedroom-at-night |
-| 13 | Year 6 WhatsApp group, too young? | 2 | mumsnet.com/talk/primary/3130707-Social-Media-Yr6 | guide class-whatsapp-group |
-| 14 | My 10 year old is sneaking tech | 1 | mumsnet.com/talk/preteens/4572742-10-year-old-and-tech-sneaking | guide child-sneaking-phone |
+| 1 | What age should my child get a phone? | 17 (UP, 14) | mumsnet.com/talk/am_i_being_unreasonable/5381911-what-age-for-a-mobile-phone | /should-my-child-have-a-phone, age pages, guide when-should-my-child-get-a-phone |
+| 2 | What age for a games console, PS5 or Switch? | 11 (DOWN, 14) | mumsnet.com/talk/christmas/5221278-do-i-get-my-5-nearly-6-year-old-a-ps5 | Christmas console guide only. GAP (the age question, still planned) |
+| 3 | My child is obsessed with Fortnite and has a meltdown when it ends, is it addiction? | 14 (UP, 9) | mumsnet.com/talk/am_i_being_unreasonable/5307945-behaviour-issues-fortnite | guides child-cannot-stop-gaming, meltdown-when-screen-time-ends |
+| 4 | Is my 11 or 12 year old allowed Snapchat, TikTok or YouTube? | 12 (UP, 9) | mumsnet.com/talk/parenting/5421564-who-allows-their-child-to-use-tiktok | the app pages and age pages, /app-age-limits (new) |
+| 5 | What do I set up on my child's first phone? | 11 (UP, 8) | mumsnet.com/talk/_chat/5479631-first-phone-for-dd-what-do-i-need-to-restrict | /parental-controls and the device guides (new), guide new-phone-for-christmas |
+| 6 | Is Roblox safe? Should I delete it? | 10 (same) | mumsnet.com/talk/video_games_chat/5503173-roblox-chat-changes-and-in-game-text-signs-how-safe-is-it-it-seems-more-dangerous-now | /is-roblox-safe, guide roblox-robux-spending |
+| 7 | How much screen time is normal? | 9 (same) | mumsnet.com/talk/am_i_being_unreasonable/5479682-to-think-current-concerns-over-screen-time-is-bordering-hysteria | /how-much-screen-time-should-a-child-have and the screen time age pages |
+| 8 | What will the under 16 social media ban cover? | 8 (same) | mumsnet.com/talk/_chat/5542578-todays-social-media-ban-announcement-discussion | /ban-workarounds. Partial GAP |
+| 9 | Which smartwatch for my 9 or 10 year old, and is tracking OK? | 17 (NEW) | mumsnet.com/talk/_chat/5524570-childrens-smart-watch | no proof path (section 3) |
+| 10 | My child uses ChatGPT for all their homework | 5 (same) | mumsnet.com/talk/am_i_being_unreasonable/5481198-my-dc-goes-to-school-and-uses-chatgpt-for-everything | /is-chatgpt-safe, guide phone-and-homework. GAP (the cheating angle) |
+| 11 | Basic phone or smartphone at Year 7? | 5 (same) | mumsnet.com/talk/parenting/5486940-smartphone-free-at-year-7 | phone hub FAQ |
+| 12 | What do I do about the school phone ban? | 6 (same) | mumsnet.com/talk/parenting/5530499-secondary-school-mobilesmart-device-ban-how-are-you-handling-this-with-dc | no proof path |
+| 13 | Is the new under 5s screen time advice realistic? | 3 (NEW) | mumsnet.com/talk/am_i_being_unreasonable/5508975-aibu-that-reducing-under-5s-screen-time-is-way-more-complicated-than-just-issuing-guidelines | screen time hub, partial. Under 5s sit below our 4 to 16 range |
+| 14 | Where should the phone sleep at night? | 3 (same) | mumsnet.com/talk/teenagers/5134289-what-age-do-you-stop-no-phones-overnight | guide phone-in-bedroom-at-night |
+| 15 | Year 6 WhatsApp group, too young? | 2 (same) | mumsnet.com/talk/primary/3130707-Social-Media-Yr6 | guide class-whatsapp-group |
+| 16 | My 10 year old is sneaking tech | 1 (same) | mumsnet.com/talk/preteens/4572742-10-year-old-and-tech-sneaking | guide child-sneaking-phone |
+
+Search Console, minimum age wording ("spotify age rating", "how old do you have
+to be to have instagram", "pinterest age limit", "whatsapp age limit"): the
+biggest cluster seen but not clicked. /app-age-limits is the answer and was
+built since last week. Watch its impressions and clicks before building more.
+Guides still have almost no impressions.
 
 ## 2. Gaps worth a page
 
-1. **What age for a games console** (14 threads). Guide. Proof path: the
-   Christmas console guide, the console meltdown response in
-   lib/content/device-issues.ts, the PEGI and age fields on the app pages, the
-   stage check. Title: "What age is right for a games console?" A pathway, no
-   outcome for a child.
+1. **What age for a games console** (11 threads, 14 last week). Guide, already
+   planned. Proof path: guide new-tablet-or-console-for-christmas, the console
+   meltdown response in lib/content/device-issues.ts, the age fields on the app
+   pages and /app-age-limits, the console setup guide under /parental-controls,
+   the stage check. Title: "What age is right for a games console?" (46). A
+   pathway, no outcome for a child. Christmas timing: build before 15 December.
 2. **The under 16 ban, what it means for your family** (8 threads). Guide,
    linked from /ban-workarounds. Proof path: the social_media_law flag (docs/11)
    and the /ban-workarounds steps. Cite only the official scope, checked on the
-   day.
+   day. Title: "The under 16 social media ban: what changes at home" (52).
 3. **My child uses ChatGPT for all their homework** (5 threads). Guide. Proof
    path: the homework hint card (app/api/kid/homework-help: three hints, no
    answer), guide phone-and-homework, /is-chatgpt-safe. Open on cheating, which
-   is what parents ask.
+   is what parents ask. Title: "My child uses ChatGPT for homework. What now?" (45).
 
 ## 3. Gaps without a proof path (do not build)
 
+- Smartwatches and location tracking (17 threads, the biggest unanswered
+  cluster): no guide, script or device guide covers a watch, and we do not
+  compare hardware.
 - School phone bans: the school's rule, no surface of ours reads it.
-- Smartwatches and location tracking: no guide, script or device guide.
 - Whether screen time is really harmful: not a product surface.
-- Rival kid phones: we do not compare hardware.
+- Rival kid phones and basic phone brands: we do not compare hardware.
+- Under 5s screen time: below our 4 to 16 range, no stage check for it.
 
-## 4. Competitor topics we lack (monthly)
+## 4. Competitor topics we lack (monthly, read 7 December)
 
-Parent Zone and NSPCC sitemaps read; Internet Matters returned 403; Common Sense
-Media child sitemaps not fetched. Topics only, never their wording.
+Sitemaps read: Parent Zone (full), NSPCC (online safety section, truncated at
+the last 4,000 characters), Common Sense Media (index only: articles, lists,
+research and video files, no page list). Internet Matters returned 403 again.
+Topics only, never their wording.
 
-- With a proof path, needing Justin's review first: sextortion and nudes; online
-  porn; screen time for a child with ADHD or autism (device-issues.ts notes the
-  screen as a regulation tool). Deepfakes held until more than one surface backs
-  it.
-- Already covered: app guides, AI chatbots, loot boxes and spending, the ban and
-  VPNs, game chat and strangers, the phone conversation, screen time rules.
-- No proof path: smart toys, VR headsets, money muling, reporting routes,
-  school rumours, footprint worksheets, Online Safety Act explainers.
+- With a proof path, needing Justin's review first: sextortion and nudes
+  (scripts, stranger messaged my child guide); online porn and distressing
+  content (guide child-saw-something-upsetting-online); compulsive device use
+  with SEND or ADHD (device-issues.ts, meltdown guides); VPNs (the
+  /ban-workarounds page already covers them, so a plain "what is a VPN" page is
+  thin). Deepfakes and nudification apps held until a second surface backs them.
+- Already covered: app guides, AI chatbots and talking to them like a friend,
+  loot boxes and spending, game chat and strangers, setting up devices and
+  controls (/parental-controls), screen time rules, the phone conversation,
+  the ban.
+- No proof path: smart toys and AI toys, smartwatches, VR headsets, money
+  muling, scams, reporting routes, media literacy and fact checking, digital
+  footprint worksheets, Online Safety Act and Children's Code explainers,
+  podcasts, livestreaming and esports.
 
 ## Next Monday
 
-- Check impressions for 1, 2 and 6 once Search Console reads in PostHog.
-- Re-count 2 and 8 first: the likeliest to move with Christmas and the ban.
+- Check /app-age-limits impressions and clicks in Search Console, and whether
+  any guide has begun to show.
+- Re-count 2 (console) and 8 (ban) first, then 3 (rising, the Christmas
+  holidays are the usual peak for gaming rows).
+- Ask Justin whether the console guide ships before Christmas week.
