@@ -180,7 +180,7 @@ function spotify(age: number | null): Snippet | null {
   if (age === null) {
     return {
       title: 'Is Spotify safe for children? Age 13, managed accounts',
-      description: 'Spotify's minimum age is 13, and it is rated 13+ on the App Store. Before then a parent can set up a managed account. The explicit filter and what to say.',
+      description: "Spotify's minimum age is 13, and it is rated 13+ on the App Store. Before then a parent can set up a managed account. The explicit filter and what to say.",
     }
   }
   if (age < 13) {

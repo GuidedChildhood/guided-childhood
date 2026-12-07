@@ -189,3 +189,9 @@ Titles only. Open the archive at the line number in its own index for the full e
 ## 6 December 2026: today's jobs tick on the child's home, time card straight under them
 
 - Justin: "make sure child's app has simple day tasks now on day to do and that it shows time earned and timer is there quickly". The home only named the jobs and sent a child to the jobs page to tick. Now each job due today is a simple tick row inside the five's jobs step, with its minutes. My time moves up to sit right under the day, says what was earned today, and its button reads Ask for screen time when the bank is empty. The jobs page is unchanged.
+
+## 7 December 2026: weekly search, Spotify and WhatsApp results name the minimum age
+
+- Search Console: "spotify age rating" was the most seen search of the week (150 views, position 7, no clicks). The title now carries "Age 13" and the description opens with the age the app sets, for Spotify and WhatsApp, hub and age pages (lib/app-safety/snippets.ts). PR 1911.
+- Google is letting the age pages go: shown 7,500 times a day on 25 to 27 November, 1,950 on 3 and 4 December; age pages shown 180 to 72. It began 28 November, before our changes. The 2 December "keep the age pages" decision stands until Justin sends Search Console's "Why pages are not indexed"; nothing is removed without his yes.
+- AI scout: cited 0 of 35, named 0 of 35. First earned link landed: Livewell B&NES. Plan: plans/seo/2026-12-07-plan.md.
