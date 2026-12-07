@@ -173,6 +173,7 @@ for (const [i, sh] of C.shots.entries()) {
     // A typed pill: the bubble lands, then its words arrive at reading pace,
     // so the opening moves while it holds long enough to be read.
     if (o.kind === 'pill' && o.typed) fromTo(`${sel} .pw`, { opacity: 0 }, { opacity: 1, duration: 0.12, stagger: o.typed, ease: 'none' }, t0 + 0.2)
+    if (o.kind === 'pill' && o.white) fromTo(`${sel} .pill`, { scale: 0.5, rotation: -7, transformOrigin: '0% 100%' }, { scale: 1, rotation: 0, duration: 0.5, ease: 'back.out(2)' }, t0)
     if (o.kind === 'caption') {
       set(sel, { opacity: 1 }, t0)
       fromTo(`${sel} .cw`, { opacity: 0, y: 16, filter: 'blur(6px)' }, { opacity: 1, y: 0, filter: 'blur(0px)', duration: 0.38, stagger: o.pace ?? 0.11, ease: 'power2.out' }, t0)
@@ -196,7 +197,8 @@ for (const [i, sh] of C.shots.entries()) {
     }
     if (o.kind === 'drop') {
       set(sel, { opacity: 1 }, t0)
-      fromTo(`${sel} .dw`, { opacity: 0, y: -70, rotation: -9 }, { opacity: 1, y: 0, rotation: 0, duration: 0.5, stagger: o.pace ?? 0.09, ease: 'back.out(2.2)' }, t0)
+      fromTo(`${sel} .dico`, { opacity: 0, scale: 0.2, rotation: -360 }, { opacity: 1, scale: 1, rotation: 0, duration: 0.85, ease: 'back.out(1.6)' }, t0 + 0.1)
+      fromTo(`${sel} .dw:not(.dico)`, { opacity: 0, y: -70, rotation: -9 }, { opacity: 1, y: 0, rotation: 0, duration: 0.5, stagger: o.pace ?? 0.09, ease: 'back.out(2.2)' }, t0)
       if (o.wave != null) to(`${sel} .dico`, { rotation: 16, duration: 0.16, yoyo: true, repeat: 5, ease: 'sine.inOut', transformOrigin: '50% 80%' }, t0 + o.wave)
       if (o.t1 != null) to(sel, { opacity: 0, y: -30, duration: 0.25, ease: 'power2.in' }, t1 - 0.25)
       continue
@@ -208,8 +210,9 @@ for (const [i, sh] of C.shots.entries()) {
       const n = o.lines.length, first = t0 + 0.35, seg = (t1 - first) / n
       o.lines.forEach((_, k) => {
         const T = first + k * seg
-        fromTo(`${sel}-l${k}`, { yPercent: 110, opacity: 0 }, { yPercent: 0, opacity: 1, duration: 0.38, ease: 'back.out(1.6)' }, T)
-        fromTo(`${sel}-p${k}`, { strokeDashoffset: 24 }, { strokeDashoffset: 0, duration: 0.3, ease: 'power2.out' }, T + 0.3)
+        fromTo(`${sel}-l${k}`, { yPercent: 110, opacity: 0, rotationX: -85, transformPerspective: 700 }, { yPercent: 0, opacity: 1, rotationX: 0, duration: 0.5, ease: 'back.out(1.5)' }, T)
+        fromTo(`${sel}-l${k} .sw-tick`, { scale: 0, rotation: -360 }, { scale: 1, rotation: 0, duration: 0.6, ease: 'back.out(1.8)' }, T + 0.1)
+        fromTo(`${sel}-p${k}`, { strokeDashoffset: 24 }, { strokeDashoffset: 0, duration: 0.3, ease: 'power2.out' }, T + 0.5)
         if (k < n - 1) to(`${sel}-l${k}`, { yPercent: -110, opacity: 0, duration: 0.3, ease: 'power2.in' }, T + seg - 0.3)
         SFX.push({ name: 'sfx-pop', at: T, vol: 0.28 })
       })
@@ -241,10 +244,10 @@ for (const [i, sh] of C.shots.entries()) {
       set(sel, { opacity: 1 }, t0)
       o.srcs.forEach((_, k) => {
         fromTo(`${sel}-t${k}`, { opacity: 0, scale: 0.55, rotation: k % 2 ? 7 : -7 }, { opacity: 1, scale: 1, rotation: k % 2 ? 2 : -2, duration: 0.5, ease: 'back.out(1.8)' }, t0 + 0.07 * k)
-        fromTo(`${sel}-t${k}`, { y: 0 }, { y: k % 2 ? 12 : -12, duration: 1.6, ease: 'sine.inOut', yoyo: true, repeat: 3 }, t0 + 0.07 * k + 0.5)
+        fromTo(`${sel}-t${k}`, { y: (k % 3) === 1 ? -150 : 150 }, { y: (k % 3) === 1 ? 150 : -150, duration: (o.out ?? 3), ease: 'none' }, t0)
       })
       // The flash away: every tile flies out past the edge of the frame.
-      if (o.out != null) o.srcs.forEach((_, k) => to(`${sel}-t${k}`, { x: ((k % 3) - 1) * 620, y: (Math.floor(k / 3) - 1.5) * 520, scale: 2.1, opacity: 0, duration: 0.45, ease: 'power3.in' }, t0 + o.out + 0.02 * k))
+      if (o.out != null) o.srcs.forEach((_, k) => to(`${sel}-t${k}`, { x: ((k % 3) - 1) * 620, y: (Math.floor(k / 3) - 1.5) * 520, scale: 2.1, rotation: k % 2 ? 50 : -50, opacity: 0, duration: 0.5, ease: 'power3.in' }, t0 + o.out + 0.02 * k))
       fromTo(`${sel}-title`, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: 'back.out(2)' }, t0 + 0.5)
       continue
     }
@@ -313,6 +316,7 @@ if (C.badge) {
     const T = Math.max(when(st.shot, st.t), t0 + 0.2), nx = B.states[i + 1], E = nx ? when(nx.shot, nx.t) : t1
     fromTo(`#badge-s${i}`, { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.3, ease: 'power2.out' }, T)
     if (nx) to(`#badge-s${i}`, { opacity: 0, y: -16, duration: 0.2 }, E - 0.2)
+    if (!st.wave && i > 0) { fromTo('#badge-star', { rotation: 0 }, { rotation: 360, duration: 0.7, ease: 'back.out(1.3)', immediateRender: false }, T); set('#badge-star', { rotation: 0 }, T + 0.72) }
     if (st.wave) to('#badge-star', { rotation: 16, duration: 0.15, yoyo: true, repeat: 5, ease: 'sine.inOut', transformOrigin: '50% 85%' }, T + 0.1)
   })
 }

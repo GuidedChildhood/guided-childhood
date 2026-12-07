@@ -13,15 +13,15 @@
     0.34
    ],
    [
-    3.2,
+    4.0,
     0.24
    ],
    [
-    29.9,
+    31.1,
     0.3
    ],
    [
-    32.4,
+    33.6,
     0
    ]
   ]
@@ -69,7 +69,7 @@
  "shots": [
   {
    "id": "intro",
-   "dur": 3.2,
+   "dur": 4.0,
    "fadeIn": 0,
    "overlays": [
     {
@@ -91,14 +91,14 @@
       "captures/kid-home.png",
       "captures/balance.png"
      ],
-     "out": 1.0
+     "out": 1.6
     },
     {
      "kind": "drop",
      "text": "Meet {digi} DiGi",
      "y": 700,
      "size": 200,
-     "t0": 1.3,
+     "t0": 1.9,
      "wave": 0.7
     }
    ],
@@ -110,24 +110,24 @@
     },
     {
      "name": "sfx-whoosh",
-     "at": 1.0,
+     "at": 1.6,
      "vol": 0.3
     },
     {
      "name": "sfx-land",
-     "at": 1.3,
+     "at": 1.95,
      "vol": 0.34
     },
     {
      "name": "sfx-pop",
-     "at": 2.0,
+     "at": 2.7,
      "vol": 0.3
     }
    ]
   },
   {
    "id": "hook",
-   "dur": 3.8,
+   "dur": 3.4,
    "overlays": [
     {
      "kind": "label",
@@ -217,7 +217,7 @@
   },
   {
    "id": "say",
-   "dur": 5.2,
+   "dur": 4.8,
    "overlays": [
     {
      "kind": "label",
@@ -311,16 +311,15 @@
   },
   {
    "id": "swap2",
-   "dur": 4.6,
+   "dur": 4.8,
    "overlays": [
     {
      "kind": "swap",
      "top": "Still hard?",
-     "size": 62,
+     "size": 72,
      "lines": [
       "it stays on your list",
-      "we try the next idea",
-      "we build on what works"
+      "we try the next idea"
      ],
      "bottom": "Every idea built on research.",
      "y": 760,
@@ -337,12 +336,12 @@
   },
   {
    "id": "swap1",
-   "dur": 3.4,
+   "dur": 4.6,
    "overlays": [
     {
      "kind": "swap",
      "top": "And we",
-     "size": 66,
+     "size": 72,
      "lines": [
       "walk you through settings",
       "prompt you when it is time"
@@ -361,7 +360,7 @@
   },
   {
    "id": "end",
-   "dur": 4.2,
+   "dur": 4.0,
    "overlays": [
     {
      "kind": "digi",
