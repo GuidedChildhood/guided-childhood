@@ -36,6 +36,8 @@
     { "id": "a19", "kind": "answer", "q": "What screen time rules should we have over Christmas?", "page": "/guides/christmas-screen-time-rules" },
     { "id": "a20", "kind": "answer", "q": "Should my 10 year old have a phone?", "page": "/should-my-10-year-old-have-a-phone" },
     { "id": "a21", "kind": "answer", "q": "How much screen time should an 8 year old have UK?", "page": "/how-much-screen-time-for-an-8-year-old" },
+    { "id": "a22", "kind": "answer", "q": "Spotify age rating UK", "page": "/is-spotify-safe" },
+    { "id": "a23", "kind": "answer", "q": "What is the age limit for Pinterest?", "page": "/app-age-limits" },
     { "id": "r1", "kind": "recommend", "q": "Best app to help parents with screen time arguments UK", "page": "/" },
     { "id": "r2", "kind": "recommend", "q": "Is there an app that tells parents what to say to their child about phones?", "page": "/scripts" },
     { "id": "r3", "kind": "recommend", "q": "Alternative to parental control apps that is not spying on my child", "page": "/" },
