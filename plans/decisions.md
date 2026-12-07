@@ -217,3 +217,12 @@ entry. One "age by age" card replaces the old list of ages, the questions sit in
 one card of rows that open, and the worry buttons use parents' own words. Facts
 the entries could not answer are listed in the plan for sourcing, not written.
 Plan: plans/week-of-2026-12-07-app-pages-v2-plan.md. PR 1919.
+
+## 7 December 2026: app pages hand a parent to DiGi's settings walk
+
+Justin: "we are building DiGi to talk through the settings, maybe we can
+incorporate that system on pages". The Roblox, TikTok, Snapchat and YouTube
+pages now carry a "Set it up with DiGi" card under their setup steps. It goes
+through the starter pack with ?next=, so a new parent lands in the walk for
+that app. Only the four apps that have a walk show it. The card names the photo
+check, which merged the same day (PR 1915).
