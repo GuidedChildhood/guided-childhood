@@ -25,6 +25,33 @@ This shows theirs.
   to teach parents how to use them, as other parent guides do. Worth one view
   before the first clip is published.
 
+## What is already on the web (checked 7 December)
+
+Justin: "can you research if this footage is anywhere on the web", and "let's
+have it working for now without the actual footage".
+
+- Roblox: its own YouTube channel has a film per control. Four match our
+  steps (link the parent account, content maturity, chat, spending limits).
+- Snapchat: six short films of Family Centre in use on its own parents' page.
+  They show what a parent sees, not our setup steps one by one.
+- TikTok: the Guardian's Guide has general film only. No step by step film of
+  Family Pairing was found.
+- Internet Matters has screenshot guides for all three. Its pages would not
+  open for a direct read, so not checked.
+
+So, live now without any filming: a "Watch Roblox's own video" link under each
+matching Roblox step, and one line under the Snapchat steps pointing at
+Snapchat's films (`lib/app-safety/maker-videos.ts`). Links out only. We never
+copy a maker's film onto our site, and nothing loads from YouTube on our page.
+
+What that changes: Justin's own footage is needed first for TikTok, where no
+maker film exists. Roblox and Snapchat can wait and be judged on whether the
+links get tapped.
+
+Later choice for Justin: playing the Roblox films on our page (YouTube's own
+player, loaded on tap) instead of opening YouTube. It keeps the parent beside
+the DiGi button, and needs a line in the privacy policy first.
+
 ## Who films, and where
 
 Claude cannot film these. It works on a cloud machine with no accounts, does
@@ -67,6 +94,32 @@ phone, and the clip should look like the screen in the parent's hand.
 - A test: every clip names a step that exists, and both files are on disk.
 - Same loading rule as the walk clips: a still until it is on screen, and a
   still with controls for reduced motion.
+
+## Before filming: two test accounts
+
+- Two phones, or a phone and a tablet. One plays the parent, one the teen.
+- Two spare email addresses, one per account. Not a child's, not the family's.
+- Parent account: made fresh for this, a plain made up username, no photo, no
+  contacts synced, no friends added.
+- Teen account: a made up name and a birthday that makes them 14. No photo.
+- Say no to "sync contacts" and "find friends" on both, so no real person
+  ever shows on screen.
+
+## How to record the screen
+
+- iPhone: Settings, Control Centre, add Screen Recording. Then swipe down from
+  the top right corner and tap the round record button. A red mark shows it is
+  recording. Tap it to stop. The clip lands in Photos.
+- Android: swipe down twice from the top, tap Screen record (Screen recorder
+  on Samsung). Choose no sound. Stop from the notification.
+- Browser (Roblox, Xbox, PlayStation, broadband): on a Mac press Shift,
+  Command and 5, choose Record Selected Portion and draw round the page. On
+  Windows press the Windows key, Shift and R.
+
+## Sending the clips
+
+Name them by app and step (tiktok 1, tiktok 2) and drop them in the chat, or
+put them in a Drive folder and say its name. Leave them uncut: Claude trims.
 
 ## How to film (every app)
 

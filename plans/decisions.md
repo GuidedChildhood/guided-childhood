@@ -266,6 +266,14 @@ through the starter pack with ?next=, so a new parent lands in the walk for
 that app. Only the four apps that have a walk show it. The card names the photo
 check, which merged the same day (PR 1915).
 
+## 7 December 2026: the makers' own films are linked beside the step
+
+Justin asked whether the footage already exists on the web. It does for Roblox
+(a film per control on its own YouTube) and Snapchat (films on its parents'
+page), not for TikTok. So Roblox steps link to Roblox's film and the Snapchat
+steps point at Snapchat's, as links out, never copied and never loaded on our
+page. Justin films TikTok only for now. PR 1931.
+
 ## 7 December 2026: real app footage, filmed by Justin on test accounts
 
 Justin: "show footage of the actual app interface so we can show them video of
