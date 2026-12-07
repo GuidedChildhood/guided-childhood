@@ -112,3 +112,23 @@ listed for sourcing), the hub page, the snippets (PR 1911 has those open).
 - WhatsApp: the minimum age answer repeats "the UK minimum age is 13" (the note
   on the entry). Tidy when the entry is next edited.
 - "All their friends have it" as a worry button: no matching script yet.
+
+## Part 2, 7 December: the app pages hand a parent to DiGi's walk
+
+Justin: another session is building DiGi to talk a parent through the settings,
+"maybe we can incorporate that system on pages".
+
+The walk already exists (Set it up with me, `/dashboard/devices/setup/<app>`)
+for Roblox, TikTok, Snapchat and YouTube, built from the same setup steps the
+app page shows. So:
+
+- A "Set it up with DiGi" card under the setup steps on those four apps, hub
+  and every age page. Nothing on the other apps.
+- The button goes through the starter pack with `?next=`, the door the
+  agreement and child app pages use, so a new parent makes an account and
+  lands in the walk with the age already filled in (`walkHref`).
+- The card says only what the walk does today, the photo check included (PR
+  1915 merged 7 December).
+
+Not here, the other session's lane: walks for more apps (Instagram, WhatsApp,
+Minecraft, Discord, Fortnite), and anything inside the walk itself.

@@ -85,9 +85,10 @@ export default function FreeDoor({
 
       <Tick>Nothing to enter and nothing charged</Tick>
       <Tick>The same {trialDays} days: the starter scripts, three DiGi questions a day, the check in and the child's app</Tick>
-      <Tick>£12.99 a month or £99 a year after, if you stay</Tick>
+      {/* The price after the free days is not said inside the Play app. */}
+      <span data-pay><Tick>£12.99 a month or £99 a year after, if you stay</Tick></span>
 
-      <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink-muted)', lineHeight: 1.5, margin: '12px 0 16px' }}>
+      <p data-pay style={{ fontSize: 'var(--text-base)', color: 'var(--ink-muted)', lineHeight: 1.5, margin: '12px 0 16px' }}>
         No founder place is held on this one.
       </p>
       {failed && (

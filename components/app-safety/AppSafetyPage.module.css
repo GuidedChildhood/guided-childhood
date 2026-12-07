@@ -137,6 +137,45 @@
   color: var(--ink-soft);
 }
 
+/* DIGI'S WALK, OFFERED UNDER THE STEPS IT WALKS. DiGi beside the words on a
+   wide screen, above them on a phone. */
+.walk {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  max-width: 64ch;
+  margin: 22px 0 8px;
+  padding: clamp(18px, 4vw, 24px);
+  background: var(--butter-lt);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-card);
+}
+.walkStar { flex: none; }
+.walkText { flex: 1 1 0; min-width: 0; }
+.walkTitle {
+  margin: 0 0 6px;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: var(--text-lg);
+  line-height: 1.25;
+  color: var(--ink);
+}
+.walkLine {
+  margin: 0 0 16px;
+  font-size: var(--text-md);
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+.walkNote {
+  margin: 12px 0 0;
+  font-size: var(--text-sm);
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+@media (max-width: 480px) {
+  .walk { flex-direction: column; gap: 10px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .faq summary::after { transition: none; }
 }

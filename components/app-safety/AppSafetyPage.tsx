@@ -1,5 +1,6 @@
 import Link from 'next/link'
-import { checkHref } from '@/lib/app-safety/handoff'
+import { checkHref, walkHref } from '@/lib/app-safety/handoff'
+import { platformByKey } from '@/lib/setup-with-me/walk'
 import { WORRIES_FOR_CATEGORY, scriptsForAppPage } from '@/lib/app-safety/page-help'
 import type { CSSProperties, ReactNode } from 'react'
 
@@ -72,6 +73,12 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
   // The console it is played on has its own settings (2 December 2026): the
   // device setup pages, for the games lib/device-setup/pages.ts lists.
   const consoles = (CONSOLE_PAGES_FOR_APP[app.slug] ?? []).map(devicePage).filter(p => p !== null)
+  // DiGi's Set it up with me walk for this app, when it has one (7 December
+  // 2026). The walk is built from these same setup steps
+  // (lib/setup-with-me/from-guide.ts), so the card under them offers nothing
+  // the page has not just shown: the same steps, one screen at a time.
+  const walk = walkHref(app.slug, age)
+  const walkPlatform = walk ? platformByKey(app.slug) : null
 
   return (
     <main style={WRAP}>
@@ -244,6 +251,19 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
           ))}
         </ol>
         <p style={SMALL}>From <a href={app.setupSteps.sourceUrl} rel="noopener" target="_blank" style={LINK}>{app.maker}&apos;s own help pages</a>. Menus move after updates, so the names may differ slightly.</p>
+
+        {walk && walkPlatform && (
+          <aside aria-labelledby="walk-h" className={css.walk}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/digi-squad/DiGi-star-3d.png" alt="" width={56} height={56} className={css.walkStar} />
+            <div className={css.walkText}>
+              <h3 id="walk-h" className={css.walkTitle}>Set it up with DiGi</h3>
+              <p className={css.walkLine}>DiGi takes you through these same steps one screen at a time, matched to your child&apos;s age, with a tick as each one is done. Show DiGi a screenshot of a setting and it tells you whether it looks right. About {walkPlatform.minutes} minutes, with your child beside you.</p>
+              <Link href={walk} className="btn btn-ink" data-track="app-page-walk" style={{ minHeight: '48px' }}>Set it up with me</Link>
+              <p className={css.walkNote}>Free to start, no card. The walk is part of membership, and yours to try in the four free days.</p>
+            </div>
+          </aside>
+        )}
 
         {consoles.length > 0 && (
           <>

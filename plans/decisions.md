@@ -227,6 +227,13 @@ Justin said yes to a new last clause in section 3 of the school terms: a School 
 ## 7 December 2026: Set it up with me can check a step by photo (migration 430)
 
 - Built from plans/week-of-2026-12-07-setup-photo-check-plan.md on Justin's "build route 1". Each step of the setup walk gains Check with a photo: DiGi reads a screenshot against that one verified step and answers looks right, not quite or cannot tell. Only looks right ticks the step, through the same code a tap uses, and marks it checked. Doubt always falls to cannot tell. The picture is read once and never stored. Not yet done from the plan: the checked count on the devices page and passport, and a daily cap on checks.
+
+## 7 December 2026, the Google Play app sells nothing
+
+- Justin: "do the play version next". Inside the Play app (`?source=play`) the selling pages become one plain note at `/app-plan`, the Stripe routes refuse, every upgrade link and price is hidden by one CSS rule, and the choose screen shows the free door alone. All of it is `lib/play/app.ts`, guarded by `scripts/check-play-consumption.mjs` in the wiring job.
+- The marker lives in the app's own tab with the cookie as its shadow. A Play app of this kind shares Chrome's cookies, so a plain cookie would have closed the payment pages on the real website too.
+- Migration 431 is applied (ledger name `431_device_session_five_minute_warning`) and PR 1899 is merged.
+- Not proven on a real Android phone. Next for Justin: `npm run android-build`, upload to the closed test. Plan: plans/2026-12-07-play-consumption-only-plan.md.
 - 7 December, Justin: yes to the Social Billboard "twenty parents" ask and the day after "One question" email, in the wording stored with its voice review in the week 1 pack README. The ask waits until that email exists and replies reach him.
 
 ## 7 December 2026: five more apps have a Set it up with me walk
@@ -250,6 +257,14 @@ Plan: plans/week-of-2026-12-07-app-pages-v2-plan.md. PR 1919.
 - Each was checked by its own object: the `children_chart_style_check` constraint now takes `day`, `gift_debts.stars_paid` and `.session_id` and `device_sessions.debt_minutes` all exist with the partial index, and `device_setup_walks.steps_checked` exists. 431 was applied before 428 to 430, which is how the gap showed up.
 - No open PR adds a migration, so nothing is waiting to be applied.
 - Conflicts: GitHub reported 1921 and 1907 as conflicted, but a real three way merge of current main into every one of the seven open branches succeeds. GitHub's field was stale, so nothing was pushed to another session's branch to "fix" a conflict that does not exist.
+## 7 December 2026: app pages hand a parent to DiGi's settings walk
+
+Justin: "we are building DiGi to talk through the settings, maybe we can
+incorporate that system on pages". The Roblox, TikTok, Snapchat and YouTube
+pages now carry a "Set it up with DiGi" card under their setup steps. It goes
+through the starter pack with ?next=, so a new parent lands in the walk for
+that app. Only the four apps that have a walk show it. The card names the photo
+check, which merged the same day (PR 1915).
 ## 7 December 2026: every app in the guide has a Set it up with me walk
 
 - Justin: "do the other 35". All 45 apps in the app safety guide now have a walk (YouTube Kids inside YouTube's). The 35 new ones take each step's words straight from the guide's own setup steps (lib/setup-with-me/from-guide-more.ts adds only a title, the labels and the grouping), so a walk cannot say more than the guide. Guide steps that are only a conversation are left out where the app has settings to stand on. Paths are as read on 22 and 28 November, not re-read today. No migration.
