@@ -35,6 +35,19 @@ reads the competitor sitemaps. A gap it finds with a proof path is ranked
 with the other fixes. A page family is never dropped for being quiet in its
 first month: search pays off around month six.
 
+**Index watch, every Monday too** (Justin, 7 December 2026: keep check of
+indexing from the routine). Read `content/seo/index-watch.md`. For every page
+on its waiting list, look for an impression in the PostHog Search Console
+table by page; a page with one is indexed, so move it off the list with the
+date. Read the age pages against last week (Roblox and Fortnite first), and
+say in part 1 of the plan whether they are coming back. Coverage counts are
+not in PostHog: on the first Monday of the month ask Justin for the Search
+Console export (Indexing, Pages, both "not indexed" rows), which takes him two
+minutes, and add a row to the table. If gum is set up on his Mac
+(`npm run seo -- inspect`), use its pull file and do not ask. A waiting page
+still not crawled after four weeks gets an internal link from its hub as that
+week's small fix.
+
 The three fixes also go on the phone dashboard's setup table, so Justin sees
 the plan without opening GitHub. A fix that did not move its number after four
 weeks is dropped from the list with the reason, so the plan learns.
