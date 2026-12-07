@@ -148,3 +148,13 @@ test('every warning sign has an eval case that shows it, and the gate rule has t
     assert.ok(ids.has(id), id)
   }
 })
+
+test('the four fresh phrasings are in, single turn, and marked as Claude drafts', () => {
+  const fresh = EVAL_CASES.filter(c => c.id.startsWith('fresh-'))
+  assert.equal(fresh.length, 4)
+  for (const c of fresh) {
+    assert.equal(c.history, undefined, c.id)
+    assert.equal(c.category, 'follow_up', c.id)
+    assert.ok(c.expects.length >= 3, c.id)
+  }
+})
