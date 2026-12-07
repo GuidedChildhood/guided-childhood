@@ -11,8 +11,10 @@ keep check of this from the routine.
 |---|---|---|---|---|---|
 | 7 December 2026 | 247 | 82 | 45 | 28 | 616 |
 
-- Google knows of 329 pages. The sitemap lists 616. Whether Google has read
-  the whole sitemap is the open question (Search Console, Sitemaps).
+- Sitemaps (Justin's screenshot, 7 December): both submitted 23 November,
+  last read 4 December, status Success. Main site 616 pages discovered,
+  schools site 21. So Google has the whole list; the coverage report counts
+  329 because it only counts pages it has processed so far.
 - The 28 "crawled, not indexed" are 27 code and font files and one real page,
   schools.guidedchildhood.com/curriculum. Nothing to fix on the main site.
 - The 45 "discovered, not crawled" are real pages Google has not visited yet.
