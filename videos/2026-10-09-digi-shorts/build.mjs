@@ -72,7 +72,7 @@ for (const [i, sh] of C.shots.entries()) {
     (sh.src ? `<div id="${id}-cam" class="cam">${sh.tilt ? `<div id="${id}-tilt" class="tilt" style="width:${SW + 28}px;height:${SH + 28}px">` : ''}${bezel}<div class="screenbox${sh.bezel ? ' framed' : ''}" style="width:${SW}px;height:${(sh.clipH || sh.srcH || SH) - (sh.cropTop || 0)}px"><div class="crop" style="transform:translateY(${-(sh.cropTop || 0)}px)">${screen}${(sh.inScreen || []).map((o, j) => `<div id="${id}-in${j}" class="inscreen ${o.cls || ''}" style="left:${o.x}px;top:${o.y}px;width:${o.w}px;height:${o.h}px"></div>`).join('')}</div></div>${sh.tilt ? `<div id="${id}-sheen" class="sheen"></div></div>` : ''}</div>` : '')
   for (const [j, o] of (sh.overlays || []).entries()) {
     const style = `left:${o.x ?? 90}px;top:${o.y}px;width:${o.w ?? W - 180}px;text-align:${o.align || 'center'}`
-    if (o.kind === 'pill') html += `<div id="${id}-o${j}" class="ov pillwrap" style="${style}"><span class="pill">${o.typed ? esc(o.text).split(' ').map((w, k) => k < (o.typedFrom || 0) ? w : `<span class="pw">${w}</span>`).join(' ') : esc(o.text)}</span></div>`
+    if (o.kind === 'pill') html += `<div id="${id}-o${j}" class="ov pillwrap${o.left ? ' pleft' : ''}" style="${style}"><span class="pill${o.white ? ' pwhite' : ''}"${o.size ? ` style="font-size:${o.size}px"` : ''}>${o.typed ? esc(o.text).split(' ').map((w, k) => k < (o.typedFrom || 0) ? w : `<span class="pw">${w}</span>`).join(' ') : esc(o.text)}</span></div>`
     else if (o.kind === 'digi') html += `<div id="${id}-o${j}" class="ov digi" style="left:${o.x}px;top:${o.y}px;width:${o.size}px;height:${o.size}px"><video id="${id}-o${j}-v" src="assets/digi/digi-idle-dc3673e0.mp4" muted playsinline loop data-start="${at(s + (o.t0 || 0))}" data-duration="${at((o.t1 ?? d) - (o.t0 || 0))}" data-track-index="2"></video></div>`
     else if (o.kind === 'end') html += `<div id="${id}-o${j}" class="ov endcard" style="top:${o.y}px"><div class="end-logo">${logo(64, 50)}</div>${o.tagline ? `<div class="end-tag">${esc(o.tagline)}</div>` : ''}${o.eyebrow ? `<div class="end-eyebrow">${esc(o.eyebrow)}</div>` : ''}<div class="end-line">${esc(o.line)}</div><div class="end-sub">${esc(o.sub)}</div><div class="end-btn" id="${id}-o${j}-btn">${esc(o.button)}</div>${o.then ? `<div class="end-then">${esc(o.then)}</div>` : ''}<div class="end-url">${esc(o.url)}</div>${o.slate ? `<div class="end-slate">${esc(o.slate)}</div>` : ''}</div>`
     // A numbered step card (the learns film, 4 November 2026): one beat, one
@@ -102,7 +102,7 @@ for (const [i, sh] of C.shots.entries()) {
     // rolling middle line, a drawn tick, a burst of ticks and a grid of real
     // screens. Captions and motion only; every screen in a tile is a real capture.
     else if (o.kind === 'drop') html += `<div id="${id}-o${j}" class="ov drop" style="${style};font-size:${o.size || 104}px">${esc(o.text).split(' ').map((w) => w === '{digi}' ? `<img class="dw dico" src="assets/digi/DiGi-star-3d.png" alt="">` : `<span class="dw">${w}</span>`).join(' ')}</div>`
-    else if (o.kind === 'swap') html += `<div id="${id}-o${j}" class="ov swap" style="top:${o.y}px"><div class="sw-top">${esc(o.top)}</div><div class="sw-box">${o.lines.map((l, k) => `<div class="sw-l" id="${id}-o${j}-l${k}"><span class="sw-tick">${TICK(54, '#fff', `${id}-o${j}-p${k}`)}</span>${esc(l)}</div>`).join('')}</div>${o.bottom ? `<div class="sw-bot">${esc(o.bottom)}</div>` : ''}</div>`
+    else if (o.kind === 'swap') html += `<div id="${id}-o${j}" class="ov swap" style="top:${o.y}px"><div class="sw-top">${esc(o.top)}</div><div class="sw-box">${o.lines.map((l, k) => `<div class="sw-l" id="${id}-o${j}-l${k}"${o.size ? ` style="font-size:${o.size}px"` : ''}><span class="sw-tick">${TICK(54, '#fff', `${id}-o${j}-p${k}`)}</span>${esc(l)}</div>`).join('')}</div>${o.bottom ? `<div class="sw-bot">${esc(o.bottom)}</div>` : ''}</div>`
     else if (o.kind === 'done') html += `<div id="${id}-o${j}" class="ov donewrap" style="top:${o.y}px"><span class="done-c" id="${id}-o${j}-c">${TICK(84, '#fff', `${id}-o${j}-p`)}</span><span class="done-t" id="${id}-o${j}-t">${esc(o.text)}</span></div>`
     else if (o.kind === 'ticks') html += `<div id="${id}-o${j}" class="ov tickfield" style="top:${o.y}px">${TICK_POS.map(([x, y, r], k) => `<span class="tk" id="${id}-o${j}-k${k}" style="left:${x}px;top:${y}px;width:${r}px;height:${r}px">${TICK(r * 0.62, '#fff', `${id}-o${j}-p${k}`)}</span>`).join('')}<div class="tk-lab" id="${id}-o${j}-lab">${esc(o.text)}</div></div>`
     else if (o.kind === 'tiles') {
@@ -243,6 +243,8 @@ for (const [i, sh] of C.shots.entries()) {
         fromTo(`${sel}-t${k}`, { opacity: 0, scale: 0.55, rotation: k % 2 ? 7 : -7 }, { opacity: 1, scale: 1, rotation: k % 2 ? 2 : -2, duration: 0.5, ease: 'back.out(1.8)' }, t0 + 0.07 * k)
         fromTo(`${sel}-t${k}`, { y: 0 }, { y: k % 2 ? 12 : -12, duration: 1.6, ease: 'sine.inOut', yoyo: true, repeat: 3 }, t0 + 0.07 * k + 0.5)
       })
+      // The flash away: every tile flies out past the edge of the frame.
+      if (o.out != null) o.srcs.forEach((_, k) => to(`${sel}-t${k}`, { x: ((k % 3) - 1) * 620, y: (Math.floor(k / 3) - 1.5) * 520, scale: 2.1, opacity: 0, duration: 0.45, ease: 'power3.in' }, t0 + o.out + 0.02 * k))
       fromTo(`${sel}-title`, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: 'back.out(2)' }, t0 + 0.5)
       continue
     }
@@ -441,6 +443,8 @@ html,body{width:${OW}px;height:${OH}px;overflow:hidden;background:#FDF6DE}
 .support{font-weight:700;font-size:52px;line-height:1.22;color:#3A3A52}
 .lifted{font-weight:800;font-size:70px;line-height:1.18}
 .pillwrap{display:flex;justify-content:center}
+.pillwrap.pleft{justify-content:flex-start}
+.pill.pwhite{background:#fff;color:#1A1A2E;border:3px solid #1A1A2E;box-shadow:0 7px 0 #1A1A2E}
 .pill{display:inline-block;max-width:840px;background:#DCE7FB;color:#1B2A4A;border-radius:48px;padding:38px 48px;font-weight:800;font-size:88px;line-height:1.22;text-align:left}
 .digi video{width:100%;height:100%;object-fit:cover;-webkit-mask-image:radial-gradient(circle at 50% 50%,#000 52%,transparent 70%);mask-image:radial-gradient(circle at 50% 50%,#000 52%,transparent 70%)}
 .endcard{left:0;right:0;display:flex;flex-direction:column;align-items:center;text-align:center}

@@ -79,3 +79,18 @@ tracks the one already in use is the nearest (84, and the closest in
 brightness); the other three run at 96, 147 and 156. So the 30 second cut uses
 the same track slowed 8 percent to 77 (`assets/music-leberch-77.mp3`, pitch
 kept). A track chosen by ear would be nearer still; that is Justin's pick.
+
+## Round 4, 7 December: one line at a time
+
+Justin's notes: bigger headline, DiGi's answer simple and big, problem then
+solution, the script as one line not a paragraph, show that a worry stays on
+the list and we come back to it, settings walk through and prompts.
+Outside guidance checked (Apple app preview rules, Unity video ad guidance,
+Meta creative write ups): one message per scene, text held long enough to
+read, show the real screen, build for sound off. Our own reading rule already
+covers the hold times.
+The 30 second cut is now eight beats: Meet DiGi, the problem, DiGi answers,
+say this tonight (script word for word), the real check in screen, still hard
+(stays on your list, next idea, build on what works), settings and prompts,
+stage check. Meta's own soundtrack is theirs and is not used; our track stays
+slowed to their tempo.
