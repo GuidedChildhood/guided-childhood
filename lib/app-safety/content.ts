@@ -1,4 +1,5 @@
 import { AGE_NOTES, gapFor, gapSentence, stageFor } from './ages'
+import { ageRuleFor } from './age-rules'
 import { appFaqs } from './app-faqs'
 import { AGES, aAge, type Age, type AppEntry } from './types'
 
@@ -77,6 +78,8 @@ export function faqs(app: AppEntry, age: number | null): Faq[] {
   if (age !== null) {
     const note = AGE_NOTES[age as Age]
     list.push({ q: `Is ${app.name} safe for ${aAge(age)}?`, a: directAnswer(app, age) })
+    const rule = ageRuleFor(app.slug, age)
+    if (rule) list.push({ q: `What does ${app.name} change at ${age}?`, a: rule.does })
     list.push({ q: `What should I do first if my ${age} year old wants ${app.name}?`, a: `${note.thisMonth}${leadControl(app) ? ` Then set up ${leadControl(app)} together before they use it on their own.` : ''}` })
   } else {
     list.push({ q: `Is ${app.name} safe for children?`, a: directAnswer(app, null) })

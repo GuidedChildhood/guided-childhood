@@ -42,6 +42,36 @@ reply, declined.
   Justin's LinkedIn and Substack are now in the site's structured data and
   llms.txt (PR 1866, 2 December).
 
+## Week of 7 December, for Justin (16 drafts in hello@ Gmail, about 25 minutes)
+
+- **Search, 7 December:** Google impressions fell from about 7,500 a day (25 to
+  27 November, the first days after Search Console started) to about 1,950 (3
+  and 4 December). Position held at about 8. The age pages lost almost all of
+  it (Roblox age pages 3,385 to about 230, Fortnite 2,693 to about 40) while
+  the hub pages rose (/is-pinterest-safe 351 to about 1,000, /is-tiktok-safe
+  277 to about 520). The coverage export the same day has no duplicate rows,
+  and indexed pages held at 247 throughout, so it reads as a new site with few
+  links settling after its first week, and links remain the main lever. URL
+  Inspection on /is-roblox-safe-for-7-year-old: indexed, Google's chosen
+  canonical is the page itself, last crawled 24 November (before the 1 December
+  titles). Still to check: which 28 pages are "Crawled, currently not indexed".
+- **Replies:** none yet in hello@ beyond the Worle Community School auto
+  reply and Livewell's account email. The 2 December six went from
+  justin@thesocialbillboard.com, so their replies land there.
+- **North Somerset FIS:** checked 7 December. /fis now goes to the Synergy
+  childcare and funding portal, for childcare providers only. Not a fit; closed.
+- **Drafts this week:**
+  1. Mendip Times, follow up with the Christmas device setup angle (reply in thread).
+  2. North Somerset Times, the same.
+  3. Parent Zone (info@parentzone.org.uk): Tech Shock guest pitch plus the
+     minimum age table and device guides as free resources.
+  4. TechSpark (hello@techspark.co): the cluster map listing and the local founder story.
+  5 to 14. One chase to each of the ten schools from 3 December, with the
+     checker link and the parent pack for their online safety page. Send from
+     Wednesday 9 December (Worle asked for 2 working days).
+- **Justin, outside Gmail:** Crunchbase and AlternativeTo (text in Next up),
+  Somerset Council keeping safe online comment form, Bristol Family Hubs.
+
 ## This week's six, for Justin (about 20 minutes, all drafts in Gmail)
 
 Status: sent 2 December, by Claude from Justin's Gmail at his go ahead. Watch

@@ -1,0 +1,87 @@
+# Index watch
+
+What Google has and has not taken into its index, and the pages we are waiting
+on. The Monday search session reads this file and updates it (see "Index
+watch, every Monday too" in plans/seo/README.md). Justin, 7 December 2026:
+keep check of this from the routine.
+
+## Coverage, from Justin's Search Console exports
+
+| Date | Indexed | Not indexed | Discovered, not crawled | Crawled, not indexed | Sitemap pages |
+|---|---|---|---|---|---|
+| 7 December 2026 | 247 | 82 | 45 | 28 | 616 |
+
+- Sitemaps (Justin's screenshot, 7 December): both submitted 23 November,
+  last read 4 December, status Success. Main site 616 pages discovered,
+  schools site 21. So Google has the whole list; the coverage report counts
+  329 because it only counts pages it has processed so far.
+- The 28 "crawled, not indexed" are 27 code and font files and one real page,
+  schools.guidedchildhood.com/curriculum. Nothing to fix on the main site.
+- The 45 "discovered, not crawled" are real pages Google has not visited yet.
+  That is what a new site with few links looks like.
+- guidedchildhood.com answers with a 307 (temporary) redirect to
+  www.guidedchildhood.com. Every canonical and sitemap entry uses www. The
+  redirect should be 308 (permanent), a Vercel domain setting.
+- URL Inspection, 7 December: /is-roblox-safe-for-7-year-old is indexed and
+  is its own canonical, last crawled 24 November.
+
+## Waiting to be crawled (the 45, 7 December)
+
+A page leaves this list when it shows one impression in the PostHog Search
+Console table by page, or when a later export no longer lists it.
+
+**Main site (39):**
+
+- /agreement
+- /ban-workarounds
+- /digi-squad
+- /evidence
+- /free/calm-down-kit
+- /free/car-bingo
+- /free/christmas-countdown
+- /free/devices-sleep-here-sign
+- /free/earn-your-screen-time
+- /free/family-phone-agreement
+- /free/feelings-cards
+- /free/guided-times
+- /free/guided-times-3
+- /free/ice-cream-shop
+- /free/jobs-board
+- /free/planet-day-flip-chart
+- /free/planet-post
+- /free/routine-picture-cards
+- /free/say-this
+- /free/screen-time-tokens
+- /free/star-breathing-poster
+- /free/star-chart
+- /free/star-swap-shop
+- /guides/roblox-robux-spending
+- /guides/screen-time-arguments
+- /guides/when-should-my-child-get-a-phone
+- /is-character-ai-safe-for-11-year-old
+- /is-chatgpt-safe-for-11-year-old
+- /is-fortnite-safe-for-8-year-old
+- /is-spotify-safe
+- /is-spotify-safe-for-12-year-old
+- /is-spotify-safe-for-8-year-old
+- /is-whatsapp-safe-for-10-year-old
+- /is-whatsapp-safe-for-8-year-old
+- /is-youtube-kids-safe-for-13-year-old
+- /join
+- /kids-app
+- /schools/parent-pack
+- /scripts
+
+**Schools site (6):**
+
+- /
+- /dpa
+- /philosophy
+- /pricing
+- /terms
+- /trusts
+
+## Asked for indexing by Justin (Request indexing, a few a day)
+
+| Date | Page | Result |
+|---|---|---|
