@@ -265,6 +265,21 @@ pages now carry a "Set it up with DiGi" card under their setup steps. It goes
 through the starter pack with ?next=, so a new parent lands in the walk for
 that app. Only the four apps that have a walk show it. The card names the photo
 check, which merged the same day (PR 1915).
+
+## 7 December 2026: the tick box list asks DiGi to walk you through it
+
+Justin, on the empty boxes of "What to set": link them to "ask DiGi to walk
+you through it", through sign in, with the three free asks named, on every
+page where we recommend settings. One shared piece
+(components/setup-with-me/DigiWalk.tsx) now sits under the tick box list and
+the setup steps on 45 app pages and on the seven device pages. What is free is
+read from platform_config at build, never typed in. One button under the list
+rather than one per row, because our rows and the walk's steps do not map one
+to one. Each door plays a short silent clip of the real walk for that app or
+device ("can you use animations of actually doing it on the app"), recorded
+from the dev fixture by `npm run walk-clips`; run it again when a walk's steps
+change. Plan: plans/week-of-2026-12-07-app-pages-v2-plan.md, part 3.
+
 ## 7 December 2026: every app in the guide has a Set it up with me walk
 
 - Justin: "do the other 35". All 45 apps in the app safety guide now have a walk (YouTube Kids inside YouTube's). The 35 new ones take each step's words straight from the guide's own setup steps (lib/setup-with-me/from-guide-more.ts adds only a title, the labels and the grouping), so a walk cannot say more than the guide. Guide steps that are only a conversation are left out where the app has settings to stand on. Paths are as read on 22 and 28 November, not re-read today. No migration.
