@@ -26,3 +26,14 @@ Justin's answers to the four questions in
 
 Muse's three example questions as a read of `/api/muse/ask`. That needs a
 model key, and this session has none. It can run wherever the DiGi evals run.
+
+## Added later on 7 December: the three questions, the half that needs no model
+
+Run against the live free library through the real matcher. Instagram found the
+right script. "How long should they be on there?" found nothing, and "been on
+there too long" found "Too young for a first social media account". Justin:
+"1 yes" to fixing the matcher. So a question about how long, or about having
+been on too long, now leads with the free ending script for the child's age
+(`lib/muse/time-intent.ts`), and the Muse matcher drops too, long and much.
+Muse only: DiGi in the app is untouched, and so is the Meta submission. The
+model written answers are still unread, for want of a key.

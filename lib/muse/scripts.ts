@@ -3,6 +3,7 @@ import { matchScripts, type MatchableScript } from '@/lib/digi/script-match'
 import { MISSIONS } from '@/lib/planet/missions'
 import type { StageId } from '@/lib/pathway/progress'
 import type { FreeScript } from '@/lib/muse/connector'
+import { timeScriptFor } from '@/lib/muse/time-intent'
 
 const STAGE_ORDER: StageId[] = ['foundation', 'builder', 'explorer', 'shaper', 'independent']
 
@@ -18,9 +19,10 @@ const MISSION_SCRIPTS = new Set(MISSIONS.map(m => m.scriptOrder))
 // The words a parent uses to ASK, which say nothing about WHICH script fits.
 // "My 9 year old keeps asking for Roblox" matched "Someone asking to meet in
 // person" on the word asking alone, the worst possible pairing for a gaming
-// question. Stripped here rather than in the shared matcher, because DiGi in
+// question, and "been on there too long" matched "Too young for a first social
+// media account" on the word too (7 December 2026). Stripped here rather than in the shared matcher, because DiGi in
 // the app has a conversation around the match and Muse has nothing but it.
-const ASKING_WORDS = /\b(asking|asks|asked|ask|keeps|keep|kept|talk|talking|start|started|where|what|words|tell|told|year|years|old|son|daughter|kid|kids|children)\b/gi
+const ASKING_WORDS = /\b(asking|asks|asked|ask|keeps|keep|kept|talk|talking|start|started|where|what|words|tell|told|year|years|old|son|daughter|kid|kids|children|too|long|much)\b/gi
 
 /**
  * The free scripts that fit a parent's words, best first.
@@ -56,5 +58,12 @@ export async function findFreeScripts(
   const near = at < 0 ? matched : matched.filter(r => Math.abs(STAGE_ORDER.indexOf(r.stage_id)-at) <= 1)
   const ordered = near.length > 0 ? near : matched
 
-  return ordered.slice(0, limit).map(r => ({ id: r.id, title: r.title, situation: r.situation, say_this: r.say_this, not_this: r.not_this }))
+  // A how long or been on too long question leads with the ending script for
+  // the child's age (lib/muse/time-intent.ts). If that row is ever unpublished
+  // or made paid it is simply not in the free set, and the words decide.
+  const lead = timeScriptFor(query, stage)
+  const first = lead === null ? undefined : rows.find(r => r.sort_order === lead)
+  const picked = first ? [first, ...ordered.filter(r => r.id !== first.id)] : ordered
+
+  return picked.slice(0, limit).map(r => ({ id: r.id, title: r.title, situation: r.situation, say_this: r.say_this, not_this: r.not_this }))
 }
