@@ -132,7 +132,7 @@ const PHOTO_FAMILY_GRASS = HF + 'hf_20260812_114033_5c4f1927-62b5-4b85-98a7-f11d
 // ─────────────────────────────────────────────────────────────────────────────
 
 
-// The nine questions parents actually type, answered once. This one list
+// The ten questions parents actually type, answered once. This one list
 // renders the visible FAQ section AND the FAQPage structured data below,
 // so what Google is told always matches what a visitor can read.
 const FAQS = [
@@ -150,6 +150,11 @@ const FAQS = [
     a: 'Yes, that is the core of it. The UK plans to restrict under 16 access to some social media from spring 2027. A deadline delays the apps. It does not teach children anything. Guided Childhood builds the judgement in the years before: a five stage pathway from age 4, lessons in misinformation, algorithms and AI literacy, and a Digital Passport earned stage by stage, so 16 arrives as a step rather than a cliff edge. Arriving with habits beats arriving with rules.' },
   { q: 'How does screen time work on Guided Childhood?',
     a: 'You set a daily screen allowance for each child, and a timer you can both see counts it down. If you want, real jobs and outside time can earn extra minutes, with outside play paying the most. Screens rest an hour before bed by default. Families without a child device run the whole thing from the parent app.' },
+  // Board task home-faq-why-not-a-chatbot. The answer is the lines in
+  // CHATBOT_CANNOT (components/upgrade/WhatAChatbotCannot.tsx), which carry
+  // their own proof paths. It names no model.
+  { q: 'Why pay when I can ask a chatbot for free?',
+    a: 'A free chatbot will answer a general question well. It starts from zero every night, so you explain your child again each time. DiGi remembers what you told it last week, the worry you are tracking and the words that worked. Your child has their own app with their jobs, stars and lessons. You tap a face for each worry from the first day and see where it started and where it is now. The scripts are written in advance from the research and you can print them. Every answer follows our rules: safety first, never a flat yes or no, and a worrying message gets the helpline before anything else.' },
   { q: 'How do I teach my child about AI and chatbots?',
     a: 'Guided Childhood includes age by age AI literacy lessons: what an AI chatbot is, why it sounds confident when it is wrong, how algorithms and recommendation feeds work, and how to spot AI generated content. By 16 your child is AI literate, not just supervised.' },
   { q: 'Is banning devices better than teaching digital literacy?',
@@ -584,7 +589,7 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
               Ask DiGi, and it <span style={{ color: 'var(--terracotta)' }}>remembers your family</span>
             </h2>
             <p className="fu" style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.75, maxWidth: '560px', margin: '0 auto' }}>
-              It knows your child&rsquo;s age and stage and what you told it last week, so the answer starts from your family, with the words to say tonight.
+              It knows your child&rsquo;s age and stage and what you told it last week, so the answer starts from your family, with the words to say tonight. A free chatbot starts from zero every night.
             </p>
           </div>
           <div className="fu" style={{ maxWidth: '520px', margin: '0 auto', background: '#fff', borderRadius: 'var(--radius-card)', border: '1px solid var(--border)', boxShadow: '0 20px 60px rgba(26,26,46,0.10)', overflow: 'hidden' }}>
@@ -864,7 +869,7 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
       </section>
 
       {/* ================================================================
-          FAQS — the same nine answers the structured data carries,
+          FAQS — the same ten answers the structured data carries,
           visible, because a page must show what it tells Google it has
           ================================================================ */}
       <section id="faqs" aria-label="Questions parents ask" style={{ background: 'var(--cream)', borderTop: '1px solid var(--border)', padding: 'clamp(72px, 9vw, 108px) 24px', scrollMarginTop: '70px' }}>

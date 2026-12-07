@@ -9,7 +9,8 @@ import { sendPush } from '@/lib/push/send'
 import { prepareNudge } from '@/lib/scripts/nudge-server'
 import { pushLine } from '@/lib/scripts/nudge'
 
-// The parent's eyes on device time, every minute. Two jobs:
+// The parent's eyes on device time, every minute. Three jobs (the third,
+// five minutes left, is for the child and is described where it runs):
 //
 // 1. Sessions whose time is up but still marked active get closed, and the
 //    parent is told the block finished (or that today's guide is now
@@ -192,7 +193,45 @@ async function handler(request: Request) {
     } catch { /* best effort per session */ }
   }
 
-  return NextResponse.json({ ok: true, ended: due?.length ?? 0, guideAlerts: alerted })
+  // ── Job 3: five minutes left ──
+  // The child hears it before the end, once, so there is time to finish the
+  // level or the episode. Zero with no notice is where "five more minutes"
+  // starts. Only the child is told: the parent already gets the end of the
+  // timer, and a second buzz five minutes ahead of that one is noise. Blocks
+  // of five minutes or less are left alone, they would be warned as they
+  // start. Before migration 431 has been run the read fails and this job is
+  // skipped, so the rest of the cron is untouched.
+  let fiveMinute = 0
+  const inFive = new Date(Date.now() + 5 * 60_000).toISOString()
+  const { data: closing, error: closingError } = await admin
+    .from('device_sessions')
+    .select('id, user_id, child_id, device, minutes')
+    .eq('status', 'active')
+    .is('five_min_warned_at', null)
+    .gt('minutes', 5)
+    .gt('ends_at', nowIso)
+    .lte('ends_at', inFive)
+    .limit(200)
+
+  for (const s of closingError ? [] : closing ?? []) {
+    try {
+      // Flag first, and only the run that wins the flag sends.
+      const { data: won, error } = await admin.from('device_sessions')
+        .update({ five_min_warned_at: new Date().toISOString() })
+        .eq('id', s.id)
+        .is('five_min_warned_at', null)
+        .select('id')
+      if (error || !won?.length) continue
+      await pushToChild(
+        admin, s.user_id as string, s.child_id as string,
+        'Five minutes left ⏳',
+        `Your ${deviceLabel(s.device as string)} timer is nearly done. Time to finish what you are doing.`,
+      )
+      fiveMinute += 1
+    } catch { /* best effort per session */ }
+  }
+
+  return NextResponse.json({ ok: true, ended: due?.length ?? 0, guideAlerts: alerted, fiveMinute })
 }
 
 export const GET = withHeartbeat('/api/cron/device-time', handler)

@@ -1,0 +1,13 @@
+-- 431: the timer says "five minutes left" (7 December 2026).
+--
+-- The device time cron told a child when their time was up and never before
+-- it. A child told at zero has no chance to finish what they are doing, and
+-- that is where "five more minutes" comes from.
+--
+--   device_sessions.five_min_warned_at  set once when the five minute heads
+--     up has gone for this block, so the cron, which runs every minute, can
+--     never say it twice.
+--
+-- Additive and nullable, so every existing row reads as before. The cron
+-- skips the heads up quietly until this has been run.
+alter table public.device_sessions add column if not exists five_min_warned_at timestamptz;
