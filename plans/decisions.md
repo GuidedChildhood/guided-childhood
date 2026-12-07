@@ -251,6 +251,14 @@ one card of rows that open, and the worry buttons use parents' own words. Facts
 the entries could not answer are listed in the plan for sourcing, not written.
 Plan: plans/week-of-2026-12-07-app-pages-v2-plan.md. PR 1919.
 
+## 7 December 2026: app pages hand a parent to DiGi's settings walk
+
+Justin: "we are building DiGi to talk through the settings, maybe we can
+incorporate that system on pages". The Roblox, TikTok, Snapchat and YouTube
+pages now carry a "Set it up with DiGi" card under their setup steps. It goes
+through the starter pack with ?next=, so a new parent lands in the walk for
+that app. Only the four apps that have a walk show it. The card names the photo
+check, which merged the same day (PR 1915).
 ## 7 December 2026: every app in the guide has a Set it up with me walk
 
 - Justin: "do the other 35". All 45 apps in the app safety guide now have a walk (YouTube Kids inside YouTube's). The 35 new ones take each step's words straight from the guide's own setup steps (lib/setup-with-me/from-guide-more.ts adds only a title, the labels and the grouping), so a walk cannot say more than the guide. Guide steps that are only a conversation are left out where the app has settings to stand on. Paths are as read on 22 and 28 November, not re-read today. No migration.

@@ -12,6 +12,7 @@
 // each worry matching its category.
 
 import { YOUNGEST_AGE } from '../children/age'
+import { WALK_KEYS } from '../setup-with-me/keys'
 
 const OLDEST_AGE = 16
 
@@ -96,5 +97,25 @@ export function checkHref(appSlug: string, age?: number | null, worry?: string |
   if (age) q.set('age', String(age))
   q.set('app', appSlug)
   if (worry && HANDOFF_WORRIES.has(worry)) q.set('worry', worry)
+  return `/starter-pack?${q.toString()}`
+}
+
+/**
+ * The link from an app page into DiGi's Set it up with me walk for that app,
+ * or null when the app has no walk (7 December 2026).
+ *
+ * Justin: DiGi is being built to talk a parent through the settings, so the
+ * app pages should hand them to it. The walk lives behind an account
+ * (/dashboard/devices/setup/<app>), so the link goes through the starter pack
+ * with ?next=, the same door the agreement and child app pages use
+ * (lib/auth/safe-next.ts): a new parent makes an account and lands in the
+ * walk, with the age the page knew already filled in.
+ */
+export function walkHref(appSlug: string, age?: number | null): string | null {
+  if (!Object.hasOwn(WORRY_FOR_APP, appSlug) || !WALK_KEYS.has(appSlug)) return null
+  const q = new URLSearchParams()
+  if (age) q.set('age', String(age))
+  q.set('app', appSlug)
+  q.set('next', `/dashboard/devices/setup/${appSlug}`)
   return `/starter-pack?${q.toString()}`
 }

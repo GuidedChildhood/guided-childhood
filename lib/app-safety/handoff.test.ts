@@ -3,7 +3,9 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { APPS } from './apps'
 import { WORRIES } from '../onboarding/worries'
-import { WORRY_FOR_APP, appHandoff, checkHref } from './handoff'
+import { WORRY_FOR_APP, appHandoff, checkHref, walkHref } from './handoff'
+import { safeStarterNext } from '../auth/safe-next'
+import { WALK_KEYS } from '../setup-with-me/keys'
 
 const CATEGORY_WORRY: Record<string, string | null> = { social: 'social_media', video: 'endless_youtube', gaming: 'game_chat', messaging: 'group_chats', ai: 'ai_chatbots', creative: null, music: null }
 const q = (s: string) => new URLSearchParams(s)
@@ -47,4 +49,26 @@ test('every worry a page offers is one the stage check takes', async () => {
 test('the link carries the age only on an age page', () => {
   assert.equal(checkHref('roblox', 9), '/starter-pack?age=9&app=roblox')
   assert.equal(checkHref('roblox'), '/starter-pack?app=roblox')
+})
+
+test('an app with a walk links into it through the starter pack, and no other app does', () => {
+  assert.equal(walkHref('tiktok', 13), '/starter-pack?age=13&app=tiktok&next=%2Fdashboard%2Fdevices%2Fsetup%2Ftiktok')
+  assert.equal(walkHref('roblox'), '/starter-pack?app=roblox&next=%2Fdashboard%2Fdevices%2Fsetup%2Froblox')
+  // YouTube Kids is the one app with no walk (the walks for the rest merged
+  // 7 December 2026, PR 1925).
+  assert.equal(walkHref('youtube-kids', 5), null)
+  // A device key is a walk but not an app page, so it gets no link from here.
+  assert.equal(walkHref('iphone', 13), null)
+  assert.equal(walkHref('__proto__', 13), null)
+  let withWalk = 0
+  for (const slug of Object.keys(WORRY_FOR_APP)) {
+    const href = walkHref(slug, 12)
+    assert.equal(href !== null, WALK_KEYS.has(slug), slug)
+    if (!href) continue
+    withWalk++
+    const next = new URLSearchParams(href.split('?')[1]).get('next')
+    assert.equal(safeStarterNext(next), `/dashboard/devices/setup/${slug}`, `the starter pack accepts ${slug}`)
+    assert.deepEqual(appHandoff(new URLSearchParams(href.split('?')[1])).age, 12)
+  }
+  assert.ok(withWalk >= 4, 'Roblox, TikTok, Snapchat and YouTube have walks')
 })
