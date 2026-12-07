@@ -1,0 +1,136 @@
+{
+  "name": "2026-12-07-sb-week-1",
+  "round": "2026-12-07-sb-week-1",
+  "brand": "social-billboard",
+  "theme": "tsb",
+  "template": "ad",
+  "layout": "stacked",
+  "cards": [
+    {
+      "name": "one-more",
+      "src": "sbw1-one-more",
+      "headline": "&ldquo;Just one more video.&rdquo; <mark>There isn't one.</mark>",
+      "screen": {
+        "image": "content/ads/screens/tsb/build-a-playlist.png",
+        "points": 342,
+        "crop": [
+          0,
+          386,
+          342,
+          262
+        ]
+      },
+      "ad": {
+        "text": "Every parent knows the line. Just one more video.\n\nOn YouTube there is always one more, because the next one is already lined up before this one finishes.\n\nHere you set the length before they press play. When the playlist ends, nothing follows it. So the answer to one more is already on the screen, and it isn't you saying no.",
+        "headline": "Create your first playlist",
+        "description": "Free on one playlist. No card."
+      },
+      "pill": "Create your first playlist &rarr;",
+      "small": "Free on one playlist. No card.",
+      "h": 84
+    },
+    {
+      "name": "after-school",
+      "src": "sbw1-after-school",
+      "headline": "Twenty minutes after school. <mark>You pick the twenty.</mark>",
+      "screen": {
+        "image": "content/ads/screens/tsb/criteria-length-time.png",
+        "points": 394.3,
+        "crop": [
+          0,
+          200,
+          394.3,
+          220
+        ],
+        "maxWidth": 470
+      },
+      "ad": {
+        "text": "After school they want to switch off for a bit. Fair enough.\n\nYou choose how long, and you tell us it is for after school. We build a playlist to match, and you see every video before they press play.\n\nTwenty minutes that you chose, then tea.",
+        "headline": "Create your first playlist",
+        "description": "Free on one playlist. No card."
+      },
+      "pill": "Create your first playlist &rarr;",
+      "small": "Free on one playlist. No card.",
+      "h": 80,
+      "scene": {
+        "image": "content/ads/scenes/tsb-hallway-light.jpg",
+        "x": 0.72
+      }
+    },
+    {
+      "name": "the-feed",
+      "src": "sbw1-the-feed",
+      "headline": "You chose the first video. <mark>The feed chose the rest.</mark>",
+      "screen": {
+        "image": "content/ads/screens/tsb/criteria-type-tone.png",
+        "points": 394.3,
+        "crop": [
+          0,
+          0,
+          394.3,
+          193
+        ]
+      },
+      "ad": {
+        "text": "The first video is hardly ever the problem. You picked it, or you were sat next to them when they did.\n\nIt is the one after, and the one after that, which nobody in your house chose.\n\nHere you choose what kind of videos go in and we build the playlist around that. Nothing gets recommended on top.",
+        "headline": "Create your first playlist",
+        "description": "Free on one playlist. No card."
+      },
+      "pill": "Create your first playlist &rarr;",
+      "small": "Free on one playlist. No card.",
+      "h": 72
+    },
+    {
+      "name": "by-hand",
+      "src": "sbw1-by-hand",
+      "headline": "I was choosing every video by hand. <mark>So I built this.</mark>",
+      "screen": {
+        "image": "content/ads/screens/tsb/build-a-playlist.png",
+        "points": 342,
+        "crop": [
+          0,
+          0,
+          342,
+          368
+        ]
+      },
+      "ad": {
+        "text": "I'm Justin, a dad. I watched where YouTube's recommendations took my children after a video I was happy with, and I didn't like how little say I had in it.\n\nSo I started picking the videos myself. It took ages and I couldn't keep it up.\n\nThe Social Billboard is what came out of that. You make five choices, we build the playlist, and you see it before they do.",
+        "headline": "Create your first playlist",
+        "description": "Free on one playlist. No card."
+      },
+      "pill": "Create your first playlist &rarr;",
+      "small": "Free on one playlist. No card.",
+      "h": 84
+    },
+    {
+      "name": "dinner",
+      "src": "sbw1-dinner",
+      "headline": "Twenty minutes to cook dinner. <mark>Then it ends.</mark>",
+      "screen": {
+        "image": "content/ads/screens/tsb/build-a-playlist.png",
+        "points": 342,
+        "crop": [
+          0,
+          300,
+          342,
+          349
+        ],
+        "maxWidth": 430
+      },
+      "ad": {
+        "text": "You need twenty minutes to get dinner on the table.\n\nSet the length to twenty minutes and that is what they get. The playlist ends and nothing follows it, so dinner doesn't start with an argument about turning it off.",
+        "headline": "Create your first playlist",
+        "description": "Free on one playlist. No card."
+      },
+      "pill": "Create your first playlist &rarr;",
+      "small": "Free on one playlist. No card.",
+      "h": 84,
+      "scene": {
+        "image": "content/ads/scenes/tsb-kitchen-table-light.jpg",
+        "x": 0.74
+      }
+    }
+  ],
+  "light": true
+}

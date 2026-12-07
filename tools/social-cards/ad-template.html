@@ -44,6 +44,7 @@
                under every advert. The words are the same and the gate still
                checks them.
     screen.maxWidth  a narrower screen inside a scene, so more of the scene shows
+    light      tsb only, deck or card: true draws it on white with black words
     theme      deck or card: "tsb" draws The Social Billboard's own look
                (near black, Montserrat, its yellow and its red mark)
     src        the card's own link code (the ledger; not drawn)
@@ -169,6 +170,12 @@ mark::after{content:'';position:absolute;left:-4px;right:-6px;bottom:2px;height:
 .stacked.tsb .pill{font-family:'Montserrat',sans-serif;background:#FFCE1B;color:#0A0A0A;box-shadow:none;border-radius:8px;font-weight:800;}
 .stacked.tsb .cta.plain .pill{background:none;color:#FFCE1B;}
 .stacked.tsb .small{font-family:'Montserrat',sans-serif;color:#A1A1A1;font-weight:600;}
+/* "light": true on a tsb deck or card (6 December 2026, Justin: lighter).
+   White ground, black words, the same yellow. The brand's three colours only. */
+.stacked.tsb.light{background:#fff;color:#0A0A0A;}
+.stacked.tsb.light h1,.stacked.tsb.light .top .word{color:#0A0A0A;}
+.stacked.tsb.light .flat{border-color:#0A0A0A;}
+.stacked.tsb.light .small{color:#555;}
 </style>
 </head>
 <body>
@@ -229,7 +236,7 @@ function stackedHTML(c, deck = {}){
   const brandTop = theme === 'tsb'
     ? `<div class="top">${TSB_MARK}<div class="word">The Social Billboard</div></div>`
     : `<div class="top">${MARK}<div class="word">Guided Childhood</div></div>`;
-  return `<div class="ad cream stacked ${theme}" style="${c.h ? '--h:' + c.h + 'px' : ''}" data-name="${c.name}">
+  return `<div class="ad cream stacked ${theme}${(c.light ?? deck.light) ? ' light' : ''}" style="${c.h ? '--h:' + c.h + 'px' : ''}" data-name="${c.name}">
     ${brandTop}
     <div class="head" style="height:${top - 120 - 40}px"><h1>${c.headline}</h1></div>
     ${c.scene

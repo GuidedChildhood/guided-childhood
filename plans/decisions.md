@@ -33,16 +33,12 @@ when `npm run context-guard` says this file is over budget. Nothing is deleted.
 | `plans/decisions-archive/2026-09.md` | 2026-09-01 to 2026-09-30 | 297 |
 | `plans/decisions-archive/2026-10.md` | 2026-10-01 to 2026-10-22 | 128 |
 | `plans/decisions-archive/2026-11.md` | 2026-11-01 to 2026-11-30 | 234 |
-| `plans/decisions-archive/2026-12.md` | 2026-12-01 to 2026-12-03 | 41 |
+| `plans/decisions-archive/2026-12.md` | 2026-12-01 to 2026-12-05 | 45 |
 
 ## The last 120 decisions
 
 Titles only. Open the archive at the line number in its own index for the full entry.
 
-- 2026-11-19 · 19 November 2026: search foundations (Phase 1 of the SEO plan) · `plans/decisions-archive/2026-11.md`
-- 2026-11-19 · 19 Nov 2026: posting slots, the Sunday issue and the daily numbers · `plans/decisions-archive/2026-11.md`
-- 2026-11-19 · 19 November 2026: homework and projects get reminders that lead up to the day · `plans/decisions-archive/2026-11.md`
-- 2026-11-19 · 19 November 2026: the walkthrough fixes Justin chose, and two promises brought into line · `plans/decisions-archive/2026-11.md`
 - 2026-11-22 · 22 November 2026: design tells guard, and the app safety pages (Phase 2) · `plans/decisions-archive/2026-11.md`
 - 2026-11-22 · 22 November 2026: the school parent pack (Phase 3) · `plans/decisions-archive/2026-11.md`
 - 2026-11-22 · 22 November 2026: the iPhone service films, four, from the real app · `plans/decisions-archive/2026-11.md`
@@ -159,23 +155,14 @@ Titles only. Open the archive at the line number in its own index for the full e
 - 2026-12-03 · 3 December 2026: the day sheet, one day at a time · `plans/decisions-archive/2026-12.md`
 - 2026-12-03 · 3 December 2026: jobs seen on the passport, and a bigger small passport · `plans/decisions-archive/2026-12.md`
 - 2026-12-03 · 3 December 2026: bigger job pictures on the day sheet, drawn by us · `plans/decisions-archive/2026-12.md`
+- 2026-12-05 · 5 December 2026: the five a day's jobs row ticks when the jobs are agreed · `plans/decisions-archive/2026-12.md`
+- 2026-12-05 · 5 December 2026: owed stars are a real ledger (migration 429) · `plans/decisions-archive/2026-12.md`
+- 2026-12-05 · 5 December 2026: the child's star chart is the family's star chart · `plans/decisions-archive/2026-12.md`
+- 2026-12-05 · 5 December 2026, Muse's build list weighed · `plans/decisions-archive/2026-12.md`
 
 ## Not yet rolled (the last 2 days, in full)
 
 <!-- roll:index:end -->
-
-## 5 December 2026: the five a day's jobs row ticks when the jobs are agreed
-
-- Justin asked whether the child's five to do fits the daily quests, syncs across both apps and updates from a chart photo. It fitted (the jobs row is the same job list) but only the child's own open app noticed the jobs were done. The approval now ticks it (lib/kid/jobs-step.ts, run from the one step every approval path shares), so a tap or a fridge photo updates both Homes at once. Bonus jobs never hold the day up. No migration.
-
-## 5 December 2026: owed stars are a real ledger (migration 429)
-
-- Justin: the timer "does not seem to deduct time used". Teo's 30 gifted minutes on 3 December took no stars and the next single job cleared the debt (080's "gesture, never a ledger"). Reversed on his ask: what stars cannot cover is owed, and each approved job pays its own stars back before anything is spendable. Covers a gift, a yes without enough stars, and the new Add time on a running timer. An early stop owes only the minutes used. Plan: plans/2026-12-05-owed-stars-plan.md.
-
-## 5 December 2026: the child's star chart is the family's star chart
-
-- Justin: "Alma's is not using the same chart, so quests, jobs and charts need to be the same". The child's My star chart page ran the August custom builder; it now shows the same sheet the parent prints (same reader, same jobs and order, the style the parent chose, this week's agreed stars), to look at or print. Changing jobs stays with the grown up.
-- Not changed: the parent's older builder at /dashboard/printables/star-chart still exists. Flagged to Justin.
 
 ## 6 December 2026: the parent tabs measure themselves back to the bottom
 
@@ -199,6 +186,7 @@ links settling than duplicates (URL Inspection 7 December: Roblox 7 page is its 
 age, what to set, and what changes next and when (lib/app-safety/age-rules.ts),
 every fact from a source already on the app's entry. Roblox and Fortnite first
 because they lost the most; other apps follow if impressions return by 21 December.
+
 ## 6 December 2026: DiGi cannot change a phone's settings from the web, so it will check them by photo
 
 - Justin asked whether DiGi could change settings on a child's phone like an agent. Not from a web app. Planned instead: a photo check on the existing Set it up with me walk (DiGi reads a screenshot against the one step and says looks right, not quite or cannot tell). Our own iPhone app with Apple's Screen Time permission is the only way to set limits on the phone itself; noted as route 3, not started. Plan: plans/week-of-2026-12-07-setup-photo-check-plan.md.
@@ -206,37 +194,28 @@ because they lost the most; other apps follow if impressions return by 21 Decemb
 ## 7 December 2026, the school terms let a school show parents every lesson
 
 Justin said yes to a new last clause in section 3 of the school terms: a School may show any lesson or material to parents and carers of its pupils. The Hub policy text and the checklist already claimed it; the terms did not say it. Legal version 1.3. It only widens what a school may do, so no mid licence school loses anything.
+
+## 6 December 2026: Social Billboard Instagram week 1, built on the longest running adverts
+
+- Justin asked for better Social Billboard Instagram posts: study the best performing Meta adverts in the niche and copy the structure. Five cards in the round 1 stacked treatment, each opening on a parent's moment and carrying one real screen, each structure taken from an advert in the swipe file that has run 364 days or more (or 244 for the time of day one). Pack: content/packs/2026-12-07-sb-week-1. Nothing posted.
+- The reason worth knowing: the launch set opened on the product, and every long runner opens on the moment. The sweep for this niche is from 12 November; a fresh one needs Justin's screenshots.
+- Later the same day, Justin: "Lighter more real images. Research what is proven to work." The cards are now white (`"light": true`, new in the ad template for the tsb theme). The research table is in the pack README: carousels and Reels beat single images, lighter and faces have old evidence, "unpolished wins" has no controlled test. Real photographs need Justin's phone; Higgsfield was out of credits.
+- 7 December, Justin: the goal is an ask that gets parents to sign up, try it free and give feedback. Decided: the five week 1 cards do not go out as single images. Our own Instagram gives carousels a median of 35 views against 257 for Reels (carousel session, turnaround plan of 2 December), and single images are weaker still, so the lines become silent Reels ending on "Create your first playlist. Free. No card." Feedback is asked for by Justin after the first playlist, never in the advert. Research and drafts in the pack README. Nothing posted.
+- 7 December, Justin: "yes turn them into silent reels". Five 14 second silent Reels built from the week 1 lines (new `tools/tsb-playlist-card/reels.mjs`, deck `reels-02-sb-week-1`): the hook, one real screen scrolling, then the same offer frame on all five so the hook is the only thing under test. They end on the free playlist, not the stage check, because this is The Social Billboard. Version one uses screenshots; a real screen recording replaces them when Justin sends one. Nothing booked.
+- 7 December, Justin: "yes use all five, merge the PR". All five Social Billboard Reels are approved as built (PR 1907). Booking is still the carousel session's, within its three a week; nothing is booked from this session.
+
+## 7 December 2026: weekly search, Spotify and WhatsApp results name the minimum age
+
+- Search Console: "spotify age rating" was the most seen search of the week (150 views, position 7, no clicks). The title now carries "Age 13" and the description opens with the age the app sets, for Spotify and WhatsApp, hub and age pages (lib/app-safety/snippets.ts). PR 1911.
+- Google is letting the age pages go: shown 7,500 times a day on 25 to 27 November, 1,950 on 3 and 4 December; age pages shown 180 to 72. It began 28 November, before our changes. The 2 December "keep the age pages" decision stands until Justin sends Search Console's "Why pages are not indexed"; nothing is removed without his yes.
+- AI scout: cited 0 of 35, named 0 of 35. First earned link landed: Livewell B&NES. Plan: plans/seo/2026-12-07-plan.md.
+
+## 7 December 2026: Monday radar found nothing it could stand behind
+
+- Swept all six domains for 23 November to 7 December. Nothing survived, so no pack and no post. The row is in `content/research-radar-log.md`.
+- The reason worth knowing: the three strongest items (Ofcom's children and AI chatbot survey, Odgers on teenagers' AI use, the ABCD twin study) are blocked in this container and were not read. Justin to put the PDFs in Drive.
+- Researcher watch: four items reviewed, digest copied to the Stage 2 folder.
 - Child Jobs tab: order of the day then the parent's order (was before screens first), jobs for the current part of the day never fold away, drawn icons in place of phone emoji. Same jobs, ticks and stars as before. No migration.
-## 3 December 2026: sun and moon on the big picture chart
-
-- Before school jobs wear a small sun, before bed jobs a small moon, and each time of day has its own row colour, so a child who cannot read tells the two teeth jobs apart. New moon drawing. Picture chart only. No migration.
-
-### 3 December 2026: four more apps get search results written to be clicked
-Pinterest, YouTube, Among Us and Snapchat, the next apps by Google impressions,
-get the same age-first search title and description as Roblox, Fortnite,
-TikTok and Instagram. Facts from apps.ts, checked 22 November. Read all eight
-against the plain titled apps on 15 December.
-## 3 December 2026: the day sheet, one day at a time
-
-- Justin, after two mock ups: "Build best option you think works the best". A third chart style, `day` (migration 428): one A4 for today, a sun, a school bag and a moon down the side, one drawing, big words and one circle a job, a screen time bar after the home from school jobs. No week grid, no stars to cut out.
-- The photo reader is told about both sheets and says which it sees, so a day sheet's circles become today's ticks through the same confirm and approve path. Both apps and the passport update as before.
-- Evidence is guidance, not trials, for typically developing young children, so nothing claims an outcome. PR 1893.
-
-## 3 December 2026: jobs seen on the passport, and a bigger small passport
-
-- Justin: "easily seen on passport that quests are being done". A "Jobs this week" strip sits under the passport picture: a happy star on each day a job was done and agreed, the count that day, the week's total, a door to Quests. Same approved quest_ticks as everywhere, so app ticks and chart photos both land. Not part of the stamp rule.
-- The small flipping passport in the header is a third bigger, each page shows its name, and each Planet Friend pops up in colour on its stage colour. Stamped or not is now told by the ring and a tick, not by grey. No migration.
-
-## 3 December 2026: bigger job pictures on the day sheet, drawn by us
-
-- Justin asked whether Higgsfield could make a better looking chart. The account had no credits, and of the three ways on he chose "go with your pick": draw them ourselves. Nine jobs get a small scene in the Happy News hand (the tooth with its brush, shoes by the bag and coat, the bottle by the tap), in `components/quests/JobPicture.tsx`. Day sheet only; any other job keeps its small icon. Nothing generated, no migration.
-
-## 5 December 2026, Muse's build list weighed
-
-- Justin pasted a four part build list from Muse (linked chart and app, a real app, device locking, why people pay). Weighed through the feedback filter; nothing built.
-- Most of it already exists: the child record and star bank, the fridge chart with its QR and photo sync, the PWA, the Play package, the Muse guidance endpoint and its free limit, the chatbot comparison.
-- Declined: one fixed rate of 10 minutes a star, three age bands, a named child's data through Muse, in app purchase, the claim that our timer stops a device. Parked: the iPhone wrap. Device locking declined as written because it makes us parental controls; the question is with Justin.
-- Table and the four questions: plans/2026-12-05-muse-build-list-weighed.md.
 
 ## 7 December 2026, Justin's answers on Muse's list, and two small builds
 
@@ -244,6 +223,7 @@ against the plain titled apps on 15 December.
 - The timer now tells the child "Five minutes left" once, by push, so zero is not the first they hear of it. Child only, the parent already gets the end. Migration 431 (`device_sessions.five_min_warned_at`); the cron skips it quietly until 431 is run.
 - "Why pay when I can ask a chatbot for free?" is back on the home page as a tenth FAQ and in the FAQPage data, built from CHATBOT_CANNOT, with one sentence in the DiGi band (board task home-faq-why-not-a-chatbot).
 - Not done: Muse's three example questions read through `/api/muse/ask`, which needs a model key this session did not have. Plan: plans/2026-12-07-muse-follow-ups-plan.md. PR 1899.
+
 ## 7 December 2026: Set it up with me can check a step by photo (migration 430)
 
 - Built from plans/week-of-2026-12-07-setup-photo-check-plan.md on Justin's "build route 1". Each step of the setup walk gains Check with a photo: DiGi reads a screenshot against that one verified step and answers looks right, not quite or cannot tell. Only looks right ticks the step, through the same code a tap uses, and marks it checked. Doubt always falls to cannot tell. The picture is read once and never stored. Not yet done from the plan: the checked count on the devices page and passport, and a daily cap on checks.
@@ -254,3 +234,29 @@ against the plain titled apps on 15 December.
 - The marker lives in the app's own tab with the cookie as its shadow. A Play app of this kind shares Chrome's cookies, so a plain cookie would have closed the payment pages on the real website too.
 - Migration 431 is applied (ledger name `431_device_session_five_minute_warning`) and PR 1899 is merged.
 - Not proven on a real Android phone. Next for Justin: `npm run android-build`, upload to the closed test. Plan: plans/2026-12-07-play-consumption-only-plan.md.
+- 7 December, Justin: yes to the Social Billboard "twenty parents" ask and the day after "One question" email, in the wording stored with its voice review in the week 1 pack README. The ask waits until that email exists and replies reach him.
+
+## 7 December 2026: five more apps have a Set it up with me walk
+
+- Justin: DiGi should walk a parent through everything we give settings advice on. Instagram, WhatsApp, Minecraft, Fortnite and Discord join Roblox, TikTok, Snapchat and YouTube (lib/setup-with-me/from-guide.ts). Same rule: only the steps and labels already in our app guide, each with the maker's page. DiGi offers the walk when a parent asks how to set one up, and the photo check works on them. The other 35 apps in the guide have no walk yet. No migration.
+
+## 7 December 2026: app pages rebuilt around what parents ask (part 1)
+
+Justin: "review and add more Mumsnet and Reddit and AI common questions to build
+better pages, make the pages super UX style". The top answer now leads with what
+the app does at that age. Age rules added for TikTok, Instagram, Snapchat,
+WhatsApp, YouTube, Minecraft and Discord, each from a source already on the
+entry. One "age by age" card replaces the old list of ages, the questions sit in
+one card of rows that open, and the worry buttons use parents' own words. Facts
+the entries could not answer are listed in the plan for sourcing, not written.
+Plan: plans/week-of-2026-12-07-app-pages-v2-plan.md. PR 1919.
+
+## 7 December 2026: every app in the guide has a Set it up with me walk
+
+- Justin: "do the other 35". All 45 apps in the app safety guide now have a walk (YouTube Kids inside YouTube's). The 35 new ones take each step's words straight from the guide's own setup steps (lib/setup-with-me/from-guide-more.ts adds only a title, the labels and the grouping), so a walk cannot say more than the guide. Guide steps that are only a conversation are left out where the app has settings to stand on. Paths are as read on 22 and 28 November, not re-read today. No migration.
+
+## 7 December 2026: weekly ad loop, round 3 still not run, first chatbot check
+
+- Round 3 has now sat unswitched for two weeks: 0 reached, £0 spent, ad sets ended 30 November. Nothing was built on top of it and nothing was loaded. The choice is Justin's and it is one of two: run it (he says "load paused" and the loop reloads the same three cards with fresh dates, £10 a card over 7 days, then he switches them on), or say drop paid for now and the loop goes back to free posts only.
+- Competitor sweep: Qustodio relaunched about 80 adverts on 1 and 2 December, some now about arguments rather than danger; all under 30 days so none are in the swipe file yet. Two Balance Phone adverts added (49 and 119 days). No card of ours needs a rewrite.
+- First monthly chatbot check, asked signed out: ChatGPT and Gemini name NSPCC, Internet Matters and Ofcom for getting ready, and Qustodio, Apple Screen Time and Family Link for arguments. Guided Childhood is not named. Claude was not asked, because the only way in is Justin's own account, which knows us.
