@@ -52,6 +52,16 @@ and Stripe Checkout. For a UK user that breaks Play's Payments policy.
 5. Revisit billing choice if the CMA steering rule lands, or if the app ever
    brings in enough families to justify a Play Billing build.
 
+**Built 7 December 2026.** The whole of it is `lib/play/app.ts`, guarded by
+`scripts/check-play-consumption.mjs` on every push. Two things differ from the
+sketch above. The marker lives in the app's own tab with the cookie as its
+shadow, because a Play app of this kind shares Chrome's cookies and a plain
+cookie would have closed the payment pages on the real website too. And the
+note at `/app-plan` says only "You can manage your plan on our website", with
+nothing about free days, because a push can land a family there on day two.
+The choose screen shows the free door alone. Not yet tried on a real Android
+phone: that is the first thing to do with the closed test build.
+
 Step 2 is real code across the paywall surfaces, so it is its own pull
 request, and it has to land **before the first upload to the closed test**:
 closed test releases are reviewed too.

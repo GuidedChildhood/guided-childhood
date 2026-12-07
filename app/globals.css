@@ -1199,3 +1199,16 @@ body.gc-bare .gc-chrome {
    its ledge under a thumb, lives here. Same 2px the .btn class uses. */
 .gc-press:active { transform: translateY(2px); }
 @media (prefers-reduced-motion: reduce) { .gc-press:active { transform: none; } }
+
+/* THE GOOGLE PLAY APP SELLS NOTHING (lib/play/app.ts, app-stores/play-billing.md).
+   Inside it <html> carries data-play, and from there every link to a selling
+   page and anything marked data-pay is gone, while anything marked
+   data-play-only appears in its place. One rule here rather than a check in
+   forty components, so the next upgrade button is hidden on the day it is
+   written. The middleware closes the pages themselves; this hides the doors. */
+html[data-play] a[href^="/dashboard/upgrade"],
+html[data-play] a[href^="/pricing"],
+html[data-play] a[href^="/join"],
+html[data-play] [data-pay] { display: none !important; }
+[data-play-only] { display: none; }
+html[data-play] [data-play-only] { display: revert; }

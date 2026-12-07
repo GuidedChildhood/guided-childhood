@@ -1,9 +1,12 @@
 import { createClient } from '@/lib/supabase/server'
 import { redirect } from 'next/navigation'
+import { cookies } from 'next/headers'
 import { needsPlanChoice, trialDaysToGrant, type AccessProfile } from '@/lib/access'
 import { getTrialConfig } from '@/lib/config/trial'
 import { getFounderCount, FOUNDER_CAP } from '@/lib/stripe'
 import TwoDoors from '@/components/access/TwoDoors'
+import FreeDoor from '@/components/access/FreeDoor'
+import { PLAY_COOKIE, isPlayCookie } from '@/lib/play/app'
 import { getWhatYouKeep } from '@/lib/paywall/what-you-keep'
 
 export const dynamic = 'force-dynamic'
@@ -42,6 +45,24 @@ export default async function ChoosePage({
   // somebody on a decision they have already made.
   if (!needsPlanChoice(profile as AccessProfile | null)) {
     redirect(next)
+  }
+
+  // Inside the Google Play app there is one door, the free one, and no price
+  // on it (lib/play/app.ts). The founder door takes a card, and the Play app
+  // may not lead anybody to a payment. Before the Stripe read, which this
+  // screen then has no use for.
+  if (isPlayCookie((await cookies()).get(PLAY_COOKIE)?.value)) {
+    const { days } = await getTrialConfig()
+    return (
+      <main style={{ minHeight: '100dvh', background: 'var(--cream)', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '32px 20px' }}>
+        <div style={{ width: '100%', maxWidth: '420px' }}>
+          <h1 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-2xl)', letterSpacing: '-0.02em', lineHeight: 1.15, color: 'var(--ink)', textAlign: 'center', margin: '0 0 18px' }}>
+            Start your free days
+          </h1>
+          <FreeDoor days={trialDaysToGrant(profile as AccessProfile | null, days)} trialDays={days} next={next} />
+        </div>
+      </main>
+    )
   }
 
   // Fail open on a Stripe blip, exactly as /api/founder-spots does: showing

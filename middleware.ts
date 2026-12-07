@@ -4,6 +4,7 @@ import { hasFullAccess, needsMembership, needsPlanChoice } from '@/lib/access'
 import { schoolPassOpens, passIsLive } from '@/lib/school-pass'
 import { sessionUser } from '@/lib/supabase/session'
 import { safeNext } from '@/lib/auth/safe-next'
+import { PLAY_COOKIE, PLAY_PLAN_PATH, PLAY_PLAN_LINE, isPlayRequest, isPlayPayPath, isPlayPayApi } from '@/lib/play/app'
 
 // Where the two doors live. Exempt from its own redirect, or the block would
 // bounce against itself for ever.
@@ -14,7 +15,40 @@ const CHOOSE_PATH = '/dashboard/choose'
 // redirects the old routes there.
 const protectedPrefixes = ['/dashboard', '/admin', '/onboarding']
 
+// THE GOOGLE PLAY APP (lib/play/app.ts). One wrapper round everything below,
+// so every answer this file gives, a page, a redirect or a refusal, carries
+// the marker on from the first request, and the selling pages and the Stripe
+// routes are closed before anything else is decided.
 export async function middleware(request: NextRequest) {
+  const { pathname } = request.nextUrl
+  const play = isPlayRequest(request.nextUrl.searchParams, request.cookies.get(PLAY_COOKIE)?.value)
+  if (!play) return route(request)
+
+  const keep = (response: NextResponse) => {
+    // A session cookie the page can read, because the tab owns the marker and
+    // the page is what clears it in any other tab.
+    response.cookies.set(PLAY_COOKIE, '1', { path: '/', sameSite: 'lax', secure: process.env.NODE_ENV === 'production' })
+    return response
+  }
+  const to = (path: string) => {
+    const url = new URL(request.url)
+    url.pathname = path
+    url.search = ''
+    return keep(NextResponse.redirect(url))
+  }
+
+  if (isPlayPayApi(pathname)) {
+    return keep(NextResponse.json({ error: 'in_app', message: PLAY_PLAN_LINE }, { status: 403 }))
+  }
+  if (isPlayPayPath(pathname)) return to(PLAY_PLAN_PATH)
+  // The front door is a sales page with prices on it. Inside the app it is
+  // the app (and the sign in page for a parent who is signed out).
+  if (pathname === '/') return to('/dashboard')
+
+  return keep(await route(request))
+}
+
+async function route(request: NextRequest): Promise<NextResponse> {
   const { pathname } = request.nextUrl
 
   // The ref- fixture pages are for us, not for the public.
