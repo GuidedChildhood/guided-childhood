@@ -26,6 +26,18 @@ import type { AppEntry } from './types'
 // against the plain titled apps in Search Console on 15 December. On 3
 // December Pinterest, YouTube, Among Us and Snapchat followed, the next apps by
 // impressions, after Search Console showed the age pages earn most app views.
+//
+// 7 December: Spotify and WhatsApp. In the week to 4 December the most seen
+// search of all was "spotify age rating" (150 views at position 7, no clicks),
+// with "how old do you have to be to use spotify", "spotify minimum age" and
+// "whatsapp age limit" behind it: about 700 views of minimum age wording, 12
+// clicks across every query. Those parents asked for an age and were shown
+// "Is Spotify safe for an 11 year old?", so the title now carries the age the
+// app sets and the description opens with it. Facts restate apps.ts (Spotify's
+// UK terms and managed accounts, Messages for 16 and over; WhatsApp's UK terms, the
+// teen parental controls and the group privacy default), checked 22 November.
+// Read on 14 December: clicks on the Spotify and WhatsApp pages against the
+// week to 4 December (Spotify pages 24 clicks from about 3,000 views).
 // The rest keep the plain question and the direct answer.
 
 export type Snippet = { title: string; description: string }
@@ -164,8 +176,43 @@ function snapchat(age: number | null): Snippet | null {
   }
 }
 
+function spotify(age: number | null): Snippet | null {
+  if (age === null) {
+    return {
+      title: 'Is Spotify safe for children? Age 13, managed accounts',
+      description: 'Spotify's minimum age is 13, and it is rated 13+ on the App Store. Before then a parent can set up a managed account. The explicit filter and what to say.',
+    }
+  }
+  if (age < 13) {
+    return {
+      title: `${appPageTitle({ name: 'Spotify' }, age)} Age 13, managed account`,
+      description: `At ${age}, your child is under Spotify's minimum age of 13, so it means a managed account you set up. The explicit filter, video settings and what to say.`,
+    }
+  }
+  return {
+    title: `${appPageTitle({ name: 'Spotify' }, age)} Age 13, explicit filter`,
+    description: `At ${age}, your child meets Spotify's minimum age of 13, and Messages stay off until 16. The explicit content filter, autoplay and what to say.`,
+  }
+}
+
+function whatsapp(age: number | null): Snippet | null {
+  if (age === null) {
+    return {
+      title: 'Is WhatsApp safe for children? Age 13, groups, privacy',
+      description: 'WhatsApp sets its UK minimum age at 13. By default anyone can add your child to a group. Group privacy, the parental controls for teens and what to say.',
+    }
+  }
+  const rule = age < 13
+    ? "your child is under WhatsApp's UK minimum age of 13, so the question is what to do before then"
+    : "your child meets WhatsApp's UK minimum age of 13, and you can link their account with a parent PIN"
+  return {
+    title: `${appPageTitle({ name: 'WhatsApp' }, age)} Age 13, groups`,
+    description: `At ${age}, ${rule}. Group privacy, unknown numbers and what to say.`,
+  }
+}
+
 const BUILDERS: Record<string, (age: number | null) => Snippet | null> = {
-  roblox, fortnite, tiktok, instagram, pinterest, youtube, 'among-us': amongUs, snapchat,
+  roblox, fortnite, tiktok, instagram, pinterest, youtube, 'among-us': amongUs, snapchat, spotify, whatsapp,
 }
 
 /** The search title and description for an app page, or null to keep the plain question and direct answer. */

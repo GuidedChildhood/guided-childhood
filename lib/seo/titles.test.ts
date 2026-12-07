@@ -72,7 +72,7 @@ test('every moment guide title and description fits as written', () => {
   }
 })
 
-test('the search snippets (eight apps) fit a search result and carry no dashes', async () => {
+test('the search snippets (ten apps) fit a search result and carry no dashes', async () => {
   const { searchSnippet } = await import('../app-safety/snippets')
   let count = 0
   for (const app of APPS) {
@@ -85,5 +85,23 @@ test('the search snippets (eight apps) fit a search result and carry no dashes',
       assert.ok(!/[–—]| - /.test(s.title + s.description), `no dashes: ${s.title} ${s.description}`)
     }
   }
-  assert.ok(count >= 88, 'eight apps have a snippet for the hub and every age')
+  assert.ok(count >= 110, 'ten apps have a snippet for the hub and every age')
+})
+
+// 7 December 2026: parents searching "spotify age rating" and "whatsapp age
+// limit" were shown a title with no age in it. Both apps now say the age the
+// app sets, in the title and in the first sentence of the description, on the
+// hub and on every age page.
+test('the Spotify and WhatsApp results name the minimum age the app sets', async () => {
+  const { searchSnippet } = await import('../app-safety/snippets')
+  for (const slug of ['spotify', 'whatsapp']) {
+    const app = APPS.find(a => a.slug === slug)!
+    assert.equal(app.minAge.value, 13, `${slug}: the snippet says 13, so apps.ts must too`)
+    assert.equal(app.minAge.checked, true)
+    for (const age of [null, ...AGES]) {
+      const s = searchSnippet(app, age)!
+      assert.match(s.title, /Age 13/, s.title)
+      assert.match(s.description.split('. ')[0], /13/, s.description)
+    }
+  }
 })
