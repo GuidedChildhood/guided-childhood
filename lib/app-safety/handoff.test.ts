@@ -54,7 +54,9 @@ test('the link carries the age only on an age page', () => {
 test('an app with a walk links into it through the starter pack, and no other app does', () => {
   assert.equal(walkHref('tiktok', 13), '/starter-pack?age=13&app=tiktok&next=%2Fdashboard%2Fdevices%2Fsetup%2Ftiktok')
   assert.equal(walkHref('roblox'), '/starter-pack?app=roblox&next=%2Fdashboard%2Fdevices%2Fsetup%2Froblox')
-  assert.equal(walkHref('spotify', 13), null)
+  // YouTube Kids is the one app with no walk (the walks for the rest merged
+  // 7 December 2026, PR 1925).
+  assert.equal(walkHref('youtube-kids', 5), null)
   // A device key is a walk but not an app page, so it gets no link from here.
   assert.equal(walkHref('iphone', 13), null)
   assert.equal(walkHref('__proto__', 13), null)
