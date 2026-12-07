@@ -11,6 +11,7 @@ import PwaRegister from '@/components/PwaRegister'
 import Analytics from '@/components/Analytics'
 import SpeedInsights from '@/components/SpeedInsights'
 import UpdateBanner from '@/components/UpdateBanner'
+import { PLAY_BOOT } from '@/lib/play/app'
 
 // Fonts loaded through Next's font pipeline, not a CSS @import. The old import
 // was render blocking and flashed a generic system font before Nunito arrived,
@@ -140,6 +141,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           Metadata only from here, so a segment can say something different. */}
       <head />
       <body>
+        {/* The Google Play app's marker, before anything paints (lib/play/app.ts). */}
+        <script dangerouslySetInnerHTML={{ __html: PLAY_BOOT }} />
         {/* Who runs the site, on every page (it used to be on the home page only). */}
         <JsonLd data={ORGANIZATION} />
         <PwaRegister />

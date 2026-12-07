@@ -154,7 +154,7 @@ export default async function LessonDetailPage({ params, searchParams }: {
             {lesson.title}
           </h1>
           <p style={{ fontSize: 'var(--text-md)', color: 'rgba(255,255,255,0.82)', lineHeight: 1.6, maxWidth: 380, margin: '0 auto 22px' }}>
-            One lesson in every stage is free, and you have opened it. The rest of the lessons, all the scripts and the full pathway are part of membership. The founder rate is still open at £7.99 a month for life.
+            One lesson in every stage is free, and you have opened it. The rest of the lessons, all the scripts and the full pathway are part of membership.<span data-pay> The founder rate is still open at £7.99 a month for life.</span>
           </p>
           <Link href="/dashboard/upgrade" style={{ display: 'inline-flex', background: 'var(--terracotta)', color: 'var(--ink)', borderRadius: 'var(--radius-tile)', padding: '13px 24px', textDecoration: 'none', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', boxShadow: '0 4px 0 var(--terracotta-dark)' }}>
             Unlock every lesson
