@@ -12,6 +12,12 @@
 // fact there is a change to make here too. No answer says yes or no to the
 // parent's real question (should they have it): each gives the rule and the
 // setting, and leaves the decision with the family.
+//
+// 7 December 2026: rows added for the questions parents ask on Mumsnet that
+// the pages missed (group chats in Year 6 and 7, servers, channels). Same rule. A question the entry could not answer was left out, and
+// two were narrowed to what the entry does say: the Roblox friends row is
+// about chat, because the entry has nothing on private servers, and the
+// YouTube Kids comparison sits on both pages, each from its own entry.
 
 export type AppFaq = { q: string; a: string; sourceUrl: string }
 
@@ -93,6 +99,23 @@ export const APP_FAQS: Record<string, AppFaq[]> = {
       a: 'On a standard or teen account, yes, and they can join live chat. A supervised child account cannot post comments or use live chat, and on the Older children setting it cannot read comments either.',
       sourceUrl: 'https://support.google.com/youtube/answer/10314940?hl=en-GB',
     },
+    {
+      q: 'What is the difference between YouTube Kids and YouTube?',
+      a: 'Under 13, YouTube\'s terms give a parent two routes: YouTube Kids, or YouTube itself through a supervised child account. On a supervised account you pick the content setting, starting at Older children (generally 9 and over), and comments, uploads, live chat and purchases are switched off. Google describes supervised accounts as the way a child moves from YouTube Kids to YouTube with parental controls.',
+      sourceUrl: 'https://support.google.com/youtubekids/answer/10495678?hl=en-GB',
+    },
+    {
+      q: 'Can I block a channel on YouTube?',
+      a: 'For a supervised child, a linked parent can block a channel from its own page. Open the channel while signed in as the parent, tap More, then Block channel for children.',
+      sourceUrl: 'https://support.google.com/youtube/answer/13887963?hl=en-GB',
+    },
+  ],
+  'youtube-kids': [
+    {
+      q: 'What is the difference between YouTube Kids and YouTube?',
+      a: 'YouTube Kids is a separate app built for children up to 12, with videos picked for younger viewers and a content setting you choose: Preschool (4 and under), Younger (5 to 8) or Older (9 to 12). Google describes a supervised YouTube account as the way a child moves from YouTube Kids to YouTube with parental controls, and its content settings start at Older children, generally 9 and over. Google does not give one age to move on.',
+      sourceUrl: 'https://support.google.com/youtubekids/answer/6130561?hl=en-GB',
+    },
   ],
   roblox: [
     {
@@ -108,6 +131,16 @@ export const APP_FAQS: Record<string, AppFaq[]> = {
     {
       q: 'Does Roblox have a screen time limit?',
       a: 'A linked parent can set a daily time limit in 15 minute steps and see a chart of the last seven days and the top games, up to age 13.',
+      sourceUrl: 'https://en.help.roblox.com/hc/en-us/articles/30428310121620-Parental-Controls-Overview',
+    },
+    {
+      q: 'Who can my child chat to on Roblox after the age check?',
+      a: 'Chat on Roblox needs an age check. A child who has passed one can use experience chat with people of a similar age in the same game, and direct chat with people of a similar age who are not their friends. A trusted friend may unlock chat across age groups, depending on age and region, and under 13s need a parent\'s permission to add one.',
+      sourceUrl: 'https://en.help.roblox.com/hc/en-us/articles/30428310121620-Parental-Controls-Overview',
+    },
+    {
+      q: 'Can I limit my child\'s Roblox chat to friends only?',
+      a: 'In Parental Controls, Communication lets you turn experience chat and direct chat off, and set Friends chat to all friends, trusted friends or no one. Those settings cover Roblox\'s own chat. Chat features a game\'s creator has added themselves sit outside them.',
       sourceUrl: 'https://en.help.roblox.com/hc/en-us/articles/30428310121620-Parental-Controls-Overview',
     },
   ],
@@ -126,6 +159,42 @@ export const APP_FAQS: Record<string, AppFaq[]> = {
       q: 'Can I stop my child playing Fortnite islands rated above their age?',
       a: 'Yes. In Parental Controls, set the content rating limit, for example PEGI 7 or PEGI 12, and every island above it is locked. Your Parental Controls PIN unlocks one island at a time once you have looked at it.',
       sourceUrl: 'https://dev.epicgames.com/documentation/en-us/fortnite/iarc-overview-and-faqs-in-fortnite-creative',
+    },
+  ],
+  minecraft: [
+    {
+      q: 'Can strangers talk to my child on Minecraft servers?',
+      a: 'A child account starts with online multiplayer and chat off. Once multiplayer is allowed, players can join Realms and servers and chat with the people there, including players on other platforms when cross network play is allowed. Manage online communication sets who can chat with your child: Friends limits chat to their friends list, and Block hides chat.',
+      sourceUrl: 'https://help.minecraft.net/hc/en-us/articles/35235782484237',
+    },
+    {
+      q: 'What age can a child play Minecraft online?',
+      a: 'Minecraft sets no minimum age of its own. In the UK a child under 13 must have a Microsoft child account managed by a parent, and that account starts with online multiplayer and chat off. Online play starts when you allow Join multiplayer games in their settings.',
+      sourceUrl: 'https://www.minecraft.net/en-us/article/parents--guide-minecraft',
+    },
+  ],
+  whatsapp: [
+    {
+      q: 'Is my child allowed WhatsApp in Year 6 or Year 7?',
+      a: 'WhatsApp goes by age, and its UK minimum age is 13. For a child under 13, whatever their school year, the one route WhatsApp gives is a parent managed account, with contacts a parent approves. WhatsApp says these accounts are rolling out gradually and may not be available in your region.',
+      sourceUrl: 'https://faq.whatsapp.com/899820539143195',
+    },
+    {
+      q: 'Can I stop strangers adding my child to WhatsApp groups?',
+      a: 'By default anyone, including people who are not in your child\'s contacts, can add them to a group without asking. In Settings, Privacy, Groups, choose My contacts, and only saved contacts can add them. Anyone else has to send an invite your child can refuse.',
+      sourceUrl: 'https://faq.whatsapp.com/1131457590844955/?cms_platform=android',
+    },
+  ],
+  discord: [
+    {
+      q: 'Is Discord allowed for a 12 year old?',
+      a: 'Discord\'s terms set a minimum age of 13, which puts a 12 year old a year under Discord\'s own rule. There is no version of Discord for younger children.',
+      sourceUrl: 'https://discord.com/terms',
+    },
+    {
+      q: 'Can strangers message my child on Discord?',
+      a: 'Members of a shared server can send your child direct messages and friend requests unless the settings are changed. Switching off Allow direct messages from server members, in Privacy and Safety, stops people in shared servers messaging them directly. Under Friend Requests you can untick Everyone, Friends of friends and Server members.',
+      sourceUrl: 'https://discord.com/safety/360044153831-helping-your-teen-stay-safe-on-discord',
     },
   ],
   'among-us': [

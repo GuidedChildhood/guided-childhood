@@ -1,0 +1,142 @@
+/* The app safety page (7 December 2026 rebuild). Inline styles carry the
+   layout; this file holds only what an inline style cannot: the states of the
+   age card's chips and the rows of the questions card that open. Tokens only
+   (shared/tokens.css). */
+
+/* THE APP'S AGES ON ONE CARD. One row per band the app itself draws, the
+   child's band tinted, each age a 44px link to its own page. */
+.rail {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background: var(--white);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+}
+.band {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  padding: 14px 16px;
+  border-top: 1px solid var(--border);
+}
+.band:first-child { border-top: 0; }
+.bandOn { background: var(--butter-lt); }
+.bandText { flex: 1 1 150px; min-width: 0; }
+.bandName {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: var(--text-md);
+  line-height: 1.3;
+  color: var(--ink);
+}
+.bandLine {
+  margin: 4px 0 0;
+  max-width: 52ch;
+  font-size: var(--text-sm);
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border: 1.5px solid var(--ink);
+  border-radius: 12px;
+  background: var(--white);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: var(--text-md);
+  color: var(--ink);
+  text-decoration: none;
+}
+.chip:hover { background: var(--cream); }
+.chip:focus-visible, .faq summary:focus-visible {
+  outline: 3px solid var(--terracotta-dark);
+  outline-offset: 2px;
+}
+.chipOn, .chipOn:hover { background: var(--ink); color: var(--white); }
+
+/* WHAT TO SET, as a list to work down with the phone in the other hand. */
+.setList { list-style: none; margin: 0; padding: 0; max-width: 64ch; }
+.setList li {
+  display: grid;
+  grid-template-columns: 20px 1fr;
+  column-gap: 12px;
+  align-items: start;
+  padding: 12px 0;
+  border-top: 1px solid var(--border);
+  font-size: var(--text-md);
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+.box {
+  width: 20px;
+  height: 20px;
+  margin-top: 3px;
+  border: 2px solid var(--ink);
+  border-radius: 6px;
+  background: var(--white);
+}
+
+/* THE QUESTIONS, one card of rows that open. */
+.faq {
+  background: var(--white);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-card);
+  padding: 2px clamp(16px, 4vw, 24px);
+}
+.faq details { border-top: 1px solid var(--border); }
+.faq details:first-child { border-top: 0; }
+.faq summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 56px;
+  padding: 14px 0;
+  cursor: pointer;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: var(--text-md);
+  line-height: 1.35;
+  color: var(--ink);
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after {
+  content: '';
+  flex: none;
+  width: 9px;
+  height: 9px;
+  margin: 0 4px 4px 0;
+  border-right: 2px solid var(--ink);
+  border-bottom: 2px solid var(--ink);
+  transform: rotate(45deg);
+  transition: transform 0.2s ease-out;
+}
+.faq details[open] summary::after { transform: rotate(-135deg); margin-bottom: -4px; }
+.faqAnswer {
+  margin: 0 0 16px;
+  max-width: 64ch;
+  font-size: var(--text-md);
+  line-height: 1.7;
+  color: var(--ink-soft);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .faq summary::after { transition: none; }
+}

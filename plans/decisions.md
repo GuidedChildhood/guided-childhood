@@ -206,3 +206,14 @@ because they lost the most; other apps follow if impressions return by 21 Decemb
 ## 7 December 2026, the school terms let a school show parents every lesson
 
 Justin said yes to a new last clause in section 3 of the school terms: a School may show any lesson or material to parents and carers of its pupils. The Hub policy text and the checklist already claimed it; the terms did not say it. Legal version 1.3. It only widens what a school may do, so no mid licence school loses anything.
+
+## 7 December 2026: app pages rebuilt around what parents ask (part 1)
+
+Justin: "review and add more Mumsnet and Reddit and AI common questions to build
+better pages, make the pages super UX style". The top answer now leads with what
+the app does at that age. Age rules added for TikTok, Instagram, Snapchat,
+WhatsApp, YouTube, Minecraft and Discord, each from a source already on the
+entry. One "age by age" card replaces the old list of ages, the questions sit in
+one card of rows that open, and the worry buttons use parents' own words. Facts
+the entries could not answer are listed in the plan for sourcing, not written.
+Plan: plans/week-of-2026-12-07-app-pages-v2-plan.md. PR 1919.
