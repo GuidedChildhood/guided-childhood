@@ -44,6 +44,8 @@ function logo(size, wordPx) {
 }
 // Stage shots (teacher film v3): loaded only when a cut has one, so other cuts build as before.
 const STAGE = C.shots.some((sh) => sh.stage) ? await import('./tools/stage3.mjs') : null
+const TICK = (px, col, pid) => `<svg viewBox="0 0 24 24" width="${px}" height="${px}"><path id="${pid}" d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="${col}" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="24" stroke-dashoffset="24"/></svg>`
+const TICK_POS = [[120, 60, 130], [330, 0, 96], [560, 40, 170], [800, 110, 120], [40, 300, 110], [860, 330, 150], [150, 520, 160], [420, 600, 110], [640, 540, 190], [900, 600, 90]]
 const camXY = (k) => ({ x: (k.px ?? W / 2) - k.fx * k.S, y: (k.py ?? H / 2) - k.fy * k.S, scale: k.S })
 
 let clock = 0, html = '', vtrack = 0
@@ -95,6 +97,17 @@ for (const [i, sh] of C.shots.entries()) {
         P.map(([x, y], k) => [0, 1, 2].map((n) => `<i id="${id}-o${j}-s${k}${n}" class="flow-spark" style="left:${sx(x, k)}px;top:${y + 40}px"></i>`).join('')).join('') +
         `<div id="${id}-o${j}-star" class="flow-star digi" style="left:${C[0] - 170}px;top:${C[1] - 170}px;width:340px;height:340px"><video id="${id}-o${j}-v" src="assets/digi/digi-idle-dc3673e0.mp4" muted playsinline loop data-start="${at(s + (o.t0 || 0))}" data-duration="${at(d - (o.t0 || 0))}" data-track-index="2"></video></div>` +
         `<div id="${id}-o${j}-out" class="flow-out">${esc(o.out)}</div></div>`
+    }
+    // The kinetic kit (7 December 2026, cuts/one-plan-2): type that drops in, a
+    // rolling middle line, a drawn tick, a burst of ticks and a grid of real
+    // screens. Captions and motion only; every screen in a tile is a real capture.
+    else if (o.kind === 'drop') html += `<div id="${id}-o${j}" class="ov drop" style="${style};font-size:${o.size || 104}px">${esc(o.text).split(' ').map((w) => w === '{digi}' ? `<img class="dw dico" src="assets/digi/DiGi-star-3d.png" alt="">` : `<span class="dw">${w}</span>`).join(' ')}</div>`
+    else if (o.kind === 'swap') html += `<div id="${id}-o${j}" class="ov swap" style="top:${o.y}px"><div class="sw-top">${esc(o.top)}</div><div class="sw-box">${o.lines.map((l, k) => `<div class="sw-l" id="${id}-o${j}-l${k}"><span class="sw-tick">${TICK(54, '#fff', `${id}-o${j}-p${k}`)}</span>${esc(l)}</div>`).join('')}</div>${o.bottom ? `<div class="sw-bot">${esc(o.bottom)}</div>` : ''}</div>`
+    else if (o.kind === 'done') html += `<div id="${id}-o${j}" class="ov donewrap" style="top:${o.y}px"><span class="done-c" id="${id}-o${j}-c">${TICK(84, '#fff', `${id}-o${j}-p`)}</span><span class="done-t" id="${id}-o${j}-t">${esc(o.text)}</span></div>`
+    else if (o.kind === 'ticks') html += `<div id="${id}-o${j}" class="ov tickfield" style="top:${o.y}px">${TICK_POS.map(([x, y, r], k) => `<span class="tk" id="${id}-o${j}-k${k}" style="left:${x}px;top:${y}px;width:${r}px;height:${r}px">${TICK(r * 0.62, '#fff', `${id}-o${j}-p${k}`)}</span>`).join('')}<div class="tk-lab" id="${id}-o${j}-lab">${esc(o.text)}</div></div>`
+    else if (o.kind === 'tiles') {
+      for (const f of o.srcs) if (!existsSync(new URL(`assets/${f}`, import.meta.url))) throw new Error(`missing tile ${f}`)
+      html += `<div id="${id}-o${j}" class="ov tilegrid" style="top:${o.y}px">${o.srcs.map((f, k) => `<div class="tile" id="${id}-o${j}-t${k}" style="left:${70 + (k % 3) * 325}px;top:${Math.floor(k / 3) * 370 + (k >= 6 ? 250 : 0)}px"><img src="assets/${f}" alt="" style="object-position:${(o.pos || [])[k] || '50% 0'}"></div>`).join('')}<div class="tile-title" id="${id}-o${j}-title">${esc(o.text)}</div></div>`
     }
     else if (o.kind === 'marker') html += `<div id="${id}-o${j}" class="ov markerwrap" style="${style}"><span class="marker">${esc(o.text)}</span></div>`
     else if (o.kind === 'label') html += `<div id="${id}-o${j}" class="ov" style="${style}"><span class="label">${esc(o.text)}</span></div>`
@@ -181,6 +194,58 @@ for (const [i, sh] of C.shots.entries()) {
       fromTo(`${sel}-rule`, { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: 'power2.inOut' }, t0 + 0.9)
       continue
     }
+    if (o.kind === 'drop') {
+      set(sel, { opacity: 1 }, t0)
+      fromTo(`${sel} .dw`, { opacity: 0, y: -70, rotation: -9 }, { opacity: 1, y: 0, rotation: 0, duration: 0.5, stagger: o.pace ?? 0.09, ease: 'back.out(2.2)' }, t0)
+      if (o.wave != null) to(`${sel} .dico`, { rotation: 16, duration: 0.16, yoyo: true, repeat: 5, ease: 'sine.inOut', transformOrigin: '50% 80%' }, t0 + o.wave)
+      if (o.t1 != null) to(sel, { opacity: 0, y: -30, duration: 0.25, ease: 'power2.in' }, t1 - 0.25)
+      continue
+    }
+    if (o.kind === 'swap') {
+      fromTo(sel, { opacity: 0 }, { opacity: 1, duration: 0.2 }, t0)
+      fromTo(`${sel} .sw-top`, { opacity: 0, y: -50, rotation: -6 }, { opacity: 1, y: 0, rotation: 0, duration: 0.45, ease: 'back.out(2.2)' }, t0)
+      if (o.bottom) fromTo(`${sel} .sw-bot`, { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.45, ease: 'back.out(2)' }, t0 + 0.25)
+      const n = o.lines.length, first = t0 + 0.35, seg = (t1 - first) / n
+      o.lines.forEach((_, k) => {
+        const T = first + k * seg
+        fromTo(`${sel}-l${k}`, { yPercent: 110, opacity: 0 }, { yPercent: 0, opacity: 1, duration: 0.38, ease: 'back.out(1.6)' }, T)
+        fromTo(`${sel}-p${k}`, { strokeDashoffset: 24 }, { strokeDashoffset: 0, duration: 0.3, ease: 'power2.out' }, T + 0.3)
+        if (k < n - 1) to(`${sel}-l${k}`, { yPercent: -110, opacity: 0, duration: 0.3, ease: 'power2.in' }, T + seg - 0.3)
+        SFX.push({ name: 'sfx-pop', at: T, vol: 0.28 })
+      })
+      continue
+    }
+    if (o.kind === 'done') {
+      set(sel, { opacity: 1 }, t0)
+      fromTo(`${sel}-t`, { opacity: 0, y: -80, rotation: 10 }, { opacity: 1, y: 0, rotation: 0, duration: 0.55, ease: 'back.out(2.4)' }, t0)
+      fromTo(`${sel}-c`, { scale: 0 }, { scale: 1, duration: 0.4, ease: 'back.out(2.6)' }, t0 + 0.35)
+      fromTo(`${sel}-p`, { strokeDashoffset: 24 }, { strokeDashoffset: 0, duration: 0.35, ease: 'power2.out' }, t0 + 0.6)
+      SFX.push({ name: 'sfx-chime', at: t0 + 0.55, vol: 0.4 })
+      if (o.t1 != null) to(sel, { opacity: 0, duration: 0.25 }, t1 - 0.25)
+      continue
+    }
+    if (o.kind === 'ticks') {
+      set(sel, { opacity: 1 }, t0)
+      TICK_POS.forEach((_, k) => {
+        const T = t0 + 0.08 * k
+        fromTo(`${sel}-k${k}`, { scale: 0, backgroundColor: '#FFFFFF' }, { scale: 1, duration: 0.45, ease: 'back.out(2.2)' }, T)
+        to(`${sel}-k${k}`, { backgroundColor: '#2F8F6B', borderColor: '#236F52', duration: 0.25 }, T + 0.55)
+        fromTo(`${sel}-p${k}`, { strokeDashoffset: 24 }, { strokeDashoffset: 0, duration: 0.3, ease: 'power2.out' }, T + 0.6)
+        fromTo(`${sel}-k${k}`, { y: 0 }, { y: k % 2 ? 14 : -14, duration: 1.4, ease: 'sine.inOut', yoyo: true, repeat: 3 }, T + 0.5)
+        if (k % 3 === 0) SFX.push({ name: 'sfx-tink', at: T + 0.6, vol: 0.2 })
+      })
+      fromTo(`${sel}-lab`, { opacity: 0, scale: 0.8 }, { opacity: 1, scale: 1, duration: 0.4, ease: 'back.out(2)' }, t0 + 0.9)
+      continue
+    }
+    if (o.kind === 'tiles') {
+      set(sel, { opacity: 1 }, t0)
+      o.srcs.forEach((_, k) => {
+        fromTo(`${sel}-t${k}`, { opacity: 0, scale: 0.55, rotation: k % 2 ? 7 : -7 }, { opacity: 1, scale: 1, rotation: k % 2 ? 2 : -2, duration: 0.5, ease: 'back.out(1.8)' }, t0 + 0.07 * k)
+        fromTo(`${sel}-t${k}`, { y: 0 }, { y: k % 2 ? 12 : -12, duration: 1.6, ease: 'sine.inOut', yoyo: true, repeat: 3 }, t0 + 0.07 * k + 0.5)
+      })
+      fromTo(`${sel}-title`, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.5, ease: 'back.out(2)' }, t0 + 0.5)
+      continue
+    }
     if (o.kind === 'step') { fromTo(sel, { opacity: 0, y: 26, filter: 'blur(8px)' }, { opacity: 1, y: 0, filter: 'blur(0px)', duration: 0.6, ease: 'power3.out' }, t0); if (o.t1 != null) to(sel, { opacity: 0, y: -10, duration: 0.3 }, t1 - 0.3); continue }
     if (o.kind === 'hook') set(sel, { opacity: 1 }, t0)
     if (o.kind === 'hook') fromTo(`${sel} .hw`, { opacity: 0, y: 14, filter: 'blur(10px)' }, { opacity: 1, y: 0, filter: 'blur(0px)', duration: 0.4, stagger: 0.06, ease: 'power2.out' }, t0)
@@ -228,6 +293,25 @@ if (C.rail) {
     fromTo(`#rail-d${i}`, { scale: 0 }, { scale: 1, duration: 0.42, ease: 'back.out(2.4)' }, T)
     fromTo(`#rail-l${i}`, { opacity: 0.42 }, { opacity: 1, duration: 0.3 }, T)
     if (!st.silent) SFX.push({ name: 'sfx-tink', at: T, vol: st.vol ?? 0.2 })
+  })
+}
+
+// ── The DiGi badge: the star at the top of the frame, with a line under it
+// that changes as the film moves on, and a wave when it has something to say.
+// A film caption, like the rail. It is the product's own star, never redrawn.
+if (C.badge) {
+  const B = C.badge, byId = Object.fromEntries(C.shots.map((sh) => [sh.id, sh]))
+  const when = (shot, t) => { if (!byId[shot]) throw new Error(`badge: no shot ${shot}`); return byId[shot].start + (t || 0) }
+  html += `<div id="badge" class="badge" style="top:${B.y ?? 200}px"><img id="badge-star" src="assets/digi/DiGi-star-3d.png" alt=""><div class="badge-pill"><b>DiGi</b>${B.states.map((st, i) => `<span class="badge-s" id="badge-s${i}">${esc(st.text)}</span>`).join('')}</div></div>\n`
+  const t0 = when(B.from, B.fromT), t1 = when(B.until, byId[B.until].dur)
+  fromTo('#badge', { opacity: 0, y: -60, scale: 0.6 }, { opacity: 1, y: 0, scale: 1, duration: 0.5, ease: 'back.out(2)' }, t0)
+  to('#badge', { opacity: 0, duration: 0.3 }, t1 - 0.3)
+  fromTo('#badge-star', { y: 0 }, { y: -10, duration: 1.1, ease: 'sine.inOut', yoyo: true, repeat: Math.ceil((t1 - t0) / 1.1) }, t0)
+  B.states.forEach((st, i) => {
+    const T = Math.max(when(st.shot, st.t), t0 + 0.2), nx = B.states[i + 1], E = nx ? when(nx.shot, nx.t) : t1
+    fromTo(`#badge-s${i}`, { opacity: 0, y: 16 }, { opacity: 1, y: 0, duration: 0.3, ease: 'power2.out' }, T)
+    if (nx) to(`#badge-s${i}`, { opacity: 0, y: -16, duration: 0.2 }, E - 0.2)
+    if (st.wave) to('#badge-star', { rotation: 16, duration: 0.15, yoyo: true, repeat: 5, ease: 'sine.inOut', transformOrigin: '50% 85%' }, T + 0.1)
   })
 }
 
@@ -326,6 +410,30 @@ html,body{width:${OW}px;height:${OH}px;overflow:hidden;background:#FDF6DE}
 .sc-cite{font-weight:700;font-size:40px;line-height:1.3;color:#3A3A52}
 .sc-note{margin-top:28px;font-family:plexMono,monospace;font-weight:600;font-size:26px;letter-spacing:.1em;text-transform:uppercase;color:#52526A;line-height:1.5}
 
+.drop{font-weight:900;line-height:1.08;letter-spacing:-.03em;color:#1A1A2E}
+.drop .dw{display:inline-block;opacity:0}
+.drop .dico{height:1.25em;width:auto;vertical-align:-.3em;margin:0 .05em}
+.swap{left:0;right:0;text-align:center;font-weight:900;letter-spacing:-.03em;color:#1A1A2E}
+.sw-top,.sw-bot{font-size:104px;line-height:1.1}
+.sw-box{position:relative;height:120px;margin:18px 0;overflow:hidden}
+.sw-l{position:absolute;left:0;right:0;top:0;height:120px;display:flex;align-items:center;justify-content:center;gap:22px;font-size:74px;font-weight:800;letter-spacing:-.02em;opacity:0}
+.sw-tick,.done-c{flex:none;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:#2F8F6B;box-shadow:0 5px 0 #236F52}
+.sw-tick{width:76px;height:76px}
+.donewrap{left:0;right:0;display:flex;align-items:center;justify-content:center;gap:30px}
+.done-c{width:124px;height:124px}
+.done-t{font-weight:900;font-size:120px;letter-spacing:-.03em;color:#1A1A2E;display:inline-block}
+.tickfield{left:20px;width:1040px;height:820px}
+.tk{position:absolute;display:flex;align-items:center;justify-content:center;border-radius:50%;background:#fff;border:6px solid #1A1A2E;box-shadow:0 7px 0 rgba(26,26,46,.9)}
+.tk-lab{position:absolute;left:250px;width:540px;top:330px;text-align:center;background:#fff;border:3px solid #1A1A2E;border-radius:100px;padding:22px 30px;font-weight:900;font-size:58px;box-shadow:0 6px 0 #1A1A2E}
+.tilegrid{left:0;width:1080px;height:1500px}
+.tile{position:absolute;width:290px;height:340px;border-radius:34px;overflow:hidden;border:3px solid #1A1A2E;box-shadow:0 7px 0 #1A1A2E,0 30px 60px rgba(122,90,14,.18);background:#fff}
+.tile img{width:100%;height:100%;object-fit:cover;display:block}
+.tile-title{position:absolute;left:0;right:0;top:748px;text-align:center;font-weight:900;font-size:112px;letter-spacing:-.03em;color:#1A1A2E}
+.badge{position:absolute;left:0;right:0;display:flex;flex-direction:column;align-items:center;z-index:5;opacity:0}
+.badge img{width:150px;height:150px;object-fit:contain;filter:drop-shadow(0 14px 18px rgba(122,90,14,.28))}
+.badge-pill{position:relative;margin-top:-14px;background:#fff;border-radius:100px;width:620px;height:84px;box-shadow:0 12px 34px rgba(26,26,46,.14);font-size:38px;line-height:84px;color:#3A3A52;font-weight:700;text-align:left}
+.badge-pill b{position:absolute;left:40px;font-weight:900;color:#1A1A2E}
+.badge-s{position:absolute;left:150px;right:30px;white-space:nowrap;opacity:0}
 .eyebrow{font-family:plexMono,monospace;font-weight:600;font-size:32px;letter-spacing:.14em;text-transform:uppercase;color:#7A5A0E}
 .hook{font-weight:900;font-size:104px;line-height:1.02;letter-spacing:-.03em}
 .hook .hw{display:inline-block;opacity:0}

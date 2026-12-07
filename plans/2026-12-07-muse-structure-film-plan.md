@@ -41,3 +41,29 @@ early, and the reading rule sets every hold.
 - The link `/v/one-plan` does not exist until Justin makes it on the founder
   links page.
 - Nothing is posted, loaded into Meta or spent.
+
+## Version 2, same day: their motion as well as their structure
+
+Justin: copy the style of their animation, zooms, scrolling tiles, coloured
+ticks and the character at the top, and show more of the product: the school
+week, quests, settings, reassuring words for the guilt, a strong close.
+
+What their motion is, read at five frames a second:
+
+- Type drops in word by word with a small turn and a bounce, with the character set inside the line.
+- The character sits in a badge at the top of every demo, with a short status line under it that changes.
+- A three line card where only the middle line rolls, each with its own icon.
+- A one word payoff with a tick that draws itself.
+- Circles that fill and become ticks, then a grid of objects round one line.
+- Music at about 76 beats a minute, level from start to end, a touch quieter under the first demo.
+
+`cuts/one-plan-2.json`, 83.1 seconds. New overlay kinds in `build.mjs`: `drop`,
+`swap`, `done`, `ticks`, `tiles`, and a cut level `badge`. They are captions
+and motion; every screen, and every tile, is a real capture.
+
+Honest limits: DiGi has no tool that changes a setting (its tools are
+knowledge, history, memory, follow up, reminder, moment), so the film shows the
+settings guide per screen and says nothing about DiGi changing one. DiGi's
+wave is the approved star tilting, not a new drawing. The music is our own
+track, not matched to theirs. At 83 seconds the ask lands late, so a short cut
+is still owed.
