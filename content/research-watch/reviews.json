@@ -98,5 +98,41 @@
     "limitations": "Advocacy, and the lead author cites her own earlier survey. The 19 seconds grooming figure and the 51 percent extremism figure were read only as quoted in the essay, not at source, so neither is cleared. Sales and revenue figures are press estimates. US framing (ESRB, Congress).",
     "reason": "Closest After Babel has come to our own line: name the design fault, do not make the game the villain, and do not keep children from playing. Already in the pipeline as GDC 064 (PR 1660), so no new candidate from this run. Haidt and the authors may be named when quoted accurately.",
     "parentProblem": "none"
+  },
+  "10.1186/s12887-026-08124-3": {
+    "verdict": "CONTEXT",
+    "read": "opening of the abstract only. The publisher page returned a bot check on 7 December and the full text could not be opened",
+    "design": "Two US surveys of adolescents run between November 2023 and August 2024, after the release of ChatGPT, comparing AI use, support and perceived impact by family income. Sample sizes and results not read.",
+    "finding": "Not read. The abstract opening says the paper tests whether lower income adolescents differ in AI engagement, support and perceived impacts. No result is recorded here.",
+    "limitations": "Not read in full, so nothing is cleared. From the abstract: survey data, US only, fieldwork now more than two years old in a field that moves monthly.",
+    "reason": "The most relevant new item this week: Odgers on children and AI, which is our live lane, and on who gets support with it, which is what the parent side of the homework hint card and the AI lessons are for. Held as a radar candidate until Justin puts the PDF in Drive. No position until the results are read.",
+    "parentProblem": "They ask AI for everything, even homework"
+  },
+  "https://www.afterbabel.com/p/safe-video-games": {
+    "verdict": "SUPPORT",
+    "read": "full",
+    "design": "Essay by Joost van Dreunen, NYU Stern games industry academic, with an introduction by Jon Haidt and Zach Rausch. Not a study. Uses company filings, his own revenue analysis and industry interviews.",
+    "finding": "Argues the safest games for children come from the business model: games bought once and owned (Nintendo, Minecraft, Astro Bot, Stardew Valley) against free to play games paid for while the child plays, Roblox being the clearest case. Ends on three routes: regulation, parents who play alongside, and teaching children to navigate online spaces because nobody can chaperone forever.",
+    "limitations": "Opinion from one industry analyst. The revenue multiples are his own unpublished analysis. The moderator comparison, the Roblox user fall from 144 million to 123 million and the company figures were read only as quoted, not at source, so none is cleared. US prices and ratings.",
+    "reason": "Agrees with our line: the design and the money behind a game matter more than the hours, play with them, and prepare them because you cannot watch forever. A useful one sentence test for a parent choosing a Christmas game. GDC 084 (Roblox, 21 December) and 085 (controls before Christmas) are already approved on this ground, so no new candidate. Haidt and van Dreunen may be named when quoted accurately.",
+    "parentProblem": "I'm scared of who they're talking to on Roblox"
+  },
+  "https://www.afterbabel.com/p/social-media-car-safety": {
+    "verdict": "CONTEXT",
+    "read": "full",
+    "design": "Essay by Jon Haidt and Jeff Hancock, first in the Washington Post on 24 November 2026, expanded with figures from their JAMA Pediatrics pilot survey (Lee et al. 2026), 472 US teens aged 13 to 17, nationally representative, self report over the past four weeks.",
+    "finding": "Argues for a yearly independent survey of harms by platform, so apps compete on safety as car makers came to. From the pilot as quoted in the essay: harms differ sharply by app and by kind of harm, content harms highest on TikTok and Instagram, contact harms on Snapchat and Discord, and unwanted conversations and bullying less common on any single app than offline.",
+    "limitations": "The essay quotes the paper; the paper itself (10.1001/jamapediatrics.2026.4692) has only been read as an abstract, so no figure is cleared. A pilot of 472, so the sample for each platform is small and the essay gives no intervals. Self report. US only. The national totals are extrapolations.",
+    "reason": "Haidt and Hancock disagree on cause and agree on measurement, which is the honest version of this debate. It fits our view that the app and what happens in it matter more than the hours, and it concedes that some contact harms are commoner offline. A possible later post once the JAMA paper is read in full. Not this week.",
+    "parentProblem": "They're anxious and always on their phone"
+  },
+  "https://www.afterbabel.com/p/handwriting-vs-screens-schools": {
+    "verdict": "CONTEXT",
+    "read": "full",
+    "design": "Essay by journalist Zach Schonbrun ahead of his book on touch, with an introduction by Jon Haidt. Not a study. Cites a review of 30 handwriting and typing studies, a review of nearly 120, lab work by Sophia Vinci-Booher and Karin James, and US teacher surveys.",
+    "finding": "Argues the screens in schools debate misses what children do with their hands: writing by hand helps letter recognition and recall more than typing, and US classrooms have moved away from it.",
+    "limitations": "A book author making his case. The reviews and surveys were read only as quoted. The teacher surveys are perceptions, and the link from screen time to weaker fine motor skills is the teachers' own explanation, not a finding. US classrooms.",
+    "reason": "No position. It is about classroom technology, not phones or social media, and the cause is assumed. It sits comfortably beside our paper star chart and printables as a route with no device, but that is not a claim we should hang on this essay.",
+    "parentProblem": "none"
   }
 }
