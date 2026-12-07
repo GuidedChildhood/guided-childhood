@@ -30,6 +30,28 @@ reply, declined.
 - **So the job:** links from trusted UK sites that already write about
   children and screens. Councils, schools, charities, local press, podcasts.
 
+## Landed
+
+- **Livewell B&NES:** landed. First visit from livewell.bathnes.gov.uk in
+  PostHog in the week to 7 December (1 view). Our first link from a council
+  site. Submitted by Justin 2 December.
+
+## The three to send first this week (Monday search session, 7 December)
+
+All three are already written and waiting as drafts in the hello@ Gmail, made
+this morning (the full list of 16 is below). If only ten minutes are free,
+these go first, because Google visits fell from 43 a day to under 10 this
+week and links are the lever that holds a page on page one.
+
+1. **Parent Zone** (info@parentzone.org.uk). Parent Zone is one of the sources
+   the assistants cite instead of us (scout, 7 December: a8, a15). The minimum
+   age table and device guides as free resources, plus the Tech Shock pitch.
+2. **Mendip Times and North Somerset Times follow ups.** The Christmas device
+   setup angle, as a reply in each thread. Local press is the fastest link.
+3. **The ten school chasers**, from Wednesday 9 December. One school online
+   safety page linking the parent pack is worth more than everything else on
+   this list.
+
 ## Done
 
 - **Safer Internet Day 2027 supporter:** registered 2 December (no login
@@ -92,7 +114,7 @@ for replies and record any link that lands.
    with a Christmas hook.
 
 From before:
-- **Livewell B&NES:** submitted by Justin 2 December (their team checks within
+- **Livewell B&NES:** landed, see the top (submitted by Justin 2 December; their team checks within
   5 working days and emails when live).
 - **North Somerset Family Information Service:** to do. The directory was down
   (503) on 2 December; try again on the Monday run.
