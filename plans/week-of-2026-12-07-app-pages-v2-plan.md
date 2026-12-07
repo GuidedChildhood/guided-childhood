@@ -81,3 +81,34 @@ TikTok at 9 to 11 (6).
 
 Skip: school phone bans, "is it addictive" claims, lawsuit coverage. No proof
 path, and no outcome stated for a child.
+
+## Part 1, building 7 December (Justin: "merge and go on the page rebuild")
+
+One pull request, the page template and its words only. No migration.
+
+- The top answer leads with what the app does at this age, where an age rule
+  exists.
+- Age rules for Snapchat, TikTok, Instagram, YouTube, WhatsApp, Minecraft and
+  Discord, from facts already sourced in apps.ts.
+- Worry options in parents' words.
+- FAQ rows for the missed questions, and the FAQ as one card of rows that open.
+- A look pass on the whole page against the Mobbin references above.
+
+Not in part 1: new facts in apps.ts (anything the entries cannot answer is
+listed for sourcing), the hub page, the snippets (PR 1911 has those open).
+
+## Needs sourcing before it can go on a page (part 1 left these out)
+
+- TikTok: whether a parent can see what their child watches. The entry covers
+  setting and locking, nothing on viewing.
+- Roblox: private servers and limiting who a child plays with (chat is covered).
+  What the chat rule was before the age check.
+- Fortnite: voice chat control. In the entry but flagged as not read at Epic's
+  own page, so the FAQ row waits.
+- Minecraft: PEGI 7 in the age rule (the pegi.info link is not an accepted
+  source on the entry).
+- Discord: the UK teen by default statement, flagged in the entry.
+- YouTube: "YouTube Kids up to 12" sits only on the YouTube Kids entry.
+- WhatsApp: the minimum age answer repeats "the UK minimum age is 13" (the note
+  on the entry). Tidy when the entry is next edited.
+- "All their friends have it" as a worry button: no matching script yet.

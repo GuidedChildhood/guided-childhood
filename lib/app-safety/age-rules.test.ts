@@ -51,5 +51,5 @@ test('neighbouring ages read differently: the next change counts down', () => {
   assert.match(nextChangeLine(roblox, 8) ?? '', /^Coming up next birthday: At 9/)
   assert.match(nextChangeLine(roblox, 10) ?? '', /^Coming up in 3 years: At 13/)
   assert.match(nextChangeLine(roblox, 15) ?? '', /At 16/)
-  assert.equal(ageRuleFor('tiktok', 10), null)
+  assert.equal(ageRuleFor('pinterest', 10), null)
 })
