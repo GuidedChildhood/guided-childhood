@@ -199,3 +199,6 @@ links settling than duplicates (URL Inspection 7 December: Roblox 7 page is its 
 age, what to set, and what changes next and when (lib/app-safety/age-rules.ts),
 every fact from a source already on the app's entry. Roblox and Fortnite first
 because they lost the most; other apps follow if impressions return by 21 December.
+## 6 December 2026: DiGi cannot change a phone's settings from the web, so it will check them by photo
+
+- Justin asked whether DiGi could change settings on a child's phone like an agent. Not from a web app. Planned instead: a photo check on the existing Set it up with me walk (DiGi reads a screenshot against the one step and says looks right, not quite or cannot tell). Our own iPhone app with Apple's Screen Time permission is the only way to set limits on the phone itself; noted as route 3, not started. Plan: plans/week-of-2026-12-07-setup-photo-check-plan.md.
