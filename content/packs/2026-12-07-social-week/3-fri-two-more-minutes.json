@@ -1,0 +1,80 @@
+{
+  "name": "2026-12-07-fri-two-more-minutes",
+  "size": "portrait",
+  "lead": "bloop",
+  "wordmark": "Guided Childhood",
+  "cards": [
+    {
+      "name": "hook",
+      "type": "hook",
+      "eyebrow": "Inside Guided Childhood",
+      "headline": "Two more minutes<br>becomes <mark>twenty.</mark>",
+      "body": "Then it is a row, and the row takes the evening."
+    },
+    {
+      "name": "problem",
+      "type": "big",
+      "eyebrow": "The problem",
+      "headline": "The end<br>comes as<br>a surprise.",
+      "body": "You know the time is up. They did not see it coming.",
+      "scale": "h-lg"
+    },
+    {
+      "name": "ask-first",
+      "type": "shot",
+      "eyebrow": "Step one · they ask first",
+      "headline": "You say yes<br>or <mark>not yet.</mark>",
+      "image": "content/packs/2026-12-07-social-week/images/parent-ask-390.png",
+      "width": 760,
+      "top": 500,
+      "caption": "A real screen, the parent's side. Alfie is a made up child."
+    },
+    {
+      "name": "countdown",
+      "type": "shot",
+      "eyebrow": "Step two · one countdown",
+      "headline": "The same clock<br>on <mark>both phones.</mark>",
+      "image": "content/packs/2026-12-07-social-week/images/timer-running-390.png",
+      "width": 760,
+      "top": 500,
+      "caption": "A real screen, the timer running"
+    },
+    {
+      "name": "earned",
+      "type": "big",
+      "tone": "ink",
+      "eyebrow": "Why it holds",
+      "headline": "The minutes<br>were earned.",
+      "body": "On the jobs board first. So the end is a deal running out, not you being mean.",
+      "scale": "h-lg"
+    },
+    {
+      "name": "tonight",
+      "type": "script",
+      "eyebrow": "Say it tonight",
+      "headline": "Let the clock say it",
+      "not": "Right, that is enough. Off. Now.",
+      "say": "The timer says five minutes. What do you want to finish?"
+    },
+    {
+      "name": "ask",
+      "type": "ask",
+      "eyebrow": "Before you go",
+      "headline": "Keep this one",
+      "save": "Save it for five o'clock on the first day of the holidays.",
+      "send": "Send it to the parent who is tired of being the bad guy."
+    }
+  ],
+  "post": {
+    "date": "2026-12-11",
+    "day": "Friday 11 December",
+    "time": "10:00",
+    "channels": [
+      "Instagram",
+      "Facebook"
+    ],
+    "instagram": "\"Two more minutes\" becomes twenty. Then it is a row, and the row is about the tablet but it takes the whole evening with it.\n\nWe had that row for long enough that we built something for it. This is how screen time starts and ends in our app:\n\n1. Your child asks first, on their own app.\n2. You get the ask on your phone. Yes, or not yet.\n3. A countdown starts, and it is the same one on both phones.\n4. Nobody is guessing how long it has been.\n5. When it ends, they hand it back. The clock said so, not you.\n\nThe minutes are not free. They were earned on the jobs board first, which is why the countdown ending is a deal running out and not you being mean.\n\nAn ending they can see coming is an ending they can get ready for.\n\nWhat does the last five minutes of screen time look like at your house?\n\nWhat stage is your child? Three questions, no sign up, link in bio.",
+    "facebook": "\"Two more minutes\" becomes twenty. Then it is a row, and the row is about the tablet but it takes the whole evening with it.\n\nWe had that row for long enough that we built something for it. With two weeks of school holidays coming, this is how screen time starts and ends in our app:\n\n1. Your child asks first, on their own app. They pick the screen and how long.\n2. You get the ask on your phone. Yes, or not yet. A not yet leaves their stars where they are.\n3. A countdown starts, and it is the same one on both phones.\n4. Nobody is guessing how long it has been, and nobody can say \"you said twenty\".\n5. When it ends, they hand it back. The clock said so, not you.\n\nThe minutes are not free. They were earned on the jobs board first, which is why the countdown ending is a deal running out and not you being mean.\n\nAn ending they can see coming is an ending they can get ready for.\n\nWhat stage is your child? Three questions, no sign up: https://www.guidedchildhood.com/starter-pack\n\nWhat does the last five minutes of screen time look like at your house?",
+    "alt": "Card one of seven. A soft green card with Bloop, the green planet friend, and the headline Two more minutes becomes twenty. The next cards show two real screens from the Guided Childhood app, a parent being asked for 30 minutes with a Yes and a Not yet button, and a timer counting down, then one line to say tonight."
+  }
+}

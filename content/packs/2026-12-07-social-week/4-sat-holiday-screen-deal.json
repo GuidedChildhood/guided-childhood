@@ -1,0 +1,83 @@
+{
+  "name": "2026-12-07-sat-holiday-screen-deal",
+  "size": "portrait",
+  "lead": "digi",
+  "wordmark": "Guided Childhood",
+  "cards": [
+    {
+      "name": "cover",
+      "type": "printable",
+      "eyebrow": "Free Saturday · ages 5 to 12",
+      "headline": "Agreed on day one.<br>No row on <mark>day six.</mark>",
+      "image": "tools/social-cards/assets/free-saturday/holiday-screen-deal-christmas-table.jpg",
+      "width": 640,
+      "scale": "h-m"
+    },
+    {
+      "name": "second-hook",
+      "type": "big",
+      "eyebrow": "The Holiday Screen Deal",
+      "headline": "Two weeks off.<br>One deal, made<br>together.",
+      "body": "Ten minutes at the kitchen table on the first morning, before anyone has asked for a screen.",
+      "scale": "h-l"
+    },
+    {
+      "name": "on-the-fridge",
+      "type": "photo",
+      "eyebrow": "The deal",
+      "image": "tools/social-cards/assets/free-saturday/holiday-screen-deal-christmas-fridge.jpg",
+      "caption": "Read it out loud, then both sign"
+    },
+    {
+      "name": "three-kinds",
+      "type": "list",
+      "eyebrow": "Three kinds of time",
+      "headline": "What you agree on day one",
+      "items": [
+        "A small core that is theirs every day, no stars needed",
+        "Earned time. Jobs earn stars, one star is five minutes",
+        "Protected times no stars can buy, like meals and family days",
+        "How an ask works: a yes, or a not now and what comes next",
+        "Day seven: change one thing together if you need to"
+      ]
+    },
+    {
+      "name": "the-page",
+      "type": "printable",
+      "eyebrow": "The real page",
+      "headline": "Our holiday deal, ready to sign",
+      "image": "public/printables/free/tasters/holiday-screen-deal-taster-p3.png",
+      "width": 440,
+      "scale": "h-s"
+    },
+    {
+      "name": "free",
+      "type": "text",
+      "tone": "ink",
+      "eyebrow": "Free, just your email",
+      "headline": "The deal and<br>how to set it up",
+      "body": "Print them this weekend. All nine pages, with the jobs board and both weeks, are free in the Guided Childhood app for four days, no card. Or on Etsy to keep.",
+      "scale": "h-m"
+    },
+    {
+      "name": "send",
+      "type": "cta",
+      "eyebrow": "Before you go",
+      "headline": "Send this to the parent dreading day three.",
+      "body": "Want the free pages? Send us the word HOLIDAY and we'll message you the link.",
+      "pill": "DM us HOLIDAY"
+    }
+  ],
+  "post": {
+    "date": "2026-12-12",
+    "day": "Saturday 12 December",
+    "time": "10:00",
+    "channels": [
+      "Instagram",
+      "Facebook"
+    ],
+    "instagram": "Free school holiday screen time agreement for kids, to print and sign together.\n\nSchool holidays take away the shape of the day, and screens fill the gap. This is one deal, made together on the first morning. A small core of screen time that is theirs every day. Earned time, where jobs earn stars and one star is five minutes. And protected times no stars can buy.\n\nThis weekend the deal page and the set up guide are free to print, just your email. Pop it in and the pages come straight to your inbox.\n\nWant all nine pages, with the jobs board and both weeks? They are free in the Guided Childhood app for four days, no card.\n\nWant the free pages? Send us the word HOLIDAY and we'll message you the link.\n\nWhich day of the school holidays do the screen rows usually start at yours?\n\n#schoolholidays #screentimerules #christmasholidays",
+    "facebook": "Free school holiday screen time agreement for kids, to print and sign together.\n\nSchool holidays take away the shape of the day, and screens fill the gap. By the third morning you are bargaining over breakfast.\n\nThis is one deal, made together at the kitchen table on the first morning, before anybody is cross. Three kinds of time. A small core of screen time that is theirs every day, no stars needed. Earned time, where jobs earn stars and one star is five minutes. And protected times no stars can buy, like meals and family days. You read it out loud, you both sign it, and it goes on the fridge. On day seven you look at it again and change one thing together if you need to.\n\nThe deal page and the set up guide are free to print this weekend, just your email. Pop it in and the pages come straight to your inbox:\nhttps://www.guidedchildhood.com/free/holiday-screen-deal?src=fb&utm_source=facebook&utm_medium=social&utm_campaign=1212-holiday-deal\n\nAll nine pages, with the jobs board and both weeks, are free in the Guided Childhood app for four days, no card needed.\n\nWhich day of the school holidays do the screen rows usually start at yours?",
+    "alt": "Card one of seven. A printed page titled Our holiday deal on a wooden table with hot chocolate, a candy cane and fir branches. The headline reads Agreed on day one, no row on day six. The later cards show the deal on a fridge, the three kinds of time as a list, the real printable page, and how to get the free pages."
+  }
+}
