@@ -312,3 +312,7 @@ change. Plan: plans/week-of-2026-12-07-app-pages-v2-plan.md, part 3.
 
 - Justin: "a prominent use screen time timer button on child app and parents ... if no time, how to earn it or request debt time with parent ok, and the app reminds them to bring this back to positive." The ask page, the timer and the owed stars ledger existed; the door did not. The child's Today now opens with one button (Use my screen time, Ask for screen time, or Back to my timer), the first job that would earn some when the bank is empty, and the stars still owed. The parent's Home has one row for the chosen child that opens the timer page on them. An empty bank still asks, and says a yes is paid back with the next jobs. No migration. Plan: plans/week-of-2026-12-07-screen-time-button-plan.md.
 
+
+## 7 December 2026: Muse's how long and too long questions reach the ending scripts
+
+- Two of the three questions Muse said the connector must answer missed the library: "How long should they be on there?" found no script and "been on there too long" found "Too young for a first social media account" on the word too. Justin: "1 yes". A time question now leads with the free ending script for the child's age (lib/muse/time-intent.ts) and the Muse matcher drops too, long and much. Muse only, DiGi in the app and the Meta submission are untouched. The model written answers are still unread, there is no key in a cloud session. No migration.
