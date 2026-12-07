@@ -191,6 +191,11 @@ const NAMES: Record<string, string[]> = {
   youtube: ['youtube', 'youtube kids'],
   tiktok: ['tiktok', 'tik tok'],
   snapchat: ['snapchat', 'snap chat'],
+  instagram: ['instagram', 'insta'],
+  whatsapp: ['whatsapp', 'whats app'],
+  minecraft: ['minecraft'],
+  fortnite: ['fortnite'],
+  discord: ['discord'],
   home_broadband: ['broadband', 'wifi', 'wi fi', 'router', 'bt', 'sky', 'virgin', 'talktalk'],
 }
 

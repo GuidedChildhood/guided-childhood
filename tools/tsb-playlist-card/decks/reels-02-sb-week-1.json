@@ -1,0 +1,13 @@
+{
+ "name": "reels-02-sb-week-1",
+ "kind": "silent-reels",
+ "round": "2026-12-07-sb-week-1",
+ "note": "The five week 1 lines as silent Reels. Scene two is a real screenshot scrolling; swap in Justin's screen recording when it exists.",
+ "reels": [
+  {"name": "01-one-more", "line": "&ldquo;Just one more video.&rdquo;", "highlight": "There isn't one.", "caption": "The playlist ends. Nothing follows it.", "screen": {"image": "content/ads/screens/tsb/build-a-playlist.png", "scroll": [560, 812]}},
+  {"name": "02-after-school", "line": "Twenty minutes after school.", "highlight": "You pick the twenty.", "caption": "You set the length and the time of day.", "screen": {"image": "content/ads/screens/tsb/criteria-length-time.png", "scroll": [0, 432]}},
+  {"name": "03-the-feed", "line": "You chose the first video.", "highlight": "The feed chose the rest.", "caption": "Here you choose the type and the tone.", "screen": {"image": "content/ads/screens/tsb/criteria-type-tone.png", "scroll": [0, 402]}},
+  {"name": "04-by-hand", "line": "I was choosing every video by hand.", "highlight": "So I built this.", "caption": "Five choices. Then it builds the playlist.", "size": 96, "screen": {"image": "content/ads/screens/tsb/build-a-playlist.png", "scroll": [0, 520]}},
+  {"name": "05-dinner", "line": "Twenty minutes to cook dinner.", "highlight": "Then it ends.", "caption": "The ending is built in.", "screen": {"image": "content/ads/screens/tsb/build-a-playlist.png", "scroll": [300, 812]}}
+ ]
+}
