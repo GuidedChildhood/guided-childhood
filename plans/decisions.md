@@ -202,3 +202,7 @@ because they lost the most; other apps follow if impressions return by 21 Decemb
 ## 6 December 2026: DiGi cannot change a phone's settings from the web, so it will check them by photo
 
 - Justin asked whether DiGi could change settings on a child's phone like an agent. Not from a web app. Planned instead: a photo check on the existing Set it up with me walk (DiGi reads a screenshot against the one step and says looks right, not quite or cannot tell). Our own iPhone app with Apple's Screen Time permission is the only way to set limits on the phone itself; noted as route 3, not started. Plan: plans/week-of-2026-12-07-setup-photo-check-plan.md.
+
+## 7 December 2026, the school terms let a school show parents every lesson
+
+Justin said yes to a new last clause in section 3 of the school terms: a School may show any lesson or material to parents and carers of its pupils. The Hub policy text and the checklist already claimed it; the terms did not say it. Legal version 1.3. It only widens what a school may do, so no mid licence school loses anything.
