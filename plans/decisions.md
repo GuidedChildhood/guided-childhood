@@ -206,6 +206,9 @@ because they lost the most; other apps follow if impressions return by 21 Decemb
 ## 7 December 2026, the school terms let a school show parents every lesson
 
 Justin said yes to a new last clause in section 3 of the school terms: a School may show any lesson or material to parents and carers of its pupils. The Hub policy text and the checklist already claimed it; the terms did not say it. Legal version 1.3. It only widens what a school may do, so no mid licence school loses anything.
+## 7 December 2026: Set it up with me can check a step by photo (migration 430)
+
+- Built from plans/week-of-2026-12-07-setup-photo-check-plan.md on Justin's "build route 1". Each step of the setup walk gains Check with a photo: DiGi reads a screenshot against that one verified step and answers looks right, not quite or cannot tell. Only looks right ticks the step, through the same code a tap uses, and marks it checked. Doubt always falls to cannot tell. The picture is read once and never stored. Not yet done from the plan: the checked count on the devices page and passport, and a daily cap on checks.
 
 ## 7 December 2026: app pages rebuilt around what parents ask (part 1)
 

@@ -46,7 +46,7 @@ export default async function SetupWalkPage({
       .select('child_id, bedroom_rule_time, bedroom_rule_location, social_media_terms, extra_agreements')
       .eq('user_id', user.id),
     (() => {
-      let q = supabase.from('device_setup_walks').select('steps_done, steps_skipped, finished_at, variant')
+      let q = supabase.from('device_setup_walks').select('*')
         .eq('user_id', user.id).eq('platform_key', platform.key)
       q = deviceParam ? q.eq('family_device_id', deviceParam) : q.is('family_device_id', null)
       q = child ? q.eq('child_id', child.id) : q.is('child_id', null)
@@ -58,7 +58,7 @@ export default async function SetupWalkPage({
   const device = (deviceRes.data as { id: string; label: string } | null) ?? null
   const agreements = (agreementRes.data ?? []) as (AgreementTerms & { child_id: string | null })[]
   const terms = agreements.find(a => child && a.child_id === child.id) ?? agreements.find(a => !a.child_id) ?? null
-  const walk = (walkRes.error ? null : walkRes.data) as { steps_done: string[]; steps_skipped: string[]; finished_at: string | null; variant: string | null } | null
+  const walk = (walkRes.error ? null : walkRes.data) as { steps_done: string[]; steps_skipped: string[]; steps_checked?: string[] | null; finished_at: string | null; variant: string | null } | null
 
   const view = (variant: string | null): WalkStepView[] => stepsFor(platform, band, variant).map(s => ({
     id: s.id,
@@ -90,7 +90,7 @@ export default async function SetupWalkPage({
         platform={{ key: platform.key, name: platform.name, maker: platform.maker, youNeed: platform.youNeed, minutes: platform.minutes, limits: platform.limits }}
         variants={platform.variants ?? null}
         stepsByVariant={stepsByVariant}
-        initial={walk ? { done: walk.steps_done, skipped: walk.steps_skipped, finished: Boolean(walk.finished_at), variant: walk.variant } : null}
+        initial={walk ? { done: walk.steps_done, skipped: walk.steps_skipped, checked: walk.steps_checked ?? [], finished: Boolean(walk.finished_at), variant: walk.variant } : null}
         recheck={recheck === '1'}
         update={update ? { name: update.name, source: update.sourceUrl } : null}
         device={device}
