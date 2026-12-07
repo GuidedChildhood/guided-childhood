@@ -1,4 +1,5 @@
 'use client'
+import { PLAY_PLAN_LINE } from '@/lib/play/app'
 import { useState, useEffect } from 'react'
 import SchoolLink from '@/components/digi/SchoolLink'
 import { DEFAULT_REGION, isRegion, REGION_LABEL, REGION_NOTE } from '@/lib/learning/region'
@@ -344,7 +345,7 @@ export default function SettingsPage() {
         <Link href="/dashboard/how-it-works" className="btn" style={{ padding: '10px 18px', fontSize: 'var(--text-sm)', textDecoration: 'none', flexShrink: 0 }}>Show me</Link>
       </section>
       {/* Give £5, get £5 (migration 360). Open to every account, paying or not. */}
-      <section style={{ background: 'var(--cream)', border: 'var(--edge)', boxShadow: 'var(--lift)', borderRadius: 'var(--radius-btn)', padding: '18px 22px', marginBottom: '16px', display: 'flex', alignItems: 'center', gap: '14px' }}>
+      <section data-pay style={{ background: 'var(--cream)', border: 'var(--edge)', boxShadow: 'var(--lift)', borderRadius: 'var(--radius-btn)', padding: '18px 22px', marginBottom: '16px', display: 'flex', alignItems: 'center', gap: '14px' }}>
         <div style={{ flex: 1, minWidth: 0 }}>
           <h2 style={{ fontSize: 'var(--text-md)', marginBottom: '2px', color: 'var(--ink)' }}>Give £5, get £5</h2>
           <p style={{ fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', margin: 0 }}>Your friend gets £5 off. You get £5 when they stay.</p>
@@ -633,7 +634,7 @@ export default function SettingsPage() {
           nothing to cancel, and telling that parent to go and cancel something
           would invent an anxiety rather than settle one. */}
       {inTrialNow && (
-        <section style={{ background: 'var(--stage-1)', border: 'var(--edge)', boxShadow: 'var(--lift)', borderRadius: 'var(--radius-btn)', padding: '22px', marginBottom: '16px' }}>
+        <section data-pay style={{ background: 'var(--stage-1)', border: 'var(--edge)', boxShadow: 'var(--lift)', borderRadius: 'var(--radius-btn)', padding: '22px', marginBottom: '16px' }}>
           <h2 style={{ fontSize: 'var(--text-md)', marginBottom: '6px', color: 'var(--ink)' }}>Your free days</h2>
           {profile?.plan_choice === 'founder' ? (
             <>
@@ -668,8 +669,16 @@ export default function SettingsPage() {
           families who signed up without the school's link. */}
       <SchoolCodeBox />
 
+      {/* Inside the Google Play app the billing sections are gone (data-pay,
+          lib/play/app.ts) and this one line stands in for them. Hidden
+          everywhere else by the same rule in globals.css. */}
+      <section data-play-only style={{ background: 'var(--cream)', border: 'var(--edge)', boxShadow: 'var(--lift)', borderRadius: 'var(--radius-btn)', padding: '22px', marginBottom: '16px' }}>
+        <h2 style={{ fontSize: 'var(--text-md)', marginBottom: '6px', color: 'var(--ink)' }}>Your plan</h2>
+        <p style={{ fontSize: 'var(--text-md)', color: 'var(--ink-muted)', margin: 0, lineHeight: 1.5 }}>{PLAY_PLAN_LINE}</p>
+      </section>
+
       {/* Billing section */}
-      <section style={{ background: 'var(--cream)', border: 'var(--edge)', boxShadow: 'var(--lift)', borderRadius: 'var(--radius-btn)', padding: '22px', marginBottom: '16px' }}>
+      <section data-pay style={{ background: 'var(--cream)', border: 'var(--edge)', boxShadow: 'var(--lift)', borderRadius: 'var(--radius-btn)', padding: '22px', marginBottom: '16px' }}>
         <h2 style={{ fontSize: 'var(--text-md)', marginBottom: '6px', color: 'var(--ink)' }}>Membership</h2>
 
         {isPaid ? (
@@ -733,7 +742,7 @@ export default function SettingsPage() {
           only to people who actually pay, because there is nothing here to
           manage otherwise. */}
       {isPaid && (
-        <section id="billing" style={{ scrollMarginTop: 84, background: 'var(--cream)', border: 'var(--edge)', boxShadow: 'var(--lift)', borderRadius: 'var(--radius-btn)', padding: '22px', marginBottom: '24px' }}>
+        <section id="billing" data-pay style={{ scrollMarginTop: 84, background: 'var(--cream)', border: 'var(--edge)', boxShadow: 'var(--lift)', borderRadius: 'var(--radius-btn)', padding: '22px', marginBottom: '24px' }}>
           <h2 style={{ fontSize: 'var(--text-md)', marginBottom: '6px', color: 'var(--ink)' }}>Your plan</h2>
           <p style={{ fontSize: 'var(--text-md)', color: 'var(--ink-muted)', marginBottom: '16px' }}>
             Change your card, see your invoices, or cancel. Everything your family has done is kept if you come back.

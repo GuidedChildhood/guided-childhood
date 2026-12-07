@@ -13,9 +13,10 @@
 import type { AgeBand } from '@/lib/content/stages'
 import type { AgreementTopic, MajorUpdate, SetupPlatform, SetupStep } from './types'
 import { GUIDE_PLATFORMS } from './from-guide'
+import { MORE_GUIDE_PLATFORMS } from './from-guide-more'
 import { VERIFIED_PLATFORMS, MAJOR_UPDATES } from './verified'
 
-export const PLATFORMS: SetupPlatform[] = [...VERIFIED_PLATFORMS, ...GUIDE_PLATFORMS]
+export const PLATFORMS: SetupPlatform[] = [...VERIFIED_PLATFORMS, ...GUIDE_PLATFORMS, ...MORE_GUIDE_PLATFORMS]
 
 export function platformByKey(key: string | null | undefined): SetupPlatform | null {
   if (!key) return null
@@ -191,6 +192,24 @@ const NAMES: Record<string, string[]> = {
   youtube: ['youtube', 'youtube kids'],
   tiktok: ['tiktok', 'tik tok'],
   snapchat: ['snapchat', 'snap chat'],
+  instagram: ['instagram', 'insta'],
+  whatsapp: ['whatsapp', 'whats app'],
+  minecraft: ['minecraft'],
+  fortnite: ['fortnite'],
+  discord: ['discord'],
+  // Names a parent types that are not the app's listed name, and names that
+  // would match an everyday word on their own (Kick, X).
+  'character-ai': ['character.ai', 'character ai', 'c.ai'],
+  'call-of-duty': ['call of duty', 'cod', 'warzone'],
+  gta: ['gta', 'grand theft auto'],
+  'ea-sports-fc': ['ea sports fc', 'ea fc', 'fifa'],
+  'pokemon-go': ['pokemon go', 'pokémon go'],
+  'apex-legends': ['apex legends', 'apex'],
+  'genshin-impact': ['genshin'],
+  'toca-boca': ['toca boca', 'toca life'],
+  'x-twitter': ['twitter'],
+  kick: ['kick.com', 'kick streaming', 'on kick'],
+  gemini: ['gemini'],
   home_broadband: ['broadband', 'wifi', 'wi fi', 'router', 'bt', 'sky', 'virgin', 'talktalk'],
 }
 

@@ -1,0 +1,107 @@
+{
+  "since": "2026-11-07",
+  "until": "2026-12-07",
+  "people": [
+    {
+      "id": "odgers",
+      "name": "Candice Odgers",
+      "role": "researcher",
+      "stance": "Ally. Small average effects, risk concentrated in vulnerable children, against moral panic. Closest to our thesis.",
+      "mayName": true,
+      "items": [
+        {
+          "kind": "paper",
+          "source": "crossref",
+          "title": "Adolescents’ AI use and the digital divide: rapid survey evidence following the release of ChatGPT",
+          "doi": "10.1186/s12887-026-08124-3",
+          "url": "https://doi.org/10.1186/s12887-026-08124-3",
+          "venue": "BMC Pediatrics",
+          "date": "2026-12-03",
+          "authors": "Kelli L. Dickerson, Aehong Min, Sohyeon Park, Gillian R. Hayes, Candice L. Odgers",
+          "preprint": false,
+          "summary": "Abstract Background Recent advances in artificial intelligence (AI) have raised concerns about their impact on educational equity. The “digital divide” has historically limited lower-income adolescents’ access to digital technologies and the supports needed to use them effectively, yet AI’s potential to amplify or mitigate these inequalities remains largely unexamined. Methods Using data from two surveys conducted between November 2023 and August 2024, following the widespread release of ChatGPT, we examined socioeconomic status (SES) differences in AI engagement, support,and perceived impacts"
+        }
+      ],
+      "lost": []
+    },
+    {
+      "id": "haidt",
+      "name": "Jonathan Haidt",
+      "role": "researcher",
+      "stance": "Respected opponent on mechanism. Agrees the worry is real; we differ on cause (screen time versus what the child carries in and what the feed does with it). Challenge only where the evidence lets us.",
+      "mayName": true,
+      "items": [
+        {
+          "kind": "post",
+          "source": "After Babel (Substack)",
+          "venue": "After Babel (Substack)",
+          "doi": null,
+          "preprint": false,
+          "title": "Which Video Games Are Safest? Look First at the Business Model",
+          "url": "https://www.afterbabel.com/p/safe-video-games",
+          "date": "2026-12-02",
+          "authors": "Joost van Dreunen",
+          "summary": "Analysis and advice for parents from an expert on the industry."
+        },
+        {
+          "kind": "post",
+          "source": "After Babel (Substack)",
+          "venue": "After Babel (Substack)",
+          "doi": null,
+          "preprint": false,
+          "title": "What if Social Media Companies Competed on Safety, Like Car Companies?",
+          "url": "https://www.afterbabel.com/p/social-media-car-safety",
+          "date": "2026-12-01",
+          "authors": "Jon Haidt",
+          "summary": "We must measure the harms occurring on each platform, to incentivize social media companies to design for safety."
+        },
+        {
+          "kind": "post",
+          "source": "After Babel (Substack)",
+          "venue": "After Babel (Substack)",
+          "doi": null,
+          "preprint": false,
+          "title": "What’s Missing in the Screens-in-Schools Debate",
+          "url": "https://www.afterbabel.com/p/handwriting-vs-screens-schools",
+          "date": "2026-11-23",
+          "authors": "Zach Schonbrun",
+          "summary": "Why writing by hand matters more for learning than we realize."
+        },
+        {
+          "kind": "post",
+          "source": "After Babel (Substack)",
+          "venue": "After Babel (Substack)",
+          "doi": null,
+          "preprint": false,
+          "title": "GTA VI Shouldn’t Spark a Moral Panic. It Should Spark New Rules.",
+          "url": "https://www.afterbabel.com/p/gta-vi-regulating-design",
+          "date": "2026-11-20",
+          "authors": "Mariana Olaizola Rosenblat",
+          "summary": "Making games safer requires regulating design, not just rating content."
+        },
+        {
+          "kind": "post",
+          "source": "After Babel (Substack)",
+          "venue": "After Babel (Substack)",
+          "doi": null,
+          "preprint": false,
+          "title": "Why Parental Consent Policies for Social Media Do Not Help Families",
+          "url": "https://www.afterbabel.com/p/parental-consent-social-media",
+          "date": "2026-11-09",
+          "authors": "Jon Haidt",
+          "summary": "This sensible-sounding idea fails parents by putting them back into a collective action trap. Platforms often propose it because they know it won&#8217;t work."
+        }
+      ],
+      "lost": []
+    },
+    {
+      "id": "knibbs",
+      "name": "Catherine Knibbs",
+      "role": "clinician",
+      "stance": "Ally. Child online harm and trauma clinician. Never named beside our advice; her published work may inform it.",
+      "mayName": false,
+      "items": [],
+      "lost": []
+    }
+  ]
+}

@@ -40,6 +40,7 @@ export const TERMS: LegalDoc = {
       `You may not share the code with anyone outside the School's staff, publish or host the materials anywhere else, sell, lend or give them to another school or organisation, remove our name or notices from them, or use them to train or build an AI model or a competing product.`,
       `If the code leaks, tell us and we will issue a new one. We may also replace the code at any time for security, and we will send the new one to your contact before the old one stops.`,
       `A member of staff who leaves the School should not carry the code with them. The code belongs to the School.`,
+      `You may show any lesson or material in the Service to the parents and carers of pupils on the School's roll, at the School or on request, so they can see what is taught. Nothing in these terms stops you doing so.`,
     ]),
     section(4, 'term', 'How long it lasts, and renewing', [
       `A licence runs for twelve months from the start date on your invoice. A pilot runs for one school term of ${PILOT_TERM_WEEKS} weeks from the day we send the code.`,

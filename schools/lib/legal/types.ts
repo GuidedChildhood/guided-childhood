@@ -66,5 +66,8 @@ export function section(n: number, id: string, title: string, clauses: ClauseInp
 // the starter quiz or the exit quiz right. A count about a class, no names.
 // Also 1.2, 12 November: a pilot contact joins the schools mailing list in
 // Mailchimp, which becomes the fifth provider in both documents.
-export const LEGAL_VERSION = '1.2'
-export const LEGAL_DATED = '11 November 2026'
+// 1.3, 7 December 2026: the terms say in words that a School may show any
+// lesson to parents and carers (new last clause of section 3). The Hub's
+// policy text and the checklist already said the licence allowed it.
+export const LEGAL_VERSION = '1.3'
+export const LEGAL_DATED = '7 December 2026'

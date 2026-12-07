@@ -1,7 +1,8 @@
 'use client'
 
 import Link from 'next/link'
-import { useMemo, useState } from 'react'
+import { useMemo, useRef, useState } from 'react'
+import { shrinkImage } from '@/lib/images/shrink'
 
 // SET IT UP WITH ME, the walk itself (DiGi feature D).
 //
@@ -17,6 +18,17 @@ import { useMemo, useState } from 'react'
 // of every step, because a menu path is only as good as when it was checked.
 //
 // "Not for us yet" is always there. A stepped pathway, never lock everything.
+//
+// CHECK WITH A PHOTO (7 December 2026, migration 430). Justin asked whether
+// DiGi could change the settings on a child's phone. Not from a web app, but
+// it can look. Under "I have done this" sits a second way to answer the step:
+// a screenshot of the setting, which DiGi reads against this one step and
+// answers one of three ways. Looks right ticks the step and marks it checked.
+// Not quite says the one thing to change and leaves it open. Cannot tell says
+// which screen to photograph. The parent's own word still ticks a step, as it
+// always did. The pattern is the document check from the Mobbin sweep of
+// 7 December (Onfido in Rover: one line of verdict, one line of what to fix;
+// Airbnb: retake as the quiet second action), in our own tokens.
 
 export type WalkStepView = {
   id: string
@@ -33,7 +45,7 @@ type Props = {
   platform: { key: string; name: string; maker: string; youNeed: string; minutes: number; limits: string }
   variants: { key: string; name: string }[] | null
   stepsByVariant: Record<string, WalkStepView[]>
-  initial: { done: string[]; skipped: string[]; finished: boolean; variant: string | null } | null
+  initial: { done: string[]; skipped: string[]; checked?: string[]; finished: boolean; variant: string | null } | null
   recheck: boolean
   update: { name: string; source: string } | null
   device: { id: string; label: string } | null
@@ -43,7 +55,11 @@ type Props = {
   appCheckHref: string | null
   /** The dev page answers with no network, so the screens can be recorded with made up data. */
   demo?: boolean
+  /** The dev page only: the answer a made up photo gets, so each of the three can be seen. */
+  demoPhoto?: PhotoResult['verdict']
 }
+
+type PhotoResult = { verdict: 'right' | 'not_quite' | 'cannot_tell'; note: string }
 
 type Screen = { kind: 'intro' } | { kind: 'step'; index: number } | { kind: 'end' }
 
@@ -56,6 +72,39 @@ const SOURCE_NAME: Record<string, string> = {
   'en.help.roblox.com': 'Roblox',
   'www.tiktok.com': 'TikTok',
   'parents.snapchat.com': 'Snapchat',
+  'help.instagram.com': 'Instagram',
+  'familycenter.meta.com': 'Meta',
+  'faq.whatsapp.com': 'WhatsApp',
+  'support.xbox.com': 'Xbox',
+  'dev.epicgames.com': 'Epic Games',
+  'discord.com': 'Discord',
+  'help.pinterest.com': 'Pinterest',
+  'bereal.com': 'BeReal',
+  'help.twitch.tv': 'Twitch',
+  'character.ai': 'Character.AI',
+  'help.openai.com': 'OpenAI',
+  'help.netflix.com': 'Netflix',
+  'support.spotify.com': 'Spotify',
+  'innersloth.zendesk.com': 'Innersloth',
+  'www.capcut.com': 'CapCut',
+  'supercell.com': 'Supercell',
+  'support.activision.com': 'Activision',
+  'help.ea.com': 'EA',
+  'help.steampowered.com': 'Steam',
+  'explore.scopely.com': 'Scopely',
+  'www.epicgames.com': 'Epic Games',
+  'support.riotgames.com': 'Riot Games',
+  'us.support.blizzard.com': 'Blizzard',
+  'fastcdn.hoyoverse.com': 'HoYoverse',
+  'intl.garena.com': 'Garena',
+  'www.tocaboca.com': 'Toca Boca',
+  'docs.vrchat.com': 'VRChat',
+  'help.x.com': 'X',
+  'support.reddithelp.com': 'Reddit',
+  'telegram.org': 'Telegram',
+  'help.kick.com': 'Kick',
+  'yubo.live': 'Yubo',
+  'about.fb.com': 'Meta',
   'www.bt.com': 'BT',
   'www.sky.com': 'Sky',
   'www.virginmedia.com': 'Virgin Media',
@@ -72,6 +121,10 @@ export default function SetupWalk(props: Props) {
   const steps = useMemo(() => (variant === null ? [] : stepsByVariant[variant] ?? []), [variant, stepsByVariant])
   const [done, setDone] = useState<Set<string>>(new Set(props.recheck ? [] : props.initial?.done ?? []))
   const [skipped, setSkipped] = useState<Set<string>>(new Set(props.recheck ? [] : props.initial?.skipped ?? []))
+  const [checked, setChecked] = useState<Set<string>>(new Set(props.recheck ? [] : props.initial?.checked ?? []))
+  // The photo check on the step in view: reading, or the answer it got.
+  const [photo, setPhoto] = useState<{ step: string; reading: boolean; result: PhotoResult | null } | null>(null)
+  const fileRef = useRef<HTMLInputElement>(null)
   const [finishedNow, setFinishedNow] = useState(false)
   const [saving, setSaving] = useState(false)
   const [error, setError] = useState<string | null>(null)
@@ -124,10 +177,72 @@ export default function SetupWalk(props: Props) {
     d.delete(step.id); s.delete(step.id)
     if (action === 'done') d.add(step.id); else s.add(step.id)
     setDone(d); setSkipped(s)
+    // A fresh answer by tap takes the photo's mark off, as the server does.
+    setChecked(c => { const n = new Set(c); n.delete(step.id); return n })
+    setPhoto(null)
     const next = firstOpen(d, s)
     if (next >= steps.length) { if (props.demo) setFinishedNow(true); setScreen({ kind: 'end' }) }
     else setScreen({ kind: 'step', index: next })
     if (typeof window !== 'undefined') window.scrollTo({ top: 0 })
+  }
+
+  function goOn() {
+    setPhoto(null)
+    const next = firstOpen(done, skipped)
+    if (next >= steps.length) { if (props.demo) setFinishedNow(true); setScreen({ kind: 'end' }) }
+    else setScreen({ kind: 'step', index: next })
+    if (typeof window !== 'undefined') window.scrollTo({ top: 0 })
+  }
+
+  // One picture, read against the one step in view. Right ticks it (the
+  // server has already saved it through the same code a tap uses); anything
+  // else changes nothing.
+  async function checkPhoto(index: number, file: File) {
+    const step = steps[index]
+    setPhoto({ step: step.id, reading: true, result: null }); setError(null)
+    let result: PhotoResult
+    try {
+      if (props.demo) {
+        await new Promise(r => setTimeout(r, 500))
+        const v = props.demoPhoto ?? 'right'
+        result = {
+          verdict: v,
+          note: v === 'right' ? `${step.path[step.path.length - 1]} is on, as this step asks.`
+            : v === 'not_quite' ? `${step.path[step.path.length - 1]} is still off. Turn it on, then send another screenshot.`
+            : `Take a screenshot of the ${step.path[step.path.length - 1]} screen, then try again.`,
+        }
+      } else {
+        if (rechecking && index === 0 && done.size === 0 && skipped.size === 0) {
+          if (!(await send({ action: 'recheck' }))) { setPhoto(null); return }
+          setRechecking(false)
+        }
+        const image = await shrinkImage(file)
+        const res = await fetch('/api/devices/walk/photo', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ platform: platform.key, device: device?.id ?? null, child: childId, variant: variant || null, step: step.id, image, media_type: 'image/jpeg' }),
+        })
+        const json = await res.json().catch(() => ({}))
+        if (!res.ok || !json.verdict) throw new Error('read')
+        if (json.verdict === 'right' && json.saved === false) {
+          setPhoto(null)
+          setError('That looked right, but it did not save. Tap I have done this to keep it.')
+          return
+        }
+        if (json.justFinished) setFinishedNow(true)
+        result = { verdict: json.verdict, note: String(json.note ?? '') }
+      }
+    } catch {
+      setPhoto(null)
+      setError('I could not read that picture just now. Try again, or tick it yourself.')
+      return
+    }
+    if (result.verdict === 'right') {
+      setDone(d => new Set(d).add(step.id))
+      setSkipped(s => { const n = new Set(s); n.delete(step.id); return n })
+      setChecked(c => new Set(c).add(step.id))
+    }
+    setPhoto({ step: step.id, reading: false, result })
   }
 
   // ── Under the maker's own minimum age ──────────────────────────────────
@@ -163,7 +278,7 @@ export default function SetupWalk(props: Props) {
             <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10 }}>
               {variants.map(v => (
                 <button key={v.key} type="button" aria-pressed={variant === v.key}
-                  onClick={() => { setVariant(v.key); setDone(new Set()); setSkipped(new Set()) }}
+                  onClick={() => { setVariant(v.key); setDone(new Set()); setSkipped(new Set()); setChecked(new Set()) }}
                   style={{ ...CHOICE, background: variant === v.key ? 'var(--tint-butter)' : 'var(--white)', borderColor: variant === v.key ? 'var(--ink)' : 'var(--border)' }}>
                   {v.name}
                 </button>
@@ -194,13 +309,14 @@ export default function SetupWalk(props: Props) {
 
   // ── The end ────────────────────────────────────────────────────────────
   if (screen.kind === 'end') {
+    const checkedCount = steps.filter(x => done.has(x.id) && checked.has(x.id)).length
     const checkBack = new Date(Date.now() + 21 * 86_400_000).toLocaleDateString('en-GB', { day: 'numeric', month: 'long' })
     return (
       <section>
         <p className="eyebrow" style={{ marginBottom: 6 }}>Set it up with me</p>
         <h1 style={H1}>{what} is set up</h1>
         <p style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.5, margin: '8px 0 16px' }}>
-          {done.size} of {steps.length} done{skipped.size ? `, ${skipped.size} left for later on purpose` : ''}. You can loosen any of it at your next review, which is the point: it grows with {who}.
+          {done.size} of {steps.length} done{checkedCount ? `, ${checkedCount} checked by photo` : ''}{skipped.size ? `, ${skipped.size} left for later on purpose` : ''}. You can loosen any of it at your next review, which is the point: it grows with {who}.
         </p>
 
         {props.update && (
@@ -210,7 +326,7 @@ export default function SetupWalk(props: Props) {
               Big updates can move menus. A recheck takes a few minutes.
             </p>
             <button type="button" className="btn" style={{ width: '100%' }}
-              onClick={() => { setRechecking(true); setDone(new Set()); setSkipped(new Set()); setScreen({ kind: 'step', index: 0 }) }}>
+              onClick={() => { setRechecking(true); setDone(new Set()); setSkipped(new Set()); setChecked(new Set()); setScreen({ kind: 'step', index: 0 }) }}>
               Recheck the settings
             </button>
           </div>
@@ -226,6 +342,7 @@ export default function SetupWalk(props: Props) {
               <span style={{ flex: 1, fontSize: 'var(--text-md)', fontWeight: 700 }}>
                 {s.title}
                 {!done.has(s.id) && <span style={{ display: 'block', fontWeight: 500, fontSize: 'var(--text-sm)', color: 'var(--ink-muted)' }}>Not for us yet</span>}
+                {done.has(s.id) && checked.has(s.id) && <span data-checked-by-photo style={{ display: 'block', fontWeight: 600, fontSize: 'var(--text-sm)', color: 'var(--retro-green-dark)' }}>Checked by photo</span>}
               </span>
               <button type="button" onClick={() => setScreen({ kind: 'step', index: steps.findIndex(x => x.id === s.id) })} style={{ ...QUIET, minHeight: 44 }}>Change</button>
             </li>
@@ -255,6 +372,9 @@ export default function SetupWalk(props: Props) {
   const index = Math.min(screen.index, steps.length - 1)
   const step = steps[index]
   if (!step) return null
+  // The photo answer belongs to the step it was taken for, and no other.
+  const here = photo && photo.step === step.id ? photo : null
+  const busyReading = Boolean(here?.reading)
   return (
     <section>
       <div style={{ display: 'flex', gap: 4, marginBottom: 12 }} aria-hidden>
@@ -295,13 +415,58 @@ export default function SetupWalk(props: Props) {
 
       {error && <p role="alert" style={{ color: 'var(--terracotta-dark)', fontWeight: 700, margin: '14px 0 0' }}>{error}</p>}
 
+      {here?.result && (
+        <div data-photo-result={here.result.verdict} role="status" style={{
+          display: 'flex', gap: 12, alignItems: 'flex-start', marginTop: 18, padding: '14px 16px',
+          border: 'var(--edge)', borderRadius: 'var(--radius-btn)',
+          background: here.result.verdict === 'right' ? 'var(--tint-green)' : here.result.verdict === 'not_quite' ? 'var(--tint-butter)' : 'var(--white)',
+        }}>
+          <span aria-hidden style={{
+            width: 32, height: 32, borderRadius: 999, flexShrink: 0, display: 'grid', placeItems: 'center',
+            fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-md)', border: 'var(--edge)',
+            background: here.result.verdict === 'right' ? 'var(--retro-green)' : 'var(--white)',
+            color: here.result.verdict === 'right' ? 'var(--white)' : 'var(--ink)',
+          }}>{here.result.verdict === 'right' ? '✓' : here.result.verdict === 'not_quite' ? '!' : '?'}</span>
+          <div style={{ flex: 1, minWidth: 0 }}>
+            <p style={{ margin: 0, fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', lineHeight: 1.2 }}>
+              {here.result.verdict === 'right' ? 'Looks right' : here.result.verdict === 'not_quite' ? 'Not quite yet' : 'I could not tell'}
+            </p>
+            <p style={{ margin: '4px 0 0', fontSize: 'var(--text-md)', lineHeight: 1.5 }}>{here.result.note}</p>
+          </div>
+        </div>
+      )}
+
+      <input
+        ref={fileRef} type="file" accept="image/*" hidden
+        onChange={e => { const f = e.target.files?.[0]; e.target.value = ''; if (f) void checkPhoto(index, f) }}
+      />
+
       <div style={{ display: 'flex', flexDirection: 'column', gap: 6, marginTop: 20 }}>
-        <button type="button" className="btn" disabled={saving} onClick={() => answer(index, 'done')} style={{ width: '100%', minHeight: 56, fontSize: 'var(--text-md)' }}>
-          {done.has(step.id) ? 'Done, next' : 'I have done this'}
-        </button>
-        <button type="button" disabled={saving} onClick={() => answer(index, 'skip')} style={QUIET}>Not for us yet</button>
+        {here?.result?.verdict === 'right' ? (
+          <button type="button" className="btn" onClick={goOn} style={{ width: '100%', minHeight: 56, fontSize: 'var(--text-md)' }}>
+            {firstOpen(done, skipped) >= steps.length ? 'Finish' : 'Next step'}
+          </button>
+        ) : (
+          <>
+            <button type="button" className="btn" disabled={saving || busyReading} onClick={() => answer(index, 'done')} style={{ width: '100%', minHeight: 56, fontSize: 'var(--text-md)' }}>
+              {done.has(step.id) ? 'Done, next' : 'I have done this'}
+            </button>
+            <button type="button" data-photo-check disabled={saving || busyReading} onClick={() => (props.demo ? void checkPhoto(index, new File([], 'demo.jpg')) : fileRef.current?.click())}
+              style={{
+                width: '100%', minHeight: 52, marginTop: 4, cursor: busyReading ? 'default' : 'pointer',
+                background: 'var(--white)', color: 'var(--ink)', border: 'var(--edge)', borderRadius: 16, boxShadow: '0 5px 0 var(--ink)',
+                fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)',
+              }}>
+              {busyReading ? 'DiGi is looking...' : here?.result ? 'Try another photo' : 'Check with a photo'}
+            </button>
+            <p style={{ fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', lineHeight: 1.5, margin: '8px 2px 0' }}>
+              Take a screenshot of this setting and DiGi will check it against this step. The picture is read once and never kept.
+            </p>
+            <button type="button" disabled={saving || busyReading} onClick={() => answer(index, 'skip')} style={QUIET}>Not for us yet</button>
+          </>
+        )}
         {index > 0 && (
-          <button type="button" onClick={() => setScreen({ kind: 'step', index: index - 1 })} style={{ ...QUIET, color: 'var(--ink-muted)' }}>Back a step</button>
+          <button type="button" onClick={() => { setPhoto(null); setScreen({ kind: 'step', index: index - 1 }) }} style={{ ...QUIET, color: 'var(--ink-muted)' }}>Back a step</button>
         )}
       </div>
     </section>
