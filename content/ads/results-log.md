@@ -40,6 +40,11 @@ counted per link (see `content/ads/brands/social-billboard.json`).
 | not yet | sb round 1 (12 Nov) | bedtime | Twenty calm minutes before bed. Then it stops. | stacked, tsb, night sky | sb1-bedtime | | | | |
 | not yet | sb round 1 (12 Nov) | you chose | Nothing plays that you didn't choose. | stacked, tsb | sb1-you-chose | | | | |
 | not yet | sb round 1 (12 Nov) | five decisions | Five decisions, made by you. | stacked, tsb | sb1-five-decisions | | | | |
+| not yet | sb week 1 (7 Dec), organic | one more | "Just one more video." There isn't one. | stacked, tsb | sbw1-one-more | | | | |
+| not yet | sb week 1 (7 Dec), organic | after school | Twenty minutes after school. You pick the twenty. | stacked, tsb | sbw1-after-school | | | | |
+| not yet | sb week 1 (7 Dec), organic | the feed | You chose the first video. The feed chose the rest. | stacked, tsb | sbw1-the-feed | | | | |
+| not yet | sb week 1 (7 Dec), organic | by hand | I was choosing every video by hand. So I built this. | stacked, tsb | sbw1-by-hand | | | | |
+| not yet | sb week 1 (7 Dec), organic | dinner | Twenty minutes to cook dinner. Then it ends. | stacked, tsb | sbw1-dinner | | | | |
 
 ## What we learned
 
