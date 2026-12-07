@@ -33,15 +33,12 @@ when `npm run context-guard` says this file is over budget. Nothing is deleted.
 | `plans/decisions-archive/2026-09.md` | 2026-09-01 to 2026-09-30 | 297 |
 | `plans/decisions-archive/2026-10.md` | 2026-10-01 to 2026-10-22 | 128 |
 | `plans/decisions-archive/2026-11.md` | 2026-11-01 to 2026-11-30 | 234 |
-| `plans/decisions-archive/2026-12.md` | 2026-12-01 to 2026-12-03 | 41 |
+| `plans/decisions-archive/2026-12.md` | 2026-12-01 to 2026-12-05 | 44 |
 
 ## The last 120 decisions
 
 Titles only. Open the archive at the line number in its own index for the full entry.
 
-- 2026-11-19 · 19 November 2026: search foundations (Phase 1 of the SEO plan) · `plans/decisions-archive/2026-11.md`
-- 2026-11-19 · 19 Nov 2026: posting slots, the Sunday issue and the daily numbers · `plans/decisions-archive/2026-11.md`
-- 2026-11-19 · 19 November 2026: homework and projects get reminders that lead up to the day · `plans/decisions-archive/2026-11.md`
 - 2026-11-19 · 19 November 2026: the walkthrough fixes Justin chose, and two promises brought into line · `plans/decisions-archive/2026-11.md`
 - 2026-11-22 · 22 November 2026: design tells guard, and the app safety pages (Phase 2) · `plans/decisions-archive/2026-11.md`
 - 2026-11-22 · 22 November 2026: the school parent pack (Phase 3) · `plans/decisions-archive/2026-11.md`
@@ -159,23 +156,13 @@ Titles only. Open the archive at the line number in its own index for the full e
 - 2026-12-03 · 3 December 2026: the day sheet, one day at a time · `plans/decisions-archive/2026-12.md`
 - 2026-12-03 · 3 December 2026: jobs seen on the passport, and a bigger small passport · `plans/decisions-archive/2026-12.md`
 - 2026-12-03 · 3 December 2026: bigger job pictures on the day sheet, drawn by us · `plans/decisions-archive/2026-12.md`
+- 2026-12-05 · 5 December 2026: the five a day's jobs row ticks when the jobs are agreed · `plans/decisions-archive/2026-12.md`
+- 2026-12-05 · 5 December 2026: owed stars are a real ledger (migration 429) · `plans/decisions-archive/2026-12.md`
+- 2026-12-05 · 5 December 2026: the child's star chart is the family's star chart · `plans/decisions-archive/2026-12.md`
 
 ## Not yet rolled (the last 2 days, in full)
 
 <!-- roll:index:end -->
-
-## 5 December 2026: the five a day's jobs row ticks when the jobs are agreed
-
-- Justin asked whether the child's five to do fits the daily quests, syncs across both apps and updates from a chart photo. It fitted (the jobs row is the same job list) but only the child's own open app noticed the jobs were done. The approval now ticks it (lib/kid/jobs-step.ts, run from the one step every approval path shares), so a tap or a fridge photo updates both Homes at once. Bonus jobs never hold the day up. No migration.
-
-## 5 December 2026: owed stars are a real ledger (migration 429)
-
-- Justin: the timer "does not seem to deduct time used". Teo's 30 gifted minutes on 3 December took no stars and the next single job cleared the debt (080's "gesture, never a ledger"). Reversed on his ask: what stars cannot cover is owed, and each approved job pays its own stars back before anything is spendable. Covers a gift, a yes without enough stars, and the new Add time on a running timer. An early stop owes only the minutes used. Plan: plans/2026-12-05-owed-stars-plan.md.
-
-## 5 December 2026: the child's star chart is the family's star chart
-
-- Justin: "Alma's is not using the same chart, so quests, jobs and charts need to be the same". The child's My star chart page ran the August custom builder; it now shows the same sheet the parent prints (same reader, same jobs and order, the style the parent chose, this week's agreed stars), to look at or print. Changing jobs stays with the grown up.
-- Not changed: the parent's older builder at /dashboard/printables/star-chart still exists. Flagged to Justin.
 
 ## 6 December 2026: the parent tabs measure themselves back to the bottom
 
