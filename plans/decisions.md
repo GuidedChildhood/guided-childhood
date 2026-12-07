@@ -261,3 +261,7 @@ entry. One "age by age" card replaces the old list of ages, the questions sit in
 one card of rows that open, and the worry buttons use parents' own words. Facts
 the entries could not answer are listed in the plan for sourcing, not written.
 Plan: plans/week-of-2026-12-07-app-pages-v2-plan.md. PR 1919.
+
+## 7 December 2026: every app in the guide has a Set it up with me walk
+
+- Justin: "do the other 35". All 45 apps in the app safety guide now have a walk (YouTube Kids inside YouTube's). The 35 new ones take each step's words straight from the guide's own setup steps (lib/setup-with-me/from-guide-more.ts adds only a title, the labels and the grouping), so a walk cannot say more than the guide. Guide steps that are only a conversation are left out where the app has settings to stand on. Paths are as read on 22 and 28 November, not re-read today. No migration.
