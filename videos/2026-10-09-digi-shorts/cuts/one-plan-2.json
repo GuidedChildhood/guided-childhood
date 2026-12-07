@@ -1,0 +1,987 @@
+{
+ "name": "one-plan-2",
+ "music": {
+  "file": "music-leberch.mp3",
+  "mediaStart": 12.3,
+  "lane": [
+   [
+    0,
+    0
+   ],
+   [
+    0.8,
+    0.3
+   ],
+   [
+    4.2,
+    0.2
+   ],
+   [
+    24.5,
+    0.2
+   ],
+   [
+    24.9,
+    0.32
+   ],
+   [
+    80.1,
+    0.32
+   ],
+   [
+    83.1,
+    0
+   ]
+  ]
+ },
+ "badge": {
+  "y": 200,
+  "from": "hook",
+  "fromT": 0.4,
+  "until": "great",
+  "states": [
+   {
+    "shot": "hook",
+    "t": 0.5,
+    "text": "is listening",
+    "wave": true
+   },
+   {
+    "shot": "chat-think",
+    "t": 0,
+    "text": "is thinking"
+   },
+   {
+    "shot": "chat-reply",
+    "t": 0,
+    "text": "never a flat yes or no"
+   },
+   {
+    "shot": "deck-say",
+    "t": 0.2,
+    "text": "found the words"
+   },
+   {
+    "shot": "done",
+    "t": 0,
+    "text": "is here",
+    "wave": true
+   },
+   {
+    "shot": "school",
+    "t": 0,
+    "text": "this week at school"
+   },
+   {
+    "shot": "homework",
+    "t": 0,
+    "text": "homework help"
+   },
+   {
+    "shot": "qtitle",
+    "t": 0,
+    "text": "is here",
+    "wave": true
+   },
+   {
+    "shot": "board",
+    "t": 0,
+    "text": "jobs and stars"
+   },
+   {
+    "shot": "timer-count",
+    "t": 0,
+    "text": "screen time, earned"
+   },
+   {
+    "shot": "friends",
+    "t": 0,
+    "text": "Planet Friends"
+   },
+   {
+    "shot": "screens",
+    "t": 0,
+    "text": "your screens"
+   },
+   {
+    "shot": "followup2",
+    "t": 0,
+    "text": "asks how it went"
+   }
+  ]
+ },
+ "shots": [
+  {
+   "id": "intro",
+   "dur": 4.2,
+   "fadeIn": 0,
+   "overlays": [
+    {
+     "kind": "drop",
+     "text": "Meet {digi} DiGi",
+     "y": 760,
+     "size": 150,
+     "t0": 0.1,
+     "t1": 1.9,
+     "wave": 0.7
+    },
+    {
+     "kind": "drop",
+     "text": "One plan for screens, phones and AI.",
+     "y": 700,
+     "size": 112,
+     "t0": 1.9
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.1,
+     "vol": 0.32
+    },
+    {
+     "name": "sfx-pop",
+     "at": 0.75,
+     "vol": 0.3
+    },
+    {
+     "name": "sfx-land",
+     "at": 1.9,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "id": "hook",
+   "dur": 4.6,
+   "overlays": [
+    {
+     "kind": "pill",
+     "text": "Turning the tablet off ends in tears and I feel so guilty. What do I say?",
+     "y": 520,
+     "t0": 0,
+     "typed": 0.15,
+     "typedFrom": 7,
+     "instant": true
+    },
+    {
+     "kind": "eyebrow",
+     "text": "An example family. Real app screens, example replies.",
+     "y": 1330,
+     "t0": 1.6
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-tap",
+     "at": 0.3,
+     "vol": 0.16
+    },
+    {
+     "name": "sfx-tap",
+     "at": 0.9,
+     "vol": 0.14
+    }
+   ]
+  },
+  {
+   "id": "chat-think",
+   "dur": 1.8,
+   "src": "rec/hero-chat.mp4",
+   "mediaStart": 8.9,
+   "ground": "white",
+   "fadeIn": 0,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.77,
+     "fx": 195,
+     "fy": 250,
+     "py": 900
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "veil",
+     "h": 600,
+     "t0": 0,
+     "color": "#FFFFFF"
+    },
+    {
+     "kind": "label",
+     "text": "What DiGi shows while it thinks",
+     "y": 1300,
+     "t0": 0
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-dots",
+     "at": 0.05,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "chat-reply",
+   "dur": 6.5,
+   "src": "rec/hero-chat.mp4",
+   "mediaStart": 10.95,
+   "ground": "white",
+   "fadeIn": 0,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.9,
+     "fx": 195,
+     "fy": 300,
+     "py": 1100
+    },
+    {
+     "t": 3.6,
+     "S": 2.9,
+     "fx": 195,
+     "fy": 470,
+     "py": 1000,
+     "dur": 0.7
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "veil",
+     "h": 600,
+     "t0": 0,
+     "color": "#FFFFFF"
+    },
+    {
+     "kind": "label",
+     "text": "Illustrative reply",
+     "x": 300,
+     "w": 560,
+     "align": "left",
+     "y": 885,
+     "t0": 0.2,
+     "t1": 3.6
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-pop",
+     "at": 0.05,
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "id": "deck-say",
+   "dur": 7.4,
+   "src": "rec/script-deck.mp4",
+   "srcH": 1000,
+   "mediaStart": 3.0,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.7,
+     "fx": 195,
+     "fy": 303,
+     "py": 420
+    },
+    {
+     "t": 1.0,
+     "S": 3.3,
+     "fx": 195,
+     "fy": 607,
+     "py": 1210,
+     "dur": 0.7
+    },
+    {
+     "t": 4.9,
+     "S": 2.7,
+     "fx": 195,
+     "fy": 303,
+     "py": 420,
+     "dur": 0.6
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "underline",
+     "x": 158,
+     "y": 599,
+     "w": 132,
+     "h": 3,
+     "t0": 1.8,
+     "t1": 4.9
+    },
+    {
+     "cls": "underline",
+     "x": 47,
+     "y": 630,
+     "w": 214,
+     "h": 3,
+     "t0": 1.95,
+     "t1": 4.9
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "veil",
+     "h": 600,
+     "t0": 0
+    },
+    {
+     "kind": "veil",
+     "h": 780,
+     "t0": 1.0,
+     "t1": 5.4,
+     "fade": true
+    },
+    {
+     "kind": "band",
+     "text": "Say this before the tablet goes on",
+     "y": 480,
+     "t0": 1.4,
+     "t1": 4.9
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    },
+    {
+     "name": "sfx-shimmer",
+     "at": 1.8,
+     "vol": 0.18
+    },
+    {
+     "name": "sfx-tap",
+     "at": 6.0,
+     "vol": 0.45
+    },
+    {
+     "name": "sfx-whoosh",
+     "at": 7.1,
+     "vol": 0.16
+    }
+   ]
+  },
+  {
+   "id": "done",
+   "dur": 2.0,
+   "overlays": [
+    {
+     "kind": "done",
+     "text": "Words found",
+     "y": 860,
+     "t0": 0.1
+    }
+   ]
+  },
+  {
+   "id": "swap1",
+   "dur": 5.0,
+   "overlays": [
+    {
+     "kind": "swap",
+     "top": "A plan that",
+     "lines": [
+      "finds the words",
+      "knows the school week",
+      "runs their quests"
+     ],
+     "bottom": "with you",
+     "y": 740,
+     "t0": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.1,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "id": "school",
+   "dur": 4.2,
+   "src": "captures/wt/school-week.png",
+   "srcH": 823,
+   "fadeIn": 0.2,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.6,
+     "fx": 195,
+     "fy": 0,
+     "py": 580
+    },
+    {
+     "t": 1.3,
+     "S": 2.6,
+     "fx": 195,
+     "fy": 250,
+     "py": 580,
+     "dur": 2.0,
+     "ease": "power1.inOut"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "veil",
+     "h": 600,
+     "t0": 0
+    },
+    {
+     "kind": "caption",
+     "text": "The school week, in *one* place.",
+     "y": 1480,
+     "t0": 0.5
+    }
+   ],
+   "inScreen": [],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.16
+    }
+   ]
+  },
+  {
+   "id": "remember",
+   "dur": 3.2,
+   "src": "captures/kid-home.png",
+   "srcH": 2298,
+   "fadeIn": 0.2,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.6,
+     "fx": 195,
+     "fy": 0,
+     "py": 620
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "veil",
+     "h": 600,
+     "t0": 0
+    },
+    {
+     "kind": "caption",
+     "text": "And on *their* screen too.",
+     "y": 1480,
+     "t0": 0.5
+    }
+   ],
+   "inScreen": [],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.16
+    }
+   ],
+   "clipH": 262
+  },
+  {
+   "id": "homework",
+   "dur": 3.2,
+   "src": "captures/wt/homework-stuck.png",
+   "srcH": 445,
+   "fadeIn": 0.2,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.6,
+     "fx": 195,
+     "fy": 0,
+     "py": 580
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "veil",
+     "h": 600,
+     "t0": 0
+    },
+    {
+     "kind": "caption",
+     "text": "Stuck on *homework*? Paste it in.",
+     "y": 1480,
+     "t0": 0.5
+    }
+   ],
+   "inScreen": [],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.16
+    }
+   ]
+  },
+  {
+   "id": "qtitle",
+   "dur": 1.8,
+   "overlays": [
+    {
+     "kind": "drop",
+     "text": "Then, their quests.",
+     "y": 820,
+     "size": 120,
+     "t0": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.1,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "id": "board",
+   "dur": 4.4,
+   "src": "captures/wt/jobs-board.png",
+   "srcH": 1848,
+   "fadeIn": 0.2,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.6,
+     "fx": 195,
+     "fy": 0,
+     "py": 580
+    },
+    {
+     "t": 1.0,
+     "S": 2.6,
+     "fx": 195,
+     "fy": 540,
+     "py": 580,
+     "dur": 2.8,
+     "ease": "power1.inOut"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "veil",
+     "h": 600,
+     "t0": 0
+    },
+    {
+     "kind": "caption",
+     "text": "Jobs add *stars*.",
+     "y": 1480,
+     "t0": 0.5
+    }
+   ],
+   "inScreen": [],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.16
+    }
+   ]
+  },
+  {
+   "id": "jobs",
+   "dur": 3.4,
+   "src": "captures/wt/kid-jobs.png",
+   "srcH": 816,
+   "fadeIn": 0.2,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.6,
+     "fx": 195,
+     "fy": 120,
+     "py": 580
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "veil",
+     "h": 600,
+     "t0": 0
+    },
+    {
+     "kind": "caption",
+     "text": "They tick it. You *approve*.",
+     "y": 1480,
+     "t0": 0.5
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "ripple",
+     "x": 312,
+     "y": 478,
+     "w": 44,
+     "h": 44,
+     "t0": 1.7
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.16
+    },
+    {
+     "name": "sfx-tap",
+     "at": 1.7,
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "id": "timer-count",
+   "dur": 2.6,
+   "src": "rec/timer-end.mp4",
+   "mediaStart": 6.8,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.9,
+     "fx": 195,
+     "fy": 200,
+     "py": 1280
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "veil",
+     "h": 440,
+     "t0": 0
+    },
+    {
+     "kind": "band",
+     "text": "The timer says stop. Not you.",
+     "y": 480,
+     "t0": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-tink",
+     "at": 0.3,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "id": "timer-pop",
+   "dur": 2.2,
+   "src": "rec/timer-end.mp4",
+   "mediaStart": 10.15,
+   "cropTop": 40,
+   "clipH": 150,
+   "fadeIn": 0,
+   "cam": [
+    {
+     "t": 0,
+     "S": 3.0,
+     "fx": 195,
+     "fy": 55,
+     "py": 1050
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "band",
+     "text": "The timer says stop. Not you.",
+     "y": 480,
+     "t0": 0,
+     "instant": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-chime",
+     "at": 0.05,
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "id": "friends",
+   "dur": 3.2,
+   "src": "captures/wt/sticker-book.png",
+   "srcH": 741,
+   "fadeIn": 0.2,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.6,
+     "fx": 195,
+     "fy": 0,
+     "py": 580
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "veil",
+     "h": 600,
+     "t0": 0
+    },
+    {
+     "kind": "caption",
+     "text": "Friends to bring *home*.",
+     "y": 1480,
+     "t0": 0.5
+    }
+   ],
+   "inScreen": [],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.16
+    }
+   ]
+  },
+  {
+   "id": "screens",
+   "dur": 3.8,
+   "src": "captures/your-screens.png",
+   "srcH": 903,
+   "fadeIn": 0.2,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.6,
+     "fx": 195,
+     "fy": 0,
+     "py": 580
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "veil",
+     "h": 600,
+     "t0": 0
+    },
+    {
+     "kind": "caption",
+     "text": "A settings guide for *every* screen.",
+     "y": 1480,
+     "t0": 0.5
+    }
+   ],
+   "inScreen": [],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.16
+    }
+   ],
+   "clipH": 520
+  },
+  {
+   "id": "followup2",
+   "dur": 4.6,
+   "src": "rec/followup.mp4",
+   "mediaStart": 5.0,
+   "cropTop": 390,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.9,
+     "fx": 195,
+     "fy": 165,
+     "py": 1150
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "veil",
+     "h": 600,
+     "t0": 0
+    },
+    {
+     "kind": "marker",
+     "text": "A few days on. Illustrative",
+     "y": 480,
+     "t0": 0,
+     "instant": true
+    },
+    {
+     "kind": "label",
+     "text": "This parent's own rating",
+     "y": 625,
+     "t0": 1.2
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "ripple",
+     "x": 234,
+     "y": 233,
+     "w": 44,
+     "h": 44,
+     "t0": 1.2
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-tap",
+     "at": 1.2,
+     "vol": 0.5
+    }
+   ],
+   "fadeIn": 0
+  },
+  {
+   "id": "great",
+   "dur": 2.6,
+   "src": "rec/checkin-great.mp4",
+   "mediaStart": 0.9,
+   "srcH": 1000,
+   "clipH": 1000,
+   "cropTop": 748,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.9,
+     "fx": 195,
+     "fy": 125,
+     "py": 1150
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "veil",
+     "h": 600,
+     "t0": 0
+    },
+    {
+     "kind": "marker",
+     "text": "A week on. Illustrative",
+     "y": 480,
+     "t0": 0
+    },
+    {
+     "kind": "label",
+     "text": "This parent's own rating",
+     "y": 710,
+     "t0": 0.6
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "ripple",
+     "x": 297,
+     "y": 52,
+     "w": 44,
+     "h": 44,
+     "t0": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-tap",
+     "at": 0.6,
+     "vol": 0.5
+    },
+    {
+     "name": "sfx-chime",
+     "at": 1.1,
+     "vol": 0.45
+    }
+   ]
+  },
+  {
+   "id": "ticks",
+   "dur": 3.2,
+   "overlays": [
+    {
+     "kind": "ticks",
+     "text": "All in one plan",
+     "y": 520,
+     "t0": 0.1
+    }
+   ]
+  },
+  {
+   "id": "tiles",
+   "dur": 3.6,
+   "overlays": [
+    {
+     "kind": "tiles",
+     "text": "It is your plan",
+     "y": 150,
+     "t0": 0.1,
+     "srcs": [
+      "captures/wt/kid-five.png",
+      "captures/digi-chat.png",
+      "captures/wt/sticker-book.png",
+      "captures/wt/school-week.png",
+      "captures/script-deck.png",
+      "captures/wt/kid-jobs.png",
+      "captures/today-path.png",
+      "captures/timer-nudge.png",
+      "captures/your-screens.png",
+      "captures/wt/homework-stuck.png",
+      "captures/kid-home.png",
+      "captures/balance.png"
+     ]
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-shimmer",
+     "at": 0.1,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "dur": 5.6,
+   "overlays": [
+    {
+     "kind": "digi",
+     "x": 405,
+     "y": 120,
+     "size": 270,
+     "t0": 0
+    },
+    {
+     "kind": "end",
+     "y": 420,
+     "eyebrow": "Screens, phones, social media, AI",
+     "line": "What stage is your child?",
+     "sub": "Three questions, no sign up. See what to do tonight.",
+     "button": "Find my child's stage",
+     "url": "guidedchildhood.com/v/one-plan",
+     "slate": "An example family. Real app screens, example replies.",
+     "t0": 0.3,
+     "pressAt": 2.6,
+     "tagline": "One plan for screens, phones and AI."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.25,
+     "vol": 0.35
+    },
+    {
+     "name": "sfx-tap",
+     "at": 2.9,
+     "vol": 0.4
+    }
+   ]
+  }
+ ]
+}

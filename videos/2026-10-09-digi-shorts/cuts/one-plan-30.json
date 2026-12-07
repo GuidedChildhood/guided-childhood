@@ -1,0 +1,400 @@
+{
+ "name": "one-plan-30",
+ "music": {
+  "file": "music-leberch-77.mp3",
+  "mediaStart": 13.4,
+  "lane": [
+   [
+    0,
+    0
+   ],
+   [
+    0.5,
+    0.34
+   ],
+   [
+    4.0,
+    0.24
+   ],
+   [
+    31.1,
+    0.3
+   ],
+   [
+    33.6,
+    0
+   ]
+  ]
+ },
+ "badge": {
+  "y": 200,
+  "from": "hook",
+  "fromT": 0.3,
+  "until": "swap1",
+  "states": [
+   {
+    "shot": "hook",
+    "t": 0.4,
+    "text": "is listening",
+    "wave": true
+   },
+   {
+    "shot": "answer",
+    "t": 0,
+    "text": "never a flat yes or no"
+   },
+   {
+    "shot": "say",
+    "t": 0,
+    "text": "found the words"
+   },
+   {
+    "shot": "followup2",
+    "t": 0,
+    "text": "checking in"
+   },
+   {
+    "shot": "swap2",
+    "t": 0,
+    "text": "keeps going"
+   },
+   {
+    "shot": "swap1",
+    "t": 0,
+    "text": "is here",
+    "wave": true
+   }
+  ]
+ },
+ "shots": [
+  {
+   "id": "intro",
+   "dur": 4.0,
+   "fadeIn": 0,
+   "overlays": [
+    {
+     "kind": "tiles",
+     "text": "",
+     "y": 150,
+     "t0": 0,
+     "srcs": [
+      "captures/wt/kid-five.png",
+      "captures/digi-chat.png",
+      "captures/wt/sticker-book.png",
+      "captures/wt/school-week.png",
+      "captures/script-deck.png",
+      "captures/wt/kid-jobs.png",
+      "captures/today-path.png",
+      "captures/timer-nudge.png",
+      "captures/your-screens.png",
+      "captures/wt/homework-stuck.png",
+      "captures/kid-home.png",
+      "captures/balance.png"
+     ],
+     "out": 1.6
+    },
+    {
+     "kind": "drop",
+     "text": "Meet {digi} DiGi",
+     "y": 700,
+     "size": 200,
+     "t0": 1.9,
+     "wave": 0.7
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-shimmer",
+     "at": 0,
+     "vol": 0.2
+    },
+    {
+     "name": "sfx-whoosh",
+     "at": 1.6,
+     "vol": 0.3
+    },
+    {
+     "name": "sfx-land",
+     "at": 1.95,
+     "vol": 0.34
+    },
+    {
+     "name": "sfx-pop",
+     "at": 2.7,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "id": "hook",
+   "dur": 3.4,
+   "overlays": [
+    {
+     "kind": "label",
+     "text": "The problem",
+     "y": 440,
+     "t0": 0.1
+    },
+    {
+     "kind": "pill",
+     "text": "Turning the tablet off ends in tears. I feel so guilty.",
+     "y": 560,
+     "t0": 0,
+     "typed": 0.14,
+     "typedFrom": 4,
+     "instant": true,
+     "size": 84
+    },
+    {
+     "kind": "eyebrow",
+     "text": "An example family. Real app screens, example replies.",
+     "y": 1330,
+     "t0": 1.2
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-tap",
+     "at": 0.3,
+     "vol": 0.16
+    },
+    {
+     "name": "sfx-tap",
+     "at": 0.9,
+     "vol": 0.14
+    }
+   ]
+  },
+  {
+   "id": "answer",
+   "dur": 4.2,
+   "overlays": [
+    {
+     "kind": "label",
+     "text": "DiGi answers",
+     "y": 440,
+     "t0": 0.1
+    },
+    {
+     "kind": "pill",
+     "white": true,
+     "left": true,
+     "size": 92,
+     "text": "At nine, stopping is the hard part.",
+     "y": 560,
+     "t0": 0.1,
+     "typed": 0.11
+    },
+    {
+     "kind": "pill",
+     "white": true,
+     "left": true,
+     "size": 92,
+     "text": "Feeling guilty is normal.",
+     "y": 1030,
+     "t0": 1.9,
+     "typed": 0.11
+    },
+    {
+     "kind": "eyebrow",
+     "text": "An example reply, in DiGi's words.",
+     "y": 1480,
+     "t0": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-pop",
+     "at": 0.1,
+     "vol": 0.4
+    },
+    {
+     "name": "sfx-pop",
+     "at": 1.9,
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "id": "say",
+   "dur": 4.8,
+   "overlays": [
+    {
+     "kind": "label",
+     "text": "Say this tonight",
+     "y": 440,
+     "t0": 0.1
+    },
+    {
+     "kind": "pill",
+     "white": true,
+     "left": true,
+     "size": 84,
+     "text": "The hard bit is always the stopping, so let's decide the stopping before we start.",
+     "y": 560,
+     "t0": 0.1,
+     "typed": 0.1
+    },
+    {
+     "kind": "eyebrow",
+     "text": "A script from the app, word for word.",
+     "y": 1400,
+     "t0": 0.8
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    },
+    {
+     "name": "sfx-pop",
+     "at": 0.1,
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "id": "followup2",
+   "dur": 3.8,
+   "src": "rec/followup.mp4",
+   "mediaStart": 5.4,
+   "cropTop": 447,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.9,
+     "fx": 195,
+     "fy": 0,
+     "py": 480
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Then we *come back* to it.",
+     "y": 1230,
+     "t0": 0.2
+    },
+    {
+     "kind": "eyebrow",
+     "text": "A few days on. This parent's own rating. Illustrative.",
+     "y": 1560,
+     "t0": 0.4
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "ripple",
+     "x": 234,
+     "y": 28,
+     "w": 44,
+     "h": 44,
+     "t0": 0.8
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-notify",
+     "at": 0,
+     "vol": 0.26
+    },
+    {
+     "name": "sfx-tap",
+     "at": 0.8,
+     "vol": 0.5
+    }
+   ],
+   "clipH": 645
+  },
+  {
+   "id": "swap2",
+   "dur": 4.8,
+   "overlays": [
+    {
+     "kind": "swap",
+     "top": "Still hard?",
+     "size": 72,
+     "lines": [
+      "it stays on your list",
+      "we try the next idea"
+     ],
+     "bottom": "Every idea built on research.",
+     "y": 760,
+     "t0": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.1,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "id": "swap1",
+   "dur": 4.6,
+   "overlays": [
+    {
+     "kind": "swap",
+     "top": "And we",
+     "size": 72,
+     "lines": [
+      "walk you through settings",
+      "prompt you when it is time"
+     ],
+     "y": 780,
+     "t0": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.1,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "dur": 4.0,
+   "overlays": [
+    {
+     "kind": "digi",
+     "x": 405,
+     "y": 120,
+     "size": 270,
+     "t0": 0
+    },
+    {
+     "kind": "end",
+     "y": 420,
+     "eyebrow": "Screens, phones, social media, AI",
+     "line": "What stage is your child?",
+     "sub": "Three questions, no sign up. See what to do tonight.",
+     "button": "Find my child's stage",
+     "url": "guidedchildhood.com/v/one-plan",
+     "slate": "An example family. Real app screens, example replies.",
+     "t0": 0.3,
+     "pressAt": 2.2,
+     "tagline": "One plan for screens, phones and AI."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.25,
+     "vol": 0.35
+    },
+    {
+     "name": "sfx-tap",
+     "at": 2.5,
+     "vol": 0.4
+    }
+   ]
+  }
+ ]
+}
