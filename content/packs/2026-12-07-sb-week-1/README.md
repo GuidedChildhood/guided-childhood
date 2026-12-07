@@ -138,12 +138,84 @@ Alt text: Black card from The Social Billboard. Headline: Twenty minutes to cook
 - Founder card: every line is from `content/brand-story/founder-context.md` (the YouTube moment, choosing by hand), GREEN level. No child named or shown.
 - "When the playlist ends, nothing follows it" is the live page's own line (read 12 November). Worth one look at the page before Monday in case it has changed.
 
+## The ask: sign up, try it free, tell us what is wrong (7 December)
+
+Justin, 7 December: the goal is a call to action that gets a parent to sign
+up, try it free and give feedback. Research run the same day, plus what the
+other sessions already hold.
+
+### What the other sessions already found
+
+- **Our own numbers beat any study.** The carousel session on the Mac
+  (turnaround plan, 2 December) measured our Instagram: carousels get a
+  median of 35 views, Reels 257. The Social Billboard profile had 4 visits in
+  28 days. It dropped carousels for the month and booked three watch lists
+  (9, 13 and 19 December) plus silent videos, three posts a week at 19:30.
+- **The outside data says the same.** For accounts under 1,000 followers the
+  median is 134 views for a Reel, 56 for a carousel, 23 for a single image
+  (Fanpage Karma, vendor data). So these five cards, posted as single images,
+  are in the weakest format we could pick for reach.
+- **That session is researching the niche today as well.** It owns the
+  Social Billboard posting calendar. This pack does not book anything beside
+  it.
+- **The October plans in this repo** (`plans/2026-10-01-tsb-instagram-carousels.md`
+  and `plans/2026-10-01-tsb-creative-research-and-set.md`) already settled
+  the offer: the free playlist with no card, said in the image itself.
+
+### What the evidence says about the ask
+
+| Question | Finding | How far to trust it |
+|---|---|---|
+| Card or no card | No card trials get several times the sign ups. Fewer of them pay later (about 4 to 15 per cent against 25 to 60), but more people try it, which is what we need for feedback | ChartMogul 2026, 200 products. Good |
+| Where the offer goes | Stating the offer in the picture is among the strongest advert tactics (9 to 11 per cent hit rate against 5 to 8 normal). A plain letter from the founder is near the top too | Motion 2026, 578,750 adverts. Good, but paid adverts, not organic |
+| Comment a word, or link in bio | Every source says a comment keyword beats link in bio, by five times or more | All of it is from companies selling the tool. Treat as a test |
+| The button on a paid advert | No clear winner between Sign Up and Learn More | Small, old tests. Test ours |
+| Getting feedback | Nobody has a benchmark. What worked for the companies studied was the founder writing to the first users one at a time | Case studies (Lenny Rachitsky on 100 consumer companies, PostHog, Y Combinator). Reasonable |
+| When to survey | Ask "how would you feel if you could no longer use this?" once there are about 30 active parents. 40 per cent "very disappointed" is the mark | Sean Ellis and Superhuman. Well known, one method |
+
+### What that means for us
+
+1. **One ask, word for word, everywhere:** "Create your first playlist. Free.
+   No card." In the picture or on the last frame, in the caption and in the
+   bio. It is already on all five cards.
+2. **Put the ask on Reels, because that is where the views are.** Each of the
+   five lines here becomes the opening text of a silent Reel over a real
+   screen recording, ending on the offer. The cards become the covers.
+3. **Test the comment word once.** "Comment PLAYLIST and I will send you the
+   link", with the link in bio still working. At 4 profile visits a month
+   Justin can answer by hand, so no tool is needed yet.
+4. **Ask for feedback after they have tried it, never in the advert.** One
+   short email from Justin the day after a parent builds a first playlist,
+   with one question they can answer by pressing reply.
+5. **Ask for help, not for a sale.** "I am looking for twenty parents to try
+   this and tell me what is wrong with it" is the founder letter with a
+   reason to answer. It is only usable if the number is true and Justin
+   means to read every reply.
+6. **Count sign ups per post.** Without it none of this can be judged. The
+   links in this pack carry a code each; the site needs to record it.
+
+### Drafts for Justin to put in his own words
+
+Not checked for voice yet. They are here so there is something to correct.
+
+- Last frame and bio: "Create your first playlist. Free. No card."
+- Founder ask (caption or letter): "I built this for my own children. I am
+  looking for twenty parents to try it this month and tell me what is wrong
+  with it. One playlist is free and there is no card. Reply to the email you
+  get and it comes to me."
+- The day after email, subject "One question": "You built a playlist
+  yesterday. What did your child watch, and what would you change? Press
+  reply. It comes to me. Justin"
+
 ## What is needed from Justin
 
-1. Read the five and say yes, or change a line.
-2. Post one a day, Monday to Friday. Monday's is the control: it is the child's own words, the structure with the longest run behind it.
-3. After seven days, send each post's reach, sends and profile visits (a screenshot of the insights is enough). The Social Billboard's Instagram is not connected to Metricool, so the numbers cannot be read from here.
-4. If there is time, screenshots of the watchlist adverts with their start dates, for week 2.
+Updated 7 December, after the research above.
+
+1. Do not post these five as single images. Say yes to turning them into five silent Reels with the same lines, and the carousel session books them in its three a week.
+2. Record one phone screen recording of building a playlist and of a playlist ending (about a minute). That is the real footage all five need.
+3. Say yes or no to the "twenty parents" ask, and to the day after email. Both go out in your words, not these drafts.
+4. Ask the developer where sign ups are counted and to record the link code on each one. Until then no post can be judged.
+5. Connect the Social Billboard's Instagram to Metricool so the numbers can be read from here.
 
 ## Five photographs to take on your phone (daylight, landscape, no child's face)
 
