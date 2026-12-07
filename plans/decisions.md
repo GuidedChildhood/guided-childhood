@@ -195,7 +195,7 @@ Titles only. Open the archive at the line number in its own index for the full e
 Age page impressions fell from 28 November (Roblox 3,385 over 25 to 27
 November, about 230 by 3 and 4 December) while hubs rose. No duplicate rows in
 the coverage export and 247 indexed throughout, so likelier a new site with few
-links settling than duplicates (canonical of one page still to check). Roblox and Fortnite age pages now carry what the app does at that
+links settling than duplicates (URL Inspection 7 December: Roblox 7 page is its own canonical, last crawled 24 November). Roblox and Fortnite age pages now carry what the app does at that
 age, what to set, and what changes next and when (lib/app-safety/age-rules.ts),
 every fact from a source already on the app's entry. Roblox and Fortnite first
 because they lost the most; other apps follow if impressions return by 21 December.

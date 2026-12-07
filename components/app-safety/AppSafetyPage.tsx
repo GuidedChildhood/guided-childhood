@@ -84,7 +84,7 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
         },
       ]} />
 
-      <nav aria-label="Breadcrumb" style={{ ...SMALL, marginBottom: '22px' }}>
+      <nav aria-label="Breadcrumb" style={{ ...SMALL, marginBottom: '16px' }}>
         <Link href={HUB_PATH} style={LINK}>App safety guide</Link>
         <span aria-hidden style={{ margin: '0 8px' }}>/</span>
         {age ? <Link href={appPath(app.slug)} style={LINK}>{app.name}</Link> : <span>{app.name}</span>}
@@ -92,8 +92,9 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
       </nav>
 
       <h1 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'clamp(2rem, 6vw, 3rem)', letterSpacing: '-0.035em', lineHeight: 1.08, color: 'var(--ink)', margin: '0 0 18px', maxWidth: '20ch' }}>{title}</h1>
-      <p style={{ ...P, fontSize: 'var(--text-lg)', color: 'var(--ink)' }}>{answer}</p>
-      <p style={SMALL}>{app.whatItIs} Checked against {app.maker}&apos;s own pages on {formatDate(app.checked)}.</p>
+      {/* A step smaller on a phone so the worry question below reaches the
+          first screen (7 December 2026); full size from about 600px wide. */}
+      <p style={{ ...P, fontSize: 'clamp(var(--text-md), 0.6rem + 2vw, var(--text-lg))', lineHeight: 1.6, color: 'var(--ink)' }}>{answer}</p>
       {/* THE PLAN, NEAR THE TOP (27 November 2026). The only way into the
           stage check was a button at the very foot of a long page, and from 24
           to 27 November 51 visits to these pages reached it zero times. This
@@ -106,7 +107,7 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
           question here, and each answer carries the app, the age and the
           worry in (lib/app-safety/handoff.ts), landing them one tap from
           their plan. Plain links: no script, nothing for Google to wait on. */}
-      <section aria-labelledby="worry-q" style={{ margin: '22px 0 0', background: 'var(--cream)', border: '1.5px solid var(--border)', borderRadius: 'var(--radius-card)', padding: 'clamp(18px, 4vw, 24px)' }}>
+      <section aria-labelledby="worry-q" style={{ margin: '18px 0 0', background: 'var(--cream)', border: '1.5px solid var(--border)', borderRadius: 'var(--radius-card)', padding: 'clamp(18px, 4vw, 24px)' }}>
         <h2 id="worry-q" style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-xl)', lineHeight: 1.25, color: 'var(--ink)', margin: '0 0 6px' }}>
           What worries you most about {app.name}{age ? ` at ${age}` : ''}?
         </h2>
@@ -125,6 +126,12 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
           ))}
         </ul>
       </section>
+      {/* What the app is and when it was checked, moved under the worry
+          question (7 December 2026). On a phone the question started 72px
+          below the first screen, so most parents never saw the one step that
+          works: in the 14 days to 7 December it took 21 of the 32 tracked
+          clicks on these pages, the header button 5. */}
+      <p style={{ ...SMALL, margin: '18px 0 0' }}>{app.whatItIs} Checked against {app.maker}&apos;s own pages on {formatDate(app.checked)}.</p>
 
       {/* Two across on a phone, four on a desktop: one column spent about 360px
           of the phone's height on four short facts (28 November 2026). */}
