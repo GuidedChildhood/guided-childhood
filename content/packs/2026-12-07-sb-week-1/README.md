@@ -207,15 +207,37 @@ Not checked for voice yet. They are here so there is something to correct.
   yesterday. What did your child watch, and what would you change? Press
   reply. It comes to me. Justin"
 
+## The five silent Reels (7 December, Justin: "yes turn them into silent reels")
+
+In `reels/`, each 1080 x 1920, 14 seconds, no sound, with a cover image.
+Built by `node tools/tsb-playlist-card/reels.mjs tools/tsb-playlist-card/decks/reels-02-sb-week-1.json`.
+
+| File | Opening line, then the highlighted line | Line over the real screen |
+|---|---|---|
+| 01-one-more | "Just one more video." There isn't one. | The playlist ends. Nothing follows it. |
+| 02-after-school | Twenty minutes after school. You pick the twenty. | You set the length and the time of day. |
+| 03-the-feed | You chose the first video. The feed chose the rest. | Here you choose the type and the tone. |
+| 04-by-hand | I was choosing every video by hand. So I built this. | Five choices. Then it builds the playlist. |
+| 05-dinner | Twenty minutes to cook dinner. Then it ends. | The ending is built in. |
+
+Every one ends on the same frame: "Create your first playlist. Free. No
+card. Link in bio." The captions, links and alt text above are unchanged.
+
+Version one. The middle scene is a real screenshot scrolling, because there
+is no screen recording yet. A recording of the real product in use will look
+more alive; set `"clip"` on a reel once it exists (the script needs that
+branch adding).
+
 ## What is needed from Justin
 
-Updated 7 December, after the research above.
+Updated 7 December.
 
-1. Do not post these five as single images. Say yes to turning them into five silent Reels with the same lines, and the carousel session books them in its three a week.
-2. Record one phone screen recording of building a playlist and of a playlist ending (about a minute). That is the real footage all five need.
-3. Say yes or no to the "twenty parents" ask, and to the day after email. Both go out in your words, not these drafts.
-4. Ask the developer where sign ups are counted and to record the link code on each one. Until then no post can be judged.
-5. Connect the Social Billboard's Instagram to Metricool so the numbers can be read from here.
+1. Watch the five. Say which go out, or change a line.
+2. Tell the carousel session on the Mac to book them within its three a week. Nothing is booked from here.
+3. Record one phone screen recording of building a playlist and of a playlist ending (about a minute), for version two.
+4. Say yes or no to the "twenty parents" ask, and to the day after email. Both go out in your words, not these drafts.
+5. Ask the developer where sign ups are counted and to record the link code on each one. Until then no post can be judged.
+6. Connect the Social Billboard's Instagram to Metricool so the numbers can be read from here.
 
 ## Five photographs to take on your phone (daylight, landscape, no child's face)
 
