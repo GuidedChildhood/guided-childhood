@@ -1,0 +1,101 @@
+/* The door from a public page into DiGi's settings walk (DigiWalk.tsx). */
+.walk,
+.ask {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  max-width: 64ch;
+  background: var(--butter-lt);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-card);
+}
+.walk {
+  margin: 22px 0 8px;
+  padding: clamp(18px, 4vw, 24px);
+}
+/* Under the tick box list: it reads as the list's own last row. */
+.ask {
+  gap: 12px;
+  margin: 4px 0 0;
+  padding: 16px;
+}
+.star { flex: none; }
+.text { flex: 1 1 0; min-width: 0; }
+.title {
+  margin: 0 0 6px;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: var(--text-lg);
+  line-height: 1.25;
+  color: var(--ink);
+}
+.line {
+  margin: 0 0 16px;
+  font-size: var(--text-md);
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+.askLine {
+  margin: 0 0 12px;
+  font-size: var(--text-md);
+  line-height: 1.5;
+  color: var(--ink);
+}
+.note {
+  margin: 12px 0 0;
+  font-size: var(--text-sm);
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+/* The clip of the real walk: a small screen with the house's chunky edge.
+   Beside the words on a wide screen, above them on a phone. */
+.clip {
+  position: relative;
+  flex: none;
+  box-sizing: border-box;
+  width: 200px;
+  margin: 0;
+  padding: 0;
+}
+.clip video {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  background: var(--white);
+  border: 2px solid var(--ink);
+  border-radius: 18px;
+  box-shadow: 0 5px 0 var(--ink);
+}
+.clip figcaption {
+  margin: 12px 0 0;
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+/* On a phone the clip leads, a little smaller so the button stays on the same
+   screen, and DiGi sits on its corner instead of taking a row of its own. */
+@media (max-width: 640px) {
+  .walk,
+  .ask { flex-direction: column; gap: 10px; }
+  .clip { order: -1; width: min(100%, 236px); margin: 6px auto 4px; }
+  .clip figcaption { text-align: center; }
+  .clip::before {
+    content: '';
+    position: absolute;
+    top: -18px;
+    left: -22px;
+    width: 52px;
+    height: 52px;
+    background: url('/digi-squad/DiGi-star-3d.png') center / contain no-repeat;
+  }
+  .hasClip .star { display: none; }
+}
+@media (max-width: 480px) {
+  .walk { flex-direction: column; gap: 10px; }
+  .ask { flex-direction: column; gap: 10px; }
+  /* The long label on one line: the button takes the card's width. */
+  .ask :global(.btn) { display: flex; justify-content: center; padding-inline: 12px; text-align: center; }
+}

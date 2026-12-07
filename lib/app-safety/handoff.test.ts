@@ -3,7 +3,10 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { APPS } from './apps'
 import { WORRIES } from '../onboarding/worries'
-import { WORRY_FOR_APP, appHandoff, checkHref, walkHref } from './handoff'
+import { WORRY_FOR_APP, appHandoff, checkHref, deviceWalkHref, walkHref } from './handoff'
+import { DEVICE_PAGES } from '../device-setup/pages'
+import { WALK_CLIPS } from '../setup-with-me/clips'
+import { existsSync } from 'node:fs'
 import { safeStarterNext } from '../auth/safe-next'
 import { WALK_KEYS } from '../setup-with-me/keys'
 
@@ -71,4 +74,23 @@ test('an app with a walk links into it through the starter pack, and no other ap
     assert.deepEqual(appHandoff(new URLSearchParams(href.split('?')[1])).age, 12)
   }
   assert.ok(withWalk >= 4, 'Roblox, TikTok, Snapchat and YouTube have walks')
+})
+
+test('every device setup page links into its walk through the starter pack', () => {
+  assert.equal(deviceWalkHref('home_broadband'), '/starter-pack?next=%2Fdashboard%2Fdevices%2Fsetup%2Fhome_broadband')
+  assert.equal(deviceWalkHref('toaster'), null)
+  assert.equal(deviceWalkHref('__proto__'), null)
+  for (const page of DEVICE_PAGES) {
+    const href = deviceWalkHref(page.platform)
+    assert.ok(href, `${page.slug} has a walk`)
+    const next = new URLSearchParams(href.split('?')[1]).get('next')
+    assert.equal(safeStarterNext(next), `/dashboard/devices/setup/${page.platform}`, `the starter pack accepts ${page.slug}`)
+  }
+})
+
+test('every clip a page offers is a walk and is on disk, the film and its still', () => {
+  for (const key of WALK_CLIPS) {
+    assert.ok(WALK_KEYS.has(key), `${key} is a walk`)
+    for (const ext of ['mp4', 'webp']) assert.ok(existsSync(`public/walk-clips/${key}.${ext}`), `public/walk-clips/${key}.${ext}`)
+  }
 })

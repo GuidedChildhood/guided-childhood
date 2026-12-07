@@ -5,6 +5,7 @@ import { WORRIES_FOR_CATEGORY, scriptsForAppPage } from '@/lib/app-safety/page-h
 import type { CSSProperties, ReactNode } from 'react'
 
 import ReadinessCheck from '@/components/app-safety/ReadinessCheck'
+import { DigiWalkAsk, DigiWalkCard } from '@/components/setup-with-me/DigiWalk'
 import MagnetGate from '@/components/marketing/MagnetGate'
 import { SITE_URL } from '@/lib/config/site'
 import { JsonLd, faqPage } from '@/lib/seo/json-ld'
@@ -170,6 +171,7 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
               <li key={item}><span aria-hidden className={css.box} /><span>{item}</span></li>
             ))}
           </ul>
+          {walk && <DigiWalkAsk href={walk} walkKey={app.slug} name={app.name} track="app-page-walk-list" />}
           {nextLine && <p style={{ ...P, margin: '16px 0 0' }}><strong style={{ color: 'var(--ink)' }}>{nextLine.slice(0, nextLine.indexOf(':') + 1)}</strong>{nextLine.slice(nextLine.indexOf(':') + 1)}</p>}
           <p style={{ ...SMALL, margin: '12px 0 0' }}>What {app.name} does at {age} is from <a href={rule.sourceUrl} rel="noopener" target="_blank" style={LINK}>{app.maker}&apos;s own pages</a>. The settings to choose are our guidance.</p>
         </section>
@@ -252,18 +254,7 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
         </ol>
         <p style={SMALL}>From <a href={app.setupSteps.sourceUrl} rel="noopener" target="_blank" style={LINK}>{app.maker}&apos;s own help pages</a>. Menus move after updates, so the names may differ slightly.</p>
 
-        {walk && walkPlatform && (
-          <aside aria-labelledby="walk-h" className={css.walk}>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/digi-squad/DiGi-star-3d.png" alt="" width={56} height={56} className={css.walkStar} />
-            <div className={css.walkText}>
-              <h3 id="walk-h" className={css.walkTitle}>Set it up with DiGi</h3>
-              <p className={css.walkLine}>DiGi takes you through these same steps one screen at a time, matched to your child&apos;s age, with a tick as each one is done. Show DiGi a screenshot of a setting and it tells you whether it looks right. About {walkPlatform.minutes} minutes, with your child beside you.</p>
-              <Link href={walk} className="btn btn-ink" data-track="app-page-walk" style={{ minHeight: '48px' }}>Set it up with me</Link>
-              <p className={css.walkNote}>Free to start, no card. The walk is part of membership, and yours to try in the four free days.</p>
-            </div>
-          </aside>
-        )}
+        {walk && walkPlatform && <DigiWalkCard href={walk} walkKey={app.slug} name={app.name} minutes={walkPlatform.minutes} track="app-page-walk" />}
 
         {consoles.length > 0 && (
           <>
