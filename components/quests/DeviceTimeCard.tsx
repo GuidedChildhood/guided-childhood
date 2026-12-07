@@ -60,7 +60,7 @@ export default function DeviceTimeCard({
   coreMinutesLeft = 0, protectedLine = null, starMinutes = STAR_MINUTES,
   usedWeekMinutes = -1,
   initialSession, usedTodayMinutes = 0, recommendedMinutes = 0,
-  deviceTrust = 'ask', onAsked, onSessionChange, startPicking = false,
+  deviceTrust = 'ask', onAsked, onSessionChange, liveSession = null, startPicking = false,
   onPrintables, onGames, ageBand = null, familyDevices = [],
   outstandingJobs = [], outstandingMinutes = 0, dealLines = [], askHref = null,
 }: {
@@ -104,6 +104,13 @@ export default function DeviceTimeCard({
   // next poll, so for up to twelve seconds after a child pressed stop the rest
   // of the app still believed the clock was going. This says so at once.
   onSessionChange?: (session: ActiveSession | null) => void
+  /**
+   * The same block as the server sees it now, from the screen's own poll. A
+   * grown up can add minutes to a running timer (app/api/quests/time/extend),
+   * and this card kept the end time it started with, so the child's countdown
+   * would have rung, and stopped the block, at the old end.
+   */
+  liveSession?: ActiveSession | null
   // Fixture only: open on the picker so the ref page can screenshot it.
   startPicking?: boolean
   // Optional doorways for the offline ideas row: the kid screen passes these to
@@ -142,6 +149,15 @@ export default function DeviceTimeCard({
 }) {
   const router = useRouter()
   const [session, setSession] = useState<ActiveSession | null>(initialSession)
+  // Follow a block that got longer. Only ever the SAME block and only a later
+  // end, so a stale poll can never shorten a countdown or revive a stopped one.
+  const liveId = liveSession?.id, liveEnd = liveSession?.endsAt, liveMinutes = liveSession?.minutes, liveTreat = liveSession?.treat
+  useEffect(() => {
+    if (!liveId || !liveEnd) return
+    setSession(cur => (cur && cur.id === liveId && new Date(liveEnd).getTime() > new Date(cur.endsAt).getTime()
+      ? { ...cur, endsAt: liveEnd, minutes: liveMinutes ?? cur.minutes, treat: liveTreat ?? cur.treat }
+      : cur))
+  }, [liveId, liveEnd, liveMinutes, liveTreat])
   // Held in a ref for the countdown effect, whose dependency list must stay
   // stable: taking the callback directly would tear down and restart the one
   // second interval every time the screen around this card re rendered.

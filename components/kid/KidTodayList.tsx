@@ -603,9 +603,9 @@ export default function KidTodayList({
         </span>
       </div>
 
-      {/* A gift of screen time was given ahead of the jobs. One warm row while
-          any of it is still owed: a gift is a gift, the pay back is a thank
-          you, and the next approved job settles it by itself. */}
+      {/* Screen time had ahead of the jobs (lib/quests/debt.ts). One warm row
+          while any of it is still owed, with the number, because a child can
+          only watch a number go down if they are shown it. */}
       {giftStarsOwed > 0 && (
         <div style={{
           display: 'flex', alignItems: 'center', gap: 14,
@@ -615,10 +615,10 @@ export default function KidTodayList({
           <span style={{ fontSize: 'var(--text-2xl)', flexShrink: 0 }}>💛</span>
           <span style={{ flex: 1, minWidth: 0 }}>
             <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.25 }}>
-              Pay back the gift
+              {giftStarsOwed} star{giftStarsOwed === 1 ? '' : 's'} to pay back
             </span>
             <span style={{ display: 'block', fontSize: 'var(--text-md)', fontWeight: 600, color: 'var(--ink-soft)', marginTop: 2 }}>
-              do a job to say thanks · {giftStarsOwed} star{giftStarsOwed === 1 ? '' : 's'} of gifted time
+              for screen time you already had. Each job you do pays some back, then your stars are yours again
             </span>
           </span>
         </div>

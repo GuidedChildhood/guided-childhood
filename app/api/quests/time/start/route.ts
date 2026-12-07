@@ -1,3 +1,4 @@
+import { recordDebt } from '@/lib/quests/debt'
 import { NextRequest, NextResponse } from 'next/server'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { getStarBanks } from '@/lib/quests/bank'
@@ -455,6 +456,24 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ error: sessionError.message }, { status: 500 })
   }
 
+  // THE SHORTFALL IS OWED (migration 429, lib/quests/debt.ts). A yes to an ask
+  // the pockets could not cover used to make the rest "the grown up's treat",
+  // which meant a child with two stars could run thirty minutes for ten.
+  // Justin, 5 December 2026: run it "as a debt amount for future jobs". The
+  // block still starts exactly as before; the minutes nothing paid for are
+  // written on the session and owed, and the next jobs pay them back. Worked
+  // out from what was actually charged, so the yes paid in advance and the
+  // start paid now come to the same answer. Best effort, never blocks a start.
+  let starsOwed = 0
+  try {
+    const paidMinutes = chargedCore + holidayDrawn + chargedStars * childRate
+    const unpaid = Math.max(0, mins - paidMinutes)
+    if (unpaid > 0) {
+      await supabase.from('device_sessions').update({ debt_minutes: unpaid }).eq('id', session.id)
+      starsOwed = await recordDebt(supabase, { userId: link.user_id, childId: link.child_id, minutes: unpaid, rate: childRate, note: `Device time: ${screenName}, said yes without enough stars`, sessionId: session.id })
+    }
+  } catch { /* the block runs either way */ }
+
   // The yes is now spent, so no yes is left standing.
   //
   // THE BUG THIS FIXES. This used to close only the ask it was started FROM, so
@@ -520,5 +539,5 @@ export async function POST(req: NextRequest) {
     } catch { /* push is best effort */ }
   }
 
-  return NextResponse.json({ ok: true, session })
+  return NextResponse.json({ ok: true, session, starsOwed })
 }

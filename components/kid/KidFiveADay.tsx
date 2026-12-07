@@ -179,7 +179,19 @@ export default function KidFiveADay({
   jobsLeft = [],
   jobsStarsLeft = 0,
   joined = false,
+  jobs = [],
+  onTickJob,
 }: {
+  /**
+   * TODAY'S JOBS, ON THE DAY ITSELF (Justin, 6 December 2026: "make sure
+   * child's app has simple day tasks now on day to do"). The jobs row above
+   * only named them and sent a child to another page to tick one. Now each
+   * job due today is its own simple row here, ticked in place, with what it
+   * earns on the right. The jobs page still holds the fuller story (swaps,
+   * owed stars), one tap away on the row above.
+   */
+  jobs?: { id: string; title: string; icon: HappyIconName; minutes: number; family: boolean; state: 'todo' | 'pending' | 'approved' }[]
+  onTickJob?: (id: string) => void
   /**
    * Drawn as the lower half of the home's masthead (13 October 2026). Justin
    * chose "the five a day at the top": the greeting and the day are one card,
@@ -633,7 +645,9 @@ export default function KidFiveADay({
                           // child who has done four of six is told so, and the
                           // jobs still to do are NAMED (14 September 2026), so
                           // the five a day points at the board's own jobs.
-                          ? `${jobsProgress.done} of ${jobsProgress.total} done. Still to do: ${jobsLeft.slice(0, 3).join(', ')}${jobsLeft.length > 3 ? ` and ${jobsLeft.length - 3} more` : ''}`
+                          ? (onTickJob && jobs.length > 0
+                            ? `${jobsProgress.done} of ${jobsProgress.total} done. Tick them off below`
+                            : `${jobsProgress.done} of ${jobsProgress.total} done. Still to do: ${jobsLeft.slice(0, 3).join(', ')}${jobsLeft.length > 3 ? ` and ${jobsLeft.length - 3} more` : ''}`)
                           : key === 'ask' && asksPending > 0
                             ? `Your idea is with your grown up. That counts`
                             : def.hint}
@@ -714,6 +728,56 @@ export default function KidFiveADay({
             </button>
           )
         })()}
+
+        {/* Today's jobs, one simple row each, ticked right here. Shown while
+            the jobs step is still open, so the day's doing is on the day. */}
+        {onTickJob && jobs.length > 0 && state.steps.includes('jobs') && !state.done.includes('jobs') && (
+          <ul data-day-jobs style={{ listStyle: 'none', margin: '2px 0 0', padding: 0, display: 'flex', flexDirection: 'column', gap: 6 }}>
+            {jobs.map(j => {
+              const ticked = j.state !== 'todo'
+              return (
+                <li key={j.id}>
+                  <button
+                    onClick={() => onTickJob(j.id)}
+                    disabled={j.state === 'approved'}
+                    aria-pressed={ticked}
+                    aria-label={`${j.title}, ${j.state === 'approved' ? 'done' : j.state === 'pending' ? 'waiting for a yes, tap to take back' : 'tap when done'}`}
+                    style={{
+                      display: 'flex', alignItems: 'center', gap: 10, width: '100%', minHeight: 52, textAlign: 'left',
+                      cursor: j.state === 'approved' ? 'default' : 'pointer',
+                      background: ticked ? 'var(--tint-sage)' : 'var(--white)', border: 'var(--edge)',
+                      borderRadius: 'var(--radius-tile)', padding: '8px 11px',
+                    }}
+                  >
+                    <span aria-hidden style={{
+                      width: 30, height: 30, borderRadius: '50%', flexShrink: 0, boxSizing: 'border-box',
+                      display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
+                      background: ticked ? 'var(--retro-green)' : 'var(--white)', border: 'var(--edge)',
+                      fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-base)', color: 'var(--white)', lineHeight: 1,
+                    }}>
+                      {ticked ? '✓' : ''}
+                    </span>
+                    <span aria-hidden style={{ flexShrink: 0, display: 'inline-flex' }}><HappyIcon name={j.icon} size={26} /></span>
+                    <span style={{
+                      flex: 1, minWidth: 0, fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', lineHeight: 1.25,
+                      color: j.state === 'approved' ? 'var(--ink-muted)' : 'var(--ink)',
+                      textDecoration: j.state === 'approved' ? 'line-through' : 'none',
+                    }}>
+                      {j.title}
+                    </span>
+                    <span style={{
+                      flexShrink: 0, whiteSpace: 'nowrap', background: j.state === 'todo' ? CRAYON.butter : 'var(--white)',
+                      border: 'var(--edge)', borderRadius: 999, padding: '3px 9px',
+                      fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-sm)', color: 'var(--ink)',
+                    }}>
+                      {j.state === 'approved' ? 'Done' : j.state === 'pending' ? 'Waiting' : j.family ? 'Family' : `+${j.minutes} min`}
+                    </span>
+                  </button>
+                </li>
+              )
+            })}
+          </ul>
+        )}
 
         {/* The why for the live step, one line, in the child's Friend's voice
             colour. See STEP_CHEER. */}

@@ -1011,6 +1011,29 @@ export default function KidQuestScreen({
   //
   // lib/push/enable.ts now owns the order, shared with the parent's card, and
   // a failure comes back as a sentence the child can read instead of silence.
+  // ── ALERTS THAT SAY ON BUT ARE NOT (Justin, 6 December 2026) ─────────────
+  // "Ok to Olga's jobs did not alert on her android phone." No child in the
+  // family had a phone the server could buzz. Two holes:
+  //
+  //   A phone that said yes once keeps its permission, but its row can go
+  //   (the push service retires an address, a clean up removes it). The home
+  //   then read the permission, called it on, and never signed up again. So:
+  //   permission granted and the server knows no phone for this child means
+  //   sign up again now, quietly. No tap is needed once permission is held.
+  //
+  //   A child who has never said yes was only offered alerts after a finished
+  //   day, with a three day snooze. So there is also one quiet row at the foot
+  //   of the home that is always there until alerts are on.
+  const [alertsOff, setAlertsOff] = useState(false)
+  useEffect(() => {
+    if (hasReminders) return
+    if (!('serviceWorker' in navigator) || !('PushManager' in window) || !('Notification' in window)) return
+    if (Notification.permission === 'granted') { void enableReminders(); return }
+    setAlertsOff(true)
+    // enableReminders is recreated every render; this runs once on arrival.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [hasReminders])
+
   async function enableReminders() {
     setRemindError(null)
     const result = await enablePush(
@@ -1032,6 +1055,7 @@ export default function KidQuestScreen({
     if (result.ok) {
       localStorage.setItem('gc_kid_reminders', '1')
       setRemindState('on')
+      setAlertsOff(false)
       return
     }
     // An iPhone that has not been installed yet is not a failure, it is the
@@ -1155,6 +1179,31 @@ export default function KidQuestScreen({
   // waiting for another go (audit, 13 October 2026; the list's own fix is
   // in KidTodayList).
   const isTicked = (id: string) => ticks[id] === 'pending' || ticks[id] === 'approved'
+  // Ticking a job from the day itself (Justin, 6 December 2026). The same
+  // call the jobs page makes: a tick waits for the grown up's yes, a waiting
+  // tick can be taken back, a yes is final.
+  async function tickJobHere(id: string) {
+    const current = ticks[id]
+    if (current === 'approved') return
+    const untick = current === 'pending'
+    setTicks(prev => {
+      const next = { ...prev }
+      if (untick) delete next[id]
+      else next[id] = 'pending'
+      return next
+    })
+    if (!untick) {
+      playKidSound('star')
+      setToast(`Sent to ${grownUp}! Your minutes land when they say yes.`)
+      setTimeout(() => setToast(null), 3000)
+    }
+    try {
+      await fetch('/api/quests/tick', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ token, quest_id: id, untick }),
+      })
+    } catch { /* the optimistic state stands, the next poll reconciles */ }
+  }
   const doneCount = quests.filter(q => isTicked(q.id)).length
   // An empty board counts as done. This demanded at least one quest, so a day
   // with no jobs could never finish: the jobs step in the five a day waits on
@@ -1595,6 +1644,13 @@ export default function KidQuestScreen({
           moveJobs={moveJobs}
           initialState={fiveADayInitial}
           onOpenJobs={() => { window.location.assign(`/k/${token}/jobs`) }}
+          jobs={quests.map(q => ({
+            id: q.id, title: q.title, icon: jobIconFor(q.emoji, q.title),
+            minutes: (q.stars || 0) * (bank?.starMinutes ?? STAR_MINUTES),
+            family: !!(q as Quest & { is_family_job?: boolean }).is_family_job,
+            state: ticks[q.id] === 'approved' ? 'approved' as const : ticks[q.id] === 'pending' ? 'pending' as const : 'todo' as const,
+          }))}
+          onTickJob={tickJobHere}
           onDayComplete={(n, day) => {
             playKidSound('done')
             const next = bumpDay()
@@ -1681,26 +1737,6 @@ export default function KidQuestScreen({
           }}
         />
 
-        {onToday && (<>
-        {/* THE PARENT LINK (13 October 2026, lib/kid/grown-up-link.ts): what
-            is waiting on a yes, and the yeses that landed while they were
-            away. */}
-        <KidWaitingLine
-          titles={[
-            ...quests.filter(q => ticks[q.id] === 'pending').map(q => q.title),
-            ...asks.filter(a => a.status === 'pending').map(a => a.title),
-          ]}
-          grownUp={grownUp}
-          href={`/k/${token}/jobs`}
-        />
-        {sinceShown.length > 0 && (
-          <KidSinceLooked items={sinceShown} grownUp={grownUp} onDone={dismissSince} />
-        )}
-
-        {/* The one streak: full days to the next Friend, right under the day
-            that moves it. */}
-        <StreakBar completedStreaks={completedStreaks} />
-        </>)}
 
         {/* One clear balance card. The thing we celebrate is the healthy balance
             of jobs done against screen used, and the streak of jobs, not the
@@ -1746,6 +1782,7 @@ export default function KidQuestScreen({
             minutesReady={bankBalance * (bank?.starMinutes ?? STAR_MINUTES)}
             stars={bankBalance}
             pendingMinutes={pendingStars * (bank?.starMinutes ?? STAR_MINUTES)}
+            earnedTodayMinutes={quests.filter(q => ticks[q.id] === 'approved' && !(q as Quest & { is_family_job?: boolean }).is_family_job).reduce((n, q) => n + (q.stars || 0), 0) * (bank?.starMinutes ?? STAR_MINUTES)}
             grownUp={grownUp}
             healthy={healthy}
             balanceMsg={balanceMsg}
@@ -1779,7 +1816,7 @@ export default function KidQuestScreen({
                 coreMinutesLeft={coreMinutesLeft} protectedLine={protectedLine}
                 starMinutes={bank?.starMinutes ?? STAR_MINUTES}
                 usedWeekMinutes={usedWeekMinutes}
-                onSessionChange={setLiveSession}
+                onSessionChange={setLiveSession} liveSession={liveSession}
                 familyDevices={familyDevices}
                 outstandingJobs={[...new Set(quests.filter(q => !isTicked(q.id)).map(q => q.title))]}
                 outstandingMinutes={quests.filter(q => !isTicked(q.id)).reduce((n, q) => n + q.stars * STAR_MINUTES, 0)}
@@ -1815,6 +1852,29 @@ export default function KidQuestScreen({
           </KidRewardCard>
           )
         })()}
+
+        {onToday && (<>
+        {/* THE PARENT LINK (13 October 2026, lib/kid/grown-up-link.ts): what
+            is waiting on a yes, and the yeses that landed while they were
+            away. */}
+        <KidWaitingLine
+          titles={[
+            ...quests.filter(q => ticks[q.id] === 'pending').map(q => q.title),
+            ...asks.filter(a => a.status === 'pending').map(a => a.title),
+          ]}
+          grownUp={grownUp}
+          href={`/k/${token}/jobs`}
+        />
+        {sinceShown.length > 0 && (
+          <KidSinceLooked items={sinceShown} grownUp={grownUp} onDone={dismissSince} />
+        )}
+
+        </>)}
+
+        {/* The one streak: full days to the next Friend. Under the time card
+            since 6 December 2026, so the minutes a child earned and the way
+            to ask for a screen sit straight under the day's jobs. */}
+        {onToday && <StreakBar completedStreaks={completedStreaks} />}
 
         {onToday && (<>
         {/* The school diary, one slim line: what school needs today and
@@ -2859,6 +2919,27 @@ export default function KidQuestScreen({
           <p style={{ textAlign: 'center', fontSize: 'var(--text-md)', color: 'var(--ink-soft)', marginTop: '18px' }}>
             🔔 Reminders on. Morning and after school nudges, never at bedtime.
           </p>
+        )}
+
+        {onToday && alertsOff && (
+          <div data-alerts-row style={{ marginTop: 18, background: 'var(--white)', border: 'var(--edge)', borderRadius: 'var(--radius-card)', padding: '14px 16px' }}>
+            <p style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', color: 'var(--ink)', margin: '0 0 10px', lineHeight: 1.3 }}>
+              Want a buzz when {grownUp} says yes to your jobs?
+            </p>
+            <button
+              onClick={() => { playKidSound('tap'); enableReminders() }}
+              style={{
+                width: '100%', minHeight: 48, padding: '12px', cursor: 'pointer',
+                background: 'var(--butter)', color: 'var(--ink)', border: 'var(--edge)', borderRadius: 16,
+                boxShadow: '0 5px 0 var(--ink)', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-md)',
+              }}
+            >
+              Turn on alerts
+            </button>
+            {remindError && (
+              <p role="alert" style={{ fontFamily: 'var(--font-body)', fontSize: 'var(--text-base)', color: 'var(--ink)', margin: '10px 0 0', lineHeight: 1.4 }}>{remindError}</p>
+            )}
+          </div>
         )}
 
         <button

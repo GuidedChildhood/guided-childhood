@@ -25,6 +25,17 @@ export default function Page() {
       if (url.includes('/api/devices/family')) {
         return new Response(JSON.stringify({ devices: [] }), { status: 200, headers: { 'Content-Type': 'application/json' } })
       }
+      // ?running=1: a block is running, so the Add time row shows, and adding
+      // answers the way the extend route does when the stars run out part way.
+      const running = new URLSearchParams(window.location.search).get('running') === '1'
+      if (url.includes('/api/quests/time/extend')) {
+        return new Response(JSON.stringify({ ok: true, starsUsed: 1, starsOwed: 1 }), { status: 200, headers: { 'Content-Type': 'application/json' } })
+      }
+      if (running && url.includes('/api/quests/time')) {
+        const now = Date.now()
+        const kid = { ...KIDS.children[0], giftOwed: 2, starMinutes: 5, session: { id: 's1', child_id: 'teo', device: 'tv', minutes: 30, stars: 6, started_at: new Date(now - 22 * 60000).toISOString(), ends_at: new Date(now + 8 * 60000).toISOString() } }
+        return new Response(JSON.stringify({ children: [kid] }), { status: 200, headers: { 'Content-Type': 'application/json' } })
+      }
       if (url.includes('/api/quests/time')) {
         return new Response(JSON.stringify(KIDS), { status: 200, headers: { 'Content-Type': 'application/json' } })
       }

@@ -1,5 +1,6 @@
 'use client'
 
+import FixedBarKeeper from '@/components/dashboard/FixedBarKeeper'
 import { useEffect, useState } from 'react'
 import MobileTabBar from '@/components/dashboard/MobileTabBar'
 import OpenAtTheTop from '@/components/dashboard/OpenAtTheTop'
@@ -116,6 +117,8 @@ export default function TabBarHarness() {
       <OpenAtTheTop />
     </main>
 
+      {/* The keeper too, so its measuring can be driven here (6 December 2026). */}
+      <FixedBarKeeper />
       <MobileTabBar pendingAsks={2} />
 
       {/* The Moment button, the real component, portalled into the bar exactly

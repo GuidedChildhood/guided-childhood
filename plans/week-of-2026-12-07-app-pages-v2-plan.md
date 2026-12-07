@@ -1,0 +1,83 @@
+# App pages v2: built from parents' questions, with a better look
+
+Justin, 7 December 2026: "should we review and add more Mumsnet and Reddit and
+AI common questions regarding this to build better pages, can we also make the
+pages super UX style so they look great".
+
+## Why
+
+The Roblox and Fortnite age pages lost most of their Google impressions from
+28 November while the hubs rose. PR 1913 gives each age page what the app does
+at that age. The next step is to answer the questions parents actually type,
+in the order they ask them, on a page that reads well on a phone.
+
+## Steps
+
+1. **Questions** (seo-question-miner, read only): the top questions per app
+   and age from Mumsnet, Reddit and the AI and "people also ask" phrasing,
+   mapped to a page section, plus the parents' own words for each worry.
+2. **References** (Mobbin first, per CLAUDE.md): Good Inside, Finch, GoHenry
+   and Greenlight answer and card screens. Translate into butter, ink and
+   Nunito, never a copy.
+3. **Template changes**, in AppSafetyPage.tsx and content.ts only:
+   - the answer and the worry question on the first phone screen (done in
+     the CTA PR, 7 December);
+   - an at a glance card (age rating, minimum age, what changes at this age);
+   - questions as H2s in parents' words, each answered from sourced facts;
+   - worry options in the parents' own words from step 1;
+   - FAQ rows from the mined questions, each with a proof path.
+4. **Checks**: app-safety-test, ai-tells-site, seo-titles, design-tells,
+   Playwright phone and desktop screenshots, every button tapped.
+
+## Rules
+
+Evidence or silence. No verdicts, always a pathway. No dashes. No invented
+screens. Every answer has a source on the app's entry.
+
+## Read back
+
+21 December in Search Console: age page impressions for Roblox and Fortnite.
+If they recover, extend age rules to TikTok, Instagram, YouTube and Snapchat.
+
+## References pulled from Mobbin, 7 December
+
+- Flo, "Common questions answered": the questions sit together in one card as
+  rows that open, with "Answered by" a named expert above each answer. Ours:
+  "Checked against" plus the source, in the same spot.
+  https://mobbin.com/screens/d85ff12c-19f5-4638-b197-f0df8e53c506
+- Klook, "Quick snapshot": a single card at the top with three short headed
+  paragraphs, and the FAQ rows that open sit under it.
+  https://mobbin.com/screens/823b9985-c9d3-42e9-8852-ac30f2853ebd
+- Copilot summary: three bold lead phrases, each followed by one sentence.
+  This fits the at a glance card.
+  https://mobbin.com/screens/8f98a7e7-e9a9-4033-89e4-08f98e9481e1
+- Duolingo ABC FAQ: big, friendly question rows with plenty of space, and one
+  row open at a time.
+  https://mobbin.com/screens/5b77130d-629e-4580-8ff6-1fde2aa85a76
+
+## What the question sweep found, 7 December (Mumsnet; Reddit gave nothing)
+
+Thread counts are a floor. Build order:
+
+1. **The age answer in the first two lines**, lifted from the age rule ("At 8
+   Roblox puts them on Roblox Kids with chat off"). Today the top answer reads
+   the same at every age.
+2. **Age rules for Snapchat, TikTok, YouTube, WhatsApp, Instagram and
+   Minecraft**, each from the minimum age source already in apps.ts.
+3. **Worry options in parents' words.** Gaming: "Strangers talking to them",
+   "Spending without me knowing", "All their friends have it". Messaging: "The
+   class group chat", "Things I can't see". Social: "A second account I don't
+   know about".
+4. **FAQ rows for the missed questions**, facts already sourced only: Roblox
+   age check and chat (2 threads), friends only and private servers (3),
+   Minecraft servers and strangers (8), YouTube Kids against YouTube (4),
+   blocking channels (3), WhatsApp class group chat (9), Discord at 12 to 15 (4).
+5. **"All their friends have it"** line under the age rule, linking the
+   matching script.
+
+Most asked, by app: Roblox chat at 8 or 9 (9 threads), Fortnite at 7 to 9 (9),
+Snapchat at 11 or 12 (9), WhatsApp class groups (9), Minecraft servers (8),
+TikTok at 9 to 11 (6).
+
+Skip: school phone bans, "is it addictive" claims, lawsuit coverage. No proof
+path, and no outcome stated for a child.

@@ -22,6 +22,48 @@ import NudgeReceipt from '@/components/quests/NudgeReceipt'
 type Session = { id: string; child_id: string; device: DeviceKey; minutes: number; stars: number; ends_at: string; started_at: string; deviceName?: string | null }
 type DeviceRequest = { id: string; device: DeviceKey; minutes: number; deviceName?: string | null }
 type DeviceWeek = { device: DeviceKey; minutes: number; sessions: number }
+// Add minutes to the block that is running (5 December 2026). Stars pay
+// first; what they cannot cover is owed and the next jobs pay it back
+// (app/api/quests/time/extend, lib/quests/debt.ts). Said before the tap, so
+// the cost is never a surprise.
+function AddMinutes({ kid, onChange }: { kid: Kid; onChange: () => void }) {
+  const [busy, setBusy] = useState(false)
+  const [note, setNote] = useState<string | null>(null)
+  const rate = kid.starMinutes ?? 5
+  const steps = [rate, rate * 2, rate * 3].filter(m => m <= 60)
+  async function add(m: number) {
+    if (busy) return
+    setBusy(true); setNote(null)
+    try {
+      const r = await fetch('/api/quests/time/extend', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ childId: kid.id, minutes: m }) })
+      const d = await r.json().catch(() => ({}))
+      if (!r.ok) setNote(d.error === 'no timer running' ? 'That timer has finished. Start a new one below.' : 'That did not add. Try again.')
+      else {
+        setNote(d.starsOwed > 0
+          ? `${m} minutes added. ${d.starsUsed > 0 ? `${d.starsUsed} star${d.starsUsed === 1 ? '' : 's'} used, ` : ''}${d.starsOwed} star${d.starsOwed === 1 ? '' : 's'} owed: ${kid.name}'s next jobs pay it back.`
+          : `${m} minutes added, ${d.starsUsed} star${d.starsUsed === 1 ? '' : 's'} used.`)
+        onChange()
+      }
+    } catch { setNote('That did not add. Try again.') }
+    setBusy(false)
+  }
+  return (
+    <div style={{ marginTop: 11 }}>
+      <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+        <span style={{ flexBasis: '100%', fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.08em', textTransform: 'uppercase', color: 'var(--ink-muted)' }}>Add time</span>
+        {steps.map(m => (
+          <button key={m} type="button" disabled={busy} onClick={() => add(m)} aria-label={`Add ${m} minutes for ${kid.name}`} style={{ minHeight: 44, minWidth: 64, padding: '0 14px', borderRadius: 'var(--radius-btn)', border: 'var(--edge)', background: 'var(--white)', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)', cursor: busy ? 'default' : 'pointer', opacity: busy ? 0.6 : 1 }}>
+            +{m} min
+          </button>
+        ))}
+      </div>
+      <p role="status" style={{ fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', lineHeight: 1.4, margin: '6px 0 0' }}>
+        {note ?? `Uses ${kid.name}'s stars first. Anything short is owed, and their next jobs pay it back.`}
+      </p>
+    </div>
+  )
+}
+
 export type Kid = { id: string; name: string; balance: number; starMinutes?: number; session: Session | null; trust: string; request: DeviceRequest | null; ageBand?: string | null; usedToday?: number; recommended?: number; week?: DeviceWeek[]; sessionsToday?: number; giftOwed?: number; agreedAt?: string | null; jobsLeft?: { count: number; first: string | null } }
 
 // How a grant pays for itself: their earned stars (the default), a gift that
@@ -221,7 +263,9 @@ export default function ParentDeviceTime({ userId }: { userId?: string }) {
         {/* A child asking for time pops to the top, then a child with a timer
             running, so the thing that needs the parent is always first. */}
         {[...kids]
-          .sort((a, b) => (b.request ? 2 : b.session ? 1 : 0) - (a.request ? 2 : a.session ? 1 : 0))
+          // Then the child whose page you came from (?child=), so opening
+          // the timer from Olga's jobs shows Olga first, not the eldest.
+          .sort((a, b) => ((b.request ? 4 : b.session ? 2 : 0) + (b.id === currentChildId() ? 1 : 0)) - ((a.request ? 4 : a.session ? 2 : 0) + (a.id === currentChildId() ? 1 : 0)))
           .map(k => (
             <ChildRow key={k.id} kid={k} onChange={load} onAlarm={alarm} deal={deal} />
           ))}
@@ -394,9 +438,12 @@ export function ChildRow({ kid, onChange, onAlarm, deal }: { kid: Kid; onChange:
           </span>
         </div>
         {!up ? (
+          <>
           <div style={{ height: '7px', borderRadius: 'var(--radius-pill)', background: 'rgba(26,26,46,0.10)', overflow: 'hidden', marginTop: '9px' }}>
             <div style={{ height: '100%', borderRadius: 'var(--radius-pill)', background: 'var(--terracotta)', width: `${pct}%`, transition: 'width 1s linear' }} />
           </div>
+          <AddMinutes kid={kid} onChange={onChange} />
+          </>
         ) : (
           <Link href="#quest-board" onClick={onChange} style={{ display: 'inline-block', marginTop: '9px', fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, color: '#B93B3F', textDecoration: 'none' }}>
             Set {kid.name}&apos;s next quests →
@@ -433,11 +480,11 @@ export function ChildRow({ kid, onChange, onAlarm, deal }: { kid: Kid; onChange:
         </div>
       )}
 
-      {/* A gift still being paid back, quietly. A gift is a gift: this is a
-          note of the thank you on its way, never a debt collector. */}
+      {/* Stars still owed for screen time nothing paid for (lib/quests/debt.ts).
+          One plain line: what is owed and how it gets paid. */}
       {(kid.giftOwed ?? 0) > 0 && (
         <p style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, color: 'var(--terracotta-dark)', margin: '0 0 9px' }}>
-          💛 Gifted, {kid.giftOwed} star{kid.giftOwed === 1 ? '' : 's'} owed in jobs
+          {kid.giftOwed} star{kid.giftOwed === 1 ? '' : 's'} owed for screen time: the next jobs pay it back
         </p>
       )}
 
