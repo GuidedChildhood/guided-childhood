@@ -306,3 +306,16 @@ Justin approved four Claude drafted parent phrasings of the game invite unedited
   at their tempo (`assets/music-one-plan.mp3`, Higgsfield, paid by Justin).
 - "Proven", "safe" and "fix" stay off screen: the line is "built on research".
 - Detail in PR 1928 and the PR that adds the track.
+
+## 2026-12-08, the shouting and guilt films, and a guide page for the parent who shouted
+
+- Justin said yes to Version A and gave his real DiGi chat. The film uses it,
+  shortened, with his son's name left off screen and the slate saying so.
+- Dr Becky Kennedy is named on the guide page, as her clinical view with the
+  TED transcript as the source, and never on a film. Nothing claims an apology
+  changes how a child turns out: no study found shows it.
+- Catherine Knibbs is not cited: nothing of hers on shouting or repair was found.
+- New guide `/guides/i-shouted-at-my-child`, on script 3012. It carries its own
+  issue row (`ownIssue`) so DEVICE_ISSUES stays about devices.
+- All three films move to a beat led track (`assets/music-beat.mp3`).
+- Detail in PR 1938 and plans/2026-12-08-shouting-guilt-film-plan.md.
