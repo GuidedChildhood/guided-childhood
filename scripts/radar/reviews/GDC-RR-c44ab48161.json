@@ -1,0 +1,90 @@
+{
+  "studyId": "GDC-RR-c44ab48161",
+  "reviewedAt": "2026-12-08T09:29:30Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 8 December 2026",
+  "verdict": "HOLD",
+  "editorialPriority": "LOW",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "reviewBasis": "The structured abstract only, read in this run from the PubMed XML record (PMID 43147842) through the NCBI efetch service. The paper itself is on the Wiley site, which refused access, and the register record held no abstract. Methods, the GRADE ratings, study level data and limitations sections were not read.",
+  "claims": [
+    {
+      "claim": "Twenty four studies were included in the review of children and young people aged 6 to 24 with ADHD or ASD.",
+      "status": "VERIFIED",
+      "basis": "Abstract, Results. Read in this run."
+    },
+    {
+      "claim": "Problematic smartphone use was found in 42.7 percent of a clinical ADHD sample.",
+      "status": "QUALIFIED",
+      "basis": "Abstract: 'one study' found 42.7 percent. It is one study of a clinical sample, not a pooled estimate, and the abstract says no study reported prevalence of problematic smartphone or social media use in the review's own terms. The headline 'common' rests on that single figure."
+    },
+    {
+      "claim": "In clinical ADHD samples problematic smartphone use went with depression (OR 3.06) and anxiety (OR 4.77), and in general population samples with poor sleep quality (OR 3.07).",
+      "status": "VERIFIED",
+      "basis": "Abstract, Results, exact odds ratios as stated. Confidence intervals, number of studies per estimate and GRADE certainty were not read."
+    },
+    {
+      "claim": "Longitudinal studies show a consistent directional effect of problematic use on poorer mental health.",
+      "status": "UNSUPPORTED",
+      "basis": "The abstract conclusion says this, and also says more longitudinal studies are needed. Which studies, how many and with what controls was not read, so the direction claim cannot be cleared."
+    }
+  ],
+  "verifiedStatistics": [
+    { "figure": "24", "meaning": "studies included in the systematic review", "where": "Abstract" }
+  ],
+  "notQuotable": [
+    "any odds ratio, no confidence interval, study count or GRADE rating was read",
+    "42.7 percent as a rate for children with ADHD generally, it is one clinical sample",
+    "that problematic use causes depression, anxiety or poor sleep",
+    "anything about children with autism, the abstract says the evidence is sparse",
+    "anything from the body of the paper"
+  ],
+  "recommendedPlatforms": [],
+  "urgency": "None.",
+  "evidenceConfidence": "LOW from the abstract alone. A systematic review is a strong design, but the abstract itself says the evidence relies on self report without clinical evaluation, with few clinical ADHD samples.",
+  "limitations": [
+    "Abstract only, the full paper was not reachable in this run.",
+    "The abstract says most evidence was self reported symptoms in general population samples, without clinical evaluation.",
+    "Evidence for ASD was sparse and no study reported prevalence in the review's terms.",
+    "The population is children with ADHD or ASD, which is narrower than our customer, a parent of a child heading toward a first phone.",
+    "Odds ratios came from different sample types (clinical ADHD against general population screening tools) and were not read with their intervals."
+  ],
+  "contradictoryEvidence": [
+    "Within the abstract itself, the evidence base is described as limited and mostly self reported.",
+    "No outside work was searched in this run, so other reviews on ADHD and screen use were not weighed."
+  ],
+  "whatThisDoesNotProve": [
+    "That problematic smartphone or social media use causes depression, anxiety or poor sleep.",
+    "That children with ADHD use phones more problematically than other children, the review reported no prevalence in comparison.",
+    "That any limit a parent sets would change a child's outcome."
+  ],
+  "mediaMisrepresentation": "Press coverage was not searched in this run. The obvious risk is a headline that says 'children with ADHD are addicted to phones' from one 42.7 percent figure.",
+  "gdcBeliefs": [
+    "Evidence or silence.",
+    "A UK team and a systematic review are the right kind of source, so this one is worth reading in full once the PDF is in Drive."
+  ],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "recommendedAudience": "Nobody yet.",
+  "unresolvedQuestions": [
+    "The full text, if Justin leaves the PDF in Drive, for the intervals, the GRADE ratings and which studies were longitudinal.",
+    "Whether a post about ADHD families fits the perfect customer at all, since the review covers a narrower group."
+  ],
+  "verification": {
+    "originalSource": "Read the PubMed XML record for PMID 43147842 (Carter and colleagues, King's College London, Acta Paediatrica, DOI 10.1111/apa.70826) through the NCBI efetch service in this run. That gives the abstract, not the paper, which is on the Wiley site that refused access.",
+    "publicationDate": "Electronic publication 7 December 2026 per the PubMed record read in this run, accepted 3 November 2026. Not in the future.",
+    "statisticsAndDenominators": "24 studies, ages 6 to 24. One study gave 42.7 percent. Odds ratios 3.06 (depression) and 4.77 (anxiety) in clinical ADHD samples, 3.07 (sleep quality) and 2.94 (ADHD symptoms) in general population samples. No intervals, per estimate study counts or participant totals were read.",
+    "sampleAndPopulation": "Children and young people aged 6 to 24 with ADHD or ASD, drawn from 24 studies. Few clinical ADHD samples and sparse ASD evidence. The countries of the studies were not read, though the review is from a London team.",
+    "researchDesign": "Systematic review with meta analysis and a GRADE assessment across five databases to April 2026. A strong design for a summary, but it can only be as good as the studies inside it, which the abstract describes as mostly self reported.",
+    "correlationOrCausation": "Association. The abstract talks of a 'directional effect' from longitudinal studies, which is stronger than association, and that wording was not checked against the studies. Copy must say 'was linked to'.",
+    "counterEvidence": "The abstract itself says the evidence is limited. No outside search was run in this run, so other reviews of ADHD and screen use were not weighed.",
+    "strongestObjection": "A careful sceptic would say odds ratios from small clinical samples and self report screens, pooled across different definitions of problematic use, tell a parent very little, and that depression can also push a child toward the phone.",
+    "practicalImplications": "Nothing a parent should act on from an abstract. If the full text holds up, it might support a careful post for families of children with ADHD, which is a narrower audience than the product's perfect customer.",
+    "claimsNotToMake": "Do not say phones cause depression or anxiety in children with ADHD, that 42.7 percent of children with ADHD are problem users, or anything about autism. Never claim an outcome for a child."
+  }
+}

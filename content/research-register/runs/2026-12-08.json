@@ -1,0 +1,151 @@
+{
+ "schemaVersion": "1.0.0",
+ "date": "2026-12-08",
+ "startedAt": "2026-12-08T09:20:49.603Z",
+ "stages": [
+  {
+   "stage": "INBOX",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "documents": 2,
+    "batches": [
+     {
+      "file": "1ZHlOEusqEjFiQiPFEva49reeART0YRne0dP8ANym0Qo__candidates.txt",
+      "verdict": "PASS",
+      "batchId": "2026-12-08-chatgpt-0800",
+      "alreadyIngested": false,
+      "results": [
+       {
+        "candidateId": "C-2026-12-08-01",
+        "outcome": "INGESTED",
+        "researchId": "GDC-RR-c14938b259",
+        "reasons": []
+       }
+      ]
+     },
+     {
+      "file": "1au1DxoLj1f8Q4NwYd9TrMfHN8IURVTzmUpIixpgaA80__candidates.txt",
+      "verdict": "PASS",
+      "batchId": "2026-12-04-chatgpt-0800",
+      "alreadyIngested": false,
+      "results": [
+       {
+        "candidateId": "C-2026-12-04-01",
+        "outcome": "DUPLICATE",
+        "researchId": "GDC-RR-0f94495927",
+        "reasons": [
+         "already held as GDC-RR-0f94495927, status VERIFIED, matched on doi"
+        ]
+       }
+      ]
+     }
+    ],
+    "postingPackRead": true
+   },
+   "at": "2026-12-08T09:20:49.906Z",
+   "commit": "bfb143c4",
+   "attempts": 1
+  },
+  {
+   "stage": "DISCOVER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "newRecords": 10,
+    "total": 266
+   },
+   "at": "2026-12-08T09:27:20.711Z",
+   "commit": "bfb143c4",
+   "attempts": 1
+  },
+  {
+   "stage": "DOSSIER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": 7,
+    "confirmed": 6,
+    "unconfirmed": [
+     "GDC-RR-c14938b259"
+    ]
+   },
+   "at": "2026-12-08T09:27:22.387Z",
+   "commit": "bfb143c4",
+   "attempts": 1
+  },
+  {
+   "stage": "REVIEW",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "3 reviewed, all HOLD: GDC-RR-75686e12c7 (US YRBS cyberbullying, cross sectional, suicide topic), GDC-RR-c44ab48161 (ADHD/ASD meta analysis, abstract only), GDC-RR-0f94495927 (5Ds framework, conceptual, paper unreachable). Ofcom Meta candidate GDC-RR-c14938b259 stays on dossier HOLD, Ofcom page refused access (403) so no figure could be read. 51 verified records still wait."
+   ],
+   "detail": null,
+   "at": "2026-12-08T09:31:40.891Z",
+   "commit": "bfb143c4",
+   "attempts": 2
+  },
+  {
+   "stage": "HANDOFFS",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": [],
+    "alreadyCurrent": [
+     "GDC-RR-27ae08eb23"
+    ],
+    "duplicateCheck": {
+     "GDC-RR-27ae08eb23": "OVERLAP"
+    },
+    "queue": [
+     "GDC-RR-27ae08eb23"
+    ]
+   },
+   "at": "2026-12-08T09:31:41.750Z",
+   "commit": "bfb143c4",
+   "attempts": 1
+  },
+  {
+   "stage": "PREFLIGHT",
+   "verdict": "HOLD",
+   "by": "claude",
+   "reasons": [
+    "Drive copies of the post register and the start here document are stale; refreshed in the DRIVE SYNC step of this run"
+   ],
+   "detail": null,
+   "at": "2026-12-08T09:32:07.670Z",
+   "commit": "bfb143c4",
+   "attempts": 2
+  },
+  {
+   "stage": "PACK QA",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "No new pack since 7 December: GDC-089 DRAFT v2 (3 Dec) was already checked and held yesterday, and ChatGPT has not written a v3. Hold reasons go to ChatGPT through the start here refresh."
+   ],
+   "detail": null,
+   "at": "2026-12-08T09:32:14.069Z",
+   "commit": "bfb143c4",
+   "attempts": 1
+  },
+  {
+   "stage": "PACK REVIEW",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "No pack passed automatic checks"
+   ],
+   "detail": null,
+   "at": "2026-12-08T09:32:14.187Z",
+   "commit": "bfb143c4",
+   "attempts": 1
+  }
+ ],
+ "updatedAt": "2026-12-08T09:32:14.236Z"
+}

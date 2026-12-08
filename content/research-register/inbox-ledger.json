@@ -338,6 +338,50 @@
      "warnings": []
     }
    ]
+  },
+  "f7bb187026db1768fc95474b57c4d04b4ddcfb910efb335a9d82267ce2c29b0b": {
+   "batchId": "2026-12-08-chatgpt-0800",
+   "createdBy": "chatgpt-scheduled-0800",
+   "createdAt": "2026-12-08T07:55:05Z",
+   "readAs": "as sent",
+   "driveFileId": "1ZHlOEusqEjFiQiPFEva49reeART0YRne0dP8ANym0Qo",
+   "driveTitle": "1ZHlOEusqEjFiQiPFEva49reeART0YRne0dP8ANym0Qo__candidates.txt",
+   "ingestedAt": "2026-12-08T09:20:49.871Z",
+   "results": [
+    {
+     "candidateId": "C-2026-12-08-01",
+     "title": "Meta to roll out world-first anti-grooming measures in response to Ofcom’s call to action",
+     "outcome": "INGESTED",
+     "researchId": "GDC-RR-c14938b259",
+     "band": "ADJACENT",
+     "score": 15,
+     "reasons": [],
+     "warnings": []
+    }
+   ]
+  },
+  "eaf7c82197239f61d9e6ac3858df4c2b70506c8ca768b3d03871fd7dcf99b918": {
+   "batchId": "2026-12-04-chatgpt-0800",
+   "createdBy": "chatgpt-scheduled-0800",
+   "createdAt": "2026-12-04T08:00:00Z",
+   "readAs": "as sent",
+   "driveFileId": "1au1DxoLj1f8Q4NwYd9TrMfHN8IURVTzmUpIixpgaA80",
+   "driveTitle": "1au1DxoLj1f8Q4NwYd9TrMfHN8IURVTzmUpIixpgaA80__candidates.txt",
+   "ingestedAt": "2026-12-08T09:20:49.905Z",
+   "results": [
+    {
+     "candidateId": "C-2026-12-04-01",
+     "title": "A 5Ds framework for assessing digital exposure beyond screen time in children and adolescents",
+     "outcome": "DUPLICATE",
+     "researchId": "GDC-RR-0f94495927",
+     "duplicateOf": "GDC-RR-0f94495927",
+     "where": "RESEARCH REGISTER",
+     "reasons": [
+      "already held as GDC-RR-0f94495927, status VERIFIED, matched on doi"
+     ],
+     "warnings": []
+    }
+   ]
   }
  },
  "candidates": {
@@ -541,6 +585,32 @@
    "warnings": [],
    "batchId": "2026-12-06-chatgpt-0800",
    "at": "2026-12-07T09:20:20.094Z"
+  },
+  "2026-12-08-chatgpt-0800/C-2026-12-08-01": {
+   "candidateId": "C-2026-12-08-01",
+   "title": "Meta to roll out world-first anti-grooming measures in response to Ofcom’s call to action",
+   "outcome": "INGESTED",
+   "researchId": "GDC-RR-c14938b259",
+   "band": "ADJACENT",
+   "score": 15,
+   "reasons": [],
+   "warnings": [],
+   "batchId": "2026-12-08-chatgpt-0800",
+   "at": "2026-12-08T09:20:49.871Z"
+  },
+  "2026-12-04-chatgpt-0800/C-2026-12-04-01": {
+   "candidateId": "C-2026-12-04-01",
+   "title": "A 5Ds framework for assessing digital exposure beyond screen time in children and adolescents",
+   "outcome": "DUPLICATE",
+   "researchId": "GDC-RR-0f94495927",
+   "duplicateOf": "GDC-RR-0f94495927",
+   "where": "RESEARCH REGISTER",
+   "reasons": [
+    "already held as GDC-RR-0f94495927, status VERIFIED, matched on doi"
+   ],
+   "warnings": [],
+   "batchId": "2026-12-04-chatgpt-0800",
+   "at": "2026-12-08T09:20:49.905Z"
   }
  }
 }
