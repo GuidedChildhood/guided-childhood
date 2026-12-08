@@ -204,7 +204,7 @@
    "overlays": [
     {
      "kind": "label",
-     "text": "DiGi answers",
+     "text": "DiGi's own answer, shortened",
      "y": 440,
      "t0": 0.1
     },
@@ -222,17 +222,11 @@
      "kind": "pill",
      "white": true,
      "left": true,
-     "size": 80,
+     "size": 72,
      "text": "A feeling too big for the moment, the same thing that happened to him.",
      "y": 1020,
      "t0": 1.9,
      "typed": 0.11
-    },
-    {
-     "kind": "eyebrow",
-     "text": "DiGi's own answer, shortened.",
-     "y": 1490,
-     "t0": 0.6
     }
    ],
    "sfx": [
