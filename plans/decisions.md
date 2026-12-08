@@ -318,4 +318,5 @@ Justin approved four Claude drafted parent phrasings of the game invite unedited
 - New guide `/guides/i-shouted-at-my-child`, on script 3012. It carries its own
   issue row (`ownIssue`) so DEVICE_ISSUES stays about devices.
 - All three films move to a beat led track (`assets/music-beat.mp3`).
+- The short links `/v/guilt` and `/v/one-plan` were added to `video_links` on the live database, on Justin's yes.
 - Detail in PR 1938 and plans/2026-12-08-shouting-guilt-film-plan.md.
