@@ -8,7 +8,7 @@
 | Free step | The stage check |
 | Link | `guidedchildhood.com/v/guilt`, live since 8 December 2026 |
 | Guide | `guidedchildhood.com/guides/i-shouted-at-my-child` |
-| Status | Not posted. Justin posts. Nothing is scheduled |
+| Status | Drafts in Metricool on 8 December 2026 (Instagram and Facebook 9 Dec 19:30, TikTok 10 Dec 19:30), switched to draft and not auto publish. Film: the 5.6 MB copy `guilt-a-social.mp4` in Justin's Drive. YouTube is not connected in Metricool, so it is posted by hand. Justin approves and posts |
 
 ## What is on screen
 
