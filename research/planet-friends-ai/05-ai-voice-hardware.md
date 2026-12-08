@@ -405,10 +405,10 @@ away the model, the child's audio and the firmware keys.
    take advice before that (UNVERIFIED).
 2. **March to September 2027: route C hardware, mode 1 at launch.** Own PCB on
    WROOM-1-N16R8, removable electronics pod, NFC character cards, push to talk
-   paw. Decision for Justin: fit the microphones now with a physical switch
-   and firmware gate (avoids a second board and a second round of testing
-   later) or leave them off for v1 (simplest privacy story). Our lean: fit
-   them, hardware off by default, disclosed on the box.
+   paw. Microphones: decided by Justin 8 December 2026, none fitted in v1
+   (simplest privacy story). A listening pod later is a second board, a
+   second round of testing and its own decision. Without microphones the
+   push to talk paw becomes a play and next button.
 3. **After launch, behind a new decision: mode 2** (routine steps, quiz
    answers, "what is this?" from a curated knowledge base), parent opt in,
    DPIA first, pre rendered replies wherever possible, deterministic matching
