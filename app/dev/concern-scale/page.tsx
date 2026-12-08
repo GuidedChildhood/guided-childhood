@@ -24,11 +24,20 @@ import ConcernCheckIn, { type ConcernCheckItem } from '@/components/daily/Concer
 //   /dev/concern-scale?new=1  plus the worry raised with DiGi yesterday, which
 //                             says where it came from and, once answered,
 //                             folds to its two next moves.
+//   /dev/concern-scale?beat=4000  the same three with a longer save beat,
+//                             which is the page the guard's first pass drives.
 
 export default async function ConcernScaleFixture({
   searchParams,
-}: { searchParams: Promise<{ new?: string; only?: string }> }) {
-  const { new: showNew, only } = await searchParams
+}: { searchParams: Promise<{ new?: string; only?: string; beat?: string }> }) {
+  const { new: showNew, only, beat } = await searchParams
+  // ?beat=4000 stretches the second between a tap and its save. The guard
+  // taps Change inside that second, and on a slow CI machine the second was
+  // over before the click landed, which turned checkin-guard red about one
+  // run in three with nothing wrong in the card (8 December 2026). Never
+  // shorter than the real beat, so the fixture cannot certify a faster card
+  // than the one that ships.
+  const beatMs = beat && /^\d+$/.test(beat) ? Math.min(Math.max(Number(beat), 1000), 8000) : undefined
   const dayAgo = new Date(Date.now() - 86400000).toISOString()
 
   const rows: ConcernCheckItem[] = [
@@ -62,7 +71,7 @@ export default async function ConcernScaleFixture({
       <div style={{ maxWidth: '480px', margin: '0 auto' }}>
         {/* ?only=1 keeps the first worry alone, for filming one worry from
             asked to sorted without a second one sitting under the payoff. */}
-        <ConcernCheckIn lastNight={{ sortOrder: 107, title: 'The bedtime handover' }} concerns={only ? rows.slice(0, 1) : rows} />
+        <ConcernCheckIn lastNight={{ sortOrder: 107, title: 'The bedtime handover' }} concerns={only ? rows.slice(0, 1) : rows} saveBeatMs={beatMs} />
       </div>
     </div>
   )
