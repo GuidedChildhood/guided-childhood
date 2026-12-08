@@ -59,7 +59,7 @@
     "booklet-level-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test schools/lib/booklet-level.test.ts",
     "lesson-changes-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/school/lesson-changes.test.ts",
     "school-pack-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/school/parent-pack.test.ts",
-    "app-safety-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/app-safety/trust.test.ts lib/app-safety/age-rules.test.ts lib/app-safety/age-bands.test.ts",
+    "app-safety-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/app-safety/trust.test.ts lib/app-safety/age-rules.test.ts lib/app-safety/age-bands.test.ts lib/app-safety/maker-videos.test.ts",
     "typed-worry-guard": "node --experimental-strip-types scripts/check-worry-normalise.mjs",
     "digi-setup-guard": "node scripts/check-digi-drives-setup.mjs",
     "starter-order-guard": "node scripts/check-starter-order.mjs",
@@ -133,6 +133,7 @@
     "kid-safety-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/kid/ask-before-tap.test.ts lib/kid/ask-box.test.ts",
     "passport-catchup-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/pathway/passport-catchup.test.ts",
     "digi-image-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/digi/image-input.test.ts lib/digi/evals.test.ts lib/digi/incident.test.ts lib/digi/app-check.test.ts lib/setup-with-me/setup.test.ts lib/safety-plan/plan.test.ts",
+    "walk-clips": "node scripts/walk-clips.mjs",
     "app-handoff-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/app-safety/handoff.test.ts lib/seo/stage-start.test.ts"
   },
   "dependencies": {

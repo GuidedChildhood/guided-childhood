@@ -1,6 +1,8 @@
 import Link from 'next/link'
 import type { CSSProperties } from 'react'
 
+import { DigiWalkCard } from '@/components/setup-with-me/DigiWalk'
+import { deviceWalkHref } from '@/lib/app-safety/handoff'
 import { SITE_URL } from '@/lib/config/site'
 import { GUIDES } from '@/lib/content/guides'
 import { JsonLd, faqPage } from '@/lib/seo/json-ld'
@@ -79,6 +81,7 @@ export default function DeviceSetupPage({ page, platform }: { page: DevicePage; 
   const providers = groups.length > 1
   const checked = checkedOn(platform)
   const qa = deviceFaqs(page, platform)
+  const walk = deviceWalkHref(page.platform)
   const others = DEVICE_PAGES.filter(p => p.slug !== page.slug)
   // The guides that point here (lib/content/guides.ts `links`), so the link
   // runs both ways: a Christmas guide sends a parent here and this sends them
@@ -157,6 +160,9 @@ export default function DeviceSetupPage({ page, platform }: { page: DevicePage; 
           </div>
         ))}
         <p style={{ ...SMALL, marginTop: '8px' }}>Menus move after big updates. If a name on your screen is slightly different, the help page beside each step has the current one.</p>
+        {/* DiGi's walk for this device, offered under the steps it walks
+            (7 December 2026, components/setup-with-me/DigiWalk.tsx). */}
+        {walk && <DigiWalkCard href={walk} walkKey={page.platform} name={page.device} minutes={platform.minutes} track={`device-page-walk-${page.slug}`} />}
       </section>
 
       <section aria-labelledby="faq">

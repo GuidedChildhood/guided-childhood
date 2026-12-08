@@ -132,3 +132,43 @@ app page shows. So:
 
 Not here, the other session's lane: walks for more apps (Instagram, WhatsApp,
 Minecraft, Discord, Fortnite), and anything inside the walk itself.
+
+## Part 3, 7 December: the tick box list asks DiGi to walk you through it
+
+Justin, on the "What to set" list of empty boxes: link it to "ask DiGi to walk
+you through it", take them to sign in, tell them the three free asks, and do
+the same on every page where we recommend settings.
+
+- Walks for the rest of the apps merged the same day (PR 1925), so 45 of the
+  46 apps have one. YouTube Kids has none of its own (its steps sit inside
+  YouTube's walk), so its page shows no door for now.
+- One shared piece, `components/setup-with-me/DigiWalk.tsx`, in two sizes: the
+  short one under the tick box list ("Ask DiGi to walk you through it"), the
+  full card under the setup steps.
+- Also on the device pages under /parental-controls (iPhone, iPad, Android,
+  Switch, Xbox, PlayStation, home broadband), which had no door into the walk.
+- What is free is read from platform_config when the page is built (four days,
+  three DiGi questions a day on 7 December), never typed into the page.
+- Every door goes through the starter pack with `?next=`, so a new parent
+  makes an account and lands in the walk, and a signed in parent goes straight
+  through.
+
+- Justin, same day: "can you use animations of actually doing it on the app".
+  Each door now plays a ten second silent clip of the real walk for that app
+  or device (a step ticked, the next checked with a photo, DiGi saying it looks
+  right), recorded from /dev/setup-walk with the made up family by
+  `npm run walk-clips`. 51 clips in public/walk-clips, about 200 KB each,
+  fetched only when the clip is on screen, a still for reduced motion. Run the
+  script again when a walk's steps change.
+
+Mobbin references: the setup lists in Shopify ("Get ready to sell"), Instagram
+("Set up your professional account") and Discord ("Finish setting up your
+server"). Tasks as rows, one action into the guided version. One action under
+the list rather than one per row, because our rows are guidance for the age
+and the walk's steps are the maker's menus.
+https://mobbin.com/screens/32ac5921-43be-435c-88cc-9e29bd8eb23e
+https://mobbin.com/screens/bc1d3462-f896-4cbb-b916-9b143091b1ed
+https://mobbin.com/screens/5f205b0d-a1b0-45b2-9a27-1d81445f66a3
+
+Not here: the long guides under /guides (no step list to walk), and a door from
+the YouTube Kids page (the DiGi session's lane to say which walk it opens).

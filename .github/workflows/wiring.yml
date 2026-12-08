@@ -54,6 +54,7 @@ jobs:
       - run: node scripts/check-etsy-in-app.mjs
       # The Google Play app sells nothing: app-stores/play-billing.md.
       - run: node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types scripts/check-play-consumption.mjs
+      - run: node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types scripts/check-muse-time-intent.mjs
 
   # The check in guard, against the live component on the dev fixture.
   #

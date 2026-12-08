@@ -119,3 +119,13 @@ export function walkHref(appSlug: string, age?: number | null): string | null {
   q.set('next', `/dashboard/devices/setup/${appSlug}`)
   return `/starter-pack?${q.toString()}`
 }
+
+/**
+ * The same door from a device setup page (/parental-controls/<device>), by
+ * the walk's own key (iphone, android, home_broadband), or null when there is
+ * no walk under that key. No age and no app: a device page knows neither.
+ */
+export function deviceWalkHref(platformKey: string): string | null {
+  if (!WALK_KEYS.has(platformKey)) return null
+  return `/starter-pack?${new URLSearchParams({ next: `/dashboard/devices/setup/${platformKey}` }).toString()}`
+}

@@ -5,6 +5,8 @@ import { WORRIES_FOR_CATEGORY, scriptsForAppPage } from '@/lib/app-safety/page-h
 import type { CSSProperties, ReactNode } from 'react'
 
 import ReadinessCheck from '@/components/app-safety/ReadinessCheck'
+import { DigiWalkAsk, DigiWalkCard } from '@/components/setup-with-me/DigiWalk'
+import { MAKER_VIDEOS, videoForStep } from '@/lib/app-safety/maker-videos'
 import MagnetGate from '@/components/marketing/MagnetGate'
 import { SITE_URL } from '@/lib/config/site'
 import { JsonLd, faqPage } from '@/lib/seo/json-ld'
@@ -79,6 +81,7 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
   // the page has not just shown: the same steps, one screen at a time.
   const walk = walkHref(app.slug, age)
   const walkPlatform = walk ? platformByKey(app.slug) : null
+  const makerVideos = MAKER_VIDEOS[app.slug] ?? null
 
   return (
     <main style={WRAP}>
@@ -170,6 +173,7 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
               <li key={item}><span aria-hidden className={css.box} /><span>{item}</span></li>
             ))}
           </ul>
+          {walk && <DigiWalkAsk href={walk} walkKey={app.slug} name={app.name} track="app-page-walk-list" />}
           {nextLine && <p style={{ ...P, margin: '16px 0 0' }}><strong style={{ color: 'var(--ink)' }}>{nextLine.slice(0, nextLine.indexOf(':') + 1)}</strong>{nextLine.slice(nextLine.indexOf(':') + 1)}</p>}
           <p style={{ ...SMALL, margin: '12px 0 0' }}>What {app.name} does at {age} is from <a href={rule.sourceUrl} rel="noopener" target="_blank" style={LINK}>{app.maker}&apos;s own pages</a>. The settings to choose are our guidance.</p>
         </section>
@@ -246,24 +250,30 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
           {app.setupSteps.steps.map((s, i) => (
             <li key={i} style={{ display: 'grid', gridTemplateColumns: '30px 1fr', columnGap: '12px', alignItems: 'start', margin: '0 0 12px' }}>
               <span aria-hidden style={{ width: '28px', height: '28px', marginTop: '1px', borderRadius: '50%', background: 'var(--ink)', color: 'var(--white)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-sm)' }}>{i + 1}</span>
-              <span style={{ ...P, margin: 0 }}>{s}</span>
+              <span style={{ ...P, margin: 0 }}>
+                {s}
+                {(() => {
+                  // The maker's own film of this step, where one exists
+                  // (lib/app-safety/maker-videos.ts). A link out, never a
+                  // copy: the film and the screens in it are theirs.
+                  const film = videoForStep(app.slug, s)
+                  return film && (
+                    <a href={film.url} rel="noopener" target="_blank" aria-label={`${film.title}, a video by ${makerVideos!.by} on YouTube`} data-track="app-page-maker-video" className={css.film}>
+                      <span aria-hidden className={css.filmPlay} />
+                      Watch {makerVideos!.by}&apos;s own video
+                    </a>
+                  )
+                })()}
+              </span>
             </li>
           ))}
         </ol>
+        {makerVideos?.page && (
+          <p style={P}>{makerVideos.page.line} <a href={makerVideos.page.url} rel="noopener" target="_blank" data-track="app-page-maker-video" style={LINK}>{makerVideos.page.label}</a>.</p>
+        )}
         <p style={SMALL}>From <a href={app.setupSteps.sourceUrl} rel="noopener" target="_blank" style={LINK}>{app.maker}&apos;s own help pages</a>. Menus move after updates, so the names may differ slightly.</p>
 
-        {walk && walkPlatform && (
-          <aside aria-labelledby="walk-h" className={css.walk}>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/digi-squad/DiGi-star-3d.png" alt="" width={56} height={56} className={css.walkStar} />
-            <div className={css.walkText}>
-              <h3 id="walk-h" className={css.walkTitle}>Set it up with DiGi</h3>
-              <p className={css.walkLine}>DiGi takes you through these same steps one screen at a time, matched to your child&apos;s age, with a tick as each one is done. Show DiGi a screenshot of a setting and it tells you whether it looks right. About {walkPlatform.minutes} minutes, with your child beside you.</p>
-              <Link href={walk} className="btn btn-ink" data-track="app-page-walk" style={{ minHeight: '48px' }}>Set it up with me</Link>
-              <p className={css.walkNote}>Free to start, no card. The walk is part of membership, and yours to try in the four free days.</p>
-            </div>
-          </aside>
-        )}
+        {walk && walkPlatform && <DigiWalkCard href={walk} walkKey={app.slug} name={app.name} minutes={walkPlatform.minutes} track="app-page-walk" />}
 
         {consoles.length > 0 && (
           <>

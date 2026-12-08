@@ -34,6 +34,7 @@ import { missionSheetFor } from '@/lib/printables/mission-sheets'
 import KidRemindersPrompt, { remindersSnoozed } from '@/components/kid/KidRemindersPrompt'
 import KidFiveADay from '@/components/kid/KidFiveADay'
 import KidRewardCard from '@/components/kid/KidRewardCard'
+import KidScreenTimeButton from '@/components/kid/KidScreenTimeButton'
 import { KidWaitingLine, KidSinceLooked } from '@/components/kid/KidGrownUpLink'
 import { grownUpWord, sinceYouLooked, laterOf, SINCE_SEEN_KEY, type SinceItem } from '@/lib/kid/grown-up-link'
 import { scheduleLabel } from '@/lib/quests/due'
@@ -1550,6 +1551,25 @@ export default function KidQuestScreen({
             they asked for. The home blocks now draw on Today only. The ask
             banner stays on every tab (a yes for screen time must never be
             hidden) and so does a running timer. */}
+        {/* THE ONE BUTTON (7 December 2026): screen time is the first thing on
+            Today, wired to the same bank, ask page and timer as the My time
+            card below. See KidScreenTimeButton. */}
+        {(onToday || !!liveSession) && (() => {
+          const rate = bank?.starMinutes ?? STAR_MINUTES
+          const next = quests.find(q => !ticks[q.id] && (q.stars || 0) > 0 && !(q as Quest & { is_family_job?: boolean }).is_family_job)
+          return (
+            <KidScreenTimeButton
+              minutesReady={bankBalance * rate}
+              live={!!liveSession}
+              owedStars={giftStarsOwed}
+              earnJob={next ? { title: next.title, minutes: (next.stars || 0) * rate } : null}
+              grownUp={grownUp}
+              jobsHref={`/k/${token}/jobs`}
+              onUse={() => { playKidSound('tap'); if (liveSession) { setDeviceOpen(true); setTimeout(() => document.getElementById('my-timer')?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 160) } else { window.location.assign(`/k/${token}/ask`) } }}
+            />
+          )
+        })()}
+
         {onToday && (<>
         {/* First visit: how this works, in kid language */}
         {showWelcome && (

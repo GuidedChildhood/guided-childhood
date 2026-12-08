@@ -265,6 +265,39 @@ pages now carry a "Set it up with DiGi" card under their setup steps. It goes
 through the starter pack with ?next=, so a new parent lands in the walk for
 that app. Only the four apps that have a walk show it. The card names the photo
 check, which merged the same day (PR 1915).
+
+## 7 December 2026: the makers' own films are linked beside the step
+
+Justin asked whether the footage already exists on the web. It does for Roblox
+(a film per control on its own YouTube) and Snapchat (films on its parents'
+page), not for TikTok. So Roblox steps link to Roblox's film and the Snapchat
+steps point at Snapchat's, as links out, never copied and never loaded on our
+page. Justin films TikTok only for now. PR 1931.
+
+## 7 December 2026: real app footage, filmed by Justin on test accounts
+
+Justin: "show footage of the actual app interface so we can show them video of
+actually doing it". Claude cannot film another app and must not fake its
+screens, so Justin screen records each step on a test account (never a child's)
+and Claude trims, blurs and places the clips beside the step on the page and in
+the walk. TikTok first as the test, then Roblox and Snapchat. Nothing is built
+until the first clips arrive. Plan and shot lists:
+plans/week-of-2026-12-07-real-app-footage-plan.md.
+
+## 7 December 2026: the tick box list asks DiGi to walk you through it
+
+Justin, on the empty boxes of "What to set": link them to "ask DiGi to walk
+you through it", through sign in, with the three free asks named, on every
+page where we recommend settings. One shared piece
+(components/setup-with-me/DigiWalk.tsx) now sits under the tick box list and
+the setup steps on 45 app pages and on the seven device pages. What is free is
+read from platform_config at build, never typed in. One button under the list
+rather than one per row, because our rows and the walk's steps do not map one
+to one. Each door plays a short silent clip of the real walk for that app or
+device ("can you use animations of actually doing it on the app"), recorded
+from the dev fixture by `npm run walk-clips`; run it again when a walk's steps
+change. Plan: plans/week-of-2026-12-07-app-pages-v2-plan.md, part 3.
+
 ## 7 December 2026: every app in the guide has a Set it up with me walk
 
 - Justin: "do the other 35". All 45 apps in the app safety guide now have a walk (YouTube Kids inside YouTube's). The 35 new ones take each step's words straight from the guide's own setup steps (lib/setup-with-me/from-guide-more.ts adds only a title, the labels and the grouping), so a walk cannot say more than the guide. Guide steps that are only a conversation are left out where the app has settings to stand on. Paths are as read on 22 and 28 November, not re-read today. No migration.
@@ -274,3 +307,12 @@ check, which merged the same day (PR 1915).
 - Round 3 has now sat unswitched for two weeks: 0 reached, £0 spent, ad sets ended 30 November. Nothing was built on top of it and nothing was loaded. The choice is Justin's and it is one of two: run it (he says "load paused" and the loop reloads the same three cards with fresh dates, £10 a card over 7 days, then he switches them on), or say drop paid for now and the loop goes back to free posts only.
 - Competitor sweep: Qustodio relaunched about 80 adverts on 1 and 2 December, some now about arguments rather than danger; all under 30 days so none are in the swipe file yet. Two Balance Phone adverts added (49 and 119 days). No card of ours needs a rewrite.
 - First monthly chatbot check, asked signed out: ChatGPT and Gemini name NSPCC, Internet Matters and Ofcom for getting ready, and Qustodio, Apple Screen Time and Family Link for arguments. Guided Childhood is not named. Claude was not asked, because the only way in is Justin's own account, which knows us.
+
+## 7 December 2026: screen time is the first button on both Homes
+
+- Justin: "a prominent use screen time timer button on child app and parents ... if no time, how to earn it or request debt time with parent ok, and the app reminds them to bring this back to positive." The ask page, the timer and the owed stars ledger existed; the door did not. The child's Today now opens with one button (Use my screen time, Ask for screen time, or Back to my timer), the first job that would earn some when the bank is empty, and the stars still owed. The parent's Home has one row for the chosen child that opens the timer page on them. An empty bank still asks, and says a yes is paid back with the next jobs. No migration. Plan: plans/week-of-2026-12-07-screen-time-button-plan.md.
+
+
+## 7 December 2026: Muse's how long and too long questions reach the ending scripts
+
+- Two of the three questions Muse said the connector must answer missed the library: "How long should they be on there?" found no script and "been on there too long" found "Too young for a first social media account" on the word too. Justin: "1 yes". A time question now leads with the free ending script for the child's age (lib/muse/time-intent.ts) and the Muse matcher drops too, long and much. Muse only, DiGi in the app and the Meta submission are untouched. The model written answers are still unread, there is no key in a cloud session. No migration.

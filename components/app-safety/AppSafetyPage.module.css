@@ -137,45 +137,42 @@
   color: var(--ink-soft);
 }
 
-/* DIGI'S WALK, OFFERED UNDER THE STEPS IT WALKS. DiGi beside the words on a
-   wide screen, above them on a phone. */
-.walk {
-  display: flex;
-  gap: 16px;
-  align-items: flex-start;
-  max-width: 64ch;
-  margin: 22px 0 8px;
-  padding: clamp(18px, 4vw, 24px);
-  background: var(--butter-lt);
-  border: 1.5px solid var(--border);
-  border-radius: var(--radius-card);
-}
-.walkStar { flex: none; }
-.walkText { flex: 1 1 0; min-width: 0; }
-.walkTitle {
-  margin: 0 0 6px;
-  font-family: var(--font-display);
-  font-weight: 800;
-  font-size: var(--text-lg);
-  line-height: 1.25;
-  color: var(--ink);
-}
-.walkLine {
-  margin: 0 0 16px;
-  font-size: var(--text-md);
-  line-height: 1.6;
-  color: var(--ink-soft);
-}
-.walkNote {
-  margin: 12px 0 0;
-  font-size: var(--text-sm);
-  line-height: 1.5;
-  color: var(--ink-soft);
-}
-@media (max-width: 480px) {
-  .walk { flex-direction: column; gap: 10px; }
-}
-
 @media (prefers-reduced-motion: reduce) {
   .faq summary::after { transition: none; }
+}
+
+/* The maker's own film of a setup step: a link out, set on its own line under
+   the step with a play mark, tall enough to tap with a thumb. */
+.film {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+  min-height: 44px;
+  margin: 2px 0 -6px;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: var(--text-sm);
+  line-height: 1.35;
+  color: var(--ink);
+  text-decoration-color: var(--terracotta-dark);
+  text-underline-offset: 3px;
+}
+.filmPlay {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--butter);
+  border: 1.5px solid var(--ink);
+}
+.filmPlay::before {
+  content: '';
+  margin-left: 2px;
+  border-style: solid;
+  border-width: 5px 0 5px 8px;
+  border-color: transparent transparent transparent var(--ink);
 }
