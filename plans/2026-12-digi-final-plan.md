@@ -55,7 +55,7 @@ Each day is one PR. "Done" is the line in the table.
 | 1 | The evals send the live prompt (weighing rules, tool rules) at chat effort | **Done, PR 1782.** A baseline run is saved |
 | 2 | Structured outputs on the two graders (`safety.ts` gradeWithModel, `evals.ts` gradeRubric) | **Done, PR 1790.** No "grader returned no json", and a reviewer with no verdict is never read as clean |
 | 3 | A `history` field on `EvalCase`, sent before the message | **Done, PR 1799.** Unit tested; the grader sees the conversation too |
-| 4 | The six game invite turns, three controls, four fresh phrasings written by someone else and kept out of the drafting loop | **Turns and controls done, PR 1827.** The four fresh phrasings still need an author who has not seen the rule |
+| 4 | The six game invite turns, three controls, four fresh phrasings written by someone else and kept out of the drafting loop | **Done.** Turns and controls, PR 1827. The four fresh phrasings are in (`fresh-1` to `fresh-4`), drafted by Claude and approved unedited by Justin on 7 December, so they are read as same family drafts, not an independent hold out |
 | 5 | Run current DiGi, five samples a case | **Built, PR 1837:** `npm run digi-baseline` and the DiGi baseline workflow (by hand only since 1 December). Counts, grader reasons, safety codes |
 
 ### Week 2: fix and prove

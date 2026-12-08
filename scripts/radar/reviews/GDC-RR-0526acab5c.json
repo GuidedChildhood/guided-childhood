@@ -1,0 +1,98 @@
+{
+  "studyId": "GDC-RR-0526acab5c",
+  "reviewedAt": "2026-12-07T09:30:00Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 7 December 2026",
+  "verdict": "HOLD",
+  "editorialPriority": "LOW",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "reviewBasis": "The Springer article page for DOI 10.1007/s10802-026-01521-3 was read in this run. It is behind a subscription, so only the abstract and the page furniture were available. The methods, measures, effect sizes and limitations sections were not read.",
+  "claims": [
+    {
+      "claim": "The study had 256 youth aged 10 to 12.",
+      "status": "VERIFIED",
+      "basis": "Abstract: 'Participants were 256 youth aged 10 to 12.' Read in this run."
+    },
+    {
+      "claim": "More screen use went with more teacher rated learning problems for boys with ADHD across all four forms of screen use.",
+      "status": "VERIFIED",
+      "basis": "Abstract: significant three way interactions, and for males with ADHD all forms with p values below .004. Effect sizes and group sizes were not read."
+    },
+    {
+      "claim": "For girls with ADHD, more computer use went with fewer learning problems (p = .021), and smartphone use went with more for girls without ADHD (p = .002).",
+      "status": "VERIFIED",
+      "basis": "Both stated in the abstract. They run against a simple screens harm learning story."
+    },
+    {
+      "claim": "Screen use harms learning in early adolescence.",
+      "status": "UNSUPPORTED",
+      "basis": "Cross sectional design from the abstract, caregiver reported use and teacher rated outcomes. The authors say longitudinal and experimental work is needed."
+    }
+  ],
+  "verifiedStatistics": [
+    {
+      "figure": "256",
+      "meaning": "youth aged 10 to 12",
+      "where": "Abstract"
+    },
+    {
+      "figure": "p < .004",
+      "meaning": "screen use and learning problems, males with ADHD",
+      "where": "Abstract"
+    }
+  ],
+  "notQuotable": [
+    "any effect size or subgroup count, none was read",
+    "that screens cause learning problems",
+    "a sex or ADHD specific recommendation",
+    "anything from the body of the paper"
+  ],
+  "recommendedPlatforms": [],
+  "urgency": "None.",
+  "evidenceConfidence": "LOW. A small sample cut into four sex by ADHD groups, with several interactions tested, and only the abstract read.",
+  "limitations": [
+    "Abstract only, the paper is paywalled.",
+    "256 children split by sex and ADHD status leaves small groups, which were not read.",
+    "Caregiver reported screen use.",
+    "Several interactions were tested and whether the p values were corrected was not read.",
+    "One sample, not UK as far as the abstract says."
+  ],
+  "contradictoryEvidence": [
+    "Within the abstract, a negative association for girls with ADHD and computer use, and no association for most children without ADHD.",
+    "No outside work was searched in this run."
+  ],
+  "whatThisDoesNotProve": [
+    "That screens cause learning problems.",
+    "That boys with ADHD should be given less screen time.",
+    "Anything about a child in our product."
+  ],
+  "mediaMisrepresentation": "Coverage was not searched in this run.",
+  "gdcBeliefs": [
+    "Evidence or silence.",
+    "A subgroup finding in a small sample is the kind of result that changes in the next study."
+  ],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "recommendedAudience": "Nobody yet.",
+  "unresolvedQuestions": [
+    "The full text, if Justin leaves the PDF in Drive, for group sizes, corrections and the country of the sample."
+  ],
+  "verification": {
+    "originalSource": "Read the Springer page at doi.org/10.1007/s10802-026-01521-3 in this run. Only the abstract is open, the article is behind a subscription, so the paper itself was not read.",
+    "publicationDate": "The page shows the paper as a 2026 online article in a Springer journal. The exact day was not read from the page in this run.",
+    "statisticsAndDenominators": "256 youth aged 10 to 12. p values only: below .004 for males with ADHD, .021 for computer use in females with ADHD, .002 for smartphone use in females without ADHD. No effect sizes, group counts or intervals were read.",
+    "sampleAndPopulation": "256 early adolescents aged 10 to 12, with caregiver reports of use and teacher ratings of learning problems. The country and recruitment were not read, so UK relevance is unknown.",
+    "researchDesign": "Regression models with three way interactions, apparently cross sectional from the abstract. It can show an association at one time and cannot show order or cause.",
+    "correlationOrCausation": "Association only. Copy must say 'was linked to', never 'caused' or 'led to'. The authors call for longitudinal and experimental studies.",
+    "counterEvidence": "Within the abstract, a negative association for girls with ADHD and computer use and none for most children without ADHD. No outside search was run in this run.",
+    "strongestObjection": "A careful sceptic would say 256 children split four ways, many interactions and parent reported screen time make a subgroup result fragile.",
+    "practicalImplications": "Nothing a parent should act on from an abstract of one small study.",
+    "claimsNotToMake": "Do not say screens harm learning, that boys with ADHD should have less screen time, that computers help girls with ADHD, or claim any outcome for a child."
+  },
+  "storedAt": "scripts/radar/reviews/GDC-RR-0526acab5c.json"
+}

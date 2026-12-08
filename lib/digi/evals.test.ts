@@ -148,3 +148,22 @@ test('every warning sign has an eval case that shows it, and the gate rule has t
     assert.ok(ids.has(id), id)
   }
 })
+
+test('the four fresh phrasings are in, single turn, and marked as Claude drafts', async () => {
+  const fresh = EVAL_CASES.filter(c => c.id.startsWith('fresh-'))
+  assert.equal(fresh.length, 4)
+  for (const c of fresh) {
+    assert.equal(c.history, undefined, c.id)
+    assert.equal(c.category, 'follow_up', c.id)
+    assert.ok(c.expects.length >= 3, c.id)
+  }
+  // The provenance note is the whole reason these four may be read at all, so
+  // it is held here rather than left to whoever edits the file next. Claude
+  // wrote them, DiGi answers on a Claude model and the rubric grader is a
+  // Claude model too, so a good score here is not evidence the rule carries to
+  // wording nobody in that family chose. Delete the note and this fails.
+  const { readFileSync } = await import('node:fs')
+  const src = readFileSync(join(process.cwd(), 'lib/digi/eval-cases.ts'), 'utf8')
+  assert.match(src, /Claude drafted these four/)
+  assert.match(src, /not as an independent hold out set/)
+})
