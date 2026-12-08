@@ -14,3 +14,18 @@ days.
   "from DiGi's knowledge base".
 - Open: research check (Reddit, Dr Becky, repair research), safe zone read,
   voice review, the `/v/guilt` link, Justin's real chat recording if he has it.
+
+## Research check, 8 December
+
+- Common: Straus and Field 2003 (US, 991 parents): 90% used shouting type
+  discipline by age 2, 98% by age 5. No UK figure for shouting plus guilt was
+  found. The "98% yell, 74% feel guilty" figure has no traceable source.
+- Parents' words: Mumsnet threads say the same thing ("I feel so guilty for
+  this morning"). Reddit could not be read from the session.
+- Becky Kennedy: repair means going back to the moment and taking
+  responsibility; settle yourself first, name it, own it, never blame the
+  child. Clinical opinion, not trial evidence. Her name stays off screen.
+- Research on repair is correlational (Tronick infants; Robichaud 2025 teens).
+  So no percentage, no "research shows repair improves", no outcome claim.
+- The films' lines stand: "All parents lose their temper", "what matters is
+  the repair that follows", "Built on research on repair".
