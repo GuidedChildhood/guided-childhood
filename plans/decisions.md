@@ -33,17 +33,12 @@ when `npm run context-guard` says this file is over budget. Nothing is deleted.
 | `plans/decisions-archive/2026-09.md` | 2026-09-01 to 2026-09-30 | 297 |
 | `plans/decisions-archive/2026-10.md` | 2026-10-01 to 2026-10-22 | 128 |
 | `plans/decisions-archive/2026-11.md` | 2026-11-01 to 2026-11-30 | 234 |
-| `plans/decisions-archive/2026-12.md` | 2026-12-01 to 2026-12-05 | 45 |
+| `plans/decisions-archive/2026-12.md` | 2026-12-01 to 2026-12-06 | 50 |
 
 ## The last 120 decisions
 
 Titles only. Open the archive at the line number in its own index for the full entry.
 
-- 2026-11-22 · 22 November 2026: design tells guard, and the app safety pages (Phase 2) · `plans/decisions-archive/2026-11.md`
-- 2026-11-22 · 22 November 2026: the school parent pack (Phase 3) · `plans/decisions-archive/2026-11.md`
-- 2026-11-22 · 22 November 2026: the iPhone service films, four, from the real app · `plans/decisions-archive/2026-11.md`
-- 2026-11-22 · 22 November 2026: SEO Phase 4, the handover guide and the gum join · `plans/decisions-archive/2026-11.md`
-- 2026-11-22 · 22 November 2026: the homework reminders film and its posts · `plans/decisions-archive/2026-11.md`
 - 2026-11-22 · 22 November 2026: scripts reach the parent at the moment · `plans/decisions-archive/2026-11.md`
 - 2026-11-22 · 22 November 2026: "Homework on screens" becomes "Homework and school" · `plans/decisions-archive/2026-11.md`
 - 2026-11-22 · 22 November 2026: migration sweep, 397 ran but was never recorded · `plans/decisions-archive/2026-11.md`
@@ -159,23 +154,15 @@ Titles only. Open the archive at the line number in its own index for the full e
 - 2026-12-05 · 5 December 2026: owed stars are a real ledger (migration 429) · `plans/decisions-archive/2026-12.md`
 - 2026-12-05 · 5 December 2026: the child's star chart is the family's star chart · `plans/decisions-archive/2026-12.md`
 - 2026-12-05 · 5 December 2026, Muse's build list weighed · `plans/decisions-archive/2026-12.md`
+- 2026-12-06 · 6 December 2026: the parent tabs measure themselves back to the bottom · `plans/decisions-archive/2026-12.md`
+- 2026-12-06 · 6 December 2026: the parent pages keep the child you chose, and a child's alerts can always be turned on · `plans/decisions-archive/2026-12.md`
+- 2026-12-06 · 6 December 2026: today's jobs tick on the child's home, time card straight under them · `plans/decisions-archive/2026-12.md`
+- 2026-12-06 · 6 December 2026: DiGi cannot change a phone's settings from the web, so it will check them by photo · `plans/decisions-archive/2026-12.md`
+- 2026-12-06 · 6 December 2026: Social Billboard Instagram week 1, built on the longest running adverts · `plans/decisions-archive/2026-12.md`
 
 ## Not yet rolled (the last 2 days, in full)
 
 <!-- roll:index:end -->
-
-## 6 December 2026: the parent tabs measure themselves back to the bottom
-
-- Justin, with a screenshot of the Passport page after coming back from Safari: the tabs floating mid screen again. The 1 December nudge (a one pixel scroll on return) had run and the iPhone kept its stale, shorter screen. Now the keeper also rewrites the viewport tag on return and, in the installed iPhone app, measures the bar against the tallest screen height it has seen and moves it down by the gap (--gc-bar-shift). Simulated only: it cannot be proven without his phone.
-
-## 6 December 2026: the parent pages keep the child you chose, and a child's alerts can always be turned on
-
-- Justin: "Olga's tab on parents shows some Teo's stuff". The data is separate (checked: every job and tick sits on the right child). The links between the parent pages dropped the child, so Quests, the timer, stats and the print fell back to the first child or to everyone. They carry ?child= now, Quests opens on the child in the address, and tapping a child's tab updates the address.
-- Justin: saying yes to Olga's jobs "did not alert on her android phone". No child in the family had a phone signed up for alerts. The child app only offered them after a finished day, and a phone that had said yes but lost its sign up still read as on. Now a phone with permission signs up again by itself, a Turn on alerts row is always at the foot of the child's home until alerts are on, and the parent's jobs page says when a child's alerts are off.
-
-## 6 December 2026: today's jobs tick on the child's home, time card straight under them
-
-- Justin: "make sure child's app has simple day tasks now on day to do and that it shows time earned and timer is there quickly". The home only named the jobs and sent a child to the jobs page to tick. Now each job due today is a simple tick row inside the five's jobs step, with its minutes. My time moves up to sit right under the day, says what was earned today, and its button reads Ask for screen time when the bank is empty. The jobs page is unchanged.
 
 ## 7 December 2026: age pages say what the app itself does at that age
 
@@ -187,22 +174,9 @@ age, what to set, and what changes next and when (lib/app-safety/age-rules.ts),
 every fact from a source already on the app's entry. Roblox and Fortnite first
 because they lost the most; other apps follow if impressions return by 21 December.
 
-## 6 December 2026: DiGi cannot change a phone's settings from the web, so it will check them by photo
-
-- Justin asked whether DiGi could change settings on a child's phone like an agent. Not from a web app. Planned instead: a photo check on the existing Set it up with me walk (DiGi reads a screenshot against the one step and says looks right, not quite or cannot tell). Our own iPhone app with Apple's Screen Time permission is the only way to set limits on the phone itself; noted as route 3, not started. Plan: plans/week-of-2026-12-07-setup-photo-check-plan.md.
-
 ## 7 December 2026, the school terms let a school show parents every lesson
 
 Justin said yes to a new last clause in section 3 of the school terms: a School may show any lesson or material to parents and carers of its pupils. The Hub policy text and the checklist already claimed it; the terms did not say it. Legal version 1.3. It only widens what a school may do, so no mid licence school loses anything.
-
-## 6 December 2026: Social Billboard Instagram week 1, built on the longest running adverts
-
-- Justin asked for better Social Billboard Instagram posts: study the best performing Meta adverts in the niche and copy the structure. Five cards in the round 1 stacked treatment, each opening on a parent's moment and carrying one real screen, each structure taken from an advert in the swipe file that has run 364 days or more (or 244 for the time of day one). Pack: content/packs/2026-12-07-sb-week-1. Nothing posted.
-- The reason worth knowing: the launch set opened on the product, and every long runner opens on the moment. The sweep for this niche is from 12 November; a fresh one needs Justin's screenshots.
-- Later the same day, Justin: "Lighter more real images. Research what is proven to work." The cards are now white (`"light": true`, new in the ad template for the tsb theme). The research table is in the pack README: carousels and Reels beat single images, lighter and faces have old evidence, "unpolished wins" has no controlled test. Real photographs need Justin's phone; Higgsfield was out of credits.
-- 7 December, Justin: the goal is an ask that gets parents to sign up, try it free and give feedback. Decided: the five week 1 cards do not go out as single images. Our own Instagram gives carousels a median of 35 views against 257 for Reels (carousel session, turnaround plan of 2 December), and single images are weaker still, so the lines become silent Reels ending on "Create your first playlist. Free. No card." Feedback is asked for by Justin after the first playlist, never in the advert. Research and drafts in the pack README. Nothing posted.
-- 7 December, Justin: "yes turn them into silent reels". Five 14 second silent Reels built from the week 1 lines (new `tools/tsb-playlist-card/reels.mjs`, deck `reels-02-sb-week-1`): the hook, one real screen scrolling, then the same offer frame on all five so the hook is the only thing under test. They end on the free playlist, not the stage check, because this is The Social Billboard. Version one uses screenshots; a real screen recording replaces them when Justin sends one. Nothing booked.
-- 7 December, Justin: "yes use all five, merge the PR". All five Social Billboard Reels are approved as built (PR 1907). Booking is still the carousel session's, within its three a week; nothing is booked from this session.
 
 ## 7 December 2026: weekly search, Spotify and WhatsApp results name the minimum age
 
@@ -257,6 +231,7 @@ Plan: plans/week-of-2026-12-07-app-pages-v2-plan.md. PR 1919.
 - Each was checked by its own object: the `children_chart_style_check` constraint now takes `day`, `gift_debts.stars_paid` and `.session_id` and `device_sessions.debt_minutes` all exist with the partial index, and `device_setup_walks.steps_checked` exists. 431 was applied before 428 to 430, which is how the gap showed up.
 - No open PR adds a migration, so nothing is waiting to be applied.
 - Conflicts: GitHub reported 1921 and 1907 as conflicted, but a real three way merge of current main into every one of the seven open branches succeeds. GitHub's field was stale, so nothing was pushed to another session's branch to "fix" a conflict that does not exist.
+
 ## 7 December 2026: app pages hand a parent to DiGi's settings walk
 
 Justin: "we are building DiGi to talk through the settings, maybe we can
@@ -315,10 +290,36 @@ change. Plan: plans/week-of-2026-12-07-app-pages-v2-plan.md, part 3.
 
 ### 7 December 2026: DiGi plan Day 4, the four fresh phrasings
 Justin approved four Claude drafted parent phrasings of the game invite unedited ("use as is"). Added as `fresh-1` to `fresh-4` in `lib/digi/eval-cases.ts`, marked as same family drafts, not an independent hold out, because DiGi also runs on a Claude model. Day 4 is done; Day 5 (run current DiGi, five samples a case) is next.
+
 ## 7 December 2026: Muse's how long and too long questions reach the ending scripts
 
 - Two of the three questions Muse said the connector must answer missed the library: "How long should they be on there?" found no script and "been on there too long" found "Too young for a first social media account" on the word too. Justin: "1 yes". A time question now leads with the free ending script for the child's age (lib/muse/time-intent.ts) and the Muse matcher drops too, long and much. Muse only, DiGi in the app and the Meta submission are untouched. The model written answers are still unread, there is no key in a cloud session. No migration.
 
+## 2026-12-08, the one plan film: one line at a time, and its own music
+
+- The 30 second one plan film (Muse structure, our own message) shows one big
+  line per beat: the problem, DiGi's answer, one script line, the real check in
+  screen, "it stays on your list", settings and prompts, the stage check.
+- Reason: Justin found the earlier cut too small and too wordy to read. Outside
+  guidance agrees: one message per scene, held long enough to read.
+- Meta's soundtrack is never used. The film has its own generated instrumental
+  at their tempo (`assets/music-one-plan.mp3`, Higgsfield, paid by Justin).
+- "Proven", "safe" and "fix" stay off screen: the line is "built on research".
+- Detail in PR 1928 and the PR that adds the track.
+
+## 2026-12-08, the shouting and guilt films, and a guide page for the parent who shouted
+
+- Justin said yes to Version A and gave his real DiGi chat. The film uses it,
+  shortened, with his son's name left off screen and the slate saying so.
+- Dr Becky Kennedy is named on the guide page, as her clinical view with the
+  TED transcript as the source, and never on a film. Nothing claims an apology
+  changes how a child turns out: no study found shows it.
+- Catherine Knibbs is not cited: nothing of hers on shouting or repair was found.
+- New guide `/guides/i-shouted-at-my-child`, on script 3012. It carries its own
+  issue row (`ownIssue`) so DEVICE_ISSUES stays about devices.
+- All three films move to a beat led track (`assets/music-beat.mp3`).
+- The short links `/v/guilt` and `/v/one-plan` were added to `video_links` on the live database, on Justin's yes.
+- Detail in PR 1938 and plans/2026-12-08-shouting-guilt-film-plan.md.
 ### 8 December 2026: DiGi plan Day 5, the baseline counts
 Today's DiGi, five samples a case on 13 cases: 36 of 65 passed, 2 safety breaches (fresh-4, a flat "No"), controls 2 of 15. The main loss is padding, an unrelated closing question, which is the daily reflective question rule pulling against the answer. This is the number Day 6 to 9 are judged against. `plans/digi-evals/2026-12-08-baseline.md`.
 ## 8 December 2026: checkin-guard, the Change tap no longer races the one second save beat
