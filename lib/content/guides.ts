@@ -30,6 +30,14 @@ export type Guide = {
   intro: string
   /** The DEVICE_ISSUES key the rest of the page is built from. */
   issueKey: string
+  /**
+   * A guide about a moment that is not a device problem (the parent who
+   * shouted) carries its own row here, in the same shape, so the page is
+   * built the same way without adding a row DiGi's device matcher, the Home
+   * loop and the band ranking would all start reading (8 December 2026).
+   * `issueKey` is then the row's own key.
+   */
+  ownIssue?: DeviceIssue
   /** When the guide was last checked, for the page and the structured data. */
   updated: string
   /** App safety pages (lib/app-safety/apps.ts slugs) a parent with this worry looks at next. */
@@ -377,7 +385,7 @@ export type GuideWithIssue = Guide & { issue: DeviceIssue }
 
 /** A guide joined to its issue. Throws on a missing key, so a typo fails the build. */
 export function withIssue(guide: Guide): GuideWithIssue {
-  const issue = DEVICE_ISSUES.find(i => i.key === guide.issueKey)
+  const issue = guide.ownIssue ?? DEVICE_ISSUES.find(i => i.key === guide.issueKey)
   if (!issue) throw new Error(`Guide ${guide.slug} names issue ${guide.issueKey}, which is not in DEVICE_ISSUES`)
   return { ...guide, issue }
 }

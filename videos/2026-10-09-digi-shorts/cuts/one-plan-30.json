@@ -1,7 +1,7 @@
 {
  "name": "one-plan-30",
  "music": {
-  "file": "music-one-plan.mp3",
+  "file": "music-beat.mp3",
   "mediaStart": 0,
   "lane": [
    [
@@ -10,15 +10,15 @@
    ],
    [
     0.3,
-    0.46
+    0.5
    ],
    [
     4.0,
-    0.34
+    0.36
    ],
    [
     31.1,
-    0.42
+    0.44
    ],
    [
     33.6,

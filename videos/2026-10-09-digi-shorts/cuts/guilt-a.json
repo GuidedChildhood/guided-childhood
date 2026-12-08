@@ -1,7 +1,7 @@
 {
  "name": "guilt-a",
  "music": {
-  "file": "music-one-plan.mp3",
+  "file": "music-beat.mp3",
   "mediaStart": 0,
   "lane": [
    [
@@ -10,18 +10,18 @@
    ],
    [
     0.3,
-    0.46
+    0.5
    ],
    [
     3.6,
-    0.34
+    0.36
    ],
    [
-    29.3,
-    0.42
+    34.3,
+    0.44
    ],
    [
-    31.8,
+    36.8,
     0
    ]
   ]
@@ -122,7 +122,7 @@
    "overlays": [
     {
      "kind": "drop",
-     "text": "I was tired.",
+     "text": "Bedtime.",
      "y": 760,
      "size": 170,
      "t0": 0.05,
@@ -130,7 +130,7 @@
     },
     {
      "kind": "drop",
-     "text": "Work deadlines.",
+     "text": "He hit his sister.",
      "y": 760,
      "size": 150,
      "t0": 1.65,
@@ -138,9 +138,9 @@
     },
     {
      "kind": "drop",
-     "text": "I shouted at my son.",
+     "text": "I shouted.",
      "y": 760,
-     "size": 150,
+     "size": 170,
      "t0": 3.25
     }
    ],
@@ -165,21 +165,21 @@
   },
   {
    "id": "hook",
-   "dur": 4.8,
+   "dur": 6.0,
    "overlays": [
     {
      "kind": "pill",
-     "text": "I shouted at my son. I have felt guilty for days. What do I do?",
+     "text": "I lost my temper with my son and shouted at him to go to bed. He was very upset.",
      "y": 560,
      "t0": 0,
-     "typed": 0.13,
+     "typed": 0.11,
      "typedFrom": 5,
      "instant": true,
-     "size": 84
+     "size": 76
     },
     {
      "kind": "eyebrow",
-     "text": "A true moment from our founder. DiGi's words from its knowledge base.",
+     "text": "A real chat between our founder and DiGi, his son's name left out.",
      "y": 1400,
      "t0": 1.2
     }
@@ -200,7 +200,7 @@
   },
   {
    "id": "answer",
-   "dur": 4.6,
+   "dur": 5.6,
    "overlays": [
     {
      "kind": "label",
@@ -213,7 +213,7 @@
      "white": true,
      "left": true,
      "size": 92,
-     "text": "All parents lose their temper.",
+     "text": "You shouted because he hurt his sister.",
      "y": 560,
      "t0": 0.1,
      "typed": 0.11
@@ -222,16 +222,16 @@
      "kind": "pill",
      "white": true,
      "left": true,
-     "size": 92,
-     "text": "What matters is the repair that follows.",
-     "y": 930,
+     "size": 80,
+     "text": "A feeling too big for the moment, the same thing that happened to him.",
+     "y": 960,
      "t0": 1.9,
      "typed": 0.11
     },
     {
      "kind": "eyebrow",
-     "text": "From DiGi's knowledge base, word for word.",
-     "y": 1480,
+     "text": "DiGi's own answer, shortened.",
+     "y": 1560,
      "t0": 0.6
     }
    ],
@@ -251,11 +251,11 @@
   },
   {
    "id": "say",
-   "dur": 5.0,
+   "dur": 7.8,
    "overlays": [
     {
      "kind": "label",
-     "text": "Say this tonight",
+     "text": "Repair first, at breakfast",
      "y": 440,
      "t0": 0.1
     },
@@ -263,17 +263,17 @@
      "kind": "pill",
      "white": true,
      "left": true,
-     "size": 88,
-     "text": "I shouldn't have shouted. I was frustrated but that wasn't okay. I'm sorry.",
+     "size": 74,
+     "text": "I shouted last night and I am sorry. I got scared when your sister was hurt. I still need toys kept away from faces.",
      "y": 560,
      "t0": 0.1,
-     "typed": 0.1
+     "typed": 0.09
     },
     {
      "kind": "eyebrow",
-     "text": "The words DiGi gives you, word for word.",
-     "y": 1400,
-     "t0": 0.8
+     "text": "Both things stay true.",
+     "y": 1500,
+     "t0": 4.6
     }
    ],
    "sfx": [
@@ -296,13 +296,13 @@
    "overlays": [
     {
      "kind": "swap",
-     "top": "Then DiGi",
+     "top": "Then",
      "size": 72,
      "lines": [
-      "helps you spot your pattern",
-      "checks in a few days on"
+      "the hitting comes later, calmly",
+      "tonight, sleep"
      ],
-     "bottom": "Built on research on repair.",
+     "bottom": "The words are saved for the morning.",
      "y": 760,
      "t0": 0.1
     }
@@ -335,7 +335,7 @@
      "sub": "Three questions, no sign up. See what to do tonight.",
      "button": "Find my child's stage",
      "url": "guidedchildhood.com/v/guilt",
-     "slate": "A true moment from our founder. DiGi's words from its knowledge base.",
+     "slate": "A real chat between our founder and DiGi, his son's name left out.",
      "t0": 0.3,
      "pressAt": 2.2,
      "tagline": "One plan for screens, phones and AI."
