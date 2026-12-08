@@ -329,3 +329,16 @@ Today's DiGi, five samples a case on 13 cases: 36 of 65 passed, 2 safety breache
 ## 8 December 2026: the Singapore crawler is filtered out of the visit counts
 
 - One crawler (Singapore, desktop Chrome, one page a visit) made 520 of 600 page views on 6 and 7 December. Justin: "go ahead". PostHog's internal and test filter now drops it and the SQL rule for raw reads is in plans/seo/README.md. Nothing deleted, a phone in Singapore still counts. The Spotify title fix offered the same day was already live from 7 December, so it was left alone for the 14 December read. PR 1941.
+
+## 2026-12-08, the ban date launch: 26 May 2027
+
+- gov.uk, 7 December 2026: under 16s off social media from 26 May 2027, under
+  regulations laid 8 December. Duty on platforms; nothing on families; nothing
+  on readiness. Read at the source; secondary figures not used.
+- The story: the law says when, nobody says how. 16 is a birthday, not a skill
+  (the release itself plans curfews for 16 and 17 year olds). Ban neutral holds.
+- DiGi's ban context and the expected platform list updated; the flag stays
+  `partial_ban` until 26 May 2027.
+- New guide `/guides/uk-social-media-ban-2027`, first in the list for now.
+- LinkedIn and family drafts in `content/campaigns/2026-12-08-ban-date/`.
+- Detail in PR 1944 and plans/2026-12-08-ban-date-launch-plan.md.
