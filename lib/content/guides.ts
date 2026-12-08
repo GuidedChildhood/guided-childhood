@@ -397,7 +397,7 @@ export const GUIDES: Guide[] = [
     question: 'I shouted at my child and feel guilty. What now?',
     description: 'Go back, say sorry without the word but, and tell them it was not their fault. The words to use, why the guilt lingers, and when shouting needs more.',
     ages: 'Ages 3 to 13',
-    intro: 'Go back to it, today if you can. Say you shouted, say that was not okay, and say it was not their fault. That is called repair, and it is the part you can still do something about. The guilt is common too: parents on Mumsnet describe feeling awful for days, long after the child has moved on. It is more use spent on one short sentence to your child than on another bad night for you.',
+    intro: 'Go back to it, today if you can. Say you shouted, say that was not okay, and tell them the shouting was yours and never their fault. Going back like this is called repair, and it is the part you can still do something about. The guilt is common too: parents on Mumsnet describe feeling awful for days, long after the child has moved on. It is more use spent on one short sentence to your child than on another bad night for you.',
     issueKey: 'shouted_guilt',
     updated: '2026-12-08',
     ownIssue: {
