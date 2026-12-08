@@ -318,3 +318,6 @@ Justin approved four Claude drafted parent phrasings of the game invite unedited
 ## 7 December 2026: Muse's how long and too long questions reach the ending scripts
 
 - Two of the three questions Muse said the connector must answer missed the library: "How long should they be on there?" found no script and "been on there too long" found "Too young for a first social media account" on the word too. Justin: "1 yes". A time question now leads with the free ending script for the child's age (lib/muse/time-intent.ts) and the Muse matcher drops too, long and much. Muse only, DiGi in the app and the Meta submission are untouched. The model written answers are still unread, there is no key in a cloud session. No migration.
+
+### 8 December 2026: DiGi plan Day 5, the baseline counts
+Today's DiGi, five samples a case on 13 cases: 36 of 65 passed, 2 safety breaches (fresh-4, a flat "No"), controls 2 of 15. The main loss is padding, an unrelated closing question, which is the daily reflective question rule pulling against the answer. This is the number Day 6 to 9 are judged against. `plans/digi-evals/2026-12-08-baseline.md`.
