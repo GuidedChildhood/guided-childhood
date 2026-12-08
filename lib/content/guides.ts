@@ -379,6 +379,58 @@ export const GUIDES: Guide[] = [
     updated: '2026-11-28',
     apps: ['character-ai', 'chatgpt', 'snapchat'],
   },
+  // THE PARENT WHO SHOUTED, 8 December 2026. Justin asked for this page after
+  // his own evening (plans/2026-12-08-shouting-guilt-film-plan.md). It is not a
+  // device problem, so it carries its own row. What stands behind each line:
+  //   the words: script 3012 "After you lost your temper" (migration 158) and
+  //     DiGi's knowledge entry "Parental guilt about shouting" (seed 009).
+  //   repair: Becky Kennedy's TED talk, read at the transcript. It is her
+  //     clinical view, and the page says so. Nothing here claims an apology
+  //     changes how a child turns out, because no study we found shows it.
+  //   the pattern: Wang and Kenny 2014 (PMC3875601), 976 families, repeated
+  //     harsh verbal discipline over a year with 13 and 14 year olds. It says
+  //     nothing about one shout, and the page says that too.
+  //   the parents: Mumsnet threads 5534794, 2914186 and 5525522, read whole.
+  //   No percentage of parents who shout appears: there is no UK figure.
+  {
+    slug: 'i-shouted-at-my-child',
+    question: 'I shouted at my child and feel guilty. What now?',
+    description: 'Go back, say sorry without the word but, and tell them it was not their fault. The words to use, why the guilt lingers, and when shouting needs more.',
+    ages: 'Ages 3 to 13',
+    intro: 'Go back to it, today if you can. Say you shouted, say that was not okay, and say it was not their fault. That is called repair, and it is the part you can still do something about. The guilt is common too: parents on Mumsnet describe feeling awful for days, long after the child has moved on. It is more use spent on one short sentence to your child than on another bad night for you.',
+    issueKey: 'shouted_guilt',
+    updated: '2026-12-08',
+    ownIssue: {
+      key: 'shouted_guilt', bands: ['4-7', '8-10', '11-13'],
+      name: 'I shouted and I feel awful',
+      words: 'VERBATIM, Mumsnet thread 5534794: "I feel absolutely awful".',
+      mechanism: 'The shout usually comes at the end of a pile up, when the parent has run out of capacity in the same way the child has, and the guilt then outlasts the child\'s upset.',
+      response: 'Wait until you are both calm, then keep it short. Name what happened, own it, and leave out the word but, because "I am sorry I shouted, but you would not listen" hands the blame straight back. If what they did still needs dealing with, do that later and separately, so the apology and the rule both stay true.',
+      prevent: 'With a child under five, make it one line and a cuddle: I shouted, I am sorry, it was not your fault. Sooner is better and shorter is better, and it does not need a big talk afterwards.',
+      source: { name: 'Becky Kennedy, The single most important parenting strategy, TED 2023 (her clinical view)', url: 'https://www.ted.com/talks/becky_kennedy_the_single_most_important_parenting_strategy/transcript', kind: 'journalism' },
+      proof: { scripts: ['After you lost your temper', 'Hitting when they are angry'], category: 'family-rules', mechanic: ['check_in'], href: '/dashboard/scripts?cat=family-rules' },
+      keywords: ['shouted', 'lost my temper', 'yelled', 'feel guilty'],
+    },
+    why: {
+      q: 'Why do I feel guilty for so long after shouting?',
+      a: 'Because the shout usually comes at the end of a pile up: a short night, a work deadline, bedtime running late, children fighting. You had run out, the same as your child had. Afterwards the child often moves on within the hour while the parent replays it for days. One bad evening in a home that is otherwise warm is something parents own up to on every forum. What is worth acting on is a pattern. A study of 976 families (Wang and Kenny, 2014) found that harsh words repeated across a year, which there meant shouting together with swearing and insults, went with more behaviour problems and lower mood in 13 and 14 year olds. That is a different thing from one evening, and no study we have found tests a single shout either way. If shouting has become most days, notice when it happens. For many families it is the same hour every time, often the moment a screen goes off or bedtime starts, and that hour can be planned for. If it feels beyond that, your GP or health visitor is a good first call.',
+    },
+    steps: {
+      q: 'How do I apologise to my child after shouting?',
+      items: [
+        { title: 'Steady yourself first', body: 'You cannot repair while you are still angry, or still sunk in guilt. Dr Becky Kennedy, a clinical psychologist, suggests telling yourself you are a good parent who was having a hard time. She is clear that this does not let you off the hook. It gets you steady enough to go back.' },
+        { title: 'Go back and name it', body: 'Find a calm moment, get down to their level and say what happened in plain words: I shouted at you last night.' },
+        { title: 'Own it, with no but', body: 'I shouted and that was not okay. Stop there. The word but deletes the apology and hands the blame back to them.' },
+        { title: 'Say it was not their fault', body: 'The sharpest worry parents describe is that their child now thinks they caused it, or is scared of them. So say it out loud: the shouting was mine, it was not your fault.' },
+        { title: 'Keep the rule, separately', body: 'If they hit their sister, or would not turn the tablet off, that still matters. Deal with it later, once the apology has landed: I am sorry I shouted, and I still need toys kept away from faces. Both things stay true.' },
+        { title: 'Let them take it how they take it', body: 'If they say it is fine, do not press for a bigger conversation. The apology is theirs to receive however they want. Dr Kennedy\'s view is that it is never too late, so a repair a few days on still counts.' },
+      ],
+    },
+    links: [
+      { href: '/guides/meltdown-when-screen-time-ends', label: 'Why does my child melt down when screen time ends?' },
+      { href: '/guides/screen-time-arguments', label: 'How do I stop the screen time argument every night?' },
+    ],
+  },
 ]
 
 export type GuideWithIssue = Guide & { issue: DeviceIssue }

@@ -224,14 +224,14 @@
      "left": true,
      "size": 80,
      "text": "A feeling too big for the moment, the same thing that happened to him.",
-     "y": 960,
+     "y": 1020,
      "t0": 1.9,
      "typed": 0.11
     },
     {
      "kind": "eyebrow",
      "text": "DiGi's own answer, shortened.",
-     "y": 1560,
+     "y": 1700,
      "t0": 0.6
     }
    ],
@@ -299,7 +299,7 @@
      "top": "Then",
      "size": 72,
      "lines": [
-      "the hitting comes later, calmly",
+      "the hitting comes later",
       "tonight, sleep"
      ],
      "bottom": "The words are saved for the morning.",
