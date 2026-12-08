@@ -320,3 +320,10 @@ Justin approved four Claude drafted parent phrasings of the game invite unedited
 - All three films move to a beat led track (`assets/music-beat.mp3`).
 - The short links `/v/guilt` and `/v/one-plan` were added to `video_links` on the live database, on Justin's yes.
 - Detail in PR 1938 and plans/2026-12-08-shouting-guilt-film-plan.md.
+## 8 December 2026: checkin-guard, the Change tap no longer races the one second save beat
+
+- The check taps a face, reads the card, then taps Change inside the save beat. That used 640 ms of the 1000 on a fast machine, so on a slow CI runner the answer saved first, Change went away and the click waited thirty seconds. Red about one run in three, on main too. The dev fixture now takes `?beat=` (never under the real second) and the check's first pass uses 4000. The card that ships is unchanged. PR 1941.
+
+## 8 December 2026: the Singapore crawler is filtered out of the visit counts
+
+- One crawler (Singapore, desktop Chrome, one page a visit) made 520 of 600 page views on 6 and 7 December. Justin: "go ahead". PostHog's internal and test filter now drops it and the SQL rule for raw reads is in plans/seo/README.md. Nothing deleted, a phone in Singapore still counts. The Spotify title fix offered the same day was already live from 7 December, so it was left alone for the 14 December read. PR 1941.
