@@ -53,6 +53,8 @@ export const WORRY_FOR_ISSUE: Record<string, string> = {
   // The parent who shouted (8 December 2026): the page itself says the shout
   // most often comes as a screen goes off, so that is the worry it carries in.
   shouted_guilt: 'wont_put_down',
+  // The ban date (8 December 2026): the worry a parent brings is social media.
+  ban_2027: 'social_media',
 }
 
 /**

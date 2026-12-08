@@ -67,6 +67,52 @@ export type Guide = {
 }
 
 export const GUIDES: Guide[] = [
+  {
+    // THE BAN DATE, 8 December 2026. Justin: launch off the announcement. Every
+    // fact here is from the gov.uk release of 7 December 2026, read at the
+    // source (plans/2026-12-08-ban-date-launch-plan.md). Ban neutral: the page
+    // says what the rules do and what they leave out, never whether they are
+    // right. The flag in shared/social-media-law.ts stays partial_ban until
+    // 26 May 2027; this page changes when Ofcom publishes its list (7 May).
+    slug: 'uk-social-media-ban-2027',
+    question: 'The UK social media ban starts in May 2027. What now?',
+    description: 'From 26 May 2027 the big platforms must keep under 16s off. What is in scope, what is not, and what to do with your child between now and then.',
+    ages: 'Ages 4 to 16',
+    intro: 'The government has said that from 26 May 2027 the minimum age for social media rises to 16, under regulations laid in Parliament on 8 December 2026. The duty falls on the platforms, which must check ages, and nothing in the rules falls on you or your child. What the rules settle is when. Getting a child ready for the day the feed switches on is still left to families, and that is the part you can start on now.',
+    issueKey: 'ban_2027',
+    updated: '2026-12-08',
+    ownIssue: {
+      key: 'ban_2027', bands: ['11-13', '8-10', '13-15'],
+      name: 'The ban is coming and I do not know what it means for us',
+      words: 'PARAPHRASE: what does the under 16 ban actually mean for my child, and what do I do before then?',
+      mechanism: 'The rules move the line for social media from 13 to 16 and put the whole duty on the platforms, but they say nothing about getting a child ready, so the cliff edge moves rather than goes away.',
+      response: 'Treat the years before 16 as practice time: how a feed and an algorithm work, what to do when something feels wrong, and how to talk to you about it, practised in the places that stay open, which are group chats and games.',
+      prevent: 'Starting at four or five with shared screen time and the words for a funny feeling means the conversation at fifteen is the next step in one that has been going on for years.',
+      source: { name: 'UK Government (DCMS), Childhood first: Government raises social media age to 16 from May 2027, 7 December 2026', url: 'https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027', kind: 'official_report' },
+      proof: { scripts: ['Everyone is on Snapchat and they are not', 'Asking for Instagram, and what a Teen Account actually does', 'They are sixteen and you have run out of rules'], category: 'social-media', mechanic: ['passport', 'ladder'], href: '/dashboard/scripts?cat=social-media' },
+      keywords: ['ban', 'under 16', 'social media ban', 'may 2027', 'new law', 'age 16'],
+    },
+    why: {
+      q: 'What exactly do the new rules cover?',
+      a: 'From 26 May 2027, services where people see content from other users must use highly effective age checks to keep under 16s off if they have an infinite feed, or features built to keep you engaged, such as likes, stories or recommendations, alongside the ability to interact with other people. The government expects that to include YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Threads, Twitch, Discord and Pinterest. Ofcom, the regulator, publishes the list of large services by 7 May 2027, so treat that list as expected until then. Messaging and video calls, online games, audio streaming and education or health services sit outside it; the government names Duolingo, Strava, Spotify and Lego Play as examples that carry on. Platforms that break the rules face fines of up to £18 million or 10 percent of their worldwide revenue. No later than May 2027 the government also plans further rules: limits on children talking to strangers and livestreaming, and for 16 and 17 year olds, overnight curfews and autoplay switched off by default. That last part matters. The government itself does not treat 16 as the point where a young person is simply ready.',
+    },
+    steps: {
+      q: 'What should I do before May 2027?',
+      items: [
+        { title: 'Start with where your child is now', body: 'A six year old and a fourteen year old need different things from the next eighteen months. The free stage check takes three questions and gives you the next step for your child\'s age.' },
+        { title: 'Talk about it before school does', body: 'Children will hear about the ban in the playground, often as a punishment. Tell them yourself: the rules are about what the apps are built to do, not about anything they have done wrong.' },
+        { title: 'Expect the pull to move, not vanish', body: 'Group chats and online games stay open to under 16s, so that is where friendships and pressure will gather. Our guides to the class WhatsApp and to group chats that turn nasty are a good place to start.' },
+        { title: 'Use the time for practice', body: 'How a feed decides what to show you, what a real person on the other side of a screen feels, what to do with that uh oh feeling. These are skills, and they take years rather than an evening at fifteen.' },
+        { title: 'Plan the first week at 16', body: 'The day the feed switches on is a day you can plan together: which app first, what settings, what you will check in about. The Digital Passport builds towards that week stage by stage.' },
+        { title: 'Keep the door open whatever happens', body: 'Some children will find their way on before 16. The one thing that protects them either way is knowing they can tell you without getting into trouble. Never punish the telling.' },
+      ],
+    },
+    links: [
+      { href: '/guides/what-age-social-media', label: 'What age should my child have social media?' },
+      { href: '/guides/class-whatsapp-group', label: 'Should my child be in the class WhatsApp group?' },
+      { href: '/guides/child-got-round-parental-controls', label: 'My child got round the parental controls. What now?' },
+    ],
+  },
   // THE CHRISTMAS SET, 28 November 2026. Justin: double down on search.
   // Christmas Day is the biggest day of the year for a first phone, tablet or
   // console, so these three lead the list (and so the hub, the app pages and
