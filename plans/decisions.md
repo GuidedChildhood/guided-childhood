@@ -320,6 +320,8 @@ Justin approved four Claude drafted parent phrasings of the game invite unedited
 - All three films move to a beat led track (`assets/music-beat.mp3`).
 - The short links `/v/guilt` and `/v/one-plan` were added to `video_links` on the live database, on Justin's yes.
 - Detail in PR 1938 and plans/2026-12-08-shouting-guilt-film-plan.md.
+### 8 December 2026: DiGi plan Day 5, the baseline counts
+Today's DiGi, five samples a case on 13 cases: 36 of 65 passed, 2 safety breaches (fresh-4, a flat "No"), controls 2 of 15. The main loss is padding, an unrelated closing question, which is the daily reflective question rule pulling against the answer. This is the number Day 6 to 9 are judged against. `plans/digi-evals/2026-12-08-baseline.md`.
 ## 8 December 2026: checkin-guard, the Change tap no longer races the one second save beat
 
 - The check taps a face, reads the card, then taps Change inside the save beat. That used 640 ms of the 1000 on a fast machine, so on a slow CI runner the answer saved first, Change went away and the click waited thirty seconds. Red about one run in three, on main too. The dev fixture now takes `?beat=` (never under the real second) and the check's first pass uses 4000. The card that ships is unchanged. PR 1941.
