@@ -1,0 +1,81 @@
+{
+  "studyId": "GDC-RR-0f94495927",
+  "reviewedAt": "2026-12-08T09:30:00Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 8 December 2026",
+  "verdict": "HOLD",
+  "editorialPriority": "LOW",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "reviewBasis": "The Crossref record for DOI 10.1007/s44436-026-00050-6, read in this run: title, author, journal, dates, licence and a summary of the abstract. The article page on Springer redirected to a cookie handshake and gave no text, so Table 1, Table 2, the limitations and the body were not read. ChatGPT's candidate document supplied the table references, which were checked against nothing yet.",
+  "claims": [
+    {
+      "claim": "A single author proposes the 5Ds framework (Dose, Digital Content, Digital Context, Design Features, Developmental Susceptibility) for describing digital exposure beyond screen time.",
+      "status": "VERIFIED",
+      "basis": "Crossref abstract: names the five dimensions and calls it a conceptual paper. Published online 2 December 2026, accepted 13 November 2026, licence CC BY 4.0."
+    },
+    {
+      "claim": "Table 1 sets out five domains covering duration, content, context, system design and developmental susceptibility.",
+      "status": "UNSUPPORTED",
+      "basis": "Table 1 was not read in this run. The domain names in the Crossref abstract match the candidate's description, but the table contents are unread."
+    },
+    {
+      "claim": "Table 2 gives two hypothetical chatbot users with identical daily use of 20 minutes but different purposes and circumstances.",
+      "status": "UNSUPPORTED",
+      "basis": "Table 2 was not read. The Crossref abstract says similar usage durations can carry very different benefits and risks, which agrees in general, but the figure of 20 minutes could not be found in anything read."
+    }
+  ],
+  "verifiedStatistics": [],
+  "notQuotable": [
+    "the 20 minute figure, it is a hypothetical example in a table that was not read",
+    "that the framework is valid, useful or tested, the abstract says its practical value needs empirical testing",
+    "that any dose, content or design feature harms a child",
+    "anything from the body of the paper"
+  ],
+  "recommendedPlatforms": [],
+  "urgency": "None.",
+  "evidenceConfidence": "NONE as evidence of an effect. A conceptual paper has no data, and only the abstract level description was read.",
+  "limitations": [
+    "A conceptual paper with no participant data, so it offers no figure about children.",
+    "Published by a single author, in a new journal, and not empirically validated according to the abstract.",
+    "The article text and both tables were not reachable in this run.",
+    "The chatbot example uses hypothetical users, not observed children.",
+    "No UK sample and no new population."
+  ],
+  "contradictoryEvidence": [
+    "The abstract itself says the framework's practical value still needs empirical testing.",
+    "No outside work was searched in this run, so other frameworks for describing digital use, and any critique of this one, were not weighed."
+  ],
+  "whatThisDoesNotProve": [
+    "That the five domains are the right ones or are complete.",
+    "That duration matters less than content, context or design for any outcome.",
+    "That any child was harmed or helped by a chatbot."
+  ],
+  "mediaMisrepresentation": "Coverage was not searched in this run. The risk is a post that treats a proposed framework as research that found something.",
+  "gdcBeliefs": [
+    "Evidence or silence. A framework is an argument, not a finding, and we do not post an argument as evidence.",
+    "It points the same way as our own idea that what a child does with a screen matters more than how long, which is why it gets more scrutiny, and why it is held here and not used to flatter the product."
+  ],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "recommendedAudience": "Nobody yet.",
+  "unresolvedQuestions": [
+    "The article text, if Justin leaves the open access PDF in Drive, to read Tables 1 and 2 and the limitations."
+  ],
+  "verification": {
+    "originalSource": "Read the Crossref record for DOI 10.1007/s44436-026-00050-6 (Ting Yat Wong, AI, Brain and Child) in this run. The Springer article page redirected to a cookie handshake and returned no text, so the paper itself was not read.",
+    "publicationDate": "Published online 2 December 2026, received 29 July, revised 9 November, accepted 13 November 2026, per Crossref in this run. Not in the future.",
+    "statisticsAndDenominators": "None. The paper is conceptual and holds no data. The 20 minute figure in the candidate belongs to a hypothetical example in a table that was not read.",
+    "sampleAndPopulation": "No sample. The framework is proposed for children and adolescents generally, with no UK or any other population studied.",
+    "researchDesign": "A conceptual paper proposing a framework, with generative AI chatbots as a worked example. No analysis of data.",
+    "correlationOrCausation": "Not applicable, there is no finding. Nothing may be worded as if the paper found that any feature of a screen affects a child.",
+    "counterEvidence": "The abstract says empirical testing is still needed. No outside search was run in this run, so critiques were not weighed.",
+    "strongestObjection": "A careful sceptic would say a framework from one author, not yet tested by anyone, is an opinion with a diagram, and that repeating it in a post lends it an authority it has not earned.",
+    "practicalImplications": "Nothing to act on. It may later help describe our own lessons, as a vocabulary, once the text is read.",
+    "claimsNotToMake": "Do not say research shows that content and design matter more than time, do not quote the 20 minutes, and do not call the framework validated. Never claim an outcome for a child."
+  }
+}

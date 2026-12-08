@@ -315,3 +315,6 @@ change. Plan: plans/week-of-2026-12-07-app-pages-v2-plan.md, part 3.
 
 ### 7 December 2026: DiGi plan Day 4, the four fresh phrasings
 Justin approved four Claude drafted parent phrasings of the game invite unedited ("use as is"). Added as `fresh-1` to `fresh-4` in `lib/digi/eval-cases.ts`, marked as same family drafts, not an independent hold out, because DiGi also runs on a Claude model. Day 4 is done; Day 5 (run current DiGi, five samples a case) is next.
+## 7 December 2026: Muse's how long and too long questions reach the ending scripts
+
+- Two of the three questions Muse said the connector must answer missed the library: "How long should they be on there?" found no script and "been on there too long" found "Too young for a first social media account" on the word too. Justin: "1 yes". A time question now leads with the free ending script for the child's age (lib/muse/time-intent.ts) and the Muse matcher drops too, long and much. Muse only, DiGi in the app and the Meta submission are untouched. The model written answers are still unread, there is no key in a cloud session. No migration.
