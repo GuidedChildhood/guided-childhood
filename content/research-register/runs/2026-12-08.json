@@ -123,18 +123,6 @@
    "attempts": 2
   },
   {
-   "stage": "PACK QA",
-   "verdict": "SKIPPED",
-   "by": "claude",
-   "reasons": [
-    "No new pack since 7 December: GDC-089 DRAFT v2 (3 Dec) was already checked and held yesterday, and ChatGPT has not written a v3. Hold reasons go to ChatGPT through the start here refresh."
-   ],
-   "detail": null,
-   "at": "2026-12-08T09:32:14.069Z",
-   "commit": "bfb143c4",
-   "attempts": 1
-  },
-  {
    "stage": "PACK REVIEW",
    "verdict": "SKIPPED",
    "by": "claude",
@@ -169,7 +157,31 @@
    "at": "2026-12-08T09:34:57.504Z",
    "commit": "1cd269f6",
    "attempts": 1
+  },
+  {
+   "stage": "PACK QA",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "Afternoon: no new pack in the Stage 2 folder. Newest is GDC-089 DRAFT v2 (3 Dec), already checked and held. ChatGPT has not written v3."
+   ],
+   "detail": null,
+   "at": "2026-12-08T13:20:21.555Z",
+   "commit": "2438deb0",
+   "attempts": 2
+  },
+  {
+   "stage": "FLOW CHECK",
+   "verdict": "HOLD",
+   "by": "claude",
+   "reasons": [
+    "Candidates 8 Dec ingested, morning stages ran, start here doc refreshed. GDC-089 still has no v3 pack from ChatGPT after its hold, so nothing new reached READY FOR JUSTIN. The 14:30 ChatGPT step cannot be seen from here."
+   ],
+   "detail": null,
+   "at": "2026-12-08T13:20:23.072Z",
+   "commit": "2438deb0",
+   "attempts": 1
   }
  ],
- "updatedAt": "2026-12-08T09:34:57.548Z"
+ "updatedAt": "2026-12-08T13:20:23.111Z"
 }
