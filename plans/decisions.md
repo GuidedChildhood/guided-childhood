@@ -318,3 +318,12 @@ Justin approved four Claude drafted parent phrasings of the game invite unedited
 ## 7 December 2026: Muse's how long and too long questions reach the ending scripts
 
 - Two of the three questions Muse said the connector must answer missed the library: "How long should they be on there?" found no script and "been on there too long" found "Too young for a first social media account" on the word too. Justin: "1 yes". A time question now leads with the free ending script for the child's age (lib/muse/time-intent.ts) and the Muse matcher drops too, long and much. Muse only, DiGi in the app and the Meta submission are untouched. The model written answers are still unread, there is no key in a cloud session. No migration.
+
+## 2026-12-08 — checkin-guard: the Change tap no longer races the one second save beat
+
+The check taps a face, reads the card, then taps Change inside the save beat.
+That used 640 ms of the 1000 on a fast machine, so on a slow CI runner the
+answer saved first, Change went away and the click waited thirty seconds. Red
+about one run in three, on main too. The dev fixture now takes `?beat=` (never
+under the real second) and the check's first pass uses 4000. The card that
+ships is unchanged. PR 1941.

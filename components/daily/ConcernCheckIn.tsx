@@ -249,8 +249,13 @@ export default function ConcernCheckIn({
   childId = null,
   nextChild = null,
   lastNight = null,
+  saveBeatMs = SAVE_BEAT_MS,
 }: {
   concerns: ConcernCheckItem[]
+  /** How long after a tap the answer posts. Only the dev fixture passes this,
+   *  so the guard can tap Change inside the beat without racing a real second
+   *  on a slow machine (8 December 2026). Every real screen leaves it alone. */
+  saveBeatMs?: number
   /** The words opened in the last day and a half with no rating yet. One tap here rates them. */
   lastNight?: { sortOrder: number; title: string } | null
   /** Whose list this is, so finishing it can say their name. */
@@ -496,7 +501,7 @@ export default function ConcernCheckIn({
     setFailed(prev => ({ ...prev, [id]: false }))
     if (timers.current[id]) clearTimeout(timers.current[id])
     setPending(prev => ({ ...prev, [id]: true }))
-    timers.current[id] = setTimeout(() => post(id, { score }), SAVE_BEAT_MS)
+    timers.current[id] = setTimeout(() => post(id, { score }), saveBeatMs)
   }
 
   // Change, while the save beat is still running: the tap is taken back and
