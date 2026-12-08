@@ -318,3 +318,10 @@ Justin approved four Claude drafted parent phrasings of the game invite unedited
 ## 7 December 2026: Muse's how long and too long questions reach the ending scripts
 
 - Two of the three questions Muse said the connector must answer missed the library: "How long should they be on there?" found no script and "been on there too long" found "Too young for a first social media account" on the word too. Justin: "1 yes". A time question now leads with the free ending script for the child's age (lib/muse/time-intent.ts) and the Muse matcher drops too, long and much. Muse only, DiGi in the app and the Meta submission are untouched. The model written answers are still unread, there is no key in a cloud session. No migration.
+
+## 8 December 2026: Planet Friends toys are not talking AI, Boop is Pebble, no microphones in pod one
+
+- Justin agreed the strategy (PR 1918, research/planet-friends-ai/07-strategy.md): no plush a child chats with. A closed, human checked voice library instead, in gated steps: plain Pebble and Bloop plush at £28 first, then a Bloop routines audio pod, Pebble learning later behind its own decision. Keeps "the child never chats with a model" intact.
+- "Boop" in the brief means Pebble. Pebble carries learning and discovery; Bloop keeps routines.
+- The first pod has no microphones fitted ("mics off"). The privacy policy needs no voice change for it; any listening Pebble pod later is a new board and a new decision with a DPIA.
+- Still open: where RHYTHM lives, hardware timing, sending the six supplier emails, the shop pre order page.
