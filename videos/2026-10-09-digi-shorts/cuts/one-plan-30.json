@@ -1,24 +1,24 @@
 {
  "name": "one-plan-30",
  "music": {
-  "file": "music-leberch-77.mp3",
-  "mediaStart": 13.4,
+  "file": "music-one-plan.mp3",
+  "mediaStart": 0,
   "lane": [
    [
     0,
     0
    ],
    [
-    0.5,
-    0.34
+    0.3,
+    0.46
    ],
    [
     4.0,
-    0.24
+    0.34
    ],
    [
     31.1,
-    0.3
+    0.42
    ],
    [
     33.6,
