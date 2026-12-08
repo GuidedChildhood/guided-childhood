@@ -1,0 +1,107 @@
+{
+  "studyId": "GDC-RR-a6c06651b9",
+  "reviewedAt": "2026-12-07T09:29:00Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 7 December 2026",
+  "verdict": "HOLD",
+  "editorialPriority": "LOW",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "reviewBasis": "The article page on link.springer.com (reached through the DOI) was read in this run. It carries the full abstract and the declarations only. The accepted manuscript is an early online version, and the body of the paper, the tables, the confidence intervals and the supplementary file were not available. So the abstract was checked claim by claim and nothing below it was read.",
+  "claims": [
+    {
+      "claim": "The primary sample included 1,510 children aged 9 to 17 in the United States.",
+      "status": "VERIFIED",
+      "basis": "Abstract, Methods: 'The primary sample included 1,510 middle to high school aged adolescents ages 9 to 17 across the United States.' Read in this run."
+    },
+    {
+      "claim": "Among 9 to 12 year olds, lower parental education went with lower odds of ever using generative AI (29 percent vs 42 percent, OR 0.55).",
+      "status": "VERIFIED",
+      "basis": "Abstract, Results gives exactly 29% vs. 42%; OR = 0.55 for ever using generative AI among 9 to 12 year olds. It also gives past month ChatGPT style use at 61% vs 75%, OR 0.48. The denominators for each group and the confidence intervals sit in the body and were not read."
+    },
+    {
+      "claim": "The differences were not found among 13 to 17 year olds, and perceived benefits and harms varied little by socioeconomic status.",
+      "status": "VERIFIED",
+      "basis": "Abstract, Results and Conclusions say both. The authors also call the effect sizes modest."
+    },
+    {
+      "claim": "This shows AI access is a fairness problem schools should fix.",
+      "status": "UNSUPPORTED",
+      "basis": "Not claimed by the paper. The authors call the disparities limited in scope and ask for longitudinal research. Our own stage by stage readiness position would be tempted to read more into it than they do."
+    }
+  ],
+  "verifiedStatistics": [
+    {
+      "figure": "1,510",
+      "meaning": "adolescents aged 9 to 17 in the primary US sample",
+      "where": "Abstract, Methods"
+    },
+    {
+      "figure": "29% vs 42%, OR 0.55",
+      "meaning": "ever used generative AI, 9 to 12 year olds, lower vs higher parental education",
+      "where": "Abstract, Results"
+    },
+    {
+      "figure": "61% vs 75%, OR 0.48",
+      "meaning": "past month use of ChatGPT style platforms, 9 to 12 year olds, lower vs higher parental education",
+      "where": "Abstract, Results"
+    }
+  ],
+  "notQuotable": [
+    "any subgroup denominator or confidence interval, none was read",
+    "anything from the body of the paper",
+    "UK prevalence of children using AI",
+    "the secondary college age sample as evidence about children",
+    "that lower income children are falling behind, the authors do not say so"
+  ],
+  "recommendedPlatforms": [],
+  "urgency": "None. Early online article, and the data are from November 2023 to August 2024.",
+  "evidenceConfidence": "MODERATE for the abstract figures as reported, LOW for anything a post would build on them: the body, the denominators and the intervals were not read, the data are two years old and American.",
+  "limitations": [
+    "Abstract only, the full text was not reachable in this run.",
+    "US surveys from November 2023 to August 2024, before most of what children now do with AI.",
+    "Cross sectional, so no order and no cause.",
+    "The authors call effect sizes modest.",
+    "The college aged sample was drawn from one North Carolina study and is not children.",
+    "Early online version that may be edited before the final one."
+  ],
+  "contradictoryEvidence": [
+    "The authors' own conclusion is that disparities were limited in scope and that perceived benefits and harms did not differ consistently by background.",
+    "No outside study was searched in this run, so none is named."
+  ],
+  "whatThisDoesNotProve": [
+    "That AI access improves learning.",
+    "That parental education causes the differences.",
+    "That any gap exists in 2026 or in the UK.",
+    "That a readiness pathway closes a gap. Nothing in the paper tests that."
+  ],
+  "mediaMisrepresentation": "Coverage was not searched in this run. The risk to name is a headline of an AI divide for poorer children, which the authors themselves call limited.",
+  "gdcBeliefs": [
+    "Evidence or silence.",
+    "The finding is about who had used AI, not about whether it helped, so it gives us no proof path to the stage check."
+  ],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change. A school could note that home access differs for the youngest, but the paper does not tell us what to teach.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "recommendedAudience": "Nobody yet.",
+  "unresolvedQuestions": [
+    "The full text, once the final version is out, for the denominators and intervals.",
+    "Whether any UK survey of children's AI use by household background exists, which would be the only version we could use."
+  ],
+  "verification": {
+    "originalSource": "Read the article page at doi.org/10.1186/s12887-026-08124-3 (BMC Pediatrics, Springer) in this run. It carries the abstract, funding and declarations. The body was not available, so the candidate's three claims are checked against the abstract only.",
+    "publicationDate": "Published online 3 December 2026 as an early version, per the Crossref record and the page. The surveys ran between November 2023 and August 2024.",
+    "statisticsAndDenominators": "1,510 children aged 9 to 17 (primary) and 457 college aged adolescents (secondary). 29% vs 42% ever used generative AI and 61% vs 75% past month use, both among 9 to 12 year olds by parental education. Group sizes and intervals were not read.",
+    "sampleAndPopulation": "US adolescents, surveyed 2023 to 2024, with parental consent and assent. The secondary sample is college aged students from a North Carolina longitudinal study. Not UK families and recruitment detail was not read.",
+    "researchDesign": "Two cross sectional surveys analysed with regression models, controlling for demographics and correcting for multiple comparisons. It can show differences at one time and cannot show order or cause.",
+    "correlationOrCausation": "Association only. Copy must say 'were less likely to have used', never 'because' or 'held back by'. The authors do not claim a cause.",
+    "counterEvidence": "Within the paper, no difference among 13 to 17 year olds and little difference in perceived benefits and harms. No outside search was run in this run.",
+    "strongestObjection": "A careful sceptic would say these are two year old American surveys, the gap is modest and confined to under thirteens, and the authors themselves call it limited in scope.",
+    "practicalImplications": "Nothing specific for a parent. At most, a school could avoid assuming every young pupil has met these tools at home.",
+    "claimsNotToMake": "Do not say poorer children are being left behind, that AI use helps or harms learning, that any gap exists in the UK or now, or that our product closes one. Do not claim any outcome for a child."
+  },
+  "storedAt": "scripts/radar/reviews/GDC-RR-a6c06651b9.json"
+}

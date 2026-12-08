@@ -1,0 +1,100 @@
+{
+  "studyId": "GDC-RR-75686e12c7",
+  "reviewedAt": "2026-12-08T09:29:00Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 8 December 2026",
+  "verdict": "HOLD",
+  "editorialPriority": "LOW",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "reviewBasis": "The open access full text was read in this run through Europe PMC (PMC13675716), the first 100,000 of about 139,000 characters: abstract, participants, measures, analytic strategy, results, conditional effects, discussion and limitations, funding and conflicts. The final 38,948 characters (end of the reference list and supplement material, as far as the page structure showed) were not read.",
+  "claims": [
+    {
+      "claim": "The analysis used the 2023 US Youth Risk Behavior Survey, 12,773 students in grades 9 to 12 after excluding missing data from 20,103.",
+      "status": "VERIFIED",
+      "basis": "Procedure and Participants section: full dataset 20,103, analytic sample 12,773, most aged 15 to 17 (76.5 percent). Read in this run."
+    },
+    {
+      "claim": "Social media use was linked to sadness and suicidal ideation mainly through cyberbullying (statistical mediation).",
+      "status": "QUALIFIED",
+      "basis": "Table 2: indirect effect on sadness B = .04, 95 percent CI .02 to .06; on suicidal ideation B = .03, CI .02 to .04. The direct path from use to suicidal ideation was B = .00, p = .851, but the direct path to sadness stayed significant (B = .04, p < .001), so cyberbullying explained part, not all, of the sadness link. The data are cross sectional, so the order of events is not shown."
+    },
+    {
+      "claim": "Sexual and gender minority youth reported more cyberbullying and more sadness and suicidal ideation than their peers despite similar social media use.",
+      "status": "VERIFIED",
+      "basis": "Table 1: cyberbullying 13.2 percent of heterosexual and 26.0 percent of bisexual or other youth; transgender or questioning youth 32.4 percent against 14.9 percent of cisgender. Sadness 31.8 percent against 68.0 percent. Mean use differed little (3.99 for lesbian or gay, 4.28 for heterosexual)."
+    },
+    {
+      "claim": "Cyberbullying harms minority youth more because of minority stress.",
+      "status": "UNSUPPORTED",
+      "basis": "The authors call cyberbullying 'a potential manifestation of minority stress processes' in the Discussion. The interaction results varied by group and outcome, and the minority stress explanation was not tested directly."
+    },
+    {
+      "claim": "Addressing harassment matters more than limiting social media use.",
+      "status": "UNSUPPORTED",
+      "basis": "This is the authors' recommendation, not a tested comparison of the two approaches. The data cannot show that either change would alter a child's outcome."
+    }
+  ],
+  "verifiedStatistics": [
+    { "figure": "12,773", "meaning": "students in the analytic sample, from 20,103 in the 2023 US survey", "where": "Procedure and Participants" },
+    { "figure": "24.4 percent", "meaning": "of the full sample missing the social media use item, the biggest source of exclusion", "where": "Procedure and Participants, footnote" }
+  ],
+  "notQuotable": [
+    "that social media or cyberbullying causes sadness or suicidal ideation",
+    "any figure about suicidal ideation in a headline or visual, which would need safe messaging review first",
+    "that cyberbullying explains the whole link, the direct path to sadness stayed significant",
+    "the minority stress explanation as a finding",
+    "anything about UK young people, the sample is American",
+    "the 79 percent and 80.2 percent several times a day figure, the paper gives both"
+  ],
+  "recommendedPlatforms": [],
+  "urgency": "None.",
+  "evidenceConfidence": "LOW to MEDIUM for the association. LOW for the pathway and for the minority stress reading.",
+  "limitations": [
+    "Cross sectional survey, so the order of use, bullying and mood is not known.",
+    "United States only. No UK sample.",
+    "Single item measures of cyberbullying, sadness and suicidal ideation, and use measured by frequency only, not type or content.",
+    "24.4 percent of the full sample was excluded for missing use data and the excluded group had more sexual and gender minority youth, which could bias the minority comparisons.",
+    "The effect sizes for use alone are small (B = .08 for sadness, B = .03 for suicidal ideation).",
+    "Moderation by gender identity stopped being significant after adjusting for sexual orientation."
+  ],
+  "contradictoryEvidence": [
+    "The paper's own direct path from use to sadness stayed significant after cyberbullying, so use is not fully explained by bullying.",
+    "Use predicted suicidal ideation only weakly (p = .034) and the direct path vanished once cyberbullying was in the model.",
+    "No outside literature was searched in this run, so the wider evidence on cyberbullying as a mediator was not weighed."
+  ],
+  "whatThisDoesNotProve": [
+    "That cyberbullying or social media causes sadness or suicidal ideation.",
+    "That the pattern holds in the UK.",
+    "That any step a parent takes at home changes a child's outcome.",
+    "That addressing harassment works better than limiting use."
+  ],
+  "mediaMisrepresentation": "Press coverage was not searched in this run. The obvious risk is a headline that turns statistical mediation into 'cyberbullying is why social media harms teens'.",
+  "gdcBeliefs": [
+    "Evidence or silence.",
+    "This finding leans toward our own thesis that a plan beats a ban, which is the reason it gets more scrutiny, and on that scrutiny it is not strong enough to lead a post."
+  ],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change. The existing lessons on being targeted online already sit where this would point, and this paper adds no figure they need.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "recommendedAudience": "Nobody yet.",
+  "unresolvedQuestions": [
+    "Whether a UK or longitudinal study finds the same pathway. If one appears, this record is worth a second look.",
+    "Whether the last 38,948 characters hold anything that changes the picture."
+  ],
+  "verification": {
+    "originalSource": "Read the open access full text of the Journal of Research on Adolescence article (Pu and Fish, University of Illinois Urbana Champaign, DOI 10.1111/jora.70295) through Europe PMC, PMC13675716, in this run. The publisher page itself refused access, so the Europe PMC copy of the same article was the source.",
+    "publicationDate": "First published and print date 1 December 2026 per the Europe PMC record read in this run. Not in the future.",
+    "statisticsAndDenominators": "12,773 of 20,103 students after excluding missing data, mostly the 24.4 percent missing on social media use. Indirect effect on sadness B = .04 with 95 percent interval .02 to .06, on suicidal ideation B = .03 with interval .02 to .04. Cyberbullying 13.2 percent of heterosexual and 26.0 percent of bisexual or other youth. The paper reports no odds ratios of its own.",
+    "sampleAndPopulation": "United States high school students in the 2023 national CDC survey, weighted to be nationally representative. Most were 15 to 17. Not UK, and not primary age children, so it speaks to older teenagers only.",
+    "researchDesign": "Cross sectional secondary analysis of survey data with survey weighted regression and indirect effect estimation. It can show that three things move together and cannot show which came first.",
+    "correlationOrCausation": "Association and statistical mediation only. The authors say the data are cross sectional, which limits causal conclusions. Any copy must say 'was linked to', never 'caused' or 'leads to'.",
+    "counterEvidence": "The paper's own direct path from use to sadness stayed significant, and the minority stress reading is untested. No outside search was run in this run, so contrary studies were not weighed.",
+    "strongestObjection": "A careful sceptic would say a single item for each outcome, 24.4 percent of students dropped, and one year of American data make the pathway too fragile to build a public claim on, and that a mediation model on cross sectional data cannot tell cyberbullying from a marker of a child who was already struggling.",
+    "practicalImplications": "Nothing a parent should act on from this alone. It fits the idea that what happens to a child online matters more than minutes, but it does not prove that and adds no figure we can use.",
+    "claimsNotToMake": "Do not say cyberbullying causes sadness or suicidal ideation, that social media is safe once bullying is removed, that minority stress is the reason, or anything about a UK child. Do not use the suicidal ideation figures in any visual. Never claim an outcome for a child."
+  }
+}

@@ -1,0 +1,167 @@
+{
+ "schemaVersion": "1.0.0",
+ "date": "2026-12-07",
+ "startedAt": "2026-12-07T09:20:20.028Z",
+ "stages": [
+  {
+   "stage": "PREFLIGHT",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": null,
+   "at": "2026-12-07T09:20:20.028Z",
+   "commit": "7672022f",
+   "attempts": 1
+  },
+  {
+   "stage": "INBOX",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "documents": 1,
+    "batches": [
+     {
+      "file": "1E0P_VUATGZZ7z1IKMOn7uhD9YlK_bO6B9mlHfxmRs0I__candidates.txt",
+      "verdict": "PASS",
+      "batchId": "2026-12-06-chatgpt-0800",
+      "alreadyIngested": false,
+      "results": [
+       {
+        "candidateId": "C-2026-12-06-01",
+        "outcome": "INGESTED",
+        "researchId": "GDC-RR-a6c06651b9",
+        "reasons": []
+       }
+      ]
+     }
+    ],
+    "postingPackRead": true
+   },
+   "at": "2026-12-07T09:20:20.095Z",
+   "commit": "7672022f",
+   "attempts": 1
+  },
+  {
+   "stage": "DISCOVER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "newRecords": 16,
+    "total": 255
+   },
+   "at": "2026-12-07T09:29:49.843Z",
+   "commit": "7672022f",
+   "attempts": 1
+  },
+  {
+   "stage": "DOSSIER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": 10,
+    "confirmed": 10,
+    "unconfirmed": []
+   },
+   "at": "2026-12-07T09:29:52.203Z",
+   "commit": "7672022f",
+   "attempts": 1
+  },
+  {
+   "stage": "REVIEW",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "2 of 3 slots used: GDC-RR-a6c06651b9 (inbox, BMC Pediatrics AI divide) HOLD, abstract only; GDC-RR-0526acab5c (screen use, ADHD, learning) HOLD, abstract only, paywalled. GDC-RR-75686e12c7 waits (Wiley blocked, 403)."
+   ],
+   "detail": null,
+   "at": "2026-12-07T09:31:44.797Z",
+   "commit": "7672022f",
+   "attempts": 2
+  },
+  {
+   "stage": "HANDOFFS",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": [],
+    "alreadyCurrent": [
+     "GDC-RR-27ae08eb23"
+    ],
+    "duplicateCheck": {
+     "GDC-RR-27ae08eb23": "OVERLAP"
+    },
+    "queue": [
+     "GDC-RR-27ae08eb23"
+    ]
+   },
+   "at": "2026-12-07T09:31:48.980Z",
+   "commit": "7672022f",
+   "attempts": 1
+  },
+  {
+   "stage": "PACK QA",
+   "verdict": "HOLD",
+   "by": "claude",
+   "reasons": [
+    "GDC-089 DRAFT v2 (3 Dec): LinkedIn 294 words vs band 120 to 220; post points at the comments; figure 4 not cleared. Breach of the handoff, goes back to ChatGPT, not repaired or passed. Same pack ChatGPT re-verified at 11:00 and did not rewrite."
+   ],
+   "detail": null,
+   "at": "2026-12-07T13:20:45.358Z",
+   "commit": "4a1ec2d8",
+   "attempts": 3
+  },
+  {
+   "stage": "PACK REVIEW",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "No pack passed automatic checks, so no review, visual, voice review or ready step."
+   ],
+   "detail": null,
+   "at": "2026-12-07T13:20:45.435Z",
+   "commit": "4a1ec2d8",
+   "attempts": 1
+  },
+  {
+   "stage": "APPROVAL DESK",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "Nothing reached ASSETS READY; Post Desk unchanged."
+   ],
+   "detail": null,
+   "at": "2026-12-07T13:20:45.522Z",
+   "commit": "4a1ec2d8",
+   "attempts": 2
+  },
+  {
+   "stage": "DRIVE SYNC",
+   "verdict": "HOLD",
+   "by": "claude",
+   "reasons": [
+    "Afternoon: start here document in Drive not refreshed (byte verified copy not done this run). Local start here text carries the v2 hold reasons; ChatGPT's 11:00 read of the 2 Dec one carries the v1 reasons. Refresh at the next morning run."
+   ],
+   "detail": null,
+   "at": "2026-12-07T13:20:45.601Z",
+   "commit": "4a1ec2d8",
+   "attempts": 2
+  },
+  {
+   "stage": "FLOW CHECK",
+   "verdict": "HOLD",
+   "by": "claude",
+   "reasons": [
+    "1 CANDIDATES 2026-12-06 was ingested this morning, no 7 Dec file seen in the folder listing (ChatGPT 08:00, only a RESEARCHER WATCH 7 Dec). 2 yes. 3 GDC-089 pack exists (v2) but breaches the handoff. 4 pack held, no handoff owed. 5 yesterday 14:30 ChatGPT step cannot be seen from here."
+   ],
+   "detail": null,
+   "at": "2026-12-07T13:20:45.681Z",
+   "commit": "4a1ec2d8",
+   "attempts": 1
+  }
+ ],
+ "updatedAt": "2026-12-07T13:20:45.718Z"
+}
