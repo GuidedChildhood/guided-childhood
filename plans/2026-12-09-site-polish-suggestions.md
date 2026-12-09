@@ -84,3 +84,9 @@ appearance only, no section added, removed or reordered:
 
 Not in round two: the logo mark (Justin's call), testimonial name formats (they
 are real names as given), and the 2x kid-page capture.
+
+## After merge (PR 1948, 9 December 2026)
+
+Justin's answers: measure stage check starts for two weeks first (until 23
+December), then build three things: the logo as five rising bars, the real
+device setup screen in Safe settings, and a 2x recapture of kid-page.png.
