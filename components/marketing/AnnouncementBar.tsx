@@ -1,52 +1,28 @@
-'use client'
-import { useState } from 'react'
+import Link from 'next/link'
 
+// The ban date strip (9 December 2026). The date is now set: gov.uk said on
+// 7 December that the minimum age for social media rises to 16 on 26 May 2027.
+// The old strip was dark, said "Spring 2027", linked nowhere and could be
+// closed, and on a phone it wrapped to three lines above the header. It is
+// now one light line, and the whole line opens the parent guide, so the one
+// thing a parent might want next is a tap away. No dismiss: there is nothing
+// to close on a single quiet line. Ban neutral, in the guide's own words: the
+// law says when, nobody says how. Styles live in globals.css (.announcement-bar)
+// so the phone rule can swap the long line for the short one.
 export default function AnnouncementBar() {
-  const [visible, setVisible] = useState(true)
-  if (!visible) return null
   return (
-    <div className="announcement-bar">
-      <span className="ann-badge" style={{
-        fontFamily: 'var(--font-mono)',
-        fontSize: '.68rem',
-        fontWeight: 600,
-        letterSpacing: '.08em',
-        textTransform: 'uppercase',
-        color: 'rgba(255,255,255,.75)',
-        flexShrink: 0,
-      }}>
-        New law
+    <Link
+      href="/guides/uk-social-media-ban-2027"
+      className="announcement-bar"
+      data-track="ban-date-strip"
+    >
+      <span className="ann-long">
+        <strong>From 26 May 2027</strong> the minimum age for social media rises to 16.
+        The law says when, nobody says how. <span className="ann-link">Read the parent guide</span>
       </span>
-      <span className="ann-text" style={{
-        fontFamily: 'var(--font-body)',
-        fontSize: '.8rem',
-        fontWeight: 600,
-        color: '#fff',
-        flex: 1,
-        minWidth: 0,
-        textAlign: 'center',
-      }}>
-        The UK under 16 social media ban was announced. Spring 2027.{' '}
-        <strong>Your child's preparation is yours to build.</strong>
+      <span className="ann-short">
+        <strong>26 May 2027:</strong> <span className="ann-link">what the law means for your child</span>
       </span>
-      {/* No CTA up here: the header underneath already carries Log in and Get
-          Started, so the top strip just states the law and can be dismissed. */}
-      <button
-        onClick={() => setVisible(false)}
-        style={{
-          background: 'none',
-          border: 'none',
-          fontSize: 'var(--text-lg)',
-          cursor: 'pointer',
-          color: 'rgba(255,255,255,.7)',
-          padding: 0, width: 44, height: 44, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', margin: '-12px -6px',
-          flexShrink: 0,
-          lineHeight: 1,
-        }}
-        aria-label="Dismiss"
-      >
-        ×
-      </button>
-    </div>
+    </Link>
   )
 }

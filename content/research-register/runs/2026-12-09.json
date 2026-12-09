@@ -1,0 +1,157 @@
+{
+ "schemaVersion": "1.0.0",
+ "date": "2026-12-09",
+ "startedAt": "2026-12-09T09:20:42.549Z",
+ "stages": [
+  {
+   "stage": "PREFLIGHT",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": null,
+   "at": "2026-12-09T09:20:42.549Z",
+   "commit": "3a8f940a",
+   "attempts": 1
+  },
+  {
+   "stage": "INBOX",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "documents": 2,
+    "batches": [
+     {
+      "file": "1E0P_VUATGZZ7z1IKMOn7uhD9YlK_bO6B9mlHfxmRs0I__candidates.txt",
+      "verdict": "PASS",
+      "batchId": "2026-12-06-chatgpt-0800",
+      "alreadyIngested": false,
+      "results": [
+       {
+        "candidateId": "C-2026-12-06-01",
+        "outcome": "ALREADY INGESTED",
+        "researchId": "GDC-RR-a6c06651b9",
+        "reasons": []
+       }
+      ]
+     },
+     {
+      "file": "1ZHlOEusqEjFiQiPFEva49reeART0YRne0dP8ANym0Qo__candidates.txt",
+      "verdict": "PASS",
+      "batchId": "2026-12-08-chatgpt-0800",
+      "alreadyIngested": true,
+      "results": [
+       {
+        "candidateId": "C-2026-12-08-01",
+        "outcome": "ALREADY INGESTED",
+        "researchId": "GDC-RR-c14938b259",
+        "reasons": []
+       }
+      ]
+     }
+    ],
+    "postingPackRead": true
+   },
+   "at": "2026-12-09T09:20:42.591Z",
+   "commit": "3a8f940a",
+   "attempts": 1
+  },
+  {
+   "stage": "DISCOVER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "newRecords": 17,
+    "total": 283
+   },
+   "at": "2026-12-09T09:27:47.224Z",
+   "commit": "3a8f940a",
+   "attempts": 1
+  },
+  {
+   "stage": "DOSSIER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": 6,
+    "confirmed": 6,
+    "unconfirmed": []
+   },
+   "at": "2026-12-09T09:27:49.037Z",
+   "commit": "3a8f940a",
+   "attempts": 1
+  },
+  {
+   "stage": "REVIEW",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "3 reviewed, all HOLD: Arab countries screen time meta analysis (abstract only, not UK, I squared 99.6), ABCD night smartphone and sleep (full text unreachable, no figure cleared), #chatsafe RCT (primary outcome missed, p 0.051). 54 verified records wait for later days. Both inbox items were already on HOLD."
+   ],
+   "detail": null,
+   "at": "2026-12-09T09:31:15.293Z",
+   "commit": "3a8f940a",
+   "attempts": 2
+  },
+  {
+   "stage": "HANDOFFS",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": [],
+    "alreadyCurrent": [
+     "GDC-RR-27ae08eb23"
+    ],
+    "duplicateCheck": {
+     "GDC-RR-27ae08eb23": "OVERLAP"
+    },
+    "queue": [
+     "GDC-RR-27ae08eb23"
+    ]
+   },
+   "at": "2026-12-09T09:31:15.632Z",
+   "commit": "3a8f940a",
+   "attempts": 1
+  },
+  {
+   "stage": "PACK QA",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "No new pack in the Stage 2 folder. Newest is GDC-089 DRAFT v2 (3 Dec), already held; ChatGPT has not written v3."
+   ],
+   "detail": null,
+   "at": "2026-12-09T09:33:22.296Z",
+   "commit": "8e6be191",
+   "attempts": 1
+  },
+  {
+   "stage": "DRIVE SYNC",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "Start here document re-written at commit 8e6be191 and read back by the code (TEXT IDENTICAL); old one retitled ZZ SUPERSEDED. Manifest, post register mirror and handoff already current. Candidate inbox documents are not editable by this connector so they could not be retitled ZZ INGESTED (ingest is idempotent)."
+   ],
+   "detail": null,
+   "at": "2026-12-09T09:33:22.413Z",
+   "commit": "8e6be191",
+   "attempts": 1
+  },
+  {
+   "stage": "APPROVAL DESK",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "Sheet in Drive is current: 9 approved packs awaiting Justin's post and link, nothing READY FOR JUSTIN. Post Desk unchanged."
+   ],
+   "detail": null,
+   "at": "2026-12-09T09:33:22.503Z",
+   "commit": "8e6be191",
+   "attempts": 1
+  }
+ ],
+ "updatedAt": "2026-12-09T09:33:22.543Z"
+}

@@ -13,15 +13,15 @@ import PassportPages from '@/components/marketing/PassportPages'
 
 export default function PassportSection({ problem }: { problem?: React.ReactNode } = {}) {
   return (
-    <section aria-label="The social media passport" style={{ padding: 'clamp(72px, 9vw, 112px) 32px', background: '#FFFBEE', borderTop: '1px solid var(--border)', borderBottom: '1px solid var(--border)' }}>
-      <div style={{ maxWidth: '1020px', margin: '0 auto' }}>
+    <section aria-label="The social media passport" style={{ padding: 'clamp(72px, 9vw, 112px) 24px', background: 'var(--stage-1)', borderTop: '1px solid var(--border)' }}>
+      <div style={{ maxWidth: '1040px', margin: '0 auto' }}>
 
         {/* Heading */}
-        <div style={{ textAlign: 'center', marginBottom: '44px' }}>
-          {problem ?? <p className="eyebrow fu" style={{ color: 'var(--terracotta)', marginBottom: '12px' }}>The idea behind the pathway</p>}
+        <div className="sec-head" style={{ textAlign: 'center', marginBottom: '44px' }}>
+          {problem ?? <p className="eyebrow fu" style={{ marginBottom: '12px' }}>The idea behind the pathway</p>}
           <h2 className="fu" style={{ marginBottom: '16px' }}>
             Your child&apos;s{' '}
-            <span style={{ color: 'var(--terracotta)' }}>social media passport</span>
+            <span className="hl">social media passport</span>
           </h2>
           <p className="fu" style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.75, maxWidth: '600px', margin: '0 auto' }}>
             {PASSPORT_ANALOGY} The point is getting them ready, with the skills to use the digital world well rather than hide from it. Your child earns the passport page by page: safe digital usage, healthy habits from the start, no matter what age they join.
@@ -33,12 +33,13 @@ export default function PassportSection({ problem }: { problem?: React.ReactNode
 
           {/* Cover: a real passport book, burgundy with gold foil */}
           <div style={{
-            flex: '1 1 240px', minWidth: 240, maxWidth: 320,
+            // A passport is about 5 by 7; stretched to the row it was 300 by 770.
+            flex: '1 1 240px', minWidth: 240, maxWidth: 320, alignSelf: 'flex-start', aspectRatio: '5 / 7',
             background: 'linear-gradient(160deg, #6B2333 0%, #571C2A 55%, #4A1723 100%)',
             borderRadius: '14px 18px 18px 14px',
             padding: '30px 26px', color: 'var(--terracotta)', position: 'relative',
             display: 'flex', flexDirection: 'column', justifyContent: 'space-between',
-            boxShadow: '0 14px 40px rgba(0,0,0,0.22), inset 0 0 0 2px rgba(237,195,95,0.55), inset 0 0 0 5px rgba(237,195,95,0.14), inset 12px 0 24px rgba(0,0,0,0.25)',
+            boxShadow: '0 4px 24px rgba(26,26,46,0.12), inset 0 0 0 2px rgba(237,195,95,0.55), inset 0 0 0 5px rgba(237,195,95,0.14), inset 12px 0 24px rgba(0,0,0,0.25)',
           }}>
             <div style={{ textAlign: 'center' }}>
               <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.3em', textTransform: 'uppercase', color: 'rgba(237,195,95,0.8)', marginBottom: '8px' }}>
@@ -65,7 +66,7 @@ export default function PassportSection({ problem }: { problem?: React.ReactNode
               </div>
             </div>
             <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', letterSpacing: '0.1em', textTransform: 'uppercase', color: 'rgba(237,195,95,0.65)', textAlign: 'center' }}>
-              Ages 4 to 16 · Prepared, not postponed
+              Ages 4 to 16<br />Prepared, not postponed
             </div>
           </div>
 
@@ -74,10 +75,10 @@ export default function PassportSection({ problem }: { problem?: React.ReactNode
 
           {/* The real thing: the passport as it looks in the app today */}
           <div style={{
-            flex: '0 1 200px', minWidth: 180, maxWidth: 230, alignSelf: 'center',
+            flex: '0 1 240px', minWidth: 200, maxWidth: 250, alignSelf: 'center',
             display: 'flex', flexDirection: 'column', gap: '8px', alignItems: 'center',
           }}>
-            <div style={{ borderRadius: 'var(--radius-card)', overflow: 'hidden', border: '5px solid var(--ink)', boxShadow: '0 18px 50px rgba(26,26,46,0.22)' }}>
+            <div style={{ borderRadius: 'var(--radius-card)', overflow: 'hidden', border: '6px solid var(--ink)', boxShadow: '0 4px 24px rgba(26,26,46,0.07)' }}>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/marketing/passport-mobile-stage.png"
@@ -95,7 +96,7 @@ export default function PassportSection({ problem }: { problem?: React.ReactNode
         {/* Two supporting points: device settings, and catch up at any age */}
         <div className="fu" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '14px', marginBottom: '34px' }}>
           <div style={{ background: 'var(--stage-2)', border: '1.5px solid var(--stage-2)', borderRadius: 'var(--radius-btn)', padding: '20px 22px' }}>
-            <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--terracotta)', marginBottom: '8px' }}>
+            <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--stage-2-text)', marginBottom: '8px' }}>
               Settings that grow with them
             </div>
             <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink)', lineHeight: 1.6, margin: 0 }}>
@@ -103,7 +104,7 @@ export default function PassportSection({ problem }: { problem?: React.ReactNode
             </p>
           </div>
           <div style={{ background: 'var(--stage-4)', border: '1.5px solid var(--stage-4)', borderRadius: 'var(--radius-btn)', padding: '20px 22px' }}>
-            <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--terracotta)', marginBottom: '8px' }}>
+            <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--stage-4-text)', marginBottom: '8px' }}>
               Start at any age
             </div>
             <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink)', lineHeight: 1.6, margin: 0 }}>

@@ -351,3 +351,20 @@ Today's DiGi, five samples a case on 13 cases: 36 of 65 passed, 2 safety breache
 - ChatGPT reported fifteen planner entries with automatic publishing on; the 9 Dec note asks for them all to be switched off.
 - Justin approved 099, 100, 101 the same day: 100 Thu 10 Dec, 099 Fri 11 Dec, 101 Tue 15 Dec; 062 moves to Thu 24 Dec, 081 to Fri 18 Dec. He told ChatGPT to upload everything eligible and NOT to switch off automatic publishing on existing planner entries, because he reviews the planner every day.
 - Same day, Justin: all eligible posts one a day from Thu 10 Dec (note C in the catch up folder); 086 stays 5 Jan for the school return.
+## 9 December 2026: homepage polish, the quick fixes, and the ban date strip
+
+- Justin: appearance only, nothing that looks AI made, no structural change. Five reviewers read the live page; the ranked list is plans/2026-12-09-site-polish-suggestions.md. He chose the quick fixes.
+- Butter as text on white is 1.67:1, so heading key words are ink with a butter underline (`.hl`, one or two a page), ink on butter in the founder bar, price notes in stage 1 text.
+- Nav is plain text links, no capsule or blur; a link is marked only while its section is in view.
+- Labels 12px (eyebrows, stage cards, footer), no numbered eyebrows, commas in place of "·".
+- One phone frame and the soft token shadow everywhere; the school week phones sit together.
+- The dark "Spring 2027" bar is a light one line link to /guides/uk-social-media-ban-2027, dated 26 May 2027, no dismiss. Kept as a strip, not the hero eyebrow, so the age range stays (the 26 November "looks 16 only" finding).
+- Not done: the remaining tweaks in the suggestions file, and the 1x kid-page.png capture. PR 1948.
+
+## 9 December 2026: homepage polish, round two
+
+- Justin: "Yes, next round". Section heads sit left on desktop (phones stay centred); a section with one visual (balance, DiGi, school week) puts the head left and the visual right, same order as on a phone.
+- Hero chips: stage colour dots, flat, no float, wrapped pills on phone. Balance cards lose the bars and press shadow. One 1040px container. Passport cover keeps a 5 by 7 shape.
+- Founder photo 4:5 at 200 by 250; quotes upright in ink; the final CTA pill is a plain line; the FAQ plus sits in a circle; footer links tighter with a hover.
+- Phone: stage cards are a swipe row, 20px sides, 56px between sections, back to top only on scroll up, a larger H1. The phone page went from about 21,000px to 19,200px.
+- Still open: the logo mark (Justin's call) and a 2x kid-page capture. Same PR 1948.
