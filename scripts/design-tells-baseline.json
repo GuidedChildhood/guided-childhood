@@ -489,7 +489,7 @@
     "emoji-icon": 2
   },
   "app/k/[token]/star-chart/page.tsx": {
-    "emoji-icon": 2
+    "emoji-icon": 1
   },
   "app/k/[token]/tell/page.tsx": {
     "edge-stripe": 1
@@ -503,12 +503,6 @@
   },
   "app/onboarding/page.tsx": {
     "edge-stripe": 2
-  },
-  "app/page.tsx": {
-    "dot-meta-line": 15,
-    "glass": 1,
-    "tiny-text": 19,
-    "arrow-glyph": 1
   },
   "app/ref-application/page.tsx": {
     "emoji-icon": 1,
@@ -782,7 +776,7 @@
   },
   "components/kid/KidTodayList.tsx": {
     "emoji-icon": 5,
-    "dot-meta-line": 3
+    "dot-meta-line": 2
   },
   "components/kid/KidTodayReturn.tsx": {
     "emoji-icon": 1
@@ -824,9 +818,6 @@
     "dot-meta-line": 1,
     "edge-stripe": 1
   },
-  "components/marketing/AnnouncementBar.tsx": {
-    "tiny-text": 1
-  },
   "components/marketing/DigiGreeter.tsx": {
     "bouncy-ease": 1,
     "edge-stripe": 1
@@ -834,18 +825,7 @@
   "components/marketing/FlipCards.tsx": {
     "tiny-text": 5
   },
-  "components/marketing/FounderBadge.tsx": {
-    "tiny-text": 1,
-    "dot-meta-line": 2
-  },
   "components/marketing/MagnetGate.tsx": {
-    "dot-meta-line": 1
-  },
-  "components/marketing/PassportPages.tsx": {
-    "dot-meta-line": 3,
-    "tiny-text": 2
-  },
-  "components/marketing/PassportSection.tsx": {
     "dot-meta-line": 1
   },
   "components/notifications/NotificationCard.tsx": {
@@ -1118,8 +1098,7 @@
     "arrow-glyph": 1
   },
   "components/scripts/ScriptsLibrary.tsx": {
-    "emoji-icon": 1,
-    "dot-meta-line": 1
+    "emoji-icon": 1
   },
   "components/shop/OrdersBoard.tsx": {
     "dot-meta-line": 1
@@ -1178,7 +1157,7 @@
     "arrow-glyph": 1
   },
   "schools/app/curriculum/page.tsx": {
-    "dot-meta-line": 3,
+    "dot-meta-line": 1,
     "arrow-glyph": 2
   },
   "schools/app/draw/DrawForm.tsx": {
@@ -1204,15 +1183,14 @@
     "dot-meta-line": 1
   },
   "schools/app/hub/dsl/page.tsx": {
-    "dot-meta-line": 4
+    "dot-meta-line": 2
   },
   "schools/app/hub/induction/page.tsx": {
     "dot-meta-line": 2,
     "arrow-glyph": 1
   },
   "schools/app/hub/page.tsx": {
-    "dot-meta-line": 2,
-    "arrow-glyph": 3
+    "arrow-glyph": 1
   },
   "schools/app/hub/parents/page.tsx": {
     "dot-meta-line": 2
@@ -1318,11 +1296,11 @@
     "arrow-glyph": 2
   },
   "schools/app/lesson/[module]/run/page.tsx": {
-    "dot-meta-line": 11,
+    "dot-meta-line": 9,
     "arrow-glyph": 1
   },
   "schools/app/page.tsx": {
-    "arrow-glyph": 2,
+    "arrow-glyph": 1,
     "dot-meta-line": 6,
     "emoji-icon": 2
   },
