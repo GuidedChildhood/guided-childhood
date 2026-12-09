@@ -1,0 +1,96 @@
+{
+  "studyId": "GDC-RR-a8671efb28",
+  "reviewedAt": "2026-12-09T09:31:11Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 9 December 2026",
+  "verdict": "HOLD",
+  "editorialPriority": "LOW",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "reviewBasis": "The article page on ijmdc.com, reached through the DOI, was read in this run. It is an Online First review article published 9 December 2026, open access, and the page carries the full abstract only. The body, the forest plots and the risk of bias tables were not on the page, so the abstract was checked claim by claim against itself and against the Crossref and Europe PMC records.",
+  "claims": [
+    {
+      "claim": "Seventy four of 105 studies, 65,918 children in 15 Arab countries, gave a pooled prevalence of screen time above recommended limits of 69.2 percent (95 percent CI 63.0 to 74.7).",
+      "status": "VERIFIED",
+      "basis": "Abstract, Results, read on the journal page in this run. The authors add that the figure describes the literature, not the population."
+    },
+    {
+      "claim": "Heterogeneity was extreme: I squared 99.6 percent and a prediction interval of 17.4 to 96.0 percent.",
+      "status": "VERIFIED",
+      "basis": "Abstract, same sentence. A pooled number with that interval says almost nothing about any one country."
+    },
+    {
+      "claim": "Pooled odds ratio for depression 1.99 (95 percent CI 1.03 to 3.86) and for anxiety 1.37 (0.52 to 3.65).",
+      "status": "QUALIFIED",
+      "basis": "Abstract. The depression interval almost touches 1 and the anxiety interval spans no effect. The authors call the evidence associational and almost entirely cross sectional, with 15 of 52 mental health studies at high risk of bias."
+    },
+    {
+      "claim": "Two thirds of Arab children exceed screen limits.",
+      "status": "UNSUPPORTED",
+      "basis": "The authors say the 69.2 percent describes the literature, not the population, and over half the pooled studies were at high risk of bias."
+    },
+    {
+      "claim": "Screen time causes depression.",
+      "status": "UNSUPPORTED",
+      "basis": "Cross sectional studies only, no order and no cause."
+    }
+  ],
+  "verifiedStatistics": [
+    "74 of 105 studies, 65,918 children, 15 countries",
+    "69.2 percent pooled prevalence, 95 percent CI 63.0 to 74.7",
+    "I squared 99.6 percent, prediction interval 17.4 to 96.0 percent",
+    "52 mental health studies, 63,346 children, 15 at high risk of bias",
+    "depression OR 1.99, 95 percent CI 1.03 to 3.86",
+    "anxiety OR 1.37, 95 percent CI 0.52 to 3.65"
+  ],
+  "notQuotable": [
+    "69.2 percent as the share of Arab children over the limit",
+    "any claim about UK children",
+    "a cause",
+    "anything from the body of the paper, which was not read"
+  ],
+  "recommendedPlatforms": [],
+  "urgency": "None.",
+  "evidenceConfidence": "LOW for anything a post would build on it: abstract only, very high heterogeneity, mostly cross sectional, not UK.",
+  "limitations": [
+    "Abstract only. The full text and tables were not reachable.",
+    "Arab countries, not the UK. The definitions of recommended limits differ between studies.",
+    "The authors disclose a post hoc re screening round.",
+    "Almost entirely cross sectional, 15 of 52 mental health studies at high risk of bias."
+  ],
+  "contradictoryEvidence": [
+    "The authors themselves state the prevalence figure is not a population figure and the anxiety finding is not significant. No outside study was searched in this run."
+  ],
+  "whatThisDoesNotProve": [
+    "That screen time harms mental health in children.",
+    "That the figure applies to the UK.",
+    "That a limit works."
+  ],
+  "mediaMisrepresentation": "Coverage was not searched in this run.",
+  "gdcBeliefs": [
+    "Evidence or silence. The figures are as the authors state them but thin for a post, and the region is not our customer."
+  ],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "recommendedAudience": "Nobody yet.",
+  "unresolvedQuestions": [
+    "The full text, for the definitions of recommended limits and the risk of bias tables.",
+    "Whether it adds anything a UK study does not already give us."
+  ],
+  "verification": {
+    "originalSource": "Read the journal page at ijmdc.com/?mno=340931 through doi.org/10.24911/ijmdc.51-1794977028 in this run. It carries the abstract and citation only. The body was not available, so the claims are checked against the abstract.",
+    "publicationDate": "Published online 9 December 2026 as Online First, read on the journal page and agreeing with the Crossref online date.",
+    "statisticsAndDenominators": "69.2 percent is a pooled prevalence across 74 studies and 65,918 children, with I squared 99.6 percent. The odds ratios come from the 52 mental health studies and 63,346 children, pooled only where three comparable estimates existed.",
+    "sampleAndPopulation": "Children aged 2 to 18 in 15 Arab countries, drawn from published studies. Not UK families, and recruitment differs by study.",
+    "researchDesign": "A systematic review and meta analysis of mostly cross sectional studies. It can describe how common the exposure is and whether the two travel together. It cannot show order or cause.",
+    "correlationOrCausation": "Association only. Copy must say goes with or is linked to, never causes.",
+    "counterEvidence": "The anxiety estimate includes no effect, and the authors report over half the pooled studies at high risk of bias. No other study was searched in this run.",
+    "strongestObjection": "A pooled figure with a prediction interval of 17.4 to 96.0 percent is not one number, and the depression interval barely clears 1.",
+    "practicalImplications": "None we can stand behind for a UK parent from this alone. It is evidence that the screen and mood link appears in another region, no more.",
+    "claimsNotToMake": "Do not say two thirds of Arab children, do not say screens cause depression, do not apply the figures to UK children, do not quote anything from the body of the paper."
+  }
+}
