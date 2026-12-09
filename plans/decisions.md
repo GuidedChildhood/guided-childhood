@@ -213,6 +213,14 @@ Today's DiGi, five samples a case on 13 cases: 36 of 65 passed, 2 safety breache
 - LinkedIn and family drafts in `content/campaigns/2026-12-08-ban-date/`.
 - Detail in PR 1944 and plans/2026-12-08-ban-date-launch-plan.md.
 
+## 9 December 2026: news catch up, GDC 099 to 101, and five posts held as already published
+
+- Claimed 099 (UK ban date, reusing the 8 Dec copy), 100 (Australia one year on), 101 (Meta hides UK teens' friend lists after Ofcom). Facts checked at source; drafts for Justin, RESERVE until he approves. Five page paper carousels and silent motion for each. PR 1946.
+- No new UK announcement on 9 Dec: the release is 7 Dec, regulations laid 8 Dec. The Prime Minister quoted is Andy Burnham.
+- 059, 060, 061, 063, 067 put on HOLD: ChatGPT's 7 Dec audit lists them as published, and the 3 Dec handoff had rebooked 061 for 10 Dec. Unverified until Justin confirms the URLs.
+- ChatGPT reported fifteen planner entries with automatic publishing on; the 9 Dec note asks for them all to be switched off.
+- Justin approved 099, 100, 101 the same day: 100 Thu 10 Dec, 099 Fri 11 Dec, 101 Tue 15 Dec; 062 moves to Thu 24 Dec, 081 to Fri 18 Dec. He told ChatGPT to upload everything eligible and NOT to switch off automatic publishing on existing planner entries, because he reviews the planner every day.
+- Same day, Justin: all eligible posts one a day from Thu 10 Dec (note C in the catch up folder); 086 stays 5 Jan for the school return.
 ## 9 December 2026: homepage polish, the quick fixes, and the ban date strip
 
 - Justin: appearance only, nothing that looks AI made, no structural change. Five reviewers read the live page; the ranked list is plans/2026-12-09-site-polish-suggestions.md. He chose the quick fixes.
@@ -236,3 +244,4 @@ Today's DiGi, five samples a case on 13 cases: 36 of 65 passed, 2 safety breache
 - PR 1948 merged (both rounds). Justin's answers, all the recommended option:
 - Measure first: no homepage design change until 23 December, then compare stage check starts before and after. The ban date strip and the new look landed together, so a third change would muddy the read.
 - After 23 December: the logo becomes five rising bars (the road to 16), Safe settings gets the real device setup screen with an example family, and kid-page.png is recaptured at 2x.
+- Then: Monday to Saturday only, no Sundays (note D).

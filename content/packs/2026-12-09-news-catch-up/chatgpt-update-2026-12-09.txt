@@ -1,0 +1,23 @@
+CHATGPT UPDATE, 9 DECEMBER 2026: MANIFEST REFRESH AND THREE NEW DRAFTS
+
+Read with the refreshed manifest uploaded beside this note (handoff-manifest 2026-12-09). The manifest is the authority: book only posts whose schedulingPermission is true. Automatic publishing stays OFF for every post, including anything already in the planner.
+
+1. URGENT: AUTOMATIC PUBLISHING
+Your 7 December dashboard reported fifteen planner entries with automatic publishing on (Instagram 449215637, 449238719, 449238812, 449238927, 449242031, 449242127; TikTok 449288945, 449289014, 449289107, 449289182, 449289502, 449289587; LinkedIn 451127301, 451124592; Facebook 451125402). That breaks the standing rule. Please switch each to off and confirm back in this folder. Do not change their copy or dates.
+
+2. ALREADY PUBLISHED, NOW ON HOLD SO NOTHING IS BOOKED TWICE
+Your 7 December audit lists 059, 060, 061, 063 and 067 as published on LinkedIn. They are now HOLD in the manifest (not draftable, not schedulable).
+Important correction: the 3 December short versions handoff gave 061 the slot Thursday 10 December 12:30. 061 is already published. Do NOT book it again.
+Please confirm each post's live URL back in this folder so Justin can mark them published.
+
+3. GDC 062
+062 is still pending in the planner at Thursday 10 December 12:30. It is schedulable. Use the approved short version from the 3 December handoff. The 10 December slot is now free of 061, so 062 can stay there.
+
+4. 074 AND 087
+Both are schedulable but their slots (4 Dec and 2 Dec) have passed. Check whether either went out before giving it a new slot. Maximum three personal LinkedIn posts a week, Tuesday, Wednesday, Thursday at 12:30.
+
+5. THREE NEW POSTS, DRAFTS ONLY, NOT APPROVED
+099 UK ban date 26 May 2027; 100 Australia's ban one year on; 101 Meta hides UK teens' friend lists after Ofcom. Each has LinkedIn, first comment, Instagram, Facebook, a five page carousel PDF, a silent motion mp4 and a Facebook image in the catch up folder. They are RESERVE: draftCreationPermission and schedulingPermission are false. Do not create drafts or bookings until a later note records Justin's approval and slot.
+
+6. NOTHING ELSE CHANGES
+Existing bookings, approved copy and media stay as they are.

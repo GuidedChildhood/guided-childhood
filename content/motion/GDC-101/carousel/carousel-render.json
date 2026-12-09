@@ -1,0 +1,15 @@
+{
+  "renderedAt": "2026-12-09T11:48:30.684Z",
+  "gdc": "101",
+  "outputs": {
+    "slides": [
+      "content/motion/GDC-101/carousel/gdc-101-slide-1.jpg",
+      "content/motion/GDC-101/carousel/gdc-101-slide-2.jpg",
+      "content/motion/GDC-101/carousel/gdc-101-slide-3.jpg",
+      "content/motion/GDC-101/carousel/gdc-101-slide-4.jpg",
+      "content/motion/GDC-101/carousel/gdc-101-slide-5.jpg"
+    ],
+    "pdf": "content/motion/GDC-101/carousel/gdc-101-linkedin-carousel.pdf",
+    "motion": "content/motion/GDC-101/carousel/gdc-101-motion.mp4"
+  }
+}
