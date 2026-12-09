@@ -1,0 +1,54 @@
+{
+  "schema": "gc.evidence-carousel/1.0",
+  "gdc": "100",
+  "title": "Australia's under 16 ban, one year on (eSafety; Meta, 2026)",
+  "status": "AWAITING JUSTIN: GDC 100 draft, not approved",
+  "clearedFrom": [
+    "content/packs/2026-12-09-news-catch-up/100-australia-one-year.md"
+  ],
+  "draft": false,
+  "source": "Source: eSafety Commissioner, 2025 and 2026. Meta, December 2026.",
+  "pages": [
+    {
+      "kicker": "Australia, one year on",
+      "lines": [
+        "A year of Australia's ban.",
+        "==What the numbers count.=="
+      ]
+    },
+    {
+      "kicker": "The first count",
+      "lines": [
+        "4.7 million accounts",
+        "removed or restricted.",
+        "==Accounts, not children.=="
+      ]
+    },
+    {
+      "kicker": "Still on",
+      "lines": [
+        "The regulator says",
+        "significant numbers of under 16s",
+        "==are still on social media.=="
+      ]
+    },
+    {
+      "kicker": "What it does not show",
+      "lines": [
+        "Not that the ban failed.",
+        "A default still moves.",
+        "But a deleted account",
+        "==is not a ready child.=="
+      ]
+    },
+    {
+      "kicker": "What parents can do",
+      "role": "practical",
+      "lines": [
+        "The UK starts May 2027.",
+        "Teach how a feed works.",
+        "==Make telling you safe.=="
+      ]
+    }
+  ]
+}

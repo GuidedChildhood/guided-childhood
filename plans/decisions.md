@@ -342,3 +342,10 @@ Today's DiGi, five samples a case on 13 cases: 36 of 65 passed, 2 safety breache
 - New guide `/guides/uk-social-media-ban-2027`, first in the list for now.
 - LinkedIn and family drafts in `content/campaigns/2026-12-08-ban-date/`.
 - Detail in PR 1944 and plans/2026-12-08-ban-date-launch-plan.md.
+
+## 9 December 2026: news catch up, GDC 099 to 101, and five posts held as already published
+
+- Claimed 099 (UK ban date, reusing the 8 Dec copy), 100 (Australia one year on), 101 (Meta hides UK teens' friend lists after Ofcom). Facts checked at source; drafts for Justin, RESERVE until he approves. Five page paper carousels and silent motion for each. PR 1946.
+- No new UK announcement on 9 Dec: the release is 7 Dec, regulations laid 8 Dec. The Prime Minister quoted is Andy Burnham.
+- 059, 060, 061, 063, 067 put on HOLD: ChatGPT's 7 Dec audit lists them as published, and the 3 Dec handoff had rebooked 061 for 10 Dec. Unverified until Justin confirms the URLs.
+- ChatGPT reported fifteen planner entries with automatic publishing on; the 9 Dec note asks for them all to be switched off.
