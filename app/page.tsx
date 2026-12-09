@@ -70,7 +70,7 @@ const HOME_STAGES = [
     bg: 'var(--stage-1)', bold: 'var(--stage-1-bold)', text: 'var(--stage-1-text)',
   },
   {
-    num: '02', name: 'Builder', ks: 'KS2 · Yr 3 to 5', ages: 'Ages 8 to 10',
+    num: '02', name: 'Builder', ks: 'KS2, Year 3 to 5', ages: 'Ages 8 to 10',
     device: 'Restricted phone',
     tags: ['After school TV', 'Gaming time', 'Boredom'],
     quote: '"The moment he walks in from school it is TV or gaming. I cannot break the cycle."',
@@ -78,7 +78,7 @@ const HOME_STAGES = [
     bg: 'var(--stage-2)', bold: 'var(--stage-2-bold)', text: 'var(--stage-2-text)',
   },
   {
-    num: '03', name: 'Explorer', ks: 'KS2/KS3 · Yr 6 to 8', ages: 'Ages 11 to 12',
+    num: '03', name: 'Explorer', ks: 'KS2 and KS3, Year 6 to 8', ages: 'Ages 11 to 12',
     device: 'Guided smartphone',
     tags: ['Mood after screens', 'Sleep rules', 'Workarounds'],
     quote: '"Her mood drops every time she puts her phone down. I am worried."',
@@ -87,7 +87,7 @@ const HOME_STAGES = [
     critical: true,
   },
   {
-    num: '04', name: 'Shaper', ks: 'KS3/KS4 · Yr 9 to 10', ages: 'Ages 13 to 15',
+    num: '04', name: 'Shaper', ks: 'KS3 and KS4, Year 9 to 10', ages: 'Ages 13 to 15',
     device: 'Monitored social',
     tags: ['VPNs', 'Unknown accounts', 'Reputation'],
     quote: '"He has accounts I do not know about. What do I do?"',
@@ -95,7 +95,7 @@ const HOME_STAGES = [
     bg: 'var(--stage-4)', bold: 'var(--stage-4-bold)', text: 'var(--stage-4-text)',
   },
   {
-    num: '05', name: 'Independent', ks: 'KS4/KS5 · Yr 11+', ages: 'Ages 16 and above',
+    num: '05', name: 'Independent', ks: 'KS4 and KS5, Year 11 up', ages: 'Ages 16 and above',
     device: 'Trust based',
     tags: ['Full access', 'AI literacy', 'Readiness'],
     quote: '"She is 16 next month. I have no idea if she is ready."',
@@ -168,10 +168,12 @@ const FAQS = [
 // that move on their own. Quote marks only where the words are a real parent's
 // (research/homepage-audience-language.md, the Mumsnet thread).
 // plans/2026-11-26-problem-solution-homepage-plan.md
-function Problem({ n, topic, children }: { n: number; topic: string; children: React.ReactNode }) {
+// n stays on the call sites as the order, but is no longer printed: numbered
+// eyebrows on every section were one of the repeated tells (9 December 2026).
+function Problem({ topic, children }: { n?: number; topic: string; children: React.ReactNode }) {
   return (
     <>
-      <p className="eyebrow fu" style={{ color: 'var(--terracotta-dark)', marginBottom: '12px' }}>{n}. {topic}</p>
+      <p className="eyebrow fu" style={{ marginBottom: '12px' }}>{topic}</p>
       <p className="fu" style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontStyle: 'italic', fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.5, maxWidth: '560px', margin: '0 auto 14px' }}>
         {children}
       </p>
@@ -179,9 +181,15 @@ function Problem({ n, topic, children }: { n: number; topic: string; children: R
   )
 }
 
-function Phone({ src, alt, width = 260 }: { src: string; alt: string; width?: number }) {
+// One phone frame for every screen on the page (9 December 2026): a 6px ink
+// bezel does the depth, so the shadow is the house soft one, not a glow. In a
+// row (inRow) the frame drops its auto margins, which were pushing two phones
+// 570px apart, and keeps its own height instead of stretching to a blank.
+const SOFT_SHADOW = '0 4px 24px rgba(26,26,46,0.07)'
+
+function Phone({ src, alt, width = 260, inRow = false }: { src: string; alt: string; width?: number; inRow?: boolean }) {
   return (
-    <div className="fu" style={{ width, maxWidth: '100%', margin: '0 auto', borderRadius: '28px', overflow: 'hidden', border: '6px solid var(--ink)', boxShadow: '0 22px 60px rgba(26,26,46,0.20)', background: '#fff' }}>
+    <div className="fu" style={{ width, maxWidth: '100%', margin: inRow ? 0 : '0 auto', alignSelf: inRow ? 'flex-start' : undefined, borderRadius: '28px', overflow: 'hidden', border: '6px solid var(--ink)', boxShadow: SOFT_SHADOW, background: 'var(--white)' }}>
       <Image src={src} alt={alt} width={780} height={1460} sizes={`${width}px`} loading="lazy" style={{ width: '100%', height: 'auto', display: 'block' }} />
     </div>
   )
@@ -191,7 +199,7 @@ export default function HomePage() {
   return (
     <div className="home-v2" style={{ background: '#fff', overflowX: 'hidden' }}>
 
-      <style>{`html:has(.home-v2){scroll-behavior:smooth} @media(prefers-reduced-motion:reduce){html:has(.home-v2){scroll-behavior:auto}} @media(max-width:640px){.home-v2 .stage-outcomes li:nth-child(n+2){display:none}} .home-v2 h2{font-family:var(--font-display);font-size:clamp(1.9rem,3.2vw,2.7rem);font-weight:900;letter-spacing:-.03em;line-height:1.08;color:var(--ink)} .home-v2 .lead{font-size:var(--text-md)} .home-v2 .body-lg{font-size:var(--text-base)} .hero-circle .chip-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px} .hero-circle .chip{position:static;max-width:100%} @media(max-width:819px){.hero-circle .chip-row{flex-direction:column;align-items:stretch} .hero-circle .chip{width:100%} .hero-circle .chip span:last-child{white-space:normal!important} .hero-passport{top:-110px!important;left:2px!important;right:auto!important;transform:rotate(-6deg)!important;padding:9px 11px!important} .hero-passport .hero-passport-word{font-size:.85rem!important}} @media(min-width:820px){.hero-passport{top:26px!important;right:-14px!important} .hero-circle .chip-row{display:contents} .hero-circle .chip{position:absolute} .hero-circle .chip-1{top:26%;left:-7%} .hero-circle .chip-2{top:-3%;right:0} .hero-circle .chip-3{top:52%;right:-8%} .hero-circle .chip-4{bottom:2%;right:6%} .hero-circle .chip-5{bottom:16%;left:-7%}} .home-v2 .faq details{border-bottom:1px solid var(--border)} .home-v2 .faq details:last-child{border-bottom:none} .home-v2 .faq summary{cursor:pointer;font-family:var(--font-display);font-weight:800;font-size:var(--text-md);color:var(--ink);padding:16px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px} .home-v2 .faq summary::-webkit-details-marker{display:none} .home-v2 .faq summary::after{content:"+";font-weight:900;font-size:1.25rem;color:var(--terracotta);flex-shrink:0;transition:transform .18s ease} .home-v2 .faq details[open] summary::after{transform:rotate(45deg)} @media(max-width:430px){.home-v2 .brand-word{display:none}}`}</style>
+      <style>{`.home-v2 .eyebrow{font-size:var(--text-xs)} @media(max-width:600px){.home-v2 .eyebrow{letter-spacing:.06em}} html:has(.home-v2){scroll-behavior:smooth} @media(prefers-reduced-motion:reduce){html:has(.home-v2){scroll-behavior:auto}} @media(max-width:640px){.home-v2 .stage-outcomes li:nth-child(n+2){display:none}} .home-v2 h2{font-family:var(--font-display);font-size:clamp(1.9rem,3.2vw,2.7rem);font-weight:900;letter-spacing:-.03em;line-height:1.08;color:var(--ink)} .home-v2 .lead{font-size:var(--text-md)} .home-v2 .body-lg{font-size:var(--text-base)} .hero-circle .chip-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px} .hero-circle .chip{position:static;max-width:100%} @media(max-width:819px){.hero-circle .chip-row{flex-direction:column;align-items:stretch} .hero-circle .chip{width:100%} .hero-circle .chip span:last-child{white-space:normal!important} .hero-passport{top:-110px!important;left:2px!important;right:auto!important;transform:rotate(-6deg)!important;padding:9px 11px!important} .hero-passport .hero-passport-word{font-size:.85rem!important}} @media(min-width:820px){.hero-passport{top:26px!important;right:-14px!important} .hero-circle .chip-row{display:contents} .hero-circle .chip{position:absolute} .hero-circle .chip-1{top:26%;left:-7%} .hero-circle .chip-2{top:-3%;right:0} .hero-circle .chip-3{top:52%;right:-8%} .hero-circle .chip-4{bottom:2%;right:6%} .hero-circle .chip-5{bottom:16%;left:-7%}} .home-v2 .faq details{border-bottom:1px solid var(--border)} .home-v2 .faq details:last-child{border-bottom:none} .home-v2 .faq summary{cursor:pointer;font-family:var(--font-display);font-weight:800;font-size:var(--text-md);color:var(--ink);padding:16px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px} .home-v2 .faq summary::-webkit-details-marker{display:none} .home-v2 .faq summary::after{content:"+";font-weight:900;font-size:1.25rem;color:var(--terracotta);flex-shrink:0;transition:transform .18s ease} .home-v2 .faq details[open] summary::after{transform:rotate(45deg)} @media(max-width:430px){.home-v2 .brand-word{display:none}}`}</style>
 
       <AnnouncementBar />
       <HomeReveals />
@@ -254,8 +262,7 @@ export default function HomePage() {
         display: 'flex',
         alignItems: 'center',
         justifyContent: 'space-between',
-        background: 'rgba(255,255,255,.96)',
-        backdropFilter: 'blur(20px)',
+        background: 'var(--white)',
         borderBottom: '1px solid var(--border)',
         gap: '16px',
       }}>
@@ -354,7 +361,7 @@ export default function HomePage() {
                 Every lesson shows its source and follows the RSHE guidance schools use. Schools teach the same lessons, so home and class say the same thing.
               </p>
               <div style={{ flex: '0 1 200px', minWidth: '180px', borderLeft: '2px solid var(--terracotta)', paddingLeft: '16px' }}>
-                <div style={{ fontFamily: 'var(--font-mono)', fontSize: '.62rem', fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase', color: 'var(--ink-muted)', marginBottom: '4px' }}>Parent quote</div>
+                <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase', color: 'var(--ink-muted)', marginBottom: '4px' }}>Parent quote</div>
                 <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink-soft)', fontStyle: 'italic', lineHeight: 1.5, margin: 0 }}>
                   &ldquo;With DiGi I can ask for help at every step.&rdquo; <span style={{ fontStyle: 'normal', fontWeight: 700 }}>Rachel</span>
                 </p>
@@ -367,7 +374,7 @@ export default function HomePage() {
               the same characters the child meets inside the product. */}
           <div className="fu hero-path" style={{ display: 'flex', flexDirection: 'column', gap: '18px' }}>
         <div className="fu hero-circle" style={{ position: 'relative', padding: '26px 0' }}>
-          <div style={{ position: 'relative', width: 'min(72vw, 380px)', aspectRatio: '1', borderRadius: '50%', overflow: 'hidden', margin: '0 auto', boxShadow: '0 24px 70px rgba(26,26,46,0.16)' }}>
+          <div style={{ position: 'relative', width: 'min(72vw, 380px)', aspectRatio: '1', borderRadius: '50%', overflow: 'hidden', margin: '0 auto', boxShadow: SOFT_SHADOW }}>
             {/* The largest thing in the first fold, so it is the one image
                 on the site allowed to load before anything else. */}
             <HeroPhoto
@@ -414,7 +421,7 @@ export default function HomePage() {
                     loading={i < 2 ? 'eager' : 'lazy'}
                     style={{ width: 'clamp(44px, 5.5vw, 66px)', height: 'auto', filter: 'drop-shadow(0 6px 10px rgba(26,26,46,0.18))' }}
                   />
-                  <span style={{ fontFamily: 'var(--font-mono)', fontSize: '.62rem', fontWeight: 700, letterSpacing: '.06em', textTransform: 'uppercase', color: 'var(--ink-muted)', whiteSpace: 'nowrap' }}>
+                  <span style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.06em', textTransform: 'uppercase', color: 'var(--ink-muted)', whiteSpace: 'nowrap' }}>
                     {c.ages.replace('Ages ', '')}
                   </span>
                 </div>
@@ -427,7 +434,7 @@ export default function HomePage() {
                   desktop, so the media queries below pin it there; every age
                   label stays readable at every width, checked 360 to 1440. */}
               <div className="hero-passport" style={{ position: 'absolute', top: '-52px', right: '-6px', transform: 'rotate(6deg)', background: 'linear-gradient(160deg, #6B2333 0%, #571C2A 60%, #4A1723 100%)', borderRadius: '8px 10px 10px 8px', padding: '12px 14px', boxShadow: '0 10px 26px rgba(0,0,0,0.25), inset 0 0 0 1.5px rgba(237,195,95,0.55)', textAlign: 'center' }}>
-                <div style={{ fontFamily: 'var(--font-mono)', fontSize: '.5rem', fontWeight: 700, letterSpacing: '.22em', textTransform: 'uppercase', color: 'rgba(237,195,95,0.85)', marginBottom: '4px' }}>Digital</div>
+                <div style={{ fontFamily: 'var(--font-mono)', fontSize: '.6875rem', fontWeight: 700, letterSpacing: '.16em', textTransform: 'uppercase', color: 'var(--passport-foil)', marginBottom: '4px' }}>Digital</div>
                 <div className="hero-passport-word" style={{ fontFamily: 'var(--font-display)', fontSize: 'var(--text-base)', fontWeight: 800, color: '#EDC35F', letterSpacing: '.02em' }}>PASSPORT</div>
               </div>
             </div>
@@ -453,7 +460,7 @@ export default function HomePage() {
               You find out what they covered about phones and the internet after it has happened, if you find out at all.
             </Problem>
             <h2 className="fu" style={{ margin: '0 0 14px' }}>
-              Know what school teaches, and <span style={{ color: 'var(--terracotta)' }}>get there first</span>
+              Know what school teaches, and <span className="hl">get there first</span>
             </h2>
             <p className="fu" style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.75, maxWidth: '560px', margin: '0 auto' }}>
               Short lessons for each age that follow the RSHE guidance schools use, so you can do them together at home first. Open one and try it now, no account.
@@ -468,7 +475,7 @@ export default function HomePage() {
                 <div key={s.num} className="fu" style={{ background: s.bg, border: '1px solid var(--border)', borderRadius: 'var(--radius-card)', overflow: 'hidden', display: 'flex', flexDirection: 'column' }}>
                   <div style={{ background: s.bold, padding: '14px 18px 12px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '8px' }}>
                     <div>
-                      <div style={{ fontFamily: 'var(--font-mono)', fontSize: '.62rem', fontWeight: 700, letterSpacing: '.1em', color: s.text, opacity: .75 }}>{s.num} · {s.ages}</div>
+                      <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.06em', color: s.text, whiteSpace: 'nowrap' }}>{s.ages}</div>
                       <div style={{ fontFamily: 'var(--font-display)', fontSize: 'var(--text-md)', fontWeight: 800, color: s.text, letterSpacing: '-.02em' }}>{s.name}</div>
                     </div>
                     {friend && (
@@ -476,7 +483,7 @@ export default function HomePage() {
                     )}
                   </div>
                   <div style={{ padding: '16px 18px 18px', display: 'flex', flexDirection: 'column', flex: 1 }}>
-                    <div style={{ fontFamily: 'var(--font-mono)', fontSize: '.62rem', fontWeight: 700, letterSpacing: '.08em', textTransform: 'uppercase', color: s.text, marginBottom: '10px' }}>
+                    <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.08em', textTransform: 'uppercase', color: s.text, marginBottom: '10px' }}>
                       By the end, your child can say
                     </div>
                     {/* On a phone only the first line shows (2 December 2026):
@@ -490,7 +497,7 @@ export default function HomePage() {
                         </li>
                       ))}
                     </ul>
-                    <div style={{ fontFamily: 'var(--font-mono)', fontSize: '.62rem', fontWeight: 700, letterSpacing: '.08em', textTransform: 'uppercase', color: 'var(--ink-muted)', marginTop: '14px' }}>
+                    <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.08em', textTransform: 'uppercase', color: 'var(--ink-muted)', marginTop: '14px' }}>
                       {s.ks}
                     </div>
                     <Link href={`/try/${TRY_LESSONS[(i + 1) as 1 | 2 | 3 | 4 | 5]}`} data-track={`home-try-${i + 1}`} style={{ marginTop: '12px', minHeight: '44px', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '6px', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)', background: '#fff', border: '1.5px solid var(--ink)', borderRadius: 'var(--radius-btn)', boxShadow: '0 3px 0 var(--ink)', textDecoration: 'none' }}>
@@ -525,7 +532,7 @@ export default function HomePage() {
               &ldquo;It&rsquo;s utterly miserable constantly policing screen time.&rdquo;
             </Problem>
             <h2 className="fu" style={{ margin: '0 0 14px' }}>
-              Getting the balance <span style={{ color: 'var(--terracotta)' }}>right</span>
+              Getting the balance right
             </h2>
             <p className="fu" style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.75, maxWidth: '560px', margin: '0 auto' }}>
 Real jobs, a star chart for the fridge and a timer you can both see. Screen time ends because the timer says so, not because you&rsquo;re the bad guy.
@@ -586,17 +593,17 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
               It&rsquo;s eleven at night, you&rsquo;ve just seen something on their phone, and there&rsquo;s nobody to ring.
             </Problem>
             <h2 className="fu" style={{ margin: '0 0 14px' }}>
-              Ask DiGi, and it <span style={{ color: 'var(--terracotta)' }}>remembers your family</span>
+              Ask DiGi, and it remembers your family
             </h2>
             <p className="fu" style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.75, maxWidth: '560px', margin: '0 auto' }}>
               It knows your child&rsquo;s age and stage and what you told it last week, so the answer starts from your family, with the words to say tonight. A free chatbot starts from zero every night.
             </p>
           </div>
-          <div className="fu" style={{ maxWidth: '520px', margin: '0 auto', background: '#fff', borderRadius: 'var(--radius-card)', border: '1px solid var(--border)', boxShadow: '0 20px 60px rgba(26,26,46,0.10)', overflow: 'hidden' }}>
+          <div className="fu" style={{ maxWidth: '520px', margin: '0 auto', background: '#fff', borderRadius: 'var(--radius-card)', border: '1px solid var(--border)', boxShadow: SOFT_SHADOW, overflow: 'hidden' }}>
             <div style={{ background: 'var(--stage-5)', padding: '14px 18px', display: 'flex', alignItems: 'center', gap: '12px', borderBottom: '1px solid var(--border)' }}>
               <DigiCharacter mood="speak" size={44} />
               <div style={{ fontFamily: 'var(--font-display)', fontSize: 'var(--text-md)', fontWeight: 800, color: 'var(--ink)' }}>DiGi</div>
-              <span style={{ marginLeft: 'auto', fontFamily: 'var(--font-mono)', fontSize: '.62rem', fontWeight: 700, letterSpacing: '.08em', textTransform: 'uppercase', color: 'var(--ink-muted)' }}>An example</span>
+              <span style={{ marginLeft: 'auto', fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.08em', textTransform: 'uppercase', color: 'var(--ink-muted)' }}>An example</span>
             </div>
             <div style={{ padding: '18px 16px', display: 'flex', flexDirection: 'column', gap: '12px' }}>
               <div style={{ display: 'flex', justifyContent: 'flex-end' }}>
@@ -622,15 +629,15 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
               PE kit, the reading record, the trip letter, and the homework they forgot to mention until bedtime.
             </Problem>
             <h2 className="fu" style={{ margin: '0 0 14px' }}>
-              The school week and homework, <span style={{ color: 'var(--terracotta)' }}>in one place</span>
+              The school week and homework, in one place
             </h2>
             <p className="fu" style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.75, maxWidth: '560px', margin: '0 auto' }}>
               Forward the school emails and the reminders land on the right day, for you and for them. Homework goes in one place, and when they&rsquo;re stuck DiGi gives a hint, never the answer.
             </p>
           </div>
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '28px', justifyContent: 'center' }}>
-            <Phone src="/marketing/kid-school-week.png" alt="The child app's school week: the days, and what is coming up from school" width={240} />
-            <Phone src="/marketing/homework-help.png" alt="Homework help in the child app: today's homework written down in one place" width={240} />
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '48px', justifyContent: 'center', alignItems: 'flex-start' }}>
+            <Phone src="/marketing/kid-school-week.png" alt="The child app's school week: the days, and what is coming up from school" width={240} inRow />
+            <Phone src="/marketing/homework-help.png" alt="Homework help in the child app: today's homework written down in one place" width={240} inRow />
           </div>
         </div>
       </section>
@@ -647,7 +654,7 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
               &ldquo;This was a huge waste of money time and energy.&rdquo; A parent, on a parental control app.
             </Problem>
             <h2 className="fu" style={{ margin: '0 0 14px' }}>
-              Safe settings that <span style={{ color: 'var(--terracotta)' }}>grow with them</span>
+              Safe settings that grow with them
             </h2>
             <p className="fu" style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.75, maxWidth: '560px', margin: '0 auto' }}>
               Step by step settings for their age on the phone, tablet and console they actually have. Every two weeks DiGi asks if anything new has arrived, and the settings loosen as they show they&rsquo;re ready.
@@ -684,16 +691,16 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
                   position="center top"
                 />
               </div>
-              <p style={{ fontFamily: 'var(--font-mono)', fontSize: '.62rem', fontWeight: 600, letterSpacing: '.1em', textTransform: 'uppercase', color: 'var(--ink-muted)', marginTop: '14px' }}>
+              <p style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 600, letterSpacing: '.1em', textTransform: 'uppercase', color: 'var(--ink-muted)', marginTop: '14px' }}>
                 Justin Phillips
               </p>
               <p style={{ fontSize: 'var(--text-xs)', color: 'var(--ink-light)', marginTop: '3px' }}>Founder, Guided Childhood</p>
             </div>
 
             <div>
-              <p className="eyebrow fu" style={{ color: 'var(--terracotta)', marginBottom: '12px' }}>Who is behind this</p>
+              <p className="eyebrow fu" style={{ marginBottom: '12px' }}>Who is behind this</p>
               <h2 className="fu" style={{ fontSize: 'clamp(1.7rem, 2.4vw, 2.4rem)', fontWeight: 800, lineHeight: 1.15, marginBottom: '18px' }}>
-                The dad who did <span style={{ color: 'var(--terracotta)' }}>the homework</span>
+                The dad who did the homework
               </h2>
               <p className="fu" style={{ fontSize: 'var(--text-base)', color: 'var(--ink)', lineHeight: 1.85, marginBottom: '14px' }}>
                 I am Justin Phillips. I have three children and my wife is a teacher. I am not a researcher or a clinician. I read the researchers, and turned what they found into lessons and words you can use this week.
@@ -727,9 +734,9 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
       <section aria-label="Testimonials and pricing" style={{ background: '#fff', borderTop: '1px solid var(--border)', padding: 'clamp(72px, 9vw, 108px) 24px' }}>
         <div style={{ maxWidth: '1040px', margin: '0 auto' }}>
 
-          <p className="eyebrow fu" style={{ textAlign: 'center', color: 'var(--terracotta-dark)', marginBottom: '10px' }}>From our first families</p>
+          <p className="eyebrow fu" style={{ textAlign: 'center', marginBottom: '10px' }}>From our first families</p>
           <h2 className="fu" style={{ textAlign: 'center', margin: '0 0 12px' }}>
-            Real words from <span style={{ color: 'var(--terracotta)' }}>real parents</span>
+            Real words from real parents
           </h2>
           <p className="fu" style={{ textAlign: 'center', fontSize: 'var(--text-md)', fontWeight: 600, color: 'var(--ink-soft)', lineHeight: 1.6, maxWidth: '440px', margin: '0 auto 32px' }}>
             You are not doing this wrong, and you are not doing it alone.
@@ -752,18 +759,18 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
           <div id="pricing" style={{ scrollMarginTop: '84px' }} />
           <div className="fu" style={{ background: 'var(--terracotta)', borderRadius: 'var(--radius-tile)', padding: '14px 22px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '16px', marginBottom: '16px', flexWrap: 'wrap' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
-              <span style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase', color: 'rgba(255,255,255,.8)', flexShrink: 0 }}>Limited</span>
-              <span style={{ fontSize: 'var(--text-base)', fontWeight: 600, color: '#fff' }}>
+              <span style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase', color: 'var(--ink)', flexShrink: 0 }}>Limited</span>
+              <span style={{ fontSize: 'var(--text-base)', fontWeight: 600, color: 'var(--ink)' }}>
                 Founder Rate: first 50 members only. Lock in{' '}
                 <strong>£7.99/month for life.</strong>
               </span>
             </div>
             <Link href="/starter-pack" style={{
-              background: '#fff', color: 'var(--terracotta)', fontFamily: 'var(--font-mono)', fontWeight: 700,
-              fontSize: 'var(--text-xs)', letterSpacing: '.06em', textTransform: 'uppercase',
-              padding: '9px 20px', borderRadius: 'var(--radius-pill)', textDecoration: 'none', whiteSpace: 'nowrap', flexShrink: 0,
+              background: 'var(--white)', color: 'var(--ink)', fontFamily: 'var(--font-display)', fontWeight: 800,
+              fontSize: 'var(--text-sm)', boxShadow: '0 4px 0 var(--terracotta-dark)',
+              padding: '12px 20px', borderRadius: 'var(--radius-btn)', textDecoration: 'none', whiteSpace: 'nowrap', flexShrink: 0,
             }}>
-              Claim Founder Rate
+              Claim founder rate
             </Link>
           </div>
 
@@ -823,7 +830,7 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
               },
             ].map((plan, i) => (
               <div key={i} style={{ background: '#fff', border: '1px solid var(--border)', borderRadius: 'var(--radius-card)', padding: '28px', display: 'flex', flexDirection: 'column', ...plan.cardStyle }}>
-                <div style={{ fontFamily: 'var(--font-mono)', fontSize: '.62rem', fontWeight: 600, letterSpacing: '.12em', textTransform: 'uppercase', color: 'var(--ink-muted)', marginBottom: '6px', minHeight: '2em' }}>
+                <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 600, letterSpacing: '.12em', textTransform: 'uppercase', color: 'var(--ink-muted)', marginBottom: '6px', minHeight: '2em' }}>
                   {plan.tier}
                 </div>
                 <div style={{ fontFamily: 'var(--font-display)', fontSize: 'var(--text-lg)', fontWeight: 800, letterSpacing: '-.02em', color: 'var(--ink)', marginBottom: '16px', minHeight: '2.6em', display: 'flex', alignItems: 'flex-start' }}>
@@ -836,14 +843,14 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
                   </span>
                   <span style={{ fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', marginLeft: '2px' }}>{plan.period}</span>
                 </div>
-                <div style={{ fontSize: 'var(--text-xs)', color: 'var(--terracotta)', fontWeight: 700, marginBottom: '20px', minHeight: '16px' }}>
+                <div style={{ fontSize: 'var(--text-sm)', color: 'var(--stage-1-text)', fontWeight: 700, marginBottom: '20px', minHeight: '18px' }}>
                   {plan.save}
                 </div>
                 <div style={{ height: '1px', background: 'var(--border)', margin: '0 0 18px' }} />
                 <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '9px', marginBottom: '24px', flex: 1 }}>
                   {plan.features.map(([check, label], fi) => (
                     <li key={fi} style={{ display: 'flex', gap: '9px', fontSize: 'var(--text-base)', color: 'var(--ink-soft)', alignItems: 'flex-start' }}>
-                      <span style={{ fontWeight: 900, fontSize: 'var(--text-xs)', marginTop: '2px', flexShrink: 0, color: 'var(--terracotta)' }}>{check}</span>
+                      <span style={{ fontWeight: 900, fontSize: 'var(--text-xs)', marginTop: '2px', flexShrink: 0, color: 'var(--stage-1-text)' }}>{check}</span>
                       {label}
                     </li>
                   ))}
@@ -874,9 +881,9 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
           ================================================================ */}
       <section id="faqs" aria-label="Questions parents ask" style={{ background: 'var(--cream)', borderTop: '1px solid var(--border)', padding: 'clamp(72px, 9vw, 108px) 24px', scrollMarginTop: '70px' }}>
         <div style={{ maxWidth: '760px', margin: '0 auto' }}>
-          <p className="eyebrow fu" style={{ textAlign: 'center', color: 'var(--terracotta-dark)', marginBottom: '10px' }}>FAQs</p>
+          <p className="eyebrow fu" style={{ textAlign: 'center', marginBottom: '10px' }}>FAQs</p>
           <h2 className="fu" style={{ textAlign: 'center', margin: '0 0 26px' }}>
-            Questions parents <span style={{ color: 'var(--terracotta)' }}>ask us</span>
+            Questions parents ask us
           </h2>
           <div className="faq fu" style={{ background: '#fff', border: '1px solid var(--border)', borderRadius: 'var(--radius-card)', padding: '6px 24px', boxShadow: '0 5px 0 var(--border)' }}>
             {FAQS.map(f => (
@@ -895,13 +902,13 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
       <section aria-label="Start today" style={{ textAlign: 'center', padding: 'clamp(80px, 10vw, 120px) 32px', background: '#FFFBEE', borderTop: '1px solid var(--border)' }}>
         <div style={{ maxWidth: '620px', margin: '0 auto' }}>
           <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', background: 'var(--stage-1-bold)', borderRadius: 'var(--radius-pill)', padding: '6px 16px', marginBottom: '24px' }}>
-            <span style={{ fontFamily: 'var(--font-mono)', fontSize: '.62rem', fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase', color: 'var(--stage-1-text)' }}>
+            <span style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase', color: 'var(--stage-1-text)' }}>
               Your family&rsquo;s pathway starts free today
             </span>
           </div>
           <h2 className="fu" style={{ fontSize: 'clamp(1.9rem, 3vw, 2.5rem)', fontWeight: 800, letterSpacing: '-.025em', lineHeight: 1.1, marginBottom: '18px' }}>
             It is not too late.<br />
-            <span style={{ color: 'var(--terracotta)' }}>It is not too early either.</span>
+            It is not too <span className="hl">early</span> either.
           </h2>
           <p className="fu" style={{ fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.8, marginBottom: '36px' }}>
             There are more school pickups, more car journeys, more evenings ahead of you than behind you. Start tonight. One account covers all your children.
@@ -912,7 +919,7 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
             </Link>
           </div>
           <div style={{ fontSize: 'var(--text-xs)', color: 'var(--ink-muted)' }}>
-            Free for 4 days · No card, so nothing is ever charged unless you pick a plan
+            Free for 4 days. No card, so nothing is ever charged unless you pick a plan.
           </div>
         </div>
       </section>
@@ -930,7 +937,7 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '14px' }}>
             {GUIDES.slice(0, 3).map(g => (
               <Link key={g.slug} href={`/guides/${g.slug}`} data-track={`home-guide-${g.slug}`} style={{ display: 'block', textDecoration: 'none', background: 'var(--white)', border: '1.5px solid var(--border)', borderRadius: 'var(--radius-card)', padding: '18px 20px' }}>
-                <span style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: '.62rem', fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase', color: 'var(--ink-muted)', marginBottom: '6px' }}>{g.ages}</span>
+                <span style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase', color: 'var(--ink-muted)', marginBottom: '6px' }}>{g.ages}</span>
                 <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', lineHeight: 1.3, color: 'var(--ink)' }}>{g.question}</span>
               </Link>
             ))}
@@ -987,8 +994,8 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
             </div>
 
             <div>
-              <div style={{ fontFamily: 'var(--font-mono)', fontSize: '.62rem', fontWeight: 700, letterSpacing: '.12em', textTransform: 'uppercase', color: 'rgba(255,255,255,.4)', marginBottom: '16px' }}>Guides</div>
-              {PRODUCT_STAGES.map(st => [`Stage ${st.id} · ${st.ages}`, '#stages']).map(([label, href]) => (
+              <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.12em', textTransform: 'uppercase', color: 'rgba(255,255,255,.6)', marginBottom: '16px' }}>Guides</div>
+              {PRODUCT_STAGES.map(st => [`Stage ${st.id}, ${st.ages.replace('Ages ', 'ages ')}`, '#stages']).map(([label, href]) => (
                 <div key={label} style={{ marginBottom: 0 }}>
                   <Link href={href} style={{ display: 'inline-block', padding: '11px 0', fontSize: 'var(--text-base)', color: 'rgba(255,255,255,.6)', textDecoration: 'none', fontWeight: 500, lineHeight: 1.4 }}>{label}</Link>
                 </div>
@@ -996,7 +1003,7 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
             </div>
 
             <div>
-              <div style={{ fontFamily: 'var(--font-mono)', fontSize: '.62rem', fontWeight: 700, letterSpacing: '.12em', textTransform: 'uppercase', color: 'rgba(255,255,255,.4)', marginBottom: '16px' }}>Tools</div>
+              <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.12em', textTransform: 'uppercase', color: 'rgba(255,255,255,.6)', marginBottom: '16px' }}>Tools</div>
               {[['Free Trial', '/starter-pack'], ['Digital Health Check', 'https://www.guidedchildhood.com/digitalwellbeing'], ['Ask DiGi', '/starter-pack'], ['For Schools', 'https://schools.guidedchildhood.com'], ['Parent pack for schools', '/schools/parent-pack'], ['Five questions before a screen', '/five-questions'], ['Free family week pack', '/free/family-week'], ['The evidence', '/evidence'], ['Pricing', '#pricing']].map(([label, href]) => (
                 <div key={label} style={{ marginBottom: 0 }}>
                   <Link
@@ -1009,7 +1016,7 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
             </div>
 
             <div>
-              <div style={{ fontFamily: 'var(--font-mono)', fontSize: '.62rem', fontWeight: 700, letterSpacing: '.12em', textTransform: 'uppercase', color: 'rgba(255,255,255,.4)', marginBottom: '16px' }}>Company</div>
+              <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.12em', textTransform: 'uppercase', color: 'rgba(255,255,255,.6)', marginBottom: '16px' }}>Company</div>
               {[['About', '/pathway'], ['Contact', 'mailto:hello@guidedchildhood.com'], ['Privacy', '/privacy'], ['Terms', '/terms'], ['Login', '/login']].map(([label, href]) => (
                 <div key={label} style={{ marginBottom: 0 }}>
                   <Link href={href} style={{ display: 'inline-block', padding: '11px 0', fontSize: 'var(--text-base)', color: 'rgba(255,255,255,.6)', textDecoration: 'none', fontWeight: 500 }}>{label}</Link>
@@ -1019,8 +1026,8 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
           </div>
 
           <div style={{ borderTop: '1px solid rgba(255,255,255,.1)', paddingTop: '24px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '12px' }}>
-            <div style={{ fontFamily: 'var(--font-mono)', fontSize: '.62rem', color: 'rgba(255,255,255,.35)', lineHeight: 1.7 }}>
-              © 2026 {CONTACT.business} · {CONTACT.founder}
+            <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', color: 'rgba(255,255,255,.55)', lineHeight: 1.7 }}>
+              © 2026 {CONTACT.business}, {CONTACT.founder}
               {hasCompany() && (
                 <span style={{ display: 'block' }}>
                   {CONTACT.companyName}, company number {CONTACT.companyNumber}, registered in England and Wales
@@ -1029,7 +1036,7 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
             </div>
             <div style={{ display: 'flex', gap: '16px' }}>
               {['Online Safety Act 2023', 'DfE', 'Ofcom', 'Statutory RSE'].map(tag => (
-                <span key={tag} style={{ fontSize: '.62rem', color: 'rgba(255,255,255,.3)', fontWeight: 600 }}>{tag}</span>
+                <span key={tag} style={{ fontSize: 'var(--text-xs)', color: 'rgba(255,255,255,.55)', fontWeight: 600 }}>{tag}</span>
               ))}
             </div>
           </div>

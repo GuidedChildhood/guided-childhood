@@ -13,22 +13,31 @@ const LINKS = [
   { label: 'Pricing', href: '#pricing', section: 'pricing' },
 ]
 
-// Marketing header nav in the same segmented pill language as the
-// dashboard: soft pill container, white wash on hover, and the section
-// currently in view fills the espresso pill so the nav doubles as a
-// scroll position indicator. Under 721px the pills give way to a menu
-// button opening a dropdown sheet, so the tabs exist on phones too.
+// Marketing header nav: plain text links (9 December 2026). It used the
+// dashboard's segmented pill, a cream capsule with a butter filled active
+// tab, which on the home page put three butter shapes in the first view
+// (the active tab, Get Started and the hero button) and read as a template.
+// Now the section in view gets an ink link with a short butter underline,
+// and nothing is marked while the hero is on screen. Under 1121px the links
+// give way to a menu button opening a dropdown sheet.
 export default function MarketingNav() {
   const [active, setActive] = useState<string | null>(null)
   const [open, setOpen] = useState(false)
 
   useEffect(() => {
-    const ids = LINKS.map(l => l.section).filter(Boolean) as string[]
+    // The hero is watched too, so scrolling back to the top clears the mark.
+    const ids = ['hero', ...(LINKS.map(l => l.section).filter(Boolean) as string[])]
+    // Only a section actually in the reading band is marked. It used to keep
+    // the last one lit, so What They Learn stayed lit through four sections
+    // it is not.
+    const inBand = new Set<string>()
     const observer = new IntersectionObserver(
       entries => {
         for (const entry of entries) {
-          if (entry.isIntersecting) setActive(entry.target.id)
+          if (entry.isIntersecting) inBand.add(entry.target.id)
+          else inBand.delete(entry.target.id)
         }
+        setActive(ids.find(id => inBand.has(id)) ?? null)
       },
       { rootMargin: '-20% 0px -70% 0px' }
     )
@@ -46,7 +55,8 @@ export default function MarketingNav() {
           <Link
             key={link.href}
             href={link.href}
-            className={`nav-pill${link.section && active === link.section ? ' nav-pill-active' : ''}`}
+            className={`mkt-link${link.section && active === link.section ? ' mkt-link-active' : ''}`}
+            aria-current={link.section && active === link.section ? 'location' : undefined}
           >
             {link.label}
           </Link>
