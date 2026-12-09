@@ -368,3 +368,4 @@ Today's DiGi, five samples a case on 13 cases: 36 of 65 passed, 2 safety breache
 - Founder photo 4:5 at 200 by 250; quotes upright in ink; the final CTA pill is a plain line; the FAQ plus sits in a circle; footer links tighter with a hover.
 - Phone: stage cards are a swipe row, 20px sides, 56px between sections, back to top only on scroll up, a larger H1. The phone page went from about 21,000px to 19,200px.
 - Still open: the logo mark (Justin's call) and a 2x kid-page capture. Same PR 1948.
+- Then: Monday to Saturday only, no Sundays (note D).
