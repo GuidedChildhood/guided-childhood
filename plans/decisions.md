@@ -350,3 +350,4 @@ Today's DiGi, five samples a case on 13 cases: 36 of 65 passed, 2 safety breache
 - 059, 060, 061, 063, 067 put on HOLD: ChatGPT's 7 Dec audit lists them as published, and the 3 Dec handoff had rebooked 061 for 10 Dec. Unverified until Justin confirms the URLs.
 - ChatGPT reported fifteen planner entries with automatic publishing on; the 9 Dec note asks for them all to be switched off.
 - Justin approved 099, 100, 101 the same day: 100 Thu 10 Dec, 099 Fri 11 Dec, 101 Tue 15 Dec; 062 moves to Thu 24 Dec, 081 to Fri 18 Dec. He told ChatGPT to upload everything eligible and NOT to switch off automatic publishing on existing planner entries, because he reviews the planner every day.
+- Same day, Justin: all eligible posts one a day from Thu 10 Dec (note C in the catch up folder); 086 stays 5 Jan for the school return.
