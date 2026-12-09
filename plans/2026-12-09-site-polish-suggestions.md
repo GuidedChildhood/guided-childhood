@@ -64,3 +64,23 @@ work for younger". So the strip comes first.
 - Floating pill menu, big modern font, rounded everything (the video's "after"): **decline**. That look is now itself a template, and it is the nav in tweak 4.
 - Compress images: **park** for the SEO and speed session.
 - Hostinger publishing: **decline**. We are on Vercel.
+
+## Round two plan (Justin: "Yes, next round", 9 December 2026)
+
+Round one shipped tweaks 1, 4, 5, 6 and the banner (PR 1948). Round two, still
+appearance only, no section added, removed or reordered:
+
+1. Section headers: left aligned at 900px and up, the italic line at weight 500.
+2. Hero chips: a stage colour dot in place of each emoji, a flat border with the
+   3px hard drop, no float; on phone they wrap as pills instead of five rows.
+3. Middle sections: one 1040px container; Balance cards lose the coloured bars and
+   the press shadow; the passport cover keeps a passport shape; no double seams;
+   Safe settings loses its spare padding (a real device hub capture is later).
+4. Lower half: founder photo 4:5 at 200 by 250; quotes upright in ink with the
+   label in sentence case; the final CTA pill becomes a plain line; the FAQ plus
+   sits in a circle; footer links tighter on desktop with a hover state.
+5. Phone: stage cards as a swipe row with the next card peeking; one 20px side
+   padding; back to top smaller and only on scroll up; a larger phone H1.
+
+Not in round two: the logo mark (Justin's call), testimonial name formats (they
+are real names as given), and the 2x kid-page capture.

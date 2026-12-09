@@ -13,11 +13,11 @@ import PassportPages from '@/components/marketing/PassportPages'
 
 export default function PassportSection({ problem }: { problem?: React.ReactNode } = {}) {
   return (
-    <section aria-label="The social media passport" style={{ padding: 'clamp(72px, 9vw, 112px) 32px', background: '#FFFBEE', borderTop: '1px solid var(--border)', borderBottom: '1px solid var(--border)' }}>
-      <div style={{ maxWidth: '1020px', margin: '0 auto' }}>
+    <section aria-label="The social media passport" style={{ padding: 'clamp(72px, 9vw, 112px) 24px', background: 'var(--stage-1)', borderTop: '1px solid var(--border)' }}>
+      <div style={{ maxWidth: '1040px', margin: '0 auto' }}>
 
         {/* Heading */}
-        <div style={{ textAlign: 'center', marginBottom: '44px' }}>
+        <div className="sec-head" style={{ textAlign: 'center', marginBottom: '44px' }}>
           {problem ?? <p className="eyebrow fu" style={{ marginBottom: '12px' }}>The idea behind the pathway</p>}
           <h2 className="fu" style={{ marginBottom: '16px' }}>
             Your child&apos;s{' '}
@@ -33,7 +33,8 @@ export default function PassportSection({ problem }: { problem?: React.ReactNode
 
           {/* Cover: a real passport book, burgundy with gold foil */}
           <div style={{
-            flex: '1 1 240px', minWidth: 240, maxWidth: 320,
+            // A passport is about 5 by 7; stretched to the row it was 300 by 770.
+            flex: '1 1 240px', minWidth: 240, maxWidth: 320, alignSelf: 'flex-start', aspectRatio: '5 / 7',
             background: 'linear-gradient(160deg, #6B2333 0%, #571C2A 55%, #4A1723 100%)',
             borderRadius: '14px 18px 18px 14px',
             padding: '30px 26px', color: 'var(--terracotta)', position: 'relative',
@@ -74,7 +75,7 @@ export default function PassportSection({ problem }: { problem?: React.ReactNode
 
           {/* The real thing: the passport as it looks in the app today */}
           <div style={{
-            flex: '0 1 200px', minWidth: 180, maxWidth: 230, alignSelf: 'center',
+            flex: '0 1 240px', minWidth: 200, maxWidth: 250, alignSelf: 'center',
             display: 'flex', flexDirection: 'column', gap: '8px', alignItems: 'center',
           }}>
             <div style={{ borderRadius: 'var(--radius-card)', overflow: 'hidden', border: '6px solid var(--ink)', boxShadow: '0 4px 24px rgba(26,26,46,0.07)' }}>

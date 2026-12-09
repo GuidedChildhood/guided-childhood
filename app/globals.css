@@ -634,6 +634,22 @@ body.gc-input-focused .gc-dash:has(.digi-chat) > main { padding-bottom: 0 !impor
   text-decoration-skip-ink: none;
 }
 
+/* ── SECTION HEADS ── (9 December 2026, round two) a page of centred
+   blocks reads as a template, so on a wide screen each homepage section head
+   sits on the left edge of its container; phones stay centred. */
+@media (min-width: 900px) {
+  .home-v2 .sec-head, .home-v2 .sec-head-el { text-align: left !important; }
+  .home-v2 .sec-head > p, .home-v2 .sec-head-el { margin-left: 0 !important; margin-right: 0 !important; }
+  /* A section with one visual: the head on the left, the visual beside it,
+     same order as on a phone. Anything after the visual runs full width. */
+  .home-v2 .sec-split { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 64px; align-items: center; }
+  .home-v2 .sec-split > .sec-head { margin-bottom: 0 !important; }
+  .home-v2 .sec-split > .sec-media { margin: 0 !important; }
+  .home-v2 .sec-split > .sec-media > .fu { margin: 0 !important; }
+  .home-v2 .sec-split > :nth-child(n+3) { grid-column: 1 / -1; }
+  .home-v2 .sec-split > :nth-child(3) { margin-top: 48px; }
+}
+
 /* ── ANNOUNCEMENT BAR ── the ban date strip (9 December 2026): one light
    line, the whole line a link to the parent guide. The long line shows on
    wide screens, the short one on phones, so it never wraps to three lines. */
@@ -801,20 +817,8 @@ body.gc-input-focused .gc-dash:has(.digi-chat) > main { padding-bottom: 0 !impor
   .placard-wrapper:active { transform: translateY(0) scale(0.98); }
 }
 
-/* The hero chips drift gently on desktop, each on its own phase so the ring
-   breathes rather than bounces in unison. Desktop only: on phones the chips
-   are stacked full width and movement there reads as jitter, not polish. */
-@media (min-width: 820px) and (prefers-reduced-motion: no-preference) {
-  .hero-circle .chip { animation: chip-float 6s ease-in-out infinite; }
-  .hero-circle .chip-1 { animation-delay: 0s; }
-  .hero-circle .chip-2 { animation-delay: -1.3s; }
-  .hero-circle .chip-3 { animation-delay: -2.6s; }
-  .hero-circle .chip-4 { animation-delay: -3.9s; }
-  .hero-circle .chip-5 { animation-delay: -5.2s; }
-}
-@keyframes chip-float {
-  50% { transform: translateY(-7px); }
-}
+/* The hero chips used to drift on a loop. They sit still now (9 December
+   2026): motion with no job is one of the design tells. */
 
 /* ── HERO BENEFIT CHECK ── */
 .hero-benefit-check {
