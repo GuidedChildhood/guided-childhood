@@ -117,18 +117,6 @@
    "attempts": 1
   },
   {
-   "stage": "PACK QA",
-   "verdict": "SKIPPED",
-   "by": "claude",
-   "reasons": [
-    "No new pack in the Stage 2 folder. Newest is GDC-089 DRAFT v2 (3 Dec), already held; ChatGPT has not written v3."
-   ],
-   "detail": null,
-   "at": "2026-12-09T09:33:22.296Z",
-   "commit": "8e6be191",
-   "attempts": 1
-  },
-  {
    "stage": "DRIVE SYNC",
    "verdict": "PASS",
    "by": "claude",
@@ -151,7 +139,31 @@
    "at": "2026-12-09T09:33:22.503Z",
    "commit": "8e6be191",
    "attempts": 1
+  },
+  {
+   "stage": "PACK QA",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "Afternoon: no new pack in the Stage 2 folder. ChatGPT's GDC WRITE STATUS 2026-12-09 11:02 UK says NO NEW PACK CREATED; GDC-089 DRAFT v2 (3 Dec) is the newest and is already held, no v3 written."
+   ],
+   "detail": null,
+   "at": "2026-12-09T13:20:17.942Z",
+   "commit": "3c5051c1",
+   "attempts": 2
+  },
+  {
+   "stage": "FLOW CHECK",
+   "verdict": "HOLD",
+   "by": "claude",
+   "reasons": [
+    "1 ChatGPT 08:00: no CANDIDATES 2026-12-09 file in the inbox (newest batch 8 Dec), owner ChatGPT. 2 Claude 09:17: morning stages ran, START HERE 8e6be191 CURRENT dated today. 3 ChatGPT 11:00: only GDC-089 under WHAT TO WRITE and its v2 pack exists, no new pack needed. 4 Claude 13:17: no new pack to check; no pack at READY FOR JUSTIN so no new handoff. 5 Yesterday 14:30 ChatGPT step cannot be seen from here."
+   ],
+   "detail": null,
+   "at": "2026-12-09T13:20:29.453Z",
+   "commit": "3c5051c1",
+   "attempts": 1
   }
  ],
- "updatedAt": "2026-12-09T09:33:22.543Z"
+ "updatedAt": "2026-12-09T13:20:29.486Z"
 }
