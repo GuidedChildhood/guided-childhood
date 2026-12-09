@@ -6032,7 +6032,7 @@
    "foundBy": [
     "chatgpt-inbox"
    ],
-   "status": "APPROVED",
+   "status": "HOLD",
    "candidate": {
     "candidateId": "C-2026-11-12-02",
     "batchId": "2026-11-12-chatgpt-manual-1433",
@@ -6086,11 +6086,11 @@
    },
    "childIsTheSubject": true,
    "studyId": "GDC-RR-f0fb8386cd",
-   "version": 49,
+   "version": 50,
    "firstFound": "2026-11-12T14:45:32.751Z",
-   "lastChecked": "2026-12-01T09:24:07.965Z",
-   "changeReason": "v2 approved by Justin: \"Complete all waiting\", then ticked \"059, 061, 067 v2\" (1 December 2026)",
-   "changedBy": "justin",
+   "lastChecked": "2026-12-09T11:52:16.531Z",
+   "changeReason": "ChatGPT planner audit 7 Dec 2026 lists 059 as already published on LinkedIn; held 9 Dec so it cannot be booked twice. Not verified. Justin confirms, then it is marked PUBLISHED with its URL.",
+   "changedBy": "Claude Code",
    "dossier": {
     "studyId": "GDC-RR-f0fb8386cd",
     "checkedAt": "2026-11-12T14:45:43.557Z",
@@ -8045,7 +8045,7 @@
    "foundBy": [
     "chatgpt-inbox"
    ],
-   "status": "APPROVED",
+   "status": "HOLD",
    "candidate": {
     "candidateId": "C-2026-11-14-01",
     "batchId": "2026-11-14-chatgpt-0800",
@@ -8097,11 +8097,11 @@
    },
    "childIsTheSubject": true,
    "studyId": "GDC-RR-9a82e5d5b3",
-   "version": 48,
+   "version": 49,
    "firstFound": "2026-11-17T09:21:23.223Z",
-   "lastChecked": "2026-12-01T11:11:36.659Z",
-   "changeReason": "DRIVE SAVE: PASS",
-   "changedBy": "radar:pipeline",
+   "lastChecked": "2026-12-09T11:50:12.278Z",
+   "changeReason": "ChatGPT planner audit 7 Dec 2026 lists 061 as already published on LinkedIn; held 9 Dec so it cannot be booked twice. Not verified (Metricool analytics empty). Justin confirms, then it is marked PUBLISHED with its URL.",
+   "changedBy": "Claude Code",
    "dossier": {
     "studyId": "GDC-RR-9a82e5d5b3",
     "checkedAt": "2026-11-17T09:27:01.529Z",
@@ -11650,7 +11650,7 @@
    "foundBy": [
     "europepmc"
    ],
-   "status": "APPROVED",
+   "status": "HOLD",
    "relevanceScore": 10,
    "relevanceBand": "ADJACENT",
    "relevanceParts": {
@@ -11668,11 +11668,11 @@
     "until": "2026-11-19"
    },
    "studyId": "GDC-RR-540fff2c03",
-   "version": 28,
+   "version": 29,
    "firstFound": "2026-11-19T09:35:09.220Z",
-   "lastChecked": "2026-12-01T09:24:07.951Z",
-   "changeReason": "APPROVAL: PASS",
-   "changedBy": "radar:pipeline",
+   "lastChecked": "2026-12-09T11:50:39.764Z",
+   "changeReason": "ChatGPT planner audit 7 Dec 2026 lists 063 as already published on LinkedIn; held 9 Dec so it cannot be booked twice. Not verified. Justin confirms, then it is marked PUBLISHED with its URL.",
+   "changedBy": "Claude Code",
    "dossier": {
     "studyId": "GDC-RR-540fff2c03",
     "checkedAt": "2026-11-19T09:35:09.549Z",

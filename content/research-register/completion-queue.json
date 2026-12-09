@@ -7,17 +7,17 @@
     "No figure may appear that is not already in that post or its first comment.",
     "Set state to COMPLETED once Claude has reviewed the finished pack; the item then leaves START HERE."
   ],
-  "updated": "2026-12-01",
+  "updated": "2026-12-09",
   "items": [
     {
       "gdc": "060",
       "title": "Europe's draft law would give a 13 year old a social media account, capped at one hour a day (EU KIDS Act)",
-      "state": "APPROVED",
+      "state": "HOLD",
       "slot": "Tue 1 Dec 12:00",
       "sourceDoc": "https://docs.google.com/document/d/1IlqtRyTleYMzTUSk8x5-fkyraEsmT9eddgZXY7pfL4M/edit",
       "repoPack": "content/packs/2026-11-26-backlog-authenticity-review/GDC-060-v2.md",
       "needs": [],
-      "note": "The feedback window closes 3 December 2026, read off the consultation itself. Say so in each version. The 08:00 Mon 30 Nov slot passed unscheduled; Justin posts v2 by hand before 3 December. Moved 1 Dec to Tue 1 Dec 12:00 (Justin: \"OK to all posts now\"); the EU consultation closes 3 December.",
+      "note": "The feedback window closes 3 December 2026, read off the consultation itself. Say so in each version. The 08:00 Mon 30 Nov slot passed unscheduled; Justin posts v2 by hand before 3 December. Moved 1 Dec to Tue 1 Dec 12:00 (Justin: \"OK to all posts now\"); the EU consultation closes 3 December. 9 Dec: HOLD so it cannot be booked twice; ChatGPT's 7 Dec audit lists 060 as already published.",
       "revision": {
         "version": 2,
         "file": "content/packs/2026-11-26-backlog-authenticity-review/GDC-060-v2.md",
@@ -32,7 +32,7 @@
         "version": 2,
         "notes": "Guard PASS (post and first comment). Meter: mean 15.8 words, spread 65 percent, 2 comma series, both real lists. Openings, endings and house tics: none against the last posts. Ten checks 1 to 10 PASS. Read aloud PASS. Nothing changed."
       },
-      "updated": "2026-12-01",
+      "updated": "2026-12-09",
       "familyDraft": {
         "file": "content/packs/2026-11-30-gdc-060-family/instagram-facebook.md",
         "state": "APPROVED by Justin 30 November 2026 (\"captions approved\")",
@@ -61,17 +61,22 @@
       "assets": [
         "content/motion/GDC-060/carousel (6 slides, PDF, motion)",
         "content/motion/GDC-060/facebook/gdc-060-facebook.jpg"
-      ]
+      ],
+      "reportedPublished": {
+        "by": "ChatGPT planner audit, 7 December 2026 (Drive: START HERE | Missed posts and media index)",
+        "verified": false,
+        "note": "Listed as published on LinkedIn since 25 November. Not verified here: Metricool analytics returned no LinkedIn rows on 9 December. Do not book again until Justin confirms."
+      }
     },
     {
       "gdc": "067",
       "title": "77 percent of parents back the ban and only 45 percent expect it to work (YouGov)",
-      "state": "APPROVED",
+      "state": "HOLD",
       "slot": "Tue 29 Dec 12:30",
       "sourceDoc": "https://docs.google.com/document/d/18pD122PNFNV3s2PDMTQ_mUuEaL2sgZJkvFa3bTBoIE4/edit",
       "repoPack": "content/packs/2026-11-26-backlog-authenticity-review/GDC-067-v2.md",
       "needs": [],
-      "note": "Around four in ten, never 38 or 40 percent: YouGov's article and table disagree. Never say the same parents gave both answers. Moved 1 Dec by Justin from Fri 11 Dec to Mon 28 Dec 08:00 (keeps three a week).",
+      "note": "Around four in ten, never 38 or 40 percent: YouGov's article and table disagree. Never say the same parents gave both answers. Moved 1 Dec by Justin from Fri 11 Dec to Mon 28 Dec 08:00 (keeps three a week). 9 Dec: put on HOLD so it cannot be booked twice; ChatGPT's 7 Dec audit lists 067 as already published on LinkedIn. Justin confirms, then it becomes POSTED or returns to APPROVED.",
       "revision": {
         "version": 2,
         "file": "content/packs/2026-11-26-backlog-authenticity-review/GDC-067-v2.md",
@@ -83,7 +88,7 @@
         "state": "APPROVED by Justin 1 December 2026 (\"OK to all posts now\")",
         "drive": "https://docs.google.com/document/d/1PhmPyKr8bFP7t4C4nn2Qcx3z_8is8CXNxxKemU8uTus/edit"
       },
-      "updated": "2026-12-01",
+      "updated": "2026-12-09",
       "variants": {
         "linkedin": {
           "state": "WRITTEN",
@@ -103,6 +108,11 @@
         "by": "Claude Code, founder voice review",
         "at": "2026-12-01T09:30:00Z",
         "notes": "LinkedIn v2: backlog review 26 Nov, guard PASS, ten checks PASS. Family captions 1 Dec: guard PASS, openings and endings none, ten checks PASS. Read aloud PASS."
+      },
+      "reportedPublished": {
+        "by": "ChatGPT planner audit, 7 December 2026 (Drive: START HERE | Missed posts and media index)",
+        "verified": false,
+        "note": "Listed as published on LinkedIn since 25 November. Not verified here: Metricool analytics returned no LinkedIn rows on 9 December. Do not book again until Justin confirms."
       }
     },
     {
@@ -149,13 +159,13 @@
       "gdc": "081",
       "title": "TikTok's terms have three ages in them (app safety week L1)",
       "state": "APPROVED",
-      "slot": "Tue 15 Dec 12:30",
+      "slot": "Mon 14 Dec 12:30",
       "sourceDoc": "https://docs.google.com/document/d/1sUsMtFKFvsUYg33yc0sqYbfiR5tFkmm3fYBMzde5GYo/edit",
       "repoPack": "content/packs/2026-11-30-catch-up/app-safety-week/linkedin-v2.md",
       "needs": [],
       "automaticPublishing": false,
-      "updated": "2026-12-01",
-      "note": "v2 APPROVED by Justin 1 December 2026 (\"approve 081 082 083 v2\"). Automatic publishing OFF. Image as in the 23 Nov handoff.",
+      "updated": "2026-12-09",
+      "note": "v2 APPROVED by Justin 1 December 2026 (\"approve 081 082 083 v2\"). Automatic publishing OFF. Image as in the 23 Nov handoff. 9 Dec: moved from Tue 15 Dec to Fri 18 Dec 12:30 so 101 can take Tue 15 Dec (Justin's choice). Friday keeps the \"in under two weeks\" Christmas line true; a fourth post that week, which Justin can move. 9 Dec: Justin, \"all posts to go out a day apart starting from next available day\"; daily from Thu 10 Dec. Then: \"weekdays only please and Saturday\" (no Sundays).",
       "voiceReview": {
         "verdict": "CHANGES MADE",
         "by": "Claude Code, founder voice review",
@@ -168,13 +178,13 @@
       "gdc": "082",
       "title": "The school parent pack (app safety week L3)",
       "state": "APPROVED",
-      "slot": "Wed 16 Dec 12:30",
+      "slot": "Tue 15 Dec 12:30",
       "sourceDoc": "https://docs.google.com/document/d/1sUsMtFKFvsUYg33yc0sqYbfiR5tFkmm3fYBMzde5GYo/edit",
       "repoPack": "content/packs/2026-11-30-catch-up/app-safety-week/linkedin-v2.md",
       "needs": [],
       "automaticPublishing": false,
-      "updated": "2026-12-01",
-      "note": "v2 APPROVED by Justin 1 December 2026 (\"approve 081 082 083 v2\"). Automatic publishing OFF. Image as in the 23 Nov handoff.",
+      "updated": "2026-12-09",
+      "note": "v2 APPROVED by Justin 1 December 2026 (\"approve 081 082 083 v2\"). Automatic publishing OFF. Image as in the 23 Nov handoff. 9 Dec: Justin, \"all posts to go out a day apart starting from next available day\"; daily from Thu 10 Dec. Then: \"weekdays only please and Saturday\" (no Sundays).",
       "voiceReview": {
         "verdict": "CHANGES MADE",
         "by": "Claude Code, founder voice review",
@@ -187,13 +197,13 @@
       "gdc": "083",
       "title": "A check with no score at the end (app safety week L2)",
       "state": "APPROVED",
-      "slot": "Thu 17 Dec 12:30",
+      "slot": "Wed 16 Dec 12:30",
       "sourceDoc": "https://docs.google.com/document/d/1sUsMtFKFvsUYg33yc0sqYbfiR5tFkmm3fYBMzde5GYo/edit",
       "repoPack": "content/packs/2026-11-30-catch-up/app-safety-week/linkedin-v2.md",
       "needs": [],
       "automaticPublishing": false,
-      "updated": "2026-12-01",
-      "note": "v2 APPROVED by Justin 1 December 2026 (\"approve 081 082 083 v2\"). Automatic publishing OFF. Image as in the 23 Nov handoff.",
+      "updated": "2026-12-09",
+      "note": "v2 APPROVED by Justin 1 December 2026 (\"approve 081 082 083 v2\"). Automatic publishing OFF. Image as in the 23 Nov handoff. 9 Dec: Justin, \"all posts to go out a day apart starting from next available day\"; daily from Thu 10 Dec. Then: \"weekdays only please and Saturday\" (no Sundays).",
       "voiceReview": {
         "verdict": "CHANGES MADE",
         "by": "Claude Code, founder voice review",
@@ -211,8 +221,8 @@
       "repoPack": "content/packs/2026-11-30-catch-up/084-roblox/linkedin.md",
       "needs": [],
       "automaticPublishing": false,
-      "updated": "2026-12-01",
-      "note": "APPROVED by Justin 1 December 2026: \"Complete all waiting\" (1 December 2026), with the ticked list \"084 and 085\". LinkedIn, Instagram and Facebook as written; carousel, PDF and motion in Drive. Automatic publishing OFF.",
+      "updated": "2026-12-09",
+      "note": "APPROVED by Justin 1 December 2026: \"Complete all waiting\" (1 December 2026), with the ticked list \"084 and 085\". LinkedIn, Instagram and Facebook as written; carousel, PDF and motion in Drive. Automatic publishing OFF. 9 Dec: Justin, \"all posts to go out a day apart starting from next available day\"; daily from Thu 10 Dec. Then: \"weekdays only please and Saturday\" (no Sundays).",
       "variants": {
         "linkedin": {
           "state": "WRITTEN",
@@ -243,13 +253,13 @@
       "gdc": "085",
       "title": "Practical parental controls before Christmas Day",
       "state": "APPROVED",
-      "slot": "Wed 23 Dec 12:30",
+      "slot": "Mon 21 Dec 12:30",
       "sourceDoc": "https://docs.google.com/document/d/1RcSxWvcU5VqZXrC3MI77bLsPZbZI_d7GHJUwaIkYgKc/edit",
       "repoPack": "content/packs/2026-11-30-catch-up/085-parental-controls/linkedin.md",
       "needs": [],
       "automaticPublishing": false,
-      "updated": "2026-12-01",
-      "note": "APPROVED by Justin 1 December 2026: \"Complete all waiting\" (1 December 2026), with the ticked list \"084 and 085\". LinkedIn, Instagram and Facebook as written; carousel, PDF and motion in Drive. Automatic publishing OFF.",
+      "updated": "2026-12-09",
+      "note": "APPROVED by Justin 1 December 2026: \"Complete all waiting\" (1 December 2026), with the ticked list \"084 and 085\". LinkedIn, Instagram and Facebook as written; carousel, PDF and motion in Drive. Automatic publishing OFF. 9 Dec: Justin, \"all posts to go out a day apart starting from next available day\"; daily from Thu 10 Dec. Then: \"weekdays only please and Saturday\" (no Sundays).",
       "variants": {
         "linkedin": {
           "state": "WRITTEN",
@@ -285,8 +295,8 @@
       "repoPack": "content/packs/2026-11-30-catch-up/086-phone-free-schools/linkedin.md",
       "needs": [],
       "automaticPublishing": false,
-      "updated": "2026-11-30",
-      "note": "APPROVED by Justin 1 December 2026 (\"OK to all posts now\"). Held for Mon 5 January 2027 when schools reopen; not before. Automatic publishing OFF.",
+      "updated": "2026-12-09",
+      "note": "APPROVED by Justin 1 December 2026 (\"OK to all posts now\"). Held for Mon 5 January 2027 when schools reopen; not before. Automatic publishing OFF. 9 Dec: Justin, \"all posts to go out a day apart starting from next available day\"; daily from Thu 10 Dec. Then: \"weekdays only please and Saturday\" (no Sundays).",
       "variants": {
         "linkedin": {
           "state": "WRITTEN",
@@ -317,13 +327,13 @@
       "gdc": "087",
       "title": "Mumsnet tested what I built, and why I use AI to build it",
       "state": "APPROVED",
-      "slot": "Wed 2 Dec 08:00",
+      "slot": "Sat 19 Dec 12:30",
       "sourceDoc": "https://docs.google.com/document/d/1lgg-FrWbSraivuokrGFCv1higETYLMRQqWAd5QNvX1I/edit",
       "repoPack": "content/packs/2026-11-26-mumsnet-ai/post.md",
       "needs": [],
       "automaticPublishing": false,
-      "updated": "2026-12-01",
-      "note": "APPROVED by Justin 1 December 2026 (\"post the mumsnet linkedin post now\", then \"add to engine of posts so goes to drive and chat picks it up\"). LinkedIn only. Wed 2 Dec 08:00 or the next free date under the scheduling rule; never move an existing booking. If Justin has already posted it by hand, do not schedule it; ask him for the link. No link in the body; the first comment carries guidedchildhood.com/v/li-1126-mumsnet. No image required; a real photo only, never a generated person or an invented screen. Automatic publishing OFF. METRICOOL CLASH, Justin 1 December 2026: Metricool may still hold GDC 059 v1 for Wed 2 Dec 08:00. Keep 087 on Wed 2 Dec 08:00 and move 059 to Wed 6 Jan 2027 08:00 as v2 (Justin approved this move). GDC 061 was NOT posted on 25 November (Justin); it goes out as v2 on Wed 30 Dec 08:00, replacing any v1 booking.",
+      "updated": "2026-12-09",
+      "note": "APPROVED by Justin 1 December 2026 (\"post the mumsnet linkedin post now\", then \"add to engine of posts so goes to drive and chat picks it up\"). LinkedIn only. Wed 2 Dec 08:00 or the next free date under the scheduling rule; never move an existing booking. If Justin has already posted it by hand, do not schedule it; ask him for the link. No link in the body; the first comment carries guidedchildhood.com/v/li-1126-mumsnet. No image required; a real photo only, never a generated person or an invented screen. Automatic publishing OFF. METRICOOL CLASH, Justin 1 December 2026: Metricool may still hold GDC 059 v1 for Wed 2 Dec 08:00. Keep 087 on Wed 2 Dec 08:00 and move 059 to Wed 6 Jan 2027 08:00 as v2 (Justin approved this move). GDC 061 was NOT posted on 25 November (Justin); it goes out as v2 on Wed 30 Dec 08:00, replacing any v1 booking. 9 Dec: Justin, \"all posts to go out a day apart starting from next available day\"; daily from Thu 10 Dec. Then: \"weekdays only please and Saturday\" (no Sundays).",
       "variants": {
         "linkedin": {
           "state": "WRITTEN",
@@ -342,13 +352,13 @@
       "gdc": "074",
       "title": "Only 17 percent of the 13 to 15 year olds the ban is written for say they would back it (DSIT children's survey, Savanta)",
       "state": "APPROVED",
-      "slot": "Fri 4 Dec 08:00",
+      "slot": "Fri 18 Dec 12:30",
       "sourceDoc": "https://docs.google.com/document/d/1PI9QVN-48ezkTkEluAcwyI8O1JobNBciVMP31U32gj8/edit",
       "repoPack": "content/packs/2026-11-30-linkedin-week/linkedin.md",
       "needs": [],
       "automaticPublishing": false,
-      "updated": "2026-12-01",
-      "note": "APPROVED by Justin 1 December 2026 for Fri 4 Dec 08:00, a fourth post that week by his choice (060 Tue, 087 Wed, his own booking Sun 6 Dec 08:30). LinkedIn only. If Fri 4 Dec is booked, the next free date; never move an existing booking for this. Keep it out of the week of 067 (Mon 28 Dec). A simple card is optional; never a generated person or an invented screen. The report link goes in the first comment only. Automatic publishing OFF.",
+      "updated": "2026-12-09",
+      "note": "APPROVED by Justin 1 December 2026 for Fri 4 Dec 08:00, a fourth post that week by his choice (060 Tue, 087 Wed, his own booking Sun 6 Dec 08:30). LinkedIn only. If Fri 4 Dec is booked, the next free date; never move an existing booking for this. Keep it out of the week of 067 (Mon 28 Dec). A simple card is optional; never a generated person or an invented screen. The report link goes in the first comment only. Automatic publishing OFF. 9 Dec: Justin, \"all posts to go out a day apart starting from next available day\"; daily from Thu 10 Dec. Then: \"weekdays only please and Saturday\" (no Sundays).",
       "variants": {
         "linkedin": {
           "state": "WRITTEN",
@@ -362,6 +372,87 @@
         "at": "2026-12-01T10:50:00Z",
         "notes": "Guard PASS (post and first comment). Meter: mean 12.8 words, spread 80 percent (his 12.8, 79). Openings, endings and house tics: none against the last posts. Cut an opinion he never gave (\"I don't think enough people have read it\") and a line that read as a family scene (\"how we think about it at home\" became \"how we built Guided Childhood\"). Figures checked by the citation verifier 30 November. Ten checks 1 to 10 PASS. Read aloud PASS. Full block in the pack."
       }
+    },
+    {
+      "gdc": "099",
+      "title": "The UK ban date, 26 May 2027: the law says when, not how",
+      "repoPack": "content/packs/2026-12-09-news-catch-up/099-uk-ban-date.md",
+      "state": "APPROVED",
+      "slot": "Fri 11 Dec 12:30",
+      "sourceDoc": "https://docs.google.com/document/d/1Rs9rRhQ0_vCw9chpxijt5K-GwQwrLiAhjiediKuC-F0/edit",
+      "needs": [],
+      "updated": "2026-12-09",
+      "motion": "content/motion/GDC-099/carousel/",
+      "voiceReview": {
+        "verdict": "CHANGES MADE",
+        "by": "Claude Code, founder voice review",
+        "at": "2026-12-09T12:30:00Z",
+        "version": 1,
+        "notes": "Guard PASS, meter recorded in the pack, openings none, ten checks PASS."
+      },
+      "note": "Claimed 9 Dec (PR 1946). APPROVED by Justin 9 Dec. Schedulable by ChatGPT at its slot; automatic publishing off. 9 Dec: Justin, \"all posts to go out a day apart starting from next available day\"; daily from Thu 10 Dec. Then: \"weekdays only please and Saturday\" (no Sundays).",
+      "assets": {
+        "linkedinCarouselPdf": "https://drive.google.com/file/d/1VbHCDP7kUS5Y8KQaIz_i4CQ4kq1AKfRk/view",
+        "motionMp4": "https://drive.google.com/file/d/1J4TSbhkIg3jwDbQxuQdSrpi3pWEfN_bV/view",
+        "facebookImage": "https://drive.google.com/file/d/1eXKPEHTRiQLLu-2yB29vrz5Lvr3MfT7K/view",
+        "instagramSlides": "content/motion/GDC-099/carousel/",
+        "inspected": "9 Dec 2026, every slide read for accuracy, typography, legibility; no GDC number on any graphic"
+      },
+      "approval": "Justin, 9 December 2026: \"approve 099 100 101, 100 on Thursday\"; then chose \"099 Fri 11 Dec, 101 Tue 15 Dec\" and \"062 to Thu 24 Dec\""
+    },
+    {
+      "gdc": "100",
+      "title": "Australia's under 16 ban, one year on: accounts removed, children still on",
+      "repoPack": "content/packs/2026-12-09-news-catch-up/100-australia-one-year.md",
+      "state": "APPROVED",
+      "slot": "Thu 10 Dec 12:30",
+      "sourceDoc": "https://docs.google.com/document/d/1hZSaKRnePLLrdgBElMeJyQPfHFM6EaayxKin7LFQ1o4/edit",
+      "needs": [],
+      "updated": "2026-12-09",
+      "motion": "content/motion/GDC-100/carousel/",
+      "voiceReview": {
+        "verdict": "CHANGES MADE",
+        "by": "Claude Code, founder voice review",
+        "at": "2026-12-09T12:30:00Z",
+        "version": 1,
+        "notes": "Guard PASS, meter recorded in the pack, openings none, ten checks PASS."
+      },
+      "note": "Claimed 9 Dec (PR 1946). APPROVED by Justin 9 Dec. Schedulable by ChatGPT at its slot; automatic publishing off. 9 Dec: Justin, \"all posts to go out a day apart starting from next available day\"; daily from Thu 10 Dec. Then: \"weekdays only please and Saturday\" (no Sundays).",
+      "assets": {
+        "linkedinCarouselPdf": "https://drive.google.com/file/d/1jJtTHolbglEuvaWhrR6Q_bDOokq2c6yv/view",
+        "motionMp4": "https://drive.google.com/file/d/1CcrGK5FMRELemuutT3JeSEzAGEPOuCZV/view",
+        "facebookImage": "https://drive.google.com/file/d/1n4KHkVX6QT84KmMYo5WN3ti7reXxm3aT/view",
+        "instagramSlides": "content/motion/GDC-100/carousel/",
+        "inspected": "9 Dec 2026, every slide read for accuracy, typography, legibility; no GDC number on any graphic"
+      },
+      "approval": "Justin, 9 December 2026: \"approve 099 100 101, 100 on Thursday\"; then chose \"099 Fri 11 Dec, 101 Tue 15 Dec\" and \"062 to Thu 24 Dec\""
+    },
+    {
+      "gdc": "101",
+      "title": "Meta hides UK teens' friend lists and stops suggesting them, after Ofcom",
+      "repoPack": "content/packs/2026-12-09-news-catch-up/101-meta-anti-grooming.md",
+      "state": "APPROVED",
+      "slot": "Sat 12 Dec 12:30",
+      "sourceDoc": "https://docs.google.com/document/d/107CBUn3S9ZMYI1QZPhn85-U9fU3zBzq64DHMSvxEqxU/edit",
+      "needs": [],
+      "updated": "2026-12-09",
+      "motion": "content/motion/GDC-101/carousel/",
+      "voiceReview": {
+        "verdict": "CHANGES MADE",
+        "by": "Claude Code, founder voice review",
+        "at": "2026-12-09T12:30:00Z",
+        "version": 1,
+        "notes": "Guard PASS, meter recorded in the pack, openings none, ten checks PASS."
+      },
+      "note": "Claimed 9 Dec (PR 1946). APPROVED by Justin 9 Dec. Schedulable by ChatGPT at its slot; automatic publishing off. 9 Dec: Justin, \"all posts to go out a day apart starting from next available day\"; daily from Thu 10 Dec. Then: \"weekdays only please and Saturday\" (no Sundays).",
+      "assets": {
+        "linkedinCarouselPdf": "https://drive.google.com/file/d/1JpWbpLP4TYOe-YzyTrv1z3NKaLSo9_D1/view",
+        "motionMp4": "https://drive.google.com/file/d/1lp0RYffNqasaWVQe84gfESXXfzrFAgn_/view",
+        "facebookImage": "https://drive.google.com/file/d/1G0-Ubruw1d7a5WMbZyP3aThUFebMGNVZ/view",
+        "instagramSlides": "content/motion/GDC-101/carousel/",
+        "inspected": "9 Dec 2026, every slide read for accuracy, typography, legibility; no GDC number on any graphic"
+      },
+      "approval": "Justin, 9 December 2026: \"approve 099 100 101, 100 on Thursday\"; then chose \"099 Fri 11 Dec, 101 Tue 15 Dec\" and \"062 to Thu 24 Dec\""
     }
   ]
 }
