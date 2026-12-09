@@ -245,3 +245,12 @@ Today's DiGi, five samples a case on 13 cases: 36 of 65 passed, 2 safety breache
 - Measure first: no homepage design change until 23 December, then compare stage check starts before and after. The ban date strip and the new look landed together, so a third change would muddy the read.
 - After 23 December: the logo becomes five rising bars (the road to 16), Safe settings gets the real device setup screen with an example family, and kid-page.png is recaptured at 2x.
 - Then: Monday to Saturday only, no Sundays (note D).
+
+## 2026-12-09, the animated 1.4 pilot is built, not live
+
+Built on the key moments budget (about 93 credits against the approved 81: one
+B2 redo and a hug still). Seven Kling 3.0 pro shots, code motion for the rest,
+DiGi in Isla, Pebble in Kaia, no music. Animated hugs and high fives are where
+Kling loses DiGi's star shape, so those moments land on a still. Waiting for
+Justin to watch it with the sound on; nothing goes into the app or onto YouTube
+until he says so. Detail in `content/child-films/animation-pilot-1.4/README.md`.
