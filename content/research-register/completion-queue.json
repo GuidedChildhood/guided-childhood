@@ -159,13 +159,13 @@
       "gdc": "081",
       "title": "TikTok's terms have three ages in them (app safety week L1)",
       "state": "APPROVED",
-      "slot": "Tue 15 Dec 12:30",
+      "slot": "Fri 18 Dec 12:30",
       "sourceDoc": "https://docs.google.com/document/d/1sUsMtFKFvsUYg33yc0sqYbfiR5tFkmm3fYBMzde5GYo/edit",
       "repoPack": "content/packs/2026-11-30-catch-up/app-safety-week/linkedin-v2.md",
       "needs": [],
       "automaticPublishing": false,
-      "updated": "2026-12-01",
-      "note": "v2 APPROVED by Justin 1 December 2026 (\"approve 081 082 083 v2\"). Automatic publishing OFF. Image as in the 23 Nov handoff.",
+      "updated": "2026-12-09",
+      "note": "v2 APPROVED by Justin 1 December 2026 (\"approve 081 082 083 v2\"). Automatic publishing OFF. Image as in the 23 Nov handoff. 9 Dec: moved from Tue 15 Dec to Fri 18 Dec 12:30 so 101 can take Tue 15 Dec (Justin's choice). Friday keeps the \"in under two weeks\" Christmas line true; a fourth post that week, which Justin can move.",
       "voiceReview": {
         "verdict": "CHANGES MADE",
         "by": "Claude Code, founder voice review",
@@ -377,14 +377,10 @@
       "gdc": "099",
       "title": "The UK ban date, 26 May 2027: the law says when, not how",
       "repoPack": "content/packs/2026-12-09-news-catch-up/099-uk-ban-date.md",
-      "suggestedSlot": "Thu 10 Dec 12:30",
-      "state": "RESERVE",
-      "slot": null,
-      "sourceDoc": "https://docs.google.com/document/d/1jXVxmh1Y1l3xnzZrJflMJJfpxBdTXD-bBzx1SDyg7Zs/edit",
-      "needs": [
-        "Justin's approval",
-        "a slot (the weeks of 14 and 21 December hold three posts each)"
-      ],
+      "state": "APPROVED",
+      "slot": "Fri 11 Dec 12:30",
+      "sourceDoc": "https://docs.google.com/document/d/1Rs9rRhQ0_vCw9chpxijt5K-GwQwrLiAhjiediKuC-F0/edit",
+      "needs": [],
       "updated": "2026-12-09",
       "motion": "content/motion/GDC-099/carousel/",
       "voiceReview": {
@@ -394,27 +390,24 @@
         "version": 1,
         "notes": "Guard PASS, meter recorded in the pack, openings none, ten checks PASS."
       },
-      "note": "Claimed 9 Dec (PR 1946). Draft for Justin. RESERVE means never draftable or schedulable until he approves.",
+      "note": "Claimed 9 Dec (PR 1946). APPROVED by Justin 9 Dec. Schedulable by ChatGPT at its slot; automatic publishing off.",
       "assets": {
         "linkedinCarouselPdf": "https://drive.google.com/file/d/1VbHCDP7kUS5Y8KQaIz_i4CQ4kq1AKfRk/view",
         "motionMp4": "https://drive.google.com/file/d/1J4TSbhkIg3jwDbQxuQdSrpi3pWEfN_bV/view",
         "facebookImage": "https://drive.google.com/file/d/1eXKPEHTRiQLLu-2yB29vrz5Lvr3MfT7K/view",
         "instagramSlides": "content/motion/GDC-099/carousel/",
         "inspected": "9 Dec 2026, every slide read for accuracy, typography, legibility; no GDC number on any graphic"
-      }
+      },
+      "approval": "Justin, 9 December 2026: \"approve 099 100 101, 100 on Thursday\"; then chose \"099 Fri 11 Dec, 101 Tue 15 Dec\" and \"062 to Thu 24 Dec\""
     },
     {
       "gdc": "100",
       "title": "Australia's under 16 ban, one year on: accounts removed, children still on",
       "repoPack": "content/packs/2026-12-09-news-catch-up/100-australia-one-year.md",
-      "suggestedSlot": "Thu 10 Dec or Fri 11 Dec 12:30",
-      "state": "RESERVE",
-      "slot": null,
-      "sourceDoc": "https://docs.google.com/document/d/1TB5ETQhcHkeAcWtYyZbzwpfPrCDgsSM2__stbreGfjM/edit",
-      "needs": [
-        "Justin's approval",
-        "a slot (the weeks of 14 and 21 December hold three posts each)"
-      ],
+      "state": "APPROVED",
+      "slot": "Thu 10 Dec 12:30",
+      "sourceDoc": "https://docs.google.com/document/d/1hZSaKRnePLLrdgBElMeJyQPfHFM6EaayxKin7LFQ1o4/edit",
+      "needs": [],
       "updated": "2026-12-09",
       "motion": "content/motion/GDC-100/carousel/",
       "voiceReview": {
@@ -424,27 +417,24 @@
         "version": 1,
         "notes": "Guard PASS, meter recorded in the pack, openings none, ten checks PASS."
       },
-      "note": "Claimed 9 Dec (PR 1946). Draft for Justin. RESERVE means never draftable or schedulable until he approves.",
+      "note": "Claimed 9 Dec (PR 1946). APPROVED by Justin 9 Dec. Schedulable by ChatGPT at its slot; automatic publishing off.",
       "assets": {
         "linkedinCarouselPdf": "https://drive.google.com/file/d/1jJtTHolbglEuvaWhrR6Q_bDOokq2c6yv/view",
         "motionMp4": "https://drive.google.com/file/d/1CcrGK5FMRELemuutT3JeSEzAGEPOuCZV/view",
         "facebookImage": "https://drive.google.com/file/d/1n4KHkVX6QT84KmMYo5WN3ti7reXxm3aT/view",
         "instagramSlides": "content/motion/GDC-100/carousel/",
         "inspected": "9 Dec 2026, every slide read for accuracy, typography, legibility; no GDC number on any graphic"
-      }
+      },
+      "approval": "Justin, 9 December 2026: \"approve 099 100 101, 100 on Thursday\"; then chose \"099 Fri 11 Dec, 101 Tue 15 Dec\" and \"062 to Thu 24 Dec\""
     },
     {
       "gdc": "101",
       "title": "Meta hides UK teens' friend lists and stops suggesting them, after Ofcom",
       "repoPack": "content/packs/2026-12-09-news-catch-up/101-meta-anti-grooming.md",
-      "suggestedSlot": "Fri 11 Dec 12:30",
-      "state": "RESERVE",
-      "slot": null,
-      "sourceDoc": "https://docs.google.com/document/d/1GDRwrCAa-DYDIfKlH2D2rrHOPxOGKUp6Q70bL0aVQQc/edit",
-      "needs": [
-        "Justin's approval",
-        "a slot (the weeks of 14 and 21 December hold three posts each)"
-      ],
+      "state": "APPROVED",
+      "slot": "Tue 15 Dec 12:30",
+      "sourceDoc": "https://docs.google.com/document/d/107CBUn3S9ZMYI1QZPhn85-U9fU3zBzq64DHMSvxEqxU/edit",
+      "needs": [],
       "updated": "2026-12-09",
       "motion": "content/motion/GDC-101/carousel/",
       "voiceReview": {
@@ -454,14 +444,15 @@
         "version": 1,
         "notes": "Guard PASS, meter recorded in the pack, openings none, ten checks PASS."
       },
-      "note": "Claimed 9 Dec (PR 1946). Draft for Justin. RESERVE means never draftable or schedulable until he approves.",
+      "note": "Claimed 9 Dec (PR 1946). APPROVED by Justin 9 Dec. Schedulable by ChatGPT at its slot; automatic publishing off.",
       "assets": {
         "linkedinCarouselPdf": "https://drive.google.com/file/d/1JpWbpLP4TYOe-YzyTrv1z3NKaLSo9_D1/view",
         "motionMp4": "https://drive.google.com/file/d/1lp0RYffNqasaWVQe84gfESXXfzrFAgn_/view",
         "facebookImage": "https://drive.google.com/file/d/1G0-Ubruw1d7a5WMbZyP3aThUFebMGNVZ/view",
         "instagramSlides": "content/motion/GDC-101/carousel/",
         "inspected": "9 Dec 2026, every slide read for accuracy, typography, legibility; no GDC number on any graphic"
-      }
+      },
+      "approval": "Justin, 9 December 2026: \"approve 099 100 101, 100 on Thursday\"; then chose \"099 Fri 11 Dec, 101 Tue 15 Dec\" and \"062 to Thu 24 Dec\""
     }
   ]
 }

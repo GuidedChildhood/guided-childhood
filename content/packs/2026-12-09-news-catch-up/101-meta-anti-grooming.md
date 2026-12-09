@@ -1,6 +1,6 @@
 # GDC 101: Meta hides UK teens' friend lists after Ofcom
 
-STATUS: DRAFT FOR JUSTIN. Not approved, not booked. Claimed 9 December 2026
+STATUS: APPROVED by Justin, 9 December 2026 ("approve 099 100 101, 100 on Thursday"). Slot: Tue 15 Dec 12:30. Schedulable by ChatGPT; automatic publishing off. Claimed 9 December 2026
 (PR 1946). Ofcom announced it on 7 December 2026.
 
 Suggested slot: the week of 14 December is full (081, 082, 083), so either

@@ -1,6 +1,6 @@
 # GDC 099: The UK ban date, 26 May 2027
 
-STATUS: DRAFT FOR JUSTIN. Not approved, not booked. Claimed 9 December 2026
+STATUS: APPROVED by Justin, 9 December 2026 ("approve 099 100 101, 100 on Thursday"). Slot: Fri 11 Dec 12:30. Schedulable by ChatGPT; automatic publishing off. Claimed 9 December 2026
 (PR 1946). Reuses the 8 December copy (`content/campaigns/2026-12-08-ban-date/`,
 PR 1944), cut to the new LinkedIn rules: 120 to 220 words, one call to action,
 no pointer to the comments. No second ban post exists or should be written.

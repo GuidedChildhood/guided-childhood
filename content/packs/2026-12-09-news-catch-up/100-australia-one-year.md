@@ -1,6 +1,6 @@
 # GDC 100: Australia's ban, one year on
 
-STATUS: DRAFT FOR JUSTIN. Not approved, not booked. Claimed 9 December 2026
+STATUS: APPROVED by Justin, 9 December 2026 ("approve 099 100 101, 100 on Thursday"). Slot: Thu 10 Dec 12:30. Schedulable by ChatGPT; automatic publishing off. Claimed 9 December 2026
 (PR 1946). Australia's minimum age took effect on 10 December 2025, so the
 anniversary is Thursday 10 December. Ban neutral, like 099.
 

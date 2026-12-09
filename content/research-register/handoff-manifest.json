@@ -337,13 +337,13 @@
    "schedulingPermission": true,
    "automaticPublishingPermission": false,
    "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
-   "lastUpdated": "2026-12-01",
+   "lastUpdated": "2026-12-09",
    "holdReason": null,
    "origin": {
     "kind": "completion queue",
     "sourceDoc": "https://docs.google.com/document/d/1sUsMtFKFvsUYg33yc0sqYbfiR5tFkmm3fYBMzde5GYo/edit",
-    "slot": "Tue 15 Dec 12:30",
-    "note": "v2 APPROVED by Justin 1 December 2026 (\"approve 081 082 083 v2\"). Automatic publishing OFF. Image as in the 23 Nov handoff.",
+    "slot": "Fri 18 Dec 12:30",
+    "note": "v2 APPROVED by Justin 1 December 2026 (\"approve 081 082 083 v2\"). Automatic publishing OFF. Image as in the 23 Nov handoff. 9 Dec: moved from Tue 15 Dec to Fri 18 Dec 12:30 so 101 can take Tue 15 Dec (Justin's choice). Friday keeps the \"in under two weeks\" Christmas line true; a fourth post that week, which Justin can move.",
     "textIsIn": "the source document; use it exactly as approved"
    },
    "complete": true
@@ -634,13 +634,13 @@
    "platformVariants": {
     "linkedin": {
      "state": "WRITTEN",
-     "where": "https://docs.google.com/document/d/1jXVxmh1Y1l3xnzZrJflMJJfpxBdTXD-bBzx1SDyg7Zs/edit"
+     "where": "https://docs.google.com/document/d/1Rs9rRhQ0_vCw9chpxijt5K-GwQwrLiAhjiediKuC-F0/edit"
     }
    },
    "finalText": null,
    "firstComment": null,
    "sourceReferences": [
-    "https://docs.google.com/document/d/1jXVxmh1Y1l3xnzZrJflMJJfpxBdTXD-bBzx1SDyg7Zs/edit"
+    "https://docs.google.com/document/d/1Rs9rRhQ0_vCw9chpxijt5K-GwQwrLiAhjiediKuC-F0/edit"
    ],
    "approvedAssetLocations": {
     "linkedinCarouselPdf": "https://drive.google.com/file/d/1VbHCDP7kUS5Y8KQaIz_i4CQ4kq1AKfRk/view",
@@ -650,21 +650,21 @@
     "inspected": "9 Dec 2026, every slide read for accuracy, typography, legibility; no GDC number on any graphic"
    },
    "mediaReviewStatus": "not recorded",
-   "editorialApprovalStatus": "NOT CLEARED",
-   "draftCreationPermission": false,
-   "schedulingPermission": false,
+   "editorialApprovalStatus": "EDITORIALLY CLEARED; approved by Justin",
+   "draftCreationPermission": true,
+   "schedulingPermission": true,
    "automaticPublishingPermission": false,
    "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
    "lastUpdated": "2026-12-09",
-   "holdReason": "the pack still needs: Justin's approval, a slot (the weeks of 14 and 21 December hold three posts each); held in reserve until Justin approves it",
+   "holdReason": null,
    "origin": {
     "kind": "completion queue",
-    "sourceDoc": "https://docs.google.com/document/d/1jXVxmh1Y1l3xnzZrJflMJJfpxBdTXD-bBzx1SDyg7Zs/edit",
-    "slot": null,
-    "note": "Claimed 9 Dec (PR 1946). Draft for Justin. RESERVE means never draftable or schedulable until he approves.",
+    "sourceDoc": "https://docs.google.com/document/d/1Rs9rRhQ0_vCw9chpxijt5K-GwQwrLiAhjiediKuC-F0/edit",
+    "slot": "Fri 11 Dec 12:30",
+    "note": "Claimed 9 Dec (PR 1946). APPROVED by Justin 9 Dec. Schedulable by ChatGPT at its slot; automatic publishing off.",
     "textIsIn": "the source document; use it exactly as approved"
    },
-   "complete": false
+   "complete": true
   },
   {
    "gdcNumber": "100",
@@ -674,13 +674,13 @@
    "platformVariants": {
     "linkedin": {
      "state": "WRITTEN",
-     "where": "https://docs.google.com/document/d/1TB5ETQhcHkeAcWtYyZbzwpfPrCDgsSM2__stbreGfjM/edit"
+     "where": "https://docs.google.com/document/d/1hZSaKRnePLLrdgBElMeJyQPfHFM6EaayxKin7LFQ1o4/edit"
     }
    },
    "finalText": null,
    "firstComment": null,
    "sourceReferences": [
-    "https://docs.google.com/document/d/1TB5ETQhcHkeAcWtYyZbzwpfPrCDgsSM2__stbreGfjM/edit"
+    "https://docs.google.com/document/d/1hZSaKRnePLLrdgBElMeJyQPfHFM6EaayxKin7LFQ1o4/edit"
    ],
    "approvedAssetLocations": {
     "linkedinCarouselPdf": "https://drive.google.com/file/d/1jJtTHolbglEuvaWhrR6Q_bDOokq2c6yv/view",
@@ -690,21 +690,21 @@
     "inspected": "9 Dec 2026, every slide read for accuracy, typography, legibility; no GDC number on any graphic"
    },
    "mediaReviewStatus": "not recorded",
-   "editorialApprovalStatus": "NOT CLEARED",
-   "draftCreationPermission": false,
-   "schedulingPermission": false,
+   "editorialApprovalStatus": "EDITORIALLY CLEARED; approved by Justin",
+   "draftCreationPermission": true,
+   "schedulingPermission": true,
    "automaticPublishingPermission": false,
    "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
    "lastUpdated": "2026-12-09",
-   "holdReason": "the pack still needs: Justin's approval, a slot (the weeks of 14 and 21 December hold three posts each); held in reserve until Justin approves it",
+   "holdReason": null,
    "origin": {
     "kind": "completion queue",
-    "sourceDoc": "https://docs.google.com/document/d/1TB5ETQhcHkeAcWtYyZbzwpfPrCDgsSM2__stbreGfjM/edit",
-    "slot": null,
-    "note": "Claimed 9 Dec (PR 1946). Draft for Justin. RESERVE means never draftable or schedulable until he approves.",
+    "sourceDoc": "https://docs.google.com/document/d/1hZSaKRnePLLrdgBElMeJyQPfHFM6EaayxKin7LFQ1o4/edit",
+    "slot": "Thu 10 Dec 12:30",
+    "note": "Claimed 9 Dec (PR 1946). APPROVED by Justin 9 Dec. Schedulable by ChatGPT at its slot; automatic publishing off.",
     "textIsIn": "the source document; use it exactly as approved"
    },
-   "complete": false
+   "complete": true
   },
   {
    "gdcNumber": "101",
@@ -714,13 +714,13 @@
    "platformVariants": {
     "linkedin": {
      "state": "WRITTEN",
-     "where": "https://docs.google.com/document/d/1GDRwrCAa-DYDIfKlH2D2rrHOPxOGKUp6Q70bL0aVQQc/edit"
+     "where": "https://docs.google.com/document/d/107CBUn3S9ZMYI1QZPhn85-U9fU3zBzq64DHMSvxEqxU/edit"
     }
    },
    "finalText": null,
    "firstComment": null,
    "sourceReferences": [
-    "https://docs.google.com/document/d/1GDRwrCAa-DYDIfKlH2D2rrHOPxOGKUp6Q70bL0aVQQc/edit"
+    "https://docs.google.com/document/d/107CBUn3S9ZMYI1QZPhn85-U9fU3zBzq64DHMSvxEqxU/edit"
    ],
    "approvedAssetLocations": {
     "linkedinCarouselPdf": "https://drive.google.com/file/d/1JpWbpLP4TYOe-YzyTrv1z3NKaLSo9_D1/view",
@@ -730,30 +730,30 @@
     "inspected": "9 Dec 2026, every slide read for accuracy, typography, legibility; no GDC number on any graphic"
    },
    "mediaReviewStatus": "not recorded",
-   "editorialApprovalStatus": "NOT CLEARED",
-   "draftCreationPermission": false,
-   "schedulingPermission": false,
+   "editorialApprovalStatus": "EDITORIALLY CLEARED; approved by Justin",
+   "draftCreationPermission": true,
+   "schedulingPermission": true,
    "automaticPublishingPermission": false,
    "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
    "lastUpdated": "2026-12-09",
-   "holdReason": "the pack still needs: Justin's approval, a slot (the weeks of 14 and 21 December hold three posts each); held in reserve until Justin approves it",
+   "holdReason": null,
    "origin": {
     "kind": "completion queue",
-    "sourceDoc": "https://docs.google.com/document/d/1GDRwrCAa-DYDIfKlH2D2rrHOPxOGKUp6Q70bL0aVQQc/edit",
-    "slot": null,
-    "note": "Claimed 9 Dec (PR 1946). Draft for Justin. RESERVE means never draftable or schedulable until he approves.",
+    "sourceDoc": "https://docs.google.com/document/d/107CBUn3S9ZMYI1QZPhn85-U9fU3zBzq64DHMSvxEqxU/edit",
+    "slot": "Tue 15 Dec 12:30",
+    "note": "Claimed 9 Dec (PR 1946). APPROVED by Justin 9 Dec. Schedulable by ChatGPT at its slot; automatic publishing off.",
     "textIsIn": "the source document; use it exactly as approved"
    },
-   "complete": false
+   "complete": true
   }
  ],
- "version": "3a6962e69f50",
- "generatedAt": "2026-12-09T11:53:03.171Z",
- "sourceCommit": "0158f41b3ac2a6694219bb2deb8902846d524e08",
+ "version": "35d1af955620",
+ "generatedAt": "2026-12-09T12:14:04.528Z",
+ "sourceCommit": "6d38f79ce581ecc3d1a46d32a0c4d99329b2add5",
  "counts": {
   "posts": 18,
-  "complete": 12,
-  "draftable": 9,
-  "schedulable": 9
+  "complete": 15,
+  "draftable": 12,
+  "schedulable": 12
  }
 }
