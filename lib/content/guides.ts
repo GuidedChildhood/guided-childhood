@@ -75,6 +75,7 @@ export const GUIDES: Guide[] = [
     // right. The flag in shared/social-media-law.ts stays partial_ban until
     // 26 May 2027; this page changes when Ofcom publishes its list (7 May).
     slug: 'uk-social-media-ban-2027',
+    apps: ['tiktok', 'instagram', 'snapchat', 'youtube'],
     question: 'The UK social media ban starts in May 2027. What now?',
     description: 'From 26 May 2027 the big platforms must keep under 16s off. What is in scope, what is not, and what to do with your child between now and then.',
     ages: 'Ages 4 to 16',
@@ -232,6 +233,7 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'screen-time-arguments',
+    apps: ['youtube', 'roblox', 'fortnite', 'minecraft'],
     question: 'How do I stop the screen time argument every night?',
     description: 'Why the five more minutes fight comes back every evening, and the change that ends it: agree the structure once, then let the timer be the referee.',
     ages: 'Ages 8 to 13',
@@ -368,6 +370,7 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'phone-and-homework',
+    apps: ['tiktok', 'snapchat', 'whatsapp', 'youtube'],
     question: 'How do I stop the phone taking over homework?',
     description: 'Forty minutes of homework becomes three hours of switching. The phone in another room, a protected school hours window, and a way to help without policing.',
     ages: 'Ages 9 to 15',
@@ -378,6 +381,7 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'phones-at-the-dinner-table',
+    apps: ['whatsapp', 'tiktok', 'youtube'],
     question: 'How do we keep phones off the dinner table?',
     description: 'Mealtimes are the one time most families are in the same room. A protected mealtime that is the same for everyone, grown ups included, agreed together.',
     ages: 'Ages 4 to 15',
@@ -387,6 +391,7 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'child-got-round-parental-controls',
+    apps: ['youtube', 'tiktok', 'roblox', 'snapchat'],
     question: 'My child got round the parental controls. What now?',
     description: 'Controls without agreement invite workarounds. Move to oversight your child can see and helped set, with repair rather than punishment when it slips.',
     ages: 'Ages 9 to 15',
@@ -396,6 +401,7 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'child-sneaking-phone',
+    apps: ['snapchat', 'whatsapp', 'tiktok', 'instagram'],
     question: 'What do I do if my child is sneaking their phone?',
     description: 'A second device, a hidden account, a lie that got bigger. Why secrecy grows under hidden checking, and what makes telling you worth more than hiding.',
     ages: 'Ages 11 to 15',

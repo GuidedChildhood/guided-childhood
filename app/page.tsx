@@ -25,6 +25,9 @@ import { CONTACT, hasAddress, hasCompany } from '@/lib/content/contact'
 import { SITE_URL } from '@/lib/config/site'
 import { pageMetadata } from '@/lib/seo/meta'
 import { GUIDES } from '@/lib/content/guides'
+import { HOME_APPS } from '@/lib/app-safety/home-apps'
+import { appBySlug } from '@/lib/app-safety/apps'
+import { HUB_PATH, appPath } from '@/lib/app-safety/content'
 
 export const metadata: Metadata = {
   // pageMetadata gives the canonical, the share card image and the Twitter
@@ -660,6 +663,24 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
             <p className="fu" style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.75, maxWidth: '560px', margin: '0 auto' }}>
               Step by step settings for their age on the phone, tablet and console they actually have. Every two weeks DiGi asks if anything new has arrived, and the settings loosen as they show they&rsquo;re ready.
             </p>
+            {/* The ten apps parents look up most (lib/app-safety/home-apps.ts), so
+                the homepage passes its trust to the app pages that answer
+                "is it safe" (search plan step 4, 10 December 2026). */}
+            <nav aria-labelledby="home-apps" style={{ marginTop: '32px' }}>
+              <p id="home-apps" className="eyebrow" style={{ fontFamily: 'var(--font-mono)', fontWeight: 700, letterSpacing: '.12em', textTransform: 'uppercase', color: 'var(--ink-muted)', margin: '0 0 14px' }}>Is it safe? The apps parents look up most</p>
+              <ul style={{ listStyle: 'none', padding: 0, margin: '0 auto', maxWidth: '720px', display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '10px' }}>
+                {HOME_APPS.map(slug => {
+                  const app = appBySlug(slug)
+                  if (!app) return null
+                  return (
+                    <li key={slug}>
+                      <Link href={appPath(slug)} data-track={`home-app-${slug}`} style={{ display: 'inline-flex', alignItems: 'center', minHeight: '44px', padding: '0 18px', background: 'var(--white)', border: '1.5px solid var(--border)', borderRadius: '999px', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-sm)', color: 'var(--ink)', textDecoration: 'none' }}>{app.name}</Link>
+                    </li>
+                  )
+                })}
+              </ul>
+              <Link href={HUB_PATH} data-track="home-apps-all" style={{ display: 'inline-flex', alignItems: 'center', minHeight: '44px', marginTop: '8px', fontSize: 'var(--text-sm)', fontWeight: 700, color: 'var(--ink)', textDecorationColor: 'var(--terracotta-dark)', textUnderlineOffset: '3px' }}>Every app, by age</Link>
+            </nav>
           </div>
         </div>
       </section>
