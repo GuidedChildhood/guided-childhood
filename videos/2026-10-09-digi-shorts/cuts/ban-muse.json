@@ -2,7 +2,7 @@
  "name": "ban-muse",
  "ground": "white",
  "music": {
-  "file": "music-synth-night.mp3",
+  "file": "music-synth-night-55.mp3",
   "mediaStart": 0,
   "lane": [
    [
@@ -14,15 +14,15 @@
     0.55
    ],
    [
-    4.0,
+    5.0,
     0.36
    ],
    [
-    31.0,
+    46.8,
     0.46
    ],
    [
-    36.2,
+    51.8,
     0
    ]
   ]
@@ -31,7 +31,7 @@
   "y": 200,
   "from": "hook",
   "fromT": 0.3,
-  "until": "tonight",
+  "until": "learns",
   "states": [
    {
     "shot": "hook",
@@ -45,37 +45,59 @@
     "text": "never a flat yes or no"
    },
    {
+    "shot": "advice",
+    "t": 0,
+    "text": "found the next step"
+   },
+   {
     "shot": "tonight",
     "t": 0,
     "text": "one step for tonight"
+   },
+   {
+    "shot": "checkin",
+    "t": 0,
+    "text": "will check in"
+   },
+   {
+    "shot": "lesson",
+    "t": 0,
+    "text": "teaches the skills"
+   },
+   {
+    "shot": "memory",
+    "t": 0,
+    "text": "remembers your family"
+   },
+   {
+    "shot": "learns",
+    "t": 0,
+    "text": "learns what works"
    }
   ]
  },
  "shots": [
   {
    "id": "intro",
-   "dur": 4.0,
+   "dur": 5.4,
    "fadeIn": 0,
    "overlays": [
     {
      "kind": "tiles",
+     "big": true,
+     "spin": true,
+     "stagger": 0.12,
      "text": "",
-     "y": 150,
+     "y": 110,
      "t0": 0,
-     "out": 1.6,
+     "out": 2.7,
      "srcs": [
-      "captures/ban/guide.png",
-      "captures/digi-chat.png",
-      "captures/wt/sticker-book.png",
-      "captures/ban/deck-9600.png",
-      "captures/wt/school-week.png",
-      "captures/script-deck.png",
-      "captures/ban/passport.png",
-      "captures/wt/kid-jobs.png",
-      "captures/today-path.png",
-      "captures/timer-nudge.png",
-      "captures/your-screens.png",
-      "captures/kid-home.png"
+      "captures/tiles/i-digi.png",
+      "captures/tiles/i-say.png",
+      "captures/tiles/i-jobs.png",
+      "captures/tiles/i-tracker.png",
+      "captures/tiles/i-remember.png",
+      "captures/tiles/i-week.png"
      ]
     },
     {
@@ -83,13 +105,13 @@
      "text": "Social media waits until 16",
      "y": 620,
      "size": 140,
-     "t0": 1.9
+     "t0": 3.1
     },
     {
      "kind": "marker",
      "text": "UK rules from 26 May 2027",
      "y": 1180,
-     "t0": 2.7
+     "t0": 3.8
     }
    ],
    "sfx": [
@@ -100,19 +122,19 @@
     },
     {
      "name": "sfx-whoosh",
-     "at": 1.6,
+     "at": 2.7,
      "vol": 0.3
     },
     {
      "name": "sfx-land",
-     "at": 1.95,
+     "at": 3.15,
      "vol": 0.34
     }
    ]
   },
   {
    "id": "hook",
-   "dur": 3.6,
+   "dur": 3.4,
    "overlays": [
     {
      "kind": "label",
@@ -152,7 +174,7 @@
   },
   {
    "id": "answer",
-   "dur": 4.4,
+   "dur": 3.4,
    "overlays": [
     {
      "kind": "label",
@@ -164,26 +186,16 @@
      "kind": "pill",
      "white": true,
      "left": true,
-     "size": 92,
+     "size": 100,
      "text": "At nine, the date matters less than the practice.",
-     "y": 560,
+     "y": 580,
      "t0": 0.1,
-     "typed": 0.1
-    },
-    {
-     "kind": "pill",
-     "white": true,
-     "left": true,
-     "size": 92,
-     "text": "Practise where she already is.",
-     "y": 1130,
-     "t0": 2.1,
      "typed": 0.1
     },
     {
      "kind": "eyebrow",
      "text": "An example reply, in DiGi's words.",
-     "y": 1580,
+     "y": 1300,
      "t0": 0.6
     }
    ],
@@ -192,29 +204,103 @@
      "name": "sfx-pop",
      "at": 0.1,
      "vol": 0.4
-    },
-    {
-     "name": "sfx-pop",
-     "at": 2.1,
-     "vol": 0.4
     }
    ]
   },
   {
+   "id": "advice",
+   "dur": 4.0,
+   "src": "captures/ban/chat-checkin.png",
+   "fadeIn": 0.15,
+   "cropTop": 100,
+   "clipH": 265,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.3,
+     "fx": 195,
+     "fy": 0,
+     "py": 520
+    },
+    {
+     "t": 1.0,
+     "S": 2.9,
+     "fx": 195,
+     "fy": 28,
+     "py": 560,
+     "dur": 0.9
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Practise where she *already is*.",
+     "y": 1330,
+     "t0": 1.6
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "hl",
+     "x": 64,
+     "y": 110,
+     "w": 258,
+     "h": 28,
+     "t0": 1.3
+    },
+    {
+     "cls": "underline",
+     "x": 66,
+     "y": 170,
+     "w": 236,
+     "h": 3,
+     "t0": 2.0
+    },
+    {
+     "cls": "underline",
+     "x": 66,
+     "y": 203,
+     "w": 300,
+     "h": 3,
+     "t0": 2.2
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    },
+    {
+     "name": "sfx-pop",
+     "at": 1.6,
+     "vol": 0.3
+    }
+   ],
+   "srcH": 844
+  },
+  {
    "id": "tonight",
-   "dur": 3.6,
-   "src": "rec/ban-chat.mp4",
-   "mediaStart": 14.6,
+   "dur": 3.4,
+   "src": "captures/ban/chat-tonight.png",
    "fadeIn": 0.15,
    "cropTop": 180,
    "clipH": 326,
    "cam": [
     {
      "t": 0,
-     "S": 2.6,
+     "S": 2.3,
      "fx": 195,
      "fy": 0,
-     "py": 600
+     "py": 560
+    },
+    {
+     "t": 0.6,
+     "S": 2.8,
+     "fx": 195,
+     "fy": 40,
+     "py": 600,
+     "dur": 0.9
     }
    ],
    "overlays": [
@@ -222,13 +308,7 @@
      "kind": "caption",
      "text": "One thing to try *tonight*.",
      "y": 1260,
-     "t0": 0.3
-    },
-    {
-     "kind": "eyebrow",
-     "text": "Illustrative reply.",
-     "y": 1560,
-     "t0": 0.5
+     "t0": 0.9
     }
    ],
    "inScreen": [
@@ -238,6 +318,114 @@
      "y": 218,
      "w": 318,
      "h": 30,
+     "t0": 1.2
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ],
+   "srcH": 844
+  },
+  {
+   "id": "checkin",
+   "dur": 3.6,
+   "src": "captures/ban/chat-checkin.png",
+   "fadeIn": 0.15,
+   "cropTop": 280,
+   "clipH": 350,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.4,
+     "fx": 195,
+     "fy": 0,
+     "py": 600
+    },
+    {
+     "t": 0.6,
+     "S": 2.9,
+     "fx": 195,
+     "fy": 30,
+     "py": 620,
+     "dur": 0.9
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "It *checks in* a week later.",
+     "y": 1180,
+     "t0": 1.0
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "hl",
+     "x": 18,
+     "y": 287,
+     "w": 345,
+     "h": 30,
+     "t0": 1.1
+    },
+    {
+     "cls": "hl",
+     "x": 18,
+     "y": 320,
+     "w": 345,
+     "h": 30,
+     "t0": 1.4
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-notify",
+     "at": 0.2,
+     "vol": 0.24
+    }
+   ],
+   "srcH": 844
+  },
+  {
+   "id": "lesson",
+   "dur": 3.8,
+   "src": "rec/lesson-remembers.mp4",
+   "srcH": 293,
+   "cropTop": 0,
+   "clipH": 293,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.3,
+     "fx": 195,
+     "fy": 0,
+     "py": 470
+    },
+    {
+     "t": 0.4,
+     "S": 2.55,
+     "fx": 195,
+     "fy": 0,
+     "py": 470,
+     "dur": 3.2,
+     "ease": "none"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Lessons she watches *with you*.",
+     "y": 1330,
+     "t0": 0.6
+    },
+    {
+     "kind": "eyebrow",
+     "text": "From a real lesson film.",
+     "y": 1600,
      "t0": 0.9
     }
    ],
@@ -250,8 +438,105 @@
    ]
   },
   {
+   "id": "memory",
+   "dur": 3.4,
+   "src": "captures/digi-chat.png",
+   "srcH": 844,
+   "fadeIn": 0.15,
+   "cropTop": 80,
+   "clipH": 232,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.4,
+     "fx": 195,
+     "fy": 0,
+     "py": 520
+    },
+    {
+     "t": 0.6,
+     "S": 2.75,
+     "fx": 195,
+     "fy": 0,
+     "py": 480,
+     "dur": 0.9
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Remembers *your family*.",
+     "y": 1200,
+     "t0": 1.0
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "hl",
+     "x": 40,
+     "y": 199,
+     "w": 312,
+     "h": 27,
+     "t0": 1.2
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "learns",
+   "dur": 3.4,
+   "src": "captures/baseline-checkin.png",
+   "srcH": 1301,
+   "fadeIn": 0.15,
+   "cropTop": 40,
+   "clipH": 300,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.4,
+     "fx": 195,
+     "fy": 0,
+     "py": 520
+    },
+    {
+     "t": 0.6,
+     "S": 2.75,
+     "fx": 195,
+     "fy": 0,
+     "py": 480,
+     "dur": 0.9
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Asks if it worked, then *learns*.",
+     "y": 1400,
+     "t0": 1.0
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    },
+    {
+     "name": "sfx-tap",
+     "at": 1.6,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
    "id": "swap1",
-   "dur": 4.6,
+   "dur": 4.4,
    "overlays": [
     {
      "kind": "swap",
@@ -259,8 +544,8 @@
      "size": 72,
      "lines": [
       "finds the words",
-      "starts years early",
-      "goes one stage at a time"
+      "teaches the skills",
+      "checks in until it is sorted"
      ],
      "y": 760,
      "t0": 0.1
@@ -275,97 +560,95 @@
    ]
   },
   {
-   "id": "words",
-   "dur": 4.2,
-   "src": "captures/ban/deck-9600.png",
-   "srcH": 1036,
-   "cropTop": 300,
-   "clipH": 900,
-   "fadeIn": 0.15,
-   "cam": [
-    {
-     "t": 0,
-     "S": 2.4,
-     "fx": 195,
-     "fy": 0,
-     "py": 560
-    }
-   ],
+   "id": "platforms",
+   "dur": 5.0,
    "overlays": [
     {
-     "kind": "label",
-     "text": "The words for everyone is on it",
-     "y": 440,
-     "t0": 0.1
-    }
-   ],
-   "inScreen": [
-    {
-     "cls": "underline",
-     "x": 80,
-     "y": 760,
-     "w": 222,
-     "h": 3,
-     "t0": 1.2
+     "kind": "tiles",
+     "spin": true,
+     "stagger": 0.06,
+     "text": "",
+     "y": 160,
+     "t0": 0,
+     "out": 2.5,
+     "srcs": [
+      "captures/tiles/p-iphone.png",
+      "captures/tiles/p-snapchat.png",
+      "captures/tiles/p-xbox.png",
+      "captures/tiles/p-tiktok.png",
+      "captures/tiles/p-android.png",
+      "captures/tiles/p-roblox.png",
+      "captures/tiles/p-playstation.png",
+      "captures/tiles/p-instagram.png",
+      "captures/tiles/p-nintendo-switch.png",
+      "captures/tiles/p-whatsapp.png",
+      "captures/tiles/p-home-broadband.png",
+      "captures/tiles/p-youtube.png"
+     ]
     },
     {
-     "cls": "underline",
-     "x": 47,
-     "y": 790,
-     "w": 288,
-     "h": 3,
-     "t0": 1.4
+     "kind": "drop",
+     "text": "Every app. Every device.",
+     "y": 680,
+     "size": 130,
+     "t0": 2.9
     }
    ],
    "sfx": [
     {
-     "name": "sfx-whoosh",
+     "name": "sfx-shimmer",
      "at": 0,
-     "vol": 0.18
+     "vol": 0.2
+    },
+    {
+     "name": "sfx-whoosh",
+     "at": 2.5,
+     "vol": 0.3
+    },
+    {
+     "name": "sfx-land",
+     "at": 2.95,
+     "vol": 0.34
     }
    ]
   },
   {
-   "id": "path",
+   "id": "setting",
    "dur": 3.8,
-   "src": "captures/ban/passport.png",
-   "srcH": 1962,
-   "cropTop": 20,
-   "clipH": 330,
+   "src": "captures/platforms/iphone.png",
+   "srcH": 9227,
    "fadeIn": 0.15,
+   "cropTop": 115,
+   "clipH": 420,
    "cam": [
     {
      "t": 0,
-     "S": 2.4,
+     "S": 2.3,
      "fx": 195,
      "fy": 0,
-     "py": 560
+     "py": 420
+    },
+    {
+     "t": 0.6,
+     "S": 2.75,
+     "fx": 195,
+     "fy": 150,
+     "py": 520,
+     "dur": 0.9
     }
    ],
    "overlays": [
     {
-     "kind": "label",
-     "text": "From 4 to 16",
-     "y": 440,
-     "t0": 0.1
-    }
-   ],
-   "inScreen": [
-    {
-     "cls": "hl",
-     "x": 18,
-     "y": 47,
-     "w": 245,
-     "h": 34,
-     "t0": 0.9
+     "kind": "caption",
+     "text": "Every setting, *step by step*.",
+     "y": 1380,
+     "t0": 1.0
     },
     {
-     "cls": "underline",
-     "x": 21,
-     "y": 143,
-     "w": 330,
-     "h": 3,
-     "t0": 1.8
+     "kind": "eyebrow",
+     "text": "Checked on each maker's own help page.",
+     "y": 1620,
+     "t0": 1.3
     }
    ],
    "sfx": [
@@ -373,18 +656,6 @@
      "name": "sfx-whoosh",
      "at": 0,
      "vol": 0.18
-    }
-   ]
-  },
-  {
-   "id": "ticks",
-   "dur": 3.2,
-   "overlays": [
-    {
-     "kind": "ticks",
-     "text": "Stage by stage",
-     "y": 520,
-     "t0": 0.1
     }
    ]
   },
