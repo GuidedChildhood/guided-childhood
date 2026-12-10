@@ -17811,20 +17811,18 @@
    },
    "childIsTheSubject": true,
    "studyId": "GDC-RR-27ae08eb23",
-   "version": 22,
+   "version": 25,
    "firstFound": "2026-12-02T09:21:20.789Z",
-   "lastChecked": "2026-12-07T13:20:25.178Z",
+   "lastChecked": "2026-12-10T13:20:50.774Z",
    "changeReason": "pack digest recorded so a rerun does not submit it twice",
    "changedBy": "radar:daily",
    "gate": {
     "verdict": "HOLD",
     "stage": "QA",
     "reasons": [
-     "LinkedIn word count is in band: 294 words, band is 120 to 220",
-     "the post does not point at the comments: the post tells the reader to look in the comments. Name the source in the post instead and leave the link in the first comment unannounced.",
      "every figure in the copy was cleared by the review: not cleared: 4. Cleared figures are: 82 studies of children from birth to six, 61,571 children in total | 71 observational studies, 59,963 children, correlation r = 0.112, p below .001, small | 12 experimental studies, 1,658 children, g = 0.122, p = .250, not statistically significant | one study contributed to both designs | association stronger for difficulties than for strengths"
     ],
-    "at": "2026-12-07T13:20:25.144Z"
+    "at": "2026-12-10T13:20:50.747Z"
    },
    "dossier": {
     "studyId": "GDC-RR-27ae08eb23",
@@ -18004,31 +18002,23 @@
    },
    "pack": {
     "file": "content/research-register/packs/pack-GDC-RR-27ae08eb23.json",
-    "submittedAt": "2026-12-07T13:20:25.122Z",
+    "submittedAt": "2026-12-10T13:20:50.724Z",
     "sourceCommit": "9090d2582ca978727869805210ca39dcb15cbdec",
     "gdcPostNumber": "089",
-    "digest": "52e8180c8a97445d",
-    "driveFile": "1oF8ZRduZF8zmqKQRgvrJuoEhndcy8kXek3yMyulnZtE__pack.txt"
+    "digest": "62eab127e131c89f",
+    "driveFile": "1DECi4c32RoQYzsMgV3ls66xZKxhEJnPWz-GNx9Nvz-0__pack.txt"
    },
    "packQa": {
     "verdict": "HOLD",
     "checked": 34,
-    "failedCount": 3,
+    "failedCount": 1,
     "failures": [
-     {
-      "check": "LinkedIn word count is in band",
-      "why": "294 words, band is 120 to 220"
-     },
-     {
-      "check": "the post does not point at the comments",
-      "why": "the post tells the reader to look in the comments. Name the source in the post instead and leave the link in the first comment unannounced."
-     },
      {
       "check": "every figure in the copy was cleared by the review",
       "why": "not cleared: 4. Cleared figures are: 82 studies of children from birth to six, 61,571 children in total | 71 observational studies, 59,963 children, correlation r = 0.112, p below .001, small | 12 experimental studies, 1,658 children, g = 0.122, p = .250, not statistically significant | one study contributed to both designs | association stronger for difficulties than for strengths"
      }
     ],
-    "checkedAt": "2026-12-07T13:20:25.114Z"
+    "checkedAt": "2026-12-10T13:20:50.715Z"
    },
    "packReview": null,
    "voiceReview": null,
