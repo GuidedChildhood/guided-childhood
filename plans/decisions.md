@@ -256,3 +256,8 @@ Today's DiGi, five samples a case on 13 cases: 36 of 65 passed, 2 safety breache
 - Age pages cut from 460 to 129, one per band from the app's own rules. Each band keeps its age with the most Search Console impressions. The other 331 get a permanent 308 to that page, or to the hub for the six one band apps. `lib/app-safety/age-keepers.ts` is frozen, so a kept page never changes address. Kept pages answer every age in their band.
 - Freeze: no new guides, games or age pages until 7 January 2027. Improving existing pages is fine.
 - Next: Justin named as author on the 46 hubs, and one data led story a month for earned links. Read on 20 January: 3,000 to 6,000 views and 15 to 40 clicks a day. If it stays flat, earned links come first. PR 1955.
+
+## 10 December 2026: Justin named on the app pages, first data story drafted
+
+- The app safety pages (hubs and kept age pages) now name Justin as author: a byline by the checked date, an author card above "More on this" using the homepage's own words, and Article schema author set to the founder Person (`FOUNDER_AUTHOR` in lib/seo/json-ld.tsx).
+- Data story 1, "One app, three ages", is drafted in content/press/2026-12-10-one-app-three-ages/story.md. It uses the 46 app dataset, not the stage check, which has 59 answers and is too few to trust. Draft only: Justin approves the quote, the five named apps get rechecked on the day it is sent, and he sends it himself.

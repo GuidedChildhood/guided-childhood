@@ -14,6 +14,22 @@ export function JsonLd({ data }: { data: Thing | Thing[] }) {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: json }} />
 }
 
+/**
+ * The founder as the named author of the app safety pages (Justin, 10 December
+ * 2026: "me as founder"). Child safety is a topic where search engines weigh
+ * who stands behind an answer, and the pages were credited to the company
+ * alone. The @id joins this to the founder the Organization block already
+ * describes in the root layout.
+ */
+export const FOUNDER_AUTHOR: Thing = {
+  '@type': 'Person',
+  '@id': `${SITE_URL}/#founder`,
+  name: 'Justin Phillips',
+  jobTitle: 'Founder, Guided Childhood',
+  url: 'https://www.linkedin.com/in/justinphillipsuk/',
+  sameAs: ['https://www.linkedin.com/in/justinphillipsuk/', 'https://justiniphillips.substack.com/'],
+}
+
 /** Who runs the site. In the root layout, so every page carries it. */
 export const ORGANIZATION: Thing = {
   '@context': 'https://schema.org',
