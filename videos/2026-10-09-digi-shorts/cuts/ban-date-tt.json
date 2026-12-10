@@ -1,0 +1,398 @@
+{
+ "name": "ban-date-tt",
+ "music": {
+  "file": "music-leberch.mp3",
+  "mediaStart": 12.3,
+  "lane": [
+   [
+    0,
+    0
+   ],
+   [
+    1.0,
+    0.2
+   ],
+   [
+    4.4,
+    0.15
+   ],
+   [
+    7.0,
+    0.3
+   ],
+   [
+    32.8,
+    0.3
+   ],
+   [
+    35.8,
+    0
+   ]
+  ]
+ },
+ "shots": [
+  {
+   "id": "open",
+   "dur": 4.4,
+   "fadeIn": 0,
+   "overlays": [
+    {
+     "kind": "eyebrow",
+     "text": "The problem",
+     "y": 330,
+     "t0": 0,
+     "instant": true
+    },
+    {
+     "kind": "pill",
+     "text": "Social media waits until 16 now. What do I teach her first?",
+     "y": 430,
+     "t0": 0,
+     "typed": 0.12,
+     "typedFrom": 6,
+     "instant": true
+    },
+    {
+     "kind": "marker",
+     "text": "UK rules from 26 May 2027",
+     "y": 1090,
+     "t0": 1.2
+    },
+    {
+     "kind": "eyebrow",
+     "text": "An example family. Real app screens.",
+     "y": 1300,
+     "t0": 1.8
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-tap",
+     "at": 0.4,
+     "vol": 0.14
+    },
+    {
+     "name": "sfx-tap",
+     "at": 1.0,
+     "vol": 0.14
+    }
+   ]
+  },
+  {
+   "id": "turn",
+   "dur": 2.6,
+   "overlays": [
+    {
+     "kind": "hook",
+     "text": "A date is set.",
+     "y": 640,
+     "t0": 0.15
+    },
+    {
+     "kind": "hook",
+     "text": "A plan isn't.",
+     "y": 780,
+     "t0": 0.8
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.15,
+     "vol": 0.3
+    },
+    {
+     "name": "sfx-land",
+     "at": 0.8,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "id": "s1",
+   "dur": 6.0,
+   "src": "rec/ban-chat.mp4",
+   "mediaStart": 4.5,
+   "ground": "white",
+   "fadeIn": 0.2,
+   "cropTop": 280,
+   "clipH": 560,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.6,
+     "fx": 195,
+     "fy": 0,
+     "py": 640
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "step",
+     "n": 1,
+     "eyebrow": "Ask DiGi",
+     "text": "Her age, her next step",
+     "y": 300,
+     "t0": 0.15
+    },
+    {
+     "kind": "label",
+     "text": "Illustrative reply",
+     "y": 1450,
+     "t0": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-pop",
+     "at": 0.15,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "id": "s1b",
+   "dur": 3.8,
+   "src": "rec/ban-chat.mp4",
+   "mediaStart": 14.6,
+   "ground": "white",
+   "fadeIn": 0,
+   "cropTop": 70,
+   "clipH": 310,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.6,
+     "fx": 195,
+     "fy": 0,
+     "py": 640
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "step",
+     "n": 1,
+     "eyebrow": "Ask DiGi",
+     "text": "Her age, her next step",
+     "y": 300,
+     "t0": 0,
+     "instant": true
+    },
+    {
+     "kind": "label",
+     "text": "Illustrative reply",
+     "y": 1450,
+     "t0": 0,
+     "instant": true
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "hl",
+     "x": 45,
+     "y": 218,
+     "w": 318,
+     "h": 30,
+     "t0": 1.0
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "dur": 4.6,
+   "src": "captures/ban/guide.png",
+   "srcH": 5868,
+   "cropTop": 2350,
+   "clipH": 2630,
+   "fadeIn": 0.2,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.6,
+     "fx": 195,
+     "fy": 0,
+     "py": 640
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "step",
+     "n": 2,
+     "eyebrow": "A free guide",
+     "text": "Years to practise",
+     "y": 300,
+     "t0": 0.15
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "underline",
+     "x": 163,
+     "y": 2549,
+     "w": 154,
+     "h": 3,
+     "t0": 1.4
+    },
+    {
+     "cls": "underline",
+     "x": 87,
+     "y": 2580,
+     "w": 160,
+     "h": 3,
+     "t0": 1.6
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-pop",
+     "at": 0.15,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "dur": 5.0,
+   "src": "captures/ban/deck-9600.png",
+   "srcH": 1036,
+   "cropTop": 300,
+   "clipH": 900,
+   "fadeIn": 0.2,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.4,
+     "fx": 195,
+     "fy": 0,
+     "py": 560
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "step",
+     "n": 3,
+     "eyebrow": "The words",
+     "text": "When everyone is on it",
+     "y": 300,
+     "t0": 0.15
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "underline",
+     "x": 80,
+     "y": 760,
+     "w": 222,
+     "h": 3,
+     "t0": 1.6
+    },
+    {
+     "cls": "underline",
+     "x": 47,
+     "y": 790,
+     "w": 288,
+     "h": 3,
+     "t0": 1.8
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-pop",
+     "at": 0.15,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "dur": 4.6,
+   "src": "captures/ban/passport.png",
+   "srcH": 1962,
+   "cropTop": 20,
+   "clipH": 330,
+   "fadeIn": 0.2,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.4,
+     "fx": 195,
+     "fy": 0,
+     "py": 560
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "step",
+     "n": 4,
+     "eyebrow": "From 4 to 16",
+     "text": "One stage at a time",
+     "y": 300,
+     "t0": 0.15
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "hl",
+     "x": 18,
+     "y": 47,
+     "w": 245,
+     "h": 34,
+     "t0": 1.2
+    },
+    {
+     "cls": "underline",
+     "x": 21,
+     "y": 143,
+     "w": 330,
+     "h": 3,
+     "t0": 2.2
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-pop",
+     "at": 0.15,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "dur": 5.0,
+   "overlays": [
+    {
+     "kind": "digi",
+     "x": 405,
+     "y": 120,
+     "size": 270,
+     "t0": 0
+    },
+    {
+     "kind": "end",
+     "y": 420,
+     "tagline": "One plan for screens, phones and AI.",
+     "eyebrow": "Social media?",
+     "line": "What stage is your child?",
+     "sub": "Three questions, no sign up. See what to do tonight.",
+     "button": "Find my child's stage",
+     "url": "guidedchildhood.com/v/ban-tt",
+     "slate": "An example family. Real app screens, example replies.",
+     "t0": 0.3,
+     "pressAt": 2.6
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.25,
+     "vol": 0.35
+    },
+    {
+     "name": "sfx-tap",
+     "at": 2.9,
+     "vol": 0.4
+    }
+   ]
+  }
+ ]
+}
