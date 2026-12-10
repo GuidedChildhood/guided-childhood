@@ -99,6 +99,24 @@ one source or none. Name the source or cut the claim; evidence or silence.
 every bullet, and Every Word Capitalised in a heading. Sentence case, and a
 label only where a reader scans for it.
 
+### From the humaniser skill (blader/humanizer, MIT, read 10 December 2026)
+
+Read at Justin's request, not installed. Most of it we already had. These are
+the soft ones, because Justin has used each on purpose and the guard would cry
+wolf on old posts:
+
+- **Staged run ups.** "Here is the part that matters", "The part that matters
+  for us:", "Honestly?" as an opener. Name the thing instead of pointing at it.
+- **Closers that repeat.** "Read that again." "That distinction matters." A
+  one line paragraph that restates the one before. Cut it unless it adds a fact.
+- **Sayings that sound deep.** "The real question is". State the question.
+- **Arguing with no one.** "To be clear," before a point nobody disputed.
+- **Writing about the document.** "The table below compares", "anything we
+  could not confirm is flagged". Keep a caveat only if it changes what the
+  reader does.
+- **In a reply, lead with the decision.** The reader already has the context
+  (this is the three part report rule, from the other side).
+
 ## The meter, for the soft half
 
 Justin, 9 November 2026, asked how to avoid AI detection, since detectors look

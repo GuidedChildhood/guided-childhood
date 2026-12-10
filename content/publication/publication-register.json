@@ -1,7 +1,7 @@
 {
   "schema": "gdc.publication-register/1.0",
-  "generatedAt": "2026-12-09T09:31:19.779Z",
-  "sourceCommit": "3a8f940aaf65e2a82f914a4f6a8f06d99e5b1723",
+  "generatedAt": "2026-12-10T09:30:18.910Z",
+  "sourceCommit": "5d34c2be6cf06a46dc0de203602215f0c2bcee69",
   "scheduleObservedAt": "2026-11-12",
   "scheduleStanding": "Reported by Justin. Claude cannot read LinkedIn or Metricool.",
   "rows": [
@@ -268,15 +268,12 @@
       "title": "Researchers asked parents how they would feel about an AI leading their child's therapy session. Three in four were not comfortable.",
       "researchId": "GDC-RR-f0fb8386cd",
       "account": "Justin Phillips, personal LinkedIn profile",
-      "status": "APPROVED",
+      "status": "HOLD",
       "slotOwner": "NONE",
       "scheduledFor": null,
       "metricoolDraftId": null,
       "metricoolDraft": "none recorded",
-      "approval": {
-        "by": "Justin",
-        "at": null
-      },
+      "approval": null,
       "reviewedPack": "https://docs.google.com/document/d/1vb77IXfkkHxUcxoJqPlB5rwowwl0UkPP/edit",
       "visual": "motion",
       "liveUrl": null,
@@ -291,15 +288,12 @@
       "title": "Researchers ran 32,555 pretend conversations between teenagers and AI chatbots. When the teen pushed back, the safety slipped.",
       "researchId": "GDC-RR-9a82e5d5b3",
       "account": "Justin Phillips, personal LinkedIn profile",
-      "status": "APPROVED",
+      "status": "HOLD",
       "slotOwner": "NONE",
       "scheduledFor": null,
       "metricoolDraftId": null,
       "metricoolDraft": "none recorded",
-      "approval": {
-        "by": "Justin",
-        "at": null
-      },
+      "approval": null,
       "reviewedPack": "https://docs.google.com/document/d/17kfQdH_bMaxMlskyWJt6gNsZ_FeNY2LF/edit",
       "visual": "still image",
       "liveUrl": null,
@@ -337,15 +331,12 @@
       "title": "Young people handed researchers their real TikTok feeds. Almost all the news and politics in them came from accounts they did not follow.",
       "researchId": "GDC-RR-540fff2c03",
       "account": "Justin Phillips, personal LinkedIn profile",
-      "status": "APPROVED",
+      "status": "HOLD",
       "slotOwner": "NONE",
       "scheduledFor": null,
       "metricoolDraftId": null,
       "metricoolDraft": "none recorded",
-      "approval": {
-        "by": "Justin",
-        "at": null
-      },
+      "approval": null,
       "reviewedPack": "https://docs.google.com/document/d/1-OVCcZZAqQrXoMPODxw69CfFniKijwLF/edit",
       "visual": "not recorded",
       "liveUrl": null,

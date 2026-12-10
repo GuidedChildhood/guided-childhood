@@ -62,7 +62,10 @@ test('sitemapUrls reads both sitemap sources, home page as the bare host', () =>
   assert.ok(parents.includes('https://www.guidedchildhood.com/is-roblox-safe-for-9-year-old'), 'and one per app and age')
   // Counted from apps.ts rather than written in, so adding an app is not a test edit.
   const appCount = [...readFileSync(new URL('../lib/app-safety/apps.ts', import.meta.url), 'utf8').matchAll(/^ {4}"slug":/gm)].length
-  assert.equal(parents.filter(u => /\/is-[a-z0-9-]+-safe(-for-\d+-year-old)?$/.test(u)).length, appCount * 11, 'every app, each with 10 ages')
+  // One age page per band since 10 December 2026 (lib/app-safety/age-keepers.ts).
+  const keptCount = [...readFileSync(new URL('../lib/app-safety/age-keepers.ts', import.meta.url), 'utf8').matchAll(/keep: \d+/g)].length
+  assert.equal(parents.filter(u => /\/is-[a-z0-9-]+-safe(-for-\d+-year-old)?$/.test(u)).length, appCount + keptCount, 'every app, and each kept age page')
+  assert.ok(!parents.includes('https://www.guidedchildhood.com/is-roblox-safe-for-10-year-old'), 'a redirected age page is not in the sitemap')
   const schools = sitemapUrls(config.properties[1])
   assert.ok(schools.includes('https://schools.guidedchildhood.com'))
   assert.ok(schools.includes('https://schools.guidedchildhood.com/curriculum'))

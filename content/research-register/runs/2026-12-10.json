@@ -1,0 +1,127 @@
+{
+ "schemaVersion": "1.0.0",
+ "date": "2026-12-10",
+ "startedAt": "2026-12-10T09:20:13.308Z",
+ "stages": [
+  {
+   "stage": "PREFLIGHT",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": null,
+   "at": "2026-12-10T09:20:13.308Z",
+   "commit": "5d34c2be",
+   "attempts": 1
+  },
+  {
+   "stage": "INBOX",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "documents": 0,
+    "note": "the inbox held no new document"
+   },
+   "at": "2026-12-10T09:20:13.336Z",
+   "commit": "5d34c2be",
+   "attempts": 1
+  },
+  {
+   "stage": "DISCOVER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "newRecords": 24,
+    "total": 307
+   },
+   "at": "2026-12-10T09:28:02.374Z",
+   "commit": "5d34c2be",
+   "attempts": 1
+  },
+  {
+   "stage": "DOSSIER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": 5,
+    "confirmed": 5,
+    "unconfirmed": []
+   },
+   "at": "2026-12-10T09:28:03.577Z",
+   "commit": "5d34c2be",
+   "attempts": 1
+  },
+  {
+   "stage": "REVIEW",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "3 reviewed from the 59 waiting (top CORE by score): GDC-RR-987853637e HOLD (preprint, I2 92 percent, abstract only), GDC-RR-278faa3fdb HOLD (Iraq clinic sample, cross sectional, abstract only), GDC-RR-4b2eedb62f REJECT (null result, 38 children). Nothing cleared. 56 wait for tomorrow. Publisher pages were blocked, abstracts read via Crossref and Europe PMC."
+   ],
+   "detail": null,
+   "at": "2026-12-10T09:30:18.168Z",
+   "commit": "5d34c2be",
+   "attempts": 2
+  },
+  {
+   "stage": "HANDOFFS",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": [],
+    "alreadyCurrent": [
+     "GDC-RR-27ae08eb23"
+    ],
+    "duplicateCheck": {
+     "GDC-RR-27ae08eb23": "OVERLAP"
+    },
+    "queue": [
+     "GDC-RR-27ae08eb23"
+    ]
+   },
+   "at": "2026-12-10T09:30:19.138Z",
+   "commit": "5d34c2be",
+   "attempts": 1
+  },
+  {
+   "stage": "DRIVE SYNC",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "Post register mirror [2ecd0116] created, BYTE IDENTICAL on download; START HERE [2ecd0116] created as a Google Doc, TEXT IDENTICAL; both old copies retitled ZZ SUPERSEDED. A first Doc upload through a file reference came back garbled, was caught by verifyDocExport, retitled ZZ FAILED UPLOAD and redone with the text inline."
+   ],
+   "detail": null,
+   "at": "2026-12-10T09:33:45.589Z",
+   "commit": "2ecd0116",
+   "attempts": 1
+  },
+  {
+   "stage": "APPROVAL DESK",
+   "verdict": "HOLD",
+   "by": "claude",
+   "reasons": [
+    "Drive sheet is older than the repository, but nothing is READY FOR JUSTIN (0 ready, 0 changes requested, 6 approved awaiting his posting links), so the 60KB sheet was not re-uploaded this morning. The Doc cannot be created from a file reference without garbling, and pasting 60KB inline was not worth the risk for a sheet with nothing new for him."
+   ],
+   "detail": null,
+   "at": "2026-12-10T09:33:45.654Z",
+   "commit": "2ecd0116",
+   "attempts": 1
+  },
+  {
+   "stage": "DESKS",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "Radar Desk republished to the one URL (56 awaiting review, 6 approved awaiting Justin, sync CURRENT). Post Desk unchanged: no pack reached ASSETS READY."
+   ],
+   "detail": null,
+   "at": "2026-12-10T09:34:24.801Z",
+   "commit": "1f41363d",
+   "attempts": 1
+  }
+ ],
+ "updatedAt": "2026-12-10T09:34:24.827Z"
+}

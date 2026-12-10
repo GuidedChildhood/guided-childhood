@@ -254,3 +254,20 @@ DiGi in Isla, Pebble in Kaia, no music. Animated hugs and high fives are where
 Kling loses DiGi's star shape, so those moments land on a still. Waiting for
 Justin to watch it with the sound on; nothing goes into the app or onto YouTube
 until he says so. Detail in `content/child-films/animation-pilot-1.4/README.md`.
+## 10 December 2026: rules from the humaniser skill folded into our own check
+
+- Justin asked to use a GitHub humaniser skill. Read blader/humanizer (MIT) without installing it; most of it we already had. Twelve missing phrases added to `scripts/check-ai-tells.mjs`, five softer ones Justin has used on purpose added to `ai-tells.md` for the ear. Watermark removal and detector evasion declined (standing rule).
+
+## 10 December 2026: one age page per band, and a four week search freeze
+
+- Justin said yes to the search plan (plans/2026-12-10-age-page-consolidation-plan.md). The Vercel checkpoint was ruled out: automatic DDoS bursts, every page now 200.
+- Age pages cut from 460 to 129, one per band from the app's own rules. Each band keeps its age with the most Search Console impressions. The other 331 get a permanent 308 to that page, or to the hub for the six one band apps. `lib/app-safety/age-keepers.ts` is frozen, so a kept page never changes address. Kept pages answer every age in their band.
+- Freeze: no new guides, games or age pages until 7 January 2027. Improving existing pages is fine.
+- Next: Justin named as author on the 46 hubs, and one data led story a month for earned links. Read on 20 January: 3,000 to 6,000 views and 15 to 40 clicks a day. If it stays flat, earned links come first. PR 1955.
+
+## 10 December 2026: the weekly loop, and the first phone age card
+
+- Justin: every Friday, a full LinkedIn review; all future posts follow the rules; ChatGPT is part of the engine and writes a Friday feedback doc to Drive; goal: every approved post goes live.
+- Built: `content/analytics/friday-review.md` (the routine), `linkedin-learning-log.md` (baseline 10 Dec: 10,734 followers, 45,764 impressions, 76 posts, 540 a post, 1.67 percent), `chatgpt-engine-rules.md` (also in Drive), Drive folder FRIDAY FEEDBACK. Scheduled task "Friday LinkedIn review", Fridays 11:13 UK, after ChatGPT's 10:00 check.
+- GDC 102, the first phone age card, drafted with carousel and motion; RESERVE until Justin approves and the Ofcom line is checked on the page.
+- Same day: Justin approved 102 for Wed 23 Dec 12:30 and added the connectors to the Friday routine.
