@@ -12,7 +12,8 @@ import { SITE_URL } from '@/lib/config/site'
 import { JsonLd, faqPage } from '@/lib/seo/json-ld'
 import { appBySlug } from '@/lib/app-safety/apps'
 import { GUIDES } from '@/lib/content/guides'
-import { AGE_NOTES } from '@/lib/app-safety/ages'
+import { AGE_NOTES, gapSentence } from '@/lib/app-safety/ages'
+import { ageHref, agesCoveredBy } from '@/lib/app-safety/age-keepers'
 import { ageRuleFor, nextChangeLine } from '@/lib/app-safety/age-rules'
 import { ageBands } from '@/lib/app-safety/age-bands'
 import { HUB_PATH, agePath, appPath, directAnswer, faqs, leadAnswer, leadControl, notListed, shortRating, stageFor } from '@/lib/app-safety/content'
@@ -32,6 +33,7 @@ const WRAP: CSSProperties = { maxWidth: '760px', margin: '0 auto', padding: '28p
 const H2: CSSProperties = { fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-2xl)', lineHeight: 1.2, letterSpacing: '-0.02em', color: 'var(--ink)', margin: '52px 0 12px' }
 const P: CSSProperties = { fontSize: 'var(--text-md)', lineHeight: 1.7, color: 'var(--ink-soft)', margin: '0 0 14px', maxWidth: '64ch' }
 const SMALL: CSSProperties = { fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', lineHeight: 1.6 }
+const H3: CSSProperties = { fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-lg)', lineHeight: 1.3, color: 'var(--ink)', margin: '28px 0 8px', scrollMarginTop: '88px' }
 const LINK: CSSProperties = { color: 'var(--ink)', textDecorationColor: 'var(--terracotta-dark)', textUnderlineOffset: '3px' }
 const ROW: CSSProperties = { ...LINK, display: 'flex', alignItems: 'center', minHeight: '44px' }
 
@@ -60,7 +62,10 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
   const answer = directAnswer(app, age)
   const lead = leadAnswer(app, age)
   const bands = ageBands(app)
-  const qa = faqs(app, age)
+  // The other ages this page answers for (lib/app-safety/age-keepers.ts, 10
+  // December 2026): one page per band now, so it carries each age in its band.
+  const covered = age ? agesCoveredBy(app.slug, age) : []
+  const qa = faqs(app, age, covered)
   const note = age ? AGE_NOTES[age] : null
   const stage = age ? stageFor(age) : null
   const rule = age ? ageRuleFor(app.slug, age) : null
@@ -205,7 +210,7 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
                       <li key={a}>
                         {a === age
                           ? <span aria-current="page" aria-label={`Age ${a}, this page`} className={`${css.chip} ${css.chipOn}`}>{a}</span>
-                          : <Link href={agePath(app.slug, a)} aria-label={`${app.name} at age ${a}`} data-track="app-page-age" className={css.chip}>{a}</Link>}
+                          : <Link href={ageHref(app.slug, a)} aria-label={`${app.name} at age ${a}`} data-track="app-page-age" className={css.chip}>{a}</Link>}
                       </li>
                     ))}
                   </ul>
@@ -222,6 +227,26 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
           <p style={P}>{note.changes}</p>
           <p style={P}><strong style={{ color: 'var(--ink)' }}>This month:</strong> {note.thisMonth}</p>
           <p style={SMALL}>Most {age} year olds are in {note.years}. In Guided Childhood that is Stage {stage.id}, {stage.name}: {lowerFirst(stage.focus)}.</p>
+        </section>
+      )}
+
+      {/* EVERY AGE IN THIS BAND (10 December 2026). The ages around this one
+          used to have pages of their own that were 94% the same words; they
+          now redirect here, so this page answers for each of them: where that
+          age sits against the app's rules, what changes at it, and the one
+          thing for this month. The age card above links each to its section. */}
+      {covered.length > 0 && (
+        <section aria-labelledby="band-ages">
+          <h2 id="band-ages" style={H2}>{app.name} at {joinAges(covered)}</h2>
+          <p style={P}>{app.name} treats these ages the same way it treats {age}, so this page covers them too. What is different is your child.</p>
+          {covered.map(c => (
+            <div key={c} id={`age-${c}`}>
+              <h3 style={H3}>Is {app.name} safe for {aAge(c)}?</h3>
+              <p style={P}>{gapSentence(app, c)} {AGE_NOTES[c as Age].changes}</p>
+              <p style={P}><strong style={{ color: 'var(--ink)' }}>This month:</strong> {AGE_NOTES[c as Age].thisMonth}</p>
+              <p style={SMALL}>Most {c} year olds are in {AGE_NOTES[c as Age].years}.</p>
+            </div>
+          ))}
         </section>
       )}
 
@@ -368,7 +393,7 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
         <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))', columnGap: '24px' }}>
           {age && <li><Link href={appPath(app.slug)} style={ROW}>{app.name} at every age</Link></li>}
           {similar.map(s => (
-            <li key={s.slug}><Link href={age ? agePath(s.slug, age) : appPath(s.slug)} style={ROW}>Is {s.name} safe{age ? ` for ${aAge(age)}` : ' for children'}?</Link></li>
+            <li key={s.slug}><Link href={age ? ageHref(s.slug, age) : appPath(s.slug)} style={ROW}>Is {s.name} safe{age ? ` for ${aAge(age)}` : ' for children'}?</Link></li>
           ))}
           <li><Link href={HUB_PATH} style={ROW}>Every app in the guide</Link></li>
           <li><Link href={AGE_TABLE_PATH} style={ROW}>Every app&apos;s minimum age in one table</Link></li>
@@ -422,6 +447,11 @@ function sources(app: AppEntry): { label: string; url: string }[] {
 function formatDate(iso: string): string {
   const d = new Date(`${iso}T12:00:00Z`)
   return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
+}
+
+/** "10, 11 and 12". */
+function joinAges(ages: number[]): string {
+  return ages.length <= 1 ? ages.join('') : `${ages.slice(0, -1).join(', ')} and ${ages[ages.length - 1]}`
 }
 
 function lowerFirst(s: string): string {
