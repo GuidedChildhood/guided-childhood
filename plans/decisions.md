@@ -254,6 +254,7 @@ DiGi in Isla, Pebble in Kaia, no music. Animated hugs and high fives are where
 Kling loses DiGi's star shape, so those moments land on a still. Waiting for
 Justin to watch it with the sound on; nothing goes into the app or onto YouTube
 until he says so. Detail in `content/child-films/animation-pilot-1.4/README.md`.
+
 ## 10 December 2026: rules from the humaniser skill folded into our own check
 
 - Justin asked to use a GitHub humaniser skill. Read blader/humanizer (MIT) without installing it; most of it we already had. Twelve missing phrases added to `scripts/check-ai-tells.mjs`, five softer ones Justin has used on purpose added to `ai-tells.md` for the ear. Watermark removal and detector evasion declined (standing rule).
