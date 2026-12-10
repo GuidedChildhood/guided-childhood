@@ -351,6 +351,11 @@ html,body{width:${OW}px;height:${OH}px;overflow:hidden;background:#FDF6DE}
 .ground{position:absolute;inset:0;background:radial-gradient(ellipse 90% 130% at 88% 45%,#FAEDC2,#FDF6DE 42%,#FFFBEE 72%)}
 .shot{position:absolute;inset:0;opacity:0;overflow:hidden}
 .shot.white{background:#fff}
+/* A cut level white ground ("ground": "white"), the clean advert look: pure white, neutral shadows. */
+.ground.paper{background:radial-gradient(ellipse 120% 80% at 50% 38%,#FFFFFF,#FFFFFF 55%,#F6F5F2)}
+.ground.paper~.shot .screenbox{box-shadow:0 40px 100px rgba(26,26,46,0.16)}
+.ground.paper~.shot .capwrap::before{background:linear-gradient(rgba(255,255,255,0),#fff 26%)}
+.ground.paper~.shot .tile{box-shadow:0 7px 0 #1A1A2E,0 30px 60px rgba(26,26,46,.12)}
 .cam{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
 .screenbox{position:relative;overflow:hidden;background:#fff;box-shadow:0 40px 90px rgba(122,90,14,0.22)}
 .screenbox.framed{border-radius:44px;position:absolute;left:14px;top:14px}
@@ -460,7 +465,7 @@ html,body{width:${OW}px;height:${OH}px;overflow:hidden;background:#FDF6DE}
 .logo{display:inline-flex;align-items:center;gap:30px}.logo .mark{display:inline-flex;align-items:center;justify-content:center;background:#EDC35F}.logo .bars{display:inline-flex;align-items:flex-end}.logo .word{font-weight:800;letter-spacing:-.02em;white-space:nowrap}
 ${STAGE ? STAGE.STAGE_CSS : ''}${C.css ? `/* The cut's own styles (C.css, 24 November 2026): a landscape layout or a longer end card line, without changing any other cut. */\n${C.css}\n` : ''}</style></head><body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="${at(TOTAL)}" data-width="${OW}" data-height="${OH}" data-fps="30">
-<div id="stage"><div class="ground"></div>
+<div id="stage"><div class="ground${C.ground === 'white' ? ' paper' : ''}"></div>
 ${html}</div>
 ${audio}</div>
 <script>

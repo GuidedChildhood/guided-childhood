@@ -1,0 +1,430 @@
+{
+ "name": "ban-muse",
+ "ground": "white",
+ "music": {
+  "file": "music-synth-night.mp3",
+  "mediaStart": 0,
+  "lane": [
+   [
+    0,
+    0
+   ],
+   [
+    0.3,
+    0.55
+   ],
+   [
+    4.0,
+    0.36
+   ],
+   [
+    31.0,
+    0.46
+   ],
+   [
+    36.2,
+    0
+   ]
+  ]
+ },
+ "badge": {
+  "y": 200,
+  "from": "hook",
+  "fromT": 0.3,
+  "until": "tonight",
+  "states": [
+   {
+    "shot": "hook",
+    "t": 0.4,
+    "text": "is listening",
+    "wave": true
+   },
+   {
+    "shot": "answer",
+    "t": 0,
+    "text": "never a flat yes or no"
+   },
+   {
+    "shot": "tonight",
+    "t": 0,
+    "text": "one step for tonight"
+   }
+  ]
+ },
+ "shots": [
+  {
+   "id": "intro",
+   "dur": 4.0,
+   "fadeIn": 0,
+   "overlays": [
+    {
+     "kind": "tiles",
+     "text": "",
+     "y": 150,
+     "t0": 0,
+     "out": 1.6,
+     "srcs": [
+      "captures/ban/guide.png",
+      "captures/digi-chat.png",
+      "captures/wt/sticker-book.png",
+      "captures/ban/deck-9600.png",
+      "captures/wt/school-week.png",
+      "captures/script-deck.png",
+      "captures/ban/passport.png",
+      "captures/wt/kid-jobs.png",
+      "captures/today-path.png",
+      "captures/timer-nudge.png",
+      "captures/your-screens.png",
+      "captures/kid-home.png"
+     ]
+    },
+    {
+     "kind": "drop",
+     "text": "Social media waits until 16",
+     "y": 620,
+     "size": 140,
+     "t0": 1.9
+    },
+    {
+     "kind": "marker",
+     "text": "UK rules from 26 May 2027",
+     "y": 1180,
+     "t0": 2.7
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-shimmer",
+     "at": 0,
+     "vol": 0.2
+    },
+    {
+     "name": "sfx-whoosh",
+     "at": 1.6,
+     "vol": 0.3
+    },
+    {
+     "name": "sfx-land",
+     "at": 1.95,
+     "vol": 0.34
+    }
+   ]
+  },
+  {
+   "id": "hook",
+   "dur": 3.6,
+   "overlays": [
+    {
+     "kind": "label",
+     "text": "The question",
+     "y": 440,
+     "t0": 0.1
+    },
+    {
+     "kind": "pill",
+     "text": "Social media waits until 16 now. What do I teach her first?",
+     "y": 560,
+     "t0": 0,
+     "typed": 0.12,
+     "typedFrom": 4,
+     "instant": true,
+     "size": 84
+    },
+    {
+     "kind": "eyebrow",
+     "text": "An example family. Real app screens, example replies.",
+     "y": 1330,
+     "t0": 1.2
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-tap",
+     "at": 0.3,
+     "vol": 0.16
+    },
+    {
+     "name": "sfx-tap",
+     "at": 0.9,
+     "vol": 0.14
+    }
+   ]
+  },
+  {
+   "id": "answer",
+   "dur": 4.4,
+   "overlays": [
+    {
+     "kind": "label",
+     "text": "DiGi answers",
+     "y": 440,
+     "t0": 0.1
+    },
+    {
+     "kind": "pill",
+     "white": true,
+     "left": true,
+     "size": 92,
+     "text": "At nine, the date matters less than the practice.",
+     "y": 560,
+     "t0": 0.1,
+     "typed": 0.1
+    },
+    {
+     "kind": "pill",
+     "white": true,
+     "left": true,
+     "size": 92,
+     "text": "Practise where she already is.",
+     "y": 1130,
+     "t0": 2.1,
+     "typed": 0.1
+    },
+    {
+     "kind": "eyebrow",
+     "text": "An example reply, in DiGi's words.",
+     "y": 1580,
+     "t0": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-pop",
+     "at": 0.1,
+     "vol": 0.4
+    },
+    {
+     "name": "sfx-pop",
+     "at": 2.1,
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "id": "tonight",
+   "dur": 3.6,
+   "src": "rec/ban-chat.mp4",
+   "mediaStart": 14.6,
+   "fadeIn": 0.15,
+   "cropTop": 180,
+   "clipH": 326,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.6,
+     "fx": 195,
+     "fy": 0,
+     "py": 600
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "One thing to try *tonight*.",
+     "y": 1260,
+     "t0": 0.3
+    },
+    {
+     "kind": "eyebrow",
+     "text": "Illustrative reply.",
+     "y": 1560,
+     "t0": 0.5
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "hl",
+     "x": 45,
+     "y": 218,
+     "w": 318,
+     "h": 30,
+     "t0": 0.9
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "swap1",
+   "dur": 4.6,
+   "overlays": [
+    {
+     "kind": "swap",
+     "top": "One plan that",
+     "size": 72,
+     "lines": [
+      "finds the words",
+      "starts years early",
+      "goes one stage at a time"
+     ],
+     "y": 760,
+     "t0": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.1,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "dur": 4.2,
+   "src": "captures/ban/deck-9600.png",
+   "srcH": 1036,
+   "cropTop": 300,
+   "clipH": 900,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.4,
+     "fx": 195,
+     "fy": 0,
+     "py": 560
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "label",
+     "text": "The words for everyone is on it",
+     "y": 440,
+     "t0": 0.1
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "underline",
+     "x": 80,
+     "y": 760,
+     "w": 222,
+     "h": 3,
+     "t0": 1.2
+    },
+    {
+     "cls": "underline",
+     "x": 47,
+     "y": 790,
+     "w": 288,
+     "h": 3,
+     "t0": 1.4
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "path",
+   "dur": 3.8,
+   "src": "captures/ban/passport.png",
+   "srcH": 1962,
+   "cropTop": 20,
+   "clipH": 330,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.4,
+     "fx": 195,
+     "fy": 0,
+     "py": 560
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "label",
+     "text": "From 4 to 16",
+     "y": 440,
+     "t0": 0.1
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "hl",
+     "x": 18,
+     "y": 47,
+     "w": 245,
+     "h": 34,
+     "t0": 0.9
+    },
+    {
+     "cls": "underline",
+     "x": 21,
+     "y": 143,
+     "w": 330,
+     "h": 3,
+     "t0": 1.8
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "ticks",
+   "dur": 3.2,
+   "overlays": [
+    {
+     "kind": "ticks",
+     "text": "Stage by stage",
+     "y": 520,
+     "t0": 0.1
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "dur": 4.8,
+   "overlays": [
+    {
+     "kind": "digi",
+     "x": 405,
+     "y": 120,
+     "size": 270,
+     "t0": 0
+    },
+    {
+     "kind": "end",
+     "y": 420,
+     "eyebrow": "A date is set. A plan isn't.",
+     "line": "What stage is your child?",
+     "sub": "Three questions, no sign up. See what to do tonight.",
+     "button": "Find my child's stage",
+     "url": "guidedchildhood.com/v/ban-tt",
+     "slate": "An example family. Real app screens, example replies.",
+     "t0": 0.3,
+     "pressAt": 2.4,
+     "tagline": "One plan for screens, phones and AI."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.25,
+     "vol": 0.35
+    },
+    {
+     "name": "sfx-tap",
+     "at": 2.7,
+     "vol": 0.4
+    }
+   ]
+  }
+ ]
+}
