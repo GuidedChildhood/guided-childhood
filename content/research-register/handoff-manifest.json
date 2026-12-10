@@ -754,13 +754,19 @@
    "platformVariants": {
     "linkedin": {
      "state": "WRITTEN",
-     "where": null
+     "where": "https://docs.google.com/document/d/1YWErRqihwi0-6tFHTb_OrEgACMspi8KxhZJ4IrYlLH8/edit"
     }
    },
    "finalText": null,
    "firstComment": null,
-   "sourceReferences": [],
-   "approvedAssetLocations": [],
+   "sourceReferences": [
+    "https://docs.google.com/document/d/1YWErRqihwi0-6tFHTb_OrEgACMspi8KxhZJ4IrYlLH8/edit"
+   ],
+   "approvedAssetLocations": {
+    "linkedinCarouselPdf": "https://drive.google.com/file/d/1uGJZbbXHgAjWdmcygWz0Mg8ZcF8K6bwt/view",
+    "motionMp4": "https://drive.google.com/file/d/1ign1t3spDBHTfIvAQwu0Ywdc7EevdrPn/view",
+    "facebookImage": "https://drive.google.com/file/d/1fq00dD6RHzidTPVrvhBBfgu7qEkMDCXQ/view"
+   },
    "mediaReviewStatus": "not recorded",
    "editorialApprovalStatus": "NOT CLEARED",
    "draftCreationPermission": false,
@@ -768,23 +774,23 @@
    "automaticPublishingPermission": false,
    "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
    "lastUpdated": "2026-12-10",
-   "holdReason": "no source document is recorded; the pack still needs: Justin's approval, the Ofcom 56 and 83 percent line checked on the page, a slot; the founder voice review is NOT DONE; held in reserve until Justin approves it",
+   "holdReason": "the founder voice review is NOT DONE",
    "origin": {
     "kind": "completion queue",
-    "sourceDoc": null,
-    "slot": null,
-    "note": "Claimed 10 Dec. The reference card from the reach diagnosis. RESERVE until Justin approves.",
+    "sourceDoc": "https://docs.google.com/document/d/1YWErRqihwi0-6tFHTb_OrEgACMspi8KxhZJ4IrYlLH8/edit",
+    "slot": "Wed 23 Dec 12:30",
+    "note": "APPROVED by Justin 10 Dec. Slot Wed 23 Dec 12:30, the next free day in the Monday to Saturday run. Before it goes out, the Ofcom 56 and 83 percent line is checked on the page; if it does not match, that line and slide 3's figures come out.",
     "textIsIn": "the source document; use it exactly as approved"
    },
-   "complete": false
+   "complete": true
   }
  ],
- "version": "b9bc28c0341a",
- "generatedAt": "2026-12-10T11:17:25.064Z",
- "sourceCommit": "b45cdf8699609473e0afcd261ebbddd7446eafad",
+ "version": "ead21b4e1270",
+ "generatedAt": "2026-12-10T11:20:04.063Z",
+ "sourceCommit": "06d9d99d6bfdaeb95c0d7dfeabf2ca10d5e328c1",
  "counts": {
   "posts": 19,
-  "complete": 15,
+  "complete": 16,
   "draftable": 12,
   "schedulable": 12
  }

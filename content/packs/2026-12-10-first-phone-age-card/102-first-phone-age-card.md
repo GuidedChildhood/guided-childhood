@@ -1,6 +1,6 @@
 # GDC 102: The right age for a first phone, every number on one card
 
-STATUS: DRAFT FOR JUSTIN. Not approved, not booked. Claimed 10 December 2026.
+STATUS: APPROVED by Justin, 10 December 2026 ("approve 102"). Slot: Wed 23 Dec 12:30. Claimed 10 December 2026.
 The reference card from the reach diagnosis (change 10, Donnelly's format in our
 lane): one card that answers the question parents ask most, every row sourced.
 

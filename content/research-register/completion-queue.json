@@ -457,18 +457,20 @@
     {
       "gdc": "102",
       "title": "The right age for a first phone: every number on one card",
-      "state": "RESERVE",
-      "slot": null,
-      "sourceDoc": null,
+      "state": "APPROVED",
+      "slot": "Wed 23 Dec 12:30",
+      "sourceDoc": "https://docs.google.com/document/d/1YWErRqihwi0-6tFHTb_OrEgACMspi8KxhZJ4IrYlLH8/edit",
       "repoPack": "content/packs/2026-12-10-first-phone-age-card/102-first-phone-age-card.md",
       "motion": "content/motion/GDC-102/carousel/",
-      "needs": [
-        "Justin's approval",
-        "the Ofcom 56 and 83 percent line checked on the page",
-        "a slot"
-      ],
+      "needs": [],
       "updated": "2026-12-10",
-      "note": "Claimed 10 Dec. The reference card from the reach diagnosis. RESERVE until Justin approves."
+      "note": "APPROVED by Justin 10 Dec. Slot Wed 23 Dec 12:30, the next free day in the Monday to Saturday run. Before it goes out, the Ofcom 56 and 83 percent line is checked on the page; if it does not match, that line and slide 3's figures come out.",
+      "approval": "Justin, 10 December 2026: \"approve 102\"",
+      "assets": {
+        "linkedinCarouselPdf": "https://drive.google.com/file/d/1uGJZbbXHgAjWdmcygWz0Mg8ZcF8K6bwt/view",
+        "motionMp4": "https://drive.google.com/file/d/1ign1t3spDBHTfIvAQwu0Ywdc7EevdrPn/view",
+        "facebookImage": "https://drive.google.com/file/d/1fq00dD6RHzidTPVrvhBBfgu7qEkMDCXQ/view"
+      }
     }
   ]
 }

@@ -262,3 +262,4 @@ Today's DiGi, five samples a case on 13 cases: 36 of 65 passed, 2 safety breache
 - Justin: every Friday, a full LinkedIn review; all future posts follow the rules; ChatGPT is part of the engine and writes a Friday feedback doc to Drive; goal: every approved post goes live.
 - Built: `content/analytics/friday-review.md` (the routine), `linkedin-learning-log.md` (baseline 10 Dec: 10,734 followers, 45,764 impressions, 76 posts, 540 a post, 1.67 percent), `chatgpt-engine-rules.md` (also in Drive), Drive folder FRIDAY FEEDBACK. Scheduled task "Friday LinkedIn review", Fridays 11:13 UK, after ChatGPT's 10:00 check.
 - GDC 102, the first phone age card, drafted with carousel and motion; RESERVE until Justin approves and the Ofcom line is checked on the page.
+- Same day: Justin approved 102 for Wed 23 Dec 12:30 and added the connectors to the Friday routine.
