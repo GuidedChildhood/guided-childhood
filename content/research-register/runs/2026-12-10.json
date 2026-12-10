@@ -87,30 +87,6 @@
    "attempts": 1
   },
   {
-   "stage": "DRIVE SYNC",
-   "verdict": "PASS",
-   "by": "claude",
-   "reasons": [
-    "Post register mirror [2ecd0116] created, BYTE IDENTICAL on download; START HERE [2ecd0116] created as a Google Doc, TEXT IDENTICAL; both old copies retitled ZZ SUPERSEDED. A first Doc upload through a file reference came back garbled, was caught by verifyDocExport, retitled ZZ FAILED UPLOAD and redone with the text inline."
-   ],
-   "detail": null,
-   "at": "2026-12-10T09:33:45.589Z",
-   "commit": "2ecd0116",
-   "attempts": 1
-  },
-  {
-   "stage": "APPROVAL DESK",
-   "verdict": "HOLD",
-   "by": "claude",
-   "reasons": [
-    "Drive sheet is older than the repository, but nothing is READY FOR JUSTIN (0 ready, 0 changes requested, 6 approved awaiting his posting links), so the 60KB sheet was not re-uploaded this morning. The Doc cannot be created from a file reference without garbling, and pasting 60KB inline was not worth the risk for a sheet with nothing new for him."
-   ],
-   "detail": null,
-   "at": "2026-12-10T09:33:45.654Z",
-   "commit": "2ecd0116",
-   "attempts": 1
-  },
-  {
    "stage": "DESKS",
    "verdict": "PASS",
    "by": "claude",
@@ -157,7 +133,31 @@
    "at": "2026-12-10T13:21:38.432Z",
    "commit": "b92a9358",
    "attempts": 1
+  },
+  {
+   "stage": "DRIVE SYNC",
+   "verdict": "HOLD",
+   "by": "claude",
+   "reasons": [
+    "afternoon: start here document in Drive (09:32) is stale only because it still lists v2's three failures; v3 fails one of them (uncleared figure 4). It already names that failure to ChatGPT, so it was not re-uploaded (28KB inline, nothing new for ChatGPT to act on)."
+   ],
+   "detail": null,
+   "at": "2026-12-10T13:22:22.273Z",
+   "commit": "d91458a5",
+   "attempts": 2
+  },
+  {
+   "stage": "APPROVAL DESK",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "afternoon: nothing new. 0 READY FOR JUSTIN, no pack reached assets, Post Desk and Approval Desk unchanged; 6 approved are waiting on his posting links."
+   ],
+   "detail": null,
+   "at": "2026-12-10T13:22:22.351Z",
+   "commit": "d91458a5",
+   "attempts": 2
   }
  ],
- "updatedAt": "2026-12-10T13:21:38.470Z"
+ "updatedAt": "2026-12-10T13:22:22.385Z"
 }
