@@ -245,3 +245,7 @@ Today's DiGi, five samples a case on 13 cases: 36 of 65 passed, 2 safety breache
 - Measure first: no homepage design change until 23 December, then compare stage check starts before and after. The ban date strip and the new look landed together, so a third change would muddy the read.
 - After 23 December: the logo becomes five rising bars (the road to 16), Safe settings gets the real device setup screen with an example family, and kid-page.png is recaptured at 2x.
 - Then: Monday to Saturday only, no Sundays (note D).
+
+## 10 December 2026: rules from the humaniser skill folded into our own check
+
+- Justin asked to use a GitHub humaniser skill. Read blader/humanizer (MIT) without installing it; most of it we already had. Twelve missing phrases added to `scripts/check-ai-tells.mjs`, five softer ones Justin has used on purpose added to `ai-tells.md` for the ear. Watermark removal and detector evasion declined (standing rule).

@@ -134,6 +134,16 @@ const PHRASES = [
   'the transformative power of', 'continues to captivate', 'steadfast dedication',
   "you're absolutely right", 'you’re absolutely right', 'as of my last knowledge',
   'utm_source=openai', 'citeturn', 'contentreference[oaicite',
+  // The humaniser skill (github.com/blader/humanizer, MIT), read on 10
+  // December 2026 at Justin's request and not installed: the phrases from its
+  // staging, run up, arguing with no one and inflation patterns that no pack
+  // since the cutoff uses. Its weaker ones, which Justin has used on purpose,
+  // are in .claude/skills/content-engine/ai-tells.md for the ear.
+  'let that sink in', 'at its core', 'the heart of the matter', 'real talk',
+  "let's be honest", 'let’s be honest', 'without further ado',
+  "don't get me wrong", 'don’t get me wrong', "i'm not saying", 'i’m not saying',
+  'the future looks bright', 'exciting times ahead', 'a step in the right direction',
+  'my last training',
 ]
 
 // A sentence that opens on a connective nobody uses aloud. Matched at the
