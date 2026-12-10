@@ -750,7 +750,7 @@
    "gdcNumber": "102",
    "title": "The right age for a first phone: every number on one card",
    "researchVerificationStatus": "VERIFIED outside the radar; see the source document",
-   "founderVoiceReviewStatus": "NOT DONE",
+   "founderVoiceReviewStatus": "CHANGES MADE, 2026-12-10T11:20:00Z, Claude Code, founder voice review",
    "platformVariants": {
     "linkedin": {
      "state": "WRITTEN",
@@ -768,13 +768,13 @@
     "facebookImage": "https://drive.google.com/file/d/1fq00dD6RHzidTPVrvhBBfgu7qEkMDCXQ/view"
    },
    "mediaReviewStatus": "not recorded",
-   "editorialApprovalStatus": "NOT CLEARED",
-   "draftCreationPermission": false,
-   "schedulingPermission": false,
+   "editorialApprovalStatus": "EDITORIALLY CLEARED; approved by Justin",
+   "draftCreationPermission": true,
+   "schedulingPermission": true,
    "automaticPublishingPermission": false,
    "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
    "lastUpdated": "2026-12-10",
-   "holdReason": "the founder voice review is NOT DONE",
+   "holdReason": null,
    "origin": {
     "kind": "completion queue",
     "sourceDoc": "https://docs.google.com/document/d/1YWErRqihwi0-6tFHTb_OrEgACMspi8KxhZJ4IrYlLH8/edit",
@@ -785,13 +785,13 @@
    "complete": true
   }
  ],
- "version": "ead21b4e1270",
- "generatedAt": "2026-12-10T11:20:04.063Z",
- "sourceCommit": "06d9d99d6bfdaeb95c0d7dfeabf2ca10d5e328c1",
+ "version": "aaaea22a8db0",
+ "generatedAt": "2026-12-10T11:20:16.484Z",
+ "sourceCommit": "6fed6176bc41deca8b53787c838c551b4c595fec",
  "counts": {
   "posts": 19,
   "complete": 16,
-  "draftable": 12,
-  "schedulable": 12
+  "draftable": 13,
+  "schedulable": 13
  }
 }

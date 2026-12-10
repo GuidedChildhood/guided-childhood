@@ -470,6 +470,13 @@
         "linkedinCarouselPdf": "https://drive.google.com/file/d/1uGJZbbXHgAjWdmcygWz0Mg8ZcF8K6bwt/view",
         "motionMp4": "https://drive.google.com/file/d/1ign1t3spDBHTfIvAQwu0Ywdc7EevdrPn/view",
         "facebookImage": "https://drive.google.com/file/d/1fq00dD6RHzidTPVrvhBBfgu7qEkMDCXQ/view"
+      },
+      "voiceReview": {
+        "verdict": "CHANGES MADE",
+        "by": "Claude Code, founder voice review",
+        "at": "2026-12-10T11:20:00Z",
+        "version": 1,
+        "notes": "Guard PASS including the humaniser phrases, meter mean 10.9 spread 65, openings none, ten checks PASS."
       }
     }
   ]
