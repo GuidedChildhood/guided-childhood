@@ -121,7 +121,43 @@
    "at": "2026-12-10T09:34:24.801Z",
    "commit": "1f41363d",
    "attempts": 1
+  },
+  {
+   "stage": "PACK QA",
+   "verdict": "HOLD",
+   "by": "claude",
+   "reasons": [
+    "GDC-089 DRAFT v3 (written 10:58 UTC today, handoff version 2): one failure, a figure in the copy that the review did not clear (4). Same breach as v2. Breach of the handoff, goes back to ChatGPT, not repaired or passed. No visual, no review, no handoff owed."
+   ],
+   "detail": null,
+   "at": "2026-12-10T13:21:15.377Z",
+   "commit": "b92a9358",
+   "attempts": 2
+  },
+  {
+   "stage": "PACK REVIEW",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "the only new pack (GDC-089 v3) was held at PACK QA and sent back to ChatGPT, so there is nothing to review, no visual and no handoff"
+   ],
+   "detail": null,
+   "at": "2026-12-10T13:21:38.331Z",
+   "commit": "b92a9358",
+   "attempts": 1
+  },
+  {
+   "stage": "FLOW CHECK",
+   "verdict": "HOLD",
+   "by": "claude",
+   "reasons": [
+    "1 not checked this run (morning run found 24 candidates). 2 yes. 3 yes, GDC-089 v3 written 10:58 UTC. 4 yes, checked and held, so no READY pack and no handoff owed. 5 yesterday 14:30 ChatGPT step cannot be seen from here. GDC-089 has now failed the same uncleared figure check on v2 and v3."
+   ],
+   "detail": null,
+   "at": "2026-12-10T13:21:38.432Z",
+   "commit": "b92a9358",
+   "attempts": 1
   }
  ],
- "updatedAt": "2026-12-10T09:34:24.827Z"
+ "updatedAt": "2026-12-10T13:21:38.470Z"
 }
