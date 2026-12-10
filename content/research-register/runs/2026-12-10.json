@@ -1,0 +1,91 @@
+{
+ "schemaVersion": "1.0.0",
+ "date": "2026-12-10",
+ "startedAt": "2026-12-10T09:20:13.308Z",
+ "stages": [
+  {
+   "stage": "PREFLIGHT",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": null,
+   "at": "2026-12-10T09:20:13.308Z",
+   "commit": "5d34c2be",
+   "attempts": 1
+  },
+  {
+   "stage": "INBOX",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "documents": 0,
+    "note": "the inbox held no new document"
+   },
+   "at": "2026-12-10T09:20:13.336Z",
+   "commit": "5d34c2be",
+   "attempts": 1
+  },
+  {
+   "stage": "DISCOVER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "newRecords": 24,
+    "total": 307
+   },
+   "at": "2026-12-10T09:28:02.374Z",
+   "commit": "5d34c2be",
+   "attempts": 1
+  },
+  {
+   "stage": "DOSSIER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": 5,
+    "confirmed": 5,
+    "unconfirmed": []
+   },
+   "at": "2026-12-10T09:28:03.577Z",
+   "commit": "5d34c2be",
+   "attempts": 1
+  },
+  {
+   "stage": "REVIEW",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "3 reviewed from the 59 waiting (top CORE by score): GDC-RR-987853637e HOLD (preprint, I2 92 percent, abstract only), GDC-RR-278faa3fdb HOLD (Iraq clinic sample, cross sectional, abstract only), GDC-RR-4b2eedb62f REJECT (null result, 38 children). Nothing cleared. 56 wait for tomorrow. Publisher pages were blocked, abstracts read via Crossref and Europe PMC."
+   ],
+   "detail": null,
+   "at": "2026-12-10T09:30:18.168Z",
+   "commit": "5d34c2be",
+   "attempts": 2
+  },
+  {
+   "stage": "HANDOFFS",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": [],
+    "alreadyCurrent": [
+     "GDC-RR-27ae08eb23"
+    ],
+    "duplicateCheck": {
+     "GDC-RR-27ae08eb23": "OVERLAP"
+    },
+    "queue": [
+     "GDC-RR-27ae08eb23"
+    ]
+   },
+   "at": "2026-12-10T09:30:19.138Z",
+   "commit": "5d34c2be",
+   "attempts": 1
+  }
+ ],
+ "updatedAt": "2026-12-10T09:30:19.168Z"
+}
