@@ -107,7 +107,7 @@ for (const [i, sh] of C.shots.entries()) {
     else if (o.kind === 'ticks') html += `<div id="${id}-o${j}" class="ov tickfield" style="top:${o.y}px">${TICK_POS.map(([x, y, r], k) => `<span class="tk" id="${id}-o${j}-k${k}" style="left:${x}px;top:${y}px;width:${r}px;height:${r}px">${TICK(r * 0.62, '#fff', `${id}-o${j}-p${k}`)}</span>`).join('')}<div class="tk-lab" id="${id}-o${j}-lab">${esc(o.text)}</div></div>`
     else if (o.kind === 'tiles') {
       for (const f of o.srcs) if (!existsSync(new URL(`assets/${f}`, import.meta.url))) throw new Error(`missing tile ${f}`)
-      html += `<div id="${id}-o${j}" class="ov tilegrid" style="top:${o.y}px">${o.srcs.map((f, k) => `<div class="tile" id="${id}-o${j}-t${k}" style="left:${70 + (k % 3) * 325}px;top:${Math.floor(k / 3) * 370 + (k >= 6 ? 250 : 0)}px"><img src="assets/${f}" alt="" style="object-position:${(o.pos || [])[k] || '50% 0'}"></div>`).join('')}<div class="tile-title" id="${id}-o${j}-title">${esc(o.text)}</div></div>`
+      html += `<div id="${id}-o${j}" class="ov tilegrid" style="top:${o.y}px">${o.srcs.map((f, k) => `<div class="tile" id="${id}-o${j}-t${k}" style="${o.big ? `left:${55 + (k % 2) * 510}px;top:${Math.floor(k / 2) * 600}px;width:460px;height:560px` : `left:${70 + (k % 3) * 325}px;top:${Math.floor(k / 3) * 370 + (k >= 6 ? 250 : 0)}px`}"><img src="assets/${f}" alt="" style="object-position:${(o.pos || [])[k] || '50% 0'}"></div>`).join('')}<div class="tile-title" id="${id}-o${j}-title">${esc(o.text)}</div></div>`
     }
     else if (o.kind === 'marker') html += `<div id="${id}-o${j}" class="ov markerwrap" style="${style}"><span class="marker">${esc(o.text)}</span></div>`
     else if (o.kind === 'label') html += `<div id="${id}-o${j}" class="ov" style="${style}"><span class="label">${esc(o.text)}</span></div>`
@@ -243,7 +243,7 @@ for (const [i, sh] of C.shots.entries()) {
     if (o.kind === 'tiles') {
       set(sel, { opacity: 1 }, t0)
       o.srcs.forEach((_, k) => {
-        fromTo(`${sel}-t${k}`, { opacity: 0, scale: 0.55, rotation: k % 2 ? 7 : -7 }, { opacity: 1, scale: 1, rotation: k % 2 ? 2 : -2, duration: 0.5, ease: 'back.out(1.8)' }, t0 + 0.07 * k)
+        fromTo(`${sel}-t${k}`, { opacity: 0, scale: o.spin ? 0.3 : 0.55, rotation: o.spin ? (k % 2 ? 200 : -200) : (k % 2 ? 7 : -7) }, { opacity: 1, scale: 1, rotation: k % 2 ? 2 : -2, duration: o.spin ? 0.8 : 0.5, ease: 'back.out(1.6)' }, t0 + (o.stagger ?? 0.07) * k)
         fromTo(`${sel}-t${k}`, { y: (k % 3) === 1 ? -150 : 150 }, { y: (k % 3) === 1 ? 150 : -150, duration: (o.out ?? 3), ease: 'none' }, t0)
       })
       // The flash away: every tile flies out past the edge of the frame.
