@@ -206,7 +206,7 @@ check('the story stays in the queue so Stage 2 can fix it', reg.get(ID).status =
 // ===========================================================================
 section('SIMULATION 5, conflicting post number')
 // ===========================================================================
-const invented = P.submitPack({ ...goodPack(), gdcPostNumber: '099' })
+const invented = P.submitPack({ ...goodPack(), gdcPostNumber: '999' })
 check('a number GitHub has never heard of is a HOLD', isHold(invented) && invented.reasons.some((x) => /NOT in content\/gdc-post-register/.test(x)))
 const spent = P.submitPack({ ...goodPack(), gdcPostNumber: '051' })
 check('a number that is already POSTED is a HOLD', isHold(spent) && spent.reasons.some((x) => /already POSTED/.test(x)))

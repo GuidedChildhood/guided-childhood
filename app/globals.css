@@ -622,25 +622,64 @@ body.gc-input-focused .gc-dash:has(.digi-chat) > main { padding-bottom: 0 !impor
   footer .footer-grid { grid-template-columns: 1fr !important; }
 }
 
-/* ── ANNOUNCEMENT BAR ── */
-.announcement-bar {
-  background: var(--deep-teal);
-  padding: 10px 20px;
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  justify-content: center;
-  flex-wrap: nowrap;
+/* ── MARKED WORDS ── (9 December 2026) butter as a colour on white is
+   1.67:1, under even the 3:1 for large text, so a heading's key words stay
+   ink and carry a thick butter underline instead. One or two per page. */
+.hl {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--terracotta);
+  text-decoration-thickness: .14em;
+  text-underline-offset: .1em;
+  text-decoration-skip-ink: none;
 }
-@media (max-width: 600px) {
-  .announcement-bar {
-    flex-wrap: wrap;
-    padding: 10px 14px;
-    gap: 6px;
-  }
-  .announcement-bar .ann-badge { display: none; }
-  .announcement-bar .ann-text  { flex: 1 1 100%; text-align: center; font-size: .76rem; }
-  .announcement-bar .ann-cta   { width: 100%; text-align: center; justify-content: center; }
+
+/* ── SECTION HEADS ── (9 December 2026, round two) a page of centred
+   blocks reads as a template, so on a wide screen each homepage section head
+   sits on the left edge of its container; phones stay centred. */
+@media (min-width: 900px) {
+  .home-v2 .sec-head, .home-v2 .sec-head-el { text-align: left !important; }
+  .home-v2 .sec-head > p, .home-v2 .sec-head-el { margin-left: 0 !important; margin-right: 0 !important; }
+  /* A section with one visual: the head on the left, the visual beside it,
+     same order as on a phone. Anything after the visual runs full width. */
+  .home-v2 .sec-split { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 64px; align-items: center; }
+  .home-v2 .sec-split > .sec-head { margin-bottom: 0 !important; }
+  .home-v2 .sec-split > .sec-media { margin: 0 !important; }
+  .home-v2 .sec-split > .sec-media > .fu { margin: 0 !important; }
+  .home-v2 .sec-split > :nth-child(n+3) { grid-column: 1 / -1; }
+  .home-v2 .sec-split > :nth-child(3) { margin-top: 48px; }
+}
+
+/* ── ANNOUNCEMENT BAR ── the ban date strip (9 December 2026): one light
+   line, the whole line a link to the parent guide. The long line shows on
+   wide screens, the short one on phones, so it never wraps to three lines. */
+.announcement-bar {
+  display: block;
+  background: var(--terracotta-lt);
+  border-bottom: 1px solid var(--border);
+  padding: 10px 20px;
+  text-align: center;
+  font-family: var(--font-body);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--ink);
+  text-decoration: none;
+}
+.announcement-bar strong { font-weight: 800; }
+.announcement-bar .ann-link {
+  text-decoration: underline;
+  text-decoration-color: var(--terracotta-dark);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+.announcement-bar:hover .ann-link { text-decoration-color: var(--ink); }
+.announcement-bar:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+.announcement-bar .ann-short { display: none; }
+@media (max-width: 900px) {
+  .announcement-bar { padding: 9px 12px; font-size: .8125rem; }
+  .announcement-bar .ann-long { display: none; }
+  .announcement-bar .ann-short { display: inline; }
 }
 
 /* ── TICKER ── */
@@ -778,20 +817,8 @@ body.gc-input-focused .gc-dash:has(.digi-chat) > main { padding-bottom: 0 !impor
   .placard-wrapper:active { transform: translateY(0) scale(0.98); }
 }
 
-/* The hero chips drift gently on desktop, each on its own phase so the ring
-   breathes rather than bounces in unison. Desktop only: on phones the chips
-   are stacked full width and movement there reads as jitter, not polish. */
-@media (min-width: 820px) and (prefers-reduced-motion: no-preference) {
-  .hero-circle .chip { animation: chip-float 6s ease-in-out infinite; }
-  .hero-circle .chip-1 { animation-delay: 0s; }
-  .hero-circle .chip-2 { animation-delay: -1.3s; }
-  .hero-circle .chip-3 { animation-delay: -2.6s; }
-  .hero-circle .chip-4 { animation-delay: -3.9s; }
-  .hero-circle .chip-5 { animation-delay: -5.2s; }
-}
-@keyframes chip-float {
-  50% { transform: translateY(-7px); }
-}
+/* The hero chips used to drift on a loop. They sit still now (9 December
+   2026): motion with no job is one of the design tells. */
 
 /* ── HERO BENEFIT CHECK ── */
 .hero-benefit-check {
@@ -918,15 +945,38 @@ body.gc-input-focused .gc-dash:has(.digi-chat) > main { padding-bottom: 0 !impor
   [style*="gcCountPop"] { animation: none !important; }
 }
 
-/* ── NAV LINKS ── */
+/* ── NAV LINKS ── (9 December 2026) plain text links, no capsule. */
 .nav-links-desktop {
   display: flex;
   align-items: center;
-  gap: 2px;
-  background: var(--cream);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-pill);
-  padding: 3px;
+  gap: 4px;
+}
+.mkt-link {
+  position: relative;
+  padding: 10px 12px;
+  font-family: var(--font-display);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--ink-soft);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color .2s ease;
+}
+.mkt-link::after {
+  content: '';
+  position: absolute;
+  left: 12px; right: 12px; bottom: 4px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--terracotta);
+  transform: scaleX(0);
+  transition: transform .25s ease;
+}
+.mkt-link:hover { color: var(--ink); }
+.mkt-link-active { color: var(--ink); }
+.mkt-link-active::after { transform: scaleX(1); }
+@media (prefers-reduced-motion: reduce) {
+  .mkt-link, .mkt-link::after { transition: none; }
 }
 /* Hide below 1021px: five pills plus the logo and the two header capsules
    need about a thousand pixels before they all fit. The style lives on the

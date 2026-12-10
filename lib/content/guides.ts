@@ -30,6 +30,14 @@ export type Guide = {
   intro: string
   /** The DEVICE_ISSUES key the rest of the page is built from. */
   issueKey: string
+  /**
+   * A guide about a moment that is not a device problem (the parent who
+   * shouted) carries its own row here, in the same shape, so the page is
+   * built the same way without adding a row DiGi's device matcher, the Home
+   * loop and the band ranking would all start reading (8 December 2026).
+   * `issueKey` is then the row's own key.
+   */
+  ownIssue?: DeviceIssue
   /** When the guide was last checked, for the page and the structured data. */
   updated: string
   /** App safety pages (lib/app-safety/apps.ts slugs) a parent with this worry looks at next. */
@@ -59,6 +67,52 @@ export type Guide = {
 }
 
 export const GUIDES: Guide[] = [
+  {
+    // THE BAN DATE, 8 December 2026. Justin: launch off the announcement. Every
+    // fact here is from the gov.uk release of 7 December 2026, read at the
+    // source (plans/2026-12-08-ban-date-launch-plan.md). Ban neutral: the page
+    // says what the rules do and what they leave out, never whether they are
+    // right. The flag in shared/social-media-law.ts stays partial_ban until
+    // 26 May 2027; this page changes when Ofcom publishes its list (7 May).
+    slug: 'uk-social-media-ban-2027',
+    question: 'The UK social media ban starts in May 2027. What now?',
+    description: 'From 26 May 2027 the big platforms must keep under 16s off. What is in scope, what is not, and what to do with your child between now and then.',
+    ages: 'Ages 4 to 16',
+    intro: 'The government has said that from 26 May 2027 the minimum age for social media rises to 16, under regulations laid in Parliament on 8 December 2026. The duty falls on the platforms, which must check ages, and nothing in the rules falls on you or your child. What the rules settle is when. Getting a child ready for the day the feed switches on is still left to families, and that is the part you can start on now.',
+    issueKey: 'ban_2027',
+    updated: '2026-12-08',
+    ownIssue: {
+      key: 'ban_2027', bands: ['11-13', '8-10', '13-15'],
+      name: 'The ban is coming and I do not know what it means for us',
+      words: 'PARAPHRASE: what does the under 16 ban actually mean for my child, and what do I do before then?',
+      mechanism: 'The rules move the line for social media from 13 to 16 and put the whole duty on the platforms, but they say nothing about getting a child ready, so the cliff edge moves rather than goes away.',
+      response: 'Treat the years before 16 as practice time: how a feed and an algorithm work, what to do when something feels wrong, and how to talk to you about it, practised in the places that stay open, which are group chats and games.',
+      prevent: 'Starting at four or five with shared screen time and the words for a funny feeling means the conversation at fifteen is the next step in one that has been going on for years.',
+      source: { name: 'UK Government (DCMS), Childhood first: Government raises social media age to 16 from May 2027, 7 December 2026', url: 'https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027', kind: 'official_report' },
+      proof: { scripts: ['Everyone is on Snapchat and they are not', 'Asking for Instagram, and what a Teen Account actually does', 'They are sixteen and you have run out of rules'], category: 'social-media', mechanic: ['passport', 'ladder'], href: '/dashboard/scripts?cat=social-media' },
+      keywords: ['ban', 'under 16', 'social media ban', 'may 2027', 'new law', 'age 16'],
+    },
+    why: {
+      q: 'What exactly do the new rules cover?',
+      a: 'From 26 May 2027, services where people see content from other users must use highly effective age checks to keep under 16s off if they have an infinite feed, or features built to keep you engaged, such as likes, stories or recommendations, alongside the ability to interact with other people. The government expects that to include YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Threads, Twitch, Discord and Pinterest. Ofcom, the regulator, publishes the list of large services by 7 May 2027, so treat that list as expected until then. Messaging and video calls, online games, audio streaming and education or health services sit outside it; the government names Duolingo, Strava, Spotify and Lego Play as examples that carry on. Platforms that break the rules face fines of up to £18 million or 10 percent of their worldwide revenue. No later than May 2027 the government also plans further rules: limits on children talking to strangers and livestreaming, and for 16 and 17 year olds, overnight curfews and autoplay switched off by default. That last part matters. The government itself does not treat 16 as the point where a young person is simply ready.',
+    },
+    steps: {
+      q: 'What should I do before May 2027?',
+      items: [
+        { title: 'Start with where your child is now', body: 'A six year old and a fourteen year old need different things from the next eighteen months. The free stage check takes three questions and gives you the next step for your child\'s age.' },
+        { title: 'Talk about it before school does', body: 'Children will hear about the ban in the playground, often as a punishment. Tell them yourself: the rules are about what the apps are built to do, not about anything they have done wrong.' },
+        { title: 'Expect the pull to move, not vanish', body: 'Group chats and online games stay open to under 16s, so that is where friendships and pressure will gather. Our guides to the class WhatsApp and to group chats that turn nasty are a good place to start.' },
+        { title: 'Use the time for practice', body: 'How a feed decides what to show you, what a real person on the other side of a screen feels, what to do with that uh oh feeling. These are skills, and they take years rather than an evening at fifteen.' },
+        { title: 'Plan the first week at 16', body: 'The day the feed switches on is a day you can plan together: which app first, what settings, what you will check in about. The Digital Passport builds towards that week stage by stage.' },
+        { title: 'Keep the door open whatever happens', body: 'Some children will find their way on before 16. The one thing that protects them either way is knowing they can tell you without getting into trouble. Never punish the telling.' },
+      ],
+    },
+    links: [
+      { href: '/guides/what-age-social-media', label: 'What age should my child have social media?' },
+      { href: '/guides/class-whatsapp-group', label: 'Should my child be in the class WhatsApp group?' },
+      { href: '/guides/child-got-round-parental-controls', label: 'My child got round the parental controls. What now?' },
+    ],
+  },
   // THE CHRISTMAS SET, 28 November 2026. Justin: double down on search.
   // Christmas Day is the biggest day of the year for a first phone, tablet or
   // console, so these three lead the list (and so the hub, the app pages and
@@ -371,13 +425,65 @@ export const GUIDES: Guide[] = [
     updated: '2026-11-28',
     apps: ['character-ai', 'chatgpt', 'snapchat'],
   },
+  // THE PARENT WHO SHOUTED, 8 December 2026. Justin asked for this page after
+  // his own evening (plans/2026-12-08-shouting-guilt-film-plan.md). It is not a
+  // device problem, so it carries its own row. What stands behind each line:
+  //   the words: script 3012 "After you lost your temper" (migration 158) and
+  //     DiGi's knowledge entry "Parental guilt about shouting" (seed 009).
+  //   repair: Becky Kennedy's TED talk, read at the transcript. It is her
+  //     clinical view, and the page says so. Nothing here claims an apology
+  //     changes how a child turns out, because no study we found shows it.
+  //   the pattern: Wang and Kenny 2014 (PMC3875601), 976 families, repeated
+  //     harsh verbal discipline over a year with 13 and 14 year olds. It says
+  //     nothing about one shout, and the page says that too.
+  //   the parents: Mumsnet threads 5534794, 2914186 and 5525522, read whole.
+  //   No percentage of parents who shout appears: there is no UK figure.
+  {
+    slug: 'i-shouted-at-my-child',
+    question: 'I shouted at my child and feel guilty. What now?',
+    description: 'Go back, say sorry without the word but, and tell them it was not their fault. The words to use, why the guilt lingers, and when shouting needs more.',
+    ages: 'Ages 3 to 13',
+    intro: 'Go back to it, today if you can. Say you shouted, say that was not okay, and tell them the shouting was yours and never their fault. Going back like this is called repair, and it is the part you can still do something about. The guilt is common too: parents on Mumsnet describe feeling awful for days, long after the child has moved on. It is more use spent on one short sentence to your child than on another bad night for you.',
+    issueKey: 'shouted_guilt',
+    updated: '2026-12-08',
+    ownIssue: {
+      key: 'shouted_guilt', bands: ['4-7', '8-10', '11-13'],
+      name: 'I shouted and I feel awful',
+      words: 'VERBATIM, Mumsnet thread 5534794: "I feel absolutely awful".',
+      mechanism: 'The shout usually comes at the end of a pile up, when the parent has run out of capacity in the same way the child has, and the guilt then outlasts the child\'s upset.',
+      response: 'Wait until you are both calm, then keep it short. Name what happened, own it, and leave out the word but, because "I am sorry I shouted, but you would not listen" hands the blame straight back. If what they did still needs dealing with, do that later and separately, so the apology and the rule both stay true.',
+      prevent: 'With a child under five, make it one line and a cuddle: I shouted, I am sorry, it was not your fault. Sooner is better and shorter is better, and it does not need a big talk afterwards.',
+      source: { name: 'Becky Kennedy, The single most important parenting strategy, TED 2023 (her clinical view)', url: 'https://www.ted.com/talks/becky_kennedy_the_single_most_important_parenting_strategy/transcript', kind: 'journalism' },
+      proof: { scripts: ['After you lost your temper', 'Hitting when they are angry'], category: 'family-rules', mechanic: ['check_in'], href: '/dashboard/scripts?cat=family-rules' },
+      keywords: ['shouted', 'lost my temper', 'yelled', 'feel guilty'],
+    },
+    why: {
+      q: 'Why do I feel guilty for so long after shouting?',
+      a: 'Because the shout usually comes at the end of a pile up: a short night, a work deadline, bedtime running late, children fighting. You had run out, the same as your child had. Afterwards the child often moves on within the hour while the parent replays it for days. One bad evening in a home that is otherwise warm is something parents own up to on every forum. What is worth acting on is a pattern. A study of 976 families (Wang and Kenny, 2014) found that harsh words repeated across a year, which there meant shouting together with swearing and insults, went with more behaviour problems and lower mood in 13 and 14 year olds. That is a different thing from one evening, and no study we have found tests a single shout either way. If shouting has become most days, notice when it happens. For many families it is the same hour every time, often the moment a screen goes off or bedtime starts, and that hour can be planned for. If it feels beyond that, your GP or health visitor is a good first call.',
+    },
+    steps: {
+      q: 'How do I apologise to my child after shouting?',
+      items: [
+        { title: 'Steady yourself first', body: 'You cannot repair while you are still angry, or still sunk in guilt. Dr Becky Kennedy, a clinical psychologist, suggests telling yourself you are a good parent who was having a hard time. She is clear that this does not let you off the hook. It gets you steady enough to go back.' },
+        { title: 'Go back and name it', body: 'Find a calm moment, get down to their level and say what happened in plain words: I shouted at you last night.' },
+        { title: 'Own it, with no but', body: 'I shouted and that was not okay. Stop there. The word but deletes the apology and hands the blame back to them.' },
+        { title: 'Say it was not their fault', body: 'The sharpest worry parents describe is that their child now thinks they caused it, or is scared of them. So say it out loud: the shouting was mine, it was not your fault.' },
+        { title: 'Keep the rule, separately', body: 'If they hit their sister, or would not turn the tablet off, that still matters. Deal with it later, once the apology has landed: I am sorry I shouted, and I still need toys kept away from faces. Both things stay true.' },
+        { title: 'Let them take it how they take it', body: 'If they say it is fine, do not press for a bigger conversation. The apology is theirs to receive however they want. Dr Kennedy\'s view is that it is never too late, so a repair a few days on still counts.' },
+      ],
+    },
+    links: [
+      { href: '/guides/meltdown-when-screen-time-ends', label: 'Why does my child melt down when screen time ends?' },
+      { href: '/guides/screen-time-arguments', label: 'How do I stop the screen time argument every night?' },
+    ],
+  },
 ]
 
 export type GuideWithIssue = Guide & { issue: DeviceIssue }
 
 /** A guide joined to its issue. Throws on a missing key, so a typo fails the build. */
 export function withIssue(guide: Guide): GuideWithIssue {
-  const issue = DEVICE_ISSUES.find(i => i.key === guide.issueKey)
+  const issue = guide.ownIssue ?? DEVICE_ISSUES.find(i => i.key === guide.issueKey)
   if (!issue) throw new Error(`Guide ${guide.slug} names issue ${guide.issueKey}, which is not in DEVICE_ISSUES`)
   return { ...guide, issue }
 }

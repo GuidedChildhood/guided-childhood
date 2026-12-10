@@ -25,7 +25,7 @@ export default function PassportPages() {
       padding: '26px 24px', boxShadow: '0 14px 40px rgba(0,0,0,0.07)',
     }}>
       <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--ink-muted)', marginBottom: '18px' }}>
-        One stamp earned each stage · tap a stamp to open its page
+        One stamp earned each stage. Tap a stamp to open its page.
       </div>
 
       {/* The stamps, now tabs */}
@@ -54,11 +54,11 @@ export default function PassportPages() {
               <span style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.06em', color: 'var(--ink-soft)', textTransform: 'uppercase' }}>
                 Stage
               </span>
-              <span style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-xl)', lineHeight: 1, color: isFinal ? 'var(--terracotta-dark)' : 'var(--ink)' }}>
+              <span style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-xl)', lineHeight: 1, color: isFinal ? 'var(--stage-1-text)' : 'var(--ink)' }}>
                 {s.id}
               </span>
               {isFinal && (
-                <span style={{ fontFamily: 'var(--font-mono)', fontSize: '.5rem', fontWeight: 700, letterSpacing: '0.08em', color: 'var(--terracotta-dark)', textTransform: 'uppercase' }}>
+                <span style={{ fontFamily: 'var(--font-mono)', fontSize: '.6875rem', fontWeight: 700, letterSpacing: '0.04em', color: 'var(--stage-1-text)', textTransform: 'uppercase' }}>
                   Ready
                 </span>
               )}
@@ -72,8 +72,8 @@ export default function PassportPages() {
         <div key={open} role="tabpanel" style={{ background: STAGE_RING[open - 1], border: '1px solid var(--border)', borderRadius: 'var(--radius-tile)', padding: '20px 20px 18px', animation: 'passportPageIn .25s ease' }}>
           <div style={{ display: 'flex', alignItems: 'flex-start', justifyContent: 'space-between', gap: '12px', marginBottom: '10px' }}>
             <div>
-              <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--terracotta-dark)' }}>
-                {stage.name} · {stage.ages.replace('Ages ', '')} · {r.moment}
+              <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--ink-soft)' }}>
+                {stage.name}, {stage.ages.replace('Ages ', 'ages ')}, {r.moment}
               </div>
               <div style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-lg)', color: 'var(--ink)', letterSpacing: '-.01em', marginTop: '4px' }}>
                 {r.title}
@@ -88,7 +88,7 @@ export default function PassportPages() {
             {r.body}
           </p>
           <p style={{ fontSize: '.92rem', color: 'var(--ink)', lineHeight: 1.65, margin: 0, paddingTop: '10px', borderTop: '1px dashed var(--border)' }}>
-            <strong style={{ fontFamily: 'var(--font-mono)', fontSize: '.62rem', letterSpacing: '.08em', textTransform: 'uppercase', color: 'var(--ink-muted)', display: 'block', marginBottom: '4px' }}>This stage in one habit</strong>
+            <strong style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', letterSpacing: '.08em', textTransform: 'uppercase', color: 'var(--ink-muted)', display: 'block', marginBottom: '4px' }}>This stage in one habit</strong>
             {r.focus}
           </p>
         </div>

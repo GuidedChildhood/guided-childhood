@@ -20,7 +20,14 @@ export const metadata: Metadata = pageMetadata({
 // "no documented process" was the honest answer until this section existed.
 // Bumped 30 November 2026: Ask before you tap, the one thing kept when a child
 // chooses to tell their grown up from their own app.
-const EFFECTIVE = '30 November 2026'
+// Bumped 8 December 2026: the two places a child's own words or photo reach
+// Anthropic. The homework hint card (app/api/kid/homework-help, 10 and over)
+// and Tell me what is happening (app/api/kid/ask-box, off unless the parent
+// turns it on) had both shipped while this page said only the parent's
+// questions went to the model and that a child had nowhere to type. What each
+// sends and keeps is read from those routes; scripts/check-child-has-no-model
+// holds the code to it, so if either route changes, this section changes too.
+const EFFECTIVE = '8 December 2026'
 
 const WRAP: CSSProperties = { maxWidth: '760px', margin: '0 auto', padding: '48px 22px 80px' }
 const H1: CSSProperties = { fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'clamp(2rem, 6vw, 2.8rem)', letterSpacing: '-0.03em', lineHeight: 1.08, marginBottom: '10px' }
@@ -56,7 +63,21 @@ export default function PrivacyPage() {
 
       <h2 style={H2}>Your child’s information</h2>
       <p style={P}>
-        Children do not have accounts and never log in. When you share a quest link with your child it is a private code that opens only their quests, with no way back to your account or anyone else’s. We hold the minimum about a child, a first name and an age band, plus a birthday and interests if you chose to add them, and only ever because you chose to add them. You are always in control of it and can remove it at any time. If your child uses Ask before you tap in their app and taps Tell my grown up, we keep which of the six worries they chose and when, so we can let you know. Nothing they read there is kept, there is nowhere to type, only you can see it, and it is deleted after 30 days.
+        Children do not have accounts and never log in. When you share a quest link with your child it is a private code that opens only their quests, with no way back to your account or anyone else’s. We hold the minimum about a child, a first name and an age band, plus a birthday and interests if you chose to add them, and only ever because you chose to add them. You are always in control of it and can remove it at any time. If your child uses Ask before you tap in their app and taps Tell my grown up, we keep which of the six worries they chose and when, so we can let you know. Nothing they read there is kept, only you can see it, and it is deleted after 30 days. There is nowhere to type unless you turn on Tell me what is happening for that child, which is explained just below.
+      </p>
+
+      <h2 style={H2}>The two times your child’s app uses AI</h2>
+      <p style={P}>
+        Your child never chats with an AI. There is no conversation in their app and nowhere to reply to one. There are two narrow places where something your child gives us is sent to Anthropic’s AI model, and this is exactly what happens in each.
+      </p>
+      <p style={P}>
+        <strong>Homework hints, from age 10.</strong> We check the age on our side before anything is sent, from the birthday if you gave one and the age band if not. A younger child gets a button that asks you instead. A child of 10 or over who is stuck can type the question or take a photo of it. We send that to Anthropic, with their own go at it if they have written one, and their age and school year if you added a birthday. We do not send their name, though a photo shows whatever is on the page, so it is worth folding a name over. The AI writes one card back: what the homework is practising, what the teacher is looking for, and a hint. Never the answer. If what they send sounds like they are upset or unsafe, there is no hint, just a message to talk to a grown up and a button that tells you. They can have 12 hints a day. We do not keep the question, the photo or their go at it. We keep how many hints they had that day and the subject in a word or two, like Maths, so you can see it.
+      </p>
+      <p style={P}>
+        <strong>Tell me what is happening, only if you turn it on.</strong> It is off until you switch it on for a child in settings. If their worry is not one of the six in Ask before you tap, they can type it in a short sentence. We send those words to Anthropic and nothing else about your child. The model replies with one word: which of the six worries it is, or none. Your child then sees the answer we wrote and checked in advance for that worry, never words written by the AI. We do not keep what they typed, in our database or our logs. If they then tap Show my grown up, we keep which worry it was and when, as above.
+      </p>
+      <p style={P}>
+        In both, Anthropic does not train its models on what we send, and does not sell or share it. Under its commercial terms it may hold a request for a short time for its own safety checks, and then it is deleted.
       </p>
 
       <h2 style={H2}>How your child is doing, and why we ask</h2>
@@ -92,7 +113,7 @@ export default function PrivacyPage() {
         <li style={LI}><strong>PayPal</strong> to send referral rewards, if you have asked for one.</li>
         <li style={LI}><strong>Resend</strong> for our emails.</li>
         <li style={LI}><strong>PostHog</strong>, hosted in the EU, to count visits to our public pages and see how far parents get through the stage check, so we know which pages help. It sets no cookie, keeps nothing on your device, and does not know who you are. It never runs on your child’s pages or inside your account, and it never sees anything you type.</li>
-        <li style={LI}><strong>Anthropic</strong> to power DiGi: your questions are sent to the AI model to generate a reply. They are not used to train the model, and they are not sold or shared beyond answering you.</li>
+        <li style={LI}><strong>Anthropic</strong> to power DiGi: your questions are sent to the AI model to generate a reply, and so are the homework hints and worries from your child’s app described above. They are not used to train the model, and they are not sold or shared beyond answering you.</li>
       </ul>
 
       <h2 style={H2}>If you ask us through Muse</h2>
