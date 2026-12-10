@@ -1,0 +1,502 @@
+{
+ "name": "passport-sat",
+ "ground": "white",
+ "music": {
+  "file": "music-synth-night-55.mp3",
+  "mediaStart": 0,
+  "lane": [
+   [
+    0,
+    0.4
+   ],
+   [
+    0.3,
+    0.5
+   ],
+   [
+    5,
+    0.36
+   ],
+   [
+    48.4,
+    0.46
+   ],
+   [
+    53.3,
+    0
+   ]
+  ]
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "dur": 4.6,
+   "fadeIn": 0,
+   "overlays": [
+    {
+     "kind": "label",
+     "text": "The question",
+     "y": 440,
+     "t0": 0,
+     "instant": true
+    },
+    {
+     "kind": "pill",
+     "text": "When she turns 16, what will she be ready for?",
+     "y": 560,
+     "t0": 0,
+     "instant": true,
+     "size": 84
+    },
+    {
+     "kind": "eyebrow",
+     "text": "An example family. Real app screens.",
+     "y": 1300,
+     "t0": 1.2
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-tap",
+     "at": 0.3,
+     "vol": 0.16
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "dur": 5.2,
+   "overlays": [
+    {
+     "kind": "tiles",
+     "big": true,
+     "spin": true,
+     "stagger": 0.12,
+     "text": "",
+     "y": 110,
+     "t0": 0,
+     "out": 2.5,
+     "srcs": [
+      "captures/tiles/t-cover.png",
+      "captures/tiles/t-stage.png",
+      "captures/tiles/t-work.png",
+      "captures/tiles/t-stamped.png",
+      "captures/tiles/t-stamps.png",
+      "captures/tiles/t-evidence.png"
+     ]
+    },
+    {
+     "kind": "drop",
+     "text": "A passport.",
+     "y": 560,
+     "size": 130,
+     "t0": 2.8
+    },
+    {
+     "kind": "drop",
+     "text": "Earned, not given.",
+     "y": 740,
+     "size": 120,
+     "t0": 3.5
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-shimmer",
+     "at": 0,
+     "vol": 0.2
+    },
+    {
+     "name": "sfx-whoosh",
+     "at": 2.5,
+     "vol": 0.3
+    },
+    {
+     "name": "sfx-land",
+     "at": 2.85,
+     "vol": 0.34
+    },
+    {
+     "name": "sfx-land",
+     "at": 3.55,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "id": "cover",
+   "dur": 4.6,
+   "src": "captures/passport-book.png",
+   "srcH": 1945,
+   "cropTop": 845,
+   "clipH": 1320,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 1.9,
+     "fx": 195,
+     "fy": 237,
+     "py": 800
+    },
+    {
+     "t": 0.3,
+     "S": 2.1,
+     "fx": 195,
+     "fy": 237,
+     "py": 800,
+     "dur": 4,
+     "ease": "none"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "One passport, *4 to 16*.",
+     "y": 1420,
+     "t0": 0.8
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "stamps",
+   "dur": 4.8,
+   "src": "captures/passport/stamps.png",
+   "srcH": 2390,
+   "cropTop": 0,
+   "clipH": 240,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.3,
+     "fx": 195,
+     "fy": 120,
+     "py": 640
+    },
+    {
+     "t": 0.5,
+     "S": 2.6,
+     "fx": 195,
+     "fy": 120,
+     "py": 640,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Five stamps, *one stage at a time*.",
+     "y": 1220,
+     "t0": 1
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "earn",
+   "dur": 5,
+   "src": "captures/ban/passport.png",
+   "srcH": 1962,
+   "cropTop": 725,
+   "clipH": 970,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.4,
+     "fx": 195,
+     "fy": 122,
+     "py": 700
+    },
+    {
+     "t": 0.5,
+     "S": 2.7,
+     "fx": 195,
+     "fy": 130,
+     "py": 700,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Earned with *lessons, scripts and a check*.",
+     "y": 1220,
+     "t0": 1
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    },
+    {
+     "name": "sfx-tap",
+     "at": 1.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "id": "work",
+   "dur": 4.8,
+   "src": "captures/ban/passport.png",
+   "srcH": 1962,
+   "cropTop": 985,
+   "clipH": 1155,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.6,
+     "fx": 195,
+     "fy": 85,
+     "py": 640
+    },
+    {
+     "t": 0.5,
+     "S": 2.9,
+     "fx": 195,
+     "fy": 85,
+     "py": 640,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Devices set up. *A daily habit.*",
+     "y": 1080,
+     "t0": 1
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "stamped",
+   "dur": 4.6,
+   "src": "captures/passport-book.png",
+   "srcH": 1945,
+   "cropTop": 230,
+   "clipH": 600,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.2,
+     "fx": 195,
+     "fy": 185,
+     "py": 680
+    },
+    {
+     "t": 0.4,
+     "S": 2.45,
+     "fx": 195,
+     "fy": 185,
+     "py": 680,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Then the page is *stamped*.",
+     "y": 1260,
+     "t0": 1
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    },
+    {
+     "name": "sfx-land",
+     "at": 0.9,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "id": "heavy",
+   "dur": 4.6,
+   "src": "captures/passport/stamps.png",
+   "srcH": 2390,
+   "cropTop": 1420,
+   "clipH": 1557,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.5,
+     "fx": 195,
+     "fy": 70,
+     "py": 640
+    },
+    {
+     "t": 0.5,
+     "S": 2.8,
+     "fx": 195,
+     "fy": 70,
+     "py": 640,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "From 13, the training *turns serious*.",
+     "y": 1000,
+     "t0": 1
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "research",
+   "dur": 5.2,
+   "src": "captures/passport/evidence-fixed.png",
+   "srcH": 600,
+   "cropTop": 0,
+   "clipH": 600,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.2,
+     "fx": 195,
+     "fy": 300,
+     "py": 760
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Built on *the research*.",
+     "y": 1420,
+     "t0": 1.2
+    },
+    {
+     "kind": "eyebrow",
+     "text": "Every source named on our passport page.",
+     "y": 1580,
+     "t0": 1.5
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "booklet",
+   "dur": 4.6,
+   "src": "captures/ban/passport.png",
+   "srcH": 1962,
+   "cropTop": 1655,
+   "clipH": 1862,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.4,
+     "fx": 195,
+     "fy": 112,
+     "py": 680
+    },
+    {
+     "t": 0.5,
+     "S": 2.7,
+     "fx": 195,
+     "fy": 112,
+     "py": 680,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Hold it, or *fold one tonight*.",
+     "y": 1100,
+     "t0": 1
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "dur": 5.4,
+   "overlays": [
+    {
+     "kind": "digi",
+     "x": 405,
+     "y": 120,
+     "size": 270,
+     "t0": 0
+    },
+    {
+     "kind": "end",
+     "y": 420,
+     "eyebrow": "Social media at 16?",
+     "line": "What stage is your child?",
+     "sub": "Three questions, no sign up. See what to do tonight.",
+     "button": "Find my child's stage",
+     "url": "guidedchildhood.com/v/passport",
+     "slate": "An example family. Real app screens.",
+     "t0": 0.3,
+     "pressAt": 2.8,
+     "tagline": "One plan for screens, phones and AI."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.25,
+     "vol": 0.35
+    },
+    {
+     "name": "sfx-tap",
+     "at": 3.1,
+     "vol": 0.4
+    }
+   ]
+  }
+ ]
+}

@@ -29,23 +29,28 @@ export interface EvidencePoint {
 // The evidence, most load bearing first. These are the highlights Justin
 // wants surfaced along the way to 16.
 export const PASSPORT_EVIDENCE: EvidencePoint[] = [
+  // Items 1 to 3 rechecked against the primary sources by the citation
+  // verifier on 10 December 2026. The van der Linden line had been our own
+  // paraphrase in his name, the Australia line added a finding about friends
+  // the paper does not make, and the national academies line said the report
+  // found harms it did not conclude. Each now says only what its source says.
   {
     headline: 'Preparing beats postponing',
     detail:
-      'A ban does not fix what sits underneath social media, it just moves the moment to 16. The evidence points the other way: build digital resilience gradually, through the school years, so a child arrives ready rather than raw.',
-    source: 'Prof. Sander van der Linden, University of Cambridge',
+      'A ban moves the moment to 16. It does not teach a child to handle what is waiting there. Responding to the UK plans, Cambridge psychologist Sander van der Linden said: "At the moment, there just isn’t the evidence base to support bans." He has called for digital literacy from a young age, and gradual, supervised exposure is the idea the pathway is built on.',
+    source: 'Prof. Sander van der Linden, University of Cambridge, expert reaction, June 2026',
   },
   {
     headline: 'A wall is not a plan',
     detail:
-      'In Australia only about a quarter of 14 and 15 year olds complied with the ban in its first months, and the ones who stayed on were the ones their friends followed, so the social norm never shifted. Workarounds leave a child alone with whatever they meet next. Guidance travels with them, a ban does not.',
-    source: 'Bursztyn, Duckworth, Sunstein and colleagues, NBER working paper 2026, about 746 Australian teenagers',
+      'Four months into Australia’s ban, only about one in four 14 and 15 year olds complied, and the most influential teenagers were the most likely to stay on, so the social norm barely moved. Workarounds leave a child alone with whatever they meet next. Guidance travels with them, a ban does not.',
+    source: 'Bursztyn, Duckworth, Sunstein and colleagues, NBER Working Paper 35162, 2026',
   },
   {
-    headline: 'The harms are real, and so are the benefits',
+    headline: 'Harms to take seriously, and real benefits',
     detail:
-      'The national academies find small negative links between heavy use and teen mental health, real harms worth taking seriously. They also find real benefits: connection, support, a lifeline for some, especially for children who feel alone offline. The answer is a scalpel, not a blanket.',
-    source: 'Reviews by the national academies of science',
+      'The US National Academies found the evidence does not show social media changing teen health across the whole population, while some harms, such as unhealthy comparison, are worth taking seriously. It can also bring real benefits: connection with friends and family, and support some children cannot find offline. The answer is a scalpel, not a blanket.',
+    source: 'US National Academies of Sciences, Engineering, and Medicine, Social Media and Adolescent Health, 2023',
   },
   {
     headline: 'Sixteen is a cliff edge, unless you build a ramp',
