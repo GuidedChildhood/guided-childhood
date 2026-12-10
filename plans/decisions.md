@@ -257,6 +257,10 @@ Today's DiGi, five samples a case on 13 cases: 36 of 65 passed, 2 safety breache
 - Freeze: no new guides, games or age pages until 7 January 2027. Improving existing pages is fine.
 - Next: Justin named as author on the 46 hubs, and one data led story a month for earned links. Read on 20 January: 3,000 to 6,000 views and 15 to 40 clicks a day. If it stays flat, earned links come first. PR 1955.
 
+## 10 December 2026: Justin named on the app pages, first data story drafted
+
+- The app safety pages (hubs and kept age pages) now name Justin as author: a byline by the checked date, an author card above "More on this" using the homepage's own words, and Article schema author set to the founder Person (`FOUNDER_AUTHOR` in lib/seo/json-ld.tsx).
+- Data story 1, "One app, three ages", is drafted in content/press/2026-12-10-one-app-three-ages/story.md. It uses the 46 app dataset, not the stage check, which has 59 answers and is too few to trust. Draft only: Justin approves the quote, the five named apps get rechecked on the day it is sent, and he sends it himself.
 ## 10 December 2026: the weekly loop, and the first phone age card
 
 - Justin: every Friday, a full LinkedIn review; all future posts follow the rules; ChatGPT is part of the engine and writes a Friday feedback doc to Drive; goal: every approved post goes live.
