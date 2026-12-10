@@ -1,0 +1,56 @@
+{
+  "schema": "gc.evidence-carousel/1.0",
+  "gdc": "102",
+  "title": "The right age for a first phone, every number on one card",
+  "status": "AWAITING JUSTIN: GDC 102 draft, not approved; Ofcom line to be checked before posting",
+  "clearedFrom": [
+    "content/packs/2026-12-10-first-phone-age-card/102-first-phone-age-card.md"
+  ],
+  "draft": false,
+  "source": "Sources: WhatsApp and TikTok terms. UK government, 7 Dec 2026. Ofcom, 2026.",
+  "pages": [
+    {
+      "kicker": "The first phone",
+      "lines": [
+        "What is the right age?",
+        "==Every number on one card.=="
+      ]
+    },
+    {
+      "kicker": "What the apps say",
+      "lines": [
+        "WhatsApp: 13.",
+        "TikTok: 13 for an account.",
+        "16 for messages. 18 for live.",
+        "==Each app sets its own.=="
+      ]
+    },
+    {
+      "kicker": "The law, and other families",
+      "lines": [
+        "UK social media: 16 from May 2027.",
+        "Own a phone, say parents:",
+        "56% at 10.",
+        "==83% at 11.=="
+      ]
+    },
+    {
+      "kicker": "What none of them know",
+      "lines": [
+        "Would they tell you",
+        "if a message felt wrong?",
+        "Do they know",
+        "==who can contact them?=="
+      ]
+    },
+    {
+      "kicker": "Our stages",
+      "role": "practical",
+      "lines": [
+        "Basic phone to reach you.",
+        "Limits around secondary.",
+        "==Agreed guidelines from 13.=="
+      ]
+    }
+  ]
+}
