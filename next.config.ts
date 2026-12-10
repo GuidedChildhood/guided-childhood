@@ -1,5 +1,7 @@
 import type { NextConfig } from "next";
 
+import { ageRedirects } from "./lib/app-safety/age-keepers";
+
 const nextConfig: NextConfig = {
   // The shared package ships as plain TypeScript (no build step), so Next
   // compiles it alongside the app. Both apps carry this same line.
@@ -22,6 +24,10 @@ const nextConfig: NextConfig = {
       // short name a parent might type from an email or a poster.
       { source: '/app', destination: '/kids-app', permanent: false },
       { source: '/star-quest', destination: '/kids-app', permanent: false },
+      // One age page per band (10 December 2026): every other app age page
+      // moves for good to its band's page, or to the app's hub when the app is
+      // one band (lib/app-safety/age-keepers.ts). 331 redirects, no chains.
+      ...ageRedirects(),
     ]
   },
   // PostHog, first party (components/Analytics.tsx). The browser posts to

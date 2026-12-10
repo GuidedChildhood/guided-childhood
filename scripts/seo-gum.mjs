@@ -180,9 +180,19 @@ export function sitemapUrls(prop, root = ROOT) {
   if (src.includes('APPS') && existsSync(apps) && existsSync(types)) {
     const ageList = readFileSync(types, 'utf8').match(/export const AGES\s*=\s*\[([^\]]*)\]/)
     const ages = ageList ? ageList[1].split(',').map(n => n.trim()).filter(Boolean) : []
+    // Only the kept age pages since 10 December 2026: lib/app-safety/age-keepers.ts
+    // lists each app's bands as `'slug': [{ ages: [...], keep: N }, ...]`, and
+    // the other ages redirect. With no keepers file every age counts, as before.
+    const keepersFile = join(root, 'lib/app-safety/age-keepers.ts')
+    const kept = new Map()
+    if (existsSync(keepersFile)) {
+      for (const m of readFileSync(keepersFile, 'utf8').matchAll(/^ {2}'([a-z0-9-]+)': \[(.*)\],$/gm)) {
+        kept.set(m[1], [...m[2].matchAll(/keep: (\d+)/g)].map(k => k[1]))
+      }
+    }
     for (const m of readFileSync(apps, 'utf8').matchAll(/^ {4}"slug":\s*"([a-z0-9-]+)"/gm)) {
       paths.add(`/is-${m[1]}-safe`)
-      for (const age of ages) paths.add(`/is-${m[1]}-safe-for-${age}-year-old`)
+      for (const age of kept.size ? kept.get(m[1]) ?? [] : ages) paths.add(`/is-${m[1]}-safe-for-${age}-year-old`)
     }
   }
   return [...paths].map(p => `${prop.host}${p === '/' ? '' : p}`)

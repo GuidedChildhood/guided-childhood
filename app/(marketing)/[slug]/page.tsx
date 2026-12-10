@@ -10,6 +10,7 @@ import { ageQuestionSegments, parseAgeQuestion, phonePath, phoneTitle, screenPat
 import { APPS, appBySlug } from '@/lib/app-safety/apps'
 import { agePath, appPageTitle, appPath, directAnswer, parseSegment } from '@/lib/app-safety/content'
 import { searchSnippet } from '@/lib/app-safety/snippets'
+import { isKeptAge } from '@/lib/app-safety/age-keepers'
 import { AGES, type Age } from '@/lib/app-safety/types'
 import { pageMetadata } from '@/lib/seo/meta'
 
@@ -33,7 +34,10 @@ export const dynamicParams = false
 export function generateStaticParams() {
   return APPS.flatMap(app => [
     { slug: appPath(app.slug).slice(1) },
-    ...AGES.map(age => ({ slug: agePath(app.slug, age).slice(1) })),
+    // Only the kept age pages (lib/app-safety/age-keepers.ts, 10 December
+    // 2026). Every other age address is a 308 in next.config.ts, which runs
+    // before this route, so it never reaches the 404 below.
+    ...AGES.filter(age => isKeptAge(app.slug, age)).map(age => ({ slug: agePath(app.slug, age).slice(1) })),
   ]).concat(ageQuestionSegments().map(slug => ({ slug })))
 }
 
@@ -43,6 +47,7 @@ function resolve(segment: string) {
   const app = appBySlug(parsed.slug)
   if (!app) return null
   if (parsed.age !== null && !(AGES as readonly number[]).includes(parsed.age)) return null
+  if (parsed.age !== null && !isKeptAge(app.slug, parsed.age)) return null
   return { app, age: parsed.age as Age | null }
 }
 
