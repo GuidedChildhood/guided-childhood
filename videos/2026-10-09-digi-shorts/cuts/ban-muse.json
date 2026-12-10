@@ -616,7 +616,7 @@
    "id": "setting",
    "dur": 3.8,
    "src": "captures/platforms/iphone.png",
-   "srcH": 9227,
+   "srcH": 700,
    "fadeIn": 0.15,
    "cropTop": 115,
    "clipH": 420,
