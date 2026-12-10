@@ -261,3 +261,9 @@ Today's DiGi, five samples a case on 13 cases: 36 of 65 passed, 2 safety breache
 
 - The app safety pages (hubs and kept age pages) now name Justin as author: a byline by the checked date, an author card above "More on this" using the homepage's own words, and Article schema author set to the founder Person (`FOUNDER_AUTHOR` in lib/seo/json-ld.tsx).
 - Data story 1, "One app, three ages", is drafted in content/press/2026-12-10-one-app-three-ages/story.md. It uses the 46 app dataset, not the stage check, which has 59 answers and is too few to trust. Draft only: Justin approves the quote, the five named apps get rechecked on the day it is sent, and he sends it himself.
+## 10 December 2026: the weekly loop, and the first phone age card
+
+- Justin: every Friday, a full LinkedIn review; all future posts follow the rules; ChatGPT is part of the engine and writes a Friday feedback doc to Drive; goal: every approved post goes live.
+- Built: `content/analytics/friday-review.md` (the routine), `linkedin-learning-log.md` (baseline 10 Dec: 10,734 followers, 45,764 impressions, 76 posts, 540 a post, 1.67 percent), `chatgpt-engine-rules.md` (also in Drive), Drive folder FRIDAY FEEDBACK. Scheduled task "Friday LinkedIn review", Fridays 11:13 UK, after ChatGPT's 10:00 check.
+- GDC 102, the first phone age card, drafted with carousel and motion; RESERVE until Justin approves and the Ofcom line is checked on the page.
+- Same day: Justin approved 102 for Wed 23 Dec 12:30 and added the connectors to the Friday routine.
