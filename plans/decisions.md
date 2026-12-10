@@ -267,3 +267,11 @@ Today's DiGi, five samples a case on 13 cases: 36 of 65 passed, 2 safety breache
 - Built: `content/analytics/friday-review.md` (the routine), `linkedin-learning-log.md` (baseline 10 Dec: 10,734 followers, 45,764 impressions, 76 posts, 540 a post, 1.67 percent), `chatgpt-engine-rules.md` (also in Drive), Drive folder FRIDAY FEEDBACK. Scheduled task "Friday LinkedIn review", Fridays 11:13 UK, after ChatGPT's 10:00 check.
 - GDC 102, the first phone age card, drafted with carousel and motion; RESERVE until Justin approves and the Ofcom line is checked on the page.
 - Same day: Justin approved 102 for Wed 23 Dec 12:30 and added the connectors to the Friday routine.
+
+## 10 December 2026: the homepage and every guide link to the app pages
+
+Justin: "yes go ahead with step 4". The homepage linked to none of the 46 app
+pages, the family that held through the November fall; it now links to the ten
+most searched (Search Console, 42 days, lib/app-safety/home-apps.ts). Six guides
+gained their apps; "I shouted at my child" is exempt, being about no app. A
+guard fails any new guide that names no app. PR 1961.
