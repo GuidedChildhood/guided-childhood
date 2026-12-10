@@ -256,3 +256,9 @@ Today's DiGi, five samples a case on 13 cases: 36 of 65 passed, 2 safety breache
 - Age pages cut from 460 to 129, one per band from the app's own rules. Each band keeps its age with the most Search Console impressions. The other 331 get a permanent 308 to that page, or to the hub for the six one band apps. `lib/app-safety/age-keepers.ts` is frozen, so a kept page never changes address. Kept pages answer every age in their band.
 - Freeze: no new guides, games or age pages until 7 January 2027. Improving existing pages is fine.
 - Next: Justin named as author on the 46 hubs, and one data led story a month for earned links. Read on 20 January: 3,000 to 6,000 views and 15 to 40 clicks a day. If it stays flat, earned links come first. PR 1955.
+
+## 10 December 2026: the weekly loop, and the first phone age card
+
+- Justin: every Friday, a full LinkedIn review; all future posts follow the rules; ChatGPT is part of the engine and writes a Friday feedback doc to Drive; goal: every approved post goes live.
+- Built: `content/analytics/friday-review.md` (the routine), `linkedin-learning-log.md` (baseline 10 Dec: 10,734 followers, 45,764 impressions, 76 posts, 540 a post, 1.67 percent), `chatgpt-engine-rules.md` (also in Drive), Drive folder FRIDAY FEEDBACK. Scheduled task "Friday LinkedIn review", Fridays 11:13 UK, after ChatGPT's 10:00 check.
+- GDC 102, the first phone age card, drafted with carousel and motion; RESERVE until Justin approves and the Ofcom line is checked on the page.

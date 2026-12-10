@@ -745,13 +745,45 @@
     "textIsIn": "the source document; use it exactly as approved"
    },
    "complete": true
+  },
+  {
+   "gdcNumber": "102",
+   "title": "The right age for a first phone: every number on one card",
+   "researchVerificationStatus": "VERIFIED outside the radar; see the source document",
+   "founderVoiceReviewStatus": "NOT DONE",
+   "platformVariants": {
+    "linkedin": {
+     "state": "WRITTEN",
+     "where": null
+    }
+   },
+   "finalText": null,
+   "firstComment": null,
+   "sourceReferences": [],
+   "approvedAssetLocations": [],
+   "mediaReviewStatus": "not recorded",
+   "editorialApprovalStatus": "NOT CLEARED",
+   "draftCreationPermission": false,
+   "schedulingPermission": false,
+   "automaticPublishingPermission": false,
+   "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
+   "lastUpdated": "2026-12-10",
+   "holdReason": "no source document is recorded; the pack still needs: Justin's approval, the Ofcom 56 and 83 percent line checked on the page, a slot; the founder voice review is NOT DONE; held in reserve until Justin approves it",
+   "origin": {
+    "kind": "completion queue",
+    "sourceDoc": null,
+    "slot": null,
+    "note": "Claimed 10 Dec. The reference card from the reach diagnosis. RESERVE until Justin approves.",
+    "textIsIn": "the source document; use it exactly as approved"
+   },
+   "complete": false
   }
  ],
- "version": "904f5187599d",
- "generatedAt": "2026-12-09T12:37:27.617Z",
- "sourceCommit": "9acc66ef951439b6325e9a56e269ae56ad0a4248",
+ "version": "b9bc28c0341a",
+ "generatedAt": "2026-12-10T11:15:39.190Z",
+ "sourceCommit": "e17d7f4497295a4a55a028bd23db656307d3bf3e",
  "counts": {
-  "posts": 18,
+  "posts": 19,
   "complete": 15,
   "draftable": 12,
   "schedulable": 12
