@@ -33,7 +33,7 @@ const WRAP: CSSProperties = { maxWidth: '760px', margin: '0 auto', padding: '28p
 const H2: CSSProperties = { fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-2xl)', lineHeight: 1.2, letterSpacing: '-0.02em', color: 'var(--ink)', margin: '52px 0 12px' }
 const P: CSSProperties = { fontSize: 'var(--text-md)', lineHeight: 1.7, color: 'var(--ink-soft)', margin: '0 0 14px', maxWidth: '64ch' }
 const SMALL: CSSProperties = { fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', lineHeight: 1.6 }
-const H3: CSSProperties = { fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-lg)', lineHeight: 1.3, color: 'var(--ink)', margin: '28px 0 8px', scrollMarginTop: '88px' }
+const H3: CSSProperties = { fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-lg)', lineHeight: 1.3, color: 'var(--ink)', margin: '28px 0 8px' }
 const LINK: CSSProperties = { color: 'var(--ink)', textDecorationColor: 'var(--terracotta-dark)', textUnderlineOffset: '3px' }
 const ROW: CSSProperties = { ...LINK, display: 'flex', alignItems: 'center', minHeight: '44px' }
 
@@ -240,7 +240,7 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
           <h2 id="band-ages" style={H2}>{app.name} at {joinAges(covered)}</h2>
           <p style={P}>{app.name} treats these ages the same way it treats {age}, so this page covers them too. What is different is your child.</p>
           {covered.map(c => (
-            <div key={c} id={`age-${c}`}>
+            <div key={c} id={`age-${c}`} style={{ scrollMarginTop: '88px' }}>
               <h3 style={H3}>Is {app.name} safe for {aAge(c)}?</h3>
               <p style={P}>{gapSentence(app, c)} {AGE_NOTES[c as Age].changes}</p>
               <p style={P}><strong style={{ color: 'var(--ink)' }}>This month:</strong> {AGE_NOTES[c as Age].thisMonth}</p>
