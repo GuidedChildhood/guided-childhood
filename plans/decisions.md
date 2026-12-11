@@ -301,3 +301,6 @@ guard fails any new guide that names no app. PR 1961.
 
 ### 11 December 2026: ChatGPT handoff reconciled
 099 and 100 found live on 10 Dec in Metricool analytics, marked COMPLETED. 074 HOLD pending a 218 word v2 (Justin to approve). 087 HOLD (repeats the 7 Dec Mumsnet newsletter post). Running order sent to ChatGPT; moving 062's existing planner entry needs Justin's yes. Reply note in content/packs/2026-12-11-handoff-reply/.
+
+### 11 December 2026: GDC 103 school readiness campaign drafted
+Nine pieces for Justin, queue RESERVE (not draftable). DfE 8 Dec guidance read in full: it says "continue teaching online safety" and names readiness at 16, but never mentions RSHE or a curriculum, so the progressive curriculum case is written as Justin's reading. The live /check tool is a requirements checklist for five South West areas, not a curriculum checker, and is described that way. Pack: content/packs/2026-12-11-school-readiness/.

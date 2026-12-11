@@ -490,6 +490,22 @@
         "version": 1,
         "notes": "Guard PASS including the humaniser phrases, meter mean 10.9 spread 65, openings none, ten checks PASS."
       }
+    },
+    {
+      "gdc": "103",
+      "title": "More time, not less teaching: the DfE schools guidance (8 Dec 2026) and a curriculum that builds to 16. School acquisition campaign",
+      "state": "RESERVE",
+      "slot": null,
+      "repoPack": "content/packs/2026-12-11-school-readiness/README.md",
+      "sourceDoc": "https://docs.google.com/document/d/1dt-33mH32CHcmnOQMiH7obzgITwRrt8GgAQSjI-rfS0/edit",
+      "driveFolder": "https://drive.google.com/drive/folders/1EK-hN85NPqW_VdXNL-cF9QlO5MW5_XcH",
+      "needs": [
+        "Justin approval, piece by piece"
+      ],
+      "automaticPublishing": false,
+      "updated": "2026-12-11",
+      "note": "FOR JUSTIN, NOT APPROVED. Claimed 11 Dec (PR 1973). Nine pieces; links in the pack README. RESERVE so nothing is drafted or scheduled until Justin approves.",
+      "motion": "content/motion/GDC-103/"
     }
   ]
 }

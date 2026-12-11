@@ -10,6 +10,7 @@
   .land .page { width: 1920px; height: 1080px; }
   .port .page { width: 1080px; height: 1920px; }
   svg.paper, svg.grain { position: absolute; inset: 0; }
+  svg.scene { overflow: visible; }
   svg.grain { opacity: .07; mix-blend-mode: multiply; }
   .brand { position: absolute; font-family: 'GC Plex Mono', monospace; font-weight: 600; letter-spacing: .22em; font-size: 26px; color: var(--soft); }
   .text { position: absolute; }
@@ -54,8 +55,9 @@
 
   <div class="text">
     <div class="layer" id="t1"><div class="kicker">The digital cliff edge</div><div class="head">Kept off the big apps until 16.<br><mark>Then the accounts open.</mark></div></div>
-    <div class="layer" id="t2"><div class="kicker">A staged pathway</div><div class="head">Or practise it,<br><mark>one stage at a time.</mark></div><div class="sub">Reception to Year 11. Each year builds on the last.</div></div>
-    <div class="layer" id="t3"><div class="kicker">For schools</div><div class="head">Build the steps<br><mark>before they reach 16.</mark></div><div class="sub" id="cta">Check your curriculum, free.</div><div class="url" id="url">URL</div></div>
+    <div class="layer" id="t2"><div class="kicker">A staged pathway</div><div class="head">Or practise it,<br><mark>one stage at a time.</mark></div><div class="sub">35 lessons, Reception to Year 13. Each one builds on the ones before.</div></div>
+    <div class="layer" id="t4"><div class="kicker">For schools</div><div class="head">More time,<br><mark>not less teaching.</mark></div><div class="sub">What the DfE told schools on 8 December, and what has to build before 16.</div></div>
+    <div class="layer" id="t3"><div class="kicker">For schools</div><div class="head">Build the steps<br><mark>before they reach 16.</mark></div><div class="sub" id="cta">Free online safety checklist for schools.</div><div class="url" id="url">URL</div></div>
   </div>
 
   <svg class="scene" id="scene" viewBox="0 0 1600 600" aria-hidden="true">
@@ -71,7 +73,7 @@
     <g id="stages" font-family="GC Plex Mono, monospace" font-weight="600" fill="#1A1A2E"></g>
     <g id="cliffLabel" font-family="GC Nunito" font-weight="900" font-size="34" fill="#1A1A2E"><text x="1390" y="60" text-anchor="end">16: the accounts open</text></g>
   </svg>
-  <div class="foot" id="foot">Under 16 account rules from 26 May 2027 (UK government). Guided Childhood stages.</div>
+  <div class="foot" id="foot">Under 16 account restriction from 26 May 2027 (UK government). Lessons by key stage: Guided Childhood school scheme.</div>
 </div>
 <script>
 const P = new URLSearchParams(location.search);
@@ -81,15 +83,15 @@ const FS = PORT ? [40, 32, 36] : [26, 22, 26];
 document.getElementById('url').textContent = P.get('url') || 'URL';
 const X = a => 100 + (a - 4) * 108.333;          // ages 4..16 -> 100..1400
 const G = 560;                                     // ground
-const A = [[X(4),G],[X(7),G],[X(7),G],[X(10),G],[X(10),G],[X(13),G],[X(13),G],[X(16),G],[X(16),110],[1560,110]];
-const B = [[X(4),G],[X(7),G],[X(7),470],[X(10),470],[X(10),380],[X(13),380],[X(13),290],[X(16),290],[X(16),200],[1560,200]];
+const A = [[X(4),G],[X(5),G],[X(5),G],[X(7),G],[X(7),G],[X(11),G],[X(11),G],[X(14),G],[X(14),G],[X(16),G],[X(16),110],[1560,110]];
+const B = [[X(4),G],[X(5),G],[X(5),488],[X(7),488],[X(7),416],[X(11),416],[X(11),344],[X(14),344],[X(14),272],[X(16),272],[X(16),200],[1560,200]];
 const ease = t => t < 0 ? 0 : t > 1 ? 1 : t < .5 ? 4*t*t*t : 1 - Math.pow(-2*t+2, 3)/2;
 const clamp = t => Math.max(0, Math.min(1, t));
 const lerp = (a, b, t) => a + (b - a) * t;
 const ticks = document.getElementById('ticks');
-[4,7,10,13,16].forEach(a => { ticks.insertAdjacentHTML('beforeend', `<text x="${X(a)}" y="${G+(PORT?52:44)}" text-anchor="middle" font-size="${FS[2]}">${a}</text>`) });
+[4,5,7,11,14,16].forEach(a => { ticks.insertAdjacentHTML('beforeend', `<text x="${X(a)}" y="${G+(PORT?52:44)}" text-anchor="middle" font-size="${FS[2]}">${a}</text>`) });
 ticks.insertAdjacentHTML('beforeend', `<text x="1500" y="${G+44}" text-anchor="middle">AGE</text>`);
-const labels = [['Stage 1','4 to 7',X(4),G],['Stage 2','7 to 10',X(7),470],['Stage 3','10 to 13',X(10),380],['Stage 4','13 to 16',X(13),290],['Stage 5','16 plus',X(16),200]];
+const labels = [['EYFS','3',X(4)-8,G],['KS1','4 lessons',X(5),488],['KS2','10 lessons',X(7),416],['KS3','9 lessons',X(11),344],['KS4','7 lessons',X(14),272],['16 plus','KS5, 2 lessons',X(16),200]];
 const stages = document.getElementById('stages');
 labels.forEach(([s,r,x,y],i) => stages.insertAdjacentHTML('beforeend', `<g class="st" data-i="${i}"><text x="${x+14}" y="${y-(PORT?62:48)}" font-size="${FS[0]}">${s}</text><text x="${x+14}" y="${y-22}" font-size="${FS[1]}" fill="#52526A">${r}</text></g>`));
 function pts(t) { return A.map((p, i) => [lerp(p[0], B[i][0], t), lerp(p[1], B[i][1], t)]); }
@@ -110,6 +112,7 @@ window.render = function (t) {
   else { const pb = B.map(p => [p[0], p[1]-10]); gold.setAttribute('d', d(pb)); const L = gold.getTotalLength(); const g = clamp((t - 6.8) / 2.0); gold.style.strokeDasharray = L; gold.style.strokeDashoffset = L * (1 - ease(g)); gold.style.opacity = g > 0 ? 1 : 0; }
   document.querySelectorAll('.st').forEach(el => { const i = +el.dataset.i; el.style.opacity = clamp((t - 6.7 - i * 0.35) / 0.4); });
 };
+window.cover = function () { window.render(12); document.getElementById('t3').style.opacity = 0; const t4 = document.getElementById('t4'); t4.style.opacity = 1; t4.style.transform = 'none'; document.getElementById('foot').textContent = 'Sources: DfE, 8 Dec 2026. UK government, 7 Dec 2026. Lessons by key stage: Guided Childhood.'; };
 window.render(0);
 </script>
 </body></html>
