@@ -1,0 +1,118 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>GDC 103 cliff to pathway</title>
+<style>
+  @font-face { font-family: 'GC Nunito'; src: url('../../../../tools/motion-engine/public/fonts/nunito-latin-wght-normal.woff2') format('woff2'); font-weight: 200 1000; }
+  @font-face { font-family: 'GC Plex Mono'; src: url('../../../../tools/motion-engine/public/fonts/ibm-plex-mono-latin-600-normal.woff2') format('woff2'); font-weight: 600; }
+  :root { --paper: #f3f0e8; --ink: #1A1A2E; --soft: #52526A; --mark: #EDC35F; --markd: #c99a2e; }
+  html, body { margin: 0; background: var(--paper); }
+  .page { position: relative; overflow: hidden; color: var(--ink); font-family: 'GC Nunito', Georgia, serif; }
+  .land .page { width: 1920px; height: 1080px; }
+  .port .page { width: 1080px; height: 1920px; }
+  svg.paper, svg.grain { position: absolute; inset: 0; }
+  svg.scene { overflow: visible; }
+  svg.grain { opacity: .07; mix-blend-mode: multiply; }
+  .brand { position: absolute; font-family: 'GC Plex Mono', monospace; font-weight: 600; letter-spacing: .22em; font-size: 26px; color: var(--soft); }
+  .text { position: absolute; }
+  .kicker { font-family: 'GC Plex Mono', monospace; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; font-size: 30px; color: var(--soft); margin-bottom: 22px; }
+  .head { font-weight: 900; line-height: 1.04; letter-spacing: -.01em; }
+  .head mark { background: linear-gradient(transparent 58%, var(--mark) 58%, var(--mark) 92%, transparent 92%); color: inherit; padding: 0 .06em; }
+  .sub { font-weight: 600; color: var(--soft); margin-top: 22px; line-height: 1.25; }
+  .scene { position: absolute; }
+  .layer { position: absolute; inset: 0; opacity: 0; }
+  .land .brand { top: 64px; left: 120px; }
+  .land .text { left: 120px; right: 120px; top: 120px; }
+  .land .head { font-size: 76px; }
+  .land .sub { font-size: 34px; }
+  .land .scene { left: 180px; top: 390px; width: 1493px; height: 560px; }
+  .port .brand { top: 150px; left: 90px; }
+  .port .text { left: 90px; right: 90px; top: 230px; }
+  .port .head { font-size: 82px; }
+  .port .sub { font-size: 38px; }
+  .port .scene { left: 30px; top: 760px; width: 1020px; height: 600px; }
+  .url { font-family: 'GC Plex Mono', monospace; font-weight: 600; color: var(--ink); background: var(--mark); display: inline-block; padding: 10px 18px; border-radius: 12px; margin-top: 28px; }
+  .land .url { font-size: 34px; }
+  .port .url { font-size: 30px; }
+  .foot { position: absolute; font-family: 'GC Plex Mono', monospace; font-weight: 600; font-size: 22px; color: var(--soft); letter-spacing: .06em; }
+  .land .foot { left: 120px; bottom: 44px; }
+  .port .foot { left: 90px; bottom: 300px; right: 90px; }
+</style></head>
+<body>
+<div class="page">
+  <svg class="paper" width="1920" height="1920" aria-hidden="true">
+    <filter id="crinkle" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.0045 0.0075" numOctaves="5" seed="7" result="n"/>
+      <feDiffuseLighting in="n" lighting-color="#fbf9f3" surfaceScale="7.5" result="l"><feDistantLight azimuth="235" elevation="58"/></feDiffuseLighting>
+    </filter>
+    <rect width="1920" height="1920" fill="#f3f0e8"/>
+    <rect width="1920" height="1920" filter="url(#crinkle)" opacity=".95"/>
+  </svg>
+  <svg class="grain" width="1920" height="1920" aria-hidden="true">
+    <filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="3"/><feColorMatrix type="saturate" values="0"/></filter>
+    <rect width="1920" height="1920" filter="url(#g)"/>
+  </svg>
+  <div class="brand">GUIDED CHILDHOOD</div>
+
+  <div class="text">
+    <div class="layer" id="t1"><div class="kicker">The digital cliff edge</div><div class="head">Kept off the big apps until 16.<br><mark>Then the accounts open.</mark></div></div>
+    <div class="layer" id="t2"><div class="kicker">A staged pathway</div><div class="head">Or practise it,<br><mark>one stage at a time.</mark></div><div class="sub">35 lessons, Reception to Year 13. Each one builds on the ones before.</div></div>
+    <div class="layer" id="t4"><div class="kicker">For schools</div><div class="head">More time,<br><mark>not less teaching.</mark></div><div class="sub">What the DfE told schools on 8 December, and what has to build before 16.</div></div>
+    <div class="layer" id="t3"><div class="kicker">For schools</div><div class="head">Build the steps<br><mark>before they reach 16.</mark></div><div class="sub" id="cta">Free online safety checklist for schools.</div><div class="url" id="url">URL</div></div>
+  </div>
+
+  <svg class="scene" id="scene" viewBox="0 0 1600 600" aria-hidden="true">
+    <defs>
+      <pattern id="hatch" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+        <rect width="18" height="18" fill="#1A1A2E" opacity=".06"/><line x1="0" y1="0" x2="0" y2="18" stroke="#1A1A2E" stroke-width="3" opacity=".18"/>
+      </pattern>
+    </defs>
+    <path id="fill" fill="url(#hatch)"/>
+    <path id="edge" fill="none" stroke="#1A1A2E" stroke-width="7" stroke-linejoin="round"/>
+    <path id="gold" fill="none" stroke="#EDC35F" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="ticks" font-family="GC Plex Mono, monospace" font-weight="600" font-size="26" fill="#52526A"></g>
+    <g id="stages" font-family="GC Plex Mono, monospace" font-weight="600" fill="#1A1A2E"></g>
+    <g id="cliffLabel" font-family="GC Nunito" font-weight="900" font-size="34" fill="#1A1A2E"><text x="1390" y="60" text-anchor="end">16: the accounts open</text></g>
+  </svg>
+  <div class="foot" id="foot">Under 16 account restriction from 26 May 2027 (UK government). Lessons by key stage: Guided Childhood school scheme.</div>
+</div>
+<script>
+const P = new URLSearchParams(location.search);
+const PORT = P.get('o') === 'port';
+document.documentElement.className = PORT ? 'port' : 'land';
+const FS = PORT ? [40, 32, 36] : [26, 22, 26];
+document.getElementById('url').textContent = P.get('url') || 'URL';
+const X = a => 100 + (a - 4) * 108.333;          // ages 4..16 -> 100..1400
+const G = 560;                                     // ground
+const A = [[X(4),G],[X(5),G],[X(5),G],[X(7),G],[X(7),G],[X(11),G],[X(11),G],[X(14),G],[X(14),G],[X(16),G],[X(16),110],[1560,110]];
+const B = [[X(4),G],[X(5),G],[X(5),488],[X(7),488],[X(7),416],[X(11),416],[X(11),344],[X(14),344],[X(14),272],[X(16),272],[X(16),200],[1560,200]];
+const ease = t => t < 0 ? 0 : t > 1 ? 1 : t < .5 ? 4*t*t*t : 1 - Math.pow(-2*t+2, 3)/2;
+const clamp = t => Math.max(0, Math.min(1, t));
+const lerp = (a, b, t) => a + (b - a) * t;
+const ticks = document.getElementById('ticks');
+[4,5,7,11,14,16].forEach(a => { ticks.insertAdjacentHTML('beforeend', `<text x="${X(a)}" y="${G+(PORT?52:44)}" text-anchor="middle" font-size="${FS[2]}">${a}</text>`) });
+ticks.insertAdjacentHTML('beforeend', `<text x="1500" y="${G+44}" text-anchor="middle">AGE</text>`);
+const labels = [['EYFS','3',X(4)-8,G],['KS1','4 lessons',X(5),488],['KS2','10 lessons',X(7),416],['KS3','9 lessons',X(11),344],['KS4','7 lessons',X(14),272],['16 plus','KS5, 2 lessons',X(16),200]];
+const stages = document.getElementById('stages');
+labels.forEach(([s,r,x,y],i) => stages.insertAdjacentHTML('beforeend', `<g class="st" data-i="${i}"><text x="${x+14}" y="${y-(PORT?62:48)}" font-size="${FS[0]}">${s}</text><text x="${x+14}" y="${y-22}" font-size="${FS[1]}" fill="#52526A">${r}</text></g>`));
+function pts(t) { return A.map((p, i) => [lerp(p[0], B[i][0], t), lerp(p[1], B[i][1], t)]); }
+function d(ps) { return 'M' + ps.map(p => p.join(',')).join(' L'); }
+const fade = (id, a, b, c, e, t) => { const o = t < a ? 0 : t < b ? (t-a)/(b-a) : t < c ? 1 : t < e ? 1-(t-c)/(e-c) : 0; const el = document.getElementById(id); el.style.opacity = o; el.style.transform = `translateY(${(1-ease(clamp((t-a)/(b-a))))*24}px)`; };
+window.render = function (t) {
+  fade('t1', 0.2, 0.9, 3.8, 4.3, t);
+  fade('t2', 4.6, 5.3, 8.6, 9.1, t);
+  fade('t3', 9.4, 10.1, 99, 99, t);
+  const m = ease(clamp((t - 4.4) / 2.2));
+  const ps = pts(m);
+  document.getElementById('edge').setAttribute('d', d(ps));
+  document.getElementById('fill').setAttribute('d', d(ps) + ` L1560,${G+4} L${X(4)},${G+4} Z`);
+  document.getElementById('cliffLabel').style.opacity = 1 - clamp((t - 4.0) / 0.6);
+  const draw = clamp((t - 2.0) / 1.6) * (1 - clamp((t - 4.0) / 0.4));       // gold runs to the wall, then clears
+  const gold = document.getElementById('gold');
+  if (t < 4.6) { gold.setAttribute('d', `M${X(4)},${G-10} L${X(16)-12},${G-10}`); const L = X(16)-12-X(4); gold.style.strokeDasharray = L; gold.style.strokeDashoffset = L * (1 - draw); gold.style.opacity = draw > 0 ? 1 : 0; }
+  else { const pb = B.map(p => [p[0], p[1]-10]); gold.setAttribute('d', d(pb)); const L = gold.getTotalLength(); const g = clamp((t - 6.8) / 2.0); gold.style.strokeDasharray = L; gold.style.strokeDashoffset = L * (1 - ease(g)); gold.style.opacity = g > 0 ? 1 : 0; }
+  document.querySelectorAll('.st').forEach(el => { const i = +el.dataset.i; el.style.opacity = clamp((t - 6.7 - i * 0.35) / 0.4); });
+};
+window.cover = function () { window.render(12); document.getElementById('t3').style.opacity = 0; const t4 = document.getElementById('t4'); t4.style.opacity = 1; t4.style.transform = 'none'; document.getElementById('foot').textContent = 'Sources: DfE, 8 Dec 2026. UK government, 7 Dec 2026. Lessons by key stage: Guided Childhood.'; };
+window.render(0);
+</script>
+</body></html>

@@ -1,0 +1,24 @@
+{
+  "renderedAt": "2026-12-11T10:50:58.866Z",
+  "gdc": "103",
+  "outputs": {
+    "slides": [
+      "content/motion/GDC-103/carousel/gdc-103-slide-1.jpg",
+      "content/motion/GDC-103/carousel/gdc-103-slide-2.jpg",
+      "content/motion/GDC-103/carousel/gdc-103-slide-3.jpg",
+      "content/motion/GDC-103/carousel/gdc-103-slide-4.jpg",
+      "content/motion/GDC-103/carousel/gdc-103-slide-5.jpg"
+    ],
+    "pdf": "content/motion/GDC-103/carousel/gdc-103-linkedin-carousel.pdf",
+    "portraitSlides": [
+      "content/motion/GDC-103/carousel/gdc-103-portrait-1.jpg",
+      "content/motion/GDC-103/carousel/gdc-103-portrait-2.jpg",
+      "content/motion/GDC-103/carousel/gdc-103-portrait-3.jpg",
+      "content/motion/GDC-103/carousel/gdc-103-portrait-4.jpg",
+      "content/motion/GDC-103/carousel/gdc-103-portrait-5.jpg"
+    ],
+    "cover": "content/motion/GDC-103/carousel/gdc-103-cover.jpg",
+    "motion": "content/motion/GDC-103/carousel/gdc-103-motion.mp4",
+    "motion-portrait": "content/motion/GDC-103/carousel/gdc-103-motion-portrait.mp4"
+  }
+}

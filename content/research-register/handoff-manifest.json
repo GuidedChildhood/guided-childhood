@@ -281,40 +281,6 @@
    "complete": false
   },
   {
-   "gdcNumber": "074",
-   "title": "Only 17 percent of the 13 to 15 year olds the ban is written for say they would back it (DSIT children's survey, Savanta)",
-   "researchVerificationStatus": "VERIFIED outside the radar; see the source document",
-   "founderVoiceReviewStatus": "CHANGES MADE, 2026-12-01T10:50:00Z, Claude Code, founder voice review",
-   "platformVariants": {
-    "linkedin": {
-     "state": "WRITTEN",
-     "where": "https://docs.google.com/document/d/1PI9QVN-48ezkTkEluAcwyI8O1JobNBciVMP31U32gj8/edit"
-    }
-   },
-   "finalText": null,
-   "firstComment": null,
-   "sourceReferences": [
-    "https://docs.google.com/document/d/1PI9QVN-48ezkTkEluAcwyI8O1JobNBciVMP31U32gj8/edit"
-   ],
-   "approvedAssetLocations": [],
-   "mediaReviewStatus": "not recorded",
-   "editorialApprovalStatus": "EDITORIALLY CLEARED; approved by Justin",
-   "draftCreationPermission": true,
-   "schedulingPermission": true,
-   "automaticPublishingPermission": false,
-   "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
-   "lastUpdated": "2026-12-09",
-   "holdReason": null,
-   "origin": {
-    "kind": "completion queue",
-    "sourceDoc": "https://docs.google.com/document/d/1PI9QVN-48ezkTkEluAcwyI8O1JobNBciVMP31U32gj8/edit",
-    "slot": "Fri 18 Dec 12:30",
-    "note": "APPROVED by Justin 1 December 2026 for Fri 4 Dec 08:00, a fourth post that week by his choice (060 Tue, 087 Wed, his own booking Sun 6 Dec 08:30). LinkedIn only. If Fri 4 Dec is booked, the next free date; never move an existing booking for this. Keep it out of the week of 067 (Mon 28 Dec). A simple card is optional; never a generated person or an invented screen. The report link goes in the first comment only. Automatic publishing OFF. 9 Dec: Justin, \"all posts to go out a day apart starting from next available day\"; daily from Thu 10 Dec. Then: \"weekdays only please and Saturday\" (no Sundays).",
-    "textIsIn": "the source document; use it exactly as approved"
-   },
-   "complete": true
-  },
-  {
    "gdcNumber": "081",
    "title": "TikTok's terms have three ages in them (app safety week L1)",
    "researchVerificationStatus": "VERIFIED outside the radar; see the source document",
@@ -552,40 +518,6 @@
    "complete": true
   },
   {
-   "gdcNumber": "087",
-   "title": "Mumsnet tested what I built, and why I use AI to build it",
-   "researchVerificationStatus": "VERIFIED outside the radar; see the source document",
-   "founderVoiceReviewStatus": "PASS, 2026-12-01T09:55:00Z, Claude Code, founder voice review",
-   "platformVariants": {
-    "linkedin": {
-     "state": "WRITTEN",
-     "where": "https://docs.google.com/document/d/1lgg-FrWbSraivuokrGFCv1higETYLMRQqWAd5QNvX1I/edit"
-    }
-   },
-   "finalText": null,
-   "firstComment": null,
-   "sourceReferences": [
-    "https://docs.google.com/document/d/1lgg-FrWbSraivuokrGFCv1higETYLMRQqWAd5QNvX1I/edit"
-   ],
-   "approvedAssetLocations": [],
-   "mediaReviewStatus": "not recorded",
-   "editorialApprovalStatus": "EDITORIALLY CLEARED; approved by Justin",
-   "draftCreationPermission": true,
-   "schedulingPermission": true,
-   "automaticPublishingPermission": false,
-   "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
-   "lastUpdated": "2026-12-09",
-   "holdReason": null,
-   "origin": {
-    "kind": "completion queue",
-    "sourceDoc": "https://docs.google.com/document/d/1lgg-FrWbSraivuokrGFCv1higETYLMRQqWAd5QNvX1I/edit",
-    "slot": "Sat 19 Dec 12:30",
-    "note": "APPROVED by Justin 1 December 2026 (\"post the mumsnet linkedin post now\", then \"add to engine of posts so goes to drive and chat picks it up\"). LinkedIn only. Wed 2 Dec 08:00 or the next free date under the scheduling rule; never move an existing booking. If Justin has already posted it by hand, do not schedule it; ask him for the link. No link in the body; the first comment carries guidedchildhood.com/v/li-1126-mumsnet. No image required; a real photo only, never a generated person or an invented screen. Automatic publishing OFF. METRICOOL CLASH, Justin 1 December 2026: Metricool may still hold GDC 059 v1 for Wed 2 Dec 08:00. Keep 087 on Wed 2 Dec 08:00 and move 059 to Wed 6 Jan 2027 08:00 as v2 (Justin approved this move). GDC 061 was NOT posted on 25 November (Justin); it goes out as v2 on Wed 30 Dec 08:00, replacing any v1 booking. 9 Dec: Justin, \"all posts to go out a day apart starting from next available day\"; daily from Thu 10 Dec. Then: \"weekdays only please and Saturday\" (no Sundays).",
-    "textIsIn": "the source document; use it exactly as approved"
-   },
-   "complete": true
-  },
-  {
    "gdcNumber": "089",
    "title": "A meta-analysis of 82 studies of children under six found small links between screen time and socio-emotional difficulties. The experiments did not find one.",
    "researchVerificationStatus": "VERIFIED, ten checks answered, verdict EDIT",
@@ -593,7 +525,7 @@
    "platformVariants": {
     "linkedin": {
      "state": "WRITTEN",
-     "text": "Child Development has published a meta analysis of 82 studies covering 61,571 children from birth to six.\n\nThe 71 observational studies found a small association between digital media exposure and social and emotional difficulties. The estimate was r = 0.112, with p below .001.\n\nThe 12 experimental studies did not find a statistically significant effect. Their estimate was g = 0.122, with p = .250.\n\nThat difference matters.\n\nThe observational result tells us that two things appeared together across the studies. It cannot tell us that screens caused the difficulties.\n\nThe experiments do not settle the question in the other direction. There were few of them, and their result is not proof that screens have no effect.\n\nA sceptical reading is fair. The association is small. Exposure was mostly reported by parents, family circumstances may explain part of it, and the studies did not consistently separate content or device type. Most samples were Western, and the review was limited to English language research.\n\nSo this is not a verdict on screens. It does not set a safe or unsafe number of minutes, and it says nothing about any individual child.\n\nIt does make the usual screen time question look incomplete.\n\nGuided Childhood treats content and context as part of the question. What is the child watching? Why are they watching it? Is somebody watching with them? Our parent stage check covers only part of this age range, so I would not use the paper to claim that our tool changes these outcomes.\n\nFor a parent, the useful step is simple. Look at the content and the company as well as the clock.\n\nThe source is in the first comment.\n\nWhen you think about screen use at home, what do you look at besides time?"
+     "text": "Child Development has published a meta analysis of 82 studies covering 61,571 children from birth to six.\n\nThe 71 observational studies found a small association between digital media exposure and social and emotional difficulties. The estimate was r = 0.112, with p below .001.\n\nThe 12 experimental studies did not find a statistically significant effect. Their estimate was g = 0.122, with p = .250.\n\nThat difference matters.\n\nThe observational result tells us that two things appeared together. It cannot show that screens caused the difficulties.\n\nThe experiments do not settle the question in the other direction. There were few of them, and their result is not proof that screens have no effect.\n\nA sceptical reading is fair. The association is small. Exposure was mostly reported by parents, family circumstances may explain part of it, and the studies did not consistently separate content or device type. Most samples were Western, and the review covered English language research.\n\nThe paper does not set a safe or unsafe number of minutes. For parents, the useful step is to look at the content and the company as well as the clock.\n\nWhat do you look at besides time?"
     },
     "instagram": {
      "state": "WRITTEN",
@@ -604,7 +536,7 @@
      "text": "DRAFT AWAITING REVIEW\n\nChild Development has brought together 82 studies of digital media exposure and the social and emotional development of children from birth to six.\n\nThe observational studies found a small association with difficulties. The experiments did not find a statistically significant effect.\n\nNeither result settles the argument.\n\nThe association cannot show that screens caused the difficulties. The experimental result does not prove that screens have no effect. The review also does not give families a safe or unsafe number of minutes.\n\nFor parents, the practical value is in widening the question. Time matters, but so do the content, the reason for watching and whether somebody is there with the child.\n\nWhat do you tend to notice first at home: the clock, the programme, or how your child seems afterwards?\n\nSource text for the first comment:\n\nChild Development.\n\nhttps://academic.oup.com/chidev/advance-article/doi/10.1093/chidev/aacag215/9116341"
     }
    },
-   "finalText": "Child Development has published a meta analysis of 82 studies covering 61,571 children from birth to six.\n\nThe 71 observational studies found a small association between digital media exposure and social and emotional difficulties. The estimate was r = 0.112, with p below .001.\n\nThe 12 experimental studies did not find a statistically significant effect. Their estimate was g = 0.122, with p = .250.\n\nThat difference matters.\n\nThe observational result tells us that two things appeared together across the studies. It cannot tell us that screens caused the difficulties.\n\nThe experiments do not settle the question in the other direction. There were few of them, and their result is not proof that screens have no effect.\n\nA sceptical reading is fair. The association is small. Exposure was mostly reported by parents, family circumstances may explain part of it, and the studies did not consistently separate content or device type. Most samples were Western, and the review was limited to English language research.\n\nSo this is not a verdict on screens. It does not set a safe or unsafe number of minutes, and it says nothing about any individual child.\n\nIt does make the usual screen time question look incomplete.\n\nGuided Childhood treats content and context as part of the question. What is the child watching? Why are they watching it? Is somebody watching with them? Our parent stage check covers only part of this age range, so I would not use the paper to claim that our tool changes these outcomes.\n\nFor a parent, the useful step is simple. Look at the content and the company as well as the clock.\n\nThe source is in the first comment.\n\nWhen you think about screen use at home, what do you look at besides time?",
+   "finalText": "Child Development has published a meta analysis of 82 studies covering 61,571 children from birth to six.\n\nThe 71 observational studies found a small association between digital media exposure and social and emotional difficulties. The estimate was r = 0.112, with p below .001.\n\nThe 12 experimental studies did not find a statistically significant effect. Their estimate was g = 0.122, with p = .250.\n\nThat difference matters.\n\nThe observational result tells us that two things appeared together. It cannot show that screens caused the difficulties.\n\nThe experiments do not settle the question in the other direction. There were few of them, and their result is not proof that screens have no effect.\n\nA sceptical reading is fair. The association is small. Exposure was mostly reported by parents, family circumstances may explain part of it, and the studies did not consistently separate content or device type. Most samples were Western, and the review covered English language research.\n\nThe paper does not set a safe or unsafe number of minutes. For parents, the useful step is to look at the content and the company as well as the clock.\n\nWhat do you look at besides time?",
    "firstComment": "Source: Child Development.\n\nhttps://academic.oup.com/chidev/advance-article/doi/10.1093/chidev/aacag215/9116341\n\nThe strongest objection is that the observed association is very small and the experiments were few and narrow. I agree. That is why I have treated this as a reason to examine content and context, rather than proof of harm or proof of safety.",
    "sourceReferences": [
     "https://academic.oup.com/chidev/advance-article/doi/10.1093/chidev/aacag215/9116341"
@@ -616,7 +548,7 @@
    "schedulingPermission": false,
    "automaticPublishingPermission": false,
    "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
-   "lastUpdated": "2026-12-07T13:20:25.178Z",
+   "lastUpdated": "2026-12-10T13:20:50.774Z",
    "holdReason": "the pack is not verified in Drive; pack QA is HOLD; Claude's pack review is not done; the founder voice review is NOT DONE",
    "origin": {
     "kind": "radar",
@@ -625,86 +557,6 @@
     "handoffDoc": null
    },
    "complete": false
-  },
-  {
-   "gdcNumber": "099",
-   "title": "The UK ban date, 26 May 2027: the law says when, not how",
-   "researchVerificationStatus": "VERIFIED outside the radar; see the source document",
-   "founderVoiceReviewStatus": "CHANGES MADE, 2026-12-09T12:30:00Z, Claude Code, founder voice review",
-   "platformVariants": {
-    "linkedin": {
-     "state": "WRITTEN",
-     "where": "https://docs.google.com/document/d/1Rs9rRhQ0_vCw9chpxijt5K-GwQwrLiAhjiediKuC-F0/edit"
-    }
-   },
-   "finalText": null,
-   "firstComment": null,
-   "sourceReferences": [
-    "https://docs.google.com/document/d/1Rs9rRhQ0_vCw9chpxijt5K-GwQwrLiAhjiediKuC-F0/edit"
-   ],
-   "approvedAssetLocations": {
-    "linkedinCarouselPdf": "https://drive.google.com/file/d/1VbHCDP7kUS5Y8KQaIz_i4CQ4kq1AKfRk/view",
-    "motionMp4": "https://drive.google.com/file/d/1J4TSbhkIg3jwDbQxuQdSrpi3pWEfN_bV/view",
-    "facebookImage": "https://drive.google.com/file/d/1eXKPEHTRiQLLu-2yB29vrz5Lvr3MfT7K/view",
-    "instagramSlides": "content/motion/GDC-099/carousel/",
-    "inspected": "9 Dec 2026, every slide read for accuracy, typography, legibility; no GDC number on any graphic"
-   },
-   "mediaReviewStatus": "not recorded",
-   "editorialApprovalStatus": "EDITORIALLY CLEARED; approved by Justin",
-   "draftCreationPermission": true,
-   "schedulingPermission": true,
-   "automaticPublishingPermission": false,
-   "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
-   "lastUpdated": "2026-12-09",
-   "holdReason": null,
-   "origin": {
-    "kind": "completion queue",
-    "sourceDoc": "https://docs.google.com/document/d/1Rs9rRhQ0_vCw9chpxijt5K-GwQwrLiAhjiediKuC-F0/edit",
-    "slot": "Fri 11 Dec 12:30",
-    "note": "Claimed 9 Dec (PR 1946). APPROVED by Justin 9 Dec. Schedulable by ChatGPT at its slot; automatic publishing off. 9 Dec: Justin, \"all posts to go out a day apart starting from next available day\"; daily from Thu 10 Dec. Then: \"weekdays only please and Saturday\" (no Sundays).",
-    "textIsIn": "the source document; use it exactly as approved"
-   },
-   "complete": true
-  },
-  {
-   "gdcNumber": "100",
-   "title": "Australia's under 16 ban, one year on: accounts removed, children still on",
-   "researchVerificationStatus": "VERIFIED outside the radar; see the source document",
-   "founderVoiceReviewStatus": "CHANGES MADE, 2026-12-09T12:30:00Z, Claude Code, founder voice review",
-   "platformVariants": {
-    "linkedin": {
-     "state": "WRITTEN",
-     "where": "https://docs.google.com/document/d/1hZSaKRnePLLrdgBElMeJyQPfHFM6EaayxKin7LFQ1o4/edit"
-    }
-   },
-   "finalText": null,
-   "firstComment": null,
-   "sourceReferences": [
-    "https://docs.google.com/document/d/1hZSaKRnePLLrdgBElMeJyQPfHFM6EaayxKin7LFQ1o4/edit"
-   ],
-   "approvedAssetLocations": {
-    "linkedinCarouselPdf": "https://drive.google.com/file/d/1jJtTHolbglEuvaWhrR6Q_bDOokq2c6yv/view",
-    "motionMp4": "https://drive.google.com/file/d/1CcrGK5FMRELemuutT3JeSEzAGEPOuCZV/view",
-    "facebookImage": "https://drive.google.com/file/d/1n4KHkVX6QT84KmMYo5WN3ti7reXxm3aT/view",
-    "instagramSlides": "content/motion/GDC-100/carousel/",
-    "inspected": "9 Dec 2026, every slide read for accuracy, typography, legibility; no GDC number on any graphic"
-   },
-   "mediaReviewStatus": "not recorded",
-   "editorialApprovalStatus": "EDITORIALLY CLEARED; approved by Justin",
-   "draftCreationPermission": true,
-   "schedulingPermission": true,
-   "automaticPublishingPermission": false,
-   "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
-   "lastUpdated": "2026-12-09",
-   "holdReason": null,
-   "origin": {
-    "kind": "completion queue",
-    "sourceDoc": "https://docs.google.com/document/d/1hZSaKRnePLLrdgBElMeJyQPfHFM6EaayxKin7LFQ1o4/edit",
-    "slot": "Thu 10 Dec 12:30",
-    "note": "Claimed 9 Dec (PR 1946). APPROVED by Justin 9 Dec. Schedulable by ChatGPT at its slot; automatic publishing off. 9 Dec: Justin, \"all posts to go out a day apart starting from next available day\"; daily from Thu 10 Dec. Then: \"weekdays only please and Saturday\" (no Sundays).",
-    "textIsIn": "the source document; use it exactly as approved"
-   },
-   "complete": true
   },
   {
    "gdcNumber": "101",
@@ -783,15 +635,49 @@
     "textIsIn": "the source document; use it exactly as approved"
    },
    "complete": true
+  },
+  {
+   "gdcNumber": "103",
+   "title": "More time, not less teaching: the DfE schools guidance (8 Dec 2026) and a curriculum that builds to 16. School acquisition campaign",
+   "researchVerificationStatus": "VERIFIED outside the radar; see the source document",
+   "founderVoiceReviewStatus": "NOT DONE",
+   "platformVariants": {
+    "linkedin": {
+     "state": "WRITTEN",
+     "where": "https://docs.google.com/document/d/1dt-33mH32CHcmnOQMiH7obzgITwRrt8GgAQSjI-rfS0/edit"
+    }
+   },
+   "finalText": null,
+   "firstComment": null,
+   "sourceReferences": [
+    "https://docs.google.com/document/d/1dt-33mH32CHcmnOQMiH7obzgITwRrt8GgAQSjI-rfS0/edit"
+   ],
+   "approvedAssetLocations": [],
+   "mediaReviewStatus": "not recorded",
+   "editorialApprovalStatus": "NOT CLEARED",
+   "draftCreationPermission": false,
+   "schedulingPermission": false,
+   "automaticPublishingPermission": false,
+   "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
+   "lastUpdated": "2026-12-11",
+   "holdReason": "the pack still needs: Justin approval, piece by piece; the founder voice review is NOT DONE; held in reserve until Justin approves it",
+   "origin": {
+    "kind": "completion queue",
+    "sourceDoc": "https://docs.google.com/document/d/1dt-33mH32CHcmnOQMiH7obzgITwRrt8GgAQSjI-rfS0/edit",
+    "slot": null,
+    "note": "FOR JUSTIN, NOT APPROVED. Claimed 11 Dec (PR 1973). Nine pieces; links in the pack README. RESERVE so nothing is drafted or scheduled until Justin approves.",
+    "textIsIn": "the source document; use it exactly as approved"
+   },
+   "complete": false
   }
  ],
- "version": "aaaea22a8db0",
- "generatedAt": "2026-12-10T11:20:16.484Z",
- "sourceCommit": "6fed6176bc41deca8b53787c838c551b4c595fec",
+ "version": "ac0b5df3ec82",
+ "generatedAt": "2026-12-11T10:53:39.864Z",
+ "sourceCommit": "185c7b877f81b3868a9375c9582c0184a648b72c",
  "counts": {
-  "posts": 19,
-  "complete": 16,
-  "draftable": 13,
-  "schedulable": 13
+  "posts": 16,
+  "complete": 12,
+  "draftable": 9,
+  "schedulable": 9
  }
 }

@@ -1,0 +1,67 @@
+{
+  "schema": "gc.evidence-carousel/1.0",
+  "gdc": "103",
+  "title": "More time, not less teaching: what the DfE told schools on 8 December",
+  "status": "AWAITING JUSTIN: GDC 103 draft, not approved",
+  "clearedFrom": [
+    "content/packs/2026-12-11-school-readiness/01-linkedin-newsletter.md"
+  ],
+  "draft": false,
+  "footer": "EVIDENCE FIRST. CHILDREN FIRST.",
+  "source": "Sources: DfE guidance for schools, 8 Dec 2026. UK government, 7 Dec 2026.",
+  "cover": {
+    "kicker": "For schools",
+    "lines": [
+      "More time,",
+      "==not less teaching.=="
+    ],
+    "footer": "WHAT THE DFE TOLD SCHOOLS ON 8 DECEMBER"
+  },
+  "pages": [
+    {
+      "kicker": "New DfE guidance, 8 Dec",
+      "lines": [
+        "From 26 May 2027,",
+        "under 16s lose accounts",
+        "on the big apps.",
+        "==So what do schools do?=="
+      ]
+    },
+    {
+      "kicker": "What schools are told",
+      "lines": [
+        "The platforms enforce it.",
+        "Schools don't police accounts.",
+        "They keep teaching",
+        "==online safety.=="
+      ]
+    },
+    {
+      "kicker": "Why it still matters",
+      "lines": [
+        "Messaging and games",
+        "stay open.",
+        "Then they turn 16.",
+        "==The accounts open.=="
+      ]
+    },
+    {
+      "kicker": "Two different changes",
+      "lines": [
+        "26 May: under 16 accounts.",
+        "Laid 8 Dec.",
+        "Later: defaults for 16, 17.",
+        "==Planned, not yet laid.=="
+      ]
+    },
+    {
+      "kicker": "The question for schools",
+      "role": "practical",
+      "lines": [
+        "Most schools teach it.",
+        "Does it build, year on year,",
+        "==all the way to 16?=="
+      ]
+    }
+  ]
+}
