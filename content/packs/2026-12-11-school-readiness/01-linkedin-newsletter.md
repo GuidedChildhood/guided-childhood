@@ -52,7 +52,7 @@ It doesn't enforce the law, prove compliance or replace your DSL. There are no p
 
 ## Three things a school can do this term
 
-**Check what you need in place.** Our free checklist lists the online safety requirements for your school, each line linked to the official source and the date we last checked it. No login. It covers state funded schools in North Somerset, Bristol, Bath and North East Somerset, Somerset and South Gloucestershire first. It isn't national yet: elsewhere, leave an email and we'll tell you when your area opens. It's a guide to what applies, with the sources, not proof of compliance.
+**Check what you need in place.** Our free checklist lists the online safety requirements for your school, each line linked to the official source and the date we last checked it. No login. If your school isn't listed yet, leave your email and I'll add it. It's a guide to what applies, with the sources, not proof of compliance.
 https://schools.guidedchildhood.com/check
 
 **Look at a lesson.** The Key Stage 3 lesson on misinformation and deepfakes is free to teach, no code needed.
@@ -69,7 +69,7 @@ Justin
 
 ## Tell your network (the message LinkedIn asks for when the edition publishes)
 
-This edition is about the page the DfE sent schools on 8 December, and the one line in it I keep coming back to: children will still need to be ready at 16. It covers what changes in May, what doesn't, and what that asks of the years before. If you work in a school, or know someone who leads PSHE or safeguarding, it's written for you.
+This edition is about the page the DfE sent schools on 8 December, and the one line in it I keep coming back to: children will still need to be ready at 16. It covers what changes in May, what doesn't, and what that asks of the years before. If you work in a school, or know someone who leads PSHE or safeguarding, it's written for you. The free school checklist is in the Featured section of my profile.
 
 (No external link.)
 

@@ -41,7 +41,7 @@ The pilot doesn't prove compliance or learning outcomes. It gives you real mater
 
 Justin
 
-P.S. If you're in North Somerset, Bristol, Bath and North East Somerset, Somerset or South Gloucestershire, our free checklist shows what your school needs in place for online safety, each line with its official source: https://schools.guidedchildhood.com/check?utm_source=mailchimp&utm_medium=email&utm_campaign=gdc-103-schools&utm_content=ps
+P.S. Our free checklist shows what your school needs in place for online safety, each line with its official source: https://schools.guidedchildhood.com/check?utm_source=mailchimp&utm_medium=email&utm_campaign=gdc-103-schools&utm_content=ps
 
 If your school has already requested or accepted a pilot place, please use the contact in your pilot emails instead.
 

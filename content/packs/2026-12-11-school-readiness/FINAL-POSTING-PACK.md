@@ -9,13 +9,13 @@ Automatic publishing stays OFF. Claude posts, schedules and sends nothing.
 - Folder: https://drive.google.com/drive/folders/1EK-hN85NPqW_VdXNL-cF9QlO5MW5_XcH
 - Carousel PDF, 5 slides (LinkedIn document post): https://drive.google.com/file/d/1zLB3iW9C5x5FOozP11izHSE481zcfGkz/view
 - Newsletter cover, 1920x1080: https://drive.google.com/file/d/1drQPhLNkaFvmq9PC3H1s85PjZTjzmJcM/view
-- FINAL cliff motion, landscape (silent, 13s): https://drive.google.com/file/d/1EsQx78n8_tz6ggKkddDhWyqOKa0644tK/view
-- FINAL cliff motion, portrait (silent, 13s, Reels and Stories): https://drive.google.com/file/d/1pOmrxrIjUinOS4Zi_gpptiCFvuY5hE2j/view
+- FINAL cliff motion, landscape (silent, 13s): https://drive.google.com/file/d/1xSegyk9PMZvMCJ9hHF5IxWaLIl_lP6sK/view
+- FINAL cliff motion, portrait (silent, 13s, Reels and Stories): https://drive.google.com/file/d/1fxTXChE3idihXo-Dtwl9SECqGOWI5RYb/view
 - Carousel motion, landscape: https://drive.google.com/file/d/1YdaDu1NyKyjmcbVY3lcSkLdZscVg2HVi/view
 - Carousel motion, portrait: https://drive.google.com/file/d/1-zqt8HhkMvkVxCzVrfNB5QT4jWhvUd1K/view
 - Facebook image: https://drive.google.com/file/d/147gYF_F9YfQfAyc-obXL-cdoeNolkYnS/view
 
-The old cliff motion files (made before 11:10 on 11 December) are superseded: the final versions say "five South West areas" on the end card and no label is clipped.
+Only the FINAL cliff motion files are current (end card updated 11 December afternoon; no label clipped). Older cliff files are superseded.
 
 ## 1. Short LinkedIn post
 
@@ -45,7 +45,7 @@ If you know a head, a DSL or a PSHE lead, please pass this on. May is five month
 
 The DfE guidance for schools, 8 December 2026: https://www.gov.uk/guidance/social-media-and-under-16s-what-schools-and-colleges-should-know
 
-No Featured section pointer: none of the three Featured assets is on Justin's profile yet.
+Featured is live (Justin, 11 December). The post keeps one objective (repost), so no profile pointer in the body; the network message carries it.
 
 ## 2. LinkedIn newsletter
 
@@ -99,7 +99,7 @@ It doesn't enforce the law, prove compliance or replace your DSL. There are no p
 
 ## Three things a school can do this term
 
-**Check what you need in place.** Our free checklist lists the online safety requirements for your school, each line linked to the official source and the date we last checked it. No login. It covers state funded schools in North Somerset, Bristol, Bath and North East Somerset, Somerset and South Gloucestershire first. It isn't national yet: elsewhere, leave an email and we'll tell you when your area opens. It's a guide to what applies, with the sources, not proof of compliance.
+**Check what you need in place.** Our free checklist lists the online safety requirements for your school, each line linked to the official source and the date we last checked it. No login. If your school isn't listed yet, leave your email and I'll add it. It's a guide to what applies, with the sources, not proof of compliance.
 https://schools.guidedchildhood.com/check
 
 **Look at a lesson.** The Key Stage 3 lesson on misinformation and deepfakes is free to teach, no code needed.
@@ -118,7 +118,7 @@ Justin
 ## 3. Tell your network (LinkedIn asks for this when the edition publishes)
 
 
-This edition is about the page the DfE sent schools on 8 December, and the one line in it I keep coming back to: children will still need to be ready at 16. It covers what changes in May, what doesn't, and what that asks of the years before. If you work in a school, or know someone who leads PSHE or safeguarding, it's written for you.
+This edition is about the page the DfE sent schools on 8 December, and the one line in it I keep coming back to: children will still need to be ready at 16. It covers what changes in May, what doesn't, and what that asks of the years before. If you work in a school, or know someone who leads PSHE or safeguarding, it's written for you. The free school checklist is in the Featured section of my profile.
 
 (No external link.)
 
@@ -168,7 +168,7 @@ That's the idea behind what we build, at home and at school. For schools, it's 3
 
 ## If you'd like to pass it on
 
-If your child's head or RSHE lead would find it useful, our free checklist shows what a school needs in place for online safety, line by line, with every official source. It opens with no login. It covers state funded schools in North Somerset, Bristol, Bath and North East Somerset, Somerset and South Gloucestershire first, with a waitlist for everywhere else. It's a guide to what applies, not proof of compliance.
+If your child's head or RSHE lead would find it useful, our free checklist shows what a school needs in place for online safety, line by line, with every official source. It opens with no login. If the school isn't listed yet, they can leave an email and I'll add it. It's a guide to what applies, not proof of compliance.
 
 https://schools.guidedchildhood.com/check
 
@@ -191,7 +191,7 @@ What schools are asked to keep doing is teach, because children still need the c
 
 The best teaching builds a step every year, so 16 isn't a cliff edge.
 
-Know a head or RSHE lead in North Somerset, Bristol, Bath and North East Somerset, Somerset or South Gloucestershire? Our free school checklist covers those areas first: schools.guidedchildhood.com/check
+Know a head or RSHE lead? Our free school checklist shows what their school needs in place: schools.guidedchildhood.com/check
 
 #parentinguk #onlinesafety #rshe #guidedchildhood
 
@@ -213,7 +213,7 @@ Separately, the government plans default protections for 16 and 17 year olds, li
 
 Most schools already teach online safety. The best of it builds every year, so 16 is a step rather than a cliff edge.
 
-If your child's school is in North Somerset, Bristol, Bath and North East Somerset, Somerset or South Gloucestershire, our free checklist shows what it needs in place, with every official source. Other areas can join the waitlist:
+Our free checklist shows what your child's school needs in place, with every official source. If the school isn't listed yet, leave an email and we'll add it:
 https://schools.guidedchildhood.com/check?utm_source=facebook&utm_medium=social&utm_campaign=gdc-103
 
 ## 6. School email
@@ -260,7 +260,7 @@ The pilot doesn't prove compliance or learning outcomes. It gives you real mater
 
 Justin
 
-P.S. If you're in North Somerset, Bristol, Bath and North East Somerset, Somerset or South Gloucestershire, our free checklist shows what your school needs in place for online safety, each line with its official source: https://schools.guidedchildhood.com/check?utm_source=mailchimp&utm_medium=email&utm_campaign=gdc-103-schools&utm_content=ps
+P.S. Our free checklist shows what your school needs in place for online safety, each line with its official source: https://schools.guidedchildhood.com/check?utm_source=mailchimp&utm_medium=email&utm_campaign=gdc-103-schools&utm_content=ps
 
 If your school has already requested or accepted a pilot place, please use the contact in your pilot emails instead.
 
@@ -280,11 +280,11 @@ Unsubscribe: *|UNSUB|*
 | Free child digital readiness check | https://drive.google.com/file/d/173EEOnBp9763KAkiEZJnYge_gk8z8q2l/view | https://www.guidedchildhood.com/starter-pack?utm_source=linkedin&utm_medium=profile&utm_campaign=featured-readiness-check |
 | Free school classroom pilot | https://drive.google.com/file/d/1ZT-S-erIoZdXguN50tNPFMP9mH2goqdb/view | https://schools.guidedchildhood.com/pilot?utm_source=linkedin&utm_medium=profile&utm_campaign=featured-pilot |
 
-Status: NOT YET ADDED. No post says "on my profile" until Justin confirms they are live.
+Status: ADDED by Justin, 11 December 2026. Posts may now point to the Featured section of his profile.
 
 ## Checks run, 11 December
 
 - Government sources fetched independently: every quote confirmed. Two wording fixes made: the 16 and 17 defaults are to be "laid" no later than May 2027 (not in effect by then); "before the restrictions started" replaces "before May".
-- Product claims against production: 35 lessons Reception to Year 13 (3, 4, 10, 9, 7, 2); 57 of 195 RSHE items mapped (live hub page); pilot open, 4 of 5 places left; checker free, no login, five areas, waitlist elsewhere, its own disclaimer "a guide to the official sources, not legal advice"; stage check three questions, no sign up.
-- Graphics and motion inspected frame by frame: carousel clean; portrait end frame label clipping fixed; end card now names the five areas.
+- Product claims against production: 35 lessons Reception to Year 13 (3, 4, 10, 9, 7, 2); 57 of 195 RSHE items mapped (live hub page); pilot open, 4 of 5 places left; checker free, no login, a school not listed can ask to be added (PR 1976), its own disclaimer "a guide to the official sources, not legal advice"; stage check three questions, no sign up.
+- Graphics and motion inspected frame by frame: carousel clean; portrait end frame label clipping fixed; end card reads "Free online safety checklist for schools.".
 - ai-tells PASS on all copy, openings no match, short post 220 words, no dashes.

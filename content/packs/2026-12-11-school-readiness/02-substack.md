@@ -39,7 +39,7 @@ That's the idea behind what we build, at home and at school. For schools, it's 3
 
 ## If you'd like to pass it on
 
-If your child's head or RSHE lead would find it useful, our free checklist shows what a school needs in place for online safety, line by line, with every official source. It opens with no login. It covers state funded schools in North Somerset, Bristol, Bath and North East Somerset, Somerset and South Gloucestershire first, with a waitlist for everywhere else. It's a guide to what applies, not proof of compliance.
+If your child's head or RSHE lead would find it useful, our free checklist shows what a school needs in place for online safety, line by line, with every official source. It opens with no login. If the school isn't listed yet, they can leave an email and I'll add it. It's a guide to what applies, not proof of compliance.
 
 https://schools.guidedchildhood.com/check
 
