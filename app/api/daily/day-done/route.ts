@@ -100,7 +100,8 @@ export async function POST(req: Request) {
     // completed_at, so a second render or a second device changes nothing.
     if (allDone && !sessionsMissingAllDone && !row.all_done_at) patch.all_done_at = new Date().toISOString()
     if (Object.keys(patch).length > 0) {
-      await supabase.from('daily_sessions').update(patch).eq('id', row.id)
+      const { error: updateError } = await supabase.from('daily_sessions').update(patch).eq('id', row.id)
+      if (updateError) return dayNotSaved(user.id, childId, [updateError])
     }
     await recordSurfaceEvents(supabase, user.id, [{ surface: 'path', item: focus ?? 'connect', event: 'completed', childId }])
     return NextResponse.json(await closeFacts(supabase, user.id, childId, ageBand, childName, today))
@@ -119,14 +120,38 @@ export async function POST(req: Request) {
     .upsert(insert, { onConflict: 'user_id,child_id,session_date' })
   // A database without migration 210's per child key falls back to the old
   // family wide shape rather than losing the day, same as the deck's route.
+  //
+  // Review board, 11 December 2026: the live database holds no unique index on
+  // (user_id, session_date) any more, only daily_sessions_user_child_date_unique,
+  // so this fallback can only fail there. Until now both errors were thrown
+  // away and the route answered ok, which is how no day row of any kind was
+  // written after 28 September without anything saying so. Both errors are now
+  // logged and the route says the day was not saved.
   if (error) {
-    await supabase.from('daily_sessions').upsert(
+    const { error: fallbackError } = await supabase.from('daily_sessions').upsert(
       { user_id: user.id, session_date: today, completed_at: new Date().toISOString() },
       { onConflict: 'user_id,session_date' },
     )
+    if (fallbackError) return dayNotSaved(user.id, childId, [error, fallbackError])
   }
   await recordSurfaceEvents(supabase, user.id, [{ surface: 'path', item: focus ?? 'connect', event: 'completed', childId }])
   return NextResponse.json(await closeFacts(supabase, user.id, childId, ageBand, childName, today))
+}
+
+// A failed day write is said out loud: logged with who and which child, so the
+// server logs show the real cause, and answered with a 500 so the client and
+// any monitoring can see it. Never a silent ok.
+function dayNotSaved(
+  userId: string,
+  childId: string | null,
+  errors: { code?: string; message?: string }[],
+) {
+  console.error('[day-done] the day was not saved', {
+    userId,
+    childId,
+    errors: errors.map(e => ({ code: e.code ?? null, message: e.message ?? String(e) })),
+  })
+  return NextResponse.json({ ok: false, error: 'The day was not saved' }, { status: 500 })
 }
 
 // What the close screen says: tomorrow's focus (the hook is knowing what
