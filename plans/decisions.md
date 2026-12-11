@@ -298,3 +298,6 @@ guard fails any new guide that names no app. PR 1961.
 - Those previews were the only thing that compiled a pull request before merge. So a new GitHub workflow, Typecheck, runs `next typegen` then `tsc --noEmit` on every pull request that changes code. Main type checks clean today (0 errors, about 75 seconds), and a planted error fails it.
 - What is no longer caught before merge: an error that only appears while a page renders. That now surfaces at the production build, and Vercel keeps the last good deploy live when a build fails, so no outage for parents.
 - Expected bill: about $60 a month with VAT, down from $333.
+
+### 11 December 2026: ChatGPT handoff reconciled
+099 and 100 found live on 10 Dec in Metricool analytics, marked COMPLETED. 074 HOLD pending a 218 word v2 (Justin to approve). 087 HOLD (repeats the 7 Dec Mumsnet newsletter post). Running order sent to ChatGPT; moving 062's existing planner entry needs Justin's yes. Reply note in content/packs/2026-12-11-handoff-reply/.

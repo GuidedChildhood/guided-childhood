@@ -326,13 +326,13 @@
     {
       "gdc": "087",
       "title": "Mumsnet tested what I built, and why I use AI to build it",
-      "state": "APPROVED",
+      "state": "HOLD",
       "slot": "Sat 19 Dec 12:30",
       "sourceDoc": "https://docs.google.com/document/d/1lgg-FrWbSraivuokrGFCv1higETYLMRQqWAd5QNvX1I/edit",
       "repoPack": "content/packs/2026-11-26-mumsnet-ai/post.md",
       "needs": [],
       "automaticPublishing": false,
-      "updated": "2026-12-09",
+      "updated": "2026-12-11",
       "note": "APPROVED by Justin 1 December 2026 (\"post the mumsnet linkedin post now\", then \"add to engine of posts so goes to drive and chat picks it up\"). LinkedIn only. Wed 2 Dec 08:00 or the next free date under the scheduling rule; never move an existing booking. If Justin has already posted it by hand, do not schedule it; ask him for the link. No link in the body; the first comment carries guidedchildhood.com/v/li-1126-mumsnet. No image required; a real photo only, never a generated person or an invented screen. Automatic publishing OFF. METRICOOL CLASH, Justin 1 December 2026: Metricool may still hold GDC 059 v1 for Wed 2 Dec 08:00. Keep 087 on Wed 2 Dec 08:00 and move 059 to Wed 6 Jan 2027 08:00 as v2 (Justin approved this move). GDC 061 was NOT posted on 25 November (Justin); it goes out as v2 on Wed 30 Dec 08:00, replacing any v1 booking. 9 Dec: Justin, \"all posts to go out a day apart starting from next available day\"; daily from Thu 10 Dec. Then: \"weekdays only please and Saturday\" (no Sundays).",
       "variants": {
         "linkedin": {
@@ -346,18 +346,19 @@
         "by": "Claude Code, founder voice review",
         "at": "2026-12-01T09:55:00Z",
         "notes": "Guard PASS (post and first comment). Facts checked against the live product 1 December: forty and ten from the Mumsnet visits, the bedroom comebacks (migration 405), the result page next steps (PR 1718), the homepage leading with what children learn (PR 1723), the ks5-20 outcome quoted word for word from stage-outcomes.ts. Tracked link live. Read aloud PASS. Nothing changed."
-      }
+      },
+      "holdReason": "11 Dec: the same Mumsnet story went out on 7 Dec 09:50 as the newsletter post (urn:li:ugcPost:7535641886523457536). Held to avoid repeating it; Justin to confirm drop or a later date."
     },
     {
       "gdc": "074",
       "title": "Only 17 percent of the 13 to 15 year olds the ban is written for say they would back it (DSIT children's survey, Savanta)",
-      "state": "APPROVED",
+      "state": "HOLD",
       "slot": "Fri 18 Dec 12:30",
       "sourceDoc": "https://docs.google.com/document/d/1PI9QVN-48ezkTkEluAcwyI8O1JobNBciVMP31U32gj8/edit",
       "repoPack": "content/packs/2026-11-30-linkedin-week/linkedin.md",
       "needs": [],
       "automaticPublishing": false,
-      "updated": "2026-12-09",
+      "updated": "2026-12-11",
       "note": "APPROVED by Justin 1 December 2026 for Fri 4 Dec 08:00, a fourth post that week by his choice (060 Tue, 087 Wed, his own booking Sun 6 Dec 08:30). LinkedIn only. If Fri 4 Dec is booked, the next free date; never move an existing booking for this. Keep it out of the week of 067 (Mon 28 Dec). A simple card is optional; never a generated person or an invented screen. The report link goes in the first comment only. Automatic publishing OFF. 9 Dec: Justin, \"all posts to go out a day apart starting from next available day\"; daily from Thu 10 Dec. Then: \"weekdays only please and Saturday\" (no Sundays).",
       "variants": {
         "linkedin": {
@@ -371,17 +372,18 @@
         "by": "Claude Code, founder voice review",
         "at": "2026-12-01T10:50:00Z",
         "notes": "Guard PASS (post and first comment). Meter: mean 12.8 words, spread 80 percent (his 12.8, 79). Openings, endings and house tics: none against the last posts. Cut an opinion he never gave (\"I don't think enough people have read it\") and a line that read as a family scene (\"how we think about it at home\" became \"how we built Guided Childhood\"). Figures checked by the citation verifier 30 November. Ten checks 1 to 10 PASS. Read aloud PASS. Full block in the pack."
-      }
+      },
+      "holdReason": "11 Dec: approved v1 is 350 words with two CTAs, outside the 10 Dec standing rules. Trimmed v2 (218 words, one CTA) in content/packs/2026-12-11-handoff-reply/074-trim-v2.md awaits Justin. Do not book either version until he approves v2."
     },
     {
       "gdc": "099",
       "title": "The UK ban date, 26 May 2027: the law says when, not how",
       "repoPack": "content/packs/2026-12-09-news-catch-up/099-uk-ban-date.md",
-      "state": "APPROVED",
+      "state": "COMPLETED",
       "slot": "Fri 11 Dec 12:30",
       "sourceDoc": "https://docs.google.com/document/d/1Rs9rRhQ0_vCw9chpxijt5K-GwQwrLiAhjiediKuC-F0/edit",
       "needs": [],
-      "updated": "2026-12-09",
+      "updated": "2026-12-11",
       "motion": "content/motion/GDC-099/carousel/",
       "voiceReview": {
         "verdict": "CHANGES MADE",
@@ -398,17 +400,22 @@
         "instagramSlides": "content/motion/GDC-099/carousel/",
         "inspected": "9 Dec 2026, every slide read for accuracy, typography, legibility; no GDC number on any graphic"
       },
-      "approval": "Justin, 9 December 2026: \"approve 099 100 101, 100 on Thursday\"; then chose \"099 Fri 11 Dec, 101 Tue 15 Dec\" and \"062 to Thu 24 Dec\""
+      "approval": "Justin, 9 December 2026: \"approve 099 100 101, 100 on Thursday\"; then chose \"099 Fri 11 Dec, 101 Tue 15 Dec\" and \"062 to Thu 24 Dec\"",
+      "published": {
+        "at": "2026-12-10T08:30:00Z",
+        "url": "https://www.linkedin.com/feed/update/urn:li:share:7536709069831606272",
+        "note": "Went live from the older planner entry 460745777 (single image, Justin edited copy), not the carousel version. Read in Metricool analytics 11 Dec."
+      }
     },
     {
       "gdc": "100",
       "title": "Australia's under 16 ban, one year on: accounts removed, children still on",
       "repoPack": "content/packs/2026-12-09-news-catch-up/100-australia-one-year.md",
-      "state": "APPROVED",
+      "state": "COMPLETED",
       "slot": "Thu 10 Dec 12:30",
       "sourceDoc": "https://docs.google.com/document/d/1hZSaKRnePLLrdgBElMeJyQPfHFM6EaayxKin7LFQ1o4/edit",
       "needs": [],
-      "updated": "2026-12-09",
+      "updated": "2026-12-11",
       "motion": "content/motion/GDC-100/carousel/",
       "voiceReview": {
         "verdict": "CHANGES MADE",
@@ -425,7 +432,12 @@
         "instagramSlides": "content/motion/GDC-100/carousel/",
         "inspected": "9 Dec 2026, every slide read for accuracy, typography, legibility; no GDC number on any graphic"
       },
-      "approval": "Justin, 9 December 2026: \"approve 099 100 101, 100 on Thursday\"; then chose \"099 Fri 11 Dec, 101 Tue 15 Dec\" and \"062 to Thu 24 Dec\""
+      "approval": "Justin, 9 December 2026: \"approve 099 100 101, 100 on Thursday\"; then chose \"099 Fri 11 Dec, 101 Tue 15 Dec\" and \"062 to Thu 24 Dec\"",
+      "published": {
+        "at": "2026-12-10T12:30:00Z",
+        "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7536769642384670720",
+        "note": "Live with the approved v2 copy. Opens \"Tomorrow\" although it went out on the anniversary day; optional edit offered to Justin 11 Dec. Metricool draft 462238420 is a duplicate and must never publish."
+      }
     },
     {
       "gdc": "101",
