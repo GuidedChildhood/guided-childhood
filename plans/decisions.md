@@ -284,3 +284,10 @@ pages, the family that held through the November fall; it now links to the ten
 most searched (Search Console, 42 days, lib/app-safety/home-apps.ts). Six guides
 gained their apps; "I shouted at my child" is exempt, being about no app. A
 guard fails any new guide that names no app. PR 1961.
+
+## 11 December 2026: the Vercel bill is builds, and the root app now skips builds that change nothing it reads
+
+- November's Vercel bill was $277.74 before VAT, and $253.88 of it (91%) was Build CPU Minutes. Running the live app cost about $4. 3,935 deployments in the month, about 3,500 of them full builds of the same app.
+- `guided-childhood` has not deployed to production since 9 July but built 1,732 previews in the month, about half the build minutes. `guided-childhood-app` is the live app. That settles the board's "which Vercel project is the parent app" question; retiring the other needs Justin in the Vercel dashboard.
+- Root `vercel.json` gains an `ignoreCommand`: a push that only touches plans, docs, research, videos, design-refs, brand, digi-squad, .claude or root markdown no longer builds. The app reads none of those (checked); `content/` and `publishing/` still build. 17% of last month's root builds were that kind. Any git error builds, so a deploy can never be skipped by accident. PR forthcoming.
+- Migrations: repo and ledger agree to 431 with nothing new, and 412b's narrowed grants are live. The renumber-wave-3-425 board task is done without a PR: main no longer holds two 423s.
