@@ -254,7 +254,10 @@ export default function TodayPathBig({ tasks, dailyMinutes = 10, childName, stre
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ child_id: childId ?? undefined, focus: focusOf(leadKey) }),
     }).then(async r => {
-      try { localStorage.setItem(storageKey, day) } catch { /* fine, the server dedupes */ }
+      // Remembered only once the server saved it. A failed save (the route
+      // answers 500 now rather than a silent ok) is posted again on the next
+      // open instead of being marked done for the day.
+      if (r.ok) { try { localStorage.setItem(storageKey, day) } catch { /* fine, the server dedupes */ } }
       const facts = await r.json().catch(() => null)
       if (r.ok) {
         // The first day's getting started close is once per FAMILY. A parent
@@ -296,8 +299,11 @@ export default function TodayPathBig({ tasks, dailyMinutes = 10, childName, stre
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ child_id: childId ?? undefined, focus: focusOf(leadKey), all_done: true }),
     }).then(async r => {
-      try { localStorage.setItem(storageKey, day) } catch { /* fine, the server dedupes */ }
-      const facts = await r.json().catch(() => null)
+      // Same rule as the one tick: remembered only when saved, so a failed
+      // save is tried again. The celebration still opens either way; the
+      // family finished the road whatever the server said.
+      if (r.ok) { try { localStorage.setItem(storageKey, day) } catch { /* fine, the server dedupes */ } }
+      const facts = r.ok ? await r.json().catch(() => null) : null
       setCloseFacts(facts ?? {})
     }).catch(() => { /* the next open retries */ })
     // eslint-disable-next-line react-hooks/exhaustive-deps
