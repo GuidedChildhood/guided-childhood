@@ -1,0 +1,46 @@
+# The type check, on every pull request that changes code.
+#
+# Since 11 December 2026 Vercel no longer builds a preview for claude/ branches
+# (Justin's choice, to cut the build bill: about 1,300 preview builds a month).
+# Those previews were also, quietly, the only thing that type checked a pull
+# request before it merged: CI here reads the source but never compiles it. So
+# without this job a type error would first surface as a failed production
+# build after merging. Vercel keeps the last good deploy live when a build
+# fails, so parents would not see an outage, but main would be broken for the
+# next session.
+#
+# `next typegen` writes the route types that `next build` checks pages
+# against, so this catches what the Vercel build would have, not just plain
+# TypeScript. It does not prerender pages; an error that only shows while a
+# page renders still surfaces at the production build.
+#
+# Skipped for pull requests that only touch files the app never reads, the
+# same list the Vercel ignoreCommand skips.
+name: Typecheck
+
+on:
+  pull_request:
+    paths-ignore:
+      - 'plans/**'
+      - 'docs/**'
+      - 'research/**'
+      - 'videos/**'
+      - 'design-refs/**'
+      - 'brand/**'
+      - 'digi-squad/**'
+      - '.claude/**'
+      - '*.md'
+
+jobs:
+  typecheck:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: npx next typegen
+      - run: npx tsc --noEmit -p tsconfig.json

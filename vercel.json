@@ -3,7 +3,7 @@
   "buildCommand": "next build",
   "outputDirectory": ".next",
   "installCommand": "npm install",
-  "ignoreCommand": "git diff --quiet HEAD^ HEAD -- . ':(exclude)plans' ':(exclude)docs' ':(exclude)research' ':(exclude)videos' ':(exclude)design-refs' ':(exclude)brand' ':(exclude)digi-squad' ':(exclude).claude' ':(exclude,glob)*.md'",
+  "ignoreCommand": "sh scripts/vercel-ignore-build.sh",
   "regions": [
     "lhr1"
   ],
