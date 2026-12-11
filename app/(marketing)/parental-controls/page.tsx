@@ -3,7 +3,7 @@ import Link from 'next/link'
 import type { CSSProperties } from 'react'
 
 import { SITE_URL } from '@/lib/config/site'
-import { DEVICE_PAGES, HUB, INDEX_DESCRIPTION, INDEX_TITLE, NOT_YET, devicePath, platformFor } from '@/lib/device-setup/pages'
+import { DEVICE_PAGES, HUB, HUB_RESEARCH, INDEX_DESCRIPTION, INDEX_TITLE, NOT_YET, devicePath, platformFor } from '@/lib/device-setup/pages'
 import { JsonLd } from '@/lib/seo/json-ld'
 import { pageMetadata } from '@/lib/seo/meta'
 
@@ -58,6 +58,20 @@ export default function ParentalControlsHub() {
           </ul>
         </section>
       ))}
+
+      <section aria-labelledby="research" style={{ marginTop: '56px' }}>
+        <h2 id="research" style={{ ...H2, margin: '0 0 14px' }}>What the research says</h2>
+        <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gap: '12px' }}>
+          {HUB_RESEARCH.map(r => (
+            <li key={r.who} style={{ background: 'var(--terracotta-lt)', border: '1.5px solid var(--border)', borderRadius: '16px', padding: '18px 20px' }}>
+              <p style={{ ...P, color: 'var(--ink)', margin: '0 0 10px' }}>{r.finding}</p>
+              <p style={{ ...SMALL, margin: 0 }}>
+                <a href={r.href} target="_blank" rel="noopener noreferrer" style={{ color: 'var(--ink)', fontWeight: 700, textUnderlineOffset: '3px' }}>{r.who}</a>, {r.source}
+              </p>
+            </li>
+          ))}
+        </ul>
+      </section>
 
       <section aria-labelledby="half" style={{ marginTop: '56px', background: 'var(--white)', border: '1.5px solid var(--border)', borderRadius: 'var(--radius-card)', padding: 'clamp(22px, 4vw, 32px)' }}>
         <h2 id="half" style={{ ...H2, margin: '0 0 10px' }}>The settings are half of it</h2>
