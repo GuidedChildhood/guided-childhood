@@ -50,11 +50,11 @@
   },
   "stage2Brief": {
    "role": "stage2Brief",
-   "fileId": "1mRQfOy2CcqFAJn-INELFf9A5UCohzvbhDO1xAeI15a4",
-   "title": "GDC STAGE 2 START HERE [2ecd0116] 2026-12-10 09:32, CURRENT",
+   "fileId": "1ZAl_wXjn5yjPrsqm2qCQJnFX0CDd-44W5HoNG4ntgd0",
+   "title": "GDC STAGE 2 START HERE [04a841b0] 2026-12-11 09:25, CURRENT",
    "links": {
     "manifest": "15CRPUOPAHePj7N9y5LpADzerNh5iK6WU",
-    "postRegister": "1Zhe_ttBz-rIKL1YaavmeAzVqKIjR6Kh9",
+    "postRegister": "1Z1JnB56Jb1XYfGZ3xuj5eXRdPf53hcXL",
     "handoffJsons": {
      "GDC-RR-27ae08eb23": "1XO-MU5TvXD7N44rLkZhDCfVaIBN1IhWp"
     },
@@ -62,16 +62,16 @@
      "GDC-RR-27ae08eb23": "1kg-X4Re0cvNvYMIIch1wVxPla-rOa9PekvH7dcZz04o"
     }
    },
-   "commit": "2ecd0116fe88164972b4808043f5b7a163d81800",
-   "factsSha256": "f1bd8ba63a197a92cfa68a7d4b1fc6734cbf1998bafde82783d099482bfd2d53",
-   "sha256": "c441484440d523d8d8468e7d32b524a348e89982e7fd6cb1ac475ad4d9e5c990",
+   "commit": "04a841b0ba3bc7b82b092e30a690bb5520e269b3",
+   "factsSha256": "949d4d397eac653dbadca04c7a9d386f29378672f8be451ac311c3530d53fe4d",
+   "sha256": "edf975c4cdd45f1b1d984bb33ad6119b9dbc1646fd7b213317d903895f184bb5",
    "verification": {
     "ok": true,
     "level": "TEXT IDENTICAL",
     "problems": [],
     "note": "Every line of the document matches the text it was made from. Only the byte order mark, line endings and blank line spacing differ, which Drive changes on every Doc."
    },
-   "at": "2026-12-10T09:33:18.356Z"
+   "at": "2026-12-11T09:26:11.079Z"
   },
   "handoff:GDC-RR-3d31eb1683": {
    "role": "handoff",
@@ -171,18 +171,18 @@
   }
  },
  "failures": [],
- "lastSuccessAt": "2026-12-11T09:25:27.930Z",
+ "lastSuccessAt": "2026-12-11T09:26:11.079Z",
  "approvalDesk": {
-  "fileId": "1LXYOf90fdfVddp06_MMBaUMM2u-tXf1HxT29jXvNG1s",
-  "title": "GDC APPROVAL DESK [9ab8609b] 2026-12-02 09:32, CURRENT, for Justin",
-  "sha256": "37f4dcd92e0d9eb24f141e26a70168da10c98ccb700464b59dbb6c9e3fea08fe",
-  "commit": "9ab8609b441acdc591f12768aa453cd855fee676",
+  "fileId": "1z0DBZQbM3xDxPBGM4RXBXprzFwBPZp8PwiG4uY6IKlM",
+  "title": "GDC APPROVAL DESK [04a841b0] 2026-12-11 09:26, CURRENT, for Justin",
+  "sha256": "dcf11145fc58a763c3e209f8d3535ab82fc2dbffa95925913701c12f63349f0c",
+  "commit": "04a841b0ba3bc7b82b092e30a690bb5520e269b3",
   "verification": {
    "ok": true,
    "level": "TEXT IDENTICAL",
    "problems": [],
    "note": "Every line of the document matches the text it was made from. Only the byte order mark, line endings and blank line spacing differ, which Drive changes on every Doc."
   },
-  "at": "2026-12-02T09:32:24.735Z"
+  "at": "2026-12-11T09:26:40.303Z"
  }
 }
