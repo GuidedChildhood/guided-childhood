@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import LandingUtm from '@/components/analytics/LandingUtm'
 
 import { SITE_URL } from '@/lib/config/site'
 import { GUIDES } from '@/lib/content/guides'
@@ -64,6 +65,7 @@ export default function AgeHub({ kind }: { kind: 'phone' | 'screen' }) {
   const url = `${SITE_URL}${hub.path}`
   return (
     <main style={WRAP}>
+      <LandingUtm />
       <JsonLd data={[
         faqPage(hub.copy.faqs),
         {
