@@ -343,6 +343,94 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "report": "plans/review-board/runs/2026-12-11.md",
+      "did": [
+        "Pushed the started file to GitHub before any lens ran, first time",
+        "Read the real numbers through the Supabase connector for the first time: 177 stage checks began this week, 36 families, no finished day",
+        "Found that no day row of any kind has been written since 28 September, while worries were still logged up to 6 December",
+        "Read about 120 merges on main since the last saved run on 1 December",
+        "Closed 2 tasks a merge had finished: the chatbot question on the home FAQ and the migration 423 clash",
+        "Brought in Justin's three drops of 8 December from an unmerged branch",
+        "Ran all eleven lenses: search rose from 4 to 5, the rest held",
+        "No nine or ten and no rise of two, so the skeptic had nothing to challenge"
+      ],
+      "lessons": [
+        "A diagnosis task that sits through two boards with no fix while a hundred merges go elsewhere needs a different kind of fix: ask for a small code change that makes the failure show itself (a logged error, an opened event), not another session to go and look.",
+        "When Justin drops a task, the board must close every claude task that waits on it in the same run, as the reviewer byline task waited on the dropped reviewer name for a week.",
+        "Before carrying a build task forward, check it against that week's decisions, because the 10 December search freeze quietly voided two guide tasks the board was still counting as late."
+      ],
+      "one_thing": "Make the day done save stop hiding its error, read one real write, and fix whatever it shows, because 177 parents started a stage check this week and not one finished day has been recorded since 28 September.",
+      "roundup": "This week we shipped a lot. The timer warning, the owed stars, the app age pages cut to one per band, Justin named on them, the homepage FAQ on why a chatbot is not enough, and the ban date launch is set for 26 May. The ICO fee is paid, the migration clash is fixed, and the board read real numbers and saved itself first time. And 177 parents began a stage check this week. That is more than double the 80 we bet on for the month.\n\nWhat is stuck. Nobody has finished a day in the app since 28 September, and the code can hide why: when the save fails, the route still says it worked. That task has been late for two weeks while the week went on films and search. Every stage check reads as direct, so we cannot say which post brought those 177 parents. The Wednesday walkthrough has not saved since 12 November, and seventeen branches are still sitting unmerged.\n\nThe one thing: make the day save show its error and fix what it shows. 177 parents are arriving and none of them can be seen finishing a day, so it all starts there.\n\nWhat I need to do: tell a session whether you or Rachel opened and finished a day since 6 December. Nothing else this week. Claude has the rest.",
+      "scores": {
+        "value-above-ai": 8,
+        "solves-problem": 8,
+        "right-audience": 8,
+        "will-pay": 7,
+        "simplicity-flow": 7,
+        "keeps-coming-back": 8,
+        "marketing": 8,
+        "ux-expert": 7,
+        "competitor-watch": 8,
+        "ai-tools-watch": 7,
+        "search": 5,
+        "business-running": 7
+      },
+      "headlines": {
+        "value-above-ai": "The things a chatbot cannot do are built and the home page now says so, but no family has yet been through a first week that felt them.",
+        "solves-problem": "The loop from naming a worry to tonight's words to a daily score to a visible change is built for the main worries, but a family in its first week with one rating still gets a Sunday email that only says the worry is open.",
+        "right-audience": "The customer is right and named, and the under 4 end now has a real first step, but the home FAQ answer to 'What is Guided Childhood' still opens with a feature list instead of her child's age and tonight's worry.",
+        "will-pay": "The ask and the price are honest and the founder cap of 50 is enforced in the checkout code, but checkout has no end to end proof and nobody has paid, so the pull of what a parent would lose is still untested.",
+        "simplicity-flow": "Home still leads with one picker and the birthday is now asked once, but the dashboard is still 91 pages and the passport still lives at a Pathway address.",
+        "keeps-coming-back": "The pull is built on both sides, but no finished day has been recorded since 28 September and the code cannot tell us why.",
+        "marketing": "Parents are now reaching the stage check (177 began this week), and the funnel and hook are right, but every one is tagged direct, so nobody can say which channel brought them.",
+        "ux-expert": "The system is consistent and the contrast guard passes, but nearly 2,900 hand typed colours remain and the baseline is not tightened, so it stays a seven.",
+        "competitor-watch": "A quiet fortnight for our core loop, but Google put a Gemini assistant into Family Link on 1 December, and the log fixes asked for last week are still not made.",
+        "ai-tools-watch": "The deep and chat models and their fallbacks are current and the system prompt is cached, but the cheap tier is still on Haiku 4.5 and no nightly job uses the batch API.",
+        "search": "The pages, sitemap and AI crawler access are sound and Google now shows impressions on many age pages, but Google sends only a handful of visits a day, no AI assistant cites us, and nobody can say how many search visitors start a stage check.",
+        "business-running": "A lot of work merged this week and the board saved its run, but the one task that matters most has been late for two weeks while the week went to films and search, and 17 branches still hold work that main lacks."
+      },
+      "top_gap": {
+        "value-above-ai": "Make the first week Sunday email for a worry with one rating say where it started, for example 'You rated bedtime screens Really tough on Monday. Rate it again to see the movement.'",
+        "solves-problem": "In weeklyReviewEmail, when a worry has exactly one scored point, show a 'Where you started' line in the What has moved box, filled from getMovements, which already holds startScore. Do not filter it out in the cron.",
+        "right-audience": "Rewrite the home FAQ answer 'What is Guided Childhood and how does it work?' to open with her child's age and tonight's worry, then one line on the pathway, and move the count of scripts, lessons and games out of the answer.",
+        "will-pay": "Add a Stripe test mode checkout test (session, webhook, access flip, founder count moves by one) and run it in CI.",
+        "simplicity-flow": "Finish the Pathway rename: move the passport page to /dashboard/passport, and redirect /dashboard/pathway, /dashboard/pathway/check and /dashboard/pathway/moments.",
+        "keeps-coming-back": "Stop swallowing the day write errors: in the day done route the fallback upsert's error is never read and the route returns success regardless. Log both errors and return a non 200 when the fallback fails.",
+        "marketing": "Find out why all 177 checks read as direct: check posted links carry a code or UTM and that /starter-pack records it on the first step before any redirect strips it. Put the per channel count on the Friday review.",
+        "ux-expert": "Run the hex ratchet with --update to lock in the 83 fewer colours, then swap the highest count files for tokens from shared/tokens.css.",
+        "competitor-watch": "Log Google's Ask Family Link (1 December 2026, US English only) and Ginko (AI parenting copilot, $12.99 a month) in the sightings log, set against DiGi. Do not chase a lock the phone feature.",
+        "ai-tools-watch": "Move DIGI_MODEL_FAST to the current small model, let supportsEffort allow it, update the model guard, check no fast call sends parameters the new model rejects, recheck max_tokens, and run the evals once before merge.",
+        "search": "Make the app page and guide stage check links carry utm_source=search (or the referrer) into the stage check, and report a weekly count of stage checks started from the app pages.",
+        "business-running": "Make the day write failure visible in code rather than tracing it again: the day done route ignores the fallback upsert error and returns success, so log both errors and return a non 200, then read one real write."
+      },
+      "skeptic": {},
+      "fix_outcomes": [
+        {
+          "id": "confirm-ico-fee-paid",
+          "moved": {
+            "business-running": 0
+          }
+        },
+        {
+          "id": "post-walkthrough-and-retest-left-out",
+          "moved": {
+            "marketing": 0,
+            "right-audience": 0,
+            "business-running": 0
+          }
+        },
+        {
+          "id": "home-faq-why-not-a-chatbot",
+          "moved": {
+            "value-above-ai": 0,
+            "will-pay": 0,
+            "right-audience": 0
+          }
+        }
+      ]
     }
   ]
 }
