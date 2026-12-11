@@ -306,5 +306,5 @@ guard fails any new guide that names no app. PR 1961.
 - "Pilot School" was swapped for "Schools import 4 Dec" on all 1,371 still subscribed (every tag dated 4 December, sent with is_syncing so nothing fired). Ten Schools Opted In contacts are back in line for v3's S06 to S09.
 - Our code tags real pilots "School pilot" (lib/email/mailchimp-schools.ts); the flows expect "Pilot School". Open for Justin: MAILCHIMP_SCHOOLS_PILOT_TAG=Pilot School in Vercel.
 - SB Parents v3 (765): the 112 tagged before it went live were enrolled by removing and re-adding their tag. First email, SB16, about 18 December.
-- Found, not fixed (builder only): GC Parents v3 after the tour (764) waits for "GC Tour Done", which journey 758 never applies. Schools v4 (760) and v5 (766) are not broken: S09 in v3 starts v4, S26 in v4 starts v5.
+- GC Parents v3 after the tour (764) waited for "GC Tour Done", which journey 758 never applied. Justin added that tag at both path ends of 758 the same morning, so 764 starts as the 374 finish. Schools v4 (760) and v5 (766) were never broken: S09 in v3 starts v4, S26 in v4 starts v5.
 - No imported list goes near a send again until it is verified. The Mailchimp API key is a network secret on the Default environment for us8.api.mailchimp.com.
