@@ -1,6 +1,6 @@
 {
  "schemaVersion": "1.1.0",
- "generatedAt": "2026-12-10T09:30:19.131Z",
+ "generatedAt": "2026-12-11T09:23:55.686Z",
  "purpose": "Stage 1 to Stage 2 queue. Take queue[0], open its handoffDoc, produce the pack, save it back to Drive. Nothing publishes without Justin.",
  "rules": [
   "Do not assign a GDC post number here. content/gdc-post-register.md is the only place a number is claimed.",
@@ -12,13 +12,13 @@
   "At most three personal LinkedIn posts per calendar week. A pack completed beyond that is held in reserve, never scheduled until Justin approves it."
  ],
  "counts": {
-  "total": 307,
+  "total": 315,
   "byStatus": {
-   "DISCOVERED": 199,
+   "DISCOVERED": 203,
    "APPROVED": 6,
-   "HOLD": 37,
-   "REJECTED": 8,
-   "VERIFIED": 56,
+   "HOLD": 39,
+   "REJECTED": 9,
+   "VERIFIED": 57,
    "EDITORIAL READY": 1
   }
  },
@@ -46,7 +46,7 @@
    "handoffSourceCommit": "9090d2582ca978727869805210ca39dcb15cbdec",
    "handoffJsonInRepo": "content/research-register/handoffs/handoff-GDC-RR-27ae08eb23.json",
    "firstFound": "2026-12-02T09:21:20.789Z",
-   "registerVersion": 22
+   "registerVersion": 25
   }
  ],
  "blockedSources": "see scripts/radar/sources.mjs BLOCKED_SOURCES for what the radar cannot reach and why"

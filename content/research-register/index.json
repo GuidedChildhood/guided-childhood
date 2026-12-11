@@ -18053,7 +18053,7 @@
    "foundBy": [
     "europepmc"
    ],
-   "status": "VERIFIED",
+   "status": "HOLD",
    "relevanceScore": 10,
    "relevanceBand": "CORE",
    "relevanceParts": {
@@ -18072,11 +18072,11 @@
     "until": "2026-12-02"
    },
    "studyId": "GDC-RR-5581c185b8",
-   "version": 2,
+   "version": 5,
    "firstFound": "2026-12-02T09:26:50.496Z",
-   "lastChecked": "2026-12-02T09:26:52.827Z",
-   "changeReason": "automatic dossier: RECORD CONFIRMED",
-   "changedBy": "radar:dossier",
+   "lastChecked": "2026-12-11T09:23:52.715Z",
+   "changeReason": "REVIEW: PASS",
+   "changedBy": "radar:pipeline",
    "dossier": {
     "studyId": "GDC-RR-5581c185b8",
     "checkedAt": "2026-12-02T09:26:52.604Z",
@@ -18137,7 +18137,91 @@
     "citedBy": 0,
     "automaticVerdict": "RECORD CONFIRMED"
    },
-   "claudeStatus": "PENDING"
+   "claudeStatus": "CLAUDE REVIEWED",
+   "gate": {
+    "verdict": "PASS",
+    "stage": "REVIEW",
+    "reasons": [],
+    "at": "2026-12-11T09:23:52.711Z"
+   },
+   "claudeReview": {
+    "studyId": "GDC-RR-5581c185b8",
+    "reviewedAt": "2026-12-11T09:23:00Z",
+    "reviewedBy": "Claude Code, scheduled morning run, 11 December 2026",
+    "verdict": "HOLD",
+    "editorialPriority": "LOW",
+    "proposedTitle": null,
+    "proposedAngle": null,
+    "reviewBasis": "The full text of the open access article at doi.org/10.1111/jora.70289 (Journal of Research on Adolescence, Phillips and colleagues, published 1 December 2026, PMC13681246), read in this run: abstract, methods, results, discussion, limitations, funding and conflict statements.",
+    "claims": [
+     {
+      "claim": "Fifty LGBTQ+ youth aged 13 to 24 in Tennessee and Alabama, with at least mild depression and past year suicidal ideation, completed nightly diaries for 28 days.",
+      "status": "VERIFIED",
+      "basis": "Methods: 99 expressed interest, 81 completed the screener, 50 consented and took part."
+     },
+     {
+      "claim": "Of 1,130 nightly diary entries, 349 (30.9 percent) described an identity related experience, 241 positive and 108 negative.",
+      "status": "VERIFIED",
+      "basis": "Results, as stated."
+     },
+     {
+      "claim": "Social media features in participants' daily stress and resilience.",
+      "status": "QUALIFIED",
+      "basis": "The paper reports individual diary entries that mention social media, for example an argument on Instagram. It is a qualitative content analysis of identity stress and not a study of screens, and no frequency for social media was read as a headline result."
+     }
+    ],
+    "verifiedStatistics": [],
+    "notQuotable": [
+     "Any diary quote as a statistic about LGBTQ+ children",
+     "That social media harms or protects LGBTQ+ young people",
+     "Any claim about UK children"
+    ],
+    "recommendedPlatforms": [],
+    "urgency": "None. Held, low priority.",
+    "evidenceConfidence": "HIGH that the paper says what is written here, because the full text was read. LOW as a GDC story: it is about identity related stress, not screens, its sample is a clinically elevated risk group, and a post would put a vulnerable group at the centre of our feed.",
+    "limitations": [
+     "Qualitative and not generalisable: 50 convenience sampled young people at elevated suicide risk, predominantly White, in two US states.",
+     "Age range 13 to 24 mixes developmental stages, which the authors list as a limitation.",
+     "Minors needed parental consent, so only those out to a parent are included.",
+     "Funded by the US National Institute of Mental Health, no conflicts declared."
+    ],
+    "contradictoryEvidence": [
+     "None read."
+    ],
+    "whatThisDoesNotProve": [
+     "That social media affects LGBTQ+ young people's mental health.",
+     "Anything about children under 13 or UK children."
+    ],
+    "mediaMisrepresentation": "Coverage was not searched in this run.",
+    "gdcBeliefs": [
+     "Evidence or silence. The paper is careful and good, but it is outside what the product teaches and carries a safeguarding sensitivity we should not use for reach."
+    ],
+    "productImplications": {
+     "digitalPathwayOS": "No change.",
+     "schoolLesson": "No change.",
+     "parentTool": "No change.",
+     "digi": "No change.",
+     "historyChecker": "No change."
+    },
+    "recommendedAudience": "Nobody.",
+    "unresolvedQuestions": [
+     "Is there a UK diary study of what young people say about online life in their own words?"
+    ],
+    "verification": {
+     "originalSource": "Read the full text of the article on the PubMed Central copy of the journal paper. It matches the abstract in the register.",
+     "publicationDate": "Published 1 December 2026 in the Journal of Research on Adolescence, read on the PubMed record and the full text in this run.",
+     "statisticsAndDenominators": "1,130 nightly diaries from 50 participants, of which 349 (30.9 percent) were identity related, 108 negative and 241 positive. 99 expressed interest and 81 completed screening.",
+     "sampleAndPopulation": "50 LGBTQ+ people aged 13 to 24, mean 18.38, 58 percent transgender or gender diverse, living in Tennessee or Alabama with elevated suicide risk, convenience sampled. Not representative and not UK.",
+     "researchDesign": "Qualitative content analysis of 28 days of nightly diary entries from a smartphone based ecological momentary assessment, used to build a conceptual model. It cannot show prevalence or cause.",
+     "correlationOrCausation": "Neither is tested. The paper describes co-occurrence of stress and resilience in daily entries and builds a model from it.",
+     "counterEvidence": "None needed for a descriptive qualitative model, and none was searched for outside the paper in this run.",
+     "strongestObjection": "A careful sceptic would say that 50 self selected, clinically elevated risk participants cannot tell us anything general, and that a short nightly diary captures what is memorable, not what is typical.",
+     "practicalImplications": "None for a parent tool or lesson. It is a context paper for how identity stress and support show up day to day.",
+     "claimsNotToMake": "Do not use any diary quote or figure as a statistic, do not link social media to harm or protection for this group, do not name or describe a participant, and do not claim any outcome for a child."
+    },
+    "storedAt": "scripts/radar/reviews/GDC-RR-5581c185b8.json"
+   },
+   "editorialPriority": "LOW"
   },
   "GDC-RR-2d3be041e6": {
    "title": "Perceived Discrimination, Loneliness, Social Anxiety, and Smartphone Addiction Among Rural Left-Behind Children in China: A Two-Wave Longitudinal Cross-Lagged Panel Study.",
@@ -18843,7 +18927,7 @@
    "foundBy": [
     "pubmed"
    ],
-   "status": "VERIFIED",
+   "status": "HOLD",
    "relevanceScore": 10,
    "relevanceBand": "CORE",
    "relevanceParts": {
@@ -18862,11 +18946,11 @@
     "until": "2026-12-02"
    },
    "studyId": "GDC-RR-5d259e7c73",
-   "version": 2,
+   "version": 5,
    "firstFound": "2026-12-02T09:26:50.557Z",
-   "lastChecked": "2026-12-02T09:26:53.079Z",
-   "changeReason": "automatic dossier: RECORD CONFIRMED",
-   "changedBy": "radar:dossier",
+   "lastChecked": "2026-12-11T09:23:52.623Z",
+   "changeReason": "REVIEW: PASS",
+   "changedBy": "radar:pipeline",
    "dossier": {
     "studyId": "GDC-RR-5d259e7c73",
     "checkedAt": "2026-12-02T09:26:52.833Z",
@@ -18926,7 +19010,91 @@
     "citedBy": 0,
     "automaticVerdict": "RECORD CONFIRMED"
    },
-   "claudeStatus": "PENDING"
+   "claudeStatus": "CLAUDE REVIEWED",
+   "gate": {
+    "verdict": "PASS",
+    "stage": "REVIEW",
+    "reasons": [],
+    "at": "2026-12-11T09:23:52.618Z"
+   },
+   "claudeReview": {
+    "studyId": "GDC-RR-5d259e7c73",
+    "reviewedAt": "2026-12-11T09:23:00Z",
+    "reviewedBy": "Claude Code, scheduled morning run, 11 December 2026",
+    "verdict": "HOLD",
+    "editorialPriority": "LOW",
+    "proposedTitle": null,
+    "proposedAngle": null,
+    "reviewBasis": "The abstract and bibliographic record of the article at doi.org/10.1007/s00787-026-03262-6 (European Child and Adolescent Psychiatry, Orgiles and colleagues, published 1 December 2026), read from PubMed and the Springer page in this run. The Springer page returned the abstract and reference list only; the methods, results tables and limitations are not open and were NOT read. Nothing below is cleared from a figure in the results.",
+    "claims": [
+     {
+      "claim": "A sample of 1,986 Spanish children and adolescents aged 9 to 16 (52.2 percent female) self reported symptoms, family and peer difficulties and problematic social media use at two time points about 20 months apart.",
+      "status": "VERIFIED",
+      "basis": "Abstract on PubMed and the Springer page, as stated."
+     },
+     {
+      "claim": "Children whose depression or generalised anxiety began between waves had reported higher baseline problematic social media use than those who stayed in the normative group.",
+      "status": "QUALIFIED",
+      "basis": "Abstract only. No effect size, confidence interval or group size was read. Higher baseline use before onset is an association in a two wave design, and the abstract also reports higher family and peer difficulties, so social media is one of three correlated baseline measures."
+     },
+     {
+      "claim": "Problematic social media use caused later depression or anxiety.",
+      "status": "UNSUPPORTED",
+      "basis": "The design classifies children into four symptom patterns and compares baselines. The abstract makes no causal claim and none can be drawn from it."
+     }
+    ],
+    "verifiedStatistics": [],
+    "notQuotable": [
+     "That social media causes depression or anxiety in children",
+     "Any effect size, percentage or odds figure from this paper",
+     "That this describes UK children"
+    ],
+    "recommendedPlatforms": [],
+    "urgency": "None. Held until the full text is read.",
+    "evidenceConfidence": "HIGH that the abstract says what is written here. NOT ENOUGH to clear: the results were not read, so no figure can be cleared. If the full text is later reached, a new review can clear it.",
+    "limitations": [
+     "Two waves and self report throughout, so order of events is only partly shown and shared method bias is likely.",
+     "Spanish sample, not UK.",
+     "Problematic use is a scale score, not hours of use.",
+     "Full text not read, so attrition, thresholds and effect sizes are unknown."
+    ],
+    "contradictoryEvidence": [
+     "No outside search was run in this run."
+    ],
+    "whatThisDoesNotProve": [
+     "That problematic social media use leads to depression or anxiety.",
+     "Anything about UK children."
+    ],
+    "mediaMisrepresentation": "Coverage was not searched in this run.",
+    "gdcBeliefs": [
+     "Evidence or silence. The paper fits our family and peer context framing, but nothing is cleared until the results are read."
+    ],
+    "productImplications": {
+     "digitalPathwayOS": "No change.",
+     "schoolLesson": "No change.",
+     "parentTool": "No change.",
+     "digi": "No change.",
+     "historyChecker": "No change."
+    },
+    "recommendedAudience": "Nobody.",
+    "unresolvedQuestions": [
+     "Do the results tables show that family difficulties carry more of the onset group difference than social media use does?"
+    ],
+    "verification": {
+     "originalSource": "Read the PubMed record and the Springer article page for the paper. Only the abstract and references are open on that page, so the body of the paper has not been read.",
+     "publicationDate": "Published online 1 December 2026, received 8 May, accepted 22 November 2026, read on the PubMed record in this run.",
+     "statisticsAndDenominators": "The only figures read are the sample of 1,986 children aged 9 to 16 and the 20 month gap. No group sizes or effect sizes were read, so none are cleared.",
+     "sampleAndPopulation": "Spanish children and adolescents aged 9 to 16, 52.2 percent female, from the abstract. How they were recruited was not read.",
+     "researchDesign": "Two wave longitudinal self report study that sorts children into four symptom patterns, from the abstract. Analysis details were not read.",
+     "correlationOrCausation": "Association only. Copy would have to say 'was associated with' and never 'led to' or 'caused'.",
+     "counterEvidence": "None read in this run. The abstract itself shows family and peer difficulties moving alongside social media use, which weakens a social media only reading.",
+     "strongestObjection": "A careful sceptic would say that self reported problematic use and self reported symptoms measured together will correlate, and that family and peer difficulties may explain both.",
+     "practicalImplications": "None cleared. The abstract's own line is that family, peer and digital contexts are all worth targeting, which is consistent with what we teach but is not a figure we can post.",
+     "claimsNotToMake": "Do not say social media caused the symptoms, do not quote any percentage from this paper, do not describe UK children, and do not claim any outcome for a child."
+    },
+    "storedAt": "scripts/radar/reviews/GDC-RR-5d259e7c73.json"
+   },
+   "editorialPriority": "LOW"
   },
   "GDC-RR-c231e4bdf5": {
    "title": "Effect of a perioperative digital serious game (PeroPap) on pain and anxiety in children: A randomized controlled trial.",
@@ -23923,102 +24091,140 @@
    "title": "Screen time exposure, sleep alterations, and their relationship with excess weight in children and adolescents.",
    "doi": "10.5409/wjcp.124664",
    "pmid": "42964825",
-   "pmcid": "PMC13720633",
-   "url": "https://doi.org/10.5409/wjcp.124664",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42964825/",
    "journal": "World journal of clinical pediatrics",
    "published": "2026-12-09",
-   "authors": "Nso-Roca AP, Cartanyà-Hueso À, Pastor-Fajardo MT, Sánchez-Ferrer F, Delgado-Saborit JM.",
-   "abstract": "<h4>Background</h4>The digital era has led to an unprecedented increase in screen time exposure among youth, creating a critical intersection between technology use, sleep hygiene, and metabolic health.<h4>Aim</h4>To evaluate the association between daily screen time, sleep quality, and the prevalence of overweight and obesity in a pediatric clinical population.<h4>Methods</h4>A cross-sectional study was conducted on 70 patients (mean age 10.8 years). Subjects were categorized into obese (<i>n</i> = 44) and non-obese (<i>n</i> = 26) groups. Anthropometric data, body composition (perivisceral fat), biochemical parameters [insulin, Homeostasis Model Assessment (HOMA), lipid profile], and lifestyle habits (Krece Plus and KIDMED tests) were analyzed. Binary logistic regression was performed to estimate odds ratios (OR) for obesity and sleep disturbances.<h4>Results</h4>Obesity was significantly associated with higher perivisceral fat (<i>P</i> < 0.001), systolic blood pressure (<i>P</i> = 0.009), insulin levels (<i>P</i> = 0.035), and HOMA index (<i>P</i> = 0.024), alongside lower high-density lipoprotein cholesterol (<i>P</i> < 0.001). Sociodemographic analysis revealed that maternal education level was significantly lower in the obese group (<i>P</i> = 0.006). Regarding lifestyle, obese children reported significantly higher daily screen time (2.9 hours <i>vs</i> 2.1 hours; <i>P</i> = 0.047) and shorter sleep duration (8.4 hours <i>vs</i> 9.1 hours; <i>P</i> = 0.021). The prevalence of chronic sleep disturbances was notably higher in obese subjects (39% <i>vs</i> 8.3%; <i>P</i> = 0.016). After adjusting for confounders, screen time was strongly associated with a higher risk of obesity (OR: 3.08; 95%CI: 1.53-7.90) and sleep problems (OR: 1.65; 95%CI: 0.96-2.99).<h4>Conclusion</h4>Excessive screen time and poor sleep quality are strongly associated with pediatric obesity and its metabolic comorbidities. Furthermore, lower maternal education level and family history of diabetes are significant compounding factors. Clinical interventions should address digital hygiene and sleep quality as essential pillars in the management of childhood excess weight.",
+   "authors": "Nso-Roca AP, Cartanyà-Hueso À, Pastor-Fajardo MT, Sánchez-Ferrer F, Delgado-Saborit JM",
+   "abstract": "",
    "isPreprint": false,
    "peerReviewed": true,
-   "pubTypes": "research-article; Journal Article",
+   "pubTypes": "Journal Article",
    "grants": [],
-   "citedBy": 0,
-   "openAccess": true,
    "streams": [
-    "04",
-    "07",
-    "19",
-    "22",
-    "23"
+    "04"
    ],
    "foundBy": [
-    "europepmc",
     "pubmed"
    ],
-   "status": "DISCOVERED",
-   "relevanceScore": 3,
-   "relevanceBand": "PERIPHERAL",
+   "status": "VERIFIED",
+   "relevanceScore": 7,
+   "relevanceBand": "ADJACENT",
    "relevanceParts": {
     "core": [
      "+5 \\bscreen time\\b",
      "+2 \\bsleep\\b"
     ],
     "method": [],
-    "penalty": [
-     "-4 \\bprimary care|clinician|physician"
-    ],
+    "penalty": [],
     "uk": []
    },
    "windowSearched": {
-    "since": "2026-12-07",
-    "until": "2026-12-10"
+    "since": "2026-12-08",
+    "until": "2026-12-11"
    },
    "studyId": "GDC-RR-3384b9ac0b",
-   "version": 2,
+   "version": 4,
    "firstFound": "2026-12-09T09:27:46.856Z",
-   "lastChecked": "2026-12-10T09:28:01.963Z",
-   "changeReason": "discovery run, streams 04,07,19,22,23",
-   "changedBy": "radar:discover"
+   "lastChecked": "2026-12-11T09:22:36.477Z",
+   "changeReason": "automatic dossier: RECORD CONFIRMED",
+   "changedBy": "radar:dossier",
+   "dossier": {
+    "studyId": "GDC-RR-3384b9ac0b",
+    "checkedAt": "2026-12-11T09:22:36.314Z",
+    "doi": "10.5409/wjcp.124664",
+    "doiResolves": true,
+    "canonicalTitle": "Screen time exposure, sleep alterations, and their relationship with excess weight in children and adolescents.",
+    "indexedDate": "2026-12-09",
+    "crossrefOnlineDate": "2026-12-09",
+    "datesAgree": true,
+    "peerReviewed": true,
+    "isPreprint": false,
+    "journal": "World journal of clinical pediatrics",
+    "sampleSize": null,
+    "ageRange": "not stated, described as adolescents",
+    "country": null,
+    "design": null,
+    "followUp": null,
+    "exposureStated": null,
+    "statistics": {
+     "hasConfidenceInterval": false,
+     "hasPValue": false,
+     "hasEffectSize": false,
+     "hasAbsoluteRisk": false,
+     "quotedNumbers": []
+    },
+    "limitationsStated": false,
+    "attritionStated": false,
+    "funding": [],
+    "conflictsStated": false,
+    "preregistered": false,
+    "abstractClaimsCause": false,
+    "abstractHedges": false,
+    "abstractAvailable": false,
+    "fullTextChecked": false,
+    "automaticChecks": [
+     "DOI resolved through Crossref",
+     "a dated, identifiable primary record exists"
+    ],
+    "requiresClaude": [
+     "C. whether the causal inference is justified",
+     "D. the strongest contradictory or null study",
+     "E. whether media coverage overstates the finding",
+     "G. UK relevance, policy status and safeguarding implications",
+     "H. a claim by claim VERIFIED / QUALIFIED / UNSUPPORTED / REQUIRES SOURCE verdict"
+    ],
+    "claudeStatus": "PENDING",
+    "notes": [
+     "no usable abstract reached this container, so sample size, design and statistics could not be extracted. Full text needed before any figure is quoted.",
+     "sample size not extractable: do not quote an N",
+     "no effect size found in the available text: do not describe the size of the finding",
+     "no confidence interval found: do not present the estimate as precise"
+    ],
+    "citedBy": 0,
+    "automaticVerdict": "RECORD CONFIRMED"
+   },
+   "claudeStatus": "PENDING"
   },
   "GDC-RR-278faa3fdb": {
    "title": "Growing up with AI: artificial intelligence use, socio-emotional difficulties and daytime sleepiness beyond screen time in children aged 6-12 years-a multicentre cross-sectional study from Iraq.",
    "doi": "10.1007/s00431-026-07708-6",
    "pmid": "43153023",
-   "url": "https://doi.org/10.1007/s00431-026-07708-6",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43153023/",
    "journal": "European journal of pediatrics",
    "published": "2026-12-08",
-   "authors": "Mamand HH, Murad HW, Hama SA, Ahmed AO.",
-   "abstract": "Generative artificial intelligence (AI) now reaches children through chatbots, voice assistants and everyday apps, yet evidence comes mostly from adolescents in high-income countries. We examined AI use among children aged 6-12 years in the Kurdistan Region of Iraq and its association with socio-emotional problems and sleep beyond general screen exposure. In this multicentre cross-sectional study, 290 caregivers recruited consecutively at three health facilities were interviewed face to face and completed the Pediatric Symptom Checklist-17 (PSC-17). Children aged 8-12 years answered a short self-report module (n = 146). Modified Poisson and linear regression were adjusted for sociodemographic factors, physical activity, recreational screen time, bedtime screen use and bedroom devices. Half of the children (50.7%) had used AI, first at a median age of 7 years. A quarter of children whose caregivers reported no use (25.5%) said they used AI. AI users screened positive on the PSC-17 more often than non-users (51.0% vs 18.9%; adjusted prevalence ratio [aPR] 2.00, 95% CI 1.43-2.79), across all subscales and with a dose-response gradient (P for trend <0.001). AI use was associated with daytime sleepiness (aPR 1.55, 95% CI 1.12-2.13) but not with shorter sleep.<h4>Conclusion</h4> AI use is common among primary school children in this setting, is often unrecognised by caregivers, and is associated with socio-emotional difficulties and daytime sleepiness independent of screen time. Child health contacts should ask about AI use specifically.<h4>What is known</h4>• Longer recreational screen time, bedtime screen use and devices in the bedroom are linked to more emotional and behavioural problems and to poorer sleep in school-aged children. • Most research on children's use of generative AI comes from adolescents in high-income countries, and AI use is usually counted as part of total screen time.<h4>What is new</h4>• Half of primary school children in the Kurdistan Region of Iraq had used AI, from a median age of 7 years. A quarter of children whose caregivers reported no use said they used it themselves. • AI use was associated with twice the prevalence of positive PSC-17 screens and with more daytime sleepiness, but not with shorter sleep, after adjustment for screen time, bedtime screen use and bedroom devices.",
+   "authors": "Mamand HH, Murad HW, Hama SA, Ahmed AO",
+   "abstract": "",
    "isPreprint": false,
    "peerReviewed": true,
-   "pubTypes": "Multicenter Study; Journal Article",
+   "pubTypes": "Journal Article; Multicenter Study",
    "grants": [],
    "streams": [
-    "04",
-    "07",
-    "08",
-    "11"
+    "04"
    ],
    "foundBy": [
-    "europepmc",
     "pubmed"
    ],
    "status": "HOLD",
-   "relevanceScore": 13,
-   "relevanceBand": "CORE",
+   "relevanceScore": 5,
+   "relevanceBand": "ADJACENT",
    "relevanceParts": {
     "core": [
-     "+5 \\bscreen time\\b",
-     "+4 \\bAI companion|chatbot|conversatio",
-     "+2 \\bsleep\\b"
+     "+5 \\bscreen time\\b"
     ],
-    "method": [
-     "+2 \\bparent(al)? report|self-?report|"
-    ],
+    "method": [],
     "penalty": [],
     "uk": []
    },
    "windowSearched": {
-    "since": "2026-12-07",
-    "until": "2026-12-10"
+    "since": "2026-12-08",
+    "until": "2026-12-11"
    },
    "studyId": "GDC-RR-278faa3fdb",
-   "version": 6,
+   "version": 7,
    "firstFound": "2026-12-09T09:27:46.885Z",
-   "lastChecked": "2026-12-10T09:30:13.813Z",
-   "changeReason": "REVIEW: PASS",
-   "changedBy": "radar:pipeline",
+   "lastChecked": "2026-12-11T09:22:35.977Z",
+   "changeReason": "discovery run, streams 04",
+   "changedBy": "radar:discover",
    "dossier": {
     "studyId": "GDC-RR-278faa3fdb",
     "checkedAt": "2026-12-09T09:27:48.042Z",
@@ -24075,9 +24281,6 @@
     "automaticVerdict": "RECORD CONFIRMED"
    },
    "claudeStatus": "CLAUDE REVIEWED",
-   "pmcid": null,
-   "citedBy": 0,
-   "openAccess": false,
    "gate": {
     "verdict": "PASS",
     "stage": "REVIEW",
@@ -26208,47 +26411,39 @@
    "title": "Young Minds, Global Threats: Climate Change and Artificial Intelligence Anxiety Among U.S. Youth.",
    "doi": "10.1016/j.jadohealth.2026.10.020",
    "pmid": "43158664",
-   "pmcid": null,
-   "url": "https://doi.org/10.1016/j.jadohealth.2026.10.020",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43158664/",
    "journal": "The Journal of adolescent health : official publication of the Society for Adolescent Medicine",
    "published": "2026-12-08",
-   "authors": "Hansen EG, Lozano LS, Masetti M A N, Kelley S, Sanford L, Gee DG, Leonard JA.",
-   "abstract": "<h4>Purpose</h4>Climate change and artificial intelligence (AI) are reshaping humanity, yet adolescents' anxiety about these global threats remains poorly understood.<h4>Methods</h4>Data were drawn from the first known nationally representative survey of U.S. adolescents (N = 2,264, 1,099 F; ages 12-18, mean age = 14.95; April-May 2024) examining anxiety (worry and negative future beliefs) about climate change and AI. We examined whether anxiety about climate change and AI differ in magnitude and thematic content, and whether anxiety relates to demographic factors.<h4>Results</h4>A majority of youth were at least \"moderately\" worried about climate change (54%), while only one-third were as worried about AI (33%). Negative future beliefs were stronger about climate change than AI (p < .001, d = .11). For climate change, youth most commonly expressed concern that people have failed to care for the planet (58%), and for AI, that it reduces motivation to learn (37%). Worry about both threats was higher among older adolescents (climate change: B = .09, 95% confidence interval (CI) [.04, .14], p adj. < .01; AI: B = .07, 95% CI [.02, .12], p adj. = .04), and those with lower parental income (climate change: B = -.10, 95% CI [-.15, -.04], p adj. < .01; AI: B = -.09, 95% CI [-.15, -.02], p adj. = .04).<h4>Discussion</h4>To our knowledge, these findings provide evidence of climate change anxiety among the youngest nationally representative U.S. sample, and the first evidence of U.S. adolescents' AI anxiety, highlighting global threats' psychological impact on future generations.",
+   "authors": "Hansen EG, Lozano LS, Masetti M A N, Kelley S, Sanford L, Gee DG, Leonard JA",
+   "abstract": "",
    "isPreprint": false,
    "peerReviewed": true,
    "pubTypes": "Journal Article",
    "grants": [],
-   "citedBy": 0,
-   "openAccess": false,
    "streams": [
-    "03",
-    "08",
-    "19"
+    "03"
    ],
    "foundBy": [
-    "europepmc",
     "pubmed"
    ],
    "status": "DISCOVERED",
-   "relevanceScore": 2,
+   "relevanceScore": 0,
    "relevanceBand": "PERIPHERAL",
    "relevanceParts": {
     "core": [],
-    "method": [
-     "+2 \\bnationally representative\\b"
-    ],
+    "method": [],
     "penalty": [],
     "uk": []
    },
    "windowSearched": {
-    "since": "2026-12-07",
-    "until": "2026-12-10"
+    "since": "2026-12-08",
+    "until": "2026-12-11"
    },
    "studyId": "GDC-RR-5e56c2ca5d",
-   "version": 1,
+   "version": 2,
    "firstFound": "2026-12-10T09:28:02.191Z",
-   "lastChecked": "2026-12-10T09:28:02.192Z",
-   "changeReason": "discovery run, streams 03,08,19",
+   "lastChecked": "2026-12-11T09:22:36.081Z",
+   "changeReason": "discovery run, streams 03",
    "changedBy": "radar:discover"
   },
   "GDC-RR-169698dfb4": {
@@ -26282,15 +26477,15 @@
     "uk": []
    },
    "windowSearched": {
-    "since": "2026-12-07",
-    "until": "2026-12-10"
+    "since": "2026-12-08",
+    "until": "2026-12-11"
    },
    "studyId": "GDC-RR-169698dfb4",
-   "version": 2,
+   "version": 3,
    "firstFound": "2026-12-10T09:28:02.202Z",
-   "lastChecked": "2026-12-10T09:28:03.568Z",
-   "changeReason": "automatic dossier: RECORD CONFIRMED",
-   "changedBy": "radar:dossier",
+   "lastChecked": "2026-12-11T09:22:36.071Z",
+   "changeReason": "discovery run, streams 09",
+   "changedBy": "radar:discover",
    "dossier": {
     "studyId": "GDC-RR-169698dfb4",
     "checkedAt": "2026-12-10T09:28:03.325Z",
@@ -26426,13 +26621,13 @@
     "uk": []
    },
    "windowSearched": {
-    "since": "2026-12-07",
-    "until": "2026-12-10"
+    "since": "2026-12-08",
+    "until": "2026-12-11"
    },
    "studyId": "GDC-RR-d535c43360",
-   "version": 1,
+   "version": 2,
    "firstFound": "2026-12-10T09:28:02.242Z",
-   "lastChecked": "2026-12-10T09:28:02.242Z",
+   "lastChecked": "2026-12-11T09:22:36.091Z",
    "changeReason": "discovery run, streams 03",
    "changedBy": "radar:discover"
   },
@@ -26872,6 +27067,602 @@
    "lastChecked": "2026-12-10T09:28:02.354Z",
    "changeReason": "discovery run, streams 08,23",
    "changedBy": "radar:discover"
+  },
+  "GDC-RR-f064101706": {
+   "title": "Understanding parental support and child physical activity in Latino families of children with and without disabilities",
+   "doi": "10.3389/fpsyg.2026.1924944",
+   "pmid": null,
+   "url": "https://doi.org/10.3389/fpsyg.2026.1924944",
+   "journal": "Frontiers in Psychology",
+   "published": "2026-12-11",
+   "authors": "Byungmo Ku, Amaury Samalot-Rivera, Ashlyn Barry, Jung-Min Lee, Ming-Chih Sung, Luis Columna",
+   "abstract": "Purpose This study examined whether the association between parental support for physical activity and child physical activity differed by child disability status among Latino families. It also examined how Theory of Planned Behavior (TPB) constructs were associated with parental support among Latino parents of children with and without disabilities. Methods A cross-sectional observational study was conducted using a Spanish-language online survey. The full analytic sample included 181 Latino parents of children with and without disabilities. Parent proxy-reported child physical activity was assessed in the initial survey version completed by 81 participants and was used for the moderation analysis, whereas TPB-based analyses used the full analytic sample. A covariate-adjusted moderation analysis tested whether disability status moderated the association between parental support and child physical activity. Group comparisons examined parental support and TPB constructs, and separate path analyses descriptively examined associations among TPB constructs and parental support within each group. Results Parental support was positively associated with child physical activity in both groups, but this association was weaker among children with disabilities. Parents of children with disabilities reported significantly lower intention, attitude, subjective norm, and perceived behavioral control than parents of children without disabilities, although parental support did not differ between groups. Intention was modestly associated with parental support in both groups. Descriptively, intention was associated with attitude and subjective norm among parents of children with disabilities, and with attitude and perceived behavioral control among parents of children without disabilities. Conclusions The association between parental support and child physical activity differed by disability status in this cross-sectional sample. TPB-related beliefs showed different descriptive patterns across Latino parents of children with and without disabilities.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "06",
+    "07",
+    "08",
+    "19",
+    "20"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-08",
+    "until": "2026-12-11"
+   },
+   "studyId": "GDC-RR-f064101706",
+   "version": 1,
+   "firstFound": "2026-12-11T09:22:36.006Z",
+   "lastChecked": "2026-12-11T09:22:36.006Z",
+   "changeReason": "discovery run, streams 06,07,08,19,20",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-277129e6db": {
+   "title": "Entre telas, estímulos e silêncios: o desenvolvimento da linguagem oral na primeira infância e suas implicações para a comunicação e o desenvolvimento infantil",
+   "doi": "10.69849/90164w27",
+   "pmid": null,
+   "url": "https://doi.org/10.69849/90164w27",
+   "journal": "Revista ft",
+   "published": "2026-12-10",
+   "authors": "Alice Laís de Oliveira, Bianca de Paula Alves, Rafaela Priscila Bruno de Carvalho, Sâmela Maressa Caetano de Souza Barrere, Taline Sara Cunha, Alessander Moreira Batista",
+   "abstract": "Oral language development in early childhood is essential for children's communication, learning, and social interaction. Biological, environmental, and social factors, as well as the use of digital technologies, may influence language acquisition and development. This study aims to analyze the importance of oral language stimulation and the early identification of possible developmental difficulties, considering the influence of these factors and the role of speech-language pathology. This is a bibliographic study with a qualitative and descriptive approach, based on the analysis of 28 scientific articles published between 2021 and 2026 and selected from the SciELO database and the CAPES Journals Portal. The analysis highlights the importance of family interactions, play, school participation, and communicative stimulation for language development. It also indicates that excessive screen exposure, especially when it replaces face-to-face interactions, may be associated with difficulties in the development of communication skills. In addition, conditions such as prematurity and possible hearing and neurodevelopmental disorders reinforce the need for developmental monitoring. It is concluded that oral language stimulation, family and school participation, and the work of speech-language pathologists are essential to support child development and enable the early identification of possible difficulties.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "06",
+    "19"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-08",
+    "until": "2026-12-11"
+   },
+   "studyId": "GDC-RR-277129e6db",
+   "version": 1,
+   "firstFound": "2026-12-11T09:22:36.017Z",
+   "lastChecked": "2026-12-11T09:22:36.017Z",
+   "changeReason": "discovery run, streams 06,19",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-2f8e69bd6f": {
+   "title": "Development and validation of the Social Comparison Orientation Scale for Parents: online and offline comparisons and their associations with adjustment in mothers and fathers of young children",
+   "doi": "10.3389/fpsyg.2026.1887567",
+   "pmid": null,
+   "url": "https://doi.org/10.3389/fpsyg.2026.1887567",
+   "journal": "Frontiers in Psychology",
+   "published": "2026-12-11",
+   "authors": "Olga Gómez-Ortiz, Leticia Morata-Sampaio, Andrea Roldán-Barrios, María Ortiz-Alba",
+   "abstract": "Background Despite extensive research on social comparison orientation (SCO), there are gaps in the measurement of this phenomenon applied to parenting and in the understanding of how it is associated with family dynamics. The main objective of this study was to design and validate a scale to assess parental SCO, including face-to-face and digital comparisons. It also explored the relationship between SCO and various indicators of psychosocial and family adjustment, considering possible gender differences. Method The sample included 971 Spanish parents (56.5% women; mean age = 38.11 years) with children aged 0–5 years. Exploratory and confirmatory factor analyses, correlations, Student t tests and hierarchical regression analyses were performed. Results The scale showed a two-factor structure: offline SCO and online SCO. Mothers presented higher levels in both dimensions than fathers. Both dimensions were positively associated with parenting stress and work–family conflict, and negatively with life satisfaction. These associations were observed in both mothers and fathers, and moderation analyses showed no significant gender differences in their strength. Conclusion The results emphasize the need to design educational interventions to raise awareness about the potential negative associations of social comparison, addressing them through contextualized policies that consider individual and systemic factors. Actions should prioritize digital SCO and promote the critical evaluation of commercial parenting resources that present idealized images, which may be associated with higher levels of parental stress rather than providing effective support.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "14",
+    "19",
+    "21",
+    "22",
+    "23"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 3,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [
+     "+3 \\bbody image|social comparison\\b"
+    ],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-08",
+    "until": "2026-12-11"
+   },
+   "studyId": "GDC-RR-2f8e69bd6f",
+   "version": 1,
+   "firstFound": "2026-12-11T09:22:36.029Z",
+   "lastChecked": "2026-12-11T09:22:36.029Z",
+   "changeReason": "discovery run, streams 14,19,21,22,23",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-ec27474a8d": {
+   "title": "Access to finance, institutional perceptions, and entrepreneurial intent among young people",
+   "doi": "10.21511/imfi.23(4).2026.34",
+   "pmid": null,
+   "url": "https://doi.org/10.21511/imfi.23(4).2026.34",
+   "journal": "Investment Management and Financial Innovations",
+   "published": "2026-12-11",
+   "authors": "Abdennacer Lacheguer, Mohcine Bakhat",
+   "abstract": "Type of the article: Research ArticleAbdennacer Lacheguer - Corresponding author, email: a.lacheguer@gmail.comAbstractThis study examines the relationship between public financing schemes and entrepreneurial intent among young people in Morocco, drawing on North’s institutional economics framework. It considers six institutional dimensions encompassing formal financing conditions and informal perceptions of the entrepreneurial environment. The empirical analysis is based on a survey of 292 young people attending the Regional Investment Center of Béni Mellal-Khénifra between July and September 2025. Composite measures were assessed through confirmatory factor analysis, and the relationships were estimated using ordinary least squares regression with HC3 robust standard errors, controlling for age, gender, education, and digital skills. The findings indicate that financing adequacy and adaptability, together with support and training, are positively associated with entrepreneurial intent. Perceived institutional fairness and transparency, as well as reduced stigma surrounding entrepreneurial failure, also exhibit positive associations. Procedural accessibility shows a positive but statistically less conclusive relationship, whereas the visibility of entrepreneurial success stories presents no significant association. Among individual characteristics, age, educational attainment, and digital skills are positively related to entrepreneurial intent, while gender is not significantly associated with the dependent variable. These findings suggest that entrepreneurial intent is related to both material conditions of financing and institutional perceptions concerning credibility and social norms. The study provides implications for the design of public entrepreneurship support policies while acknowledging the limitations associated with convenience sampling, the regional setting, and the cross-sectional research design.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "08",
+    "23"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-08",
+    "until": "2026-12-11"
+   },
+   "studyId": "GDC-RR-ec27474a8d",
+   "version": 1,
+   "firstFound": "2026-12-11T09:22:36.041Z",
+   "lastChecked": "2026-12-11T09:22:36.041Z",
+   "changeReason": "discovery run, streams 08,23",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-9b3126a609": {
+   "title": "Designing a mobile application to increase early childhood learning interest (AUD)",
+   "doi": "10.31572/inotera.vol11.iss2.2026.id644",
+   "pmid": null,
+   "url": "https://doi.org/10.31572/inotera.vol11.iss2.2026.id644",
+   "journal": "Jurnal Inotera",
+   "published": "2026-12-11",
+   "authors": "Cut Indah Azzahira, Khairuman, Rosiana Br Ginting",
+   "abstract": "This study aims to describe the implementation and utilization of game based educational mobile applications as a learning medium to increase learning interest in early childhood. The background to this research stems from the low learning interest of early childhood children caused by conventional and unengaging learning methods. The development of mobile technology provides an opportunity to provide learning media that are more interactive, enjoyable, and tailored to the characteristics of early childhood. This study employed a descriptive qualitative method, with data collection techniques including observation, interviews, and documentation. Subjects included children aged 4-6 years, teachers, and parents at a pre-school (PAUD) institution in Banda Aceh. The data were analyzed interactively through data reduction, data presentation, and conclusion drawing. The research result show that the use of game-based educational mobile applications can foster interest and motivation in learning in early childhood. Children appear more enthusiastic, focused, and happy when learning using the applications. Teachers and parents also found this medium helpful in creating a more engaging and effective learning environment. Therefore, game-based educational mobile applications can be used as an innovative alternative learning medium to increase in early childhood in the digital age.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "19",
+    "23"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-08",
+    "until": "2026-12-11"
+   },
+   "studyId": "GDC-RR-9b3126a609",
+   "version": 1,
+   "firstFound": "2026-12-11T09:22:36.051Z",
+   "lastChecked": "2026-12-11T09:22:36.051Z",
+   "changeReason": "discovery run, streams 19,23",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-8a92a9922f": {
+   "title": "Eliciting Community Voice in Generative AI Conversational Agent Design for Parent-Child Interaction Therapy Among Low-Income Hispanic Caregivers: Focus Group Study.",
+   "doi": "10.2196/105131",
+   "pmid": "43165859",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43165859/",
+   "journal": "JMIR formative research",
+   "published": "2026-12-10",
+   "authors": "Jent J, Darabi MD, Malave KY, Mirza A, Ogihara M, Alonso B, San Juan J, Davis E, Sobalvarro C, Garcia D",
+   "abstract": "",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "Journal Article",
+   "grants": [],
+   "streams": [
+    "06",
+    "11",
+    "19"
+   ],
+   "foundBy": [
+    "pubmed"
+   ],
+   "status": "VERIFIED",
+   "relevanceScore": 4,
+   "relevanceBand": "ADJACENT",
+   "relevanceParts": {
+    "core": [
+     "+4 \\bAI companion|chatbot|conversatio"
+    ],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-08",
+    "until": "2026-12-11"
+   },
+   "studyId": "GDC-RR-8a92a9922f",
+   "version": 2,
+   "firstFound": "2026-12-11T09:22:36.061Z",
+   "lastChecked": "2026-12-11T09:22:36.983Z",
+   "changeReason": "automatic dossier: RECORD CONFIRMED",
+   "changedBy": "radar:dossier",
+   "dossier": {
+    "studyId": "GDC-RR-8a92a9922f",
+    "checkedAt": "2026-12-11T09:22:36.739Z",
+    "doi": "10.2196/105131",
+    "doiResolves": true,
+    "canonicalTitle": "Eliciting Community Voice in Generative AI Conversational Agent Design for Parent-Child Interaction Therapy Among Low-Income Hispanic Caregivers: Focus Group Study.",
+    "indexedDate": "2026-12-10",
+    "crossrefOnlineDate": "2026-12-10",
+    "datesAgree": true,
+    "peerReviewed": true,
+    "isPreprint": false,
+    "journal": "JMIR formative research",
+    "sampleSize": null,
+    "ageRange": null,
+    "country": null,
+    "design": "qualitative",
+    "followUp": null,
+    "exposureStated": null,
+    "statistics": {
+     "hasConfidenceInterval": false,
+     "hasPValue": false,
+     "hasEffectSize": false,
+     "hasAbsoluteRisk": false,
+     "quotedNumbers": []
+    },
+    "limitationsStated": false,
+    "attritionStated": false,
+    "funding": [],
+    "conflictsStated": false,
+    "preregistered": false,
+    "abstractClaimsCause": false,
+    "abstractHedges": false,
+    "abstractAvailable": false,
+    "fullTextChecked": false,
+    "automaticChecks": [
+     "DOI resolved through Crossref",
+     "a dated, identifiable primary record exists"
+    ],
+    "requiresClaude": [
+     "C. whether the causal inference is justified",
+     "D. the strongest contradictory or null study",
+     "E. whether media coverage overstates the finding",
+     "G. UK relevance, policy status and safeguarding implications",
+     "H. a claim by claim VERIFIED / QUALIFIED / UNSUPPORTED / REQUIRES SOURCE verdict"
+    ],
+    "claudeStatus": "PENDING",
+    "notes": [
+     "no usable abstract reached this container, so sample size, design and statistics could not be extracted. Full text needed before any figure is quoted.",
+     "sample size not extractable: do not quote an N",
+     "no effect size found in the available text: do not describe the size of the finding",
+     "no confidence interval found: do not present the estimate as precise"
+    ],
+    "citedBy": 0,
+    "automaticVerdict": "RECORD CONFIRMED"
+   },
+   "claudeStatus": "PENDING"
+  },
+  "GDC-RR-c3b894086d": {
+   "title": "Parental interventions to reduce screen time in children below school age.",
+   "doi": "10.1002/14651858.cd016428",
+   "pmid": "43164531",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43164531/",
+   "journal": "The Cochrane database of systematic reviews",
+   "published": "2026-12-10",
+   "authors": "Teoh MW, Tan ML, Liong SF, Rajasingam T, Shunmugam RH, Ho JJ",
+   "abstract": "",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "Journal Article",
+   "grants": [],
+   "streams": [
+    "19",
+    "22"
+   ],
+   "foundBy": [
+    "pubmed"
+   ],
+   "status": "VERIFIED",
+   "relevanceScore": 5,
+   "relevanceBand": "ADJACENT",
+   "relevanceParts": {
+    "core": [
+     "+5 \\bscreen time\\b"
+    ],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-08",
+    "until": "2026-12-11"
+   },
+   "studyId": "GDC-RR-c3b894086d",
+   "version": 2,
+   "firstFound": "2026-12-11T09:22:36.100Z",
+   "lastChecked": "2026-12-11T09:22:36.733Z",
+   "changeReason": "automatic dossier: RECORD CONFIRMED",
+   "changedBy": "radar:dossier",
+   "dossier": {
+    "studyId": "GDC-RR-c3b894086d",
+    "checkedAt": "2026-12-11T09:22:36.483Z",
+    "doi": "10.1002/14651858.cd016428",
+    "doiResolves": true,
+    "canonicalTitle": "Parental interventions to reduce screen time in children below school age.",
+    "indexedDate": "2026-12-10",
+    "crossrefOnlineDate": "2026-12-10",
+    "datesAgree": true,
+    "peerReviewed": true,
+    "isPreprint": false,
+    "journal": "The Cochrane database of systematic reviews",
+    "sampleSize": null,
+    "ageRange": null,
+    "country": null,
+    "design": null,
+    "followUp": null,
+    "exposureStated": null,
+    "statistics": {
+     "hasConfidenceInterval": false,
+     "hasPValue": false,
+     "hasEffectSize": false,
+     "hasAbsoluteRisk": false,
+     "quotedNumbers": []
+    },
+    "limitationsStated": false,
+    "attritionStated": false,
+    "funding": [],
+    "conflictsStated": false,
+    "preregistered": false,
+    "abstractClaimsCause": false,
+    "abstractHedges": false,
+    "abstractAvailable": false,
+    "fullTextChecked": false,
+    "automaticChecks": [
+     "DOI resolved through Crossref",
+     "a dated, identifiable primary record exists"
+    ],
+    "requiresClaude": [
+     "C. whether the causal inference is justified",
+     "D. the strongest contradictory or null study",
+     "E. whether media coverage overstates the finding",
+     "G. UK relevance, policy status and safeguarding implications",
+     "H. a claim by claim VERIFIED / QUALIFIED / UNSUPPORTED / REQUIRES SOURCE verdict"
+    ],
+    "claudeStatus": "PENDING",
+    "notes": [
+     "no usable abstract reached this container, so sample size, design and statistics could not be extracted. Full text needed before any figure is quoted.",
+     "sample size not extractable: do not quote an N",
+     "no effect size found in the available text: do not describe the size of the finding",
+     "no confidence interval found: do not present the estimate as precise"
+    ],
+    "citedBy": 0,
+    "automaticVerdict": "RECORD CONFIRMED"
+   },
+   "claudeStatus": "PENDING"
+  },
+  "GDC-RR-1a95f5c279": {
+   "title": "The realms of social media on youth: A deep dive into mental health effects",
+   "doi": "10.56879/ijbm.v5i4.230",
+   "pmid": null,
+   "url": "https://doi.org/10.56879/ijbm.v5i4.230",
+   "journal": "International Journal of Business and Management (IJBM)",
+   "published": "2026-12-11",
+   "authors": "Deepti Khanna",
+   "abstract": "Social media is embedded in the daily lives of young adults, yet its relationship with mental health remains debated. This study uses secondary survey data from Kaggle (smmh.csv) to describe social media use and four self-reported indicators of well-being, concentration difficulty, mood fluctuation, sleep problems, and depressive feelings, among respondents aged 19–30, who made up 76.3% of the sample. The data were cleaned and analyzed in Python using pandas, NumPy, Matplotlib, and Seaborn, and results are reported through descriptive statistics, a histogram, a pie chart, and count plots. Respondents aged 19–30 reported heavy daily use: roughly 38% spent four or more hours per day on social media, and the single largest group (about 24%) spent more than five hours. On five-point self-rating scales, approximately 49% of these respondents rated their sleep problems as 4 or 5, 47% rated concentration difficulty as 4 or 5, and 46% rated depressive feelings as 4 or 5, whereas mood swings clustered at the midpoint. Because the data are cross-sectional, self-reported, and drawn from a non-probability sample, the findings describe patterns of co-occurrence and cannot establish causation. The paper concludes with implications for digital-wellness education and recommendations for inferential follow-up analyses.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "01",
+    "03",
+    "04",
+    "09"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "REJECTED",
+   "relevanceScore": 9,
+   "relevanceBand": "CORE",
+   "relevanceParts": {
+    "core": [
+     "+5 \\bsocial media\\b",
+     "+2 \\bsleep\\b"
+    ],
+    "method": [
+     "+2 \\bparent(al)? report|self-?report|"
+    ],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-08",
+    "until": "2026-12-11"
+   },
+   "studyId": "GDC-RR-1a95f5c279",
+   "version": 5,
+   "firstFound": "2026-12-11T09:22:36.110Z",
+   "lastChecked": "2026-12-11T09:23:52.808Z",
+   "changeReason": "REVIEW: PASS",
+   "changedBy": "radar:pipeline",
+   "dossier": {
+    "studyId": "GDC-RR-1a95f5c279",
+    "checkedAt": "2026-12-11T09:22:36.169Z",
+    "doi": "10.56879/ijbm.v5i4.230",
+    "doiResolves": true,
+    "canonicalTitle": "The realms of social media on youth: A deep dive into mental health effects",
+    "indexedDate": "2026-12-11",
+    "crossrefOnlineDate": "2026-12-11",
+    "datesAgree": true,
+    "peerReviewed": true,
+    "isPreprint": false,
+    "journal": "International Journal of Business and Management (IJBM)",
+    "sampleSize": null,
+    "ageRange": "19 to 30",
+    "country": null,
+    "design": "cross-sectional",
+    "followUp": null,
+    "exposureStated": "self-reported",
+    "statistics": {
+     "hasConfidenceInterval": false,
+     "hasPValue": false,
+     "hasEffectSize": true,
+     "hasAbsoluteRisk": true,
+     "quotedNumbers": [
+      "76.3%",
+      "38%",
+      "24%",
+      "49%",
+      "47%",
+      "46%"
+     ]
+    },
+    "limitationsStated": false,
+    "attritionStated": false,
+    "funding": [],
+    "conflictsStated": false,
+    "preregistered": false,
+    "abstractClaimsCause": false,
+    "abstractHedges": false,
+    "abstractAvailable": true,
+    "fullTextChecked": false,
+    "automaticChecks": [
+     "DOI resolved through Crossref",
+     "a dated, identifiable primary record exists"
+    ],
+    "requiresClaude": [
+     "C. whether the causal inference is justified",
+     "D. the strongest contradictory or null study",
+     "E. whether media coverage overstates the finding",
+     "G. UK relevance, policy status and safeguarding implications",
+     "H. a claim by claim VERIFIED / QUALIFIED / UNSUPPORTED / REQUIRES SOURCE verdict"
+    ],
+    "claudeStatus": "PENDING",
+    "notes": [
+     "sample size not extractable: do not quote an N",
+     "no confidence interval found: do not present the estimate as precise"
+    ],
+    "citedBy": 0,
+    "automaticVerdict": "RECORD CONFIRMED"
+   },
+   "claudeStatus": "CLAUDE REVIEWED",
+   "gate": {
+    "verdict": "PASS",
+    "stage": "REVIEW",
+    "reasons": [],
+    "at": "2026-12-11T09:23:52.803Z"
+   },
+   "claudeReview": {
+    "studyId": "GDC-RR-1a95f5c279",
+    "reviewedAt": "2026-12-11T09:23:00Z",
+    "reviewedBy": "Claude Code, scheduled morning run, 11 December 2026",
+    "verdict": "REJECT",
+    "editorialPriority": "LOW",
+    "proposedTitle": null,
+    "proposedAngle": null,
+    "reviewBasis": "The journal article page and abstract at doi.org/10.56879/ijbm.v5i4.230 (International Journal of Business and Management, Khanna, 2026), read in this run. The page gives the abstract and keywords; the PDF body was not read, because the abstract already states the design that decides the verdict.",
+    "claims": [
+     {
+      "claim": "Roughly 38 percent of respondents aged 19 to 30 spent four or more hours a day on social media, and about 49 percent rated their sleep problems 4 or 5 out of 5.",
+      "status": "QUALIFIED",
+      "basis": "Abstract, as stated. The data are a secondary Kaggle file (smmh.csv), a non probability self selected online sample, analysed descriptively with count plots. The figures describe whoever filled it in, not young people."
+     },
+     {
+      "claim": "Heavy social media use is linked to depressive feelings, poor sleep and poor concentration.",
+      "status": "UNSUPPORTED",
+      "basis": "The abstract says the work is descriptive, cross sectional and self reported and that it cannot establish causation, and no inferential test is described. No link is shown."
+     }
+    ],
+    "verifiedStatistics": [],
+    "notQuotable": [
+     "Any percentage from this paper",
+     "That social media harms young adults' mental health",
+     "Anything about children"
+    ],
+    "recommendedPlatforms": [],
+    "urgency": "None. Rejected.",
+    "evidenceConfidence": "HIGH that the paper is too weak to use. It adds no evidence and quoting its percentages would borrow credibility it has not earned.",
+    "limitations": [
+     "Secondary data from Kaggle with unknown provenance and sampling.",
+     "Ages 19 to 30, so not children or teenagers.",
+     "Descriptive plots only, no inferential analysis, cross sectional, self reported.",
+     "Published in a business management journal, not a health or child development one."
+    ],
+    "contradictoryEvidence": [
+     "Large peer reviewed cohort studies with measured exposure exist and this paper adds nothing to them."
+    ],
+    "whatThisDoesNotProve": [
+     "Any association or cause.",
+     "Anything about under 18s."
+    ],
+    "mediaMisrepresentation": "Coverage was not searched in this run.",
+    "gdcBeliefs": [
+     "Evidence or silence. Silence."
+    ],
+    "productImplications": {
+     "digitalPathwayOS": "No change.",
+     "schoolLesson": "No change.",
+     "parentTool": "No change.",
+     "digi": "No change.",
+     "historyChecker": "No change."
+    },
+    "recommendedAudience": "Nobody.",
+    "unresolvedQuestions": [],
+    "verification": {
+     "originalSource": "Read the journal's article page for the paper, which carries the full abstract. The body PDF was not opened.",
+     "publicationDate": "Published 11 December 2026 in volume 5 issue 4, per the article page and the register.",
+     "statisticsAndDenominators": "Percentages are reported for respondents aged 19 to 30, who were 76.3 percent of the sample. The sample size and exact denominators were not read.",
+     "sampleAndPopulation": "Respondents to an online survey downloaded from Kaggle, 76.3 percent aged 19 to 30. Not children, not random and not UK.",
+     "researchDesign": "Descriptive exploratory analysis of an existing survey file in Python with histograms and count plots. No inferential test, no comparison group, no time dimension.",
+     "correlationOrCausation": "Neither. The author states the findings cannot establish causation.",
+     "counterEvidence": "No outside search was run, but the paper itself names the limits that remove any claim.",
+     "strongestObjection": "A careful sceptic would say there is no reason to trust a self selected Kaggle file whose origin is unknown, and the paper does not test anything.",
+     "practicalImplications": "None. Nothing here can be given to a parent.",
+     "claimsNotToMake": "Do not quote any figure, do not call it research evidence of harm, do not apply it to children, and do not claim any outcome for a child."
+    },
+    "storedAt": "scripts/radar/reviews/GDC-RR-1a95f5c279.json"
+   },
+   "editorialPriority": "LOW"
   }
  },
  "keys": {
@@ -27956,6 +28747,34 @@
   "doi:10.1093/ntr/ntag273": "GDC-RR-39c54695b0",
   "pmid:43158559": "GDC-RR-39c54695b0",
   "url:doi.org/10.1093/ntr/ntag273": "GDC-RR-39c54695b0",
-  "title:views on vape free places among adult current and former nicotine users and adolescents": "GDC-RR-39c54695b0"
+  "title:views on vape free places among adult current and former nicotine users and adolescents": "GDC-RR-39c54695b0",
+  "url:pubmed.ncbi.nlm.nih.gov/42964825": "GDC-RR-3384b9ac0b",
+  "doi:10.3389/fpsyg.2026.1924944": "GDC-RR-f064101706",
+  "url:doi.org/10.3389/fpsyg.2026.1924944": "GDC-RR-f064101706",
+  "title:understanding parental support and child physical activity in latino families of children with and": "GDC-RR-f064101706",
+  "doi:10.69849/90164w27": "GDC-RR-277129e6db",
+  "url:doi.org/10.69849/90164w27": "GDC-RR-277129e6db",
+  "title:entre telas est mulos e sil ncios o desenvolvimento da linguagem oral na primeira": "GDC-RR-277129e6db",
+  "doi:10.3389/fpsyg.2026.1887567": "GDC-RR-2f8e69bd6f",
+  "url:doi.org/10.3389/fpsyg.2026.1887567": "GDC-RR-2f8e69bd6f",
+  "title:development and validation of the social comparison orientation scale for parents online and offline": "GDC-RR-2f8e69bd6f",
+  "doi:10.21511/imfi.23(4).2026.34": "GDC-RR-ec27474a8d",
+  "url:doi.org/10.21511/imfi.23(4).2026.34": "GDC-RR-ec27474a8d",
+  "title:access to finance institutional perceptions and entrepreneurial intent among young people": "GDC-RR-ec27474a8d",
+  "doi:10.31572/inotera.vol11.iss2.2026.id644": "GDC-RR-9b3126a609",
+  "url:doi.org/10.31572/inotera.vol11.iss2.2026.id644": "GDC-RR-9b3126a609",
+  "title:designing a mobile application to increase early childhood learning interest aud": "GDC-RR-9b3126a609",
+  "doi:10.2196/105131": "GDC-RR-8a92a9922f",
+  "pmid:43165859": "GDC-RR-8a92a9922f",
+  "url:pubmed.ncbi.nlm.nih.gov/43165859": "GDC-RR-8a92a9922f",
+  "title:eliciting community voice in generative ai conversational agent design for parent child interaction therapy": "GDC-RR-8a92a9922f",
+  "url:pubmed.ncbi.nlm.nih.gov/43158664": "GDC-RR-5e56c2ca5d",
+  "doi:10.1002/14651858.cd016428": "GDC-RR-c3b894086d",
+  "pmid:43164531": "GDC-RR-c3b894086d",
+  "url:pubmed.ncbi.nlm.nih.gov/43164531": "GDC-RR-c3b894086d",
+  "title:parental interventions to reduce screen time in children below school age": "GDC-RR-c3b894086d",
+  "doi:10.56879/ijbm.v5i4.230": "GDC-RR-1a95f5c279",
+  "url:doi.org/10.56879/ijbm.v5i4.230": "GDC-RR-1a95f5c279",
+  "title:the realms of social media on youth a deep dive into mental health effects": "GDC-RR-1a95f5c279"
  }
 }

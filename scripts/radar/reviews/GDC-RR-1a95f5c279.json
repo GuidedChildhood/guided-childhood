@@ -1,0 +1,70 @@
+{
+  "studyId": "GDC-RR-1a95f5c279",
+  "reviewedAt": "2026-12-11T09:23:00Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 11 December 2026",
+  "verdict": "REJECT",
+  "editorialPriority": "LOW",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "reviewBasis": "The journal article page and abstract at doi.org/10.56879/ijbm.v5i4.230 (International Journal of Business and Management, Khanna, 2026), read in this run. The page gives the abstract and keywords; the PDF body was not read, because the abstract already states the design that decides the verdict.",
+  "claims": [
+    {
+      "claim": "Roughly 38 percent of respondents aged 19 to 30 spent four or more hours a day on social media, and about 49 percent rated their sleep problems 4 or 5 out of 5.",
+      "status": "QUALIFIED",
+      "basis": "Abstract, as stated. The data are a secondary Kaggle file (smmh.csv), a non probability self selected online sample, analysed descriptively with count plots. The figures describe whoever filled it in, not young people."
+    },
+    {
+      "claim": "Heavy social media use is linked to depressive feelings, poor sleep and poor concentration.",
+      "status": "UNSUPPORTED",
+      "basis": "The abstract says the work is descriptive, cross sectional and self reported and that it cannot establish causation, and no inferential test is described. No link is shown."
+    }
+  ],
+  "verifiedStatistics": [],
+  "notQuotable": [
+    "Any percentage from this paper",
+    "That social media harms young adults' mental health",
+    "Anything about children"
+  ],
+  "recommendedPlatforms": [],
+  "urgency": "None. Rejected.",
+  "evidenceConfidence": "HIGH that the paper is too weak to use. It adds no evidence and quoting its percentages would borrow credibility it has not earned.",
+  "limitations": [
+    "Secondary data from Kaggle with unknown provenance and sampling.",
+    "Ages 19 to 30, so not children or teenagers.",
+    "Descriptive plots only, no inferential analysis, cross sectional, self reported.",
+    "Published in a business management journal, not a health or child development one."
+  ],
+  "contradictoryEvidence": [
+    "Large peer reviewed cohort studies with measured exposure exist and this paper adds nothing to them."
+  ],
+  "whatThisDoesNotProve": [
+    "Any association or cause.",
+    "Anything about under 18s."
+  ],
+  "mediaMisrepresentation": "Coverage was not searched in this run.",
+  "gdcBeliefs": [
+    "Evidence or silence. Silence."
+  ],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "recommendedAudience": "Nobody.",
+  "unresolvedQuestions": [],
+  "verification": {
+    "originalSource": "Read the journal's article page for the paper, which carries the full abstract. The body PDF was not opened.",
+    "publicationDate": "Published 11 December 2026 in volume 5 issue 4, per the article page and the register.",
+    "statisticsAndDenominators": "Percentages are reported for respondents aged 19 to 30, who were 76.3 percent of the sample. The sample size and exact denominators were not read.",
+    "sampleAndPopulation": "Respondents to an online survey downloaded from Kaggle, 76.3 percent aged 19 to 30. Not children, not random and not UK.",
+    "researchDesign": "Descriptive exploratory analysis of an existing survey file in Python with histograms and count plots. No inferential test, no comparison group, no time dimension.",
+    "correlationOrCausation": "Neither. The author states the findings cannot establish causation.",
+    "counterEvidence": "No outside search was run, but the paper itself names the limits that remove any claim.",
+    "strongestObjection": "A careful sceptic would say there is no reason to trust a self selected Kaggle file whose origin is unknown, and the paper does not test anything.",
+    "practicalImplications": "None. Nothing here can be given to a parent.",
+    "claimsNotToMake": "Do not quote any figure, do not call it research evidence of harm, do not apply it to children, and do not claim any outcome for a child."
+  },
+  "storedAt": "scripts/radar/reviews/GDC-RR-1a95f5c279.json"
+}
