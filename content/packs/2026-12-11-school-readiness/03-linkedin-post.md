@@ -21,7 +21,7 @@ If a child is kept off the big feeds until 16 and then let in, the years before 
 
 That's what our school scheme is built around: 35 lessons, Reception to Year 13, each one building on the ones before.
 
-If you know a head, a DSL or a PSHE lead, please pass this on. May is five months away.
+If it's useful, repost it, or pass it to a head, a DSL or a PSHE lead. May is five months away.
 
 ## First comment
 

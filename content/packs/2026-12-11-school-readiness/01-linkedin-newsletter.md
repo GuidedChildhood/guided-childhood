@@ -53,17 +53,16 @@ It doesn't enforce the law, prove compliance or replace your DSL. There are no p
 ## Three things a school can do this term
 
 **Check what you need in place.** Our free checklist lists the online safety requirements for your school, each line linked to the official source and the date we last checked it. No login. If your school isn't listed yet, leave your email and I'll add it. It's a guide to what applies, with the sources, not proof of compliance.
-https://schools.guidedchildhood.com/check
 
 **Look at a lesson.** The Key Stage 3 lesson on misinformation and deepfakes is free to teach, no code needed.
-https://schools.guidedchildhood.com/lesson/ks3-12-misinfo-deepfakes
 
 **Try it for a term.** The pilot gives five schools two lessons matched to their phase, free for a term. No card, no contract. Two places are kept for local schools.
-https://schools.guidedchildhood.com/pilot
+
+The checklist and the pilot are both in the Featured section of my profile, and the lesson is linked from the pilot page.
 
 May is five months away. The rules will change what a 15 year old can sign up for. They won't change what a 16 year old needs to know.
 
-If you know a head, a DSL or a PSHE lead who would want this, please send it on.
+If this was useful, please repost it, or send it to a head, a DSL or a PSHE lead who would want it.
 
 Justin
 
