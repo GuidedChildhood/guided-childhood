@@ -1,7 +1,7 @@
 # GDC 103: More time, not less teaching (school readiness campaign)
 
-STATUS: FOR JUSTIN, NOT APPROVED. Queue state RESERVE, so ChatGPT cannot draft or
-schedule any part of it. Claimed 11 December 2026 (PR 1973). Lane: schools.
+STATUS: APPROVED by Justin, 11 December 2026. Queue state APPROVED. ChatGPT checks
+before any Metricool draft; nothing is posted or sent by Claude. Lane: schools.
 
 Drive folder: https://drive.google.com/drive/folders/1EK-hN85NPqW_VdXNL-cF9QlO5MW5_XcH
 
@@ -68,7 +68,7 @@ Verdict: CHANGES MADE
 
 ## Open items for Justin
 
-1. Approve, or send changes, piece by piece ("approve 103", "103 email changes: ...").
+1. Approved 11 December. Slot to confirm (suggested: short post Sat 19 Dec).
 2. ChatGPT's newsletter and LinkedIn drafts were not in Drive; only its school email
    draft was found and used. Paste the others if they should be merged in.
 3. The checklist covers five South West areas. A national LinkedIn audience mostly

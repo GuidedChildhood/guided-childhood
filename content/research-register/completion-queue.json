@@ -494,17 +494,18 @@
     {
       "gdc": "103",
       "title": "More time, not less teaching: the DfE schools guidance (8 Dec 2026) and a curriculum that builds to 16. School acquisition campaign",
-      "state": "RESERVE",
+      "state": "APPROVED",
       "slot": null,
       "repoPack": "content/packs/2026-12-11-school-readiness/README.md",
       "sourceDoc": "https://docs.google.com/document/d/1dt-33mH32CHcmnOQMiH7obzgITwRrt8GgAQSjI-rfS0/edit",
       "driveFolder": "https://drive.google.com/drive/folders/1EK-hN85NPqW_VdXNL-cF9QlO5MW5_XcH",
       "needs": [
-        "Justin approval, piece by piece"
+        "ChatGPT check, then a slot from Justin (suggested: short post Sat 19 Dec, the only free day; newsletter as the next edition)",
+        "School email: consented waitlist tag only, inbox test, Justin sends"
       ],
       "automaticPublishing": false,
       "updated": "2026-12-11",
-      "note": "FOR JUSTIN, NOT APPROVED. Claimed 11 Dec (PR 1973). Nine pieces; links in the pack README. RESERVE so nothing is drafted or scheduled until Justin approves.",
+      "note": "APPROVED by Justin 11 Dec (\"approived\"). Nine pieces; links in the pack README. ChatGPT checks before any Metricool draft. Never post twice in one day. Email never to the 4 Dec import.",
       "motion": "content/motion/GDC-103/"
     }
   ]
