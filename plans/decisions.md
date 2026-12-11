@@ -291,3 +291,10 @@ guard fails any new guide that names no app. PR 1961.
 - `guided-childhood` has not deployed to production since 9 July but built 1,732 previews in the month, about half the build minutes. `guided-childhood-app` is the live app. That settles the board's "which Vercel project is the parent app" question; retiring the other needs Justin in the Vercel dashboard.
 - Root `vercel.json` gains an `ignoreCommand`: a push that only touches plans, docs, research, videos, design-refs, brand, digi-squad, .claude or root markdown no longer builds. The app reads none of those (checked); `content/` and `publishing/` still build. 17% of last month's root builds were that kind. Any git error builds, so a deploy can never be skipped by accident. PR forthcoming.
 - Migrations: repo and ledger agree to 431 with nothing new, and 412b's narrowed grants are live. The renumber-wave-3-425 board task is done without a PR: main no longer holds two 423s.
+
+## 11 December 2026: no Vercel previews for Claude's branches; GitHub type checks pull requests instead
+
+- Justin's choice, to cut the build bill: the old `guided-childhood` project is disconnected (it had not shipped since 9 July), and now neither the app nor schools builds a preview for a `claude/` branch. Production still builds on every merge to main, and previews still build for any other branch.
+- Those previews were the only thing that compiled a pull request before merge. So a new GitHub workflow, Typecheck, runs `next typegen` then `tsc --noEmit` on every pull request that changes code. Main type checks clean today (0 errors, about 75 seconds), and a planted error fails it.
+- What is no longer caught before merge: an error that only appears while a page renders. That now surfaces at the production build, and Vercel keeps the last good deploy live when a build fails, so no outage for parents.
+- Expected bill: about $60 a month with VAT, down from $333.
