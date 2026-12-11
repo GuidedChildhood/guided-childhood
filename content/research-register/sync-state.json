@@ -35,18 +35,18 @@
   "postRegister": {
    "role": "postRegister",
    "studyId": null,
-   "fileId": "1Zhe_ttBz-rIKL1YaavmeAzVqKIjR6Kh9",
-   "title": "GDC POST REGISTER mirror [2ecd0116] 2026-12-10 09:30",
-   "commit": "2ecd0116fe88164972b4808043f5b7a163d81800",
-   "factsSha256": "788f309949b3f95daaf9a49ba05ad92fb868a55ee66c867a55d48668e4f1420b",
-   "sha256": "f3f2dc920d8321e259342e99abed6b7a1bc36c8345fd6e6b10671bc821deddc2",
+   "fileId": "1Z1JnB56Jb1XYfGZ3xuj5eXRdPf53hcXL",
+   "title": "GDC POST REGISTER mirror [b2742d50] 2026-12-11 09:24",
+   "commit": "b2742d506de50085d91d3c860aea2f793758f767",
+   "factsSha256": "a9e9f5f083e80c18b6fbaa1403f76507eac76b8e798a24c65452765bbb5b515f",
+   "sha256": "a2f51d3b67291ebd0c9a20412b61ba50f6cfcce3646f284a949ed323a477941c",
    "verification": {
     "ok": true,
     "level": "BYTE IDENTICAL",
     "problems": [],
-    "sha256": "f3f2dc920d8321e259342e99abed6b7a1bc36c8345fd6e6b10671bc821deddc2"
+    "sha256": "a2f51d3b67291ebd0c9a20412b61ba50f6cfcce3646f284a949ed323a477941c"
    },
-   "at": "2026-12-10T09:31:11.722Z"
+   "at": "2026-12-11T09:25:27.930Z"
   },
   "stage2Brief": {
    "role": "stage2Brief",
@@ -171,7 +171,7 @@
   }
  },
  "failures": [],
- "lastSuccessAt": "2026-12-10T09:33:18.356Z",
+ "lastSuccessAt": "2026-12-11T09:25:27.930Z",
  "approvalDesk": {
   "fileId": "1LXYOf90fdfVddp06_MMBaUMM2u-tXf1HxT29jXvNG1s",
   "title": "GDC APPROVAL DESK [9ab8609b] 2026-12-02 09:32, CURRENT, for Justin",
