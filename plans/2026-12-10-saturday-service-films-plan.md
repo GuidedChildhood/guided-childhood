@@ -12,7 +12,7 @@ verifier has passed it.
 | :-- | :-- | :-- |
 | 12 Dec | The ban date (done, PR 1957 and 1960) | /guides/uk-social-media-ban-2027 |
 | 19 Dec | The passport: how it works, how a child earns each stamp, the road to 16 | /passport, the in app passport book |
-| 26 Dec | App settings, step by step (the Christmas phone and tablet) | /is-<app>-safe, lib/device-setup/pages.ts |
+| 26 Dec | App settings, step by step (the Christmas phone and tablet): built 11 Dec, cuts/settings-sat.json, 62.9s, /v/settings, drafts in Metricool | /parental-controls, /dev/setup-walk |
 | 2 Jan | The timer and the time tiers | the screen timer, time tiers |
 | 9 Jan | Balance, online and offline | the balance screen |
 | 16 Jan | The Friday chart: quests, jobs and earned time | the kid jobs board, the week |

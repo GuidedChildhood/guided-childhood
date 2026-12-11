@@ -1,0 +1,594 @@
+{
+ "name": "settings-sat",
+ "ground": "white",
+ "music": {
+  "file": "music-leberch-77.mp3",
+  "mediaStart": 0,
+  "lane": [
+   [
+    0,
+    0.4
+   ],
+   [
+    0.3,
+    0.5
+   ],
+   [
+    5,
+    0.36
+   ],
+   [
+    57.8,
+    0.46
+   ],
+   [
+    62.7,
+    0
+   ]
+  ]
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "dur": 5.6,
+   "fadeIn": 0,
+   "overlays": [
+    {
+     "kind": "label",
+     "text": "The question",
+     "y": 440,
+     "t0": 0,
+     "instant": true
+    },
+    {
+     "kind": "pill",
+     "text": "A new phone for Christmas. Where do I even start?",
+     "y": 560,
+     "t0": 0,
+     "instant": true,
+     "size": 84
+    },
+    {
+     "kind": "eyebrow",
+     "text": "An example family. Real app screens.",
+     "y": 1300,
+     "t0": 1.2
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-tap",
+     "at": 0.3,
+     "vol": 0.16
+    }
+   ]
+  },
+  {
+   "id": "intro",
+   "dur": 5.2,
+   "overlays": [
+    {
+     "kind": "tiles",
+     "big": true,
+     "spin": true,
+     "stagger": 0.12,
+     "text": "",
+     "y": 110,
+     "t0": 0,
+     "out": 2.5,
+     "srcs": [
+      "captures/tiles/t-hub.png",
+      "captures/tiles/t-steps.png",
+      "captures/tiles/t-age.png",
+      "captures/tiles/t-walk.png",
+      "captures/tiles/t-agree.png",
+      "captures/tiles/t-done.png"
+     ]
+    },
+    {
+     "kind": "drop",
+     "text": "Set up together.",
+     "y": 560,
+     "size": 120,
+     "t0": 2.8
+    },
+    {
+     "kind": "drop",
+     "text": "About 15 minutes.",
+     "y": 740,
+     "size": 120,
+     "t0": 3.5
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-shimmer",
+     "at": 0,
+     "vol": 0.2
+    },
+    {
+     "name": "sfx-whoosh",
+     "at": 2.5,
+     "vol": 0.3
+    },
+    {
+     "name": "sfx-land",
+     "at": 2.85,
+     "vol": 0.34
+    },
+    {
+     "name": "sfx-land",
+     "at": 3.55,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "id": "hub",
+   "dur": 4.8,
+   "src": "captures/settings/hub.png",
+   "srcH": 1560,
+   "cropTop": 560,
+   "clipH": 930,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.3,
+     "fx": 195,
+     "fy": 185,
+     "py": 720
+    },
+    {
+     "t": 0.5,
+     "S": 2.5,
+     "fx": 195,
+     "fy": 185,
+     "py": 720,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Every device, *one page each*.",
+     "y": 1300,
+     "t0": 1
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "steps",
+   "dur": 5,
+   "src": "captures/settings/iphone-steps.png",
+   "srcH": 660,
+   "cropTop": 10,
+   "clipH": 262,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.6,
+     "fx": 195,
+     "fy": 126,
+     "py": 700
+    },
+    {
+     "t": 0.5,
+     "S": 2.8,
+     "fx": 195,
+     "fy": 126,
+     "py": 700,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "The exact menus, *in order*.",
+     "y": 1200,
+     "t0": 1
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "hl",
+     "x": 56,
+     "y": 58,
+     "w": 296,
+     "h": 76,
+     "t0": 1.6
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "age",
+   "dur": 5.6,
+   "src": "captures/settings/iphone-age.png",
+   "srcH": 465,
+   "cropTop": 0,
+   "clipH": 465,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.4,
+     "fx": 195,
+     "fy": 80,
+     "py": 640
+    },
+    {
+     "t": 1.6,
+     "S": 2.7,
+     "fx": 195,
+     "fy": 392,
+     "py": 760,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "What to choose *at their age*.",
+     "y": 1300,
+     "t0": 2.4
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "hl",
+     "x": 62,
+     "y": 370,
+     "w": 312,
+     "h": 46,
+     "t0": 2.6
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    },
+    {
+     "name": "sfx-whoosh",
+     "at": 1.6,
+     "vol": 0.14
+    }
+   ]
+  },
+  {
+   "id": "source",
+   "dur": 5.4,
+   "src": "captures/settings/iphone-steps.png",
+   "srcH": 660,
+   "cropTop": 132,
+   "clipH": 330,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.5,
+     "fx": 195,
+     "fy": 100,
+     "py": 700
+    },
+    {
+     "t": 0.6,
+     "S": 2.9,
+     "fx": 195,
+     "fy": 162,
+     "py": 760,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Every step read on *Apple's own help page*.",
+     "y": 1200,
+     "t0": 1
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "hl",
+     "x": 56,
+     "y": 266,
+     "w": 296,
+     "h": 56,
+     "t0": 1.6
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "walk",
+   "dur": 5.2,
+   "src": "captures/settings/walk-step.png",
+   "srcH": 800,
+   "cropTop": 30,
+   "clipH": 600,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2,
+     "fx": 195,
+     "fy": 270,
+     "py": 820
+    },
+    {
+     "t": 0.5,
+     "S": 2.1,
+     "fx": 195,
+     "fy": 270,
+     "py": 820,
+     "dur": 1.2
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Or DiGi walks you, *one screen at a time*.",
+     "y": 1440,
+     "t0": 1
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "hl",
+     "x": 18,
+     "y": 518,
+     "w": 354,
+     "h": 68,
+     "t0": 2
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    },
+    {
+     "name": "sfx-tap",
+     "at": 2.1,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "id": "agree",
+   "dur": 5,
+   "src": "captures/settings/walk-agreement.png",
+   "srcH": 1100,
+   "cropTop": 530,
+   "clipH": 670,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.5,
+     "fx": 195,
+     "fy": 70,
+     "py": 700
+    },
+    {
+     "t": 0.5,
+     "S": 2.7,
+     "fx": 195,
+     "fy": 70,
+     "py": 700,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Matched to *your family agreement*.",
+     "y": 1150,
+     "t0": 1
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "photo",
+   "dur": 5.2,
+   "src": "captures/settings/walk-step.png",
+   "srcH": 800,
+   "cropTop": 585,
+   "clipH": 735,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.5,
+     "fx": 195,
+     "fy": 75,
+     "py": 700
+    },
+    {
+     "t": 0.5,
+     "S": 2.7,
+     "fx": 195,
+     "fy": 75,
+     "py": 700,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Not sure? *DiGi checks a screenshot*.",
+     "y": 1150,
+     "t0": 1
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    },
+    {
+     "name": "sfx-tap",
+     "at": 1.4,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "id": "done",
+   "dur": 5,
+   "src": "captures/settings/walk-done.png",
+   "srcH": 1100,
+   "cropTop": 30,
+   "clipH": 640,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.2,
+     "fx": 195,
+     "fy": 60,
+     "py": 520
+    },
+    {
+     "t": 1.4,
+     "S": 2.3,
+     "fx": 195,
+     "fy": 534,
+     "py": 820,
+     "dur": 1.2
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "A tick as *each one is done*.",
+     "y": 1440,
+     "t0": 1.6
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    },
+    {
+     "name": "sfx-land",
+     "at": 1.9,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "id": "half",
+   "dur": 5.4,
+   "src": "captures/settings/half.png",
+   "srcH": 690,
+   "cropTop": 0,
+   "clipH": 248,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.5,
+     "fx": 195,
+     "fy": 120,
+     "py": 700
+    },
+    {
+     "t": 0.5,
+     "S": 2.7,
+     "fx": 195,
+     "fy": 120,
+     "py": 700,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "The other half is *what you agree together*.",
+     "y": 1200,
+     "t0": 1
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "dur": 5.4,
+   "overlays": [
+    {
+     "kind": "digi",
+     "x": 405,
+     "y": 120,
+     "size": 270,
+     "t0": 0
+    },
+    {
+     "kind": "end",
+     "y": 420,
+     "eyebrow": "A new phone or tablet?",
+     "line": "What stage is your child?",
+     "sub": "Three questions, no sign up. See what to do tonight.",
+     "button": "Find my child's stage",
+     "url": "guidedchildhood.com/v/settings",
+     "slate": "An example family. Real app screens.",
+     "t0": 0.3,
+     "pressAt": 2.8,
+     "tagline": "One plan for screens, phones and AI."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.25,
+     "vol": 0.35
+    },
+    {
+     "name": "sfx-tap",
+     "at": 3.1,
+     "vol": 0.4
+    }
+   ]
+  }
+ ]
+}
