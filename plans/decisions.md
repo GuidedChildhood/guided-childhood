@@ -304,3 +304,12 @@ guard fails any new guide that names no app. PR 1961.
 
 ### 11 December 2026: GDC 103 school readiness campaign drafted
 Nine pieces for Justin, queue RESERVE (not draftable). DfE 8 Dec guidance read in full: it says "continue teaching online safety" and names readiness at 16, but never mentions RSHE or a curriculum, so the progressive curriculum case is written as Justin's reading. The live /check tool is a requirements checklist for five South West areas, not a curriculum checker, and is described that way. Pack: content/packs/2026-12-11-school-readiness/.
+## 11 December 2026: the Mailchimp school pilot flow paused, the import's tag fixed, SB Parents v3 restarted
+
+- The 4 December import of about 1,600 cold schools was tagged "Pilot School", the tag journey 762 (School pilot) starts on and the S series excludes as genuine pilots. All 1,597 got "Pilot email 1: on sign up"; 638 bounced (40%).
+- Justin paused 762 at 10:00 UTC, before email 2 was due at 14:51. The 1,597 are still queued in its one week delay, so resuming it sends email 2 to all of them at once. Never resume 762; replicate it for genuine pilots instead.
+- "Pilot School" was swapped for "Schools import 4 Dec" on all 1,371 still subscribed (every tag dated 4 December, sent with is_syncing so nothing fired). Ten Schools Opted In contacts are back in line for v3's S06 to S09.
+- Our code tags real pilots "School pilot" (lib/email/mailchimp-schools.ts); the flows expect "Pilot School". Open for Justin: MAILCHIMP_SCHOOLS_PILOT_TAG=Pilot School in Vercel.
+- SB Parents v3 (765): the 112 tagged before it went live were enrolled by removing and re-adding their tag. First email, SB16, about 18 December.
+- GC Parents v3 after the tour (764) waited for "GC Tour Done", which journey 758 never applied. Justin added that tag at both path ends of 758 the same morning, so 764 starts as the 374 finish. Schools v4 (760) and v5 (766) were never broken: S09 in v3 starts v4, S26 in v4 starts v5.
+- No imported list goes near a send again until it is verified. The Mailchimp API key is a network secret on the Default environment for us8.api.mailchimp.com.

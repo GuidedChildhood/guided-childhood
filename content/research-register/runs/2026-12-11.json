@@ -1,0 +1,139 @@
+{
+ "schemaVersion": "1.0.0",
+ "date": "2026-12-11",
+ "startedAt": "2026-12-11T09:20:01.717Z",
+ "stages": [
+  {
+   "stage": "PREFLIGHT",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": null,
+   "at": "2026-12-11T09:20:01.717Z",
+   "commit": "d57c8d62",
+   "attempts": 1
+  },
+  {
+   "stage": "INBOX",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "documents": 0,
+    "note": "the inbox held no new document"
+   },
+   "at": "2026-12-11T09:20:01.745Z",
+   "commit": "d57c8d62",
+   "attempts": 1
+  },
+  {
+   "stage": "DISCOVER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "newRecords": 8,
+    "total": 315
+   },
+   "at": "2026-12-11T09:22:36.126Z",
+   "commit": "d57c8d62",
+   "attempts": 1
+  },
+  {
+   "stage": "DOSSIER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": 4,
+    "confirmed": 4,
+    "unconfirmed": []
+   },
+   "at": "2026-12-11T09:22:36.989Z",
+   "commit": "d57c8d62",
+   "attempts": 1
+  },
+  {
+   "stage": "REVIEW",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "3 reviewed: GDC-RR-5d259e7c73 HOLD (full text not open), GDC-RR-5581c185b8 HOLD (off thesis, vulnerable group), GDC-RR-1a95f5c279 REJECT (Kaggle descriptive); 57 wait for tomorrow"
+   ],
+   "detail": null,
+   "at": "2026-12-11T09:23:55.289Z",
+   "commit": "d57c8d62",
+   "attempts": 2
+  },
+  {
+   "stage": "HANDOFFS",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": [],
+    "alreadyCurrent": [
+     "GDC-RR-27ae08eb23"
+    ],
+    "duplicateCheck": {
+     "GDC-RR-27ae08eb23": "OVERLAP"
+    },
+    "queue": [
+     "GDC-RR-27ae08eb23"
+    ]
+   },
+   "at": "2026-12-11T09:23:55.694Z",
+   "commit": "d57c8d62",
+   "attempts": 1
+  },
+  {
+   "stage": "PACK QA",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "morning: no new pack in the Stage 2 folder since GDC-089 v3 (10 Dec), already held at PACK QA and sent back"
+   ],
+   "detail": null,
+   "at": "2026-12-11T09:24:10.478Z",
+   "commit": "d57c8d62",
+   "attempts": 1
+  },
+  {
+   "stage": "PACK REVIEW",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "no pack waiting"
+   ],
+   "detail": null,
+   "at": "2026-12-11T09:24:10.552Z",
+   "commit": "d57c8d62",
+   "attempts": 1
+  },
+  {
+   "stage": "DRIVE SYNC",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "post register mirror byte identical, start here document text identical (commit 04a841b0), old ones retitled ZZ SUPERSEDED"
+   ],
+   "detail": null,
+   "at": "2026-12-11T09:26:40.343Z",
+   "commit": "04a841b0",
+   "attempts": 1
+  },
+  {
+   "stage": "APPROVAL DESK",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "desk document re-copied, text identical; 6 approved posts waiting for Justin to post, 0 ready"
+   ],
+   "detail": null,
+   "at": "2026-12-11T09:26:40.414Z",
+   "commit": "04a841b0",
+   "attempts": 1
+  }
+ ],
+ "updatedAt": "2026-12-11T09:26:40.445Z"
+}
