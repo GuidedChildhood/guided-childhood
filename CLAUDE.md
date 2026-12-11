@@ -31,7 +31,7 @@ opens with an index giving the line number of every entry, so one decision is a
 - Database work              → docs/02 only
 - Payments / paywall         → docs/01 (Stripe section) + docs/08 (save flow)
 - ANY outward words, any surface → .claude/skills/founder-voice-review (forums, groups, replies: Justin writes, Claude only checks)
-- Any social / Drive content  → apply .claude/skills/content-engine/hidden-thread.md (the mission filter + 1 in 10 rule) AND .claude/skills/content-engine/linkedin-engagement.md (hooks, dwell time, real photos, no body links) before drafting
+- Any social / Drive content  → apply .claude/skills/content-engine/hidden-thread.md (the mission filter + 1 in 10 rule) AND content-engine/linkedin-engagement.md AND linkedin-cta-rules.md (links, CTAs, Featured) before drafting
 - ANY post sitting in Drive, whoever or whatever wrote it → .claude/skills/content-engine/drive-post-review.md BEFORE it is treated as ready (Justin, 13 October 2026: always apply a Claude review over posts put in Drive). READY in a Drive document means nobody has checked it yet.
 - Anything in Justin's voice (LinkedIn, Substack, Facebook, talking head, explainers) → content/brand-story/founder-context.md (his true scenes and the GREEN/AMBER/RED privacy levels; one scene when it fits the idea, never invented, never repeated)
 - ANY social visual, carousel, campaign image, thumbnail or image generation brief → read and follow brand/GDC_SOCIAL_VISUAL_SYSTEM.md first, and use the approved existing brand assets as the source of truth (never a regenerated character, never an invented screen)

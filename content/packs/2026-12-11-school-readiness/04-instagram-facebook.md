@@ -1,6 +1,6 @@
 # GDC 103 · 4. Instagram and Facebook (family account voice)
 
-STATUS: FOR JUSTIN, NOT APPROVED.
+STATUS: APPROVED by Justin 11 December; review corrections applied 11 December.
 
 ## Instagram
 
@@ -14,7 +14,7 @@ What schools are asked to keep doing is teach, because children still need the c
 
 The best teaching builds a step every year, so 16 isn't a cliff edge.
 
-Know a head or RSHE lead? Our free school checklist is linked in our bio.
+Know a head or RSHE lead in North Somerset, Bristol, Bath and North East Somerset, Somerset or South Gloucestershire? Our free school checklist covers those areas first: schools.guidedchildhood.com/check
 
 #parentinguk #onlinesafety #rshe #guidedchildhood
 
@@ -36,5 +36,5 @@ Separately, the government plans default protections for 16 and 17 year olds, li
 
 Most schools already teach online safety. The best of it builds every year, so 16 is a step rather than a cliff edge.
 
-If your child's head or RSHE lead would find it useful, our free checklist shows what a school needs in place, with every official source:
+If your child's school is in North Somerset, Bristol, Bath and North East Somerset, Somerset or South Gloucestershire, our free checklist shows what it needs in place, with every official source. Other areas can join the waitlist:
 https://schools.guidedchildhood.com/check?utm_source=facebook&utm_medium=social&utm_campaign=gdc-103
