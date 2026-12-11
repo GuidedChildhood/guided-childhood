@@ -52,13 +52,13 @@ export async function requestChecklist(formData: FormData): Promise<CheckerReque
   return { ok: true }
 }
 
-/** A school outside the launch region asking to hear when its area is in. One
- *  reply from a person when it is, nothing else. */
+/** A school not yet in the checker asking to be added. Justin is told within
+ *  fifteen minutes, adds it, and the checklist follows. Nothing else is sent. */
 export async function joinAreaWaitlist(formData: FormData): Promise<CheckerRequestResult> {
   const field = (name: string) => String(formData.get(name) ?? '').trim()
   const where = field('where').slice(0, 200)
   const email = field('email').slice(0, 200)
-  if (!where) return { ok: false, error: 'Your school or your area, so we know which to tell you about.' }
+  if (!where) return { ok: false, error: 'The name of your school, so we know which one to add.' }
   if (!EMAIL.test(email)) return { ok: false, error: 'That email address does not look right.' }
 
   const { error } = await letterbox.schema('schools').from('checker_requests').insert({

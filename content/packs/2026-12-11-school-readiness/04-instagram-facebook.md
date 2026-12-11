@@ -14,7 +14,7 @@ What schools are asked to keep doing is teach, because children still need the c
 
 The best teaching builds a step every year, so 16 isn't a cliff edge.
 
-Know a head or RSHE lead in North Somerset, Bristol, Bath and North East Somerset, Somerset or South Gloucestershire? Our free school checklist covers those areas first: schools.guidedchildhood.com/check
+Know a head or RSHE lead? Our free school checklist shows what their school needs in place: schools.guidedchildhood.com/check
 
 #parentinguk #onlinesafety #rshe #guidedchildhood
 
@@ -36,5 +36,5 @@ Separately, the government plans default protections for 16 and 17 year olds, li
 
 Most schools already teach online safety. The best of it builds every year, so 16 is a step rather than a cliff edge.
 
-If your child's school is in North Somerset, Bristol, Bath and North East Somerset, Somerset or South Gloucestershire, our free checklist shows what it needs in place, with every official source. Other areas can join the waitlist:
+Our free checklist shows what your child's school needs in place, with every official source. If the school isn't listed yet, leave an email and we'll add it:
 https://schools.guidedchildhood.com/check?utm_source=facebook&utm_medium=social&utm_campaign=gdc-103

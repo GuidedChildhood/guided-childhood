@@ -3,7 +3,7 @@ import { CONSENT } from '@gc/shared/schools-checker'
 import { sendEmail } from '@/lib/email'
 import { loadRegister, loadSchool } from './data'
 import { buildChecklistPdf } from './pdf'
-import { checklistLetter, confirmLetter, founderDigest, type DigestRow } from './letters'
+import { checklistLetter, confirmLetter, founderDigest, waitlistAlert, type DigestRow } from './letters'
 
 // EMPTYING THE REQUIREMENT CHECKER LETTERBOX (schools.checker_requests,
 // migration 419). Called from the invoice-requests cron every fifteen minutes,
@@ -16,7 +16,8 @@ import { checklistLetter, confirmLetter, founderDigest, type DigestRow } from '.
 //      active, and nothing is synced anywhere, until they click it
 //      (/api/checker/confirm). An address already active gets no second ask.
 // Then, once a day in the 07:00 London quarter hour, one note to Justin of
-// everything since the last note (notified_at).
+// everything since the last note (notified_at). A school asking to be added
+// does not wait for that: it is sent to Justin the same run (sendWaitlistAlert).
 //
 // Fails soft per row: an error is written to the row and the row comes round
 // again next run, for three days, then stops trying. Never throws into the
@@ -93,7 +94,8 @@ export async function drainCheckerRequests(supabase: SupabaseClient, now = new D
       }
     }
 
-    if (isDigestWindow(now)) out.digest = await sendDigest(supabase)
+    out.digest += await sendWaitlistAlert(supabase)
+    if (isDigestWindow(now)) out.digest += await sendDigest(supabase)
   } catch (e) {
     console.error('[checker] drain:', e instanceof Error ? e.message : e)
     out.errors++
@@ -121,6 +123,22 @@ async function pendingSubscriber(supabase: SupabaseClient, r: Row): Promise<{ id
     .insert({ ...consent, email, audience: 'school', status: 'pending', topics: null }).select('id').single()
   if (ins || !made) throw new Error(`subscriber: ${ins?.message ?? 'not made'}`)
   return { id: made.id, status: 'pending' }
+}
+
+/** A school asking to be added is told on screen "we are adding your school
+ *  now", so Justin hears this run, not at tomorrow's 07:00 digest (Justin,
+ *  11 December 2026). Stamped notified_at, so the digest never repeats it. */
+async function sendWaitlistAlert(supabase: SupabaseClient): Promise<number> {
+  const { data, error } = await supabase.schema('schools').from('checker_requests')
+    .select('id, kind, school_name, email, role, wants_updates, created_at')
+    .eq('kind', 'area_waitlist').is('notified_at', null).order('created_at').limit(50)
+  if (error || !data?.length) return 0
+  const note = waitlistAlert(data as DigestRow[])
+  const sent = await sendEmail({ to: FOUNDER_EMAIL, subject: note.subject, html: note.html, kind: 'operational', key: 'checker-add-school' })
+  if (!sent.ok) return 0
+  await supabase.schema('schools').from('checker_requests')
+    .update({ notified_at: new Date().toISOString() }).in('id', data.map(r => r.id))
+  return data.length
 }
 
 async function sendDigest(supabase: SupabaseClient): Promise<number> {
