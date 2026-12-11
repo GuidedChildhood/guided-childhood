@@ -2,6 +2,7 @@
 
 import { useState } from 'react'
 import { joinAreaWaitlist } from './actions'
+import { addRememberedSource } from './RememberSource'
 
 // For a school outside the launch region: one line to say where, one email,
 // and a person replies when the area is in. Nothing else is sent.
@@ -14,7 +15,9 @@ export default function AreaWaitlist({ defaultWhere }: { defaultWhere: string })
     e.preventDefault()
     setError('')
     setState('sending')
-    const result = await joinAreaWaitlist(new FormData(e.currentTarget))
+    const fd = new FormData(e.currentTarget)
+    addRememberedSource(fd)
+    const result = await joinAreaWaitlist(fd)
     if (result.ok) setState('done')
     else { setError(result.error); setState('idle') }
   }

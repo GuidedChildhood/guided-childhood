@@ -51,6 +51,27 @@ each:
 | By subject, format, hook, time | LIPO02 time, LIPO19 type, LIPO04 text; subject from `linkedin-post-tags.json` and the GDC register | |
 | Website traffic, school enquiries, conversions | PostHog utm_source=linkedin, the schools enquiry table | MISSING if not reachable |
 
+## 1b. The CTA experiment (11 December 2026 to 15 January 2027)
+
+Profile first CTA rules: `.claude/skills/content-engine/linkedin-cta-rules.md`.
+Tag every post of the week with its CTA type (`direct-link`, `profile`, `repost`,
+`none`, from its pack) and compare the four groups:
+
+| Measure | Where |
+|---|---|
+| Impressions, reposts | LIPO12, LIPO18 |
+| Profile visits | MISSING unless Metricool or Justin's LinkedIn screenshot gives it |
+| Follower growth | LIEV08 for the week |
+| Newsletter subscribers | Justin's LinkedIn newsletter screenshot, else MISSING |
+| Website visits | PostHog utm_source=linkedin, by utm_medium (post or profile) |
+| Checker completions | schools.checker_requests source_note containing linkedin |
+| Stage checks | stage check source counts, utm_campaign featured-readiness-check and each post |
+| School enquiries | pilot request notes line with a linkedin source |
+
+Profile traffic is the three `utm_medium=profile` links. Record the week's groups
+in the learning log. Four weeks before any conclusion; small groups are reported
+as counts, never as rates.
+
 ## 2. Learn from previous content
 
 Five strongest and five weakest posts in the 30 days, by impressions and by

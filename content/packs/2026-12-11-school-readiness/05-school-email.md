@@ -1,6 +1,6 @@
 # GDC 103 · 5. School outreach email
 
-STATUS: FOR JUSTIN, NOT APPROVED. Built on ChatGPT's 11 December draft
+STATUS: APPROVED by Justin 11 December; review corrections applied 11 December. Built on ChatGPT's 11 December draft
 (2026-12-11_GDC_SCHOOLS_UNDER16_GUIDANCE_DRAFT, Drive): its structure, limits and
 exclusions are kept; the progression question and the checklist are added.
 

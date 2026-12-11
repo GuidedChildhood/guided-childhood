@@ -660,20 +660,20 @@
    "automaticPublishingPermission": false,
    "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
    "lastUpdated": "2026-12-11",
-   "holdReason": "the pack still needs: Justin approval, piece by piece; the founder voice review is NOT DONE; held in reserve until Justin approves it",
+   "holdReason": "the pack still needs: ChatGPT check, then a slot from Justin (suggested: short post Sat 19 Dec, the only free day; newsletter as the next edition), School email: consented waitlist tag only, inbox test, Justin sends; the founder voice review is NOT DONE",
    "origin": {
     "kind": "completion queue",
     "sourceDoc": "https://docs.google.com/document/d/1dt-33mH32CHcmnOQMiH7obzgITwRrt8GgAQSjI-rfS0/edit",
     "slot": null,
-    "note": "FOR JUSTIN, NOT APPROVED. Claimed 11 Dec (PR 1973). Nine pieces; links in the pack README. RESERVE so nothing is drafted or scheduled until Justin approves.",
+    "note": "APPROVED by Justin 11 Dec (\"approived\"). Nine pieces; links in the pack README. ChatGPT checks before any Metricool draft. Never post twice in one day. Email never to the 4 Dec import.",
     "textIsIn": "the source document; use it exactly as approved"
    },
    "complete": false
   }
  ],
- "version": "ac0b5df3ec82",
- "generatedAt": "2026-12-11T10:53:39.864Z",
- "sourceCommit": "185c7b877f81b3868a9375c9582c0184a648b72c",
+ "version": "92f9858e5073",
+ "generatedAt": "2026-12-11T11:01:24.371Z",
+ "sourceCommit": "d152b3eba9f02cc450c80595e58d9793f6f02467",
  "counts": {
   "posts": 16,
   "complete": 12,

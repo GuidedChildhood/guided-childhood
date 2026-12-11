@@ -1,6 +1,6 @@
 # GDC 103 · 2. Substack edition (parents)
 
-STATUS: FOR JUSTIN, NOT APPROVED. Same facts as the LinkedIn newsletter, written for
+STATUS: APPROVED by Justin 11 December; review corrections applied 11 December. Same facts as the LinkedIn newsletter, written for
 parents, with its own opening. Cover: the same landscape cover.
 
 **Title:** What your child's school has just been told
@@ -21,11 +21,11 @@ That last part is worth saying out loud at home. A child who thinks they'll be i
 
 ## What stays the same
 
-The guidance keeps decisions about devices at home with parents. It also asks schools to keep teaching online safety, because the rules "will not remove all online risks". Messaging, online games and audio streaming stay open to under 16s. Some content can be seen without an account.
+The guidance keeps decisions about devices at home with parents. It also asks schools to keep teaching online safety, because the rules "will not remove all online risks". Messaging, online games and audio streaming are exempt from the account restriction. Some content can be seen without an account.
 
 And children will still "need the knowledge and confidence to use social media safely when they turn 16". That's the department's phrase, and it's the right one.
 
-There's a separate set of changes for 16 and 17 year olds, which is easy to mix up with May. The government plans to make some protections the default for them, like no autoplay and a night time break from midnight to 6am. They keep their accounts. Those regulations haven't been laid yet, and the government says they'll come no later than May 2027.
+There's a separate set of changes for 16 and 17 year olds, which is easy to mix up with May. The government plans to make some protections the default for them, like no autoplay and a night time break from midnight to 6am. They keep their accounts. Those regulations haven't been laid yet, and the government says it will lay them no later than May 2027.
 
 ## The question worth asking the school
 
@@ -39,7 +39,7 @@ That's the idea behind what we build, at home and at school. For schools, it's 3
 
 ## If you'd like to pass it on
 
-If your child's head or RSHE lead would find it useful, our free checklist shows what a school needs in place for online safety, line by line, with every official source. It opens with no login. It covers state funded schools in North Somerset, Bristol, Bath and North East Somerset, Somerset and South Gloucestershire first, with a waitlist for everywhere else.
+If your child's head or RSHE lead would find it useful, our free checklist shows what a school needs in place for online safety, line by line, with every official source. It opens with no login. It covers state funded schools in North Somerset, Bristol, Bath and North East Somerset, Somerset and South Gloucestershire first, with a waitlist for everywhere else. It's a guide to what applies, not proof of compliance.
 
 https://schools.guidedchildhood.com/check
 

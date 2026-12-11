@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Nunito;src:url(../../app/fonts/nunito-latin-wght-normal.woff2) format('woff2');font-weight:200 1000}
+@font-face{font-family:Plex;src:url(../../app/fonts/ibm-plex-mono-latin-600-normal.woff2) format('woff2');font-weight:600}
+:root{--cream:#F9F8F6;--ink:#1A1A2E;--soft:#52526A;--gold:#EDC35F;--golddark:#C99A28;--butter:#FFF6DE}
+*{margin:0;box-sizing:border-box}
+body{width:1200px;height:627px;background:var(--cream);font-family:Nunito,sans-serif;color:var(--ink);overflow:hidden;position:relative}
+.wrap{position:absolute;left:72px;top:64px;width:700px}
+.eye{font-family:Plex,monospace;font-weight:600;font-size:20px;letter-spacing:.14em;text-transform:uppercase;color:var(--golddark)}
+h1{font-weight:900;font-size:66px;line-height:1.04;letter-spacing:-.02em;margin-top:22px}
+h1 mark{background:linear-gradient(transparent 58%,var(--gold) 58%);color:inherit;padding:0 4px}
+p{font-weight:600;font-size:27px;line-height:1.35;color:var(--soft);margin-top:24px;max-width:640px}
+.pill{position:absolute;left:72px;bottom:56px;background:var(--gold);border-radius:16px;box-shadow:0 5px 0 var(--golddark);padding:14px 26px;font-weight:900;font-size:24px}
+.foot{position:absolute;right:64px;bottom:62px;font-family:Plex,monospace;font-weight:600;font-size:18px;letter-spacing:.06em;color:var(--soft)}
+svg{position:absolute;right:40px;top:40px}
+</style></head><body>
+<svg width="380" height="420" viewBox="0 0 380 420"><g id="steps"></g></svg>
+<div class="wrap"><div class="eye" id="eye"></div><h1 id="h"></h1><p id="p"></p></div>
+<div class="pill" id="pill"></div><div class="foot" id="foot"></div>
+<script>
+const C={
+ checker:{eye:'Free for schools',h:'Your online safety <mark>checklist</mark>',p:'Every line your school needs in place, with the date and the official source. No login. Five South West areas.',pill:'Find your school',foot:'schools.guidedchildhood.com/check'},
+ readiness:{eye:'Free for parents',h:'What stage is your <mark>child</mark> ready for?',p:'Three questions, no sign up. A plain next step for screens, phones and apps at home.',pill:'Take the check',foot:'guidedchildhood.com'},
+ pilot:{eye:'Free for one term',h:'Try the lessons in your <mark>classroom</mark>',p:'Two lessons matched to your phase, with the teacher script and printables. No card, no contract.',pill:'Request a pilot',foot:'schools.guidedchildhood.com/pilot'}
+}[new URLSearchParams(location.search).get('c')];
+for(const k of ['eye','p','pill','foot'])document.getElementById(k).textContent=C[k];
+document.getElementById('h').innerHTML=C.h;
+// staircase pathway, gold, drawn in code
+const g=document.getElementById('steps');let d='M20 400',x=20,y=400;
+for(let i=0;i<6;i++){x+=56;d+=` H${x}`;y-=62;d+=` V${y}`}
+g.innerHTML=`<path d="${d}" fill="none" stroke="#EDC35F" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>`+
+`<circle cx="${x}" cy="${y}" r="16" fill="#1A1A2E"/>`;
+</script></body></html>

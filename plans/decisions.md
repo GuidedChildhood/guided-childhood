@@ -313,3 +313,9 @@ Nine pieces for Justin, queue RESERVE (not draftable). DfE 8 Dec guidance read i
 - SB Parents v3 (765): the 112 tagged before it went live were enrolled by removing and re-adding their tag. First email, SB16, about 18 December.
 - GC Parents v3 after the tour (764) waited for "GC Tour Done", which journey 758 never applied. Justin added that tag at both path ends of 758 the same morning, so 764 starts as the 374 finish. Schools v4 (760) and v5 (766) were never broken: S09 in v3 starts v4, S26 in v4 starts v5.
 - No imported list goes near a send again until it is verified. The Mailchimp API key is a network secret on the Default environment for us8.api.mailchimp.com.
+
+### 11 Dec 2026: GDC 103 approved
+Justin approved the school readiness campaign in full ("approived"). Queue 103 RESERVE to APPROVED. ChatGPT checks it before any Metricool draft; suggested slot for the short post is Sat 19 Dec, the free day. The school email goes to the consented waitlist only, never the 4 Dec import. Detail: PR 1973 and content/packs/2026-12-11-school-readiness/.
+
+### 11 Dec 2026: Profile first CTA rules, GDC 103 final
+Justin set standing LinkedIn link and CTA rules: one objective per post, no body link by default, first comments for sources, newsletters close on a share ask, profile first via three Featured assets with their own UTMs (.claude/skills/content-engine/linkedin-cta-rules.md). Four week CTA test in the Friday review, to 15 Jan 2027. The school checklist now records which link sent a school (source_note). GDC 103 final pack after ChatGPT's review; short post Sat 19 Dec 12:30. PR 1974.

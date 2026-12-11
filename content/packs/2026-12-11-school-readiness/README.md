@@ -1,7 +1,7 @@
 # GDC 103: More time, not less teaching (school readiness campaign)
 
-STATUS: FOR JUSTIN, NOT APPROVED. Queue state RESERVE, so ChatGPT cannot draft or
-schedule any part of it. Claimed 11 December 2026 (PR 1973). Lane: schools.
+STATUS: APPROVED by Justin, 11 December 2026. Queue state APPROVED. ChatGPT checks
+before any Metricool draft; nothing is posted or sent by Claude. Lane: schools.
 
 Drive folder: https://drive.google.com/drive/folders/1EK-hN85NPqW_VdXNL-cF9QlO5MW5_XcH
 
@@ -23,7 +23,7 @@ Drive folder: https://drive.google.com/drive/folders/1EK-hN85NPqW_VdXNL-cF9QlO5M
 ## The argument, and where each part comes from
 
 - DfE, 8 Dec 2026 (read in full): schools don't enforce; no new safeguarding duties; children can still ask for help; "continue teaching online safety"; children will "need the knowledge and confidence to use social media safely when they turn 16". The page does **not** mention RSHE, the curriculum or "more time to prepare". Those are written as Justin's reading, labelled so in the newsletter.
-- Release, 7 Dec: 26 May 2027 restriction, laid 8 Dec; exempt messaging, gaming, audio. The 16 and 17 defaults (no autoplay, curfew) are planned, regulations not yet laid, "no later than May 2027". Kept separate in every piece.
+- Release, 7 Dec: 26 May 2027 restriction, laid 8 Dec; exempt messaging, gaming, audio. The 16 and 17 defaults (no autoplay, curfew) are planned, regulations not yet laid; the government will lay them "no later than May 2027" (the date is for laying, not for coming into effect). The defaults detail is on the DfE page. Kept separate in every piece.
 - Existing provision acknowledged in every long piece: RSHE statutory since 2020; revised guidance in effect 1 Sept 2026 (facts in `content/packs/2026-11-30-schools-ofsted-series/facts-checked.md`, E1).
 
 ## Product claims, each checked against the repo and the live site (11 Dec)
@@ -68,7 +68,7 @@ Verdict: CHANGES MADE
 
 ## Open items for Justin
 
-1. Approve, or send changes, piece by piece ("approve 103", "103 email changes: ...").
+1. Approved 11 December; ChatGPT corrections applied. Short post Sat 19 Dec 12:30. FINAL-POSTING-PACK.md is canonical.
 2. ChatGPT's newsletter and LinkedIn drafts were not in Drive; only its school email
    draft was found and used. Paste the others if they should be merged in.
 3. The checklist covers five South West areas. A national LinkedIn audience mostly

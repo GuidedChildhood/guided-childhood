@@ -1,7 +1,8 @@
 # GDC 103 · 1. LinkedIn newsletter
 
-STATUS: FOR JUSTIN, NOT APPROVED. Nothing to Metricool until he approves.
-Cover: content/motion/GDC-103/carousel/gdc-103-cover.jpg (1920 by 1080).
+STATUS: APPROVED by Justin 11 December; ChatGPT review corrections applied 11 December.
+CTA type: repost (closes on a sharing invitation, not a website link).
+Cover: content/motion/GDC-103/cliff/out/gdc-103-newsletter-cover.jpg (1920 by 1080).
 
 **Title:** More time, not less teaching
 
@@ -23,13 +24,13 @@ The guidance is plain about what that means for a school. Schools aren't respons
 
 What schools keep is the teaching: how to stay safe online, and how to ask for help.
 
-There's a second set of changes, and it's easy to blur the two. The government also plans default protections for 16 and 17 year olds. No autoplay or personalised recommendations by default. A night time break from midnight to 6am, with notifications muted. Those teenagers keep their accounts. These are settings, and the regulations for them haven't been laid yet. The government says they'll come no later than May 2027.
+There's a second set of changes, and it's easy to blur the two. The government also plans default protections for 16 and 17 year olds. No autoplay or personalised recommendations by default. A night time break from midnight to 6am, with notifications muted. Those teenagers keep their accounts. These are settings, and the regulations for them haven't been laid yet. The government says it will lay them no later than May 2027.
 
 So, two different things. An account restriction for under 16s, already laid before Parliament. And planned default settings for 16 and 17 year olds, still to come.
 
 ## The restrictions won't remove the risk, and the DfE says so
 
-The guidance lists why the teaching still matters. Children may meet harmful content elsewhere online. They may use exempt services, and messaging, online gaming and audio streaming are all exempt. They may see some content without an account. They may need help with something that happened before May.
+The guidance lists why the teaching still matters. Children may meet harmful content elsewhere online. They may use exempt services, and messaging, online gaming and audio streaming are all exempt. They may see some content without an account. They may need help with something that happened before the restrictions started.
 
 Then they turn 16, and the accounts open.
 
@@ -41,7 +42,7 @@ Schools aren't starting from nothing, and I'd be wrong to suggest they are. Rela
 
 The question I'd ask isn't whether online safety is on the timetable. It's whether it builds. Does what a Year 3 learns about who to trust online come back in Year 6 with group chats? In Year 8 with feeds and recommendations? In Year 10 with images and pressure? Does Year 11 end on what changes at 16, or on the same assembly as Year 7?
 
-That's the cliff edge I mean. Not the law. A child who reaches 16 having heard the rules every year and practised the judgement in none of them.
+So the curriculum exists. The gap I mean is in how it's put together across the years, and that varies from school to school. That's the cliff edge: a child who reaches 16 having heard the rules every year and practised the judgement in none of them.
 
 ## What we've built, and what it isn't
 
@@ -51,7 +52,7 @@ It doesn't enforce the law, prove compliance or replace your DSL. There are no p
 
 ## Three things a school can do this term
 
-**Check what you need in place.** Our free checklist lists the online safety requirements for your school, each line linked to the official source and the date we last checked it. No login. It covers state funded schools in North Somerset, Bristol, Bath and North East Somerset, Somerset and South Gloucestershire first. Elsewhere, leave an email and we'll tell you when your area opens.
+**Check what you need in place.** Our free checklist lists the online safety requirements for your school, each line linked to the official source and the date we last checked it. No login. It covers state funded schools in North Somerset, Bristol, Bath and North East Somerset, Somerset and South Gloucestershire first. It isn't national yet: elsewhere, leave an email and we'll tell you when your area opens. It's a guide to what applies, with the sources, not proof of compliance.
 https://schools.guidedchildhood.com/check
 
 **Look at a lesson.** The Key Stage 3 lesson on misinformation and deepfakes is free to teach, no code needed.
@@ -62,7 +63,15 @@ https://schools.guidedchildhood.com/pilot
 
 May is five months away. The rules will change what a 15 year old can sign up for. They won't change what a 16 year old needs to know.
 
+If you know a head, a DSL or a PSHE lead who would want this, please send it on.
+
 Justin
+
+## Tell your network (the message LinkedIn asks for when the edition publishes)
+
+This edition is about the page the DfE sent schools on 8 December, and the one line in it I keep coming back to: children will still need to be ready at 16. It covers what changes in May, what doesn't, and what that asks of the years before. If you work in a school, or know someone who leads PSHE or safeguarding, it's written for you.
+
+(No external link.)
 
 ## Sources
 

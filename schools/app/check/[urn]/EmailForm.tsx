@@ -3,6 +3,7 @@
 import { useState } from 'react'
 import Link from 'next/link'
 import { requestChecklist } from '../actions'
+import { addRememberedSource } from '../RememberSource'
 
 // "Email me the checklist." A work email, an optional role and ONE unticked
 // box for rule change emails. The PDF goes whether or not the box is ticked
@@ -33,6 +34,7 @@ export default function EmailForm({ urn, schoolName, consentText }: { urn: numbe
     }
     setEmailError('')
     setState('sending')
+    addRememberedSource(fd)
     const result = await requestChecklist(fd)
     if (result.ok) setState('done')
     else { setError(result.error); setState('idle') }

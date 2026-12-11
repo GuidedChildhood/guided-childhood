@@ -2,6 +2,7 @@
 
 import { db as letterbox } from '@/lib/supabase/server-db'
 import { CONSENT } from '@gc/shared/schools-checker'
+import { checkerSource, checkerSourceNote } from '@/lib/checker/source'
 
 // THE CHECKER LETTERBOX (Phase 1, 1 December 2026). The form only inserts a
 // row into schools.checker_requests (migration 419). The parent app's
@@ -42,7 +43,7 @@ export async function requestChecklist(formData: FormData): Promise<CheckerReque
     role: role || null,
     wants_updates: wantsUpdates,
     consent_text_version: wantsUpdates ? CONSENT.version : null,
-    source_note: 'checker page',
+    source_note: checkerSourceNote('checker page', checkerSource(formData)),
   })
   if (error) {
     console.error('[checker] letterbox:', error.message)
@@ -66,7 +67,7 @@ export async function joinAreaWaitlist(formData: FormData): Promise<CheckerReque
     school_name: where,
     email,
     wants_updates: false,
-    source_note: 'outside the launch region',
+    source_note: checkerSourceNote('outside the launch region', checkerSource(formData)),
   })
   if (error) {
     console.error('[checker] waitlist:', error.message)
