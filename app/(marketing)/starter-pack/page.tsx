@@ -22,6 +22,7 @@ import { appHandoff } from '@/lib/app-safety/handoff'
 import { track } from '@/components/Analytics'
 import { readUtm, VIA_PARAM, VIA_LINK } from '@/lib/video/utm'
 import { hasUtm } from '@gc/shared/utm'
+import { takeLandingUtm } from '@/lib/video/landing-utm'
 import WorryPicker from '@/components/onboarding/WorryPicker'
 import WhatWeAreNot from '@/components/marketing/WhatWeAreNot'
 import { WORRIES, CATCH_ALL_ID, challengeFor, toWorryIds, worryLabel } from '@/lib/onboarding/worries'
@@ -494,8 +495,11 @@ export default function StarterPackPage() {
   useEffect(() => {
     const params = new URLSearchParams(arrivedWith())
     const src = params.get('src')
-    const utm = readUtm(params)
     const counted = params.get(VIA_PARAM) === VIA_LINK
+    // No source on this address: the UTMs a guide page landed with, if any
+    // (components/analytics/LandingUtm.tsx). Taken either way so they count once.
+    const landed = takeLandingUtm()
+    const utm = !src && !counted && !hasUtm(readUtm(params)) && landed ? readUtm(new URLSearchParams(landed)) : readUtm(params)
     if (!counted && (src || hasUtm(utm))) {
       fetch('/api/video-link/follow', {
         method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ src, utm }), keepalive: true,
