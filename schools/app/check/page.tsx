@@ -72,7 +72,7 @@ export default async function CheckPage({ searchParams }: { searchParams: Promis
           <button type="submit" className="btn btn-gold" style={{ minHeight: '52px', flex: '0 0 auto' }}>Find my school</button>
         </form>
         <p style={{ ...body, fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', marginBottom: 'var(--space-6)' }}>
-          Free for state funded schools in England. If yours is not listed yet, we will add it.
+          If your school is not found, leave your email and I am alerted straight away and will add it.
         </p>
 
         {tooShort && (
@@ -111,7 +111,7 @@ export default async function CheckPage({ searchParams }: { searchParams: Promis
               {looksLikePostcode(q) ? `No school with a postcode starting ${q.toUpperCase()} yet` : `No school called “${q}” yet`}
             </h2>
             <p style={{ ...body, marginBottom: 'var(--space-4)' }}>
-              Try part of its name or its postcode. If it is still not here, leave your email and we will add your school now, then send you its checklist.
+              Try part of its name or its postcode. If it is still not here, leave your email. I am alerted straight away and will add your school, then send you its checklist.
             </p>
             <AreaWaitlist defaultWhere={q} />
           </section>
