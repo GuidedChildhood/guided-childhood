@@ -276,7 +276,7 @@ Unsubscribe: *|UNSUB|*
 
 | Asset | Image | Link to use in Featured |
 |---|---|---|
-| Free school online safety checklist (five South West areas) | https://drive.google.com/file/d/1lgYB1R5BrzjUNBcq37qPFQEbzb3LjPQK/view | https://schools.guidedchildhood.com/check?utm_source=linkedin&utm_medium=profile&utm_campaign=featured-school-checker |
+| Free school online safety checklist | https://drive.google.com/file/d/1CScVEhiZrb7X08qA5gWe48zbOv48D7jF/view | https://schools.guidedchildhood.com/check?utm_source=linkedin&utm_medium=profile&utm_campaign=featured-school-checker |
 | Free child digital readiness check | https://drive.google.com/file/d/173EEOnBp9763KAkiEZJnYge_gk8z8q2l/view | https://www.guidedchildhood.com/starter-pack?utm_source=linkedin&utm_medium=profile&utm_campaign=featured-readiness-check |
 | Free school classroom pilot | https://drive.google.com/file/d/1ZT-S-erIoZdXguN50tNPFMP9mH2goqdb/view | https://schools.guidedchildhood.com/pilot?utm_source=linkedin&utm_medium=profile&utm_campaign=featured-pilot |
 

@@ -50,7 +50,7 @@ profile's visits and conversions are counted apart from posts.
 
 | Asset | Link | Counted in | Status |
 |---|---|---|---|
-| Free school online safety checklist (five South West areas) | https://schools.guidedchildhood.com/check?utm_source=linkedin&utm_medium=profile&utm_campaign=featured-school-checker | schools.checker_requests source_note | NOT YET ADDED |
+| Free school online safety checklist | https://schools.guidedchildhood.com/check?utm_source=linkedin&utm_medium=profile&utm_campaign=featured-school-checker | schools.checker_requests source_note | NOT YET ADDED |
 | Free child digital readiness check (the stage check) | https://www.guidedchildhood.com/starter-pack?utm_source=linkedin&utm_medium=profile&utm_campaign=featured-readiness-check | stage check source counts (migration 388) | NOT YET ADDED |
 | Free school classroom pilot | https://schools.guidedchildhood.com/pilot?utm_source=linkedin&utm_medium=profile&utm_campaign=featured-pilot | pilot request notes line | NOT YET ADDED |
 
