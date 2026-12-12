@@ -569,7 +569,10 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
               {[
                 ['Tonight', 'Try the conversation above.'],
                 ['Save the plan', TRIAL_LINE],
-                ['Then', 'Short lessons you do together build their Passport, step by step to 16.'],
+                // Justin, 12 December 2026: say how little it asks of them. The
+                // check in is the one habit; moments, the record, the lessons
+                // and the Passport all hang off it (THE-STORY section 6).
+                ['Then, a check in on your phone', 'We drive it from there. Every moment you sort is saved, and the lessons fill their Passport stage by stage, mapped to what school teaches.'],
               ].map(([title, line], i) => (
                 <li key={title} style={{ display: 'flex', gap: 12, alignItems: 'flex-start' }}>
                   <span aria-hidden style={{ flexShrink: 0, width: 28, height: 28, borderRadius: '50%', background: 'var(--ink)', color: 'var(--white)', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-sm)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }}>{i + 1}</span>
