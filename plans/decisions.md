@@ -328,3 +328,9 @@ Justin set standing LinkedIn link and CTA rules: one objective per post, no body
 - Sent campaigns cannot be edited, so the weekly invitation and reminder became new templates, 0aa32a80e1 and 3540c46a04. The Monday prospects task now replicates those and excludes `Pilot School` from the reminder.
 - Every original is backed up in content/campaigns/school-emails/backup-2026-12-11/ (restore one with PUT /campaigns/<id>/content).
 - Follow up the same day: an independent check found the 24 flow emails had reverted, because each is built from its own template and Mailchimp rebuilds it on resume. The edits now live in the templates (PATCH /templates/<id>), verified 24 of 24 with the flows running. Never PUT content on a flow email again; the backup README says how. Same pass: South West note added to the invitation template, an S07 line that overstated KCSIE removed, 34 modules corrected to 35 in S04, S05, S25.
+
+## 12 December 2026: cold school emails stay on Mailchimp for now; a Sales Navigator pack for Justin to run by hand
+
+- Resend was ruled out for school outreach: its acceptable use policy bans cold outreach, business to business included, and the same account sends parents their sign in emails. The saving would have been small (about $40 a month against about £46).
+- Mailchimp's own terms also ban lists taken from public websites, which is how the school prospects list is built. Justin, 12 December: keep the cold emails on Mailchimp for now. Revisit if Mailchimp flags the account or bounces climb again; the alternative is a cold email tool on a separate domain, keeping Mailchimp for schools that opted in.
+- LinkedIn Sales Navigator: Claude cannot operate it and never automates it. The pack in content/campaigns/school-linkedin/ gives the searches, lists, routine and message prompts; Justin writes every message and Claude checks it.
