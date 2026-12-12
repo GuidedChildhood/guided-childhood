@@ -334,3 +334,7 @@ Justin set standing LinkedIn link and CTA rules: one objective per post, no body
 - Resend was ruled out for school outreach: its acceptable use policy bans cold outreach, business to business included, and the same account sends parents their sign in emails. The saving would have been small (about $40 a month against about £46).
 - Mailchimp's own terms also ban lists taken from public websites, which is how the school prospects list is built. Justin, 12 December: keep the cold emails on Mailchimp for now. Revisit if Mailchimp flags the account or bounces climb again; the alternative is a cold email tool on a separate domain, keeping Mailchimp for schools that opted in.
 - LinkedIn Sales Navigator: Claude cannot operate it and never automates it. The pack in content/campaigns/school-linkedin/ gives the searches, lists, routine and message prompts; Justin writes every message and Claude checks it.
+## 12 December 2026: Quests suggests what to add and why; free week back moves to the first win back
+
+- Quests shows "Worth adding for <child>": up to three age ranked jobs the child does not have, leading with the gap (nothing outside, no routine, no screen habit), one tap to add. Picker in `lib/quests/job-suggestions.ts`.
+- The free week back now leads win back email 1, about a week after a trial lapses, instead of waiting about five weeks for win back 2. One grant per family is unchanged. Plan: plans/2026-12-12-suggested-jobs-and-early-offer.md.
