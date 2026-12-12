@@ -13,6 +13,7 @@ import Fold from '@/components/starter/Fold'
 import StickyJoin from '@/components/starter/StickyJoin'
 import { Passport, Fixes, DigiLearns } from '@/components/starter/InsideBlocks'
 import { STAGE_CHARACTERS } from '@/lib/content/stage-characters'
+import PassportCover from '@/components/passport/PassportCover'
 import { STAGE_OUTCOMES } from '@/lib/content/stage-outcomes'
 import { TRY_LESSONS } from '@/lib/content/try-lessons'
 import KnownProblems from '@/components/starter/KnownProblems'
@@ -395,16 +396,17 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
       if (progressRef.current) {
         gsap.fromTo(progressRef.current, { scaleX: 0 }, { scaleX: 1, ease: 'none', scrollTrigger: { trigger: rootRef.current, start: 'top top', end: 'bottom bottom', scrub: 0.3 } })
       }
-      // The road's Planet Friends: a pop in, then each on its own plane, the
-      // far ones drifting more than this stage's, so the strip has depth.
-      const friends = gsap.utils.toArray<HTMLElement>('.road-friend', rootRef.current)
-      if (friends.length) {
-        gsap.fromTo(friends, { opacity: 0, y: 14, scale: 0.8 }, { opacity: (_i, el) => (el.dataset.depth === '0' ? 1 : 0.7), y: 0, scale: 1, duration: 0.6, ease: 'power3.out', stagger: 0.07, delay: 0.5, clearProps: 'transform' })
-        friends.forEach(el => {
-          const depth = Number(el.dataset.depth ?? 0)
-          if (!depth) return
-          gsap.to(el, { yPercent: -18 * depth, ease: 'none', scrollTrigger: { trigger: el, start: 'top bottom', end: 'bottom top', scrub: 0.4 } })
-        })
+      // The Passport opens: the cover swings back on its spine, the page
+      // settles, the stamp lands, then the three lines arrive. About a second
+      // and a half, never in the way of reading (the words are there first
+      // for anyone with reduced motion, who skips all of this).
+      const cover = rootRef.current?.querySelector<HTMLElement>('.pp-cover')
+      if (cover) {
+        const tl = gsap.timeline({ delay: 0.6 })
+        tl.fromTo(cover, { rotateY: 75, x: 40 }, { rotateY: 0, x: 0, duration: 0.7, ease: 'power3.out', clearProps: 'transform' })
+          .fromTo('.pp-page', { opacity: 0, x: -30 }, { opacity: 1, x: 0, duration: 0.5, ease: 'power3.out', clearProps: 'transform,opacity' }, '-=0.45')
+          .fromTo('.pp-stamp', { opacity: 0, scale: 1.6 }, { opacity: 1, scale: 1, duration: 0.35, ease: 'power2.in', clearProps: 'opacity' }, '-=0.1')
+          .fromTo('.pp-line', { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.35, ease: 'power3.out', stagger: 0.12, clearProps: 'transform,opacity' })
       }
       const fus = gsap.utils.toArray<HTMLElement>('.wow-fu', rootRef.current)
       if (fus.length) {
@@ -515,31 +517,47 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
                   </li>
                 ))}
               </ul>
+              {/* ── THE PASSPORT OPENS (Justin, 12 December 2026) ────────────
+                  "A burgundy opening animation of passport with each character
+                  stamped in page and ticks of what achieved." The app's own
+                  cover (components/passport/PassportCover) opens onto this
+                  child's stage page: their Planet Friend as the stamp, and the
+                  three things the stage's lessons teach, quoted from
+                  lib/content/stage-outcomes. Honest about where they are: a
+                  family that has just arrived has stamped nothing, so the
+                  stamp lands as the space it will fill and the ticks are
+                  empty boxes, never achievements they have not made. */}
               <div className="wow-fu" style={{ marginTop: 24, paddingTop: 18, borderTop: '1.5px solid var(--border)' }}>
-                <div style={{ ...EYEBROW, marginBottom: 12 }}>The road to 16</div>
-                <ol aria-label={`Stage ${stage.id} of ${STAGES.length}`} style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gridTemplateColumns: `repeat(${STAGES.length}, minmax(0, 1fr))`, gap: 4 }}>
-                  {STAGES.map(st => {
-                    const here = st.id === stage.id
-                    const done = st.id < stage.id
-                    const friend = STAGE_CHARACTERS.find(c => c.stageId === st.id)
-                    return (
-                      <li key={st.id} aria-current={here ? 'step' : undefined} style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 6, minWidth: 0 }}>
-                        {/* Depth, the way the layered scroll sites do it
-                            (Justin, 12 December 2026), with our own approved
-                            Planet Friends rather than generated art: each sits
-                            on its own plane and drifts at its own speed as the
-                            page scrolls, theirs nearest and largest. */}
-                        <span style={{ height: 60, display: 'flex', alignItems: 'flex-end', justifyContent: 'center' }}>
-                          {friend && <img className="road-friend" data-depth={here ? 0 : 1 + Math.abs(st.id - stage.id)} src={friend.img} alt={here ? `${friend.name}, the friend for this stage` : ''} width={here ? 56 : 34} height={here ? 56 : 34} style={{ width: here ? 56 : 34, height: here ? 56 : 34, objectFit: 'contain', opacity: here ? 1 : 0.7, filter: here ? 'none' : 'saturate(0.6)' }} />}
+                <div style={{ ...EYEBROW, marginBottom: 12 }}>The Passport, from 4 to 16</div>
+                <div className="pp-spread" style={{ display: 'flex', alignItems: 'stretch', gap: 0, perspective: 900 }}>
+                  <div className="pp-cover" style={{ flexShrink: 0, transformOrigin: 'right center', zIndex: 2 }}>
+                    <PassportCover kid={kid} width={128} tilt={0} />
+                  </div>
+                  <div className="pp-page" style={{ flex: 1, minWidth: 0, background: 'var(--white)', border: '1.5px solid var(--passport-foil-rule)', borderLeft: 'none', borderRadius: '0 14px 14px 0', padding: '12px 12px 12px 14px', boxShadow: 'inset 8px 0 14px -10px rgba(26,26,46,0.35), 0 10px 24px rgba(26,26,46,0.12)' }}>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
+                      {(() => { const f = STAGE_CHARACTERS.find(c => c.stageId === stage.id); return f ? (
+                        <span className="pp-stamp" style={{ flexShrink: 0, width: 52, height: 52, borderRadius: '50%', border: '2px dashed var(--passport-cover)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', transform: 'rotate(-8deg)' }}>
+                          <img src={f.img} alt={`${f.name}, the friend for this stage`} width={40} height={40} style={{ width: 40, height: 40, objectFit: 'contain' }} />
                         </span>
-                        <span style={{ width: '100%', height: 8, borderRadius: 'var(--radius-pill)', background: here ? accent.bold : done ? 'var(--ink-light)' : 'var(--border)', border: here ? '1.5px solid var(--ink)' : 'none' }} />
-                        <span style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, color: here ? 'var(--ink)' : 'var(--ink-muted)', whiteSpace: 'nowrap' }}>{st.ageBand === '16+' ? '16' : `${st.ageBand.split('-')[0]}+`}</span>
-                      </li>
-                    )
-                  })}
-                </ol>
+                      ) : null })()}
+                      <span style={{ minWidth: 0 }}>
+                        <span style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--passport-cover)' }}>Stage {stage.id} of {STAGES.length}</span>
+                        <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-base)', color: 'var(--ink)', lineHeight: 1.2 }}>{stage.name}, {lower(stage.ages)}</span>
+                      </span>
+                    </div>
+                    <div style={{ fontSize: 'var(--text-xs)', color: 'var(--ink-muted)', margin: '10px 0 6px' }}>Stamped when {kid || 'they'} can say:</div>
+                    <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gap: 6 }}>
+                      {outcomes.slice(0, 3).map(o => (
+                        <li key={o.moduleId} className="pp-line" style={{ display: 'flex', gap: 8, alignItems: 'flex-start', fontSize: 'var(--text-sm)', color: 'var(--ink)', lineHeight: 1.35 }}>
+                          <span aria-hidden style={{ flexShrink: 0, width: 16, height: 16, marginTop: 1, borderRadius: 4, border: '1.5px solid var(--passport-cover)' }} />
+                          <span style={{ minWidth: 0 }}>{o.outcome}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </div>
                 <p style={{ ...BODY, fontSize: 'var(--text-base)', color: 'var(--ink-soft)', marginTop: 12 }}>
-                  {kid || 'Your child'} is here, at {stage.name}: {lower(stage.focus)}. Each stage fills a page of {kid ? 'their' : 'the'} Passport.
+                  {kid || 'Your child'} is at {stage.name}: {lower(stage.focus)}. One page a stage, all the way to 16.
                 </p>
               </div>
             </>

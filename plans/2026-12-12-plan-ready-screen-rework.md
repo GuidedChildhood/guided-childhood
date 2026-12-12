@@ -53,3 +53,11 @@ lesson and help as the new curriculum lands in schools.
   subjects on this page (readability before effect).
 - Park: a layered hero on the public home page, built from existing art, if
   Justin wants it, as its own small piece of work.
+
+## The Passport opening (Justin, 12 December)
+- The road strip became the app's own burgundy cover opening onto the child's
+  stage page: their Planet Friend as the stamp, the stage's three lesson
+  outcomes quoted word for word, each with an empty box.
+- Adapted, not taken literally: nothing is shown as achieved or stamped for a
+  family that has just arrived. About a second and a half, GSAP only, skipped
+  for reduced motion.
