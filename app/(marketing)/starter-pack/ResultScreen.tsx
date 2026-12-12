@@ -529,11 +529,14 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
                   empty boxes, never achievements they have not made. */}
               <div className="wow-fu" style={{ marginTop: 24, paddingTop: 18, borderTop: '1.5px solid var(--border)' }}>
                 <div style={{ ...EYEBROW, marginBottom: 12 }}>The Passport, from 4 to 16</div>
-                <div className="pp-spread" style={{ display: 'flex', alignItems: 'stretch', gap: 0, perspective: 900 }}>
+                <div className="pp-spread" style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'stretch', gap: 0, perspective: 900 }}>
+                  {/* Wraps (12 December 2026): at iOS Larger Text the page beside
+                      a 128px cover ran 11px off a 390 screen (check-larger-text).
+                      Below about 190px of room the page drops under the cover. */}
                   <div className="pp-cover" style={{ flexShrink: 0, transformOrigin: 'right center', zIndex: 2 }}>
                     <PassportCover kid={kid} width={128} tilt={0} />
                   </div>
-                  <div className="pp-page" style={{ flex: 1, minWidth: 0, background: 'var(--white)', border: '1.5px solid var(--passport-foil-rule)', borderLeft: 'none', borderRadius: '0 14px 14px 0', padding: '12px 12px 12px 14px', boxShadow: 'inset 8px 0 14px -10px rgba(26,26,46,0.35), 0 10px 24px rgba(26,26,46,0.12)' }}>
+                  <div className="pp-page" style={{ flex: '1 1 190px', minWidth: 0, overflowWrap: 'anywhere', background: 'var(--white)', border: '1.5px solid var(--passport-foil-rule)', borderLeft: 'none', borderRadius: '0 14px 14px 0', padding: '12px 12px 12px 14px', boxShadow: 'inset 8px 0 14px -10px rgba(26,26,46,0.35), 0 10px 24px rgba(26,26,46,0.12)' }}>
                     <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
                       {(() => { const f = STAGE_CHARACTERS.find(c => c.stageId === stage.id); return f ? (
                         <span className="pp-stamp" style={{ flexShrink: 0, width: 52, height: 52, borderRadius: '50%', border: '2px dashed var(--passport-cover)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', transform: 'rotate(-8deg)' }}>
