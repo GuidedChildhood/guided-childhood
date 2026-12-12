@@ -41,3 +41,15 @@ lesson and help as the new curriculum lands in schools.
   the price and sign in line moves under the one door that is left.
 - Phone length closed: about 3.4 screens, from about 11.
 - The help first path (risk gate) is unchanged: everything open, help first.
+
+## The layered scroll video (Justin, 12 December), through the feedback filter
+- Adopt: depth from layers moving at different speeds. Done with GSAP on the
+  road to 16, using the approved Planet Friend PNGs (already transparent).
+- Adapt: "consistent character" is already true; we use our own characters,
+  never regenerated ones (brand/GDC_SOCIAL_VISUAL_SYSTEM.md).
+- Decline: AI generated or "enhanced" product shots (no invented screens, and
+  trust is the whole sale); Three.js and full 3D scenes (design rule, and
+  phone weight on the page that decides the sign up); text hidden behind
+  subjects on this page (readability before effect).
+- Park: a layered hero on the public home page, built from existing art, if
+  Justin wants it, as its own small piece of work.

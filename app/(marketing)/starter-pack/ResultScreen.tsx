@@ -12,6 +12,7 @@ import WorryAnswers from '@/components/starter/WorryAnswers'
 import Fold from '@/components/starter/Fold'
 import StickyJoin from '@/components/starter/StickyJoin'
 import { Passport, Fixes, DigiLearns } from '@/components/starter/InsideBlocks'
+import { STAGE_CHARACTERS } from '@/lib/content/stage-characters'
 import { STAGE_OUTCOMES } from '@/lib/content/stage-outcomes'
 import { TRY_LESSONS } from '@/lib/content/try-lessons'
 import KnownProblems from '@/components/starter/KnownProblems'
@@ -394,6 +395,17 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
       if (progressRef.current) {
         gsap.fromTo(progressRef.current, { scaleX: 0 }, { scaleX: 1, ease: 'none', scrollTrigger: { trigger: rootRef.current, start: 'top top', end: 'bottom bottom', scrub: 0.3 } })
       }
+      // The road's Planet Friends: a pop in, then each on its own plane, the
+      // far ones drifting more than this stage's, so the strip has depth.
+      const friends = gsap.utils.toArray<HTMLElement>('.road-friend', rootRef.current)
+      if (friends.length) {
+        gsap.fromTo(friends, { opacity: 0, y: 14, scale: 0.8 }, { opacity: (_i, el) => (el.dataset.depth === '0' ? 1 : 0.7), y: 0, scale: 1, duration: 0.6, ease: 'back.out(1.8)', stagger: 0.07, delay: 0.5, clearProps: 'transform' })
+        friends.forEach(el => {
+          const depth = Number(el.dataset.depth ?? 0)
+          if (!depth) return
+          gsap.to(el, { yPercent: -18 * depth, ease: 'none', scrollTrigger: { trigger: el, start: 'top bottom', end: 'bottom top', scrub: 0.4 } })
+        })
+      }
       const fus = gsap.utils.toArray<HTMLElement>('.wow-fu', rootRef.current)
       if (fus.length) {
         gsap.set(fus, { opacity: 0, y: 22 })
@@ -509,8 +521,17 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
                   {STAGES.map(st => {
                     const here = st.id === stage.id
                     const done = st.id < stage.id
+                    const friend = STAGE_CHARACTERS.find(c => c.stageId === st.id)
                     return (
                       <li key={st.id} aria-current={here ? 'step' : undefined} style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 6, minWidth: 0 }}>
+                        {/* Depth, the way the layered scroll sites do it
+                            (Justin, 12 December 2026), with our own approved
+                            Planet Friends rather than generated art: each sits
+                            on its own plane and drifts at its own speed as the
+                            page scrolls, theirs nearest and largest. */}
+                        <span style={{ height: 60, display: 'flex', alignItems: 'flex-end', justifyContent: 'center' }}>
+                          {friend && <img className="road-friend" data-depth={here ? 0 : 1 + Math.abs(st.id - stage.id)} src={friend.img} alt={here ? `${friend.name}, the friend for this stage` : ''} width={here ? 56 : 34} height={here ? 56 : 34} style={{ width: here ? 56 : 34, height: here ? 56 : 34, objectFit: 'contain', opacity: here ? 1 : 0.7, filter: here ? 'none' : 'saturate(0.6)' }} />}
+                        </span>
                         <span style={{ width: '100%', height: 8, borderRadius: 'var(--radius-pill)', background: here ? accent.bold : done ? 'var(--ink-light)' : 'var(--border)', border: here ? '1.5px solid var(--ink)' : 'none' }} />
                         <span style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, color: here ? 'var(--ink)' : 'var(--ink-muted)', whiteSpace: 'nowrap' }}>{st.ageBand === '16+' ? '16' : `${st.ageBand.split('-')[0]}+`}</span>
                       </li>
