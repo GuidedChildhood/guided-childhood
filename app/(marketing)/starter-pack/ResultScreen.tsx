@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import { starterNext, SETUP_HREF } from '@/lib/starter/next'
 import { gsap } from 'gsap'
@@ -343,6 +343,29 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
   const joinLabel = onJoin ? `Save ${kid ? `${kid}’s` : 'my'} plan` : needsConfirm ? 'Check your email' : 'Finish setting up'
 
   const rootRef = useRef<HTMLDivElement>(null)
+  const [whole, setWhole] = useState(false)
+  // Where free stops, and the sign in, drawn under whichever door is the
+  // last one on screen (12 December 2026: with the plan folded the foot door
+  // only shows once it is opened, so this follows What happens next).
+  const priceAndSignIn = (
+    <>
+            <p style={{ textAlign: 'center', marginTop: 12, fontSize: 'var(--text-base)', color: 'var(--ink)', lineHeight: 1.55 }}>
+              {/* Where free stops, said plainly (Justin, 15 November 2026). The
+                  four days carry DiGi on a daily limit and the starter scripts
+                  (lib/access.ts inStarterTrial, lib/config/trial.ts), so
+                  "everything open" overclaimed. No number for the DiGi limit:
+                  it lives in platform_config and this is a client screen. */}
+              Free for four days, with DiGi a few times a day and the starter scripts. No card to start,
+              so nothing can charge you by accident. After that it is <strong>£7.99 a month</strong> at
+              the founder rate, held for life and limited to the first fifty, then £12.99, and that keeps
+              everything: DiGi whenever you need it, every script and the whole road to sixteen. We will
+              email you before the four days are up, not after.
+            </p>
+            <p style={{ textAlign: 'center', marginTop: 8, fontSize: 'var(--text-sm)', color: 'var(--ink-muted)' }}>
+              Already have an account? <Link href="/login" style={{ color: 'var(--terracotta-dark)', textDecoration: 'none', fontWeight: 700 }}>Sign in</Link>
+            </p>
+    </>
+  )
   const progressRef = useRef<HTMLDivElement>(null)
 
   // ── ONE DOOR ON SCREEN, NEVER TWO ────────────────────────────────────────
@@ -509,51 +532,6 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
           thing under the headline. */}
       {!helpFirst && (
         <div style={WRAP}>
-          {/* ── WHAT YOU GET ───────────────────────────────────────────────
-              Justin, 26 November 2026, on the live page: the starter page more
-              than the homepage. So the six problem then fix cards come first,
-              straight under the headline, in the homepage's order
-              (whatYouGet above). The lessons' three outcomes sit inside card
-              one rather than in a section of their own. */}
-          <section style={{ ...SECTION, marginTop: 40 }} aria-labelledby="ready-get">
-            <div className="wow-fu" style={EYEBROW}>Stage {stage.id} plan for {they}</div>
-            <h2 id="ready-get" className="wow-fu" style={H2}>Six problems, and what we do about each.</h2>
-            {/* minmax(0, 1fr), not the auto track: at Larger Text the try
-                button's one line set the track wider than the phone and every
-                card went 280px off the edge (check-larger-text). */}
-            <ol style={{ listStyle: 'none', margin: '18px 0 0', padding: 0, display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', gap: 14 }}>
-              {whatYouGet(they, stage.ages).map((w, i) => (
-                <li key={w.title} className="wow-fu" style={{ background: 'var(--white)', border: 'var(--edge)', borderRadius: 'var(--radius-card)', boxShadow: 'var(--lift)', padding: '14px 16px' }}>
-                  <p style={{ margin: '0 0 10px', fontStyle: 'italic', fontWeight: 600, fontSize: 'var(--text-base)', lineHeight: 1.45, color: 'var(--ink-soft)' }}>{w.problem}</p>
-                  {/* Less text (Justin, 26 November): the problem and the fix's
-                      name carry each card; only the first keeps its line. */}
-                  <Point icon={w.icon} title={w.title}>{i === 0 ? w.line : null}</Point>
-                  {i === 0 && outcomes.length > 0 && (
-                    // The lessons' own outcomes, quoted (stage-outcomes.ts).
-                    <ul id="ready-understand" style={{ listStyle: 'none', margin: '12px 0 0', padding: 0, display: 'grid', gap: 8 }}>
-                      {outcomes.map(o => (
-                        <li key={o.moduleId} style={{ background: 'var(--butter-lt)', borderRadius: 'var(--radius-tile)', padding: '10px 12px' }}>
-                          <p style={{ margin: 0, fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', lineHeight: 1.35, color: 'var(--ink)' }}>&ldquo;{o.outcome}&rdquo;</p>
-                          <p style={{ margin: '4px 0 0', fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', lineHeight: 1.4 }}>Lesson: {o.title}</p>
-                        </li>
-                      ))}
-                    </ul>
-                  )}
-                  {i === 0 && (
-                    // Opens in a new tab so this result, with everything the
-                    // parent told us, is still here when they come back.
-                    <a href={`/try/${TRY_LESSONS[stage.id]}`} target="_blank" rel="noopener" data-track={`result-try-${stage.id}`} className="btn-outline" style={{ marginTop: 12, minHeight: 44, display: 'inline-flex', alignItems: 'center', maxWidth: '100%', whiteSpace: 'normal', textAlign: 'center' }}>
-                      Try a lesson for {stage.ages.toLowerCase()}
-                    </a>
-                  )}
-                </li>
-              ))}
-            </ol>
-            <p className="wow-fu" style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)', lineHeight: 1.45, margin: '22px 0 0' }}>
-              Not a blocking app. We never read their chats.
-            </p>
-            <p className="wow-fu" style={{ ...BODY, fontSize: 'var(--text-base)', margin: '6px 0 0' }}>{TRIAL_LINE}</p>
-          </section>
           {/* ── ONE CONVERSATION FOR THIS WEEK ──────────────────────────────
               The stage's first script, with a gap for the child's own reason.
               It took the place of the generic tip ("The timer is the rule,
@@ -608,12 +586,84 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
               label={joinLabel}
               style={{ display: 'flex', width: '100%' }}
             />
+            {!whole && !needsConfirm && priceAndSignIn}
           </div>
 
         </div>
       )}
 
       <div style={WRAP}>
+        {/* ── THE WHOLE PLAN, ONE TAP AWAY (12 December 2026) ─────────────
+            Justin's goal: the page simplified and the problem solved, for the
+            most sign ups. The reveal research found the best apps show one
+            short reveal, one real piece of the plan (here, this week's
+            conversation), the trial and one button, and keep the rest a step
+            away rather than in the way. So the six problems, the worries
+            answered, the Passport, the balance and DiGi now open from one row
+            instead of filling eight more screens. Nothing is cut, as with
+            Fold. A parent whose worry tripped the risk gate gets all of it
+            open, help first, exactly as before. */}
+        {!helpFirst && (
+          <button
+            type="button" onClick={() => setWhole(v => !v)} aria-expanded={whole} aria-controls="ready-whole"
+            style={{ ...SECTION, marginTop: 28, width: '100%', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 12, textAlign: 'left', cursor: 'pointer', background: 'var(--white)', border: 'var(--edge)', borderRadius: 'var(--radius-card)', boxShadow: 'var(--lift)', padding: '16px 18px', minHeight: 64 }}
+          >
+            <span style={{ minWidth: 0 }}>
+              <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-md)', color: 'var(--ink)' }}>{whole ? 'Hide the whole plan' : 'See the whole plan'}</span>
+              <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', lineHeight: 1.4 }}>Every problem and what we do about it, the Passport, the timer and DiGi.</span>
+            </span>
+            <span aria-hidden style={{ fontSize: 'var(--text-lg)', color: 'var(--ink-muted)', transform: whole ? 'rotate(90deg)' : 'none' }}>›</span>
+          </button>
+        )}
+        {(helpFirst || whole) && (
+          <div id="ready-whole">
+          {/* ── WHAT YOU GET ───────────────────────────────────────────────
+              Justin, 26 November 2026, on the live page: the starter page more
+              than the homepage. So the six problem then fix cards come first,
+              straight under the headline, in the homepage's order
+              (whatYouGet above). The lessons' three outcomes sit inside card
+              one rather than in a section of their own. */}
+          {!helpFirst && (
+          <section style={SECTION} aria-labelledby="ready-get">
+            <div className="wow-fu" style={EYEBROW}>Stage {stage.id} plan for {they}</div>
+            <h2 id="ready-get" className="wow-fu" style={H2}>Six problems, and what we do about each.</h2>
+            {/* minmax(0, 1fr), not the auto track: at Larger Text the try
+                button's one line set the track wider than the phone and every
+                card went 280px off the edge (check-larger-text). */}
+            <ol style={{ listStyle: 'none', margin: '18px 0 0', padding: 0, display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', gap: 14 }}>
+              {whatYouGet(they, stage.ages).map((w, i) => (
+                <li key={w.title} className="wow-fu" style={{ background: 'var(--white)', border: 'var(--edge)', borderRadius: 'var(--radius-card)', boxShadow: 'var(--lift)', padding: '14px 16px' }}>
+                  <p style={{ margin: '0 0 10px', fontStyle: 'italic', fontWeight: 600, fontSize: 'var(--text-base)', lineHeight: 1.45, color: 'var(--ink-soft)' }}>{w.problem}</p>
+                  {/* Less text (Justin, 26 November): the problem and the fix's
+                      name carry each card; only the first keeps its line. */}
+                  <Point icon={w.icon} title={w.title}>{i === 0 ? w.line : null}</Point>
+                  {i === 0 && outcomes.length > 0 && (
+                    // The lessons' own outcomes, quoted (stage-outcomes.ts).
+                    <ul id="ready-understand" style={{ listStyle: 'none', margin: '12px 0 0', padding: 0, display: 'grid', gap: 8 }}>
+                      {outcomes.map(o => (
+                        <li key={o.moduleId} style={{ background: 'var(--butter-lt)', borderRadius: 'var(--radius-tile)', padding: '10px 12px' }}>
+                          <p style={{ margin: 0, fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', lineHeight: 1.35, color: 'var(--ink)' }}>&ldquo;{o.outcome}&rdquo;</p>
+                          <p style={{ margin: '4px 0 0', fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', lineHeight: 1.4 }}>Lesson: {o.title}</p>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                  {i === 0 && (
+                    // Opens in a new tab so this result, with everything the
+                    // parent told us, is still here when they come back.
+                    <a href={`/try/${TRY_LESSONS[stage.id]}`} target="_blank" rel="noopener" data-track={`result-try-${stage.id}`} className="btn-outline" style={{ marginTop: 12, minHeight: 44, display: 'inline-flex', alignItems: 'center', maxWidth: '100%', whiteSpace: 'normal', textAlign: 'center' }}>
+                      Try a lesson for {stage.ages.toLowerCase()}
+                    </a>
+                  )}
+                </li>
+              ))}
+            </ol>
+            <p className="wow-fu" style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)', lineHeight: 1.45, margin: '22px 0 0' }}>
+              Not a blocking app. We never read their chats.
+            </p>
+            <p className="wow-fu" style={{ ...BODY, fontSize: 'var(--text-base)', margin: '6px 0 0' }}>{TRIAL_LINE}</p>
+          </section>
+          )}
         {/* ── What you told us ──────────────────────────────────────────
             Justin, 9 September 2026, with the reveal on his phone: "no black,
             these needs proper Happy News style."
@@ -782,6 +832,11 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
 
         <div style={SECTION}><DigiLearns /></div>
 
+          </div>
+        )}
+
+        {(whole || helpFirst || needsConfirm) && (
+          <>
         {/* ── The door ─────────────────────────────────────────────────── */}
         <div id="chapter-cta" className="wow-fu" style={{ ...SECTION, background: '#fff', border: '1.5px solid var(--border)', borderRadius: 'var(--radius-card)', padding: '30px 22px', boxShadow: '0 6px 24px rgba(26,26,46,0.07)' }}>
           <div style={EYEBROW}>{needsConfirm ? 'One last step' : `Stage ${stage.id} · ${stage.name}`}</div>
@@ -817,22 +872,10 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
               the cap counter lives behind an async Stripe read on a server
               component and this screen is a client one. If they move, the
               guard in scripts/check-price-copy will fail. */}
-          <p style={{ textAlign: 'center', marginTop: 12, fontSize: 'var(--text-base)', color: 'var(--ink)', lineHeight: 1.55 }}>
-            {/* Where free stops, said plainly (Justin, 15 November 2026). The
-                four days carry DiGi on a daily limit and the starter scripts
-                (lib/access.ts inStarterTrial, lib/config/trial.ts), so
-                "everything open" overclaimed. No number for the DiGi limit:
-                it lives in platform_config and this is a client screen. */}
-            Free for four days, with DiGi a few times a day and the starter scripts. No card to start,
-            so nothing can charge you by accident. After that it is <strong>£7.99 a month</strong> at
-            the founder rate, held for life and limited to the first fifty, then £12.99, and that keeps
-            everything: DiGi whenever you need it, every script and the whole road to sixteen. We will
-            email you before the four days are up, not after.
-          </p>
-          <p style={{ textAlign: 'center', marginTop: 8, fontSize: 'var(--text-sm)', color: 'var(--ink-muted)' }}>
-            Already have an account? <Link href="/login" style={{ color: 'var(--terracotta-dark)', textDecoration: 'none', fontWeight: 700 }}>Sign in</Link>
-          </p>
+          {priceAndSignIn}
         </div>
+          </>
+        )}
 
         {/* ── Send it on ───────────────────────────────────────────────────
             The share action (stage-result-share-action): after the door, so it

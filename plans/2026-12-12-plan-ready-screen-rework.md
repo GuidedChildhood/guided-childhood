@@ -33,6 +33,11 @@ lesson and help as the new curriculum lands in schools.
 - The road to 16, five stages, this one marked, Passport named.
 - Trial line: "Free for 4 days. No card, and we email you before it ends."
 
-## For Justin's call, not built
-- Split the rest of the page into two short screens (Superwall: multi page
-  37 percent better) or fold it behind "See the whole plan".
+## Then, on Justin's goal (most sign ups, simplest page)
+- Everything below this week's conversation and What happens next now opens
+  from one "See the whole plan" row: the six problems, the worries answered,
+  the Passport, the timer and DiGi. Nothing cut.
+- The second Finish setting up at the foot only shows once the plan is open;
+  the price and sign in line moves under the one door that is left.
+- Phone length closed: about 3.4 screens, from about 11.
+- The help first path (risk gate) is unchanged: everything open, help first.
