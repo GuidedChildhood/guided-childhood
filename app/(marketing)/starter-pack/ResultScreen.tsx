@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
+import Image from 'next/image'
 import { starterNext, SETUP_HREF } from '@/lib/starter/next'
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
@@ -540,7 +541,7 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
                     <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
                       {(() => { const f = STAGE_CHARACTERS.find(c => c.stageId === stage.id); return f ? (
                         <span className="pp-stamp" style={{ flexShrink: 0, width: 52, height: 52, borderRadius: '50%', border: '2px dashed var(--passport-cover)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', transform: 'rotate(-8deg)' }}>
-                          <img src={f.img} alt={`${f.name}, the friend for this stage`} width={40} height={40} style={{ width: 40, height: 40, objectFit: 'contain' }} />
+                          <Image src={f.img} alt={`${f.name}, the friend for this stage`} width={40} height={40} sizes="40px" style={{ width: 40, height: 40, objectFit: 'contain' }} />
                         </span>
                       ) : null })()}
                       <span style={{ minWidth: 0 }}>

@@ -1,4 +1,5 @@
 import { STAGE_CHARACTERS } from '@/lib/content/stage-characters'
+import Image from 'next/image'
 
 // THE PASSPORT COVER, AS THE APP DRAWS IT, IN ONE PLACE.
 //
@@ -72,8 +73,11 @@ export default function PassportCover({
               border: tiny ? 'none' : on ? '1.5px solid var(--passport-foil)' : '1.5px solid var(--passport-foil-soft)',
               display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
             }}>
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={c.cutout} alt="" width={dot} height={dot} style={{
+              {/* next/image, not a plain img (12 December 2026): the cutouts
+                  are 512px PNGs of about 130KB each, five of them for a
+                  24px dot, which was most of the plan is ready page's weight
+                  on a phone. The optimizer serves a small WebP instead. */}
+              <Image src={c.cutout} alt="" width={dot} height={dot} sizes={`${dot}px`} style={{
                 width: '100%', height: '100%', objectFit: 'contain',
                 filter: on ? 'none' : 'grayscale(1) brightness(1.35) sepia(0.7) hue-rotate(-8deg) opacity(0.42)',
               }} />
