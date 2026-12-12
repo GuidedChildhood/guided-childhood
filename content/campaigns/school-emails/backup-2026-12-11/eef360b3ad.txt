@@ -1,0 +1,29 @@
+One sheet per lesson, a question for tea time, and no pupil data anywhere.
+
+GUIDED CHILDHOOD · SCHOOLS
+
+
+** What goes home
+------------------------------------------------------------
+
+*|IF:FNAME|*Hello *|FNAME|*,*|ELSE:|*Hello,*|END:IF|*
+
+The Education Endowment Foundation's guidance on working with parents says messages linked to learning are likely to work better, though it rates that evidence as weaker than its other areas.
+
+Source: EEF, Working with Parents to Support Children's Learning, 2018.
+
+Why it helps: every lesson ends with one sheet that goes home: what we taught, a try this at home task and a question to ask at tea. You can share every lesson with parents too. With the home code on the sheet, a parent creates a free Guided Childhood account that shows that lesson: what their child learned and how to talk about it at home.
+
+How it works for pupils: there is no pupil app, no pupil login and no pupil data. The teacher runs the lesson on the board, pupils work on paper, and each child keeps a paper passport.
+See a real parent note (https://schools.guidedchildhood.com/print/ks3-12-misinfo-deepfakes?utm_source=mailchimp&utm_medium=email&utm_campaign=gc_schools_v2&utm_content=sch06)
+
+Justin Phillips
+Guided Childhood
+hello@guidedchildhood.com
+
+P.S. It is sheet 6 of the free lesson's print pack.
+
+GUIDED CHILDHOOD
+*|LIST_ADDRESSLINE_TEXT|*
+
+Email preferences (*|UPDATE_PROFILE|*)  ·  Unsubscribe (*|UNSUB|*)  ·  View in browser (*|ARCHIVE|*)

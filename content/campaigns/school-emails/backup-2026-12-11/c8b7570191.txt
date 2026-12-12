@@ -1,0 +1,22 @@
+*|IF:FNAME|*Hello *|FNAME|*,*|ELSE:|*Hello,*|END:IF|*
+
+I am Justin, and I run Guided Childhood. Two parts of RSHE take far more staff time than they should: teaching the online safety content well when it is not your specialism, and bringing parents with you on phones and social media. Very little out there helps with either, so that is what we built.
+
+For the classroom: lessons mapped to the 2026 guidance, with the words to say on every slide, the sheets, and a record of what each class has been taught. A teacher who is not a specialist can teach one without an evening of preparation.
+
+For parents: a parent pack for your newsletter, with a blurb to copy, a QR code and free tools for families, so parents hear at home what pupils hear in class.
+
+The pilot is free for a term: two lessons matched to the phase you teach, every printable, the parent pack, and the Hub for your subject lead. There are five places, so it goes to the first five schools that ask. https://schools.guidedchildhood.com/pilot
+
+If you would rather look first, the statutory mapping is open on the site with no sign up: https://schools.guidedchildhood.com/hub/rshe-mapping
+
+If this is not for you, there is nothing to do. I will write once more in two weeks, then stop.
+
+Justin
+
+Justin Phillips
+Guided Childhood
+
+PS. KS2 French for Years 3 and 4 comes with the scheme. You can open a whole lesson now, no code needed: https://schools.guidedchildhood.com/languages/fr/y3-ht2/1
+Guided Childhood. *|LIST_ADDRESSLINE_TEXT|*
+If you would rather not hear from us, you can unsubscribe here (*|UNSUB|*) .

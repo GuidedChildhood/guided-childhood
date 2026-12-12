@@ -1,0 +1,31 @@
+RSHE, KCSIE and Ofsted on online safety, and where each requirement is taught.
+
+GUIDED CHILDHOOD · SCHOOLS
+
+
+** What the guidance now expects
+------------------------------------------------------------
+
+*|IF:FNAME|*Hello *|FNAME|*,*|ELSE:|*Hello,*|END:IF|*
+
+Two documents changed on 1 September, and Ofsted looks at this too. The short version:
+
+RSHE. The revised statutory guidance is now in force. Its secondary content names deepfakes, and AI chatbots that can create "fake intimacy".
+
+KCSIE 2026 lists generative AI among the online contact risks, and names explicit images "generated using AI".
+
+Ofsted. The school inspection toolkit says inspectors want to understand leaders' reasons for how pupils learn about online safety.
+
+That is a lot for one PSHE lead or DSL to hold. So we mapped it: the 57 online and digital requirements in the RSHE guidance, in its own words, each with the lesson that teaches it. Open to read, no sign up.
+See the 57 requirement mapping (https://schools.guidedchildhood.com/hub/rshe-mapping?utm_source=mailchimp&utm_medium=email&utm_campaign=gc_schools_v2&utm_content=sch02)
+
+Justin Phillips
+Guided Childhood
+hello@guidedchildhood.com
+
+Sources: RSHE statutory guidance, secondary RSE content, Online safety and awareness, points 7 (deepfakes) and 15 (AI chatbots, "fake intimacy"), page 17: https://www.gov.uk/government/publications/relationships-education-relationships-and-sex-education-rse-and-health-education . Keeping Children Safe in Education 2026, paragraph 165: https://www.gov.uk/government/publications/keeping-children-safe-in-education--2 . Ofsted school inspection toolkit: https://www.gov.uk/government/publications/school-inspection-toolkit-operating-guide-and-information
+
+GUIDED CHILDHOOD
+*|LIST_ADDRESSLINE_TEXT|*
+
+Email preferences (*|UPDATE_PROFILE|*)  ·  Unsubscribe (*|UNSUB|*)  ·  View in browser (*|ARCHIVE|*)

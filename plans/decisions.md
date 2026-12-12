@@ -319,3 +319,11 @@ Justin approved the school readiness campaign in full ("approived"). Queue 103 R
 
 ### 11 Dec 2026: Profile first CTA rules, GDC 103 final
 Justin set standing LinkedIn link and CTA rules: one objective per post, no body link by default, first comments for sources, newsletters close on a share ask, profile first via three Featured assets with their own UTMs (.claude/skills/content-engine/linkedin-cta-rules.md). Four week CTA test in the Friday review, to 15 Jan 2027. The school checklist now records which link sent a school (source_note). GDC 103 final pack after ChatGPT's review; short post Sat 19 Dec 12:30. PR 1974.
+
+## 12 December 2026: every school email links to the free checklist and the pilot; the French link is gone
+
+- Audit of all 35 school emails: the free online safety checklist (/check) was linked in none, the pilot in 9, and the French lesson link in the main invitation and pilot email 2 404s for every visitor. Open and click tracking is off on the invitations by design, so their zeros mean not measured.
+- 48 edits across 32 emails, drafted by a 13 agent workflow, each line founder voice reviewed and checked live (unique match, no dashes, every link loads and none hits /unlock). Lines that invite any school to type a postcode say the checklist covers the South West first, with a waitlist elsewhere.
+- Running flow emails cannot be edited through the API, so Justin paused Schools v3, v4 and v5 for the edits and turned them back on (v3 still 626 in progress).
+- Sent campaigns cannot be edited, so the weekly invitation and reminder became new templates, 0aa32a80e1 and 3540c46a04. The Monday prospects task now replicates those and excludes `Pilot School` from the reminder.
+- Every original is backed up in content/campaigns/school-emails/backup-2026-12-11/ (restore one with PUT /campaigns/<id>/content).

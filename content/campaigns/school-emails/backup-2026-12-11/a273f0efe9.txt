@@ -1,0 +1,34 @@
+One click to teach, one button to print, and the paperwork already written.
+
+GUIDED CHILDHOOD · SCHOOLS
+
+
+** What it does for you
+------------------------------------------------------------
+
+*|IF:FNAME|*Hello *|FNAME|*,*|ELSE:|*Hello,*|END:IF|*
+
+The last note in this series: the platform in one place.
+
+The lesson: one click opens it on the board, with the script under every slide. One button prints the pack, including the note home.
+
+The paperwork: policy text to adapt, the RSHE mapping, the DSL crosswalk, 17 staff briefings and a year plan, each printing from the page. The tracker ticks lessons off on the screen you use.
+
+What stays with you: your policies, your safeguarding records and your filtering review. No subscription makes a school compliant, and this one doesn't claim to.
+https://schools.guidedchildhood.com/teach/ks3-12-misinfo-deepfakes?utm_source=mailchimp&utm_medium=email&utm_campaign=gc_schools_v4&utm_content=sch26_clip
+
+One click to the board (22 seconds).
+See the pilot (https://schools.guidedchildhood.com/pilot?utm_source=mailchimp&utm_medium=email&utm_campaign=gc_schools_v4&utm_content=sch26)
+
+Justin Phillips
+Guided Childhood
+hello@guidedchildhood.com
+
+P.S. After this, you'll hear from me once a term.
+
+Not for your school? Reply "no thanks" and I won't email the school again.
+
+GUIDED CHILDHOOD
+*|LIST_ADDRESSLINE_TEXT|*
+
+Email preferences (*|UPDATE_PROFILE|*)  ·  Unsubscribe (*|UNSUB|*)  ·  View in browser (*|ARCHIVE|*)

@@ -1,0 +1,23 @@
+Key Stage 3, misinformation and deepfakes. Open it in one click, no sign up.
+
+GUIDED CHILDHOOD · SCHOOLS
+
+
+** In case it got buried
+------------------------------------------------------------
+
+*|IF:FNAME|*Hello *|FNAME|*,*|ELSE:|*Hello,*|END:IF|*
+
+A short one, in case my last note was buried under everything else a school inbox gets.
+
+Here is a whole Key Stage 3 lesson, free and open: "Misinformation, deepfakes and AI content". Every slide has a word for word script, including how to spot a deepfake, which the revised RSHE guidance now names.
+Open the free lesson (https://schools.guidedchildhood.com/lesson/ks3-12-misinfo-deepfakes?utm_source=mailchimp&utm_medium=email&utm_campaign=gc_schools_v2&utm_content=sch01b)
+
+Justin Phillips
+Guided Childhood
+hello@guidedchildhood.com
+
+GUIDED CHILDHOOD
+*|LIST_ADDRESSLINE_TEXT|*
+
+Email preferences (*|UPDATE_PROFILE|*)  ·  Unsubscribe (*|UNSUB|*)  ·  View in browser (*|ARCHIVE|*)

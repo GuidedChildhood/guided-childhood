@@ -1,0 +1,29 @@
+Staff, parents and four pupil workshops. Your replies decide the dates.
+
+GUIDED CHILDHOOD · SCHOOLS
+
+
+** Workshops, coming soon
+------------------------------------------------------------
+
+*|IF:FNAME|*Hello *|FNAME|*,*|ELSE:|*Hello,*|END:IF|*
+
+I'm opening workshops, and the schools that register interest decide when and where they run.
+
+For staff, free: an hour on what RSHE and KCSIE now ask for, the online risks pupils bring in, and how each lesson points any disclosure back to your own procedures. It is not statutory training.
+
+For parents, free: an evening of about an hour on what children meet online at each age, and the words for home.
+
+For pupils, priced by quote: four workshops of 45 or 60 minutes, one class at a time with the class teacher in the room. Years 3 to 4, My first digital world. Years 5 to 6, Ready for your first smartphone? Years 7 to 8, Who is really in control? Years 9 to 11, AI, influence and digital independence.
+
+In person within travelling distance, or online. None has a date yet. Reply with the word "workshop", and the year groups if you know them. It commits you to nothing.
+Reply "workshop" (mailto:hello@guidedchildhood.com?subject=Workshop)
+
+Justin Phillips
+Guided Childhood
+hello@guidedchildhood.com
+
+GUIDED CHILDHOOD
+*|LIST_ADDRESSLINE_TEXT|*
+
+Email preferences (*|UPDATE_PROFILE|*)  ·  Unsubscribe (*|UNSUB|*)  ·  View in browser (*|ARCHIVE|*)

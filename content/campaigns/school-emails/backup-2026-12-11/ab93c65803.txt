@@ -1,0 +1,18 @@
+The last one from me, I promise.
+
+*|IF:FNAME|*Hello *|FNAME|*,*|ELSE:|*Hello,*|END:IF|*
+
+A short one, and the last from me.
+
+Two weeks ago I wrote about the online side of RSHE and the parents: 34 lessons from Reception to Year 13, the words to say on every slide, and a parent note that goes home after each lesson with one question for the family.
+
+If it would help this year, the pilot is free for a term: two lessons for your phase, every printable, and the Hub for your subject lead. https://schools.guidedchildhood.com/pilot
+
+If the timing is wrong, reply with the word later and I will check back in the summer term. Otherwise this is the last you will hear from me.
+
+Justin
+
+Justin Phillips
+Guided Childhood
+Guided Childhood. *|LIST_ADDRESSLINE_TEXT|*
+If you would rather not hear from us, you can unsubscribe here (*|UNSUB|*) .

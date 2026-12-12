@@ -1,0 +1,37 @@
+Three moves for Years 3 to 6, in order. Not one asks a pupil to face it alone.
+
+GUIDED CHILDHOOD · SCHOOLS
+
+
+** Three moves for the class chat
+------------------------------------------------------------
+
+*|IF:FNAME|*Hello *|FNAME|*,*|ELSE:|*Hello,*|END:IF|*
+
+For many heads, the class chat is Monday morning's first problem. In the Tes Safeguarding Report 2025, 74 percent of primary staff who responded said online bullying was the most common online risk.
+
+A KS2 lesson gives Years 3 to 6 three moves:
+
+Don't pile on: not one laughing emoji, not one share. One person going first, even quietly, changes what everyone thinks is normal.
+
+Save the evidence: to show an adult, never to send round.
+
+Tell someone: one adult at school and one at home, named before it's needed. Telling is strength, not snitching.
+
+A pilot term is free: two lessons matched to your phase and the whole Hub, no card, no contract.
+See the pilot (https://schools.guidedchildhood.com/pilot?utm_source=mailchimp&utm_medium=email&utm_campaign=gc_schools_v5&utm_content=sch31)
+
+Justin Phillips
+Guided Childhood
+hello@guidedchildhood.com
+
+One exception: never keep a copy of a sexual image of anyone under 18, even as evidence. Report it to your DSL.
+
+Source: Tes Safeguarding Report 2025, a survey of school staff.
+
+Not for your school? Reply "no thanks" and I won't email the school again.
+
+GUIDED CHILDHOOD
+*|LIST_ADDRESSLINE_TEXT|*
+
+Email preferences (*|UPDATE_PROFILE|*)  ·  Unsubscribe (*|UNSUB|*)  ·  View in browser (*|ARCHIVE|*)
