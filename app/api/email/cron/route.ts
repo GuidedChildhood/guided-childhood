@@ -400,7 +400,12 @@ async function handler(req: NextRequest) {
       // day as the day 7 founder email. A cancellation (no trial date) sends.
       const left = trialDaysLeft(profile.trial_ends_at)
       if (left == null || left <= -2) {
-        await deliver(profile.id, profile.email, 'winback-1', winBackEmail({ childName, askUrl: askUrl(profile.id), unsubscribe }), 'winback')
+        await deliver(profile.id, profile.email, 'winback-1', winBackEmail({
+          childName, askUrl: askUrl(profile.id),
+          // The free week back leads now (12 December 2026), not five weeks in.
+          comebackUrl: alreadySent(profile.id, COMEBACK_KEY) ? null : comebackUrl(profile.id),
+          unsubscribe,
+        }), 'winback')
       }
     }
 
