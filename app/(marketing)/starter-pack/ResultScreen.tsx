@@ -399,7 +399,7 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
       // far ones drifting more than this stage's, so the strip has depth.
       const friends = gsap.utils.toArray<HTMLElement>('.road-friend', rootRef.current)
       if (friends.length) {
-        gsap.fromTo(friends, { opacity: 0, y: 14, scale: 0.8 }, { opacity: (_i, el) => (el.dataset.depth === '0' ? 1 : 0.7), y: 0, scale: 1, duration: 0.6, ease: 'back.out(1.8)', stagger: 0.07, delay: 0.5, clearProps: 'transform' })
+        gsap.fromTo(friends, { opacity: 0, y: 14, scale: 0.8 }, { opacity: (_i, el) => (el.dataset.depth === '0' ? 1 : 0.7), y: 0, scale: 1, duration: 0.6, ease: 'power3.out', stagger: 0.07, delay: 0.5, clearProps: 'transform' })
         friends.forEach(el => {
           const depth = Number(el.dataset.depth ?? 0)
           if (!depth) return
