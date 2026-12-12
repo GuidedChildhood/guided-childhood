@@ -14,13 +14,16 @@ goes as a free InMail: no credit, but it counts in your InMail response rate.
 
 * "As a [role] in [area]"
 * "Congratulations on your new role"
-* any school email subject line from Mailchimp (listed in
-  `evidence/school-email-clicks-2026-12-12.md`), so nobody reads LinkedIn as
-  the next email in a sequence
+* any school email subject line, so nobody reads LinkedIn as the next email
+  in a sequence, including: S01 to S05 (in `evidence/school-email-clicks-2026-12-12.md`),
+  the prospects invitation ("The online side of RSHE, and the parents,
+  without the extra staff time") and its reminder ("One more, then I will
+  stop")
 
-## The links: reply path only
+## The links
 
-Plain, no tag:
+Only on the reply path, or in an optional touch you chose to use. Plain, no
+tag:
 
 * the checklist: https://schools.guidedchildhood.com/check
 * the pilot: https://schools.guidedchildhood.com/pilot
@@ -73,16 +76,22 @@ From the Mailchimp report of 12 December, emails S01 to S05 (evidence/):
 * **Then:** one real question about them or their school's priorities.
 * **Never:** as touch 2.
 
-## The reply path: only when they reply or ask
+## The reply path: once they reply
 
-* **Every message here:** an easy way out (say no and I will not write again).
-* **They ask what you do, or show interest:** the checklist link.
+A link goes only when they ask for it, or say yes when you offer it (README,
+the legal note).
+
+* **In every message here,** an easy way out: they can say no and you will
+  not write again.
+* **Interest without an ask:** ask whether they would like the link, checklist
+  or pilot; send it on a yes.
+* **They ask what you do, or ask for it:** the checklist link.
   * what the guidance asks of a [phase] school, line by line
   * their phase's lines only; a date, what to have ready, the official source
   * no sign up
   * their area covered
-* **Clear interest:** the pilot. Read /pilot first. Once the places kept for
-  the five areas are gone, offer the free lesson or the checklist instead.
+* **They ask about the pilot, or ask for it:** the pilot link. Read /pilot
+  first. No places left: offer the free lesson or the checklist instead.
   * a free term: two lessons for their phase, four if all through
     * primary: real, pretend or made by a computer; how algorithms work
     * secondary: is it doing my thinking; manipulation and persuasion
@@ -95,11 +104,13 @@ From the Mailchimp report of 12 December, emails S01 to S05 (evidence/):
   * one ask, and it is interest
 * **The price:** only if asked (README, What we offer).
 * **Proof:** one page, only when asked (the links above).
-* **They name Oak, Jigsaw, Common Sense or Project Evolve:**
-  * the other scheme is fine; no need to drop it
+* **They name Oak, Jigsaw, Common Sense or Project Evolve:** answer what they
+  said, nothing more. Interest without an ask: the prompt above.
+* **They ask how it compares:**
+  * their scheme stays
   * what this adds: the statutory mapping, the DSL crosswalk, the script on
     every slide
-  * the free term shows whether it is worth having
+  * what the free term would show
   * never a comparison
 * **Out of area:** the waitlist on /check; you add the area by hand.
 * **Advice about the product:** Claude runs it through feedback filter first.
@@ -108,8 +119,7 @@ From the Mailchimp report of 12 December, emails S01 to S05 (evidence/):
 ## Only if you decide to (see the legal note)
 
 The default does not use these. Each one is unasked marketing to someone who
-has not replied, so read the legal note in the README first, and the privacy
-notice needs its LinkedIn line before either is used.
+has not replied, so read the legal note in the README first.
 
 ### The follow up
 
@@ -118,8 +128,8 @@ notice needs its LinkedIn line before either is used.
 * **Limit:** as touch 2.
 * **Link:** the pilot, plain.
 * **Topic:** a free lesson for their phase, and the term to try it.
-* **Cover:** as the pilot prompts on the reply path, plus an easy way out (say
-  no and I will not write again).
+* **Cover:** as the pilot prompts on the reply path, plus an easy way out:
+  they can say no and you will not write again.
 * **Never:** places left unless you read /pilot that morning, a deadline,
   urgency, a founding rate for a secondary, outcomes for children.
 
@@ -146,7 +156,7 @@ notice needs its LinkedIn line before either is used.
   * one true reason it is them
   * the checklist, what it shows, no sign up
   * one ask: worth a look, or who leads on this
-  * an easy way out (say no and I will not write again)
+  * an easy way out: they can say no and you will not write again
 * **Never:** a verdict on their school, the pilot, a price.
 
 ## Never say, in any message

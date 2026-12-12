@@ -23,8 +23,8 @@ the lead (visible only to you). The tracker holds the dates, never a name.
 
 **Saved, Invited, Connected, Thanked, Replied,** then one outcome:
 **Checklist, Pilot, Call, Not now, No.** No reply after the thank you, or a
-withdrawn invitation: **Closed.** Each stage has its date column in the
-tracker.
+withdrawn invitation: **Closed.** The tracker dates each stage up to Replied
+(Connected is accepted_date) and a withdrawal; the outcome has no date.
 
 ## Settings every search shares
 
@@ -57,9 +57,10 @@ tracker.
 * About 15 operators at most. Each string below gives its count.
 * Results can include related variations. Skim each page before saving.
 * **If Current job title will not take Boolean** (only a five year old page
-  says it does): add each title as an Include chip, and executive and CEO as
-  Exclude chips, in that same filter. Never the search bar above the results:
-  there, NOT executive drops anyone with the word anywhere on their profile.
+  says it does): add each title as an Include chip, and that search's own
+  NOT terms as Exclude chips, in that same filter.
+  Never the search bar above the results: there, NOT executive drops anyone
+  with the word anywhere on their profile.
 
 ## 1. SW Heads and deputies
 
@@ -113,10 +114,10 @@ A real reason to say hello: their new post.
 **Recent updates:** Changed jobs (in the last 90 days).
 
 ```
-("headteacher" OR "head teacher" OR "head of school" OR "principal" OR "deputy head" OR "safeguarding lead" OR "DSL" OR "PSHE" OR "computing") NOT ("of year" OR "of department" OR "psychologist")
+("headteacher" OR "head teacher" OR "headmaster" OR "headmistress" OR "head of school" OR "principal" OR "deputy head" OR "assistant head" OR "safeguarding lead" OR "DSL" OR "PSHE" OR "computing") NOT ("of year" OR "of department" OR "psychologist")
 ```
 
-11 operators. Saves into the list for their role, with "new in post" in the
+14 operators. Saves into the list for their role, with "new in post" in the
 private note.
 
 ## Trust first, local trusts only
@@ -129,10 +130,15 @@ private note.
 
 ## Each Monday, about 30 minutes
 
-1. **Claude's skip list.** Schools marked no or unsubscribed in Mailchimp or in
-   `content/campaigns/school-prospects/log.csv`; schools that had a Mailchimp
-   email in the last four weeks; schools already at two unanswered approaches.
-   Skip their staff.
+1. **Claude's Monday note.** Skip the staff of every school on its skip list
+   (README, One channel at a time):
+   * a prospects email, the invitation or its reminder, sent from 5 January
+     on, in the last four weeks or due this week (`content/campaigns/school-prospects/log.csv` and
+     that morning's batch)
+   * a no in log.csv, or a Mailchimp unsubscribe
+   * a reply or a no in the hello@ inbox that you have told Claude about
+   * a NO row in the Google Sheet "Schools pilot email list, October 2026":
+     you check it, as Claude cannot read it unless you share it
 2. **Open each saved search itself,** the five lists excluded, and save from
    the top, search 1 first, down to the week's number (15 a week, 20 at most
    from week 3). The weekly alerts are a bonus, not the pipeline.
@@ -149,6 +155,11 @@ private note.
    * **Already a 1st degree connection:** no invitation. Their own first
      message (message-briefs.md).
 4. **Tracker:** one row per saved lead, no name. Name and stage go in the
-   private note on the lead. Route is invite or inmail; replied is yes or no;
-   outcome is checklist, pilot, call, not now, no or closed; notes never hold
-   a name or a personal detail. The URN comes from /check.
+   private note on the lead. Route is invite, inmail or connected (a 1st
+   degree connection already; their thanked_date holds the date of your first
+   message); replied is yes or no; outcome is checklist,
+   pilot, call, not now, no or closed; notes never hold a name or a personal
+   detail. The URN comes from /check.
+5. **Tell Claude the URN** of each school you will approach for the first
+   time this week, never a name. Claude adds its log.csv row before Tuesday
+   (README, One channel at a time).

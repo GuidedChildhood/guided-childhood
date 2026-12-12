@@ -19,26 +19,35 @@ LinkedIn.
 * **Touch 2, after they accept.** A real thank you and one real question about
   them or their school's priorities. No link, no product, no offer. A
   conversation, not marketing.
-* **The reply path.** Only when they reply or ask: the checklist link. Only on
-  clear interest: the pilot. Every message there gives them an easy way out.
+* **The reply path.** A link goes only when they ask for it, or say yes when
+  you offer it. Every message there gives them an easy way out.
 * **Nothing else by default.** An unasked follow up and a cold InMail are
   briefed apart, for use only if you decide to (the legal note).
 
 ## The legal note
 
-* The ICO says direct messages on social media count as electronic mail under
-  PECR. Unsolicited marketing by electronic mail to an individual needs their
-  consent. The soft opt in does not fit, and a head's LinkedIn account is
-  their own, not the school's.
-  * https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/electronic-and-telephone-marketing/electronic-mail-marketing/
-  * https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-direct-marketing-using-electronic-mail/key-concepts-for-direct-marketing-using-electronic-mail/
-* This is not legal advice.
-* The default is built to stay on the right side of it: the invitation and
-  the thank you carry no marketing, and the checklist and the pilot go only to
-  someone who has replied or asked.
-* The optional touches are your decision. The schools privacy notice
-  (`schools/lib/legal/privacy.ts`) does not mention LinkedIn outreach yet, so
-  it needs a line before any optional touch is used.
+Not legal advice. The two ICO pages:
+* https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/electronic-and-telephone-marketing/electronic-mail-marketing/
+* https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-direct-marketing-using-electronic-mail/key-concepts-for-direct-marketing-using-electronic-mail/
+
+**The ICO says**
+* Direct messages on social media count as electronic mail under PECR.
+* Unsolicited marketing by electronic mail to an individual needs their
+  consent. The soft opt in does not fit.
+* Marketing is solicited only "when someone specifically asks you to send a
+  particular message or type of information. All other electronic mail
+  marketing is unsolicited." (key concepts)
+* "If you are using personal data, you also need to comply with the Data
+  Protection Act and the UK GDPR." (electronic mail marketing)
+
+**Our reading**
+* A head's LinkedIn account is their own, not the school's.
+* A reply, or interest, is not a specific ask. A yes, when you offer the
+  link, is.
+* So a link or an offer goes only to someone who asked for it or said yes.
+  The optional touches are your decision.
+* Names, stages and conversations are personal data, so the privacy notice
+  needs its LinkedIn line before 5 January (Before you start).
 
 ## Start date
 
@@ -70,7 +79,8 @@ Gloucestershire.
 * The checklist covers the 697 open state funded schools in these five, and
   nowhere else yet. Outside them a school joins a waitlist and you add its
   area by hand, every time.
-* Two of the five pilot places are kept for these areas.
+* Two of the five pilot places are kept for these areas (a floor, not a cap:
+  any of the first five schools can take a place).
 * The in area check is done once, on Monday (searches.md).
 
 ## What we offer (facts, not wording)
@@ -95,8 +105,10 @@ School weeks only. Send days are Tuesday to Thursday, 9.30 to 11am or after
 3.30pm.
 
 **Monday, about 30 minutes, no sends**
-* Claude's skip list, then the saved searches and the checks (searches.md).
-* If the pilot may come up this week, read /pilot and note the places left.
+* Claude's Monday note: the skip list.
+* The saved searches and the checks (searches.md).
+* Tell Claude the URN of each school you will approach for the first time
+  this week (One channel at a time).
 
 **Tuesday to Thursday, about 15 to 20 minutes**
 * Replies first (the reply path).
@@ -118,11 +130,10 @@ School weeks only. Send days are Tuesday to Thursday, 9.30 to 11am or after
   optional InMail counts inside the same number.
 
 **Why so few.** LinkedIn gives no weekly number. Restrictions follow many
-invitations in a short time, and invitations ignored, left pending or marked
-as spam. After a repeat restriction, LinkedIn may want the person's email
-address for every invitation from then on, which would end this campaign.
-LinkedIn's own advice is to invite people you know; these are strangers, so
-the accept rate stop rule is the guard. (sources.md, invitations)
+invitations in a short time, or many ignored, left pending or marked as spam.
+After a repeat, LinkedIn may want an email address for every invitation, which
+would end this campaign. These are strangers, so the accept rate stop rule is
+the guard. (sources.md, invitations)
 
 ## Stop rules
 
@@ -130,15 +141,29 @@ the accept rate stop rule is the guard. (sources.md, invitations)
   (LinkedIn says most lift within a week), then restart at 5 a day.
 * **Fewer than 1 in 4 accepting over two weeks:** pause the invitations and go
   through the searches and the note with Claude.
-* **A no, on any channel:** the same day, outcome No and the Do not contact
-  list. Tell Claude the school, never the person: Claude adds its URN (read
-  from /check, never from LinkedIn) to
-  `content/campaigns/school-prospects/log.csv` with status "skip: said no on
-  LinkedIn". Nobody there is contacted again, on any channel.
+* **A no on LinkedIn:** the same day, outcome No and the Do not contact list.
+  Tell Claude the school, never the person: Claude changes that school's
+  log.csv status (below) to "skip: said no on LinkedIn". Nobody there is
+  contacted again, on any channel.
 * **A no from a trust leader:** that trust's schools pause too.
-* **Two unanswered approaches per school, in total, LinkedIn and email
-  together.** An approach is any school email, invitation or message; a reply
-  or an accepted invitation answers it. Then that school rests.
+* **A reply or a no by email** arrives in the hello@ inbox. Tell Claude the
+  school, and it goes on the skip list.
+
+## One channel at a time
+
+Counted from Tuesday 5 January 2027: only prospects emails sent from that
+day on count. The autumn and December emails do not.
+
+* **Email first:** a school that had the prospects invitation or its reminder,
+  sent from 5 January on, in the last four weeks is on Claude's skip list.
+* **LinkedIn first:** when you first approach anyone at a school, Claude adds
+  a row to `content/campaigns/school-prospects/log.csv`: the week, the URN
+  from /check, the school, town and phase, no email domain, source LinkedIn,
+  status "linkedin, from <date>". The Monday prospects run skips any URN in
+  log.csv for good, so it never emails that school. Claude gets the row onto
+  main before the next Monday run.
+* **On LinkedIn** the default is at most the invitation and the thank you, so
+  on its own it never goes past two unanswered approaches.
 
 ## The weekly review (Friday)
 
@@ -146,22 +171,24 @@ From the tracker and the pilot requests, to Claude or at the foot of your
 private sheet:
 
 1. Invitations sent.
-2. Accept rate: accepted out of invited, invitations at least a week old.
-3. **Reply rate: replies out of thank yous sent. The real measure.**
+2. Accept rate: accepted out of invited, route invite only, invitations at
+   least a week old.
+3. **Reply rate: replies out of thank yous sent, plus first messages to
+   leads already connected (their thanked_date holds that date). The real
+   measure.**
 4. Conversations that reached the checklist or the pilot (tracker outcome).
 5. Pilot requests whose notes mention LinkedIn.
 
-The links carry no tag, so 4 and 5 undercount: a head who visits on their own
-shows up nowhere.
+The links carry no tag, so 5 undercounts: a head who asks for the pilot
+without mentioning LinkedIn shows up nowhere.
 
 **One change rule.** Change one thing, and only when the same objection comes
 back twice. A quiet week is no reason to change the note. First proper look:
 Friday 29 January.
 
-**The Featured test.** From 5 January your Featured checklist clicks will
-include Sales Navigator leads. That muddies the CTA test in
-`.claude/skills/content-engine/linkedin-cta-rules.md`, which runs to 15
-January. Allow for it when that test is read.
+**The Featured test.** From 5 January Sales Navigator leads add to your
+Featured checklist clicks. Allow for it when the CTA test in
+`.claude/skills/content-engine/linkedin-cta-rules.md` (to 15 January) is read.
 
 ## The rules
 
@@ -174,11 +201,12 @@ January. Allow for it when that test is read.
   school's own website. A LinkedIn contact who wants email signs up on /check
   or /pilot themselves.
 * **No names in any sheet.** Names and stages live in Sales Navigator lead
-  lists and private notes only.
+  lists and private notes only. The tracker's route is invite, inmail or
+  connected (a 1st degree connection already, so no invitation).
 * **You write every message.** Claude gives bare prompts and checks your
   draft. Message Assist stays unused.
-* **Plain links only, and only on the reply path.** Never a tracking tag. One
-  link per message.
+* **Plain links only, and only on the reply path or in an optional touch you
+  chose to use.** Never a tracking tag. One link per message.
 * No price first, no deadline, no places left unless you read /pilot that
   morning, no claims about other schemes, no outcomes, never another school's
   name.
@@ -195,6 +223,9 @@ January. Allow for it when that test is read.
 * [ ] **Free trial?** Open to members not currently on any paid LinkedIn
   subscription who have not used a LinkedIn free trial in the past 365 days.
   A trial may be more limited; its length shows at sign up.
+* [ ] **The privacy notice.** A line about LinkedIn outreach in the schools
+  privacy notice, before 5 January (UK GDPR applies to the default too, ICO
+  electronic mail page). Claude drafts it, you approve it.
 * [ ] **The ban line.** The checklist's ban line still says expected spring
   2027; it needs updating to 26 May 2027 (gov.uk, 7 December 2026;
   regulations laid 8 December) before 5 January.
@@ -214,9 +245,9 @@ January. Allow for it when that test is read.
 
 ## What Claude does and does not do
 
-Does: the Monday skip list, the log.csv line on a LinkedIn no, bare prompts,
-the check on your drafts, the Friday numbers from your tracker and the pilot
-requests.
+Does: the Monday note (the skip list), the log.csv rows,
+a draft of the privacy notice line, bare prompts, the check on your drafts,
+the Friday numbers from your tracker and the pilot requests.
 
 Never: opens LinkedIn, writes your messages, adds a person to any list, or
 suggests a tool that would.

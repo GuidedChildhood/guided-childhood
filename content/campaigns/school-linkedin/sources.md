@@ -10,13 +10,17 @@ number, with its full address at first mention. The full notes are in
 
 * **The ICO treats direct messages on social media as electronic mail under
   PECR.** Unsolicited marketing by electronic mail to an individual subscriber
-  needs consent.
+  needs consent. Using personal data also brings in the Data Protection Act
+  and the UK GDPR.
   https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guide-to-pecr/electronic-and-telephone-marketing/electronic-mail-marketing/
-  and
+* **Marketing is solicited only** "when someone specifically asks you to send
+  a particular message or type of information. All other electronic mail
+  marketing is unsolicited." Quoted word for word.
   https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-direct-marketing-using-electronic-mail/key-concepts-for-direct-marketing-using-electronic-mail/
 * **The schools privacy notice** (`schools/lib/legal/privacy.ts`) says we use
   no analytics and do not track which links people follow. It does not
-  mention LinkedIn outreach.
+  mention LinkedIn outreach yet; Claude drafts that line for Justin to approve
+  before 5 January.
 * Our reading, not legal advice: README, the legal note.
 
 ## Lead search filters
@@ -215,5 +219,5 @@ Exclude, how an Open Profile shows in Sales Navigator, and the trial length.
 * **House rules:** `.claude/skills/content-engine/linkedin-cta-rules.md`,
   `.claude/skills/founder-voice-review/SKILL.md`,
   `content/brand-story/founder-context.md`,
-  `content/campaigns/school-prospects/README.md`,
+  `content/campaigns/school-prospects/README.md` and its `log.csv`,
   `content/packs/2026-10-06-schools-pilot-email-campaign/README.md`.
