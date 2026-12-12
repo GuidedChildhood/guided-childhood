@@ -509,7 +509,9 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
               <ul className="wow-fu" aria-label="Built from your answers" style={{ listStyle: 'none', padding: 0, margin: '22px 0 0', display: 'grid', gap: 12 }}>
                 {[
                   concern !== 'what you told us' ? <>You told us: <strong style={{ fontWeight: 800 }}>{concern}</strong>. Your plan starts there.</> : null,
-                  <>Lessons for {lower(stage.ages)} that follow the RSHE guidance schools use, so you know what school teaches before it does.</>,
+                  // Justin, 12 December 2026: "ages 11 to 12" alone read as if the
+                  // lessons stop there. Say the whole road, then where they start.
+                  <>Lessons from 4 to 16 that follow the RSHE guidance schools use{stage.id < STAGES.length ? `, starting at ${lower(stage.ages)}` : ''}, so you know what school teaches before it does.</>,
                   <>No more policing every evening: jobs earn stars, stars become screen time, on a timer you both see.</>,
                 ].filter(Boolean).map((line, i) => (
                   <li key={i} style={{ display: 'flex', gap: 12, alignItems: 'flex-start' }}>
