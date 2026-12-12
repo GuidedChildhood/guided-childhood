@@ -37,7 +37,7 @@ If a child is kept off the big feeds until 16 and then let in, the years before 
 
 That's what our school scheme is built around: 35 lessons, Reception to Year 13, each one building on the ones before.
 
-If you know a head, a DSL or a PSHE lead, please pass this on. May is five months away.
+If it's useful, repost it, or pass it to a head, a DSL or a PSHE lead. May is five months away.
 
 
 **First comment**
@@ -49,7 +49,7 @@ Featured is live (Justin, 11 December). The post keeps one objective (repost), s
 
 ## 2. LinkedIn newsletter
 
-Cover: the newsletter cover above. CTA type: repost. Closes on a sharing invitation.
+Cover: the newsletter cover above. CTA type: repost. No links in the body (Justin, 11 December): the tools are in Featured, sources go in the first comment.
 
 **Title:** More time, not less teaching
 
@@ -100,17 +100,16 @@ It doesn't enforce the law, prove compliance or replace your DSL. There are no p
 ## Three things a school can do this term
 
 **Check what you need in place.** Our free checklist lists the online safety requirements for your school, each line linked to the official source and the date we last checked it. No login. If your school isn't listed yet, leave your email and I'll add it. It's a guide to what applies, with the sources, not proof of compliance.
-https://schools.guidedchildhood.com/check
 
 **Look at a lesson.** The Key Stage 3 lesson on misinformation and deepfakes is free to teach, no code needed.
-https://schools.guidedchildhood.com/lesson/ks3-12-misinfo-deepfakes
 
 **Try it for a term.** The pilot gives five schools two lessons matched to their phase, free for a term. No card, no contract. Two places are kept for local schools.
-https://schools.guidedchildhood.com/pilot
+
+The checklist and the pilot are both in the Featured section of my profile, and the lesson is linked from the pilot page.
 
 May is five months away. The rules will change what a 15 year old can sign up for. They won't change what a 16 year old needs to know.
 
-If you know a head, a DSL or a PSHE lead who would want this, please send it on.
+If this was useful, please repost it, or send it to a head, a DSL or a PSHE lead who would want it.
 
 Justin
 
@@ -122,7 +121,7 @@ This edition is about the page the DfE sent schools on 8 December, and the one l
 
 (No external link.)
 
-## Newsletter sources
+## Newsletter sources (not in the body: post these as the first comment on the newsletter, the one place links go)
 
 - Department for Education, Social media and under 16s: what schools and colleges should know, 8 December 2026. https://www.gov.uk/guidance/social-media-and-under-16s-what-schools-and-colleges-should-know
 - UK government, Childhood first: government raises social media age to 16 from May 2027, 7 December 2026 (embargoed to 8 December). https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027
