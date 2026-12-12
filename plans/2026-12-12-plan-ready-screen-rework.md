@@ -17,3 +17,22 @@ lesson and help as the new curriculum lands in schools.
 2. Audit the current screen at phone size, top to bottom, against both.
 3. A short findings list for Justin: keep, change, cut, each with the reason.
 4. Build the change, voice check, phone and desktop check, PR.
+
+## Findings (12 December)
+- Best apps reveal on one short screen, one button: their answers read back,
+  a road with "you are here", one honest promise, the trial beside the button.
+  Ours was about 11 phone screens before this change.
+- Parents (Mumsnet 2025 to 2026): every exchange gone sour, fear of the child
+  being left out, regret, relief at not being the bad guy but doubt about the
+  ban, and wanting to see what school teaches first. Reddit was blocked here.
+
+## Built in this PR (the top only)
+- Subtitle names the ban date (26 May 2027) for stage 3 up, ban neutral.
+- Three ticks: their worry word for word, RSHE lessons so they know first,
+  the end of nightly policing (stars to screen time).
+- The road to 16, five stages, this one marked, Passport named.
+- Trial line: "Free for 4 days. No card, and we email you before it ends."
+
+## For Justin's call, not built
+- Split the rest of the page into two short screens (Superwall: multi page
+  37 percent better) or fold it behind "See the whole plan".

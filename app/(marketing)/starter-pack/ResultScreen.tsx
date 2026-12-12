@@ -6,7 +6,7 @@ import { starterNext, SETUP_HREF } from '@/lib/starter/next'
 import { gsap } from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import Celebration from '@/components/ui/Celebration'
-import { getStageFromAgeBand, type ChallengeId, type FeelingId } from '@/lib/content/stages'
+import { STAGES, getStageFromAgeBand, type ChallengeId, type FeelingId } from '@/lib/content/stages'
 import { CATCH_ALL_ID, worryLabel } from '@/lib/onboarding/worries'
 import WorryAnswers from '@/components/starter/WorryAnswers'
 import Fold from '@/components/starter/Fold'
@@ -278,7 +278,10 @@ function whatYouGet(they: string, ages: string): { icon: MethodId; problem: stri
 }
 
 /** Decision 2, 25 November 2026, word for word wherever the trial is first named. */
-const TRIAL_LINE = 'Free for 4 days. No card, so nothing is ever charged unless you pick a plan.'
+// Justin, 12 December 2026, after the plan reveal research: the trial said
+// plainly beside the button, with the one reminder that answers "will it
+// charge me" (the foot of the page has always promised the email).
+const TRIAL_LINE = 'Free for 4 days. No card, and we email you before it ends.'
 
 
 export default function ResultScreen({ stage, accent, challenge, worry, worries, worryOther, email, needsConfirm, childName, onJoin, ageYears }: Props) {
@@ -445,21 +448,57 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
               // a seven year old that line read as a teen product ("looks like
               // they need to be 16"). So the younger stages hear about now and
               // the older ones hear about 16.
+              // Justin, 12 December 2026: ages 4 to 16, ready for the ban.
+              // Ban neutral, the gov.uk date only (see AnnouncementBar): the
+              // law says when, we say how to get ready for it. The younger
+              // stages still hear about now first, never a teen product.
               : stage.id <= 2
-                ? 'Start small, while habits are still forming. Each stage builds on the last, all the way to 16.'
-                : 'At 16 they go from nothing to everything overnight. This gets them ready before that day.'}
+                ? 'Ten minutes a day, together, from now to 16. Start small, while habits are still forming.'
+                : 'From 26 May 2027, social media waits until 16. This gets them ready for the day it opens, ten minutes a day, together.'}
           </p>
-          {/* ── WHAT THIS STAGE MEANS ─────────────────────────────────────
-              From the stage's own focus and device lines in
-              lib/content/stages.ts, so nothing here is a new claim about
-              child development. */}
+          {/* ── THE REVEAL, ABOVE THE FOLD (12 December 2026) ─────────────
+              Justin: the first page they see must be really clear, solve
+              their problem and say how. The plan reveal research
+              (plans/2026-12-12-plan-ready-screen-rework.md) found the best
+              apps do three things above the fold: read the parent's own
+              answers back, show the road with a you are here, and keep one
+              button. So: three ticks, their worry word for word first, then
+              the curriculum promise and the end of the fight, and the five
+              stage road to 16 with this stage marked. Every line has a proof
+              path a tap inside the product. */}
           {!helpFirst && (
-            <div className="wow-fu" style={{ marginTop: 22, paddingTop: 18, borderTop: '1.5px solid var(--border)' }}>
-              <div style={{ ...EYEBROW, marginBottom: 6 }}>This stage</div>
-              <p style={{ ...BODY, color: 'var(--ink)' }}>
-                {stage.ages}: {lower(stage.focus)}.
-              </p>
-            </div>
+            <>
+              <ul className="wow-fu" aria-label="Built from your answers" style={{ listStyle: 'none', padding: 0, margin: '22px 0 0', display: 'grid', gap: 12 }}>
+                {[
+                  concern !== 'what you told us' ? <>You told us: <strong style={{ fontWeight: 800 }}>{concern}</strong>. Your plan starts there.</> : null,
+                  <>Lessons for {lower(stage.ages)} that follow the RSHE guidance schools use, so you know what school teaches before it does.</>,
+                  <>No more policing every evening: jobs earn stars, stars become screen time, on a timer you both see.</>,
+                ].filter(Boolean).map((line, i) => (
+                  <li key={i} style={{ display: 'flex', gap: 12, alignItems: 'flex-start' }}>
+                    <span aria-hidden style={{ flexShrink: 0, width: 26, height: 26, marginTop: 1, borderRadius: '50%', background: accent.bold, color: accent.text, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontWeight: 900, fontSize: 'var(--text-sm)' }}>✓</span>
+                    <span style={{ ...BODY, color: 'var(--ink)' }}>{line}</span>
+                  </li>
+                ))}
+              </ul>
+              <div className="wow-fu" style={{ marginTop: 24, paddingTop: 18, borderTop: '1.5px solid var(--border)' }}>
+                <div style={{ ...EYEBROW, marginBottom: 12 }}>The road to 16</div>
+                <ol aria-label={`Stage ${stage.id} of ${STAGES.length}`} style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gridTemplateColumns: `repeat(${STAGES.length}, minmax(0, 1fr))`, gap: 4 }}>
+                  {STAGES.map(st => {
+                    const here = st.id === stage.id
+                    const done = st.id < stage.id
+                    return (
+                      <li key={st.id} aria-current={here ? 'step' : undefined} style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 6, minWidth: 0 }}>
+                        <span style={{ width: '100%', height: 8, borderRadius: 'var(--radius-pill)', background: here ? accent.bold : done ? 'var(--ink-light)' : 'var(--border)', border: here ? '1.5px solid var(--ink)' : 'none' }} />
+                        <span style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, color: here ? 'var(--ink)' : 'var(--ink-muted)', whiteSpace: 'nowrap' }}>{st.ageBand === '16+' ? '16' : `${st.ageBand.split('-')[0]}+`}</span>
+                      </li>
+                    )
+                  })}
+                </ol>
+                <p style={{ ...BODY, fontSize: 'var(--text-base)', color: 'var(--ink-soft)', marginTop: 12 }}>
+                  {kid || 'Your child'} is here, at {stage.name}: {lower(stage.focus)}. Each stage fills a page of {kid ? 'their' : 'the'} Passport.
+                </p>
+              </div>
+            </>
           )}
         </div>
       </div>
