@@ -30,7 +30,12 @@ emails for Justin, each drafted and passed through founder-voice-review.
 **Questions parents repeat, every Monday too** (Justin, 29 November 2026;
 plans/2026-11-29-seo-transcript-weighed.md). Run the question miner
 (`.claude/agents/seo-question-miner.md`) and save its report as
-`content/seo/question-bank.md`. On the first Monday of the month it also
+`content/seo/question-bank.md`. Ask it for the
+report JSON as well (the top 15 worries with counts by platform, trend, proof
+path and film idea), save it as `content/seo/parent-worries/<date>.json`, and
+refresh the "What UK parents worry about most" report from it
+(content/seo/parent-worries/README.md). The top worry with a proof path and
+no film yet is the next demo film candidate. On the first Monday of the month it also
 reads the competitor sitemaps. A gap it finds with a proof path is ranked
 with the other fixes. A page family is never dropped for being quiet in its
 first month: search pays off around month six.
