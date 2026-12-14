@@ -136,7 +136,9 @@
     "digi-image-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/digi/image-input.test.ts lib/digi/evals.test.ts lib/digi/incident.test.ts lib/digi/app-check.test.ts lib/setup-with-me/setup.test.ts lib/safety-plan/plan.test.ts",
     "walk-clips": "node scripts/walk-clips.mjs",
     "app-handoff-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/app-safety/handoff.test.ts lib/seo/stage-start.test.ts",
-    "job-suggestions-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/quests/job-suggestions.test.ts"
+    "job-suggestions-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/quests/job-suggestions.test.ts",
+    "ai-visibility": "NODE_USE_ENV_PROXY=1 node scripts/ai-visibility.mjs",
+    "ai-visibility-test": "node --test scripts/lib/ai-visibility.test.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.104.1",
