@@ -62,7 +62,7 @@ them would be enough to pause:
 | Step | Product | Price (UK) | When | Gate to move on |
 |---|---|---|---|---|
 | 1 | **Plain plush**, Pebble and Bloop, 22 to 25 cm, embroidered, earned in the app and sold in the shop | £28 (already seeded) | Pre orders from February 2027 | 200 pre orders in 21 days across our list |
-| 2 | **Bloop Routines plush**: a removable audio pod plays Bloop's morning, teeth, tidy, school bag and bedtime routines loaded from the parent app; parent approved jobs trigger Bloop's celebration. No microphone switched on | £69 target, test £59 to £79 | Prototypes from January; launch autumn 2027 at the earliest | 150 paid deposits, plus 10 families using it daily beyond two weeks |
+| 2 | **Bloop Routines plush**: a removable audio pod plays Bloop's morning, teeth, tidy, school bag and bedtime routines loaded from the parent app; parent approved jobs trigger Bloop's celebration. No microphone fitted | £69 target, test £59 to £79 | Prototypes from January; launch autumn 2027 at the earliest | 150 paid deposits, plus 10 families using it daily beyond two weeks |
 | 3 | **Pebble Discovery**: the same pod with question of the day, stories, Spanish, maths and "how does a computer guess?" packs; optionally a press to talk paw that matches a child's answer to a fixed set (no language model) | Same pod, content packs | Only after a separate decision by Justin, a DPIA and a pilot | Independent hostile test passed |
 
 Open conversation with a model is **not on the roadmap** for ages 4 to 10.
@@ -85,8 +85,7 @@ assumption, with the better option.
 1. **There is no Boop.** The cast is Pebble (4 to 7, explore, kindness,
    feelings, real or pretend), Bloop (8 to 10, routines, gaming, privacy),
    Orbit, Nova and Cosmo (`digi-squad/README.md`). Pebble is the natural fit
-   for learning and discovery. **Needed from Justin: confirm Pebble, or say if
-   Boop is a new character.**
+   for learning and discovery. **Decided 8 December 2026: Boop means Pebble.**
 2. **Bloop's stage is 8 to 10, but routines like teeth and getting dressed
    peak at 4 to 7.** Either sell the plush as 4 to 10 and let the register
    adapt to the child's age (the cast already scales amplitude by stage in
@@ -192,11 +191,10 @@ stuffed sprout. 22 to 25 cm.
   quiet hours); each step is spoken; "done" sends an ask to the parent's
   phone; the parent's yes plays Bloop's celebration and lands the stars
   through the existing approval route.
-- Microphones: **decision for Justin**. The hardware review leans towards
-  fitting them with a physical switch, off by default and disclosed on the
-  box, so step 3 needs no second board and no second round of testing. The
-  simpler privacy story is to leave them off. Either is defensible; the box
-  must say which.
+- Microphones: **decided 8 December 2026, none fitted in the first pod.**
+  The box says so plainly. The cost is that a listening Pebble pod later
+  (step 3) needs a second board and a second round of testing; that is
+  accepted, because step 3 is its own decision anyway.
 
 ### 4.3 Safeguarding by construction
 
@@ -364,12 +362,11 @@ legal advice before export.
 
 ## 9. Decisions only Justin can make
 
-1. **Talking toy or not.** This plan recommends no open conversation, and a
-   closed, human checked voice library instead. Agree, or say otherwise.
-2. **Boop.** Pebble, or a new character?
+1. **Talking toy or not.** DECIDED 8 December 2026: no open conversation; a
+   closed, human checked voice library.
+2. **Boop.** DECIDED 8 December 2026: Pebble.
 3. **RHYTHM.** Where it lives, or whether to write it first.
-4. **Microphones in the first pod.** Fitted with a physical switch, off by
-   default, or left out.
+4. **Microphones in the first pod.** DECIDED 8 December 2026: left out.
 5. **Hardware timing.** Start step 2 only after paying families, as
    recommended, or run it in parallel.
 6. **Permission to contact suppliers.** Send the six enquiry emails (after

@@ -352,6 +352,14 @@ Justin set standing LinkedIn link and CTA rules: one objective per post, no body
 - Parked: magic link sign in, until the one box step has a fortnight of numbers. Read on 28 December. Plan: plans/2026-12-14-share-and-signup-plan.md. PR 1990.
 ## 14 December 2026: weekly search, the ban question on every app page
 
+- Two of the three questions Muse said the connector must answer missed the library: "How long should they be on there?" found no script and "been on there too long" found "Too young for a first social media account" on the word too. Justin: "1 yes". A time question now leads with the free ending script for the child's age (lib/muse/time-intent.ts) and the Muse matcher drops too, long and much. Muse only, DiGi in the app and the Meta submission are untouched. The model written answers are still unread, there is no key in a cloud session. No migration.
+
+## 8 December 2026: Planet Friends toys are not talking AI, Boop is Pebble, no microphones in pod one
+
+- Justin agreed the strategy (PR 1918, research/planet-friends-ai/07-strategy.md): no plush a child chats with. A closed, human checked voice library instead, in gated steps: plain Pebble and Bloop plush at £28 first, then a Bloop routines audio pod, Pebble learning later behind its own decision. Keeps "the child never chats with a model" intact.
+- "Boop" in the brief means Pebble. Pebble carries learning and discovery; Bloop keeps routines.
+- The first pod has no microphones fitted ("mics off"). The privacy policy needs no voice change for it; any listening Pebble pod later is a new board and a new decision with a DPIA.
+- Still open: where RHYTHM lives, hardware timing, sending the six supplier emails, the shop pre order page.
 - Every app page now answers "Will <app> be banned for under 16s in the UK?" from `BANNED_PLATFORMS` and the gov.uk release of 7 December: expected in, named as carrying on, messaging or games outside as announced, or not named. Hidden once the flag is full_ban_u16. Two guides now open with the answer. Google shown a day fell to 192 (11 December) and the hubs are falling too, so links come first. A second crawler (direct, one page, many countries) also fires stage_check_step from 11 December; counts use referred or UK sessions. Plan: plans/seo/2026-12-14-plan.md.
 ### 14 Dec 2026: LinkedIn week, GDC 104 to 106 written for the gaps only
 The week of 14 Dec is already full of approved posts (post picker), so three posts were written for the open slots, not five: 104 Ofcom children and AI chatbots (Fri 18 if 074 v2 is not approved, else Mon 28), 105 eSafety six months on, parents seeing less (Tue 29), 106 Lind, Schueller and Odgers, the youngest person in the trials was 16 (Thu 31). 120 to 220 words under Justin's short post experiment. Ofcom and eSafety block automated reading, so each carries one figure for Justin to confirm on the page. PR 1986.
