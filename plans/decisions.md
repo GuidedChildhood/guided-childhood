@@ -255,6 +255,18 @@ Kling loses DiGi's star shape, so those moments land on a still. Waiting for
 Justin to watch it with the sound on; nothing goes into the app or onto YouTube
 until he says so. Detail in `content/child-films/animation-pilot-1.4/README.md`.
 
+## 2026-12-14, animated 1.4 made fully animated and checked against the lesson data
+
+- Justin approved about 530 credits. Built from 44 Kling 3.0 pro shots, each
+  started from our own stills. Every beat now moves; the only stills are the
+  two pause cards.
+- The lesson data check is in `lesson-data-check.md`. Three gaps are closed by
+  new DiGi lines: the feeling is a helper, telling isn't telling tales, and
+  tell the first time.
+- Still waiting on Justin:
+  - his yes for the slide wording change (a database change);
+  - his watch with the sound on.
+- Nothing is live. PR 1950.
 ## 10 December 2026: rules from the humaniser skill folded into our own check
 
 - Justin asked to use a GitHub humaniser skill. Read blader/humanizer (MIT) without installing it; most of it we already had. Twelve missing phrases added to `scripts/check-ai-tells.mjs`, five softer ones Justin has used on purpose added to `ai-tells.md` for the ear. Watermark removal and detector evasion declined (standing rule).
@@ -277,6 +289,15 @@ until he says so. Detail in `content/child-films/animation-pilot-1.4/README.md`.
 - GDC 102, the first phone age card, drafted with carousel and motion; RESERVE until Justin approves and the Ofcom line is checked on the page.
 - Same day: Justin approved 102 for Wed 23 Dec 12:30 and added the connectors to the Friday routine.
 
+## 2026-12-14, the 1.4 slides say what the film says (migration 433)
+
+- Justin said yes. The live 1.4 slides ("When screens make you sad") now teach
+  "turn it over, go and tell" and the "uh oh feeling", called a helper. They
+  used to teach "stop and tell", "tummy feeling" and "superpower". The change
+  is phrase swaps only, with a guard on the old words. Applied live.
+- Still open: "stop and tell" is in 10 other live lessons, including the
+  Foundation lesson "The stop and tell rule". It is Justin's call whether to
+  bridge the two names or leave them.
 ## 10 December 2026: the homepage and every guide link to the app pages
 
 Justin: "yes go ahead with step 4". The homepage linked to none of the 46 app
