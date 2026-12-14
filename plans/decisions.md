@@ -398,3 +398,16 @@ The week of 14 Dec is already full of approved posts (post picker), so three pos
 - Justin: he is no longer the messenger between Claude and ChatGPT; Drive is the control centre. Claude owns research to finished production and saves each finished piece to Drive titled CLAUDE REVIEWED and NOT POSTED YET, with copy, first comment, platform, sources, media links and restrictions. ChatGPT checks at 14:30 UK daily and schedules with automatic publishing enabled.
 - permissions.E_automatic_publishing is now "on" by his instruction (two radar tests now follow the switch instead of assuming off). Claude reads METRICOOL LOG before new content each day, answers in a Drive doc CLAUDE REPLY, keeps 14 days of reserve, and works the unpublished backlog the same way. Fridays: FRIDAY FEEDBACK applied to next week.
 - Justin is involved only for strategy, unresolved facts, paid spend, real publishing failures and newsletters. Standing instructions: .claude/skills/content-engine/autonomous-loop.md; config autonomousLoop; scheduled task "Daily content engine loop". PR 1991.
+
+## 2026-12-14, the weekly lesson film series is planned, 1.4 leads it
+
+- Justin wants every lesson made like the animated 1.4, one a week, on YouTube,
+  Instagram, Facebook, the app and the passport. Plan:
+  `plans/2026-12-14-weekly-lesson-film-series-plan.md`.
+- A made for kids film has no end screens, cards or comments, so the way on is
+  a series playlist, the description and DiGi saying it. The film never sells;
+  the stage check sits in the description and on a small card for the grown up.
+- 1.4 has a public cut, a thumbnail, subtitles and its words
+  (`youtube-post.md`). It goes up unlisted first.
+- Open for Justin: the sung opening (it changes the no music rule), the app
+  swap, and a standing weekly credit figure. PR 1996.
