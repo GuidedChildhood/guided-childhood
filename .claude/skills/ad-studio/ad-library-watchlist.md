@@ -14,7 +14,7 @@ Why each is on the list is in `briefings/notes/competitor-sightings.md`.
 | Who | Why watch | Ad Library search |
 | :-- | :-- | :-- |
 | Kairoo | Family screen use agreement app, the closest yet | https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&q=kairoo&search_type=keyword_unordered |
-| Balance Phone | "Is your child ready for a phone?" quiz, closest to our hook | https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&q=balance%20phone&search_type=keyword_unordered |
+| Balance Phone | "Is your child ready for a phone?" quiz, closest to our hook | https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&q=%22balance%20phone%22&search_type=keyword_exact_phrase |
 | Qustodio | The incumbent, now using "battle" | https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&q=qustodio&search_type=keyword_unordered |
 | Bark | Moments and Bark Assistant, conversation starters | https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&q=bark%20parental&search_type=keyword_unordered |
 
