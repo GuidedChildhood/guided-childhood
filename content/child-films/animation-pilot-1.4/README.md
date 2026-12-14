@@ -5,7 +5,7 @@ the key moments budget Justin approved on 23 November ("Key moments, 81").
 **Not live anywhere.** It goes nowhere until Justin has watched it with the
 sound on.
 
-The film: `films/1.4-animated-pilot.mp4`, 16:9, 4 minutes 42, the
+The film: `films/1.4-animated-pilot.mp4`, 16:9, 5 minutes (fully animated on 14 December, see below), the
 product cut (with the recap and both pause cards), DiGi in Isla, Pebble in
 Kaia. No music: the only sound is the two voices.
 
@@ -43,6 +43,38 @@ Kaia. No music: the only sound is the two voices.
 About 93 credits (balance 1,950.86 before, 1,857.76 after; the balance is
 shared, so this is an upper bound): 10 stills, 55 voice lines, 7 Kling shots.
 That is about 12 over the approved 81, from the B2 redo and the hug still.
+
+## 14 December 2026: fully animated, and checked against the lesson data
+
+Justin: "can we make it animated and check it uses all the relevant lessons
+data", then "Yes, about 530" credits.
+
+- **The lesson check** is in `lesson-data-check.md`. Three gaps are closed with
+  new DiGi lines: 53 the uh oh feeling is a helper, 54 telling isn't telling
+  tales, 55 tell the very first time. Line 28 now says things on screens can
+  just pop up. The fourth gap, the slides saying "stop and tell" and "tummy
+  feeling", is a database change waiting for Justin's yes.
+- **Every beat moves.** 44 new Kling 3.0 pro shots (`build/shot-list.json`,
+  job ids in `build/jobs.tsv`), each started from one of our own stills so the
+  characters stay on model. The beats cut to a new shot on each line. The only
+  stills left are the two pause cards, where the child is meant to look away.
+  A short shot can be slowed to 1.3 times at most, and a span that is still too
+  long is split across two shots, so nothing freezes.
+- **Remade or dropped after the contact strips:**
+  - c2d, the biggest chant jump. DiGi crumpled mid jump; it was remade with a
+    rigid star prompt.
+  - a7b kept the tummy glow while the line says the tummy is quiet, so A7 runs
+    on a7a alone.
+  - Six duplicate takes, from a submit that timed out and was sent again, are
+    kept as spares (`shots/*-alt.mp4`), and A6 uses two of them.
+
+- **Checks:** each beat transcribed on its own says every one of the 56
+  lines. Loudness is -15.9 LUFS with a -1.4 dB peak. The one long quiet is the
+  planned 10 seconds of the walk to the kitchen. There are no dashes in any
+  caption, and no tablet screen is in view.
+- **Cost:** about 447 credits against the approved 530. That is 51 Kling shots
+  at 8.75 each (44 planned, 6 duplicates kept as spares, 1 remake) and 4 voice
+  lines.
 
 ## Not done, on purpose
 

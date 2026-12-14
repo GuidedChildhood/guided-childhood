@@ -142,7 +142,7 @@
  [
   "d29",
   "7367e919-3069-5a0b-939e-dfb1c0fd91b4",
-  "You're not in trouble. Not one bit. Not even for one more song. The uh oh thing wasn't your fault."
+  "You're not in trouble. Not one bit. Not even for one more song. Things on screens can just pop up. The uh oh thing wasn't your fault."
  ],
  [
   "d30",
@@ -263,5 +263,20 @@
   "p06",
   "bb9db352-f345-59f3-90b3-fa9432bcff91",
   "Oh! Other way round!"
+ ],
+ [
+  "d48",
+  "7367e919-3069-5a0b-939e-dfb1c0fd91b4",
+  "Your uh oh feeling is a helper. It tells you it's time to get help."
+ ],
+ [
+  "d49",
+  "7367e919-3069-5a0b-939e-dfb1c0fd91b4",
+  "And telling isn't telling tales. Telling is how you get help."
+ ],
+ [
+  "d50",
+  "7367e919-3069-5a0b-939e-dfb1c0fd91b4",
+  "Tell the very first time. Once is enough."
  ]
 ]

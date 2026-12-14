@@ -254,3 +254,16 @@ DiGi in Isla, Pebble in Kaia, no music. Animated hugs and high fives are where
 Kling loses DiGi's star shape, so those moments land on a still. Waiting for
 Justin to watch it with the sound on; nothing goes into the app or onto YouTube
 until he says so. Detail in `content/child-films/animation-pilot-1.4/README.md`.
+
+## 2026-12-14, animated 1.4 made fully animated and checked against the lesson data
+
+- Justin approved about 530 credits. Built from 44 Kling 3.0 pro shots, each
+  started from our own stills. Every beat now moves; the only stills are the
+  two pause cards.
+- The lesson data check is in `lesson-data-check.md`. Three gaps are closed by
+  new DiGi lines: the feeling is a helper, telling isn't telling tales, and
+  tell the first time.
+- Still waiting on Justin:
+  - his yes for the slide wording change (a database change);
+  - his watch with the sound on.
+- Nothing is live. PR 1950.
