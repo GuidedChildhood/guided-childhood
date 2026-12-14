@@ -344,6 +344,12 @@ Justin set standing LinkedIn link and CTA rules: one objective per post, no body
 
 - Above the fold: their worry read back, lessons that follow the RSHE guidance so they know first, stars to screen time instead of policing, and the five stage road to 16 with the ban date for stage 3 up. Trial line names the reminder email. Then, on Justin's goal, the rest of the page sits behind one See the whole plan row, so a phone reads about 3 screens, not 11; the help first path is unchanged. PR 1980.
 
+## 14 December 2026: the account step asks for the email alone first; the share names the class WhatsApp group
+
+- Why: 19 Nov to 14 Dec, UK, about 30 parents reached their plan, 3 opened the account step, none finished, and the 4 accounts PostHog holds were 20 second walk throughs from abroad. The share link had never been opened. Traffic report: `reports/Traffic beyond Google search.md` (parent groups first, press second, schools and Safer Internet Day third, no volume blog, no paid until a free route signs someone up).
+- The account step is two beats: the email alone (the lead is saved with the answers at once), then the password, optional name and optional month. Still three boxes. New events `account_email_saved` and `account_error` (fixed kind, never the message).
+- The share reads "Send this to your class WhatsApp group", shows the exact message first, and counts taps. Same link, same place after the door.
+- Parked: magic link sign in, until the one box step has a fortnight of numbers. Read on 28 December. Plan: plans/2026-12-14-share-and-signup-plan.md. PR 1990.
 ## 14 December 2026: weekly search, the ban question on every app page
 
 - Every app page now answers "Will <app> be banned for under 16s in the UK?" from `BANNED_PLATFORMS` and the gov.uk release of 7 December: expected in, named as carrying on, messaging or games outside as announced, or not named. Hidden once the flag is full_ban_u16. Two guides now open with the answer. Google shown a day fell to 192 (11 December) and the hubs are falling too, so links come first. A second crawler (direct, one page, many countries) also fires stage_check_step from 11 December; counts use referred or UK sessions. Plan: plans/seo/2026-12-14-plan.md.
