@@ -4,7 +4,7 @@ Copy everything below the line into ChatGPT.
 
 ---
 
-You are working with me, Justin Phillips, on a content series for Guided Childhood called "The Phone Is Not The Worry". Claude has researched and drafted it. Your job is to review all of it hard, then develop the best animations for every piece. You do not publish or approve anything. I do that. Automatic publishing stays OFF.
+You are working with me, Justin Phillips, on a content series for Guided Childhood called "The Phone Is Not The Worry". Claude has researched and drafted it. Your job is to review all of it hard, then develop the best animations for every piece. I have checked everything in Drive and I approve it for scheduling (Justin, 14 December 2026). You schedule it in Metricool as set out in Part 5.
 
 **Read first, in this order, from the Drive folder "GDC The Phone Is Not The Worry (14 Dec 2026)":**
 1. README (the argument, the posture rules, the arc)
@@ -54,7 +54,7 @@ Open the episode on YouTube (https://www.youtube.com/watch?v=dTYJcQj6k7E), find 
 You may also review the other posts sitting in Drive that have not gone out yet, not only this series. For every post, carousel, Reel, Short or newsletter added to Drive since 3 December 2026:
 - Run the same Part 1 checks on it.
 - Open Metricool and compare. List what is in Drive but not in Metricool, what is in Metricool but not in Drive, and anything in both where the words or the image differ.
-- Give me one table: piece, platform, where it lives in Drive, in Metricool or not, verdict (READY / FIX / HOLD), and whether I have approved it in my own words.
+- Give me one table: piece, platform, where it lives in Drive, in Metricool or not, verdict (READY / FIX / HOLD), and whether it is now scheduled.
 
 **Part 5. Load what is missing into Metricool and build the calendar from 27 December.**
 
@@ -68,20 +68,21 @@ Then lay out the calendar, starting Sunday 27 December 2026:
 
 Rules for the calendar:
 - Do not move, edit or delete anything already scheduled. Work around it.
-- Automatic publishing stays OFF. Load every piece as a draft in its slot. A piece only becomes scheduled when I have said "approved" for that specific piece in my own words. Anything I have not approved stays a draft, and you tell me which ones are waiting on me.
-- A piece with a FIX or HOLD verdict is not loaded until it is fixed and I have seen it.
+- Schedule every piece straight away in its slot. I have checked them all, so you do not need to wait for me piece by piece.
+- The one exception: if your Part 1 check finds a wrong number, a quote that is not word for word, or a feature that does not exist, do not schedule that piece. Leave it as a draft and tell me exactly what is wrong. Everything else goes ahead.
+- A piece whose image, carousel or video does not exist yet (for example the four paper carousels until they are rendered, or a clip film without its timestamps) cannot be scheduled. Hold its slot and list it for me.
 - On Instagram the crinkled paper pieces go out as the portrait Reel first; the swipe carousel can follow a week later. On LinkedIn the text post leads and the paper carousel goes out as a document on a different day.
 - Run the six posts of this series in order, with at least two days between them, and never in the same week as another post using the same headline figure (post 4 and GDC 104 both use the Ofcom 81%).
 - Family account pieces use the family voice. The interview review and the clip films are for my own channels only.
 - If there are not enough finished pieces to fill a day, leave the gap and tell me. Do not write new posts to fill it, and do not repeat one.
 
-When you are done, give me the full calendar as a table (date, platform, piece, format, draft or scheduled, what you need from me) and a short list of the gaps.
+When you are done, give me the full calendar as a table (date, platform, piece, format, scheduled or held, what you need from me) and a short list of the gaps.
 
 **Rules that never bend**
-- Never publish or approve. Loading drafts into Metricool is fine; scheduling happens only after I approve that piece.
+- Schedule only what is in Drive. Never write a new post and schedule it without showing me first.
 - Never invent a statistic, a quote, an anecdote or a timestamp.
 - Never spend credits or generate paid footage without asking me first.
 - Never a synthetic person presented as a real parent or child.
 - If something in the pack is wrong, tell me. Do not quietly fix it and move on.
 
-Start with Part 1 and show me the table before doing anything else.
+Work through the parts in order. Show me the Part 1 table, then carry on to the end without waiting for me.
