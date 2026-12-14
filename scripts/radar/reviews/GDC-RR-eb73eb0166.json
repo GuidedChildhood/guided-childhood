@@ -1,0 +1,78 @@
+{
+  "studyId": "GDC-RR-eb73eb0166",
+  "reviewedAt": "2026-12-14T09:31:37.000Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 14 December 2026",
+  "verdict": "REJECT",
+  "editorialPriority": "LOW",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "reviewBasis": "The GOV.UK press release read in full in this run, published 8 December 2026 by the Department for Digital, Culture, Media and Sport. The consultation document itself, linked from the notes to editors, was not read.",
+  "claims": [
+    {
+      "claim": "The consultation is open for seven weeks and closes on 26 January 2027.",
+      "status": "VERIFIED",
+      "basis": "Notes to editors, in the press release: open for seven weeks, closing on 26 January 2027, regulations to be laid in Parliament next year."
+    },
+    {
+      "claim": "Ofcom can investigate and fine providers once services are in scope.",
+      "status": "VERIFIED",
+      "basis": "Press release: fines of up to 18 million pounds or 10 percent of qualifying worldwide revenue, whichever is greater. This describes a power under the Online Safety Act for services that are in scope, and the proposal to extend scope is only a consultation."
+    },
+    {
+      "claim": "Some standalone chatbots sit outside the Online Safety Act today.",
+      "status": "VERIFIED",
+      "basis": "Press release: a standalone chatbot that generates its own responses, does not search the live internet and does not let users share them is not covered, because of how it works. The government says it took the power to close this gap in the Crime and Policing Act 2026."
+    }
+  ],
+  "verifiedStatistics": [],
+  "notQuotable": [
+    "that chatbots will be regulated, this is a consultation on how to use a power, not a decision",
+    "that the fines apply to chatbots today",
+    "any claim that the proposals protect a child, nothing has been evaluated",
+    "any statement of what the consultation document proposes, it was not read"
+  ],
+  "recommendedPlatforms": [],
+  "urgency": "Low. The consultation closes on 26 January 2027, so a note could be time limited, but nothing in it needs a post.",
+  "evidenceConfidence": "NONE as evidence. A government announcement of a consultation contains no study, no figure about children and no outcome.",
+  "limitations": [
+    "A press release, not the consultation text.",
+    "It states intent and a process, with no data on harm from chatbots beyond examples.",
+    "It describes proposals that may change after responses."
+  ],
+  "contradictoryEvidence": [
+    "No outside work was searched in this run. Industry and civil society responses to the proposals, and any assessment of whether extending scope would work, were not weighed."
+  ],
+  "whatThisDoesNotProve": [
+    "That any chatbot is harming children at a measured rate.",
+    "That bringing more chatbots into scope would make children safer.",
+    "That Guided Childhood's approach is right or needed."
+  ],
+  "mediaMisrepresentation": "Coverage was not searched. The likely misreading is a headline that chatbots are now regulated, when the document opens a consultation.",
+  "gdcBeliefs": [
+    "Evidence or silence. A consultation is not evidence, and a post about it would be policy news with no proof path in the product.",
+    "Our design already keeps the child away from any model, a fact we can show in the product, but a regulatory proposal does not prove that design works, so linking the two would flatter what we sell."
+  ],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change. The child never chats with a model, which stands whatever the consultation decides.",
+    "historyChecker": "No change."
+  },
+  "recommendedAudience": "Nobody. If Justin wants to answer the consultation by 26 January, that is his own decision and not a post.",
+  "unresolvedQuestions": [
+    "Whether Justin wants a response to the consultation drafted before 26 January 2027."
+  ],
+  "verification": {
+    "originalSource": "Read the GOV.UK press release at the URL in the candidate, in full, in this run. It says what the candidate says about dates and fines. The consultation document linked from it was not read.",
+    "publicationDate": "Published 8 December 2026 per the GOV.UK page read in this run. Not in the future.",
+    "statisticsAndDenominators": "No study figure. The only numbers are the consultation length of seven weeks, the closing date of 26 January 2027, and the fine ceiling of 18 million pounds or 10 percent of qualifying worldwide revenue.",
+    "sampleAndPopulation": "No sample. It applies to providers of AI services in the UK, not to children studied.",
+    "researchDesign": "A regulatory announcement of a public consultation. It is not research and has no design that can bear a claim about outcomes.",
+    "correlationOrCausation": "Not applicable, there is no finding. Nothing may be worded as if the proposal protects or has protected a child.",
+    "counterEvidence": "None searched in this run, so objections from industry or from children's groups were not weighed.",
+    "strongestObjection": "A careful sceptic would say that a proposal to extend a law is not evidence the law will work, and that a consultation can end with a different scope.",
+    "practicalImplications": "Nothing for a parent or teacher to do except know that a consultation exists and closes on 26 January 2027.",
+    "claimsNotToMake": "Do not say chatbots are regulated, that children are now safer, that fines apply to any chatbot today, or that this supports our product. Never claim an outcome for a child."
+  }
+}
