@@ -12,6 +12,7 @@ import { HappyMasthead, WavyRule, Ribbon } from '@/components/kid/HappyNewsBits'
 import JobsChartBoard, { type BoardRowExtra, type BoxState } from '@/components/quests/JobsChartBoard'
 import type { PickerJob } from '@/components/quests/JobPicker'
 import { jobIconFor } from '@/lib/quests/job-icon'
+import { suggestJobs } from '@/lib/quests/job-suggestions'
 import { starWeekStart } from '@/lib/quests/star-week'
 import { STARTER_JOBS, chartTip, countdownForWeek, themeForWeek } from '@/lib/quests/chart-extras'
 import ChartDecor from '@/components/quests/ChartDecor'
@@ -286,6 +287,13 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
   // The same sections without the stand in bonus row: what can be ticked.
   const realSections = useMemo(() => jobSections(sections), [sections])
   const hasJobs = realSections.length > 0
+  // Up to three jobs worth adding next, each with why (Justin, 12 December
+  // 2026: offer which ones to add, and why). Leads with what the week lacks.
+  const suggestions = useMemo(() => {
+    if (!active) return []
+    const titles = quests.filter(q => q.child_id === active || q.child_id === null).map(q => q.title)
+    return suggestJobs({ ageBand: child?.age_band ?? null, titles })
+  }, [quests, active, child?.age_band])
   const extras: Record<string, BoardRowExtra> = Object.fromEntries(quests.map(q => [q.id, { schedule: q.schedule, scheduleDays: q.schedule_days, blocksScreens: q.blocks_screens }]))
   const today = todayKey()
   const tickFor = (questId: string) => ticks.find(t => t.quest_id === questId && t.tick_date === today && (t.child_id === active || t.child_id === null))
@@ -782,6 +790,26 @@ export default function AfterSchoolList({ initialChild, initialTitle = null }: {
           <button type="button" onClick={addStarters} disabled={!!busy} className="btn btn-gold" style={{ minHeight: 52, padding: '12px 20px', fontSize: 'var(--text-md)' }}>
             {busy === 'starters' ? 'Adding' : `Add these ${STARTER_JOBS.length} for ${name}`}
           </button>
+        </div>
+      )}
+
+      {active && hasJobs && !everyone && suggestions.length > 0 && (
+        <div style={{ ...GROUP, marginTop: 14 }}>
+          <div style={{ padding: '14px 14px 4px' }}>
+            <h2 style={{ ...H2, margin: 0 }}>Worth adding for {name}</h2>
+            <p style={{ ...BODY, fontSize: 'var(--text-sm)' }}>Picked for their age and what the list is missing.</p>
+          </div>
+          {suggestions.map(j => (
+            <div key={j.title} style={{ ...ROW, borderTop: HAIRLINE, alignItems: 'flex-start' }}>
+              <span style={{ paddingTop: 2 }}><HappyIcon name={jobIconFor(j.emoji, j.title)} size={26} /></span>
+              <span style={{ flex: 1, minWidth: 0 }}>
+                <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)' }}>{j.title}</span>
+                <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', lineHeight: 1.45 }}>{j.reason}</span>
+              </span>
+              <button type="button" disabled={!!busy} aria-label={`Add ${j.title}`} style={PILL_BTN}
+                onClick={() => addOther({ title: j.title, emoji: j.emoji, stars: j.stars, schedule: j.schedule, scheduleDays: null, band: j.band ?? null })}>Add</button>
+            </div>
+          ))}
         </div>
       )}
 

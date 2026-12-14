@@ -1,0 +1,29 @@
+KCSIE asks for a yearly review. Pupils still meet what gets through.
+
+GUIDED CHILDHOOD · SCHOOLS
+
+
+** What a filter cannot do
+------------------------------------------------------------
+
+*|IF:FNAME|*Hello *|FNAME|*,*|ELSE:|*Hello,*|END:IF|*
+
+KCSIE 2026 asks for a review of filtering and monitoring at least once every academic year, led by the senior leader responsible with your DSL and IT support, with the checks recorded (paragraph 173).
+
+That review is the school's job, and no lesson replaces it. But a school filter cannot reach a pupil's own phone on mobile data, and some pupils know ways round filters, such as a VPN or a borrowed login.
+
+So one Key Stage 3 lesson takes the workarounds head on: Social media, group chats and the workarounds, for Years 7 to 9. It covers how platforms work, what a VPN or a borrowed account exposes you to, and why the rules exist. It is scripted, and safeguarding flagged with a note for your DSL.
+See it on the curriculum map (https://schools.guidedchildhood.com/curriculum?utm_source=mailchimp&utm_medium=email&utm_campaign=gc_schools_v4&utm_content=sch20)
+
+Justin Phillips
+Guided Childhood
+hello@guidedchildhood.com
+
+Sources: KCSIE 2026, paragraph 173: https://www.gov.uk/government/publications/keeping-children-safe-in-education--2 . DfE, Filtering and monitoring: core standard, updated 16 September 2026: https://www.gov.uk/guidance/meeting-digital-and-technology-standards-in-schools-and-colleges/filtering-and-monitoring-core-standard
+
+Not for your school? Reply "no thanks" and I won't email the school again.
+
+GUIDED CHILDHOOD
+*|LIST_ADDRESSLINE_TEXT|*
+
+Email preferences (*|UPDATE_PROFILE|*)  ·  Unsubscribe (*|UNSUB|*)  ·  View in browser (*|ARCHIVE|*)

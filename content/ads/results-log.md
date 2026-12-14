@@ -27,6 +27,7 @@ A verdict needs at least 300 reached; below that it is too early.
 | loaded paused 23 Nov, never switched on; ad sets ended 30 Nov | round 3 (23 Nov) | left out, one line | Everyone is on Snapchat. They are not. | stacked, one NOT THIS line of the free script | r3-left-out-line | 0 | 0 | 0 | not run: never switched on |
 | loaded paused 23 Nov, never switched on; ad sets ended 30 Nov | round 3 (23 Nov) | founder origin | The same argument every evening. So I built this. | stacked, plain, free script, Justin in the first person | r3-founder-origin | 0 | 0 | 0 | not run: never switched on |
 | loaded paused 23 Nov, never switched on; ad sets ended 30 Nov | round 3 (23 Nov) | left out, seen | Everyone is on Snapchat. You are not on your own. | stacked, script title and intro, reassurance then the free thing | r3-left-out-seen | 0 | 0 | 0 | not run: never switched on |
+| not yet: organic first (TikTok film 12 Dec), then Justin's yes | ban film (10 Dec) | ban date, 30s video | Social media waits until 16 now. What do I teach her first? | 30s vertical film, white ground, real app screens, music | ban-ad | | | | |
 
 ## The Social Billboard
 

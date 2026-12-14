@@ -1,0 +1,151 @@
+{
+ "schemaVersion": "1.0.0",
+ "date": "2026-12-11",
+ "startedAt": "2026-12-11T09:20:01.717Z",
+ "stages": [
+  {
+   "stage": "PREFLIGHT",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": null,
+   "at": "2026-12-11T09:20:01.717Z",
+   "commit": "d57c8d62",
+   "attempts": 1
+  },
+  {
+   "stage": "INBOX",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "documents": 0,
+    "note": "the inbox held no new document"
+   },
+   "at": "2026-12-11T09:20:01.745Z",
+   "commit": "d57c8d62",
+   "attempts": 1
+  },
+  {
+   "stage": "DISCOVER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "newRecords": 8,
+    "total": 315
+   },
+   "at": "2026-12-11T09:22:36.126Z",
+   "commit": "d57c8d62",
+   "attempts": 1
+  },
+  {
+   "stage": "DOSSIER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": 4,
+    "confirmed": 4,
+    "unconfirmed": []
+   },
+   "at": "2026-12-11T09:22:36.989Z",
+   "commit": "d57c8d62",
+   "attempts": 1
+  },
+  {
+   "stage": "REVIEW",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "3 reviewed: GDC-RR-5d259e7c73 HOLD (full text not open), GDC-RR-5581c185b8 HOLD (off thesis, vulnerable group), GDC-RR-1a95f5c279 REJECT (Kaggle descriptive); 57 wait for tomorrow"
+   ],
+   "detail": null,
+   "at": "2026-12-11T09:23:55.289Z",
+   "commit": "d57c8d62",
+   "attempts": 2
+  },
+  {
+   "stage": "HANDOFFS",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": [],
+    "alreadyCurrent": [
+     "GDC-RR-27ae08eb23"
+    ],
+    "duplicateCheck": {
+     "GDC-RR-27ae08eb23": "OVERLAP"
+    },
+    "queue": [
+     "GDC-RR-27ae08eb23"
+    ]
+   },
+   "at": "2026-12-11T09:23:55.694Z",
+   "commit": "d57c8d62",
+   "attempts": 1
+  },
+  {
+   "stage": "PACK REVIEW",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "no pack waiting"
+   ],
+   "detail": null,
+   "at": "2026-12-11T09:24:10.552Z",
+   "commit": "d57c8d62",
+   "attempts": 1
+  },
+  {
+   "stage": "APPROVAL DESK",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "desk document re-copied, text identical; 6 approved posts waiting for Justin to post, 0 ready"
+   ],
+   "detail": null,
+   "at": "2026-12-11T09:26:40.414Z",
+   "commit": "04a841b0",
+   "attempts": 1
+  },
+  {
+   "stage": "PACK QA",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "afternoon: no pack waiting. GDC-089 v3 is unchanged since 10 Dec (already HELD, figure 4 not cleared). ChatGPT's 11:00 status says it made no new version because v3 exists, so the hold reason is not reaching it"
+   ],
+   "detail": null,
+   "at": "2026-12-11T13:20:18.555Z",
+   "commit": "61b1d784",
+   "attempts": 2
+  },
+  {
+   "stage": "FLOW CHECK",
+   "verdict": "HOLD",
+   "by": "claude",
+   "reasons": [
+    "1 candidates inbox: none new today. 2 morning stages and CURRENT start here 09:25: yes. 3 WHAT TO WRITE GDC-089: pack v3 exists but was held 10 Dec and not rewritten, so ChatGPT is stuck. 4 no pack reached READY, no handoff owed. 5 14:30 ChatGPT step not visible from here"
+   ],
+   "detail": null,
+   "at": "2026-12-11T13:20:18.623Z",
+   "commit": "61b1d784",
+   "attempts": 1
+  },
+  {
+   "stage": "DRIVE SYNC",
+   "verdict": "HOLD",
+   "by": "claude",
+   "reasons": [
+    "afternoon: merging main brought a GDC 103 register change, so the Drive register mirror (b2742d50) and start here (04a841b0) are now stale by that one row. Not re-uploaded this run, nothing in them concerns GDC-089. Next morning run re-syncs"
+   ],
+   "detail": null,
+   "at": "2026-12-11T13:20:46.539Z",
+   "commit": "61b1d784",
+   "attempts": 2
+  }
+ ],
+ "updatedAt": "2026-12-11T13:20:46.567Z"
+}

@@ -203,3 +203,30 @@ export const CONSOLE_PAGES_FOR_APP: Record<string, string[]> = {
   roblox: ['xbox', 'playstation'],
   gta: ['xbox', 'playstation'],
 }
+
+/**
+ * What the research says about settings, shown on the hub (11 December 2026).
+ * Each line was checked against its primary source by the citation verifier
+ * before it went on the page: Chen and Shi against the Crossref abstract
+ * (doi:10.1177/1077699018754908), Ofcom against the 2025 report's own wording
+ * ("three-quarters (76%) of parents of all 3-17s say they use at least one";
+ * 62% of parents of 13 to 17s). Turned down: the claim that rules work in
+ * early but not late adolescence (secondary only), the 93% awareness figure
+ * (not Ofcom's), and Livingstone and Helsper 2008 (its risk finding is for
+ * 12 to 17s only and does not show that talking reduced risk). The settings
+ * film zooms on these source lines, so change them only after a new check.
+ */
+export const HUB_RESEARCH: { finding: string; who: string; source: string; href: string }[] = [
+  {
+    finding: 'Across 52 studies, rules cut the time children spent on screens most, but talking and using media together did more to reduce the risks.',
+    who: 'Chen and Shi',
+    source: 'A meta-analysis of parental mediation, Journalism & Mass Communication Quarterly, 2019',
+    href: 'https://doi.org/10.1177/1077699018754908',
+  },
+  {
+    finding: 'Three in four UK parents of 3 to 17 year olds use at least one parental control, falling to 62% for parents of teenagers.',
+    who: 'Ofcom',
+    source: 'Children and Parents: Media Use and Attitudes Report, 2025',
+    href: 'https://www.ofcom.org.uk/media-use-and-attitudes/media-habits-children/children-and-parents-media-use-and-attitudes-report-2025',
+  },
+]

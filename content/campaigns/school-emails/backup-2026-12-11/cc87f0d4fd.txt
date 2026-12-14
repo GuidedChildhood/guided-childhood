@@ -1,0 +1,30 @@
+What the DfE expects of schools using AI, and a review you can hand to governors.
+
+GUIDED CHILDHOOD · SCHOOLS
+
+
+** Before AI reaches pupils
+------------------------------------------------------------
+
+*|IF:FNAME|*Hello *|FNAME|*,*|ELSE:|*Hello,*|END:IF|*
+
+KCSIE 2026 names generative AI among the contact risks (paragraph 165). The DfE says pupils should use it in school only "with appropriate safeguards in place, such as close supervision" and tools with filtering and monitoring, and within each tool's age limits. Its product safety standards are written for suppliers, but schools may find them useful in deciding which tools to allow.
+
+So the Hub has an AI tool review: questions on child data, memory, relationship features and safeguarding, a result with the weakest area first, and a record for governors, saved on your device.
+https://schools.guidedchildhood.com/pilot?utm_source=mailchimp&utm_medium=email&utm_campaign=gc_schools_v4&utm_content=sch23_clip
+
+Starting a review (18 seconds).
+See the pilot (https://schools.guidedchildhood.com/pilot?utm_source=mailchimp&utm_medium=email&utm_campaign=gc_schools_v4&utm_content=sch23)
+
+Justin Phillips
+Guided Childhood
+hello@guidedchildhood.com
+
+Sources: KCSIE 2026, paragraph 165: https://www.gov.uk/government/publications/keeping-children-safe-in-education--2 . DfE, Generative AI in education: https://www.gov.uk/government/publications/generative-artificial-intelligence-in-education . DfE, Generative AI: product safety standards: https://www.gov.uk/government/publications/generative-ai-product-safety-standards
+
+Not for your school? Reply "no thanks" and I won't email the school again.
+
+GUIDED CHILDHOOD
+*|LIST_ADDRESSLINE_TEXT|*
+
+Email preferences (*|UPDATE_PROFILE|*)  ·  Unsubscribe (*|UNSUB|*)  ·  View in browser (*|ARCHIVE|*)

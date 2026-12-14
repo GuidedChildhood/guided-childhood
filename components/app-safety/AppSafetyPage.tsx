@@ -9,7 +9,8 @@ import { DigiWalkAsk, DigiWalkCard } from '@/components/setup-with-me/DigiWalk'
 import { MAKER_VIDEOS, videoForStep } from '@/lib/app-safety/maker-videos'
 import MagnetGate from '@/components/marketing/MagnetGate'
 import { SITE_URL } from '@/lib/config/site'
-import { JsonLd, faqPage } from '@/lib/seo/json-ld'
+import { FOUNDER_AUTHOR, JsonLd, faqPage } from '@/lib/seo/json-ld'
+import AuthorCard from '@/components/app-safety/AuthorCard'
 import { appBySlug } from '@/lib/app-safety/apps'
 import { GUIDES } from '@/lib/content/guides'
 import { AGE_NOTES, gapSentence } from '@/lib/app-safety/ages'
@@ -94,7 +95,7 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
         faqPage(qa),
         {
           '@context': 'https://schema.org', '@type': 'Article', headline: title, description: answer, dateModified: app.checked,
-          mainEntityOfPage: url, author: { '@id': `${SITE_URL}/#organization` }, publisher: { '@id': `${SITE_URL}/#organization` },
+          mainEntityOfPage: url, author: FOUNDER_AUTHOR, publisher: { '@id': `${SITE_URL}/#organization` },
           about: { '@type': 'SoftwareApplication', name: app.name, author: { '@type': 'Organization', name: app.maker } },
         },
         {
@@ -153,7 +154,7 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
           below the first screen, so most parents never saw the one step that
           works: in the 14 days to 7 December it took 21 of the 32 tracked
           clicks on these pages, the header button 5. */}
-      <p style={{ ...SMALL, margin: '18px 0 0' }}>{app.whatItIs} Checked against {app.maker}&apos;s own pages on {formatDate(app.checked)}.</p>
+      <p style={{ ...SMALL, margin: '18px 0 0' }}>{app.whatItIs} By <a href="#author" style={LINK}>Justin Phillips</a>, checked against {app.maker}&apos;s own pages on {formatDate(app.checked)}.</p>
 
       {/* Two across on a phone, four on a desktop: one column spent about 360px
           of the phone's height on four short facts (28 November 2026). */}
@@ -387,6 +388,8 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
           </ul>
         </section>
       )}
+
+      <AuthorCard maker={app.maker} checked={formatDate(app.checked)} />
 
       <section aria-labelledby="more" style={{ marginTop: '48px' }}>
         <h2 id="more" style={{ ...H2, fontSize: 'var(--text-xl)', margin: '0 0 12px' }}>More on this</h2>

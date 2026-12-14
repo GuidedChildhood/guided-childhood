@@ -22,6 +22,7 @@ import { appHandoff } from '@/lib/app-safety/handoff'
 import { track } from '@/components/Analytics'
 import { readUtm, VIA_PARAM, VIA_LINK } from '@/lib/video/utm'
 import { hasUtm } from '@gc/shared/utm'
+import { takeLandingUtm } from '@/lib/video/landing-utm'
 import WorryPicker from '@/components/onboarding/WorryPicker'
 import WhatWeAreNot from '@/components/marketing/WhatWeAreNot'
 import { WORRIES, CATCH_ALL_ID, challengeFor, toWorryIds, worryLabel } from '@/lib/onboarding/worries'
@@ -192,6 +193,21 @@ export default function StarterPackPage() {
   const [savingEmail, setSavingEmail] = useState(false)
   /** True once the account exists, so the reveal stops offering to make one. */
   const [accountMade, setAccountMade] = useState(false)
+  // ── THE EMAIL FIRST, ON ITS OWN (14 December 2026) ────────────────────────
+  //
+  // 19 November to 14 December, UK: about thirty parents reached their plan,
+  // three tapped Save, none made an account, and one was gone from this screen
+  // in thirteen seconds. It opened on a birth month, a name, an email and a
+  // password all at once. And because the email was only ever typed beside the
+  // password, a parent who wanted the plan kept but would not make a password
+  // left us nothing at all: no lead, no way back.
+  //
+  // So the screen asks one thing first. The email alone, one button (Citi Bike
+  // and Cal AI on Mobbin: "What's your email?", one box, one line of why). The
+  // lead is saved with their answers the moment it is given, and the password
+  // comes on the next beat. True once the email has been kept.
+  // plans/2026-12-14-share-and-signup-plan.md.
+  const [emailKept, setEmailKept] = useState(false)
   // True once the account exists and needs email confirmation before they can
   // step into the platform (only when Confirm email is switched on in
   // Supabase). With it off, a session is created and this stays false.
@@ -494,8 +510,11 @@ export default function StarterPackPage() {
   useEffect(() => {
     const params = new URLSearchParams(arrivedWith())
     const src = params.get('src')
-    const utm = readUtm(params)
     const counted = params.get(VIA_PARAM) === VIA_LINK
+    // No source on this address: the UTMs a guide page landed with, if any
+    // (components/analytics/LandingUtm.tsx). Taken either way so they count once.
+    const landed = takeLandingUtm()
+    const utm = !src && !counted && !hasUtm(readUtm(params)) && landed ? readUtm(new URLSearchParams(landed)) : readUtm(params)
     if (!counted && (src || hasUtm(utm))) {
       fetch('/api/video-link/follow', {
         method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ src, utm }), keepalive: true,
@@ -614,6 +633,31 @@ export default function StarterPackPage() {
     setTimeout(() => setStep('reassure'), 280)
   }
 
+  // What the lead carries: the answers, never the typed worry. One copy, so the
+  // email beat and the account beat send the same thing. captureLead({}) after
+  // sign up used to replace whatever was saved with the name alone.
+  function leadAnswers(): Record<string, unknown> {
+    return { ageBand, concerns: picks, challenge, feeling, timeCommitment }
+  }
+
+  // The first beat of the account step. A valid email is all it needs: the
+  // lead is written (and Justin's phone pinged) without waiting, and the
+  // screen moves on to the password. Nothing here can fail in front of the
+  // parent, because the lead is best effort and the account is the next beat.
+  function keepEmail() {
+    const clean = email.trim().toLowerCase()
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(clean)) {
+      setEmailError('Please enter a valid email so we can save your pathway.')
+      track('account_error', { kind: 'invalid_email' })
+      return
+    }
+    setEmailError('')
+    setEmailKept(true)
+    track('account_email_saved')
+    captureLead(leadAnswers())
+    window.scrollTo({ top: 0 })
+  }
+
   // Save the lead server side, best effort, keyed by email. Never blocks the
   // flow, and returns immediately when there is no email, which is the normal
   // case for a new parent now that the account comes last: the first time we
@@ -651,10 +695,13 @@ export default function StarterPackPage() {
     const clean = email.trim().toLowerCase()
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(clean)) {
       setEmailError('Please enter a valid email so we can save your pathway.')
+      track('account_error', { kind: 'invalid_email' })
+      setEmailKept(false)
       return
     }
     if (password.length < 8) {
       setEmailError('Choose a password of at least 8 characters.')
+      track('account_error', { kind: 'short_password' })
       return
     }
     setEmailError('')
@@ -702,6 +749,10 @@ export default function StarterPackPage() {
       // A dead fetch is not an answer about this account, so it must never be
       // shown as one. Everything else Supabase says is a real reply.
       const offline = networkAuthMessage(error.message)
+      const exists = msg.includes('already registered') || msg.includes('already been registered')
+      // Which kind of refusal, never what it said: the message can carry the
+      // address. This is how we see where a parent stops on this screen.
+      track('account_error', { kind: offline ? 'offline' : exists ? 'exists' : 'other' })
       setEmailError(
         offline ??
         (msg.includes('already registered') || msg.includes('already been registered')
@@ -711,7 +762,7 @@ export default function StarterPackPage() {
       setSavingEmail(false)
       return
     }
-    await captureLead({})
+    await captureLead(leadAnswers())
     track('account_created')
 
     // With confirmation off a session exists now, so the answers are written
@@ -797,6 +848,46 @@ export default function StarterPackPage() {
   // its own file because walking the funnel never reaches it: see
   // components/starter/SavingPathway.tsx and /dev/starter-finishing.
   if (finishing) return <SavingPathway childName={childName} />
+
+
+  // The birth month, asked on the account step (14 November 2026). Lifted out
+  // of the screen so it can sit in either beat: see where it is drawn.
+  const birthMonthBox = (!dob || birthdayHere) ? (
+              <div style={{ marginBottom: '18px' }}>
+                <label htmlFor="birth-month" style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 600, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--ink-muted)', marginBottom: '6px' }}>
+                  {childName.trim() ? `Which month was ${childName.trim()} born?` : 'Which month were they born?'} Optional
+                </label>
+                {/* It was always optional (nothing here can refuse to go on) but
+                    nothing said so, and it is the first thing on the screen. */}
+                <p style={{ color: 'var(--ink-soft)', fontSize: 'var(--text-sm)', lineHeight: 1.55, margin: '0 0 10px' }}>
+                  Just the month, so lessons match their school year. You can skip it.
+                </p>
+                <div style={{ display: 'flex', gap: '10px' }}>
+                  <select
+                    id="birth-month"
+                    className="input"
+                    value={dobMonth ?? ''}
+                    onChange={e => { setBirthdayHere(true); setDobMonth(e.target.value ? Number(e.target.value) : null) }}
+                    style={{ flex: 1, minWidth: 0, fontSize: 'var(--text-md)' }}
+                  >
+                    <option value="">Month</option>
+                    {MONTHS.map((m, i) => <option key={m} value={i + 1}>{m}</option>)}
+                  </select>
+                  {ageYears == null && (
+                    <select
+                      className="input"
+                      aria-label="Birth year"
+                      value={dobYear ?? ''}
+                      onChange={e => { setBirthdayHere(true); setDobYear(e.target.value ? Number(e.target.value) : null) }}
+                      style={{ flex: 1, minWidth: 0, fontSize: 'var(--text-md)' }}
+                    >
+                      <option value="">Year</option>
+                      {BIRTH_YEARS.map(y => <option key={y} value={y}>{y}</option>)}
+                    </select>
+                  )}
+                </div>
+              </div>
+  ) : null
 
   return (
     <div style={{ minHeight: '100dvh', background: '#fff', display: 'flex', flexDirection: 'column' }}>
@@ -959,7 +1050,7 @@ export default function StarterPackPage() {
               fontWeight: 900, letterSpacing: '-0.03em', lineHeight: 1.1,
               color: 'var(--ink)', marginBottom: '10px', textAlign: 'center',
             }}>
-              {childName.trim() ? `Save ${childName.trim()}’s plan` : 'Save your plan'}
+              {emailKept ? 'Saved. One last thing.' : childName.trim() ? `Save ${childName.trim()}’s plan` : 'Save your plan'}
             </h1>
             <p style={{ color: 'var(--ink-soft)', fontSize: 'var(--text-base)', marginBottom: '24px', lineHeight: 1.6, textAlign: 'center' }}>
               {/* The line has to tell the truth in whichever state ships. With a
@@ -977,8 +1068,12 @@ export default function StarterPackPage() {
                   2026, Justin chose it): the free days carry the starter
                   scripts and DiGi on a daily limit (lib/access.ts), which is
                   what FreeDoor and the upgrade page already say. */}
-              {oneTap ? 'One tap and it is yours, with four days free. No card.'
-                      : 'Your email and a password, and it is yours. Four days free, no card.'}
+              {/* Two beats since 14 December 2026 (see emailKept above): the
+                  email alone, then the password. Each line says only what its
+                  own beat asks for. */}
+              {emailKept ? 'Choose a password and step straight in. Your plan is kept either way.'
+                : oneTap ? 'One tap and it is yours, with four days free. No card.'
+                : 'Just your email, and the plan is kept. Four days free, no card.'}
             </p>
 
             {/* Above the email, not below it. The Mobbin sweep of account
@@ -996,94 +1091,90 @@ export default function StarterPackPage() {
                 carries it too. A select, not a box: nothing here can refuse to
                 go on (scripts/check-starter-order.mjs). Shown only while the
                 birthday is still missing. */}
-            {(!dob || birthdayHere) && (
-              <div style={{ marginBottom: '18px' }}>
-                <label htmlFor="birth-month" style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 600, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--ink-muted)', marginBottom: '6px' }}>
-                  {childName.trim() ? `Which month was ${childName.trim()} born?` : 'Which month were they born?'} Optional
-                </label>
-                {/* It was always optional (nothing here can refuse to go on) but
-                    nothing said so, and it is the first thing on the screen. */}
-                <p style={{ color: 'var(--ink-soft)', fontSize: 'var(--text-sm)', lineHeight: 1.55, margin: '0 0 10px' }}>
-                  Just the month, so lessons match their school year. You can skip it.
-                </p>
-                <div style={{ display: 'flex', gap: '10px' }}>
-                  <select
-                    id="birth-month"
-                    className="input"
-                    value={dobMonth ?? ''}
-                    onChange={e => { setBirthdayHere(true); setDobMonth(e.target.value ? Number(e.target.value) : null) }}
-                    style={{ flex: 1, minWidth: 0, fontSize: 'var(--text-md)' }}
-                  >
-                    <option value="">Month</option>
-                    {MONTHS.map((m, i) => <option key={m} value={i + 1}>{m}</option>)}
-                  </select>
-                  {ageYears == null && (
-                    <select
-                      className="input"
-                      aria-label="Birth year"
-                      value={dobYear ?? ''}
-                      onChange={e => { setBirthdayHere(true); setDobYear(e.target.value ? Number(e.target.value) : null) }}
-                      style={{ flex: 1, minWidth: 0, fontSize: 'var(--text-md)' }}
-                    >
-                      <option value="">Year</option>
-                      {BIRTH_YEARS.map(y => <option key={y} value={y}>{y}</option>)}
-                    </select>
-                  )}
-                </div>
-              </div>
+            {/* With a provider on, the month stays above it so the one tap way
+                in carries it. Without one it waits for the second beat, under
+                the password, so the first thing asked is the email alone. */}
+            {oneTap && !emailKept && birthMonthBox}
+
+            {!emailKept && (
+              <ProviderButtons
+                redirectTo="/starter-pack?finish=1"
+                onBeforeRedirect={() => keepPendingSetup(pendingNow())}
+              />
             )}
 
-            <ProviderButtons
-              redirectTo="/starter-pack?finish=1"
-              onBeforeRedirect={() => keepPendingSetup(pendingNow())}
-            />
-
-            {/* First, because it is the friendly one and it sets the tone for
-                the two boxes under it. Optional: nothing checks it, and the
-                button works without it. */}
-            <input
-              className="input"
-              type="text"
-              autoComplete="given-name"
-              placeholder="Your first name"
-              maxLength={40}
-              value={name}
-              onChange={e => { setName(e.target.value); try { localStorage.setItem('gc_starter_name', e.target.value.trim()) } catch {} }}
-              style={{ fontSize: 'var(--text-md)', marginBottom: '12px' }}
-            />
-            <input
-              className="input"
-              type="email"
-              inputMode="email"
-              autoComplete="email"
-              placeholder="you@email.com"
-              value={email}
-              onChange={e => { setEmail(e.target.value); if (emailError) setEmailError('') }}
-              style={{ fontSize: 'var(--text-md)', marginBottom: '12px' }}
-            />
-            <input
-              className="input"
-              type="password"
-              autoComplete="new-password"
-              placeholder="Create a password"
-              value={password}
-              onChange={e => { setPassword(e.target.value); if (emailError) setEmailError('') }}
-              onKeyDown={e => { if (e.key === 'Enter') submitAccount() }}
-              style={{ fontSize: 'var(--text-md)', marginBottom: emailError ? '10px' : '16px' }}
-            />
+            {!emailKept ? (
+              <>
+                <label htmlFor="save-email" style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 600, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--ink-muted)', marginBottom: '6px' }}>
+                  Your email
+                </label>
+                <input
+                  id="save-email"
+                  className="input"
+                  type="email"
+                  inputMode="email"
+                  autoComplete="email"
+                  placeholder="you@email.com"
+                  value={email}
+                  onChange={e => { setEmail(e.target.value); if (emailError) setEmailError('') }}
+                  onKeyDown={e => { if (e.key === 'Enter') keepEmail() }}
+                  style={{ fontSize: 'var(--text-md)', marginBottom: emailError ? '10px' : '16px' }}
+                />
+              </>
+            ) : (
+              <>
+                {/* What was kept, and a way to put it right. A parent who
+                    mistyped finds out here, not from an email that never
+                    comes. */}
+                <p data-kept-email style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'center', gap: '4px 10px', background: 'var(--cream)', border: '1.5px solid var(--border)', borderRadius: 'var(--radius-tile)', padding: '10px 14px', margin: '0 0 16px', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', lineHeight: 1.5, overflowWrap: 'anywhere' }}>
+                  <span>Kept for {email.trim().toLowerCase()}</span>
+                  <button type="button" onClick={() => { setEmailKept(false); setEmailError('') }} style={{ background: 'none', border: 'none', cursor: 'pointer', padding: '10px 4px', minHeight: 44, fontFamily: 'inherit', fontSize: 'var(--text-sm)', fontWeight: 700, color: 'var(--ink)', textDecoration: 'underline' }}>
+                    Change
+                  </button>
+                </p>
+                <input
+                  className="input"
+                  type="password"
+                  autoComplete="new-password"
+                  placeholder="Create a password"
+                  aria-label="Create a password, at least 8 characters"
+                  autoFocus
+                  value={password}
+                  onChange={e => { setPassword(e.target.value); if (emailError) setEmailError('') }}
+                  onKeyDown={e => { if (e.key === 'Enter') submitAccount() }}
+                  style={{ fontSize: 'var(--text-md)', marginBottom: '12px' }}
+                />
+                {/* Optional: nothing checks it, and the button works without
+                    it. Under the password now, because the password is the one
+                    thing this beat needs. */}
+                <input
+                  className="input"
+                  type="text"
+                  autoComplete="given-name"
+                  placeholder="Your first name"
+                  aria-label="Your first name, optional"
+                  maxLength={40}
+                  value={name}
+                  onChange={e => { setName(e.target.value); try { localStorage.setItem('gc_starter_name', e.target.value.trim()) } catch {} }}
+                  style={{ fontSize: 'var(--text-md)', marginBottom: '16px' }}
+                />
+                {!oneTap && birthMonthBox}
+              </>
+            )}
             {emailError && (
-              <p style={{ color: 'var(--terracotta-dark)', fontSize: 'var(--text-sm)', textAlign: 'center', marginBottom: '14px', lineHeight: 1.5 }}>
+              <p role="alert" style={{ color: 'var(--terracotta-dark)', fontSize: 'var(--text-sm)', textAlign: 'center', marginBottom: '14px', lineHeight: 1.5 }}>
                 {emailError}
               </p>
             )}
 
             <button
-              onClick={submitAccount}
+              onClick={emailKept ? submitAccount : keepEmail}
               disabled={savingEmail}
               className="btn btn-gold"
+              data-track={emailKept ? 'account-step-in' : 'account-keep-email'}
               style={{ width: '100%', justifyContent: 'center', fontSize: 'var(--text-base)', padding: '17px', opacity: savingEmail ? 0.7 : 1 }}
             >
-              {savingEmail ? 'One moment...' : 'Save it and step in'}
+              {savingEmail ? 'One moment...' : emailKept ? 'Save it and step in' : 'Save my plan'}
             </button>
             <p style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', color: 'var(--ink-muted)', textAlign: 'center', marginTop: '14px', letterSpacing: '0.05em', lineHeight: 1.6 }}>
               No card. We save your pathway and email the occasional genuinely useful thing. Unsubscribe any time.

@@ -293,7 +293,9 @@ check('a bare NOT RECOMMENDED with no reason is still held',
   Q.checkPack({ ...gp, instagram: undefined, declined: { 'INSTAGRAM CAPTION': 'NOT RECOMMENDED' } }).failures.some((f) => /Instagram and Facebook versions/.test(f.check)))
 {
   const S = await import('./settings.mjs')
-  check('automatic publishing is off unless the settings say exactly "on"', S.autoPublishAllowed() === false && S.autoPublishAllowed({ ...S.SETTINGS, permissions: { ...S.SETTINGS.permissions, E_automatic_publishing: 'yes' } }) === false)
+  // The live switch was turned on by Justin on 14 December 2026, so the rule is tested on copies of the settings rather than on whatever the file says today.
+  const withE = (v) => ({ ...S.SETTINGS, pause: { all: false, scheduling: false }, permissions: { ...S.SETTINGS.permissions, E_automatic_publishing: v } })
+  check('automatic publishing is off unless the settings say exactly "on"', S.autoPublishAllowed(withE('off')) === false && S.autoPublishAllowed(withE('yes')) === false && S.autoPublishAllowed(withE('on')) === true)
   check('the pause switch stops scheduling', S.schedulingAllowed() === true && S.schedulingAllowed({ ...S.SETTINGS, pause: { all: false, scheduling: true } }) === false)
   check('the QA limits are the settings file values', Q.LIMITS.linkedinWordsMin === S.SETTINGS.linkedin.words.min && Q.LIMITS.linkedinCharsHard === S.SETTINGS.linkedin.characters.hard)
 }

@@ -278,6 +278,10 @@ until he says so. Detail in `content/child-films/animation-pilot-1.4/README.md`.
 - Freeze: no new guides, games or age pages until 7 January 2027. Improving existing pages is fine.
 - Next: Justin named as author on the 46 hubs, and one data led story a month for earned links. Read on 20 January: 3,000 to 6,000 views and 15 to 40 clicks a day. If it stays flat, earned links come first. PR 1955.
 
+## 10 December 2026: Justin named on the app pages, first data story drafted
+
+- The app safety pages (hubs and kept age pages) now name Justin as author: a byline by the checked date, an author card above "More on this" using the homepage's own words, and Article schema author set to the founder Person (`FOUNDER_AUTHOR` in lib/seo/json-ld.tsx).
+- Data story 1, "One app, three ages", is drafted in content/press/2026-12-10-one-app-three-ages/story.md. It uses the 46 app dataset, not the stage check, which has 59 answers and is too few to trust. Draft only: Justin approves the quote, the five named apps get rechecked on the day it is sent, and he sends it himself.
 ## 10 December 2026: the weekly loop, and the first phone age card
 
 - Justin: every Friday, a full LinkedIn review; all future posts follow the rules; ChatGPT is part of the engine and writes a Friday feedback doc to Drive; goal: every approved post goes live.
@@ -294,3 +298,103 @@ until he says so. Detail in `content/child-films/animation-pilot-1.4/README.md`.
 - Still open: "stop and tell" is in 10 other live lessons, including the
   Foundation lesson "The stop and tell rule". It is Justin's call whether to
   bridge the two names or leave them.
+## 10 December 2026: the homepage and every guide link to the app pages
+
+Justin: "yes go ahead with step 4". The homepage linked to none of the 46 app
+pages, the family that held through the November fall; it now links to the ten
+most searched (Search Console, 42 days, lib/app-safety/home-apps.ts). Six guides
+gained their apps; "I shouted at my child" is exempt, being about no app. A
+guard fails any new guide that names no app. PR 1961.
+
+## 11 December 2026: the Vercel bill is builds, and the root app now skips builds that change nothing it reads
+
+- November's Vercel bill was $277.74 before VAT, and $253.88 of it (91%) was Build CPU Minutes. Running the live app cost about $4. 3,935 deployments in the month, about 3,500 of them full builds of the same app.
+- `guided-childhood` has not deployed to production since 9 July but built 1,732 previews in the month, about half the build minutes. `guided-childhood-app` is the live app. That settles the board's "which Vercel project is the parent app" question; retiring the other needs Justin in the Vercel dashboard.
+- Root `vercel.json` gains an `ignoreCommand`: a push that only touches plans, docs, research, videos, design-refs, brand, digi-squad, .claude or root markdown no longer builds. The app reads none of those (checked); `content/` and `publishing/` still build. 17% of last month's root builds were that kind. Any git error builds, so a deploy can never be skipped by accident. PR forthcoming.
+- Migrations: repo and ledger agree to 431 with nothing new, and 412b's narrowed grants are live. The renumber-wave-3-425 board task is done without a PR: main no longer holds two 423s.
+
+## 11 December 2026: no Vercel previews for Claude's branches; GitHub type checks pull requests instead
+
+- Justin's choice, to cut the build bill: the old `guided-childhood` project is disconnected (it had not shipped since 9 July), and now neither the app nor schools builds a preview for a `claude/` branch. Production still builds on every merge to main, and previews still build for any other branch.
+- Those previews were the only thing that compiled a pull request before merge. So a new GitHub workflow, Typecheck, runs `next typegen` then `tsc --noEmit` on every pull request that changes code. Main type checks clean today (0 errors, about 75 seconds), and a planted error fails it.
+- What is no longer caught before merge: an error that only appears while a page renders. That now surfaces at the production build, and Vercel keeps the last good deploy live when a build fails, so no outage for parents.
+- Expected bill: about $60 a month with VAT, down from $333.
+
+### 11 December 2026: ChatGPT handoff reconciled
+099 and 100 found live on 10 Dec in Metricool analytics, marked COMPLETED. 074 HOLD pending a 218 word v2 (Justin to approve). 087 HOLD (repeats the 7 Dec Mumsnet newsletter post). Running order sent to ChatGPT; moving 062's existing planner entry needs Justin's yes. Reply note in content/packs/2026-12-11-handoff-reply/.
+
+### 11 December 2026: GDC 103 school readiness campaign drafted
+Nine pieces for Justin, queue RESERVE (not draftable). DfE 8 Dec guidance read in full: it says "continue teaching online safety" and names readiness at 16, but never mentions RSHE or a curriculum, so the progressive curriculum case is written as Justin's reading. The live /check tool is a requirements checklist for five South West areas, not a curriculum checker, and is described that way. Pack: content/packs/2026-12-11-school-readiness/.
+## 11 December 2026: the Mailchimp school pilot flow paused, the import's tag fixed, SB Parents v3 restarted
+
+- The 4 December import of about 1,600 cold schools was tagged "Pilot School", the tag journey 762 (School pilot) starts on and the S series excludes as genuine pilots. All 1,597 got "Pilot email 1: on sign up"; 638 bounced (40%).
+- Justin paused 762 at 10:00 UTC, before email 2 was due at 14:51. The 1,597 are still queued in its one week delay, so resuming it sends email 2 to all of them at once. Never resume 762; replicate it for genuine pilots instead.
+- "Pilot School" was swapped for "Schools import 4 Dec" on all 1,371 still subscribed (every tag dated 4 December, sent with is_syncing so nothing fired). Ten Schools Opted In contacts are back in line for v3's S06 to S09.
+- Our code tags real pilots "School pilot" (lib/email/mailchimp-schools.ts); the flows expect "Pilot School". Open for Justin: MAILCHIMP_SCHOOLS_PILOT_TAG=Pilot School in Vercel.
+- SB Parents v3 (765): the 112 tagged before it went live were enrolled by removing and re-adding their tag. First email, SB16, about 18 December.
+- GC Parents v3 after the tour (764) waited for "GC Tour Done", which journey 758 never applied. Justin added that tag at both path ends of 758 the same morning, so 764 starts as the 374 finish. Schools v4 (760) and v5 (766) were never broken: S09 in v3 starts v4, S26 in v4 starts v5.
+- No imported list goes near a send again until it is verified. The Mailchimp API key is a network secret on the Default environment for us8.api.mailchimp.com.
+
+### 11 Dec 2026: GDC 103 approved
+Justin approved the school readiness campaign in full ("approived"). Queue 103 RESERVE to APPROVED. ChatGPT checks it before any Metricool draft; suggested slot for the short post is Sat 19 Dec, the free day. The school email goes to the consented waitlist only, never the 4 Dec import. Detail: PR 1973 and content/packs/2026-12-11-school-readiness/.
+
+### 11 Dec 2026: Profile first CTA rules, GDC 103 final
+Justin set standing LinkedIn link and CTA rules: one objective per post, no body link by default, first comments for sources, newsletters close on a share ask, profile first via three Featured assets with their own UTMs (.claude/skills/content-engine/linkedin-cta-rules.md). Four week CTA test in the Friday review, to 15 Jan 2027. The school checklist now records which link sent a school (source_note). GDC 103 final pack after ChatGPT's review; short post Sat 19 Dec 12:30. PR 1974.
+
+## 12 December 2026: every school email links to the free checklist and the pilot; the French link is gone
+
+- Audit of all 35 school emails: the free online safety checklist (/check) was linked in none, the pilot in 9, and the French lesson link in the main invitation and pilot email 2 404s for every visitor. Open and click tracking is off on the invitations by design, so their zeros mean not measured.
+- 48 edits across 32 emails, drafted by a 13 agent workflow, each line founder voice reviewed and checked live (unique match, no dashes, every link loads and none hits /unlock). Lines that invite any school to type a postcode say the checklist covers the South West first, with a waitlist elsewhere.
+- Running flow emails cannot be edited through the API, so Justin paused Schools v3, v4 and v5 for the edits and turned them back on (v3 still 626 in progress).
+- Sent campaigns cannot be edited, so the weekly invitation and reminder became new templates, 0aa32a80e1 and 3540c46a04. The Monday prospects task now replicates those and excludes `Pilot School` from the reminder.
+- Every original is backed up in content/campaigns/school-emails/backup-2026-12-11/ (restore one with PUT /campaigns/<id>/content).
+- Follow up the same day: an independent check found the 24 flow emails had reverted, because each is built from its own template and Mailchimp rebuilds it on resume. The edits now live in the templates (PATCH /templates/<id>), verified 24 of 24 with the flows running. Never PUT content on a flow email again; the backup README says how. Same pass: South West note added to the invitation template, an S07 line that overstated KCSIE removed, 34 modules corrected to 35 in S04, S05, S25.
+
+## 12 December 2026: cold school emails stay on Mailchimp for now; a Sales Navigator pack for Justin to run by hand
+
+- Resend was ruled out for school outreach: its acceptable use policy bans cold outreach, business to business included, and the same account sends parents their sign in emails. The saving would have been small (about $40 a month against about £46).
+- Mailchimp's own terms also ban lists taken from public websites, which is how the school prospects list is built. Justin, 12 December: keep the cold emails on Mailchimp for now. Revisit if Mailchimp flags the account or bounces climb again; the alternative is a cold email tool on a separate domain, keeping Mailchimp for schools that opted in.
+- LinkedIn Sales Navigator: Claude cannot operate it and never automates it. The pack in content/campaigns/school-linkedin/ gives the searches, lists, routine and message prompts; Justin writes every message and Claude checks it.
+- The ICO counts social media direct messages as electronic mail, and a head's LinkedIn account is their own, so the default sequence carries no pitch and no link: an invitation, a thank you with one real question, and the checklist or pilot only when asked or on a yes. Unasked follow ups and cold InMails are Justin's decision. A privacy notice line about LinkedIn outreach is needed before 5 January. One channel per school from 5 January, logged in the prospects log.csv.
+## 12 December 2026: Quests suggests what to add and why; free week back moves to the first win back
+
+- Quests shows "Worth adding for <child>": up to three age ranked jobs the child does not have, leading with the gap (nothing outside, no routine, no screen habit), one tap to add. Picker in `lib/quests/job-suggestions.ts`.
+- The free week back now leads win back email 1, about a week after a trial lapses, instead of waiting about five weeks for win back 2. One grant per family is unchanged. Plan: plans/2026-12-12-suggested-jobs-and-early-offer.md.
+
+## 12 December 2026: the plan is ready screen leads with their answers, the RSHE promise and the road to 16
+
+- Above the fold: their worry read back, lessons that follow the RSHE guidance so they know first, stars to screen time instead of policing, and the five stage road to 16 with the ban date for stage 3 up. Trial line names the reminder email. Then, on Justin's goal, the rest of the page sits behind one See the whole plan row, so a phone reads about 3 screens, not 11; the help first path is unchanged. PR 1980.
+
+## 14 December 2026: the account step asks for the email alone first; the share names the class WhatsApp group
+
+- Why: 19 Nov to 14 Dec, UK, about 30 parents reached their plan, 3 opened the account step, none finished, and the 4 accounts PostHog holds were 20 second walk throughs from abroad. The share link had never been opened. Traffic report: `reports/Traffic beyond Google search.md` (parent groups first, press second, schools and Safer Internet Day third, no volume blog, no paid until a free route signs someone up).
+- The account step is two beats: the email alone (the lead is saved with the answers at once), then the password, optional name and optional month. Still three boxes. New events `account_email_saved` and `account_error` (fixed kind, never the message).
+- The share reads "Send this to your class WhatsApp group", shows the exact message first, and counts taps. Same link, same place after the door.
+- Parked: magic link sign in, until the one box step has a fortnight of numbers. Read on 28 December. Plan: plans/2026-12-14-share-and-signup-plan.md. PR 1990.
+## 14 December 2026: weekly search, the ban question on every app page
+
+- Two of the three questions Muse said the connector must answer missed the library: "How long should they be on there?" found no script and "been on there too long" found "Too young for a first social media account" on the word too. Justin: "1 yes". A time question now leads with the free ending script for the child's age (lib/muse/time-intent.ts) and the Muse matcher drops too, long and much. Muse only, DiGi in the app and the Meta submission are untouched. The model written answers are still unread, there is no key in a cloud session. No migration.
+
+## 8 December 2026: Planet Friends toys are not talking AI, Boop is Pebble, no microphones in pod one
+
+- Justin agreed the strategy (PR 1918, research/planet-friends-ai/07-strategy.md): no plush a child chats with. A closed, human checked voice library instead, in gated steps: plain Pebble and Bloop plush at £28 first, then a Bloop routines audio pod, Pebble learning later behind its own decision. Keeps "the child never chats with a model" intact.
+- "Boop" in the brief means Pebble. Pebble carries learning and discovery; Bloop keeps routines.
+- The first pod has no microphones fitted ("mics off"). The privacy policy needs no voice change for it; any listening Pebble pod later is a new board and a new decision with a DPIA.
+- Still open: where RHYTHM lives, hardware timing, sending the six supplier emails, the shop pre order page.
+- Every app page now answers "Will <app> be banned for under 16s in the UK?" from `BANNED_PLATFORMS` and the gov.uk release of 7 December: expected in, named as carrying on, messaging or games outside as announced, or not named. Hidden once the flag is full_ban_u16. Two guides now open with the answer. Google shown a day fell to 192 (11 December) and the hubs are falling too, so links come first. A second crawler (direct, one page, many countries) also fires stage_check_step from 11 December; counts use referred or UK sessions. Plan: plans/seo/2026-12-14-plan.md.
+### 14 Dec 2026: LinkedIn week, GDC 104 to 106 written for the gaps only
+The week of 14 Dec is already full of approved posts (post picker), so three posts were written for the open slots, not five: 104 Ofcom children and AI chatbots (Fri 18 if 074 v2 is not approved, else Mon 28), 105 eSafety six months on, parents seeing less (Tue 29), 106 Lind, Schueller and Odgers, the youngest person in the trials was 16 (Thu 31). 120 to 220 words under Justin's short post experiment. Ofcom and eSafety block automated reading, so each carries one figure for Justin to confirm on the page. PR 1986.
+
+### 14 Dec 2026: The Phone Is Not The Worry series drafted; crinkled paper is the evidence default
+- Justin asked for a controversial but fact checked review of Haidt on TRIGGERnometry (12 Dec), built into a start, middle and end series on every platform. Pack: content/packs/2026-12-14-phone-is-not-the-worry/ (six LinkedIn posts, newsletter, family IG and FB, Shorts, quote cards, one page close, ChatGPT prompt). All DRAFT, none approved. Posture: concede first, criticise claims never motive, ban neutral.
+- Real clips are allowed under fair dealing (Justin, 14 Dec): 5 to 15 seconds, attributed, always followed by longer commentary, Justin's channels only. Rules in the pack's clip-sheet.md. No timestamps yet.
+- Metricool read (read only): the crinkled paper carousel as a Reel did 1,237 views against a median Reel of about 137, so it is the default for evidence stories, Instagram Reel first, LinkedIn text still leads. Recorded in config/content-engine.json and content/analytics/visual-performance-2026-12-14.md. One piece, so reviewed at two weeks.
+- Post 4 uses the same Ofcom 81% as GDC 104; do not run both in one week. Matt Gray and Donnelly early growth: content/linkedin/matt-gray-and-donnelly-early-growth.md.
+- Justin, 14 Dec, in his own words: "everything straight away as checked all". The ChatGPT prompt now tells ChatGPT to schedule everything in Drive since 3 Dec in Metricool from 27 Dec (Instagram, TikTok and Facebook daily, LinkedIn every other day), holding only a piece with a wrong number, a misquote, a feature that does not exist, or a missing asset. Existing scheduled posts are not touched.
+- Justin, 14 Dec: "render the carousels and put in drive". The four paper carousels (A to D) are rendered by our engine (slides, LinkedIn PDF, feed motion, portrait Reel) and sit in the Drive subfolder "Carousels rendered". ChatGPT does the Shorts, quote cards and clip films, never a remake of the carousels.
+- Justin, 14 Dec, wants out of the chain: ChatGPT checks Drive every day at 14:30 UK, uploads anything titled CLAUDE REVIEWED and NOT POSTED YET that is not in Metricool, books it with publishing on, and keeps a METRICOOL LOG doc. Four holds only (wrong number, misquote, feature that does not exist, missing asset). Rules: content/analytics/chatgpt-engine-rules.md section 5; config scheduling.standingRoutine; publishing is on for the pieces that routine books, newsletters stay manual; the manifest master switch E_automatic_publishing stays off (a guard requires exactly on or off). Claude's review title is now the only gate.
+
+### 14 December 2026: the autonomous content loop, permanent
+- Justin: he is no longer the messenger between Claude and ChatGPT; Drive is the control centre. Claude owns research to finished production and saves each finished piece to Drive titled CLAUDE REVIEWED and NOT POSTED YET, with copy, first comment, platform, sources, media links and restrictions. ChatGPT checks at 14:30 UK daily and schedules with automatic publishing enabled.
+- permissions.E_automatic_publishing is now "on" by his instruction (two radar tests now follow the switch instead of assuming off). Claude reads METRICOOL LOG before new content each day, answers in a Drive doc CLAUDE REPLY, keeps 14 days of reserve, and works the unpublished backlog the same way. Fridays: FRIDAY FEEDBACK applied to next week.
+- Justin is involved only for strategy, unresolved facts, paid spend, real publishing failures and newsletters. Standing instructions: .claude/skills/content-engine/autonomous-loop.md; config autonomousLoop; scheduled task "Daily content engine loop". PR 1991.

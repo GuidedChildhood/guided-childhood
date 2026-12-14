@@ -3,16 +3,8 @@
  "researchId": "GDC-RR-27ae08eb23",
  "gdcPostNumber": "089",
  "checked": 34,
- "failedCount": 3,
+ "failedCount": 1,
  "failures": [
-  {
-   "check": "LinkedIn word count is in band",
-   "why": "294 words, band is 120 to 220"
-  },
-  {
-   "check": "the post does not point at the comments",
-   "why": "the post tells the reader to look in the comments. Name the source in the post instead and leave the link in the first comment unannounced."
-  },
   {
    "check": "every figure in the copy was cleared by the review",
    "why": "not cleared: 4. Cleared figures are: 82 studies of children from birth to six, 61,571 children in total | 71 observational studies, 59,963 children, correlation r = 0.112, p below .001, small | 12 experimental studies, 1,658 children, g = 0.122, p = .250, not statistically significant | one study contributed to both designs | association stronger for difficulties than for strengths"
@@ -27,7 +19,7 @@
   {
    "name": "the research ID exists in the register",
    "pass": true,
-   "detail": "found, register version 19"
+   "detail": "found, register version 22"
   },
   {
    "name": "carries a source commit",
@@ -61,13 +53,13 @@
   },
   {
    "name": "LinkedIn word count is in band",
-   "pass": false,
-   "detail": "294 words, band is 120 to 220"
+   "pass": true,
+   "detail": "195 words, band is 120 to 220"
   },
   {
    "name": "LinkedIn character count is within the platform limit",
    "pass": true,
-   "detail": "1723 characters, LinkedIn truncates above 3000"
+   "detail": "1178 characters, LinkedIn truncates above 3000"
   },
   {
    "name": "no dashes anywhere in the copy",
@@ -91,8 +83,8 @@
   },
   {
    "name": "the post does not point at the comments",
-   "pass": false,
-   "detail": "the post tells the reader to look in the comments. Name the source in the post instead and leave the link in the first comment unannounced."
+   "pass": true,
+   "detail": "no pointer to the comments"
   },
   {
    "name": "the copy passes the ai-tells guard",
@@ -152,7 +144,7 @@
   {
    "name": "the post as a whole is not a near duplicate",
    "pass": true,
-   "detail": "closest post is GDC-036 at 1 percent. 041 and 046 were 98.6 percent identical and nearly both went out."
+   "detail": "closest post is GDC-050 at 1 percent. 041 and 046 were 98.6 percent identical and nearly both went out."
   },
   {
    "name": "the visual names its approved assets, or says plainly there is none",
@@ -190,6 +182,6 @@
    "detail": "no publishedUrl claimed"
   }
  ],
- "checkedAt": "2026-12-07T13:20:25.114Z",
+ "checkedAt": "2026-12-10T13:20:50.715Z",
  "ceiling": "This pass checks the pack against the handoff and the house rules. It cannot tell whether a claim is true, cannot see an image, and cannot read LinkedIn."
 }

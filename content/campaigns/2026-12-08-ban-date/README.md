@@ -33,3 +33,14 @@ for practice" step, script 9600 in the deck (checked word for word against the
 live table, 9 December), the passport's "The pathway to 16", and the stage
 check end card with `/v/ban-tt` (live in video_links, channel tiktok).
 Draft in Metricool for Saturday 12 December, 19:30, not set to publish itself.
+
+## 30 second advert cut (10 December 2026)
+
+`videos/2026-10-09-digi-shorts/cuts/ban-ad-30.json`, 30.1s, cut from the full
+52s film (`ban-muse.json`, PR 1957). The question is fully on screen from the
+first frame, the title lands by 2.7s, then the advice, tonight's step, the check
+in, a lesson clip, "did it work", the platform guides and the stage check. End
+card link `/v/ban-ad` (live in video_links, channel facebook) so paid visits
+read apart from TikTok's `/v/ban-tt`. Test rule (ad-studio): the organic
+TikTok film runs first; money goes on this cut only on Justin's yes, logged in
+`content/ads/results-log.md`. Nothing is loaded into Ads Manager.

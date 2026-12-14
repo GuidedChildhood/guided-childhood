@@ -2,7 +2,7 @@
 import { useEffect } from 'react'
 import { usePathname } from 'next/navigation'
 import type { PostHog } from 'posthog-js'
-import { isTrackedPath, cleanEvent, type STAGE_CHECK_STEPS } from '@/lib/analytics/posthog-policy'
+import { isTrackedPath, cleanEvent, type STAGE_CHECK_STEPS, type ACCOUNT_ERROR_KINDS } from '@/lib/analytics/posthog-policy'
 import { aiSourceOf } from '@/lib/analytics/ai-source'
 
 // PostHog, on the public pages only. What it may see, and why, is
@@ -69,7 +69,8 @@ function start(): Promise<PostHog> {
  * check's first step would otherwise fire before Analytics had loaded it.
  */
 export function track(event: 'stage_check_step', props: { step: (typeof STAGE_CHECK_STEPS)[number] }): void
-export function track(event: 'account_created'): void
+export function track(event: 'account_created' | 'account_email_saved'): void
+export function track(event: 'account_error', props: { kind: (typeof ACCOUNT_ERROR_KINDS)[number] }): void
 export function track(event: 'link_click', props: { to?: string; label?: string }): void
 export function track(event: 'mini_check_done', props: { app: string }): void
 export function track(event: string, props?: Record<string, unknown>) {

@@ -2,6 +2,7 @@ import { SITE_URL } from '@/lib/config/site'
 import { GUIDES, withIssue } from '@/lib/content/guides'
 import { APPS } from '@/lib/app-safety/apps'
 import { appFaqs } from '@/lib/app-safety/app-faqs'
+import { banFaq } from '@/lib/app-safety/ban-2027'
 import { HUB_PATH, appPath, directAnswer, leadControl, minAgeLine, ratingsLine } from '@/lib/app-safety/content'
 import { PHONE_HUB, SCREEN_HUB } from '@/lib/age-questions/hubs'
 import { PHONE_AGES, PHONE_HUB_PATH, SCREEN_AGES, SCREEN_HUB_PATH, phonePath, phoneTitle, screenPath, screenTitle } from '@/lib/age-questions/paths'
@@ -137,7 +138,7 @@ export function GET() {
       ...a.controls.map(c => `- ${c.name}: ${c.what} (${c.sourceUrl})`),
       '',
       ...(control ? [`Start with: ${control}.`, ''] : []),
-      ...appFaqs(a.slug).flatMap(f => [`Q: ${f.q}`, `A: ${f.a} (${f.sourceUrl})`, '']),
+      ...[banFaq(a), ...appFaqs(a.slug)].flatMap(f => f ? [`Q: ${f.q}`, `A: ${f.a} (${f.sourceUrl})`, ''] : []),
     )
   }
 

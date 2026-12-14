@@ -1,0 +1,169 @@
+{
+ "schemaVersion": "1.0.0",
+ "date": "2026-12-14",
+ "startedAt": "2026-12-14T09:21:05.982Z",
+ "stages": [
+  {
+   "stage": "PREFLIGHT",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": null,
+   "at": "2026-12-14T09:21:05.982Z",
+   "commit": "9276fbc4",
+   "attempts": 1
+  },
+  {
+   "stage": "INBOX",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "documents": 1,
+    "batches": [
+     {
+      "file": "1if1cj6T1vpOuXOIfmQiIlZ-vuC2Ntx8NOE0fCqUHKFI__candidates.txt",
+      "verdict": "PASS",
+      "batchId": "2026-12-12-chatgpt-0800",
+      "alreadyIngested": false,
+      "results": [
+       {
+        "candidateId": "C-2026-12-12-01",
+        "outcome": "INGESTED",
+        "researchId": "GDC-RR-15e5bcc475",
+        "reasons": []
+       },
+       {
+        "candidateId": "C-2026-12-12-02",
+        "outcome": "DUPLICATE",
+        "researchId": "GDC-RR-c44ab48161",
+        "reasons": [
+         "already held as GDC-RR-c44ab48161, status HOLD, matched on doi"
+        ]
+       },
+       {
+        "candidateId": "C-2026-12-12-03",
+        "outcome": "INGESTED",
+        "researchId": "GDC-RR-eb73eb0166",
+        "reasons": []
+       }
+      ]
+     }
+    ],
+    "postingPackRead": true
+   },
+   "at": "2026-12-14T09:21:06.351Z",
+   "commit": "9276fbc4",
+   "attempts": 1
+  },
+  {
+   "stage": "DISCOVER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "newRecords": 16,
+    "total": 333
+   },
+   "at": "2026-12-14T09:32:22.671Z",
+   "commit": "87a46830",
+   "attempts": 1
+  },
+  {
+   "stage": "DOSSIER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": 10,
+    "confirmed": 10,
+    "unconfirmed": []
+   },
+   "at": "2026-12-14T09:32:25.697Z",
+   "commit": "87a46830",
+   "attempts": 1
+  },
+  {
+   "stage": "REVIEW",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "2 reviewed, both from the 12 Dec inbox: GDC-RR-15e5bcc475 HOLD (BMC Pediatrics, abstract only, full text blocked), GDC-RR-eb73eb0166 REJECT (DCMS consultation, no proof path). Third slot unused, 65 verified records wait for later runs"
+   ],
+   "detail": null,
+   "at": "2026-12-14T09:32:42.380Z",
+   "commit": "87a46830",
+   "attempts": 2
+  },
+  {
+   "stage": "HANDOFFS",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": [],
+    "alreadyCurrent": [
+     "GDC-RR-27ae08eb23"
+    ],
+    "duplicateCheck": {
+     "GDC-RR-27ae08eb23": "OVERLAP"
+    },
+    "queue": [
+     "GDC-RR-27ae08eb23"
+    ]
+   },
+   "at": "2026-12-14T09:32:49.712Z",
+   "commit": "87a46830",
+   "attempts": 1
+  },
+  {
+   "stage": "DRIVE SYNC",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "post register mirror and start here document copied at 340e0797, read back and compared by code: BYTE IDENTICAL and TEXT IDENTICAL. Manifest and handoffs were already current. Old copies retitled ZZ SUPERSEDED. The 12 Dec inbox document is ChatGPT's and could not be retitled ZZ INGESTED (no edit right), the ledger keeps it from being read twice"
+   ],
+   "detail": null,
+   "at": "2026-12-14T09:35:32.633Z",
+   "commit": "340e0797",
+   "attempts": 1
+  },
+  {
+   "stage": "APPROVAL DESK",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "approval sheet unchanged, 6 packs, Drive copy already current (sha dcf11145). Nothing new reached ASSETS READY today"
+   ],
+   "detail": null,
+   "at": "2026-12-14T09:35:32.720Z",
+   "commit": "340e0797",
+   "attempts": 1
+  },
+  {
+   "stage": "PACK QA",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "afternoon: no new pack in the Stage 2 folder. Newest is GDC-089 DRAFT v3 (10 Dec), already stored as HOLD, nothing newer from ChatGPT"
+   ],
+   "detail": null,
+   "at": "2026-12-14T13:19:52.163Z",
+   "commit": "a39c7846",
+   "attempts": 2
+  },
+  {
+   "stage": "FLOW CHECK",
+   "verdict": "HOLD",
+   "by": "claude",
+   "reasons": [
+    "ChatGPT 08:00: no CANDIDATES file created since 13 Dec in Drive (morning ingested the 12 Dec batch). ChatGPT 11:00: no new pack. Claude 09:17 morning stages ran. Yesterday 14:30 ChatGPT step cannot be seen from here."
+   ],
+   "detail": null,
+   "at": "2026-12-14T13:19:52.266Z",
+   "commit": "a39c7846",
+   "attempts": 1
+  }
+ ],
+ "updatedAt": "2026-12-14T13:19:52.312Z"
+}

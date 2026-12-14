@@ -1,0 +1,591 @@
+{
+ "name": "timer-sat",
+ "ground": "white",
+ "music": {
+  "file": "music-synth-night-55.mp3",
+  "mediaStart": 0,
+  "lane": [
+   [
+    0,
+    0.5
+   ],
+   [
+    53.2,
+    0.5
+   ],
+   [
+    54.2,
+    0
+   ]
+  ]
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "dur": 4.8,
+   "fadeIn": 0,
+   "overlays": [
+    {
+     "kind": "label",
+     "text": "The question",
+     "y": 440,
+     "t0": 0,
+     "instant": true
+    },
+    {
+     "kind": "pill",
+     "text": "The game ends and my child melts down. Every night.",
+     "y": 560,
+     "t0": 0,
+     "instant": true,
+     "size": 84
+    },
+    {
+     "kind": "marker",
+     "text": "When the game ends",
+     "y": 1120,
+     "t0": 0.8
+    },
+    {
+     "kind": "eyebrow",
+     "text": "An example family. Real app screens.",
+     "y": 1300,
+     "t0": 1.4
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-tap",
+     "at": 0.3,
+     "vol": 0.16
+    }
+   ]
+  },
+  {
+   "id": "tiers",
+   "dur": 5.0,
+   "src": "captures/timer/time-tiers.png",
+   "srcH": 903,
+   "cropTop": 20,
+   "clipH": 230,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.6,
+     "fx": 195,
+     "fy": 95,
+     "py": 640
+    },
+    {
+     "t": 0.5,
+     "S": 3.0,
+     "fx": 195,
+     "fy": 95,
+     "py": 660,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Some time is *always* *theirs*.",
+     "y": 1150,
+     "t0": 0.6
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "underline",
+     "x": 32,
+     "y": 120,
+     "w": 307,
+     "h": 3,
+     "t0": 1.6
+    },
+    {
+     "cls": "underline",
+     "x": 32,
+     "y": 141,
+     "w": 240,
+     "h": 3,
+     "t0": 2.0
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "rate",
+   "dur": 4.6,
+   "src": "captures/timer/time-tiers.png",
+   "srcH": 903,
+   "cropTop": 360,
+   "clipH": 455,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.5,
+     "fx": 195,
+     "fy": 48,
+     "py": 760
+    },
+    {
+     "t": 0.4,
+     "S": 2.7,
+     "fx": 195,
+     "fy": 48,
+     "py": 760,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Jobs earn stars. *Stars* *buy* *minutes*.",
+     "y": 1120,
+     "t0": 0.6
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "hl",
+     "x": 30,
+     "y": 398,
+     "w": 108,
+     "h": 50,
+     "t0": 1.4
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    },
+    {
+     "name": "sfx-tap",
+     "at": 1.5,
+     "vol": 0.26
+    }
+   ]
+  },
+  {
+   "id": "start",
+   "dur": 4.6,
+   "src": "captures/timer/timer-nudge.png",
+   "srcH": 3238,
+   "cropTop": 455,
+   "clipH": 830,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.2,
+     "fx": 195,
+     "fy": 190,
+     "py": 760
+    },
+    {
+     "t": 0.4,
+     "S": 2.4,
+     "fx": 195,
+     "fy": 220,
+     "py": 780,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Start it *together*.",
+     "y": 1340,
+     "t0": 0.6
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "hl",
+     "x": 68,
+     "y": 712,
+     "w": 254,
+     "h": 66,
+     "t0": 1.4
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    },
+    {
+     "name": "sfx-tap",
+     "at": 1.6,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "id": "count",
+   "dur": 3.4,
+   "src": "rec/timer-end-kf.mp4",
+   "mediaStart": 6.6,
+   "cropTop": 52,
+   "clipH": 340,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 3.1,
+     "fx": 195,
+     "fy": 144,
+     "py": 800
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "The timer says stop. *Not* *you*.",
+     "y": 1420,
+     "t0": 0.2
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-tink",
+     "at": 0.3,
+     "vol": 0.2
+    }
+   ]
+  },
+  {
+   "id": "pop",
+   "dur": 2.6,
+   "src": "rec/timer-end-kf.mp4",
+   "mediaStart": 10.15,
+   "cropTop": 52,
+   "clipH": 455,
+   "fadeIn": 0,
+   "cam": [
+    {
+     "t": 0,
+     "S": 3.1,
+     "fx": 195,
+     "fy": 201,
+     "py": 880
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-chime",
+     "at": 0.05,
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "id": "swap",
+   "dur": 5.0,
+   "overlays": [
+    {
+     "kind": "swap",
+     "top": "Then DiGi gives you",
+     "size": 72,
+     "lines": [
+      "the words to say",
+      "what not to say",
+      "the reason it works"
+     ],
+     "y": 760,
+     "t0": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.24
+    }
+   ]
+  },
+  {
+   "id": "say",
+   "dur": 6.4,
+   "src": "captures/timer/deck-1.png",
+   "srcH": 1005,
+   "cropTop": 470,
+   "clipH": 830,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.7,
+     "fx": 195,
+     "fy": 120,
+     "py": 640
+    },
+    {
+     "t": 0.4,
+     "S": 3.0,
+     "fx": 195,
+     "fy": 110,
+     "py": 620,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Agree the ending *before* *it* *starts*.",
+     "y": 1560,
+     "t0": 0.8
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "underline",
+     "x": 47,
+     "y": 563,
+     "w": 224,
+     "h": 3,
+     "t0": 1.8
+    },
+    {
+     "cls": "underline",
+     "x": 47,
+     "y": 594,
+     "w": 242,
+     "h": 3,
+     "t0": 2.1
+    },
+    {
+     "cls": "underline",
+     "x": 47,
+     "y": 625,
+     "w": 219,
+     "h": 3,
+     "t0": 2.4
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    },
+    {
+     "name": "sfx-shimmer",
+     "at": 1.8,
+     "vol": 0.16
+    }
+   ]
+  },
+  {
+   "id": "not",
+   "dur": 4.2,
+   "src": "captures/timer/deck-2.png",
+   "srcH": 903,
+   "cropTop": 300,
+   "clipH": 620,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.6,
+     "fx": 195,
+     "fy": 170,
+     "py": 760
+    },
+    {
+     "t": 0.4,
+     "S": 2.8,
+     "fx": 195,
+     "fy": 170,
+     "py": 760,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Not the *shouted* *countdown*.",
+     "y": 1300,
+     "t0": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "research",
+   "dur": 8.6,
+   "src": "captures/timer/deck-4.png",
+   "srcH": 1718,
+   "cropTop": 300,
+   "clipH": 800,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.2,
+     "fx": 195,
+     "fy": 120,
+     "py": 600
+    },
+    {
+     "t": 1.2,
+     "S": 2.8,
+     "fx": 195,
+     "fy": 265,
+     "py": 760,
+     "dur": 1
+    },
+    {
+     "t": 4.0,
+     "S": 2.9,
+     "fx": 195,
+     "fy": 385,
+     "py": 800,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "eyebrow",
+     "text": "Inside the script: why it works.",
+     "y": 1560,
+     "t0": 0.8,
+     "t1": 4.0
+    },
+    {
+     "kind": "caption",
+     "text": "Endings set by *the* *screen* *itself* went better.",
+     "y": 1300,
+     "t0": 4.6
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "underline",
+     "x": 194,
+     "y": 541,
+     "w": 137,
+     "h": 3,
+     "t0": 2.2
+    },
+    {
+     "cls": "underline",
+     "x": 49,
+     "y": 571,
+     "w": 171,
+     "h": 3,
+     "t0": 2.5
+    },
+    {
+     "cls": "hl",
+     "x": 169,
+     "y": 610,
+     "w": 152,
+     "h": 30,
+     "t0": 5.0
+    },
+    {
+     "cls": "hl",
+     "x": 43,
+     "y": 640,
+     "w": 265,
+     "h": 30,
+     "t0": 5.2
+    },
+    {
+     "cls": "underline",
+     "x": 49,
+     "y": 723,
+     "w": 266,
+     "h": 3,
+     "t0": 5.8
+    },
+    {
+     "cls": "underline",
+     "x": 49,
+     "y": 753,
+     "w": 71,
+     "h": 3,
+     "t0": 6.0
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    },
+    {
+     "name": "sfx-whoosh",
+     "at": 1.2,
+     "vol": 0.12
+    },
+    {
+     "name": "sfx-whoosh",
+     "at": 4.0,
+     "vol": 0.12
+    },
+    {
+     "name": "sfx-tap",
+     "at": 5.0,
+     "vol": 0.26
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "dur": 5.0,
+   "overlays": [
+    {
+     "kind": "digi",
+     "x": 405,
+     "y": 120,
+     "size": 270,
+     "t0": 0
+    },
+    {
+     "kind": "end",
+     "y": 420,
+     "eyebrow": "Meltdowns when the game ends?",
+     "line": "What stage is your child?",
+     "sub": "Three questions, no sign up. See what to do tonight.",
+     "button": "Find my child's stage",
+     "url": "guidedchildhood.com/v/timer",
+     "slate": "An example family. Real app screens.",
+     "t0": 0.3,
+     "pressAt": 2.6,
+     "tagline": "One plan for screens, phones and AI."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.25,
+     "vol": 0.35
+    },
+    {
+     "name": "sfx-tap",
+     "at": 2.9,
+     "vol": 0.4
+    }
+   ]
+  }
+ ]
+}

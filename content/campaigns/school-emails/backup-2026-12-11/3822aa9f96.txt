@@ -1,0 +1,19 @@
+One line back is all I need.
+
+*|IF:FNAME|*Hello *|FNAME|*,*|ELSE:|*Hello,*|END:IF|*
+
+Three weeks in, so a quick one.
+
+Have you taught your first pilot lesson at *|IF:COMPANY|**|COMPANY|**|ELSE:|*your school*|END:IF|* yet?
+
+If you have, I would love one line back: what worked, and what did not. Hit reply and type it as it comes. Every answer gets read by me, and most of them change something.
+
+If you have not got to it yet, that is normal in a busy term. The quickest route is the Teach button on either lesson. The script is on every slide, so it runs with no preparation, and one tap at the end marks it taught.
+
+If it would help, I can walk a colleague through it in fifteen minutes. Just reply with a day that suits.
+
+Justin
+
+PS If someone else at *|IF:COMPANY|**|COMPANY|**|ELSE:|*your school*|END:IF|* is teaching it, please forward this to them. Their answer is the one I most want.
+Guided Childhood. *|LIST_ADDRESSLINE_TEXT|*
+If you would rather not hear from us, you can unsubscribe here (*|UNSUB|*) .

@@ -652,16 +652,27 @@ export function founderPrechargeEmail(params: {
 export function winBackEmail(params: {
   childName: string
   askUrl: string
+  /**
+   * The one tap free week back (lib/comeback.ts), or null once it is used.
+   * Justin, 12 December 2026: the offer came in the second and third win
+   * backs, which put it about five weeks after a four day trial ended. It
+   * leads here now, the first email after the lapse.
+   */
+  comebackUrl?: string | null
   unsubscribe: string
 }): EmailContent {
-  const { childName, askUrl, unsubscribe } = params
+  const { childName, askUrl, comebackUrl = null, unsubscribe } = params
   return {
-    subject: 'The door is still open, and one question',
+    subject: comebackUrl ? 'A free week back, and one question' : 'The door is still open, and one question',
     html: wrapper(
       heading('No rush, just a hello.') +
       p(`Your free days wrapped up, and everything you set up for ${childName} is saved. No guilt here.`) +
-      p(`Can I ask one thing? What stopped you carrying on is the most useful thing I can learn right now. It is one tap, and I read every answer myself.`) +
-      twoButtons('Tell me what stopped you', askUrl, 'Pick up where I left off', `${APP}/dashboard/upgrade`) +
+      (comebackUrl
+        ? p(`If the four days went by before you had a proper go, here is a free week back, on me. One tap opens everything again for seven days, no card, and nothing is charged when it ends.`) +
+          p(`And can I ask one thing? What stopped you carrying on is the most useful thing I can learn right now. It is one tap, and I read every answer myself.`) +
+          twoButtons('Give me a free week', comebackUrl, 'Tell me what stopped you', askUrl)
+        : p(`Can I ask one thing? What stopped you carrying on is the most useful thing I can learn right now. It is one tap, and I read every answer myself.`) +
+          twoButtons('Tell me what stopped you', askUrl, 'Pick up where I left off', `${APP}/dashboard/upgrade`)) +
       p(`One small thing this week is the whole idea. That is all it ever asks.`),
       unsubscribe
     ),

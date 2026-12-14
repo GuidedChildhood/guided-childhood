@@ -1,0 +1,29 @@
+34 modules, Reception to Year 13, and nothing for the teacher to write.
+
+GUIDED CHILDHOOD · SCHOOLS
+
+
+** Nothing to write, everything to teach
+------------------------------------------------------------
+
+*|IF:FNAME|*Hello *|FNAME|*,*|ELSE:|*Hello,*|END:IF|*
+
+In the Department for Education's 2024 survey, 44 percent of teachers and middle leaders said they spend too much time on lesson planning or preparation.
+
+Source: DfE, Working lives of teachers and leaders, wave 3, 2024.
+
+Why it helps: the scheme has 34 modules, Reception to Year 13, and each arrives ready to teach.
+
+How it works: a prep page with the objective, common misconceptions, SEND and EAL support and timings. A minute by minute run sheet. Slides for the board with a word for word script on every one. A print pack: worksheet with answers, start and exit cards, and a note for home.
+
+The whole map is open to read, from Reception up.
+See the curriculum map (https://schools.guidedchildhood.com/curriculum?utm_source=mailchimp&utm_medium=email&utm_campaign=gc_schools_v2&utm_content=sch04)
+
+Justin Phillips
+Guided Childhood
+hello@guidedchildhood.com
+
+GUIDED CHILDHOOD
+*|LIST_ADDRESSLINE_TEXT|*
+
+Email preferences (*|UPDATE_PROFILE|*)  ·  Unsubscribe (*|UNSUB|*)  ·  View in browser (*|ARCHIVE|*)

@@ -406,6 +406,49 @@
      "firstOutcome": "INGESTED"
     }
    ]
+  },
+  "ccdbc62cfc3547c58742d799dc88fb6055918206e25d8b2bc8518042b71aca38": {
+   "batchId": "2026-12-12-chatgpt-0800",
+   "createdBy": "chatgpt-scheduled-0800",
+   "createdAt": "2026-12-12T08:01:32Z",
+   "readAs": "as sent",
+   "driveFileId": "1if1cj6T1vpOuXOIfmQiIlZ-vuC2Ntx8NOE0fCqUHKFI",
+   "driveTitle": "1if1cj6T1vpOuXOIfmQiIlZ-vuC2Ntx8NOE0fCqUHKFI__candidates.txt",
+   "ingestedAt": "2026-12-14T09:21:06.349Z",
+   "results": [
+    {
+     "candidateId": "C-2026-12-12-01",
+     "title": "Social media and children’s wellbeing: impact of duration, platform, and age of first use",
+     "outcome": "INGESTED",
+     "researchId": "GDC-RR-15e5bcc475",
+     "band": "ADJACENT",
+     "score": 7,
+     "reasons": [],
+     "warnings": []
+    },
+    {
+     "candidateId": "C-2026-12-12-02",
+     "title": "Problematic Smartphone and Social Media Use Associated Mental Health Outcomes in Children and Young People With ADHD or ASD: A Systematic Review, Meta-Analysis and GRADE",
+     "outcome": "DUPLICATE",
+     "researchId": "GDC-RR-c44ab48161",
+     "duplicateOf": "GDC-RR-c44ab48161",
+     "where": "RESEARCH REGISTER",
+     "reasons": [
+      "already held as GDC-RR-c44ab48161, status HOLD, matched on doi"
+     ],
+     "warnings": []
+    },
+    {
+     "candidateId": "C-2026-12-12-03",
+     "title": "Government seeks views to help plug gaps in laws for AI chatbots and protect people from illegal content",
+     "outcome": "INGESTED",
+     "researchId": "GDC-RR-eb73eb0166",
+     "band": "ADJACENT",
+     "score": 10,
+     "reasons": [],
+     "warnings": []
+    }
+   ]
   }
  },
  "candidates": {
@@ -635,6 +678,44 @@
    "warnings": [],
    "batchId": "2026-12-04-chatgpt-0800",
    "at": "2026-12-08T09:20:49.905Z"
+  },
+  "2026-12-12-chatgpt-0800/C-2026-12-12-01": {
+   "candidateId": "C-2026-12-12-01",
+   "title": "Social media and children’s wellbeing: impact of duration, platform, and age of first use",
+   "outcome": "INGESTED",
+   "researchId": "GDC-RR-15e5bcc475",
+   "band": "ADJACENT",
+   "score": 7,
+   "reasons": [],
+   "warnings": [],
+   "batchId": "2026-12-12-chatgpt-0800",
+   "at": "2026-12-14T09:21:06.288Z"
+  },
+  "2026-12-12-chatgpt-0800/C-2026-12-12-02": {
+   "candidateId": "C-2026-12-12-02",
+   "title": "Problematic Smartphone and Social Media Use Associated Mental Health Outcomes in Children and Young People With ADHD or ASD: A Systematic Review, Meta-Analysis and GRADE",
+   "outcome": "DUPLICATE",
+   "researchId": "GDC-RR-c44ab48161",
+   "duplicateOf": "GDC-RR-c44ab48161",
+   "where": "RESEARCH REGISTER",
+   "reasons": [
+    "already held as GDC-RR-c44ab48161, status HOLD, matched on doi"
+   ],
+   "warnings": [],
+   "batchId": "2026-12-12-chatgpt-0800",
+   "at": "2026-12-14T09:21:06.319Z"
+  },
+  "2026-12-12-chatgpt-0800/C-2026-12-12-03": {
+   "candidateId": "C-2026-12-12-03",
+   "title": "Government seeks views to help plug gaps in laws for AI chatbots and protect people from illegal content",
+   "outcome": "INGESTED",
+   "researchId": "GDC-RR-eb73eb0166",
+   "band": "ADJACENT",
+   "score": 10,
+   "reasons": [],
+   "warnings": [],
+   "batchId": "2026-12-12-chatgpt-0800",
+   "at": "2026-12-14T09:21:06.349Z"
   }
  }
 }

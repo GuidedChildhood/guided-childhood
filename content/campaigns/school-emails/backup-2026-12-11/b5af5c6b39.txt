@@ -1,0 +1,32 @@
+The phones guidance is now statutory. The phone is still there after school.
+
+GUIDED CHILDHOOD · SCHOOLS
+
+
+** Phone free, and then home
+------------------------------------------------------------
+
+*|IF:FNAME|*Hello *|FNAME|*,*|ELSE:|*Hello,*|END:IF|*
+
+The mobile phones guidance became statutory in June, and schools have followed it since 1 September; the government says Ofsted checks the phone policy on every inspection. Its starting point: "All schools should be mobile phone-free environments by default."
+
+It also says pupils should be taught the risks that come with phones. And the phone is still there at four o'clock.
+
+So every lesson ends with a sheet that goes home: what we taught, one thing to try, and a question to ask at tea. It prints with the pack:
+https://schools.guidedchildhood.com/print/ks3-12-misinfo-deepfakes?utm_source=mailchimp&utm_medium=email&utm_campaign=gc_schools_v4&utm_content=sch21_clip
+
+One button prints the pack; the last sheet goes home (9 seconds).
+See a real parent note (https://schools.guidedchildhood.com/print/ks3-12-misinfo-deepfakes?utm_source=mailchimp&utm_medium=email&utm_campaign=gc_schools_v4&utm_content=sch21)
+
+Justin Phillips
+Guided Childhood
+hello@guidedchildhood.com
+
+Sources: DfE, Mobile phones in schools (statutory guidance): https://www.gov.uk/government/publications/mobile-phones-in-schools . Children's Wellbeing and Schools Act 2026, section 36. DfE press release, 19 January 2026: https://www.gov.uk/government/news/government-to-drive-action-to-improve-childrens-relationship-with-mobile-phones-and-social-media
+
+Not for your school? Reply "no thanks" and I won't email the school again.
+
+GUIDED CHILDHOOD
+*|LIST_ADDRESSLINE_TEXT|*
+
+Email preferences (*|UPDATE_PROFILE|*)  ·  Unsubscribe (*|UNSUB|*)  ·  View in browser (*|ARCHIVE|*)

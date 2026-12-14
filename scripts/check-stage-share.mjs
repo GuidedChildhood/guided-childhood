@@ -35,7 +35,12 @@ check('WhatsApp gets the whole message, encoded', whatsappHref('a b&c') === 'htt
 
 const comp = read('components/starter/ShareStage.tsx')
 const copy = (comp.match(/>\s*([^<>{}\n][^<>{}]*?)\s*</g) ?? []).join(' ') + ' ' + (comp.match(/'[^'\n]{12,}'/g) ?? []).join(' ')
-check('the line is the one the board asked for', comp.includes('Send this to a parent who has this fight.'))
+// The board's line was "Send this to a parent who has this fight." It names the
+// class group since 14 December 2026 (Justin: "yes build the WhatsApp share"),
+// after two months in which the counted link was never opened.
+check('the line names the class WhatsApp group', comp.includes('Send this to your class WhatsApp group.'))
+check('the parent sees the message before sending it', /data-share-preview/.test(comp) && /\{message\}/.test(comp))
+check('both taps are counted', /data-track="stage-share-whatsapp"/.test(comp) && /data-track="stage-share-copy"/.test(comp))
 check('WhatsApp and copy link are both there', /data-share-whatsapp/.test(comp) && /data-share-copy/.test(comp))
 check('no dash in the share copy', !DASH.test(copy))
 check('the worry never goes into the message', !/worry|concern|challenge/i.test(comp.replace(/\/\/[^\n]*/g, '')))

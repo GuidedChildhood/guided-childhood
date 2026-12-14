@@ -1,0 +1,34 @@
+What KCSIE 2026 names, what pupils remember being taught, and a free lesson.
+
+GUIDED CHILDHOOD · SCHOOLS
+
+
+** Misinformation, in KCSIE
+------------------------------------------------------------
+
+*|IF:FNAME|*Hello *|FNAME|*,*|ELSE:|*Hello,*|END:IF|*
+
+A short second series: one thing the guidance asks of schools per note, fortnightly in term.
+
+Keeping Children Safe in Education 2026 lists "misinformation, disinformation (including fake news) and conspiracy theories" among the online content risks (paragraph 165), and expects online safety to be taught (paragraph 158).
+
+Ofcom found 85 percent of 8 to 17 year olds said they had lessons about being online. Of those, just over a third (36 percent) recalled lessons on spotting misinformation.
+
+Our Key Stage 3 lesson teaches three checks before believing or sharing. Free, no sign up:
+https://schools.guidedchildhood.com/teach/ks3-12-misinfo-deepfakes?utm_source=mailchimp&utm_medium=email&utm_campaign=gc_schools_v4&utm_content=sch18_clip
+
+One click to the board, after a short note for the teacher (22 seconds).
+Open the free lesson (https://schools.guidedchildhood.com/lesson/ks3-12-misinfo-deepfakes?utm_source=mailchimp&utm_medium=email&utm_campaign=gc_schools_v4&utm_content=sch18)
+
+Justin Phillips
+Guided Childhood
+hello@guidedchildhood.com
+
+Sources: KCSIE 2026, paragraphs 158 and 165: https://www.gov.uk/government/publications/keeping-children-safe-in-education--2 . Ofcom, Children and Parents: Media Use and Attitudes, May 2026, page 8.
+
+Not for your school? Reply "no thanks" and I won't email the school again.
+
+GUIDED CHILDHOOD
+*|LIST_ADDRESSLINE_TEXT|*
+
+Email preferences (*|UPDATE_PROFILE|*)  ·  Unsubscribe (*|UNSUB|*)  ·  View in browser (*|ARCHIVE|*)

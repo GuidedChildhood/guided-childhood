@@ -3,6 +3,7 @@
   "buildCommand": "next build",
   "outputDirectory": ".next",
   "installCommand": "npm install",
+  "ignoreCommand": "sh scripts/vercel-ignore-build.sh",
   "regions": [
     "lhr1"
   ],

@@ -1,0 +1,31 @@
+A KS2 computing lesson: how a feed learns, in three steps pupils can say back.
+
+GUIDED CHILDHOOD · SCHOOLS
+
+
+** The feed loop
+------------------------------------------------------------
+
+*|IF:FNAME|*Hello *|FNAME|*,*|ELSE:|*Hello,*|END:IF|*
+
+Ask a Year 5 class why their feed knows what they like, and someone will say it reads their mind. The KS2 lesson How algorithms work swaps the magic for three steps.
+
+You watch. Every second counts, even with no likes, and watching to the end is the loudest clue of all.
+
+It learns. Pauses, rewatches and skips become clues. One cat video on Monday, and by Friday the feed is wall to wall cats. The class votes: mind reading, or something else?
+
+It serves more. The top scorer slides in next, before they choose. Then the detective question: what is this recipe cooking? Not their happiness. Watching time.
+
+Pupils build a paper algorithm, then one in Scratch. The script sits under every slide, and a note goes home.
+See the lesson in the curriculum map (https://schools.guidedchildhood.com/curriculum?utm_source=mailchimp&utm_medium=email&utm_campaign=gc_schools_v5&utm_content=sch28#ks2)
+
+Justin Phillips
+Guided Childhood
+hello@guidedchildhood.com
+
+Not for your school? Reply "no thanks" and I won't email the school again.
+
+GUIDED CHILDHOOD
+*|LIST_ADDRESSLINE_TEXT|*
+
+Email preferences (*|UPDATE_PROFILE|*)  ·  Unsubscribe (*|UNSUB|*)  ·  View in browser (*|ARCHIVE|*)

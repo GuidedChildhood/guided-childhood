@@ -1,6 +1,7 @@
 import { AGE_NOTES, gapFor, gapSentence, stageFor } from './ages'
 import { ageRuleFor } from './age-rules'
 import { appFaqs } from './app-faqs'
+import { banFaq } from './ban-2027'
 import { AGES, aAge, type Age, type AppEntry } from './types'
 
 // THE WORDS ON EVERY APP PAGE, built from the app's facts and the child's age.
@@ -112,6 +113,10 @@ export function faqs(app: AppEntry, age: number | null, alsoAges: number[] = [])
   if (app.underAge.text && app.minAge.gapAge > 0 && (age === null || age < app.minAge.gapAge)) {
     list.push({ q: `What can a child under ${app.minAge.gapAge} use instead of ${app.name}?`, a: app.underAge.text })
   }
+  // The ban question parents type app by app since the regulations were laid
+  // (lib/app-safety/ban-2027.ts, weekly search 14 December 2026).
+  const ban = banFaq(app)
+  if (ban) list.push({ q: ban.q, a: ban.a })
   // The questions parents of this app's users search next (lib/app-safety/app-faqs.ts),
   // each restating a fact already sourced in apps.ts.
   for (const f of appFaqs(app.slug)) list.push({ q: f.q, a: f.a })

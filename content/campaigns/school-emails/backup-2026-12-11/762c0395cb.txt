@@ -1,0 +1,29 @@
+Two sources, briefly, and the one claim we will not make.
+
+GUIDED CHILDHOOD · SCHOOLS
+
+
+** The research, briefly
+------------------------------------------------------------
+
+*|IF:FNAME|*Hello *|FNAME|*,*|ELSE:|*Hello,*|END:IF|*
+
+Two pieces of research shaped the scheme.
+
+The four Cs. Sonia Livingstone and Mariya Stoilova sorted online risk to children into content, contact, conduct and contract. KCSIE uses the same four areas, with commerce in place of contract. It is the frame we built on.
+
+Time alone tells you little. Across three large datasets, Amy Orben and Andrew Przybylski found digital technology use was associated with at most 0.4 percent of the variation in adolescent wellbeing. So the lessons teach what children do online, not how long they spend there.
+
+The claim we will not make: that any lesson, ours included, changes how a child behaves years later. A pilot is how we learn what works in a real timetable.
+Read the thinking behind it (https://schools.guidedchildhood.com/philosophy?utm_source=mailchimp&utm_medium=email&utm_campaign=gc_schools_v2&utm_content=sch07)
+
+Justin Phillips
+Guided Childhood
+hello@guidedchildhood.com
+
+Sources: Livingstone and Stoilova, The 4Cs, CO:RE, 2021: https://www.ssoar.info/ssoar/handle/document/71817 . Orben and Przybylski, Nature Human Behaviour, 2019: https://doi.org/10.1038/s41562-018-0506-1
+
+GUIDED CHILDHOOD
+*|LIST_ADDRESSLINE_TEXT|*
+
+Email preferences (*|UPDATE_PROFILE|*)  ·  Unsubscribe (*|UNSUB|*)  ·  View in browser (*|ARCHIVE|*)
