@@ -1,0 +1,94 @@
+# The Friday LinkedIn review
+
+Justin, 10 December 2026: every Friday, before the next week's content is
+prepared, a full LinkedIn performance review from the connected Metricool
+account for Justin Phillips (brand 8056608). The content engine must get
+better each week by learning from real audience behaviour.
+
+Runs every Friday at 11:13 UK (scheduled task "Friday LinkedIn review"), after ChatGPT's Friday check. The goal (Justin, 10 December): every approved post goes live, and the engine improves each week. Output:
+a dated file `content/analytics/friday-review-YYYY-MM-DD.md`, a new entry at the
+top of `content/analytics/linkedin-learning-log.md`, the week's four posts as
+drafts for Justin, and a short three part report to him.
+
+## Rules that do not bend
+
+- Read only in Metricool: analytics, nothing else. Claude never schedules,
+  publishes, overwrites or reschedules. Approved posts reach Metricool as drafts
+  through ChatGPT's existing handoff (the manifest and a dated note in the
+  catch up folder), unless Justin changes that in writing.
+- A missing figure is written as MISSING with the reason. Never estimated.
+- Every research claim in a new post is checked at its original source.
+- Not optimised for likes. The goals, in order: trust, parents, school pilot
+  sign ups, paying customers.
+
+## 0. Read ChatGPT's Friday feedback, and check the posts went live
+
+ChatGPT writes "FRIDAY FEEDBACK YYYY-MM-DD" in the Drive folder FRIDAY FEEDBACK
+(id 19iO67V4e6oqXjLvlWSlE-Ji6pPjhuFPH) by 10:00, under its standing rules
+(`content/analytics/chatgpt-engine-rules.md`, also in Drive). Read it first.
+
+Then check every post the manifest booked in the last 7 days against the
+Metricool post list (LIPO02 time, LIPO04 text). A booked post with no matching
+published post is a MISSED POST: name it, give ChatGPT a corrected slot in the
+next note, and put it at the top of the report to Justin. If ChatGPT's doc is
+missing, say so in the report and carry on with Metricool alone.
+
+Fold ChatGPT's tips into the learning log: adopt, adapt or decline each one with
+the reason, and answer them in the next ChatGPT note.
+
+## 1. Performance analysis
+
+Pull from Metricool for the last 7, 30 and 90 days and the equal period before
+each:
+
+| Measure | Metricool field | Notes |
+|---|---|---|
+| Followers, follower growth | LIEV01, LIEV08 | |
+| Impressions, average per post | LIPO12 per post; LIEV18 total | average = sum of post impressions / posts |
+| Reactions, comments, reposts | LIPO13, LIPO10, LIPO18 | |
+| Engagement rate | weighted: (reactions + comments + reposts) / impressions | the 10 Dec baseline uses this, keep it |
+| Publishing frequency | count of LIPO rows | |
+| By subject, format, hook, time | LIPO02 time, LIPO19 type, LIPO04 text; subject from `linkedin-post-tags.json` and the GDC register | |
+| Website traffic, school enquiries, conversions | PostHog utm_source=linkedin, the schools enquiry table | MISSING if not reachable |
+
+## 2. Learn from previous content
+
+Five strongest and five weakest posts in the 30 days, by impressions and by
+weighted engagement. For each: opening line, subject, style, length, image or
+format, call to action, the comments' substance. Say which patterns repeat
+across several posts and which is one post that travelled. One viral post is
+never a trend.
+
+## 3. Compare with the baseline and last week
+
+The benchmark is the first entry in `linkedin-learning-log.md` (10 December
+2026). Flag: engagement rate below 1.5 percent; impressions falling two weeks
+running; any format or subject that has now beaten or fallen below its baseline.
+
+## 4. Prepare next week
+
+Four LinkedIn posts, Monday to Thursday at 12:30 unless Justin has set other
+days: one founder story (true GREEN scenes only, never invented), one research
+led, one practical for parents, one for schools and the pilot. Instagram and
+Facebook versions in the family voice. Newsletter ideas only where the evidence
+carries a longer piece. Check the GDC register, the manifest and the planner
+audit first so no subject repeats without a new angle and nothing booked is
+touched.
+
+## 5. Writing quality control
+
+The founder voice review, the human voice pass and `npm run ai-tells` on every
+post. 120 to 220 words, one call to action, no pointer to the comments, no
+manufactured anecdote, no outcome claimed for a child.
+
+## 6. One experiment a week
+
+Name one change, its target (impressions, weighted engagement, comments of
+substance, enquiries) and how it will be read next Friday. Record it in the log
+and score it the following week.
+
+## 7. Workflow
+
+Update the GDC register, the completion queue and the founder dashboard note.
+Drafts go to Justin for approval; nothing is scheduled by Claude. Report to
+Justin in three parts: what changed, whether it worked, what he needs to do.

@@ -1,0 +1,810 @@
+{
+ "source": "Google Search Console via the PostHog warehouse (googlesearchconsole.search_analytics_by_page), every day held, about 1 November to 7 December 2026, read 10 December 2026",
+ "note": "Age pages not listed had no impressions. Used once to choose the age page kept per band (lib/app-safety/age-keepers.ts).",
+ "pages": {
+  "among-us": {
+   "10": {
+    "impressions": 330,
+    "clicks": 0
+   },
+   "11": {
+    "impressions": 107,
+    "clicks": 1
+   },
+   "12": {
+    "impressions": 256,
+    "clicks": 0
+   },
+   "13": {
+    "impressions": 268,
+    "clicks": 0
+   },
+   "14": {
+    "impressions": 186,
+    "clicks": 0
+   },
+   "15": {
+    "impressions": 45,
+    "clicks": 0
+   },
+   "6": {
+    "impressions": 343,
+    "clicks": 1
+   },
+   "7": {
+    "impressions": 451,
+    "clicks": 1
+   },
+   "8": {
+    "impressions": 478,
+    "clicks": 2
+   },
+   "9": {
+    "impressions": 132,
+    "clicks": 0
+   }
+  },
+  "bereal": {
+   "10": {
+    "impressions": 68,
+    "clicks": 1
+   },
+   "11": {
+    "impressions": 35,
+    "clicks": 0
+   },
+   "12": {
+    "impressions": 30,
+    "clicks": 0
+   },
+   "13": {
+    "impressions": 263,
+    "clicks": 0
+   },
+   "14": {
+    "impressions": 57,
+    "clicks": 0
+   },
+   "15": {
+    "impressions": 31,
+    "clicks": 0
+   },
+   "6": {
+    "impressions": 15,
+    "clicks": 0
+   },
+   "7": {
+    "impressions": 7,
+    "clicks": 0
+   },
+   "8": {
+    "impressions": 13,
+    "clicks": 0
+   },
+   "9": {
+    "impressions": 4,
+    "clicks": 0
+   }
+  },
+  "capcut": {
+   "10": {
+    "impressions": 144,
+    "clicks": 0
+   },
+   "11": {
+    "impressions": 284,
+    "clicks": 0
+   },
+   "12": {
+    "impressions": 132,
+    "clicks": 0
+   },
+   "13": {
+    "impressions": 134,
+    "clicks": 2
+   },
+   "14": {
+    "impressions": 112,
+    "clicks": 2
+   },
+   "15": {
+    "impressions": 231,
+    "clicks": 0
+   },
+   "6": {
+    "impressions": 22,
+    "clicks": 0
+   },
+   "7": {
+    "impressions": 95,
+    "clicks": 0
+   },
+   "8": {
+    "impressions": 84,
+    "clicks": 0
+   },
+   "9": {
+    "impressions": 217,
+    "clicks": 1
+   }
+  },
+  "character-ai": {
+   "10": {
+    "impressions": 17,
+    "clicks": 0
+   },
+   "12": {
+    "impressions": 43,
+    "clicks": 0
+   },
+   "13": {
+    "impressions": 57,
+    "clicks": 0
+   },
+   "14": {
+    "impressions": 23,
+    "clicks": 0
+   },
+   "15": {
+    "impressions": 17,
+    "clicks": 0
+   },
+   "6": {
+    "impressions": 12,
+    "clicks": 0
+   },
+   "7": {
+    "impressions": 6,
+    "clicks": 0
+   },
+   "8": {
+    "impressions": 3,
+    "clicks": 0
+   },
+   "9": {
+    "impressions": 11,
+    "clicks": 0
+   }
+  },
+  "chatgpt": {
+   "10": {
+    "impressions": 27,
+    "clicks": 0
+   },
+   "12": {
+    "impressions": 31,
+    "clicks": 0
+   },
+   "13": {
+    "impressions": 68,
+    "clicks": 0
+   },
+   "14": {
+    "impressions": 31,
+    "clicks": 0
+   },
+   "15": {
+    "impressions": 4,
+    "clicks": 0
+   },
+   "6": {
+    "impressions": 10,
+    "clicks": 0
+   },
+   "7": {
+    "impressions": 15,
+    "clicks": 0
+   },
+   "8": {
+    "impressions": 26,
+    "clicks": 0
+   },
+   "9": {
+    "impressions": 33,
+    "clicks": 0
+   }
+  },
+  "discord": {
+   "10": {
+    "impressions": 87,
+    "clicks": 0
+   },
+   "11": {
+    "impressions": 62,
+    "clicks": 1
+   },
+   "12": {
+    "impressions": 13,
+    "clicks": 0
+   },
+   "13": {
+    "impressions": 328,
+    "clicks": 1
+   },
+   "14": {
+    "impressions": 150,
+    "clicks": 1
+   },
+   "15": {
+    "impressions": 64,
+    "clicks": 0
+   },
+   "6": {
+    "impressions": 28,
+    "clicks": 0
+   },
+   "7": {
+    "impressions": 36,
+    "clicks": 0
+   },
+   "8": {
+    "impressions": 50,
+    "clicks": 0
+   },
+   "9": {
+    "impressions": 153,
+    "clicks": 0
+   }
+  },
+  "fortnite": {
+   "10": {
+    "impressions": 1119,
+    "clicks": 4
+   },
+   "11": {
+    "impressions": 534,
+    "clicks": 1
+   },
+   "12": {
+    "impressions": 617,
+    "clicks": 2
+   },
+   "13": {
+    "impressions": 390,
+    "clicks": 1
+   },
+   "14": {
+    "impressions": 169,
+    "clicks": 2
+   },
+   "15": {
+    "impressions": 68,
+    "clicks": 0
+   },
+   "6": {
+    "impressions": 155,
+    "clicks": 0
+   },
+   "7": {
+    "impressions": 251,
+    "clicks": 1
+   },
+   "9": {
+    "impressions": 590,
+    "clicks": 2
+   }
+  },
+  "instagram": {
+   "10": {
+    "impressions": 187,
+    "clicks": 2
+   },
+   "11": {
+    "impressions": 563,
+    "clicks": 2
+   },
+   "12": {
+    "impressions": 368,
+    "clicks": 2
+   },
+   "13": {
+    "impressions": 2611,
+    "clicks": 2
+   },
+   "14": {
+    "impressions": 568,
+    "clicks": 3
+   },
+   "15": {
+    "impressions": 512,
+    "clicks": 3
+   },
+   "6": {
+    "impressions": 13,
+    "clicks": 0
+   },
+   "7": {
+    "impressions": 32,
+    "clicks": 1
+   },
+   "8": {
+    "impressions": 46,
+    "clicks": 0
+   },
+   "9": {
+    "impressions": 43,
+    "clicks": 1
+   }
+  },
+  "minecraft": {
+   "10": {
+    "impressions": 159,
+    "clicks": 1
+   },
+   "11": {
+    "impressions": 23,
+    "clicks": 0
+   },
+   "12": {
+    "impressions": 47,
+    "clicks": 0
+   },
+   "13": {
+    "impressions": 87,
+    "clicks": 0
+   },
+   "14": {
+    "impressions": 170,
+    "clicks": 0
+   },
+   "15": {
+    "impressions": 16,
+    "clicks": 0
+   },
+   "7": {
+    "impressions": 65,
+    "clicks": 0
+   },
+   "8": {
+    "impressions": 76,
+    "clicks": 1
+   },
+   "9": {
+    "impressions": 148,
+    "clicks": 0
+   }
+  },
+  "netflix": {
+   "10": {
+    "impressions": 49,
+    "clicks": 1
+   },
+   "11": {
+    "impressions": 70,
+    "clicks": 1
+   },
+   "12": {
+    "impressions": 180,
+    "clicks": 2
+   },
+   "13": {
+    "impressions": 267,
+    "clicks": 1
+   },
+   "14": {
+    "impressions": 85,
+    "clicks": 0
+   },
+   "15": {
+    "impressions": 148,
+    "clicks": 1
+   },
+   "6": {
+    "impressions": 28,
+    "clicks": 0
+   },
+   "7": {
+    "impressions": 132,
+    "clicks": 0
+   },
+   "8": {
+    "impressions": 59,
+    "clicks": 0
+   },
+   "9": {
+    "impressions": 17,
+    "clicks": 0
+   }
+  },
+  "pinterest": {
+   "10": {
+    "impressions": 256,
+    "clicks": 0
+   },
+   "11": {
+    "impressions": 222,
+    "clicks": 2
+   },
+   "12": {
+    "impressions": 240,
+    "clicks": 0
+   },
+   "13": {
+    "impressions": 1471,
+    "clicks": 0
+   },
+   "14": {
+    "impressions": 486,
+    "clicks": 2
+   },
+   "15": {
+    "impressions": 581,
+    "clicks": 3
+   },
+   "6": {
+    "impressions": 38,
+    "clicks": 0
+   },
+   "7": {
+    "impressions": 441,
+    "clicks": 3
+   },
+   "8": {
+    "impressions": 90,
+    "clicks": 0
+   },
+   "9": {
+    "impressions": 149,
+    "clicks": 0
+   }
+  },
+  "roblox": {
+   "10": {
+    "impressions": 473,
+    "clicks": 0
+   },
+   "11": {
+    "impressions": 461,
+    "clicks": 0
+   },
+   "12": {
+    "impressions": 457,
+    "clicks": 2
+   },
+   "13": {
+    "impressions": 249,
+    "clicks": 0
+   },
+   "14": {
+    "impressions": 245,
+    "clicks": 0
+   },
+   "15": {
+    "impressions": 138,
+    "clicks": 0
+   },
+   "6": {
+    "impressions": 397,
+    "clicks": 3
+   },
+   "7": {
+    "impressions": 1166,
+    "clicks": 1
+   },
+   "8": {
+    "impressions": 670,
+    "clicks": 2
+   },
+   "9": {
+    "impressions": 624,
+    "clicks": 0
+   }
+  },
+  "snapchat": {
+   "10": {
+    "impressions": 386,
+    "clicks": 0
+   },
+   "11": {
+    "impressions": 281,
+    "clicks": 0
+   },
+   "12": {
+    "impressions": 309,
+    "clicks": 1
+   },
+   "13": {
+    "impressions": 480,
+    "clicks": 2
+   },
+   "14": {
+    "impressions": 405,
+    "clicks": 4
+   },
+   "15": {
+    "impressions": 220,
+    "clicks": 0
+   },
+   "6": {
+    "impressions": 31,
+    "clicks": 1
+   },
+   "7": {
+    "impressions": 58,
+    "clicks": 1
+   },
+   "8": {
+    "impressions": 67,
+    "clicks": 0
+   },
+   "9": {
+    "impressions": 176,
+    "clicks": 1
+   }
+  },
+  "spotify": {
+   "10": {
+    "impressions": 256,
+    "clicks": 1
+   },
+   "11": {
+    "impressions": 2245,
+    "clicks": 7
+   },
+   "13": {
+    "impressions": 975,
+    "clicks": 8
+   },
+   "14": {
+    "impressions": 365,
+    "clicks": 2
+   },
+   "15": {
+    "impressions": 484,
+    "clicks": 3
+   },
+   "6": {
+    "impressions": 40,
+    "clicks": 0
+   },
+   "7": {
+    "impressions": 71,
+    "clicks": 0
+   },
+   "9": {
+    "impressions": 189,
+    "clicks": 0
+   }
+  },
+  "threads": {
+   "10": {
+    "impressions": 26,
+    "clicks": 0
+   },
+   "11": {
+    "impressions": 89,
+    "clicks": 0
+   },
+   "12": {
+    "impressions": 61,
+    "clicks": 0
+   },
+   "13": {
+    "impressions": 144,
+    "clicks": 1
+   },
+   "14": {
+    "impressions": 21,
+    "clicks": 0
+   },
+   "15": {
+    "impressions": 229,
+    "clicks": 0
+   },
+   "6": {
+    "impressions": 7,
+    "clicks": 0
+   },
+   "7": {
+    "impressions": 5,
+    "clicks": 0
+   },
+   "8": {
+    "impressions": 4,
+    "clicks": 0
+   },
+   "9": {
+    "impressions": 3,
+    "clicks": 0
+   }
+  },
+  "tiktok": {
+   "10": {
+    "impressions": 626,
+    "clicks": 2
+   },
+   "11": {
+    "impressions": 936,
+    "clicks": 5
+   },
+   "12": {
+    "impressions": 1012,
+    "clicks": 10
+   },
+   "13": {
+    "impressions": 658,
+    "clicks": 1
+   },
+   "14": {
+    "impressions": 703,
+    "clicks": 8
+   },
+   "15": {
+    "impressions": 240,
+    "clicks": 2
+   },
+   "6": {
+    "impressions": 72,
+    "clicks": 2
+   },
+   "7": {
+    "impressions": 185,
+    "clicks": 1
+   },
+   "8": {
+    "impressions": 102,
+    "clicks": 1
+   },
+   "9": {
+    "impressions": 362,
+    "clicks": 3
+   }
+  },
+  "twitch": {
+   "10": {
+    "impressions": 72,
+    "clicks": 0
+   },
+   "11": {
+    "impressions": 61,
+    "clicks": 0
+   },
+   "12": {
+    "impressions": 175,
+    "clicks": 0
+   },
+   "13": {
+    "impressions": 173,
+    "clicks": 0
+   },
+   "14": {
+    "impressions": 90,
+    "clicks": 0
+   },
+   "15": {
+    "impressions": 84,
+    "clicks": 0
+   },
+   "6": {
+    "impressions": 30,
+    "clicks": 0
+   },
+   "7": {
+    "impressions": 23,
+    "clicks": 0
+   },
+   "8": {
+    "impressions": 27,
+    "clicks": 0
+   },
+   "9": {
+    "impressions": 34,
+    "clicks": 1
+   }
+  },
+  "whatsapp": {
+   "11": {
+    "impressions": 50,
+    "clicks": 0
+   },
+   "12": {
+    "impressions": 109,
+    "clicks": 0
+   },
+   "13": {
+    "impressions": 347,
+    "clicks": 4
+   },
+   "14": {
+    "impressions": 44,
+    "clicks": 0
+   },
+   "15": {
+    "impressions": 53,
+    "clicks": 0
+   },
+   "6": {
+    "impressions": 19,
+    "clicks": 0
+   },
+   "7": {
+    "impressions": 22,
+    "clicks": 0
+   },
+   "9": {
+    "impressions": 36,
+    "clicks": 0
+   }
+  },
+  "youtube": {
+   "10": {
+    "impressions": 774,
+    "clicks": 6
+   },
+   "11": {
+    "impressions": 215,
+    "clicks": 1
+   },
+   "12": {
+    "impressions": 746,
+    "clicks": 8
+   },
+   "13": {
+    "impressions": 1290,
+    "clicks": 4
+   },
+   "14": {
+    "impressions": 641,
+    "clicks": 0
+   },
+   "15": {
+    "impressions": 212,
+    "clicks": 0
+   },
+   "6": {
+    "impressions": 86,
+    "clicks": 1
+   },
+   "7": {
+    "impressions": 106,
+    "clicks": 1
+   },
+   "8": {
+    "impressions": 132,
+    "clicks": 0
+   },
+   "9": {
+    "impressions": 164,
+    "clicks": 1
+   }
+  },
+  "youtube-kids": {
+   "10": {
+    "impressions": 107,
+    "clicks": 1
+   },
+   "11": {
+    "impressions": 353,
+    "clicks": 1
+   },
+   "12": {
+    "impressions": 213,
+    "clicks": 1
+   },
+   "14": {
+    "impressions": 73,
+    "clicks": 0
+   },
+   "15": {
+    "impressions": 49,
+    "clicks": 0
+   },
+   "6": {
+    "impressions": 120,
+    "clicks": 0
+   },
+   "7": {
+    "impressions": 122,
+    "clicks": 0
+   },
+   "8": {
+    "impressions": 248,
+    "clicks": 2
+   },
+   "9": {
+    "impressions": 225,
+    "clicks": 2
+   }
+  }
+ }
+}

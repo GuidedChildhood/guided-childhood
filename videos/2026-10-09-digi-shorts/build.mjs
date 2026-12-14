@@ -107,7 +107,7 @@ for (const [i, sh] of C.shots.entries()) {
     else if (o.kind === 'ticks') html += `<div id="${id}-o${j}" class="ov tickfield" style="top:${o.y}px">${TICK_POS.map(([x, y, r], k) => `<span class="tk" id="${id}-o${j}-k${k}" style="left:${x}px;top:${y}px;width:${r}px;height:${r}px">${TICK(r * 0.62, '#fff', `${id}-o${j}-p${k}`)}</span>`).join('')}<div class="tk-lab" id="${id}-o${j}-lab">${esc(o.text)}</div></div>`
     else if (o.kind === 'tiles') {
       for (const f of o.srcs) if (!existsSync(new URL(`assets/${f}`, import.meta.url))) throw new Error(`missing tile ${f}`)
-      html += `<div id="${id}-o${j}" class="ov tilegrid" style="top:${o.y}px">${o.srcs.map((f, k) => `<div class="tile" id="${id}-o${j}-t${k}" style="left:${70 + (k % 3) * 325}px;top:${Math.floor(k / 3) * 370 + (k >= 6 ? 250 : 0)}px"><img src="assets/${f}" alt="" style="object-position:${(o.pos || [])[k] || '50% 0'}"></div>`).join('')}<div class="tile-title" id="${id}-o${j}-title">${esc(o.text)}</div></div>`
+      html += `<div id="${id}-o${j}" class="ov tilegrid" style="top:${o.y}px">${o.srcs.map((f, k) => `<div class="tile" id="${id}-o${j}-t${k}" style="${o.big ? `left:${55 + (k % 2) * 510}px;top:${Math.floor(k / 2) * 600}px;width:460px;height:560px` : `left:${70 + (k % 3) * 325}px;top:${Math.floor(k / 3) * 370 + (k >= 6 ? 250 : 0)}px`}"><img src="assets/${f}" alt="" style="object-position:${(o.pos || [])[k] || '50% 0'}"></div>`).join('')}<div class="tile-title" id="${id}-o${j}-title">${esc(o.text)}</div></div>`
     }
     else if (o.kind === 'marker') html += `<div id="${id}-o${j}" class="ov markerwrap" style="${style}"><span class="marker">${esc(o.text)}</span></div>`
     else if (o.kind === 'label') html += `<div id="${id}-o${j}" class="ov" style="${style}"><span class="label">${esc(o.text)}</span></div>`
@@ -243,7 +243,7 @@ for (const [i, sh] of C.shots.entries()) {
     if (o.kind === 'tiles') {
       set(sel, { opacity: 1 }, t0)
       o.srcs.forEach((_, k) => {
-        fromTo(`${sel}-t${k}`, { opacity: 0, scale: 0.55, rotation: k % 2 ? 7 : -7 }, { opacity: 1, scale: 1, rotation: k % 2 ? 2 : -2, duration: 0.5, ease: 'back.out(1.8)' }, t0 + 0.07 * k)
+        fromTo(`${sel}-t${k}`, { opacity: 0, scale: o.spin ? 0.3 : 0.55, rotation: o.spin ? (k % 2 ? 200 : -200) : (k % 2 ? 7 : -7) }, { opacity: 1, scale: 1, rotation: k % 2 ? 2 : -2, duration: o.spin ? 0.8 : 0.5, ease: 'back.out(1.6)' }, t0 + (o.stagger ?? 0.07) * k)
         fromTo(`${sel}-t${k}`, { y: (k % 3) === 1 ? -150 : 150 }, { y: (k % 3) === 1 ? 150 : -150, duration: (o.out ?? 3), ease: 'none' }, t0)
       })
       // The flash away: every tile flies out past the edge of the frame.
@@ -351,6 +351,11 @@ html,body{width:${OW}px;height:${OH}px;overflow:hidden;background:#FDF6DE}
 .ground{position:absolute;inset:0;background:radial-gradient(ellipse 90% 130% at 88% 45%,#FAEDC2,#FDF6DE 42%,#FFFBEE 72%)}
 .shot{position:absolute;inset:0;opacity:0;overflow:hidden}
 .shot.white{background:#fff}
+/* A cut level white ground ("ground": "white"), the clean advert look: pure white, neutral shadows. */
+.ground.paper{background:radial-gradient(ellipse 120% 80% at 50% 38%,#FFFFFF,#FFFFFF 55%,#F6F5F2)}
+.ground.paper~.shot .screenbox{box-shadow:0 40px 100px rgba(26,26,46,0.16)}
+.ground.paper~.shot .capwrap::before{background:linear-gradient(rgba(255,255,255,0),#fff 26%)}
+.ground.paper~.shot .tile{box-shadow:0 7px 0 #1A1A2E,0 30px 60px rgba(26,26,46,.12)}
 .cam{position:absolute;left:0;top:0;transform-origin:0 0;will-change:transform}
 .screenbox{position:relative;overflow:hidden;background:#fff;box-shadow:0 40px 90px rgba(122,90,14,0.22)}
 .screenbox.framed{border-radius:44px;position:absolute;left:14px;top:14px}
@@ -460,7 +465,7 @@ html,body{width:${OW}px;height:${OH}px;overflow:hidden;background:#FDF6DE}
 .logo{display:inline-flex;align-items:center;gap:30px}.logo .mark{display:inline-flex;align-items:center;justify-content:center;background:#EDC35F}.logo .bars{display:inline-flex;align-items:flex-end}.logo .word{font-weight:800;letter-spacing:-.02em;white-space:nowrap}
 ${STAGE ? STAGE.STAGE_CSS : ''}${C.css ? `/* The cut's own styles (C.css, 24 November 2026): a landscape layout or a longer end card line, without changing any other cut. */\n${C.css}\n` : ''}</style></head><body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="${at(TOTAL)}" data-width="${OW}" data-height="${OH}" data-fps="30">
-<div id="stage"><div class="ground"></div>
+<div id="stage"><div class="ground${C.ground === 'white' ? ' paper' : ''}"></div>
 ${html}</div>
 ${audio}</div>
 <script>

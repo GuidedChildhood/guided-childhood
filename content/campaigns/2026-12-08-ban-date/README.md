@@ -23,3 +23,13 @@ Ten checks: 1 to 10 PASS. 2: every figure from gov.uk; the consultation figures 
 Read aloud: PASS
 Verdict: CHANGES MADE
 ```
+
+## TikTok film (10 December 2026)
+
+`videos/2026-10-09-digi-shorts/cuts/ban-date-tt.json`, 36.1s, real app screens:
+the parent's question, "A date is set. A plan isn't.", DiGi's illustrative
+answer (scene `ban-chat`, inside the live rails), the new guide's "Use the time
+for practice" step, script 9600 in the deck (checked word for word against the
+live table, 9 December), the passport's "The pathway to 16", and the stage
+check end card with `/v/ban-tt` (live in video_links, channel tiktok).
+Draft in Metricool for Saturday 12 December, 19:30, not set to publish itself.

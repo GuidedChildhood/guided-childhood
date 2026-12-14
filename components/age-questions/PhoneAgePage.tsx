@@ -4,7 +4,8 @@ import { SITE_URL } from '@/lib/config/site'
 import { JsonLd, faqPage } from '@/lib/seo/json-ld'
 import { AGE_NOTES } from '@/lib/app-safety/ages'
 import { appBySlug } from '@/lib/app-safety/apps'
-import { agePath, appPageTitle } from '@/lib/app-safety/content'
+import { ageHref } from '@/lib/app-safety/age-keepers'
+import { appPageTitle } from '@/lib/app-safety/content'
 import { GUIDES } from '@/lib/content/guides'
 import { PHONE_NOTES, phoneFaqs, phoneStageLine } from '@/lib/age-questions/phone'
 import { PHONE_AGES, PHONE_HUB_PATH, SCREEN_AGES, ageCheckHref, phonePath, phoneTitle, screenPath, screenTitle, type PhoneAge } from '@/lib/age-questions/paths'
@@ -81,7 +82,7 @@ export default function PhoneAgePage({ age }: { age: PhoneAge }) {
         <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(220px, 1fr))', gap: '8px' }}>
           {apps.map(a => (
             <li key={a.slug}>
-              <Link href={agePath(a.slug, age)} data-track="phone-age-app" style={{ display: 'block', minHeight: '64px', padding: '12px 14px', background: 'var(--white)', border: '1.5px solid var(--border)', borderRadius: '14px', textDecoration: 'none' }}>
+              <Link href={ageHref(a.slug, age)} data-track="phone-age-app" style={{ display: 'block', minHeight: '64px', padding: '12px 14px', background: 'var(--white)', border: '1.5px solid var(--border)', borderRadius: '14px', textDecoration: 'none' }}>
                 <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', color: 'var(--ink)' }}>{appPageTitle(a, age)}</span>
                 <span style={{ ...SMALL, fontSize: 'var(--text-xs)' }}>Its own minimum age: {a.minAge.checked ? a.minAge.label : 'see its terms'}</span>
               </Link>

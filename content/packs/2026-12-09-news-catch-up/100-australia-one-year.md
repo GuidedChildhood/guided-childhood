@@ -15,7 +15,7 @@ By mid December last year, platforms had removed or restricted 4.7 million accou
 
 Meta now says it has removed access to over 1.5 million accounts on Facebook and Instagram in Australia. That's Meta's own count, and nobody has checked it independently.
 
-The part that matters for us: eSafety says significant numbers of under 16s are still on social media. It has raised concerns about the compliance of Facebook, Instagram, Snapchat, TikTok and YouTube. No findings yet.
+eSafety also says significant numbers of under 16s are still on social media. It has raised concerns about the compliance of Facebook, Instagram, Snapchat, TikTok and YouTube. No findings yet.
 
 None of that means the ban failed. A law that moves the default still moves the default. It does mean a deleted account isn't the same thing as a ready child.
 
@@ -79,6 +79,8 @@ Not used: "750,000 more since July" (ABC's arithmetic, not Meta's wording); the 
 **Before posting:** reload the eSafety pages once they answer and confirm the two eSafety lines word for word.
 
 Proof path: `/guides/uk-social-media-ban-2027`.
+
+Wording change approved by Justin 10 Dec ("yes change 100"): "The part that matters for us: eSafety says" became "eSafety also says" (a staged run up, from the humaniser rules).
 
 ## VOICE REVIEW
 

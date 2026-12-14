@@ -453,6 +453,31 @@
         "inspected": "9 Dec 2026, every slide read for accuracy, typography, legibility; no GDC number on any graphic"
       },
       "approval": "Justin, 9 December 2026: \"approve 099 100 101, 100 on Thursday\"; then chose \"099 Fri 11 Dec, 101 Tue 15 Dec\" and \"062 to Thu 24 Dec\""
+    },
+    {
+      "gdc": "102",
+      "title": "The right age for a first phone: every number on one card",
+      "state": "APPROVED",
+      "slot": "Wed 23 Dec 12:30",
+      "sourceDoc": "https://docs.google.com/document/d/1YWErRqihwi0-6tFHTb_OrEgACMspi8KxhZJ4IrYlLH8/edit",
+      "repoPack": "content/packs/2026-12-10-first-phone-age-card/102-first-phone-age-card.md",
+      "motion": "content/motion/GDC-102/carousel/",
+      "needs": [],
+      "updated": "2026-12-10",
+      "note": "APPROVED by Justin 10 Dec. Slot Wed 23 Dec 12:30, the next free day in the Monday to Saturday run. Before it goes out, the Ofcom 56 and 83 percent line is checked on the page; if it does not match, that line and slide 3's figures come out.",
+      "approval": "Justin, 10 December 2026: \"approve 102\"",
+      "assets": {
+        "linkedinCarouselPdf": "https://drive.google.com/file/d/1uGJZbbXHgAjWdmcygWz0Mg8ZcF8K6bwt/view",
+        "motionMp4": "https://drive.google.com/file/d/1ign1t3spDBHTfIvAQwu0Ywdc7EevdrPn/view",
+        "facebookImage": "https://drive.google.com/file/d/1fq00dD6RHzidTPVrvhBBfgu7qEkMDCXQ/view"
+      },
+      "voiceReview": {
+        "verdict": "CHANGES MADE",
+        "by": "Claude Code, founder voice review",
+        "at": "2026-12-10T11:20:00Z",
+        "version": 1,
+        "notes": "Guard PASS including the humaniser phrases, meter mean 10.9 spread 65, openings none, ten checks PASS."
+      }
     }
   ]
 }

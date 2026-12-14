@@ -1,0 +1,94 @@
+{
+  "studyId": "GDC-RR-278faa3fdb",
+  "reviewedAt": "2026-12-10T09:28:13Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 10 December 2026",
+  "editorialPriority": "LOW",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "recommendedPlatforms": [],
+  "urgency": "None.",
+  "recommendedAudience": "Nobody yet.",
+  "verdict": "HOLD",
+  "reviewBasis": "The Crossref and Europe PMC records for DOI 10.1007/s00431-026-07708-6 were read in this run, with the full abstract. The Springer page returned a client challenge and no text, so claims were checked against the abstract only.",
+  "claims": [
+    {
+      "claim": "290 caregivers were recruited consecutively at three health facilities in the Kurdistan Region of Iraq, and 146 children aged 8 to 12 answered a short self report module.",
+      "status": "VERIFIED",
+      "basis": "Abstract, read in this run."
+    },
+    {
+      "claim": "50.7 percent of children aged 6 to 12 had used AI, first at a median age of 7.",
+      "status": "VERIFIED",
+      "basis": "Abstract. Caregiver and child reports disagreed: a quarter of children whose caregivers reported no use said they used AI."
+    },
+    {
+      "claim": "AI users screened positive on the PSC-17 more often, 51.0 percent against 18.9 percent, adjusted prevalence ratio 2.00, 95 percent CI 1.43 to 2.79.",
+      "status": "VERIFIED",
+      "basis": "Abstract. A cross sectional association in a sample recruited at health facilities."
+    },
+    {
+      "claim": "AI use was associated with daytime sleepiness, aPR 1.55, 95 percent CI 1.12 to 2.13, but not with shorter sleep.",
+      "status": "VERIFIED",
+      "basis": "Abstract."
+    },
+    {
+      "claim": "AI use causes socio-emotional difficulties or sleepiness.",
+      "status": "UNSUPPORTED",
+      "basis": "Cross sectional. A child with difficulties may turn to AI, or a third factor may drive both."
+    }
+  ],
+  "verifiedStatistics": [
+    "290 caregivers, 146 child self reports, ages 6 to 12",
+    "50.7 percent had used AI, median first use age 7",
+    "PSC-17 positive 51.0 vs 18.9 percent, aPR 2.00, CI 1.43 to 2.79",
+    "daytime sleepiness aPR 1.55, CI 1.12 to 2.13"
+  ],
+  "notQuotable": [
+    "that AI use harms children",
+    "that half of children use AI, as a figure for the UK",
+    "any claim that AI use predicts anxiety, behaviour or sleep",
+    "the 51.0 versus 18.9 comparison without saying the sample came from health facilities"
+  ],
+  "evidenceConfidence": "LOW to MODERATE: peer reviewed, but a small cross sectional sample read from the abstract only.",
+  "limitations": [
+    "Abstract only, the body was not reachable.",
+    "Cross sectional, so direction cannot be known.",
+    "Sample recruited at health facilities in Iraq, so screening rates are not general population rates and do not transfer to UK families.",
+    "Caregiver and child reports of AI use disagree.",
+    "Only 146 children gave their own answers."
+  ],
+  "contradictoryEvidence": [
+    "The authors found no link between AI use and shorter sleep, which sits oddly with a harm story. Caregivers missed a quarter of the use, so use is measured with error."
+  ],
+  "whatThisDoesNotProve": [
+    "That AI causes any difficulty.",
+    "That the pattern holds in the UK.",
+    "That AI use is bad for a primary age child."
+  ],
+  "mediaMisrepresentation": "Not searched in this run.",
+  "gdcBeliefs": [
+    "Evidence or silence. The finding is about AI, which flatters our newest feature set, so it gets the harder look: a clinic sample and an association are not a claim for parents."
+  ],
+  "unresolvedQuestions": [
+    "The full text, how AI use was asked, and whether any UK data of comparable design exists."
+  ],
+  "verification": {
+    "originalSource": "Crossref and Europe PMC records for the DOI read in this run, giving the full abstract. The Springer article page could not be read.",
+    "publicationDate": "Published online 8 December 2026 in the European Journal of Pediatrics, per Crossref and Europe PMC.",
+    "statisticsAndDenominators": "290 caregivers, 146 child reports, 50.7 percent ever used AI, PSC-17 positive 51.0 versus 18.9 percent with aPR 2.00 and interval 1.43 to 2.79. Counts per group were not read.",
+    "sampleAndPopulation": "Children aged 6 to 12 recruited consecutively at three health facilities in the Kurdistan Region of Iraq. Not a population sample and not UK.",
+    "researchDesign": "Multicentre cross sectional study with modified Poisson and linear regression, adjusted for screen time, bedtime screen use, bedroom devices and other factors.",
+    "correlationOrCausation": "Association only. Reverse direction and shared causes are both plausible, and the cross sectional design cannot separate them.",
+    "counterEvidence": "The authors' own null result for shorter sleep, and the caregiver and child disagreement on use. No outside study was searched in this run.",
+    "strongestObjection": "Children recruited at health facilities are already unrepresentative, so the high screening rate may reflect who attends, not what AI does.",
+    "practicalImplications": "It supports asking a child directly about AI use, which fits how DiGi works, but nothing here shows an effect we could name to a parent. A post would need the full text and a UK comparison first.",
+    "claimsNotToMake": "Do not say AI harms children, do not give the 51 versus 19 percent figures as general, do not apply to UK children, do not imply cause."
+  },
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  }
+}

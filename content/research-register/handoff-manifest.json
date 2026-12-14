@@ -745,15 +745,53 @@
     "textIsIn": "the source document; use it exactly as approved"
    },
    "complete": true
+  },
+  {
+   "gdcNumber": "102",
+   "title": "The right age for a first phone: every number on one card",
+   "researchVerificationStatus": "VERIFIED outside the radar; see the source document",
+   "founderVoiceReviewStatus": "CHANGES MADE, 2026-12-10T11:20:00Z, Claude Code, founder voice review",
+   "platformVariants": {
+    "linkedin": {
+     "state": "WRITTEN",
+     "where": "https://docs.google.com/document/d/1YWErRqihwi0-6tFHTb_OrEgACMspi8KxhZJ4IrYlLH8/edit"
+    }
+   },
+   "finalText": null,
+   "firstComment": null,
+   "sourceReferences": [
+    "https://docs.google.com/document/d/1YWErRqihwi0-6tFHTb_OrEgACMspi8KxhZJ4IrYlLH8/edit"
+   ],
+   "approvedAssetLocations": {
+    "linkedinCarouselPdf": "https://drive.google.com/file/d/1uGJZbbXHgAjWdmcygWz0Mg8ZcF8K6bwt/view",
+    "motionMp4": "https://drive.google.com/file/d/1ign1t3spDBHTfIvAQwu0Ywdc7EevdrPn/view",
+    "facebookImage": "https://drive.google.com/file/d/1fq00dD6RHzidTPVrvhBBfgu7qEkMDCXQ/view"
+   },
+   "mediaReviewStatus": "not recorded",
+   "editorialApprovalStatus": "EDITORIALLY CLEARED; approved by Justin",
+   "draftCreationPermission": true,
+   "schedulingPermission": true,
+   "automaticPublishingPermission": false,
+   "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
+   "lastUpdated": "2026-12-10",
+   "holdReason": null,
+   "origin": {
+    "kind": "completion queue",
+    "sourceDoc": "https://docs.google.com/document/d/1YWErRqihwi0-6tFHTb_OrEgACMspi8KxhZJ4IrYlLH8/edit",
+    "slot": "Wed 23 Dec 12:30",
+    "note": "APPROVED by Justin 10 Dec. Slot Wed 23 Dec 12:30, the next free day in the Monday to Saturday run. Before it goes out, the Ofcom 56 and 83 percent line is checked on the page; if it does not match, that line and slide 3's figures come out.",
+    "textIsIn": "the source document; use it exactly as approved"
+   },
+   "complete": true
   }
  ],
- "version": "904f5187599d",
- "generatedAt": "2026-12-09T12:37:27.617Z",
- "sourceCommit": "9acc66ef951439b6325e9a56e269ae56ad0a4248",
+ "version": "aaaea22a8db0",
+ "generatedAt": "2026-12-10T11:20:16.484Z",
+ "sourceCommit": "6fed6176bc41deca8b53787c838c551b4c595fec",
  "counts": {
-  "posts": 18,
-  "complete": 15,
-  "draftable": 12,
-  "schedulable": 12
+  "posts": 19,
+  "complete": 16,
+  "draftable": 13,
+  "schedulable": 13
  }
 }

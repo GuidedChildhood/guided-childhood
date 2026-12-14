@@ -3,7 +3,8 @@ import Link from 'next/link'
 import { SITE_URL } from '@/lib/config/site'
 import { JsonLd, faqPage } from '@/lib/seo/json-ld'
 import { appBySlug } from '@/lib/app-safety/apps'
-import { agePath, appPageTitle, appPath } from '@/lib/app-safety/content'
+import { ageHref } from '@/lib/app-safety/age-keepers'
+import { appPageTitle, appPath } from '@/lib/app-safety/content'
 import { DEVICE_ISSUES } from '@/lib/content/device-issues'
 import { GUIDES } from '@/lib/content/guides'
 import { SOURCES } from '@/lib/age-questions/shared'
@@ -126,7 +127,7 @@ export default function ScreenTimeAgePage({ age }: { age: ScreenAge }) {
           <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '10px' }}>
             {apps.map(a => (
               <li key={a.slug}>
-                <Link href={hasAppAgePage(age) ? agePath(a.slug, age) : appPath(a.slug)} data-track="screen-age-app" style={LINK}>
+                <Link href={hasAppAgePage(age) ? ageHref(a.slug, age) : appPath(a.slug)} data-track="screen-age-app" style={LINK}>
                   {hasAppAgePage(age) ? appPageTitle(a, age) : appPageTitle(a)}
                 </Link>
               </li>

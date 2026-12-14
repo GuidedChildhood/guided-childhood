@@ -87,7 +87,11 @@ export function ratingsLine(app: AppEntry): string {
 
 export type Faq = { q: string; a: string }
 
-export function faqs(app: AppEntry, age: number | null): Faq[] {
+/**
+ * `alsoAges`: the other ages in this page's band (lib/app-safety/age-keepers.ts),
+ * each asked as its own question, since their pages now redirect here.
+ */
+export function faqs(app: AppEntry, age: number | null, alsoAges: number[] = []): Faq[] {
   const controls = app.controls.map(c => c.name)
   const list: Faq[] = [
     { q: `What age do you have to be to use ${app.name}?`, a: `${minAgeLine(app)} The rule comes from ${app.minAge.sourceName}.` },
@@ -95,6 +99,7 @@ export function faqs(app: AppEntry, age: number | null): Faq[] {
   if (age !== null) {
     const note = AGE_NOTES[age as Age]
     list.push({ q: `Is ${app.name} safe for ${aAge(age)}?`, a: directAnswer(app, age) })
+    for (const other of alsoAges) list.push({ q: `Is ${app.name} safe for ${aAge(other)}?`, a: `${gapSentence(app, other)} ${AGE_NOTES[other as Age].thisMonth}` })
     const rule = ageRuleFor(app.slug, age)
     if (rule) list.push({ q: `What does ${app.name} change at ${age}?`, a: rule.does })
     list.push({ q: `What should I do first if my ${age} year old wants ${app.name}?`, a: `${note.thisMonth}${leadControl(app) ? ` Then set up ${leadControl(app)} together before they use it on their own.` : ''}` })
