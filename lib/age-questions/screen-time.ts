@@ -111,7 +111,7 @@ export const SCREEN_NOTES: Record<ScreenAge, ScreenNote> = {
     hubLabel: 'No UK number: how it ends, and what comes after',
     matters: { title: 'What happens when it goes off', text: 'Bored straight after a screen is normal, and it passes. A list of things to do that your child made themselves, on paper, gives the next thing a home that belongs to them.' },
     doing: 'Games and programmes that stop at a natural point. A feed has no end of its own, so it needs one agreed.',
-    ending: 'Agree the stopping point before the screen goes on, and let it do the ending. In the one close study of screen endings, warned endings were followed by more upset, not less.',
+    ending: 'Agree the stopping point before the screen goes on, and let it do the ending. In a diary study of screen endings with younger children, warned endings were followed by more upset, not less.',
     sleep: 'Screens off well before bed, and every device charging outside the bedroom, the adults\' included.',
     issues: ['cannot_self_occupy', 'transition_off', 'post_screen_crash'],
     guides: ['meltdown-when-screen-time-ends', 'angry-after-screen-time', 'stop-autoplay-video-after-video'],

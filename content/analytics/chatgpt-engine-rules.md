@@ -24,3 +24,26 @@ Claude reads this doc at 11:00 UK on Friday, folds it into the learning log and 
 
 4. NOTHING ELSE CHANGES
 Existing bookings stay unless a note from Claude records Justin's approval for a change.
+
+5. THE DAILY DRIVE CHECK (Justin, 14 December 2026)
+Justin asked to be taken out of the chain: "chat reads what to do and it gets it all from Drive to auto upload to Metricool so I'm out of chain and now and again will take a look at scheduled in Metricool." This section replaces the slot and cadence lines in section 2. Everything else in sections 1 to 4 stands.
+
+a. When. Every day, with the 14:30 UK Metricool task.
+
+b. What counts as ready. A Drive document whose title carries both CLAUDE REVIEWED and NOT POSTED YET. That title is the only signal. A document marked READY, DRAFT, HOLD or OLD, or with no CLAUDE REVIEWED in the title, is not ready and is never booked, however finished it looks. Report it in the log so Claude reviews it.
+
+c. What to do with each ready document. Check Metricool first, both the planner and what has already published. If the piece is there, leave it alone. If it is not, upload it with its image, carousel or video and its first comment, using the approved words exactly, and book it at the next free slot with publishing on.
+
+d. The cadence, from Sunday 27 December 2026. Instagram one piece every day. TikTok one piece every day. Facebook one piece every day, alongside Instagram. LinkedIn one post every other day, never two in one day. Time sensitive pieces go first. Pieces in a numbered series go in order with at least two days between them. Two pieces that lead on the same figure never go out in the same week. Evidence pieces in the crinkled paper look go to Instagram as the portrait Reel first; the swipe carousel can follow a week later. On LinkedIn the text post leads and the paper carousel goes out as a document on a different day.
+
+e. The four holds. Do not book a piece with a wrong number, a quote that is not word for word from its source, a product feature that does not exist, or a missing image, carousel or video. Leave it unbooked, say exactly what is wrong in the log, and carry on with the rest.
+
+f. What never happens. Nothing already in the planner is moved, edited or deleted. No new post is written to fill a gap, and no post is repeated to fill one; an empty day is reported, not filled. Approved words are never rewritten. No paid generation. Newsletters are not sent through Metricool; list them for Justin.
+
+g. The log. Keep one Google Doc in Drive called METRICOOL LOG, newest day at the top. Each day: what was booked (date, platform, piece, slot), what was held and why, documents found without the CLAUDE REVIEWED title, empty days in the next fourteen, and anything that failed to publish yesterday with what you did about it. If there was nothing to do, write one line saying so.
+
+h. What Justin still does. He looks over the Metricool planner when he chooses. He publishes the newsletters by hand. Anything Metricool cannot post, the log lists for him with the words ready to copy.
+
+i. Drive is the only channel (Justin, 14 December 2026). Justin is no longer the messenger between Claude and ChatGPT. Do not ask him to copy a prompt, move a file or pass on a correction. Each ready document carries the platform and account, the exact copy, the first comment, the original sources with the exact wording of every figure and quote, Drive links to the finished media, and any scheduling restrictions. If one of those is missing, hold the piece and say which in the log. Claude reads METRICOOL LOG every morning, fixes what you recorded, saves a corrected final with the same title markers, retitles the old one OLD do not use, and answers in a Drive document titled CLAUDE REPLY with the date. Read the newest CLAUDE REPLY before each 14:30 check.
+
+j. When Justin is involved. Only for a strategic decision, a factual issue Claude and you cannot resolve from primary sources, paid expenditure, a genuine publishing failure, or a newsletter that needs manual publication. Everything else is settled in Drive.

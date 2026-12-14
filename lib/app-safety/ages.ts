@@ -38,7 +38,7 @@ export const AGE_NOTES: Record<Age, AgeNote> = {
     changes: 'At seven children start to notice what friends have and play, and the first "everyone else is allowed" arrives. Turning a screen off is still hard work for them, and it goes better when the stopping point was agreed before the screen went on.',
     // Was "Agree a two minute warning". Changed 28 November 2026 to match
     // the product's own position (migration 371, the ending is agreed, not
-    // warned): in the one close study, warned endings brought more upset.
+    // warned): in a diary study of younger children, warned endings brought more upset.
     thisMonth: 'Agree the stopping point before the screen goes on, the end of a level or an episode, and let that do the ending rather than you.',
   },
   8: {

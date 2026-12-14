@@ -10,6 +10,8 @@ a dated file `content/analytics/friday-review-YYYY-MM-DD.md`, a new entry at the
 top of `content/analytics/linkedin-learning-log.md`, the week's four posts as
 drafts for Justin, and a short three part report to him.
 
+Since 14 December 2026 the week's posts do not wait for Justin. Each finished piece is saved to Drive with CLAUDE REVIEWED and NOT POSTED YET in its title, as `.claude/skills/content-engine/autonomous-loop.md` sets out, and ChatGPT books it at its next 14:30 check. The review also records what worked across hooks, subjects, formats, animations, calls to action and actual conversions.
+
 ## Rules that do not bend
 
 - Read only in Metricool: analytics, nothing else. Claude never schedules,
