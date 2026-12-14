@@ -38,6 +38,12 @@ export type Guide = {
    * `issueKey` is then the row's own key.
    */
   ownIssue?: DeviceIssue
+  /**
+   * The day the guide first went live, for datePublished in the structured
+   * data (14 December 2026). Taken from the commit that shipped it, never
+   * moved afterwards.
+   */
+  published: string
   /** When the guide was last checked, for the page and the structured data. */
   updated: string
   /** App safety pages (lib/app-safety/apps.ts slugs) a parent with this worry looks at next. */
@@ -81,6 +87,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 4 to 16',
     intro: 'The government has said that from 26 May 2027 the minimum age for social media rises to 16, under regulations laid in Parliament on 8 December 2026. The duty falls on the platforms, which must check ages, and nothing in the rules falls on you or your child. What the rules settle is when. Getting a child ready for the day the feed switches on is still left to families, and that is the part you can start on now.',
     issueKey: 'ban_2027',
+    published: '2026-12-08',
     updated: '2026-12-08',
     ownIssue: {
       key: 'ban_2027', bands: ['11-13', '8-10', '13-15'],
@@ -135,6 +142,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 9 to 13',
     intro: 'Set the phone up as your child\'s phone before it goes under the tree: a child account linked to yours, every download asked for first, and only the essentials on the first day. Then, before the box is opened, agree together what the phone is for and where it sleeps at night. A phone that starts small can open up a step at a time as trust grows, which lands far better than taking things away in January.',
     issueKey: 'first_phone',
+    published: '2026-11-29',
     updated: '2026-12-02',
     apps: ['whatsapp', 'snapchat', 'tiktok', 'youtube'],
     why: {
@@ -170,6 +178,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 6 to 13',
     intro: 'Set it up before it is wrapped, on a child account linked to yours, with four things sorted: the age level, a daily play limit and bedtime, who they can talk to online, and whether it can spend money. Nintendo, Xbox, PlayStation and Amazon each have family settings, run from your own phone or account. The last thing is a conversation rather than a setting: how much Christmas money can go on the game, agreed before the first ask.',
     issueKey: 'in_game_spending',
+    published: '2026-11-29',
     updated: '2026-12-02',
     apps: ['fortnite', 'roblox', 'minecraft', 'ea-sports-fc', 'call-of-duty'],
     why: {
@@ -207,6 +216,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 4 to 13',
     intro: 'Agree a Christmas version of your usual rules together before the day, rather than making them up on Boxing Day: a longer screen day planned on purpose, the same night time lines, and a date when the holiday goes back to normal. The Christmas holidays run about two weeks, and the routine that holds a school day goes with them. A plan your child helped make is the one they keep when the new presents come out.',
     issueKey: 'holiday_creep',
+    published: '2026-11-28',
     updated: '2026-11-28',
     apps: ['youtube', 'roblox', 'minecraft'],
     why: {
@@ -239,6 +249,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 8 to 13',
     intro: 'If every evening ends in the same row about five more minutes, you are not doing it wrong and you are not on your own. Ofcom found a third of parents find it hard to control their child\'s screen time. The fight is usually not about the minutes at all.',
     issueKey: 'negotiation',
+    published: '2026-11-02',
     updated: '2026-11-02',
   },
   {
@@ -248,6 +259,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 9 to 12',
     intro: 'In the UK, phone ownership jumps from 56 percent at ten to 83 percent at eleven, the same year as the move to secondary school. So when your child says everyone in the class has one, they are close to right. The question worth your time is what the phone arrives into.',
     issueKey: 'first_phone',
+    published: '2026-11-02',
     updated: '2026-11-02',
     apps: ['whatsapp', 'snapchat', 'tiktok'],
   },
@@ -258,6 +270,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 8 to 13',
     intro: 'Robux, V Bucks, skins and loot boxes are designed to ask your child, never you. Ofcom found 53 percent of 8 to 17 year old gamers spend money in games. The answer is not a lock, it is a plan your child agreed to before the first ask.',
     issueKey: 'in_game_spending',
+    published: '2026-11-02',
     updated: '2026-11-02',
     apps: ['roblox', 'fortnite', 'brawl-stars', 'ea-sports-fc'],
   },
@@ -275,6 +288,7 @@ export const GUIDES: Guide[] = [
     intro: 'If you have ever seen the glow under the door at one in the morning, you already know the question. The answer most families land on has less to do with rules than with where the phone sleeps.',
     issueKey: 'night_phone',
     plain: { mechanism: 'Mostly it is not the light from the screen. Sleep gets pushed later and cut shorter: a conversation that carried on without them, and a device within reach of the pillow.' },
+    published: '2026-11-28',
     updated: '2026-11-28',
     apps: ['tiktok', 'snapchat', 'youtube'],
   },
@@ -285,6 +299,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 8 to 13',
     intro: 'You say time is up, they say one more minute, and the shouting starts. Most of the time they are not defying you, and there is a calmer way to end the evening than the clock.',
     issueKey: 'gaming_stop',
+    published: '2026-11-28',
     updated: '2026-11-28',
     apps: ['fortnite', 'roblox', 'call-of-duty', 'ea-sports-fc'],
   },
@@ -295,6 +310,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 4 to 10',
     intro: 'The tears when the tablet goes off are not a sign you have got it all wrong. They are very common at this age, and the fix is smaller than it feels.',
     issueKey: 'transition_off',
+    published: '2026-11-28',
     updated: '2026-11-28',
     apps: ['youtube-kids', 'youtube', 'roblox'],
   },
@@ -305,6 +321,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 4 to 13',
     intro: 'The screen goes off and the hour that follows is the hardest of the day. You are not imagining the pattern, and being stricter or softer rarely shifts it. What shifts it is noticing what the screen has been doing for your child, and what it has been standing in for.',
     issueKey: 'post_screen_crash',
+    published: '2026-11-28',
     updated: '2026-11-28',
     apps: ['fortnite', 'roblox', 'youtube'],
   },
@@ -315,6 +332,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 4 to 10',
     intro: 'One more becomes five more, and then the argument. That is not a lack of willpower in your child, and the fix sits in the settings as much as in the rules.',
     issueKey: 'autoplay',
+    published: '2026-11-28',
     updated: '2026-11-28',
     apps: ['youtube', 'youtube-kids', 'netflix'],
   },
@@ -325,6 +343,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 9 to 13',
     intro: 'Most big apps set their own minimum age at 13, and the asking often starts at nine or ten, because a friend already has it. A flat no tends to teach a child to set the account up without you. A plan keeps it in the open.',
     issueKey: 'social_media_request',
+    published: '2026-11-28',
     updated: '2026-11-28',
     apps: ['tiktok', 'instagram', 'snapchat', 'bereal'],
   },
@@ -335,6 +354,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 9 to 12',
     intro: 'The class group usually arrives with the first phone, often before anyone has talked about how a group chat works. Those skills can be taught before the group exists.',
     issueKey: 'class_group_chat',
+    published: '2026-11-28',
     updated: '2026-11-28',
     apps: ['whatsapp', 'snapchat'],
   },
@@ -345,6 +365,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 11 to 15',
     intro: 'Being removed from a group on purpose hurts, and it happens where no adult can see. How you react in the first minute decides whether you hear about the next one. Calm, curious and unshocked keeps the door open.',
     issueKey: 'group_chat_nasty',
+    published: '2026-11-28',
     updated: '2026-11-28',
     apps: ['whatsapp', 'snapchat', 'discord'],
   },
@@ -355,6 +376,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 10 to 16',
     intro: 'A message from someone your child does not know is one of the moments parents fear most. The settings matter, and so does one thing that is easy to miss: a child who is afraid of losing their phone tells nobody.',
     issueKey: 'strangers',
+    published: '2026-11-28',
     updated: '2026-11-28',
     apps: ['roblox', 'discord', 'snapchat', 'among-us'],
   },
@@ -365,6 +387,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 10 to 15',
     intro: 'Most children do not go looking for the thing that frightened them. It arrives through a friend\'s phone, or a feed that took a turn, often years before anyone planned to talk about it. What you say in the first minute matters more than any setting.',
     issueKey: 'content_shock',
+    published: '2026-11-28',
     updated: '2026-11-28',
     apps: ['tiktok', 'youtube', 'instagram'],
   },
@@ -377,6 +400,7 @@ export const GUIDES: Guide[] = [
     intro: 'If homework stretches across the whole evening, the phone on the desk is usually why. Every buzz is a switch, and each switch costs more than the seconds it takes. The fix is where the phone is, not how strong your child is.',
     issueKey: 'homework_displacement',
     plain: { mechanism: 'The claim that phones push out homework is made more often than it is measured, but a phone in the room during homework turns forty minutes into three hours of switching.' },
+    published: '2026-11-28',
     updated: '2026-11-28',
   },
   {
@@ -387,6 +411,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 4 to 15',
     intro: 'Dinner is often the only time in the day when the whole family is in one room. A phone at the table takes away the easy talk that happens there. The rule works best when it is the same for every person sitting down, you included.',
     issueKey: 'mealtime_phones',
+    published: '2026-11-28',
     updated: '2026-11-28',
   },
   {
@@ -397,7 +422,8 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 9 to 15',
     intro: 'Move from controls set over them to oversight they can see and helped set, and meet the slip with repair rather than punishment. Finding out can feel like a betrayal, but it is very common, and it tells you something useful: the controls were a wall to climb rather than a rule they agreed to.',
     issueKey: 'controls_bypassed',
-    updated: '2026-11-28',
+    published: '2026-11-28',
+    updated: '2026-12-14',
   },
   {
     slug: 'child-sneaking-phone',
@@ -408,6 +434,7 @@ export const GUIDES: Guide[] = [
     intro: 'Catching your child with a phone they were not meant to have is a gut punch. The lie is usually less about character than about who gets to decide, and the way you respond to this one decides whether there is a next one you never hear about.',
     issueKey: 'sneaking',
     plain: { mechanism: 'The lie is usually about who gets to decide, not about character. Checking that is hidden or out of proportion predicts more secrecy, and the thing these same children most want adults to know is "I want them to trust me".' },
+    published: '2026-11-28',
     updated: '2026-11-28',
   },
   {
@@ -418,6 +445,7 @@ export const GUIDES: Guide[] = [
     intro: 'By thirteen most children see their phone as their own business, so a rule handed down gets resisted, then hidden. The fight is not proof that rules have failed. It is a sign the rules need to start being shared.',
     issueKey: 'constant_battle',
     plain: { mechanism: 'Teenagers see their own phone use as their own business, so a rule handed down reads as an intrusion, and it gets resisted, then hidden.', prevent: 'Rules that move from yours, to shared, to theirs, a step at a time from eight, so at thirteen the handover is already half done.' },
+    published: '2026-11-28',
     updated: '2026-11-28',
     apps: ['tiktok', 'instagram', 'snapchat'],
   },
@@ -428,7 +456,8 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 11 to 16',
     intro: 'Start with what they use it for and who else is in their week, then build more real contact before you ask them to stop. Treat it as a stage topic rather than a crisis. An AI chatbot is always available, always patient and never critical, so it is easy to see why a child might lean on one.',
     issueKey: 'ai_friend',
-    updated: '2026-11-28',
+    published: '2026-11-28',
+    updated: '2026-12-14',
     apps: ['character-ai', 'chatgpt', 'snapchat'],
   },
   // THE PARENT WHO SHOUTED, 8 December 2026. Justin asked for this page after
@@ -451,6 +480,7 @@ export const GUIDES: Guide[] = [
     ages: 'Ages 3 to 13',
     intro: 'Go back to it, today if you can. Say you shouted, say that was not okay, and tell them the shouting was yours and never their fault. Going back like this is called repair, and it is the part you can still do something about. The guilt is common too: parents on Mumsnet describe feeling awful for days, long after the child has moved on. It is more use spent on one short sentence to your child than on another bad night for you.',
     issueKey: 'shouted_guilt',
+    published: '2026-12-08',
     updated: '2026-12-08',
     ownIssue: {
       key: 'shouted_guilt', bands: ['4-7', '8-10', '11-13'],

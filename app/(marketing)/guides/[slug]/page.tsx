@@ -2,12 +2,13 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import type { CSSProperties } from 'react'
 import { SITE_URL } from '@/lib/config/site'
-import { pageMetadata } from '@/lib/seo/meta'
-import { JsonLd, faqPage } from '@/lib/seo/json-ld'
+import { DEFAULT_SHARE_IMAGE, absoluteUrl, pageMetadata } from '@/lib/seo/meta'
+import { FOUNDER_AUTHOR, JsonLd, faqPage } from '@/lib/seo/json-ld'
 import { GUIDES, guideBySlug, relatedGuides, STAGE_CHECK_HOOK } from '@/lib/content/guides'
 import { appBySlug } from '@/lib/app-safety/apps'
 import { HUB_PATH, appPageTitle, appPath } from '@/lib/app-safety/content'
 import StageStart from '@/components/marketing/StageStart'
+import AuthorCard from '@/components/app-safety/AuthorCard'
 import { START_LABELS, WORRY_FOR_ISSUE } from '@/lib/seo/stage-start'
 
 // One guide. Everything below the intro comes from the guide's DEVICE_ISSUES
@@ -88,9 +89,14 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           '@type': 'Article',
           headline: guide.question,
           description: guide.description,
+          // The founder as author, a published date and an image, as the app
+          // pages have had since 10 December (search audit, 14 December 2026).
+          // The guides were credited to the company alone, with no byline.
+          datePublished: guide.published,
           dateModified: guide.updated,
+          image: absoluteUrl(DEFAULT_SHARE_IMAGE),
           mainEntityOfPage: `${SITE_URL}/guides/${guide.slug}`,
-          author: { '@id': `${SITE_URL}/#organization` },
+          author: FOUNDER_AUTHOR,
           publisher: { '@id': `${SITE_URL}/#organization` },
           citation: issue.source.url,
         },
@@ -150,8 +156,11 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
 
       <p style={{ ...P, fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', marginTop: '18px' }}>
         Source: <a href={issue.source.url} target="_blank" rel="noopener noreferrer" style={LINK}>{issue.source.name}</a>.
-        Checked {new Date(`${guide.updated}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}.
       </p>
+
+      {/* Who wrote it, straight under the source (14 December 2026). The
+          checked date moved from the source line into the card. */}
+      <AuthorCard checked={new Date(`${guide.updated}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })} />
 
       {apps.length > 0 && (
         <nav aria-labelledby="guide-apps" style={{ marginTop: '40px' }}>
