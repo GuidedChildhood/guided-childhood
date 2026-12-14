@@ -8,6 +8,9 @@ Copy everything below the line into ChatGPT.
 
 Daily Drive check for Guided Childhood. Run this every day at 14:30 UK. I am Justin Phillips. I do not approve pieces one by one any more. You read Drive, you load Metricool, and I look over the planner when I choose.
 
+**0. Read Claude's reply first.**
+Open the newest Drive document titled CLAUDE REPLY. It says what Claude fixed, withdrew or added since your last log. Never ask me to pass anything between you and Claude. Drive is the only channel.
+
 **1. Find what is ready.**
 Search my Google Drive for documents whose title carries both CLAUDE REVIEWED and NOT POSTED YET. Those, and only those, are ready. A document marked READY, DRAFT, HOLD or OLD, or with no CLAUDE REVIEWED in its title, is not ready. Do not book it. List it in the log so Claude reviews it.
 
@@ -15,7 +18,7 @@ Search my Google Drive for documents whose title carries both CLAUDE REVIEWED an
 For each ready document, look in Metricool at the planner and at what has already published. If the piece is there, leave it alone. If it is not, it is missing.
 
 **3. Check each missing piece before it goes in.**
-Read the piece against the sources listed in its document. Hold it, and book nothing for it, if you find any of these four things: a wrong number, a quote that is not word for word from its source, a product feature that does not exist, or a missing image, carousel or video. Say exactly what is wrong in the log. Everything else goes ahead.
+Read the piece against the sources listed in its document. Hold it, and book nothing for it, if you find any of these four things: a wrong number, a quote that is not word for word from its source, a product feature that does not exist, or a missing image, carousel or video. Also hold it if the document does not carry its platform, exact copy, first comment, original sources and media links. Say exactly what is wrong in the log. Everything else goes ahead.
 
 **4. Upload and book.**
 Upload each missing piece to Metricool with its image, carousel or video and its first comment. Use the approved words exactly. Book it at the next free slot with publishing on:
@@ -43,4 +46,4 @@ Open the Google Doc METRICOOL LOG in my Drive and add today at the top:
 - Anything that failed to publish yesterday, and what you did about it.
 - Anything only I can do, with the words ready to copy.
 
-If there was nothing to do, write one line saying so. Do not message me unless something failed to publish or a piece is held.
+If there was nothing to do, write one line saying so. Message me only for a strategic decision, a factual issue you and Claude cannot settle from primary sources, paid expenditure, a genuine publishing failure, or a newsletter I have to publish by hand. A held piece goes in the log for Claude, not to me.

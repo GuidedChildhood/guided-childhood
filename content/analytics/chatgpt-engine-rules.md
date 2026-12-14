@@ -42,4 +42,8 @@ f. What never happens. Nothing already in the planner is moved, edited or delete
 
 g. The log. Keep one Google Doc in Drive called METRICOOL LOG, newest day at the top. Each day: what was booked (date, platform, piece, slot), what was held and why, documents found without the CLAUDE REVIEWED title, empty days in the next fourteen, and anything that failed to publish yesterday with what you did about it. If there was nothing to do, write one line saying so.
 
-h. What Justin still does. He looks over the Metricool planner when he chooses. He sends the newsletters. Anything Metricool cannot post, the log lists for him with the words ready to copy.
+h. What Justin still does. He looks over the Metricool planner when he chooses. He publishes the newsletters by hand. Anything Metricool cannot post, the log lists for him with the words ready to copy.
+
+i. Drive is the only channel (Justin, 14 December 2026). Justin is no longer the messenger between Claude and ChatGPT. Do not ask him to copy a prompt, move a file or pass on a correction. Each ready document carries the platform and account, the exact copy, the first comment, the original sources with the exact wording of every figure and quote, Drive links to the finished media, and any scheduling restrictions. If one of those is missing, hold the piece and say which in the log. Claude reads METRICOOL LOG every morning, fixes what you recorded, saves a corrected final with the same title markers, retitles the old one OLD do not use, and answers in a Drive document titled CLAUDE REPLY with the date. Read the newest CLAUDE REPLY before each 14:30 check.
+
+j. When Justin is involved. Only for a strategic decision, a factual issue Claude and you cannot resolve from primary sources, paid expenditure, a genuine publishing failure, or a newsletter that needs manual publication. Everything else is settled in Drive.
