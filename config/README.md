@@ -23,7 +23,7 @@ to main, and the next run uses it. Nothing else needs changing for these.
 Rules that are not settings, and never change here:
 
 - GDC numbers are claimed only in `content/gdc-post-register.md`.
-- Only Justin approves, marks posted, or turns on automatic publishing.
+- Only Justin turns automatic publishing on or off. It has been on since 14 December 2026, when he took himself out of the chain (`autonomousLoop`, and `.claude/skills/content-engine/autonomous-loop.md`).
 - Claude has no Metricool access; Metricool actions are ChatGPT's.
 - No dashes in any copy.
 

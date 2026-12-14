@@ -1,0 +1,18 @@
+{
+  "schema": "gc.evidence-carousel/1.0",
+  "edition": "2026-12-16",
+  "title": "The Phone Is Not The Worry, A: Nobody asked (the Trigonometry review)",
+  "status": "Words approved by Justin on 14 December 2026 (\"everything straight away as checked all\"). Rendered the same day.",
+  "clearedFrom": ["content/packs/2026-12-14-phone-is-not-the-worry/01-linkedin-hero-trigonometry-review.md"],
+  "draft": false,
+  "footer": "EVIDENCE FIRST. CHILDREN FIRST.",
+  "source": "Sources: Lemahieu 2025. Maza 2023. eSafety 2026. Haidt and Rausch, Sept 2026.",
+  "pages": [
+    { "kicker": "A famous interview", "lines": ["One hour on children and phones.", "Four pushbacks from the hosts.", "==None on the evidence.=="] },
+    { "kicker": "The claim", "lines": ["Quit for a week", "and mental illness falls.", "==10 studies found no clear effect.=="] },
+    { "kicker": "The claim", "lines": ["Damaged dopamine systems.", "The best teen brain study", "==measured blood flow instead.=="] },
+    { "kicker": "What is fair", "lines": ["Meta stopped its own study.", "That deserves an answer.", "==Small effects are not zero.=="] },
+    { "kicker": "His own team, September", "lines": ["On falling test scores:", "==they do not know==", "how much is smartphones."] },
+    { "kicker": "For parents", "role": "practical", "lines": ["You don't need the scariest claim.", "==You need a plan for your child.==", "Start with who they would tell."] }
+  ]
+}
