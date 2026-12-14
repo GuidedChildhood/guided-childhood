@@ -25,8 +25,8 @@ Read from the live database, read only: `parent_lessons` 1.4, its two
 1. **Different words from the slides.** The slides teach "stop and tell" and
    "tummy feeling". The film, the parent lesson row and the chant teach "turn
    it over, go and tell" and "uh oh feeling". A four year old needs one set of
-   words. Fix: change the slides to the film's words (a database change,
-   Justin's yes).
+   words. **Done 14 December, migration 433** (Justin's yes). Note that
+   "stop and tell" is also the name in 10 other live lessons.
 2. **Telling is not telling tales.** In the slides and eight times in the KS1
    school lesson; not in the film. One new DiGi line.
 3. **The feeling is a helper.** The slides and DiGi says card call it a

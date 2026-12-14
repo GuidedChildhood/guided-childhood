@@ -284,3 +284,13 @@ until he says so. Detail in `content/child-films/animation-pilot-1.4/README.md`.
 - Built: `content/analytics/friday-review.md` (the routine), `linkedin-learning-log.md` (baseline 10 Dec: 10,734 followers, 45,764 impressions, 76 posts, 540 a post, 1.67 percent), `chatgpt-engine-rules.md` (also in Drive), Drive folder FRIDAY FEEDBACK. Scheduled task "Friday LinkedIn review", Fridays 11:13 UK, after ChatGPT's 10:00 check.
 - GDC 102, the first phone age card, drafted with carousel and motion; RESERVE until Justin approves and the Ofcom line is checked on the page.
 - Same day: Justin approved 102 for Wed 23 Dec 12:30 and added the connectors to the Friday routine.
+
+## 2026-12-14, the 1.4 slides say what the film says (migration 433)
+
+- Justin said yes. The live 1.4 slides ("When screens make you sad") now teach
+  "turn it over, go and tell" and the "uh oh feeling", called a helper. They
+  used to teach "stop and tell", "tummy feeling" and "superpower". The change
+  is phrase swaps only, with a guard on the old words. Applied live.
+- Still open: "stop and tell" is in 10 other live lessons, including the
+  Foundation lesson "The stop and tell rule". It is Justin's call whether to
+  bridge the two names or leave them.
