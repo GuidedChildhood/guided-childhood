@@ -87,18 +87,6 @@
    "attempts": 1
   },
   {
-   "stage": "PACK QA",
-   "verdict": "SKIPPED",
-   "by": "claude",
-   "reasons": [
-    "morning: no new pack in the Stage 2 folder since GDC-089 v3 (10 Dec), already held at PACK QA and sent back"
-   ],
-   "detail": null,
-   "at": "2026-12-11T09:24:10.478Z",
-   "commit": "d57c8d62",
-   "attempts": 1
-  },
-  {
    "stage": "PACK REVIEW",
    "verdict": "SKIPPED",
    "by": "claude",
@@ -108,18 +96,6 @@
    "detail": null,
    "at": "2026-12-11T09:24:10.552Z",
    "commit": "d57c8d62",
-   "attempts": 1
-  },
-  {
-   "stage": "DRIVE SYNC",
-   "verdict": "PASS",
-   "by": "claude",
-   "reasons": [
-    "post register mirror byte identical, start here document text identical (commit 04a841b0), old ones retitled ZZ SUPERSEDED"
-   ],
-   "detail": null,
-   "at": "2026-12-11T09:26:40.343Z",
-   "commit": "04a841b0",
    "attempts": 1
   },
   {
@@ -133,7 +109,43 @@
    "at": "2026-12-11T09:26:40.414Z",
    "commit": "04a841b0",
    "attempts": 1
+  },
+  {
+   "stage": "PACK QA",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "afternoon: no pack waiting. GDC-089 v3 is unchanged since 10 Dec (already HELD, figure 4 not cleared). ChatGPT's 11:00 status says it made no new version because v3 exists, so the hold reason is not reaching it"
+   ],
+   "detail": null,
+   "at": "2026-12-11T13:20:18.555Z",
+   "commit": "61b1d784",
+   "attempts": 2
+  },
+  {
+   "stage": "FLOW CHECK",
+   "verdict": "HOLD",
+   "by": "claude",
+   "reasons": [
+    "1 candidates inbox: none new today. 2 morning stages and CURRENT start here 09:25: yes. 3 WHAT TO WRITE GDC-089: pack v3 exists but was held 10 Dec and not rewritten, so ChatGPT is stuck. 4 no pack reached READY, no handoff owed. 5 14:30 ChatGPT step not visible from here"
+   ],
+   "detail": null,
+   "at": "2026-12-11T13:20:18.623Z",
+   "commit": "61b1d784",
+   "attempts": 1
+  },
+  {
+   "stage": "DRIVE SYNC",
+   "verdict": "HOLD",
+   "by": "claude",
+   "reasons": [
+    "afternoon: merging main brought a GDC 103 register change, so the Drive register mirror (b2742d50) and start here (04a841b0) are now stale by that one row. Not re-uploaded this run, nothing in them concerns GDC-089. Next morning run re-syncs"
+   ],
+   "detail": null,
+   "at": "2026-12-11T13:20:46.539Z",
+   "commit": "61b1d784",
+   "attempts": 2
   }
  ],
- "updatedAt": "2026-12-11T09:26:40.445Z"
+ "updatedAt": "2026-12-11T13:20:46.567Z"
 }

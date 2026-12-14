@@ -319,3 +319,12 @@ Justin approved the school readiness campaign in full ("approived"). Queue 103 R
 
 ### 11 Dec 2026: Profile first CTA rules, GDC 103 final
 Justin set standing LinkedIn link and CTA rules: one objective per post, no body link by default, first comments for sources, newsletters close on a share ask, profile first via three Featured assets with their own UTMs (.claude/skills/content-engine/linkedin-cta-rules.md). Four week CTA test in the Friday review, to 15 Jan 2027. The school checklist now records which link sent a school (source_note). GDC 103 final pack after ChatGPT's review; short post Sat 19 Dec 12:30. PR 1974.
+
+## 12 December 2026: Quests suggests what to add and why; free week back moves to the first win back
+
+- Quests shows "Worth adding for <child>": up to three age ranked jobs the child does not have, leading with the gap (nothing outside, no routine, no screen habit), one tap to add. Picker in `lib/quests/job-suggestions.ts`.
+- The free week back now leads win back email 1, about a week after a trial lapses, instead of waiting about five weeks for win back 2. One grant per family is unchanged. Plan: plans/2026-12-12-suggested-jobs-and-early-offer.md.
+
+## 12 December 2026: the plan is ready screen leads with their answers, the RSHE promise and the road to 16
+
+- Above the fold: their worry read back, lessons that follow the RSHE guidance so they know first, stars to screen time instead of policing, and the five stage road to 16 with the ban date for stage 3 up. Trial line names the reminder email. Then, on Justin's goal, the rest of the page sits behind one See the whole plan row, so a phone reads about 3 screens, not 11; the help first path is unchanged. PR 1980.
