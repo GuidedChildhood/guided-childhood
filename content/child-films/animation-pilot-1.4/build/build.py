@@ -8,8 +8,8 @@
   node overlays.mjs           draws them as transparent PNGs in the house fonts
   python3 build.py film       renders ../films/1.4-animated-pilot.mp4
 
-The script is ../script.md. FULL beats are the animated shots; LIGHT beats are
-code motion on a still, timed to the words. No music, ever: the only sound is
+The script is ../script.md. Every beat is animated (shot-list.json, jobs.tsv);
+only the two pause cards are stills. No music, ever: the only sound is
 the two voices. Every word a viewer reads is set in HTML (Nunito, IBM Plex
 Mono), never inside a generated picture. Nothing here uploads anything.
 """
@@ -107,65 +107,85 @@ def cap_key(text):
     return 'cap_' + re.sub(r'[^a-z0-9]+', '_', text.lower()).strip('_')[:60]
 
 # ── The film, beat by beat (script.md) ─────────────────────────────────────
+# 14 December 2026: every beat is animated. Each line plays over its own Kling
+# shot (shot-list.json), cut on the line, so the picture moves wherever a word
+# is said. Only the two pause cards are stills, on purpose: the child is meant
+# to look away from the screen there.
 def film_beats():
     B = []
     still = lambda name, z0=1.0, z1=1.06, fx=None, fx_arg=None, focal=0.5: ('still', name, z0, z1, fx, fx_arg, focal)
     vid = lambda f, offset=0.0, z0=1.0, z1=1.0, stop=None: ('video', str(f), offset, z0, z1, stop)
+    V = lambda name, offset=0.0, stop=None: vid(TEST / 's1.mp4' if name == 's1' else HERE / f'shots/{name}.mp4', offset, 1.0, 1.0, stop)
 
-    # A1 The upside down painting (LIGHT: the painting spins the right way up)
+    # A1 The upside down painting. a1c is the spin: the painting turns the right way up at about 2.6 s.
     b = Beat('a1'); b.wait(0.6)
-    b.say(0, gap=0.5); b.say(1, gap=2.0)
+    b.say(0, gap=0.5)
+    s1, _ = b.say(1, gap=2.0)
     _, e = b.say(2, gap=0.15)
-    spin = e + 0.1
+    spin = e - 1.6
     b.wait(0.5); b.say(47, gap=0.4); b.say(3, gap=0.8)
-    b.show(0, b.t, still('u01', 1.0, 1.07, 'flip', spin))
+    b.show(0, s1, V('a1a')); b.show(s1, spin, V('a1b')); b.show(spin, b.t, V('a1c'))
     B.append(b)
 
-    # A2 The big breath (LIGHT: the picture breathes with the words)
+    # A2 The big breath
     b = Beat('a2'); b.wait(0.3)
-    b.say(4, gap=1.6); b.say(5, gap=0.8)
-    b.show(0, b.t, still('r12', fx='breathe'))
+    b.say(4, gap=1.6)
+    s1, _ = b.say(5, gap=0.8)
+    b.show(0, s1, V('a2a')); b.show(s1, b.t, V('a2b'))
     B.append(b)
 
     # A3 Remember when (product only)
     b = Beat('a3'); b.wait(0.3); b.say(6, gap=0.7)
-    b.show(0, b.t, still('u03', 1.06, 1.0))
+    b.show(0, b.t / 2, V('a3a')); b.show(b.t / 2, b.t, V('a3b', 1.0))
     B.append(b)
 
-    # A4 The special word, with faces
+    # A4 The special word, with faces. Each face is its own shot, cut on the word.
     b = Beat('a4'); b.wait(0.3)
     t0, _ = b.say(7, gap=0.5)
     b.word('w_feeling', t0 + 0.4, b.t)
-    b.say(8, gap=0.4)
-    b.show(0, b.t, still('a4-happy', 1.0, 1.05))
+    b.show(0, b.t, V('a4a'))
+    s1, _ = b.say(8, gap=0.4)
+    b.show(s1, b.t, V('a3b'))
     f0, f1 = b.say(9, gap=0.5)
-    cuts = [(0.0, 'a4-happy'), (1.45, 'a4-sad'), (2.30, 'a4-surprised'), (3.90, 'a4-sleepy'), (6.36, 'a4-surprised')]
-    for k, (ct, name) in enumerate(cuts):
+    cuts = [(0.0, 'a4a', 2.2), (1.45, 'a4b', 1.6), (2.30, 'a4c', 1.4), (3.90, 'a4d', 0.4), (6.36, 'a4d', 3.9)]
+    for k, (ct, name, off) in enumerate(cuts):
         end = f0 + cuts[k + 1][0] if k + 1 < len(cuts) else b.t
-        b.show(f0 + ct, end, still(name, 1.02, 1.06))
+        b.show(f0 + ct, end, V(name, off))
     s0 = b.t
     b.say(10, gap=0.8)
-    b.show(s0, b.t, ('grid', ['a4-happy', 'a4-sad', 'a4-surprised', 'a4-sleepy']))
+    b.show(s0, b.t, ('vgrid', [('a4a', 2.0), ('a4b', 2.0), ('a4c', 1.4), ('a4d', 0.6)]))
     B.append(b)
 
-    # A5 One more song (the tablet from behind, notes from its back)
+    # A5 One more song (the tablet from behind), then DiGi floats off to the kitchen
     b = Beat('a5'); b.wait(0.3)
-    b.say(11, gap=0.5); b.say(12, gap=1.6)
-    b.show(0, b.t, still('a5-songs', 1.0, 1.06, 'bob'))
+    b.say(11, gap=0.5)
+    s1, _ = b.say(12, gap=1.6)
+    b.show(0, s1, V('a5a')); b.show(s1, b.t, V('a5b'))
     B.append(b)
 
-    # A6 The uh oh feeling (FULL, quiet). The bounce stops before DiGi notices.
+    # A6 The uh oh feeling (quiet). The bounce stops before DiGi notices; then
+    # one shot per body sign, cut on its word, and the feeling is a helper.
     b = Beat('a6'); b.wait(2.4)
-    b.say(13, gap=0.6); b.say(14, gap=0.6); b.say(15, gap=0.8); b.say(16, gap=0.8); b.say(17, gap=0.9)
-    b.show(0, b.t, vid(HERE / 'shots/a6-uh-oh.mp4', 0.0, 1.0, 1.08))
+    b.say(13, gap=0.6)
+    s1, _ = b.say(14, gap=0.6)
+    s2, _ = b.say(15, gap=0.8)
+    s3, _ = b.say(16, gap=0.8)
+    s4, _ = b.say(17, gap=0.6)
+    s5, _ = b.say(53, gap=0.9)
+    b.show(0, s1, V('a6-uh-oh'))
+    b.show(s1, s2, V('a6b'))
+    b.show(s2, s2 + 3.7, V('a4b')); b.show(s2 + 3.7, s3, V('a6b-alt', 1.0))
+    b.show(s3, s3 + 1.65, V('a6c')); b.show(s3 + 1.65, s3 + 2.55, V('a6d', 1.5)); b.show(s3 + 2.55, s4, V('a6e', 0.5))
+    b.show(s4, s5, V('a6f')); b.show(s5, b.t, V('a6f-alt'))
     B.append(b)
 
-    # A7 Not sure? Still tell. Then Pause 1
+    # A7 Not sure? Still tell. Then Pause 1 (a still: the child looks away here)
     b = Beat('a7'); b.wait(0.3)
     b.say(18, gap=0.7)
-    b.show(0, b.t, still('u07', 1.0, 1.05))
+    # a7b kept the tummy glow while the line says the tummy says nothing, so a7a (the glow fades) carries it alone.
+    b.show(0, b.t, V('a7a'))
     s0 = b.t; b.say(19, gap=0.6)
-    b.show(s0, b.t, still('b3-kitchen', 1.22, 1.28, focal=0.8))
+    b.show(s0, b.t, V('a7c'))
     s0 = b.t; _, e = b.say(20, gap=0.2, cap=False)
     b.word('card1', e - 1.2, e + 5.0)
     b.t = e + 5.0
@@ -174,47 +194,54 @@ def film_beats():
 
     # B1 Help Pebble: turn it over (the test's shot 1). The child shouts first.
     b = Beat('b1'); b.wait(0.5)
-    b.say(21, gap=0.5); b.say(22, gap=0.5); b.say(23, gap=0.0)
+    b.say(21, gap=0.5)
+    s1, _ = b.say(22, gap=0.5)
+    s2, _ = b.say(23, gap=0.0)
     flip = b.t
     b.wait(2.0); b.say(24, gap=1.6)
-    b.show(0, flip, still('u08', 1.0, 1.05))
-    b.show(flip, b.t, vid(TEST / 's1.mp4', 0.0, 1.05, 1.05))
+    b.show(0, s1, V('b1a')); b.show(s1, s2, V('b1b')); b.show(s2, flip, V('b1a', 1.0))
+    b.show(flip, flip + 5.0, V('s1')); b.show(flip + 5.0, b.t, V('b1c'))
     b.word('w_turn', flip + 2.6, b.t)
     B.append(b)
 
-    # B2 Go and tell (the shot made again)
+    # B2 Go and tell
     b = Beat('b2'); b.wait(0.3)
     b.say(25, gap=0.4); b.say(26, gap=0.0)
     go = b.t
     b.wait(5.2)
-    b.show(0, go, still('u09', 1.0, 1.04))
-    b.show(go, b.t, vid(HERE / 'shots/b2-go-and-tell.mp4'))
+    b.show(0, go, V('b2a'))
+    b.show(go, b.t, V('b2-go-and-tell'))
     b.word('w_go', go + 0.3, b.t)
     B.append(b)
 
-    # B3 The telling (FULL, quiet, the centre of the film). The hug shot lost
-    # DiGi's star shape in the hug itself, so it plays to 2.6 s and the hug is
-    # a still that holds the characters on model.
+    # B3 The telling (quiet, the centre of the film). The November hug lost
+    # DiGi's star shape, so it plays to 2.6 s and the talk, the hug and the pat
+    # are each their own shot.
     b = Beat('b3')
-    b.show(0, 5.0, vid(HERE / 'shots/b3a-kitchen.mp4'))
+    b.show(0, 5.0, V('b3a-kitchen'))
     b.wait(4.6)
     b.say(48, gap=0.4)
-    b.say(27, gap=0.5); b.say(28, gap=0.5)
-    hug = b.t
-    b.wait(1.4); b.say(29, gap=1.0)
-    b.show(5.0, hug, vid(HERE / 'shots/b3b-hug.mp4', 0.0, 1.0, 1.05, 2.6))
-    b.show(hug, b.t, still('b3-hug', 1.0, 1.07))
+    s1, _ = b.say(27, gap=0.5)
+    s2, e2 = b.say(28, gap=0.5)
+    hug = e2 - 4.0
+    b.wait(0.6)
+    s3, _ = b.say(29, gap=0.6)
+    s4, _ = b.say(54, gap=1.0)
+    b.show(5.0, s1, V('b3b-hug', 0.0, 2.6))
+    b.show(s1, s2 + 3.0, V('b3d')); b.show(s2 + 3.0, hug, V('b3e'))
+    b.show(hug, s3 + 1.0, V('b3c')); b.show(s3 + 1.0, s4, V('b3d', 1.5)); b.show(s4, b.t, V('b3e', 0.5))
     B.append(b)
 
-    # B4 More than one grown up
+    # B4 Just say it, tell the first time, more than one grown up
     b = Beat('b4'); b.wait(0.3)
     t0, e = b.say(30, gap=0.5)
     b.word('w_words', t0 + 2.0, e + 0.4)
-    b.say(31, gap=0.8)
-    b.show(0, b.t, still('r12', 1.06, 1.0))
+    s1, _ = b.say(55, gap=0.5)
+    s2, _ = b.say(31, gap=0.8)
+    b.show(0, s1, V('b4a')); b.show(s1, s2, V('b4b')); b.show(s2, s2 + 4.6, V('b4c')); b.show(s2 + 4.6, b.t, V('b4a', 2.0))
     B.append(b)
 
-    # B5 Pause 2 (the grown up says it)
+    # B5 Pause 2 (the grown up says it; a still on purpose)
     b = Beat('b5'); b.wait(0.3)
     _, e = b.say(32, gap=0.2, cap=False)
     b.word('card2', e - 1.0, e + 7.0)
@@ -222,45 +249,48 @@ def film_beats():
     b.show(0, b.t, ('blur', 'r12'))
     B.append(b)
 
-    # C1 The feeling can get smaller (a code drawn cloud)
+    # C1 The feeling can get smaller: Pebble blows the cloud out of the window
     b = Beat('c1'); b.wait(0.3)
     b.say(33, gap=0.5)
-    _, e = b.say(34, gap=0.2)
-    blow = e - 0.5
-    b.wait(1.6); b.say(3, gap=0.9)
-    b.show(0, b.t, still('u10', 1.0, 1.05, 'cloud', blow))
+    s1, e = b.say(34, gap=0.2)
+    b.wait(1.6)
+    s2, _ = b.say(3, gap=0.9)
+    b.show(0, s1, V('c1a')); b.show(s1, s2, V('c1b')); b.show(s2, b.t, V('c1c', 1.5))
     B.append(b)
 
-    # C2 The chant, three times, with actions
+    # C2 The chant, three times, bigger each time, then the twirl
     b = Beat('c2'); b.wait(0.3)
     b.say(35, gap=0.6)
     chant = 'Turn it over. Go and tell!'
+    cs = []
     for k, (d, p, lead, g) in enumerate([(36, 49, None, 0.0), (38, 50, 37, 2.0), (40, 51, 39, 4.0)]):
+        c0 = b.t
         if lead is not None:
             b.say(lead, gap=0.3)
         t0, e = b.say([d, p], gap=0.6, gain=g, captext=chant)
         b.word(f'w_chant{k + 1}', t0, e + 0.4)
+        cs.append(c0)
     wob = b.t
     b.say(41, gap=0.8)
-    b.show(0, wob, still('c3-ready', 1.0, 1.05, 'pulse'))
-    b.show(wob, b.t, still('c3-ready', 1.05, 1.07, 'wobble'))
+    b.show(0, cs[0], V('c2a')); b.show(cs[0], cs[1], V('c2b')); b.show(cs[1], cs[2], V('c2c')); b.show(cs[2], wob, V('c2d'))
+    b.show(wob, b.t, V('c2e'))
     B.append(b)
 
     # C3 The High Five game (the miss, then the real one lands on 1.5's picture)
     b = Beat('c3'); b.wait(0.3)
-    b.say(42, gap=0.4); b.say(43, gap=0.0)
+    b.say(42, gap=0.4)
+    s1, _ = b.say(43, gap=0.0)
     go = b.t
-    b.show(0, go, still('c3-ready', 1.0, 1.05))
-    b.show(go, go + 4.3, vid(HERE / 'shots/c3-high-five.mp4'))
-    b.show(go + 4.3, go + 6.0, still('r11', 1.12, 1.0, 'pop'))
-    b.t = go + 6.0
+    b.show(0, s1 / 2, V('c3a')); b.show(s1 / 2, s1, V('c3b')); b.show(s1, go, V('c2a'))
+    b.show(go, go + 4.3, V('c3-high-five'))
+    b.show(go + 4.3, go + 7.0, V('c3c'))
+    b.t = go + 7.0
     B.append(b)
 
-    # C4 Show your grown up (quick cuts of the three moves)
+    # C4 Show your grown up (quick cuts of the three moves, each one moving)
     b = Beat('c4'); b.wait(0.3)
     t0, _ = b.say(44, gap=0.8)
-    marks = [(0.0, ('still', 'r13', 1.0, 1.04, None, None, 0.5)), (2.29, ('still', 'a6-last', 1.0, 1.04, None, None, 0.5)),
-             (5.30, ('still', 's1-last', 1.0, 1.04, None, None, 0.5)), (6.64, ('still', 'b2-mid', 1.0, 1.04, None, None, 0.5))]
+    marks = [(0.0, V('c4a')), (2.29, V('a6b', 1.0)), (5.30, V('s1', 1.0)), (6.64, V('b2-go-and-tell', 1.0))]
     for k, (ct, src) in enumerate(marks):
         end = t0 + marks[k + 1][0] if k + 1 < len(marks) else b.t
         b.show(0 if k == 0 else t0 + ct, end, src)
@@ -269,15 +299,15 @@ def film_beats():
     b.word('w_go', t0 + 6.64, b.t)
     B.append(b)
 
-    # C5 Goodbye, the joke comes home (FULL)
+    # C5 Goodbye, the joke comes home
     b = Beat('c5'); b.wait(0.4)
     b.say(45, gap=0.2)
     v0 = b.t
     b.wait(1.5); b.say(52, gap=0.0)
     b.t = v0 + 5.2
     b.say(46, gap=1.6)
-    b.show(0, v0, still('c5-wall', 1.0, 1.03))
-    b.show(v0, b.t, vid(HERE / 'shots/c5-goodbye.mp4'))
+    b.show(0, v0, V('c5a'))
+    b.show(v0, b.t, V('c5-goodbye'))
     B.append(b)
     return B
 
@@ -378,13 +408,16 @@ def render_span(path, T, src):
     elif kind == 'video':
         _, f, offset, z0, z1, stop = src
         D = stop or dur(f)
-        # Freeze the last frame if the span runs past the shot.
+        # A span longer than the shot first slows it (at most 1.3x, which still
+        # reads as natural motion), then holds the last frame for the rest.
+        sp = min(1.3, max(1.0, T / max(D - offset, 0.1)))
+        D, offset = D * sp, offset * sp
         tail = max(T + offset - D, 0) + 0.2
         inputs = ['-i', f]
         zz = ''
         if abs(z1 - z0) > 1e-4 or abs(z0 - 1) > 1e-4:
             zz = (f",scale=2880:1620,zoompan=z='{zexpr(z0, z1, n)}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1920x1080:fps={FPS}")
-        filt = (f'[0:v]fps={FPS},scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,'
+        filt = (f'[0:v]setpts=PTS*{sp:.4f},fps={FPS},scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,'
                 f'trim=duration={D:.3f},setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration={tail:.3f},trim=start={offset:.3f}:duration={T:.3f},setpts=PTS-STARTPTS{zz},format=yuv420p[v]')
     elif kind == 'grid':
         names = src[1]
@@ -394,6 +427,14 @@ def render_span(path, T, src):
         filt = ''.join(f"[{k}:v]crop='min(iw,ih*16/9)':'min(ih,iw*9/16)',scale=930:523,pad=950:540:10:8:color={CREAM}[g{k}];" for k in range(4))
         filt += (f'[g0][g1]hstack[r0];[g2][g3]hstack[r1];[r0][r1]vstack,pad=1920:1080:10:0:color={CREAM},'
                  f"scale=3840:2160,zoompan=z='{zexpr(1.0, 1.04, n)}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s=1920x1080:fps={FPS},"
+                 f'trim=duration={T:.3f},setpts=PTS-STARTPTS,format=yuv420p[v]')
+    elif kind == 'vgrid':
+        # Four shots side by side, each from its own offset (All feelings are okay).
+        inputs = []
+        for nm, off in src[1]:
+            inputs += ['-ss', f'{off:.3f}', '-i', str(HERE / f'shots/{nm}.mp4')]
+        filt = ''.join(f"[{k}:v]setpts=PTS*1.3,fps={FPS},tpad=stop_mode=clone:stop_duration={T:.3f},scale=930:523,pad=950:540:10:8:color={CREAM},trim=duration={T:.3f},setpts=PTS-STARTPTS[g{k}];" for k in range(4))
+        filt += (f'[g0][g1]hstack[r0];[g2][g3]hstack[r1];[r0][r1]vstack,pad=1920:1080:10:0:color={CREAM},'
                  f'trim=duration={T:.3f},setpts=PTS-STARTPTS,format=yuv420p[v]')
     elif kind == 'blur':
         inputs = ['-loop', '1', '-framerate', str(FPS), '-t', f'{T:.3f}', '-i', str(pic(src[1]))]
