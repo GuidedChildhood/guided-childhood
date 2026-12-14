@@ -1,0 +1,31 @@
+A KS3 lesson on edited images, handled with care, with a note home.
+
+GUIDED CHILDHOOD · SCHOOLS
+
+
+** The image check
+------------------------------------------------------------
+
+*|IF:FNAME|*Hello *|FNAME|*,*|ELSE:|*Hello,*|END:IF|*
+
+A perfect photo on a phone at lunchtime, and a Year 8 pupil feels worse. The KS3 lesson Bodies, image and pressure online gives pupils three questions for any picture that stings.
+
+Who edited this? Angles, lighting, retouching, the best of many takes. Pupils see they are comparing a real day with a finished product.
+
+Who profits from me feeling worse? A plan, a serum, a filter, shown right on time. Pupils follow the feeling to the money.
+
+What would I tell my best friend? Pupils rehearse what they'd say to a friend who hates their photos, then say it to themselves. The lesson closes on one line: my worth was never in the picture.
+
+The Hub flags it for your DSL, with a teacher note on handling it with care.
+See the lesson in the curriculum map (https://schools.guidedchildhood.com/curriculum?utm_source=mailchimp&utm_medium=email&utm_campaign=gc_schools_v5&utm_content=sch30#ks3)
+
+Justin Phillips
+Guided Childhood
+hello@guidedchildhood.com
+
+Not for your school? Reply "no thanks" and I won't email the school again.
+
+GUIDED CHILDHOOD
+*|LIST_ADDRESSLINE_TEXT|*
+
+Email preferences (*|UPDATE_PROFILE|*)  ·  Unsubscribe (*|UNSUB|*)  ·  View in browser (*|ARCHIVE|*)

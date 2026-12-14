@@ -1,0 +1,18 @@
+*|IF:FNAME|*Hello *|FNAME|*,*|ELSE:|*Hello,*|END:IF|*
+
+A short one. Every school on the scheme now gets our KS2 French for Years 3 and 4 as part of it, at no extra cost, and that includes *|IF:COMPANY|**|COMPANY|**|ELSE:|*your school*|END:IF|*.
+
+It was written by a practising primary teacher. Each lesson comes with slides and audio, songs, sheets in three versions with answers, and an assessment map that shows what is judged and when. Your school code opens it, with nothing else to type.
+
+You can try one lesson now, with no code at all: https://schools.guidedchildhood.com/languages/fr/y3-ht2/1
+
+If you have a colleague who leads languages, please pass this on to them.
+
+And if you have taught one of your two pilot lessons, the five questions from my last email are still the most useful thing you could send me. A line on each is plenty.
+
+Justin
+
+Justin Phillips
+Guided Childhood
+Guided Childhood. *|LIST_ADDRESSLINE_TEXT|*
+If you would rather not hear from us, you can unsubscribe here (*|UNSUB|*) .

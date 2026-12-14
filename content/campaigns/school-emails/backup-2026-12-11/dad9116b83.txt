@@ -1,0 +1,29 @@
+A field study from Stanford, and how its method sits in our free lesson.
+
+GUIDED CHILDHOOD · SCHOOLS
+
+
+** Teaching how to check
+------------------------------------------------------------
+
+*|IF:FNAME|*Hello *|FNAME|*,*|ELSE:|*Hello,*|END:IF|*
+
+One study worth knowing. Sam Wineburg's team at Stanford compared about 500 high school students in one US district. Their teachers, after training, taught six 50 minute lessons on lateral reading: leaving a page to see what other sources say about it, the way professional fact checkers work. Students who had the lessons improved more at judging online sources than students in matched classes.
+
+What it does not show: classes were matched, not randomly assigned, it was one US district of older pupils, and it gives no measure of how long the habit lasts.
+
+Lateral reading is check two in our free Key Stage 3 lesson: what do other places say? The lesson page shows where each claim comes from.
+Open the free lesson (https://schools.guidedchildhood.com/lesson/ks3-12-misinfo-deepfakes?utm_source=mailchimp&utm_medium=email&utm_campaign=gc_schools_v4&utm_content=sch24)
+
+Justin Phillips
+Guided Childhood
+hello@guidedchildhood.com
+
+Source: Wineburg, Breakstone, McGrew, Smith and Ortega, Lateral reading on the open Internet, Journal of Educational Psychology, 2022: https://doi.org/10.1037/edu0000740
+
+Not for your school? Reply "no thanks" and I won't email the school again.
+
+GUIDED CHILDHOOD
+*|LIST_ADDRESSLINE_TEXT|*
+
+Email preferences (*|UPDATE_PROFILE|*)  ·  Unsubscribe (*|UNSUB|*)  ·  View in browser (*|ARCHIVE|*)

@@ -4,10 +4,19 @@ Justin, 23 November 2026: grow the schools list every week, without LinkedIn
 scraping. Every Monday a scheduled session adds up to 30 new schools to
 Mailchimp, tagged `Schools Invite v2 batch` and `Schools Prospect <date>`, and
 schedules two emails for that week's tag: the invitation on Tuesday at 09:30,
-and one reminder two Tuesdays later to anyone not tagged `School pilot` or
-`Schools In Conversation`. Then nothing more. (No Mailchimp flow is needed: the
-API cannot build flows, so each week's emails are replicated regular campaigns,
-copied from c8b7570191 and c090097802.)
+and one reminder two Tuesdays later to anyone not tagged `School pilot`,
+`Pilot School` or `Schools In Conversation`. Then nothing more. (No Mailchimp
+flow is needed: the API cannot build flows, so each week's emails are
+replicated regular campaigns, copied from the two templates 0aa32a80e1 and
+3540c46a04.)
+
+Since 11 December 2026 those two templates replace c8b7570191 and c090097802,
+which can no longer be edited because they were sent. The new invitation swaps
+the French lesson PS (its link 404s for every visitor, because the languages
+area is hidden) for a PS about the free online safety checklist at /check, and
+the new reminder adds one checklist line. Never replicate the old two again.
+`Pilot School` joined the reminder's exclusions the same day, because that is
+now the tag a genuine pilot school gets (MAILCHIMP_SCHOOLS_PILOT_TAG).
 
 The first batch (Schools Prospect B04, 34 schools): invitation scheduled
 Tuesday 24 November 09:30, reminder Tuesday 8 December 09:30.
