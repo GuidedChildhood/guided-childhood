@@ -418,4 +418,4 @@ The week of 14 Dec is already full of approved posts (post picker), so three pos
 - The free and paid line has not moved. The script block shows what `/say/<id>` already shows anyone; the comeback and the rest stay in the app. It is read from the scripts table at build time, never written into the page.
 - Every figure went back to its primary source. Four were reworded (Hiniker is ages one to five by parent diary; Carter is "linked to"; four in ten under 13s is Ofcom 2025; no TikTok specific set up figure exists, so the 2022 all platform one is used).
 - The remaining 14 follow five a week. No new pages, so the pause to 7 January stands. Read on 24 December: are the five indexed.
-- Plan: plans/2026-12-14-guides-full-answer-plan.md. PR NNNN.
+- Plan: plans/2026-12-14-guides-full-answer-plan.md. PR 1999.
