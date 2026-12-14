@@ -1,0 +1,17 @@
+{
+  "schema": "gc.evidence-carousel/1.0",
+  "edition": "2026-12-29",
+  "title": "The Phone Is Not The Worry, D: Prepare, not prohibit (the close)",
+  "status": "DRAFT awaiting Justin's approval of content/packs/2026-12-14-phone-is-not-the-worry/02-linkedin-series.md (post 6).",
+  "clearedFrom": ["content/packs/2026-12-14-phone-is-not-the-worry/02-linkedin-series.md"],
+  "draft": true,
+  "footer": "EVIDENCE FIRST. CHILDREN FIRST.",
+  "source": "Sources: Children's Commissioner for England. National Academies, 2024.",
+  "pages": [
+    { "kicker": "The apps will change", "lines": ["Before your child is 16,", "the apps will be different.", "==The habit of telling won't.=="] },
+    { "kicker": "If you're a parent", "lines": ["Say the promise early.", "Ask one question a week.", "==Freedom by stage, not birthday.=="] },
+    { "kicker": "If you're a teacher", "lines": ["Teach the next thing,", "not the last app.", "==Build it year on year to 16.=="] },
+    { "kicker": "If you're a child", "lines": ["If it feels wrong:", "==stop, keep it, tell.==", "A chatbot can't care back."] },
+    { "kicker": "Start here", "role": "practical", "lines": ["Find your child's stage.", "Three questions, no sign up.", "==Search Guided Childhood stage check.=="] }
+  ]
+}

@@ -100,7 +100,16 @@
       "shape": "familiar parenting subject; evidence led challenge to a popular assumption; what it shows; what it does not; a practical last page for parents",
       "pages": "five as a rule, four to seven allowed",
       "outputs": ["Instagram slides 1080x1350", "LinkedIn PDF", "optional motion 1080x1350", "optional portrait motion 1080x1920"],
-      "engine": "tools/motion-engine/scripts/carousel.mjs (README, The evidence carousel)"
+      "engine": "tools/motion-engine/scripts/carousel.mjs (README, The evidence carousel)",
+      "performance": {
+        "asOf": "2026-12-14",
+        "evidence": "content/analytics/visual-performance-2026-12-14.md",
+        "instagram": "lead with the portrait motion Reel (--motion --portrait); GDC 064 as a Reel did 1,237 views against a median Reel of about 137 and feed carousels of 43 to 163",
+        "linkedin": "the text post stays the lead; the carousel PDF goes out as a document on another day (GDC 064 was the best document at 467, text posts reach up to 5,607)",
+        "tiktok": "post the portrait motion as a test and log it against the Reel",
+        "default": "every evidence led story gets the crinkled paper carousel unless the pack says NOT RECOMMENDED with a reason",
+        "standing": "one proven piece, topic and look not yet separated; review at two weeks"
+      }
     }
   },
 

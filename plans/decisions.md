@@ -346,3 +346,9 @@ Justin set standing LinkedIn link and CTA rules: one objective per post, no body
 
 ### 14 Dec 2026: LinkedIn week, GDC 104 to 106 written for the gaps only
 The week of 14 Dec is already full of approved posts (post picker), so three posts were written for the open slots, not five: 104 Ofcom children and AI chatbots (Fri 18 if 074 v2 is not approved, else Mon 28), 105 eSafety six months on, parents seeing less (Tue 29), 106 Lind, Schueller and Odgers, the youngest person in the trials was 16 (Thu 31). 120 to 220 words under Justin's short post experiment. Ofcom and eSafety block automated reading, so each carries one figure for Justin to confirm on the page. PR 1986.
+
+### 14 Dec 2026: The Phone Is Not The Worry series drafted; crinkled paper is the evidence default
+- Justin asked for a controversial but fact checked review of Haidt on TRIGGERnometry (12 Dec), built into a start, middle and end series on every platform. Pack: content/packs/2026-12-14-phone-is-not-the-worry/ (six LinkedIn posts, newsletter, family IG and FB, Shorts, quote cards, one page close, ChatGPT prompt). All DRAFT, none approved. Posture: concede first, criticise claims never motive, ban neutral.
+- Real clips are allowed under fair dealing (Justin, 14 Dec): 5 to 15 seconds, attributed, always followed by longer commentary, Justin's channels only. Rules in the pack's clip-sheet.md. No timestamps yet.
+- Metricool read (read only): the crinkled paper carousel as a Reel did 1,237 views against a median Reel of about 137, so it is the default for evidence stories, Instagram Reel first, LinkedIn text still leads. Recorded in config/content-engine.json and content/analytics/visual-performance-2026-12-14.md. One piece, so reviewed at two weeks.
+- Post 4 uses the same Ofcom 81% as GDC 104; do not run both in one week. Matt Gray and Donnelly early growth: content/linkedin/matt-gray-and-donnelly-early-growth.md.

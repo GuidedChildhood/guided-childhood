@@ -1,0 +1,17 @@
+{
+  "schema": "gc.evidence-carousel/1.0",
+  "edition": "2026-12-22",
+  "title": "The Phone Is Not The Worry, C: Children got there first (AI)",
+  "status": "DRAFT awaiting Justin's approval of content/packs/2026-12-14-phone-is-not-the-worry/02-linkedin-series.md (post 4).",
+  "clearedFrom": ["content/packs/2026-12-14-phone-is-not-the-worry/02-linkedin-series.md"],
+  "draft": true,
+  "footer": "EVIDENCE FIRST. CHILDREN FIRST.",
+  "source": "Sources: Ofcom, Nov 2026. Internet Matters. Bastani et al, PNAS 2025.",
+  "pages": [
+    { "kicker": "The next big change", "lines": ["81% of 8 to 17s used an AI chatbot.", "64% of adults did.", "==Children got there first.=="] },
+    { "kicker": "Why some use it", "lines": ["12% of child chatbot users say", "==they have no one else to talk to.=="] },
+    { "kicker": "What the trials found", "lines": ["An open chatbot: grades fell 17%.", "A guarded tutor: harm largely gone.", "==The design made the difference.=="], "causalReviewed": true },
+    { "kicker": "What it does not show", "lines": ["That AI is safe for every child.", "==Small children and AI toys==", "are barely studied yet."] },
+    { "kicker": "For parents, tonight", "role": "practical", "lines": ["Ask one question:", "==Who do you ask when you're stuck?==", "Listen first. Don't react."] }
+  ]
+}
