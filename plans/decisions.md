@@ -411,3 +411,5 @@ The week of 14 Dec is already full of approved posts (post picker), so three pos
   (`youtube-post.md`). It goes up unlisted first.
 - Open for Justin: the sung opening (it changes the no music rule), the app
   swap, and a standing weekly credit figure. PR 1996.
+- 1.4 is on YouTube unlisted: https://youtu.be/8TG9pCCYLnY. Made for kids,
+  thumbnail and subtitles on, YouTube's checks clean. Public on Justin's word.

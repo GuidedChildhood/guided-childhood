@@ -1,6 +1,9 @@
 # 1.4 on YouTube: the words and the settings
 
-Not uploaded yet. Channel: Guided Childhood.
+Uploaded 14 December 2026 to the Guided Childhood channel: https://youtu.be/8TG9pCCYLnY
+Made for kids, thumbnail and English subtitles on. **Not public.** It becomes
+public only on Justin's word. No playlist yet: the Stage 1 series playlist is
+made when the film goes public.
 
 - Video: `films/when-screens-make-you-sad-youtube-16x9.mp4` (4:59). The public
   cut: the "last time" line is out so the film stands alone, and it ends on a
@@ -9,7 +12,7 @@ Not uploaded yet. Channel: Guided Childhood.
 - Subtitles: `films/when-screens-make-you-sad.en-GB.srt` (English, United Kingdom)
 - Audience: **Yes, it's made for kids.**
 - Playlist: "DiGi and Pebble: Stage 1, ages 4 to 7" (a series playlist, in lesson order)
-- Visibility: **Unlisted** until Justin says public.
+- Visibility: **Unlisted**, checked in Studio on 14 December after YouTube found no issues.
 
 ## Title
 
