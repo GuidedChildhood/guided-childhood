@@ -328,3 +328,7 @@ Justin set standing LinkedIn link and CTA rules: one objective per post, no body
 ## 12 December 2026: the plan is ready screen leads with their answers, the RSHE promise and the road to 16
 
 - Above the fold: their worry read back, lessons that follow the RSHE guidance so they know first, stars to screen time instead of policing, and the five stage road to 16 with the ban date for stage 3 up. Trial line names the reminder email. Then, on Justin's goal, the rest of the page sits behind one See the whole plan row, so a phone reads about 3 screens, not 11; the help first path is unchanged. PR 1980.
+
+## 14 December 2026: weekly search, the ban question on every app page
+
+- Every app page now answers "Will <app> be banned for under 16s in the UK?" from `BANNED_PLATFORMS` and the gov.uk release of 7 December: expected in, named as carrying on, messaging or games outside as announced, or not named. Hidden once the flag is full_ban_u16. Two guides now open with the answer. Google shown a day fell to 192 (11 December) and the hubs are falling too, so links come first. A second crawler (direct, one page, many countries) also fires stage_check_step from 11 December; counts use referred or UK sessions. Plan: plans/seo/2026-12-14-plan.md.
