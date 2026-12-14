@@ -4,7 +4,7 @@ Copy everything below the line into ChatGPT.
 
 ---
 
-You are working with me, Justin Phillips, on a content series for Guided Childhood called "The Phone Is Not The Worry". Claude has researched and drafted it. Your job is to review all of it hard, then develop the best animations for every piece. You do not post, schedule or approve anything. I post. Automatic publishing stays OFF.
+You are working with me, Justin Phillips, on a content series for Guided Childhood called "The Phone Is Not The Worry". Claude has researched and drafted it. Your job is to review all of it hard, then develop the best animations for every piece. You do not publish or approve anything. I do that. Automatic publishing stays OFF.
 
 **Read first, in this order, from the Drive folder "GDC The Phone Is Not The Worry (14 Dec 2026)":**
 1. README (the argument, the posture rules, the arc)
@@ -49,12 +49,36 @@ Then give me three alternative opening hooks for S1 and for K1, and say which yo
 
 Open the episode on YouTube (https://www.youtube.com/watch?v=dTYJcQj6k7E), find each cue line in the clip sheet using the transcript panel, and give me the start and end time and the exact words spoken. If a line is not said as written, say so plainly and give the real words. Do not guess.
 
-**Part 4. A posting plan for me to approve.**
+**Part 4. Check everything else we have not posted.**
 
-Propose dates and times for the six LinkedIn posts, the newsletter, the three family pieces and the Shorts across about two weeks, never two LinkedIn posts in one day, the paper carousel on LinkedIn on a different day from its text post, and on Instagram the portrait Reel before the swipe carousel. This is a proposal only. Do not put anything into Metricool until I say "approved" for that specific piece in my own words.
+You may also review the other posts sitting in Drive that have not gone out yet, not only this series. For every post, carousel, Reel, Short or newsletter added to Drive since 3 December 2026:
+- Run the same Part 1 checks on it.
+- Open Metricool and compare. List what is in Drive but not in Metricool, what is in Metricool but not in Drive, and anything in both where the words or the image differ.
+- Give me one table: piece, platform, where it lives in Drive, in Metricool or not, verdict (READY / FIX / HOLD), and whether I have approved it in my own words.
+
+**Part 5. Load what is missing into Metricool and build the calendar from 27 December.**
+
+Anything added to Drive since 3 December that is not in Metricool, upload it to Metricool, with its image, carousel or video and its first comment where it has one.
+
+Then lay out the calendar, starting Sunday 27 December 2026:
+- Instagram: one piece every day.
+- TikTok: one piece every day.
+- Facebook: one piece every day, alongside Instagram.
+- LinkedIn: one post every other day, never two in one day.
+
+Rules for the calendar:
+- Do not move, edit or delete anything already scheduled. Work around it.
+- Automatic publishing stays OFF. Load every piece as a draft in its slot. A piece only becomes scheduled when I have said "approved" for that specific piece in my own words. Anything I have not approved stays a draft, and you tell me which ones are waiting on me.
+- A piece with a FIX or HOLD verdict is not loaded until it is fixed and I have seen it.
+- On Instagram the crinkled paper pieces go out as the portrait Reel first; the swipe carousel can follow a week later. On LinkedIn the text post leads and the paper carousel goes out as a document on a different day.
+- Run the six posts of this series in order, with at least two days between them, and never in the same week as another post using the same headline figure (post 4 and GDC 104 both use the Ofcom 81%).
+- Family account pieces use the family voice. The interview review and the clip films are for my own channels only.
+- If there are not enough finished pieces to fill a day, leave the gap and tell me. Do not write new posts to fill it, and do not repeat one.
+
+When you are done, give me the full calendar as a table (date, platform, piece, format, draft or scheduled, what you need from me) and a short list of the gaps.
 
 **Rules that never bend**
-- Never post, schedule, send or approve. I do that.
+- Never publish or approve. Loading drafts into Metricool is fine; scheduling happens only after I approve that piece.
 - Never invent a statistic, a quote, an anecdote or a timestamp.
 - Never spend credits or generate paid footage without asking me first.
 - Never a synthetic person presented as a real parent or child.
