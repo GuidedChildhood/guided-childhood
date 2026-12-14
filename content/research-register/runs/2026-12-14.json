@@ -117,18 +117,6 @@
    "attempts": 1
   },
   {
-   "stage": "PACK QA",
-   "verdict": "SKIPPED",
-   "by": "claude",
-   "reasons": [
-    "no new pack since the last check: GDC-089 v3 (10 Dec) is already stored as HOLD, one uncleared figure, and ChatGPT has written nothing newer. The same text is never submitted twice"
-   ],
-   "detail": null,
-   "at": "2026-12-14T09:33:06.254Z",
-   "commit": "87a46830",
-   "attempts": 1
-  },
-  {
    "stage": "DRIVE SYNC",
    "verdict": "PASS",
    "by": "claude",
@@ -151,7 +139,31 @@
    "at": "2026-12-14T09:35:32.720Z",
    "commit": "340e0797",
    "attempts": 1
+  },
+  {
+   "stage": "PACK QA",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "afternoon: no new pack in the Stage 2 folder. Newest is GDC-089 DRAFT v3 (10 Dec), already stored as HOLD, nothing newer from ChatGPT"
+   ],
+   "detail": null,
+   "at": "2026-12-14T13:19:52.163Z",
+   "commit": "a39c7846",
+   "attempts": 2
+  },
+  {
+   "stage": "FLOW CHECK",
+   "verdict": "HOLD",
+   "by": "claude",
+   "reasons": [
+    "ChatGPT 08:00: no CANDIDATES file created since 13 Dec in Drive (morning ingested the 12 Dec batch). ChatGPT 11:00: no new pack. Claude 09:17 morning stages ran. Yesterday 14:30 ChatGPT step cannot be seen from here."
+   ],
+   "detail": null,
+   "at": "2026-12-14T13:19:52.266Z",
+   "commit": "a39c7846",
+   "attempts": 1
   }
  ],
- "updatedAt": "2026-12-14T09:35:32.757Z"
+ "updatedAt": "2026-12-14T13:19:52.312Z"
 }
