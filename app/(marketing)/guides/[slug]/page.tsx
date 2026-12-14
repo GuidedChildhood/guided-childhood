@@ -9,6 +9,8 @@ import { appBySlug } from '@/lib/app-safety/apps'
 import { HUB_PATH, appPageTitle, appPath } from '@/lib/app-safety/content'
 import StageStart from '@/components/marketing/StageStart'
 import AuthorCard from '@/components/app-safety/AuthorCard'
+import GuideScript, { type GuideScriptData } from '@/components/guides/GuideScript'
+import { createAdminClient } from '@/lib/supabase/admin'
 import { START_LABELS, WORRY_FOR_ISSUE } from '@/lib/seo/stage-start'
 
 // One guide. Everything below the intro comes from the guide's DEVICE_ISSUES
@@ -21,6 +23,26 @@ export function generateStaticParams() {
 }
 
 export const dynamicParams = false
+
+// A rewritten guide shows one script, read from the database when the page is
+// built. Rebuilt once a day, so a script edited in the library reaches the
+// guide without a deploy.
+export const revalidate = 86400
+
+// The same three parts the script's public page shows (/say/<id>). Null on any
+// failure: a guide without its script is still a full answer, and a page that
+// will not build is not.
+async function scriptFor(id: string): Promise<GuideScriptData | null> {
+  try {
+    const { data } = await createAdminClient()
+      .from('scripts')
+      .select('id, title, situation, say_this, not_this')
+      .eq('id', id)
+      .maybeSingle()
+    if (!data || !data.say_this || !data.not_this) return null
+    return { id: data.id, title: data.title, situation: data.situation, sayThis: data.say_this, notThis: data.not_this }
+  } catch { return null }
+}
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params
@@ -74,11 +96,20 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
   const why = guide.why ?? { q: 'Why does this keep happening?', a: guide.plain?.mechanism ?? issue.mechanism }
   const works = guide.plain?.response ?? issue.response
   const younger = guide.plain?.prevent ?? issue.prevent
+  // A rewritten guide (it sets `byAge`, `avoid` or `script`) carries the first
+  // stage check question under the whole answer rather than under its first
+  // paragraph, so the page reads as an answer before it reads as a door.
+  const full = Boolean(guide.byAge || guide.avoid || guide.script)
+  const script = guide.script ? await scriptFor(guide.script.id) : null
+  const extraSources = guide.sources ?? []
+  const stageStart = <StageStart kind="age" worry={WORRY_FOR_ISSUE[issue.key] ?? null} track={START_LABELS.guide} />
   const qa = [
     { q: guide.question, a: `${guide.intro} ${works}` },
     ...(steps ? [{ q: steps.q, a: steps.items.map(st => `${st.title}. ${st.body}`).join(' ') }] : []),
+    ...(guide.byAge ? [{ q: guide.byAge.q, a: guide.byAge.items.map(i => `${i.age}: ${i.body}`).join(' ') }] : []),
+    ...(guide.avoid ? [{ q: guide.avoid.q, a: guide.avoid.items.map(i => `${i.title}. ${i.body}`).join(' ') }] : []),
     why,
-    { q: 'How can I get ahead of this with a younger child?', a: younger },
+    { q: guide.youngerHeading ?? 'How can I get ahead of this with a younger child?', a: younger },
   ]
 
   return (
@@ -122,14 +153,14 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           so a parent who came for the answer scrolled past theory to reach
           it. It now opens in a quiet panel straight under the intro. */}
       <section aria-labelledby="what-works" style={{ margin: '28px 0 0', background: 'var(--white)', border: '1.5px solid var(--border)', borderRadius: 'var(--radius-card)', padding: 'clamp(18px, 4vw, 26px)' }}>
-        <h2 id="what-works" style={{ ...H2, margin: '0 0 8px' }}>What works</h2>
+        <h2 id="what-works" style={{ ...H2, margin: '0 0 8px' }}>{guide.worksHeading ?? 'What works'}</h2>
         <p style={{ ...P, color: 'var(--ink)', margin: 0 }}>{works}</p>
       </section>
 
       {/* The stage check's first question, under the answer (30 November
           2026): a tap on the age carries it and this guide's worry into the
           check, which opens on question two (lib/seo/stage-start.ts). */}
-      <StageStart kind="age" worry={WORRY_FOR_ISSUE[issue.key] ?? null} track={START_LABELS.guide} />
+      {!full && stageStart}
 
       {steps && (
         <section aria-labelledby="steps">
@@ -148,19 +179,52 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
         </section>
       )}
 
+      {guide.byAge && (
+        <section aria-labelledby="by-age">
+          <h2 id="by-age" style={H2}>{guide.byAge.q}</h2>
+          <dl style={{ margin: '14px 0 0', display: 'flex', flexDirection: 'column', gap: '12px' }}>
+            {guide.byAge.items.map(item => (
+              <div key={item.age} style={{ background: 'var(--white)', border: '1.5px solid var(--border)', borderRadius: 'var(--radius-card)', padding: '16px 18px' }}>
+                <dt style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.14em', textTransform: 'uppercase', color: 'var(--ink-muted)', margin: '0 0 6px' }}>{item.age}</dt>
+                <dd style={{ ...P, margin: 0 }}>{item.body}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      )}
+
+      {guide.avoid && (
+        <section aria-labelledby="avoid">
+          <h2 id="avoid" style={H2}>{guide.avoid.q}</h2>
+          {guide.avoid.items.map(item => (
+            <div key={item.title} style={{ margin: '14px 0 0' }}>
+              <h3 style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', lineHeight: 1.3, color: 'var(--ink)', margin: '0 0 4px' }}>{item.title}</h3>
+              <p style={{ ...P, margin: 0 }}>{item.body}</p>
+            </div>
+          ))}
+        </section>
+      )}
+
+      {script && guide.script && <GuideScript script={script} heading={guide.script.heading} />}
+
       <h2 style={H2}>{guide.why ? why.q : 'Why it keeps happening'}</h2>
       <p style={P}>{why.a}</p>
 
-      <h2 style={H2}>If your child is younger</h2>
+      <h2 style={H2}>{guide.youngerHeading ?? 'If your child is younger'}</h2>
       <p style={P}>{younger}</p>
 
       <p style={{ ...P, fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', marginTop: '18px' }}>
-        Source: <a href={issue.source.url} target="_blank" rel="noopener noreferrer" style={LINK}>{issue.source.name}</a>.
+        {extraSources.length > 0 ? 'Sources' : 'Source'}: <a href={issue.source.url} target="_blank" rel="noopener noreferrer" style={LINK}>{issue.source.name}</a>
+        {extraSources.map(src => (
+          <span key={src.url}>; <a href={src.url} target="_blank" rel="noopener noreferrer" style={LINK}>{src.name}</a></span>
+        ))}.
       </p>
 
       {/* Who wrote it, straight under the source (14 December 2026). The
           checked date moved from the source line into the card. */}
       <AuthorCard checked={new Date(`${guide.updated}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })} />
+
+      {full && stageStart}
 
       {apps.length > 0 && (
         <nav aria-labelledby="guide-apps" style={{ marginTop: '40px' }}>
@@ -204,7 +268,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           These are word for word scripts in the app for exactly this moment, matched to your child&apos;s stage.
         </p>
         <ul style={{ listStyle: 'none', padding: 0, margin: '6px 0 0', display: 'flex', flexDirection: 'column', gap: '8px' }}>
-          {issue.proof.scripts.map(title => (
+          {issue.proof.scripts.filter(title => title !== script?.title).map(title => (
             <li key={title} style={{ display: 'flex', alignItems: 'center', gap: '10px', background: 'var(--cream)', border: '1px solid var(--border)', borderRadius: '12px', padding: '12px 14px', color: 'var(--ink)', fontWeight: 700, fontSize: 'var(--text-sm)', lineHeight: 1.4 }}>
               <span style={{ color: 'var(--terracotta)' }}><LockIcon /></span>
               {title}

@@ -410,3 +410,12 @@ The week of 14 Dec is already full of approved posts (post picker), so three pos
 - Round 3 has still not run (Meta: 0 reached, £0, ad sets ended 30 November). No verdicts, no variants and no new cards for a third week. Paid is parked by the traffic report of 14 December until a free route produces a sign up; left out stays the control. The stored Round 3 brief on the scheduled task was met on 23 November and was not rebuilt.
 - The ban film went out on 12 December. The Facebook Reel carries `/v/ban-ad`, the code kept for the paid cut, so a paid load of that cut needs a fresh code first. Logged in `content/ads/results-log.md`.
 - Seven swipe entries added, and the Balance Phone watchlist link now searches the exact phrase. No chatbot check (not the first Monday).
+
+## 14 December 2026: guides become full answers, five a week; one script shown in full
+
+- Justin: "yes". Search Console the same day: `/guides/screen-time-arguments` is "Discovered, currently not indexed" (in the sitemap, linked from home, never fetched). Crawl stats show nothing technical in the way: 98.7 percent OK, 5.5 percent of requests are discovery. It is a judgement on the pages.
+- Week 1: screen-time-arguments, meltdown-when-screen-time-ends, phone-in-bedroom-at-night, when-should-my-child-get-a-phone, what-age-social-media. About 650 words each (from about 250): steps for tonight, by age, what makes it worse, and one script with say this and not this.
+- The free and paid line has not moved. The script block shows what `/say/<id>` already shows anyone; the comeback and the rest stay in the app. It is read from the scripts table at build time, never written into the page.
+- Every figure went back to its primary source. Four were reworded (Hiniker is ages one to five by parent diary; Carter is "linked to"; four in ten under 13s is Ofcom 2025; no TikTok specific set up figure exists, so the 2022 all platform one is used).
+- The remaining 14 follow five a week. No new pages, so the pause to 7 January stands. Read on 24 December: are the five indexed.
+- Plan: plans/2026-12-14-guides-full-answer-plan.md. PR NNNN.
