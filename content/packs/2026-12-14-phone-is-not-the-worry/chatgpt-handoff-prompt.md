@@ -81,7 +81,7 @@ When you are done, give me the full calendar as a table (date, platform, piece, 
 
 **Part 6. Set up the daily check so I am out of the chain.**
 
-After this run, I do not want to be asked piece by piece again. Read the Drive document "CHATGPT STANDING RULES (14 Dec 2026, USE THIS ONE)", section 5, and set yourself a task for every day at 14:30 UK using the second prompt I am pasting after this one ("Daily Drive check"). Confirm to me that the task is saved and when it next runs. Start the Drive document METRICOOL LOG today with what you did in Part 5.
+After this run, I do not want to be asked piece by piece again. Read the Drive document "CHATGPT STANDING RULES (14 Dec 2026 v2, USE THIS ONE)", section 5, and set yourself a task for every day at 14:30 UK using the Drive document "DAILY DRIVE CHECK prompt for ChatGPT, v2 (USE THIS ONE)". Confirm to me that the task is saved and when it next runs. Start the Drive document METRICOOL LOG today with what you did in Part 5.
 
 **Rules that never bend**
 - Schedule only what is in Drive. Never write a new post and schedule it without showing me first.
