@@ -33,7 +33,7 @@ Give me a table: piece, verdict (READY / FIX / HOLD), the exact problem, the exa
 
 The house look for evidence pieces is fixed, because it is our best performer: crinkled paper, black type, one restrained yellow highlight per page, "GUIDED CHILDHOOD" small at the top, "EVIDENCE FIRST. CHILDREN FIRST." and the page count at the foot, one idea per page. Do not redesign it. Do not add characters, stock people, AI generated people, logos of other companies or invented app screens. No GDC numbers or production labels on any graphic.
 
-For each of the four carousels (A to D) and each Short (S1 to S4, K1 to K3), write a motion brief:
+The four carousels (A to D) are already rendered in this look, slides, PDF and portrait Reel. Look at them and tell me anything you would change, but do not remake them. For each Short (S1 to S4, K1 to K3), and for any carousel you think needs a second cut, write a motion brief:
 - Format and size: 1080 by 1920 portrait for Reels, TikTok and Shorts; 1080 by 1350 for the feed; safe zones respected (on portrait, all text sits inside x 90 to 990 and y 285 to 1550).
 - Page by page timing. Each page stays long enough to read twice. Slow enough for a tired parent on a phone.
 - The one movement per page: how the line arrives and how the yellow highlight draws across (a hand drawn swipe, left to right, after the line has landed). No bounce, no spin, no zoom on type.
@@ -70,13 +70,18 @@ Rules for the calendar:
 - Do not move, edit or delete anything already scheduled. Work around it.
 - Schedule every piece straight away in its slot. I have checked them all, so you do not need to wait for me piece by piece.
 - The one exception: if your Part 1 check finds a wrong number, a quote that is not word for word, or a feature that does not exist, do not schedule that piece. Leave it as a draft and tell me exactly what is wrong. Everything else goes ahead.
-- A piece whose image, carousel or video does not exist yet (for example the four paper carousels until they are rendered, or a clip film without its timestamps) cannot be scheduled. Hold its slot and list it for me.
+- The four paper carousels are rendered and sit in the Drive subfolder "Carousels rendered": for each of A to D, the feed slides, the LinkedIn PDF, the portrait Reel and the portrait teaser. Use those files as they are. Do not regenerate or restyle them.
+- A piece whose image, carousel or video does not exist yet (for example a clip film without its timestamps) cannot be scheduled. Hold its slot and list it for me.
 - On Instagram the crinkled paper pieces go out as the portrait Reel first; the swipe carousel can follow a week later. On LinkedIn the text post leads and the paper carousel goes out as a document on a different day.
 - Run the six posts of this series in order, with at least two days between them, and never in the same week as another post using the same headline figure (post 4 and GDC 104 both use the Ofcom 81%).
 - Family account pieces use the family voice. The interview review and the clip films are for my own channels only.
 - If there are not enough finished pieces to fill a day, leave the gap and tell me. Do not write new posts to fill it, and do not repeat one.
 
 When you are done, give me the full calendar as a table (date, platform, piece, format, scheduled or held, what you need from me) and a short list of the gaps.
+
+**Part 6. Set up the daily check so I am out of the chain.**
+
+After this run, I do not want to be asked piece by piece again. Read the Drive document "CHATGPT STANDING RULES (14 Dec 2026, USE THIS ONE)", section 5, and set yourself a task for every day at 14:30 UK using the second prompt I am pasting after this one ("Daily Drive check"). Confirm to me that the task is saved and when it next runs. Start the Drive document METRICOOL LOG today with what you did in Part 5.
 
 **Rules that never bend**
 - Schedule only what is in Drive. Never write a new post and schedule it without showing me first.

@@ -139,7 +139,23 @@
     "skipOccupiedDates": true,
     "preserve": ["existing approved bookings", "native LinkedIn newsletter slots", "Justin's own LinkedIn bookings"],
     "prioritiseTimeSensitive": true,
-    "neverRestore": "withdrawn provisional stories"
+    "neverRestore": "withdrawn provisional stories",
+    "cadence": {
+      "from": "2026-12-27",
+      "instagram": "one piece every day",
+      "tiktok": "one piece every day",
+      "facebook": "one piece every day, alongside Instagram",
+      "linkedin": "one post every other day, never two in one day",
+      "source": "Justin, 14 December 2026"
+    },
+    "standingRoutine": {
+      "owner": "ChatGPT, every day, with its 14:30 UK Metricool task",
+      "reads": "Drive documents whose title carries both CLAUDE REVIEWED and NOT POSTED YET",
+      "does": "uploads anything not yet in Metricool with its assets and first comment, books it at the next free slot under the cadence, and writes the day into the Drive document METRICOOL LOG",
+      "holds": ["a wrong number", "a quote that is not word for word", "a feature that does not exist", "a missing image, carousel or video"],
+      "justin": "out of the chain; he looks over the Metricool planner now and again (Justin, 14 December 2026)",
+      "rules": "content/analytics/chatgpt-engine-rules.md section 5"
+    }
   },
 
   "permissions": {
@@ -147,7 +163,7 @@
     "B_writing_review_and_creative": "automatic",
     "C_inert_metricool_drafts": "automatic",
     "D_scheduling": "standing: editorially cleared posts only (QA passed, Claude review and founder voice review stored), by ChatGPT in Metricool, under the scheduling rule above (Justin, 24 November 2026)",
-    "E_automatic_publishing": "off",
+    "E_automatic_publishing": "on for pieces booked by the standing routine from Claude reviewed Drive documents (Justin, 14 December 2026: he wants to be out of the chain and will look over the planner now and again). Newsletters stay manual.",
     "F_needs_individual_approval": [
       "turning on automatic publishing",
       "changing or removing an existing approved booking",
@@ -156,7 +172,7 @@
       "any change to live published content",
       "a direct Metricool integration other than ChatGPT"
     ],
-    "who": { "metricool": "ChatGPT only; Claude has no Metricool access", "posting": "Justin while automatic publishing is off" }
+    "who": { "metricool": "ChatGPT only; Claude has no Metricool access", "posting": "Metricool publishes what the standing routine books; Justin sends the newsletters and posts anything Metricool cannot" }
   },
 
   "approval": {

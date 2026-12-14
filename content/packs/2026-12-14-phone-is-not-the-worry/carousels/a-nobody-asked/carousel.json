@@ -2,9 +2,9 @@
   "schema": "gc.evidence-carousel/1.0",
   "edition": "2026-12-16",
   "title": "The Phone Is Not The Worry, A: Nobody asked (the Trigonometry review)",
-  "status": "DRAFT awaiting Justin's approval of content/packs/2026-12-14-phone-is-not-the-worry/01-linkedin-hero-trigonometry-review.md. Set draft false only after he approves the words.",
+  "status": "Words approved by Justin on 14 December 2026 (\"everything straight away as checked all\"). Rendered the same day.",
   "clearedFrom": ["content/packs/2026-12-14-phone-is-not-the-worry/01-linkedin-hero-trigonometry-review.md"],
-  "draft": true,
+  "draft": false,
   "footer": "EVIDENCE FIRST. CHILDREN FIRST.",
   "source": "Sources: Lemahieu 2025. Maza 2023. eSafety 2026. Haidt and Rausch, Sept 2026.",
   "pages": [
