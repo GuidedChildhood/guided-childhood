@@ -1,0 +1,94 @@
+{
+  "studyId": "GDC-RR-15e5bcc475",
+  "reviewedAt": "2026-12-14T09:31:37.000Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 14 December 2026",
+  "verdict": "HOLD",
+  "editorialPriority": "LOW",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "reviewBasis": "The Crossref record for DOI 10.1186/s12887-026-08131-4, read in this run: title, journal, publication date and the publisher deposited abstract in full. The BMC Pediatrics and Springer article pages returned a bot challenge and no text, so the methods, the tables, the unit of the wellbeing scale and the limitations section were not read. ChatGPT's candidate says its own review did not cover the full manuscript.",
+  "claims": [
+    {
+      "claim": "An online survey of Australian parents reported on children aged 8 to 16.",
+      "status": "VERIFIED",
+      "basis": "Crossref abstract, Methods: a panel of 660 parents of children aged 8 to 16 years in Australia completed an online survey and proxy reported on their child. Cross sectional design."
+    },
+    {
+      "claim": "Later age of first social media use was associated with higher wellbeing in the whole sample.",
+      "status": "VERIFIED",
+      "basis": "Crossref abstract, Results: B = 0.52, 95% CI 0.08 to 0.96, p = 0.022, adjusted for age, gender, physical activity and sleep guideline adherence. The scale unit (KIDSCREEN-10) and the sample size behind this model were not read."
+    },
+    {
+      "claim": "The same association was found among older children.",
+      "status": "VERIFIED",
+      "basis": "Crossref abstract, Results: B = 0.78, 95% CI 0.17 to 1.40, p = 0.013 for the 13 to 16 year old group. The size of that group was not read, and the abstract names no result for the 8 to 12 group."
+    },
+    {
+      "claim": "Duration of use per day and type of platform showed no association with wellbeing.",
+      "status": "VERIFIED",
+      "basis": "Crossref abstract, Results: there were no associations between types of platform used or time spent and wellbeing. The abstract gives no figures for that null result, and a null in a sample of this size is not evidence of no effect."
+    },
+    {
+      "claim": "The paper cannot show that delaying access improves wellbeing.",
+      "status": "VERIFIED",
+      "basis": "Cross sectional parent proxy design, stated in the abstract. The authors' own conclusion goes further than the design allows, suggesting delay may help manage detrimental impacts, which is a recommendation and not a finding."
+    }
+  ],
+  "verifiedStatistics": [],
+  "notQuotable": [
+    "any figure as a headline until the full text has been read: the B values need their scale unit and subgroup sizes",
+    "that delaying social media raises wellbeing, or that any age is the right age",
+    "that time spent on social media does not matter, the paper found no association in this sample, which is not the same",
+    "any Australian figure as a UK one",
+    "that this supports the Australian under 16 restrictions, it evaluated none"
+  ],
+  "recommendedPlatforms": [],
+  "urgency": "None. Published 11 December 2026 as an accepted article, the final version is still to come and may change.",
+  "evidenceConfidence": "LOW. A single cross sectional parent proxy survey, abstract level reading only.",
+  "limitations": [
+    "Cross sectional, so the direction of any link is unknown: families whose children have lower wellbeing may also start earlier.",
+    "Wellbeing was reported by parents about their child, not by the child.",
+    "One Australian online panel of 660 parents, not a UK sample and not shown to be representative.",
+    "Accepted article published early, the final version may differ.",
+    "The full text was not reachable in this run."
+  ],
+  "contradictoryEvidence": [
+    "The paper itself finds no association with duration or platform, which sits uneasily with a story that later start is the lever.",
+    "No outside work was searched in this run, so longitudinal studies that find small or no average effects, and any other work on age of first use, were not weighed."
+  ],
+  "whatThisDoesNotProve": [
+    "That starting later causes higher wellbeing.",
+    "That there is a right age to begin.",
+    "That duration or platform do not matter for any child.",
+    "Anything about UK children, or about the Australian restrictions."
+  ],
+  "mediaMisrepresentation": "Coverage was not searched in this run. The likely misreading is the headline that every year of delay raises a child's wellbeing, which turns a small association in parent reports into a rule.",
+  "gdcBeliefs": [
+    "Evidence or silence. An abstract level reading is not enough to put a figure in a post.",
+    "The finding points the same way as our timing and readiness idea, which is exactly why it gets more scrutiny and is held here, not used to flatter what we sell."
+  ],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "recommendedAudience": "Nobody yet.",
+  "unresolvedQuestions": [
+    "The article text, if Justin leaves the open access PDF in Drive, to read the methods, the scale unit, the subgroup sizes and the limitations.",
+    "Whether the final version changes the figures."
+  ],
+  "verification": {
+    "originalSource": "Read the Crossref record for DOI 10.1186/s12887-026-08131-4 (BMC Pediatrics) in this run, including the publisher deposited abstract. The article pages on BMC and Springer returned a bot challenge, so the full paper was not read.",
+    "publicationDate": "Crossref gives an issued date of 11 December 2026, read in this run. Not in the future. It is an accepted article published early, final version pending.",
+    "statisticsAndDenominators": "From the abstract: 660 parents, children aged 8 to 16, B = 0.52 (95% CI 0.08 to 0.96, p = 0.022) whole sample, B = 0.78 (95% CI 0.17 to 1.40, p = 0.013) older children. The scale unit and the subgroup denominators were not read, so no figure is cleared.",
+    "sampleAndPopulation": "A panel of 660 Australian parents proxy reporting on children aged 8 to 16, online. Mean child age 12.15 and 57 percent male per the abstract. Not UK, and recruitment beyond the word panel was not read.",
+    "researchDesign": "Cross sectional online survey with multiple linear regression adjusted for age, gender, physical activity and sleep guideline adherence, repeated by age group. It can show an association at one moment and nothing about order or cause.",
+    "correlationOrCausation": "Association only. Copy would have to say later first use was linked with higher parent reported wellbeing, never that it improved or caused it.",
+    "counterEvidence": "The same paper found no link for duration or platform. No outside search was run in this run, so other work on age of first use was not weighed.",
+    "strongestObjection": "A careful sceptic would say that parents who report lower wellbeing in a child may also be the parents whose child started earlier, so the link may run backwards or come from family circumstances the model did not hold constant.",
+    "practicalImplications": "Nothing to act on yet. If it survives a full reading it supports a parent asking when and why a child starts, not how many minutes, without naming an age.",
+    "claimsNotToMake": "Do not say delay raises or protects wellbeing, do not name a right age, do not say duration does not matter, do not use it as UK evidence or as support for the Australian restrictions, and never claim an outcome for a child."
+  }
+}

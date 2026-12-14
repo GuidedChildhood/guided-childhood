@@ -1,6 +1,7 @@
 import { AGE_NOTES, gapFor, gapSentence, stageFor } from './ages'
 import { ageRuleFor } from './age-rules'
 import { appFaqs } from './app-faqs'
+import { banFaq } from './ban-2027'
 import { AGES, aAge, type Age, type AppEntry } from './types'
 
 // THE WORDS ON EVERY APP PAGE, built from the app's facts and the child's age.
@@ -87,7 +88,11 @@ export function ratingsLine(app: AppEntry): string {
 
 export type Faq = { q: string; a: string }
 
-export function faqs(app: AppEntry, age: number | null): Faq[] {
+/**
+ * `alsoAges`: the other ages in this page's band (lib/app-safety/age-keepers.ts),
+ * each asked as its own question, since their pages now redirect here.
+ */
+export function faqs(app: AppEntry, age: number | null, alsoAges: number[] = []): Faq[] {
   const controls = app.controls.map(c => c.name)
   const list: Faq[] = [
     { q: `What age do you have to be to use ${app.name}?`, a: `${minAgeLine(app)} The rule comes from ${app.minAge.sourceName}.` },
@@ -95,6 +100,7 @@ export function faqs(app: AppEntry, age: number | null): Faq[] {
   if (age !== null) {
     const note = AGE_NOTES[age as Age]
     list.push({ q: `Is ${app.name} safe for ${aAge(age)}?`, a: directAnswer(app, age) })
+    for (const other of alsoAges) list.push({ q: `Is ${app.name} safe for ${aAge(other)}?`, a: `${gapSentence(app, other)} ${AGE_NOTES[other as Age].thisMonth}` })
     const rule = ageRuleFor(app.slug, age)
     if (rule) list.push({ q: `What does ${app.name} change at ${age}?`, a: rule.does })
     list.push({ q: `What should I do first if my ${age} year old wants ${app.name}?`, a: `${note.thisMonth}${leadControl(app) ? ` Then set up ${leadControl(app)} together before they use it on their own.` : ''}` })
@@ -107,6 +113,10 @@ export function faqs(app: AppEntry, age: number | null): Faq[] {
   if (app.underAge.text && app.minAge.gapAge > 0 && (age === null || age < app.minAge.gapAge)) {
     list.push({ q: `What can a child under ${app.minAge.gapAge} use instead of ${app.name}?`, a: app.underAge.text })
   }
+  // The ban question parents type app by app since the regulations were laid
+  // (lib/app-safety/ban-2027.ts, weekly search 14 December 2026).
+  const ban = banFaq(app)
+  if (ban) list.push({ q: ban.q, a: ban.a })
   // The questions parents of this app's users search next (lib/app-safety/app-faqs.ts),
   // each restating a fact already sourced in apps.ts.
   for (const f of appFaqs(app.slug)) list.push({ q: f.q, a: f.a })

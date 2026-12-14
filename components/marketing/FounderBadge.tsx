@@ -59,9 +59,9 @@ const WRAP: React.CSSProperties = {
   textAlign: 'center',
 }
 const LABEL: React.CSSProperties = {
-  fontFamily: 'var(--font-mono)', fontSize: '.62rem', fontWeight: 700,
-  letterSpacing: '.09em', textTransform: 'uppercase',
-  color: 'var(--terracotta-dark)',
+  fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700,
+  letterSpacing: '.04em', textTransform: 'uppercase',
+  color: 'var(--ink-muted)',
 }
 const PRICE_ROW: React.CSSProperties = {
   fontFamily: 'var(--font-display)', fontWeight: 800, color: 'var(--ink)',
@@ -75,7 +75,7 @@ const ANCHOR: React.CSSProperties = {
 }
 const HERO_PRICE: React.CSSProperties = {
   fontSize: '1.45rem', fontWeight: 900, letterSpacing: '-.02em',
-  color: 'var(--terracotta-dark)', lineHeight: 1,
+  color: 'var(--ink)', lineHeight: 1,
 }
 const TEXT: React.CSSProperties = {
   fontFamily: 'var(--font-display)', fontSize: 'var(--text-base)', fontWeight: 800,
@@ -114,8 +114,8 @@ export default function FounderBadge() {
     <div className="fu" style={WRAP}>
       <span style={LABEL}>
         {few
-          ? `Founding rate · only ${spots!.remaining} of 50 places left`
-          : 'Founding rate · first 50 families'}
+          ? `Founding rate, only ${spots!.remaining} of 50 places left`
+          : 'Founding rate, first 50 families'}
       </span>
       <span style={PRICE_ROW}>
         <s style={ANCHOR}>£12.99</s>

@@ -1,0 +1,539 @@
+{
+ "name": "ban-ad-30",
+ "ground": "white",
+ "music": {
+  "file": "music-synth-night-55.mp3",
+  "mediaStart": 0,
+  "lane": [
+   [
+    0,
+    0.42
+   ],
+   [
+    0.3,
+    0.5
+   ],
+   [
+    4.5,
+    0.36
+   ],
+   [
+    25.6,
+    0.46
+   ],
+   [
+    29.9,
+    0
+   ]
+  ]
+ },
+ "badge": {
+  "y": 200,
+  "from": "advice",
+  "fromT": 0.2,
+  "until": "learns",
+  "states": [
+   {
+    "shot": "advice",
+    "t": 0,
+    "text": "found the next step",
+    "wave": true
+   },
+   {
+    "shot": "tonight",
+    "t": 0,
+    "text": "one step for tonight"
+   },
+   {
+    "shot": "checkin",
+    "t": 0,
+    "text": "will check in"
+   },
+   {
+    "shot": "lesson",
+    "t": 0,
+    "text": "teaches the skills"
+   },
+   {
+    "shot": "learns",
+    "t": 0,
+    "text": "learns what works"
+   }
+  ]
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "dur": 2.8,
+   "overlays": [
+    {
+     "kind": "label",
+     "text": "The question",
+     "y": 440,
+     "t0": 0,
+     "instant": true
+    },
+    {
+     "kind": "pill",
+     "text": "Social media waits until 16 now. What do I teach her first?",
+     "y": 560,
+     "t0": 0,
+     "instant": true,
+     "size": 84
+    },
+    {
+     "kind": "marker",
+     "text": "UK rules from 26 May 2027",
+     "y": 1120,
+     "t0": 0.5
+    },
+    {
+     "kind": "eyebrow",
+     "text": "An example family. Real app screens, example replies.",
+     "y": 1300,
+     "t0": 0.9
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-tap",
+     "at": 0.3,
+     "vol": 0.16
+    },
+    {
+     "name": "sfx-tap",
+     "at": 0.6,
+     "vol": 0.14
+    }
+   ],
+   "fadeIn": 0
+  },
+  {
+   "id": "intro",
+   "dur": 4,
+   "overlays": [
+    {
+     "kind": "tiles",
+     "big": true,
+     "spin": true,
+     "stagger": 0.1,
+     "text": "",
+     "y": 110,
+     "t0": 0,
+     "out": 2,
+     "srcs": [
+      "captures/tiles/i-digi.png",
+      "captures/tiles/i-say.png",
+      "captures/tiles/i-jobs.png",
+      "captures/tiles/i-tracker.png",
+      "captures/tiles/i-remember.png",
+      "captures/tiles/i-week.png"
+     ]
+    },
+    {
+     "kind": "drop",
+     "text": "A date is set.",
+     "y": 560,
+     "size": 130,
+     "t0": 2.2
+    },
+    {
+     "kind": "drop",
+     "text": "A plan isn't.",
+     "y": 740,
+     "size": 130,
+     "t0": 2.7
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-shimmer",
+     "at": 0,
+     "vol": 0.2
+    },
+    {
+     "name": "sfx-whoosh",
+     "at": 2,
+     "vol": 0.3
+    },
+    {
+     "name": "sfx-land",
+     "at": 2.25,
+     "vol": 0.34
+    },
+    {
+     "name": "sfx-land",
+     "at": 2.75,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "id": "advice",
+   "dur": 3.4,
+   "src": "captures/ban/chat-checkin.png",
+   "fadeIn": 0.15,
+   "cropTop": 100,
+   "clipH": 265,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.3,
+     "fx": 195,
+     "fy": 0,
+     "py": 520
+    },
+    {
+     "t": 0.7,
+     "S": 2.9,
+     "fx": 195,
+     "fy": 28,
+     "py": 560,
+     "dur": 0.9
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Practise where she *already is*.",
+     "y": 1330,
+     "t0": 1.2
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "hl",
+     "x": 64,
+     "y": 110,
+     "w": 258,
+     "h": 28,
+     "t0": 1
+    },
+    {
+     "cls": "underline",
+     "x": 66,
+     "y": 170,
+     "w": 236,
+     "h": 3,
+     "t0": 1.6
+    },
+    {
+     "cls": "underline",
+     "x": 66,
+     "y": 203,
+     "w": 300,
+     "h": 3,
+     "t0": 1.8
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    },
+    {
+     "name": "sfx-pop",
+     "at": 1.2,
+     "vol": 0.3
+    }
+   ],
+   "srcH": 844
+  },
+  {
+   "id": "tonight",
+   "dur": 2.8,
+   "src": "captures/ban/chat-tonight.png",
+   "fadeIn": 0.15,
+   "cropTop": 180,
+   "clipH": 326,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.3,
+     "fx": 195,
+     "fy": 0,
+     "py": 560
+    },
+    {
+     "t": 0.6,
+     "S": 2.8,
+     "fx": 195,
+     "fy": 40,
+     "py": 600,
+     "dur": 0.9
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "One thing to try *tonight*.",
+     "y": 1260,
+     "t0": 0.7
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "hl",
+     "x": 45,
+     "y": 218,
+     "w": 318,
+     "h": 30,
+     "t0": 0.9
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ],
+   "srcH": 844
+  },
+  {
+   "id": "checkin",
+   "dur": 3,
+   "src": "captures/ban/chat-checkin.png",
+   "fadeIn": 0.15,
+   "cropTop": 280,
+   "clipH": 350,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.4,
+     "fx": 195,
+     "fy": 0,
+     "py": 600
+    },
+    {
+     "t": 0.6,
+     "S": 2.9,
+     "fx": 195,
+     "fy": 30,
+     "py": 620,
+     "dur": 0.9
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "It *checks in* a week later.",
+     "y": 1180,
+     "t0": 0.8
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "hl",
+     "x": 18,
+     "y": 287,
+     "w": 345,
+     "h": 30,
+     "t0": 0.9
+    },
+    {
+     "cls": "hl",
+     "x": 18,
+     "y": 320,
+     "w": 345,
+     "h": 30,
+     "t0": 1.15
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-notify",
+     "at": 0.2,
+     "vol": 0.24
+    }
+   ],
+   "srcH": 844
+  },
+  {
+   "id": "lesson",
+   "dur": 2.8,
+   "src": "rec/lesson-remembers.mp4",
+   "srcH": 293,
+   "cropTop": 0,
+   "clipH": 293,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.3,
+     "fx": 195,
+     "fy": 0,
+     "py": 470
+    },
+    {
+     "t": 0.4,
+     "S": 2.55,
+     "fx": 195,
+     "fy": 0,
+     "py": 470,
+     "dur": 2.4,
+     "ease": "none"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Lessons she *watches with you*.",
+     "y": 1260,
+     "t0": 0.4
+    },
+    {
+     "kind": "eyebrow",
+     "text": "From a real lesson film.",
+     "y": 1570,
+     "t0": 0.7
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "learns",
+   "dur": 2.8,
+   "src": "captures/baseline-checkin.png",
+   "srcH": 1301,
+   "fadeIn": 0.15,
+   "cropTop": 40,
+   "clipH": 300,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.4,
+     "fx": 195,
+     "fy": 0,
+     "py": 520
+    },
+    {
+     "t": 0.6,
+     "S": 2.75,
+     "fx": 195,
+     "fy": 0,
+     "py": 480,
+     "dur": 0.9
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Asks if it worked, then *learns*.",
+     "y": 1400,
+     "t0": 0.8
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    },
+    {
+     "name": "sfx-tap",
+     "at": 1.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "id": "platforms",
+   "dur": 4,
+   "overlays": [
+    {
+     "kind": "tiles",
+     "spin": true,
+     "stagger": 0.05,
+     "text": "",
+     "y": 160,
+     "t0": 0,
+     "out": 2,
+     "srcs": [
+      "captures/tiles/p-iphone.png",
+      "captures/tiles/p-snapchat.png",
+      "captures/tiles/p-xbox.png",
+      "captures/tiles/p-tiktok.png",
+      "captures/tiles/p-android.png",
+      "captures/tiles/p-roblox.png",
+      "captures/tiles/p-playstation.png",
+      "captures/tiles/p-instagram.png",
+      "captures/tiles/p-nintendo-switch.png",
+      "captures/tiles/p-whatsapp.png",
+      "captures/tiles/p-home-broadband.png",
+      "captures/tiles/p-youtube.png"
+     ]
+    },
+    {
+     "kind": "drop",
+     "text": "Apps, games and devices.",
+     "y": 680,
+     "size": 130,
+     "t0": 2.3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-shimmer",
+     "at": 0,
+     "vol": 0.2
+    },
+    {
+     "name": "sfx-whoosh",
+     "at": 2,
+     "vol": 0.3
+    },
+    {
+     "name": "sfx-land",
+     "at": 2.35,
+     "vol": 0.34
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "dur": 4.4,
+   "overlays": [
+    {
+     "kind": "digi",
+     "x": 405,
+     "y": 120,
+     "size": 270,
+     "t0": 0
+    },
+    {
+     "kind": "end",
+     "y": 420,
+     "eyebrow": "Social media?",
+     "line": "What stage is your child?",
+     "sub": "Three questions, no sign up. See what to do tonight.",
+     "button": "Find my child's stage",
+     "url": "guidedchildhood.com/v/ban-ad",
+     "slate": "An example family. Real app screens, example replies.",
+     "t0": 0.3,
+     "pressAt": 2.2,
+     "tagline": "One plan for screens, phones and AI."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.25,
+     "vol": 0.35
+    },
+    {
+     "name": "sfx-tap",
+     "at": 2.5,
+     "vol": 0.4
+    }
+   ]
+  }
+ ]
+}

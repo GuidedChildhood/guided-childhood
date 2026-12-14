@@ -10,8 +10,16 @@ import { useEffect, useState } from 'react'
 export default function BackToTop() {
   const [show, setShow] = useState(false)
 
+  // Shown only while the reader scrolls back up past the first screens
+  // (9 December 2026): always on, it sat over the ends of body lines on a
+  // phone. Scrolling up is the moment someone is looking for the top.
   useEffect(() => {
-    const onScroll = () => setShow(window.scrollY > 900)
+    let last = window.scrollY
+    const onScroll = () => {
+      const y = window.scrollY
+      setShow(y > 1600 && y < last)
+      last = y
+    }
     window.addEventListener('scroll', onScroll, { passive: true })
     onScroll()
     return () => window.removeEventListener('scroll', onScroll)
@@ -28,9 +36,9 @@ export default function BackToTop() {
         window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' })
       }}
       style={{
-        position: 'fixed', left: '18px', bottom: '18px', zIndex: 80,
-        width: '46px', height: '46px', borderRadius: 'var(--radius-btn)',
-        background: '#fff', border: '1.5px solid var(--border)',
+        position: 'fixed', left: '14px', bottom: 'max(14px, calc(env(safe-area-inset-bottom) + 10px))', zIndex: 80,
+        width: '44px', height: '44px', borderRadius: 'var(--radius-btn)',
+        background: 'var(--white)', border: '1.5px solid var(--border)',
         boxShadow: '0 5px 0 var(--border)', cursor: 'pointer',
         display: 'flex', alignItems: 'center', justifyContent: 'center',
         padding: 0,

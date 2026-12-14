@@ -1,0 +1,88 @@
+{
+  "studyId": "GDC-RR-ecdbd1ec07",
+  "reviewedAt": "2026-12-09T09:31:11Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 9 December 2026",
+  "verdict": "HOLD",
+  "editorialPriority": "LOW",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "reviewBasis": "The Europe PMC and Crossref records for DOI 10.1016/j.sleh.2026.10.015 were read in this run, which carry the full journal abstract. The publisher page was not reachable: the DOI redirects to a bare Elsevier linking page and the full text is not in PubMed Central. So the claims were checked against the abstract only, and no figure from the body, a table or a confidence interval was read.",
+  "claims": [
+    {
+      "claim": "A subsample of 626 adolescents, mean age 15.3, from follow up years 4, 5 or 6 of the ABCD Study.",
+      "status": "VERIFIED",
+      "basis": "Abstract, Methods, read in the Europe PMC record in this run."
+    },
+    {
+      "claim": "App reported smartphone use on school nights, measured with the EARS app, was associated with shorter sleep duration (betas 0.12 to 0.22 negative), later sleep midpoint and greater social jet lag.",
+      "status": "QUALIFIED",
+      "basis": "Abstract, Results. Beta ranges only, no interval or per hour effect, so the size cannot be put in words a parent would use."
+    },
+    {
+      "claim": "Total smartphone and social media time went with greater caregiver reported sleep disturbance (betas 0.15 to 0.19).",
+      "status": "QUALIFIED",
+      "basis": "Abstract. Standardised ranges only."
+    },
+    {
+      "claim": "Phones at night cause poor sleep.",
+      "status": "UNSUPPORTED",
+      "basis": "The authors themselves say interventional studies are needed to clarify direction."
+    }
+  ],
+  "verifiedStatistics": [
+    "626 adolescents, mean age 15.3",
+    "betas for shorter sleep duration, negative 0.22 to negative 0.12",
+    "betas for later sleep midpoint, 0.15 to 0.20",
+    "betas for sleep disturbance, 0.15 to 0.19"
+  ],
+  "notQuotable": [
+    "any per hour or per minute effect",
+    "any interval",
+    "that phone use causes short sleep",
+    "any UK claim"
+  ],
+  "recommendedPlatforms": [],
+  "urgency": "None.",
+  "evidenceConfidence": "LOW to MODERATE for the abstract as reported; nothing can be cleared.",
+  "limitations": [
+    "Abstract only, the body was not reachable.",
+    "Cross sectional association in a US subsample of 626.",
+    "Sample is 59.9 percent male and 56.2 percent White, not UK.",
+    "Which phone use, the app measures time not content."
+  ],
+  "contradictoryEvidence": [
+    "No outside study was searched in this run."
+  ],
+  "whatThisDoesNotProve": [
+    "That phones cause shorter sleep.",
+    "That a bedtime rule would help.",
+    "That the finding applies to UK teens."
+  ],
+  "mediaMisrepresentation": "Coverage was not searched in this run.",
+  "gdcBeliefs": [
+    "Evidence or silence. The finding fits the product but no figure can be cleared without the body of the paper."
+  ],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "recommendedAudience": "Nobody yet.",
+  "unresolvedQuestions": [
+    "The full text, for the effect sizes, intervals and covariates."
+  ],
+  "verification": {
+    "originalSource": "Europe PMC and Crossref records for doi.org/10.1016/j.sleh.2026.10.015 read in this run. The publisher full text was not reachable, so the abstract is the only source read.",
+    "publicationDate": "Indexed 30 November 2026 in Sleep Health. The Crossref online date was not returned, so the date rests on the Europe PMC record alone.",
+    "statisticsAndDenominators": "Beta ranges for four sleep outcomes in 626 adolescents. No interval or unit was read.",
+    "sampleAndPopulation": "626 adolescents, mean age 15.3, from the ABCD Study in the United States, 59.9 percent male and 56.2 percent White. Not UK.",
+    "researchDesign": "Cross sectional regressions on objective app data. It can show that heavier night use goes with worse sleep. It cannot show order.",
+    "correlationOrCausation": "Association only. Copy must say goes with, never causes.",
+    "counterEvidence": "The authors call for interventional work because direction is unclear. No outside study was searched in this run.",
+    "strongestObjection": "Teens who sleep badly may pick up the phone because they are awake, so the arrow can run the other way.",
+    "practicalImplications": "None clear yet from the abstract. Held until the full text gives an effect a parent can use.",
+    "claimsNotToMake": "Do not say phones cause poor sleep, do not quote an effect size, do not apply it to UK teens."
+  }
+}

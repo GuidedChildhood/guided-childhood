@@ -124,7 +124,17 @@ await p.route('**/api/daily/concern-check', async r => {
 // networkidle was never the right question anyway: it fires before React has
 // hydrated on a cold compile, which is what reported zero radiogroups on a page
 // that plainly had three.
-await p.goto(B, { waitUntil: 'domcontentloaded', timeout: 60000 })
+// A LONGER SAVE BEAT ON THIS PAGE, 8 December 2026. The steps below tap a
+// face, read what the card says, then tap Change, all inside the save beat.
+// The real beat is one second. The tap helper alone can spend a quarter of it,
+// the result animates in, and Playwright will not click a button that is
+// still moving, so on a slow CI machine the second ran out, the answer
+// posted, Change went away and the click waited thirty seconds for a button
+// that was gone. That was checkin-guard failing about one run in three, on
+// main as well as on pull requests. The fixture takes ?beat= so this pass
+// has four seconds; the card that ships still has one, and everything after
+// the beat here is polled for rather than timed.
+await p.goto(B + '?beat=4000', { waitUntil: 'domcontentloaded', timeout: 60000 })
 await p.waitForSelector('[role="radiogroup"] [role="radio"]', { timeout: 30000 })
 
 // HYDRATION, AND THE FLAKE IT CAUSED.

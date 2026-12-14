@@ -30,10 +30,28 @@ emails for Justin, each drafted and passed through founder-voice-review.
 **Questions parents repeat, every Monday too** (Justin, 29 November 2026;
 plans/2026-11-29-seo-transcript-weighed.md). Run the question miner
 (`.claude/agents/seo-question-miner.md`) and save its report as
-`content/seo/question-bank.md`. On the first Monday of the month it also
+`content/seo/question-bank.md`. Ask it for the
+report JSON as well (the top 15 worries with counts by platform, trend, proof
+path and film idea), save it as `content/seo/parent-worries/<date>.json`, and
+refresh the "What UK parents worry about most" report from it
+(content/seo/parent-worries/README.md). The top worry with a proof path and
+no film yet is the next demo film candidate. On the first Monday of the month it also
 reads the competitor sitemaps. A gap it finds with a proof path is ranked
 with the other fixes. A page family is never dropped for being quiet in its
 first month: search pays off around month six.
+
+**Leave the crawler out of every visit count** (8 December 2026). One crawler
+from Singapore, desktop Chrome with a new viewport each time, one page per
+visit and no time on it, made 520 of the 600 page views on 6 and 7 December
+and 61 on 24 November. PostHog's "filter out internal and test users" switch
+now drops it (project setting, the second rule), so any insight or
+`query-trends` call with `filterTestAccounts: true` is clean. Raw SQL is not
+filtered, so add this to every read of `events`:
+`AND NOT (ifNull(properties.$geoip_country_code, '') = 'SG' AND ifNull(properties.$device_type, '') = 'Desktop' AND ifNull(properties.$browser, '') = 'Chrome')`
+and on `sessions` leave out Direct sessions of one page and no duration whose
+entry country is Singapore. A phone in Singapore still counts. Nothing is
+deleted: the visits are still in PostHog with the switch off. If the crawler
+moves country, widen the rule there and say so here.
 
 **Index watch, every Monday too** (Justin, 7 December 2026: keep check of
 indexing from the routine). Read `content/seo/index-watch.md`. For every page

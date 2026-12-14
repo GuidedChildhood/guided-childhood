@@ -1,0 +1,87 @@
+{
+  "studyId": "GDC-RR-987853637e",
+  "reviewedAt": "2026-12-10T09:28:13Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 10 December 2026",
+  "editorialPriority": "LOW",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "recommendedPlatforms": [],
+  "urgency": "None.",
+  "recommendedAudience": "Nobody yet.",
+  "verdict": "HOLD",
+  "reviewBasis": "The Crossref and Europe PMC records for the preprint DOI 10.20944/preprints202612.0849.v1 were read in this run, with the full abstract. The Preprints.org page and the manuscript body were not reachable, so every claim was checked against the abstract only.",
+  "claims": [
+    {
+      "claim": "Thirteen studies (16 independent samples, N = 200,707, more than 45 countries) were pooled with a random effects model.",
+      "status": "VERIFIED",
+      "basis": "Abstract, read in this run."
+    },
+    {
+      "claim": "Social media use was positively associated with body dissatisfaction, r = .17, 95 percent CI .11 to .22, I2 = 92.2 percent.",
+      "status": "VERIFIED",
+      "basis": "Abstract, read in this run. The very high heterogeneity is stated in the same sentence."
+    },
+    {
+      "claim": "Problematic use showed a larger association (r = .22) than time of use (r = .14).",
+      "status": "UNSUPPORTED",
+      "basis": "The abstract itself says the subgroup difference was not statistically significant, so no ranking can be claimed."
+    },
+    {
+      "claim": "The association is geographically generalisable and most stable among girls.",
+      "status": "UNSUPPORTED",
+      "basis": "The male only subgroup is two samples and the girls only subgroup is five. The generalisability line is the authors' reading and was not checked against the body."
+    }
+  ],
+  "verifiedStatistics": [
+    "13 studies, 16 samples, N 200,707",
+    "r .17, 95 percent CI .11 to .22, I2 92.2 percent",
+    "PROSPERO CRD42024609532"
+  ],
+  "notQuotable": [
+    "that social media causes body dissatisfaction",
+    "that problematic use is worse than time spent",
+    "that the finding generalises to UK children",
+    "any claim that treats a preprint as peer reviewed"
+  ],
+  "evidenceConfidence": "LOW: a preprint, abstract only.",
+  "limitations": [
+    "Preprint posted 8 December 2026, not peer reviewed.",
+    "Abstract only, the body and included study list were not reachable.",
+    "Ages 10 to 19, not our 4 to 16 core.",
+    "Associations from cross sectional and mixed designs, as far as an abstract shows."
+  ],
+  "contradictoryEvidence": [
+    "The authors report I2 of 92.2 percent, so the pooled r hides large differences between studies, and the subgroup contrast they lead with is not significant."
+  ],
+  "whatThisDoesNotProve": [
+    "That social media causes body dissatisfaction.",
+    "That problematic use is more harmful than time spent.",
+    "Anything about children under 13."
+  ],
+  "mediaMisrepresentation": "Not searched in this run.",
+  "gdcBeliefs": [
+    "Evidence or silence. An unreviewed preprint with I2 of 92 percent is not a figure to put in front of a parent."
+  ],
+  "unresolvedQuestions": [
+    "Whether it is peer reviewed and published, and what the included studies measured."
+  ],
+  "verification": {
+    "originalSource": "Crossref and Europe PMC records for the preprint DOI read in this run, giving the abstract. The Preprints.org page returned no text, so the body was not read.",
+    "publicationDate": "Posted as a preprint on 8 December 2026 per both Crossref and Europe PMC. Not a journal publication.",
+    "statisticsAndDenominators": "N 200,707 across 16 samples and 13 studies, pooled r .17 with interval .11 to .22. Subgroup counts were five girls only samples and two boys only samples.",
+    "sampleAndPopulation": "Adolescents aged 10 to 19 from more than 45 countries, mostly through one large multinational sample. Not UK specific and not primary age.",
+    "researchDesign": "Systematic review and random effects meta-analysis of association studies, registered on PROSPERO. It cannot establish cause and was not peer reviewed at this point.",
+    "correlationOrCausation": "Association only. Words such as linked or associated would be the most that could ever be said, and a small r of .17 means most of the variation is unexplained.",
+    "counterEvidence": "The paper's own I2 of 92.2 percent and the non significant subgroup contrasts. No outside study was searched in this run.",
+    "strongestObjection": "A pooled small correlation with 92 percent heterogeneity, from a preprint, says very little about any one child.",
+    "practicalImplications": "Consistent with how we already frame it: how a child uses social media matters more than minutes. That is our position, not something this preprint proves, so it earns more scrutiny and no post yet.",
+    "claimsNotToMake": "Do not say it causes harm, do not rank problematic use above time spent, do not call it peer reviewed, do not apply it to under 13s."
+  },
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  }
+}

@@ -33,6 +33,19 @@ Read first:
   Also search the apps and games parents name most, and the season (in
   December: new phone, new console, Christmas). Reddit refuses direct reads
   from here, so use search result titles and snippets only.
+- **Every platform, every week** (Justin, 14 December 2026: keep the research
+  going across Reddit, Facebook, Mumsnet and every relevant forum). Try each
+  and record what it returned, "blocked" and "nothing" included, so the report
+  can say where the counts come from:
+  - Mumsnet Talk and Netmums (netmums.com/coffeehouse)
+  - Reddit: r/UKParenting first, then r/Parenting, r/AskParents, r/daddit,
+    r/Mommit (non UK subs counted apart). Try the old.reddit.com search.json
+    URLs with WebFetch before falling back to search snippets.
+  - Facebook: public posts only (public groups and news page comment threads
+    that search shows). Private groups cannot be read; say so, never sign in.
+  - When reachable: The Student Room parents board, BabyCentre UK, Quora.
+  Count distinct threads per worry per platform, last 12 months, and note that
+  counts are a floor.
 - **Write each question as a parent would type it,** in their words, with the
   thread URL.
 - **Merge questions that ask the same thing.** Count how many separate

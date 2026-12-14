@@ -1,0 +1,77 @@
+{
+  "studyId": "GDC-RR-5d259e7c73",
+  "reviewedAt": "2026-12-11T09:23:00Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 11 December 2026",
+  "verdict": "HOLD",
+  "editorialPriority": "LOW",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "reviewBasis": "The abstract and bibliographic record of the article at doi.org/10.1007/s00787-026-03262-6 (European Child and Adolescent Psychiatry, Orgiles and colleagues, published 1 December 2026), read from PubMed and the Springer page in this run. The Springer page returned the abstract and reference list only; the methods, results tables and limitations are not open and were NOT read. Nothing below is cleared from a figure in the results.",
+  "claims": [
+    {
+      "claim": "A sample of 1,986 Spanish children and adolescents aged 9 to 16 (52.2 percent female) self reported symptoms, family and peer difficulties and problematic social media use at two time points about 20 months apart.",
+      "status": "VERIFIED",
+      "basis": "Abstract on PubMed and the Springer page, as stated."
+    },
+    {
+      "claim": "Children whose depression or generalised anxiety began between waves had reported higher baseline problematic social media use than those who stayed in the normative group.",
+      "status": "QUALIFIED",
+      "basis": "Abstract only. No effect size, confidence interval or group size was read. Higher baseline use before onset is an association in a two wave design, and the abstract also reports higher family and peer difficulties, so social media is one of three correlated baseline measures."
+    },
+    {
+      "claim": "Problematic social media use caused later depression or anxiety.",
+      "status": "UNSUPPORTED",
+      "basis": "The design classifies children into four symptom patterns and compares baselines. The abstract makes no causal claim and none can be drawn from it."
+    }
+  ],
+  "verifiedStatistics": [],
+  "notQuotable": [
+    "That social media causes depression or anxiety in children",
+    "Any effect size, percentage or odds figure from this paper",
+    "That this describes UK children"
+  ],
+  "recommendedPlatforms": [],
+  "urgency": "None. Held until the full text is read.",
+  "evidenceConfidence": "HIGH that the abstract says what is written here. NOT ENOUGH to clear: the results were not read, so no figure can be cleared. If the full text is later reached, a new review can clear it.",
+  "limitations": [
+    "Two waves and self report throughout, so order of events is only partly shown and shared method bias is likely.",
+    "Spanish sample, not UK.",
+    "Problematic use is a scale score, not hours of use.",
+    "Full text not read, so attrition, thresholds and effect sizes are unknown."
+  ],
+  "contradictoryEvidence": [
+    "No outside search was run in this run."
+  ],
+  "whatThisDoesNotProve": [
+    "That problematic social media use leads to depression or anxiety.",
+    "Anything about UK children."
+  ],
+  "mediaMisrepresentation": "Coverage was not searched in this run.",
+  "gdcBeliefs": [
+    "Evidence or silence. The paper fits our family and peer context framing, but nothing is cleared until the results are read."
+  ],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "recommendedAudience": "Nobody.",
+  "unresolvedQuestions": [
+    "Do the results tables show that family difficulties carry more of the onset group difference than social media use does?"
+  ],
+  "verification": {
+    "originalSource": "Read the PubMed record and the Springer article page for the paper. Only the abstract and references are open on that page, so the body of the paper has not been read.",
+    "publicationDate": "Published online 1 December 2026, received 8 May, accepted 22 November 2026, read on the PubMed record in this run.",
+    "statisticsAndDenominators": "The only figures read are the sample of 1,986 children aged 9 to 16 and the 20 month gap. No group sizes or effect sizes were read, so none are cleared.",
+    "sampleAndPopulation": "Spanish children and adolescents aged 9 to 16, 52.2 percent female, from the abstract. How they were recruited was not read.",
+    "researchDesign": "Two wave longitudinal self report study that sorts children into four symptom patterns, from the abstract. Analysis details were not read.",
+    "correlationOrCausation": "Association only. Copy would have to say 'was associated with' and never 'led to' or 'caused'.",
+    "counterEvidence": "None read in this run. The abstract itself shows family and peer difficulties moving alongside social media use, which weakens a social media only reading.",
+    "strongestObjection": "A careful sceptic would say that self reported problematic use and self reported symptoms measured together will correlate, and that family and peer difficulties may explain both.",
+    "practicalImplications": "None cleared. The abstract's own line is that family, peer and digital contexts are all worth targeting, which is consistent with what we teach but is not a figure we can post.",
+    "claimsNotToMake": "Do not say social media caused the symptoms, do not quote any percentage from this paper, do not describe UK children, and do not claim any outcome for a child."
+  },
+  "storedAt": "scripts/radar/reviews/GDC-RR-5d259e7c73.json"
+}

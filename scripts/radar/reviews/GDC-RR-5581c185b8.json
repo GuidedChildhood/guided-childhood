@@ -1,0 +1,77 @@
+{
+  "studyId": "GDC-RR-5581c185b8",
+  "reviewedAt": "2026-12-11T09:23:00Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 11 December 2026",
+  "verdict": "HOLD",
+  "editorialPriority": "LOW",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "reviewBasis": "The full text of the open access article at doi.org/10.1111/jora.70289 (Journal of Research on Adolescence, Phillips and colleagues, published 1 December 2026, PMC13681246), read in this run: abstract, methods, results, discussion, limitations, funding and conflict statements.",
+  "claims": [
+    {
+      "claim": "Fifty LGBTQ+ youth aged 13 to 24 in Tennessee and Alabama, with at least mild depression and past year suicidal ideation, completed nightly diaries for 28 days.",
+      "status": "VERIFIED",
+      "basis": "Methods: 99 expressed interest, 81 completed the screener, 50 consented and took part."
+    },
+    {
+      "claim": "Of 1,130 nightly diary entries, 349 (30.9 percent) described an identity related experience, 241 positive and 108 negative.",
+      "status": "VERIFIED",
+      "basis": "Results, as stated."
+    },
+    {
+      "claim": "Social media features in participants' daily stress and resilience.",
+      "status": "QUALIFIED",
+      "basis": "The paper reports individual diary entries that mention social media, for example an argument on Instagram. It is a qualitative content analysis of identity stress and not a study of screens, and no frequency for social media was read as a headline result."
+    }
+  ],
+  "verifiedStatistics": [],
+  "notQuotable": [
+    "Any diary quote as a statistic about LGBTQ+ children",
+    "That social media harms or protects LGBTQ+ young people",
+    "Any claim about UK children"
+  ],
+  "recommendedPlatforms": [],
+  "urgency": "None. Held, low priority.",
+  "evidenceConfidence": "HIGH that the paper says what is written here, because the full text was read. LOW as a GDC story: it is about identity related stress, not screens, its sample is a clinically elevated risk group, and a post would put a vulnerable group at the centre of our feed.",
+  "limitations": [
+    "Qualitative and not generalisable: 50 convenience sampled young people at elevated suicide risk, predominantly White, in two US states.",
+    "Age range 13 to 24 mixes developmental stages, which the authors list as a limitation.",
+    "Minors needed parental consent, so only those out to a parent are included.",
+    "Funded by the US National Institute of Mental Health, no conflicts declared."
+  ],
+  "contradictoryEvidence": [
+    "None read."
+  ],
+  "whatThisDoesNotProve": [
+    "That social media affects LGBTQ+ young people's mental health.",
+    "Anything about children under 13 or UK children."
+  ],
+  "mediaMisrepresentation": "Coverage was not searched in this run.",
+  "gdcBeliefs": [
+    "Evidence or silence. The paper is careful and good, but it is outside what the product teaches and carries a safeguarding sensitivity we should not use for reach."
+  ],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "recommendedAudience": "Nobody.",
+  "unresolvedQuestions": [
+    "Is there a UK diary study of what young people say about online life in their own words?"
+  ],
+  "verification": {
+    "originalSource": "Read the full text of the article on the PubMed Central copy of the journal paper. It matches the abstract in the register.",
+    "publicationDate": "Published 1 December 2026 in the Journal of Research on Adolescence, read on the PubMed record and the full text in this run.",
+    "statisticsAndDenominators": "1,130 nightly diaries from 50 participants, of which 349 (30.9 percent) were identity related, 108 negative and 241 positive. 99 expressed interest and 81 completed screening.",
+    "sampleAndPopulation": "50 LGBTQ+ people aged 13 to 24, mean 18.38, 58 percent transgender or gender diverse, living in Tennessee or Alabama with elevated suicide risk, convenience sampled. Not representative and not UK.",
+    "researchDesign": "Qualitative content analysis of 28 days of nightly diary entries from a smartphone based ecological momentary assessment, used to build a conceptual model. It cannot show prevalence or cause.",
+    "correlationOrCausation": "Neither is tested. The paper describes co-occurrence of stress and resilience in daily entries and builds a model from it.",
+    "counterEvidence": "None needed for a descriptive qualitative model, and none was searched for outside the paper in this run.",
+    "strongestObjection": "A careful sceptic would say that 50 self selected, clinically elevated risk participants cannot tell us anything general, and that a short nightly diary captures what is memorable, not what is typical.",
+    "practicalImplications": "None for a parent tool or lesson. It is a context paper for how identity stress and support show up day to day.",
+    "claimsNotToMake": "Do not use any diary quote or figure as a statistic, do not link social media to harm or protection for this group, do not name or describe a participant, and do not claim any outcome for a child."
+  },
+  "storedAt": "scripts/radar/reviews/GDC-RR-5581c185b8.json"
+}

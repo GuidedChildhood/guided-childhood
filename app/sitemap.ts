@@ -6,6 +6,7 @@ import { TRY_LESSONS } from '@/lib/content/try-lessons'
 import { listedTasters } from '@/lib/magnets/tasters'
 import { APPS } from '@/lib/app-safety/apps'
 import { agePath, appPath } from '@/lib/app-safety/content'
+import { isKeptAge } from '@/lib/app-safety/age-keepers'
 import { AGES } from '@/lib/app-safety/types'
 import { PHONE_AGES, SCREEN_AGES, phonePath, screenPath } from '@/lib/age-questions/paths'
 import { DEVICE_PAGES, checkedOn, devicePath, platformFor } from '@/lib/device-setup/pages'
@@ -74,7 +75,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...DEVICE_PAGES.map(p => ({ path: devicePath(p.slug), priority: 0.8, changeFrequency: 'monthly' as const, updated: checkedOn(platformFor(p)) })),
     ...APPS.flatMap(a => [
       { path: appPath(a.slug), priority: 0.8, changeFrequency: 'monthly' as const, updated: a.checked },
-      ...AGES.map(age => ({ path: agePath(a.slug, age), priority: 0.6, changeFrequency: 'monthly' as const, updated: a.checked })),
+      // The kept age pages only (10 December 2026): one per band, the rest redirect.
+      ...AGES.filter(age => isKeptAge(a.slug, age)).map(age => ({ path: agePath(a.slug, age), priority: 0.6, changeFrequency: 'monthly' as const, updated: a.checked })),
     ]),
   ]
 

@@ -1,0 +1,16 @@
+{
+  "schema": "gc.evidence-carousel/1.0",
+  "gdc": "099",
+  "title": "The UK ban date, 26 May 2027 (gov.uk, 7 December 2026)",
+  "status": "AWAITING JUSTIN: GDC 099 draft, not approved",
+  "clearedFrom": ["content/packs/2026-12-09-news-catch-up/099-uk-ban-date.md"],
+  "draft": false,
+  "source": "Source: UK government release, 7 December 2026.",
+  "pages": [
+    { "kicker": "The date is set", "lines": ["From 26 May 2027,", "social media in the UK", "==starts at 16.=="] },
+    { "kicker": "Who has to do what", "lines": ["The platforms check ages.", "Ofcom names them by 7 May.", "==Nothing falls on families.=="] },
+    { "kicker": "Read further down", "lines": ["Curfews and autoplay off", "planned for 16 and 17 year olds.", "==16 is not the finish line.=="] },
+    { "kicker": "What stays open", "lines": ["Messaging apps.", "Online games.", "==Where the practice happens.=="] },
+    { "kicker": "What you can do now", "role": "practical", "lines": ["Twelve years of practice time.", "How a feed decides.", "==How to tell you when it feels wrong.=="] }
+  ]
+}

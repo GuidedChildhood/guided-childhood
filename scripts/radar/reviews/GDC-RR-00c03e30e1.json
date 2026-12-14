@@ -1,0 +1,87 @@
+{
+  "studyId": "GDC-RR-00c03e30e1",
+  "reviewedAt": "2026-12-09T09:31:11Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 9 December 2026",
+  "verdict": "HOLD",
+  "editorialPriority": "LOW",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "reviewBasis": "The Europe PMC and Crossref records for DOI 10.1111/sltb.70145 were read in this run, which carry the full journal abstract. The publisher page on Wiley returned a block page, and the full text is not in PubMed Central. So the claims were checked against the abstract only.",
+  "claims": [
+    {
+      "claim": "906 young people aged 16 to 25 were randomised 1 to 1, 453 per arm, to #chatsafe or a sexual health control, each 24 pieces of social media content over 8 weeks.",
+      "status": "VERIFIED",
+      "basis": "Abstract, Methods and Results, read in this run."
+    },
+    {
+      "claim": "The primary outcome, safety when communicating online about suicide, was not significantly different: mean difference 0.27, 95 percent CI 0.00 to 0.54, p = 0.051.",
+      "status": "VERIFIED",
+      "basis": "Abstract, Results. The primary analysis missed its threshold, and the conclusion in the abstract leans on secondary outcomes."
+    },
+    {
+      "claim": "There was no significant difference at 4 weeks after the intervention.",
+      "status": "VERIFIED",
+      "basis": "Abstract."
+    },
+    {
+      "claim": "The intervention improves young people's safety online.",
+      "status": "UNSUPPORTED",
+      "basis": "The primary outcome was not significant. Confidence and willingness to intervene were secondary outcomes, self reported."
+    }
+  ],
+  "verifiedStatistics": [
+    "906 participants, 453 per arm, aged 16 to 25",
+    "primary difference 0.27, 95 percent CI 0.00 to 0.54, p 0.051",
+    "trial registration ACTRN12622001397707"
+  ],
+  "notQuotable": [
+    "that #chatsafe works",
+    "any claim about children under 16, the sample is 16 to 25",
+    "anything about suicide risk or outcomes",
+    "any content on suicide communication in a post for parents of younger children"
+  ],
+  "recommendedPlatforms": [],
+  "urgency": "None.",
+  "evidenceConfidence": "LOW for anything beyond what the abstract states.",
+  "limitations": [
+    "Abstract only, the body was not reachable.",
+    "Primary outcome not significant, p 0.051.",
+    "Ages 16 to 25, Australian trial, not UK children.",
+    "Suicide related content is a topic where framing carries risk and needs a clinician level review before any post."
+  ],
+  "contradictoryEvidence": [
+    "The primary result itself is the contradicting evidence for the authors' positive conclusion."
+  ],
+  "whatThisDoesNotProve": [
+    "That the intervention works.",
+    "That it protects any child.",
+    "That it applies under 16 or in the UK."
+  ],
+  "mediaMisrepresentation": "Coverage was not searched in this run.",
+  "gdcBeliefs": [
+    "Evidence or silence. A missed primary outcome with a positive headline conclusion is the pattern we do not repeat."
+  ],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "recommendedAudience": "Nobody yet.",
+  "unresolvedQuestions": [
+    "The full text, the secondary outcome sizes and the date discrepancy."
+  ],
+  "verification": {
+    "originalSource": "Europe PMC and Crossref records for doi.org/10.1111/sltb.70145 read in this run. The Wiley page was blocked, so the abstract is the only source read.",
+    "publicationDate": "Indexed 1 December 2026 in Suicide and Life Threatening Behavior. Crossref gives an online date of 8 November 2026, so the two dates disagree and need resolving.",
+    "statisticsAndDenominators": "906 participants, 453 per arm. The primary difference 0.27 with interval 0.00 to 0.54 and p 0.051. Secondary outcome sizes were not read.",
+    "sampleAndPopulation": "Young people aged 16 to 25, recruited for a randomised trial, apparently in Australia. Not UK children.",
+    "researchDesign": "Randomised controlled trial with an active control. It can support cause, but only for the primary outcome, which did not reach significance.",
+    "correlationOrCausation": "The design allows a causal claim, but the primary result does not support one. Secondary outcomes are self reported and not corrected for multiple tests as far as the abstract shows.",
+    "counterEvidence": "The paper's own primary result. No outside study was searched in this run.",
+    "strongestObjection": "The trial missed its primary outcome, so the positive conclusion rests on secondary measures.",
+    "practicalImplications": "None for a parent of a 4 to 16 year old. Suicide communication content is outside what we should post from an abstract.",
+    "claimsNotToMake": "Do not say it works, do not say it keeps young people safe, do not apply it to under 16s, do not post on suicide without clinician level review."
+  }
+}

@@ -6,7 +6,8 @@ import PlainHeader from '@/components/marketing/PlainHeader'
 import { SITE_URL } from '@/lib/config/site'
 import { APPS } from '@/lib/app-safety/apps'
 import { GUIDES } from '@/lib/content/guides'
-import { HUB_PATH, agePath, appPath } from '@/lib/app-safety/content'
+import { ageHref } from '@/lib/app-safety/age-keepers'
+import { HUB_PATH, appPath } from '@/lib/app-safety/content'
 import { AGE_TABLE_PATH } from '@/lib/app-safety/age-table'
 import { AGES, aAge, type AppCategory } from '@/lib/app-safety/types'
 import { JsonLd } from '@/lib/seo/json-ld'
@@ -85,7 +86,7 @@ export default function AppSafetyGuide() {
                     <nav aria-label={`${a.name} by age`} style={{ display: 'flex', alignItems: 'center', gap: '6px', flexWrap: 'wrap' }}>
                       <span style={{ ...SMALL, marginRight: '4px' }}>By age</span>
                       {AGES.map(age => (
-                        <Link key={age} href={agePath(a.slug, age)} aria-label={`Is ${a.name} safe for ${aAge(age)}?`}
+                        <Link key={age} href={ageHref(a.slug, age)} aria-label={`Is ${a.name} safe for ${aAge(age)}?`}
                           style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', minWidth: '44px', height: '44px', borderRadius: '12px', border: '1.5px solid var(--border)', background: 'var(--white)', color: 'var(--ink)', fontWeight: 700, fontSize: 'var(--text-sm)', textDecoration: 'none' }}>
                           {age}
                         </Link>

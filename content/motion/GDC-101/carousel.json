@@ -1,0 +1,52 @@
+{
+  "schema": "gc.evidence-carousel/1.0",
+  "gdc": "101",
+  "title": "Meta hides UK teens' friend lists after Ofcom (Ofcom, 7 December 2026)",
+  "status": "AWAITING JUSTIN: GDC 101 draft, not approved",
+  "clearedFrom": [
+    "content/packs/2026-12-09-news-catch-up/101-meta-anti-grooming.md"
+  ],
+  "draft": false,
+  "source": "Source: Ofcom, 7 December 2026.",
+  "pages": [
+    {
+      "kicker": "Instagram and Facebook",
+      "lines": [
+        "UK teens' friend lists",
+        "==are being hidden.=="
+      ]
+    },
+    {
+      "kicker": "What changes",
+      "lines": [
+        "Teens' lists hidden.",
+        "Teens out of others' lists.",
+        "==No more suggested connections.=="
+      ]
+    },
+    {
+      "kicker": "Who and when",
+      "lines": [
+        "3.7 to 4 million UK teens.",
+        "First wave this month.",
+        "==The rest by February.=="
+      ]
+    },
+    {
+      "kicker": "What it does not do",
+      "lines": [
+        "It won't stop a determined adult.",
+        "==Telling you still matters most.=="
+      ]
+    },
+    {
+      "kicker": "Check tonight",
+      "role": "practical",
+      "lines": [
+        "Protections follow the age",
+        "on the account.",
+        "==Is their date of birth the real one?=="
+      ]
+    }
+  ]
+}

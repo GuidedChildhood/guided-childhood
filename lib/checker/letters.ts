@@ -66,14 +66,29 @@ const ROLE_WORDS: Record<string, string> = {
 export function founderDigest(rows: DigestRow[]): { subject: string; html: string } {
   const checklists = rows.filter(r => r.kind === 'checklist')
   const waitlist = rows.filter(r => r.kind === 'area_waitlist')
-  const row = (r: DigestRow) => `<tr><td style="padding:4px 14px 4px 0">${esc(r.school_name)}</td><td style="padding:4px 14px 4px 0">${esc(r.email)}</td><td style="padding:4px 14px 4px 0;color:#888">${esc(r.role ? ROLE_WORDS[r.role] ?? r.role : '')}</td><td style="padding:4px 0;color:#888">${r.kind === 'checklist' ? (r.wants_updates ? 'ticked updates' : 'PDF only') : 'outside the region'}</td></tr>`
+  const row = (r: DigestRow) => `<tr><td style="padding:4px 14px 4px 0">${esc(r.school_name)}</td><td style="padding:4px 14px 4px 0">${esc(r.email)}</td><td style="padding:4px 14px 4px 0;color:#888">${esc(r.role ? ROLE_WORDS[r.role] ?? r.role : '')}</td><td style="padding:4px 0;color:#888">${r.kind === 'checklist' ? (r.wants_updates ? 'ticked updates' : 'PDF only') : 'asked to be added'}</td></tr>`
   return {
-    subject: `Online safety checklist: ${checklists.length} checklist${checklists.length === 1 ? '' : 's'}${waitlist.length ? `, ${waitlist.length} outside the region` : ''}`,
+    subject: `Online safety checklist: ${checklists.length} checklist${checklists.length === 1 ? '' : 's'}${waitlist.length ? `, ${waitlist.length} asked to be added` : ''}`,
     html: `
       <h2 style="margin:0 0 12px">Online safety checklist requests</h2>
       <table style="border-collapse:collapse;font-size:14px;line-height:1.6">${rows.map(row).join('')}</table>
-      <p style="margin-top:16px">Each checklist school has had its PDF. A ticked box means a confirm email went too; nobody joins the rule change list until they click it. ${waitlist.length ? 'The outside the region rows are waiting for one reply from you when their area is in.' : ''}</p>
+      <p style="margin-top:16px">Each checklist school has had its PDF. A ticked box means a confirm email went too; nobody joins the rule change list until they click it. ${waitlist.length ? 'The asked to be added rows were sent to you the same run they came in.' : ''}</p>
       <p style="margin-top:8px;color:#888">Never use these schools in marketing or posts (the checker rules, plans/week-of-2026-11-30-requirement-checker-plan.md).</p>
+    `,
+  }
+}
+
+/** Sent to Justin the run a school asks to be added. The school was told on
+ *  screen that it is being added now, so this is the to do. */
+export function waitlistAlert(rows: DigestRow[]): { subject: string; html: string } {
+  const row = (r: DigestRow) => `<tr><td style="padding:4px 14px 4px 0">${esc(r.school_name)}</td><td style="padding:4px 0">${esc(r.email)}</td></tr>`
+  return {
+    subject: `Add to the checker: ${rows.length === 1 ? rows[0].school_name : `${rows.length} schools`}`,
+    html: `
+      <h2 style="margin:0 0 12px">A school asked to be added to the checker</h2>
+      <table style="border-collapse:collapse;font-size:14px;line-height:1.6">${rows.map(row).join('')}</table>
+      <p style="margin-top:16px">They were told on screen: we are adding your school now, and will email its checklist as soon as it is ready. To add the area, put its local authority in CHECKER_REGION (shared/schools-checker.ts) and run scripts/schools-data/import-ofsted-mi.mjs, or ask Claude to. Then reply with the school's checker link.</p>
+      <p style="margin-top:8px;color:#888">Never use these schools in marketing or posts.</p>
     `,
   }
 }

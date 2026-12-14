@@ -1,0 +1,77 @@
+{
+  "studyId": "GDC-RR-4b2eedb62f",
+  "reviewedAt": "2026-12-10T09:28:13Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 10 December 2026",
+  "editorialPriority": "LOW",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "recommendedPlatforms": [],
+  "urgency": "None.",
+  "recommendedAudience": "Nobody yet.",
+  "verdict": "REJECT",
+  "reviewBasis": "The Crossref record for DOI 10.32877/bt.v9i2.4339 was read in this run, with the abstract. The journal page was blocked by a bot challenge and Europe PMC does not index it.",
+  "claims": [
+    {
+      "claim": "44 of 53 participants were clustered and 38 were used for prediction.",
+      "status": "VERIFIED",
+      "basis": "Abstract, read in this run."
+    },
+    {
+      "claim": "Adding cluster membership did not improve prediction of week 10 activity: MAE 9.537 without and 9.542 with, every paired interval including zero.",
+      "status": "VERIFIED",
+      "basis": "Abstract. This is a null result on a tiny secondary dataset."
+    },
+    {
+      "claim": "Behavioural profiles help predict whether children will become active.",
+      "status": "UNSUPPORTED",
+      "basis": "The paper's own conclusion is that cluster features did not improve prediction."
+    }
+  ],
+  "verifiedStatistics": [
+    "53 IDs, 44 clustered, 38 predicted",
+    "MAE 9.537 vs 9.542 min per day"
+  ],
+  "notQuotable": [
+    "any figure as a finding about children and activity",
+    "that profiling predicts activity"
+  ],
+  "evidenceConfidence": "VERY LOW.",
+  "limitations": [
+    "38 children from a public dataset of an active video game trial.",
+    "Null result.",
+    "Not about screens, parenting or digital readiness.",
+    "Abstract only."
+  ],
+  "contradictoryEvidence": [
+    "The paper's own conclusion is a null result."
+  ],
+  "whatThisDoesNotProve": [
+    "Anything about screen time, sleep or activity in the general population."
+  ],
+  "mediaMisrepresentation": "Not searched in this run.",
+  "gdcBeliefs": [
+    "Evidence or silence. A null machine learning result on 38 children has no proof path in the product."
+  ],
+  "unresolvedQuestions": [
+    "None worth pursuing."
+  ],
+  "verification": {
+    "originalSource": "The Crossref record for the DOI, read in this run, with the abstract. The journal page was blocked and the body was not read.",
+    "publicationDate": "Published online 10 December 2026 in bit-Tech per Crossref, the day of this run.",
+    "statisticsAndDenominators": "53 participant IDs, 44 for clustering, 38 for prediction, MAE 9.537 and 9.542 minutes per day, silhouette 0.346.",
+    "sampleAndPopulation": "Sedentary children from a public dataset of one randomised trial of active video games. Small, one setting, not UK specific.",
+    "researchDesign": "Secondary analysis using k-means clustering and cross validated regression. It is exploratory prediction, not a test of any cause.",
+    "correlationOrCausation": "Neither is claimed or tested. The study reports prediction error only.",
+    "counterEvidence": "Not needed: the paper reports its own null result and nothing outside was searched.",
+    "strongestObjection": "With 38 children and negative fold level R squared the result says nothing either way.",
+    "practicalImplications": "None for a parent of a 4 to 16 year old and no surface in the product that it proves.",
+    "claimsNotToMake": "Do not cite it for any claim about activity, screens or children's behaviour."
+  },
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  }
+}

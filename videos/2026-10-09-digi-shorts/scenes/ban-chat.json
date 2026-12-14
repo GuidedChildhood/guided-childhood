@@ -1,0 +1,24 @@
+{
+ "name": "ban-chat",
+ "url": "/ref-digi-chat?kids=1",
+ "swap": {
+  "Stage 3": "Stage 2",
+  "11 to 13": "8 to 10"
+ },
+ "seconds": 16,
+ "stubs": [
+  {
+   "match": "/api/digi",
+   "method": "POST",
+   "delayMs": 2600,
+   "wordMs": 40,
+   "body": "At nine, the date matters less than the practice. The new rules put the duty on the platforms, not on you or Ava, and nothing in them gets her ready.\n\n**Find the pull.** Ask who in her class is on Snapchat and what she feels she misses.\n\n**Practise where she already is.** Group chats and games stay open, so that is where she learns what to share and when to tell you.\n\nSocial media is on Ava's check in now, and in a week I will ask how it went. The words are in [Everyone is on Snapchat and they are not](/dashboard/scripts/9600).\n\n**Tonight.** Ask her what she would want to be able to do on her sixteenth birthday."
+  }
+ ],
+ "actions": [
+  { "at": 300, "do": "type", "selector": "textarea", "text": "Social media waits until 16 from May 2027. What should Ava learn before then?", "charMs": 22 },
+  { "at": 2150, "do": "press", "key": "Enter" },
+  { "at": 10600, "do": "scrollChat", "back": 230 },
+  { "at": 13600, "do": "scrollChat" }
+ ]
+}
