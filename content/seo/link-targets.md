@@ -36,7 +36,43 @@ reply, declined.
   PostHog in the week to 7 December (1 view). Our first link from a council
   site. Submitted by Justin 2 December.
 
-## The three to send first this week (Monday search session, 7 December)
+## The three to send first this week (Monday search session, 14 December)
+
+Nothing new landed this week. PostHog shows no new referring site in the 7
+days to 14 December (Google, Bing, Facebook, LinkedIn, Instagram and our own
+Vercel only), and Livewell B&NES sent no visit this week. Google visits fell
+from 104 to 25, so links stay the lever. If the first two below went last
+week, mark them sent here and skip to 3.
+
+1. **Parent Zone** (info@parentzone.org.uk). Still the strongest single
+   target: the scout found Parent Zone cited on five questions this week (a1,
+   a8, a15, a18, r6). Draft in hello@ Gmail from 7 December.
+2. **The ten school chasers** (drafts in hello@ Gmail from 7 December). One
+   school online safety page linking `/schools/parent-pack` beats everything
+   else here, and that page now shows in Google (first impression 8 December).
+3. **New: the ban, app by app, to the three local papers** (Weston Mercury
+   newsdesk@westonmercury.co.uk, North Somerset Times and Mendip Times in the
+   existing threads). Every app page now answers "Will this app be banned for
+   under 16s?" from the gov.uk release (PR of 14 December). Passed the machine
+   guard and the rhythm meter; one email, the same to all three:
+
+> Subject: The under 16 ban: which apps it covers, app by app
+>
+> Hello,
+>
+> I am a dad in Winscombe and I run Guided Childhood, a small online service that helps parents with screens, phones and games.
+>
+> Since the regulations went to Parliament on 8 December, the question parents type into Google is not whether the ban is right. It is which apps it covers. Is Roblox in it? WhatsApp? CapCut?
+>
+> Our free pages on 46 apps and games now answer that, each taken from the government's own announcement of 7 December: the eleven platforms it expects to be covered, the services it says carry on (messaging, online games, Spotify), and the ones it has not named either way. There is nothing to sign up for. The guide is at guidedchildhood.com/guides/uk-social-media-ban-2027 and each app page carries its own answer.
+>
+> If it would help a piece before Christmas, I am happy to talk about what local families can do in the five months before 26 May.
+>
+> Thanks,
+> Justin Phillips
+> Guided Childhood, Winscombe
+
+## Last week's three (Monday search session, 7 December)
 
 All three are already written and waiting as drafts in the hello@ Gmail, made
 this morning (the full list of 16 is below). If only ten minutes are free,

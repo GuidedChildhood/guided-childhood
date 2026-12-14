@@ -30,7 +30,7 @@ keep check of this from the routine.
 A page leaves this list when it shows one impression in the PostHog Search
 Console table by page, or when a later export no longer lists it.
 
-**Main site (39):**
+**Main site (37):**
 
 - /agreement
 - /ban-workarounds
@@ -61,7 +61,6 @@ Console table by page, or when a later export no longer lists it.
 - /is-character-ai-safe-for-11-year-old
 - /is-chatgpt-safe-for-11-year-old
 - /is-fortnite-safe-for-8-year-old
-- /is-spotify-safe
 - /is-spotify-safe-for-12-year-old
 - /is-spotify-safe-for-8-year-old
 - /is-whatsapp-safe-for-10-year-old
@@ -69,17 +68,24 @@ Console table by page, or when a later export no longer lists it.
 - /is-youtube-kids-safe-for-13-year-old
 - /join
 - /kids-app
-- /schools/parent-pack
 - /scripts
 
-**Schools site (6):**
+**Schools site (5):**
 
-- /
 - /dpa
 - /philosophy
 - /pricing
 - /terms
 - /trusts
+
+## Off the list
+
+- 14 December: /is-spotify-safe (first impression 7 December),
+  /schools/parent-pack (8 December), schools site / (3 December).
+- Age pages, 14 December: Google showed them 52 times on 11 December against
+  5,234 on 1 December; the 129 kept pages went live with the 308s on 10
+  December, so too soon to say if they are coming back. Roblox and Fortnite
+  age pages: almost no impressions since 7 December. Read again 21 December.
 
 ## Asked for indexing by Justin (Request indexing, a few a day)
 
