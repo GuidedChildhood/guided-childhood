@@ -65,10 +65,19 @@ export const TRACKED_PATTERN = /^\/(?:is-[a-z0-9-]+-safe(?:-for-\d{1,2}-year-old
 /** The stage check's steps, the only values stage_check_step may carry. */
 export const STAGE_CHECK_STEPS = ['intro', 'q1', 'q2', 'q4', 'reassure', 'result', 'account'] as const
 
+/** Why the account step refused to go on: a fixed word, never the message, which can carry the address. */
+export const ACCOUNT_ERROR_KINDS = ['invalid_email', 'short_password', 'exists', 'offline', 'other'] as const
+
 /** Our own events and the properties each may carry. */
 const OWN_EVENTS: Record<string, string[]> = {
   stage_check_step: ['step'],
   account_created: [],
+  // 14 December 2026: thirty parents reached their plan, three opened the
+  // account step and none finished it, and nothing said where they stopped.
+  // The email beat passed (no address, only that it happened), and which
+  // kind of refusal the step gave. plans/2026-12-14-share-and-signup-plan.md.
+  account_email_saved: [],
+  account_error: ['kind'],
   // Justin, 2 November 2026: "a way to track clicks". Where a click went
   // (cleaned like every other URL here) and, when the element carries one,
   // its data-track label, so five homepage buttons that all go to the stage
@@ -171,6 +180,7 @@ export function cleanEvent(event: CaptureResult | null, ownHost: string): Captur
     if (!allowed) return null
     properties = Object.fromEntries(Object.entries(properties).filter(([k]) => k.startsWith('$') || SDK_KEYS.has(k) || k in VISIT_KEYS || allowed.includes(k)))
     if (event.event === 'stage_check_step' && !(STAGE_CHECK_STEPS as readonly unknown[]).includes(properties.step)) return null
+    if (event.event === 'account_error' && !(ACCOUNT_ERROR_KINDS as readonly unknown[]).includes(properties.kind)) return null
     if (event.event === 'mini_check_done' && (typeof properties.app !== 'string' || !/^[a-z0-9-]{1,30}$/.test(properties.app))) return null
     if (event.event === 'link_click') {
       const { to, label } = properties

@@ -77,6 +77,16 @@ test('our own events carry only their named properties', () => {
   assert.equal(out.properties.email, undefined)
   assert.equal(cleanEvent(ev('stage_check_step', { ...at, step: 'Ava' }), HOST), null, 'a step must be a real step')
   assert.ok(cleanEvent(ev('account_created', at), HOST))
+  // The account step's two events (14 December 2026): that the email beat
+  // passed, and which kind of refusal, never the address or the message.
+  const kept = cleanEvent(ev('account_email_saved', { ...at, email: 'a@b.com' }), HOST)
+  assert.ok(kept)
+  assert.equal(kept.properties.email, undefined)
+  const refused = cleanEvent(ev('account_error', { ...at, kind: 'exists', message: 'a@b.com already registered' }), HOST)
+  assert.ok(refused)
+  assert.equal(refused.properties.kind, 'exists')
+  assert.equal(refused.properties.message, undefined)
+  assert.equal(cleanEvent(ev('account_error', { ...at, kind: 'a@b.com already registered' }), HOST), null, 'a kind must be one of the fixed words')
 })
 
 test('events nobody named are dropped, autocapture included', () => {
