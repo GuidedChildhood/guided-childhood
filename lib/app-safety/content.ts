@@ -15,6 +15,24 @@ export const appPath = (slug: string) => `/is-${slug}-safe`
 export const agePath = (slug: string, age: number) => `/is-${slug}-safe-for-${age}-year-old`
 export const HUB_PATH = '/app-safety-guide'
 
+// WHEN THE APP PAGES THEMSELVES LAST CHANGED (search audit, 14 December 2026).
+//
+// The sitemap dated every app page by `checked`, the day its facts were read
+// at the maker's own pages. That is the right date to show a parent, and the
+// wrong one to give a crawler alone: on 14 December all 175 pages gained the
+// under 16 ban question and the sitemap still said 22 November, so neither
+// Google nor IndexNow (which sends only recently dated pages) heard about it.
+//
+// So the sitemap uses the later of the two. Move this date only when the
+// template or the shared content changes what every app page says. The
+// "Checked" date on the page is untouched: it still means the facts.
+export const APP_PAGES_REVISED = '2026-12-14'
+
+/** The date to give a crawler: the facts check or the last page revision, whichever is later. */
+export function appLastModified(app: Pick<AppEntry, 'checked'>): string {
+  return app.checked > APP_PAGES_REVISED ? app.checked : APP_PAGES_REVISED
+}
+
 /** The URL segment back to an app and an age. Null for anything that is not one of ours. */
 export function parseSegment(segment: string): { slug: string; age: number | null } | null {
   const withAge = /^is-([a-z0-9-]+?)-safe-for-(\d{1,2})-year-old$/.exec(segment)
