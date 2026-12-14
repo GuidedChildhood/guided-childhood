@@ -1,0 +1,35 @@
+Original HTML and plain text of each school email before the 11 December 2026 checklist and pilot link edits.
+To restore one: PUT /campaigns/<id>/content with {"html": <file contents>}.
+
+eef360b3ad  S06 What goes home to parents after each lesson
+762c0395cb  S07 The research the scheme is built on
+57998023c8  S08 A free term to try it, then what it costs
+27acc3517f  S09 Come and see it, or tell me where it falls short
+317b849131  S01 A free lesson you could teach next week
+9449fb64a4  S01b The free lesson, with a script for every slide (resend)
+f4afffb2a9  S02 What the guidance now expects
+966c20495a  S03 Workshops for your school, coming soon
+2b33e559fd  S04 How a lesson runs, from prep to plenary
+c9c180e257  S05 For your DSL: the safeguarding side
+e8cd3ec11f  S18 Misinformation is in KCSIE. Is it in your lessons?
+b9c3c120ff  S19 When an inspector asks how pupils learn online safety
+a6f2e81115  S20 Your filtering review, and what a filter cannot do
+b5af5c6b39  S21 Phone free at school. What about after school?
+7c1d09ee1f  S27 Three more free lessons, outside the scheme
+48dfc08b1d  S22 Age checks are here. Pupils still need the why.
+cc87f0d4fd  S23 Before an AI tool reaches your pupils
+dad9116b83  S24 Six lessons, and students got better at checking sources
+b3be4cf9ee  S25 Media literacy in the new national curriculum
+a273f0efe9  S26 What the platform does for you, in one email
+9bc4f8fb1a  S28 It isn't reading their mind. It reads their thumb.
+e1b13a1507  S29 Five year olds can learn to ask first
+6b905473e1  S30 Three questions for any photo that stings
+db5ef7e579  S31 When the class chat turns unkind
+22a4929f58  Pilot email 1: on sign up
+8fe40b09f4  Pilot email 2: a week later
+3822aa9f96  DRAFT Pilot email 3: three weeks in. Copy into journey 762, do not send
+224d8feef8  DRAFT Pilot email 4: before the term ends. Copy into journey 762, do not send
+ab93c65803  Invitation v2 reminder to Schools Prospect 2026-12-07
+f29ef3066f  Invitation v2 reminder to Schools Prospect 2026-11-30
+c8b7570191  Invitation v2 to Schools Prospect B04 (the weekly invitation template the Monday task replicates)
+c090097802  Invitation v2 reminder B04 (the weekly reminder template)

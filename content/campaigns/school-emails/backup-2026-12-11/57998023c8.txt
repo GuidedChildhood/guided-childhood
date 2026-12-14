@@ -1,0 +1,27 @@
+Five schools, one code each, nothing to pay this term. Then the prices, plainly.
+
+GUIDED CHILDHOOD · SCHOOLS
+
+
+** A free term, then the price
+------------------------------------------------------------
+
+*|IF:FNAME|*Hello *|FNAME|*,*|ELSE:|*Hello,*|END:IF|*
+
+Here is the offer, plainly.
+
+The pilot. Two lessons matched to your phase, free for a term of 12 weeks, with every printable and the whole Hub: the policy text, the year plan and the staff briefings. Five schools in all, one code per school, no card, no contract, no pupil data. If the places have gone, I'll tell you when the next round opens.
+
+After the term, you decide. Licences start at £495 a year for a primary of up to 200 pupils, and from £1,495 for a secondary, on invoice with 30 day terms, and they do not renew on their own. The first 50 primary schools pay a founding rate of £195 a year, held for as long as they stay.
+See the pilot (https://schools.guidedchildhood.com/pilot?utm_source=mailchimp&utm_medium=email&utm_campaign=gc_schools_v2&utm_content=sch08)
+
+Justin Phillips
+Guided Childhood
+hello@guidedchildhood.com
+
+P.S. Prefer to talk it through first? Reply "pilot" and I'll answer by email.
+
+GUIDED CHILDHOOD
+*|LIST_ADDRESSLINE_TEXT|*
+
+Email preferences (*|UPDATE_PROFILE|*)  ·  Unsubscribe (*|UNSUB|*)  ·  View in browser (*|ARCHIVE|*)

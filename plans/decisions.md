@@ -320,6 +320,21 @@ Justin approved the school readiness campaign in full ("approived"). Queue 103 R
 ### 11 Dec 2026: Profile first CTA rules, GDC 103 final
 Justin set standing LinkedIn link and CTA rules: one objective per post, no body link by default, first comments for sources, newsletters close on a share ask, profile first via three Featured assets with their own UTMs (.claude/skills/content-engine/linkedin-cta-rules.md). Four week CTA test in the Friday review, to 15 Jan 2027. The school checklist now records which link sent a school (source_note). GDC 103 final pack after ChatGPT's review; short post Sat 19 Dec 12:30. PR 1974.
 
+## 12 December 2026: every school email links to the free checklist and the pilot; the French link is gone
+
+- Audit of all 35 school emails: the free online safety checklist (/check) was linked in none, the pilot in 9, and the French lesson link in the main invitation and pilot email 2 404s for every visitor. Open and click tracking is off on the invitations by design, so their zeros mean not measured.
+- 48 edits across 32 emails, drafted by a 13 agent workflow, each line founder voice reviewed and checked live (unique match, no dashes, every link loads and none hits /unlock). Lines that invite any school to type a postcode say the checklist covers the South West first, with a waitlist elsewhere.
+- Running flow emails cannot be edited through the API, so Justin paused Schools v3, v4 and v5 for the edits and turned them back on (v3 still 626 in progress).
+- Sent campaigns cannot be edited, so the weekly invitation and reminder became new templates, 0aa32a80e1 and 3540c46a04. The Monday prospects task now replicates those and excludes `Pilot School` from the reminder.
+- Every original is backed up in content/campaigns/school-emails/backup-2026-12-11/ (restore one with PUT /campaigns/<id>/content).
+- Follow up the same day: an independent check found the 24 flow emails had reverted, because each is built from its own template and Mailchimp rebuilds it on resume. The edits now live in the templates (PATCH /templates/<id>), verified 24 of 24 with the flows running. Never PUT content on a flow email again; the backup README says how. Same pass: South West note added to the invitation template, an S07 line that overstated KCSIE removed, 34 modules corrected to 35 in S04, S05, S25.
+
+## 12 December 2026: cold school emails stay on Mailchimp for now; a Sales Navigator pack for Justin to run by hand
+
+- Resend was ruled out for school outreach: its acceptable use policy bans cold outreach, business to business included, and the same account sends parents their sign in emails. The saving would have been small (about $40 a month against about £46).
+- Mailchimp's own terms also ban lists taken from public websites, which is how the school prospects list is built. Justin, 12 December: keep the cold emails on Mailchimp for now. Revisit if Mailchimp flags the account or bounces climb again; the alternative is a cold email tool on a separate domain, keeping Mailchimp for schools that opted in.
+- LinkedIn Sales Navigator: Claude cannot operate it and never automates it. The pack in content/campaigns/school-linkedin/ gives the searches, lists, routine and message prompts; Justin writes every message and Claude checks it.
+- The ICO counts social media direct messages as electronic mail, and a head's LinkedIn account is their own, so the default sequence carries no pitch and no link: an invitation, a thank you with one real question, and the checklist or pilot only when asked or on a yes. Unasked follow ups and cold InMails are Justin's decision. A privacy notice line about LinkedIn outreach is needed before 5 January. One channel per school from 5 January, logged in the prospects log.csv.
 ## 12 December 2026: Quests suggests what to add and why; free week back moves to the first win back
 
 - Quests shows "Worth adding for <child>": up to three age ranked jobs the child does not have, leading with the gap (nothing outside, no routine, no screen habit), one tap to add. Picker in `lib/quests/job-suggestions.ts`.
@@ -332,3 +347,5 @@ Justin set standing LinkedIn link and CTA rules: one objective per post, no body
 ## 14 December 2026: weekly search, the ban question on every app page
 
 - Every app page now answers "Will <app> be banned for under 16s in the UK?" from `BANNED_PLATFORMS` and the gov.uk release of 7 December: expected in, named as carrying on, messaging or games outside as announced, or not named. Hidden once the flag is full_ban_u16. Two guides now open with the answer. Google shown a day fell to 192 (11 December) and the hubs are falling too, so links come first. A second crawler (direct, one page, many countries) also fires stage_check_step from 11 December; counts use referred or UK sessions. Plan: plans/seo/2026-12-14-plan.md.
+### 14 Dec 2026: LinkedIn week, GDC 104 to 106 written for the gaps only
+The week of 14 Dec is already full of approved posts (post picker), so three posts were written for the open slots, not five: 104 Ofcom children and AI chatbots (Fri 18 if 074 v2 is not approved, else Mon 28), 105 eSafety six months on, parents seeing less (Tue 29), 106 Lind, Schueller and Odgers, the youngest person in the trials was 16 (Thu 31). 120 to 220 words under Justin's short post experiment. Ofcom and eSafety block automated reading, so each carries one figure for Justin to confirm on the page. PR 1986.

@@ -1,0 +1,29 @@
+What Ofcom's children's codes require of apps, and two lessons on age rules.
+
+GUIDED CHILDHOOD · SCHOOLS
+
+
+** Age checks, and the why
+------------------------------------------------------------
+
+*|IF:FNAME|*Hello *|FNAME|*,*|ELSE:|*Hello,*|END:IF|*
+
+Since 25 July 2025, Ofcom's children's codes under the Online Safety Act have required the riskiest services to use highly effective age checks, and to filter the most harmful content out of children's feeds. Ofcom found 72 percent of children aged 8 to 12 use sites and apps with a minimum age of 13. The government expects to restrict social media for under 16s from spring 2027, once regulations are made.
+
+The duty sits with the platforms. What reaches your classroom is the question: why is the line there at all?
+
+Two lessons answer it. Why thirteen? for Years 3 to 6: what an age rule is protecting. And Readiness at 16 for Years 10 and 11: the apps can be withheld, the judgement still has to be built.
+See both on the curriculum map (https://schools.guidedchildhood.com/curriculum?utm_source=mailchimp&utm_medium=email&utm_campaign=gc_schools_v4&utm_content=sch22)
+
+Justin Phillips
+Guided Childhood
+hello@guidedchildhood.com
+
+Sources: Ofcom, Protection of Children Codes, in force 25 July 2025: https://www.ofcom.org.uk/online-safety/protecting-children/new-rules-for-a-safer-generation-of-children-online . Ofcom, March 2026: https://www.ofcom.org.uk/online-safety/protecting-children/keep-underage-children-off-your-platforms-ofcom-tells-tech-firms . DSIT, Growing up in the online world, government response, July 2026.
+
+Not for your school? Reply "no thanks" and I won't email the school again.
+
+GUIDED CHILDHOOD
+*|LIST_ADDRESSLINE_TEXT|*
+
+Email preferences (*|UPDATE_PROFILE|*)  ·  Unsubscribe (*|UNSUB|*)  ·  View in browser (*|ARCHIVE|*)

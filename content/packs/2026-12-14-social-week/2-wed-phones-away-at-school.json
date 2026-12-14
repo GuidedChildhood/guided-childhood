@@ -1,0 +1,79 @@
+{
+  "name": "2026-12-14-wed-phones-away-at-school",
+  "size": "portrait",
+  "lead": "nova",
+  "wordmark": "Guided Childhood",
+  "cards": [
+    {
+      "name": "hook",
+      "type": "hook",
+      "eyebrow": "One study. Properly explained.",
+      "headline": "Phones away<br>at school.<br><mark>And then?</mark>",
+      "body": "A study of 30 schools in England compared strict and relaxed phone rules."
+    },
+    {
+      "name": "fair-point",
+      "type": "big",
+      "eyebrow": "First, the fair point",
+      "headline": "The phone time<br>was real.",
+      "body": "Pupils who used phones more felt worse on average, and slept less."
+    },
+    {
+      "name": "forty-minutes",
+      "type": "stat",
+      "eyebrow": "What the strict schools got",
+      "value": "40 min",
+      "body": "Less phone time during the school day, at the 20 schools where phones were not allowed for fun.<span class=\"label\" style=\"display:block;margin-top:36px\">Source: Goodyear and colleagues, SMART Schools, The Lancet Regional Health Europe, 2025</span>"
+    },
+    {
+      "name": "whole-day",
+      "type": "big",
+      "eyebrow": "But across the whole day",
+      "headline": "No difference<br>in total<br><mark>phone time.</mark>",
+      "body": "Weekdays, weekends and the whole week came out about the same."
+    },
+    {
+      "name": "how-they-felt",
+      "type": "big",
+      "tone": "ink",
+      "eyebrow": "And how they were doing",
+      "headline": "No difference<br>in how they felt.",
+      "body": "Or in sleep, anxiety, exercise, marks or behaviour, whichever rule the school had."
+    },
+    {
+      "name": "honest-reading",
+      "type": "quote",
+      "eyebrow": "The honest reading",
+      "quote": "A school rule covers the school day. The rest of the day is ours.",
+      "attrib": "A snapshot, not a trial. It cannot show the phone caused anything."
+    },
+    {
+      "name": "tonight",
+      "type": "script",
+      "eyebrow": "Say it tonight",
+      "headline": "Two weeks off school starts now",
+      "not": "School is over, so do what you like.",
+      "say": "Where should phones sleep over the holidays? Let's pick the spot together."
+    },
+    {
+      "name": "ask",
+      "type": "ask",
+      "eyebrow": "Before you go",
+      "headline": "Keep this one",
+      "save": "Save it for the first morning of the holidays.",
+      "send": "Send it to the parent whose school just brought in phone pouches."
+    }
+  ],
+  "post": {
+    "date": "2026-12-16",
+    "day": "Wednesday 16 December",
+    "time": "10:00",
+    "channels": [
+      "Instagram",
+      "Facebook"
+    ],
+    "instagram": "Send this to the parent who hoped the school phone rule would sort it.\n\nFair point first: phone time did matter in this study. Pupils who spent more time on phones and social media had lower wellbeing on average, slept less and had more signs of anxiety. That part is real.\n\nYou have probably heard that taking phones out of schools is the answer.\n\nResearchers at the University of Birmingham compared 20 secondary schools in England, where phones were not allowed for fun during the school day, with 10 schools that allowed some use. 1,227 pupils aged 12 to 15 took part.\n\nAt the strict schools, pupils spent about 40 minutes less on their phones in school. But across the whole day and the whole week, their phone time came out about the same. And there was no difference in how they felt, how they slept, their anxiety, their exercise, their marks or their behaviour.\n\nIt is a snapshot, not a trial, so it cannot say the phone caused any of it. Only about one in ten of the schools invited took part. And these were teenagers, not primary children.\n\nA school rule covers the school day. The rest of the day is ours, and two weeks of holiday are about to start.\n\nSo tonight, ask where phones should sleep over the holidays, and pick the spot together.\n\nWhat are the phone rules like at your child's school?\n\nSource: Goodyear and colleagues, SMART Schools, The Lancet Regional Health Europe, 2025.",
+    "facebook": "Send this to the parent who hoped the school phone rule would sort it.\n\nFair point first: phone time did matter in this study. Pupils who spent more time on phones and social media had lower wellbeing on average, slept less, moved less and had more signs of anxiety. Typically, they said they spent four to six hours a day on a phone. That part is real, and if you worry about it you are not making it up.\n\nYou have probably heard that taking phones out of schools is the answer.\n\nResearchers at the University of Birmingham compared 20 secondary schools in England, where phones were not allowed for fun during the school day, with 10 schools that allowed some use, at break or in certain places. 1,227 pupils aged 12 to 15 took part.\n\nAt the strict schools, pupils spent about 40 minutes less on their phones in school. But across the whole day and the whole week, their phone time came out about the same. And there was no difference in how they felt, how they slept, their anxiety, their exercise, their marks or their behaviour in class.\n\nIt is a snapshot, not a trial, so it cannot say the phone caused any of it, or that the rule did nothing. Only about one in ten of the schools invited took part. And these were teenagers, not primary children. The researchers' own conclusion is that lowering phone use matters, and that use in school and out of school have to be thought about together.\n\nA school rule covers the school day. The rest of the day is ours, and two weeks of holiday are about to start.\n\nSo tonight, ask where phones should sleep over the holidays, and pick the spot together.\n\nWhat are the phone rules like at your child's school?\n\nSource: Goodyear and colleagues, School phone policies and their association with mental wellbeing, phone use, and social media use (SMART Schools), The Lancet Regional Health Europe, 2025.",
+    "alt": "Card one of eight. A soft lilac card with Nova, the purple planet friend, and the headline Phones away at school, and then? The next cards explain a study of 30 English schools: 40 minutes less phone time in school at strict schools, no difference in total phone time or in how pupils felt, and one line to say tonight."
+  }
+}

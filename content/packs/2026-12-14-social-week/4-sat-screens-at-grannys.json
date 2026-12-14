@@ -1,0 +1,80 @@
+{
+  "name": "2026-12-14-sat-screens-at-grannys",
+  "size": "portrait",
+  "lead": "bloop",
+  "wordmark": "Guided Childhood",
+  "cards": [
+    {
+      "name": "cover",
+      "type": "printable",
+      "eyebrow": "Free Saturday · ages 4 to 12",
+      "headline": "Same deal,<br><mark>different house.</mark>",
+      "image": "tools/social-cards/assets/free-saturday/screens-at-grannys-christmas-table.jpg",
+      "width": 640,
+      "scale": "h-m"
+    },
+    {
+      "name": "second-hook",
+      "type": "big",
+      "eyebrow": "Screens at Granny's",
+      "headline": "House rules<br>that travel.",
+      "body": "Fill it in together before you go, and hand the card over with the first cup of tea.",
+      "scale": "h-l"
+    },
+    {
+      "name": "on-the-fridge",
+      "type": "photo",
+      "eyebrow": "My deal at Granny's",
+      "image": "tools/social-cards/assets/free-saturday/screens-at-grannys-fridge.jpg",
+      "caption": "Hand it over before anyone has asked"
+    },
+    {
+      "name": "three-kinds",
+      "type": "list",
+      "eyebrow": "What travels with you",
+      "headline": "Three kinds of time",
+      "items": [
+        "Our time. A little every day, no strings",
+        "Earned time. Do a job, earn a star",
+        "Protected time. Meals and bedtime, no stars can buy",
+        "Want a screen at the table? Ask, and get an answer",
+        "The host is always the boss of their own house"
+      ]
+    },
+    {
+      "name": "the-page",
+      "type": "printable",
+      "eyebrow": "The real page",
+      "headline": "Read it together before you go",
+      "image": "public/printables/free/tasters/screens-at-grannys-taster-p3.png",
+      "width": 440,
+      "scale": "h-s"
+    },
+    {
+      "name": "free",
+      "type": "text",
+      "tone": "ink",
+      "eyebrow": "Free, just your email",
+      "headline": "Three pages<br>to print tonight",
+      "body": "Tick the box and a page comes each morning for five days, with a tip for using it. All eight pages, with the host card, are free in the Guided Childhood app for four days, no card. Or on Etsy to keep.",
+      "scale": "h-m"
+    },
+    {
+      "name": "send",
+      "type": "cta",
+      "eyebrow": "Before you go",
+      "headline": "Send this to the parent packing the car for Granny's.",
+      "body": "Want the free pages? Send us the word GRANNY and we'll message you the link.",
+      "pill": "DM us GRANNY"
+    }
+  ],
+  "post": {
+    "date": "2026-12-19",
+    "day": "Saturday 19 December",
+    "time": "10:00",
+    "channels": ["Instagram", "Facebook"],
+    "instagram": "Free printable screen time rules for grandparents, for the Christmas visit.\n\nAt home there is a rhythm. Your child knows when screens are on and when they rest. Then you go somewhere else, and every bit of it goes up for grabs.\n\nThis is the same screen deal, in a different house. Three kinds of time: a little every day with no strings, time earned with a job, and protected times like meals and bedtime. Fill it in together before you go, and hand the card over with the first cup of tea. The host is always the boss of their own house.\n\nThis weekend three pages are free to print, just your email. Tick the box and a page comes each morning for five days, with a tip for using it.\n\nWant all eight pages, with the host card and the thank you notes? They are free in the Guided Childhood app for four days, no card.\n\nWant the free pages? Send us the word GRANNY and we'll message you the link.\n\nWhat is the one screen rule that never survives a visit to the grandparents at yours?\n\n#christmaswithgrandparents #screentimerules #familyprintables",
+    "facebook": "Free printable screen time rules for grandparents, for the Christmas visit.\n\nAt home there is a rhythm. Your child knows when screens are on and when they rest. Then you go somewhere else, and every bit of it goes up for grabs. Granny guesses. Your child asks whichever grown up is most likely to say yes. And you spend the visit feeling awkward about saying no in somebody else's front room.\n\nThis is the same screen deal, in a different house. Three kinds of time: a little every day with no strings, time earned with a job, and protected times like meals and bedtime that no stars can buy. If they really want a screen at the dinner table, they ask, and they always get an answer and a next step. Fill it in together the week before, and hand the card over with the first cup of tea. The golden rule: the host is always the boss of their own house.\n\nThree pages are free to print this weekend, just your email. Pop it in and the pages come straight to your inbox:\nhttps://www.guidedchildhood.com/free/this-week?src=fb&utm_source=facebook&utm_medium=social&utm_campaign=1219-screens-at-grannys\n\nAll eight pages, with the host card, the visit tally and the thank you notes, are free in the Guided Childhood app for four days, no card needed.\n\nWhat is the one screen rule that never survives a visit to the grandparents at yours?",
+    "alt": "Card one of seven. A printed page titled My deal at Granny's on a wooden table with hot chocolate, a candy cane and Christmas baubles. The headline reads Same deal, different house. The later cards show the deal on a fridge, the three kinds of time as a list, the real printable page, and how to get the free pages."
+  }
+}
