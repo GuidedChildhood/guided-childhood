@@ -27,7 +27,9 @@ pushing conversation hardest.
 
 **What kills reach, avoid all of it:**
 - **External links in the body.** 2026 LinkedIn suppresses posts that send people
-  off platform. If a link is essential, it goes in the first comment, never the body.
+  off platform. Links and CTAs now follow linkedin-cta-rules.md (Justin, 11 December
+  2026): one objective per post, profile first, first comments for sources rather
+  than promotion. Where that file and this one differ, that file wins.
   (Our /starter-pack CTA is the rare exception, used sparingly and only near a series close.)
   When the stage check link goes in a first comment, it is the post's own source link,
   guidedchildhood.com/v/li-<mmdd>-<slug>, made on /dashboard/admin/videos with the
@@ -108,7 +110,7 @@ it polished. Not a per post task, but the reason a strong post can still underpe
    results, vulnerable, or the honest middle)
 2. Is it a story with short lines and air, not a wall of text?
 3. Does it end on a real question a stranger can answer?
-4. Zero external links in the body. (Link in first comment if essential.)
+4. No external link in the body unless it is a product acquisition post. CTA chosen by the post's one objective (linkedin-cta-rules.md).
 5. No engagement bait, no pod behaviour, on niche.
 6. A real photo of a person where possible, woven into the story, not a generic graphic.
 7. No dashes. Justin's voice. Hidden thread and 1 in 10 rule still applied.
@@ -164,7 +166,7 @@ let it. **Do not follow this one.** The AI lane finding below did hold up.
 **Reach is lumpy and that is normal.** Two posts carried 48 percent of a month.
 A 45 percent swing between months is the shape of the thing, not a crisis.
 
-**The close, in order.** Sources and the newsletter in the first comment, then a
+**The close, in order** (CTA choice now per linkedin-cta-rules.md). Sources in the first comment, then a
 principled repost ask, then the question, last, next to the comment box.
 Nothing goes after the question. His weakest number is reposts, two in 28 days,
 so the repost ask carries a principle rather than a favour: people repost to

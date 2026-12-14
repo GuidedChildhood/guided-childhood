@@ -30,3 +30,10 @@ Experiment for the week of 14 December: one post a day, Monday to Saturday,
 120 to 220 words, no pointer to the comments (Justin's choices, 2 and 9
 December). Read on Friday 18 December against the baseline: average impressions
 per post, weighted engagement rate, comments of substance.
+
+## 11 December 2026: ChatGPT handoff reconciled
+
+- ChatGPT's 10 Dec handoff ingested (Drive, FRIDAY FEEDBACK). Reply: content/packs/2026-12-11-handoff-reply/claude-handoff-2026-12-11.md.
+- Read in Metricool analytics: 099 live 10 Dec 08:30 (image, older planner entry), 100 live 10 Dec 12:30 (document). Both COMPLETED. ChatGPT's 100 draft 462238420 is a duplicate.
+- Lesson for the engine: a post written the day before its slot must not say "tomorrow". Date words only when the post goes out on a fixed day, checked against the slot.
+- 074 held for a v2 trim (rules), 087 held (same story as the 7 Dec newsletter post).

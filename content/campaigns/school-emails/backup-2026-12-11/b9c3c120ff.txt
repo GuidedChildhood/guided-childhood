@@ -1,0 +1,32 @@
+What the Ofsted toolkit says, and a coverage record that fills itself in.
+
+GUIDED CHILDHOOD · SCHOOLS
+
+
+** When the inspector asks
+------------------------------------------------------------
+
+*|IF:FNAME|*Hello *|FNAME|*,*|ELSE:|*Hello,*|END:IF|*
+
+Ofsted's inspection toolkit, in use since September, says inspectors want to understand leaders' rationale, "for example by exploring how pupils learn about online safety".
+
+So you need a reason for your approach that fits your pupils, and a way to show what was taught.
+
+Our RSHE mapping sets out the 57 online and digital requirements we count in the guidance, each with the lesson that teaches it. The tracker ticks each lesson itself as it is read, printed and run on the board, and shows how many of the 57 those lessons cover. No pupil data.
+https://schools.guidedchildhood.com/hub/rshe-mapping?utm_source=mailchimp&utm_medium=email&utm_campaign=gc_schools_v4&utm_content=sch19_clip
+
+The tracker filling itself in (9 seconds).
+See the 57 requirements (https://schools.guidedchildhood.com/hub/rshe-mapping?utm_source=mailchimp&utm_medium=email&utm_campaign=gc_schools_v4&utm_content=sch19)
+
+Justin Phillips
+Guided Childhood
+hello@guidedchildhood.com
+
+Source: Ofsted, school inspection toolkit, version 2.0, pages 6 and 7: https://www.gov.uk/government/publications/school-inspection-toolkit-operating-guide-and-information
+
+Not for your school? Reply "no thanks" and I won't email the school again.
+
+GUIDED CHILDHOOD
+*|LIST_ADDRESSLINE_TEXT|*
+
+Email preferences (*|UPDATE_PROFILE|*)  ·  Unsubscribe (*|UNSUB|*)  ·  View in browser (*|ARCHIVE|*)

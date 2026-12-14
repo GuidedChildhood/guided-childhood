@@ -1,0 +1,27 @@
+Misinformation, deepfakes and AI content, with a script for every slide. No sign up.
+
+GUIDED CHILDHOOD · SCHOOLS
+
+
+** A whole lesson, free
+------------------------------------------------------------
+
+*|IF:FNAME|*Hello *|FNAME|*,*|ELSE:|*Hello,*|END:IF|*
+
+Thank you for asking to hear from Guided Childhood. I'm Justin Phillips, a parent, and I built a digital literacy and online safety scheme for schools in England, Reception to Year 13.
+
+The fairest way to judge it is a whole lesson, so here is one, free, with no sign up: "Misinformation, deepfakes and AI content", for Key Stage 3. Prep page, run sheet, slides with a word for word script, and the printed pack, so a teacher could pick it up and teach it.
+
+Over the next few weeks I'll send short notes on each part of the scheme: the guidance, the lessons, the safeguarding side, what goes home to parents, the pilot, and a visit.
+Open the free lesson (https://schools.guidedchildhood.com/lesson/ks3-12-misinfo-deepfakes?utm_source=mailchimp&utm_medium=email&utm_campaign=gc_schools_v2&utm_content=sch01)
+
+Justin Phillips
+Guided Childhood
+hello@guidedchildhood.com
+
+P.S. Lead a primary school? Reply "primary" and I'll point you to the right lesson for your year groups.
+
+GUIDED CHILDHOOD
+*|LIST_ADDRESSLINE_TEXT|*
+
+Email preferences (*|UPDATE_PROFILE|*)  ·  Unsubscribe (*|UNSUB|*)  ·  View in browser (*|ARCHIVE|*)

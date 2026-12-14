@@ -284,3 +284,62 @@ pages, the family that held through the November fall; it now links to the ten
 most searched (Search Console, 42 days, lib/app-safety/home-apps.ts). Six guides
 gained their apps; "I shouted at my child" is exempt, being about no app. A
 guard fails any new guide that names no app. PR 1961.
+
+## 11 December 2026: the Vercel bill is builds, and the root app now skips builds that change nothing it reads
+
+- November's Vercel bill was $277.74 before VAT, and $253.88 of it (91%) was Build CPU Minutes. Running the live app cost about $4. 3,935 deployments in the month, about 3,500 of them full builds of the same app.
+- `guided-childhood` has not deployed to production since 9 July but built 1,732 previews in the month, about half the build minutes. `guided-childhood-app` is the live app. That settles the board's "which Vercel project is the parent app" question; retiring the other needs Justin in the Vercel dashboard.
+- Root `vercel.json` gains an `ignoreCommand`: a push that only touches plans, docs, research, videos, design-refs, brand, digi-squad, .claude or root markdown no longer builds. The app reads none of those (checked); `content/` and `publishing/` still build. 17% of last month's root builds were that kind. Any git error builds, so a deploy can never be skipped by accident. PR forthcoming.
+- Migrations: repo and ledger agree to 431 with nothing new, and 412b's narrowed grants are live. The renumber-wave-3-425 board task is done without a PR: main no longer holds two 423s.
+
+## 11 December 2026: no Vercel previews for Claude's branches; GitHub type checks pull requests instead
+
+- Justin's choice, to cut the build bill: the old `guided-childhood` project is disconnected (it had not shipped since 9 July), and now neither the app nor schools builds a preview for a `claude/` branch. Production still builds on every merge to main, and previews still build for any other branch.
+- Those previews were the only thing that compiled a pull request before merge. So a new GitHub workflow, Typecheck, runs `next typegen` then `tsc --noEmit` on every pull request that changes code. Main type checks clean today (0 errors, about 75 seconds), and a planted error fails it.
+- What is no longer caught before merge: an error that only appears while a page renders. That now surfaces at the production build, and Vercel keeps the last good deploy live when a build fails, so no outage for parents.
+- Expected bill: about $60 a month with VAT, down from $333.
+
+### 11 December 2026: ChatGPT handoff reconciled
+099 and 100 found live on 10 Dec in Metricool analytics, marked COMPLETED. 074 HOLD pending a 218 word v2 (Justin to approve). 087 HOLD (repeats the 7 Dec Mumsnet newsletter post). Running order sent to ChatGPT; moving 062's existing planner entry needs Justin's yes. Reply note in content/packs/2026-12-11-handoff-reply/.
+
+### 11 December 2026: GDC 103 school readiness campaign drafted
+Nine pieces for Justin, queue RESERVE (not draftable). DfE 8 Dec guidance read in full: it says "continue teaching online safety" and names readiness at 16, but never mentions RSHE or a curriculum, so the progressive curriculum case is written as Justin's reading. The live /check tool is a requirements checklist for five South West areas, not a curriculum checker, and is described that way. Pack: content/packs/2026-12-11-school-readiness/.
+## 11 December 2026: the Mailchimp school pilot flow paused, the import's tag fixed, SB Parents v3 restarted
+
+- The 4 December import of about 1,600 cold schools was tagged "Pilot School", the tag journey 762 (School pilot) starts on and the S series excludes as genuine pilots. All 1,597 got "Pilot email 1: on sign up"; 638 bounced (40%).
+- Justin paused 762 at 10:00 UTC, before email 2 was due at 14:51. The 1,597 are still queued in its one week delay, so resuming it sends email 2 to all of them at once. Never resume 762; replicate it for genuine pilots instead.
+- "Pilot School" was swapped for "Schools import 4 Dec" on all 1,371 still subscribed (every tag dated 4 December, sent with is_syncing so nothing fired). Ten Schools Opted In contacts are back in line for v3's S06 to S09.
+- Our code tags real pilots "School pilot" (lib/email/mailchimp-schools.ts); the flows expect "Pilot School". Open for Justin: MAILCHIMP_SCHOOLS_PILOT_TAG=Pilot School in Vercel.
+- SB Parents v3 (765): the 112 tagged before it went live were enrolled by removing and re-adding their tag. First email, SB16, about 18 December.
+- GC Parents v3 after the tour (764) waited for "GC Tour Done", which journey 758 never applied. Justin added that tag at both path ends of 758 the same morning, so 764 starts as the 374 finish. Schools v4 (760) and v5 (766) were never broken: S09 in v3 starts v4, S26 in v4 starts v5.
+- No imported list goes near a send again until it is verified. The Mailchimp API key is a network secret on the Default environment for us8.api.mailchimp.com.
+
+### 11 Dec 2026: GDC 103 approved
+Justin approved the school readiness campaign in full ("approived"). Queue 103 RESERVE to APPROVED. ChatGPT checks it before any Metricool draft; suggested slot for the short post is Sat 19 Dec, the free day. The school email goes to the consented waitlist only, never the 4 Dec import. Detail: PR 1973 and content/packs/2026-12-11-school-readiness/.
+
+### 11 Dec 2026: Profile first CTA rules, GDC 103 final
+Justin set standing LinkedIn link and CTA rules: one objective per post, no body link by default, first comments for sources, newsletters close on a share ask, profile first via three Featured assets with their own UTMs (.claude/skills/content-engine/linkedin-cta-rules.md). Four week CTA test in the Friday review, to 15 Jan 2027. The school checklist now records which link sent a school (source_note). GDC 103 final pack after ChatGPT's review; short post Sat 19 Dec 12:30. PR 1974.
+
+## 12 December 2026: every school email links to the free checklist and the pilot; the French link is gone
+
+- Audit of all 35 school emails: the free online safety checklist (/check) was linked in none, the pilot in 9, and the French lesson link in the main invitation and pilot email 2 404s for every visitor. Open and click tracking is off on the invitations by design, so their zeros mean not measured.
+- 48 edits across 32 emails, drafted by a 13 agent workflow, each line founder voice reviewed and checked live (unique match, no dashes, every link loads and none hits /unlock). Lines that invite any school to type a postcode say the checklist covers the South West first, with a waitlist elsewhere.
+- Running flow emails cannot be edited through the API, so Justin paused Schools v3, v4 and v5 for the edits and turned them back on (v3 still 626 in progress).
+- Sent campaigns cannot be edited, so the weekly invitation and reminder became new templates, 0aa32a80e1 and 3540c46a04. The Monday prospects task now replicates those and excludes `Pilot School` from the reminder.
+- Every original is backed up in content/campaigns/school-emails/backup-2026-12-11/ (restore one with PUT /campaigns/<id>/content).
+- Follow up the same day: an independent check found the 24 flow emails had reverted, because each is built from its own template and Mailchimp rebuilds it on resume. The edits now live in the templates (PATCH /templates/<id>), verified 24 of 24 with the flows running. Never PUT content on a flow email again; the backup README says how. Same pass: South West note added to the invitation template, an S07 line that overstated KCSIE removed, 34 modules corrected to 35 in S04, S05, S25.
+
+## 12 December 2026: cold school emails stay on Mailchimp for now; a Sales Navigator pack for Justin to run by hand
+
+- Resend was ruled out for school outreach: its acceptable use policy bans cold outreach, business to business included, and the same account sends parents their sign in emails. The saving would have been small (about $40 a month against about £46).
+- Mailchimp's own terms also ban lists taken from public websites, which is how the school prospects list is built. Justin, 12 December: keep the cold emails on Mailchimp for now. Revisit if Mailchimp flags the account or bounces climb again; the alternative is a cold email tool on a separate domain, keeping Mailchimp for schools that opted in.
+- LinkedIn Sales Navigator: Claude cannot operate it and never automates it. The pack in content/campaigns/school-linkedin/ gives the searches, lists, routine and message prompts; Justin writes every message and Claude checks it.
+- The ICO counts social media direct messages as electronic mail, and a head's LinkedIn account is their own, so the default sequence carries no pitch and no link: an invitation, a thank you with one real question, and the checklist or pilot only when asked or on a yes. Unasked follow ups and cold InMails are Justin's decision. A privacy notice line about LinkedIn outreach is needed before 5 January. One channel per school from 5 January, logged in the prospects log.csv.
+## 12 December 2026: Quests suggests what to add and why; free week back moves to the first win back
+
+- Quests shows "Worth adding for <child>": up to three age ranked jobs the child does not have, leading with the gap (nothing outside, no routine, no screen habit), one tap to add. Picker in `lib/quests/job-suggestions.ts`.
+- The free week back now leads win back email 1, about a week after a trial lapses, instead of waiting about five weeks for win back 2. One grant per family is unchanged. Plan: plans/2026-12-12-suggested-jobs-and-early-offer.md.
+
+## 12 December 2026: the plan is ready screen leads with their answers, the RSHE promise and the road to 16
+
+- Above the fold: their worry read back, lessons that follow the RSHE guidance so they know first, stars to screen time instead of policing, and the five stage road to 16 with the ban date for stage 3 up. Trial line names the reminder email. Then, on Justin's goal, the rest of the page sits behind one See the whole plan row, so a phone reads about 3 screens, not 11; the help first path is unchanged. PR 1980.

@@ -1,0 +1,27 @@
+17 flagged modules, the statutory ground for each, and a briefing for staff.
+
+GUIDED CHILDHOOD · SCHOOLS
+
+
+** For your DSL
+------------------------------------------------------------
+
+*|IF:FNAME|*Hello *|FNAME|*,*|ELSE:|*Hello,*|END:IF|*
+
+KCSIE 2026 asks that all staff get safeguarding training, including online safety, at induction and regularly updated, and that the DSL takes lead responsibility for online safety (paragraphs 153 and 127).
+
+Why it helps: a lesson about online harm can bring a disclosure. So 17 of the 34 modules are safeguarding flagged, and the crosswalk lists each with its statutory ground and the note its teachers read before teaching.
+
+How it works: every flagged module has a staff briefing, and the Hub has one 15 minute staff meeting to run with your team (both open with a pilot or licence code). The platform records no disclosures, so every concern follows your own procedures. The crosswalk is written to file with, or reference from, your safeguarding policy.
+Open the DSL crosswalk (https://schools.guidedchildhood.com/hub/dsl?utm_source=mailchimp&utm_medium=email&utm_campaign=gc_schools_v2&utm_content=sch05)
+
+Justin Phillips
+Guided Childhood
+hello@guidedchildhood.com
+
+Source: Keeping Children Safe in Education 2026, paragraphs 127 and 153: https://www.gov.uk/government/publications/keeping-children-safe-in-education--2
+
+GUIDED CHILDHOOD
+*|LIST_ADDRESSLINE_TEXT|*
+
+Email preferences (*|UPDATE_PROFILE|*)  ·  Unsubscribe (*|UNSUB|*)  ·  View in browser (*|ARCHIVE|*)

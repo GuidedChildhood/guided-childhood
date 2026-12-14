@@ -1,0 +1,31 @@
+A visit, a 20 minute call, or five minutes of your honest view.
+
+GUIDED CHILDHOOD · SCHOOLS
+
+
+** Come and see it
+------------------------------------------------------------
+
+*|IF:FNAME|*Hello *|FNAME|*,*|ELSE:|*Hello,*|END:IF|*
+
+This is my last note in this series. If you'd like a proper look, there are three ways, and each one helps me.
+
+A visit, staff only, no pupils. If you're within travelling distance, I come in and walk your head, PSHE lead or DSL through a lesson and the Hub.
+
+A 20 minute call, on screen, at a time that suits you.
+
+Your honest view. If it isn't right for your school, five minutes on where it falls short is worth more to me than a sale right now.
+
+Reply with visit, call or view, and I'll take it from there.
+Reply visit, call or view (mailto:hello@guidedchildhood.com?subject=Visit%2C%20call%20or%20view)
+
+Justin Phillips
+Guided Childhood
+hello@guidedchildhood.com
+
+If now isn't the time, thank you for reading this far. From here you'll hear from me once a term.
+
+GUIDED CHILDHOOD
+*|LIST_ADDRESSLINE_TEXT|*
+
+Email preferences (*|UPDATE_PROFILE|*)  ·  Unsubscribe (*|UNSUB|*)  ·  View in browser (*|ARCHIVE|*)

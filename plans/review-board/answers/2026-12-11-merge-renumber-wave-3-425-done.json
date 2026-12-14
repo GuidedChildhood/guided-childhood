@@ -1,0 +1,7 @@
+{
+  "id": "merge-renumber-wave-3-425",
+  "verb": "done",
+  "arg": "Already true on main, checked 11 December: one 423 (quest_bonus) and wave 3 is 425_nc_gaps_wave_3, ledger holds 423 and 425 once each. The renumber branch is stale and no PR is needed.",
+  "date": "2026-12-11",
+  "at": "2026-12-11T08:36:38.933Z"
+}

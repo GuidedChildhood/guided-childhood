@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { PAGE, PAGE_SHELL } from '@gc/shared/page-scale'
-import { CHECKER_REGION, CHECKER_DISCLAIMER, OGL_LINE, outwardCode, looksLikePostcode } from '@gc/shared/schools-checker'
+import { CHECKER_DISCLAIMER, OGL_LINE, outwardCode, looksLikePostcode } from '@gc/shared/schools-checker'
 import { searchSchools } from '@/lib/checker/data'
 import AreaWaitlist from './AreaWaitlist'
 import { CHECKER_AREAS, CHECKER_GUIDES, CHECKER_GUIDES_LIVE } from '@/lib/checker/guides'
@@ -38,11 +38,6 @@ const PHASE_WORDS: Record<string, string> = {
   Primary: 'Primary', Secondary: 'Secondary', Special: 'Special school', Nursery: 'Nursery school', 'Alternative provision': 'Alternative provision',
 }
 
-function regionList(): string {
-  const las = CHECKER_REGION.localAuthorities
-  return `${las.slice(0, -1).join(', ')} and ${las[las.length - 1]}`
-}
-
 export default async function CheckPage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
   const query = await searchParams
   const q = (typeof query.q === 'string' ? query.q : '').trim().slice(0, 80)
@@ -77,7 +72,7 @@ export default async function CheckPage({ searchParams }: { searchParams: Promis
           <button type="submit" className="btn btn-gold" style={{ minHeight: '52px', flex: '0 0 auto' }}>Find my school</button>
         </form>
         <p style={{ ...body, fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', marginBottom: 'var(--space-6)' }}>
-          Starting with state funded schools in {regionList()}.
+          If your school is not found, leave your email and I am alerted straight away and will add it.
         </p>
 
         {tooShort && (
@@ -116,7 +111,7 @@ export default async function CheckPage({ searchParams }: { searchParams: Promis
               {looksLikePostcode(q) ? `No school with a postcode starting ${q.toUpperCase()} yet` : `No school called “${q}” yet`}
             </h2>
             <p style={{ ...body, marginBottom: 'var(--space-4)' }}>
-              We are starting in {CHECKER_REGION.name}: {regionList()}. If your school is there, try part of its name or its postcode. If it is somewhere else, leave your email and we will tell you when your area is in.
+              Try part of its name or its postcode. If it is still not here, leave your email. I am alerted straight away and will add your school, then send you its checklist.
             </p>
             <AreaWaitlist defaultWhere={q} />
           </section>

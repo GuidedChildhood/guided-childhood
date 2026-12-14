@@ -18,11 +18,11 @@
     0.36
    ],
    [
-    48.4,
+    49.4,
     0.46
    ],
    [
-    53.3,
+    54.3,
     0
    ]
   ]
@@ -345,7 +345,7 @@
    "src": "captures/passport/stamps.png",
    "srcH": 2390,
    "cropTop": 1420,
-   "clipH": 1557,
+   "clipH": 1538,
    "fadeIn": 0.15,
    "cam": [
     {
@@ -382,33 +382,51 @@
   },
   {
    "id": "research",
-   "dur": 5.2,
+   "dur": 6.2,
    "src": "captures/passport/evidence-fixed.png",
-   "srcH": 600,
+   "srcH": 545,
    "cropTop": 0,
-   "clipH": 600,
+   "clipH": 545,
    "fadeIn": 0.15,
    "cam": [
     {
      "t": 0,
-     "S": 2.2,
+     "S": 2.4,
      "fx": 195,
-     "fy": 300,
-     "py": 760
+     "fy": 60,
+     "py": 520
+    },
+    {
+     "t": 2.6,
+     "S": 2.7,
+     "fx": 195,
+     "fy": 475,
+     "py": 800,
+     "dur": 1.1
     }
    ],
    "overlays": [
     {
      "kind": "caption",
      "text": "Built on *the research*.",
-     "y": 1420,
-     "t0": 1.2
+     "y": 1300,
+     "t0": 1
     },
     {
      "kind": "eyebrow",
      "text": "Every source named on our passport page.",
-     "y": 1580,
-     "t0": 1.5
+     "y": 1470,
+     "t0": 3.6
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "hl",
+     "x": 26,
+     "y": 432,
+     "w": 252,
+     "h": 88,
+     "t0": 3.5
     }
    ],
    "sfx": [
@@ -416,6 +434,11 @@
      "name": "sfx-whoosh",
      "at": 0,
      "vol": 0.18
+    },
+    {
+     "name": "sfx-whoosh",
+     "at": 2.6,
+     "vol": 0.14
     }
    ]
   },
@@ -425,21 +448,21 @@
    "src": "captures/ban/passport.png",
    "srcH": 1962,
    "cropTop": 1655,
-   "clipH": 1862,
+   "clipH": 1800,
    "fadeIn": 0.15,
    "cam": [
     {
      "t": 0,
      "S": 2.4,
      "fx": 195,
-     "fy": 112,
+     "fy": 72,
      "py": 680
     },
     {
      "t": 0.5,
      "S": 2.7,
      "fx": 195,
-     "fy": 112,
+     "fy": 72,
      "py": 680,
      "dur": 1
     }
