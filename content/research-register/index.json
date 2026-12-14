@@ -23392,11 +23392,11 @@
     "until": "2026-12-10"
    },
    "studyId": "GDC-RR-c44ab48161",
-   "version": 7,
+   "version": 8,
    "firstFound": "2026-12-08T09:27:20.422Z",
-   "lastChecked": "2026-12-10T09:28:01.943Z",
-   "changeReason": "discovery run, streams 01,02,03,04,05,08,15,20,22",
-   "changedBy": "radar:discover",
+   "lastChecked": "2026-12-14T09:21:06.309Z",
+   "changeReason": "sent again through the inbox as C-2026-12-12-02, already held",
+   "changedBy": "radar:inbox",
    "dossier": {
     "studyId": "GDC-RR-c44ab48161",
     "checkedAt": "2026-12-08T09:27:20.918Z",
@@ -23556,7 +23556,15 @@
    "editorialPriority": "LOW",
    "pmcid": null,
    "citedBy": 0,
-   "openAccess": false
+   "openAccess": false,
+   "candidateRefs": [
+    {
+     "candidateId": "C-2026-12-12-02",
+     "batchId": "2026-12-12-chatgpt-0800",
+     "sentBy": "chatgpt-scheduled-0800",
+     "at": "2026-12-12T08:01:32Z"
+    }
+   ]
   },
   "GDC-RR-6724c45f34": {
    "title": "SOCIAL ENTREPRENEURSHIP AS A PATHWAY TO INCLUSION OF NEET YOUTH: A SYSTEMATIC LITERATURE REVIEW",
@@ -27663,6 +27671,151 @@
     "storedAt": "scripts/radar/reviews/GDC-RR-1a95f5c279.json"
    },
    "editorialPriority": "LOW"
+  },
+  "GDC-RR-15e5bcc475": {
+   "title": "Social media and children’s wellbeing: impact of duration, platform, and age of first use",
+   "doi": "10.1186/s12887-026-08131-4",
+   "url": "https://doi.org/10.1186/s12887-026-08131-4",
+   "journal": "BMC Pediatrics",
+   "published": "2026-12-11",
+   "authors": "Lauren Arundell, Kate Parker, Hannah K. Jarman, Jo Salmon, Anna Timperio",
+   "abstract": "Australian parent proxy survey at one time point. Later reported first use was associated with higher wellbeing, while duration and platform type were not associated. Accepted article published early, final version pending. The survey involved Australian parents reporting on children. Later first use was associated with higher wellbeing in the whole sample. The association was also observed among older children. Duration and platform type showed no association with wellbeing.",
+   "isPreprint": false,
+   "peerReviewed": null,
+   "isOfficial": false,
+   "streams": [
+    "inbox"
+   ],
+   "foundBy": [
+    "chatgpt-inbox"
+   ],
+   "status": "DISCOVERED",
+   "candidate": {
+    "candidateId": "C-2026-12-12-01",
+    "batchId": "2026-12-12-chatgpt-0800",
+    "sentBy": "chatgpt-scheduled-0800",
+    "sentAt": "2026-12-12T08:01:32Z",
+    "sourceType": "journal-article",
+    "otherUrls": [],
+    "claims": [
+     {
+      "claim": "The survey involved Australian parents reporting on children.",
+      "figure": "660 parents; 8–16 years",
+      "whereInSource": "Abstract Methods"
+     },
+     {
+      "claim": "Later first use was associated with higher wellbeing in the whole sample.",
+      "figure": "B = 0.52, 95%CI: 0.08, 0.96; p = 0.022",
+      "whereInSource": "Abstract Results"
+     },
+     {
+      "claim": "The association was also observed among older children.",
+      "figure": "B = 0.78, 95% CI: 0.17, 1.40, p = 0.013",
+      "whereInSource": "Abstract Results"
+     },
+     {
+      "claim": "Duration and platform type showed no association with wellbeing.",
+      "figure": null,
+      "whereInSource": "Abstract Results"
+     }
+    ],
+    "limitations": [
+     "Cannot establish that delaying access causes improved wellbeing or identify an optimal age. Parent reports may introduce recall and measurement bias. Full manuscript not reviewed."
+    ],
+    "whyItMatters": "Supports discussion of timing and individual circumstances without treating duration as the only measure. Classification: add context.",
+    "ukRelevance": "Australian sample, not a UK estimate or evaluation of the Australian restrictions.",
+    "suggestedFormats": [
+     "linkedin",
+     "image"
+    ],
+    "standing": "UNVERIFIED. These are the sender's claims about the source. None may be quoted until the directed review has checked it against the source itself."
+   },
+   "relevanceScore": 7,
+   "relevanceBand": "ADJACENT",
+   "relevanceParts": {
+    "core": [
+     "+5 \\bsocial media\\b"
+    ],
+    "method": [
+     "+2 \\bno association|null (result|find"
+    ],
+    "penalty": [],
+    "uk": []
+   },
+   "childIsTheSubject": true,
+   "studyId": "GDC-RR-15e5bcc475",
+   "version": 1,
+   "firstFound": "2026-12-14T09:21:06.274Z",
+   "lastChecked": "2026-12-14T09:21:06.274Z",
+   "changeReason": "candidate C-2026-12-12-01 from chatgpt-scheduled-0800, batch 2026-12-12-chatgpt-0800",
+   "changedBy": "radar:inbox"
+  },
+  "GDC-RR-eb73eb0166": {
+   "title": "Government seeks views to help plug gaps in laws for AI chatbots and protect people from illegal content",
+   "url": "https://www.gov.uk/government/news/government-seeks-views-to-help-plug-gaps-in-laws-for-ai-chatbots-and-protect-people-from-illegal-content",
+   "journal": "Department for Digital, Culture, Media and Sport",
+   "published": "2026-12-08",
+   "authors": null,
+   "abstract": "UK consultation proposes extending illegal content duties to more AI services, including standalone chatbots currently outside scope. The consultation is open for seven weeks and closes in January. The announcement describes potential enforcement penalties once services are in scope.",
+   "isPreprint": false,
+   "peerReviewed": false,
+   "isOfficial": true,
+   "streams": [
+    "inbox"
+   ],
+   "foundBy": [
+    "chatgpt-inbox"
+   ],
+   "status": "DISCOVERED",
+   "candidate": {
+    "candidateId": "C-2026-12-12-03",
+    "batchId": "2026-12-12-chatgpt-0800",
+    "sentBy": "chatgpt-scheduled-0800",
+    "sentAt": "2026-12-12T08:01:32Z",
+    "sourceType": "official-document",
+    "otherUrls": [],
+    "claims": [
+     {
+      "claim": "The consultation is open for seven weeks and closes in January.",
+      "figure": "seven weeks; 26 January 2027",
+      "whereInSource": "Notes to editors"
+     },
+     {
+      "claim": "The announcement describes potential enforcement penalties once services are in scope.",
+      "figure": "£18 million or 10% of qualifying worldwide revenue, whichever is greater",
+      "whereInSource": "Press release"
+     }
+    ],
+    "limitations": [
+     "This is a proposal, not evidence of enacted protections or measured reduction in harm. No child population denominator."
+    ],
+    "whyItMatters": "Platform responsibility and transparency for families using AI. Classification: practical implementation.",
+    "ukRelevance": "Direct UK policy relevance.",
+    "suggestedFormats": [
+     "linkedin",
+     "image"
+    ],
+    "standing": "UNVERIFIED. These are the sender's claims about the source. None may be quoted until the directed review has checked it against the source itself."
+   },
+   "relevanceScore": 10,
+   "relevanceBand": "ADJACENT",
+   "relevanceParts": {
+    "core": [
+     "+4 \\bAI companion|chatbot|conversatio"
+    ],
+    "method": [],
+    "penalty": [],
+    "uk": [
+     "+3 \\bUnited Kingdom|\\bUK\\b|Britain|Br"
+    ]
+   },
+   "childIsTheSubject": false,
+   "studyId": "GDC-RR-eb73eb0166",
+   "version": 1,
+   "firstFound": "2026-12-14T09:21:06.340Z",
+   "lastChecked": "2026-12-14T09:21:06.340Z",
+   "changeReason": "candidate C-2026-12-12-03 from chatgpt-scheduled-0800, batch 2026-12-12-chatgpt-0800",
+   "changedBy": "radar:inbox"
   }
  },
  "keys": {
@@ -28775,6 +28928,11 @@
   "title:parental interventions to reduce screen time in children below school age": "GDC-RR-c3b894086d",
   "doi:10.56879/ijbm.v5i4.230": "GDC-RR-1a95f5c279",
   "url:doi.org/10.56879/ijbm.v5i4.230": "GDC-RR-1a95f5c279",
-  "title:the realms of social media on youth a deep dive into mental health effects": "GDC-RR-1a95f5c279"
+  "title:the realms of social media on youth a deep dive into mental health effects": "GDC-RR-1a95f5c279",
+  "doi:10.1186/s12887-026-08131-4": "GDC-RR-15e5bcc475",
+  "url:doi.org/10.1186/s12887-026-08131-4": "GDC-RR-15e5bcc475",
+  "title:social media and children s wellbeing impact of duration platform and age of first": "GDC-RR-15e5bcc475",
+  "url:www.gov.uk/government/news/government-seeks-views-to-help-plug-gaps-in-laws-for-ai-chatbots-and-protect-people-from-illegal-content": "GDC-RR-eb73eb0166",
+  "title:government seeks views to help plug gaps in laws for ai chatbots and protect": "GDC-RR-eb73eb0166"
  }
 }

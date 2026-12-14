@@ -1,0 +1,61 @@
+{
+ "schemaVersion": "1.0.0",
+ "date": "2026-12-14",
+ "startedAt": "2026-12-14T09:21:05.982Z",
+ "stages": [
+  {
+   "stage": "PREFLIGHT",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": null,
+   "at": "2026-12-14T09:21:05.982Z",
+   "commit": "9276fbc4",
+   "attempts": 1
+  },
+  {
+   "stage": "INBOX",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "documents": 1,
+    "batches": [
+     {
+      "file": "1if1cj6T1vpOuXOIfmQiIlZ-vuC2Ntx8NOE0fCqUHKFI__candidates.txt",
+      "verdict": "PASS",
+      "batchId": "2026-12-12-chatgpt-0800",
+      "alreadyIngested": false,
+      "results": [
+       {
+        "candidateId": "C-2026-12-12-01",
+        "outcome": "INGESTED",
+        "researchId": "GDC-RR-15e5bcc475",
+        "reasons": []
+       },
+       {
+        "candidateId": "C-2026-12-12-02",
+        "outcome": "DUPLICATE",
+        "researchId": "GDC-RR-c44ab48161",
+        "reasons": [
+         "already held as GDC-RR-c44ab48161, status HOLD, matched on doi"
+        ]
+       },
+       {
+        "candidateId": "C-2026-12-12-03",
+        "outcome": "INGESTED",
+        "researchId": "GDC-RR-eb73eb0166",
+        "reasons": []
+       }
+      ]
+     }
+    ],
+    "postingPackRead": true
+   },
+   "at": "2026-12-14T09:21:06.351Z",
+   "commit": "9276fbc4",
+   "attempts": 1
+  }
+ ],
+ "updatedAt": "2026-12-14T09:21:06.385Z"
+}
