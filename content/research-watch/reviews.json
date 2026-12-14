@@ -134,5 +134,23 @@
     "limitations": "A book author making his case. The reviews and surveys were read only as quoted. The teacher surveys are perceptions, and the link from screen time to weaker fine motor skills is the teachers' own explanation, not a finding. US classrooms.",
     "reason": "No position. It is about classroom technology, not phones or social media, and the cause is assumed. It sits comfortably beside our paper star chart and printables as a route with no device, but that is not a claim we should hang on this essay.",
     "parentProblem": "none"
+  },
+  "https://www.afterbabel.com/p/its-time-to-recall-ai-toys": {
+    "verdict": "CONTEXT",
+    "read": "full",
+    "design": "Policy essay by Gaia Bernstein, law professor, from her Substack Digital Crossroads, reposted on After Babel on 11 December 2026 with an introduction by Jon Haidt and Marisa Shea. Not a study. Summarises her Brookings policy brief and cites a Common Sense Media parent survey, UNC data on middle schoolers, an arXiv loneliness paper, the PIRG and Fairplay reports and attachment research.",
+    "finding": "Argues AI toys are a developmental and public health risk, not only a content problem, because frictionless companionship can displace attachment to caregivers, and asks the US Consumer Product Safety Commission to treat them as recallable products, with makers proving safety before sale and retailers pulling them now.",
+    "limitations": "Advocacy. Every figure, including the 49 percent of parents buying or considering an AI toy, was read only as quoted, not at source, so none is cleared. The attachment harm is argued by analogy, not measured in children using these toys. US regulator and US retailers.",
+    "reason": "Sits with our design: the child never chats with a model (scripts/check-child-has-no-model.mjs). But the AI toy argument was made in GDC 047 on 14 November and the PIRG report was killed on 23 November, and a recall call is fear first, so no new candidate. Bernstein and Haidt may be named when quoted accurately.",
+    "parentProblem": "They ask AI for everything, even homework"
+  },
+  "https://www.afterbabel.com/p/mental-health-crisis-not-over": {
+    "verdict": "CONTEXT",
+    "read": "full",
+    "design": "Data essay by Jean Twenge from her Substack Generation Tech, reposted on After Babel on 8 December 2026. Her own unweighted analysis of Monitoring the Future, plus CDC YRBS, NSDUH, emergency department self harm data and provisional suicide rates, US, to 2025 and 2026.",
+    "finding": "Says US teen depression measures have fallen since 2021 back to roughly 2018 and 2019 levels but remain well above early 2010s levels, and that suicide rates for girls did not fall between 2021 and 2025. Argues the recovery reverses the pandemic rise and does not weaken the case that phones and social media drove the 2010s rise.",
+    "limitations": "US only. The causal reading is the author's, from population trends, which is the inference our Odgers test exists to stop. She notes the unweighted analysis, the NSDUH mode change and the YRBS fieldwork during federal cuts. No figure read at source, so none is cleared.",
+    "reason": "The trend is real and worth knowing: a fall since 2021 is not the end of the problem. The cause attached to it is where we differ, and an essay is not the evidence to argue that with. No proof path of ours turns on US national trends, so no candidate.",
+    "parentProblem": "They're anxious and always on their phone"
   }
 }
