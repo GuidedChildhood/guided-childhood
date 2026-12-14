@@ -349,9 +349,16 @@ Justin set standing LinkedIn link and CTA rules: one objective per post, no body
 - Why: 19 Nov to 14 Dec, UK, about 30 parents reached their plan, 3 opened the account step, none finished, and the 4 accounts PostHog holds were 20 second walk throughs from abroad. The share link had never been opened. Traffic report: `reports/Traffic beyond Google search.md` (parent groups first, press second, schools and Safer Internet Day third, no volume blog, no paid until a free route signs someone up).
 - The account step is two beats: the email alone (the lead is saved with the answers at once), then the password, optional name and optional month. Still three boxes. New events `account_email_saved` and `account_error` (fixed kind, never the message).
 - The share reads "Send this to your class WhatsApp group", shows the exact message first, and counts taps. Same link, same place after the door.
-- Parked: magic link sign in, until the one box step has a fortnight of numbers. Read on 28 December. Plan: plans/2026-12-14-share-and-signup-plan.md. PR 1990.
+- Parked: magic link sign in, until the one box step has a fortnight of numbers. Read on 28 December. Plan: plans/2026-12-14-share-and-signup-plan.md. PR 1993 (the plan and research went in 1990).
 ## 14 December 2026: weekly search, the ban question on every app page
 
 - Every app page now answers "Will <app> be banned for under 16s in the UK?" from `BANNED_PLATFORMS` and the gov.uk release of 7 December: expected in, named as carrying on, messaging or games outside as announced, or not named. Hidden once the flag is full_ban_u16. Two guides now open with the answer. Google shown a day fell to 192 (11 December) and the hubs are falling too, so links come first. A second crawler (direct, one page, many countries) also fires stage_check_step from 11 December; counts use referred or UK sessions. Plan: plans/seo/2026-12-14-plan.md.
 ### 14 Dec 2026: LinkedIn week, GDC 104 to 106 written for the gaps only
 The week of 14 Dec is already full of approved posts (post picker), so three posts were written for the open slots, not five: 104 Ofcom children and AI chatbots (Fri 18 if 074 v2 is not approved, else Mon 28), 105 eSafety six months on, parents seeing less (Tue 29), 106 Lind, Schueller and Odgers, the youngest person in the trials was 16 (Thu 31). 120 to 220 words under Justin's short post experiment. Ofcom and eSafety block automated reading, so each carries one figure for Justin to confirm on the page. PR 1986.
+
+## 14 December 2026: search audit, the small fixes; the guides rewrite waits for Justin
+
+- Audit in research_notes/Search review December 2026/audit.md. Nothing blocks the guides: they are thin (median 136 words of their own) and shaped like a door into the stage check, and most likely not indexed.
+- Built: robots closes `/starter-pack?age=`, `?app=` and `?worry=` (1,282 handoff addresses against 287 real pages; `?src=`, `?utm_` and `?next=` stay open because LinkedIn and Facebook read robots before a link preview). Guides carry the founder as author, a published date and the author card. App pages date their sitemap entry by the later of the facts check and `APP_PAGES_REVISED`. `en-GB`, noindex on the sign in pages, canonical on `/say/<id>`.
+- Waiting on Justin: rewriting the 19 short guides to a full answer with one script shown in full, which moves the free and paid line. Parked to after 7 January: an /about page, the age pages still 62 percent their hub (decide 20 January).
+- Plan: plans/2026-12-14-search-small-fixes-plan.md. PR 1994.

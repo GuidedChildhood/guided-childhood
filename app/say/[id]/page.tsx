@@ -3,6 +3,7 @@ import { createClient } from '@/lib/supabase/server'
 import { notFound } from 'next/navigation'
 import type { Metadata } from 'next'
 import PublicScriptView from '@/components/scripts/PublicScriptView'
+import { absoluteUrl } from '@/lib/seo/meta'
 
 // ── THE PUBLIC FACE OF ONE SCRIPT ───────────────────────────────────────────
 //
@@ -82,6 +83,9 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   return {
     title: `${script.title} · Guided Childhood`,
     description,
+    // Its own address as the canonical (14 December 2026): a shared link picks
+    // up tracking parameters, and without this each one read as its own page.
+    alternates: { canonical: absoluteUrl(`/say/${script.id}`) },
     openGraph: { title: script.title, description },
   }
 }

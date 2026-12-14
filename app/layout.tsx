@@ -126,7 +126,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${nunito.variable} ${plexMono.variable}`}>
+    <html lang="en-GB" className={`${nunito.variable} ${plexMono.variable}`}>
       {/* No hardcoded manifest or icon links here.
           Every one of these was already emitted by the metadata export above,
           so they were duplicates, and being hardcoded into the root head meant
