@@ -492,15 +492,23 @@ body.gc-input-focused .gc-dash:has(.digi-chat) > main { padding-bottom: 0 !impor
 /* The homepage hero, 15 December 2026: words left, the film filling the right
    half to the edge. The copy lines up with the 1100px column the rest of the
    page uses. On a phone the film is a full width square under the button. */
-.hero-split { display: grid; grid-template-columns: minmax(0, 1fr) min(46vw, 640px); align-items: stretch; max-width: 1400px; margin: 0 auto; }
-.hero-copy { align-self: center; padding: clamp(40px, 5vw, 72px) clamp(24px, 4vw, 64px) clamp(40px, 5vw, 72px) max(32px, calc((min(100vw, 1400px) - 1100px) / 2)); }
-/* The film is square, so its stage is too: nothing on a real screen is cropped. */
-.hero-film { border-left: 1px solid var(--border); border-right: 1px solid var(--border); }
+.hero-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 440px); gap: clamp(28px, 5vw, 72px); align-items: center; max-width: 1180px; margin: 0 auto; padding: clamp(36px, 4.5vw, 64px) 32px; }
+.hero-copy { min-width: 0; }
+/* Fourth pass (Justin, 15 December 2026: "it takes up too much screen with the
+   video"). The film is a neat rounded window beside the headline, not half the
+   page. It is square, so its stage is too: nothing on a real screen is cropped. */
+.hero-film { position: relative; width: 100%; max-width: 440px; justify-self: end; box-sizing: border-box; }
+.hero-film-card { border-radius: 26px; overflow: hidden; background: var(--white); border: 1px solid var(--border); box-shadow: 0 18px 44px -22px color-mix(in srgb, var(--ink) 38%, transparent); display: flex; flex-direction: column; }
 .hero-film-stage { aspect-ratio: 1 / 1; flex: none !important; }
+/* The notifications the app really sends, popping in over the film at the
+   moment the film shows what caused them. They hang off the left edge on a
+   wide screen, the way a phone banner floats over what is behind it. */
+.hero-note { position: absolute; z-index: 2; top: 18px; left: -44px; width: min(310px, 78%); display: flex; gap: 11px; align-items: flex-start; padding: 11px 13px; border-radius: 18px; background: var(--white); border: 1px solid var(--border); box-shadow: 0 14px 30px -14px color-mix(in srgb, var(--ink) 45%, transparent); opacity: 0; transform: translateY(-14px) scale(.96); transition: opacity .35s ease, transform .45s cubic-bezier(.2, .9, .3, 1.2); pointer-events: none; }
+.hero-note[data-on="true"] { opacity: 1; transform: none; }
 @media (max-width: 960px) {
-  .hero-split { grid-template-columns: 1fr; }
-  .hero-copy { padding: 44px 20px 36px; }
-  .hero-film { border-left: none; border-right: none; border-top: 1px solid var(--border); }
+  .hero-split { grid-template-columns: 1fr; padding: 40px 20px 36px; gap: 30px; }
+  .hero-film { justify-self: center; max-width: 420px; }
+  .hero-note { left: 12px; top: 12px; width: min(300px, calc(100% - 24px)); }
 }
 .close-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 64px); align-items: center; max-width: 1100px; margin: 0 auto; }
 @media (max-width: 860px) { .close-split { grid-template-columns: 1fr; } .close-copy { text-align: center; margin: 0 auto; } }

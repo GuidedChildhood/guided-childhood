@@ -411,3 +411,8 @@ Three gap questions from the 15 December engines check: r5 earn screen time by j
 
 - Question 1 opens with one line of the problem, the promise, and three short ticks; the bubble box went. Each age button wears its stage colour (bands from `lib/children/age.ts`), with a five name key under the grid. Every age still sits on a phone's first screen.
 - The result screen button now reads "Save Olga's plan and check in", because the first check in is what follows the save. PR 2031.
+
+## 15 December 2026: hero film made a neat window, with notification pop ups
+
+- Justin: the film "takes up too much screen" and he liked the banners that pop over the film on the Pillow Fit page. The film is now a rounded window about 470 wide beside the headline.
+- Three banners pop in over it, in step with the film. Each is a push the app really sends, in its real words (script week, job waiting for a yes, all five done). Change the wording in those routes and change `NOTES` in `components/marketing/HeroFilm.tsx`.
