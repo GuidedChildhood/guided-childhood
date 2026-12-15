@@ -110,8 +110,6 @@ export default function ScriptReader({ sayThis, notThis, whyItWorks, tonight, st
               // the cap is what stops a line running to 680px on a desktop.
               maxWidth: '30ch',
               textWrap: 'balance',
-              paddingLeft: 14,
-              borderLeft: `3px solid ${accent.fill}`,
             }}
           />
         </blockquote>
