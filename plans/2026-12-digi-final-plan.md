@@ -62,7 +62,7 @@ Each day is one PR. "Done" is the line in the table.
 
 | Day | Do | Done when |
 |---|---|---|
-| 6 | The three way comparison: a plain assistant prompt, DiGi now, DiGi plus one rule. Same pinned model, no fallback ladder, same settings | **Built:** `npm run digi-compare` and the DiGi compare workflow (by hand only since 1 December) |
+| 6 | The three way comparison: a plain assistant prompt, DiGi now, DiGi plus one rule. Same pinned model, no fallback ladder, same settings | **Run 8 December:** A plain 38 of 65 (6 breaches), B DiGi 37 of 65 (3 breaches). C not yet scored: its grades were lost twice (52 of 65 on 8 December, 39 of 65 on the C only re-run of 15 December) because the Anthropic account hit its own API usage limit. Re-run C once the limit is raised |
 | 7 | The "who sent it and who can join" rule as a candidate only, plus one line in the memory step: a claim stays a claim | **Rule written** (`lib/digi/candidate-rules.ts`, never loaded live). The memory line still to do |
 | 8 | Blind score 40 replies by hand, count how often the grader agrees | An agreement count |
 | 9 | Decide by the rule written before the run (below) | Shipped, or parked with the reason |

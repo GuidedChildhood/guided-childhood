@@ -4,6 +4,7 @@ import { useState, useCallback, useRef, useEffect } from 'react'
 import { currentChildId } from '@/lib/children/current'
 import Link from 'next/link'
 import DigiAskLink from '@/components/digi/DigiAskLink'
+import { sayThisParts, notThisParts, whyParts, sentences } from '@/lib/scripts/chunks'
 
 type ScriptData = {
   sort_order: number
@@ -75,7 +76,7 @@ const sleep = (ms: number) => new Promise(r => setTimeout(r, ms))
 
 const CARD_SHADOW = 'var(--lift)'
 
-function ScriptCardFace({ card, script }: { card: CardDef; script: ScriptData }) {
+function ScriptCardFace({ card, script, quiet }: { card: CardDef; script: ScriptData; quiet?: boolean }) {
   return (
     <div style={{
       background: card.bg,
@@ -101,21 +102,95 @@ function ScriptCardFace({ card, script }: { card: CardDef; script: ScriptData })
         </div>
       </div>
 
-      {/* Card body */}
-      <div style={{ padding: '30px 26px 34px', background: card.bg }}>
-        <p style={{
-          fontSize: 'clamp(18px, 3.8vw, 21px)',
-          fontWeight: 500,
-          lineHeight: 1.6,
-          color: 'var(--ink)',
-          margin: 0,
-          fontFamily: 'var(--font-body)',
-          ...(card.key === 'not_this' ? { color: 'var(--danger)', fontStyle: 'italic' } : {}),
-        }}>
-          {card.key === 'say_this' ? `"${script[card.key]}"` : script[card.key]}
-        </p>
+      {/* Card body: short lines, never one block. The words are the script's
+          own, word for word; only how they are laid out changes. */}
+      <div style={{ padding: '22px 20px 26px', background: card.bg, visibility: quiet ? 'hidden' : 'visible' }}>
+        <CardBody card={card} text={script[card.key]} />
       </div>
     </div>
+  )
+}
+
+const LINE: React.CSSProperties = {
+  background: 'var(--cream)',
+  border: 'var(--edge)',
+  borderRadius: '18px',
+  padding: '12px 16px',
+  fontFamily: 'var(--font-body)',
+  fontSize: 'clamp(17px, 4.4vw, 19px)',
+  fontWeight: 700,
+  lineHeight: 1.35,
+  color: 'var(--ink)',
+  margin: 0,
+}
+
+const SMALL_LABEL: React.CSSProperties = {
+  fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700,
+  letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--ink-soft)',
+}
+
+function CardBody({ card, text }: { card: CardDef; text: string }) {
+  if (card.key === 'say_this') {
+    const { when, lines } = sayThisParts(text)
+    return (
+      <div data-script-lines style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
+        {when && (
+          <p style={{ margin: '0 0 2px', fontSize: 'var(--text-sm)', lineHeight: 1.4, color: 'var(--ink-soft)' }}>
+            <span style={SMALL_LABEL}>When </span>{when}
+          </p>
+        )}
+        {lines.map((l, i) => (
+          <p key={i} style={{ ...LINE, borderBottomLeftRadius: '6px', alignSelf: 'flex-start' }}>{l}</p>
+        ))}
+      </div>
+    )
+  }
+  if (card.key === 'not_this') {
+    return (
+      <div data-script-lines style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
+        {notThisParts(text).map((l, i) => (
+          <div key={i} style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
+            {i > 0 && <span style={SMALL_LABEL}>Or</span>}
+            <p style={{ ...LINE, fontWeight: 600, fontStyle: 'italic', color: 'var(--danger)', borderBottomLeftRadius: '6px' }}>{l}</p>
+          </div>
+        ))}
+      </div>
+    )
+  }
+  if (card.key === 'why_it_works') {
+    const { lead, rest } = whyParts(text)
+    return (
+      <div data-script-lines>
+        <p style={{ margin: 0, fontFamily: 'var(--font-body)', fontSize: 'clamp(18px, 4.6vw, 20px)', fontWeight: 700, lineHeight: 1.4, color: 'var(--ink)' }}>{lead}</p>
+        {rest.length > 0 && (
+          // The evidence is one tap away. The tap stays on the card, so it
+          // opens the detail and does not move to the next step.
+          <details onClick={e => e.stopPropagation()} style={{ marginTop: '14px' }}>
+            <summary style={{ ...SMALL_LABEL, cursor: 'pointer', padding: '10px 0', minHeight: 44, display: 'flex', alignItems: 'center' }}>
+              Read the research ▾
+            </summary>
+            {rest.map((p, i) => (
+              <p key={i} style={{ margin: '0 0 12px', fontSize: 'var(--text-base)', lineHeight: 1.6, color: 'var(--ink)' }}>{p}</p>
+            ))}
+          </details>
+        )}
+      </div>
+    )
+  }
+  // Tonight: each sentence is one thing to do, numbered.
+  return (
+    <ol data-script-lines style={{ listStyle: 'none', margin: 0, padding: 0, display: 'flex', flexDirection: 'column', gap: '12px' }}>
+      {sentences(text).map((l, i) => (
+        <li key={i} style={{ display: 'flex', gap: '12px', alignItems: 'flex-start' }}>
+          <span aria-hidden style={{
+            flexShrink: 0, width: 30, height: 30, borderRadius: '50%', border: 'var(--edge)', background: 'var(--cream)',
+            display: 'flex', alignItems: 'center', justifyContent: 'center',
+            fontFamily: 'var(--font-mono)', fontSize: 'var(--text-sm)', fontWeight: 700, color: 'var(--ink)',
+          }}>{i + 1}</span>
+          <span style={{ fontFamily: 'var(--font-body)', fontSize: 'clamp(17px, 4.4vw, 19px)', fontWeight: 600, lineHeight: 1.4, color: 'var(--ink)', paddingTop: '3px' }}>{l}</span>
+        </li>
+      ))}
+    </ol>
   )
 }
 
@@ -275,9 +350,13 @@ export default function DeckViewer({
         <h1 style={{ fontSize: 'clamp(1.1rem, 3.5vw, 1.4rem)', lineHeight: 1.2, letterSpacing: '-0.01em', marginBottom: '6px' }}>
           {script.title}
         </h1>
-        <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink-muted)', fontStyle: 'italic', margin: 0 }}>
-          {script.situation}
-        </p>
+        {/* The situation is read once, on the first step. After that the
+            card has the screen. */}
+        {cardIndex === 0 && (
+          <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink-muted)', fontStyle: 'italic', margin: 0 }}>
+            {script.situation}
+          </p>
+        )}
       </div>
 
       {/* Progress dots */}
@@ -317,7 +396,7 @@ export default function DeckViewer({
                   overflow: 'hidden', borderRadius: '28px',
                 }}
               >
-                <ScriptCardFace card={underCard} script={script} />
+                <ScriptCardFace card={underCard} script={script} quiet={!underRaised} />
               </div>
             )}
 
@@ -367,7 +446,7 @@ export default function DeckViewer({
 
       {/* Navigation: one Next affordance, the single big butter button */}
       {!isCompletionCard && (
-        <div style={{ display: 'flex', gap: '10px', marginTop: '24px' }}>
+        <div style={{ display: 'flex', gap: '10px', marginTop: '24px', position: 'sticky', bottom: 0, zIndex: 5, padding: '12px 0 calc(12px + env(safe-area-inset-bottom))', background: 'var(--bg, #F9F7F6)' }}>
           {cardIndex > 0 && (
             <button
               onClick={() => navigate('back')}
@@ -501,7 +580,7 @@ function CompletionCard({
             Keep this in mind
           </div>
           <p style={{ fontSize: 'clamp(19px, 4vw, 22px)', fontWeight: 700, lineHeight: 1.5, color: 'var(--ink)', margin: 0, letterSpacing: '-0.01em' }}>
-            {script.why_it_works}
+            {whyParts(script.why_it_works).lead}
           </p>
         </div>
       </div>
