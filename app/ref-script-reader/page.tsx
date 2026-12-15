@@ -17,7 +17,7 @@ export default function RefScriptReader() {
   return (
     <main style={{ maxWidth: 680, margin: '0 auto', padding: 16, display: 'flex', flexDirection: 'column', gap: 24 }}>
       <ScriptReader sayThis={S.say_this} notThis={S.not_this} whyItWorks={S.why_it_works} tonight={S.tonight} stageId="builder" />
-      <div data-moment style={{ background: '#fff', borderRadius: 24, padding: 20 }}>
+      <div data-moment style={{ background: 'var(--white)', borderRadius: 24, padding: 20 }}>
         <SayLines
           text="I can see stopping is hard tonight. The deal was the end of the episode. Shall we pick tomorrow's one together?"
           label={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase' }}
