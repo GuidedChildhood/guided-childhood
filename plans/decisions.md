@@ -231,3 +231,7 @@ Titles only. Open the archive at the line number in its own index for the full e
 ## 14 December 2026: the AI visibility checker asks the real engines
 
 - `npm run ai-visibility` asks ChatGPT, Claude, Gemini and Perplexity (web search on) the top 20 parent questions from `content/seo/ai-prompts.json`, logs named, cited and who is cited instead, and diffs against the last run. Dry run by default; `--live` refuses over a $5 cap. Client details sit in `config/ai-visibility.json` so the script can be reused. Monthly, about $2 a run. Plan item 1, PR 2000.
+
+## 15 December 2026: Make my week chains the content skills and stops at the Post Desk
+
+- New skill `.claude/skills/make-my-week`: one recording, transcribed locally, three to five moments, drafted through content-engine, family-social, sb-carousel, talking-head-video and evidence-reveal, checked by founder-voice-review, put on the Post Desk marked READY FOR REVIEW, then stops. Client details in `brand.md` and `voice.md` so it can be reused. Each correction is asked "one off or forever?". Guarded by `scripts/check-make-my-week.mjs` in wiring. Plan item 3.

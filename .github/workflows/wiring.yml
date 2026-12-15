@@ -623,6 +623,9 @@ jobs:
       # failed, and the whole route to 4,000 a month runs through that page.
       - run: node scripts/check-starter-order.mjs
       - run: node scripts/check-starter-fold.mjs
+      # make-my-week chains other skills; this fails if one it names moves,
+      # or if it ever stops ending at the review queue (15 December 2026).
+      - run: node scripts/check-make-my-week.mjs
       # The share on the stage result: a counted /v/ link for a visitor, the /r/
       # link with the £5 said plainly for a member, never over a crisis answer.
       - run: node --experimental-strip-types scripts/check-stage-share.mjs
