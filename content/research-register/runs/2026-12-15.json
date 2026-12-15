@@ -95,18 +95,6 @@
    "attempts": 1
   },
   {
-   "stage": "DRIVE SYNC",
-   "verdict": "PASS",
-   "by": "claude",
-   "reasons": [
-    "manifest, post register mirror and GDC-107 handoff JSON byte identical; GDC-107 for people Doc and START HERE Doc text identical; approval sheet already current; three old copies retitled ZZ SUPERSEDED"
-   ],
-   "detail": null,
-   "at": "2026-12-15T09:35:51.503Z",
-   "commit": "3a4f5438",
-   "attempts": 1
-  },
-  {
    "stage": "PACK QA",
    "verdict": "PASS",
    "by": "claude",
@@ -141,7 +129,31 @@
    "at": "2026-12-15T13:26:16.743Z",
    "commit": "7a235aa6",
    "attempts": 2
+  },
+  {
+   "stage": "DRIVE SYNC",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "afternoon: manifest and post register mirror BYTE IDENTICAL at 8e7bccfe, start here and approval sheet TEXT IDENTICAL, METRICOOL HANDOFF GDC-107 text compared identical, CURRENT handoff manifest json byte identical (sha 59cbc39e), old copies retitled ZZ. ChatGPT's own v1 pack Doc could not be retitled (connector has no edit right on it)"
+   ],
+   "detail": null,
+   "at": "2026-12-15T13:28:15.590Z",
+   "commit": "8e7bccfe",
+   "attempts": 2
+  },
+  {
+   "stage": "FLOW CHECK",
+   "verdict": "HOLD",
+   "by": "claude",
+   "reasons": [
+    "ChatGPT did not write a CANDIDATES document today (newest in the inbox is 2026-12-12), owner ChatGPT 08:00 task. The other visible steps ran: morning stages and START HERE current, GDC-107 pack written 11:05 and checked, METRICOOL HANDOFF GDC-107 in the Approval Desk. Yesterday's 14:30 ChatGPT Metricool step cannot be seen from here"
+   ],
+   "detail": null,
+   "at": "2026-12-15T13:28:24.307Z",
+   "commit": "8e7bccfe",
+   "attempts": 2
   }
  ],
- "updatedAt": "2026-12-15T13:26:16.781Z"
+ "updatedAt": "2026-12-15T13:28:24.349Z"
 }
