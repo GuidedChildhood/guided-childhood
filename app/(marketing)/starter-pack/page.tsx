@@ -78,6 +78,11 @@ const STAGE_ACCENT: Record<number, { bold: string; text: string }> = {
   5: { bold: 'var(--stage-5-bold)', text: 'var(--stage-5-text)' },
 }
 
+// The stage an age belongs to, for the colour of its button on question one.
+// The same bands the pathway uses: 4 to 7, 8 to 10, 11 to 12, 13 to 15, 16.
+const stageOfAge = (years: number) => (years <= 7 ? 1 : years <= 10 ? 2 : years <= 12 ? 3 : years <= 15 ? 4 : 5)
+const STAGE_KEY: [string, number][] = [['Foundation', 1], ['Builder', 2], ['Explorer', 3], ['Shaper', 4], ['Independent', 5]]
+
 export default function StarterPackPage() {
   // QUESTION ONE FIRST, FOR EVERYONE NEW (26 November 2026). Duolingo, Vevo and
   // Mobbin all saw more people start when the explainer screen went and the
@@ -1260,35 +1265,41 @@ export default function StarterPackPage() {
                 (the stage, the words, the plan), then the question. Kept to
                 a height that leaves every age button on a phone's first
                 screen. */}
-            <div data-q1-promise style={{ marginBottom: '20px' }}>
+            {/* TIDIED, 15 December 2026 (Justin: "clearer and more simple how it
+                explains what they get", "a brief note of the problem we
+                solve", "better colours and look of stage colours"). One line
+                of the problem, one of what we do, then three short ticks at the
+                size the result screen uses. The speech bubble box went: three
+                boxes above a question was the clutter. */}
+            <div data-q1-promise style={{ marginBottom: '22px' }}>
               <p style={{
                 fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700,
                 letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--ink-soft)', margin: '0 0 10px',
               }}>
                 Guided Childhood, ages 4 to 16
               </p>
-              <div style={{ display: 'flex', alignItems: 'flex-start', gap: '12px' }}>
-                <img src="/digi-squad/DiGi-star-3d.png" alt="" width={48} height={48} style={{ flexShrink: 0 }} />
-                <p style={{
-                  margin: 0, background: 'var(--cream)', border: '1.5px solid var(--border)', borderRadius: '4px 16px 16px 16px',
-                  padding: '10px 14px', color: 'var(--ink)', fontSize: 'var(--text-base)', fontWeight: 700, lineHeight: 1.4,
-                }}>
-                  We get your child ready for a phone and social media by sixteen. Ten minutes a day, the two of you together.
-                </p>
-              </div>
-              <p style={{ margin: '14px 0 8px', color: 'var(--ink)', fontSize: 'var(--text-sm)', fontWeight: 800 }}>
-                Answer three questions, no sign up, and you get, free:
+              <p style={{ margin: '0 0 6px', color: 'var(--ink-soft)', fontSize: 'var(--text-base)', lineHeight: 1.45 }}>
+                Screens are a daily fight, and the first phone is coming.
               </p>
-              <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gap: '6px' }}>
+              <p style={{
+                margin: '0 0 16px', color: 'var(--ink)', fontFamily: 'var(--font-display)', fontWeight: 800,
+                fontSize: 'clamp(1.15rem, 3.4vw, 1.4rem)', letterSpacing: '-0.02em', lineHeight: 1.25, maxWidth: '30ch',
+              }}>
+                We get your child ready for a phone and social media by sixteen, ten minutes a day.
+              </p>
+              <p style={{ margin: '0 0 8px', color: 'var(--ink-soft)', fontSize: 'var(--text-sm)', fontWeight: 700 }}>
+                Three questions, no sign up. You get, free:
+              </p>
+              <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gap: '8px' }}>
                 {[
-                  'The stage your child is at',
-                  'A fix for what worries you most: the words to say, the settings, a timer and star jobs',
-                  'A check in that stays on it until it is sorted',
+                  'Your child’s stage',
+                  'The words, settings and timer for your biggest worry',
+                  'A check in until it is sorted',
                 ].map(line => (
-                  <li key={line} style={{ display: 'flex', alignItems: 'flex-start', gap: '9px', color: 'var(--ink)', fontSize: 'var(--text-sm)', lineHeight: 1.35 }}>
+                  <li key={line} style={{ display: 'flex', alignItems: 'center', gap: '10px', color: 'var(--ink)', fontSize: 'var(--text-base)', fontWeight: 600, lineHeight: 1.3 }}>
                     <span aria-hidden="true" style={{
-                      width: 20, height: 20, borderRadius: '50%', background: 'var(--terracotta)', color: 'var(--ink)',
-                      display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: '12px', fontWeight: 900, flexShrink: 0,
+                      width: 24, height: 24, borderRadius: '50%', background: 'var(--stage-1-bold)', color: 'var(--ink)',
+                      display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: '13px', fontWeight: 900, flexShrink: 0,
                     }}>✓</span>
                     {line}
                   </li>
@@ -1326,12 +1337,22 @@ export default function StarterPackPage() {
                     minHeight: 52, borderRadius: 'var(--radius-tile)', cursor: 'pointer',
                     fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-lg)',
                     color: 'var(--ink)',
-                    background: ageYears === years ? 'var(--terracotta-lt)' : 'var(--white)',
-                    border: ageYears === years ? '2.5px solid var(--ink)' : '1.5px solid var(--border)',
+                    // Each age wears its stage's colour, so the five stages
+                    // are on the screen before anyone has explained them.
+                    background: ageYears === years ? `var(--stage-${stageOfAge(years)}-bold)` : `color-mix(in srgb, var(--stage-${stageOfAge(years)}-bold) 38%, white)`,
+                    border: ageYears === years ? '2.5px solid var(--ink)' : `1.5px solid var(--stage-${stageOfAge(years)}-bold)`,
                   }}
                 >
                   {years}
                 </button>
+              ))}
+            </div>
+            <div aria-hidden="true" style={{ display: 'flex', flexWrap: 'wrap', gap: '6px 14px', margin: '0 0 10px' }}>
+              {STAGE_KEY.map(([name, n]) => (
+                <span key={name} style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.04em', color: 'var(--ink-soft)' }}>
+                  <span style={{ width: 10, height: 10, borderRadius: '50%', background: `var(--stage-${n}-bold)`, boxShadow: 'inset 0 0 0 1px rgba(26,26,46,0.12)' }} />
+                  {name}
+                </span>
               ))}
             </div>
             <p style={{ color: 'var(--ink-soft)', fontSize: 'var(--text-sm)', lineHeight: 1.5, margin: '0 0 6px' }}>
