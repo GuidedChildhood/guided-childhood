@@ -358,7 +358,7 @@ export const GUIDES: Guide[] = [
     question: 'How do I stop my child spending money on Roblox?',
     description: 'Robux, skins and loot boxes are built to ask your child, not you. A simple monthly plan that stops the surprise on your card statement.',
     ages: 'Ages 8 to 13',
-    intro: 'The short answer is one fixed amount a month, agreed before the next ask, with your card taken off the account. Robux, skins and loot boxes are built to ask your child, and you only hear about it afterwards. Ofcom found that 53 percent of 8 to 17 year olds who game spend money in games. A plan your child helped set holds better than a lock they are trying to get round.',
+    intro: 'The short answer is one fixed amount a month, agreed before the next ask, with your card taken off the account. Robux, skins and loot boxes are built to ask your child, and you only hear about it afterwards. Ofcom found in 2025 that 53 percent of UK 8 to 17 year olds who play games spend money in them. A plan your child helped set holds better than a lock they are trying to get round.',
     issueKey: 'in_game_spending',
     published: '2026-11-02',
     updated: '2026-12-15',
@@ -371,7 +371,7 @@ export const GUIDES: Guide[] = [
       items: [
         { title: 'Take your card off the account', body: 'Check the game account and the phone, tablet or console store it runs through. A saved card is how a few pounds turns into a statement you did not expect.' },
         { title: 'Ask for a password on every purchase', body: 'Each store has a setting for this. Set it so that nothing is bought without the password, and keep the password to yourself.' },
-        { title: 'Set the monthly limit inside Roblox', body: 'Roblox has a monthly spending limit and spending alerts in its parental controls. Set the limit to the amount you agreed, so the game holds the line as well as you.' },
+        { title: 'Set the monthly limit inside Roblox', body: 'Roblox has a monthly spending limit for under 13s, and spending alerts, in its parental controls. Set the limit to the amount you agreed. It does not cover gift cards or money spent through a console store, so the password on the store still matters.' },
         { title: 'Buy the gift card together', body: 'Let them hand over the money, or watch you do it. A card bought in a shop feels like spending in a way a tap on a screen never does.' },
         { title: 'Name loot boxes for what they are', body: 'A loot box is a paid lucky dip. Say so plainly, and agree whether any of the monthly amount can go on one.' },
       ],
@@ -451,14 +451,14 @@ export const GUIDES: Guide[] = [
     question: 'How do I get my child off the console without a fight?',
     description: 'Why calling time in the middle of a match always ends in a row, and how to stop at the real finishing line: the end of the game, agreed before it starts.',
     ages: 'Ages 8 to 13',
-    intro: 'Stop at the end of a match, agreed before the first one starts, and most of the fight goes. You say time is up, they say one more minute, and the shouting begins. Most of the time they are stuck: many online matches cannot be paused, and leaving early lets their team down. Ofcom found that 69 percent of 8 to 11 year olds play games online, so this is an ordinary evening in a lot of homes.',
+    intro: 'Stop at the end of a match, agreed before the first one starts, and most of the fight goes. You say time is up, they say one more minute, and the shouting begins. Most of the time they are stuck: many online matches cannot be paused, and leaving early lets their team down. Ofcom found that 72 percent of 8 to 17 year olds play games online, so this is an ordinary evening in a lot of homes.',
     issueKey: 'gaming_stop',
     published: '2026-11-28',
     updated: '2026-12-15',
     apps: ['fortnite', 'roblox', 'call-of-duty', 'ea-sports-fc'],
     // The full answer, 15 December 2026 (plans/2026-12-14-guides-full-answer-plan.md, week 2).
     worksHeading: 'What gets them off the console calmly',
-    plain: { response: 'Count in matches. Before the console goes on, agree how many matches tonight, and that they stop when the last one ends. A match has a finishing line your child can see coming, and a clock time has none. If you need them off by a set time, work backwards: ask how long a match lasts and agree the last one they can start. The console\'s own play time settings can hold the outer limit, so the rule does not depend on you standing there.', prevent: 'Start with the tablet at five or six: one episode, one level, then off. A child who has always stopped at a natural ending brings that habit to the first console. When it arrives, finishing at the end of a match is already familiar.' },
+    plain: { response: 'Count in matches. Before the console goes on, agree how many matches tonight, and that they stop when the last one ends. A match has a finishing line your child can see coming, and a clock time has none. If you need them off by a set time, work backwards: ask how long a match lasts and agree the last one they can start. The console\'s play time limit can hold the outer edge, so the rule does not depend on you standing there.', prevent: 'Start with the tablet at five or six: one episode, one level, then off. A child who has always stopped at a natural ending brings that habit to the first console. When it arrives, finishing at the end of a match is already familiar.' },
     steps: {
       q: 'What can I try tonight to end the game without a row?',
       items: [
@@ -466,7 +466,7 @@ export const GUIDES: Guide[] = [
         { title: 'Agree the number before they start', body: 'Two matches or three, whatever fits the evening. Settle it before the controller is in their hands, because nobody agrees to anything in the middle of a game.' },
         { title: 'Give the heads up between matches', body: 'Tell them this is the last one while they are waiting for it to start. A reminder in the middle of a match is only noise.' },
         { title: 'Let the last match finish', body: 'If tea is ready and they are two minutes from the end, wait the two minutes. You are keeping your side of the deal, and they will notice.' },
-        { title: 'Have the console hold the outer limit', body: 'Set the play time limit in the console\'s family settings to a little after the agreed finish. It is the backstop for the nights the deal slips.' },
+        { title: 'Have the console hold the outer limit', body: 'Set the play time limit to a little after the agreed finish. You will find it in the console\'s family settings or its parental controls app. It is the backstop for the nights the deal slips.' },
       ],
     },
     byAge: {
@@ -626,14 +626,14 @@ export const GUIDES: Guide[] = [
     question: 'What do I do if a stranger messages my child?',
     description: 'Contact arrives inside games and message apps. The steps to do together, report and block, and the promise that makes a child tell you straight away.',
     ages: 'Ages 10 to 16',
-    intro: 'Stay calm, thank them for telling you, and save the messages before anything is blocked. Then report it together. The NSPCC found that UK police recorded 7,263 offences of sexual communication with a child in a single year, so you are right to take it seriously. The settings matter. So does one thing that is easy to miss: a child who is afraid of losing their phone tells nobody.',
+    intro: 'Stay calm, thank them for telling you, and save the messages before anything is blocked. Then report it together. The NSPCC found that 44 UK police forces recorded 7,263 offences of sexual communication with a child in the year to March 2025, so you are right to take it seriously. The settings matter. So does one thing that is easy to miss: a child who is afraid of losing their phone tells nobody.',
     issueKey: 'strangers',
     published: '2026-11-28',
     updated: '2026-12-15',
     apps: ['roblox', 'discord', 'snapchat', 'among-us'],
     // The full answer, 15 December 2026 (plans/2026-12-14-guides-full-answer-plan.md, week 2).
     worksHeading: 'What to do when a stranger has messaged your child',
-    plain: { response: 'Do it in this order. First, your child hears that they are not in trouble and the phone is staying. Next, take screenshots of the messages and the profile, because blocking can remove them. Then report the account in the app and block it, with your child doing the taps so they know how. If the messages were sexual or asked for photos, report it to CEOP, the child protection command of the National Crime Agency. If your child is in immediate danger, call 999.', prevent: 'Make the promise early, at eight or nine, when online play with other people begins: if anyone ever messages you and it feels odd, show me, and you will never lose your game or your phone for telling. Say it more than once. The aim is a twelve year old who brings you the first strange message without thinking twice.' },
+    plain: { response: 'Do it in this order. First, your child hears that they are not in trouble and the phone is staying. Next, take screenshots of the messages and the profile, because blocking can remove them. Then report the account in the app and block it, with your child doing the taps so they know how. If the messages were sexual or asked for photos, report it to CEOP, the command of the National Crime Agency that deals with the sexual abuse of children online. If your child is in immediate danger, call 999.', prevent: 'Make the promise early, at eight or nine, when online play with other people begins: if anyone ever messages you and it feels odd, show me, and you will never lose your game or your phone for telling. Say it more than once. The aim is a twelve year old who brings you the first strange message without thinking twice.' },
     steps: {
       q: 'What should I do in the first hour after a stranger messages my child?',
       items: [
@@ -670,7 +670,7 @@ export const GUIDES: Guide[] = [
     question: 'What do I do if my child has seen something upsetting online?',
     description: 'It often arrives through a friend\'s phone or a feed that got dark without a choice. What to say first, so the next frightening thing is shown to you.',
     ages: 'Ages 10 to 15',
-    intro: 'Start with one sentence: you are not in trouble, and I am glad you told me. Most children do not go looking for the thing that frightened them. It arrives through a friend\'s phone or a feed that took a turn, often years before anyone planned to talk about it. The Children\'s Commissioner for England found that the average age children first see pornography is 13, and that 27 percent have seen it by 11. What you say in the first minute matters more than any setting.',
+    intro: 'Start with one sentence: you are not in trouble, and I am glad you told me. Most children do not go looking for the thing that frightened them. It arrives through a friend\'s phone or a feed that took a turn, often years before anyone planned to talk about it. The Children\'s Commissioner for England found that the average age children first see pornography is 13, and that of those who had seen it, 27 percent had seen it by 11. What you say in the first minute matters more than any setting.',
     issueKey: 'content_shock',
     published: '2026-11-28',
     updated: '2026-12-15',
@@ -707,6 +707,7 @@ export const GUIDES: Guide[] = [
     why: { q: 'Why do children see upsetting things online?', a: 'Because the content comes to them. A feed learns from what holds attention, and shocking things hold attention, so one long look can bring more of the same. Group chats pass around whatever is most extreme, and an older child\'s phone at school is outside every setting you have. Filters help, and they miss things. So the age anyone planned for the conversation is usually too late. What helps most is a child who knows in advance that showing you costs nothing.' },
     youngerHeading: 'What can I say before they see anything?',
     script: { id: '60dc0a70-cfb2-4737-bd17-ae61416618d1', heading: 'What do I say when they have seen something upsetting?' },
+    sources: [{ name: 'Children\'s Commissioner for England, A lot of it is actually just abuse: young people and pornography, 2023', url: 'https://www.childrenscommissioner.gov.uk/resource/a-lot-of-it-is-actually-just-abuse-young-people-and-pornography/' }],
   },
   {
     slug: 'phone-and-homework',
