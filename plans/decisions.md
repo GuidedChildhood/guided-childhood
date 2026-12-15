@@ -218,6 +218,33 @@ Titles only. Open the archive at the line number in its own index for the full e
 - permissions.E_automatic_publishing is now "on" by his instruction (two radar tests now follow the switch instead of assuming off). Claude reads METRICOOL LOG before new content each day, answers in a Drive doc CLAUDE REPLY, keeps 14 days of reserve, and works the unpublished backlog the same way. Fridays: FRIDAY FEEDBACK applied to next week.
 - Justin is involved only for strategy, unresolved facts, paid spend, real publishing failures and newsletters. Standing instructions: .claude/skills/content-engine/autonomous-loop.md; config autonomousLoop; scheduled task "Daily content engine loop". PR 1991.
 
+## 2026-12-14, the weekly lesson film series is planned, 1.4 leads it
+
+- Justin wants every lesson made like the animated 1.4, one a week, on YouTube,
+  Instagram, Facebook, the app and the passport. Plan:
+  `plans/2026-12-14-weekly-lesson-film-series-plan.md`.
+- A made for kids film has no end screens, cards or comments, so the way on is
+  a series playlist, the description and DiGi saying it. The film never sells;
+  the stage check sits in the description and on a small card for the grown up.
+- 1.4 has a public cut, a thumbnail, subtitles and its words
+  (`youtube-post.md`). It goes up unlisted first.
+- Open for Justin: the sung opening (it changes the no music rule), the app
+  swap, and a standing weekly credit figure. PR 1996.
+- 1.4 is on YouTube unlisted: https://youtu.be/8TG9pCCYLnY. Made for kids,
+  thumbnail and subtitles on, YouTube's checks clean. Public on Justin's word.
+
+## 15 December 2026: YouTube growth is checked weekly, judged at 100 views
+
+- Ed Lawrence and the teaching channels weighed in
+  `content/child-films/youtube-growth-playbook.md`. Adopted: titles that answer
+  a question people ask, reposting our own best clips recut, long films first.
+  Declined: adverts on children's films, daily posting.
+- No video is a proven winner yet. The 191 view Short was watched for about two
+  seconds. Nothing under 100 views gets a verdict.
+- The check joins the Friday review; Monday's review keeps the Shorts. Children's films go up with searchable
+  titles. Stop rule: four films, then look at whether YouTube earns its effort.
+- Song for the series agreed by Justin; words and a cap of about 83 credits are
+  in the series plan, waiting for his yes to the cost.
 ### 14 December 2026: weekly ad loop, nothing ran, no round 4, the ban film shares the paid code
 - Round 3 has still not run (Meta: 0 reached, £0, ad sets ended 30 November). No verdicts, no variants and no new cards for a third week. Paid is parked by the traffic report of 14 December until a free route produces a sign up; left out stays the control. The stored Round 3 brief on the scheduled task was met on 23 November and was not rebuilt.
 - The ban film went out on 12 December. The Facebook Reel carries `/v/ban-ad`, the code kept for the paid cut, so a paid load of that cut needs a fresh code first. Logged in `content/ads/results-log.md`.
