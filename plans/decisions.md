@@ -293,6 +293,28 @@ generated hands with no faces, which Justin chose ("ai hands is ok"). Labelled
 "An example family. Real app screens." on every frame. No reviews invented, no
 face shown. Plan: plans/2026-12-15-hero-film-plan.md.
 
+## 15 December 2026: the hero film is recut as problem, solution, system
+
+- Justin asked for moving hands, a zoom onto the key line, the Passport stamped
+  and a lesson running. The film now runs in three labelled parts: the problem
+  (the parent's own words), the solution (the words to say, the child's timer),
+  the system (the check in, a lesson, the Passport).
+- Hands are generated clips with the real recordings keyed in; every screen is
+  the real app with the film family's made up data.
+- Same files in public/hero-film, so the homepage code is unchanged.
+- Build: videos/2026-12-15-hero-film/build2.sh.
+
+## 15 December 2026: the script deck reads as short lines, and the film has music
+
+- Justin found the script card wordy. In the deck, "Say this" is now one line
+  per sentence with the stage direction as a small "When" line, "Not this" is
+  split at "Or", "Why it works" leads with one sentence and keeps the evidence
+  behind "Read the research", and "Tonight" is numbered steps. No words in the
+  scripts table change (lib/scripts/chunks.ts).
+- The hero film is recut with that card, the check in being tapped, and a
+  generated instrumental. The homepage plays it muted with a sound button.
+- Still paragraphs: ScriptReader, MomentCard, the fridge card.
+
 ## 15 December 2026: five figures corrected at the source, two removed (migration 435)
 
 - The citation check for PR 2013 found figures in `lib/content/device-issues.ts`, `agreement-clauses.ts`, `lib/digi/horizons.ts` and the database that named no group, no year or the wrong report. Each line now says who and when, and each source constant points at the report the figure is in.
