@@ -124,7 +124,7 @@ ElevenLabs Music v2.5, 50 seconds. Checked by speech to text, not by ear.
 
 | Take | Job | Words |
 | --- | --- | --- |
-| **R2B, recommended** | 54e1a4e8-e3a9-49ca-9517-0f3acef1187a | Every line there. DiGi's name right in the short cuts. One stray "team" after "Ready at sixteen" |
+| **R2B, recommended** | 54e1a4e8-e3a9-49ca-9517-0f3acef1187a | Every line there. DiGi's name right in the short cuts. A voice echoed the end of "sixteen", which sounded like "team". Covered in the full song by its own clap, so it is now three claps |
 | R2A, second | e2650712-9528-45cc-9f93-8f4f9b90ab00 | Every line there. Name heard as "DG", "screens away" as "screams away", two small stutters |
 | R2C, out | 347f19a0-1663-478a-af11-e256c0d15501 | "Stamp by stamp" sung as something else, several repeats |
 | R2D, out | b5b04e49-f259-49f3-8b24-c89999ebb38a | "Learn a little, play a little" is missing |
