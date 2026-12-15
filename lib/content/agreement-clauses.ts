@@ -269,7 +269,7 @@ export const SCIENCE_BY_TYPE: Record<string, DealScience[]> = {
   'social-ready': [
     BEDROOM,
     { claim: 'Thirteen is the age a child can consent to their own data under UK law. It is a data line, not a readiness line, so the deal is decided app by app rather than by a birthday.', source: 'UK GDPR, and Ofcom on children\'s social media use' },
-    { claim: 'From spring 2027 the UK bars under sixteens from the main social apps. Messaging apps sit outside it, and a ban removes the view rather than the risk, which is why this deal keeps the conversation open.', source: 'UK Government announcement, 15 June 2026' },
+    { claim: 'From 26 May 2027 the main social apps will have to keep under sixteens off, once Parliament approves the rules. Messaging apps sit outside it, and a ban removes the view rather than the risk, which is why this deal keeps the conversation open.', source: 'UK Government announcement, 7 December 2026' },
   ],
   'independent': [
     { claim: 'The bedroom rule never goes away, it adapts: by sixteen it is devices off at midnight rather than devices in the kitchen. Sleep is still the thing screens take first.', source: 'UK Chief Medical Officers\' advice to families' },

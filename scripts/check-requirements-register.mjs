@@ -40,7 +40,7 @@ for (const r of rows) {
   const dash = text.match(DASH)
   if (dash) fail.push(`${r.id}: a dash in a public field ("${dash[0]}")`)
   if (/downgrad/i.test(text)) fail.push(`${r.id}: says "downgraded". Ofsted makes no comparison with the old grades.`)
-  if (isBanRow(r) && /\bMarch\b/.test(text)) fail.push(`${r.id}: says "March" about the under 16 ban. No official source names a month.`)
+  if (isBanRow(r) && /\bMarch\b/.test(text)) fail.push(`${r.id}: says "March" about the under 16 ban. The date is 26 May 2027 (gov.uk, 7 December 2026).`)
   if (r.id.startsWith('U16-')) {
     if (r.status !== 'announced_not_law') fail.push(`${r.id}: an under 16 ban row with status ${r.status}. Until a made SI is found it is announced_not_law.`)
     if (/\blaw\b|\bin force\b/i.test(stripHonest(text))) fail.push(`${r.id}: calls the under 16 ban law or in force.`)

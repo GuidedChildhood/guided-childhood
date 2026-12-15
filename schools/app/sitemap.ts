@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next'
 import { WORKSHOPS_LAUNCHED } from '@/lib/workshops'
-import { CHECKER_GUIDES_LIVE, GUIDES_CHECKED, checkerSeoPaths } from '@/lib/checker/guides'
+import { CHECKER_GUIDES_LIVE, checkedForPath, checkerSeoPaths } from '@/lib/checker/guides'
 
 // Only the open pages belong in the sitemap: everything else redirects to
 // /unlock (which sets noindex), so listing gated routes would just hand
@@ -27,8 +27,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // noindex and a sitemap row would contradict it. lastmod is the day their
     // facts were re-read at source, so re-checking a fact and moving that
     // date is what sends them to IndexNow (npm run indexnow -- --host schools).
+    // A guide re-read on its own (its `checked` date) moves alone.
     ...(CHECKER_GUIDES_LIVE
-      ? checkerSeoPaths().map(p => ({ url: `${BASE}${p}`, lastModified: GUIDES_CHECKED, changeFrequency: 'monthly' as const, priority: p.startsWith('/check/area/') ? 0.6 : 0.7 }))
+      ? checkerSeoPaths().map(p => ({ url: `${BASE}${p}`, lastModified: checkedForPath(p), changeFrequency: 'monthly' as const, priority: p.startsWith('/check/area/') ? 0.6 : 0.7 }))
       : []),
     { url: `${BASE}/trusts`, changeFrequency: 'monthly', priority: 0.6 },
     // Listed only once workshops launch (lib/workshops.ts): until then the

@@ -25,6 +25,8 @@ test('every answer: no dashes, the date, Ofcom, and never a verdict on the child
     assert.ok(!/[–—]| - /.test(a), `${app.slug}: a dash in the copy`)
     assert.ok(a.includes('26 May 2027'), `${app.slug}: no date`)
     assert.ok(a.includes('Ofcom'), `${app.slug}: no Ofcom line`)
+    assert.ok(/Parliament|both Houses/.test(a), `${app.slug}: no approval caveat, the regulations are draft until both Houses approve them`)
+    assert.ok(!/\blaw\b|in force/i.test(a), `${app.slug}: calls the ban law or in force`)
     assert.ok(!/\b(safe to|allowed to|not allowed|should not have|must not have)\b/i.test(a), `${app.slug}: an allow or deny`)
     assert.ok(!/\b(vpn|get round|work ?around)\b/i.test(a), `${app.slug}: circumvention`)
   }

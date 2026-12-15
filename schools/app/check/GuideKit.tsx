@@ -141,8 +141,9 @@ export function BlockView({ b, label = true }: { b: Block; label?: boolean }) {
 }
 
 /** The foot of every page: the other guides, the five areas, the date the
- *  facts were checked, and the checker's own disclaimer. */
-export function GuideFoot({ current }: { current: string }) {
+ *  facts were checked (a guide's own `checked` date where it has one), and
+ *  the checker's own disclaimer. */
+export function GuideFoot({ current, checked = GUIDES_CHECKED }: { current: string; checked?: string }) {
   const guides = CHECKER_GUIDES.filter(g => `/check/${g.slug}` !== current)
   const areas = CHECKER_AREAS.filter(a => `/check/area/${a.slug}` !== current)
   const link: React.CSSProperties = { color: 'var(--ink)', fontWeight: 700, textUnderlineOffset: '3px' }
@@ -164,7 +165,7 @@ export function GuideFoot({ current }: { current: string }) {
         </div>
       </div>
       <p style={{ ...body, fontSize: 'var(--text-sm)', color: 'var(--ink-muted)' }}>
-        From Justin Phillips at Guided Childhood. Every fact checked at the official source on {longDate(GUIDES_CHECKED)}. {CHECKER_DISCLAIMER}
+        From Justin Phillips at Guided Childhood. Every fact checked at the official source on {longDate(checked)}. {CHECKER_DISCLAIMER}
       </p>
     </footer>
   )

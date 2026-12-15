@@ -287,7 +287,7 @@ export default function ScriptDetailView({
               UK social media ban context
             </div>
             <p style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.6, margin: 0 }}>
-              This script is updated for the UK ban on social media for under 16s. The approach stays the same: relational, not restrictive. The law is the start of the conversation, not the end of it.
+              This script is updated for the UK ban on social media for under 16s. The approach stays the same: relational, not restrictive. The rules are the start of the conversation, not the end of it.
             </p>
           </div>
         )}

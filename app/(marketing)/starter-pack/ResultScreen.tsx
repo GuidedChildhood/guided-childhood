@@ -488,7 +488,7 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
               // the older ones hear about 16.
               // Justin, 12 December 2026: ages 4 to 16, ready for the ban.
               // Ban neutral, the gov.uk date only (see AnnouncementBar): the
-              // law says when, we say how to get ready for it. The younger
+              // rules say when, we say how to get ready for it. The younger
               // stages still hear about now first, never a teen product.
               : stage.id <= 2
                 ? 'Ten minutes a day, together, from now to 16. Start small, while habits are still forming.'
