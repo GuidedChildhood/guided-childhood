@@ -254,6 +254,7 @@ Titles only. Open the archive at the line number in its own index for the full e
 - The one question proof in the cloud session found three faults, none of them the laptop's key problem. Fixed two in the checker: ChatGPT now asks `gpt-6.2-sol` (OpenAI retired `gpt-5` on 11 December) and Perplexity now calls `/v1/responses` with `perplexity/sonar` (the old Sonar endpoint was retired). ChatGPT answers.
 - Still blocked, both outside the code: Perplexity's new API needs paid credits on the account, and the proxy sends the Gemini key as a bearer token where Google wants it in the `x-goog-api-key` header. No full run and no baseline yet.
 - Second proof the same day: the Gemini key now works and Gemini asks `gemini-3.5-flash` (Justin's choice; `gemini-2.5-flash` is closed to new users). ChatGPT and Gemini answer. Perplexity still returns the paid credits 403, so still no full run. PR 2006.
+- First full baseline, same day, once Perplexity credits landed: 20 questions, three engines, no errors. Perplexity named us on 1 of 20 and cited us on 2; ChatGPT and Gemini 0. Two sessions ran it by mistake within the hour; the second gave ChatGPT 1, Gemini 0, Perplexity 1, so a swing of one answer between runs is noise. The first run is the file kept. PR 2018.
 ## 15 December 2026: Make my week chains the content skills and stops at the Post Desk
 
 - New skill `.claude/skills/make-my-week`: one recording, transcribed locally, three to five moments, drafted through content-engine, family-social, sb-carousel, talking-head-video and evidence-reveal, checked by founder-voice-review, put on the Post Desk marked READY FOR REVIEW, then stops. Client details in `brand.md` and `voice.md` so it can be reused. Each correction is asked "one off or forever?". Guarded by `scripts/check-make-my-week.mjs` in wiring. Plan item 3.
@@ -299,9 +300,38 @@ face shown. Plan: plans/2026-12-15-hero-film-plan.md.
 - The 22 December school reminder (28 schools) moves to Wednesday 6 January, 09:30: schools break up on 18 December. Its "Two weeks ago" now reads "Before Christmas", and the reminder template says 35 lessons, not 34.
 - The optional LinkedIn touches (unasked follow up, cold InMail) stay off; look again from 2 February 2027.
 - The privacy notice draft (content/campaigns/school-linkedin/privacy-notice-draft.md) covers LinkedIn and two older gaps: emails we send first, and open and click tracking on the 24 school journey emails. Not live until Justin approves; he also chooses whether tracking goes off. PR 2017.
+## 15 December 2026: the hero film is recut as problem, solution, system
+
+- Justin asked for moving hands, a zoom onto the key line, the Passport stamped
+  and a lesson running. The film now runs in three labelled parts: the problem
+  (the parent's own words), the solution (the words to say, the child's timer),
+  the system (the check in, a lesson, the Passport).
+- Hands are generated clips with the real recordings keyed in; every screen is
+  the real app with the film family's made up data.
+- Same files in public/hero-film, so the homepage code is unchanged.
+- Build: videos/2026-12-15-hero-film/build2.sh.
+
+## 15 December 2026: the script deck reads as short lines, and the film has music
+
+- Justin found the script card wordy. In the deck, "Say this" is now one line
+  per sentence with the stage direction as a small "When" line, "Not this" is
+  split at "Or", "Why it works" leads with one sentence and keeps the evidence
+  behind "Read the research", and "Tonight" is numbered steps. No words in the
+  scripts table change (lib/scripts/chunks.ts).
+- The hero film is recut with that card, the check in being tapped, and a
+  generated instrumental. The homepage plays it muted with a sound button.
+- Still paragraphs: ScriptReader, MomentCard, the fridge card.
+
 ## 15 December 2026: five figures corrected at the source, two removed (migration 435)
 
 - The citation check for PR 2013 found figures in `lib/content/device-issues.ts`, `agreement-clauses.ts`, `lib/digi/horizons.ts` and the database that named no group, no year or the wrong report. Each line now says who and when, and each source constant points at the report the figure is in.
 - Removed, not softened: 69 percent of 8 to 11s gaming online (Ofcom's 2022 report, 2021 fieldwork), 97 percent of 8 to 17s playing online (not in the report it was credited to), and the 32 percent regret figure credited to 5Rights (it is Ofcom's).
 - Migration 435 corrects script 9651 and one `expert_knowledge` row. Written, not applied: it waits for Justin's yes.
 - `scripts/check-device-issues.mjs` section E holds the old wordings out. Ofcom and NSPCC refuse automated reads, so four details still want a human look at the PDFs; they are listed in PR 2014.
+
+## 15 December 2026: 435 applied (it had merged but never run); 432 recorded
+
+- 435 merged at 11:20 today and was never applied. Script 9651 still told parents "97 percent of 8 to 17 year olds play games online", a figure not in the report it credited, and DiGi's knowledge row named the wrong report. Applied as one transaction that would have rolled back unless the new wording landed and every trace of the 97 percent line was gone: now 0 in scripts and 0 in the knowledge bank. The knowledge row's embedding is null by design until the 06:40 sweep.
+- 432 was already live (both corrected sentences in script 9671, neither old one left); only its ledger row was missing.
+- 433 and 434 checked by object, not by row: the 1.4 slides hold none of the old wording, and `digi_casebook` exists with RLS and its match function.
+- Repo and ledger now agree to 435.
