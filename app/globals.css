@@ -1412,3 +1412,16 @@ html[data-play] [data-play-only] { display: revert; }
   .home-v2 .quotes-row > * { flex: 0 0 84%; scroll-snap-align: start; }
   .home-v2 .science-box, .home-v2 .science-box * { text-align: left !important; }
 }
+
+/* The two real screens on the homepage (15 December 2026): the stage check
+   result under the proof line and the settings walk. Words left, the phone
+   right; on a phone the words first and the screen cropped to its top half so
+   the section stays about one screen tall. */
+.home-v2 .shot-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 300px); gap: clamp(32px, 6vw, 88px); align-items: center; }
+.home-v2 .shot-split .sec-head, .home-v2 .shot-split .sec-head .sec-head-el { text-align: left; }
+.home-v2 .shot-cap { font-size: var(--text-sm); color: var(--ink-muted); text-align: center; margin: 12px 0 0; }
+@media (max-width: 760px) {
+  .home-v2 .shot-split { grid-template-columns: 1fr; gap: 28px; }
+  .home-v2 .shot-phone { max-width: 250px !important; max-height: 330px; border-bottom-left-radius: 0 !important; border-bottom-right-radius: 0 !important; border-bottom: none !important; }
+}
+.home-v2 .shot-split .sec-head > p { margin-left: 0 !important; }

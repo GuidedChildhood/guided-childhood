@@ -487,3 +487,9 @@ hero sub names the nightly fight, founder badge to pricing, Ask DiGi up to
 second, school and homework off the homepage, phone heads left aligned and the
 page cut from 27 screens to 22, pricing heading and one button label. Parked
 and declined points are in plans/2026-12-15-homepage-four-reviews-plan.md.
+
+## 15 December 2026: two real screens on the homepage
+
+- Justin: "Say yes if you recommend". Recommended, built: the real stage check result sits under the proof line, and the real settings walk (step 4 of 13) sits in the safe settings section.
+- Reason: every button asks for the stage check and the page never showed what comes back. Both were the top parked items from the four reviews.
+- Captures use the example child Ava through `?name=` on `/ref-reveal` and `/dev/setup-walk`; recapture from there when either screen changes.

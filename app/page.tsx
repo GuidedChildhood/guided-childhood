@@ -387,6 +387,34 @@ export default function HomePage() {
       </section>
 
       {/* ================================================================
+          WHAT THE STAGE CHECK GIVES YOU. Every button on this page asks for
+          the stage check, and until 15 December 2026 the page never showed
+          what comes back (all four reviewers, plans/2026-12-15-homepage-
+          four-reviews-plan.md). The picture is the real result screen
+          (/ref-reveal?name=Ava&tidy=1, the example child), never a drawing.
+          ================================================================ */}
+      <section aria-label="What the stage check gives you" style={{ background: 'var(--cream)', borderBottom: '1px solid var(--border)', padding: 'clamp(48px, 6vw, 80px) 24px' }}>
+        <div className="shot-split" style={{ maxWidth: '1100px', margin: '0 auto' }}>
+          <div>
+            <p className="fu eyebrow" style={{ fontFamily: 'var(--font-mono)', fontWeight: 700, letterSpacing: '.12em', textTransform: 'uppercase', color: 'var(--stage-1-text)', margin: '0 0 12px' }}>Three questions, two minutes</p>
+            <h2 className="fu" style={{ margin: '0 0 14px' }}>This is what you get back</h2>
+            <p className="fu" style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.7, maxWidth: '46ch', margin: '0 0 22px' }}>
+              Your child&rsquo;s stage, a plan that starts from the worry you told us about, and one conversation to have this week with the words written out.
+            </p>
+            <Link href="/starter-pack" data-track="home-result-cta" className="fu btn btn-gold" style={{ fontSize: 'var(--text-md)', padding: '15px 34px' }}>
+              Find my child&rsquo;s stage
+            </Link>
+          </div>
+          <div className="shot-media">
+            <div className="fu shot-phone" style={{ borderRadius: '30px', border: '6px solid var(--ink)', overflow: 'hidden', background: 'var(--white)', width: '100%', maxWidth: '280px', margin: '0 auto' }}>
+              <Image src="/marketing/stage-result.png" alt="The stage check result in the app: Ava's plan is ready, Stage 3 Explorer, starting from the worry the parent chose" width={780} height={1400} sizes="(max-width: 640px) 70vw, 280px" loading="lazy" style={{ width: '100%', height: 'auto', display: 'block' }} />
+            </div>
+            <p className="shot-cap">The real result screen, with an example child.</p>
+          </div>
+        </div>
+      </section>
+
+      {/* ================================================================
           INSIDE GUIDED CHILDHOOD — three cards, one real screen each, a
           heading and one line (Justin, 15 December 2026: "his seems
           clearer"). Each line is something the product does: the script
@@ -625,20 +653,35 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
           ================================================================ */}
       <section aria-label="Safe settings by age" style={{ background: 'var(--cream)', borderTop: '1px solid var(--border)', padding: 'clamp(72px, 9vw, 108px) 24px' }}>
         <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
-          <div className="sec-head" style={{ textAlign: 'center', marginBottom: '0' }}>
+          <div className="shot-split">
+          <div className="sec-head" style={{ marginBottom: '0' }}>
             <Problem n={6} topic="Phone settings">
               &ldquo;This was a huge waste of money time and energy.&rdquo; A parent, on a parental control app.
             </Problem>
             <h2 className="fu" style={{ margin: '0 0 14px' }}>
               Safe settings that grow with them
             </h2>
-            <p className="fu" style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.75, maxWidth: '560px', margin: '0 auto' }}>
-              Step by step settings for their age on the phone, tablet and console they actually have. Every two weeks DiGi asks if anything new has arrived, and the settings loosen as they show they&rsquo;re ready.
+            <p className="fu" style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.75, maxWidth: '560px', margin: 0 }}>
+              Step by step settings for their age on the phone, tablet and console they actually have, each menu checked on the maker&rsquo;s own help page. Every two weeks DiGi asks if anything new has arrived, and the settings loosen as they show they&rsquo;re ready.
             </p>
+            <div className="fu" style={{ marginTop: '24px' }}>
+              <Link href="/starter-pack" data-track="home-settings-cta" className="btn btn-gold" style={{ fontSize: 'var(--text-md)', padding: '15px 34px' }}>
+                Find my child&rsquo;s stage
+              </Link>
+            </div>
+          </div>
+          <div className="shot-media">
+            <div className="fu shot-phone" style={{ borderRadius: '30px', border: '6px solid var(--ink)', overflow: 'hidden', background: 'var(--white)', width: '100%', maxWidth: '280px', margin: '0 auto' }}>
+              <Image src="/marketing/settings-walk.png" alt="Set it up with me in the app: step 4 of 13 for Ava's iPad, lock the settings with a passcode, with the menus to tap in order" width={780} height={1384} sizes="(max-width: 640px) 70vw, 280px" loading="lazy" style={{ width: '100%', height: 'auto', display: 'block' }} />
+            </div>
+            <p className="shot-cap">One step a screen. Here, step 4 of 13 for an iPad.</p>
+          </div>
+          </div>
+          <div>
             {/* The ten apps parents look up most (lib/app-safety/home-apps.ts), so
                 the homepage passes its trust to the app pages that answer
                 "is it safe" (search plan step 4, 10 December 2026). */}
-            <nav aria-labelledby="home-apps" style={{ marginTop: '32px' }}>
+            <nav aria-labelledby="home-apps" style={{ marginTop: '40px' }}>
               <p id="home-apps" className="eyebrow" style={{ fontFamily: 'var(--font-mono)', fontWeight: 700, letterSpacing: '.12em', textTransform: 'uppercase', color: 'var(--ink-muted)', margin: '0 0 14px' }}>Is it safe? The apps parents look up most</p>
               <ul className="home-apps" style={{ listStyle: 'none', padding: 0, margin: '0 auto', maxWidth: '720px', display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '10px' }}>
                 {HOME_APPS.map(slug => {
@@ -653,11 +696,6 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
               </ul>
               <Link href={HUB_PATH} data-track="home-apps-all" style={{ display: 'inline-flex', alignItems: 'center', minHeight: '44px', marginTop: '8px', fontSize: 'var(--text-sm)', fontWeight: 700, color: 'var(--ink)', textDecorationColor: 'var(--terracotta-dark)', textUnderlineOffset: '3px' }}>Every app, by age</Link>
             </nav>
-            <div className="fu" style={{ marginTop: '24px' }}>
-              <Link href="/starter-pack" data-track="home-settings-cta" className="btn btn-gold" style={{ fontSize: 'var(--text-md)', padding: '15px 34px' }}>
-                Find my child&rsquo;s stage
-              </Link>
-            </div>
           </div>
         </div>
       </section>
