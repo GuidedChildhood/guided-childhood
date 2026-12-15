@@ -117,3 +117,20 @@ cut from it, so the tune is always the same one.
 | --- | --- |
 | Four takes of the full song, 50 seconds each | 29.08 |
 | Four takes of the opening and sign off only, 18 seconds each | 10.48 |
+
+## Made, 15 December 2026: four takes of the full song, 29.08 credits
+
+ElevenLabs Music v2.5, 50 seconds. Checked by speech to text, not by ear.
+
+| Take | Job | Words |
+| --- | --- | --- |
+| **R2B, recommended** | 54e1a4e8-e3a9-49ca-9517-0f3acef1187a | Every line there. DiGi's name right in the short cuts. One stray "team" after "Ready at sixteen" |
+| R2A, second | e2650712-9528-45cc-9f93-8f4f9b90ab00 | Every line there. Name heard as "DG", "screens away" as "screams away", two small stutters |
+| R2C, out | 347f19a0-1663-478a-af11-e256c0d15501 | "Stamp by stamp" sung as something else, several repeats |
+| R2D, out | b5b04e49-f259-49f3-8b24-c89999ebb38a | "Learn a little, play a little" is missing |
+
+Every take has a few seconds of music before the singing, and the chorus runs
+13 seconds. So `cut-takes.py` makes a weekly opening without "Learn a little,
+play a little, talk when the screen time ends", with its joins on the beat:
+B opening 11.2 s, B sign off 7.8 s, full song 47.8 s. The pictures cover about
+ten seconds and five seconds, so both need slowing slightly to fit.
