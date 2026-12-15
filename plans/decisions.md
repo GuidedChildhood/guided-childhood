@@ -346,6 +346,7 @@ no longer reviews the Triggernometry interview: nobody has read a transcript,
 so it uses the episode title only. Carousel A, short S1, the clip shorts, the
 newsletter and the quote cards stay on hold. Wording and what was removed:
 research/2026-12-14-phone-is-not-the-worry/05-verification-15-dec.md.
+
 ## 15 December 2026: the ban date is 26 May 2027 everywhere, and the school LinkedIn choices
 
 - Justin: "yes go ahead with all four". The schools checklist (two live rows), nine parent surfaces, a parent script and DiGi's forecast now give 26 May 2027 instead of spring 2027. Nothing calls it law: the draft regulations are affirmative and neither House has approved them (facts F5 to F10). Discord is off the outside the ban list. Before and after: content/campaigns/2026-12-08-ban-date/live-text-fixes-2026-12-15.md. Left for Justin: the KS4 readiness lesson, and whether to retire the old static pages in public/ (their ban lines are fixed).
@@ -385,6 +386,7 @@ research/2026-12-14-phone-is-not-the-worry/05-verification-15-dec.md.
 
 ### 15 December 2026: Monday AI gaps loop, first run
 Three gap questions from the 15 December engines check: r5 earn screen time by jobs (/kids-app, PR 2023), r4 first phone (/guides/new-phone-for-christmas, PR 2021), r2 what to say (/scripts, PR 2022). The five guides for a7 to a10 were already rewritten in PR 1999 today, so the guide slot went to the Christmas phone guide. Posts GDC-108 to 110 plus three family Facebook pieces and VIDEOS TO MAKE 15 December 2026 are in Drive, each held until its page merges. Claude engine row not run: no ANTHROPIC_API_KEY in the environment.
+
 ## 15 December 2026: 435 applied (it had merged but never run); 432 recorded
 
 - 435 merged at 11:20 today and was never applied. Script 9651 still told parents "97 percent of 8 to 17 year olds play games online", a figure not in the report it credited, and DiGi's knowledge row named the wrong report. Applied as one transaction that would have rolled back unless the new wording landed and every trace of the 97 percent line was gone: now 0 in scripts and 0 in the knowledge bank. The knowledge row's embedding is null by design until the 06:40 sweep.
