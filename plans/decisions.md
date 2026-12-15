@@ -451,3 +451,10 @@ Three gap questions from the 15 December engines check: r5 earn screen time by j
 - Justin: the lessons on the homepage should be a sample, then a set pathway to continue. The stage cards now say "Try a sample lesson", and each `/try` page ends on that stage's real lessons in curriculum order with the sample marked, the Passport stamp and the stage check (`components/marketing/SamplePath.tsx`).
 - The sample is still one whole lesson per stage and still indexed; only the framing and the ending changed.
 - Later the same evening Justin asked how the sample gives "just a bit". This replaces the 26 November whole lesson: `/try` now sends only the starter slides and the first stretch of teaching, up to the first quick check (`sampleSlides` in `lib/content/try-lessons.ts`), then one closing slide. One parent note stays open; the rest are named as coming with the full lesson.
+
+## 15 December 2026: the whole homepage matches the hero on a phone
+Justin: "give the whole homepage a size check to match". Under 600px the
+homepage steps its type tokens down one notch (body 15px, lead 16px), section
+headings to 25px, card headings 17px, buttons slimmer but still 44px to tap,
+sections 44px top and bottom. Fields stay 16px so iOS does not zoom. Desktop
+unchanged. One rule block in app/globals.css, no inline style edits. PR 2038.
