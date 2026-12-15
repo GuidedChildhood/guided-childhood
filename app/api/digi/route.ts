@@ -475,7 +475,11 @@ export async function POST(request: Request) {
   // CEOP line, because those are fixed words and no model is called for them.
   // Null for an ordinary question, which the limits answer as before. A photo
   // never takes this path: the image gate above has its own fixed words.
-  const floor = image ? null : safetyFloorReply(message, incident)
+  const floor = image ? null : safetyFloorReply({
+    crisis: hasCrisisLanguage(message), crisisOpener: CRISIS_OPENER,
+    safeguarding: hasSafeguardingLanguage(message), safeguardingOpener: SAFEGUARDING_OPENER,
+    incident,
+  })
 
   if (!isPaid && !limitApplies && !isAllowlisted(user.email)) {
     const allowed = await useSchoolPass(supabase, 'digi', crypto.randomUUID(), true)
