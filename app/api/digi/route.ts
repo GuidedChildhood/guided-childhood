@@ -47,6 +47,7 @@ import { classifyImage, type GateOutcome } from '@/lib/digi/image-gate'
 import { CHECK_SHAPE, followupForCheck } from '@/lib/digi/screenshot-check'
 import { inferAppCheck, ageInText, appCheckBlock } from '@/lib/digi/app-check'
 import { inferSetupAsk, setupBlock, setupHref, asBand } from '@/lib/setup-with-me/walk'
+import { safetyFloorReply } from '@/lib/digi/safety-floor'
 import { isIncidentKey, inferIncident, incidentOpener, incidentShape, incidentFollowups, type IncidentKey } from '@/lib/digi/incident'
 
 const anthropic = new Anthropic({
@@ -165,6 +166,15 @@ Weigh everything below by HOW TO WEIGH WHAT FOLLOWS in your standing instruction
 function gateResponse(): Response {
   return new Response(IMAGE_GATE_REPLY, {
     headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store', 'X-Digi-Image-Gate': 'stop' },
+  })
+}
+
+// The safety floor's answer (lib/digi/safety-floor.ts): fixed words sent as the
+// reply itself, like the image gate's, when a limit would otherwise have
+// refused a parent on a bad night. No model, no count, nothing written.
+function floorResponse(text: string): Response {
+  return new Response(text, {
+    headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store', 'X-Digi-Safety-Floor': '1' },
   })
 }
 
@@ -459,9 +469,18 @@ export async function POST(request: Request) {
   // else past their free days is told plainly. This route sits outside the
   // dashboard gate, so until now a lapsed account could still reach DiGi by
   // calling it directly; the page was locked and the door behind it was not.
+  // THE SAFETY FLOOR (15 December 2026). Worked out once, before the three
+  // limits below, and sent in place of each refusal: a parent who is out of
+  // chats still gets the crisis line, the ten minutes of a bad night or the
+  // CEOP line, because those are fixed words and no model is called for them.
+  // Null for an ordinary question, which the limits answer as before. A photo
+  // never takes this path: the image gate above has its own fixed words.
+  const floor = image ? null : safetyFloorReply(message, incident)
+
   if (!isPaid && !limitApplies && !isAllowlisted(user.email)) {
     const allowed = await useSchoolPass(supabase, 'digi', crypto.randomUUID(), true)
     if (!allowed) {
+      if (floor) return floorResponse(floor)
       return NextResponse.json(
         { error: 'Membership needed', schoolPassLimit: SCHOOL_PASS_DIGI },
         { status: 402 },
@@ -474,6 +493,7 @@ export async function POST(request: Request) {
   if (limitApplies) {
     const { digiDailyLimit } = await getTrialConfig()
     if (currentCount >= digiDailyLimit) {
+      if (floor) return floorResponse(floor)
       return NextResponse.json(
         { error: 'Daily limit reached', messagesUsedToday: currentCount, limit: digiDailyLimit },
         { status: 429 },
@@ -490,6 +510,7 @@ export async function POST(request: Request) {
   if (isPaid && !limitApplies && !isAllowlisted(user.email)) {
     const { memberDigiDailyLimit } = await getTrialConfig()
     if (currentCount >= memberDigiDailyLimit) {
+      if (floor) return floorResponse(floor)
       return NextResponse.json(
         { error: 'Daily limit reached', fairUse: true, messagesUsedToday: currentCount, limit: memberDigiDailyLimit },
         { status: 429 },
