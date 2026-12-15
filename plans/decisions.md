@@ -480,3 +480,10 @@ Justin: "one sample of a bit of the lesson and other ones just short text to
 show what's covered". The stage cards list three lesson titles each and carry
 no button. One "Try a sample lesson" button under the row opens the first part
 of the Builder lesson (ks2-06). The other /try pages still exist for old links.
+
+## 15 December 2026: homepage after four expert reviews
+Four agents scored the homepage 5 to 6.5. Adopted through the feedback filter:
+hero sub names the nightly fight, founder badge to pricing, Ask DiGi up to
+second, school and homework off the homepage, phone heads left aligned and the
+page cut from 27 screens to 22, pricing heading and one button label. Parked
+and declined points are in plans/2026-12-15-homepage-four-reviews-plan.md.

@@ -213,7 +213,7 @@ export default function HeroFilm({ photo, photoAlt }: { photo: string; photoAlt:
         background: 'var(--white)', borderTop: '1px solid var(--border)',
       }}>
         <div aria-live="off" style={{ flex: '1 1 auto', minWidth: 0 }}>
-          <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase', color: 'var(--terracotta-dark)', marginBottom: 2 }}>
+          <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase', color: 'var(--stage-1-text)', marginBottom: 2 }}>
             {shown.part}
           </div>
           <div data-hero-line style={{ fontFamily: 'var(--font-display)', fontSize: '1.08rem', fontWeight: 800, letterSpacing: '-.02em', lineHeight: 1.2, color: 'var(--ink)' }}>

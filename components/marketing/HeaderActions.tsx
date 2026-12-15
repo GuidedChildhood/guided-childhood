@@ -85,7 +85,7 @@ export default function HeaderActions() {
         {member ? 'Settings' : 'Log in'}
       </Link>
       <Link href={member ? '/dashboard' : '/starter-pack'} className="btn btn-green hdr-cta">
-        {member ? 'My dashboard' : 'Get Started'}
+        {member ? 'My dashboard' : (<><span className="hdr-long">Find my child&rsquo;s stage</span><span className="hdr-short">Get Started</span></>)}
       </Link>
     </div>
   )
