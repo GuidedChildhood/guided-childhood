@@ -293,3 +293,15 @@ face shown. Plan: plans/2026-12-15-hero-film-plan.md.
   the real app with the film family's made up data.
 - Same files in public/hero-film, so the homepage code is unchanged.
 - Build: videos/2026-12-15-hero-film/build2.sh.
+
+## 15 December 2026: the script deck reads as short lines, and the film has music
+
+- Justin found the script card wordy. In the deck, "Say this" is now one line
+  per sentence with the stage direction as a small "When" line, "Not this" is
+  split at "Or", "Why it works" leads with one sentence and keeps the evidence
+  behind "Read the research", and "Tonight" is numbered steps. No words in the
+  scripts table change (lib/scripts/chunks.ts).
+- The hero film is recut with that card, the check in being tapped, and a
+  generated instrumental. The homepage plays it muted with a sound button.
+- Still paragraphs: ScriptReader, MomentCard, the fridge card.
+

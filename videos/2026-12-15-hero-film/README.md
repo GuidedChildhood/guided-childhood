@@ -38,3 +38,12 @@ system. `build2.sh` makes it; `make-strips.py` draws the caption strips.
 Order: the problem (the fight, in the parent's words), the solution (the words
 to say, the child's timer), the system (the check in, the lessons, the
 Passport). 24 seconds, 1080 by 1250, silent, loops.
+
+## Third pass, same day: the new script card, the check in tap, music
+
+Justin: add music, run through the real flow (the check in, the scripts), and
+the script card looked too wordy. The card was rebuilt in the app first (short
+lines, see `DeckViewer.tsx`), then filmed from `/ref-script-deck`
+(`screens/script-say.png`). The check in is now shown being tapped before the
+row that says it is sorted. `music/bed.mp3` is a generated instrumental, 30
+seconds. The homepage plays the film muted with a round button for the sound.
