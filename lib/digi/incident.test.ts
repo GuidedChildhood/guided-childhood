@@ -2,6 +2,8 @@ import { test } from 'node:test'
 import assert from 'node:assert/strict'
 import { INCIDENTS, INCIDENT_KEYS, incidentOpener, incidentShape, inferIncident, incidentFollowups, isIncidentKey } from './incident'
 import { UK_ROUTES } from './uk-routes'
+import { incidentPlaybookOnly } from './incident'
+import { safetyFloorReply, FLOOR_CLOSE } from './safety-floor'
 import { IMAGE_GATE_REPLY } from './image-input'
 
 // An em or en dash, or a spaced hyphen inside a line. A '- ' at the start
@@ -63,4 +65,29 @@ test('the shape never repeats the steps and books two check ins, tomorrow and th
   }
   assert.equal(isIncidentKey('sextortion'), true)
   assert.equal(isIncidentKey('nope'), false)
+})
+
+test('the safety floor: a parent out of chats still gets the fixed words, and only those', () => {
+  // The openers live in lib/digi/safety.ts, which cannot load without an
+  // install, so the shape they share is stood in for here.
+  const crisisOpener = 'This needs a real person. If anyone is in immediate danger, call 999. Samaritans are on 116 123. What follows is the words around that.\n\n'
+  const safeguardingOpener = 'Report it to CEOP at ceop.police.uk. What follows is the words for your child.\n\n'
+  const base = { crisis: false, crisisOpener, safeguarding: false, safeguardingOpener, incident: null }
+  for (const k of INCIDENT_KEYS) {
+    const floor = safetyFloorReply({ ...base, incident: k })
+    assert.equal(floor, incidentPlaybookOnly(k), k)
+    assert.match(floor ?? '', /Breathe first/, k)
+    assert.match(floor ?? '', /Where to report/, k)
+    assert.match(floor ?? '', /call 999/, k)
+    assert.doesNotMatch(floor ?? '', /Below are the words|What follows/, `${k} promises nothing that is not coming`)
+    assert.doesNotMatch(floor ?? '', DASH, k)
+  }
+  const crisis = safetyFloorReply({ ...base, crisis: true, incident: 'bullying' })
+  assert.match(crisis ?? '', /Samaritans/, 'crisis comes before a playbook')
+  assert.doesNotMatch(crisis ?? '', /What follows|Breathe first/)
+  assert.ok((crisis ?? '').endsWith(FLOOR_CLOSE))
+  const ceop = safetyFloorReply({ ...base, safeguarding: true })
+  assert.match(ceop ?? '', /CEOP/)
+  assert.doesNotMatch(ceop ?? '', /What follows/)
+  assert.equal(safetyFloorReply(base), null, 'an ordinary question still meets the limit')
 })

@@ -130,13 +130,24 @@ const ask = {
     return { text, urls }
   },
 
-  // Perplexity's answer API, which searches by default.
+  // Perplexity's Agent API (the old /chat/completions Sonar endpoint was
+  // retired in December 2026). Search is a tool now, and the sources come back
+  // as their own output item beside the message.
   async perplexity(q, e) {
-    const j = await post('https://api.perplexity.ai/chat/completions', { authorization: `Bearer ${keyFor('perplexity')}` },
-      { model: e.model, messages: [{ role: 'user', content: q }] })
-    const text = j.choices?.[0]?.message?.content ?? ''
-    const urls = [...(j.citations ?? []), ...(j.search_results ?? []).map(s => s.url)].filter(Boolean)
-    return { text, urls }
+    const j = await post('https://api.perplexity.ai/v1/responses', { authorization: `Bearer ${keyFor('perplexity')}` },
+      { model: e.model, input: q, tools: [{ type: 'web_search' }] })
+    let text = ''
+    const urls = []
+    for (const item of j.output ?? []) {
+      if (item.type === 'search_results') for (const r of item.results ?? []) if (r.url) urls.push(r.url)
+      for (const c of item.content ?? []) {
+        if (c.type === 'output_text') {
+          text += c.text
+          for (const an of c.annotations ?? []) if (an.url) urls.push(an.url)
+        }
+      }
+    }
+    return { text, urls: [...new Set(urls)] }
   },
 }
 

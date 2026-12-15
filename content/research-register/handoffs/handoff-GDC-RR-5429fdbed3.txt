@@ -1,0 +1,125 @@
+GDC RESEARCH HANDOFF  GDC-RR-5429fdbed3
+Stage 1 complete, ready for Stage 2 editorial production
+Schema 1.1.0  handoff version 1  created 2026-12-15T09:32:43.086Z
+Register version 7  source commit 2a740fb9
+
+STATUS
+  production status: EDITORIAL READY
+  editorial priority: BANK
+  Claude review: CLAUDE REVIEWED, EDIT, 2026-12-15T09:32:38.000Z
+  GDC post number: 107
+  This number already exists in content/gdc-post-register.md. Stage 1 never assigns one.
+
+THE STORY
+  proposed title: In a US national survey of 3 to 5 year olds, the fewer family routines a child had, the more often screens, short sleep and little outdoor play showed up together.
+  angle: Open on the finding with its numbers, then be exact: parent reported answers from one survey, children aged 3 to 5 in the United States, an association and not a cause. The routines in question are reading, storytelling or singing, family meals and a regular bedtime. Say plainly that we build a routines tool, so the finding suits us, and that is why the limits come first. The takeaway for a parent is small and practical: routines are things a family can change, but this study does not show that changing them changes the screen time. Land on the stage check as the place to start, never on a promise.
+  ONE STORY: Children with more infrequent family routines were far more likely to have two or more of high screen time, short sleep and low outdoor play.
+  ONE TENSION: The pattern is strong and graded, but it is one parent describing both the routines and the child, so it cannot say which causes which.
+  ONE GDC BELIEF: Routines are something a family can shape together, without a ban and without surrender.
+  ONE TAKEAWAY: A regular bedtime and a shared meal or story are worth looking at, and the research so far says they travel together with the other habits, not that they fix them.
+
+THE RESEARCH
+  Family routines and co-occurring high screen time, short sleep, and low outdoor play in US preschool children: repeated cross-sectional analyses of the National Survey of Children’s Health, 2023 2025
+  Li Liu, Weining Fei, Zile Fan
+  Frontiers in Public Health, published 2026-12-15
+  https://doi.org/10.3389/fpubh.2026.2034147
+  DOI 10.3389/fpubh.2026.2034147   PMID none
+  design: longitudinal cohort
+  sample: not extractable   ages: 3 to 5   country: US
+  peer reviewed: yes   preregistered: not stated
+  funding: none declared in the record
+  found by streams 01, 04, 08, 19, 21 via crossref
+
+FIGURES CLEARED FOR USE
+  11,691 children aged 3 to 5 in 2023 and 7,287 in 2024, National Survey of Children's Health
+  17.4 percent in 2023 and 17.5 percent in 2024 had two or more of high screen time, short sleep and low outdoor play
+  8.5 percent with no infrequent routine rose to 41.8 percent with three or four, in 2023
+  8.1 percent with no infrequent routine rose to 45.9 percent with three or four, in 2024
+  adjusted prevalence ratios 1.63, 2.15 and 3.44 in 2023, and 1.57, 2.23 and 3.68 in 2024, for one, two and three or four infrequent routines
+  published in Frontiers in Public Health on 15 December 2026
+
+DO NOT QUOTE
+  the sample size, which could not be extracted from the available text
+  that routines cause lower screen time or better sleep, the study is cross sectional
+  that fixing routines fixes screen time, sleep or outdoor play
+  any claim about children aged 6 and over, the sample is 3 to 5 year olds
+  any claim about UK children, the sample is US
+  that the 2025 result confirms the earlier years as a pre registered test, the plan was not independently registered
+  any outcome for a child using our product
+
+WHAT THIS DOES NOT PROVE
+  That a family which adds a bedtime or a shared meal will see less screen time.
+  That the routines are the cause and the screen time the effect, or the other way round.
+  That anything about this applies to UK families or to children of 6 and over.
+  That Guided Childhood's approach works. The study did not test any product.
+
+LIMITATIONS
+  Every measure is one parent reported item, with no device measured sleep or activity.
+  The same parent reports routines and outcomes, so shared method variance may inflate the association.
+  Cross sectional, so reverse causation is open, and residual confounding such as work schedules, household chaos and temperament is likely.
+  The study's cut points are more permissive than guidelines, and outdoor play has no guideline threshold.
+  Many sensitivity analyses were run without correction for multiple comparisons.
+  Ages 3 to 5 in the United States only.
+
+CONTRADICTORY OR NULL EVIDENCE
+  No outside work was searched in this run. The authors themselves list reverse causation and confounding as live explanations, and note that the association held across their own sensitivity checks, which does not remove either.
+
+THE VERIFICATION, WHAT COPY MUST RESPECT
+  Design: Repeated cross sectional survey analysis with survey weighted Poisson regression. The 2025 analysis used a plan written after downloading the file and before reading records, not independently registered.
+  Sample: Children aged 3 to 5 in the United States whose parents answered the National Survey of Children's Health, weighted to represent US children. Not UK, and not children of 6 and over.
+  Cause or association: Association only. Word it as: children with more infrequent routines were more likely to have these habits together. Never as routines cause or prevent them.
+  Strongest objection, concede it in the post: A careful sceptic would say that busy or stressed households have both fewer routines and more screen time and less sleep, and that one parent answering every question will tend to describe the household in a consistent way, so the gradient may reflect the household and not the routines.
+  What a parent or teacher can do with it: A parent can look at bedtime, shared meals and a story as habits worth noticing. Nothing here says adding them will change screen time, so the practical line is a place to start looking, not a fix.
+  Never use it to claim: Do not say routines cause or reduce screen time, that this applies to UK or older children, that the 2025 result was pre registered, or that it shows our product works. Never claim an outcome for a child.
+
+MEDIA COVERAGE
+  Coverage was not searched. The likely misreading is a headline that family routines protect children from screens, when the paper reports an association in parent reported survey answers.
+
+CLAIM BY CLAIM
+  [VERIFIED] The study analysed the National Survey of Children's Health for children aged 3 to 5: 11,691 in 2023, 7,287 in 2024 and 6,398 in 2025.
+      basis: Methods, full text: public use topical files, parent reported, address based US household survey, child survey weights. Samples of 11,691, 7,287 and 6,398.
+  [VERIFIED] Two or more unfavourable behaviours affected 17.4 percent of children in 2023 and 17.5 percent in 2024, and about 40 percent with guideline aligned cut points.
+      basis: Results: 17.4 and 17.5 percent on the study's own cut points, 39.8 and 40.3 percent on guideline aligned cut points. The study's cut points are more permissive than guidelines, which the authors say.
+  [VERIFIED] Against no infrequent routine, adjusted prevalence ratios for one, two and three or four infrequent routines were 1.63, 2.15 and 3.44 in 2023, and 1.57, 2.23 and 3.68 in 2024.
+      basis: Results table, full text. 2023: 1.63 (95 percent CI 1.30 to 2.10), 2.15 (1.73 to 2.86), 3.44 (2.66 to 4.49). 2024: 1.57 (1.16 to 2.20), 2.23 (1.63 to 3.12), 3.68 (2.69 to 5.22). Adjusted for age, sex, race and ethnicity, poverty ratio, adult education and family structure.
+  [VERIFIED] The share with two or more unfavourable behaviours rose from 8.5 percent with no infrequent routine to 41.8 percent with three or four in 2023, and from 8.1 to 45.9 percent in 2024.
+      basis: Results, full text, stated in both the abstract and the prevalence gradient paragraph.
+  [VERIFIED] In 2025 each additional infrequent routine was associated with a higher prevalence of high screen time (aPR 1.30) and short sleep (aPR 1.27), with outdoor play not asked that year.
+      basis: Results, 2025 analysis: per routine aPR 1.30 (95 percent CI 1.20 to 1.41) for high screen time and 1.27 (1.14 to 1.44) for short sleep. Ratios, not odds. The 2025 plan was written after the file was downloaded and before any records were read, and was not registered on an independent platform.
+  [VERIFIED] The routines counted were reading, storytelling or singing and family meals on 0 to 3 days a week, and an irregular bedtime.
+      basis: Methods, full text, exposure definition.
+  [VERIFIED] The design is repeated cross sectional, so it cannot show that routines cause the other behaviours or that changing routines changes them.
+      basis: The authors state they cannot show change within children and that reverse causation cannot be ruled out. Their own conclusion calls for longitudinal and intervention research with device based measures.
+
+EVIDENCE CONFIDENCE
+  HIGH that the paper says what is written here: the full text was read. MODERATE as a picture of US children aged 3 to 5: large weighted national samples, but single parent reported items and one respondent for both routines and outcomes. LOW as a guide to UK children, to older children, or to what a family would see by changing routines.
+
+UNRESOLVED VERIFICATION QUESTIONS
+  Whether Justin wants a US preschool sample as a lead at all, since the customer is a UK parent of a child from 4 to 16 and the overlap is only the youngest end.
+
+GUIDED CHILDHOOD
+  beliefs this touches:
+  Connection is the protection, and a routine is something a parent and child set up together. The study sits beside that belief and does not prove it.
+  This finding flatters what we sell, because we build routines and a shared plan. That earns more scrutiny, so the limits and the cause line lead the post and the product comes last, once, as a place to start.
+  product implications:
+    digitalPathwayOS: No change.
+    schoolLesson: No change.
+    parentTool: The proof path is the stage check and the family plan: a routine is something the parent and child set and the check in tracks. The post may say that our tool helps a family set a routine. It must not say routines fix screen time.
+    digi: No change. DiGi never allows or denies and must not cite this study as evidence that our routines work.
+    historyChecker: No change.
+
+PRODUCTION DIRECTION
+  audience: Parents of children from 4 to 8, the end of the age range this sample touches. Not school leads.
+  platforms: LinkedIn post
+  urgency: Medium. Published today, so it is current. It does not expire, but it is best used in the week it is new.
+
+FOR STAGE 2
+  Read this against the GDC Daily Content Operating System, the Current
+  Posting Pack and the GDC POST REGISTER mirror in this folder.
+  (An earlier version of this template also named a Story Bible. The audit
+  on 10 November found no such document in Drive, so it is not listed.)
+  Normal LinkedIn length is 120 to 220 words. The question goes last with
+  nothing after it. No link in the post body: it belongs in the first
+  comment. No dashes anywhere. Nothing publishes without Justin.
+
+  Machine readable version of this handoff: content/research-register/handoffs/handoff-GDC-RR-5429fdbed3.json
