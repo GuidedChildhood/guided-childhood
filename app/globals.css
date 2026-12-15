@@ -1361,3 +1361,8 @@ html[data-play] [data-play-only] { display: revert; }
 @media (max-width: 600px) {
   .digi-greeter { left: 12px; right: 12px; width: auto; bottom: max(12px, calc(env(safe-area-inset-bottom) + 8px)); }
 }
+.digi-greeter-how {
+  margin-left: auto; min-height: 44px; padding: 0 16px; border-radius: var(--radius-btn); border: 1.5px solid var(--ink);
+  background: var(--white); font-family: var(--font-display); font-weight: 800; font-size: var(--text-sm); color: var(--ink); cursor: pointer;
+}
+@media (max-width: 600px) { .digi-greeter { padding: 10px 12px; } }
