@@ -1,15 +1,72 @@
 import type { Metadata } from 'next'
+import type { CSSProperties } from 'react'
 import { pageMetadata } from '@/lib/seo/meta'
 import Link from 'next/link'
 import { STAGES } from '@/lib/content/stages'
 import PrintButton from './PrintButton'
 import { PrintBrandHeader, PrintBrandFooter } from '@gc/shared/components/PrintBrand'
+import GuideScript, { type GuideScriptData } from '@/components/guides/GuideScript'
+import { JsonLd, faqPage } from '@/lib/seo/json-ld'
+import { createAdminClient } from '@/lib/supabase/admin'
+
+// THE QUESTION THIS PAGE ANSWERS (AI visibility check, 15 December 2026).
+//
+// ChatGPT, Gemini and Perplexity were asked "Is there an app that tells parents
+// what to say to their child about phones?" and none of them named us. They
+// cited small sites instead (content/seo/ai-visibility/2026-12-15-engines.md).
+// This page opened with "The conversations that change everything" and never
+// said yes. So it now answers first, in plain words, then shows one script in
+// full, the same shape as the rewritten guides (PR 1999).
+//
+// Every number on it is read from the database when the page is built, never
+// typed in: lib/content/proof.ts says the marketing pages have been wrong about
+// the script count before. Rebuilt once a day.
+export const revalidate = 86400
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Conversation scripts for every stage of digital parenting',
-  description: 'Word for word scripts for every stage of digital parenting. Screen time, bedroom rules, the algorithm conversation, online safety. Five stages, ages 4 to 16.',
+  title: 'Is there an app that tells parents what to say about phones?',
+  description: 'Yes. Guided Childhood gives parents word for word scripts for talking to their child about phones, screens and online life, for ages 4 to 16.',
   path: '/scripts',
 })
+
+// Shown in full on this page: a first phone AND the phone at night, the two
+// questions parents ask most about phones. Chosen 15 December 2026.
+const SHOWN_SCRIPT_ID = '4d537f39-c9b2-4730-ab60-06fbfcd3d0c6'
+
+// The same three parts /say/<id> shows anyone with the link, read exactly as
+// app/(marketing)/guides/[slug]/page.tsx reads them. Scripts live in the
+// database (non negotiable 6). Null on any failure, and the page still builds.
+async function shownScript(): Promise<GuideScriptData | null> {
+  try {
+    const { data } = await createAdminClient()
+      .from('scripts')
+      .select('id, title, situation, say_this, not_this')
+      .eq('id', SHOWN_SCRIPT_ID)
+      .maybeSingle()
+    if (!data || !data.say_this || !data.not_this) return null
+    return { id: data.id, title: data.title, situation: data.situation, sayThis: data.say_this, notThis: data.not_this }
+  } catch { return null }
+}
+
+// How many scripts there are, and how many the four free days open (the
+// starter_set rows, which the RLS policy "A live trial sees the starter set"
+// from migration 201 gates). Counted, not claimed. Null on failure, and the
+// copy falls back to words that stay true without a number.
+async function scriptCounts(): Promise<{ total: number; starter: number } | null> {
+  try {
+    const db = createAdminClient()
+    const [all, starter] = await Promise.all([
+      db.from('scripts').select('id', { count: 'exact', head: true }),
+      db.from('scripts').select('id', { count: 'exact', head: true }).eq('starter_set', true),
+    ])
+    if (all.count == null || starter.count == null) return null
+    return { total: all.count, starter: starter.count }
+  } catch { return null }
+}
+
+const SECTION: CSSProperties = { maxWidth: '760px', margin: '0 auto', padding: '0 24px' }
+const H2: CSSProperties = { fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-xl)', lineHeight: 1.2, color: 'var(--ink)', margin: '0 0 12px' }
+const BODY: CSSProperties = { fontSize: 'var(--text-md)', lineHeight: 1.75, color: 'var(--ink-soft)', margin: '0 0 14px', maxWidth: '64ch' }
 
 const STAGE_COLORS = [
   { bg: 'var(--stage-1)', border: 'var(--stage-1)', deep: 'var(--terracotta)', wash: 'var(--terracotta-lt)' },
@@ -19,7 +76,38 @@ const STAGE_COLORS = [
   { bg: 'var(--stage-5)', border: 'var(--stage-5)', deep: 'var(--terracotta)', wash: 'var(--terracotta-lt)' },
 ]
 
-export default function ScriptsPage() {
+export default async function ScriptsPage() {
+  const [script, counts] = await Promise.all([shownScript(), scriptCounts()])
+
+  // The answer, in the words the question was asked in. Each sentence is
+  // something the code does: the count and the starter set are read above, the
+  // four free days are TRIAL_DAYS in lib/access.ts, and the parts held back for
+  // the app are the columns /say/<id> leaves out of its select. Counted 15
+  // December 2026: why_it_works on all 343, if_they_push_back and check_back on
+  // 155, which is why the copy says "every" for one and "many" for the others.
+  const answer = "Yes. Guided Childhood gives parents word for word scripts for the hard conversations about phones, screens and online life, matched to your child's stage from age 4 to 16."
+  const howMany = counts ? `There are ${counts.total} of them in the app.` : 'There are over 300 of them in the app.'
+  const holds = 'Each one gives you the moment it is for, what to say, and what not to say. In the app every script also tells you why it works, and many give you their likely comeback, your reply to it, and when to check back on how it went.'
+  const free = counts
+    ? `Five are on this page, free for anyone to read. Your four free days in the app open a starter set of ${counts.starter}, and members get all ${counts.total}.`
+    : 'Five are on this page, free for anyone to read. Your four free days in the app open a starter set, and members get every one.'
+  const ages = `Ages 4 to 16, in five stages: ${STAGES.map(st => `${st.name} (${st.ages.replace(/^Ages /, '').toLowerCase()})`).join(', ').replace(/, ([^,]*)$/, ' and $1')}. The free stage check tells you which stage your child is in.`
+  const useLead = 'A script gives you a way into the conversation. What happens next is still yours to work out together, and no script tells you to allow something or to ban it.'
+  const useSteps = [
+    { title: 'Pick a calm moment', body: 'Not in the middle of the row, and not as they walk in the door.' },
+    { title: 'Read it through first, then say it your way', body: 'Your child knows how you talk. The words are there so you know where you are going.' },
+    { title: 'Say the first part, then stop and listen', body: 'Your child needs room to answer, and a say in what happens next.' },
+    { title: 'Expect a comeback', body: 'A comeback means they are talking. For many scripts the app has your reply to it ready.' },
+    { title: 'Check back in a few days', body: 'If it has not held, change it together rather than starting the same argument again.' },
+  ]
+  const faqs = [
+    { q: 'Is there an app that tells parents what to say to their child about phones?', a: `${answer} ${howMany}` },
+    { q: 'What is in each script?', a: holds },
+    { q: 'Are the scripts free?', a: free },
+    { q: 'What ages are the scripts for?', a: ages },
+    { q: 'How do I use a script?', a: `${useLead} ${useSteps.map(st => `${st.title}. ${st.body}`).join(' ')}` },
+  ]
+
   return (
     <div style={{ background: 'var(--cream)', minHeight: '100vh' }}>
 
@@ -61,16 +149,42 @@ export default function ScriptsPage() {
           <PrintBrandHeader />
         </div>
         <p className="eyebrow" style={{ color: 'var(--terracotta)', marginBottom: '14px' }}>Five stages · Ages 4 to 16</p>
-        <h1 style={{ marginBottom: '16px', letterSpacing: '-.04em' }}>
-          The conversations<br />
-          <em style={{ fontStyle: 'italic', fontWeight: 300, color: 'var(--terracotta)' }}>that change everything.</em>
+        <h1 style={{ marginBottom: '18px', letterSpacing: '-.03em', fontSize: 'clamp(1.9rem, 5vw, 2.8rem)', lineHeight: 1.12 }}>
+          Is there an app that tells parents what to say about phones?
         </h1>
-        <p style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.8, maxWidth: '560px', marginBottom: '12px' }}>
-          One script per stage. Read it through in 10 minutes. Say it tonight.
+        <p data-answer style={{ fontSize: 'var(--text-lg)', fontWeight: 600, color: 'var(--ink)', lineHeight: 1.6, maxWidth: '60ch', marginBottom: '14px' }}>
+          {answer} {howMany}
         </p>
-        <p style={{ fontFamily: 'var(--font-mono)', fontSize: '.68rem', color: 'var(--ink-muted)', letterSpacing: '.06em' }}>
-          The full library has over 300 scripts, grounded in the research. Available to members.
-        </p>
+        <p style={{ ...BODY }}>{holds}</p>
+        <p style={{ ...BODY, marginBottom: 0 }}>{free}</p>
+      </section>
+
+      <JsonLd data={faqPage(faqs)} />
+
+      {/* ── One script in full, read from the scripts table ── */}
+      {script && (
+        <div className="script-card" style={{ ...SECTION, marginBottom: '8px' }}>
+          <GuideScript script={script} heading="One script in full: where the phone sleeps" />
+        </div>
+      )}
+
+      {/* ── How to use a script ── */}
+      <section aria-labelledby="how-to-use" style={{ ...SECTION, marginTop: '40px' }}>
+        <h2 id="how-to-use" style={H2}>How do I use a script?</h2>
+        <p style={BODY}>{useLead}</p>
+        <ol style={{ margin: 0, paddingLeft: '22px', display: 'flex', flexDirection: 'column', gap: '10px', maxWidth: '64ch' }}>
+          {useSteps.map(st => (
+            <li key={st.title} style={{ fontSize: 'var(--text-md)', lineHeight: 1.7, color: 'var(--ink-soft)' }}>
+              <strong style={{ color: 'var(--ink)', fontWeight: 800 }}>{st.title}.</strong> {st.body}
+            </li>
+          ))}
+        </ol>
+      </section>
+
+      {/* ── One script per stage ── */}
+      <section aria-labelledby="by-stage" style={{ ...SECTION, marginTop: '48px', marginBottom: '20px' }}>
+        <h2 id="by-stage" style={H2}>What ages are the scripts for?</h2>
+        <p style={{ ...BODY, marginBottom: 0 }}>{ages} Here is one script from each stage.</p>
       </section>
 
       {/* ── Script Cards ─────────────────────────────── */}
@@ -273,12 +387,12 @@ export default function ScriptsPage() {
           overflow: 'hidden',
         }}>
           <div aria-hidden="true" style={{ position: 'absolute', top: '-60px', right: '-60px', width: '200px', height: '200px', borderRadius: '50%', background: 'rgba(231,236,248,.06)', pointerEvents: 'none' }} />
-          <p className="eyebrow" style={{ color: 'rgba(175,220,162,.8)', marginBottom: '12px' }}>Full library</p>
+          <p className="eyebrow" style={{ color: 'rgba(175,220,162,.8)', marginBottom: '12px' }}>The stage check</p>
           <h2 style={{ color: '#fff', marginBottom: '12px', fontSize: 'clamp(1.4rem, 3vw, 2rem)' }}>
-            Over 300 expert scripts. Every hard moment.
+            Find your child&apos;s stage, and the scripts that fit it.
           </h2>
           <p style={{ color: 'rgba(255,255,255,.7)', fontSize: '.95rem', lineHeight: 1.8, marginBottom: '24px', maxWidth: '440px', margin: '0 auto 24px' }}>
-            Screen time endings, mood after phones, the social media ask, the bedroom rule fight, online safety, gaming, and everything in between. All staged by age.
+            Answer a few questions about your child and the free stage check shows you where they are and where to start. Screen time endings, the first phone, the social media ask, the bedroom rule, gaming and staying safe are all in the library, staged by age.
           </p>
           <div style={{ display: 'flex', gap: '12px', justifyContent: 'center', flexWrap: 'wrap' }}>
             <Link href="/starter-pack" className="btn btn-gold" style={{ fontSize: 'var(--text-sm)' }}>

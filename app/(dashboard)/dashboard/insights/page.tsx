@@ -49,6 +49,12 @@ export default async function InsightsPage() {
           machine actually running", which is the question you only think to ask
           after it has quietly not been for a month. */}
       <DigiChecksPanel />
+      {/* The Casebook queue: model answers waiting for Justin's read
+          (plans/2026-12-15-digi-casebook-plan.md). */}
+      <a href="/dashboard/insights/casebook" style={{ display: 'block', background: 'var(--white)', border: 'var(--edge)', borderRadius: 'var(--radius-card)', boxShadow: 'var(--lift)', padding: '18px 22px', marginBottom: 22, color: 'var(--ink)', textDecoration: 'none' }}>
+        <span style={{ display: 'block', fontSize: 18, fontWeight: 900 }}>DiGi Casebook</span>
+        <span style={{ display: 'block', fontSize: 15, color: 'var(--ink-soft)', marginTop: 4 }}>Read and approve the model answers DiGi learns from</span>
+      </a>
       {/* The weekly review Justin asked for: what DiGi failed to understand,
           and one tap to teach it. Sits under the machine check because it is
           the same question one level down, from "is it running" to "is it

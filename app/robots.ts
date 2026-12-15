@@ -9,7 +9,25 @@ import { SITE_URL as BASE_URL } from '@/lib/config/site'
 // paper (/home-code) and the print route the free PDFs are rendered from
 // (/print-free, never a public page). Shared moment cards (/m) and scripts
 // (/say) are meant to be shared, so they stay open.
-const PRIVATE = ['/dashboard', '/api', '/auth', '/onboarding', '/dev', '/ref-', '/k/', '/home-code/', '/print-free/']
+const APP_AND_PRIVATE = ['/dashboard', '/api', '/auth', '/onboarding', '/dev', '/ref-', '/k/', '/home-code/', '/print-free/']
+
+// THE HANDOFF LINKS ARE ONE PAGE, NOT 1,282 (search audit, 14 December 2026).
+//
+// Every app page, age page and guide links into the stage check carrying what
+// it knows: /starter-pack?age=9&app=roblox&worry=game_chat. Across the built
+// site that is 1,282 different addresses against 287 real pages, and each one
+// is the same form. A crawler has to fetch every variant to learn that, which
+// is fetching it could have spent on a guide it has not read yet.
+//
+// So the three handoff parameters are closed, by prefix, in the order the link
+// builders write them (lib/seo/stage-start.ts, lib/app-safety/handoff.ts).
+// The plain /starter-pack stays open. So do ?src=, ?utm_ and ?next=: those are
+// the addresses that get shared, and LinkedIn and Facebook read this file
+// before they draw a link preview. The links work for a parent exactly as
+// before; this only tells crawlers not to follow them.
+const HANDOFF = ['/starter-pack?age=', '/starter-pack?app=', '/starter-pack?worry=']
+
+const PRIVATE = [...APP_AND_PRIVATE, ...HANDOFF]
 
 // AI SEARCH IS A FRONT DOOR, SO THE AI CRAWLERS ARE NAMED AND WELCOMED.
 //

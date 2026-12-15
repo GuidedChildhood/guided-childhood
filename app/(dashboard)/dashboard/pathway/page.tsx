@@ -49,7 +49,7 @@ import { SOCIAL_MEDIA_LAW } from '@gc/shared/social-media-law'
 import PassportOrderCard from '@/components/passport/PassportOrderCard'
 import { StageEarnCard, StageDoneCard, type AlongTheWay } from '@/components/passport/StageStickerCards'
 import { stickerFor } from '@/lib/pathway/stage-stickers'
-import { pageCount } from '@/lib/pathway/page-count'
+import { pageCount, pageLeft } from '@/lib/pathway/page-count'
 import { passportNext, type NextStep } from '@/lib/pathway/passport-next'
 import { loadPassportToday } from '@/lib/pathway/passport-today'
 import { STAGE_PAGES } from '@gc/shared/stage-map'
@@ -360,13 +360,13 @@ export default async function PathwayPage({ searchParams }: { searchParams: Prom
 
   // ── THE TIMELINE: what needs doing and when, as a rhythm ──────────────────
   //
-  // Items left are the two the stamp counts, lessons and scripts. The pace is
-  // real arithmetic against the birthday that ends the stage (lib/pathway/
-  // pace.ts), said calm when on track and honest when not, never a deadline,
-  // because in the code nothing expires.
+  // Items left are what the stamp counts: lessons, scripts and the big check,
+  // the same total the page prints (pageLeft), so the count and the pace line
+  // cannot disagree. The pace is real arithmetic against the birthday that
+  // ends the stage (lib/pathway/pace.ts), said calm when on track and honest
+  // when not, never a deadline, because in the code nothing expires.
   const itemsLeft = currentStageProgress
-    ? Math.max(0, currentStageProgress.lessonsTotal - currentStageProgress.lessonsDone)
-      + Math.max(0, currentStageProgress.scriptsTotal - currentStageProgress.scriptsDone)
+    ? pageLeft(pageCount(currentStageProgress, passedStages.has(currentStageNum ?? 0)))
     : 0
   const dobRaw = primaryChild?.date_of_birth ? new Date(primaryChild.date_of_birth) : null
   const dob = dobRaw && !Number.isNaN(dobRaw.getTime()) ? dobRaw : null

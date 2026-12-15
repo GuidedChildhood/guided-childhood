@@ -130,6 +130,30 @@ export function incidentOpener(key: IncidentKey): string {
   ].join('\n')
 }
 
+/**
+ * The same ten minutes with no reply from DiGi after them, for a parent whose
+ * chats have run out for the day or whose free days are over (15 December
+ * 2026). The steps and the routes are fixed words and cost nothing to send, so
+ * a limit on a paid model is never a reason to hold them back from a parent on
+ * the worst night. Only DiGi's own words for the child wait.
+ */
+export function incidentPlaybookOnly(key: IncidentKey): string {
+  const i = INCIDENTS[key]
+  return [
+    'Here are the next ten minutes, in order.',
+    '',
+    ...i.steps.map((s, n) => `${n + 1}. ${s}`),
+    '',
+    'Where to report, when you are ready:',
+    '',
+    ...i.routes.map(r => `- ${routeLine(r)}`),
+    '',
+    PLAYBOOK_ONLY_CLOSE,
+  ].join('\n')
+}
+
+export const PLAYBOOK_ONLY_CLOSE = 'These steps are yours whatever your plan, every time. DiGi\'s own words for your child are not part of this reply, because your chats are used up for now. If a child is in danger right now, call 999.'
+
 // Typed rather than tapped: the same playbook, when the parent's own words
 // make the situation plain. Checked in order, most urgent first, and only
 // when the safeguarding check has already fired or the parent says it

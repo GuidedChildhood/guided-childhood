@@ -20,6 +20,11 @@ so you report movement, not a snapshot), THE-STORY.md sections 1, 6 and 10
 
 For every prompt in `ai-prompts.json`:
 
+- First run `npm run ai-visibility` (dry run). If it lists any engine with a key,
+  run `npm run ai-visibility -- --live` once a month (not weekly: it costs about
+  $2 for all four engines) and fold its `content/seo/ai-visibility/<date>-engines.md`
+  into this log. It asks the real engines; the WebSearch pass below stays the
+  weekly stand in for any engine without a key.
 - Run it through WebSearch (standard mode) as a parent would type it. WebSearch
   stands in for the answer engines until their keys are saved; say so in the
   log. If `OPENAI_API_KEY`, `GEMINI_API_KEY`, `PERPLEXITY_API_KEY` or an

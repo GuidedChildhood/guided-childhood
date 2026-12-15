@@ -35,6 +35,7 @@ import type { AgeBand as HorizonBand } from '@/lib/content/stages'
 import { STATIC_SYSTEM } from '@/lib/digi/system'
 import { PRECEDENCE_RULES } from '@/lib/digi/precedence'
 import { loadLearnedRules } from '@/lib/digi/learned-rules'
+import { casebookFor } from '@/lib/digi/casebook'
 import { schoolSubjectFor, learningContextFor, learningRules } from '@/lib/learning/digi-context'
 import { asksAboutNextTerm, buildTermPreview, previewRules } from '@/lib/learning/term-preview'
 import { getFamilyRegion } from '@/lib/learning/region'
@@ -47,6 +48,7 @@ import { classifyImage, type GateOutcome } from '@/lib/digi/image-gate'
 import { CHECK_SHAPE, followupForCheck } from '@/lib/digi/screenshot-check'
 import { inferAppCheck, ageInText, appCheckBlock } from '@/lib/digi/app-check'
 import { inferSetupAsk, setupBlock, setupHref, asBand } from '@/lib/setup-with-me/walk'
+import { safetyFloorReply } from '@/lib/digi/safety-floor'
 import { isIncidentKey, inferIncident, incidentOpener, incidentShape, incidentFollowups, type IncidentKey } from '@/lib/digi/incident'
 
 const anthropic = new Anthropic({
@@ -165,6 +167,15 @@ Weigh everything below by HOW TO WEIGH WHAT FOLLOWS in your standing instruction
 function gateResponse(): Response {
   return new Response(IMAGE_GATE_REPLY, {
     headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store', 'X-Digi-Image-Gate': 'stop' },
+  })
+}
+
+// The safety floor's answer (lib/digi/safety-floor.ts): fixed words sent as the
+// reply itself, like the image gate's, when a limit would otherwise have
+// refused a parent on a bad night. No model, no count, nothing written.
+function floorResponse(text: string): Response {
+  return new Response(text, {
+    headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store', 'X-Digi-Safety-Floor': '1' },
   })
 }
 
@@ -459,9 +470,22 @@ export async function POST(request: Request) {
   // else past their free days is told plainly. This route sits outside the
   // dashboard gate, so until now a lapsed account could still reach DiGi by
   // calling it directly; the page was locked and the door behind it was not.
+  // THE SAFETY FLOOR (15 December 2026). Worked out once, before the three
+  // limits below, and sent in place of each refusal: a parent who is out of
+  // chats still gets the crisis line, the ten minutes of a bad night or the
+  // CEOP line, because those are fixed words and no model is called for them.
+  // Null for an ordinary question, which the limits answer as before. A photo
+  // never takes this path: the image gate above has its own fixed words.
+  const floor = image ? null : safetyFloorReply({
+    crisis: hasCrisisLanguage(message), crisisOpener: CRISIS_OPENER,
+    safeguarding: hasSafeguardingLanguage(message), safeguardingOpener: SAFEGUARDING_OPENER,
+    incident,
+  })
+
   if (!isPaid && !limitApplies && !isAllowlisted(user.email)) {
     const allowed = await useSchoolPass(supabase, 'digi', crypto.randomUUID(), true)
     if (!allowed) {
+      if (floor) return floorResponse(floor)
       return NextResponse.json(
         { error: 'Membership needed', schoolPassLimit: SCHOOL_PASS_DIGI },
         { status: 402 },
@@ -474,6 +498,7 @@ export async function POST(request: Request) {
   if (limitApplies) {
     const { digiDailyLimit } = await getTrialConfig()
     if (currentCount >= digiDailyLimit) {
+      if (floor) return floorResponse(floor)
       return NextResponse.json(
         { error: 'Daily limit reached', messagesUsedToday: currentCount, limit: digiDailyLimit },
         { status: 429 },
@@ -490,6 +515,7 @@ export async function POST(request: Request) {
   if (isPaid && !limitApplies && !isAllowlisted(user.email)) {
     const { memberDigiDailyLimit } = await getTrialConfig()
     if (currentCount >= memberDigiDailyLimit) {
+      if (floor) return floorResponse(floor)
       return NextResponse.json(
         { error: 'Daily limit reached', fairUse: true, messagesUsedToday: currentCount, limit: memberDigiDailyLimit },
         { status: 429 },
@@ -974,6 +1000,14 @@ When a parent asks whether or for how long their child should use any device, do
   // in the uncached block, ahead of the family, so a new approval never
   // invalidates the cached static prompt.
   const learnedRules = await loadLearnedRules()
+  // Approved model answers (lib/digi/casebook.ts, migration 434), the one or
+  // two nearest to this message, as worked examples. Off unless
+  // DIGI_CASEBOOK=on, and never on a turn that already has a fixed shape (a
+  // bad night, a photo check, an app check, a setup walk) or that carries
+  // crisis or safeguarding language: those answers come from their own route.
+  const casebook = await casebookFor(message, asBand(child?.age_band as string | null), {
+    skip: Boolean(incident || image || appCheck || setupAsk) || hasCrisisLanguage(message) || hasSafeguardingLanguage(message),
+  })
   const familyContext = buildSystemPrompt(
     stage,
     child,
@@ -1049,7 +1083,7 @@ When a parent asks whether or for how long their child should use any device, do
         // goes last so it overrides the lane's format (lib/digi/screenshot-check.ts).
         // A bad night outranks a screenshot check: the parent needs the words
         // for tonight, and the steps are already on their screen.
-        { type: 'text', text: learnedRules + familyContext + (incident ? incidentShape(incident) : image ? CHECK_SHAPE : appCheck ? appCheckBlock(appCheck, { age: ageInText(message), ageBand: (child?.age_band as string | null) ?? null }) : setupAsk ? setupBlock(setupAsk, asBand(child?.age_band as string | null), setupHref(setupAsk.key, { child: (child?.id as string | undefined) ?? null })) : '') },
+        { type: 'text', text: learnedRules + familyContext + (incident ? incidentShape(incident) : image ? CHECK_SHAPE : appCheck ? appCheckBlock(appCheck, { age: ageInText(message), ageBand: (child?.age_band as string | null) ?? null }) : setupAsk ? setupBlock(setupAsk, asBand(child?.age_band as string | null), setupHref(setupAsk.key, { child: (child?.id as string | undefined) ?? null })) : casebook) },
       ],
       messages,
       tools: DIGI_TOOLS,
