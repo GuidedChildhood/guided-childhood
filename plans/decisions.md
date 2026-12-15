@@ -278,7 +278,7 @@ plans/2026-12-15-stage-check-promise-plan.md.
 ## 15 December 2026: guides week 2, five more full answers
 
 Justin pressed Request indexing on the first five and asked for the next five
-the same day. Rewritten in the same shape (PR 2011): Robux spending, stopping
+the same day. Rewritten in the same shape (PR 2011 named them, the copy is in the PR after it): Robux spending, stopping
 a game, a stranger's message, upsetting content, getting round the controls.
 Each shows one script in full, read from the scripts table. No Search Console
 order exists yet (no guide had been shown at all, data to 12 December), so the
