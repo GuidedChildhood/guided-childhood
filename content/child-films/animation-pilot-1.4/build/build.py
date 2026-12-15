@@ -13,17 +13,19 @@ only the two pause cards are stills. No music, ever: the only sound is
 the two voices. Every word a viewer reads is set in HTML (Nunito, IBM Plex
 Mono), never inside a generated picture. Nothing here uploads anything.
 """
-import json, sys, subprocess, pathlib, re, html, math
+import json, runpy, sys, subprocess, pathlib, re, html, math
 
 HERE = pathlib.Path(__file__).parent
 W = HERE / 'work'; W.mkdir(exist_ok=True)
 T_DIR = W / 't'
 OV = W / 'ov'
 OUT = HERE.parent / 'films'; OUT.mkdir(exist_ok=True)
+SONG = HERE.parents[1] / 'series-song'
 OLD = HERE.parents[1] / 'parent-reaction-series/1.4-feeling/build/pics'
 TEST = HERE.parents[1] / 'animation-test-2026-11-18/work'
 LINES = json.loads((HERE / 'lines.json').read_text())
 FPS = 30
+SONG_TRIM = 1.2
 CREAM = '0xF9F8F6'
 
 def run(a):
@@ -508,6 +510,29 @@ def end_beat():
     b.show(0, b.t, ('blur', 'c5-last'))
     return b
 
+def song_film():
+    """The public cut with the series song round it: sung opening, the lesson,
+    sung sign off, then the grown up's card. Run ../../series-song/build.py and
+    `public` first; this only joins what they made."""
+    end = end_beat(); end.name = 'endsong'
+    end.vis = []; end.show(0, end.t, ('blur', 'song-last'))
+    beats = [W / f'{b.name}.mp4' for b in film_beats() if b.name != 'a3']
+    # The goodbye holds its last picture for the grown up's card. The sign off
+    # comes in there instead, so that hold is cut.
+    last = W / 'c5_song.mp4'
+    run(['ffmpeg', '-v', 'error', '-y', '-i', str(beats[-1]), '-t', f'{dur(beats[-1]) - SONG_TRIM:.3f}', *ENC,
+         '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', str(last)])
+    beats[-1] = last
+    parts = [SONG / 'work/open.mp4', *beats, SONG / 'work/close.mp4', render_beat(end)]
+    lst = W / 'song_list.txt'; lst.write_text(''.join(f"file '{p}'\n" for p in parts))
+    raw = W / 'song_raw.mp4'
+    run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', str(lst), '-c', 'copy', str(raw)])
+    final = OUT / 'when-screens-make-you-sad-song-youtube-16x9.mp4'
+    run(['ffmpeg', '-v', 'error', '-y', '-i', str(raw), '-c:v', 'libx264', '-crf', '24', '-preset', 'slow',
+         '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000',
+         '-c:a', 'aac', '-b:a', '192k', str(final)])
+    print('film', final, f'{dur(final):.2f}s')
+
 def film(only=None, public=False):
     derived_stills()
     beats = film_beats()
@@ -541,20 +566,32 @@ if __name__ == '__main__':
     elif sys.argv[1] == 'film':
         film(set(sys.argv[2:]) or None)
     elif sys.argv[1] == 'public':
-        film({'end'}, public=True)
-    elif sys.argv[1] == 'srt':
+        film({'end'} | set(sys.argv[2:]), public=True)
+    elif sys.argv[1] == 'song':
+        song_film()
+    elif sys.argv[1] in ('srt', 'songsrt'):
         # Subtitles for the public cut, from the same words and times as the
         # captions on screen, so "DiGi" is spelt right (a transcript says Digi).
         beats = [b for b in film_beats() if b.name != 'a3']
         t, n, out = 0.0, 0, []
+        song = runpy.run_path(str(SONG / 'build.py')) if sys.argv[1] == 'songsrt' else None
         stamp = lambda x: '%02d:%02d:%02d,%03d' % (x // 3600, x % 3600 // 60, x % 60, round(x % 1 * 1000) % 1000)
+        if song:
+            for (a0, z0, c) in song['OPEN']:
+                n += 1; out.append(f'{n}\n{stamp(a0)} --> {stamp(z0)}\n{c}\n')
+            t = song['CUT']
         for b in beats:
+            if song: print(f'{b.name} starts {int(t // 60)}:{int(t % 60):02d}')
             for (t0, t1, text) in sorted(b.caps):
                 for (a0, z0, c) in cap_spans(t0, t1, text):
                     n += 1
                     out.append(f'{n}\n{stamp(t + a0)} --> {stamp(t + z0)}\n{c}\n')
             t += b.t
-        (OUT / 'when-screens-make-you-sad.en-GB.srt').write_text('\n'.join(out))
+        if song:
+            t -= SONG_TRIM
+            for (a0, z0, c) in song['CLOSE']:
+                n += 1; out.append(f'{n}\n{stamp(t + a0)} --> {stamp(t + z0)}\n{c}\n')
+        (OUT / f"when-screens-make-you-sad{'-song' if song else ''}.en-GB.srt").write_text('\n'.join(out))
         print(n, 'subtitle lines')
     elif sys.argv[1] == 'times':
         tot = 0
