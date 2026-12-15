@@ -178,7 +178,7 @@ export const DEVICE_ISSUES: DeviceIssue[] = [
     key: 'autoplay', bands: ['4-7', '8-10'],
     name: 'One more video is never one',
     words: 'PARAPHRASE: the child promised one more and it is forty minutes later.',
-    mechanism: 'Nearly every app used by three to five year olds carries manipulative design, autoplay and lures included; the child is not choosing to keep going, the design is.',
+    mechanism: 'About four in five of the apps that three to five year olds used most in one US study carried manipulative design such as lures and time pressure, and autoplay works the same way; the child is not choosing to keep going, the design is.',
     response: 'Autoplay off on every device in the house, a playlist chosen together with a real end, and the stopping point agreed before the first video, then the device ends it.',
     prevent: 'The device setup guides turn autoplay off the day a screen arrives, so one more never becomes the child\'s fault.',
     source: RADESKY_DESIGN,
@@ -278,7 +278,7 @@ export const DEVICE_ISSUES: DeviceIssue[] = [
   {
     key: 'class_group_chat', bands: ['8-10', '11-13'],
     name: 'The Year 6 WhatsApp group',
-    words: 'VERBATIM thread titles: "Yr6 class WhatsApp groups", "Online Harassment on Y6/Y7 Whatsapp Groups". Over half of 8 to 11s already use WhatsApp.',
+    words: 'VERBATIM thread titles: "Yr6 class WhatsApp groups", "Online Harassment on Y6/Y7 Whatsapp Groups". Ofcom 2026: 52 percent of 8 to 12s had used WhatsApp in the past four weeks.',
     mechanism: 'A group of a hundred children with no adult and no skills for group talk; the first problems are social, not technical, and they happen at eleven at night.',
     response: 'Teach group chat behaviour before the first group: what to do when it turns, a screenshot of anything upsetting comes to you and costs nothing, and the phone is not in the bedroom when the group is awake. The one exception is a nude or sexual image of anyone under 18, which is never screenshotted, copied or forwarded: they just tell you.',
     prevent: 'The first group chat lesson at eight to ten, before the class group exists, so leaving a nasty chat is a skill they have rather than a crisis they are in.',
