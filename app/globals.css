@@ -1324,3 +1324,24 @@ html[data-play] a[href^="/join"],
 html[data-play] [data-pay] { display: none !important; }
 [data-play-only] { display: none; }
 html[data-play] [data-play-only] { display: revert; }
+
+/* Homepage on a phone: the whole page set to the same scale as the hero
+   (Justin, 15 December 2026: "give the whole homepage a size check to
+   match"). The sections size their text with the type tokens, so the tokens
+   are stepped down one notch here rather than editing every inline style.
+   Fields stay at 16px because iOS zooms the page on anything smaller, and
+   buttons keep a 44px tap height. Desktop is untouched. */
+@media (max-width: 600px) {
+  .home-v2 {
+    --text-sm: .8125rem;
+    --text-base: .9375rem;
+    --text-md: 1rem;
+    --text-lg: 1.0625rem;
+    --text-xl: 1.25rem;
+  }
+  .home-v2 h2 { font-size: 1.5625rem !important; line-height: 1.14 !important; }
+  .home-v2 h3 { font-size: 1.0625rem !important; }
+  .home-v2 .btn { font-size: .9375rem !important; padding: 11px 22px !important; min-height: 44px; }
+  .home-v2 input, .home-v2 select, .home-v2 textarea { font-size: 16px !important; }
+  .home-v2 > section:not(#hero):not([aria-label="Guides for parents"]):not([aria-label="Proof"]) { padding-top: 44px !important; padding-bottom: 44px !important; }
+}

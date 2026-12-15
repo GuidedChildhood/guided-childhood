@@ -468,7 +468,7 @@ export default function HomePage() {
               Know what school teaches, and <span className="hl">get there first</span>
             </h2>
             <p className="fu" style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.75, maxWidth: '560px', margin: '0 auto' }}>
-              Short lessons for each age that follow the RSHE guidance schools use, so you can do them together at home first. Open one and try it now, no account.
+              Short lessons for each age that follow the RSHE guidance schools use, so you can do them together at home first. Open a sample lesson now, no account. The rest follow in a set order once you know your child&rsquo;s stage.
             </p>
           </div>
 
@@ -506,8 +506,8 @@ export default function HomePage() {
                     <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.08em', textTransform: 'uppercase', color: 'var(--ink-muted)', marginTop: '14px' }}>
                       {s.ks}
                     </div>
-                    <Link href={`/try/${TRY_LESSONS[(i + 1) as 1 | 2 | 3 | 4 | 5]}`} data-track={`home-try-${i + 1}`} style={{ marginTop: '12px', minHeight: '44px', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '6px', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', color: 'var(--ink)', background: '#fff', border: '1.5px solid var(--ink)', borderRadius: 'var(--radius-btn)', boxShadow: '0 3px 0 var(--ink)', textDecoration: 'none' }}>
-                      Try a lesson
+                    <Link href={`/try/${TRY_LESSONS[(i + 1) as 1 | 2 | 3 | 4 | 5]}`} data-track={`home-try-${i + 1}`} style={{ marginTop: '12px', minHeight: '44px', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '6px', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-sm)', whiteSpace: 'nowrap', padding: '0 8px', color: 'var(--ink)', background: '#fff', border: '1.5px solid var(--ink)', borderRadius: 'var(--radius-btn)', boxShadow: '0 3px 0 var(--ink)', textDecoration: 'none' }}>
+                      Try a sample lesson
                     </Link>
                   </div>
                 </div>
