@@ -134,6 +134,9 @@ never by the picture model, and the friends come from the approved art.
 | Three animated shots, two goes each, at 8.75 | 52.5 |
 | **Most it can cost, once** | **about 83** |
 
+Round one is made: 9.32 credits, three usable versions in
+`content/child-films/series-song/`, waiting for Justin's ear.
+
 It is made once and used on every Stage 1 film. Order: songs first, Justin
 picks one by ear, then the pictures are cut to it. YouTube cannot swap the file
 on an existing video, so 1.4 goes up again as a new unlisted film and the
