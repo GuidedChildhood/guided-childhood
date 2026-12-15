@@ -1,6 +1,9 @@
 # 1.4 on YouTube: the words and the settings
 
-Uploaded 14 December 2026 to the Guided Childhood channel: https://youtu.be/8TG9pCCYLnY
+**The one to use:** the version with the song, uploaded 15 December 2026,
+unlisted: https://youtu.be/3UGX7BibPQE
+
+The first version, now replaced, was uploaded 14 December 2026 to the Guided Childhood channel: https://youtu.be/8TG9pCCYLnY
 Made for kids, thumbnail and English subtitles on. **Not public.** It becomes
 public only on Justin's word. No playlist yet: the Stage 1 series playlist is
 made when the film goes public.
@@ -14,12 +17,15 @@ made when the film goes public.
 - Playlist: "DiGi and Pebble: Stage 1, ages 4 to 7" (a series playlist, in lesson order)
 - Visibility: **Unlisted**, checked in Studio on 14 December after YouTube found no issues.
 
-## The version with the song (15 December, not uploaded yet)
+## The version with the song (uploaded 15 December, unlisted)
 
 - Video: `films/when-screens-make-you-sad-song-youtube-16x9.mp4` (5:17)
 - Subtitles: `films/when-screens-make-you-sad-song.en-GB.srt`, 83 lines, sung words included
 - Thumbnail and settings: the same. It is a new upload, because YouTube cannot
-  swap the file on an old one. Unlisted first.
+  swap the file on an old one. https://youtu.be/3UGX7BibPQE, read back as Unlisted,
+  5:17, English subtitles on, made for kids.
+- Still to answer before it goes public: Studio's "AI use" question, which is
+  Justin's to answer. YouTube's copyright check was still running at upload.
 - Two DiGi faults in the first upload are repaired here: his face smeared
   during the goodbye, and he folded into a blob as he said hello.
 - Description: as below, "A five minute film", with these chapters instead:
@@ -46,7 +52,7 @@ For the version with the song (searchable words first, 15 December):
 Online Safety for Kids: What to Do When a Screen Upsets You | DiGi and Pebble, Ages 4 to 7
 ```
 
-On the unlisted upload now:
+On the first version, 14 December:
 
 ```
 The Uh Oh Feeling | When a screen upsets your child | DiGi and Pebble, ages 4 to 7

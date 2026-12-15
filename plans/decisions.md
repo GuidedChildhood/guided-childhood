@@ -169,7 +169,7 @@ Titles only. Open the archive at the line number in its own index for the full e
 Justin asked for better words than round one, then chose song B. The opening
 (11.2 s) and sign off (7.8 s) go round every Stage 1 film; the 48 s full song is
 kept for a sing along film. 88.15 credits in all, pictures reused. 1.4 with it is
-5:17, not uploaded: he watches it first. "Earn a stage" is sung as "stamp by
+5:17 and unlisted at https://youtu.be/3UGX7BibPQE; public only on his word. "Earn a stage" is sung as "stamp by
 stamp and stage by stage", because one film counts towards the passport and does
 not earn a stage. Two DiGi faults in the cut already unlisted on YouTube (a
 smeared face in the goodbye, a blob at hello) are repaired in every local cut, so
