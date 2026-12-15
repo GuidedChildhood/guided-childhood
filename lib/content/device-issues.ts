@@ -109,7 +109,11 @@ const MUMSNET_HIDDEN: IssueSource = { name: "Mumsnet, AIBU to block DD12's hidde
 const JAMA_NIGHT: IssueSource = { name: 'JAMA Pediatrics, objective night time phone use in adolescents, May 2026 (via CNN)', url: 'https://www.cnn.com/2026/05/26/health/teen-nighttime-phone-use-study-wellness', kind: 'peer_reviewed' }
 const CARTER: IssueSource = { name: 'Carter et al, bedtime media device use and sleep, JAMA Pediatrics 2016', url: 'https://jamanetwork.com/journals/jamapediatrics/fullarticle/2571467', kind: 'peer_reviewed' }
 const MUMSNET_SNEAK: IssueSource = { name: 'Mumsnet, What to do with teen sneaking around with phone', url: 'https://www.mumsnet.com/talk/am_i_being_unreasonable/4094765-What-to-do-with-teen-sneaking-around-with-phone', kind: 'forum' }
-const CC_PORN: IssueSource = { name: "Children's Commissioner, pornography and harmful sexual behaviour", url: 'https://www.childrenscommissioner.gov.uk/resource/pornography-and-harmful-sexual-behaviour/', kind: 'official_report' }
+// The figures (first seen at 13 on average; of those who had seen it, 27
+// percent by 11) are in the January 2023 report, a survey of 16 to 21 year
+// olds in England. This constant pointed at the May 2023 evidence page, which
+// only repeats them (citation check, 15 December 2026).
+const CC_PORN: IssueSource = { name: "Children's Commissioner for England, A lot of it is actually just abuse: young people and pornography, 2023", url: 'https://www.childrenscommissioner.gov.uk/resource/a-lot-of-it-is-actually-just-abuse-young-people-and-pornography/', kind: 'official_report' }
 const NSPCC: IssueSource = { name: 'NSPCC, private messaging grooming data 2025', url: 'https://www.nspcc.org.uk/about-us/news-opinion/2025/data-shows-how-criminals-are-using-private-messaging-platforms-to-manipulate-and-groom-children/', kind: 'official_report' }
 const CSM_COMPANION: IssueSource = { name: 'Common Sense, Constant Companion 2023', url: 'https://www.commonsensemedia.org/research/constant-companion-a-week-in-the-life-of-a-young-persons-smartphone-use', kind: 'official_report' }
 const IM_AI: IssueSource = { name: 'Internet Matters, Me, Myself and AI, 2025', url: 'https://www.internetmatters.org/hub/research/me-myself-and-ai-chatbot-research/', kind: 'official_report' }
