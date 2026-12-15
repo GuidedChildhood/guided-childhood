@@ -230,3 +230,6 @@ Titles only. Open the archive at the line number in its own index for the full e
 ## 15 December 2026: the AI check leads the content loop every Monday
 
 - The daily loop (`content-engine/autonomous-loop.md`) gains a Monday step: the newest AI visibility check picks three gap questions; each gets a page as a draft PR (strengthen the guide that exists, or draft a new one held until the freeze ends 7 January), posts pointing at it, and a script in a weekly `VIDEOS TO MAKE` Drive doc for Shorts, Reels and YouTube. Pages because assistants quote pages, not posts. Settings in `config/content-engine.json` under `autonomousLoop.aiGaps`.
+## 15 December 2026: Make my week chains the content skills and stops at the Post Desk
+
+- New skill `.claude/skills/make-my-week`: one recording, transcribed locally, three to five moments, drafted through content-engine, family-social, sb-carousel, talking-head-video and evidence-reveal, checked by founder-voice-review, put on the Post Desk marked READY FOR REVIEW, then stops. Client details in `brand.md` and `voice.md` so it can be reused. Each correction is asked "one off or forever?". Guarded by `scripts/check-make-my-week.mjs` in wiring. Plan item 3.
