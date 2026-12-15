@@ -133,6 +133,13 @@ const TESTIMONIALS = [
 const HF = 'https://d8j0ntlcm91z4.cloudfront.net/user_3DfAawD3Umi5iqU3oLyR59j3JKD/'
 const PHOTO_FAMILY_GRASS = HF + 'hf_20260812_114033_5c4f1927-62b5-4b85-98a7-f11dd12dc2cd.png'
 
+// The three cards under the hero. One real screen each, a heading and a line.
+const INSIDE = [
+  { title: 'What to say tonight.', line: 'The words for the hard moment, one line at a time.', bg: 'color-mix(in srgb, var(--stage-2-bold) 42%, white)', src: '/marketing/inside-script.png', h: 1180, alt: 'A script card in the app: Say this, with the words to use tonight in short lines' },
+  { title: 'Jobs, stars and a timer.', line: 'Jobs earn stars. Stars become screen time, on a timer you both see.', bg: 'color-mix(in srgb, var(--stage-1-bold) 48%, white)', src: '/marketing/inside-jobs.png', h: 1180, alt: "The child's app: today's jobs, each with a circle to tick when it is done" },
+  { title: 'A Passport they earn.', line: 'Five stages from 4 to 16, stamped as they learn.', bg: 'color-mix(in srgb, var(--stage-3-bold) 42%, white)', src: '/marketing/passport-mobile-stage.png', h: 1460, alt: 'The Digital Passport in the app, open at a stage page' },
+] as const
+
 // ─────────────────────────────────────────────────────────────────────────────
 
 
@@ -203,7 +210,7 @@ export default function HomePage() {
   return (
     <div className="home-v2" style={{ background: '#fff', overflowX: 'hidden' }}>
 
-      <style>{`.home-v2 .eyebrow{font-size:var(--text-xs)} .home-v2 h1,.home-v2 h2{text-wrap:balance} .home-v2 p{text-wrap:pretty} @media(max-width:640px){.home-v2 .stage-row{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:20px;gap:12px!important;margin:0 -20px;padding:0 20px 10px;scrollbar-width:none}.home-v2 .stage-row::-webkit-scrollbar{display:none}.home-v2 .stage-row>*{flex:0 0 80%;scroll-snap-align:start}} @media(max-width:600px){.home-v2>section,.home-v2>footer{padding-left:20px!important;padding-right:20px!important}.home-v2>section:not(#hero):not([aria-label="Guides for parents"]){padding-top:56px!important;padding-bottom:56px!important}} @media(max-width:600px){.home-v2 .eyebrow{letter-spacing:.06em}} html:has(.home-v2){scroll-behavior:smooth} @media(prefers-reduced-motion:reduce){html:has(.home-v2){scroll-behavior:auto}} @media(max-width:640px){.home-v2 .stage-outcomes li:nth-child(n+2){display:none}} .home-v2 h2{font-family:var(--font-display);font-size:clamp(1.9rem,3.2vw,2.7rem);font-weight:900;letter-spacing:-.03em;line-height:1.08;color:var(--ink)} .home-v2 .lead{font-size:var(--text-md)} .home-v2 .body-lg{font-size:var(--text-base)} .hero-circle .chip-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px} .hero-circle .chip{position:static;max-width:100%} @media(max-width:819px){.hero-circle .chip-row{gap:8px} .hero-circle .chip{padding:7px 12px 7px 10px!important;gap:8px!important} .hero-circle .chip span:last-child{font-size:var(--text-sm)!important} .hero-passport{top:-110px!important;left:2px!important;right:auto!important;transform:rotate(-6deg)!important;padding:9px 11px!important} .hero-passport .hero-passport-word{font-size:.85rem!important}} @media(min-width:820px){.hero-passport{top:26px!important;right:-14px!important}} .home-v2 .faq details{border-bottom:1px solid var(--border)} .home-v2 .faq details:last-child{border-bottom:none} .home-v2 .faq summary{cursor:pointer;font-family:var(--font-display);font-weight:800;font-size:var(--text-md);color:var(--ink);padding:16px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px} .home-v2 .faq summary::-webkit-details-marker{display:none} .home-v2 .faq summary::after{content:"+";display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--terracotta-lt);font-weight:800;font-size:1.1rem;line-height:1;color:var(--ink);flex-shrink:0;transition:transform .18s ease} @media(min-width:768px){.home-v2 footer .footer-grid a{padding:6px 0!important}} .home-v2 footer a:hover{color:var(--white)!important;text-decoration:underline!important} .home-v2 .faq details[open] summary::after{transform:rotate(45deg)} @media(max-width:430px){.home-v2 .brand-word{display:none}} @media(min-width:900px){.home-v2 .home-apps{justify-content:flex-start!important;margin:0!important}}`}</style>
+      <style>{`.home-v2 .eyebrow{font-size:var(--text-xs)} .home-v2 h1,.home-v2 h2{text-wrap:balance} .home-v2 p{text-wrap:pretty} @media(max-width:640px){.home-v2 .stage-row{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:20px;gap:12px!important;margin:0 -20px;padding:0 20px 10px;scrollbar-width:none}.home-v2 .stage-row::-webkit-scrollbar{display:none}.home-v2 .stage-row>*{flex:0 0 80%;scroll-snap-align:start}} @media(max-width:600px){.home-v2>section,.home-v2>footer{padding-left:20px!important;padding-right:20px!important}.home-v2>section:not(#hero):not([aria-label="Guides for parents"]){padding-top:56px!important;padding-bottom:56px!important}} @media(max-width:600px){.home-v2 .eyebrow{letter-spacing:.06em}} html:has(.home-v2){scroll-behavior:smooth} @media(prefers-reduced-motion:reduce){html:has(.home-v2){scroll-behavior:auto}} .home-v2 .stage-outcomes li:nth-child(n+2){display:none} .home-v2>section#hero{padding:0!important} .home-v2 h2{font-family:var(--font-display);font-size:clamp(1.9rem,3.2vw,2.7rem);font-weight:900;letter-spacing:-.03em;line-height:1.08;color:var(--ink)} .home-v2 .lead{font-size:var(--text-md)} .home-v2 .body-lg{font-size:var(--text-base)} .hero-circle .chip-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px} .hero-circle .chip{position:static;max-width:100%} @media(max-width:819px){.hero-circle .chip-row{gap:8px} .hero-circle .chip{padding:7px 12px 7px 10px!important;gap:8px!important} .hero-circle .chip span:last-child{font-size:var(--text-sm)!important} .hero-passport{top:-110px!important;left:2px!important;right:auto!important;transform:rotate(-6deg)!important;padding:9px 11px!important} .hero-passport .hero-passport-word{font-size:.85rem!important}} @media(min-width:820px){.hero-passport{top:26px!important;right:-14px!important}} .home-v2 .faq details{border-bottom:1px solid var(--border)} .home-v2 .faq details:last-child{border-bottom:none} .home-v2 .faq summary{cursor:pointer;font-family:var(--font-display);font-weight:800;font-size:var(--text-md);color:var(--ink);padding:16px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px} .home-v2 .faq summary::-webkit-details-marker{display:none} .home-v2 .faq summary::after{content:"+";display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--terracotta-lt);font-weight:800;font-size:1.1rem;line-height:1;color:var(--ink);flex-shrink:0;transition:transform .18s ease} @media(min-width:768px){.home-v2 footer .footer-grid a{padding:6px 0!important}} .home-v2 footer a:hover{color:var(--white)!important;text-decoration:underline!important} .home-v2 .faq details[open] summary::after{transform:rotate(45deg)} @media(max-width:430px){.home-v2 .brand-word{display:none}} @media(min-width:900px){.home-v2 .home-apps{justify-content:flex-start!important;margin:0!important}}`}</style>
 
       <AnnouncementBar />
       <HomeReveals />
@@ -309,10 +316,16 @@ export default function HomePage() {
           1 · HERO — the locked message, one CTA, and the pathway itself
           drawn with the Planet Friends the child will actually meet
           ================================================================ */}
-      <section id="hero" aria-label="Hero" style={{ padding: 'clamp(56px, 7vw, 88px) 32px clamp(48px, 6vw, 80px)', background: 'radial-gradient(ellipse 90% 130% at 88% 45%, #FAEDC2 0%, #FDF6DE 42%, #FFFBEE 72%)', overflow: 'hidden' }}>
-        <div className="hero-grid" style={{ maxWidth: '1100px', margin: '0 auto' }}>
-
-          <div>
+      {/* Rebuilt 15 December 2026 on the page Justin pointed at: the words on
+          the left, the film filling the right half edge to edge, nothing else.
+          The chips, the climbing Planet Friends and the passport badge left
+          the hero; the three cards under it say the same things with a real
+          screen each, and the friends lead the stages section below. The
+          butter glow went too: a flat warm paper lets the film sit in the page
+          rather than on a spotlight. */}
+      <section id="hero" aria-label="Hero" style={{ background: '#FBF7EE', overflow: 'hidden', borderBottom: '1px solid var(--border)' }}>
+        <div className="hero-split">
+          <div className="hero-copy">
             <p className="fu eyebrow" style={{ marginBottom: '18px' }}>
               For parents of children aged 4 to 16
             </p>
@@ -359,89 +372,49 @@ export default function HomePage() {
                 the whole reason this conflict was worth reading rather than
                 resolving by picking a side. */}
             <FounderBadge />
-            {/* Proof bar: named research beside the one real hero quote */}
-            <div className="fu proof-bar" style={{ display: 'flex', flexWrap: 'wrap', gap: '18px 26px', alignItems: 'center', maxWidth: '520px' }}>
-              <p style={{ fontSize: 'clamp(.86rem, .7rem + .35vw, 1rem)', fontWeight: 600, color: 'var(--ink-soft)', lineHeight: 1.65, flex: '1 1 260px', minWidth: '240px', margin: 0 }}>
-                Every lesson shows its source and follows the RSHE guidance schools use. Schools teach the same lessons, so home and class say the same thing.
-              </p>
-              <div style={{ flex: '0 1 200px', minWidth: '180px', borderLeft: '2px solid var(--terracotta)', paddingLeft: '16px' }}>
-                <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase', color: 'var(--ink-muted)', marginBottom: '4px' }}>Parent quote</div>
-                <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink-soft)', fontStyle: 'italic', lineHeight: 1.5, margin: 0 }}>
-                  &ldquo;With DiGi I can ask for help at every step.&rdquo; <span style={{ fontStyle: 'normal', fontWeight: 700 }}>Rachel</span>
-                </p>
-              </div>
-            </div>
           </div>
-
-          {/* The signature: the road to 16, drawn with the five Planet Friends
-              rising stage by stage toward the passport. House art from the CDN,
-              the same characters the child meets inside the product. */}
-          <div className="fu hero-path" style={{ display: 'flex', flexDirection: 'column', gap: '18px' }}>
-        <div className="fu hero-circle" style={{ position: 'relative', padding: '26px 0' }}>
-          {/* The app in use, where the family photo was (15 December 2026).
-              See HeroFilm for what it shows and why. */}
           <HeroFilm />
-          <div className="chip-row">
-            {[
-              ['What they learn at their age', 'var(--stage-1-bold)'],
-              ['The Passport to 16', 'var(--stage-2-bold)'],
-              ['What to say tonight', 'var(--stage-4-bold)'],
-              ['Phone setup by age', 'var(--stage-3-bold)'],
-              // Named for what it is (2 December 2026). "A timer you both see" hid the
-              // one piece competitors do not have: a parent skimming the page
-              // could not tell there was a star chart their child fills in.
-              ['Jobs, stars and a shared timer', 'var(--stage-5-bold)'],
-            ].map((chip, i) => {
-              // A stage colour dot, not an emoji in a tile (9 December 2026): emoji
-              // as icons are one of the design tells, and the chips no longer float.
-              const [label, tint] = chip as [string, string]
-              return (
-                <div key={label} className={`chip chip-${i + 1}`} style={{ display: 'flex', alignItems: 'center', gap: '10px', background: 'var(--white)', border: '1.5px solid var(--border)', borderRadius: 'var(--radius-tile)', padding: '10px 16px 10px 14px', boxShadow: '0 3px 0 var(--border)' }}>
-                  <span aria-hidden style={{ width: 10, height: 10, borderRadius: '50%', background: tint, boxShadow: 'inset 0 0 0 1px rgba(26,26,46,0.08)', flexShrink: 0 }} />
-                  <span style={{ fontFamily: 'var(--font-display)', fontSize: 'var(--text-base)', fontWeight: 800, color: 'var(--ink)', whiteSpace: 'nowrap' }}>{label}</span>
-                </div>
-              )
-            })}
-          </div>
         </div>
-            <div aria-hidden style={{ position: 'relative', minHeight: '190px', display: 'flex', alignItems: 'flex-end', justifyContent: 'center' }}>
-            <div style={{ display: 'flex', alignItems: 'flex-end', gap: 'clamp(2px, 1vw, 12px)', width: '100%', maxWidth: '480px', justifyContent: 'center', position: 'relative', paddingBottom: '30px' }}>
-              {STAGE_CHARACTERS.map((c, i) => (
-                <div key={c.key} style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '6px', transform: `translateY(-${i * 24}px)`, flex: '0 0 auto' }}>
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  {/* next/image so a 512 pixel cutout shown at 66 is sent at
-                      its shown size, not its full one (19 November 2026). */}
-                  <Image
-                    src={c.cutout}
-                    alt=""
-                    width={512}
-                    height={512}
-                    sizes="66px"
-                    loading={i < 2 ? 'eager' : 'lazy'}
-                    style={{ width: 'clamp(44px, 5.5vw, 66px)', height: 'auto', filter: 'drop-shadow(0 6px 10px rgba(26,26,46,0.18))' }}
-                  />
-                  <span style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.06em', textTransform: 'uppercase', color: 'var(--ink-muted)', whiteSpace: 'nowrap' }}>
-                    {c.ages.replace('Ages ', '')}
-                  </span>
-                </div>
-              ))}
-              {/* The destination: the passport, earned at the end of the path.
-                  Justin's 29 Aug screenshot showed it sitting on top of the
-                  13 to 15 and 16+ characters and hiding their labels. The only
-                  reliably empty spots are the top left corner on phones (the
-                  characters climb away from it) and past the path's end on
-                  desktop, so the media queries below pin it there; every age
-                  label stays readable at every width, checked 360 to 1440. */}
-              <div className="hero-passport" style={{ position: 'absolute', top: '-52px', right: '-6px', transform: 'rotate(6deg)', background: 'linear-gradient(160deg, #6B2333 0%, #571C2A 60%, #4A1723 100%)', borderRadius: '8px 10px 10px 8px', padding: '12px 14px', boxShadow: '0 10px 26px rgba(0,0,0,0.25), inset 0 0 0 1.5px rgba(237,195,95,0.55)', textAlign: 'center' }}>
-                <div style={{ fontFamily: 'var(--font-mono)', fontSize: '.6875rem', fontWeight: 700, letterSpacing: '.16em', textTransform: 'uppercase', color: 'var(--passport-foil)', marginBottom: '4px' }}>Digital</div>
-                <div className="hero-passport-word" style={{ fontFamily: 'var(--font-display)', fontSize: 'var(--text-base)', fontWeight: 800, color: '#EDC35F', letterSpacing: '.02em' }}>PASSPORT</div>
-              </div>
-            </div>
-            <div style={{ position: 'absolute', bottom: '18px', left: '50%', transform: 'translateX(-50%)', width: 'min(100%, 460px)', borderBottom: '2px dashed var(--terracotta)', opacity: .5 }} />
-            </div>
-          </div>
-        </div>
+      </section>
 
+      {/* The proof line and the one real quote, moved out of the hero so the
+          first screen is one message and one button. */}
+      <section aria-label="Proof" style={{ background: 'var(--white)', padding: '22px 24px', borderBottom: '1px solid var(--border)' }}>
+        <div className="proof-bar" style={{ display: 'flex', flexWrap: 'wrap', gap: '14px 40px', alignItems: 'center', justifyContent: 'space-between', maxWidth: '1100px', margin: '0 auto' }}>
+          <p style={{ fontSize: 'var(--text-base)', fontWeight: 600, color: 'var(--ink-soft)', lineHeight: 1.6, flex: '1 1 380px', margin: 0, maxWidth: '62ch' }}>
+            Every lesson shows its source and follows the RSHE guidance schools use. Schools teach the same lessons, so home and class say the same thing.
+          </p>
+          <p style={{ flex: '0 1 320px', fontSize: 'var(--text-base)', color: 'var(--ink-soft)', fontStyle: 'italic', lineHeight: 1.5, margin: 0, borderLeft: '2px solid var(--terracotta)', paddingLeft: '16px' }}>
+            &ldquo;With DiGi I can ask for help at every step.&rdquo; <span style={{ fontStyle: 'normal', fontWeight: 700 }}>Rachel, parent</span>
+          </p>
+        </div>
+      </section>
+
+      {/* ================================================================
+          INSIDE GUIDED CHILDHOOD — three cards, one real screen each, a
+          heading and one line (Justin, 15 December 2026: "his seems
+          clearer"). Each line is something the product does: the script
+          deck, jobs and the shared timer, the Passport.
+          ================================================================ */}
+      <section id="inside" aria-label="Inside Guided Childhood" style={{ background: 'var(--white)', padding: 'clamp(64px, 8vw, 104px) 24px clamp(40px, 5vw, 64px)' }}>
+        <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
+          <h2 className="fu" style={{ margin: '0 0 clamp(24px, 3vw, 40px)' }}>Inside Guided Childhood</h2>
+          <div className="inside-row">
+            {INSIDE.map(card => (
+              <article key={card.title} className="fu inside-card" style={{ background: card.bg, borderRadius: 'var(--radius-card)', overflow: 'hidden', display: 'flex', flexDirection: 'column', minWidth: 0 }}>
+                <div style={{ padding: 'clamp(22px, 2.6vw, 32px) clamp(20px, 2.6vw, 32px) 0' }}>
+                  <h3 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(1.3rem, 1.1rem + .8vw, 1.7rem)', fontWeight: 900, letterSpacing: '-.03em', lineHeight: 1.1, color: 'var(--ink)', margin: '0 0 8px' }}>{card.title}</h3>
+                  <p style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.5, margin: 0, maxWidth: '30ch' }}>{card.line}</p>
+                </div>
+                <div className="inside-phone-wrap" style={{ marginTop: 'auto', padding: '28px clamp(28px, 4vw, 48px) 0', height: 'clamp(300px, 30vw, 380px)', overflow: 'hidden' }}>
+                  <div className="inside-phone" style={{ borderRadius: '30px 30px 0 0', border: '6px solid var(--ink)', borderBottom: 'none', overflow: 'hidden', background: 'var(--white)', maxWidth: '280px', margin: '0 auto' }}>
+                    <Image src={card.src} alt={card.alt} width={780} height={card.h} sizes="(max-width: 640px) 70vw, 280px" loading="lazy" style={{ width: '100%', height: 'auto', display: 'block' }} />
+                  </div>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
       </section>
 
       {/* ================================================================
@@ -485,9 +458,10 @@ export default function HomePage() {
                     <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.08em', textTransform: 'uppercase', color: s.text, marginBottom: '10px' }}>
                       By the end, your child can say
                     </div>
-                    {/* On a phone only the first line shows (2 December 2026):
-                        three for each of five ages was two screens of lessons
-                        before anything else on the page. */}
+                    {/* Only the first line shows, at every width (phones since
+                        2 December 2026, desktop since 15 December): fifteen
+                        quotes in five columns read as a wall. The rest stay in
+                        the markup for search and open on the lesson page. */}
                     <ul className="stage-outcomes" style={{ listStyle: 'none', margin: 0, padding: 0, display: 'flex', flexDirection: 'column', gap: '12px', flex: 1 }}>
                       {outcomes.map(o => (
                         <li key={o.moduleId}>
@@ -916,8 +890,15 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
       {/* ================================================================
           10 · FINAL CTA — one button, said once
           ================================================================ */}
-      <section aria-label="Start today" style={{ textAlign: 'center', padding: 'clamp(80px, 10vw, 120px) 32px', background: '#FFFBEE', borderTop: '1px solid var(--border)' }}>
-        <div style={{ maxWidth: '620px', margin: '0 auto' }}>
+      {/* The family photo is back (15 December 2026, Justin: "can we use the
+          images of children we had before"). It left the hero for the film and
+          sits here, beside the line about the evenings still ahead. */}
+      <section aria-label="Start today" style={{ padding: 'clamp(64px, 8vw, 104px) 32px', background: '#FBF7EE', borderTop: '1px solid var(--border)' }}>
+        <div className="close-split">
+        <div className="fu" style={{ position: 'relative', aspectRatio: '4 / 3', borderRadius: 'var(--radius-card)', overflow: 'hidden', boxShadow: SOFT_SHADOW }}>
+          <HeroPhoto src={PHOTO_FAMILY_GRASS} alt="A mum and two children lying on the grass laughing, a phone and a tablet left face down beside them" sizes="(max-width: 860px) 90vw, 520px" />
+        </div>
+        <div className="close-copy" style={{ maxWidth: '520px' }}>
           {/* A plain line, not a badge pill over the heading (one of the tells). */}
           <p style={{ fontFamily: 'var(--font-display)', fontSize: 'var(--text-sm)', fontWeight: 700, color: 'var(--stage-1-text)', margin: '0 0 16px' }}>
             Your family&rsquo;s pathway starts free today
@@ -937,6 +918,7 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
           <div style={{ fontSize: 'var(--text-xs)', color: 'var(--ink-muted)' }}>
             Free for 4 days. No card, so nothing is ever charged unless you pick a plan.
           </div>
+        </div>
         </div>
       </section>
 

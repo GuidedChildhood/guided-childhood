@@ -397,3 +397,10 @@ Three gap questions from the 15 December engines check: r5 earn screen time by j
 - Justin: "carry it to the other three script screens". `components/scripts/ScriptLines.tsx` (SayLines, NotLines, StepLines) is the one split now used by ScriptReader, MomentCard and the printed ScriptFridgeCard, on the same helper as the deck.
 - Layout only: a script's words still come from the table, broken where a sentence ends. The reader keeps Why it works behind its tap, with the first sentence in bold when open.
 - The fridge card still prints on one side of A4 (checked with the longest card). Fixture: /ref-script-reader.
+
+## 15 December 2026: homepage hero rebuilt around the film; Inside cards
+
+- Justin, with the Pillow Fit page as reference: the film fills the right of the hero, plays once and stops on the Passport, captions are live text. Chips, climbing friends and the passport badge left the hero; the proof line sits in a strip under it.
+- Film cut 3 adds jobs ticked, stars on the way, screen time ready and the timer running (`videos/2026-12-15-hero-film/build3.sh`).
+- New "Inside Guided Childhood" section: three cards, one real screen each. Stages show one outcome each at every width. The family photo is in the closing section.
+- Plan: plans/2026-12-15-homepage-hero-inside-plan.md. PR 2031.
