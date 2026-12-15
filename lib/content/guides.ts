@@ -163,7 +163,7 @@ export const GUIDES: Guide[] = [
   //     the holiday bank (migration 127).
   {
     slug: 'new-phone-for-christmas',
-    question: 'New phone for Christmas: how do I get my child ready for their first phone?',
+    question: 'How do I get my child ready for their first phone?',
     description: 'Get them ready before the box is opened: three things agreed together, the phone set up as a child\'s phone, and a small start that opens up as trust grows.',
     ages: 'Ages 9 to 13',
     intro: 'Get your child ready for their first phone before the box is opened. Agree three things together: what the phone is for, where it charges at night, and a promise from you that telling you about something bad online will never cost them the phone. Set it up as a child\'s phone, linked to yours, with only the essentials on the first day, and open it up a step at a time as trust grows. Ofcom found phone ownership goes from 56 percent at ten to 83 percent at eleven, so for many families this Christmas is the moment. The free stage check tells you where your child is now.',
