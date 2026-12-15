@@ -1,17 +1,55 @@
 {
   "schema": "gc.evidence-carousel/1.0",
   "edition": "2026-12-22",
-  "title": "The Phone Is Not The Worry, C: Children got there first (AI)",
-  "status": "Words approved by Justin on 14 December 2026 (\"everything straight away as checked all\"). Rendered the same day.",
-  "clearedFrom": ["content/packs/2026-12-14-phone-is-not-the-worry/02-linkedin-series.md"],
+  "title": "The Phone Is Not The Worry, C: Most children already use it (AI)",
+  "status": "Corrected 15 December 2026 after ChatGPT's independent check (METRICOOL LOG, 14 Dec) and a primary source read. Rendered the same day.",
+  "clearedFrom": [
+    "content/packs/2026-12-14-phone-is-not-the-worry/02-linkedin-series.md"
+  ],
   "draft": false,
   "footer": "EVIDENCE FIRST. CHILDREN FIRST.",
-  "source": "Sources: Ofcom, Nov 2026. Internet Matters. Bastani et al, PNAS 2025.",
+  "source": "Sources: Ofcom, Nov 2026. Internet Matters, 2025. Bastani et al, PNAS 2025.",
   "pages": [
-    { "kicker": "The next big change", "lines": ["81% of 8 to 17s used an AI chatbot.", "64% of adults did.", "==Children got there first.=="] },
-    { "kicker": "Why some use it", "lines": ["12% of child chatbot users say", "==they have no one else to talk to.=="] },
-    { "kicker": "What the trials found", "lines": ["An open chatbot: grades fell 17%.", "A guarded tutor: harm largely gone.", "==The design made the difference.=="], "causalReviewed": true },
-    { "kicker": "What it does not show", "lines": ["That AI is safe for every child.", "==Small children and AI toys==", "are barely studied yet."] },
-    { "kicker": "For parents, tonight", "role": "practical", "lines": ["Ask one question:", "==Who do you ask when you're stuck?==", "Listen first. Don't react."] }
+    {
+      "kicker": "The next big change",
+      "lines": [
+        "81% of UK 8 to 17s used",
+        "an AI chatbot in six months.",
+        "==64% of adults in Great Britain did.=="
+      ]
+    },
+    {
+      "kicker": "Why some use it",
+      "lines": [
+        "12% of child chatbot users say",
+        "==they have no one else to speak to.=="
+      ]
+    },
+    {
+      "kicker": "One trial, high school maths",
+      "lines": [
+        "An open chatbot: grades fell 17%.",
+        "A guarded tutor: harm largely gone.",
+        "==The design made the difference.=="
+      ],
+      "causalReviewed": true
+    },
+    {
+      "kicker": "What it does not show",
+      "lines": [
+        "That AI is safe for every child.",
+        "==One trial of teenagers==",
+        "can't speak for a seven year old."
+      ]
+    },
+    {
+      "kicker": "For parents, tonight",
+      "role": "practical",
+      "lines": [
+        "Ask one question:",
+        "==Who do you ask when you're stuck?==",
+        "Listen first. Don't react."
+      ]
+    }
   ]
 }

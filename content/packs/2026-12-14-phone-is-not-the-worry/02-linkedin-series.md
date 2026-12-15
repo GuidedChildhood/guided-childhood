@@ -1,143 +1,165 @@
-# Posts 2 to 6. The middle and the end
+# Posts 2 to 6
 
-Status: DRAFT for Justin. Not approved. One post every two or three days, never
-two in a day. Each opens on the promise the last one made and ends by naming
-the next, so the series reads as one story: the argument (post 1), what grew
-(2), what was always there (3), what comes next (4), what the experts say
-instead (5), what to do on Monday (6). Every number is from
-research/2026-12-14-phone-is-not-the-worry/03-verification.md, in its wording.
+Status: CORRECTED FINAL, 15 December 2026. Every figure read at source that day; the exact wordings are in research/2026-12-14-phone-is-not-the-worry/05-verification-15-dec.md and in each Drive document. In Drive under the title CLAUDE REVIEWED and NOT POSTED YET. Never posted by Claude.
+
+One post every two or three days, never two in a day, in order. Each names its place in the six.
 
 ---
 
-## Post 2, START into MIDDLE. What grew while we argued
+## Series P2. What grew while we argued, sextortion (LinkedIn)
 
-Last week I said I'd take the numbers that grew while we argued about the feed. Here is the first, and it is the one I'd want every parent of a teenage boy to know.
+CTA type: send to a parent. 180 words.
 
-In 2025 the Internet Watch Foundation handled 397 sextortion cases, up 127% on the year before. 98% of the victims were boys aged 14 to 17.
+In 2025 the Internet Watch Foundation acted on 397 reports of sextortion involving a child, up 127% on 2024. Boys aged 14 to 17 made up 98% of them.
 
-The pattern is the same each time. Someone friendly, a picture, then a demand for money and a countdown. In the US the national hotline logged more than 50,000 reports of it last year.
+Second of six posts on the numbers that get less airtime than the feed.
 
-Alongside it, police in the UK recorded 7,263 offences of sexual communication with a child in a year. Where the platform was known, 40% were on Snapchat.
+It tends to start with someone friendly, then a picture, then a demand for money. In the US, NCMEC received more than 50,000 reports of it in 2025, up from more than 36,000 the year before.
 
-So yes, some of this happens on the apps Haidt names. That's my point, not his. The harm is in what people do there, and it moves with them. Messaging and games stay open under the UK's new rules, and the offenders target 14 to 17 year olds, so a ban that ends at 16 was never going to be the whole answer.
+These are reports, not a rate per child, so this isn't a reason to panic. It's a reason for one conversation before it's ever needed.
 
-What protects a boy in that moment is not a setting. It's knowing, before it happens, that he can tell you and won't be in trouble. That the answer is never to pay. And that the Report Remove tool from Childline and the IWF can get an image taken down.
+The official advice is plain. Don't pay. Stop contact. Tell an adult. Report it. Report Remove, from Childline and the IWF, can help get an image taken down.
 
-Say it out loud this week, on a calm evening: "If anyone ever threatens you online, you come to me. You will not be in trouble. We'll sort it together."
+What a boy needs first is to know he can tell you and won't be in trouble. So say it on a calm evening: "If anyone ever threatens you online, come to me. You will not be in trouble."
 
-Next: the numbers that were here long before the feed, and are still here.
+Send this to the parent of a teenage boy.
 
-Which of those three things has your son already heard from you?
+### First comment
 
-First comment: IWF 2025 annual data (sextortion); NCMEC, 25 June 2026 (US CyberTipline); NSPCC FOI 2024/25 (7,263 offences, Snapchat 40% of 2,111 where the platform was known); Childline and IWF Report Remove.
+Sources:
 
----
-
-## Post 3, MIDDLE. What was always there
-
-I promised the numbers that were here before the feed. Here they are, and none of them is about a phone.
-
-27% of children in the UK live in relative poverty after housing costs. 3.5 million are in material deprivation.
-
-1,048,965 children in England have an open mental health referral. 60,041 have waited more than two years.
-
-18% of pupil enrolments in England are persistently absent from school, up from 11% before the pandemic.
-
-Council funding for youth services has fallen 76% in real terms since 2010.
-
-If every phone vanished tomorrow, every one of those numbers would still be there on Monday.
-
-That number is not zero, the phone one. A hard life can be made harder by a feed that finds what a child is already carrying. But the research keeps finding the bigger drivers in the home and the street, not the screen: money, waiting lists, places to go and an adult with time.
-
-That's what I mean by the wrong villain. Not no villain. The wrong one getting all the airtime.
-
-Next: the one thing Jonathan Haidt and I agree on. It's coming faster than the ban.
-
-If you had one pound to spend on children's mental health, where would it go?
-
-First comment: DWP Households Below Average Income, March 2026; Children's Commissioner for England, 2026; DfE attendance statistics 2024/25 (18.14% against 10.86% in 2018/19); YMCA, local authority youth services funding.
+Internet Watch Foundation, Annual Data and Insights Report 2025. https://www.iwf.org.uk/annual-data-insights-report-2025/emerging-and-persistent-harms/sexually-coerced-extortion
+NCMEC, 25 June 2026. https://us.missingkids.org/blog/2026/ncmec-releases-new-sextortion-data-2025
+National Crime Agency advice on sextortion. https://nationalcrimeagency.gov.uk/what-we-do/crime-threats/kidnap-and-extortion/sextortion
+Report Remove, for under 18s in the UK. https://iwf.org.uk/resources/sextortion/under-18s/
 
 ---
 
-## Post 4, MIDDLE. Haidt is right about AI. Here's where we part
+## Series P3. What was always there (LinkedIn)
 
-Jonathan Haidt and I agree on one thing. AI is the next big change in childhood, and it's already here.
+CTA type: repost. 172 words.
 
-Ofcom found 81% of 8 to 17 year olds used an AI chatbot in the last six months. 64% of adults did. Children got there first.
+27% of children in the UK live in relative low income after housing costs. 3.5 million, 24% of all children, are in material deprivation.
 
-Internet Matters asked children why they use them. 12% of the children who use chatbots said it was because they had no one else to talk to. Among vulnerable children who use them, 23%.
+Third of six, and none of these numbers is about a phone.
 
-And in the US, more than four in ten children say no parent has ever talked to them about AI safety.
+In England, 1,048,965 children had an active mental health referral in 2024/25. Of those still waiting for treatment at the end of the year, 60,041 had waited more than two years.
 
-On Saturday Haidt said AI teddy bears should be illegal. On toys for small children he may well be right, and I'd sooner wait than guess.
+18% of pupil enrolments in England were persistently absent in 2024/25. Before the pandemic it was 11%.
 
-Where we part is what comes after. New York banned ChatGPT in its schools in January 2023 and reversed it in May. The schools chancellor wrote that the "knee-jerk fear and risk overlooked the potential of generative AI to support students and teachers."
+Council spending on youth services in England has fallen 76% in real terms since 2010/11.
 
-The trials show the same thing. An unguarded chatbot cut students' later exam grades by 17% in one study. A guarded tutor version largely removed the harm. In Nigeria, six weeks of AI tutoring raised English scores. Design decided, and so did teaching.
+The phone isn't nothing. A feed can find what a child is already carrying and make a hard week harder. And these numbers sitting side by side don't tell us which causes what.
 
-You can't age gate a homework tool. You can teach a child what it is, what it isn't, and who to ask when it sounds like it cares.
+But an age limit on an app isn't aimed at any of them, and they get a fraction of the airtime. Wrong villain doesn't mean no villain.
 
-Next: what the people who study this for a living say we should do instead.
+If you work with children and this matches what you see, repost it.
+
+### First comment
+
+Sources:
+
+DWP, Households Below Average Income, published 26 March 2026. https://www.gov.uk/government/statistics/households-below-average-income-for-financial-years-ending-1995-to-2025
+Children's Commissioner for England, Children's and Young People's Mental Health Services: 2024-25. https://assets.childrenscommissioner.gov.uk/wpuploads/2026/06/Childrens-Mental-Health-Annual-Briefing-24-25.pdf
+Department for Education, Pupil absence in schools in England, 2024/25. https://explore-education-statistics.service.gov.uk/find-statistics/pupil-absence-in-schools-in-england/2024-25
+YMCA, State of Play, February 2026. https://ymca.org.uk/wp-content/uploads/2024/05/YMCA-State-of-Play-Report-2026.pdf
+
+---
+
+## Series P4. Most children already use AI (LinkedIn)
+
+CTA type: none (closing question). 213 words.
+
+81% of UK children aged 8 to 17 say they used an AI chatbot in the last six months. Among adults in Great Britain it was 64%. That's Ofcom, in November 2026.
+
+Fourth of six on what gets less airtime than the feed.
+
+Internet Matters asked children why. One in eight of those who use chatbots said it's because they have no one else to speak to. Among vulnerable children it was nearly one in four.
+
+In a US survey, 44% of 9 to 17 year olds said no parent or guardian had talked with them about using AI safely.
+
+Blocking it has been tried. New York blocked ChatGPT on school devices, and within months its schools chancellor wrote that the "knee-jerk fear and risk overlooked the potential of generative AI to support students and teachers".
+
+In one trial with high school maths students, those given an open chatbot later scored 17% worse without it than students who never had it. A version built to tutor largely removed that harm.
+
+None of this says AI is safe for every child. It says a child can be taught what a chatbot is, what it isn't, and who to ask when it sounds like it cares.
 
 Who does your child ask first when they're stuck?
 
-First comment: Ofcom, 24 November 2026; Internet Matters, Me, Myself and AI; Common Sense Media, 8 June 2026 (US); David C. Banks, Chalkbeat New York, 18 May 2023; Bastani et al, PNAS 2025; World Bank 2025 (Nigeria).
+### First comment
+
+Sources:
+
+Ofcom, 24 November 2026. https://www.ofcom.org.uk/online-safety/protecting-children/eight-in-10-uk-children-now-using-ai-chatbots-vs.-two-thirds-of-adults
+Internet Matters, Me, myself & AI, 2025. https://www.internetmatters.org/wp-content/uploads/2025/07/Me-Myself-AI-Report.pdf
+Common Sense Media, AI Use by Tweens and Teens, 2026 (US).
+David C. Banks, Chalkbeat New York, 18 May 2023. https://www.chalkbeat.org/newyork/2023/5/18/23727942/chatgpt-nyc-schools-david-banks/
+Bastani and colleagues, PNAS, 2025. https://www.pnas.org/doi/10.1073/pnas.2422633122
 
 ---
 
-## Post 5, MIDDLE into END. What the experts say instead
+## Series P5. A deadline is not a plan (LinkedIn)
 
-Here's who I've been reading while everyone argued about the feed.
+CTA type: pass to your head or DSL. 211 words.
 
-The Molly Rose Foundation, set up by Molly Russell's family, wrote in January: "bans are not the right solution. Though well-intentioned, they risk doing more harm than good".
+"Bans are not the right solution. Though well-intentioned, they risk doing more harm than good". That's the Molly Rose Foundation, in a January 2026 briefing.
 
-The US National Academies reviewed the evidence and could not conclude that social media changes adolescent health at the population level. Then, in the next breath: "this does not mean that no action is needed." What they recommend is education for young people and training for adults.
+Fifth of six. Here is who I've been reading.
 
-Candice Odgers, who has followed teenagers for 25 years, says the work is to scaffold: prepare them today for what we want them to do alone tomorrow.
+The US National Academies reported there is "not enough evidence to say that social media causes changes in adolescent health at the population level". The same report backed teaching media literacy in schools.
 
-And when the Children's Commissioner asked children what would make them feel safer online, the top answer was an adult to talk to.
+Candice Odgers has worked with teenagers for 25 years. Her word for the job is scaffold: "we have to prepare them today to do the thing that tomorrow or the next day we want them to do alone by themselves."
 
-To be fair to the other side, Jean Twenge and Zach Rausch read the same years and see phones as the main cause. Good people disagree on how much the phone explains.
+When a Children's Commissioner poll asked UK children what would make them feel safer online, the most chosen answer was an adult to talk to if they see something bad, at 35%. Not being able to talk to strangers was 34%. No access to social media was 10%.
 
-But whether you back the ban or not, the date is set. 26 May 2027. A deadline is not a plan.
+Others read the same years differently. Jean Twenge calls smartphones and social media "the obvious explanation" for rising teen depression.
 
-Last one next: what preparation looks like on a Monday, for a parent, a teacher and a child.
+Under draft regulations, the UK age for social media accounts rises to 16 from 26 May 2027. A deadline is not a plan.
 
-What would your child say makes them feel safer online?
+If you work in a school, pass this to your head or DSL.
 
-First comment: Molly Rose Foundation briefing, January 2026; National Academies, Social Media and Adolescent Health (2024); Odgers on TED's How to Be a Better Human, 20 July 2026; Children's Commissioner for England survey of children; Twenge, After Babel, April 2024; Rausch, Fortune, July 2024.
+### First comment
 
-CHECK: the Odgers line is a transcript paraphrase. Confirm against the audio before posting, or keep it as written (paraphrase, no quotation marks).
+Sources:
+
+Molly Rose Foundation, policy briefing, January 2026. https://mollyrosefoundation.org/wp-content/uploads/2026/01/MRF-Briefing_Social-media-bans-are-the-wrong-approach-for-children_Jan-2026.pdf
+US National Academies, Social Media and Adolescent Health, news release, 13 December 2023. https://www.nationalacademies.org/news/2023/12/to-minimize-harms-and-maximize-benefits-of-social-media-to-adolescent-health-new-report-recommends-setting-industrywide-standards-new-protections-against-harassment
+Candice Odgers, TED How to Be a Better Human, 20 July 2026. https://www.ted.com/podcasts/what-the-data-shows-about-youth-mental-health-w-candice-odgers-transcript
+Children's Commissioner for England, Growing up in the online world, May 2026. https://assets.childrenscommissioner.gov.uk/wpuploads/2026/06/cc-social-media-consultation-response-report.pdf
+Jean Twenge, After Babel, 2 April 2024. https://www.afterbabel.com/p/financial-crisis
+UK government, social media age. https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027
 
 ---
 
-## Post 6, END. Prepare, not prohibit
+## Series P6. Prepare, not prohibit (LinkedIn)
 
-Five posts ago I said the loudest argument about children and phones was skipping the evidence. Here's what I'd do instead, on a Monday.
+CTA type: profile (Featured). 196 words.
+
+The apps your child uses now will have changed before they're 16. What they do when something feels wrong doesn't have to.
+
+Last of six, in three short lists.
 
 If you're a parent:
 Say the promise before it's needed. "You will never be in trouble for telling me."
-Ask one question a week, not a hundred. "Who do you ask when you're stuck?"
+Ask one question a week. "Who do you ask when you're stuck?"
 Add freedom by stage, not by birthday.
 
 If you're a teacher:
-Teach the next thing, not the last app. Sextortion, AI and fakes, from Year 5.
-Build it year on year, so a 16 year old has had seven years of it, not one assembly.
-Tell parents what you taught this week, so the talk carries on at tea.
+Teach what's coming next, not the last app.
+Build it year on year, so it's never one assembly.
+Tell parents what you taught, so the talk carries on at tea.
 
 If you're a child:
-If something online feels wrong, stop, keep it, tell.
+If something online feels wrong: stop, tell, report.
 Nobody who likes you asks for a secret picture.
 A chatbot can help with homework. It can't care back.
 
-None of that names an app. That's the point. The apps will change before your child is 16. The habit of telling won't.
+It's why we built Guided Childhood around stages, from 4 to 16. A free stage check, three questions and no sign up. Scripts for the conversations you're dreading. DiGi, which gives you conditions and the words rather than a yes or a no. It's a plan, not a promise about any child.
 
-It's why we built Guided Childhood around stages rather than bans. A stage check, a script for the conversation you're dreading, DiGi for the eleven o'clock moments, which gives you conditions and the words rather than a yes or a no, and lessons that build every year to 16. Nothing in it expires when the app does.
+The free stage check is in the Featured section of my profile.
 
-If this series landed, repost it. The answer to the next thing should be proportional to the evidence, not the panic.
+### First comment
 
-The free stage check is in the first comment. For schools, the free checklist is in the Featured section of my profile.
+Free stage check, three questions, no sign up: https://guidedchildhood.com/starter-pack
 
-What's the one thing you'd add to those lists?
-
-First comment: Free stage check, three questions, no sign up: guidedchildhood.com/starter-pack. Sources for the whole series: every post's first comment, and the full fact check on request.
+The child rule follows the National Crime Agency, CEOP and Internet Watch Foundation advice: stop contact, tell an adult you trust, report it. https://nationalcrimeagency.gov.uk/what-we-do/crime-threats/kidnap-and-extortion/sextortion

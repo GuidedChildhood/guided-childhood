@@ -282,3 +282,13 @@ recordings (ask DiGi, the words, the child's timer, the check in to Sorted) in
 generated hands with no faces, which Justin chose ("ai hands is ok"). Labelled
 "An example family. Real app screens." on every frame. No reviews invented, no
 face shown. Plan: plans/2026-12-15-hero-film-plan.md.
+
+## 15 December 2026: The Phone Is Not The Worry series cleared for booking, without the interview
+
+ChatGPT held the whole series on 14 December. Every figure was read at source
+again and the six LinkedIn posts, the family captions and carousels B, C and D
+were corrected and saved in Drive under CLAUDE REVIEWED (18 documents). Post 1
+no longer reviews the Triggernometry interview: nobody has read a transcript,
+so it uses the episode title only. Carousel A, short S1, the clip shorts, the
+newsletter and the quote cards stay on hold. Wording and what was removed:
+research/2026-12-14-phone-is-not-the-worry/05-verification-15-dec.md.
