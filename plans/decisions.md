@@ -222,3 +222,9 @@ Titles only. Open the archive at the line number in its own index for the full e
 - Round 3 has still not run (Meta: 0 reached, £0, ad sets ended 30 November). No verdicts, no variants and no new cards for a third week. Paid is parked by the traffic report of 14 December until a free route produces a sign up; left out stays the control. The stored Round 3 brief on the scheduled task was met on 23 November and was not rebuilt.
 - The ban film went out on 12 December. The Facebook Reel carries `/v/ban-ad`, the code kept for the paid cut, so a paid load of that cut needs a fresh code first. Logged in `content/ads/results-log.md`.
 - Seven swipe entries added, and the Balance Phone watchlist link now searches the exact phrase. No chatbot check (not the first Monday).
+
+## 15 December 2026: the weekly digest's counts agree, and a long page gets a way through
+
+- Root cause shown to Justin first: the digest is per family (his 18 August rule) and no child's data crossed. The row said "0 of 80 done" and the pace line "79 left" because the big check was in one and not the other. One count now (`pageLeft`, lib/pathway/page-count.ts), read by the digest and the passport page.
+- With two or more children the subject is "Your family's week on the pathway" and the heading names them all. One child reads as before.
+- His ask: a long page should come with a plan. lib/pathway/catchup-plan.ts adds, under one child's row at most, the week's two small things, the lessons at one a week, how a talk counts and can be set aside, and why. Only when the page is past its birthday, beyond one a week, or 20 or more left with no clock. Every line is a thing the code does; no outcome is promised. PR 2002, no migration, no new send.

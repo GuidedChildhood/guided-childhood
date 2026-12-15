@@ -508,9 +508,32 @@ export function weeklyDigestEmail(params: {
   // 17 October 2026): the page's one count and its one next step, from
   // lib/pathway/passport-today.ts, the same words as the passport card on
   // Home. Every child, per Justin's 18 August rule for weekly summaries.
-  passport?: { line: string; nextLine: string; href: string; img: string; pace?: string | null; recordHref?: string | null }[] | null
+  passport?: {
+    line: string; nextLine: string; href: string; img: string; pace?: string | null; recordHref?: string | null
+    // A way through a long page (lib/pathway/catchup-plan.ts, 15 December
+    // 2026). At most one row carries it, chosen by the route.
+    plan?: { heading: string; week: string; talks: string | null; lessons: string | null; why: string; talksHref: string } | null
+  }[] | null
+  // Every child's name. With two or more, the email is framed as the family's
+  // (15 December 2026): it carried each child's page under a subject and a
+  // heading that named only the lead child, so it read as one child's digest
+  // with a sibling's page mixed in. One child reads exactly as before.
+  kidNames?: string[] | null
 }): EmailContent {
   const { childName, stageName, scriptsDoneTotal, scriptsDoneThisWeek, unsubscribe, balanceNote, spotlight, passport } = params
+  const names = (params.kidNames ?? []).filter(Boolean)
+  const family = names.length > 1
+  const allNames = family
+    ? (names.every(n => n !== 'your child') ? names.slice(0, -1).join(', ') + ' and ' + names[names.length - 1] : 'your children')
+    : childName
+  const planBlock = (pl: NonNullable<NonNullable<typeof passport>[number]['plan']>) =>
+    `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 14px;background:#fff;border:1.5px solid ${INK};border-radius:12px"><tr><td style="padding:12px 14px;font-family:'Nunito',Helvetica,Arial,sans-serif;color:${INK}">
+       <div style="font-size:15px;font-weight:800;line-height:1.3;margin-bottom:6px">${pl.heading}</div>
+       <div style="font-size:14px;line-height:1.55;margin-bottom:6px">${pl.week}</div>
+       ${pl.lessons ? `<div style="font-size:14px;line-height:1.55;margin-bottom:6px">${pl.lessons}</div>` : ''}
+       ${pl.talks ? `<div style="font-size:14px;line-height:1.55;margin-bottom:6px">${pl.talks} <a href="${pl.talksHref}" style="color:${INK};font-weight:700">See the talks</a></div>` : ''}
+       <div style="font-size:14px;line-height:1.55;color:#4A3B25">${pl.why}</div>
+     </td></tr></table>`
   const passportRows = passport && passport.length
     ? `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:6px 0 22px;background:#FEF7E0;border:2px solid ${INK};border-radius:16px"><tr><td style="padding:16px 18px 6px">
          <div style="font-family:'IBM Plex Mono',Menlo,monospace;font-size:11px;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:${BUTTER_DARK};margin-bottom:6px">The passport</div>
@@ -520,19 +543,21 @@ export function weeklyDigestEmail(params: {
              <div style="font-size:17px;font-weight:800;line-height:1.3">${r.line}</div>
              <div style="font-size:15px;line-height:1.55;margin-top:2px">${r.nextLine} <a href="${r.href}" style="color:${INK};font-weight:700">Open the passport</a></div>
              ${r.pace ? `<div style="font-size:14px;line-height:1.5;margin-top:4px;color:#4A3B25">${r.pace}${r.recordHref ? ` <a href="${r.recordHref}" style="color:${INK};font-weight:700">Print the steps</a>` : ''}</div>` : ''}
-           </td></tr></table>`).join('')}
+           </td></tr></table>${r.plan ? planBlock(r.plan) : ''}`).join('')}
        </td></tr></table>`
     : ''
   const weekLine = scriptsDoneThisWeek > 0
     ? `You used ${scriptsDoneThisWeek === 1 ? 'one script' : `${scriptsDoneThisWeek} scripts`} this week. That is ${scriptsDoneThisWeek === 1 ? 'a real conversation' : 'real conversations'} that went differently because you had the words.`
     : `No scripts this week. No guilt about that, life happens. One two minute script tonight puts the week back on track.`
   return {
-    subject: `${childName}'s week on the pathway`,
+    subject: family ? `Your family's week on the pathway` : `${childName}'s week on the pathway`,
     html: wrapper(
-      heading(`Your week with ${childName}.`) +
+      heading(`Your week with ${allNames}.`) +
       passportRows +
       p(weekLine) +
-      p(`All together you have completed <strong>${scriptsDoneTotal === 1 ? 'one script' : `${scriptsDoneTotal} scripts`}</strong> on the ${stageName} stage. Every one of them is a pattern ${childName} will carry into the next stage.`) +
+      p(family
+        ? `All together you have completed <strong>${scriptsDoneTotal === 1 ? 'one script' : `${scriptsDoneTotal} scripts`}</strong>. Every one of them is a pattern your children will carry into the next stage.`
+        : `All together you have completed <strong>${scriptsDoneTotal === 1 ? 'one script' : `${scriptsDoneTotal} scripts`}</strong> on the ${stageName} stage. Every one of them is a pattern ${childName} will carry into the next stage.`) +
       (balanceNote ? p(balanceNote) + button('See the balance', `${APP}/dashboard/stats`) : '') +
       button('Open this week’s script', `${APP}/dashboard/scripts/recommended`) +
       p(`Ten minutes this week. That is the whole ask.`) +
