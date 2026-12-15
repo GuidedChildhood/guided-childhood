@@ -433,3 +433,10 @@ Three gap questions from the 15 December engines check: r5 earn screen time by j
 
 - Justin asked whether the first homepage was better than the film. The film explains the product but has no faces, so it now opens on the family on the grass photo for about two seconds ("More of this, less of the fight"), and three Planet Friends peek over the window.
 - To settle film against the old hero properly, compare `home-hero` taps per homepage visit before and after 15 December in PostHog, after a week of traffic.
+
+## 15 December 2026: hero film cut 4, glass checks, "What parents ask most"
+
+- Justin asked for the hand to really press the buttons, glass pop ups showing what DiGi checks, and the settings, jobs and timer in the film. Cut 4 (`videos/2026-12-15-hero-film/build4.sh`) does that with three real presses.
+- The glass ticks use DiGi's own thinking lines (`ThinkingReassurance.tsx`), nothing new claimed. Reword there first.
+- New homepage section `#asked`: the four questions parents ask most, each linked to the page that answers it. The count is ours from Mumsnet (`content/seo/question-bank.md`, 14 Dec); Reddit could not be read from the session.
+- Not done: a DiGi answer to "what age for social media" inside the film.

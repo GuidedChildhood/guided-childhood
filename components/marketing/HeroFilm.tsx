@@ -36,16 +36,17 @@ import { STAGE_CHARACTERS } from '@/lib/content/stage-characters'
 const INTRO_MS = 1900
 const INTRO = { part: 'The goal', line: 'More of this, less of the fight' }
 
-// Start times follow the join in videos/2026-12-15-hero-film/build3.sh.
+// Start times follow the join in videos/2026-12-15-hero-film/build4.sh.
 const CUES: { at: number; part: string; line: string }[] = [
-  { at: 0, part: 'The problem', line: 'The same fight every day' },
-  { at: 4.3, part: 'The fix', line: 'The words to say tonight' },
-  { at: 8.4, part: 'The fix', line: 'Jobs done, stars on the way' },
-  { at: 12.9, part: 'The fix', line: 'Stars become screen time' },
-  { at: 15.05, part: 'The fix', line: 'A timer you both see' },
-  { at: 17.4, part: 'The system', line: 'A check in until it is sorted' },
-  { at: 21.9, part: 'The system', line: 'Lessons for their age' },
-  { at: 24.85, part: 'The system', line: 'A Passport they earn' },
+  { at: 0, part: 'The problem', line: 'Tell DiGi what is hard' },
+  { at: 5.1, part: 'The fix', line: 'The words to say tonight' },
+  { at: 9.0, part: 'The fix', line: 'Settings, step by step' },
+  { at: 11.95, part: 'The fix', line: 'Jobs done in real life' },
+  { at: 16.65, part: 'The fix', line: 'Stars become screen time' },
+  { at: 18.6, part: 'The fix', line: 'A timer you start together' },
+  { at: 23.1, part: 'The system', line: 'A check in until it is sorted' },
+  { at: 27.6, part: 'The system', line: 'Lessons for their age' },
+  { at: 30.35, part: 'The system', line: 'A Passport they earn' },
 ]
 
 // THE NOTIFICATIONS (Justin, 15 December 2026, after the banners that pop over
@@ -58,9 +59,24 @@ const CUES: { at: number; part: string; line: string }[] = [
 //   done:  lib/kid/day-store.ts
 // Change the wording there and it must change here.
 const NOTES: { from: number; to: number; title: string; body: string }[] = [
-  { from: 5.0, to: 8.2, title: 'Your words for this week 💬', body: '“The hard bit is always the stopping, so let’s decide the stopping before we start.” Tap for what to say if they push back.' },
-  { from: 9.4, to: 12.7, title: 'Ava is waiting for your yes', body: 'One job ticked today. One tap and the star lands.' },
-  { from: 18.4, to: 21.6, title: 'Ava finished all five today 🌟', body: 'Your jobs, A lesson, Ten minutes reading, Homework done, Move about.' }, // design-ok: the real push title, emoji and all (lib/kid/day-store.ts)
+  { from: 5.5, to: 8.7, title: 'Your words for this week 💬', body: '“The hard bit is always the stopping, so let’s decide the stopping before we start.” Tap for what to say if they push back.' },
+  { from: 14.6, to: 17.6, title: 'Ava is waiting for your yes', body: 'One job ticked today. One tap and the star lands.' },
+  { from: 23.8, to: 26.8, title: 'Ava finished all five today 🌟', body: 'Your jobs, A lesson, Ten minutes reading, Homework done, Move about.' }, // design-ok: the real push title, emoji and all (lib/kid/day-store.ts)
+]
+
+// WHAT DIGI CHECKS (Justin, 15 December 2026: glass pop ups "saying checking
+// the science, peer review data, checking parent feedback loop, AI with child
+// philosophy guard rails, not the Wild West"). While the film shows DiGi
+// thinking, these stack up over it. Each line is one DiGi itself shows while
+// it thinks (components/digi/ThinkingReassurance.tsx), where every line was
+// checked against what the code does. Reword there first, then here.
+const CHECKS_FROM = 2.5
+const CHECKS_TO = 5.3
+const CHECKS: { at: number; line: string }[] = [
+  { at: 2.5, line: 'Checking our reviewed research first' },
+  { at: 3.1, line: 'What worked for other families' },
+  { at: 3.7, line: 'Never a flat yes or no' },
+  { at: 4.3, line: 'Every answer is checked afterwards' },
 ]
 
 const ROUND: React.CSSProperties = {
@@ -79,6 +95,7 @@ export default function HeroFilm({ photo, photoAlt }: { photo: string; photoAlt:
   const [cue, setCue] = useState(0)
   const [note, setNote] = useState(-1)
   const [intro, setIntro] = useState(true)
+  const [now, setNow] = useState(0)
 
   useEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { setStill(true); return }
@@ -105,6 +122,7 @@ export default function HeroFilm({ photo, photoAlt }: { photo: string; photoAlt:
     let i = 0
     for (let k = 0; k < CUES.length; k++) if (t >= CUES[k].at) i = k
     setCue(i)
+    setNow(t)
     setNote(NOTES.findIndex(n => t >= n.from && t < n.to))
   }
 
@@ -142,6 +160,16 @@ export default function HeroFilm({ photo, photoAlt }: { photo: string; photoAlt:
           </div>
         </div>
       ))}
+      {!still && (
+        <div className="hero-checks" aria-hidden>
+          {CHECKS.map(c => (
+            <div key={c.line} className="hero-check" data-on={!ended && !intro && now >= c.at && now < CHECKS_TO && now >= CHECKS_FROM}>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>
+              {c.line}
+            </div>
+          ))}
+        </div>
+      )}
       <div className="hero-friends" aria-hidden>
         {STAGE_CHARACTERS.slice(0, 3).map((c, i) => (
           <Image key={c.key} src={c.cutout} alt="" width={512} height={512} sizes="64px" style={{ width: 62, height: 62, objectFit: 'contain', marginLeft: i ? -12 : 0, transform: `rotate(${[-7, 3, 9][i]}deg)` }} />

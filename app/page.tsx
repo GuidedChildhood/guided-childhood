@@ -133,6 +133,14 @@ const TESTIMONIALS = [
 const HF = 'https://d8j0ntlcm91z4.cloudfront.net/user_3DfAawD3Umi5iqU3oLyR59j3JKD/'
 const PHOTO_FAMILY_GRASS = HF + 'hf_20260812_114033_5c4f1927-62b5-4b85-98a7-f11dd12dc2cd.png'
 
+// The four questions parents ask most, each with the page that answers it.
+const ASKED = [
+  { key: 'phone', tint: '--stage-1-bold', ask: 'What age should my child get a phone?', answer: 'It is less about the number and more about the stage they are at. See where your child is, and what comes before the phone.', cta: 'Is my child ready', href: '/should-my-child-have-a-phone' },
+  { key: 'meltdown', tint: '--stage-2-bold', ask: 'He melts down every time screen time ends.', answer: 'Jobs earn stars, stars become minutes, and a timer you both agreed ends it. You get the words for the moment it does.', cta: 'Why it happens, and what to try', href: '/guides/meltdown-when-screen-time-ends' },
+  { key: 'apps', tint: '--stage-3-bold', ask: 'Is my 12 year old allowed Snapchat or TikTok?', answer: 'The age each app sets, what it is like at your child’s stage, and the settings to switch on first.', cta: 'App age limits', href: '/app-age-limits' },
+  { key: 'settings', tint: '--stage-4-bold', ask: 'What do I lock on their first phone?', answer: 'Every step in order, with the menus to tap, checked against the maker’s own help pages.', cta: 'Settings, step by step', href: '/parental-controls' },
+]
+
 // The three cards under the hero. One real screen each, a heading and a line.
 const INSIDE = [
   { title: 'What to say tonight.', line: 'The words for the hard moment, one line at a time.', bg: 'color-mix(in srgb, var(--stage-2-bold) 42%, white)', src: '/marketing/inside-script.png', h: 1180, alt: 'A script card in the app: Say this, with the words to use tonight in short lines' },
@@ -412,6 +420,31 @@ export default function HomePage() {
                   </div>
                 </div>
               </article>
+            ))}
+          </div>
+        </div>
+      </section>
+      {/* ================================================================
+          WHAT PARENTS ASK MOST (15 December 2026). Justin: "research top
+          Reddit parent issues and answer with our service". Reddit could not
+          be read from the build session, so these are the four most repeated
+          questions in our own Mumsnet count (content/seo/question-bank.md,
+          14 December 2026), in the words parents use. Each card opens the
+          page of ours that answers it, so every line has a proof path.
+          ================================================================ */}
+      <section id="asked" aria-label="What parents ask most" style={{ background: 'var(--cream)', padding: 'clamp(56px, 7vw, 88px) 24px' }}>
+        <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
+          <p className="fu eyebrow" style={{ marginBottom: '10px' }}>What parents ask most</p>
+          <h2 className="fu" style={{ marginBottom: 'clamp(22px, 3vw, 34px)', maxWidth: '620px' }}>The same four questions. Here is what we do about each.</h2>
+          <div className="asked-grid">
+            {ASKED.map(q => (
+              <Link key={q.href} href={q.href} data-track={`home-asked-${q.key}`} className="fu asked-card" style={{ display: 'flex', flexDirection: 'column', gap: '10px', background: 'var(--white)', border: '1px solid var(--border)', borderRadius: 'var(--radius-card)', padding: 'clamp(18px, 2.2vw, 26px)', textDecoration: 'none', color: 'var(--ink)' }}>
+                <span style={{ alignSelf: 'flex-start', background: `color-mix(in srgb, var(${q.tint}) 46%, white)`, borderRadius: '18px 18px 18px 6px', padding: '10px 14px', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', lineHeight: 1.3 }}>
+                  &ldquo;{q.ask}&rdquo;
+                </span>
+                <span style={{ fontSize: 'var(--text-base)', lineHeight: 1.5, color: 'var(--ink-soft)' }}>{q.answer}</span>
+                <span style={{ marginTop: 'auto', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-sm)' }}>{q.cta} &rarr;</span>
+              </Link>
             ))}
           </div>
         </div>
