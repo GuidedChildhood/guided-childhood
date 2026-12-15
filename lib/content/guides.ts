@@ -667,7 +667,7 @@ export const GUIDES: Guide[] = [
   },
   {
     slug: 'child-saw-something-upsetting-online',
-    question: 'What do I do if my child has seen something upsetting online?',
+    question: 'What do I do if my child sees something upsetting online?',
     description: 'It often arrives through a friend\'s phone or a feed that got dark without a choice. What to say first, so the next frightening thing is shown to you.',
     ages: 'Ages 10 to 15',
     intro: 'Start with one sentence: you are not in trouble, and I am glad you told me. Most children do not go looking for the thing that frightened them. It arrives through a friend\'s phone or a feed that took a turn, often years before anyone planned to talk about it. The Children\'s Commissioner for England found that the average age children first see pornography is 13, and that of those who had seen it, 27 percent had seen it by 11. What you say in the first minute matters more than any setting.',
