@@ -9,6 +9,8 @@ import { getWeekParentReport } from '@/lib/balance/week-report'
 import { STAGES, getStageFromAgeBand, type AgeBand } from '@/lib/content/stages'
 import { loadPassportToday, kidOf } from '@/lib/pathway/passport-today'
 import { stagePace, paceLine } from '@/lib/pathway/pace'
+import { pageLeft } from '@/lib/pathway/page-count'
+import { catchupPlan, type CatchupPlan } from '@/lib/pathway/catchup-plan'
 import { SITE_URL } from '@/lib/config/site'
 import {
   adminClient, cronAuthorised, daysSince, deadline, deliverOnce, digestKey,
@@ -146,7 +148,11 @@ async function handler(req: NextRequest) {
       // Each child's passport page, one row each, from the one function the
       // passport card on Home reads (lib/pathway/passport-today.ts). Fail soft
       // per child: a passport read that errors drops that row, never the email.
-      const passport: { line: string; nextLine: string; href: string; img: string; pace?: string | null; recordHref?: string | null }[] = []
+      const passport: { line: string; nextLine: string; href: string; img: string; pace?: string | null; recordHref?: string | null; plan?: (CatchupPlan & { talksHref: string }) | null }[] = []
+      // A WAY THROUGH A LONG PAGE (15 December 2026, lib/pathway/catchup-plan.ts).
+      // At most one per email, for the child with the most left: a family with
+      // three long pages is told how to start on one, never sent three plans.
+      let planFor: { row: number; left: number; plan: CatchupPlan; childId: string } | null = null
       for (const k of kids) {
         const t = await loadPassportToday(supabase, { userId: profile.id, child: k, paid: false }).catch(() => null)
         if (!t) continue
@@ -158,8 +164,14 @@ async function handler(req: NextRequest) {
         // same words as the passport page, and the printed steps. Nothing is
         // added for a page that is already stamped.
         const dobRaw = k.date_of_birth ? new Date(k.date_of_birth) : null
-        const left = Math.max(0, t.count.lessons.total - t.count.lessons.done) + Math.max(0, t.count.scripts.total - t.count.scripts.done)
-        const pace = t.stamped ? null : paceLine(stagePace(t.stageNum, left, dobRaw && !Number.isNaN(dobRaw.getTime()) ? dobRaw : null), kidOf(k.name), t.stageNum)
+        // The same total the row prints, big check included (pageLeft). Until
+        // 15 December 2026 this left the check out, so a row read "0 of 80
+        // done" with "79 left" under it.
+        const left = pageLeft(t.count)
+        const stage = stagePace(t.stageNum, left, dobRaw && !Number.isNaN(dobRaw.getTime()) ? dobRaw : null)
+        const pace = t.stamped ? null : paceLine(stage, kidOf(k.name), t.stageNum)
+        const plan = t.stamped ? null : catchupPlan({ kid: named(k), count: t.count, pace: stage, together: t.stageNum === 1 })
+        if (plan && (!planFor || left > planFor.left)) planFor = { row: passport.length, left, plan, childId: k.id }
         passport.push({
           line: t.line, nextLine: t.nextLine,
           pace,
@@ -168,9 +180,15 @@ async function handler(req: NextRequest) {
           img: `${SITE_URL}${t.emailImg}`,
         })
       }
+      if (planFor) {
+        passport[planFor.row].plan = { ...planFor.plan, talksHref: `${SITE_URL}/dashboard/scripts?child=${encodeURIComponent(planFor.childId)}&src=email_digest_plan` }
+      }
 
       const result = await deliverOnce(supabase, profile.id, profile.email!, key, weeklyDigestEmail({
         childName, stageName: stage.name, scriptsDoneTotal: total, scriptsDoneThisWeek: thisWeek,
+        // Every child by name, so a family email reads as the family's and
+        // never as the lead child's with a sibling's page in it.
+        kidNames: kids.map(named),
         unsubscribe: unsubscribeUrl(profile.id), balanceNote, spotlight, passport,
       }))
 
