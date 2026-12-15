@@ -228,3 +228,15 @@ Titles only. Open the archive at the line number in its own index for the full e
 - Justin: "go for recommended". 51 draft model answers from the scenario library (lib/digi/casebook-drafts.ts), in DiGi's shape, no dashes, no allow or deny, no figures from memory, evidence marked honestly (professional judgement: the library cites nothing). The three safeguarding scenarios stay with the incident route.
 - Migration 434 (digi_casebook, service role only, seeded as drafts). Justin reads them at /dashboard/insights/casebook, edits a line if needed, approves; the edit is held to the same rules. The founder sign in replaced the plan's signed link: no email needed, a forwarded link decides nothing.
 - DiGi sees the one or two nearest approved answers as examples, never rules, and never on a crisis, safeguarding, photo, app check or setup turn. Off until DIGI_CASEBOOK=on, which waits for the evals run both ways (Day 15). PR 2003.
+## 15 December 2026: the weekly digest's counts agree, and a long page gets a way through
+
+- Root cause shown to Justin first: the digest is per family (his 18 August rule) and no child's data crossed. The row said "0 of 80 done" and the pace line "79 left" because the big check was in one and not the other. One count now (`pageLeft`, lib/pathway/page-count.ts), read by the digest and the passport page.
+- With two or more children the subject is "Your family's week on the pathway" and the heading names them all. One child reads as before.
+- His ask: a long page should come with a plan. lib/pathway/catchup-plan.ts adds, under one child's row at most, the week's two small things, the lessons at one a week, how a talk counts and can be set aside, and why. Only when the page is past its birthday, beyond one a week, or 20 or more left with no clock. Every line is a thing the code does; no outcome is promised. PR 2002, no migration, no new send.
+## 14 December 2026: the AI visibility checker asks the real engines
+
+- `npm run ai-visibility` asks ChatGPT, Claude, Gemini and Perplexity (web search on) the top 20 parent questions from `content/seo/ai-prompts.json`, logs named, cited and who is cited instead, and diffs against the last run. Dry run by default; `--live` refuses over a $5 cap. Client details sit in `config/ai-visibility.json` so the script can be reused. Monthly, about $2 a run. Plan item 1, PR 2000.
+
+## 15 December 2026: Make my week chains the content skills and stops at the Post Desk
+
+- New skill `.claude/skills/make-my-week`: one recording, transcribed locally, three to five moments, drafted through content-engine, family-social, sb-carousel, talking-head-video and evidence-reveal, checked by founder-voice-review, put on the Post Desk marked READY FOR REVIEW, then stops. Client details in `brand.md` and `voice.md` so it can be reused. Each correction is asked "one off or forever?". Guarded by `scripts/check-make-my-week.mjs` in wiring. Plan item 3.
