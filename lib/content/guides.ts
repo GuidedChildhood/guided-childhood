@@ -982,7 +982,7 @@ export const GUIDES: Guide[] = [
     },
     why: { q: 'Why does every screen rule turn into a fight at this age?', a: 'Because your teenager has moved the phone into the part of life they think is theirs to run. That is ordinary growing up. Teenagers push for more say over their friends and their time, and parents let go more slowly than teenagers would like. In a small American study of teenagers and their parents, the teenagers counted more things as their own business than their parents did. The issues that came up most often were the ones in between, part house rule and part personal choice, and a phone is one of those. A rule handed down in that gap feels like an intrusion, however sensible it is. The usual result is an argument first and hiding afterwards. What changes it is a say. A teenager who helped write a rule is keeping their own decision when they follow it. You still hold the few limits that matter, and you hold them with far less noise.' },
     youngerHeading: 'How do I avoid the battle before the teenage years?',
-    script: { id: 'e93312a7-08b1-49b9-9a53-47acb7f4c2ba', heading: 'What do I say when my teenager says the rules are unfair?' },
+    script: { id: 'e93312a7-b1e3-4b35-bfdf-eaf4d33d5616', heading: 'What do I say when my teenager says the rules are unfair?' },
     sources: [{ name: 'Smetana and Asquith, Adolescents\' and parents\' conceptions of parental authority and personal autonomy, Child Development 1994', url: 'https://doi.org/10.1111/j.1467-8624.1994.tb00809.x' }],
   },
   {
