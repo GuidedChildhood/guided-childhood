@@ -163,14 +163,21 @@ export const GUIDES: Guide[] = [
   //     the holiday bank (migration 127).
   {
     slug: 'new-phone-for-christmas',
-    question: 'New phone for Christmas: what to set up before they open it',
-    description: 'Set it up as a child\'s phone before it is wrapped: linked to yours, downloads asked for first, only the essentials, and three things agreed together.',
+    question: 'New phone for Christmas: how do I get my child ready for their first phone?',
+    description: 'Get them ready before the box is opened: three things agreed together, the phone set up as a child\'s phone, and a small start that opens up as trust grows.',
     ages: 'Ages 9 to 13',
-    intro: 'Set the phone up as your child\'s phone before it goes under the tree: a child account linked to yours, every download asked for first, and only the essentials on the first day. Then, before the box is opened, agree together what the phone is for and where it sleeps at night. A phone that starts small can open up a step at a time as trust grows, which lands far better than taking things away in January.',
+    intro: 'Get your child ready for their first phone before the box is opened. Agree three things together: what the phone is for, where it charges at night, and a promise from you that telling you about something bad online will never cost them the phone. Set it up as a child\'s phone, linked to yours, with only the essentials on the first day, and open it up a step at a time as trust grows. Ofcom found phone ownership goes from 56 percent at ten to 83 percent at eleven, so for many families this Christmas is the moment. The free stage check tells you where your child is now.',
     issueKey: 'first_phone',
     published: '2026-11-29',
-    updated: '2026-12-02',
+    updated: '2026-12-15',
     apps: ['whatsapp', 'snapchat', 'tiktok', 'youtube'],
+    // The full answer, 15 December 2026, for the AI visibility gap on "How do
+    // I get my child ready for their first phone?" (content/seo/ai-visibility/
+    // 2026-12-15-engines.md, prompt r4). Same shape as the five in
+    // plans/2026-12-14-guides-full-answer-plan.md. The Ofcom figure is the
+    // issue's own source (OFCOM_2026), read as phone ownership, not smartphones.
+    worksHeading: 'What gets a child ready for a first phone',
+    plain: { response: 'Readiness comes before the phone, and most of it is a conversation. Sit down with your child before Christmas and agree three things. What the phone is for to begin with: calls home, messages to family and a few friends, the journey to school. Where it charges at night, which is outside the bedroom. And a promise from you, said out loud: if they ever show you something bad on it, the phone stays theirs. Then set the phone up so it starts small, with your approval on every download, and agree what gets added next and what you want to see first. A child who knows how the phone will grow has less reason to push, and less reason to hide.', prevent: 'Let them practise on a family device in a shared room first: a message to a grandparent, a search with you nearby, switching off when the time is up. A child who has done those small things already has the habits when their own phone arrives, and the three things you agree have something to build on.' },
     why: {
       q: 'Why set it up before Christmas morning?',
       a: 'Because a phone is far easier to open up than to close down. Family Link works best set up before your child\'s Google account is created, since adding it afterwards is harder, and both Family Link and Apple\'s Screen Time let you start the phone almost locked down and hand access back a little at a time. Christmas morning, in the middle of everything, is the hardest moment to do any of that well.',
@@ -182,7 +189,7 @@ export const GUIDES: Guide[] = [
         { title: 'Every download asks you first', body: 'Turn on Ask to Buy on an iPhone, or approval for every download in Family Link. Nothing new arrives without a conversation, and saying yes often to fair asks is what keeps the gate trusted.' },
         { title: 'Start with the essentials only', body: 'Calls, messages, maps, the camera and a couple of learning apps, with SafeSearch on and the browser kept to approved sites. Nothing else on the first day. Social media stays last, until the readiness is built.' },
         { title: 'A Screen Time passcode they do not know', body: 'On an iPhone, use a Screen Time passcode that is different from the unlock code. If your child knows both, the controls do nothing.' },
-        { title: 'A bedtime for the phone', body: 'On an iPhone, set a Screen Time Schedule for the night, which is Apple\'s new name for Downtime. On Android, set a bedtime in Family Link. Either way the phone locks at night on its own. Then choose where it charges overnight, outside the bedroom, grown ups\' phones included.' },
+        { title: 'A bedtime for the phone', body: 'On an iPhone, set a Screen Time Schedule for the night, which is Apple\'s new name for Downtime. On Android, turn on Downtime in Family Link. Either way the phone locks at night on its own. Then choose where it charges overnight, outside the bedroom, grown ups\' phones included.' },
         { title: 'Three things agreed before the box is opened', body: 'What the phone is for, where it charges at night, and a promise said out loud: telling you about something bad online will never cost them the phone.' },
       ],
     },
@@ -196,6 +203,24 @@ export const GUIDES: Guide[] = [
       { href: '/guides/christmas-screen-time-rules', label: 'Christmas Day screen time rules: a family agreement' },
       { href: '/agreement', label: 'The family agreement: one page everyone signs' },
     ],
+    byAge: {
+      q: 'How does getting ready for a first phone change between 9 and 13?',
+      items: [
+        { age: 'Ages 9 to 10', body: 'Just over half of ten year olds have a phone. A first phone at this age is usually about getting home or calling you. A basic phone, or a smartphone set up to work like one, covers that. Practise messaging on a family device first.' },
+        { age: 'Ages 11 to 12', body: 'The year of secondary school, a longer journey and the class group chat. Start with the essentials and name what comes next, so the group chat is a step they reach with you rather than the first thing on the phone. Keep the night rule fixed.' },
+        { age: 'Age 13', body: 'Thirteen is the age most big apps set for an account, which is the app\'s rule rather than a sign your child is ready. Give them more say over what gets added and keep a weekly check in. Social media stays its own decision, made when the readiness is there.' },
+      ],
+    },
+    avoid: {
+      q: 'What makes a first phone go badly?',
+      items: [
+        { title: 'Opening it before it is set up', body: 'Settings added after Christmas morning feel like things being taken away from a present. Done the night before, with the box closed, they are simply how the phone works.' },
+        { title: 'Everything on the first day', body: 'A phone with every app from day one leaves nowhere to go but backwards. Starting small means every change from here is something your child earned.' },
+        { title: 'Making the phone the punishment', body: 'If the phone is what gets taken for an untidy room or a bad mark, your child learns to keep quiet about what happens on it, which is the opposite of what keeps them safe.' },
+      ],
+    },
+    youngerHeading: 'How do I get a younger child ready for a phone?',
+    script: { id: '7c9229cc-875c-46a1-b3cf-596828ae85fb', heading: 'What do I say before the box is opened?' },
   },
   {
     slug: 'new-tablet-or-console-for-christmas',
