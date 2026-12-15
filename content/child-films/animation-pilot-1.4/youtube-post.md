@@ -1,12 +1,10 @@
 # 1.4 on YouTube: the words and the settings
 
-**The one to use:** the version with the song, uploaded 15 December 2026,
-unlisted: https://youtu.be/3UGX7BibPQE
+**The one to use:** the version with the song, **public since 15 December 2026**
+on Justin's word: https://youtu.be/3UGX7BibPQE
 
-The first version, now replaced, was uploaded 14 December 2026 to the Guided Childhood channel: https://youtu.be/8TG9pCCYLnY
-Made for kids, thumbnail and English subtitles on. **Not public.** It becomes
-public only on Justin's word. No playlist yet: the Stage 1 series playlist is
-made when the film goes public.
+The first version, now replaced and set to private, was uploaded 14 December 2026 to the Guided Childhood channel: https://youtu.be/8TG9pCCYLnY
+Made for kids, thumbnail and English subtitles on. The Stage 1 series playlist is still to make.
 
 - Video: `films/when-screens-make-you-sad-youtube-16x9.mp4` (4:59). The public
   cut: the "last time" line is out so the film stands alone, and it ends on a
@@ -17,14 +15,14 @@ made when the film goes public.
 - Playlist: "DiGi and Pebble: Stage 1, ages 4 to 7" (a series playlist, in lesson order)
 - Visibility: **Unlisted**, checked in Studio on 14 December after YouTube found no issues.
 
-## The version with the song (uploaded 15 December, unlisted)
+## The version with the song (uploaded and made public 15 December)
 
 - Video: `films/when-screens-make-you-sad-song-youtube-16x9.mp4` (5:17)
 - Subtitles: `films/when-screens-make-you-sad-song.en-GB.srt`, 83 lines, sung words included
 - Thumbnail and settings: the same. It is a new upload, because YouTube cannot
-  swap the file on an old one. https://youtu.be/3UGX7BibPQE, read back as Unlisted,
+  swap the file on an old one. https://youtu.be/3UGX7BibPQE, read back as Public,
   5:17, English subtitles on, made for kids.
-- Still to answer before it goes public: Studio's "AI use" question, which is
+- Still to answer: Studio's "AI use" question, left blank because it is
   Justin's to answer. YouTube's copyright check came back clear: no claims.
 - Two DiGi faults in the first upload are repaired here: his face smeared
   during the goodbye, and he folded into a blob as he said hello.

@@ -137,7 +137,7 @@ never by the picture model, and the friends come from the approved art.
 Made, 15 December: 88.15 credits in all (38.40 songs, 49.75 pictures). Justin
 asked for better words, then chose round two, song B, "Ready, steady, DiGi". The
 words above are round one and are not used. 1.4 with song B is on
-YouTube, unlisted: https://youtu.be/3UGX7BibPQE. Job ids: `content/child-films/series-song/README.md`.
+YouTube, public since 15 December: https://youtu.be/3UGX7BibPQE. Job ids: `content/child-films/series-song/README.md`.
 
 It is made once and used on every Stage 1 film. Order: songs first, Justin
 picks one by ear, then the pictures are cut to it. YouTube cannot swap the file
