@@ -228,6 +228,7 @@ Titles only. Open the archive at the line number in its own index for the full e
 - Justin: "go for recommended". 51 draft model answers from the scenario library (lib/digi/casebook-drafts.ts), in DiGi's shape, no dashes, no allow or deny, no figures from memory, evidence marked honestly (professional judgement: the library cites nothing). The three safeguarding scenarios stay with the incident route.
 - Migration 434 (digi_casebook, service role only, seeded as drafts). Justin reads them at /dashboard/insights/casebook, edits a line if needed, approves; the edit is held to the same rules. The founder sign in replaced the plan's signed link: no email needed, a forwarded link decides nothing.
 - DiGi sees the one or two nearest approved answers as examples, never rules, and never on a crisis, safeguarding, photo, app check or setup turn. Off until DIGI_CASEBOOK=on, which waits for the evals run both ways (Day 15). PR 2003.
+
 ## 14 December 2026: guides become full answers, five a week; one script shown in full
 
 - Justin: "yes". Search Console the same day: `/guides/screen-time-arguments` is "Discovered, currently not indexed" (in the sitemap, linked from home, never fetched). Crawl stats show nothing technical in the way: 98.7 percent OK, 5.5 percent of requests are discovery. It is a judgement on the pages.
@@ -236,6 +237,7 @@ Titles only. Open the archive at the line number in its own index for the full e
 - Every figure went back to its primary source. Four were reworded (Hiniker is ages one to five by parent diary; Carter is "linked to"; four in ten under 13s is Ofcom 2025; no TikTok specific set up figure exists, so the 2022 all platform one is used).
 - The remaining 14 follow five a week. No new pages, so the pause to 7 January stands. Read on 24 December: are the five indexed.
 - Plan: plans/2026-12-14-guides-full-answer-plan.md. PR 1999.
+
 ## 15 December 2026: the weekly digest's counts agree, and a long page gets a way through
 
 - Root cause shown to Justin first: the digest is per family (his 18 August rule) and no child's data crossed. The row said "0 of 80 done" and the pace line "79 left" because the big check was in one and not the other. One count now (`pageLeft`, lib/pathway/page-count.ts), read by the digest and the passport page.
@@ -249,12 +251,14 @@ Titles only. Open the archive at the line number in its own index for the full e
 ## 15 December 2026: the AI check leads the content loop every Monday
 
 - The daily loop (`content-engine/autonomous-loop.md`) gains a Monday step: the newest AI visibility check picks three gap questions; each gets a page as a draft PR (strengthen the guide that exists, or draft a new one held until the freeze ends 7 January), posts pointing at it, and a script in a weekly `VIDEOS TO MAKE` Drive doc for Shorts, Reels and YouTube. Pages because assistants quote pages, not posts. Settings in `config/content-engine.json` under `autonomousLoop.aiGaps`.
+
 ## 15 December 2026: AI visibility checker, first live proof, two engines still blocked
 
 - The one question proof in the cloud session found three faults, none of them the laptop's key problem. Fixed two in the checker: ChatGPT now asks `gpt-6.2-sol` (OpenAI retired `gpt-5` on 11 December) and Perplexity now calls `/v1/responses` with `perplexity/sonar` (the old Sonar endpoint was retired). ChatGPT answers.
 - Still blocked, both outside the code: Perplexity's new API needs paid credits on the account, and the proxy sends the Gemini key as a bearer token where Google wants it in the `x-goog-api-key` header. No full run and no baseline yet.
 - Second proof the same day: the Gemini key now works and Gemini asks `gemini-3.5-flash` (Justin's choice; `gemini-2.5-flash` is closed to new users). ChatGPT and Gemini answer. Perplexity still returns the paid credits 403, so still no full run. PR 2006.
 - First full baseline, same day, once Perplexity credits landed: 20 questions, three engines, no errors. Perplexity named us on 1 of 20 and cited us on 2; ChatGPT and Gemini 0. Two sessions ran it by mistake within the hour; the second gave ChatGPT 1, Gemini 0, Perplexity 1, so a swing of one answer between runs is noise. The first run is the file kept. PR 2018.
+
 ## 15 December 2026: Make my week chains the content skills and stops at the Post Desk
 
 - New skill `.claude/skills/make-my-week`: one recording, transcribed locally, three to five moments, drafted through content-engine, family-social, sb-carousel, talking-head-video and evidence-reveal, checked by founder-voice-review, put on the Post Desk marked READY FOR REVIEW, then stops. Client details in `brand.md` and `voice.md` so it can be reused. Each correction is asked "one off or forever?". Guarded by `scripts/check-make-my-week.mjs` in wiring. Plan item 3.
@@ -286,6 +290,7 @@ order exists yet (no guide had been shown at all, data to 12 December), so the
 five were chosen as week 1 was: the questions parents type most, each with a
 script that answers its heading. Every figure went through the citation
 verifier before the push. Nine short guides remain, for weeks 3 and 4.
+
 ## 15 December 2026: the homepage hero shows the app in use
 
 A 19 second silent loop replaces the family photo in the hero: four real app
