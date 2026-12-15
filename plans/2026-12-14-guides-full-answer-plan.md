@@ -58,11 +58,27 @@ question a parent types. The questions also go in the FAQ schema.
 Chosen because they are the five highest volume questions and each has a
 script that answers its heading exactly.
 
-## Weeks 2 to 4
+## Week 2 (15 December 2026)
 
-The remaining 14, five a week, in the order Search Console gives once the first
-five have been requested for indexing. The five dated guides (Christmas, the
-ban, shouted) are already long and are left alone.
+Justin pressed Request indexing on the first five on 15 December and asked for
+the next five the same day. Search Console gives no order yet, since no guide
+has been shown at all (data to 12 December), so these are chosen the way week 1
+was: the questions parents type most, each with a script that answers the
+heading.
+
+| Guide | Script shown |
+| --- | --- |
+| roblox-robux-spending | The first gift card, before the first spend |
+| child-cannot-stop-gaming | They cannot stop in the middle of a match |
+| stranger-messaged-my-child | A message from someone they do not know |
+| child-saw-something-upsetting-online | When They See Something Violent or Disturbing Online |
+| child-got-round-parental-controls | Talking about parental controls |
+
+## Weeks 3 and 4
+
+The remaining nine, five then four, in the order Search Console gives if it
+gives one by then. The five dated guides (Christmas, the ban, shouted) are
+already long and are left alone.
 
 ## How we will know
 
