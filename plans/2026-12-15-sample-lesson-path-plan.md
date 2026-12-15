@@ -7,5 +7,5 @@ idea of what is in the app", "a teaser then a set pathway to continue".
    follow in a set order once you know your child's stage.
 2. `/try/[module]` is labelled a sample, and ends on the stage's real lessons in
    curriculum order (the sample marked), the Passport stamp, and the stage check.
-3. Not changed: the sample is still a whole lesson (Justin, 26 November), and
-   the page stays indexed (30 November).
+3. The sample is the first part only (starter plus the first teaching up to the
+   first quick check), cut on the server. The page stays indexed (30 November).

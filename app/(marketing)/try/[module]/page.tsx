@@ -9,7 +9,7 @@ import { characterKeyFor, registerFor } from '@gc/shared/friend-register'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { getStarLessonForShare, listStarLessons } from '@/lib/quests/star-lesson-catalogue'
 import { shareTeaser, shareFull } from '@/lib/school/share'
-import { isTryModule } from '@/lib/content/try-lessons'
+import { isTryModule, sampleSlides } from '@/lib/content/try-lessons'
 import { LandingTop, EYEBROW, BODY } from '@/components/marketing/EmailLanding'
 import SamplePath from '@/components/marketing/SamplePath'
 
@@ -48,7 +48,7 @@ async function load(params: Params) {
 export async function generateMetadata({ params }: { params: Params }): Promise<Metadata> {
   const hit = await load(params)
   const title = hit ? `Try a lesson: ${hit.row.title}` : 'Try a lesson'
-  const description = 'A real Guided Childhood lesson to go through with your child at home, free, no account.'
+  const description = 'The first part of a real Guided Childhood lesson to go through with your child at home, free, no account.'
   // Indexed since 30 November 2026 (Justin): Google flagged these five as
   // "Excluded by noindex", and a real lesson is what a parent or teacher
   // searching the topic should find. Only the five ids in try-lessons.ts
@@ -75,9 +75,9 @@ function NoteCard({ title, children, quote = false }: { title: string; children:
 // How a lesson works at home, said once, short. The from-school page's
 // "go through it together" wording, as steps.
 const HOW = [
-  ['Sit together', 'One screen, you and your child. Pick ten quiet minutes, not the middle of an argument.'],
+  ['Sit together', 'One screen, you and your child. Pick a few quiet minutes, not the middle of an argument.'],
   ['Go through the slides', 'The friend on screen does the talking. You read along, answer the questions together and stop wherever you like.'],
-  ['Ask the question tonight', 'The note below gives you one question to ask later, what to listen for, and the words to say back.'],
+  ['Ask the question tonight', 'The note below gives you one question to ask later.'],
 ]
 
 export default async function TryLessonPage({ params }: { params: Params }) {
@@ -87,7 +87,13 @@ export default async function TryLessonPage({ params }: { params: Params }) {
   const { moduleId, row, stage } = hit
   const teaser = shareTeaser(row)
   const full = shareFull(row)
-  const slides = visibleSlides(parseSlides(row.slides) ?? [], 'together').slides
+  const whole = visibleSlides(parseSlides(row.slides) ?? [], 'together').slides
+  // Only the first part is sent to the browser, then one closing slide that
+  // says so and points at the path below.
+  const sample = sampleSlides(whole)
+  const slides: typeof whole = sample.held > 0
+    ? [...sample.slides, { type: 'concept', phase: 'close', heading: 'That is the sample', body: `There are ${sample.held} more slides in this lesson: the rest of the teaching, the practice and the two questions that show it has landed. Close this to see the lessons that come before and after it.` } as (typeof whole)[number]]
+    : whole
   const path = `/try/${encodeURIComponent(moduleId)}`
 
   return (
@@ -100,7 +106,7 @@ export default async function TryLessonPage({ params }: { params: Params }) {
           {teaser.title}
         </h1>
         <p style={{ ...BODY, marginBottom: 22 }}>
-          A real lesson from the road to 16, the same one schools teach, worded for a child and a grown up on one screen. Free, no account, and nothing is saved.
+          The first part of a real lesson from the road to 16, the same one schools teach, worded for a child and a grown up on one screen. Free, no account, and nothing is saved.
         </p>
 
         {teaser.learned && (
@@ -129,6 +135,7 @@ export default async function TryLessonPage({ params }: { params: Params }) {
             <SharedLessonStart
               lessonId={row.id}
               slides={slides}
+              startLabel="Start the sample"
               backHref={path}
               character={characterKeyFor(row.character_cast)}
               register={registerFor(row.key_stage)}
@@ -138,10 +145,11 @@ export default async function TryLessonPage({ params }: { params: Params }) {
 
         <div style={{ display: 'grid', gap: 12, marginBottom: 32 }}>
           {teaser.askAtHome && <NoteCard title="Ask at home tonight" quote>{teaser.askAtHome}</NoteCard>}
-          {full.listenFor && <NoteCard title="Listen for">{full.listenFor}</NoteCard>}
-          {full.thenAsk && <NoteCard title="Then ask" quote>{full.thenAsk}</NoteCard>}
-          {full.sayThis && <NoteCard title="Say this tonight" quote>{full.sayThis}</NoteCard>}
-          {full.tryThis && <NoteCard title="Try this at home">{full.tryThis}</NoteCard>}
+          {/* One note is open. The rest of the parent note comes with the full
+              lesson, and is named here so a parent knows it exists. */}
+          {(full.listenFor || full.thenAsk || full.sayThis || full.tryThis) && (
+            <NoteCard title="With the full lesson">What to listen for in their answer, what to ask next, the words to say tonight and one thing to try at home.</NoteCard>
+          )}
         </div>
 
         <SamplePath stage={stage} moduleId={moduleId} />
