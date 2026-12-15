@@ -1,0 +1,72 @@
+{
+  "schema": "gdc.metricool-handoff/1.0",
+  "generatedAt": "2026-12-15T13:24:36.368Z",
+  "sourceCommit": "7a235aa65f3f751a70952b3de465a879c265be83",
+  "gdcPostNumber": "107",
+  "researchId": "GDC-RR-5429fdbed3",
+  "title": "In a US national survey of 3 to 5 year olds, the fewer family routines a child had, the more often screens, short sleep and little outdoor play showed up together.",
+  "account": "Justin Phillips, personal LinkedIn profile",
+  "finalText": "Frontiers in Public Health has published a study of 11,691 US children aged 3 to 5 in 2023 and 7,287 in 2024.\n\nIn 2023, 17.4 percent had two or more of high screen time, short sleep and low outdoor play. In 2024, it was 17.5 percent.\n\nThe clearest pattern was the routine gradient. In 2023, the share rose from 8.5 percent among children with no infrequent routine to 41.8 percent among those with three or four. In 2024, it rose from 8.1 to 45.9 percent.\n\nThe routines were reading, storytelling or singing, family meals and a regular bedtime.\n\nThis is a strong association, but it is not evidence that routines caused the difference. It was a repeated cross sectional survey. One parent reported both the routines and the child’s habits. Work schedules, household pressure or temperament may explain part of the pattern, and the direction could run either way.\n\nThat distinction matters because Guided Childhood includes routines in its family plan. This paper does not prove that changing one will reduce screen time or improve sleep.\n\nIf you know a parent who has been handed a bedtime as the answer to screens, this one is worth sending on.\n\nWhich family routine actually holds in your house?",
+  "firstComment": "Source: Frontiers in Public Health, published 15 December 2026.\n\nhttps://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2034147/abstract\n\nThe study covers US children aged 3 to 5. It reports associations from parent survey answers, not causal effects.",
+  "sources": [
+    "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2034147/abstract"
+  ],
+  "reviewedCopy": "https://docs.google.com/document/d/1HVZ82FCrCwkMYQoIFXRSNy8BpSfEt3nBbwWrB7ecgz0/edit",
+  "visualDecision": {
+    "choice": "motion",
+    "reason": "An evidence post gets a research card by default. The story has one clean finding, the 2023 routine gradient from 8.5 to 41.8 percent, and the card carries it beside its limit, association only."
+  },
+  "assets": [
+    {
+      "kind": "motion",
+      "role": "optional",
+      "file": "content/motion/GDC-107/gdc-107.mp4",
+      "sha256": "ac286f7b23c66c85d7916b30de98a6fdedbb04c08aa4e37f73a129726817dced",
+      "seconds": 14,
+      "width": 1080,
+      "height": 1350,
+      "checked": true,
+      "review": "PASS",
+      "driveLink": "https://drive.google.com/file/d/1CYDTPc_Jkoni1XUJMuexuMzcaHh5I9fI/view",
+      "attach": "only if Justin asks for it",
+      "use": "the post media"
+    },
+    {
+      "kind": "still image",
+      "role": "optional",
+      "file": "content/motion/GDC-107/gdc-107.png",
+      "sha256": "c599696af7bfb125dfbf0bba792d4bd69d4cf744780e8d29df62b96862f5ddac",
+      "seconds": null,
+      "width": null,
+      "height": null,
+      "checked": true,
+      "review": "PASS",
+      "driveLink": "https://drive.google.com/file/d/1rAClYCy7JNaRkdvbO7sg1ed83GY_OvRP/view",
+      "attach": "only if Justin asks for it",
+      "use": "the cover for the film, or the media if Justin chooses an image post"
+    }
+  ],
+  "approvalStatus": "READY FOR JUSTIN",
+  "duplicateCheck": {
+    "result": "UNKNOWN",
+    "why": "Published LinkedIn activity and Metricool drafts cannot be read from GitHub. Checked: the post register, the research register and the recorded LinkedIn schedule."
+  },
+  "linkedinNativeSchedule": null,
+  "metricool": {
+    "draftCreationPermitted": true,
+    "schedulingPermitted": true,
+    "autoPublishPermitted": true,
+    "mediaAttachPermitted": false,
+    "mediaToAttach": [],
+    "why": [
+      "Justin has not approved it. A draft is not approval; scheduling a cleared post is ChatGPT's standing permission, publishing stays with Justin."
+    ],
+    "rules": [
+      "Use finalText and firstComment exactly. A change goes back through Claude, never into the draft.",
+      "Do not create a second draft if one exists for this GDC number.",
+      "Media: if mediaAttachPermitted is true, attach the files in mediaToAttach to the existing draft for this GDC number, from the exact Drive links given, and change nothing else in it. Never a file from anywhere else, never a regenerated or edited version.",
+      "Check the draft and autoPublish settings yourself and report both. autoPublish false is not a guarantee.",
+      "Schedule only when schedulingPermitted is true, by the scheduling rule in config/content-engine.json. Never publish, delete or reschedule an existing booking."
+    ]
+  }
+}
