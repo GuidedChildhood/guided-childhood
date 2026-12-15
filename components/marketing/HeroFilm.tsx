@@ -13,8 +13,8 @@ import { useEffect, useRef, useState } from 'react'
 // Third cut, same day. Justin: "fit nicer in the home page", "should it just
 // play once not repeat?", and more of the child's side. So:
 //
-// - The film fills the right half of the hero, edge to edge, the way the page
-//   he pointed at does, instead of sitting in a small card.
+// - The film is a neat rounded window beside the headline (fourth pass: "it
+//   takes up too much screen with the video"), about 440 wide at most.
 // - It plays ONCE, when it comes into view, and stops on the Passport. A film
 //   that loops beside a headline keeps pulling the eye off the button. The
 //   round button plays it again.
@@ -36,6 +36,21 @@ const CUES: { at: number; part: string; line: string }[] = [
   { at: 24.85, part: 'The system', line: 'A Passport they earn' },
 ]
 
+// THE NOTIFICATIONS (Justin, 15 December 2026, after the banners that pop over
+// the film on the page he admires: "I like the notification pop ups so we
+// could utilise this effect"). Each one is a push the app really sends, in
+// its real words, with the example family's names, shown while the film is on
+// the thing that causes it:
+//   words: app/api/cron/script-week/route.ts
+//   jobs:  app/api/cron/job-reminders/route.ts
+//   done:  lib/kid/day-store.ts
+// Change the wording there and it must change here.
+const NOTES: { from: number; to: number; title: string; body: string }[] = [
+  { from: 5.0, to: 8.2, title: 'Your words for this week 💬', body: '“The hard bit is always the stopping, so let’s decide the stopping before we start.” Tap for what to say if they push back.' },
+  { from: 9.4, to: 12.7, title: 'Ava is waiting for your yes', body: 'One job ticked today. One tap and the star lands.' },
+  { from: 18.4, to: 21.6, title: 'Ava finished all five today 🌟', body: 'Your jobs, A lesson, Ten minutes reading, Homework done, Move about.' }, // design-ok: the real push title, emoji and all (lib/kid/day-store.ts)
+]
+
 const ROUND: React.CSSProperties = {
   width: 44, height: 44, borderRadius: '50%', flexShrink: 0,
   border: '1.5px solid var(--ink)', background: 'var(--white)', color: 'var(--ink)',
@@ -50,6 +65,7 @@ export default function HeroFilm() {
   const [playing, setPlaying] = useState(false)
   const [ended, setEnded] = useState(false)
   const [cue, setCue] = useState(0)
+  const [note, setNote] = useState(-1)
 
   useEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { setStill(true); return }
@@ -74,6 +90,7 @@ export default function HeroFilm() {
     let i = 0
     for (let k = 0; k < CUES.length; k++) if (t >= CUES[k].at) i = k
     setCue(i)
+    setNote(NOTES.findIndex(n => t >= n.from && t < n.to))
   }
 
   const togglePlay = () => {
@@ -95,7 +112,21 @@ export default function HeroFilm() {
   const playLabel = ended ? 'Play the film again' : playing ? 'Pause the film' : 'Play the film'
 
   return (
-    <figure ref={box} data-hero-film className="hero-film" style={{ margin: 0, display: 'flex', flexDirection: 'column', minWidth: 0 }}>
+    <figure ref={box} data-hero-film className="hero-film" style={{ margin: 0, minWidth: 0 }}>
+      {!still && NOTES.map((n, i) => (
+        <div key={n.title} className="hero-note" data-on={note === i && !ended} aria-hidden>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/icons/icon-192.png" alt="" width={36} height={36} style={{ borderRadius: 9, flexShrink: 0 }} />
+          <div style={{ minWidth: 0, flex: 1 }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', gap: 8, fontFamily: 'var(--font-mono)', fontSize: 10.5, fontWeight: 700, letterSpacing: '.08em', textTransform: 'uppercase', color: 'var(--ink-muted)' }}>
+              <span>Guided Childhood</span><span style={{ textTransform: 'none', letterSpacing: 0 }}>now</span>
+            </div>
+            <div style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 14.5, lineHeight: 1.25, color: 'var(--ink)', marginTop: 1 }}>{n.title}</div>
+            <div style={{ fontSize: 13, lineHeight: 1.35, color: 'var(--ink-soft)', display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}>{n.body}</div>
+          </div>
+        </div>
+      ))}
+      <div className="hero-film-card">
       <div className="hero-film-stage" style={{ position: 'relative', flex: '1 1 auto', minHeight: 0, background: 'var(--cream)', overflow: 'hidden' }}>
         {still ? (
           // eslint-disable-next-line @next/next/no-img-element
@@ -123,14 +154,14 @@ export default function HeroFilm() {
       </div>
 
       <figcaption style={{
-        display: 'flex', alignItems: 'center', gap: 14, padding: '14px clamp(16px, 3vw, 28px)',
+        display: 'flex', alignItems: 'center', gap: 14, padding: '12px 16px',
         background: 'var(--white)', borderTop: '1px solid var(--border)',
       }}>
         <div aria-live="off" style={{ flex: '1 1 auto', minWidth: 0 }}>
           <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase', color: 'var(--terracotta-dark)', marginBottom: 2 }}>
             {shown.part}
           </div>
-          <div data-hero-line style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(1.05rem, .9rem + .6vw, 1.35rem)', fontWeight: 800, letterSpacing: '-.02em', lineHeight: 1.2, color: 'var(--ink)' }}>
+          <div data-hero-line style={{ fontFamily: 'var(--font-display)', fontSize: '1.08rem', fontWeight: 800, letterSpacing: '-.02em', lineHeight: 1.2, color: 'var(--ink)' }}>
             {shown.line}
           </div>
           <div style={{ fontSize: 'var(--text-xs)', color: 'var(--ink-muted)', marginTop: 3 }}>
@@ -159,6 +190,7 @@ export default function HeroFilm() {
           </>
         )}
       </figcaption>
+      </div>
     </figure>
   )
 }
