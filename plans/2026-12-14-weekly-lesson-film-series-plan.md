@@ -102,8 +102,42 @@ So the proposal is:
 - Still no music under the teaching. That keeps the 18 November rule where it
   matters, which is while a child is listening to the words.
 
-This changes the no music rule a little, so it needs Justin's yes. It will be
-quoted in credits before anything is made.
+Justin said yes to the song on 15 December 2026, before the film goes public.
+Music stays out of the teaching. Nothing is generated until he agrees the cost.
+
+**Opening, about ten seconds, the same every week**
+
+> Here comes DiGi, here come the friends!
+> A little thing to learn before the story ends.
+> Stamp your passport, off we go,
+> Ready for the screens as we grow!
+
+**Sign off, about six seconds, the same tune**
+
+> Stamp your passport, one more done!
+> See you next time, everyone!
+
+Sound: ukulele, glockenspiel and hand claps, one warm British singer with a
+small group joining in. No child's voice is copied and no known tune is
+imitated. It ends on a clean chord, so DiGi's "Hello!" starts in quiet.
+
+Pictures: DiGi leads Pebble, Bloop, Orbit, Nova and Cosmo in (shot 1), they
+gather round an open passport and a star stamp lands (shot 2), and they all
+wave (shot 3, the sign off). The words on the passport are drawn in code,
+never by the picture model, and the friends come from the approved art.
+
+| Piece | Credits |
+| --- | --- |
+| Four versions of the opening, four of the sign off | 9.4 |
+| A second round of songs, only if none is right | 9.4 |
+| Three start pictures, two goes each, at 2 | 12 |
+| Three animated shots, two goes each, at 8.75 | 52.5 |
+| **Most it can cost, once** | **about 83** |
+
+It is made once and used on every Stage 1 film. Order: songs first, Justin
+picks one by ear, then the pictures are cut to it. YouTube cannot swap the file
+on an existing video, so 1.4 goes up again as a new unlisted film and the
+chapters in its description move by the length of the song.
 
 ## 6. The app and the passport
 
