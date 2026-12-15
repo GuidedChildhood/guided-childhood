@@ -275,6 +275,16 @@ the result shows (stage, words, plan). No landing page yet: that waits for paid
 ads. Question 2 loses four in five and needs its own look. Plan:
 plans/2026-12-15-stage-check-promise-plan.md.
 
+## 15 December 2026: guides week 2, five more full answers
+
+Justin pressed Request indexing on the first five and asked for the next five
+the same day. Rewritten in the same shape (PR 2011 named them, the copy is in the PR after it): Robux spending, stopping
+a game, a stranger's message, upsetting content, getting round the controls.
+Each shows one script in full, read from the scripts table. No Search Console
+order exists yet (no guide had been shown at all, data to 12 December), so the
+five were chosen as week 1 was: the questions parents type most, each with a
+script that answers its heading. Every figure went through the citation
+verifier before the push. Nine short guides remain, for weeks 3 and 4.
 ## 15 December 2026: the homepage hero shows the app in use
 
 A 19 second silent loop replaces the family photo in the hero: four real app
@@ -305,3 +315,9 @@ face shown. Plan: plans/2026-12-15-hero-film-plan.md.
   generated instrumental. The homepage plays it muted with a sound button.
 - Still paragraphs: ScriptReader, MomentCard, the fridge card.
 
+## 15 December 2026: five figures corrected at the source, two removed (migration 435)
+
+- The citation check for PR 2013 found figures in `lib/content/device-issues.ts`, `agreement-clauses.ts`, `lib/digi/horizons.ts` and the database that named no group, no year or the wrong report. Each line now says who and when, and each source constant points at the report the figure is in.
+- Removed, not softened: 69 percent of 8 to 11s gaming online (Ofcom's 2022 report, 2021 fieldwork), 97 percent of 8 to 17s playing online (not in the report it was credited to), and the 32 percent regret figure credited to 5Rights (it is Ofcom's).
+- Migration 435 corrects script 9651 and one `expert_knowledge` row. Written, not applied: it waits for Justin's yes.
+- `scripts/check-device-issues.mjs` section E holds the old wordings out. Ofcom and NSPCC refuse automated reads, so four details still want a human look at the PDFs; they are listed in PR 2014.

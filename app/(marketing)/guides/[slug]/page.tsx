@@ -101,7 +101,8 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
   // paragraph, so the page reads as an answer before it reads as a door.
   const full = Boolean(guide.byAge || guide.avoid || guide.script)
   const script = guide.script ? await scriptFor(guide.script.id) : null
-  const extraSources = guide.sources ?? []
+  // A guide may name the report its issue already cites. One link, not two.
+  const extraSources = (guide.sources ?? []).filter(src => src.url !== issue.source.url)
   const stageStart = <StageStart kind="age" worry={WORRY_FOR_ISSUE[issue.key] ?? null} track={START_LABELS.guide} />
   const qa = [
     { q: guide.question, a: `${guide.intro} ${works}` },
