@@ -223,6 +223,11 @@ Titles only. Open the archive at the line number in its own index for the full e
 - The ban film went out on 12 December. The Facebook Reel carries `/v/ban-ad`, the code kept for the paid cut, so a paid load of that cut needs a fresh code first. Logged in `content/ads/results-log.md`.
 - Seven swipe entries added, and the Balance Phone watchlist link now searches the exact phrase. No chatbot check (not the first Monday).
 
+## 15 December 2026: the DiGi Casebook, approved model answers (DiGi plan week 3)
+
+- Justin: "go for recommended". 51 draft model answers from the scenario library (lib/digi/casebook-drafts.ts), in DiGi's shape, no dashes, no allow or deny, no figures from memory, evidence marked honestly (professional judgement: the library cites nothing). The three safeguarding scenarios stay with the incident route.
+- Migration 434 (digi_casebook, service role only, seeded as drafts). Justin reads them at /dashboard/insights/casebook, edits a line if needed, approves; the edit is held to the same rules. The founder sign in replaced the plan's signed link: no email needed, a forwarded link decides nothing.
+- DiGi sees the one or two nearest approved answers as examples, never rules, and never on a crisis, safeguarding, photo, app check or setup turn. Off until DIGI_CASEBOOK=on, which waits for the evals run both ways (Day 15). PR 2003.
 ## 14 December 2026: guides become full answers, five a week; one script shown in full
 
 - Justin: "yes". Search Console the same day: `/guides/screen-time-arguments` is "Discovered, currently not indexed" (in the sitemap, linked from home, never fetched). Crawl stats show nothing technical in the way: 98.7 percent OK, 5.5 percent of requests are discovery. It is a judgement on the pages.
