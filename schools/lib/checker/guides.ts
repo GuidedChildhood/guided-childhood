@@ -9,8 +9,10 @@
 // source on 30 November 2026. Quotes are copied from it exactly. Its
 // corrections hold here: the toolkit line about pupils learning online safety
 // is in the SEND section and is never used as a general line; RSHE is "must
-// have regard", never "must teach"; the under 16 ban is announced and expected
-// in spring 2027, not law. scripts/check-schools-checker-seo.mjs checks every
+// have regard", never "must teach"; the under 16 ban starts on 26 May 2027 under
+// draft regulations laid on 8 December 2026 that both Houses still have to
+// approve (facts F5 to F10, read 15 December), so it is never called law.
+// scripts/check-schools-checker-seo.mjs checks every
 // source link against that file, every word for dashes and the banned
 // phrasings, and that the area pages never read an inspection.
 //
@@ -43,7 +45,7 @@ export const SOURCES = {
   phonesBlog: { title: 'Ofsted blog, What the updated guidance on mobile phones means for school inspections (23 January 2026)', url: 'https://educationinspection.blog.gov.uk/2026/01/23/what-the-governments-updated-guidance-on-mobile-phones-means-for-school-inspections/' },
   rshe: { title: 'DfE, Relationships education, relationships and sex education and health education (statutory guidance)', url: 'https://www.gov.uk/government/publications/relationships-education-relationships-and-sex-education-rse-and-health-education' },
   rshePdf: { title: 'DfE, RSHE statutory guidance, July 2025 (PDF)', url: 'https://assets.publishing.service.gov.uk/media/687a3d473f4bde279ef4528c/RSHE_statutory_guidance_-July_2025.pdf' },
-  ban: { title: 'DSIT, press release on social media for under 16s (15 June 2026)', url: 'https://www.gov.uk/government/news/social-media-to-be-banned-for-under-16s-in-landmark-government-move-to-givekids-their-childhood-back' },
+  ban: { title: 'DCMS, press release on the social media age rising to 16 (7 December 2026)', url: 'https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027' },
 } as const
 
 export type SourceKey = keyof typeof SOURCES
@@ -214,11 +216,12 @@ export const CHECKER_GUIDES: Guide[] = [
         sources: ['phonesBlog', 'toolkit'],
       },
       {
-        q: 'Is the under 16 social media ban law yet?',
-        answer: 'Not yet. The government announced it on 15 June 2026. It is expected to be brought to Parliament before Christmas, with protections expected to come into force in spring 2027.',
+        q: 'When does the under 16 social media ban start?',
+        answer: 'On 26 May 2027. The government said on 7 December 2026 that the age for social media accounts rises to 16 from that date, under regulations laid in Parliament on 8 December. The duty falls on the platforms, which must check ages.',
         blocks: [
-          { kind: 'quote', text: 'expected to be brought to Parliament before Christmas, with protections expected to come into force in Spring 2027', where: 'DSIT press release, 15 June 2026', source: 'ban' },
-          { kind: 'p', text: 'Messaging services such as WhatsApp are not intended to be included. We will update this line the day the regulations are laid.' },
+          { kind: 'quote', text: 'the age for social media accounts will rise to 16 years old from 26 May 2027', where: 'DCMS press release, 7 December 2026', source: 'ban' },
+          { kind: 'quote', text: 'Ofcom will publish a list of large services in scope of the regulations by 7 May 2027.', where: 'DCMS press release, 7 December 2026', source: 'ban' },
+          { kind: 'p', text: 'Both Houses of Parliament still have to approve the regulations. Messaging apps, video calls, online games and audio streaming sit outside the rules, so group chats stay open to under 16s.' },
         ],
         sources: ['ban'],
       },

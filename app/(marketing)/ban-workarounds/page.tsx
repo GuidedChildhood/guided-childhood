@@ -4,7 +4,7 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = pageMetadata({
   title: 'Under 16 ban workarounds, and how to lock accounts down',
-  description: 'The under 16 social media ban is planned for spring 2027 and workarounds are already happening. What children try, why it matters, and how to lock down every account.',
+  description: 'The under 16 social media ban starts on 26 May 2027 and workarounds are already happening. What children try, why it matters, and how to lock down every account.',
   path: '/ban-workarounds',
 })
 
@@ -36,7 +36,7 @@ const WORKAROUNDS = [
   {
     icon: '🎮',
     label: 'Gaming platforms',
-    desc: 'Discord, Steam, Roblox and Xbox Live all carry social features outside the ban. Group chats, voice calls, image sharing and video links all operate freely.',
+    desc: 'Steam, Roblox and Xbox Live all carry social features outside the ban, because online games sit outside the rules. Group chats, voice calls, image sharing and video links all operate freely.',
     tag: 'Often missed',
     tagBg: 'var(--stage-4)',
     tagColor: 'var(--terracotta)',
@@ -44,7 +44,7 @@ const WORKAROUNDS = [
   {
     icon: '🌍',
     label: 'International app versions',
-    desc: 'A VPN plus a non-UK App Store account gives access to app versions without UK age restrictions. The ban is UK law. It does not apply to overseas servers.',
+    desc: 'A VPN plus a non-UK App Store account gives access to app versions without UK age restrictions. The ban covers UK users, and an account that looks as if it is abroad can slip past the checks.',
     tag: 'Growing fast',
     tagBg: 'var(--stage-2)',
     tagColor: 'var(--terracotta)',
@@ -206,13 +206,13 @@ export default function BanWorkaroundsPage() {
         <div className="container" style={{ textAlign: 'center' }}>
           <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', background: 'rgba(255,255,255,.18)', border: '1px solid rgba(255,255,255,.3)', borderRadius: 'var(--radius-pill)', padding: '5px 14px', fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 600, letterSpacing: '.12em', textTransform: 'uppercase', color: '#fff', marginBottom: '24px' }}>
             <span style={{ width: '6px', height: '6px', borderRadius: '50%', background: '#fff', display: 'inline-block', animation: 'pulse 2s infinite' }} />
-            Ban takes effect Spring 2027
+            Ban starts 26 May 2027
           </div>
           <h1 style={{ color: '#fff', fontSize: 'clamp(2.2rem, 5vw, 3.6rem)', lineHeight: 1.1, maxWidth: '820px', margin: '0 auto 20px' }}>
             The ban is coming.<br />Workarounds already are.
           </h1>
           <p style={{ color: 'rgba(255,255,255,.88)', fontSize: 'clamp(1rem, 2vw, 1.2rem)', lineHeight: 1.65, maxWidth: '600px', margin: '0 auto 36px' }}>
-            The Children&rsquo;s Wellbeing and Schools Act 2026 bans under-16s from social media in Spring 2027. Children are already learning how to get around it. Here is what that looks like, why it is dangerous, and exactly what to do.
+            From 26 May 2027 the big social media platforms must keep under 16s off. Children are already learning how to get around it. Here is what that looks like, why it is dangerous, and exactly what to do.
           </p>
           <Link href="/starter-pack" className="btn btn-gold">
             Start my pathway free

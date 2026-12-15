@@ -70,8 +70,8 @@
     "OFSTED-04": { "topic": "ofsted", "applies_to": ["all"] },
     "OFSTED-05": { "topic": "ofsted", "applies_to": ["all"] },
 
-    "U16-01": { "topic": "u16_ban", "applies_to": ["context"], "public": true, "approved": "Justin, 1 December 2026: show it, heads will look for the ban", "effective_note": "Expected spring 2027 (government announcement, 15 June 2026)" },
-    "U16-02": { "topic": "u16_ban", "applies_to": ["context"], "effective_note": "Government says before Christmas 2026; not laid as at 30 November 2026" },
+    "U16-01": { "topic": "u16_ban", "applies_to": ["context"], "public": true, "approved": "Justin, 1 December 2026: show it, heads will look for the ban", "effective_note": "From 26 May 2027 (government, 7 December 2026), once both Houses approve the regulations" },
+    "U16-02": { "topic": "u16_ban", "applies_to": ["context"], "effective_note": "Laid in Parliament on 8 December 2026, waiting for approval by both Houses" },
     "U16-03": { "topic": "u16_ban", "applies_to": ["context"], "public": false, "effective_note": "Within a year of July 2026, government says" },
     "CWSA-01": { "topic": "u16_ban", "applies_to": ["context"] },
 

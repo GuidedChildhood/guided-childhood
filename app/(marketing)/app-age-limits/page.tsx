@@ -187,19 +187,22 @@ export default function AppAgeLimits() {
 
           {/* The UK under 16 plan, only while the flag says it is announced and
               not in force (non negotiable 7, docs/11). The words rest on the
-              GOV.UK release of 15 June 2026, checked in
+              GOV.UK release of 7 December 2026, read at the source on
+              15 December 2026 and checked in
               content/packs/2026-11-30-schools-ofsted-series/facts-checked.md,
-              section F: "expected", never a month, never "banned". Nothing
-              sourced exists yet for the in force wording, so full_ban_u16
-              shows nothing until it is written and checked. */}
+              section F (F5 to F10): the date and the regulations laid, never
+              "law", because both Houses still have to approve the draft
+              regulations. Nothing sourced exists yet for the in force
+              wording, so full_ban_u16 shows nothing until it is written and
+              checked. */}
           {SOCIAL_MEDIA_LAW === 'partial_ban' && (
             <section aria-labelledby="under-16">
-              <h2 id="under-16" style={H2}>The UK under 16 plan</h2>
+              <h2 id="under-16" style={H2}>The UK under 16 rules</h2>
               <p style={P}>
-                On 15 June 2026 the Government announced that the UK is moving social media to 16. Its protections are expected to come into force in spring 2027, through regulations under the Children&apos;s Wellbeing and Schools Act. It is not law yet, the list of apps is still being decided, and messaging services such as WhatsApp are not intended to be included. Until then, the ages in the table are each company&apos;s own rules.
+                On 7 December 2026 the government said the age for social media accounts in the UK rises to 16 from 26 May 2027, under regulations laid in Parliament on 8 December. The duty falls on the platforms, which must check ages. Ofcom, the regulator, will publish the list of large services in scope by 7 May 2027, and messaging, video calls, online games and audio streaming sit outside the rules. Until then, the ages in the table are each company&apos;s own rules.
               </p>
               <p style={SMALL}>
-                Source: <a href="https://www.gov.uk/government/news/social-media-to-be-banned-for-under-16s-in-landmark-government-move-to-givekids-their-childhood-back" rel="noopener" target="_blank" style={LINK}>Department for Science, Innovation and Technology, 15 June 2026</a>
+                Source: <a href="https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027" rel="noopener" target="_blank" style={LINK}>Department for Digital, Culture, Media and Sport, 7 December 2026</a>
               </p>
             </section>
           )}

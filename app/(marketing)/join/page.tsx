@@ -605,7 +605,7 @@ export default async function JoinPage() {
             {[
               { time: 'Tonight', color: 'var(--stage-2)', desc: 'The bedroom rule is in place. Devices sleep in the kitchen. Everyone sleeps better. The conversation took four minutes and the script meant you did not flinch.' },
               { time: 'This term', color: 'var(--stage-5)', desc: 'You have had the algorithm conversation. They come to you when something weird shows up. The door is open. That is the whole thing.' },
-              { time: 'Spring 2027', color: 'var(--stage-1)', desc: 'The ban comes into force. Your child reaches 16 ready. They know how algorithms work, what their digital footprint says about them, and how to get help when something goes wrong online. The switch flips. They are not starting from zero.' },
+              { time: '26 May 2027', color: 'var(--stage-1)', desc: 'The ban starts. Your child reaches 16 ready. They know how algorithms work, what their digital footprint says about them, and how to get help when something goes wrong online. The switch flips. They are not starting from zero.' },
             ].map((moment, i) => (
               <div key={i} style={{ background: 'rgba(255,255,255,.06)', border: '1px solid rgba(255,255,255,.1)', borderRadius: 'var(--radius-card)', padding: '28px', textAlign: 'left', position: 'relative', overflow: 'hidden' }}>
                 <div style={{ position: 'absolute', top: 0, left: 0, right: 0, height: '3px', background: moment.color }} />
@@ -662,7 +662,7 @@ export default async function JoinPage() {
       <section style={{ padding: 'clamp(48px, 6vw, 72px) 32px', background: 'var(--stage-5)', borderTop: '1px solid var(--stage-5)', borderBottom: '1px solid var(--stage-5)' }}>
         <div style={{ maxWidth: '640px', margin: '0 auto', textAlign: 'center' }}>
           <h2 style={{ marginBottom: '18px', fontSize: 'clamp(1.5rem, 3vw, 2.2rem)', letterSpacing: '-.03em' }}>
-            Spring 2027 is the date.<br />Now is the time.
+            26 May 2027 is the date.<br />Now is the time.
           </h2>
           <p style={{ color: 'var(--ink-soft)', fontSize: '.96rem', lineHeight: 1.85, marginBottom: '28px' }}>
             The phone is already there. The accounts already exist. The ban is coming. You start from where you are tonight. Every stage has a next step.

@@ -154,6 +154,29 @@ fetching), so posts rest on the GOV.UK release only and say "expected" and "not 
 yet". No month. **Re-check the morning any ban post goes out**: if the regulations
 have been laid, the line becomes "laid before Parliament on <date>, not yet approved".
 
+### F, read again 15 December 2026: the date is set
+
+Source: DCMS press release, 7 December 2026, "Childhood first: Government raises
+social media age to 16 from May 2027",
+https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027
+(read at the source on 15 December 2026).
+
+| ID | Fact |
+|---|---|
+| F5 | "the age for social media accounts will rise to 16 years old from 26 May 2027" |
+| F6 | "under landmark regulations laid in Parliament today (Tuesday 8th December)." The page is dated 7 December, so the date laid is 8 December 2026 |
+| F7 | "Ofcom will publish a list of large services in scope of the regulations by 7 May 2027." |
+| F8 | "children will still be able to speak to friends and family through messaging apps"; the editors' notes exempt messaging, email, voice calling or video calling, online gaming and audio streaming |
+| F9 | The draft regulations, https://www.legislation.gov.uk/ukdsi/2027/9780348289893/introduction: "Draft Regulations laid before Parliament under section 225(1) of the Online Safety Act 2023 (c. 50), for approval by resolution of each House of Parliament." Banner: "This is a draft item of legislation and has not yet been made as a UK Statutory Instrument." Made under section 214A of the Online Safety Act 2023, inserted by section 70 of the Children's Wellbeing and Schools Act 2026 |
+| F10 | The Parliament SI tracker, https://statutoryinstruments.parliament.uk/instrument/z5Gku103 (read through its public API): procedure "Draft affirmative", laid in both Houses on 8 December 2026, and on 15 December 2026 only the government's motion to approve tabled |
+
+Status on 15 December 2026: F5 to F10 replace F1 and F2. F3 still holds and F8
+widens it. The date is set and the regulations are laid, but both Houses still
+have to approve them, so they are not law yet. Pages give the date, may say
+"not yet law" or that Parliament still has to approve them, and never say the
+ban is law or in force. Re-check when Parliament votes and when Ofcom
+publishes its list (by 7 May 2027).
+
 ## G. Product and offer (live site, read 30 November 2026; G1 and G5 to G7 read again 1 December 2026)
 
 | ID | Fact | Where |
