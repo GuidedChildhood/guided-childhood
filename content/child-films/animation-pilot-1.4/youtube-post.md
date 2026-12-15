@@ -25,7 +25,7 @@ made when the film goes public.
   swap the file on an old one. https://youtu.be/3UGX7BibPQE, read back as Unlisted,
   5:17, English subtitles on, made for kids.
 - Still to answer before it goes public: Studio's "AI use" question, which is
-  Justin's to answer. YouTube's copyright check was still running at upload.
+  Justin's to answer. YouTube's copyright check came back clear: no claims.
 - Two DiGi faults in the first upload are repaired here: his face smeared
   during the goodbye, and he folded into a blob as he said hello.
 - Description: as below, "A five minute film", with these chapters instead:
