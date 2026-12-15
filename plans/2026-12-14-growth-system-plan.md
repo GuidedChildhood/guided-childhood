@@ -87,3 +87,15 @@ Everything in CLAUDE.md, including no dashes, real screens only, never a
 synthetic person as a real parent, Justin writes anything posted in forums or
 groups, nothing posted or scheduled without his approval, no data on private
 individuals, and a cost shown before any paid call.
+
+## Status (other sessions: read this first)
+
+| Item | State | Where |
+|---|---|---|
+| 1 AI visibility checker | Built, merged (PR 2000). Not yet run live: waiting for engine keys in the environment settings (OpenAI, Gemini, Perplexity as network secrets; Claude as ANTHROPIC_API_KEY, Justin's choice) | `npm run ai-visibility`, `config/ai-visibility.json` |
+| 3 Make my week | Built 15 December | `.claude/skills/make-my-week`, guard `scripts/check-make-my-week.mjs` |
+| 2 Weekly numbers report | Next, unclaimed | |
+| 4 to 9 | Not started, in plan order | |
+
+The review queue is the existing Post Desk (`tools/post-desk/`), not a new page;
+item 4 becomes "bring every surface onto the Post Desk".
