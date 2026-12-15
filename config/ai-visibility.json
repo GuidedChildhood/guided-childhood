@@ -1,0 +1,17 @@
+{
+  "_note": "The client file for scripts/ai-visibility.mjs. Everything about Guided Childhood lives here, so the script can be reused for another brand by swapping this file. Questions come from promptsFile; 'top' picks the 20 parent questions asked of every engine. Costs are estimates per call (question plus web search) in US dollars, used only for the cap; the providers' own billing is the truth. Models are config, never hardcoded in the script.",
+  "brand": {
+    "names": ["Guided Childhood", "GuidedChildhood", "Guided Digital Childhood"],
+    "domains": ["guidedchildhood.com", "guidedchildhood.co.uk", "schools.guidedchildhood.com"]
+  },
+  "promptsFile": "content/seo/ai-prompts.json",
+  "top": ["r1", "r2", "r3", "r4", "r5", "r6", "r7", "r8", "r9", "r10", "a1", "a2", "a3", "a4", "a5", "a6", "a7", "a8", "a9", "a10"],
+  "outDir": "content/seo/ai-visibility",
+  "maxUsdPerRun": 5,
+  "engines": {
+    "chatgpt": { "env": "OPENAI_API_KEY", "model": "gpt-5", "usdPerCall": 0.03 },
+    "claude": { "env": "ANTHROPIC_API_KEY", "model": "claude-sonnet-5-5", "usdPerCall": 0.03 },
+    "gemini": { "env": "GEMINI_API_KEY", "model": "gemini-2.5-flash", "usdPerCall": 0.04 },
+    "perplexity": { "env": "PERPLEXITY_API_KEY", "model": "sonar", "usdPerCall": 0.01 }
+  }
+}
