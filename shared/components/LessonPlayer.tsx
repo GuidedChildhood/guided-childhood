@@ -1449,6 +1449,7 @@ export default function LessonPlayer({
   readAloud = false,
   completeEndpoint,
   completeBody,
+  sampleEnd,
   badges,
   notice,
   classMode = false,
@@ -1504,6 +1505,10 @@ export default function LessonPlayer({
   // has no database row to complete against.
   completeEndpoint?: string | null
   completeBody?: Record<string, unknown>
+  // A sample on the public site (/try): the last screen speaks to a parent
+  // who has seen the first part, never to a teacher with a printed pack
+  // (Justin, 15 December 2026, on a phone screenshot of exactly that).
+  sampleEnd?: { href: string; label: string }
   // Key Stage and Education for a Connected World chips on the intro slide.
   badges?: CurriculumBadges
   // THE FIRST LINE OF THE FIRST SLIDE, given by the app rather than the deck.
@@ -2349,9 +2354,9 @@ export default function LessonPlayer({
           <DigiCharacter mood="happy" size={96} />
         </div>
         <h2 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(1.4rem, 3.4vw, 1.8rem)', fontWeight: 900, color: 'var(--ink)', letterSpacing: '-0.02em', marginBottom: '10px' }}>
-          {hasScore ? 'Passed' : 'Completed'}
+          {sampleEnd ? 'That is the sample' : hasScore ? 'Passed' : 'Completed'}
         </h2>
-        {hasScore && (
+        {hasScore && !sampleEnd && (
           <p style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-lg)', color: 'var(--ink)', marginBottom: '8px' }}>
             {correctCount} of {choiceCount} right, that is a pass 🌱
           </p>
@@ -2380,11 +2385,18 @@ export default function LessonPlayer({
           </p>
         )}
         <p style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.7, maxWidth: '360px', margin: '0 auto 26px' }}>
-          {isSchool
+          {sampleEnd
+            ? 'The whole lesson, and every one after it up to 16, is in the app for your child, in a set order for their age.'
+            : isSchool
             ? 'Now the worksheet verdicts and the exit cards from the printed pack. The answer key is page four, and the learning record goes in their books.'
             : 'Counted towards your stage progress. The best next step is trying it at home tonight, and you can run it again any time.'}
         </p>
         <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', maxWidth: '320px', margin: '0 auto' }}>
+          {sampleEnd && (
+            <Link href={sampleEnd.href} data-track="try-sample-end" className="btn btn-gold" style={{ justifyContent: 'center', fontSize: 'var(--text-base)' }}>
+              {sampleEnd.label}
+            </Link>
+          )}
           {isSchool && recordHref && (
             <Link href={recordHref} className="btn btn-gold" style={{ justifyContent: 'center', fontSize: 'var(--text-base)' }}>
               Record this lesson
@@ -2411,7 +2423,7 @@ export default function LessonPlayer({
                 and a button reading "Back to the curriculum" that opened the
                 lesson page was a small lie at the end of the hour (the pilot
                 review, 7 October 2026). */}
-            {isSchool ? (backHref === '/curriculum' ? 'Back to the curriculum' : 'Back to the lesson page') : 'Back to all lessons'}
+            {sampleEnd ? 'See what comes next' : isSchool ? (backHref === '/curriculum' ? 'Back to the curriculum' : 'Back to the lesson page') : 'Back to all lessons'}
           </Link>
         </div>
       </div>

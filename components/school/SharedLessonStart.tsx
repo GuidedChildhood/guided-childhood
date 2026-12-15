@@ -14,13 +14,14 @@ import type { CharacterKey } from '@gc/shared/schools-curriculum'
 // player's close goes back to this same page, which shows the note again.
 // Records nothing (completeEndpoint null): no completion, no answers, no child.
 
-export default function SharedLessonStart({ lessonId, slides, backHref, character, register, startLabel = 'Start the lesson' }: {
+export default function SharedLessonStart({ lessonId, slides, backHref, character, register, startLabel = 'Start the lesson', sampleEnd }: {
   lessonId: string
   slides: LessonSlide[]
   backHref: string
   character?: CharacterKey
   register?: Register
   startLabel?: string
+  sampleEnd?: { href: string; label: string }
 }) {
   const [open, setOpen] = useState(false)
   if (!open) {
@@ -40,6 +41,7 @@ export default function SharedLessonStart({ lessonId, slides, backHref, characte
       character={character}
       register={register}
       completeEndpoint={null}
+      sampleEnd={sampleEnd}
     />
   )
 }

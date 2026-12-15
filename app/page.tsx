@@ -218,7 +218,7 @@ export default function HomePage() {
   return (
     <div className="home-v2" style={{ background: '#fff', overflowX: 'hidden' }}>
 
-      <style>{`.home-v2 .eyebrow{font-size:var(--text-xs)} .home-v2 h1,.home-v2 h2{text-wrap:balance} .home-v2 p{text-wrap:pretty} @media(max-width:640px){.home-v2 .stage-row{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:20px;gap:12px!important;margin:0 -20px;padding:0 20px 10px;scrollbar-width:none}.home-v2 .stage-row::-webkit-scrollbar{display:none}.home-v2 .stage-row>*{flex:0 0 80%;scroll-snap-align:start}} @media(max-width:600px){.home-v2>section,.home-v2>footer{padding-left:20px!important;padding-right:20px!important}.home-v2>section:not(#hero):not([aria-label="Guides for parents"]){padding-top:56px!important;padding-bottom:56px!important}} @media(max-width:600px){.home-v2 .eyebrow{letter-spacing:.06em}} html:has(.home-v2){scroll-behavior:smooth} @media(prefers-reduced-motion:reduce){html:has(.home-v2){scroll-behavior:auto}} .home-v2 .stage-outcomes li:nth-child(n+2){display:none} .home-v2>section#hero{padding:0!important} .home-v2 h2{font-family:var(--font-display);font-size:clamp(1.9rem,3.2vw,2.7rem);font-weight:900;letter-spacing:-.03em;line-height:1.08;color:var(--ink)} .home-v2 .lead{font-size:var(--text-md)} .home-v2 .body-lg{font-size:var(--text-base)} .hero-circle .chip-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px} .hero-circle .chip{position:static;max-width:100%} @media(max-width:819px){.hero-circle .chip-row{gap:8px} .hero-circle .chip{padding:7px 12px 7px 10px!important;gap:8px!important} .hero-circle .chip span:last-child{font-size:var(--text-sm)!important} .hero-passport{top:-110px!important;left:2px!important;right:auto!important;transform:rotate(-6deg)!important;padding:9px 11px!important} .hero-passport .hero-passport-word{font-size:.85rem!important}} @media(min-width:820px){.hero-passport{top:26px!important;right:-14px!important}} .home-v2 .faq details{border-bottom:1px solid var(--border)} .home-v2 .faq details:last-child{border-bottom:none} .home-v2 .faq summary{cursor:pointer;font-family:var(--font-display);font-weight:800;font-size:var(--text-md);color:var(--ink);padding:16px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px} .home-v2 .faq summary::-webkit-details-marker{display:none} .home-v2 .faq summary::after{content:"+";display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--terracotta-lt);font-weight:800;font-size:1.1rem;line-height:1;color:var(--ink);flex-shrink:0;transition:transform .18s ease} @media(min-width:768px){.home-v2 footer .footer-grid a{padding:6px 0!important}} .home-v2 footer a:hover{color:var(--white)!important;text-decoration:underline!important} .home-v2 .faq details[open] summary::after{transform:rotate(45deg)} @media(max-width:520px){.home-v2 .brand-word{display:none}} @media(min-width:900px){.home-v2 .home-apps{justify-content:flex-start!important;margin:0!important}}`}</style>
+      <style>{`.home-v2 .eyebrow{font-size:var(--text-xs)} .home-v2 h1,.home-v2 h2{text-wrap:balance} .home-v2 p{text-wrap:pretty} @media(max-width:640px){.home-v2 .stage-row{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:20px;gap:12px!important;margin:0 -20px;padding:0 20px 10px;scrollbar-width:none}.home-v2 .stage-row::-webkit-scrollbar{display:none}.home-v2 .stage-row>*{flex:0 0 80%;scroll-snap-align:start}} @media(max-width:600px){.home-v2>section,.home-v2>footer{padding-left:20px!important;padding-right:20px!important}.home-v2>section:not(#hero):not([aria-label="Guides for parents"]){padding-top:56px!important;padding-bottom:56px!important}} @media(max-width:600px){.home-v2 .eyebrow{letter-spacing:.06em}} html:has(.home-v2){scroll-behavior:smooth} @media(prefers-reduced-motion:reduce){html:has(.home-v2){scroll-behavior:auto}} .home-v2>section#hero{padding:0!important} .home-v2 h2{font-family:var(--font-display);font-size:clamp(1.9rem,3.2vw,2.7rem);font-weight:900;letter-spacing:-.03em;line-height:1.08;color:var(--ink)} .home-v2 .lead{font-size:var(--text-md)} .home-v2 .body-lg{font-size:var(--text-base)} .hero-circle .chip-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px} .hero-circle .chip{position:static;max-width:100%} @media(max-width:819px){.hero-circle .chip-row{gap:8px} .hero-circle .chip{padding:7px 12px 7px 10px!important;gap:8px!important} .hero-circle .chip span:last-child{font-size:var(--text-sm)!important} .hero-passport{top:-110px!important;left:2px!important;right:auto!important;transform:rotate(-6deg)!important;padding:9px 11px!important} .hero-passport .hero-passport-word{font-size:.85rem!important}} @media(min-width:820px){.hero-passport{top:26px!important;right:-14px!important}} .home-v2 .faq details{border-bottom:1px solid var(--border)} .home-v2 .faq details:last-child{border-bottom:none} .home-v2 .faq summary{cursor:pointer;font-family:var(--font-display);font-weight:800;font-size:var(--text-md);color:var(--ink);padding:16px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px} .home-v2 .faq summary::-webkit-details-marker{display:none} .home-v2 .faq summary::after{content:"+";display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--terracotta-lt);font-weight:800;font-size:1.1rem;line-height:1;color:var(--ink);flex-shrink:0;transition:transform .18s ease} @media(min-width:768px){.home-v2 footer .footer-grid a{padding:6px 0!important}} .home-v2 footer a:hover{color:var(--white)!important;text-decoration:underline!important} .home-v2 .faq details[open] summary::after{transform:rotate(45deg)} @media(max-width:520px){.home-v2 .brand-word{display:none}} @media(min-width:900px){.home-v2 .home-apps{justify-content:flex-start!important;margin:0!important}}`}</style>
 
       <AnnouncementBar />
       <HomeReveals />
@@ -468,7 +468,7 @@ export default function HomePage() {
               Know what school teaches, and <span className="hl">get there first</span>
             </h2>
             <p className="fu" style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.75, maxWidth: '560px', margin: '0 auto' }}>
-              Short lessons for each age that follow the RSHE guidance schools use, so you can do them together at home first. Open a sample lesson now, no account. The rest follow in a set order once you know your child&rsquo;s stage.
+              Short lessons for each age that follow the RSHE guidance schools use, so you can do them together at home first. Here is some of what each stage covers. The lessons are in the app, in a set order for your child&rsquo;s age.
             </p>
           </div>
 
@@ -489,26 +489,20 @@ export default function HomePage() {
                   </div>
                   <div style={{ padding: '16px 18px 18px', display: 'flex', flexDirection: 'column', flex: 1 }}>
                     <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.08em', textTransform: 'uppercase', color: s.text, marginBottom: '10px' }}>
-                      By the end, your child can say
+                      Lessons include
                     </div>
-                    {/* Only the first line shows, at every width (phones since
-                        2 December 2026, desktop since 15 December): fifteen
-                        quotes in five columns read as a wall. The rest stay in
-                        the markup for search and open on the lesson page. */}
-                    <ul className="stage-outcomes" style={{ listStyle: 'none', margin: 0, padding: 0, display: 'flex', flexDirection: 'column', gap: '12px', flex: 1 }}>
+                    {/* Lesson titles only, three a stage (Justin, 15 December
+                        2026: one sample of a bit of a lesson, and the others
+                        "just short text to show what's covered"). The titles
+                        are the lessons' own, from lib/content/stage-outcomes. */}
+                    <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'flex', flexDirection: 'column', gap: '8px', flex: 1 }}>
                       {outcomes.map(o => (
-                        <li key={o.moduleId}>
-                          <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink)', fontWeight: 700, lineHeight: 1.45, margin: '0 0 3px' }}>&ldquo;{o.outcome}&rdquo;</p>
-                          <p style={{ fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', lineHeight: 1.4, margin: 0 }}>{o.title}</p>
-                        </li>
+                        <li key={o.moduleId} style={{ fontSize: 'var(--text-base)', color: 'var(--ink)', fontWeight: 600, lineHeight: 1.4 }}>{o.title}</li>
                       ))}
                     </ul>
                     <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.08em', textTransform: 'uppercase', color: 'var(--ink-muted)', marginTop: '14px' }}>
                       {s.ks}
                     </div>
-                    <Link href={`/try/${TRY_LESSONS[(i + 1) as 1 | 2 | 3 | 4 | 5]}`} data-track={`home-try-${i + 1}`} style={{ marginTop: '12px', minHeight: '44px', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '6px', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-sm)', whiteSpace: 'nowrap', padding: '0 8px', color: 'var(--ink)', background: '#fff', border: '1.5px solid var(--ink)', borderRadius: 'var(--radius-btn)', boxShadow: '0 3px 0 var(--ink)', textDecoration: 'none' }}>
-                      Try a sample lesson
-                    </Link>
                   </div>
                 </div>
               )
@@ -516,9 +510,17 @@ export default function HomePage() {
           </div>
 
           <div className="fu" style={{ textAlign: 'center', marginTop: '36px' }}>
-            <Link href="/starter-pack" data-track="home-curriculum" className="btn btn-gold" style={{ fontSize: 'var(--text-md)', padding: '15px 34px' }}>
-              Find my child&rsquo;s stage
-            </Link>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', justifyContent: 'center' }}>
+              <Link href="/starter-pack" data-track="home-curriculum" className="btn btn-gold" style={{ fontSize: 'var(--text-md)', padding: '15px 34px' }}>
+                Find my child&rsquo;s stage
+              </Link>
+              <Link href={`/try/${TRY_LESSONS[2]}`} data-track="home-try-2" className="btn btn-outline" style={{ fontSize: 'var(--text-md)', padding: '15px 34px' }}>
+                Try a sample lesson
+              </Link>
+            </div>
+            <p style={{ fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', margin: '12px 0 0' }}>
+              The sample is the first part of a Builder lesson, ages 8 to 10. No account.
+            </p>
           </div>
         </div>
       </section>
