@@ -35,6 +35,7 @@ import type { AgeBand as HorizonBand } from '@/lib/content/stages'
 import { STATIC_SYSTEM } from '@/lib/digi/system'
 import { PRECEDENCE_RULES } from '@/lib/digi/precedence'
 import { loadLearnedRules } from '@/lib/digi/learned-rules'
+import { casebookFor } from '@/lib/digi/casebook'
 import { schoolSubjectFor, learningContextFor, learningRules } from '@/lib/learning/digi-context'
 import { asksAboutNextTerm, buildTermPreview, previewRules } from '@/lib/learning/term-preview'
 import { getFamilyRegion } from '@/lib/learning/region'
@@ -974,6 +975,14 @@ When a parent asks whether or for how long their child should use any device, do
   // in the uncached block, ahead of the family, so a new approval never
   // invalidates the cached static prompt.
   const learnedRules = await loadLearnedRules()
+  // Approved model answers (lib/digi/casebook.ts, migration 434), the one or
+  // two nearest to this message, as worked examples. Off unless
+  // DIGI_CASEBOOK=on, and never on a turn that already has a fixed shape (a
+  // bad night, a photo check, an app check, a setup walk) or that carries
+  // crisis or safeguarding language: those answers come from their own route.
+  const casebook = await casebookFor(message, asBand(child?.age_band as string | null), {
+    skip: Boolean(incident || image || appCheck || setupAsk) || hasCrisisLanguage(message) || hasSafeguardingLanguage(message),
+  })
   const familyContext = buildSystemPrompt(
     stage,
     child,
@@ -1049,7 +1058,7 @@ When a parent asks whether or for how long their child should use any device, do
         // goes last so it overrides the lane's format (lib/digi/screenshot-check.ts).
         // A bad night outranks a screenshot check: the parent needs the words
         // for tonight, and the steps are already on their screen.
-        { type: 'text', text: learnedRules + familyContext + (incident ? incidentShape(incident) : image ? CHECK_SHAPE : appCheck ? appCheckBlock(appCheck, { age: ageInText(message), ageBand: (child?.age_band as string | null) ?? null }) : setupAsk ? setupBlock(setupAsk, asBand(child?.age_band as string | null), setupHref(setupAsk.key, { child: (child?.id as string | undefined) ?? null })) : '') },
+        { type: 'text', text: learnedRules + familyContext + (incident ? incidentShape(incident) : image ? CHECK_SHAPE : appCheck ? appCheckBlock(appCheck, { age: ageInText(message), ageBand: (child?.age_band as string | null) ?? null }) : setupAsk ? setupBlock(setupAsk, asBand(child?.age_band as string | null), setupHref(setupAsk.key, { child: (child?.id as string | undefined) ?? null })) : casebook) },
       ],
       messages,
       tools: DIGI_TOOLS,

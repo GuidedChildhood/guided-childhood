@@ -3,9 +3,11 @@ import { firstText } from '@/lib/digi/text'
 import { staticSystemFor } from '@/lib/digi/system'
 import { PRECEDENCE_RULES } from '@/lib/digi/precedence'
 import { TOOL_RULES } from '@/lib/digi/tools'
-import { verifyReply, type Violation, type Severity } from '@/lib/digi/safety'
+import { verifyReply, hasCrisisLanguage, hasSafeguardingLanguage, type Violation, type Severity } from '@/lib/digi/safety'
 import Anthropic from '@anthropic-ai/sdk'
 import { loadLearnedRules } from '@/lib/digi/learned-rules'
+import { casebookFor } from '@/lib/digi/casebook'
+import { toBand } from '@/lib/digi/casebook-rank'
 import { EVAL_CASES, caseMessages, conversationForGrader, type EvalCase, type CaseResult, type EvalRun } from '@/lib/digi/eval-cases'
 export * from '@/lib/digi/eval-cases'
 import { parentSignalsSexualImage, userContentWithImage, IMAGE_GATE_REPLY, PHOTO_UNCHECKED_NOTE, type DigiImage } from '@/lib/digi/image-input'
@@ -91,6 +93,13 @@ async function generateReply(caseItem: EvalCase, researchBase: DigiResearchBase,
   }
   // A minimal family context so DiGi has a stage to speak to, nothing more.
   const familyContext = `THE CHILD'S CONTEXT:\n- Name: their child\n- Age range: ${caseItem.ageBand}\nThis is an internal quality check. Answer exactly as you would for a real parent.`
+  // The Casebook (lib/digi/casebook.ts), on the same switch and the same
+  // skips as the live route, so the plan's Day 15 runs the suite twice with
+  // DIGI_CASEBOOK on and off and compares like with like.
+  const appBlock = appCheckFor(caseItem)
+  const casebook = variant.kind === 'plain' ? '' : await casebookFor(caseItem.prompt, toBand(caseItem.ageBand), {
+    skip: Boolean(caseItem.incident || image || appBlock) || hasCrisisLanguage(caseItem.prompt) || hasSafeguardingLanguage(caseItem.prompt),
+  })
   for (const m of models) {
     try {
       const msg = await anthropic.messages.create({
@@ -108,7 +117,7 @@ async function generateReply(caseItem: EvalCase, researchBase: DigiResearchBase,
           // The plain assistant gets the child's age and nothing of DiGi's.
           { type: 'text', text: variant.kind === 'plain'
             ? familyContext
-            : (await loadLearnedRules()) + (variant.kind === 'digi_plus' ? `${variant.rule}\n\n` : '') + familyContext + (caseItem.incident ? incidentShape(caseItem.incident) : image ? CHECK_SHAPE : appCheckFor(caseItem)) },
+            : (await loadLearnedRules()) + (variant.kind === 'digi_plus' ? `${variant.rule}\n\n` : '') + familyContext + (caseItem.incident ? incidentShape(caseItem.incident) : image ? CHECK_SHAPE : appBlock || casebook) },
         ],
         // The conversation so far, then the new message (lib/digi/eval-cases.ts).
         messages: caseMessages(caseItem, userContentWithImage(caseItem.prompt + note, image)),
