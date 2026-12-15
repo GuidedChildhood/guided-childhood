@@ -109,7 +109,7 @@ export const GUIDES: Guide[] = [
     slug: 'uk-social-media-ban-2027',
     apps: ['tiktok', 'instagram', 'snapchat', 'youtube'],
     question: 'The UK social media ban starts in May 2027. What now?',
-    description: 'From 26 May 2027 the big platforms will have to keep under 16s off, once Parliament approves. What is in scope, what is not, and what to do with your child between now and then.',
+    description: 'From 26 May 2027 the big platforms will have to keep under 16s off, once Parliament approves. What is in scope, and what to do with your child until then.',
     ages: 'Ages 4 to 16',
     intro: 'The government has said that from 26 May 2027 the minimum age for social media rises to 16, under regulations laid in Parliament on 8 December 2026, which both Houses still have to approve. The duty falls on the platforms, which will have to check ages, and nothing in the rules falls on you or your child. What the rules settle is when. Getting a child ready for the day the feed switches on is still left to families, and that is the part you can start on now.',
     issueKey: 'ban_2027',
