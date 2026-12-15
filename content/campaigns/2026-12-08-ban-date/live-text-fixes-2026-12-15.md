@@ -43,7 +43,7 @@ until Justin reads the new wording.
 
 Not the ban, but on the same checklist and wrong since 2 December: it called
 the healthy relationships line a "needs attention" indicator, and the toolkit
-lists it under likely urgent improvement (page 51; facts C4). Changed through
+lists it under likely urgent improvement (page 52; facts C4). Changed through
 the register the same way, written as version 3; version 2 is the before. Last
 checked is now 15 December and last reviewed is blank until Justin reads it.
 
@@ -58,8 +58,10 @@ id `dff3e98f-2295-4ad5-8418-ef2ea3fca8c9`. Only these sentences changed.
 
 - situation before: "The rules were announced in June 2026 and are expected to
   take effect in spring 2027, so you have months of warning"
-- situation after: "The rules start on 26 May 2027, so you have months of
-  warning"
+- situation after: "The rules are due to start on 26 May 2027, once Parliament
+  approves them, so you have months of warning" (the first fix said "The rules
+  start on 26 May 2027"; the second review asked for the approval caveat here
+  too, changed the same day)
 - say_this before: "the government has said under 16s will not be allowed on
   these apps, it is not in force yet, and it is expected some time next
   spring."
@@ -76,8 +78,8 @@ id `dff3e98f-2295-4ad5-8418-ef2ea3fca8c9`. Only these sentences changed.
   parent who says it is happening tomorrow and is then wrong for months has
   spent trust they will need on the day."
 
-The embedding was not regenerated: the meaning is unchanged, so search still
-finds the script.
+The embedding was not regenerated. None of the 343 scripts has an embedding
+yet, so search is not affected.
 
 ## public.scripts, "The ban conversation" (starter set)
 
@@ -91,7 +93,14 @@ sweep, because none of the searched phrases was in it.
   social media apps from 26 May 2027. I know that affects you. I want to talk
   about what that actually means for us, not just say yes or no."
 - why_it_works: "connect the law to the underlying reason" is now "connect the
-  rule to the underlying reason". Nothing else changed; embedding as below.
+  rule to the underlying reason", and the opening sentence "The ban creates a
+  legal surface but not a relational one." is now "The ban will change what
+  the apps allow, not how your child feels about it." (second review, same
+  day). Nothing else changed.
+
+**When Parliament votes:** dff3e98f says Parliament still has to approve the
+rules (in situation, say_this and why_it_works), as do the parent pages. Read
+them again the day both Houses approve, with the facts file (F section).
 
 ## public.expert_knowledge, DiGi's ban forecast
 
@@ -104,7 +113,8 @@ id `1b4ee002-35d4-477d-95ce-a81a20dafd65`.
   TikTok, YouTube, Instagram, Facebook and X among others, with messaging apps
   like WhatsApp, online games and audio streaming outside it."
 - source_name and url moved from the 15 June 2026 release to the 7 December
-  2026 release. The rest of the finding is unchanged; embedding as above.
+  2026 release. The rest of the finding is unchanged, and its embedding was not
+  regenerated because the meaning is the same.
 
 ## Left for Justin
 
@@ -115,10 +125,12 @@ id `1b4ee002-35d4-477d-95ce-a81a20dafd65`.
 - `public.kid_nudges` 8368a9c9: "when it closes to under 16s next spring". One
   family's own DiGi message from 1 October 2026, not shared text, so it is left
   as written rather than edited in someone's account.
-- Old static pages still served from `public/` (index.html, schools.html,
-  evidence.html, evidence-report.html, financial-forecast.html,
-  social-billboard-landing.html): their ban sentences now give 26 May 2027 and
-  none calls the ban law (PR 2017). Whether to retire the pages is Justin's.
+- Old static pages still served from `public/`: in index.html, schools.html,
+  evidence.html, evidence-report.html and financial-forecast.html the ban
+  sentences now give 26 May 2027 and none calls the ban law (PR 2017; the
+  evidence page no longer speaks of "the Act's passage"). The ban line in
+  social-billboard-landing.html gives no date and calls nothing law, so it was
+  left alone. Whether to retire the pages is Justin's.
 - The four Readiness Papers (newsletters for 11 January to 1 February 2027)
   still say "the Culture Secretary has named March 2027" and that the
   regulations had not been laid, and paper four is "What to do before March".

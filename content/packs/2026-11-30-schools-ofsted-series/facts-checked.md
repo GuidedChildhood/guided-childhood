@@ -88,7 +88,7 @@ Summary of changes: https://www.gov.uk/government/publications/school-inspection
 |---|---|---|
 | C1 | Safeguarding, management: leaders "ensure that pupils are taught how to stay safe and keep others safe, including online" | safeguarding section, management of safeguarding |
 | C2 | Personal development, factors inspectors gather evidence on: "enabling pupils to recognise the dangers of using technology and social media inappropriately" | personal development and wellbeing section |
-| C3 | Personal development, what inspectors gather evidence on under the personal development programme (toolkit page 47; not the expected standard, corrected 15 December 2026): "pupils are taught to recognise online and offline risks to their wellbeing, such as the dangers of sharing personal information and the impact of viewing harmful content online" | personal development, expected standard |
+| C3 | Personal development, what inspectors gather evidence on under the personal development programme (toolkit pages 47 to 48; not the expected standard, corrected 15 December 2026): "pupils are taught to recognise online and offline risks to their wellbeing, such as the dangers of sharing personal information and the impact of viewing harmful content online" | personal development, gathering evidence about the personal development programme, pages 47 to 48 |
 | C4 | Personal development likely urgent improvement when "The curriculum fails to teach pupils about healthy relationships in line with the statutory relationships and sex education guidance." | urgent improvement list |
 | C5 | Attendance and behaviour: "leaders work with pupils and parents to communicate expectations about behaviour, including in relation to the use of mobile phones, and to foster partnerships between home and school" | attendance and behaviour section |
 | C6 | The June 2026 update added clarity on "mobile phone policies" among about twenty items. Nothing in the change list names online safety or RSHE | summary of changes |
@@ -105,12 +105,12 @@ page does not mention online safety. The toolkit (C1 to C3) is the source.
 **Correction, 15 December 2026 (toolkit read again, unchanged since August):**
 C3 was labelled "expected standard" on 30 November. It is one of the points
 inspectors consider when "gathering evidence about the personal development
-programme" (page 47). The expected standard column asks for "a suitable and
+programme" (heading on page 47, the bullet on page 48). The expected standard column asks for "a suitable and
 well taught RHE/RSHE programme". The two checker guides that used the label, and
 the OFSTED-03 checklist line, are corrected in PR 2017. The carousel draft's
 step 2 claim, "The expected standard names online risks", rested on the old
 label. OFSTED-03 also called C4's line a "needs attention" indicator; it is in
-the urgent improvement list (page 51), as C4 says.
+the urgent improvement list (page 52), as C4 says.
 
 ## D. Mobile phones in schools
 
@@ -133,6 +133,10 @@ understand the expectations", and "determine how consistently the school's mobil
 phone policy is being followed". Where a school does not follow the guidance and
 phones harm behaviour, it is "likely that the 'expected standard' for attendance
 and behaviour will not be met".
+
+Read again 15 December 2026: D1 to D6 and the blog quotes are unchanged at the
+source, and the guidance page still shows "Updated 29 June 2026". The phones
+guide's checked date of 15 December rests on this, on F5 to F8 and on F12.
 
 **Date wrinkle:** the January blog says DfE "has made its guidance ... statutory";
 the guidance page says statutory on 29 June 2026. Posts use the guidance page's
@@ -188,9 +192,9 @@ https://www.gov.uk/government/news/childhood-first-government-raises-social-medi
 | F8 | "children will still be able to speak to friends and family through messaging apps"; the editors' notes say "Services can benefit from the exemption if their primary function is:" messaging, email, voice calling or video calling; online gaming; sharing information about products or services; professional networking; the education or health of users; audio streaming; e-commerce; software or document collaboration; navigation; online encyclopaedias (ten in all, read again 15 December 2026). Exemption turns on a service's primary function, so a gaming adjacent service is not exempt for being near games: Twitch and Discord are named in scope |
 | F9 | The draft regulations, https://www.legislation.gov.uk/ukdsi/2027/9780348289893/introduction: "Draft Regulations laid before Parliament under section 225(1) of the Online Safety Act 2023 (c. 50), for approval by resolution of each House of Parliament." Banner: "This is a draft item of legislation and has not yet been made as a UK Statutory Instrument." Made under section 214A of the Online Safety Act 2023, inserted by section 70 of the Children's Wellbeing and Schools Act 2026 |
 | F10 | The Parliament SI tracker, https://statutoryinstruments.parliament.uk/instrument/z5Gku103 (read through its public API): procedure "Draft affirmative", laid in both Houses on 8 December 2026, and on 15 December 2026 only the government's motion to approve tabled |
-| F11 | Later rules, same release: "No later than May 2027, the Government will also go further and lay regulations to" restrict children communicating with strangers and livestreaming themselves ("would apply to all services with this functionality", so gaming and messaging too), bring in overnight curfews and autoplay off by default for 16 and 17 year olds, and stop harmful features being offered without an account. May 2027 is when these are laid, not when they apply |
+| F11 | Later rules, same release: "No later than May 2027, the Government will also go further and lay regulations to" restrict children communicating with strangers and livestreaming themselves ("The restriction on these harmful features would apply to all services with this functionality, unless the Government is satisfied these risky features can be managed safely for children, with the onus on industry to make the case that their service is safe."), bring in overnight curfews and autoplay off by default for 16 and 17 year olds, and stop harmful features being offered without an account. May 2027 is when these are laid, not when they apply. Neither source names messaging apps here; the DfE guidance (F12) says "stop strangers from contacting under-16s on wider services, including gaming", so posts may say gaming, not messaging |
 | F12 | DfE, "Social media and under 16s: what schools and colleges should know", first published 8 December 2026, https://www.gov.uk/guidance/social-media-and-under-16s-what-schools-and-colleges-should-know (read at the source on 15 December 2026): "Social media services, not schools or families, are legally responsible for applying the restrictions." "Schools are not expected to monitor or report children simply for using a restricted service." It states the 26 May 2027 date without mentioning Parliament's approval |
-| F13 | DCMS, explanatory memorandum, 8 December 2026, https://www.gov.uk/government/publications/raising-the-age-of-access-to-social-media-explanatory-memorandum/raising-the-age-of-access-to-social-media-explanatory-memorandum: "The Regulations are subject to the draft affirmative procedure." (11.4) and "The intention is to make the Regulations in March 2027" (11.5): March is when the government means to make them once approved, never the start date, which is 26 May 2027 |
+| F13 | DCMS, explanatory memorandum, 8 December 2026, https://www.gov.uk/government/publications/raising-the-age-of-access-to-social-media-explanatory-memorandum/raising-the-age-of-access-to-social-media-explanatory-memorandum: "The Regulations are subject to the draft affirmative procedure." (11.4) and "The intention is to make the Regulations in March 2027" (11.5). March is when the government means to make them once approved. The scope, exemption and notification rules start the day after they are made (platforms need not notify Ofcom until 29 April 2027), and the under 16 account duty starts on 26 May 2027, so March is never the start of the ban |
 
 Status on 15 December 2026: F5 to F13 replace F1 and F2. F3 still holds and F8
 widens it. The date is set and the regulations are laid, but both Houses still

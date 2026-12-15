@@ -117,7 +117,7 @@ export const CHECKER_GUIDES: Guide[] = [
       },
       {
         q: 'What does personal development and wellbeing look for?',
-        answer: 'Inspectors gather evidence on whether pupils can recognise the dangers of technology and social media, and on whether they are taught online and offline risks.',
+        answer: 'Inspectors gather evidence on whether pupils can recognise the dangers of using technology and social media inappropriately, and on whether they are taught online and offline risks.',
         blocks: [
           { kind: 'quote', text: 'enabling pupils to recognise the dangers of using technology and social media inappropriately', where: 'Personal development and wellbeing, factors inspectors gather evidence on', source: 'toolkit' },
           { kind: 'quote', text: 'pupils are taught to recognise online and offline risks to their wellbeing, such as the dangers of sharing personal information and the impact of viewing harmful content online', where: 'Personal development and wellbeing, the personal development programme (what inspectors gather evidence on)', source: 'toolkit' },
