@@ -1280,8 +1280,12 @@ export default function StarterPackPage() {
                 Answer three questions, no sign up, and you get, free:
               </p>
               <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gap: '6px' }}>
-                {['The stage your child is at', 'The words for what worries you most', 'A plan for this week'].map(line => (
-                  <li key={line} style={{ display: 'flex', alignItems: 'center', gap: '9px', color: 'var(--ink)', fontSize: 'var(--text-sm)', lineHeight: 1.35 }}>
+                {[
+                  'The stage your child is at',
+                  'A fix for what worries you most: the words to say, the settings, a timer and star jobs',
+                  'A check in that stays on it until it is sorted',
+                ].map(line => (
+                  <li key={line} style={{ display: 'flex', alignItems: 'flex-start', gap: '9px', color: 'var(--ink)', fontSize: 'var(--text-sm)', lineHeight: 1.35 }}>
                     <span aria-hidden="true" style={{
                       width: 20, height: 20, borderRadius: '50%', background: 'var(--terracotta)', color: 'var(--ink)',
                       display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: '12px', fontWeight: 900, flexShrink: 0,
