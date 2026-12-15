@@ -19,6 +19,10 @@ on:
         description: 'Samples a case (1 to 10)'
         required: false
         default: '5'
+      versions:
+        description: 'Which versions to run, as letters (A plain, B DiGi, C the rule)'
+        required: false
+        default: 'ABC'
 
 permissions:
   contents: read
@@ -42,7 +46,8 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           SAMPLES: ${{ github.event.inputs.samples || '5' }}
+          VERSIONS: ${{ github.event.inputs.versions || 'ABC' }}
         run: |
           set -o pipefail
-          npm run -s digi-compare -- "$SAMPLES" | tee compare.md
+          npm run -s digi-compare -- "$SAMPLES" "$VERSIONS" | tee compare.md
           cat compare.md >> "$GITHUB_STEP_SUMMARY"
