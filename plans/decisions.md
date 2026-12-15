@@ -404,3 +404,8 @@ Three gap questions from the 15 December engines check: r5 earn screen time by j
 - Film cut 3 adds jobs ticked, stars on the way, screen time ready and the timer running (`videos/2026-12-15-hero-film/build3.sh`).
 - New "Inside Guided Childhood" section: three cards, one real screen each. Stages show one outcome each at every width. The family photo is in the closing section.
 - Plan: plans/2026-12-15-homepage-hero-inside-plan.md. PR 2031.
+
+## 15 December 2026: stage check question 1 tidied; the save button names the check in
+
+- Question 1 opens with one line of the problem, the promise, and three short ticks; the bubble box went. Each age button wears its stage colour (bands from `lib/children/age.ts`), with a five name key under the grid. Every age still sits on a phone's first screen.
+- The result screen button now reads "Save Olga's plan and check in", because the first check in is what follows the save. PR 2031.
