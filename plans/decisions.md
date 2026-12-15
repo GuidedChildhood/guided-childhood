@@ -253,6 +253,7 @@ Titles only. Open the archive at the line number in its own index for the full e
 
 - The one question proof in the cloud session found three faults, none of them the laptop's key problem. Fixed two in the checker: ChatGPT now asks `gpt-6.2-sol` (OpenAI retired `gpt-5` on 11 December) and Perplexity now calls `/v1/responses` with `perplexity/sonar` (the old Sonar endpoint was retired). ChatGPT answers.
 - Still blocked, both outside the code: Perplexity's new API needs paid credits on the account, and the proxy sends the Gemini key as a bearer token where Google wants it in the `x-goog-api-key` header. No full run and no baseline yet.
+- Second proof the same day: the Gemini key now works and Gemini asks `gemini-3.5-flash` (Justin's choice; `gemini-2.5-flash` is closed to new users). ChatGPT and Gemini answer. Perplexity still returns the paid credits 403, so still no full run. PR 2006.
 ## 15 December 2026: Make my week chains the content skills and stops at the Post Desk
 
 - New skill `.claude/skills/make-my-week`: one recording, transcribed locally, three to five moments, drafted through content-engine, family-social, sb-carousel, talking-head-video and evidence-reveal, checked by founder-voice-review, put on the Post Desk marked READY FOR REVIEW, then stops. Client details in `brand.md` and `voice.md` so it can be reused. Each correction is asked "one off or forever?". Guarded by `scripts/check-make-my-week.mjs` in wiring. Plan item 3.
@@ -284,3 +285,10 @@ order exists yet (no guide had been shown at all, data to 12 December), so the
 five were chosen as week 1 was: the questions parents type most, each with a
 script that answers its heading. Every figure went through the citation
 verifier before the push. Nine short guides remain, for weeks 3 and 4.
+## 15 December 2026: the homepage hero shows the app in use
+
+A 19 second silent loop replaces the family photo in the hero: four real app
+recordings (ask DiGi, the words, the child's timer, the check in to Sorted) in
+generated hands with no faces, which Justin chose ("ai hands is ok"). Labelled
+"An example family. Real app screens." on every frame. No reviews invented, no
+face shown. Plan: plans/2026-12-15-hero-film-plan.md.
