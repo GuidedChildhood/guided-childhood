@@ -29777,7 +29777,7 @@
    "foundBy": [
     "crossref"
    ],
-   "status": "EDITORIAL READY",
+   "status": "ASSETS READY",
    "relevanceScore": 10,
    "relevanceBand": "CORE",
    "relevanceParts": {
@@ -29796,11 +29796,11 @@
     "until": "2026-12-15"
    },
    "studyId": "GDC-RR-5429fdbed3",
-   "version": 10,
+   "version": 32,
    "firstFound": "2026-12-15T09:30:29.782Z",
-   "lastChecked": "2026-12-15T09:32:43.147Z",
-   "changeReason": "handoff tied to the review it was built from",
-   "changedBy": "radar:daily",
+   "lastChecked": "2026-12-15T13:24:30.191Z",
+   "changeReason": "ASSETS READY: PASS",
+   "changedBy": "radar:pipeline",
    "dossier": {
     "studyId": "GDC-RR-5429fdbed3",
     "checkedAt": "2026-12-15T09:30:30.093Z",
@@ -29868,9 +29868,9 @@
    "claudeStatus": "CLAUDE REVIEWED",
    "gate": {
     "verdict": "PASS",
-    "stage": "HANDOFF",
+    "stage": "ASSETS READY",
     "reasons": [],
-    "at": "2026-12-15T09:32:43.122Z"
+    "at": "2026-12-15T13:24:30.183Z"
    },
    "claudeReview": {
     "studyId": "GDC-RR-5429fdbed3",
@@ -30001,7 +30001,109 @@
     "builtAt": "2026-12-15T09:32:43.086Z",
     "reviewDigest": "5e8d7bce4c8a25db",
     "gdcPostNumber": "107"
-   }
+   },
+   "pack": {
+    "file": "content/research-register/packs/pack-GDC-RR-5429fdbed3.json",
+    "submittedAt": "2026-12-15T13:21:57.296Z",
+    "sourceCommit": "2a740fb9289671ceb1f0a0531c0ee792c173a634",
+    "gdcPostNumber": "107",
+    "digest": "b0016b6725c7de00",
+    "driveFile": "1HVZ82FCrCwkMYQoIFXRSNy8BpSfEt3nBbwWrB7ecgz0__pack.txt"
+   },
+   "packQa": {
+    "verdict": "PASS",
+    "checked": 34,
+    "failedCount": 0,
+    "failures": [],
+    "checkedAt": "2026-12-15T13:21:57.286Z"
+   },
+   "packReview": {
+    "verdict": "PASS",
+    "notes": "ChatGPT kept to the cleared figures (11,691 and 7,287 children, 17.4 and 17.5 percent, 8.5 to 41.8 and 8.1 to 45.9 percent), said association not cause, named the design limits and did not apply a US 3 to 5 result to the UK. I edited house style only: the research post now ends on a repost invitation then a question instead of a product CTA, and the stage check link and label came out of the first comment, per linkedin-cta-rules (research posts carry a repost ask or none). I also dropped a line pointing at the comments, which QA holds. Argument, order and figures are unchanged. The editor and the reviewer are the same, so the mechanical checks (QA, ai-tells, dash count, Doc export compared by code, TEXT IDENTICAL) are the independent part. Whether it sounds like Justin is his to judge; it is plain and measured but has no founder scene.",
+    "reviewedBy": "Claude Code, directed run",
+    "reviewedAt": "2026-12-15T13:24:29.921Z"
+   },
+   "voiceReview": {
+    "verdict": "CHANGES MADE",
+    "notes": "Guard: ai-tells PASS, no dashes. Rhythm: short declarative sentences, no triplet or forced contrast left. Changed: closing product CTA replaced by a repost ask and a question; stage check link removed from the first comment; line pointing at the comments removed. Read aloud: reads plainly and carefully, no invented scene, claims stay association only.",
+    "by": "Claude Code, founder voice review",
+    "at": "2026-12-15T13:24:29.978Z",
+    "packVersion": "2026-12-15T13:21:57.296Z"
+   },
+   "packDrive": {
+    "verified": true,
+    "fileId": "1HVZ82FCrCwkMYQoIFXRSNy8BpSfEt3nBbwWrB7ecgz0",
+    "level": "TEXT IDENTICAL",
+    "at": "2026-12-15T13:24:30.025Z"
+   },
+   "visualDecision": {
+    "choice": "motion",
+    "reason": "An evidence post gets a research card by default. The story has one clean finding, the 2023 routine gradient from 8.5 to 41.8 percent, and the card carries it beside its limit, association only.",
+    "decidedBy": "Claude Code, directed run",
+    "at": "2026-12-15T13:23:51.594Z"
+   },
+   "assets": [
+    {
+     "kind": "motion",
+     "role": "optional",
+     "file": "content/motion/GDC-107/gdc-107.mp4",
+     "sha256": "ac286f7b23c66c85d7916b30de98a6fdedbb04c08aa4e37f73a129726817dced",
+     "source": "tools/motion-engine, gc-motion-engine 0.1.0, from ../../content/motion/GDC-107/spec.json",
+     "facts": {
+      "bytes": 1470719,
+      "seconds": 14,
+      "width": 1080,
+      "height": 1350,
+      "fps": "30/1",
+      "codec": "h264",
+      "pixelFormat": "yuv420p",
+      "audio": "none, silent",
+      "playsThrough": true
+     },
+     "verified": true,
+     "problems": [],
+     "review": {
+      "verdict": "PASS",
+      "notes": "Looked at the final PNG and the 2 second frame. Ivory paper card, headline Fewer routines travelled with more problems, 41.8% in large navy type with a gold rule, the line 8.5 percent rose to 41.8 percent across routines in 2023, US children aged 3 to 5 as an association not a fix, source Frontiers in Public Health 15 December 2026, the limitation that one parent reported both sides, brand mark and GDC 107 at the foot. No clipping, no person, no chart, nothing outside the cleared figures.",
+      "reviewedBy": "Claude Code, motion engine",
+      "at": "2026-12-15T13:23:59.440Z"
+     },
+     "drive": {
+      "fileId": "1CYDTPc_Jkoni1XUJMuexuMzcaHh5I9fI",
+      "verified": true,
+      "level": "SIZE MATCHES",
+      "bytesInDrive": 1470719,
+      "at": "2026-12-15T13:24:16.452Z"
+     },
+     "at": "2026-12-15T13:23:59.443Z"
+    },
+    {
+     "kind": "still image",
+     "role": "optional",
+     "file": "content/motion/GDC-107/gdc-107.png",
+     "sha256": "c599696af7bfb125dfbf0bba792d4bd69d4cf744780e8d29df62b96862f5ddac",
+     "source": "tools/motion-engine, gc-motion-engine 0.1.0, from ../../content/motion/GDC-107/spec.json",
+     "facts": {
+      "bytes": 1762893
+     },
+     "verified": true,
+     "problems": [],
+     "review": {
+      "verdict": "PASS",
+      "notes": "Looked at the final PNG and the 2 second frame. Ivory paper card, headline Fewer routines travelled with more problems, 41.8% in large navy type with a gold rule, the line 8.5 percent rose to 41.8 percent across routines in 2023, US children aged 3 to 5 as an association not a fix, source Frontiers in Public Health 15 December 2026, the limitation that one parent reported both sides, brand mark and GDC 107 at the foot. No clipping, no person, no chart, nothing outside the cleared figures.",
+      "reviewedBy": "Claude Code, motion engine",
+      "at": "2026-12-15T13:23:59.474Z"
+     },
+     "drive": {
+      "fileId": "1rAClYCy7JNaRkdvbO7sg1ed83GY_OvRP",
+      "verified": true,
+      "level": "SIZE MATCHES",
+      "bytesInDrive": 1762893,
+      "at": "2026-12-15T13:24:16.497Z"
+     },
+     "at": "2026-12-15T13:23:59.476Z"
+    }
+   ]
   },
   "GDC-RR-e62fad3c55": {
    "title": "An engaged research partnership for developing questionnaires on caregiver knowledge seeking and engagement with illness management in parents of children and young people with type 1 diabetes",

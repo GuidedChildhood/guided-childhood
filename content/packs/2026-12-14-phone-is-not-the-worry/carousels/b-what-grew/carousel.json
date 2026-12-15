@@ -2,16 +2,53 @@
   "schema": "gc.evidence-carousel/1.0",
   "edition": "2026-12-18",
   "title": "The Phone Is Not The Worry, B: What grew while we argued (sextortion)",
-  "status": "Words approved by Justin on 14 December 2026 (\"everything straight away as checked all\"). Rendered the same day.",
-  "clearedFrom": ["content/packs/2026-12-14-phone-is-not-the-worry/02-linkedin-series.md"],
+  "status": "Corrected 15 December 2026 after ChatGPT's independent check (METRICOOL LOG, 14 Dec) and a primary source read. Rendered the same day.",
+  "clearedFrom": [
+    "content/packs/2026-12-14-phone-is-not-the-worry/02-linkedin-series.md"
+  ],
   "draft": false,
   "footer": "EVIDENCE FIRST. CHILDREN FIRST.",
-  "source": "Sources: Internet Watch Foundation, 2025 data. NSPCC, 2024/25. Report Remove, Childline.",
+  "source": "Sources: Internet Watch Foundation, 2025 data. National Crime Agency. Report Remove.",
   "pages": [
-    { "kicker": "While we argued about the feed", "lines": ["Sextortion cases rose 127%", "in a year.", "==98% of victims were boys.=="] },
-    { "kicker": "Who", "lines": ["Boys aged 14 to 17.", "A friendly stranger, a picture,", "==then a demand for money.=="] },
-    { "kicker": "What it shows", "lines": ["It happens in messages and games.", "Those stay open", "==under the new UK rules.=="] },
-    { "kicker": "What it does not show", "lines": ["That every boy is at risk.", "==These are reported cases,==", "not a rate per child."] },
-    { "kicker": "For parents, this week", "role": "practical", "lines": ["Say it before it happens:", "==You will not be in trouble.==", "Never pay. Tell me. We report it."] }
+    {
+      "kicker": "While we argued about the feed",
+      "lines": [
+        "Sextortion reports rose 127%",
+        "in a year.",
+        "==98% were boys aged 14 to 17.=="
+      ]
+    },
+    {
+      "kicker": "How it goes",
+      "lines": [
+        "A friendly stranger, a picture,",
+        "==then a demand for money.=="
+      ]
+    },
+    {
+      "kicker": "The official advice",
+      "lines": [
+        "Don't pay. Stop contact.",
+        "==Tell an adult. Report it.==",
+        "Report Remove can help."
+      ]
+    },
+    {
+      "kicker": "What it does not show",
+      "lines": [
+        "That every boy is at risk.",
+        "==These are reported cases,==",
+        "not a rate per child."
+      ]
+    },
+    {
+      "kicker": "For parents, this week",
+      "role": "practical",
+      "lines": [
+        "Say it before it happens:",
+        "==You will not be in trouble.==",
+        "Never pay. Tell me. We report it."
+      ]
+    }
   ]
 }

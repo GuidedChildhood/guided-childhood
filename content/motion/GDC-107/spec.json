@@ -1,0 +1,37 @@
+{
+  "draft": false,
+  "gdcPostNumber": "107",
+  "researchId": "GDC-RR-5429fdbed3",
+  "notForPublication": false,
+  "eyebrow": "NEW RESEARCH",
+  "headline": "Fewer routines travelled with more problems.",
+  "finding": {
+    "figure": "41.8%",
+    "text": "8.5 percent rose to 41.8 percent across routines, in 2023"
+  },
+  "context": "US children aged 3 to 5. An association, not a fix.",
+  "source": "SOURCE  Frontiers in Public Health, 15 December 2026",
+  "limitation": "The same parent reported routines and outcomes, so cause is open.",
+  "backgroundVideo": null,
+  "objectImage": null,
+  "durationSeconds": 14,
+  "builtFrom": {
+    "at": "2026-12-15T13:22:15.677Z",
+    "clearedFigures": [
+      "11,691 children aged 3 to 5 in 2023 and 7,287 in 2024, National Survey of Children's Health",
+      "17.4 percent in 2023 and 17.5 percent in 2024 had two or more of high screen time, short sleep and low outdoor play",
+      "8.5 percent with no infrequent routine rose to 41.8 percent with three or four, in 2023",
+      "8.1 percent with no infrequent routine rose to 45.9 percent with three or four, in 2024",
+      "adjusted prevalence ratios 1.63, 2.15 and 3.44 in 2023, and 1.57, 2.23 and 3.68 in 2024, for one, two and three or four infrequent routines",
+      "published in Frontiers in Public Health on 15 December 2026"
+    ],
+    "limitations": [
+      "Every measure is one parent reported item, with no device measured sleep or activity.",
+      "The same parent reports routines and outcomes, so shared method variance may inflate the association.",
+      "Cross sectional, so reverse causation is open, and residual confounding such as work schedules, household chaos and temperament is likely.",
+      "The study's cut points are more permissive than guidelines, and outdoor play has no guideline threshold.",
+      "Many sensitivity analyses were run without correction for multiple comparisons.",
+      "Ages 3 to 5 in the United States only."
+    ]
+  }
+}

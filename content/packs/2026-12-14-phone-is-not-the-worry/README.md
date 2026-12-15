@@ -1,5 +1,8 @@
 # The Phone Is Not The Worry
 
+> **State on 15 December 2026.** Corrected and in Drive under CLAUDE REVIEWED: files 01, 02, 04, 05 and carousels B, C, D. **On hold, do not use:** 03 (newsletter), 06 (quote cards), 07, clip-sheet.md, carousel A and chatgpt-handoff-prompt.md. They still carry lines the 15 December verification removed (research/2026-12-14-phone-is-not-the-worry/05-verification-15-dec.md).
+
+
 A review of Jonathan Haidt's TRIGGERnometry interview (12 December 2026) built
 into a six post series across every platform. Sequel to
 `content/packs/2026-08-13-louder-than-the-evidence/`. Plan:

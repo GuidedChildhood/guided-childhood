@@ -1,0 +1,24 @@
+{
+  "engine": "gc-motion-engine 0.1.0",
+  "renderedAt": "2026-12-15T13:23:41.844Z",
+  "seconds": 77.8,
+  "spec": "../../content/motion/GDC-107/spec.json",
+  "gdcPostNumber": "107",
+  "researchId": "GDC-RR-5429fdbed3",
+  "notForPublication": false,
+  "wordsOnCard": 49,
+  "gateWarnings": [
+    "49 words on the card. Under 45 reads more comfortably",
+    "the limitation is not word for word one of the record's limitations. Check it says the same thing"
+  ],
+  "mp4": {
+    "file": "content/motion/GDC-107/gdc-107.mp4",
+    "bytes": 1470719,
+    "sha256": "ac286f7b23c66c85d7916b30de98a6fdedbb04c08aa4e37f73a129726817dced"
+  },
+  "png": {
+    "file": "content/motion/GDC-107/gdc-107.png",
+    "bytes": 1762893,
+    "sha256": "c599696af7bfb125dfbf0bba792d4bd69d4cf744780e8d29df62b96862f5ddac"
+  }
+}

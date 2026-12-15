@@ -4,6 +4,8 @@ import { useState } from 'react'
 import {
   eyebrow, sheet, dottedRule, sheetBody, stageAccent,
 } from '@/components/scripts/card-system'
+import { SayLines, NotLines, StepLines } from '@/components/scripts/ScriptLines'
+import { whyParts } from '@/lib/scripts/chunks'
 
 // The heart of a script: the line to say, made to feel like the single most
 // important thing on the screen, and placed where a parent can reach it
@@ -65,6 +67,7 @@ type Props = {
 export default function ScriptReader({ sayThis, notThis, whyItWorks, tonight, stageId }: Props) {
   const accent = stageAccent(stageId)
   const [whyOpen, setWhyOpen] = useState(false)
+  const why = whyParts(whyItWorks)
 
   // Each block opens with a mono label against the stage colour. No number,
   // because there is no order to walk, and no circle, because the circle was
@@ -85,38 +88,56 @@ export default function ScriptReader({ sayThis, notThis, whyItWorks, tonight, st
 
         {/* ── THE WORDS. The whole reason the page exists. ───────────────── */}
         {head('Say this')}
-        <blockquote style={{
-          margin: 0,
-          fontFamily: 'var(--font-display)',
-          // 800 rather than 900: at 28px across several lines the heaviest
-          // weight closes the counters and the quote reads as a slab.
-          fontWeight: 800,
-          fontSize: 'clamp(26px, 7vw, 30px)',
-          lineHeight: 1.3,
-          letterSpacing: '-0.015em',
-          color: 'var(--ink)',
-          // A teleprompter measure, one saccade per line. A 390px phone is
-          // already near this, so the cap is really what stops the line
-          // running to 680px on a desktop.
-          maxWidth: '30ch',
-          textWrap: 'balance',
-        }}>
-          <span aria-hidden style={{ opacity: 0.35 }}>&ldquo;</span>{sayThis}<span aria-hidden style={{ opacity: 0.35 }}>&rdquo;</span>
+        {/* One sentence to a line, 15 December 2026: the same words, broken
+            where each sentence ends, so the eye lands on one thing to say at a
+            time. The quote marks went with the single block. */}
+        <blockquote style={{ margin: 0 }}>
+          <SayLines
+            text={sayThis}
+            gap={12}
+            label={eyebrow}
+            note={{ ...sheetBody, color: 'var(--ink-soft)', maxWidth: '36ch' }}
+            line={{
+              fontFamily: 'var(--font-display)',
+              // 800 rather than 900: at this size across several lines the
+              // heaviest weight closes the counters and reads as a slab.
+              fontWeight: 800,
+              fontSize: 'clamp(22px, 6vw, 26px)',
+              lineHeight: 1.28,
+              letterSpacing: '-0.015em',
+              color: 'var(--ink)',
+              // A teleprompter measure. A 390px phone is already near this, so
+              // the cap is what stops a line running to 680px on a desktop.
+              maxWidth: '30ch',
+              textWrap: 'balance',
+            }}
+          />
         </blockquote>
 
         <div style={dottedRule} />
 
         {/* ── The glance check. Subordinate on purpose: it is never spoken. */}
         {head('Not this', 'var(--danger)')}
-        <p style={{ ...sheetBody, color: 'var(--danger)', fontStyle: 'italic', maxWidth: '36ch' }}>
-          <span aria-hidden style={{ opacity: 0.5 }}>&ldquo;</span>{notThis}<span aria-hidden style={{ opacity: 0.5 }}>&rdquo;</span>
-        </p>
+        <NotLines
+          text={notThis}
+          label={{ ...eyebrow, color: 'var(--danger)' }}
+          line={{ ...sheetBody, color: 'var(--danger)', fontStyle: 'italic', maxWidth: '36ch' }}
+        />
 
         <div style={dottedRule} />
 
         {/* ── The before action, promoted from last to here. ─────────────── */}
         {head('Before the moment')}
-        <p style={{ ...sheetBody, fontWeight: 600, maxWidth: '42ch' }}>{tonight}</p>
+        <StepLines
+          text={tonight}
+          line={{ ...sheetBody, fontWeight: 600, maxWidth: '40ch' }}
+          num={{
+            width: 28, height: 28, borderRadius: '50%', flexShrink: 0,
+            display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
+            border: 'var(--edge)', background: 'var(--cream)',
+            fontFamily: 'var(--font-mono)', fontSize: 'var(--text-sm)', fontWeight: 700, color: 'var(--ink)',
+          }}
+        />
 
         <div style={dottedRule} />
 
@@ -138,7 +159,12 @@ export default function ScriptReader({ sayThis, notThis, whyItWorks, tonight, st
           }}>›</span>
         </button>
         {whyOpen && (
-          <p style={{ ...sheetBody, maxWidth: '42ch', marginTop: 10 }}>{whyItWorks}</p>
+          <div style={{ display: 'flex', flexDirection: 'column', gap: 10, marginTop: 10 }}>
+            <p style={{ ...sheetBody, fontWeight: 700, color: 'var(--ink)', maxWidth: '42ch', margin: 0 }}>{why.lead}</p>
+            {why.rest.map((para, i) => (
+              <p key={i} style={{ ...sheetBody, maxWidth: '42ch', margin: 0 }}>{para}</p>
+            ))}
+          </div>
         )}
       </div>
     </section>

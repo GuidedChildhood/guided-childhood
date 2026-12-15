@@ -1,70 +1,36 @@
-# Post 1 of 6, START. The Trigonometry review
+# Post 1 of 6. The careful sentence
 
-Status: DRAFT for Justin. Not approved. Never posted by Claude or ChatGPT.
-Visual: crinkled paper carousel "Nobody asked" (`carousels.md`, A) goes out as a
-document on a different day. This post leads as text (text is the account's
-strongest LinkedIn format, see content/analytics/visual-performance-2026-12-14.md).
-Optional: one real clip under fair dealing (`clip-sheet.md`, clip 1) only if
-posted as a native video version; the text version needs no clip.
+Status: CORRECTED FINAL, 15 December 2026. Every figure read at source that day; the exact wordings are in research/2026-12-14-phone-is-not-the-worry/05-verification-15-dec.md and in each Drive document. In Drive under the title CLAUDE REVIEWED and NOT POSTED YET. Never posted by Claude.
 
-CHECK BEFORE POSTING: the "special place in hell" line is reported by
-ZeroHedge and The Factum. Confirm the exact words in the video (clip-sheet.md).
+This is no longer a review of the interview. Nobody has read a transcript, so the post uses the episode title only and stands on four sources read at source. If Justin watches the episode and logs the lines with timestamps, the review version, carousel A and the clip shorts can come back.
 
 ---
 
-Jonathan Haidt told Trigonometry on Saturday that there is a special place in hell for social media executives.
+## Series P1. The careful sentence (LinkedIn)
 
-Nobody at the table questioned the studies behind it.
+CTA type: none (closing question). 220 words.
 
-I'll start where he's right, because he is right about some of it. Meta ran a week long experiment, saw people report feeling better, and stopped it. Meta says the method was flawed. That deserves a proper answer, not a press line. And the internal Meta notes about discrediting him, filed in court this autumn, were wrong. Whichever side you're on, you should be able to say that.
+"Social Media Executives Belong in Hell!" is the title of Jonathan Haidt's December 2026 episode of Triggernometry.
 
-But the hosts pushed back four times, and not once on the evidence.
+I'll start where he has a point. Reuters reported a court filing which says that in a 2020 Meta study, people who stopped using Facebook for a week reported lower feelings of depression, anxiety and loneliness, and that Meta then called off the work. Meta's spokesman said the method was flawed. That deserves a fuller answer than it has had.
 
-"Experiments show mental illness declines if you're off for a week." The largest pooled study of quitting social media, 10 studies and 4,674 people, found no significant effect on mood or life satisfaction, and the length of the break made no difference. Every trial was on adults or students.
+But a 2025 pooled analysis of quitting social media, ten studies and 4,674 people, found no significant effect on mood or life satisfaction. Every sample was adults.
 
-"Damaged dopamine systems." The best brain imaging study of teenagers measured blood flow, not dopamine.
+And on falling test scores, Haidt and three colleagues wrote in September 2026: "We do not at present know to what degree these declines are due to the smartphones that appeared in students' pockets in the early 2010s", or to the laptops on their desks, or to AI.
 
-"Australia didn't really ban it." A year in, the regulator's own survey found four in ten children still holding an account the law says they shouldn't have, and more parents not knowing what their child does online.
+That's the careful sentence, and it's theirs.
 
-On falling test scores, Haidt's own team wrote in September that they "do not know to what degree these declines are due to smartphones, or to other factors such as COVID or AI."
+So I'd hold the certainty loosely in both directions. Meanwhile some numbers about children get far less airtime: sextortion reports, mental health waiting lists, AI chatbots.
 
-That's the honest sentence. It just didn't make the episode.
+This is the first of six posts on those numbers, and on what a parent, a teacher and a child can do about each.
 
-Here's why it matters to me as a parent. A villain with a logo travels. The quieter numbers don't.
+Which number about children do you think gets too little attention?
 
-Sextortion reports to the Internet Watch Foundation rose 127% last year, and 98% of the victims were boys aged 14 to 17. Over a million children in England have an open mental health referral, and 60,041 have waited more than two years. And 81% of 8 to 17 year olds used an AI chatbot in the last six months, more than adults did.
-
-None of that leaves with big tech, and none of it is fixed by a birthday.
-
-So I'm not arguing for doing nothing. I'm arguing for getting children ready, stage by stage, with an adult they'd actually tell.
-
-Over the next fortnight I'll take the numbers that grew while we argued about the feed, one at a time, and what a parent, a teacher and a child can do about each.
-
-The full fact check and every source are in the first comment.
-
-Did anything in that interview sound wrong to you, or right?
-
----
-
-## First comment (post it the second the post is live)
+### First comment
 
 The sources, so you can check me:
 
-The episode: "Social Media Executives Belong in Hell!", Jonathan Haidt on TRIGGERnometry, 12 December 2026.
-Quitting studies: Lemahieu et al, Scientific Reports 2025 (10 studies, 4,674 people).
-Brain imaging: Maza et al, JAMA Pediatrics 2023 (fMRI measures blood oxygen, not dopamine).
-Australia: eSafety six month snapshot, 2026 (42.3% still hold a restricted account, 49.3% before).
-Test scores: Haidt and Rausch, NYU Stern, September 2026. OECD PISA 2025: the trends "do not establish a direct link between online activities and declining reading performance".
-Sextortion: Internet Watch Foundation, 2025 data.
-Referrals: Children's Commissioner for England, 2026 (1,048,965 children; 60,041 over two years).
-AI: Ofcom, 24 November 2026 (81% of 8 to 17s, 64% of GB adults).
-Project Mercury and Meta's reply: Reuters, court filing November 2025.
-
-Where I think Haidt is right: delay, phones out of bedrooms, no stranger chat for young children, and holding companies to account all stand on their own evidence. They don't need "brain damage" to hold up.
-
-## Hooks considered (evidence-reveal)
-
-1. "Jonathan Haidt told Trigonometry there is a special place in hell for social media executives." CHOSEN: a precise, named, surprising line in the first 140 characters.
-2. "The hosts pushed back four times on Saturday. Not once on the evidence."
-3. "Haidt's own team wrote the most honest sentence about phones this year. It didn't make the episode."
-Teaser for post 2 (in the next post's opening, not here): "Last week I said I'd take the numbers that grew while we argued about the feed. Here's the first."
+The episode: "Social Media Executives Belong in Hell!", Jonathan Haidt on Triggernometry, December 2026.
+The Meta study and Meta's reply: Reuters, 22 November 2025.
+Quitting studies: Lemahieu and colleagues, Scientific Reports, 2025. https://www.nature.com/articles/s41598-025-90984-3
+Test scores: Lim, Rausch, Park and Haidt, After Babel, 17 September 2026. https://www.afterbabel.com/p/are-phone-free-schools-working

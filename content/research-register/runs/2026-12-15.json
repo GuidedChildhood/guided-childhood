@@ -95,53 +95,65 @@
    "attempts": 1
   },
   {
-   "stage": "DRIVE SYNC",
+   "stage": "PACK QA",
    "verdict": "PASS",
    "by": "claude",
    "reasons": [
-    "manifest, post register mirror and GDC-107 handoff JSON byte identical; GDC-107 for people Doc and START HERE Doc text identical; approval sheet already current; three old copies retitled ZZ SUPERSEDED"
+    "GDC-107 (GDC-RR-5429fdbed3): v1 passed, Claude edited house style to v3 (repost ask, product link out of first comment, line pointing at comments removed after QA held v2), v3 re-passed, Doc export TEXT IDENTICAL"
    ],
    "detail": null,
-   "at": "2026-12-15T09:35:51.503Z",
-   "commit": "3a4f5438",
-   "attempts": 1
+   "at": "2026-12-15T13:26:16.547Z",
+   "commit": "7a235aa6",
+   "attempts": 5
+  },
+  {
+   "stage": "PACK REVIEW",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "GDC-107 pack review PASS, voice review CHANGES MADE, research card still and 14s film checked, ASSETS READY, handoff and manifest copied to Drive and compared"
+   ],
+   "detail": null,
+   "at": "2026-12-15T13:26:16.647Z",
+   "commit": "7a235aa6",
+   "attempts": 2
   },
   {
    "stage": "APPROVAL DESK",
    "verdict": "PASS",
    "by": "claude",
    "reasons": [
-    "Unchanged: 6 approved packs awaiting posting and links, nothing new ready"
+    "GDC-107 READY FOR JUSTIN on the Post Desk, not approved. 6 approved packs still await posting links"
    ],
    "detail": null,
-   "at": "2026-12-15T09:35:51.580Z",
-   "commit": "3a4f5438",
-   "attempts": 1
+   "at": "2026-12-15T13:26:16.743Z",
+   "commit": "7a235aa6",
+   "attempts": 2
   },
   {
-   "stage": "PACK QA",
-   "verdict": "SKIPPED",
+   "stage": "DRIVE SYNC",
+   "verdict": "PASS",
    "by": "claude",
    "reasons": [
-    "No pack waiting in the Stage 2 folder: GDC-089 v3 was handled on 10 Dec, GDC-107 is new today"
+    "afternoon: manifest and post register mirror BYTE IDENTICAL at 8e7bccfe, start here and approval sheet TEXT IDENTICAL, METRICOOL HANDOFF GDC-107 text compared identical, CURRENT handoff manifest json byte identical (sha 59cbc39e), old copies retitled ZZ. ChatGPT's own v1 pack Doc could not be retitled (connector has no edit right on it)"
    ],
    "detail": null,
-   "at": "2026-12-15T09:35:51.675Z",
-   "commit": "3a4f5438",
-   "attempts": 1
+   "at": "2026-12-15T13:28:15.590Z",
+   "commit": "8e7bccfe",
+   "attempts": 2
   },
   {
-   "stage": "PACK REVIEW",
-   "verdict": "SKIPPED",
+   "stage": "FLOW CHECK",
+   "verdict": "HOLD",
    "by": "claude",
    "reasons": [
-    "No pack waiting"
+    "ChatGPT did not write a CANDIDATES document today (newest in the inbox is 2026-12-12), owner ChatGPT 08:00 task. The other visible steps ran: morning stages and START HERE current, GDC-107 pack written 11:05 and checked, METRICOOL HANDOFF GDC-107 in the Approval Desk. Yesterday's 14:30 ChatGPT Metricool step cannot be seen from here"
    ],
    "detail": null,
-   "at": "2026-12-15T09:35:51.763Z",
-   "commit": "3a4f5438",
-   "attempts": 1
+   "at": "2026-12-15T13:28:24.307Z",
+   "commit": "8e7bccfe",
+   "attempts": 2
   }
  ],
- "updatedAt": "2026-12-15T09:35:51.797Z"
+ "updatedAt": "2026-12-15T13:28:24.349Z"
 }

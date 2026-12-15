@@ -1,6 +1,7 @@
 'use client'
 
 import { createPortal } from 'react-dom'
+import { SayLines, NotLines } from '@/components/scripts/ScriptLines'
 import { PrintBrandHeader, PrintBrandFooter } from '@gc/shared/components/PrintBrand'
 
 // The script, as a card for the fridge.
@@ -71,18 +72,26 @@ export default function ScriptFridgeCard({ script, moment }: { script: FridgeScr
             <div style={{ fontFamily: 'var(--font-mono)', fontSize: '8pt', fontWeight: 700, letterSpacing: '0.16em', textTransform: 'uppercase', color: INK_SOFT, marginBottom: '2mm' }}>
               Say this
             </div>
-            <div style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: '17pt', lineHeight: 1.38 }}>
-              {script.say_this}
-            </div>
+            {/* One sentence to a line, so it reads from across the kitchen. */}
+            <SayLines
+              text={script.say_this}
+              gap="2.6mm"
+              label={{ fontFamily: 'var(--font-mono)', fontSize: '8pt', fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: INK_SOFT }}
+              note={{ fontSize: '10pt', lineHeight: 1.4, color: INK_SOFT }}
+              line={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: '16pt', lineHeight: 1.28 }}
+            />
           </div>
 
           <div style={{ background: CORAL_BG, border: `0.4mm solid ${CORAL}`, borderRadius: '4mm', padding: '4mm 6mm', marginTop: '5mm' }}>
             <div style={{ fontFamily: 'var(--font-mono)', fontSize: '8pt', fontWeight: 700, letterSpacing: '0.16em', textTransform: 'uppercase', color: CORAL, marginBottom: '1.5mm' }}>
               {script.crisis ? 'A human, right now' : 'Not this'}
             </div>
-            <div style={{ fontSize: '11pt', lineHeight: 1.45, color: CORAL }}>
-              {script.not_this}
-            </div>
+            <NotLines
+              text={script.not_this}
+              gap="1.2mm"
+              label={{ fontFamily: 'var(--font-mono)', fontSize: '7pt', fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: CORAL }}
+              line={{ fontSize: '11pt', lineHeight: 1.4, color: CORAL }}
+            />
           </div>
 
           <div style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: '11pt', textAlign: 'center', color: INK, margin: '5mm 0 1mm' }}>

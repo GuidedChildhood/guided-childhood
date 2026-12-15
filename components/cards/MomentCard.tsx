@@ -1,4 +1,5 @@
 'use client'
+import { SayLines } from '@/components/scripts/ScriptLines'
 import { useState, useEffect } from 'react'
 import { currentChildId } from '@/lib/children/current'
 import Image from 'next/image'
@@ -330,7 +331,20 @@ export default function MomentCard({ moment, childName, ageBand, onFlip }: Momen
         if (digiResponse?.script) {
           deck.push({
             eyebrow: 'Say this tonight', heading: 'The words, ready to use',
-            render: () => <p style={{ ...cardBody, fontStyle: 'italic' }}>&ldquo;{digiResponse.script}&rdquo;</p>,
+            // One sentence to a line, the same split as the script deck.
+            render: () => (
+              <SayLines
+                text={digiResponse.script ?? ''}
+                gap={10}
+                label={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase' }}
+                note={{ ...cardBody, opacity: 0.8 }}
+                line={{
+                  ...cardBody, fontWeight: 700, lineHeight: 1.35,
+                  background: 'var(--cream)', border: 'var(--edge)', color: 'var(--ink)',
+                  borderRadius: 18, borderBottomLeftRadius: 6, padding: '12px 16px', alignSelf: 'flex-start',
+                }}
+              />
+            ),
           })
         }
         // The last card: hand off to the relevant scripts, the clear next step.

@@ -337,6 +337,16 @@ generated hands with no faces, which Justin chose ("ai hands is ok"). Labelled
 "An example family. Real app screens." on every frame. No reviews invented, no
 face shown. Plan: plans/2026-12-15-hero-film-plan.md.
 
+## 15 December 2026: The Phone Is Not The Worry series cleared for booking, without the interview
+
+ChatGPT held the whole series on 14 December. Every figure was read at source
+again and the six LinkedIn posts, the family captions and carousels B, C and D
+were corrected and saved in Drive under CLAUDE REVIEWED (18 documents). Post 1
+no longer reviews the Triggernometry interview: nobody has read a transcript,
+so it uses the episode title only. Carousel A, short S1, the clip shorts, the
+newsletter and the quote cards stay on hold. Wording and what was removed:
+research/2026-12-14-phone-is-not-the-worry/05-verification-15-dec.md.
+
 ## 15 December 2026: the ban date is 26 May 2027 everywhere, and the school LinkedIn choices
 
 - Justin: "yes go ahead with all four". The schools checklist (two live rows), nine parent surfaces, a parent script and DiGi's forecast now give 26 May 2027 instead of spring 2027. Nothing calls it law: the draft regulations are affirmative and neither House has approved them (facts F5 to F10). Discord is off the outside the ban list. Before and after: content/campaigns/2026-12-08-ban-date/live-text-fixes-2026-12-15.md. Left for Justin: the KS4 readiness lesson, and whether to retire the old static pages in public/ (their ban lines are fixed).
@@ -376,9 +386,34 @@ face shown. Plan: plans/2026-12-15-hero-film-plan.md.
 
 ### 15 December 2026: Monday AI gaps loop, first run
 Three gap questions from the 15 December engines check: r5 earn screen time by jobs (/kids-app, PR 2023), r4 first phone (/guides/new-phone-for-christmas, PR 2021), r2 what to say (/scripts, PR 2022). The five guides for a7 to a10 were already rewritten in PR 1999 today, so the guide slot went to the Christmas phone guide. Posts GDC-108 to 110 plus three family Facebook pieces and VIDEOS TO MAKE 15 December 2026 are in Drive, each held until its page merges. Claude engine row not run: no ANTHROPIC_API_KEY in the environment.
+
 ## 15 December 2026: 435 applied (it had merged but never run); 432 recorded
 
 - 435 merged at 11:20 today and was never applied. Script 9651 still told parents "97 percent of 8 to 17 year olds play games online", a figure not in the report it credited, and DiGi's knowledge row named the wrong report. Applied as one transaction that would have rolled back unless the new wording landed and every trace of the 97 percent line was gone: now 0 in scripts and 0 in the knowledge bank. The knowledge row's embedding is null by design until the 06:40 sweep.
 - 432 was already live (both corrected sentences in script 9671, neither old one left); only its ledger row was missing.
 - 433 and 434 checked by object, not by row: the 1.4 slides hold none of the old wording, and `digi_casebook` exists with RLS and its match function.
 - Repo and ledger now agree to 435.
+
+## 15 December 2026: guides week 3, five more full answers (PR 2032)
+
+- Justin pressed Request indexing on the second five and asked for the next: angry after screens, video after video, the class WhatsApp group, sneaking the phone, the teenage battle. Fifteen of 19 are now full answers. Four left for week 4.
+- Every figure went through the citation verifier first. Two corrections worth knowing: the Radesky study never counted autoplay, so the guide says so, and Ofcom's WhatsApp figure is 52 percent of 8 to 12s (no 8 to 11 figure exists).
+- The same check corrected three older lines: "one switch in most video apps" on the meltdown guide, and two lines in `device-issues.ts`.
+- Stattin and Kerr, Hawk and Smetana were confirmed from abstracts only.
+## 15 December 2026: short lines carried to the reader, the moment card and the fridge card
+
+- Justin: "carry it to the other three script screens". `components/scripts/ScriptLines.tsx` (SayLines, NotLines, StepLines) is the one split now used by ScriptReader, MomentCard and the printed ScriptFridgeCard, on the same helper as the deck.
+- Layout only: a script's words still come from the table, broken where a sentence ends. The reader keeps Why it works behind its tap, with the first sentence in bold when open.
+- The fridge card still prints on one side of A4 (checked with the longest card). Fixture: /ref-script-reader.
+
+## 15 December 2026: homepage hero rebuilt around the film; Inside cards
+
+- Justin, with the Pillow Fit page as reference: the film fills the right of the hero, plays once and stops on the Passport, captions are live text. Chips, climbing friends and the passport badge left the hero; the proof line sits in a strip under it.
+- Film cut 3 adds jobs ticked, stars on the way, screen time ready and the timer running (`videos/2026-12-15-hero-film/build3.sh`).
+- New "Inside Guided Childhood" section: three cards, one real screen each. Stages show one outcome each at every width. The family photo is in the closing section.
+- Plan: plans/2026-12-15-homepage-hero-inside-plan.md. PR 2031.
+
+## 15 December 2026: stage check question 1 tidied; the save button names the check in
+
+- Question 1 opens with one line of the problem, the promise, and three short ticks; the bubble box went. Each age button wears its stage colour (bands from `lib/children/age.ts`), with a five name key under the grid. Every age still sits on a phone's first screen.
+- The result screen button now reads "Save Olga's plan and check in", because the first check in is what follows the save. PR 2031.

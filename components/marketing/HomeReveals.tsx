@@ -42,6 +42,16 @@ export default function HomeReveals() {
         })
       }
 
+      // The phones in the Inside cards rise into their card as it crosses the
+      // screen and sink a little as it leaves (15 December 2026). Tied to the
+      // scroll, so it runs both ways and stops when the page stops.
+      gsap.utils.toArray<HTMLElement>('.inside-phone').forEach(el => {
+        gsap.fromTo(el, { y: 70 }, {
+          y: -6, ease: 'none',
+          scrollTrigger: { trigger: el.closest('.inside-card'), start: 'top 95%', end: 'bottom 35%', scrub: 0.6 },
+        })
+      })
+
       // The proof numbers count up once as they arrive. Anything that is not
       // a plain number above 1 (or already on screen at load) stays as the
       // server painted it, so the row can never show a wrong or empty stat.

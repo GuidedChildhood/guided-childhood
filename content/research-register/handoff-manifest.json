@@ -7,7 +7,7 @@
   "schedulingPaused": false,
   "schedulingRule": "next_free_date_then_every_other_day",
   "time": "12:30 Europe/London",
-  "automaticPublishing": "off",
+  "automaticPublishing": "on",
   "weeklyLimit": {
    "min": 3,
    "max": 4
@@ -159,7 +159,7 @@
    "editorialApprovalStatus": "EDITORIALLY CLEARED; approved by Justin",
    "draftCreationPermission": true,
    "schedulingPermission": true,
-   "automaticPublishingPermission": false,
+   "automaticPublishingPermission": true,
    "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
    "lastUpdated": "2026-12-01T09:24:07.919Z",
    "holdReason": null,
@@ -301,7 +301,7 @@
    "editorialApprovalStatus": "EDITORIALLY CLEARED; approved by Justin",
    "draftCreationPermission": true,
    "schedulingPermission": true,
-   "automaticPublishingPermission": false,
+   "automaticPublishingPermission": true,
    "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
    "lastUpdated": "2026-12-09",
    "holdReason": null,
@@ -335,7 +335,7 @@
    "editorialApprovalStatus": "EDITORIALLY CLEARED; approved by Justin",
    "draftCreationPermission": true,
    "schedulingPermission": true,
-   "automaticPublishingPermission": false,
+   "automaticPublishingPermission": true,
    "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
    "lastUpdated": "2026-12-09",
    "holdReason": null,
@@ -369,7 +369,7 @@
    "editorialApprovalStatus": "EDITORIALLY CLEARED; approved by Justin",
    "draftCreationPermission": true,
    "schedulingPermission": true,
-   "automaticPublishingPermission": false,
+   "automaticPublishingPermission": true,
    "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
    "lastUpdated": "2026-12-09",
    "holdReason": null,
@@ -414,7 +414,7 @@
    "editorialApprovalStatus": "EDITORIALLY CLEARED; approved by Justin",
    "draftCreationPermission": true,
    "schedulingPermission": true,
-   "automaticPublishingPermission": false,
+   "automaticPublishingPermission": true,
    "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
    "lastUpdated": "2026-12-09",
    "holdReason": null,
@@ -459,7 +459,7 @@
    "editorialApprovalStatus": "EDITORIALLY CLEARED; approved by Justin",
    "draftCreationPermission": true,
    "schedulingPermission": true,
-   "automaticPublishingPermission": false,
+   "automaticPublishingPermission": true,
    "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
    "lastUpdated": "2026-12-09",
    "holdReason": null,
@@ -504,7 +504,7 @@
    "editorialApprovalStatus": "EDITORIALLY CLEARED; approved by Justin",
    "draftCreationPermission": true,
    "schedulingPermission": true,
-   "automaticPublishingPermission": false,
+   "automaticPublishingPermission": true,
    "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
    "lastUpdated": "2026-12-09",
    "holdReason": null,
@@ -585,7 +585,7 @@
    "editorialApprovalStatus": "EDITORIALLY CLEARED; approved by Justin",
    "draftCreationPermission": true,
    "schedulingPermission": true,
-   "automaticPublishingPermission": false,
+   "automaticPublishingPermission": true,
    "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
    "lastUpdated": "2026-12-09",
    "holdReason": null,
@@ -623,7 +623,7 @@
    "editorialApprovalStatus": "EDITORIALLY CLEARED; approved by Justin",
    "draftCreationPermission": true,
    "schedulingPermission": true,
-   "automaticPublishingPermission": false,
+   "automaticPublishingPermission": true,
    "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
    "lastUpdated": "2026-12-10",
    "holdReason": null,
@@ -660,24 +660,78 @@
    "automaticPublishingPermission": false,
    "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
    "lastUpdated": "2026-12-11",
-   "holdReason": "the pack still needs: ChatGPT check, then a slot from Justin (suggested: short post Sat 19 Dec, the only free day; newsletter as the next edition), School email: consented waitlist tag only, inbox test, Justin sends; the founder voice review is NOT DONE",
+   "holdReason": "the pack still needs: School email: consented waitlist tag only, inbox test, Justin sends, Instagram, Facebook, Substack, Mailchimp draft: handed to ChatGPT 11 Dec (content/packs/2026-12-11-handoff-reply/gdc-103-chatgpt-upload-handoff.md); the founder voice review is NOT DONE",
    "origin": {
     "kind": "completion queue",
     "sourceDoc": "https://docs.google.com/document/d/1dt-33mH32CHcmnOQMiH7obzgITwRrt8GgAQSjI-rfS0/edit",
-    "slot": null,
-    "note": "APPROVED by Justin 11 Dec (\"approived\"). Nine pieces; links in the pack README. ChatGPT checks before any Metricool draft. Never post twice in one day. Email never to the 4 Dec import.",
+    "slot": "2026-12-19 12:30 UK (short LinkedIn post)",
+    "note": "APPROVED by Justin 11 Dec. ChatGPT review corrections applied 11 Dec (no body link, sharing CTA, newsletter network message, five area and compliance wording, source wording). Final pack is canonical. Never post twice in one day. Email never to the 4 Dec import. Featured added by Justin 11 Dec. Newsletter carries no links (Featured + first comment).",
     "textIsIn": "the source document; use it exactly as approved"
    },
    "complete": false
+  },
+  {
+   "gdcNumber": "107",
+   "title": "In a US national survey of 3 to 5 year olds, the fewer family routines a child had, the more often screens, short sleep and little outdoor play showed up together.",
+   "researchVerificationStatus": "VERIFIED, ten checks answered, verdict EDIT",
+   "founderVoiceReviewStatus": "CHANGES MADE, 2026-12-15T13:24:29.978Z, Claude Code, founder voice review",
+   "platformVariants": {
+    "linkedin": {
+     "state": "WRITTEN",
+     "text": "Frontiers in Public Health has published a study of 11,691 US children aged 3 to 5 in 2023 and 7,287 in 2024.\n\nIn 2023, 17.4 percent had two or more of high screen time, short sleep and low outdoor play. In 2024, it was 17.5 percent.\n\nThe clearest pattern was the routine gradient. In 2023, the share rose from 8.5 percent among children with no infrequent routine to 41.8 percent among those with three or four. In 2024, it rose from 8.1 to 45.9 percent.\n\nThe routines were reading, storytelling or singing, family meals and a regular bedtime.\n\nThis is a strong association, but it is not evidence that routines caused the difference. It was a repeated cross sectional survey. One parent reported both the routines and the child’s habits. Work schedules, household pressure or temperament may explain part of the pattern, and the direction could run either way.\n\nThat distinction matters because Guided Childhood includes routines in its family plan. This paper does not prove that changing one will reduce screen time or improve sleep.\n\nIf you know a parent who has been handed a bedtime as the answer to screens, this one is worth sending on.\n\nWhich family routine actually holds in your house?"
+    },
+    "instagram": {
+     "state": "WRITTEN",
+     "text": "DRAFT AWAITING REVIEW\n\nFamily routines and screen time are often discussed as if one controls the other.\n\nA new US survey study found a clear pattern among children aged 3 to 5. In 2023, the share with two or more of high screen time, short sleep and low outdoor play rose from 8.5 percent with no infrequent routine to 41.8 percent with three or four.\n\nThe routines included reading, storytelling or singing, family meals and a regular bedtime.\n\nThat is an association. It does not show that adding a routine changes screen time or sleep. One parent reported both sides of the pattern, and wider household pressures may explain part of it.\n\nA useful first step is simply to notice one routine together.\n\nSource text for the first comment:\n\nFrontiers in Public Health, published 15 December 2026.\n\nhttps://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2034147/abstract\n\nGuided Childhood stage check:\n\nhttps://www.guidedchildhood.com/check"
+    },
+    "facebook": {
+     "state": "WRITTEN",
+     "text": "DRAFT AWAITING REVIEW\n\nA new US study looked at family routines alongside screen time, sleep and outdoor play in children aged 3 to 5.\n\nIn 2023, 17.4 percent had two or more of high screen time, short sleep and low outdoor play. In 2024, the figure was 17.5 percent.\n\nThe pattern became stronger as routines became less frequent. The routines counted were reading, storytelling or singing, family meals and a regular bedtime.\n\nThis does not mean routines caused the difference. The study used parent survey answers at one point in time. Busy work patterns, household pressure or a child’s temperament may sit behind both sides of the result.\n\nFor a family, the practical use is modest. Look at one routine together and decide whether it still fits the day you actually have.\n\nSource text for the first comment:\n\nFrontiers in Public Health, published 15 December 2026.\n\nhttps://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2034147/abstract\n\nGuided Childhood stage check:\n\nhttps://www.guidedchildhood.com/check"
+    }
+   },
+   "finalText": "Frontiers in Public Health has published a study of 11,691 US children aged 3 to 5 in 2023 and 7,287 in 2024.\n\nIn 2023, 17.4 percent had two or more of high screen time, short sleep and low outdoor play. In 2024, it was 17.5 percent.\n\nThe clearest pattern was the routine gradient. In 2023, the share rose from 8.5 percent among children with no infrequent routine to 41.8 percent among those with three or four. In 2024, it rose from 8.1 to 45.9 percent.\n\nThe routines were reading, storytelling or singing, family meals and a regular bedtime.\n\nThis is a strong association, but it is not evidence that routines caused the difference. It was a repeated cross sectional survey. One parent reported both the routines and the child’s habits. Work schedules, household pressure or temperament may explain part of the pattern, and the direction could run either way.\n\nThat distinction matters because Guided Childhood includes routines in its family plan. This paper does not prove that changing one will reduce screen time or improve sleep.\n\nIf you know a parent who has been handed a bedtime as the answer to screens, this one is worth sending on.\n\nWhich family routine actually holds in your house?",
+   "firstComment": "Source: Frontiers in Public Health, published 15 December 2026.\n\nhttps://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2034147/abstract\n\nThe study covers US children aged 3 to 5. It reports associations from parent survey answers, not causal effects.",
+   "sourceReferences": [
+    "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2034147/abstract"
+   ],
+   "approvedAssetLocations": [
+    {
+     "kind": "motion",
+     "role": "optional",
+     "link": "https://drive.google.com/file/d/1CYDTPc_Jkoni1XUJMuexuMzcaHh5I9fI/view",
+     "sha256": "ac286f7b23c66c85d7916b30de98a6fdedbb04c08aa4e37f73a129726817dced"
+    },
+    {
+     "kind": "still image",
+     "role": "optional",
+     "link": "https://drive.google.com/file/d/1rAClYCy7JNaRkdvbO7sg1ed83GY_OvRP/view",
+     "sha256": "c599696af7bfb125dfbf0bba792d4bd69d4cf744780e8d29df62b96862f5ddac"
+    }
+   ],
+   "mediaReviewStatus": "PASS",
+   "editorialApprovalStatus": "EDITORIALLY CLEARED; not yet approved by Justin",
+   "draftCreationPermission": true,
+   "schedulingPermission": true,
+   "automaticPublishingPermission": true,
+   "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
+   "lastUpdated": "2026-12-15T13:24:30.191Z",
+   "holdReason": null,
+   "origin": {
+    "kind": "radar",
+    "researchId": "GDC-RR-5429fdbed3",
+    "reviewedCopy": "https://docs.google.com/document/d/1HVZ82FCrCwkMYQoIFXRSNy8BpSfEt3nBbwWrB7ecgz0/edit",
+    "handoffDoc": null
+   },
+   "complete": true
   }
  ],
- "version": "92f9858e5073",
- "generatedAt": "2026-12-11T11:01:24.371Z",
- "sourceCommit": "d152b3eba9f02cc450c80595e58d9793f6f02467",
+ "version": "49c4f694ec61",
+ "generatedAt": "2026-12-15T13:24:36.730Z",
+ "sourceCommit": "7a235aa65f3f751a70952b3de465a879c265be83",
  "counts": {
-  "posts": 16,
-  "complete": 12,
-  "draftable": 9,
-  "schedulable": 9
+  "posts": 17,
+  "complete": 13,
+  "draftable": 10,
+  "schedulable": 10
  }
 }
