@@ -9,9 +9,9 @@
   "outDir": "content/seo/ai-visibility",
   "maxUsdPerRun": 5,
   "engines": {
-    "chatgpt": { "env": "OPENAI_API_KEY", "model": "gpt-5", "usdPerCall": 0.03 },
+    "chatgpt": { "env": "OPENAI_API_KEY", "model": "gpt-6.2-sol", "usdPerCall": 0.03 },
     "claude": { "env": "ANTHROPIC_API_KEY", "model": "claude-sonnet-5-5", "usdPerCall": 0.03 },
     "gemini": { "env": "GEMINI_API_KEY", "model": "gemini-2.5-flash", "usdPerCall": 0.04 },
-    "perplexity": { "env": "PERPLEXITY_API_KEY", "model": "sonar", "usdPerCall": 0.01 }
+    "perplexity": { "env": "PERPLEXITY_API_KEY", "model": "perplexity/sonar", "usdPerCall": 0.01 }
   }
 }
