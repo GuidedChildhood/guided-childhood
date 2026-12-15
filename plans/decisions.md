@@ -226,3 +226,7 @@ Titles only. Open the archive at the line number in its own index for the full e
 ## 14 December 2026: the AI visibility checker asks the real engines
 
 - `npm run ai-visibility` asks ChatGPT, Claude, Gemini and Perplexity (web search on) the top 20 parent questions from `content/seo/ai-prompts.json`, logs named, cited and who is cited instead, and diffs against the last run. Dry run by default; `--live` refuses over a $5 cap. Client details sit in `config/ai-visibility.json` so the script can be reused. Monthly, about $2 a run. Plan item 1, PR 2000.
+
+## 15 December 2026: the AI check leads the content loop every Monday
+
+- The daily loop (`content-engine/autonomous-loop.md`) gains a Monday step: the newest AI visibility check picks three gap questions; each gets a page as a draft PR (strengthen the guide that exists, or draft a new one held until the freeze ends 7 January), posts pointing at it, and a script in a weekly `VIDEOS TO MAKE` Drive doc for Shorts, Reels and YouTube. Pages because assistants quote pages, not posts. Settings in `config/content-engine.json` under `autonomousLoop.aiGaps`.

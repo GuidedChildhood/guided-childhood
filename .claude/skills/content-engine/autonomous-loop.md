@@ -77,6 +77,46 @@ new document with the same markers and retitle the old one `OLD do not use`.
    Drive or the repo is reviewed, corrected and retitled, or marked HOLD or OLD,
    until nothing unpublished sits in Drive without a verdict.
 
+## Every Monday: the AI gaps lead the week (15 December 2026)
+
+Justin: connect the AI visibility check to this loop, list the videos he should
+make with scripts for YouTube, and turn the answers into pages, because AI
+assistants quote web pages far more than social posts.
+
+1. **Read the newest AI check.** `content/seo/ai-visibility/<date>-engines.md`
+   (the real engines, monthly, `npm run ai-visibility`) and the weekly scout log
+   beside it. If neither is newer than five weeks, say so and use the scout log.
+2. **Pick three gap questions.** Questions where no engine names or cites us,
+   ranked by: a recommend question first (it decides sign ups), then a question
+   we already have a page for (fastest to win), then the sites cited instead
+   that we could plausibly outrank or be mentioned by.
+3. **For each, one page.** AI answers lean on a page that answers the exact
+   question plainly, early and in full. So each gap gets a page, as a draft pull
+   request (Justin merges; never pushed live without him):
+   - If a guide already answers it, strengthen that guide in place to a full
+     answer (the PR 1999 shape: the answer first, one script shown in full, the
+     stage check at the end).
+   - If none does, draft a new guide in the same shape. While the new page
+     freeze stands (to 7 January 2027, `plans/2026-12-14-search-small-fixes-plan.md`), new guides are drafted and
+     held, not merged.
+   - Every claim with a proof path and every figure at its primary source, as
+     for any post.
+4. **For each, posts.** The usual pieces for the reserve (step 5 of the daily
+   list), each pointing to that page, so the answer appears in several places.
+5. **For each, a video to make.** One Drive document a week titled
+   `VIDEOS TO MAKE <week>`: up to three videos, each with the question it
+   answers, a 30 to 60 second script in Justin's voice for Shorts and Reels, a
+   3 to 5 minute outline for YouTube, the title and description (the question
+   in the title, the guide link and stage check link in the description), and a
+   thumbnail brief from real brand assets only. He records when he chooses;
+   when he does, `make-my-week` takes it from there. Never a synthetic person.
+6. **Tell Justin once.** One line in the Monday run report: the three
+   questions, the page PRs to merge, and that the video list is in Drive.
+7. **Next month's check says whether it worked.** A question that moves to
+   named or cited keeps its page as the model; one that does not move after two
+   checks gets a different angle, and the reason is logged in
+   `content/analytics/linkedin-learning-log.md`.
+
 ## Every Friday
 
 Read ChatGPT's FRIDAY FEEDBACK and run `content/analytics/friday-review.md`.
