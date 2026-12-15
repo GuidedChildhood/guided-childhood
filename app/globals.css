@@ -510,6 +510,17 @@ body.gc-input-focused .gc-dash:has(.digi-chat) > main { padding-bottom: 0 !impor
   .hero-film { justify-self: center; max-width: 420px; }
   .hero-note { left: 12px; top: 12px; width: min(300px, calc(100% - 24px)); }
 }
+/* On a phone the hero copy alone filled the whole screen and the film sat
+   under the fold (Justin's iPhone screenshot, 15 December 2026: "does text
+   look too big"). Smaller type and tighter gaps, so the headline is two
+   lines, the button is in reach and the film starts on the first screen. */
+@media (max-width: 600px) {
+  .hero-split { padding-top: 26px; gap: 24px; }
+  .hero-eyebrow { letter-spacing: .04em !important; margin-bottom: 10px !important; white-space: nowrap; }
+  .hero-h1 { font-size: clamp(1.9rem, 8.6vw, 2.3rem) !important; margin-bottom: 12px !important; }
+  .hero-sub { font-size: var(--text-base) !important; line-height: 1.5 !important; margin-bottom: 18px !important; }
+  .hero-btn { font-size: var(--text-md) !important; padding: 14px 28px !important; width: 100%; justify-content: center; }
+}
 .close-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 64px); align-items: center; max-width: 1100px; margin: 0 auto; }
 @media (max-width: 860px) { .close-split { grid-template-columns: 1fr; } .close-copy { text-align: center; margin: 0 auto; } }
 .inside-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
