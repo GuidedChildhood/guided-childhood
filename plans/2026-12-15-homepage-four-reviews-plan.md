@@ -48,3 +48,11 @@ Parked, each needs a new asset or Justin's words: the stage check result under
 the hero, a settings screen for "Safe settings", a sharper founder portrait,
 the Passport card capture without the grey scrim, section headings rewritten
 as the parent's problem, the top banner pointing at the stage check.
+
+## Round three: the two real screens (Justin, 15 December: "Say yes if you recommend")
+
+Recommended and built, both parked items from the lists above.
+
+- The stage check result under the proof line: the real result screen from `/ref-reveal?name=Ava&tidy=1`, the example child, saved as `public/marketing/stage-result.png`. Every button asks for the stage check and the page never showed what comes back.
+- The settings walk in "Safe settings that grow with them": step 4 of 13 from `/dev/setup-walk?name=Ava`, saved as `public/marketing/settings-walk.png`. The steps are the verified ones, so "each menu checked on the maker's own help page" has its proof in the picture.
+- Both fixtures take `?name=` so a frame that leaves the repo never carries a real child's name. Defaults unchanged.
