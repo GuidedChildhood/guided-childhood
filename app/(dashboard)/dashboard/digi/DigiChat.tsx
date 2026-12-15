@@ -29,6 +29,66 @@ interface Message {
 // one sends. The steps themselves come from the server, the same every time.
 const HAPPENED = INCIDENT_KEYS.map(k => ({ key: k, label: INCIDENTS[k].label, message: INCIDENTS[k].message }))
 
+// The "Something happened" tile, in one place because it is shown twice: on
+// the empty chat, and on the screen a parent sees when the day's chats are
+// used up (15 December 2026). The second is the reason it was lifted out. The
+// ten minutes of a bad night are fixed words that no limit holds back
+// (lib/digi/safety-floor.ts), and a floor nobody can reach is not a floor.
+function HappenedTile({ open, onToggle, onPick }: {
+  open: boolean
+  onToggle: () => void
+  onPick: (h: (typeof HAPPENED)[number]) => void
+}) {
+  return (
+    <div style={{ background: 'var(--white)', border: 'var(--edge)', borderRadius: 'var(--radius-tile)', overflow: 'hidden' }}>
+      <button
+        type="button"
+        onClick={onToggle}
+        aria-expanded={open}
+        style={{
+          display: 'flex', alignItems: 'center', gap: 12, width: '100%',
+          padding: '12px 16px', background: 'transparent', border: 'none',
+          textAlign: 'left', cursor: 'pointer', fontFamily: 'var(--font-body)', lineHeight: 1.4,
+        }}
+      >
+        <span style={{ flex: 1 }}>
+          <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', color: 'var(--ink)' }}>
+            Something happened
+          </span>
+          <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', marginTop: 2 }}>
+            Photos, threats, bullying, a stranger. The next ten minutes, step by step.
+          </span>
+        </span>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden
+          style={{ flexShrink: 0, color: 'var(--ink)', transform: open ? 'rotate(180deg)' : 'none', transition: 'transform 0.15s' }}>
+          <path d="M6 9l6 6 6-6" />
+        </svg>
+      </button>
+      {open && (
+        <div style={{ display: 'flex', flexDirection: 'column', gap: 6, padding: '0 12px 12px' }}>
+          {HAPPENED.map(h => (
+            <button
+              key={h.key}
+              type="button"
+              onClick={() => onPick(h)}
+              style={{
+                minHeight: 44, padding: '10px 14px', background: 'var(--cream)', border: 'var(--edge)',
+                borderRadius: 12, textAlign: 'left', cursor: 'pointer',
+                fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 'var(--text-md)', color: 'var(--ink)',
+              }}
+            >
+              {h.label}
+            </button>
+          ))}
+          <p style={{ margin: '4px 4px 0', fontFamily: 'var(--font-body)', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', lineHeight: 1.4 }}>
+            If a child is in danger right now, call 999.
+          </p>
+        </div>
+      )}
+    </div>
+  )
+}
+
 interface PhotoDraft { media_type: 'image/jpeg'; data: string; preview: string }
 
 // Shrink a photo in the browser before it is sent: 1568px on the long edge
@@ -1007,7 +1067,10 @@ export default function DigiChat({
           setSpeakingText(mainResponse)
         }
       }
-      setDailyCount(Number.isFinite(usedToday) && usedToday > 0 ? usedToday : dailyCount + 1)
+      // The safety floor's fixed words are not a chat and are never counted.
+      if (res.headers.get('X-Digi-Safety-Floor') !== '1') {
+        setDailyCount(Number.isFinite(usedToday) && usedToday > 0 ? usedToday : dailyCount + 1)
+      }
       // The answer has landed. Re-assert the question at the top, trim the
       // trailing space to a viewport, then release the pin so the parent can
       // read and scroll freely. The trim leaves the pinned position valid, so
@@ -1328,52 +1391,7 @@ export default function DigiChat({
                   tap opens five plain situations; each sends the line in
                   the parent's words and the server answers with the next
                   ten minutes and the UK routes first, fixed, every time. */}
-              <div style={{ background: 'var(--white)', border: 'var(--edge)', borderRadius: 'var(--radius-tile)', overflow: 'hidden' }}>
-                <button
-                  type="button"
-                  onClick={() => setHappenedOpen(o => !o)}
-                  aria-expanded={happenedOpen}
-                  style={{
-                    display: 'flex', alignItems: 'center', gap: 12, width: '100%',
-                    padding: '12px 16px', background: 'transparent', border: 'none',
-                    textAlign: 'left', cursor: 'pointer', fontFamily: 'var(--font-body)', lineHeight: 1.4,
-                  }}
-                >
-                  <span style={{ flex: 1 }}>
-                    <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', color: 'var(--ink)' }}>
-                      Something happened
-                    </span>
-                    <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', marginTop: 2 }}>
-                      Photos, threats, bullying, a stranger. The next ten minutes, step by step.
-                    </span>
-                  </span>
-                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden
-                    style={{ flexShrink: 0, color: 'var(--ink)', transform: happenedOpen ? 'rotate(180deg)' : 'none', transition: 'transform 0.15s' }}>
-                    <path d="M6 9l6 6 6-6" />
-                  </svg>
-                </button>
-                {happenedOpen && (
-                  <div style={{ display: 'flex', flexDirection: 'column', gap: 6, padding: '0 12px 12px' }}>
-                    {HAPPENED.map(h => (
-                      <button
-                        key={h.key}
-                        type="button"
-                        onClick={() => { setHappenedOpen(false); sendMessage(h.message, undefined, { incident: h.key }) }}
-                        style={{
-                          minHeight: 44, padding: '10px 14px', background: 'var(--cream)', border: 'var(--edge)',
-                          borderRadius: 12, textAlign: 'left', cursor: 'pointer',
-                          fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 'var(--text-md)', color: 'var(--ink)',
-                        }}
-                      >
-                        {h.label}
-                      </button>
-                    ))}
-                    <p style={{ margin: '4px 4px 0', fontFamily: 'var(--font-body)', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', lineHeight: 1.4 }}>
-                      If a child is in danger right now, call 999.
-                    </p>
-                  </div>
-                )}
-              </div>
+              <HappenedTile open={happenedOpen} onToggle={() => setHappenedOpen(o => !o)} onPick={h => { setHappenedOpen(false); sendMessage(h.message, undefined, { incident: h.key }) }} />
               {/* "Is this OK?" (feature A): a screenshot of a message, a
                   friend request or a game chat, read with this family's
                   context. The DoorDash "snap your list" pattern: the card
@@ -1912,6 +1930,18 @@ export default function DigiChat({
             <Link href="/dashboard/upgrade" className="btn" style={{ display: 'inline-flex' }}>
               Upgrade for unlimited
             </Link>
+            {/* Never behind the limit: the bad night steps are fixed words
+                and the server sends them whatever the count says. Only once
+                a chat has started, because the empty chat already shows the
+                same tile above and two of them would be clutter. */}
+            {messages.length > 0 && (
+            <div style={{ marginTop: 16, textAlign: 'left' }}>
+              <HappenedTile open={happenedOpen} onToggle={() => setHappenedOpen(o => !o)} onPick={h => { setHappenedOpen(false); sendMessage(h.message, undefined, { incident: h.key }) }} />
+              <p style={{ margin: '8px 6px 0', textAlign: 'center', fontFamily: 'var(--font-body)', fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', lineHeight: 1.4 }}>
+                These steps are always open, whatever your plan. In an emergency call 999, or Samaritans on 116 123.
+              </p>
+            </div>
+            )}
           </div>
         ) : (
           <form onSubmit={e => { e.preventDefault(); sendMessage() }} style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>

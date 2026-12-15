@@ -236,6 +236,7 @@ Titles only. Open the archive at the line number in its own index for the full e
 - Root cause shown to Justin first: the digest is per family (his 18 August rule) and no child's data crossed. The row said "0 of 80 done" and the pace line "79 left" because the big check was in one and not the other. One count now (`pageLeft`, lib/pathway/page-count.ts), read by the digest and the passport page.
 - With two or more children the subject is "Your family's week on the pathway" and the heading names them all. One child reads as before.
 - His ask: a long page should come with a plan. lib/pathway/catchup-plan.ts adds, under one child's row at most, the week's two small things, the lessons at one a week, how a talk counts and can be set aside, and why. Only when the page is past its birthday, beyond one a week, or 20 or more left with no clock. Every line is a thing the code does; no outcome is promised. PR 2002, no migration, no new send.
+
 ## 14 December 2026: the AI visibility checker asks the real engines
 
 - `npm run ai-visibility` asks ChatGPT, Claude, Gemini and Perplexity (web search on) the top 20 parent questions from `content/seo/ai-prompts.json`, logs named, cited and who is cited instead, and diffs against the last run. Dry run by default; `--live` refuses over a $5 cap. Client details sit in `config/ai-visibility.json` so the script can be reused. Monthly, about $2 a run. Plan item 1, PR 2000.
@@ -247,3 +248,11 @@ Titles only. Open the archive at the line number in its own index for the full e
 ## 15 December 2026: Make my week chains the content skills and stops at the Post Desk
 
 - New skill `.claude/skills/make-my-week`: one recording, transcribed locally, three to five moments, drafted through content-engine, family-social, sb-carousel, talking-head-video and evidence-reveal, checked by founder-voice-review, put on the Post Desk marked READY FOR REVIEW, then stops. Client details in `brand.md` and `voice.md` so it can be reused. Each correction is asked "one off or forever?". Guarded by `scripts/check-make-my-week.mjs` in wiring. Plan item 3.
+
+## 15 December 2026: the bad night's steps are behind no limit, and there is a demo family
+- Justin, after the deep review of the app: "yes build both".
+- The safety floor: a parent out of chats, at the member ceiling or past their free days still gets the fixed words (crisis line, the ten minutes of Something happened, the CEOP line). No model, no count, nothing saved. The one reason: they are fixed words that cost nothing, and the route already said so for the image gate.
+- The Something happened tile also shows on the limit screen once a chat has started.
+- The demo family: `npm run demo-family` prints SQL that writes one made up three week story (two stars, four, five and sorted, a stamp, one Tell my grown up alert) into ONE named account, and takes it back. Never on a real family, never shown as a real result.
+- Not done: a lapsed parent is still sent to the upgrade page before the chat, so the floor has no button for them yet.
+- Plan: plans/2026-12-15-safety-floor-and-demo-family-plan.md.
