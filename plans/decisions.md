@@ -299,3 +299,10 @@ face shown. Plan: plans/2026-12-15-hero-film-plan.md.
 - Removed, not softened: 69 percent of 8 to 11s gaming online (Ofcom's 2022 report, 2021 fieldwork), 97 percent of 8 to 17s playing online (not in the report it was credited to), and the 32 percent regret figure credited to 5Rights (it is Ofcom's).
 - Migration 435 corrects script 9651 and one `expert_knowledge` row. Written, not applied: it waits for Justin's yes.
 - `scripts/check-device-issues.mjs` section E holds the old wordings out. Ofcom and NSPCC refuse automated reads, so four details still want a human look at the PDFs; they are listed in PR 2014.
+
+## 15 December 2026: 435 applied (it had merged but never run); 432 recorded
+
+- 435 merged at 11:20 today and was never applied. Script 9651 still told parents "97 percent of 8 to 17 year olds play games online", a figure not in the report it credited, and DiGi's knowledge row named the wrong report. Applied as one transaction that would have rolled back unless the new wording landed and every trace of the 97 percent line was gone: now 0 in scripts and 0 in the knowledge bank. The knowledge row's embedding is null by design until the 06:40 sweep.
+- 432 was already live (both corrected sentences in script 9671, neither old one left); only its ledger row was missing.
+- 433 and 434 checked by object, not by row: the 1.4 slides hold none of the old wording, and `digi_casebook` exists with RLS and its match function.
+- Repo and ledger now agree to 435.
