@@ -264,3 +264,12 @@ Titles only. Open the archive at the line number in its own index for the full e
 - The demo family: `npm run demo-family` prints SQL that writes one made up three week story (two stars, four, five and sorted, a stamp, one Tell my grown up alert) into ONE named account, and takes it back. Never on a real family, never shown as a real result.
 - Not done: a lapsed parent is still sent to the upgrade page before the chat, so the floor has no button for them yet.
 - Plan: plans/2026-12-15-safety-floor-and-demo-family-plan.md.
+
+## 15 December 2026: question 1 says what this is before it asks the age
+
+About 1,700 visits opened on the stage check in thirty days and about 470
+tapped an age. The first screen never said what Guided Childhood is or what the
+three questions buy. It now opens with the one line story and the three things
+the result shows (stage, words, plan). No landing page yet: that waits for paid
+ads. Question 2 loses four in five and needs its own look. Plan:
+plans/2026-12-15-stage-check-promise-plan.md.
