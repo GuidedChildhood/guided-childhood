@@ -323,7 +323,7 @@ export default function HomePage() {
           screen each, and the friends lead the stages section below. The
           butter glow went too: a flat warm paper lets the film sit in the page
           rather than on a spotlight. */}
-      <section id="hero" aria-label="Hero" style={{ background: '#FBF7EE', overflow: 'hidden', borderBottom: '1px solid var(--border)' }}>
+      <section id="hero" aria-label="Hero" style={{ background: 'var(--cream)', overflow: 'hidden', borderBottom: '1px solid var(--border)' }}>
         <div className="hero-split">
           <div className="hero-copy">
             <p className="fu eyebrow" style={{ marginBottom: '18px' }}>
@@ -893,7 +893,7 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
       {/* The family photo is back (15 December 2026, Justin: "can we use the
           images of children we had before"). It left the hero for the film and
           sits here, beside the line about the evenings still ahead. */}
-      <section aria-label="Start today" style={{ padding: 'clamp(64px, 8vw, 104px) 32px', background: '#FBF7EE', borderTop: '1px solid var(--border)' }}>
+      <section aria-label="Start today" style={{ padding: 'clamp(64px, 8vw, 104px) 32px', background: 'var(--cream)', borderTop: '1px solid var(--border)' }}>
         <div className="close-split">
         <div className="fu" style={{ position: 'relative', aspectRatio: '4 / 3', borderRadius: 'var(--radius-card)', overflow: 'hidden', boxShadow: SOFT_SHADOW }}>
           <HeroPhoto src={PHOTO_FAMILY_GRASS} alt="A mum and two children lying on the grass laughing, a phone and a tablet left face down beside them" sizes="(max-width: 860px) 90vw, 520px" />
