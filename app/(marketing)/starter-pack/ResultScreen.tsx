@@ -344,9 +344,10 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
   const outcomes = STAGE_OUTCOMES[stage.id]
   const lower = (t: string) => t.charAt(0).toLowerCase() + t.slice(1)
   // The button names the next step too (Justin, 15 December 2026: "should save
-  // Olga's plan and get check in to get started"). What follows the save is
+  // Olga's plan and get check in to get started", then "so they know this is
+  // getting started"). The save is the start. What follows it is
   // the first check in, one question about where things are right now.
-  const joinLabel = onJoin ? `Save ${kid ? `${kid}’s` : 'my'} plan and check in` : needsConfirm ? 'Check your email' : 'Finish setting up'
+  const joinLabel = onJoin ? `Save ${kid ? `${kid}’s` : 'my'} plan and get started` : needsConfirm ? 'Check your email' : 'Finish setting up'
 
   const rootRef = useRef<HTMLDivElement>(null)
   const [whole, setWhole] = useState(false)
@@ -900,7 +901,7 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
           <Door
             href={enterHref}
             onClick={onJoin}
-            label={onJoin ? `Save ${kid ? `${kid}’s` : 'my'} plan and check in` : needsConfirm ? 'I have confirmed, sign in' : 'Finish setting up'}
+            label={onJoin ? `Save ${kid ? `${kid}’s` : 'my'} plan and get started` : needsConfirm ? 'I have confirmed, sign in' : 'Finish setting up'}
             big
             style={{ display: 'flex', width: '100%' }}
           />
