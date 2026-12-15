@@ -273,3 +273,11 @@ three questions buy. It now opens with the one line story and the three things
 the result shows (stage, words, plan). No landing page yet: that waits for paid
 ads. Question 2 loses four in five and needs its own look. Plan:
 plans/2026-12-15-stage-check-promise-plan.md.
+
+## 15 December 2026: the homepage hero shows the app in use
+
+A 19 second silent loop replaces the family photo in the hero: four real app
+recordings (ask DiGi, the words, the child's timer, the check in to Sorted) in
+generated hands with no faces, which Justin chose ("ai hands is ok"). Labelled
+"An example family. Real app screens." on every frame. No reviews invented, no
+face shown. Plan: plans/2026-12-15-hero-film-plan.md.
