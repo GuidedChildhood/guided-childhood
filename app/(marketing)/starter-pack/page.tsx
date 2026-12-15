@@ -1249,25 +1249,55 @@ export default function StarterPackPage() {
             {/* Said by DiGi, the way Duo opens with one line ("Just 7 quick
                 questions before we start your first lesson!"). One line of what
                 this is for, now that every new visit opens here. */}
-            <div style={{ display: 'flex', alignItems: 'center', gap: '12px', marginBottom: '22px' }}>
-              <img src="/digi-squad/DiGi-star-3d.png" alt="" width={52} height={52} style={{ flexShrink: 0 }} />
+            {/* WHAT THIS IS, AND WHAT THE THREE QUESTIONS BUY (15 December 2026).
+                In the thirty days to 15 December about 1,700 visits opened on
+                this screen and about 470 tapped an age. The old line said how
+                many questions there were and that it was free, but never what
+                Guided Childhood is or what a parent holds at the end. Justin:
+                "someone gets to the starter page and wonders what they are
+                actually entering the info for". So the one line story comes
+                first, then the three things the result screen really shows
+                (the stage, the words, the plan), then the question. Kept to
+                a height that leaves every age button on a phone's first
+                screen. */}
+            <div data-q1-promise style={{ marginBottom: '20px' }}>
               <p style={{
-                margin: 0, background: 'var(--cream)', border: '1.5px solid var(--border)', borderRadius: '4px 16px 16px 16px',
-                padding: '10px 14px', color: 'var(--ink)', fontSize: 'var(--text-base)', fontWeight: 700, lineHeight: 1.45,
+                fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700,
+                letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--ink-soft)', margin: '0 0 10px',
               }}>
-                Three quick questions, then you see your child&rsquo;s stage. Free, no sign up.
+                Guided Childhood, ages 4 to 16
               </p>
+              <div style={{ display: 'flex', alignItems: 'flex-start', gap: '12px' }}>
+                <img src="/digi-squad/DiGi-star-3d.png" alt="" width={48} height={48} style={{ flexShrink: 0 }} />
+                <p style={{
+                  margin: 0, background: 'var(--cream)', border: '1.5px solid var(--border)', borderRadius: '4px 16px 16px 16px',
+                  padding: '10px 14px', color: 'var(--ink)', fontSize: 'var(--text-base)', fontWeight: 700, lineHeight: 1.4,
+                }}>
+                  We get your child ready for a phone and social media by sixteen. Ten minutes a day, the two of you together.
+                </p>
+              </div>
+              <p style={{ margin: '14px 0 8px', color: 'var(--ink)', fontSize: 'var(--text-sm)', fontWeight: 800 }}>
+                Answer three questions, no sign up, and you get, free:
+              </p>
+              <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gap: '6px' }}>
+                {['The stage your child is at', 'The words for what worries you most', 'A plan for this week'].map(line => (
+                  <li key={line} style={{ display: 'flex', alignItems: 'center', gap: '9px', color: 'var(--ink)', fontSize: 'var(--text-sm)', lineHeight: 1.35 }}>
+                    <span aria-hidden="true" style={{
+                      width: 20, height: 20, borderRadius: '50%', background: 'var(--terracotta)', color: 'var(--ink)',
+                      display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: '12px', fontWeight: 900, flexShrink: 0,
+                    }}>✓</span>
+                    {line}
+                  </li>
+                ))}
+              </ul>
             </div>
             <h1 style={{
               fontFamily: 'var(--font-display)', fontSize: 'clamp(1.7rem, 4.5vw, 2.4rem)',
               fontWeight: 900, letterSpacing: '-0.03em', lineHeight: 1.1,
-              color: 'var(--ink)', marginBottom: '10px',
+              color: 'var(--ink)', marginBottom: '14px',
             }}>
               How old is your child?
             </h1>
-            <p style={{ color: 'var(--ink)', fontSize: 'var(--text-base)', marginBottom: '18px', lineHeight: 1.55 }}>
-              Tap their age. That sets their stage.
-            </p>
             {/* Optional, and above the ages so the tap that moves on comes
                 last. Nothing waits on it: a parent who skips it is called
                 "your child" until the save screen, which asks again. */}
