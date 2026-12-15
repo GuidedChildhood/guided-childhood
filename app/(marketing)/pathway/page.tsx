@@ -338,7 +338,7 @@ export default function PathwayPage() {
             </span>
           </div>
           <p style={{ marginTop: '16px', fontSize: '.92rem', color: 'var(--ink-soft)', lineHeight: 1.8, maxWidth: '420px', margin: '16px auto 0' }}>
-            The ban comes in Spring 2027. Your child reaches 16 knowing how algorithms work, what their digital footprint says about them, and how to get help when something goes wrong online.
+            The ban is set to start on 26 May 2027. Your child reaches 16 knowing how algorithms work, what their digital footprint says about them, and how to get help when something goes wrong online.
           </p>
         </div>
 

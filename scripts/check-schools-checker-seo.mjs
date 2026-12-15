@@ -80,7 +80,7 @@ const BANNED = [
   [/how pupils learn about online safety/i, 'the toolkit\'s SEND line used as a general line (facts C, correction)'],
   [/must teach|must be taught|required to teach/i, 'RSHE is "must have regard", never "must teach" (facts E2)'],
   [/\bban\b[^.]*\b(is|became|now) (law|in force)/i, 'the under 16 ban is announced, not law (facts F)'],
-  [/\bMarch\b/, 'no official source names a month for the ban'],
+  [/\bMarch\b/, 'the ban starts on 26 May 2027 (facts F5); March was only ever press reporting'],
   [/downgrad/i, 'Ofsted makes no comparison with the old grades'],
   [/\b(outstanding|inadequate|requires improvement)\b/i, 'no old grade words on these pages'],
 ]

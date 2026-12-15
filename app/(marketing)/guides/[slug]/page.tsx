@@ -9,8 +9,8 @@ import { appBySlug } from '@/lib/app-safety/apps'
 import { HUB_PATH, appPageTitle, appPath } from '@/lib/app-safety/content'
 import StageStart from '@/components/marketing/StageStart'
 import AuthorCard from '@/components/app-safety/AuthorCard'
-import GuideScript, { type GuideScriptData } from '@/components/guides/GuideScript'
-import { createAdminClient } from '@/lib/supabase/admin'
+import GuideScript from '@/components/guides/GuideScript'
+import { scriptFor } from '@/lib/content/guide-script'
 import { START_LABELS, WORRY_FOR_ISSUE } from '@/lib/seo/stage-start'
 
 // One guide. Everything below the intro comes from the guide's DEVICE_ISSUES
@@ -29,20 +29,8 @@ export const dynamicParams = false
 // guide without a deploy.
 export const revalidate = 86400
 
-// The same three parts the script's public page shows (/say/<id>). Null on any
-// failure: a guide without its script is still a full answer, and a page that
-// will not build is not.
-async function scriptFor(id: string): Promise<GuideScriptData | null> {
-  try {
-    const { data } = await createAdminClient()
-      .from('scripts')
-      .select('id, title, situation, say_this, not_this')
-      .eq('id', id)
-      .maybeSingle()
-    if (!data || !data.say_this || !data.not_this) return null
-    return { id: data.id, title: data.title, situation: data.situation, sayThis: data.say_this, notThis: data.not_this }
-  } catch { return null }
-}
+// The script read itself lives in lib/content/guide-script.ts, shared with
+// /kids-app.
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params

@@ -175,7 +175,7 @@ export const ANSWERS: Record<string, Answer> = {
   social_media: {
     question: 'When do I let them on, and what do I do until then?',
     answer: 'They learn the feed before they meet it, and you get the words for the day they ask.',
-    proof: ['Stage 4 lessons', 'Ready for the 2027 law'],
+    proof: ['Stage 4 lessons', 'Ready for 26 May 2027'],
     how: [
       { id: 'lesson', line: 'They learn the feed, the algorithm and group chats before they meet them.' },
       { id: 'kidapp', line: 'Their app teaches social media use responsibly, at their age, before any account.' },
