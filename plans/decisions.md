@@ -445,3 +445,8 @@ Three gap questions from the 15 December engines check: r5 earn screen time by j
 ## 15 December 2026: hero type smaller again on phones
 
 - Justin sent Good Inside on the same iPhone: still too big beside it. Under 600 wide the headline is now about 28px (was 34), the sub line 15px, the small print 13px and the button slimmer. Desktop is unchanged.
+
+## 15 December 2026: the open lesson is a sample, then the path
+
+- Justin: the lessons on the homepage should be a sample, then a set pathway to continue. The stage cards now say "Try a sample lesson", and each `/try` page ends on that stage's real lessons in curriculum order with the sample marked, the Passport stamp and the stage check (`components/marketing/SamplePath.tsx`).
+- The sample is still one whole lesson per stage and still indexed; only the framing and the ending changed.
