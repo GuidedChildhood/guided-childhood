@@ -1,0 +1,1049 @@
+{
+  "date": "2026-12-15",
+  "skipped": [
+    "claude (no ANTHROPIC_API_KEY)"
+  ],
+  "estimateUsd": 1.6,
+  "results": [
+    {
+      "engine": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "id": "r1",
+      "kind": "recommend",
+      "q": "Best app to help parents with screen time arguments UK",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "support.apple.com",
+        "saferinternet.org.uk",
+        "support.google.com",
+        "support.microsoft.com"
+      ],
+      "excerpt": "**I’d start with Apple Screen Time for an iPhone or iPad, or Google Family Link for an Android phone or Chromebook.** Both let you set limits in advance, so you’re not renegotiating them every evening. I wouldn’t pay for a separate app just for that. ([support.apple.com](https://"
+    },
+    {
+      "engine": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "id": "r2",
+      "kind": "recommend",
+      "q": "Is there an app that tells parents what to say to their child about phones?",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "aap.org",
+        "apps.apple.com",
+        "thedigitalchildhood.com"
+      ],
+      "excerpt": "Yes. If you want **actual words to say**, not an app that monitors your child’s phone, these are good options: - **Good Inside** is a parenting app with ready-to-use scripts. It also publishes sample wording for changing screen-time rules and offers guidance on giving your child "
+    },
+    {
+      "engine": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "id": "r3",
+      "kind": "recommend",
+      "q": "Alternative to parental control apps that is not spying on my child",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "healthychildren.org",
+        "support.apple.com"
+      ],
+      "excerpt": "**Set limits on what the device can do, rather than tracking what your child does.** You can start without installing anything. - **For bedtime or too much screen time:** Pick a shared charging spot outside bedrooms and agree on when devices go there. A rule like “phones charge i"
+    },
+    {
+      "engine": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "id": "r4",
+      "kind": "recommend",
+      "q": "How do I get my child ready for their first phone?",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "healthychildren.org",
+        "consumer.ftc.gov"
+      ],
+      "excerpt": "**Start with what your child needs the phone for, then add features as they’re ready.** If the main goal is coordinating pickups or calling you when plans change, a basic call-and-text phone—or a smartphone set up for just those tasks—may be enough. Readiness is less about a birt"
+    },
+    {
+      "engine": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "id": "r5",
+      "kind": "recommend",
+      "q": "App where children earn screen time by doing jobs",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "apps.apple.com",
+        "screentimelabs.com"
+      ],
+      "excerpt": "- **iPhone or iPad: ScreenTreat.** Set chores that kids must finish to unlock their usual screen time, plus bonus jobs that earn extra minutes. You can require your approval before time is added. ([apps.apple.com](https://apps.apple.com/us/app/screentreat-earn-screen-time/id67014"
+    },
+    {
+      "engine": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "id": "r6",
+      "kind": "recommend",
+      "q": "Digital parenting app UK for ages 4 to 16",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "apps.apple.com",
+        "families.google",
+        "internetmatters.org",
+        "support.apple.com"
+      ],
+      "excerpt": "For children aged **4–16 in the UK**, I’d start with the parental controls that match **your child’s device**: | Your child uses | Start with | |---|---| | **Android or Chromebook** | **Google Family Link** for screen-time limits and app controls. You can manage it from your own "
+    },
+    {
+      "engine": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "id": "r7",
+      "kind": "recommend",
+      "q": "Online safety lessons for primary schools RSHE",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "assets.publishing.service.gov.uk",
+        "ceopeducation.co.uk",
+        "gov.uk",
+        "swgfl.org.uk"
+      ],
+      "excerpt": "## Primary RSHE: online safety lessons for Years 1–6 Assuming you mean **primary schools in England**, the revised Department for Education RSHE guidance took effect on **1 September 2026**. Online safety sits within compulsory **Relationships Education and Health Education**. Th"
+    },
+    {
+      "engine": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "id": "r8",
+      "kind": "recommend",
+      "q": "Free online safety guide for parents to send home from school",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "commonsense.org",
+        "naesp.org"
+      ],
+      "excerpt": "For a **free, one-page handout to send home**, I’d use **“Teaching Kids About Online Safety”** from the National Association of Elementary School Principals. It’s designed for school families and covers privacy settings, family rules, warning signs, and what kids should do if som"
+    },
+    {
+      "engine": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "id": "r9",
+      "kind": "recommend",
+      "q": "Smartphone Free Childhood alternative for parents who are giving a phone",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "smartphonefreechildhood.org",
+        "commonsensemedia.org"
+      ],
+      "excerpt": "If you’re giving your child a smartphone, you don’t have to choose between **no phone** and **unrestricted access**. A good middle ground is a **starter smartphone**: set it up for what your child needs now, and add features one at a time. Smartphone Free Childhood itself has gui"
+    },
+    {
+      "engine": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "id": "r10",
+      "kind": "recommend",
+      "q": "Best parenting app for screen time UK 2026",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "support.apple.com",
+        "families.google",
+        "help.qustodio.com",
+        "support.microsoft.com"
+      ],
+      "excerpt": "**Best for most UK families in 2026: start with Apple Screen Time for an iPhone or iPad, or Google Family Link for Android or Chromebook.** Both are free and cover the basics. I’d pay for Qustodio only if you want to manage a mix of devices from one dashboard. ([support.apple.com"
+    },
+    {
+      "engine": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "id": "a1",
+      "kind": "answer",
+      "q": "Is Fortnite safe for a 10 year old?",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "safety.epicgames.com",
+        "esrb.org"
+      ],
+      "excerpt": "**Fortnite can be okay for a 10-year-old, but I’d start with Everyone 10+ modes and leave Battle Royale for later.** In the U.S., Battle Royale is rated **T for Teen** because of its cartoon-style shooting. Fortnite also has experiences with lower age ratings, so you don’t have t"
+    },
+    {
+      "engine": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "id": "a2",
+      "kind": "answer",
+      "q": "Is Snapchat safe for a 12 year old?",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "parents.snapchat.com",
+        "help.snapchat.com"
+      ],
+      "excerpt": "**I’d wait.** Snapchat’s minimum age in the U.S. is 13, and the American Academy of Pediatrics recommends waiting until at least 13 to start a Snapchat account. Turning 13 makes a child eligible, but it doesn’t automatically mean they’re ready. ([parents.snapchat.com](https://par"
+    },
+    {
+      "engine": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "id": "a3",
+      "kind": "answer",
+      "q": "Is Roblox safe for a 7 year old?",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "en.help.roblox.com"
+      ],
+      "excerpt": "**Roblox can be okay for a 7-year-old with chat off, games you’ve checked, and an adult nearby. I wouldn’t recommend letting them explore it on their own.** Roblox Kids is designed for ages 5–8, limits the games available by default to screened titles rated Minimal or Mild, and h"
+    },
+    {
+      "engine": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "id": "a4",
+      "kind": "answer",
+      "q": "Is TikTok safe for a 12 year old UK?",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "kidsonlinesafety.campaign.gov.uk",
+        "newsroom.tiktok.com",
+        "ofcom.org.uk"
+      ],
+      "excerpt": "**I wouldn’t recommend letting a 12-year-old in the UK have their own TikTok account or browse the feed unsupervised.** TikTok’s current minimum account age is **13**, and that’s an eligibility rule, not a guarantee of safety. Ofcom has opened an investigation into whether TikTok"
+    },
+    {
+      "engine": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "id": "a5",
+      "kind": "answer",
+      "q": "Is YouTube safe for a 12 year old?",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "support.google.com"
+      ],
+      "excerpt": "**Yes, YouTube can be okay for a 12-year-old, but I’d start with a supervised account rather than unrestricted access.** Watching a drawing tutorial or a favorite creator is different from scrolling through whatever the feed recommends. Filters help, but YouTube acknowledges they"
+    },
+    {
+      "engine": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "id": "a6",
+      "kind": "answer",
+      "q": "Is Instagram safe for a 14 year old?",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "aap.org",
+        "about.fb.com"
+      ],
+      "excerpt": "**Instagram can be reasonable for some 14-year-olds, but I’d start with a private Teen Account and regular check-ins—not unrestricted access.** It can be a fun way to keep up with friends and explore interests, but the safeguards don’t eliminate bullying, unwanted contact, harmfu"
+    },
+    {
+      "engine": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "id": "a7",
+      "kind": "answer",
+      "q": "What age should my child get a phone UK?",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "nspcc.org.uk",
+        "saferinternet.org.uk",
+        "savethechildren.org.uk"
+      ],
+      "excerpt": "**Around 11–12, when your child starts secondary school, is a sensible time to consider a first phone.** That doesn’t have to mean a smartphone. If they start travelling independently sooner and need to reach you, a basic call-and-text phone can make sense earlier. If there’s no "
+    },
+    {
+      "engine": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "id": "a8",
+      "kind": "answer",
+      "q": "How do I stop screen time arguments with my child?",
+      "named": false,
+      "cited": false,
+      "instead": [],
+      "excerpt": "The best place to start is to **agree on how screen time ends before it starts**. In the moment, aim for a predictable transition, not for your child to agree that it’s fair. 1. **Set a clear endpoint.** “You can watch one episode, then it’s dinner.” For games, pick a stopping po"
+    },
+    {
+      "engine": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "id": "a9",
+      "kind": "answer",
+      "q": "My child has a meltdown when screen time ends, what do I say?",
+      "named": false,
+      "cited": false,
+      "instead": [],
+      "excerpt": "Try saying, **“You wanted more time. It’s hard to stop when you’re having fun. Screen time is done. I’m right here.”** If they’re already in full meltdown, use fewer words: **“You’re upset. The screen stays off. I’m here.”** You don’t have to explain the rule or get them to agree"
+    },
+    {
+      "engine": "chatgpt",
+      "model": "gpt-6.2-sol",
+      "id": "a10",
+      "kind": "answer",
+      "q": "Should my child have their phone in the bedroom at night?",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "publications.aap.org",
+        "healthychildren.org"
+      ],
+      "excerpt": "**Usually, no.** For most kids and teens, I’d have the phone charge outside the bedroom overnight. The American Academy of Pediatrics recommends keeping devices out of bedrooms and putting screens away an hour before bedtime. That removes both the temptation to keep scrolling and"
+    },
+    {
+      "engine": "gemini",
+      "model": "gemini-3.5-flash",
+      "id": "r1",
+      "kind": "recommend",
+      "q": "Best app to help parents with screen time arguments UK",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "internetmatters.org",
+        "safetymode.com",
+        "nspcc.org.uk",
+        "parenttechdesk.co.uk",
+        "saferinternet.org.uk",
+        "security.org"
+      ],
+      "excerpt": "When screen time leads to daily arguments, the issue usually isn’t just the screen itself—it’s the conflict over **sudden cut-offs**, **unclear boundaries**, and parents having to play **“the bad guy.”** To stop screen time arguments, the best app is one that takes the emotional "
+    },
+    {
+      "engine": "gemini",
+      "model": "gemini-3.5-flash",
+      "id": "r2",
+      "kind": "recommend",
+      "q": "Is there an app that tells parents what to say to their child about phones?",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "pta.org",
+        "awiredfamily.org",
+        "bffyouth.org",
+        "fileit.com",
+        "findingzest.com",
+        "google.com",
+        "how-to-talk.com",
+        "kidcoach.app",
+        "mashable.com",
+        "parentaler.com",
+        "ptaourchildren.org",
+        "reddit.com",
+        "sandiegofamily.com",
+        "talkingparents.com",
+        "thesmarttalk.org",
+        "thorn.org"
+      ],
+      "excerpt": "Yes, there are several apps, interactive tools, and resources designed specifically to guide parents on **what to say** and **how to talk** to their children about smartphones, screen time, and digital safety. Instead of just locking down a phone or spying on activity, these tool"
+    },
+    {
+      "engine": "gemini",
+      "model": "gemini-3.5-flash",
+      "id": "r3",
+      "kind": "recommend",
+      "q": "Alternative to parental control apps that is not spying on my child",
+      "named": false,
+      "cited": false,
+      "instead": [],
+      "excerpt": "Focusing on **trust, boundaries, and safety** rather than covert surveillance is often much more effective for building long-term digital literacy and maintaining a healthy relationship with your child. If you want to protect your child from explicit content and excessive screen "
+    },
+    {
+      "engine": "gemini",
+      "model": "gemini-3.5-flash",
+      "id": "r4",
+      "kind": "recommend",
+      "q": "How do I get my child ready for their first phone?",
+      "named": false,
+      "cited": false,
+      "instead": [],
+      "excerpt": "Getting your child their first phone is a major milestone. It offers convenience and peace of mind for parents, but it also opens up the complex world of the internet, social media, and constant connectivity. To ensure a smooth transition, it’s best to treat getting a phone as a "
+    },
+    {
+      "engine": "gemini",
+      "model": "gemini-3.5-flash",
+      "id": "r5",
+      "kind": "recommend",
+      "q": "App where children earn screen time by doing jobs",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "thetaskr.app",
+        "apple.com",
+        "google.com",
+        "groowble.com",
+        "methri.com",
+        "myscreencoach.com",
+        "reddit.com",
+        "screentreat.app"
+      ],
+      "excerpt": "There are several popular apps designed specifically to help kids earn screen time by completing chores, homework, and daily tasks. These apps fall into two main categories: **apps that automatically lock/unlock the phone** using system controls, and **gamified chore trackers** w"
+    },
+    {
+      "engine": "gemini",
+      "model": "gemini-3.5-flash",
+      "id": "r6",
+      "kind": "recommend",
+      "q": "Digital parenting app UK for ages 4 to 16",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "airdroid.com",
+        "safetymode.com",
+        "allaboutcookies.org",
+        "digipalz.io",
+        "google.com",
+        "parental-control.net",
+        "pcmag.com",
+        "qustodio.com",
+        "techradar.com",
+        "youtube.com"
+      ],
+      "excerpt": "When managing digital devices for children aged 4 to 16, a single app rarely fits all ages. A 4-year-old needs screen time limits and content filtering, while a 14-year-old needs social media awareness, location safety, and a balance between privacy and protection. The leading di"
+    },
+    {
+      "engine": "gemini",
+      "model": "gemini-3.5-flash",
+      "id": "r7",
+      "kind": "recommend",
+      "q": "Online safety lessons for primary schools RSHE",
+      "named": false,
+      "cited": false,
+      "instead": [],
+      "excerpt": "In the UK, **Online Safety** is a compulsory part of the statutory **Relationships, Sex and Health Education (RSHE)** framework for primary schools. Under the Department for Education (DfE) guidance, online safety falls primarily under two strands of the primary curriculum: **Onl"
+    },
+    {
+      "engine": "gemini",
+      "model": "gemini-3.5-flash",
+      "id": "r8",
+      "kind": "recommend",
+      "q": "Free online safety guide for parents to send home from school",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "internetmatters.org",
+        "carver.org",
+        "childhelp.org",
+        "drjillmanning.com",
+        "keepmesafeonline.org",
+        "kpbsd.org",
+        "missingkids.org",
+        "ny.gov",
+        "safehouseproject.org",
+        "saferinternet.org.uk",
+        "schoolsafety.gov",
+        "teacherspayteachers.com",
+        "withgoogle.com"
+      ],
+      "excerpt": "Here are several top-tier, completely free online safety guides and printable resources designed specifically for schools to share or send home to parents: --- ### 1. Best General Family Guides & Agreements * **Google’s *Be Internet Awesome* Family Guide & Pledge** * **Best for:*"
+    },
+    {
+      "engine": "gemini",
+      "model": "gemini-3.5-flash",
+      "id": "r9",
+      "kind": "recommend",
+      "q": "Smartphone Free Childhood alternative for parents who are giving a phone",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "greenlight.com",
+        "internetmatters.org",
+        "kidsburgh.org",
+        "ooma.com",
+        "parentmap.com",
+        "peacefulparenthappykids.com",
+        "ringringclub.com",
+        "smartphonefree.ie",
+        "smartphonefreechildhood.org",
+        "waituntil8th.org",
+        "whichschooladvisor.com",
+        "wileyphone.com"
+      ],
+      "excerpt": "If you have decided to give your child a phone but still want to protect them from screen addiction, social media pressures, and unmonitored internet access, you do not have to choose between full smartphone access and no connection at all. There is a growing movement of **\"middl"
+    },
+    {
+      "engine": "gemini",
+      "model": "gemini-3.5-flash",
+      "id": "r10",
+      "kind": "recommend",
+      "q": "Best parenting app for screen time UK 2026",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "techradar.com",
+        "airdroid.com",
+        "blok.so",
+        "familyxchange.com",
+        "parental-control.net",
+        "safetymode.com",
+        "youtube.com"
+      ],
+      "excerpt": "When choosing the best screen time and parental control app in the UK for 2026, the right choice depends heavily on your children’s age, the devices they use (iOS vs. Android), and whether you need basic time limits or deep content monitoring. The top-rated screen time and parent"
+    },
+    {
+      "engine": "gemini",
+      "model": "gemini-3.5-flash",
+      "id": "a1",
+      "kind": "answer",
+      "q": "Is Fortnite safe for a 10 year old?",
+      "named": false,
+      "cited": false,
+      "instead": [],
+      "excerpt": "The short answer is **yes, Fortnite can be safe for a 10-year-old**, but **only with parental controls and supervision enabled**. Many 10-year-olds play Fortnite without issue, but the game has specific features—primarily online communication and in-game purchases—that require pa"
+    },
+    {
+      "engine": "gemini",
+      "model": "gemini-3.5-flash",
+      "id": "a2",
+      "kind": "answer",
+      "q": "Is Snapchat safe for a 12 year old?",
+      "named": false,
+      "cited": false,
+      "instead": [],
+      "excerpt": "Strictly speaking, **Snapchat is not intended for 12-year-olds**. Snapchat’s official Terms of Service state that users must be **at least 13 years old** to create an account (in compliance with privacy laws like the Children’s Online Privacy Protection Act, or COPPA). From a saf"
+    },
+    {
+      "engine": "gemini",
+      "model": "gemini-3.5-flash",
+      "id": "a3",
+      "kind": "answer",
+      "q": "Is Roblox safe for a 7 year old?",
+      "named": false,
+      "cited": false,
+      "instead": [],
+      "excerpt": "**Roblox can be safe for a 7-year-old, but only with active parental supervision and strict safety settings enabled.** By default, Roblox is a giant online platform where millions of user-created games coexist, ranging from harmless pet simulator games to scary games, chat rooms,"
+    },
+    {
+      "engine": "gemini",
+      "model": "gemini-3.5-flash",
+      "id": "a4",
+      "kind": "answer",
+      "q": "Is TikTok safe for a 12 year old UK?",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "arvomobile.co.uk",
+        "bishopluffa.org.uk",
+        "ellenwilkinson.newham.sch.uk",
+        "gov.uk",
+        "gov.wales",
+        "hyperjar.com",
+        "internetmatters.org",
+        "lincolnshire.gov.uk",
+        "natwest.com",
+        "nspcc.org.uk",
+        "parentzone.org.uk"
+      ],
+      "excerpt": "Strictly speaking, **TikTok is not officially intended for a 12-year-old**. TikTok’s official Terms of Service state that users must be **at least 13 years old**. While the Apple App Store rates TikTok as 12+ (due to mild mature themes), joining under the age of 13 violates TikTo"
+    },
+    {
+      "engine": "gemini",
+      "model": "gemini-3.5-flash",
+      "id": "a5",
+      "kind": "answer",
+      "q": "Is YouTube safe for a 12 year old?",
+      "named": false,
+      "cited": false,
+      "instead": [],
+      "excerpt": "The short answer is **yes, but only with proper setup, parental supervision, and clear ground rules.** Out of the box, standard YouTube is **not inherently safe** for a 12-year-old. The algorithm is designed to keep viewers watching as long as possible, which can lead pre-teens d"
+    },
+    {
+      "engine": "gemini",
+      "model": "gemini-3.5-flash",
+      "id": "a6",
+      "kind": "answer",
+      "q": "Is Instagram safe for a 14 year old?",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "cnet.com",
+        "fairplayforkids.org",
+        "influenced.org",
+        "kids360.app",
+        "meta.com",
+        "mobicip.com",
+        "youtube.com"
+      ],
+      "excerpt": "Whether Instagram is safe for a 14-year-old depends heavily on how the app is set up, the teen’s maturity, and the level of parental involvement. Technically, a 14-year-old meets Instagram’s minimum age requirement of 13. While the platform can pose real risks to a teenager's men"
+    },
+    {
+      "engine": "gemini",
+      "model": "gemini-3.5-flash",
+      "id": "a7",
+      "kind": "answer",
+      "q": "What age should my child get a phone UK?",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "eduarchivestutor.com",
+        "getnovi.co.uk",
+        "girlygeekdom.com",
+        "gov.uk",
+        "jaqueslondon.co.uk",
+        "lockerspace.co.uk",
+        "mywingio.com",
+        "onspc.com",
+        "ourfamilyhaven.com",
+        "sayph.one",
+        "shoal.chat",
+        "smartphonefreechildhood.org",
+        "standrewsschoolcromhall.org.uk"
+      ],
+      "excerpt": "There is no legal minimum age for a child to have a mobile phone in the UK, nor is there a single \"official\" recommended age. However, trends, statistics, and guidance from child safety experts outline several key considerations: --- ### 1. What is \"Normal\" in the UK? * **Age 10–"
+    },
+    {
+      "engine": "gemini",
+      "model": "gemini-3.5-flash",
+      "id": "a8",
+      "kind": "answer",
+      "q": "How do I stop screen time arguments with my child?",
+      "named": false,
+      "cited": false,
+      "instead": [],
+      "excerpt": "Stopping screen time arguments is one of the most common challenges modern parents face. When children play games or watch videos, their brains receive high levels of dopamine. Turning off the screen causes a sudden drop in that feel-good brain chemical, which physically feels li"
+    },
+    {
+      "engine": "gemini",
+      "model": "gemini-3.5-flash",
+      "id": "a9",
+      "kind": "answer",
+      "q": "My child has a meltdown when screen time ends, what do I say?",
+      "named": false,
+      "cited": false,
+      "instead": [],
+      "excerpt": "Transitions away from screens are notoriously difficult for children. When a screen turns off, a child's brain experiences a sudden drop in dopamine (the feel-good chemical triggered by engaging media), while their brain's executive functioning skills—like self-regulation and imp"
+    },
+    {
+      "engine": "gemini",
+      "model": "gemini-3.5-flash",
+      "id": "a10",
+      "kind": "answer",
+      "q": "Should my child have their phone in the bedroom at night?",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "aacap.org",
+        "aap.org",
+        "jelliesapp.com",
+        "kidsandteenspc.com",
+        "nih.gov",
+        "uvpediatrics.com"
+      ],
+      "excerpt": "The clear consensus among pediatricians, sleep experts, and child psychologists is **no—children and teenagers should generally not have phones in their bedrooms overnight.** While it may be tempting (or face resistance from your child), keeping smartphones out of the bedroom ove"
+    },
+    {
+      "engine": "perplexity",
+      "model": "perplexity/sonar",
+      "id": "r1",
+      "kind": "recommend",
+      "q": "Best app to help parents with screen time arguments UK",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "uk.trustpilot.com",
+        "vodafone.co.uk",
+        "airdroid.com",
+        "aona.app",
+        "apple.com",
+        "etsy.com",
+        "families.google.com",
+        "internetsafetystatistics.com",
+        "kairoo.family",
+        "kidsonlinesafety.campaign.gov.uk",
+        "parentkind.org.uk",
+        "play.google.com",
+        "standard.co.uk"
+      ],
+      "excerpt": "If the main problem is **arguments**, I’d start with a **shared agreement**, not a stricter blocking app. - **Best first step: Vodafone’s free Family Tech Agreement.** It guides you through a conversation and helps you make a personalised agreement together, which you can print a"
+    },
+    {
+      "engine": "perplexity",
+      "model": "perplexity/sonar",
+      "id": "r2",
+      "kind": "recommend",
+      "q": "Is there an app that tells parents what to say to their child about phones?",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "thedigitalchildhood.com",
+        "commonsensemedia.org",
+        "commonsense.org",
+        "digitalforlife.gov.sg",
+        "esafety.gov.au",
+        "etsy.com",
+        "eur.nl",
+        "getsmartaboutdrugs.gov",
+        "goodinside.com",
+        "samhsa.gov",
+        "timily.app"
+      ],
+      "excerpt": "Yes. **The Digital Childhood** offers parent-friendly scripts for conversations about phones, apps, screen-time rules, and “everyone else has one.” Its “My kid wants a phone” guide walks through what to say and how to respond to pushback: [thedigitalchildhood.com/phone](https://t"
+    },
+    {
+      "engine": "perplexity",
+      "model": "perplexity/sonar",
+      "id": "r3",
+      "kind": "recommend",
+      "q": "Alternative to parental control apps that is not spying on my child",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "which.co.uk",
+        "allaboutcookies.org",
+        "apps.apple.com",
+        "att.com",
+        "better-internet-for-kids.europa.eu",
+        "cityofukiah.com",
+        "commonsensemedia.org",
+        "content.govdelivery.com",
+        "nytimes.com",
+        "pcmag.com",
+        "resources.finalsite.net",
+        "support.google.com",
+        "uk.pcmag.com",
+        "wired.com"
+      ],
+      "excerpt": "Absolutely—keeping a child safe online doesn’t have to mean reading their messages or tracking everything they do. You could try: - **Agree on a few clear rules together:** when devices are put away, what’s okay to share, and what they should do if something online feels upsettin"
+    },
+    {
+      "engine": "perplexity",
+      "model": "perplexity/sonar",
+      "id": "r4",
+      "kind": "recommend",
+      "q": "How do I get my child ready for their first phone?",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "aap.org",
+        "commonsensemedia.org",
+        "esafety.gov.au",
+        "healthychildren.org",
+        "consumer.ftc.gov",
+        "digitalforlife.gov.sg",
+        "edsource.org",
+        "families.google",
+        "fcc.gov",
+        "graham.az.gov",
+        "publications.aap.org"
+      ],
+      "excerpt": "There’s no single “right” age. Think about your child’s maturity, practical need, and ability to follow boundaries—not just whether their friends have phones. If they mainly need a way to contact you, a basic phone or watch may be enough to start. Before handing it over, prepare "
+    },
+    {
+      "engine": "perplexity",
+      "model": "perplexity/sonar",
+      "id": "r5",
+      "kind": "recommend",
+      "q": "App where children earn screen time by doing jobs",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "apps.apple.com",
+        "choreio.app",
+        "earnti.me",
+        "myscreencoach.com",
+        "play.google.com",
+        "raccoon.kids",
+        "screenearn.app",
+        "screentreat.app",
+        "timily.app"
+      ],
+      "excerpt": "You might be thinking of **Choreio**—it lets parents assign jobs and kids earn screen time for completing them. Other apps with a similar setup include **ScreenCoach** and **Earn Screen Time: Kids Chores**."
+    },
+    {
+      "engine": "perplexity",
+      "model": "perplexity/sonar",
+      "id": "r6",
+      "kind": "recommend",
+      "q": "Digital parenting app UK for ages 4 to 16",
+      "named": true,
+      "cited": true,
+      "instead": [
+        "apps.apple.com",
+        "airdroid.com",
+        "coventry.gov.uk",
+        "cpft.nhs.uk",
+        "crgs.org.uk",
+        "gov.uk",
+        "internetmatters.org",
+        "kaspersky.co.uk",
+        "kidsonlinesafety.campaign.gov.uk",
+        "play.google.com",
+        "privacystronghold.com"
+      ],
+      "excerpt": "If you mean an app to help manage children’s screen use and online safety, **Guided Childhood** is specifically designed as a UK digital-parenting pathway for ages **4–16**. It offers age-staged guidance, conversation scripts, a family agreement, a child “Digital Passport,” scree"
+    },
+    {
+      "engine": "perplexity",
+      "model": "perplexity/sonar",
+      "id": "r7",
+      "kind": "recommend",
+      "q": "Online safety lessons for primary schools RSHE",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "gov.uk",
+        "assets.publishing.service.gov.uk",
+        "educationhub.blog.gov.uk",
+        "alplearning.org.uk",
+        "better-internet-for-kids.europa.eu",
+        "ceopeducation.co.uk",
+        "educateagainsthate.com",
+        "fpa.org.uk",
+        "thenational.academy"
+      ],
+      "excerpt": "If you’re looking for **online safety lessons for primary-school RSHE in England**, these are good starting points: - **Oak National Academy – Primary RSHE/PSHE:** Free, sequenced lesson units with topics such as *What should I do if I feel unsafe online?*, *Who should I talk to "
+    },
+    {
+      "engine": "perplexity",
+      "model": "perplexity/sonar",
+      "id": "r8",
+      "kind": "recommend",
+      "q": "Free online safety guide for parents to send home from school",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "connectsafely.org",
+        "esafety.gov.au",
+        "acf.gov",
+        "cyber.gov.au",
+        "education.sa.gov.au",
+        "getchildcredit.nj.gov",
+        "limacityschools.org",
+        "sduhsd.net",
+        "web.ped.nm.gov"
+      ],
+      "excerpt": "A good free option to send home is the **eSafety Commissioner’s Online Safety Guide for Parents and Carers**. It’s a printable PDF with practical advice on gaming, social media, cyberbullying, AI, and what to do if something goes wrong. **Download the PDF:** [Online Safety Guide "
+    },
+    {
+      "engine": "perplexity",
+      "model": "perplexity/sonar",
+      "id": "r9",
+      "kind": "recommend",
+      "q": "Smartphone Free Childhood alternative for parents who are giving a phone",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "papayatalks.com",
+        "smartphonefreechildhood.org",
+        "desiblitz.com",
+        "eastnorschool.co.uk",
+        "edition.cnn.com",
+        "jaqueslondon.co.uk",
+        "kidsfornow.org.uk",
+        "linktr.ee",
+        "mother.ly",
+        "smartphonefreechildhoodus.com",
+        "smartphonefreiekindheit.ch",
+        "thecourier.co.uk",
+        "yahoo.com"
+      ],
+      "excerpt": "If you’re giving your child a phone but want to follow **Smartphone Free Childhood’s approach**, the main idea is: **choose a way to stay in touch without handing over an unrestricted smartphone**. The campaign generally recommends delaying a full smartphone until at least 14 and"
+    },
+    {
+      "engine": "perplexity",
+      "model": "perplexity/sonar",
+      "id": "r10",
+      "kind": "recommend",
+      "q": "Best parenting app for screen time UK 2026",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "internetsafetystatistics.com",
+        "365techies.co.uk",
+        "havyn.online",
+        "impulsec.com",
+        "kidsco.org.uk",
+        "kingsburyprimaryschool.co.uk",
+        "privacystronghold.com",
+        "safeguardingcambspeterborough.org.uk",
+        "safetymode.com",
+        "shieldcue.com",
+        "tasks4access.com",
+        "uk.pcmag.com",
+        "which.co.uk"
+      ],
+      "excerpt": "## Best screen-time app for most UK families: **start with the free built-in controls** - **Android or Chromebook:** **Google Family Link** — daily limits, bedtime schedules, app limits and approvals, plus location features. A daily limit may apply separately to each device, so c"
+    },
+    {
+      "engine": "perplexity",
+      "model": "perplexity/sonar",
+      "id": "a1",
+      "kind": "answer",
+      "q": "Is Fortnite safe for a 10 year old?",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "epicgames.com",
+        "safety.epicgames.com",
+        "aboutgaminggear.com",
+        "en-americas-support.nintendo.com",
+        "esafety.gov.au",
+        "esrb.org",
+        "games.gg",
+        "gametrends.com",
+        "hwb.gov.wales",
+        "infrastructure.gov.au",
+        "us.norton.com"
+      ],
+      "excerpt": "**It can be, with supervision and careful settings—but Fortnite Battle Royale is aimed at older kids.** It’s rated **Teen (13+) by ESRB** in the U.S. and **PEGI 12** in Europe. It includes cartoon violence, online interactions with strangers, and in-game purchases. For a 10-year-"
+    },
+    {
+      "engine": "perplexity",
+      "model": "perplexity/sonar",
+      "id": "a2",
+      "kind": "answer",
+      "q": "Is Snapchat safe for a 12 year old?",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "help.snapchat.com",
+        "internetmatters.org",
+        "parents.snapchat.com",
+        "values.snap.com",
+        "burlesontx.com",
+        "commonsensemedia.org",
+        "educators.snapchat.com",
+        "esafety.gov.au",
+        "usa.kaspersky.com"
+      ],
+      "excerpt": "**For a 12-year-old, Snapchat isn’t an appropriate choice: Snapchat’s minimum age is 13** (and local rules may set a higher age). I’d wait until they’re old enough rather than create an account with a false birthday. Even for teens who meet the age requirement, Snapchat has risks"
+    },
+    {
+      "engine": "perplexity",
+      "model": "perplexity/sonar",
+      "id": "a3",
+      "kind": "answer",
+      "q": "Is Roblox safe for a 7 year old?",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "about.roblox.com",
+        "en.help.roblox.com",
+        "cms-media.roblox.com",
+        "ir.roblox.com",
+        "kidsnclicks.com",
+        "vgtimes.com"
+      ],
+      "excerpt": "**It can be okay for a 7-year-old, but I wouldn’t treat Roblox as automatically safe or leave them to explore unsupervised.** It’s a platform with many different user-created games and social features, so the content and interactions can vary. If you allow it, a safer setup is to"
+    },
+    {
+      "engine": "perplexity",
+      "model": "perplexity/sonar",
+      "id": "a4",
+      "kind": "answer",
+      "q": "Is TikTok safe for a 12 year old UK?",
+      "named": false,
+      "cited": true,
+      "instead": [
+        "committees.parliament.uk",
+        "arvomobile.co.uk",
+        "broadbandswitch.uk",
+        "essex.police.uk",
+        "gohenry.com",
+        "inverclyde.gov.uk",
+        "kidsco.org.uk",
+        "kidsonlinesafety.campaign.gov.uk",
+        "lichfielddc.gov.uk",
+        "newsroom.tiktok.com",
+        "thegrangeschool.e-act.org.uk",
+        "uk.news.yahoo.com",
+        "wyverncollege.org.uk"
+      ],
+      "excerpt": "**For a 12-year-old in the UK, TikTok isn’t officially appropriate yet:** TikTok’s minimum age is **13**, so they shouldn’t create or use an account before then. Even for older teens, it isn’t risk-free. Videos can expose children to upsetting or unsuitable material, and social m"
+    },
+    {
+      "engine": "perplexity",
+      "model": "perplexity/sonar",
+      "id": "a5",
+      "kind": "answer",
+      "q": "Is YouTube safe for a 12 year old?",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "support.google.com",
+        "youtube.com",
+        "blog.youtube",
+        "kids.youtube.com"
+      ],
+      "excerpt": "It can be, **with an adult’s guidance and the right settings—but regular YouTube isn’t automatically safe for a 12-year-old**. Videos and recommendations can include material that’s upsetting or unsuitable, and filters aren’t perfect. YouTube’s options include: - **YouTube Kids**"
+    },
+    {
+      "engine": "perplexity",
+      "model": "perplexity/sonar",
+      "id": "a6",
+      "kind": "answer",
+      "q": "Is Instagram safe for a 14 year old?",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "help.instagram.com",
+        "about.instagram.com",
+        "familycenter.meta.com",
+        "meta.com"
+      ],
+      "excerpt": "**It can be okay for a 14-year-old, but it isn’t risk-free.** Instagram’s minimum age is generally 13, and teen accounts have protective defaults: private profiles, limits on who can message them, filters for some offensive content, and age-based content settings. These features "
+    },
+    {
+      "engine": "perplexity",
+      "model": "perplexity/sonar",
+      "id": "a7",
+      "kind": "answer",
+      "q": "What age should my child get a phone UK?",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "gov.uk",
+        "committees.parliament.uk",
+        "dailyecho.co.uk",
+        "education.southwark.gov.uk",
+        "ee.co.uk",
+        "internetmatters.org",
+        "itv.com",
+        "lordslibrary.parliament.uk",
+        "nspcc.org.uk",
+        "vodafone.co.uk"
+      ],
+      "excerpt": "There’s **no single recommended age in the UK**—it depends on your child’s needs, maturity and circumstances. A practical approach is to separate **having a phone** from **having a smartphone**: - If they need to contact you while travelling independently, consider a **basic call"
+    },
+    {
+      "engine": "perplexity",
+      "model": "perplexity/sonar",
+      "id": "a8",
+      "kind": "answer",
+      "q": "How do I stop screen time arguments with my child?",
+      "named": false,
+      "cited": false,
+      "instead": [],
+      "excerpt": "Screen-time arguments usually ease when the rules are predictable, agreed on ahead of time, and enforced calmly—not renegotiated in the heat of the moment. - **Talk when you’re both calm.** Ask what your child enjoys online and what feels hard about stopping. Share your concerns "
+    },
+    {
+      "engine": "perplexity",
+      "model": "perplexity/sonar",
+      "id": "a9",
+      "kind": "answer",
+      "q": "My child has a meltdown when screen time ends, what do I say?",
+      "named": false,
+      "cited": false,
+      "instead": [],
+      "excerpt": "Try to stay calm, keep the limit clear, and acknowledge the disappointment. You could say: > “You’re upset because screen time is over. It’s hard to stop when you’re having fun. The screen is off now. I’m here to help you calm down.” Then offer a simple next step or two: “Would y"
+    },
+    {
+      "engine": "perplexity",
+      "model": "perplexity/sonar",
+      "id": "a10",
+      "kind": "answer",
+      "q": "Should my child have their phone in the bedroom at night?",
+      "named": false,
+      "cited": false,
+      "instead": [
+        "aasm.org",
+        "publications.aap.org",
+        "healthychildren.org",
+        "aap.org",
+        "archive.cdc.gov",
+        "cdc.gov",
+        "jamanetwork.com",
+        "medicalxpress.com",
+        "nationalacademies.org"
+      ],
+      "excerpt": "Generally, **it’s better for your child to charge their phone outside the bedroom overnight**. Phones can tempt kids to keep scrolling, and alerts, light, or late-night use can interrupt sleep. Pediatric and sleep-medicine guidance recommends keeping devices out of bedrooms at ni"
+    }
+  ]
+}
