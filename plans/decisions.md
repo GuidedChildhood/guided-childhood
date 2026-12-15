@@ -400,6 +400,7 @@ Three gap questions from the 15 December engines check: r5 earn screen time by j
 - Every figure went through the citation verifier first. Two corrections worth knowing: the Radesky study never counted autoplay, so the guide says so, and Ofcom's WhatsApp figure is 52 percent of 8 to 12s (no 8 to 11 figure exists).
 - The same check corrected three older lines: "one switch in most video apps" on the meltdown guide, and two lines in `device-issues.ts`.
 - Stattin and Kerr, Hawk and Smetana were confirmed from abstracts only.
+- After the merge the teenage guide showed no script: its script id was mistyped, and the local fixture carried the same typo so the browser check passed. Fixed in the PR after 2032. A guide's script ids are now checked against the scripts table by query before the push, never by eye.
 ## 15 December 2026: short lines carried to the reader, the moment card and the fridge card
 
 - Justin: "carry it to the other three script screens". `components/scripts/ScriptLines.tsx` (SayLines, NotLines, StepLines) is the one split now used by ScriptReader, MomentCard and the printed ScriptFridgeCard, on the same helper as the deck.
