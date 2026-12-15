@@ -17,6 +17,8 @@
 //   D. DiGi's route infers the issue and puts its block in the precedence
 //      line; the recommender offers the band's categories with the 'age'
 //      key; Home picks the first issue not acted on and shows its script.
+//   E. No figure wording a citation check has retired is back in the copy
+//      files that carried it.
 //
 // Run:
 //   node --experimental-strip-types scripts/check-device-issues.mjs
@@ -128,6 +130,33 @@ else ok.push("D: the recommender offers the band's issues as its weakest signal"
 const home = strip(readFileSync('app/(dashboard)/dashboard/page.tsx', 'utf8'))
 if (!/pickIssueOfWeek\(/.test(home) || !/<IssueOfTheWeek/.test(home)) problems.push('D: Home no longer shows the fix of the week')
 else ok.push('D: Home shows the fix of the week')
+
+// E. WORDINGS A CITATION CHECK HAS ALREADY TAKEN OUT (15 December 2026).
+// The check for the guides rewrite went to the primary sources and found each
+// of these in live copy. A correction that lives only in a commit message
+// comes back the next time someone rewrites the line, so the old wording is
+// held out here, beside the reason.
+const RETIRED = [
+  ['69 percent of 8 to 11s', "not in Ofcom's 2025 to 2026 report; it is 2021 fieldwork from the 2022 one. Use 72 percent of 8 to 17s"],
+  ['offences in a year', 'the NSPCC figure is 44 UK police forces, in the year to March 2025; say both'],
+  ['27 percent by eleven', 'the base is 16 to 21 year olds who had seen pornography, not all children; say "of those who had seen it"'],
+  ['often regret', "two checks disagree on the word; Ofcom's own restatement is 32 percent of those who had spent while gaming regretted purchases"],
+  [/97(?:%| percent) of (?:UK )?8 to 17/, 'not in the report it was credited to, which says 72 percent play games online'],
+  ['5Rights: 32 percent', "the 32 percent is Ofcom's; 5Rights only wrote it up"],
+  ['grooming offences where the platform was known', 'the NSPCC counts Sexual Communication with a Child offences, 2,111 of them with a platform'],
+  ['resource/pornography-and-harmful-sexual-behaviour', "the figures are in the Children's Commissioner's January 2023 report, not the May evidence page"],
+]
+const COPY_FILES = ['lib/content/device-issues.ts', 'lib/content/agreement-clauses.ts', 'lib/content/guides.ts', 'lib/digi/horizons.ts', 'app/ref-script-deck/page.tsx']
+let retiredHits = 0
+for (const f of COPY_FILES) {
+  // Comments are stripped: the header of device-issues.ts names what went.
+  const src = strip(readFileSync(f, 'utf8'))
+  for (const [old, why] of RETIRED) {
+    const hit = old instanceof RegExp ? old.test(src) : src.includes(old)
+    if (hit) { retiredHits++; problems.push(`E: ${f} says "${old instanceof RegExp ? old.source : old}" again: ${why}`) }
+  }
+}
+if (!retiredHits) ok.push(`E: none of the ${RETIRED.length} retired figure wordings is back in ${COPY_FILES.length} copy files`)
 
 for (const line of ok) console.log(`PASS  ${line}`)
 if (problems.length) {
