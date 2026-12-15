@@ -16,8 +16,8 @@ made when the film goes public.
 
 ## The version with the song (15 December, not uploaded yet)
 
-- Video: `films/when-screens-make-you-sad-song-youtube-16x9.mp4` (5:12)
-- Subtitles: `films/when-screens-make-you-sad-song.en-GB.srt`, 82 lines, sung words included
+- Video: `films/when-screens-make-you-sad-song-youtube-16x9.mp4` (5:17)
+- Subtitles: `films/when-screens-make-you-sad-song.en-GB.srt`, 83 lines, sung words included
 - Thumbnail and settings: the same. It is a new upload, because YouTube cannot
   swap the file on an old one. Unlisted first.
 - Two DiGi faults in the first upload are repaired here: his face smeared
@@ -25,16 +25,17 @@ made when the film goes public.
 - Description: as below, "A five minute film", with these chapters instead:
 
 ```
-0:00 The song, and hello from DiGi and Pebble
-0:37 All feelings are okay
-0:58 Pebble gets the uh oh feeling
-2:03 Step one: turn it over
-2:25 Step two: go and tell
-3:28 Your grown up's promise
-3:42 Blow the worry away
-3:57 Say it with us
-4:18 The High Five Game
-5:00 The goodbye song, and one for your grown up
+0:00 The DiGi and Planet Friends song
+0:11 Hello from DiGi and Pebble
+0:39 All feelings are okay
+1:00 Pebble gets the uh oh feeling
+2:05 Step one: turn it over
+2:27 Step two: go and tell
+3:30 Your grown up's promise
+3:43 Blow the worry away
+3:58 Say it with us
+4:20 The High Five Game
+5:02 The goodbye song, and one for your grown up
 ```
 
 ## Title

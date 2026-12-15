@@ -164,16 +164,16 @@ Titles only. Open the archive at the line number in its own index for the full e
 
 <!-- roll:index:end -->
 
-## 15 December 2026: the series song is version 2, with its own pictures
+## 15 December 2026: the series song is "Ready, steady, DiGi" (song B)
 
-Justin chose version 2 and kept "Ready for the screens as we grow". The opening
-(8.85 s) and sign off (5 s) are made once and go round every Stage 1 film: 59.07
-credits in all. The passport page and stamp are drawn in code in the app's
-sticker style. 1.4 with the song is 5:12, not uploaded: he watches it first.
-Two DiGi faults found in the cut already unlisted on YouTube (a smeared face in
-the goodbye, a blob at hello) are repaired in every local cut. The unlisted one
-still has them, so it must not go public. Job ids and prompt lessons:
-`content/child-films/series-song/README.md`.
+Justin asked for better words than round one, then chose song B. The opening
+(11.2 s) and sign off (7.8 s) go round every Stage 1 film; the 48 s full song is
+kept for a sing along film. 88.15 credits in all, pictures reused. 1.4 with it is
+5:17, not uploaded: he watches it first. "Earn a stage" is sung as "stamp by
+stamp and stage by stage", because one film counts towards the passport and does
+not earn a stage. Two DiGi faults in the cut already unlisted on YouTube (a
+smeared face in the goodbye, a blob at hello) are repaired in every local cut, so
+the unlisted one must not go public. `content/child-films/series-song/README.md`.
 
 ## 2026-12-14, animated 1.4 made fully animated and checked against the lesson data
 

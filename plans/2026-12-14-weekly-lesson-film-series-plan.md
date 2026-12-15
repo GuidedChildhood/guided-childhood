@@ -134,9 +134,10 @@ never by the picture model, and the friends come from the approved art.
 | Three animated shots, two goes each, at 8.75 | 52.5 |
 | **Most it can cost, once** | **about 83** |
 
-Made, 15 December: 59.07 credits in all (9.32 songs, 49.75 pictures). Justin
-chose version 2. 1.4 with the song is built and waiting for him to watch it with
-the sound on. Job ids and what worked: `content/child-films/series-song/README.md`.
+Made, 15 December: 88.15 credits in all (38.40 songs, 49.75 pictures). Justin
+asked for better words, then chose round two, song B, "Ready, steady, DiGi". The
+words above are round one and are not used. 1.4 with song B is built and waiting
+for him to watch it. Job ids: `content/child-films/series-song/README.md`.
 
 It is made once and used on every Stage 1 film. Order: songs first, Justin
 picks one by ear, then the pictures are cut to it. YouTube cannot swap the file
