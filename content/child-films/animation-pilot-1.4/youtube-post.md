@@ -16,6 +16,14 @@ made when the film goes public.
 
 ## Title
 
+For the version with the song (searchable words first, 15 December):
+
+```
+Online Safety for Kids: What to Do When a Screen Upsets You | DiGi and Pebble, Ages 4 to 7
+```
+
+On the unlisted upload now:
+
 ```
 The Uh Oh Feeling | When a screen upsets your child | DiGi and Pebble, ages 4 to 7
 ```

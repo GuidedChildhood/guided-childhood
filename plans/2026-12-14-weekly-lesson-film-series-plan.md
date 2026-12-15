@@ -182,6 +182,9 @@ word to go public.
   its own tag, which the site already counts).
 - Films finished in the app, and stage passports earned.
 
+The weekly check, what counts as a winner and what we do with one:
+`content/child-films/youtube-growth-playbook.md`.
+
 ## 9. Sources (read 14 December 2026)
 
 - Made for kids, what is switched off: support.google.com/youtube/answer/9527654

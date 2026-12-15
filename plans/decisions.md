@@ -413,3 +413,16 @@ The week of 14 Dec is already full of approved posts (post picker), so three pos
   swap, and a standing weekly credit figure. PR 1996.
 - 1.4 is on YouTube unlisted: https://youtu.be/8TG9pCCYLnY. Made for kids,
   thumbnail and subtitles on, YouTube's checks clean. Public on Justin's word.
+
+### 15 December 2026, YouTube growth: checked weekly, judged at 100 views
+
+- Ed Lawrence and the teaching channels weighed in
+  `content/child-films/youtube-growth-playbook.md`. Adopted: titles that answer
+  a question people ask, reposting our own best clips recut, long films first.
+  Declined: adverts on children's films, daily posting.
+- No video is a proven winner yet. The 191 view Short was watched for about two
+  seconds. Nothing under 100 views gets a verdict.
+- The check joins the Friday review; Monday's review keeps the Shorts. Children's films go up with searchable
+  titles. Stop rule: four films, then look at whether YouTube earns its effort.
+- Song for the series agreed by Justin; words and a cap of about 83 credits are
+  in the series plan, waiting for his yes to the cost.

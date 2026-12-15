@@ -74,6 +74,14 @@ Profile traffic is the three `utm_medium=profile` links. Record the week's group
 in the learning log. Four weeks before any conclusion; small groups are reported
 as counts, never as rates.
 
+## 1c. YouTube (from 18 December 2026)
+
+Read the channel with `content/child-films/youtube-growth-playbook.md`, section
+5. Monday's performance review already scores the Shorts, so take its numbers
+and do not repeat it. Here: every lesson film at day 7 and day 28, one verdict
+each in the log at the foot of that file, and the next step for any winner. Report at most one winner and
+one fix. If nothing has 100 views, say "too early" and stop.
+
 ## 2. Learn from previous content
 
 Five strongest and five weakest posts in the 30 days, by impressions and by
