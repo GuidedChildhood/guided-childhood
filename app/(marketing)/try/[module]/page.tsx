@@ -136,6 +136,7 @@ export default async function TryLessonPage({ params }: { params: Params }) {
               lessonId={row.id}
               slides={slides}
               startLabel="Start the sample"
+              sampleEnd={{ href: '/starter-pack', label: "Find my child\u2019s stage" }}
               backHref={path}
               character={characterKeyFor(row.character_cast)}
               register={registerFor(row.key_stage)}

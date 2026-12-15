@@ -467,3 +467,10 @@ once per visit after "What parents ask most", the real star, three lines on how
 DiGi differs from a usual chatbot (each one checked against the route), one
 button to the stage check tracked as home-digi-greeter. Remove it if the taps
 do not come.
+
+## 15 December 2026: the sample ends as a sample
+Justin opened a homepage lesson on his phone and it ended on the teacher's
+screen ("worksheet verdicts... printed pack"). On /try the last screen now says
+"That is the sample", that the whole lesson and every one after it up to 16 is
+in the app, and leads to the stage check. The homepage keeps the sample only;
+whole lessons live in the app.
