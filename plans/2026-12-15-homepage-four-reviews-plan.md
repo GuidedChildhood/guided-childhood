@@ -35,3 +35,16 @@ parents reaching the stage check.
 
 ## For Justin
 - The three testimonials: a reviewer could not tell they are real parents.
+
+## Second round (scores 7, 7, 7.5, 7.5)
+Adopted: header button says "Find my child's stage" at desktop width; the Free
+plan carries the filled button and the paid plans the outline; every section
+button full width under its heading on a phone; testimonials swipe on a phone;
+the proof strip quotes Joanne ("I do not feel like a bad parent anymore"); the
+hero small print says what the two minutes give; passport and hero on the
+1100px column; split sections top aligned; featured plan border in butter with
+no scale; closing heading matches the rest; a stage button under settings.
+Parked, each needs a new asset or Justin's words: the stage check result under
+the hero, a settings screen for "Safe settings", a sharper founder portrait,
+the Passport card capture without the grey scrim, section headings rewritten
+as the parent's problem, the top banner pointing at the stage check.

@@ -366,7 +366,7 @@ export default function HomePage() {
               </Link>
             </div>
             <p className="fu hero-fine" style={{ fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', fontWeight: 600, marginBottom: '18px' }}>
-              Three questions. Two minutes. Free for 4 days. No card, so nothing is ever charged unless you pick a plan.
+              Three questions, two minutes, and you see your child&rsquo;s stage and what comes next. Free for 4 days. No card, so nothing is ever charged unless you pick a plan.
             </p>
           </div>
           <HeroFilm photo={PHOTO_FAMILY_GRASS} photoAlt="A mum and two children lying on the grass laughing, a phone and a tablet left face down beside them" />
@@ -381,7 +381,7 @@ export default function HomePage() {
             Every lesson shows its source and follows the RSHE guidance schools use. Schools teach the same lessons, so home and class say the same thing.
           </p>
           <p style={{ flex: '0 1 320px', fontSize: 'var(--text-base)', color: 'var(--ink-soft)', fontStyle: 'italic', lineHeight: 1.5, margin: 0, borderLeft: '2px solid var(--terracotta)', paddingLeft: '16px' }}>
-            &ldquo;With DiGi I can ask for help at every step.&rdquo; <span style={{ fontStyle: 'normal', fontWeight: 700 }}>Rachel, parent</span>
+            &ldquo;I do not feel like a bad parent anymore.&rdquo; <span style={{ fontStyle: 'normal', fontWeight: 700 }}>Joanne Reed, parent</span>
           </p>
         </div>
       </section>
@@ -653,6 +653,11 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
               </ul>
               <Link href={HUB_PATH} data-track="home-apps-all" style={{ display: 'inline-flex', alignItems: 'center', minHeight: '44px', marginTop: '8px', fontSize: 'var(--text-sm)', fontWeight: 700, color: 'var(--ink)', textDecorationColor: 'var(--terracotta-dark)', textUnderlineOffset: '3px' }}>Every app, by age</Link>
             </nav>
+            <div className="fu" style={{ marginTop: '24px' }}>
+              <Link href="/starter-pack" data-track="home-settings-cta" className="btn btn-gold" style={{ fontSize: 'var(--text-md)', padding: '15px 34px' }}>
+                Find my child&rsquo;s stage
+              </Link>
+            </div>
           </div>
         </div>
       </section>
@@ -709,7 +714,7 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
             </div>
           </div>
 
-          <div className="fu" style={{ background: 'var(--cream)', border: '1px solid var(--border)', borderRadius: 'var(--radius-btn)', padding: '22px 24px', textAlign: 'center' }}>
+          <div className="fu science-box" style={{ background: 'var(--cream)', border: '1px solid var(--border)', borderRadius: 'var(--radius-btn)', padding: '22px 24px', textAlign: 'center' }}>
             <p style={{ fontFamily: 'var(--font-display)', fontSize: 'var(--text-md)', fontWeight: 800, color: 'var(--ink)', margin: '0 0 6px' }}>
               The science moves. So do we.
             </p>
@@ -736,7 +741,7 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
           <p className="sec-head-el fu" style={{ textAlign: 'center', fontSize: 'var(--text-md)', fontWeight: 600, color: 'var(--ink-soft)', lineHeight: 1.6, maxWidth: '440px', margin: '0 auto 32px' }}>
             You are not doing this wrong, and you are not doing it alone.
           </p>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '18px', marginBottom: '64px' }}>
+          <div className="quotes-row" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '18px', marginBottom: '64px' }}>
             {TESTIMONIALS.map((p) => (
               <div key={p.name} style={{ background: 'var(--cream)', border: '1px solid var(--border)', borderRadius: 'var(--radius-card)', padding: '24px', display: 'flex', flexDirection: 'column' }}>
                 <div aria-hidden style={{ fontFamily: 'var(--font-display)', fontSize: 'var(--text-3xl)', color: 'var(--terracotta)', lineHeight: 0.7, marginBottom: '10px' }}>&ldquo;</div>
@@ -775,7 +780,7 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
                 ],
                 cta: 'Find my child\u2019s stage', href: '/starter-pack',
                 note: 'The founder rate is offered after your first check in, first 50 families only. Start free and see it working first.',
-                ctaBg: 'transparent', ctaColor: 'var(--ink)', ctaBorder: '2px solid var(--border)', ctaShadow: 'none',
+                ctaBg: 'var(--terracotta)', ctaColor: 'var(--ink)', ctaBorder: 'none', ctaShadow: '0 5px 0 var(--terracotta-dark)',
                 cardStyle: {},
               },
               {
@@ -800,8 +805,8 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
                 ],
                 cta: 'Find my child\u2019s stage', href: '/starter-pack',
                 note: '',
-                ctaBg: 'var(--terracotta)', ctaColor: 'var(--ink)', ctaBorder: 'none', ctaShadow: '0 5px 0 var(--terracotta-dark)',
-                cardStyle: { background: 'var(--stage-1)', border: '2px solid rgba(61,115,154,.25)', transform: 'scale(1.025)' },
+                ctaBg: 'var(--white)', ctaColor: 'var(--ink)', ctaBorder: '1.5px solid var(--ink)', ctaShadow: '0 3px 0 var(--ink)',
+                cardStyle: { background: 'var(--stage-1)', border: '2px solid var(--terracotta)' },
               },
               {
                 tier: 'Monthly', name: 'Monthly plan', price: '£12.99', period: '/month',
@@ -813,7 +818,7 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
                 ],
                 cta: 'Find my child\u2019s stage', href: '/starter-pack',
                 note: '',
-                ctaBg: 'var(--terracotta)', ctaColor: 'var(--ink)', ctaBorder: 'none', ctaShadow: '0 5px 0 var(--terracotta-dark)',
+                ctaBg: 'var(--white)', ctaColor: 'var(--ink)', ctaBorder: '1.5px solid var(--ink)', ctaShadow: '0 3px 0 var(--ink)',
                 cardStyle: {},
               },
             ].map((plan, i) => (
@@ -900,7 +905,7 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
           <p style={{ fontFamily: 'var(--font-display)', fontSize: 'var(--text-sm)', fontWeight: 700, color: 'var(--stage-1-text)', margin: '0 0 16px' }}>
             Your family&rsquo;s pathway starts free today
           </p>
-          <h2 className="fu" style={{ fontSize: 'clamp(1.9rem, 3vw, 2.5rem)', fontWeight: 800, letterSpacing: '-.025em', lineHeight: 1.1, marginBottom: '18px' }}>
+          <h2 className="fu" style={{ marginBottom: '18px' }}>
             It is not too late.<br />
             It is not too <span className="hl">early</span> either.
           </h2>

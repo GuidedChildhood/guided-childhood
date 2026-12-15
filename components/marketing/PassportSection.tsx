@@ -14,7 +14,7 @@ import PassportPages from '@/components/marketing/PassportPages'
 export default function PassportSection({ problem }: { problem?: React.ReactNode } = {}) {
   return (
     <section aria-label="The social media passport" style={{ padding: 'clamp(72px, 9vw, 112px) 24px', background: 'var(--stage-1)', borderTop: '1px solid var(--border)' }}>
-      <div style={{ maxWidth: '1040px', margin: '0 auto' }}>
+      <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
 
         {/* Heading */}
         <div className="sec-head" style={{ textAlign: 'center', marginBottom: '44px' }}>
@@ -75,7 +75,7 @@ export default function PassportSection({ problem }: { problem?: React.ReactNode
 
           {/* The real thing: the passport as it looks in the app today */}
           <div style={{
-            flex: '0 1 240px', minWidth: 200, maxWidth: 250, alignSelf: 'center',
+            flex: '0 1 240px', minWidth: 200, maxWidth: 250, alignSelf: 'flex-start',
             display: 'flex', flexDirection: 'column', gap: '8px', alignItems: 'center',
           }}>
             <div style={{ borderRadius: 'var(--radius-card)', overflow: 'hidden', border: '6px solid var(--ink)', boxShadow: '0 4px 24px rgba(26,26,46,0.07)' }}>
@@ -118,7 +118,7 @@ export default function PassportSection({ problem }: { problem?: React.ReactNode
           <Link href="/starter-pack" className="btn btn-gold" style={{ fontSize: 'var(--text-md)', padding: '15px 32px' }}>
             Find my child&rsquo;s stage
           </Link>
-          <Link href="/passport" style={{ display: 'inline-flex', alignItems: 'center', padding: '15px 28px', background: '#fff', color: 'var(--ink)', border: '1.5px solid var(--border)', borderRadius: 'var(--radius-btn)', textDecoration: 'none', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)' }}>
+          <Link href="/passport" className="passport-more" style={{ display: 'inline-flex', alignItems: 'center', padding: '15px 28px', background: '#fff', color: 'var(--ink)', border: '1.5px solid var(--border)', borderRadius: 'var(--radius-btn)', textDecoration: 'none', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)' }}>
             See how it works
           </Link>
         </div>

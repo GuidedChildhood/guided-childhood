@@ -492,7 +492,7 @@ body.gc-input-focused .gc-dash:has(.digi-chat) > main { padding-bottom: 0 !impor
 /* The homepage hero, 15 December 2026: words left, the film filling the right
    half to the edge. The copy lines up with the 1100px column the rest of the
    page uses. On a phone the film is a full width square under the button. */
-.hero-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 440px); gap: clamp(28px, 5vw, 72px); align-items: center; max-width: 1180px; margin: 0 auto; padding: clamp(36px, 4.5vw, 64px) 32px; }
+.hero-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 440px); gap: clamp(28px, 5vw, 72px); align-items: center; max-width: 1100px; margin: 0 auto; padding: clamp(36px, 4.5vw, 64px) 32px; }
 .hero-copy { min-width: 0; }
 /* Fourth pass (Justin, 15 December 2026: "it takes up too much screen with the
    video"). The film is a neat rounded window beside the headline, not half the
@@ -704,7 +704,7 @@ body.gc-input-focused .gc-dash:has(.digi-chat) > main { padding-bottom: 0 !impor
   .home-v2 .sec-head > p, .home-v2 .sec-head-el { margin-left: 0 !important; margin-right: 0 !important; }
   /* A section with one visual: the head on the left, the visual beside it,
      same order as on a phone. Anything after the visual runs full width. */
-  .home-v2 .sec-split { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 64px; align-items: center; }
+  .home-v2 .sec-split { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 64px; align-items: start; }
   .home-v2 .sec-split > .sec-head { margin-bottom: 0 !important; }
   .home-v2 .sec-split > .sec-media { margin: 0 !important; }
   .home-v2 .sec-split > .sec-media > .fu { margin: 0 !important; }
@@ -1394,4 +1394,21 @@ html[data-play] [data-play-only] { display: revert; }
 @media (max-width: 640px) {
   .home-v2 #pricing, .home-v2 .close-copy { text-align: left !important; }
   .home-v2 .close-copy { margin: 0 !important; }
+}
+
+/* Second round of the homepage review, 15 December 2026. The header button
+   carries the same words as every other button at desktop width; on a phone
+   there is no room for them beside Log in, so it keeps the short label. On a
+   phone every button in a section is full width and sits under its left
+   aligned heading, like the hero's. Testimonials swipe instead of stacking. */
+.hdr-short { display: none; }
+@media (max-width: 760px) { .hdr-long { display: none; } .hdr-short { display: inline; } }
+@media (max-width: 640px) {
+  .home-v2 > section .btn, .home-v2 > section .passport-more { width: 100%; justify-content: center; }
+  .home-v2 .passport-more { display: none !important; }
+  .home-v2 nav[aria-labelledby="home-apps"] { margin-top: 4px !important; }
+  .home-v2 .quotes-row { display: flex !important; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-left: 20px; gap: 12px !important; margin: 0 -20px 40px !important; padding: 0 20px 10px; scrollbar-width: none; }
+  .home-v2 .quotes-row::-webkit-scrollbar { display: none; }
+  .home-v2 .quotes-row > * { flex: 0 0 84%; scroll-snap-align: start; }
+  .home-v2 .science-box, .home-v2 .science-box * { text-align: left !important; }
 }
