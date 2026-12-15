@@ -109,12 +109,12 @@ export const GUIDES: Guide[] = [
     slug: 'uk-social-media-ban-2027',
     apps: ['tiktok', 'instagram', 'snapchat', 'youtube'],
     question: 'The UK social media ban starts in May 2027. What now?',
-    description: 'From 26 May 2027 the big platforms must keep under 16s off. What is in scope, what is not, and what to do with your child between now and then.',
+    description: 'From 26 May 2027 the big platforms will have to keep under 16s off, once Parliament approves. What is in scope, what is not, and what to do with your child between now and then.',
     ages: 'Ages 4 to 16',
-    intro: 'The government has said that from 26 May 2027 the minimum age for social media rises to 16, under regulations laid in Parliament on 8 December 2026. The duty falls on the platforms, which must check ages, and nothing in the rules falls on you or your child. What the rules settle is when. Getting a child ready for the day the feed switches on is still left to families, and that is the part you can start on now.',
+    intro: 'The government has said that from 26 May 2027 the minimum age for social media rises to 16, under regulations laid in Parliament on 8 December 2026, which both Houses still have to approve. The duty falls on the platforms, which will have to check ages, and nothing in the rules falls on you or your child. What the rules settle is when. Getting a child ready for the day the feed switches on is still left to families, and that is the part you can start on now.',
     issueKey: 'ban_2027',
     published: '2026-12-08',
-    updated: '2026-12-08',
+    updated: '2026-12-15',
     ownIssue: {
       key: 'ban_2027', bands: ['11-13', '8-10', '13-15'],
       name: 'The ban is coming and I do not know what it means for us',
@@ -128,7 +128,7 @@ export const GUIDES: Guide[] = [
     },
     why: {
       q: 'What exactly do the new rules cover?',
-      a: 'From 26 May 2027, services where people see content from other users must use highly effective age checks to keep under 16s off if they have an infinite feed, or features built to keep you engaged, such as likes, stories or recommendations, alongside the ability to interact with other people. The government expects that to include YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Threads, Twitch, Discord and Pinterest. Ofcom, the regulator, publishes the list of large services by 7 May 2027, so treat that list as expected until then. Messaging and video calls, online games, audio streaming and education or health services sit outside it; the government names Duolingo, Strava, Spotify and Lego Play as examples that carry on. Platforms that break the rules face fines of up to £18 million or 10 percent of their worldwide revenue. No later than May 2027 the government also plans further rules: limits on children talking to strangers and livestreaming, and for 16 and 17 year olds, overnight curfews and autoplay switched off by default. That last part matters. The government itself does not treat 16 as the point where a young person is simply ready.',
+      a: 'From 26 May 2027, services where people see content from other users must use highly effective age checks to keep under 16s off if they have an infinite feed, or features built to keep you engaged, such as likes, stories or recommendations, alongside the ability to interact with other people. The government expects that to include YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Threads, Twitch, Discord and Pinterest. Ofcom, the regulator, publishes the list of large services by 7 May 2027, so treat that list as expected until then. Services whose main job is messaging or video calls, online games, audio streaming, education or health sit outside it; the government names Duolingo, Strava, Spotify and Lego Play as examples that carry on. Platforms that break the rules face fines of up to £18 million or 10 percent of their worldwide revenue. No later than May 2027 the government also plans further rules: limits on children talking to strangers and livestreaming, and for 16 and 17 year olds, overnight curfews and autoplay switched off by default. That last part matters. The government itself does not treat 16 as the point where a young person is simply ready.',
     },
     steps: {
       q: 'What should I do before May 2027?',
@@ -582,7 +582,7 @@ export const GUIDES: Guide[] = [
       items: [
         { age: 'Ages 9 to 10', body: 'The ask is about belonging. No accounts yet, and plenty of watching together: let them show you what their friends share, and talk about who made it and why.' },
         { age: 'Ages 11 to 12', body: 'The phone arrives and group chats begin. This is practice for the feed: what to do when something unkind is posted, when to leave a chat, when to come to you.' },
-        { age: 'Age 13 and over', body: 'Thirteen is the age the apps set today, and the law is due to move it to 16 in May 2027. Whatever the date, the skills are the same, and they are learned with you alongside.' },
+        { age: 'Age 13 and over', body: 'Thirteen is the age the apps set today, and the government plans to move it to 16 on 26 May 2027, once Parliament approves. Whatever the date, the skills are the same, and they are learned with you alongside.' },
       ],
     },
     avoid: {

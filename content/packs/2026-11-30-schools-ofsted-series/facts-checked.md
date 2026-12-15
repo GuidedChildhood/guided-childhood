@@ -69,6 +69,15 @@ are not representative (A3, A4); Ofsted publishes no schedule; inspections done
 in October and November 2026 but not yet published are not in the file; never a
 school name; never a comparison with England's percentage.
 
+**Read again 15 December 2026.** Ofsted published the management information as
+at 30 November 2026 on 10 December 2026. Open schools in the five areas are
+unchanged (697, the same in each area). Report card inspections are now 144
+(North Somerset 19, Bristol 29, Bath and North East Somerset 15, Somerset 50,
+South Gloucestershire 31), and England 4,386 of 21,920, about one in five. B1 to
+B5 stay true as dated (31 October 2026), so the area pages keep that date and
+the guides' 30 November checked date until they move to the new file (the next
+release is due 13 January 2027). The guard's 123 moves with them.
+
 ## C. School inspection toolkit v2.0
 
 Source: https://assets.publishing.service.gov.uk/media/6a915d1c01bbff0bf8f97b51/Schools_inspection_toolkit.pdf
@@ -79,7 +88,7 @@ Summary of changes: https://www.gov.uk/government/publications/school-inspection
 |---|---|---|
 | C1 | Safeguarding, management: leaders "ensure that pupils are taught how to stay safe and keep others safe, including online" | safeguarding section, management of safeguarding |
 | C2 | Personal development, factors inspectors gather evidence on: "enabling pupils to recognise the dangers of using technology and social media inappropriately" | personal development and wellbeing section |
-| C3 | Personal development, expected standard: "pupils are taught to recognise online and offline risks to their wellbeing, such as the dangers of sharing personal information and the impact of viewing harmful content online" | personal development, expected standard |
+| C3 | Personal development, what inspectors gather evidence on under the personal development programme (toolkit page 47; not the expected standard, corrected 15 December 2026): "pupils are taught to recognise online and offline risks to their wellbeing, such as the dangers of sharing personal information and the impact of viewing harmful content online" | personal development, expected standard |
 | C4 | Personal development likely urgent improvement when "The curriculum fails to teach pupils about healthy relationships in line with the statutory relationships and sex education guidance." | urgent improvement list |
 | C5 | Attendance and behaviour: "leaders work with pupils and parents to communicate expectations about behaviour, including in relation to the use of mobile phones, and to foster partnerships between home and school" | attendance and behaviour section |
 | C6 | The June 2026 update added clarity on "mobile phone policies" among about twenty items. Nothing in the change list names online safety or RSHE | summary of changes |
@@ -92,6 +101,16 @@ instead. The same applies to the Good News Post draft (see the handover note).
 **Correction:** the earlier fact file cites Ofsted's statistics page for "online
 safety teaching is in the safeguarding and personal development criteria". That
 page does not mention online safety. The toolkit (C1 to C3) is the source.
+
+**Correction, 15 December 2026 (toolkit read again, unchanged since August):**
+C3 was labelled "expected standard" on 30 November. It is one of the points
+inspectors consider when "gathering evidence about the personal development
+programme" (page 47). The expected standard column asks for "a suitable and
+well taught RHE/RSHE programme". The two checker guides that used the label, and
+the OFSTED-03 checklist line, are corrected in PR 2017. The carousel draft's
+step 2 claim, "The expected standard names online risks", rested on the old
+label. OFSTED-03 also called C4's line a "needs attention" indicator; it is in
+the urgent improvement list (page 51), as C4 says.
 
 ## D. Mobile phones in schools
 
@@ -127,7 +146,7 @@ and the PDF https://assets.publishing.service.gov.uk/media/687a3d473f4bde279ef45
 | ID | Fact |
 |---|---|
 | E1 | Revised guidance published 15 July 2025, "came into effect on 1 September 2026" |
-| E2 | "Schools must have regard to the guidance and, where they depart from those parts of the guidance which state that they should or should not do something, they will need to have good reasons for doing so." (So "must teach" overstates; "should, with good reasons to depart" is right) |
+| E2 | (Wording of the GOV.UK page; the PDF, paragraph 5, punctuates it differently, so the checker guide cites the page. Read again 15 December 2026.) "Schools must have regard to the guidance and, where they depart from those parts of the guidance which state that they should or should not do something, they will need to have good reasons for doing so." (So "must teach" overstates; "should, with good reasons to depart" is right) |
 | E3 | Primary relationships education, online safety and awareness: "That there is a minimum age for joining social media sites (currently 13)". The guidance itself says "currently" (corrected after the red team: not health education) |
 
 Deepfakes, AI chatbots and the parent portal are already covered by GDC 069, 070
@@ -166,11 +185,14 @@ https://www.gov.uk/government/news/childhood-first-government-raises-social-medi
 | F5 | "the age for social media accounts will rise to 16 years old from 26 May 2027" |
 | F6 | "under landmark regulations laid in Parliament today (Tuesday 8th December)." The page is dated 7 December, so the date laid is 8 December 2026 |
 | F7 | "Ofcom will publish a list of large services in scope of the regulations by 7 May 2027." |
-| F8 | "children will still be able to speak to friends and family through messaging apps"; the editors' notes exempt messaging, email, voice calling or video calling, online gaming and audio streaming |
+| F8 | "children will still be able to speak to friends and family through messaging apps"; the editors' notes say "Services can benefit from the exemption if their primary function is:" messaging, email, voice calling or video calling; online gaming; sharing information about products or services; professional networking; the education or health of users; audio streaming; e-commerce; software or document collaboration; navigation; online encyclopaedias (ten in all, read again 15 December 2026). Exemption turns on a service's primary function, so a gaming adjacent service is not exempt for being near games: Twitch and Discord are named in scope |
 | F9 | The draft regulations, https://www.legislation.gov.uk/ukdsi/2027/9780348289893/introduction: "Draft Regulations laid before Parliament under section 225(1) of the Online Safety Act 2023 (c. 50), for approval by resolution of each House of Parliament." Banner: "This is a draft item of legislation and has not yet been made as a UK Statutory Instrument." Made under section 214A of the Online Safety Act 2023, inserted by section 70 of the Children's Wellbeing and Schools Act 2026 |
 | F10 | The Parliament SI tracker, https://statutoryinstruments.parliament.uk/instrument/z5Gku103 (read through its public API): procedure "Draft affirmative", laid in both Houses on 8 December 2026, and on 15 December 2026 only the government's motion to approve tabled |
+| F11 | Later rules, same release: "No later than May 2027, the Government will also go further and lay regulations to" restrict children communicating with strangers and livestreaming themselves ("would apply to all services with this functionality", so gaming and messaging too), bring in overnight curfews and autoplay off by default for 16 and 17 year olds, and stop harmful features being offered without an account. May 2027 is when these are laid, not when they apply |
+| F12 | DfE, "Social media and under 16s: what schools and colleges should know", first published 8 December 2026, https://www.gov.uk/guidance/social-media-and-under-16s-what-schools-and-colleges-should-know (read at the source on 15 December 2026): "Social media services, not schools or families, are legally responsible for applying the restrictions." "Schools are not expected to monitor or report children simply for using a restricted service." It states the 26 May 2027 date without mentioning Parliament's approval |
+| F13 | DCMS, explanatory memorandum, 8 December 2026, https://www.gov.uk/government/publications/raising-the-age-of-access-to-social-media-explanatory-memorandum/raising-the-age-of-access-to-social-media-explanatory-memorandum: "The Regulations are subject to the draft affirmative procedure." (11.4) and "The intention is to make the Regulations in March 2027" (11.5): March is when the government means to make them once approved, never the start date, which is 26 May 2027 |
 
-Status on 15 December 2026: F5 to F10 replace F1 and F2. F3 still holds and F8
+Status on 15 December 2026: F5 to F13 replace F1 and F2. F3 still holds and F8
 widens it. The date is set and the regulations are laid, but both Houses still
 have to approve them, so they are not law yet. Pages give the date, may say
 "not yet law" or that Parliament still has to approve them, and never say the

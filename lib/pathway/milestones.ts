@@ -35,7 +35,7 @@ const LINE_13: Record<SocialMediaLaw, string> = {
 }
 const LINE_16: Record<SocialMediaLaw, string> = {
   none: 'The Making choices page plans the first week.',
-  partial_ban: 'The UK line for social media, from 26 May 2027.',
+  partial_ban: 'The UK line for social media, from 26 May 2027 once Parliament approves the rules.',
   full_ban_u16: 'The UK line for social media. The Making choices page plans the first week.',
 }
 

@@ -33,7 +33,11 @@ export const CHECKER_GUIDES_LIVE = true
 
 export const SCHOOLS_BASE = 'https://schools.guidedchildhood.com'
 
-/** The day the facts on these pages were last re-read at source. */
+/** The day the facts on these pages were last re-read at source. A guide
+ *  whose facts were all re-read later carries its own `checked` date, which
+ *  its footer, its Article dateModified and its sitemap row use instead. The
+ *  area pages stay on this date: their figures are Ofsted's 31 October 2026
+ *  data, which Ofsted's 30 November release (10 December) has since replaced. */
 export const GUIDES_CHECKED = '2026-11-30'
 
 export const SOURCES = {
@@ -46,6 +50,7 @@ export const SOURCES = {
   rshe: { title: 'DfE, Relationships education, relationships and sex education and health education (statutory guidance)', url: 'https://www.gov.uk/government/publications/relationships-education-relationships-and-sex-education-rse-and-health-education' },
   rshePdf: { title: 'DfE, RSHE statutory guidance, July 2025 (PDF)', url: 'https://assets.publishing.service.gov.uk/media/687a3d473f4bde279ef4528c/RSHE_statutory_guidance_-July_2025.pdf' },
   ban: { title: 'DCMS, press release on the social media age rising to 16 (7 December 2026)', url: 'https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027' },
+  banSchools: { title: 'DfE, Social media and under 16s: what schools and colleges should know (8 December 2026)', url: 'https://www.gov.uk/guidance/social-media-and-under-16s-what-schools-and-colleges-should-know' },
 } as const
 
 export type SourceKey = keyof typeof SOURCES
@@ -75,6 +80,9 @@ export type Guide = {
   lead: string
   inShort: string[]
   sections: Section[]
+  /** Set when every fact on this guide was re-read at source after
+   *  GUIDES_CHECKED. Leave it out and the guide uses GUIDES_CHECKED. */
+  checked?: string
 }
 
 export const CHECKER_GUIDES: Guide[] = [
@@ -109,10 +117,10 @@ export const CHECKER_GUIDES: Guide[] = [
       },
       {
         q: 'What does personal development and wellbeing look for?',
-        answer: 'Inspectors gather evidence on whether pupils can recognise the dangers of technology and social media, and the expected standard includes being taught online and offline risks.',
+        answer: 'Inspectors gather evidence on whether pupils can recognise the dangers of technology and social media, and on whether they are taught online and offline risks.',
         blocks: [
           { kind: 'quote', text: 'enabling pupils to recognise the dangers of using technology and social media inappropriately', where: 'Personal development and wellbeing, factors inspectors gather evidence on', source: 'toolkit' },
-          { kind: 'quote', text: 'pupils are taught to recognise online and offline risks to their wellbeing, such as the dangers of sharing personal information and the impact of viewing harmful content online', where: 'Personal development and wellbeing, expected standard', source: 'toolkit' },
+          { kind: 'quote', text: 'pupils are taught to recognise online and offline risks to their wellbeing, such as the dangers of sharing personal information and the impact of viewing harmful content online', where: 'Personal development and wellbeing, the personal development programme (what inspectors gather evidence on)', source: 'toolkit' },
         ],
         sources: ['toolkit'],
       },
@@ -151,6 +159,9 @@ export const CHECKER_GUIDES: Guide[] = [
   },
   {
     slug: 'mobile-phones-in-schools',
+    // Every fact on this guide (D1 to D6, the Ofsted blog, F5 to F12) re-read at
+    // source on 15 December 2026, when its ban answer changed.
+    checked: '2026-12-15',
     metaTitle: 'Mobile phones in schools guidance: what it asks',
     description: 'The DfE mobile phones guidance became statutory on 29 June 2026 and is followed from 1 September. What it asks of heads, what Ofsted checks, and a free checklist.',
     eyebrow: 'For heads and behaviour leads',
@@ -217,13 +228,14 @@ export const CHECKER_GUIDES: Guide[] = [
       },
       {
         q: 'When does the under 16 social media ban start?',
-        answer: 'On 26 May 2027. The government said on 7 December 2026 that the age for social media accounts rises to 16 from that date, under regulations laid in Parliament on 8 December. The duty falls on the platforms, which must check ages.',
+        answer: 'On 26 May 2027, once Parliament approves the regulations. The government said on 7 December 2026 that the age for social media accounts rises to 16 from that date, under regulations laid in Parliament on 8 December that both Houses still have to approve. The duty falls on the platforms, which will have to check ages, not on schools.',
         blocks: [
           { kind: 'quote', text: 'the age for social media accounts will rise to 16 years old from 26 May 2027', where: 'DCMS press release, 7 December 2026', source: 'ban' },
           { kind: 'quote', text: 'Ofcom will publish a list of large services in scope of the regulations by 7 May 2027.', where: 'DCMS press release, 7 December 2026', source: 'ban' },
-          { kind: 'p', text: 'Both Houses of Parliament still have to approve the regulations. Messaging apps, video calls, online games and audio streaming sit outside the rules, so group chats stay open to under 16s.' },
+          { kind: 'quote', text: 'Schools are not expected to monitor or report children simply for using a restricted service.', where: 'DfE guidance for schools and colleges, 8 December 2026', source: 'banSchools' },
+          { kind: 'p', text: 'Services whose main job is messaging, video calls, online games or audio streaming sit outside the rules, so group chats on messaging apps stay open to under 16s.' },
         ],
-        sources: ['ban'],
+        sources: ['ban', 'banSchools'],
       },
     ],
   },
@@ -253,9 +265,9 @@ export const CHECKER_GUIDES: Guide[] = [
         q: 'Do schools have to follow every line?',
         answer: 'Schools must have regard to it. Where a school departs from something the guidance says it should or should not do, it needs good reasons for doing so.',
         blocks: [
-          { kind: 'quote', text: 'Schools must have regard to the guidance and, where they depart from those parts of the guidance which state that they should or should not do something, they will need to have good reasons for doing so.', where: 'RSHE statutory guidance', source: 'rshePdf' },
+          { kind: 'quote', text: 'Schools must have regard to the guidance and, where they depart from those parts of the guidance which state that they should or should not do something, they will need to have good reasons for doing so.', where: 'RSHE statutory guidance, GOV.UK page', source: 'rshe' },
         ],
-        sources: ['rshePdf'],
+        sources: ['rshe'],
       },
       {
         q: 'What does it say about online safety in primary?',
@@ -275,9 +287,9 @@ export const CHECKER_GUIDES: Guide[] = [
       },
       {
         q: 'How does Ofsted connect to RSHE?',
-        answer: 'Through personal development and wellbeing. The expected standard includes teaching online and offline risks, and a curriculum that fails to teach healthy relationships in line with the statutory guidance is listed as likely urgent improvement.',
+        answer: 'Through personal development and wellbeing. Inspectors gather evidence on whether pupils are taught online and offline risks, and a curriculum that fails to teach healthy relationships in line with the statutory guidance is listed as likely urgent improvement.',
         blocks: [
-          { kind: 'quote', text: 'pupils are taught to recognise online and offline risks to their wellbeing, such as the dangers of sharing personal information and the impact of viewing harmful content online', where: 'Personal development and wellbeing, expected standard', source: 'toolkit' },
+          { kind: 'quote', text: 'pupils are taught to recognise online and offline risks to their wellbeing, such as the dangers of sharing personal information and the impact of viewing harmful content online', where: 'Personal development and wellbeing, the personal development programme (what inspectors gather evidence on)', source: 'toolkit' },
           { kind: 'quote', text: 'The curriculum fails to teach pupils about healthy relationships in line with the statutory relationships and sex education guidance.', where: 'Personal development and wellbeing, likely urgent improvement', source: 'toolkit' },
           { kind: 'link', text: 'Every online safety line in the toolkit, and where each sits.', href: '/check/ofsted-online-safety', label: 'What Ofsted looks at on online safety' },
         ],
@@ -325,6 +337,13 @@ export function guideBySlug(slug: string): Guide | undefined {
 }
 
 /** Every path these pages add, for the sitemap (only once live) and the guard. */
+/** The date a guide or area page's facts were last re-read at source, for
+ *  its sitemap lastmod: a guide's own `checked` date, else GUIDES_CHECKED. */
+export function checkedForPath(path: string): string {
+  const g = CHECKER_GUIDES.find(x => `/check/${x.slug}` === path)
+  return g?.checked ?? GUIDES_CHECKED
+}
+
 export function checkerSeoPaths(): string[] {
   return [
     ...CHECKER_GUIDES.map(g => `/check/${g.slug}`),

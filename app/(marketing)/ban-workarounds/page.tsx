@@ -4,7 +4,7 @@ import type { Metadata } from 'next'
 
 export const metadata: Metadata = pageMetadata({
   title: 'Under 16 ban workarounds, and how to lock accounts down',
-  description: 'The under 16 social media ban starts on 26 May 2027 and workarounds are already happening. What children try, why it matters, and how to lock down every account.',
+  description: 'The under 16 social media ban is set to start on 26 May 2027 and workarounds are already happening. What children try, why it matters, and how to lock down every account.',
   path: '/ban-workarounds',
 })
 
@@ -36,7 +36,7 @@ const WORKAROUNDS = [
   {
     icon: '🎮',
     label: 'Gaming platforms',
-    desc: 'Steam, Roblox and Xbox Live all carry social features outside the ban, because online games sit outside the rules. Group chats, voice calls, image sharing and video links all operate freely.',
+    desc: 'Roblox, Xbox Live and Steam all carry group chats, voice calls, image sharing and video links. Services whose main job is online gaming sit outside the ban, and Ofcom names the large services in scope by 7 May 2027.',
     tag: 'Often missed',
     tagBg: 'var(--stage-4)',
     tagColor: 'var(--terracotta)',
@@ -212,7 +212,7 @@ export default function BanWorkaroundsPage() {
             The ban is coming.<br />Workarounds already are.
           </h1>
           <p style={{ color: 'rgba(255,255,255,.88)', fontSize: 'clamp(1rem, 2vw, 1.2rem)', lineHeight: 1.65, maxWidth: '600px', margin: '0 auto 36px' }}>
-            From 26 May 2027 the big social media platforms must keep under 16s off. Children are already learning how to get around it. Here is what that looks like, why it is dangerous, and exactly what to do.
+            From 26 May 2027 the big social media platforms will have to keep under 16s off, once Parliament approves the rules. Children are already learning how to get around it. Here is what that looks like, why it is dangerous, and exactly what to do.
           </p>
           <Link href="/starter-pack" className="btn btn-gold">
             Start my pathway free

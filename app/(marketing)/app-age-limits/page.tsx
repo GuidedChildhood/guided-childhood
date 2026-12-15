@@ -199,7 +199,7 @@ export default function AppAgeLimits() {
             <section aria-labelledby="under-16">
               <h2 id="under-16" style={H2}>The UK under 16 rules</h2>
               <p style={P}>
-                On 7 December 2026 the government said the age for social media accounts in the UK rises to 16 from 26 May 2027, under regulations laid in Parliament on 8 December. The duty falls on the platforms, which must check ages. Ofcom, the regulator, will publish the list of large services in scope by 7 May 2027, and messaging, video calls, online games and audio streaming sit outside the rules. Until then, the ages in the table are each company&apos;s own rules.
+                On 7 December 2026 the government said the age for social media accounts in the UK rises to 16 from 26 May 2027, under regulations laid in Parliament on 8 December, which both Houses still have to approve. The duty falls on the platforms, which will have to check ages. Ofcom, the regulator, will publish the list of large services in scope by 7 May 2027, and services whose main job is messaging, video calls, online games or audio streaming sit outside the rules. Until 26 May 2027 the ages in the table are each company&apos;s own rules, and they stay that way for apps outside the ban.
               </p>
               <p style={SMALL}>
                 Source: <a href="https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027" rel="noopener" target="_blank" style={LINK}>Department for Digital, Culture, Media and Sport, 7 December 2026</a>

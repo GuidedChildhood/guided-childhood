@@ -32,6 +32,25 @@ until Justin reads the new wording.
   November 2026"
 - U16-02 after: "Laid in Parliament on 8 December 2026, waiting for approval by
   both Houses", source now the draft regulations on legislation.gov.uk.
+- U16-02, version 5 (same day, after review): the source title was a
+  description; it is now the instrument's own name, "Draft: The Online Safety
+  (Restriction on Access to Services by Children Under 16) Regulations 2027
+  (legislation.gov.uk, laid 8 Dec 2026)". Before: "Draft Online Safety
+  regulations laid before Parliament for approval (legislation.gov.uk, 8 Dec
+  2026)". The live row matches a rebuild from the register byte for byte.
+
+## schools.requirements OFSTED-03 (found when the toolkit was read again)
+
+Not the ban, but on the same checklist and wrong since 2 December: it called
+the healthy relationships line a "needs attention" indicator, and the toolkit
+lists it under likely urgent improvement (page 51; facts C4). Changed through
+the register the same way, written as version 3; version 2 is the before. Last
+checked is now 15 December and last reviewed is blank until Justin reads it.
+
+- before: "Needs attention indicator: the curriculum fails to teach pupils
+  about healthy relationships in line with the statutory RSE guidance."
+- after: "Likely urgent improvement indicator: the curriculum fails to teach
+  pupils about healthy relationships in line with the statutory RSE guidance."
 
 ## public.scripts, "The account they already have is going to have to go"
 
@@ -45,8 +64,9 @@ id `dff3e98f-2295-4ad5-8418-ef2ea3fca8c9`. Only these sentences changed.
   these apps, it is not in force yet, and it is expected some time next
   spring."
 - say_this after: "the government has said under 16s will not be allowed on
-  these apps from the end of May next year, and Parliament still has to
-  approve it."
+  these apps from 26 May 2027, and Parliament still has to approve it." (The
+  first fix said "from the end of May next year", which turns a year wrong on
+  1 January, when parents are most likely to read it; changed the same day.)
 - why_it_works before: "Be honest about the timing too. It has been announced,
   not passed. Regulations still have to go through Parliament. A parent who
   says it is happening tomorrow and is then wrong for a year has spent trust
@@ -58,6 +78,20 @@ id `dff3e98f-2295-4ad5-8418-ef2ea3fca8c9`. Only these sentences changed.
 
 The embedding was not regenerated: the meaning is unchanged, so search still
 finds the script.
+
+## public.scripts, "The ban conversation" (starter set)
+
+id `3ad6d204-7630-4a62-9015-836d35076f90`, found by the review after the first
+sweep, because none of the searched phrases was in it.
+
+- say_this before: "The law has changed on social media for under-16s. I know
+  that affects you. I want to talk about what that actually means for us, not
+  just say yes or no."
+- say_this after: "The government has said under 16s will be kept off the big
+  social media apps from 26 May 2027. I know that affects you. I want to talk
+  about what that actually means for us, not just say yes or no."
+- why_it_works: "connect the law to the underlying reason" is now "connect the
+  rule to the underlying reason". Nothing else changed; embedding as below.
 
 ## public.expert_knowledge, DiGi's ban forecast
 
@@ -78,9 +112,17 @@ id `1b4ee002-35d4-477d-95ce-a81a20dafd65`.
   speak of the ban as a law that already shapes a pupil's life. Curriculum
   text, so it waits for Justin (the termly review rule) rather than an edit
   here.
-- `public.kid_nudges` 8368a9c9: "when it closes to under 16s next spring".
-  Still true (26 May is spring), so left alone.
-- Four old static pages still served from `public/` (index.html, schools.html,
-  evidence.html, social-billboard-landing.html) carry old ban lines, one of
-  them "The UK under-16 social media law is here". Justin decides whether to
-  retire them.
+- `public.kid_nudges` 8368a9c9: "when it closes to under 16s next spring". One
+  family's own DiGi message from 1 October 2026, not shared text, so it is left
+  as written rather than edited in someone's account.
+- Old static pages still served from `public/` (index.html, schools.html,
+  evidence.html, evidence-report.html, financial-forecast.html,
+  social-billboard-landing.html): their ban sentences now give 26 May 2027 and
+  none calls the ban law (PR 2017). Whether to retire the pages is Justin's.
+- The four Readiness Papers (newsletters for 11 January to 1 February 2027)
+  still say "the Culture Secretary has named March 2027" and that the
+  regulations had not been laid, and paper four is "What to do before March".
+  Flagged in `content/newsletter/running-order.md`; the lines need updating
+  before 11 January, and the slot for paper four is Justin's call.
+- `tools/post-desk/desk-data.json`: the two March ideas are marked out of date.
+  GDC 067 (28 December) says "spring 2027", which is still true.

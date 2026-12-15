@@ -605,7 +605,7 @@ export default async function JoinPage() {
             {[
               { time: 'Tonight', color: 'var(--stage-2)', desc: 'The bedroom rule is in place. Devices sleep in the kitchen. Everyone sleeps better. The conversation took four minutes and the script meant you did not flinch.' },
               { time: 'This term', color: 'var(--stage-5)', desc: 'You have had the algorithm conversation. They come to you when something weird shows up. The door is open. That is the whole thing.' },
-              { time: '26 May 2027', color: 'var(--stage-1)', desc: 'The ban starts. Your child reaches 16 ready. They know how algorithms work, what their digital footprint says about them, and how to get help when something goes wrong online. The switch flips. They are not starting from zero.' },
+              { time: '26 May 2027', color: 'var(--stage-1)', desc: 'The ban is set to start. Your child reaches 16 ready. They know how algorithms work, what their digital footprint says about them, and how to get help when something goes wrong online. The switch flips. They are not starting from zero.' },
             ].map((moment, i) => (
               <div key={i} style={{ background: 'rgba(255,255,255,.06)', border: '1px solid rgba(255,255,255,.1)', borderRadius: 'var(--radius-card)', padding: '28px', textAlign: 'left', position: 'relative', overflow: 'hidden' }}>
                 <div style={{ position: 'absolute', top: 0, left: 0, right: 0, height: '3px', background: moment.color }} />
