@@ -1,0 +1,99 @@
+{
+ "schemaVersion": "1.0.0",
+ "date": "2026-12-15",
+ "startedAt": "2026-12-15T09:20:25.902Z",
+ "stages": [
+  {
+   "stage": "PREFLIGHT",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": null,
+   "at": "2026-12-15T09:20:26.045Z",
+   "commit": "2a740fb9",
+   "attempts": 1
+  },
+  {
+   "stage": "INBOX",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "documents": 0,
+    "note": "the inbox held no new document"
+   },
+   "at": "2026-12-15T09:20:26.091Z",
+   "commit": "2a740fb9",
+   "attempts": 2
+  },
+  {
+   "stage": "DISCOVER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "newRecords": 12,
+    "total": 345
+   },
+   "at": "2026-12-15T09:30:29.951Z",
+   "commit": "2a740fb9",
+   "attempts": 1
+  },
+  {
+   "stage": "DOSSIER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": 4,
+    "confirmed": 4,
+    "unconfirmed": []
+   },
+   "at": "2026-12-15T09:30:30.921Z",
+   "commit": "2a740fb9",
+   "attempts": 1
+  },
+  {
+   "stage": "REVIEW",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "3 reviewed, all CORE: GDC-RR-5429fdbed3 EDIT (US NSCH family routines, association only, full text read), GDC-RR-29accf2d4b REJECT (suicide means restriction review, no proof path, no effectiveness data), GDC-RR-4ddfdd8709 HOLD (legal analysis, article text unreachable). 66 verified records wait for later runs"
+   ],
+   "detail": null,
+   "at": "2026-12-15T09:32:42.292Z",
+   "commit": "2a740fb9",
+   "attempts": 2
+  },
+  {
+   "stage": "HANDOFFS",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": [
+     {
+      "researchId": "GDC-RR-5429fdbed3",
+      "gdcPostNumber": "107",
+      "handoffVersion": 1
+     }
+    ],
+    "alreadyCurrent": [
+     "GDC-RR-27ae08eb23"
+    ],
+    "duplicateCheck": {
+     "GDC-RR-27ae08eb23": "OVERLAP",
+     "GDC-RR-5429fdbed3": "OVERLAP"
+    },
+    "queue": [
+     "GDC-RR-5429fdbed3",
+     "GDC-RR-27ae08eb23"
+    ]
+   },
+   "at": "2026-12-15T09:32:43.169Z",
+   "commit": "2a740fb9",
+   "attempts": 1
+  }
+ ],
+ "updatedAt": "2026-12-15T09:32:43.202Z"
+}

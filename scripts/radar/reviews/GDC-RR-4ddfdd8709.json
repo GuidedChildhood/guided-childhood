@@ -1,0 +1,72 @@
+{
+  "studyId": "GDC-RR-4ddfdd8709",
+  "reviewedAt": "2026-12-15T09:32:38.000Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 15 December 2026",
+  "verdict": "HOLD",
+  "editorialPriority": "LOW",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "reviewBasis": "The Crossref record and the publisher deposited abstract for doi 10.67255/3135-3665-2026-4-183-195, in the register. The article page at vestnik-parlamentarizma.kz returned only the journal name and no article text, so the body, the legal sources and the conclusions were not read.",
+  "claims": [
+    {
+      "claim": "The article compares Kazakhstan's proposal to restrict registration on online platforms for under 16s with the Polish proposal UD492 on a minimum age for social networking services.",
+      "status": "VERIFIED",
+      "basis": "Publisher abstract. This describes what the article is about, not any finding."
+    },
+    {
+      "claim": "The article proposes that proportionality be assessed at two levels, scope of the restriction and method of age assurance, and favours disclosing only the minimum information needed to show the age threshold is met.",
+      "status": "REQUIRES SOURCE",
+      "basis": "Abstract only. The reasoning, sources and conclusions were not read, so the author's own words and qualifications are unchecked."
+    }
+  ],
+  "verifiedStatistics": [],
+  "notQuotable": [
+    "any claim about what the article concludes beyond the abstract",
+    "that age restrictions or age assurance protect or harm children, this is a legal analysis with no outcome data",
+    "any claim about Kazakhstan or Poland law in force, both are proposals"
+  ],
+  "recommendedPlatforms": [],
+  "urgency": "None.",
+  "evidenceConfidence": "NONE as evidence about children. A legal comparison of two proposals, read as an abstract only.",
+  "limitations": [
+    "Abstract only, the full text could not be reached.",
+    "A formal legal analysis, with no data about children's outcomes.",
+    "About two foreign proposals, neither UK law."
+  ],
+  "contradictoryEvidence": [
+    "No outside work was searched in this run."
+  ],
+  "whatThisDoesNotProve": [
+    "That an age restriction works or is safe for children.",
+    "That the UK should or should not follow either proposal.",
+    "That Guided Childhood's approach is right or needed."
+  ],
+  "mediaMisrepresentation": "Coverage was not searched. The likely misreading is a headline that an age ban is compatible with privacy, when the article is an author's proposal about conditions.",
+  "gdcBeliefs": [
+    "Evidence or silence. A foreign legal analysis has no proof path in the product, and we stay ban neutral. A post would be policy commentary and not something we can show.",
+    "A finding about age assurance that sounds supportive of a plan over a ban would flatter us, and it was not read in full, so it cannot be used."
+  ],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "recommendedAudience": "Nobody.",
+  "unresolvedQuestions": [
+    "Whether the full text can be reached another way. It would still have no proof path in the product, so a new review would likely be a REJECT."
+  ],
+  "verification": {
+    "originalSource": "Not read in full. The publisher page returned no article text in this run, so only the Crossref record and deposited abstract were read.",
+    "publicationDate": "14 December 2026 per Crossref and the dossier, one day ago. Not in the future.",
+    "statisticsAndDenominators": "No statistics. The abstract reports none and the body was not read.",
+    "sampleAndPopulation": "No sample. It analyses two legislative initiatives, one from Kazakhstan and one from Poland.",
+    "researchDesign": "Formal legal and comparative legal methods, per the abstract. It is not empirical research and cannot bear a claim about outcomes.",
+    "correlationOrCausation": "Not applicable, there is no finding about children. Nothing may be worded as if the article shows protection or harm.",
+    "counterEvidence": "None searched in this run.",
+    "strongestObjection": "A careful sceptic would say that a legal analysis of proposals tells us what the author thinks the law should require, and nothing about whether any restriction helps a child.",
+    "practicalImplications": "Nothing for a parent or teacher to do.",
+    "claimsNotToMake": "Do not say what the article concludes, that either proposal is law, or that age assurance protects children. Never claim an outcome for a child."
+  }
+}

@@ -28799,7 +28799,7 @@
    "abstract": "Bullying and other related forms of victimization among children and adolescents are major global public health concerns with long-lasting mental, social, and developmental consequences. However, the long-term evolution of research, thematic structure, and geographic distribution remains incompletely understood. The current study aimed to map the geographic distribution, evolution, and thematic structure of research on bullying and related forms of victimization and their associated health outcomes. We conducted a bibliometric study and topic modeling analysis of 1,940 publications indexed in MEDLINE, Scopus, and the Web of Science Core Collection databases from 1974 to 2024. Bibliometric indicators, thematic evolution, and conceptual structure were analyzed using R-based tools. The network visualization approach was used to examine collaboration patterns and keyword relationships. Research has evolved significantly over the past five decades. Early research (1980s-1990s) emphasized institutional and family-based child maltreatment, followed by school-based peer victimization in the 2000s, and more recently, cyberbullying and digital environments. Mental health outcomes, including depression, suicidal ideation, and substance use, now dominate the field, while long-term consequences of childhood abuse remain consistently studied. Thematic analysis revealed distinct research trajectories across related victimization domains, with a notable disconnect between home- and school-based victimization research. These patterns show differences in terminology and research emphasis across fields. Therefore, the findings should not be interpreted as definitive evidence of isolated research silos. Research output is highly concentrated in high-income regions, particularly North America and Europe, which together account for approximately 90% of publications. This regional imbalance shows unequal representation in knowledge and research output, potentially limiting the global generalizability of existing scientific evidence. Bullying research is increasingly specialized and digitally focused, with growing emphasis on mental health. Persistent global inequities and differences in research focus across domains may limit the integration of evidence needed to inform comprehensive prevention approaches. Greater interdisciplinary integration and broader geographic representation are needed to address the full spectrum of victimization and its health impacts.",
    "isPreprint": false,
    "peerReviewed": true,
-   "pubTypes": "Review; Journal Article",
+   "pubTypes": "Journal Article",
    "grants": [],
    "citedBy": 0,
    "openAccess": false,
@@ -28829,15 +28829,15 @@
     ]
    },
    "windowSearched": {
-    "since": "2026-12-11",
-    "until": "2026-12-14"
+    "since": "2026-12-12",
+    "until": "2026-12-15"
    },
    "studyId": "GDC-RR-897e3851fa",
-   "version": 2,
+   "version": 3,
    "firstFound": "2026-12-14T09:32:22.555Z",
-   "lastChecked": "2026-12-14T09:32:24.428Z",
-   "changeReason": "automatic dossier: RECORD CONFIRMED",
-   "changedBy": "radar:dossier",
+   "lastChecked": "2026-12-15T09:30:29.871Z",
+   "changeReason": "discovery run, streams 03,08,12,15,19,22",
+   "changedBy": "radar:discover",
    "dossier": {
     "studyId": "GDC-RR-897e3851fa",
     "checkedAt": "2026-12-14T09:32:24.200Z",
@@ -28922,7 +28922,7 @@
    "foundBy": [
     "europepmc"
    ],
-   "status": "VERIFIED",
+   "status": "REJECTED",
    "relevanceScore": 9,
    "relevanceBand": "CORE",
    "relevanceParts": {
@@ -28941,11 +28941,11 @@
     "until": "2026-12-14"
    },
    "studyId": "GDC-RR-29accf2d4b",
-   "version": 2,
+   "version": 5,
    "firstFound": "2026-12-14T09:32:22.569Z",
-   "lastChecked": "2026-12-14T09:32:23.753Z",
-   "changeReason": "automatic dossier: RECORD CONFIRMED",
-   "changedBy": "radar:dossier",
+   "lastChecked": "2026-12-15T09:32:38.224Z",
+   "changeReason": "REVIEW: PASS",
+   "changedBy": "radar:pipeline",
    "dossier": {
     "studyId": "GDC-RR-29accf2d4b",
     "checkedAt": "2026-12-14T09:32:23.615Z",
@@ -29006,7 +29006,97 @@
     "citedBy": 0,
     "automaticVerdict": "RECORD CONFIRMED"
    },
-   "claudeStatus": "PENDING"
+   "claudeStatus": "CLAUDE REVIEWED",
+   "gate": {
+    "verdict": "PASS",
+    "stage": "REVIEW",
+    "reasons": [],
+    "at": "2026-12-15T09:32:38.217Z"
+   },
+   "claudeReview": {
+    "studyId": "GDC-RR-29accf2d4b",
+    "reviewedAt": "2026-12-15T09:32:38.000Z",
+    "reviewedBy": "Claude Code, scheduled morning run, 15 December 2026",
+    "verdict": "REJECT",
+    "editorialPriority": "LOW",
+    "proposedTitle": null,
+    "proposedAngle": null,
+    "reviewBasis": "The PLOS Mental Health article page (3(12): e0000617, doi 10.1371/journal.pmen.0000617), read in this run: abstract, methods, results, limitations and conclusions as returned by the page. Tables of the individual studies were not read.",
+    "claims": [
+     {
+      "claim": "The review was pre registered (PROSPERO CRD42024464980), searched four databases to 14 January 2026 and included 15 studies published between 1997 and 2025.",
+      "status": "VERIFIED",
+      "basis": "Methods and results, article page: PubMed, Embase, PsycINFO and Scopus, 1,261 unique records screened, 47 full texts, 15 included."
+     },
+     {
+      "claim": "Caregivers generally accepted lethal means counselling and safe storage devices, and implementation ranged from 50 to 91 percent depending on the means.",
+      "status": "VERIFIED",
+      "basis": "Abstract and results: acceptance of 65 to 97 percent for storage practices in the abstract, 89 to 96 percent for a medication lockbox or lock bag and 65 percent for a cable lock in the results. The abstract and the results text give slightly different ranges, which is a reason not to quote either without the tables."
+     },
+     {
+      "claim": "None of the included studies reported effects on suicidal ideation, attempts or suicide.",
+      "status": "VERIFIED",
+      "basis": "Results and conclusions: the authors state there is no data regarding clinical effectiveness."
+     },
+     {
+      "claim": "The studies were set in emergency departments and hospitals for children presenting with suicidal ideation, mostly in the USA, with follow up mostly under one month.",
+      "status": "VERIFIED",
+      "basis": "Included studies and limitations, article page."
+     }
+    ],
+    "verifiedStatistics": [],
+    "notQuotable": [
+     "any figure from this review, the topic is not one we post on and the figures differ between abstract and results",
+     "that restricting access to means prevents suicide, the review found no effectiveness data",
+     "any detail of methods or means",
+     "any claim connecting this to screens, social media or our product"
+    ],
+    "recommendedPlatforms": [],
+    "urgency": "None.",
+    "evidenceConfidence": "HIGH that the review says its evidence base has no effectiveness data. NONE as support for anything we make or say.",
+    "limitations": [
+     "Clinical settings, children already presenting with suicidal ideation, mostly in the USA.",
+     "Short follow up, mostly 30 days or less.",
+     "Studies too varied to pool, so there is no meta analysis.",
+     "No study measured whether suicidal behaviour fell."
+    ],
+    "contradictoryEvidence": [
+     "No outside work was searched in this run. Broader evidence on means restriction exists outside this review and was not weighed."
+    ],
+    "whatThisDoesNotProve": [
+     "That means restriction does or does not prevent suicide in children.",
+     "That any parent tool, ours included, has a role in suicide prevention.",
+     "Anything about screens, phones or social media."
+    ],
+    "mediaMisrepresentation": "Coverage was not searched. The likely misreading is that the review found means restriction works, when it found only that parents accept it and that no study measured the outcome.",
+    "gdcBeliefs": [
+     "Evidence or silence. This is a clinical suicide prevention review with no proof path in our product, and we do not post about methods of self harm. Linking it to us would be unsafe and would not be evidence of anything we built.",
+     "Nothing we make diagnoses, treats or prevents. A post here would sit outside what the product does."
+    ],
+    "productImplications": {
+     "digitalPathwayOS": "No change.",
+     "schoolLesson": "No change.",
+     "parentTool": "No change. A parent who is worried about their child's safety is pointed to a professional and to emergency help, not to a post.",
+     "digi": "No change. DiGi points a serious worry to a professional.",
+     "historyChecker": "No change."
+    },
+    "recommendedAudience": "Nobody.",
+    "unresolvedQuestions": [],
+    "verification": {
+     "originalSource": "Read the PLOS Mental Health article page in this run, abstract, methods, results, limitations and conclusions. The tables of individual studies were not read.",
+     "publicationDate": "Published 11 December 2026 per the article page, matching the dossier. Not in the future.",
+     "statisticsAndDenominators": "15 studies from 1,261 unique records, sample sizes 49 to 1,675 per study. Acceptance ranges are quoted differently in the abstract and the results, so no percentage is cleared.",
+     "sampleAndPopulation": "Children and adolescents, mostly under 18, who came to an emergency department or hospital with suicidal ideation, mostly in the USA and mostly White or unreported.",
+     "researchDesign": "Pre registered systematic review under PRISMA, with no meta analysis because the studies were too varied.",
+     "correlationOrCausation": "Not applicable. The review reports acceptability and uptake, and no outcome data.",
+     "counterEvidence": "None searched in this run.",
+     "strongestObjection": "A careful sceptic would say a review that found no effectiveness data supports no conclusion about prevention, and that quoting its acceptance figures would imply a benefit it did not measure.",
+     "practicalImplications": "None for a post. A parent with a safety worry should speak to a professional.",
+     "claimsNotToMake": "Do not say means restriction prevents suicide, do not describe any means, and do not link this to screens or to our product. Never claim an outcome for a child."
+    },
+    "storedAt": "scripts/radar/reviews/GDC-RR-29accf2d4b.json"
+   },
+   "editorialPriority": "LOW"
   },
   "GDC-RR-f151bc9378": {
    "title": "Identifying Food Parenting Patterns in Turkish Mothers: Associations with Children's Eating Behaviours, BMI, Mealtime Screen Use, and Parental Stress.",
@@ -29044,13 +29134,13 @@
     "uk": []
    },
    "windowSearched": {
-    "since": "2026-12-11",
-    "until": "2026-12-14"
+    "since": "2026-12-12",
+    "until": "2026-12-15"
    },
    "studyId": "GDC-RR-f151bc9378",
-   "version": 1,
+   "version": 2,
    "firstFound": "2026-12-14T09:32:22.582Z",
-   "lastChecked": "2026-12-14T09:32:22.582Z",
+   "lastChecked": "2026-12-15T09:30:29.885Z",
    "changeReason": "discovery run, streams 07,08,09,19",
    "changedBy": "radar:discover"
   },
@@ -29078,7 +29168,8 @@
     "20"
    ],
    "foundBy": [
-    "europepmc"
+    "europepmc",
+    "medrxiv"
    ],
    "status": "DISCOVERED",
    "relevanceScore": 0,
@@ -29092,13 +29183,13 @@
     "uk": []
    },
    "windowSearched": {
-    "since": "2026-12-11",
-    "until": "2026-12-14"
+    "since": "2026-12-12",
+    "until": "2026-12-15"
    },
    "studyId": "GDC-RR-49e2961cf0",
-   "version": 1,
+   "version": 2,
    "firstFound": "2026-12-14T09:32:22.595Z",
-   "lastChecked": "2026-12-14T09:32:22.595Z",
+   "lastChecked": "2026-12-15T09:30:29.901Z",
    "changeReason": "discovery run, streams 03,04,05,19,20",
    "changedBy": "radar:discover"
   },
@@ -29124,7 +29215,7 @@
    "foundBy": [
     "crossref"
    ],
-   "status": "VERIFIED",
+   "status": "HOLD",
    "relevanceScore": 9,
    "relevanceBand": "CORE",
    "relevanceParts": {
@@ -29141,11 +29232,11 @@
     "until": "2026-12-14"
    },
    "studyId": "GDC-RR-4ddfdd8709",
-   "version": 2,
+   "version": 5,
    "firstFound": "2026-12-14T09:32:22.606Z",
-   "lastChecked": "2026-12-14T09:32:23.972Z",
-   "changeReason": "automatic dossier: RECORD CONFIRMED",
-   "changedBy": "radar:dossier",
+   "lastChecked": "2026-12-15T09:32:38.332Z",
+   "changeReason": "REVIEW: PASS",
+   "changedBy": "radar:pipeline",
    "dossier": {
     "studyId": "GDC-RR-4ddfdd8709",
     "checkedAt": "2026-12-14T09:32:23.763Z",
@@ -29200,7 +29291,87 @@
     "citedBy": 0,
     "automaticVerdict": "RECORD CONFIRMED"
    },
-   "claudeStatus": "PENDING"
+   "claudeStatus": "CLAUDE REVIEWED",
+   "gate": {
+    "verdict": "PASS",
+    "stage": "REVIEW",
+    "reasons": [],
+    "at": "2026-12-15T09:32:38.326Z"
+   },
+   "claudeReview": {
+    "studyId": "GDC-RR-4ddfdd8709",
+    "reviewedAt": "2026-12-15T09:32:38.000Z",
+    "reviewedBy": "Claude Code, scheduled morning run, 15 December 2026",
+    "verdict": "HOLD",
+    "editorialPriority": "LOW",
+    "proposedTitle": null,
+    "proposedAngle": null,
+    "reviewBasis": "The Crossref record and the publisher deposited abstract for doi 10.67255/3135-3665-2026-4-183-195, in the register. The article page at vestnik-parlamentarizma.kz returned only the journal name and no article text, so the body, the legal sources and the conclusions were not read.",
+    "claims": [
+     {
+      "claim": "The article compares Kazakhstan's proposal to restrict registration on online platforms for under 16s with the Polish proposal UD492 on a minimum age for social networking services.",
+      "status": "VERIFIED",
+      "basis": "Publisher abstract. This describes what the article is about, not any finding."
+     },
+     {
+      "claim": "The article proposes that proportionality be assessed at two levels, scope of the restriction and method of age assurance, and favours disclosing only the minimum information needed to show the age threshold is met.",
+      "status": "REQUIRES SOURCE",
+      "basis": "Abstract only. The reasoning, sources and conclusions were not read, so the author's own words and qualifications are unchecked."
+     }
+    ],
+    "verifiedStatistics": [],
+    "notQuotable": [
+     "any claim about what the article concludes beyond the abstract",
+     "that age restrictions or age assurance protect or harm children, this is a legal analysis with no outcome data",
+     "any claim about Kazakhstan or Poland law in force, both are proposals"
+    ],
+    "recommendedPlatforms": [],
+    "urgency": "None.",
+    "evidenceConfidence": "NONE as evidence about children. A legal comparison of two proposals, read as an abstract only.",
+    "limitations": [
+     "Abstract only, the full text could not be reached.",
+     "A formal legal analysis, with no data about children's outcomes.",
+     "About two foreign proposals, neither UK law."
+    ],
+    "contradictoryEvidence": [
+     "No outside work was searched in this run."
+    ],
+    "whatThisDoesNotProve": [
+     "That an age restriction works or is safe for children.",
+     "That the UK should or should not follow either proposal.",
+     "That Guided Childhood's approach is right or needed."
+    ],
+    "mediaMisrepresentation": "Coverage was not searched. The likely misreading is a headline that an age ban is compatible with privacy, when the article is an author's proposal about conditions.",
+    "gdcBeliefs": [
+     "Evidence or silence. A foreign legal analysis has no proof path in the product, and we stay ban neutral. A post would be policy commentary and not something we can show.",
+     "A finding about age assurance that sounds supportive of a plan over a ban would flatter us, and it was not read in full, so it cannot be used."
+    ],
+    "productImplications": {
+     "digitalPathwayOS": "No change.",
+     "schoolLesson": "No change.",
+     "parentTool": "No change.",
+     "digi": "No change.",
+     "historyChecker": "No change."
+    },
+    "recommendedAudience": "Nobody.",
+    "unresolvedQuestions": [
+     "Whether the full text can be reached another way. It would still have no proof path in the product, so a new review would likely be a REJECT."
+    ],
+    "verification": {
+     "originalSource": "Not read in full. The publisher page returned no article text in this run, so only the Crossref record and deposited abstract were read.",
+     "publicationDate": "14 December 2026 per Crossref and the dossier, one day ago. Not in the future.",
+     "statisticsAndDenominators": "No statistics. The abstract reports none and the body was not read.",
+     "sampleAndPopulation": "No sample. It analyses two legislative initiatives, one from Kazakhstan and one from Poland.",
+     "researchDesign": "Formal legal and comparative legal methods, per the abstract. It is not empirical research and cannot bear a claim about outcomes.",
+     "correlationOrCausation": "Not applicable, there is no finding about children. Nothing may be worded as if the article shows protection or harm.",
+     "counterEvidence": "None searched in this run.",
+     "strongestObjection": "A careful sceptic would say that a legal analysis of proposals tells us what the author thinks the law should require, and nothing about whether any restriction helps a child.",
+     "practicalImplications": "Nothing for a parent or teacher to do.",
+     "claimsNotToMake": "Do not say what the article concludes, that either proposal is law, or that age assurance protects children. Never claim an outcome for a child."
+    },
+    "storedAt": "scripts/radar/reviews/GDC-RR-4ddfdd8709.json"
+   },
+   "editorialPriority": "LOW"
   },
   "GDC-RR-4cd666fdde": {
    "title": "Negotiating the Third Age: Family as Constraint or Cornerstone in China.",
@@ -29336,6 +29507,927 @@
    "firstFound": "2026-12-14T09:32:22.644Z",
    "lastChecked": "2026-12-14T09:32:22.644Z",
    "changeReason": "discovery run, streams 04,09,19,23",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-491cf14eca": {
+   "title": "Leveraging Insights from Social Media to Enhance Understanding of the Psychological Impact of Dermatological Conditions: The LISTEN-UP Study.",
+   "doi": "10.1007/s13555-026-02012-5",
+   "pmid": "43181008",
+   "pmcid": null,
+   "url": "https://doi.org/10.1007/s13555-026-02012-5",
+   "journal": "Dermatology and therapy",
+   "published": "2026-12-13",
+   "authors": "Williams DT, Baines RL, Barea A, Mooney N, Logusso G, Dodd K.",
+   "abstract": "<h4>Introduction</h4>Chronic dry skin conditions such as psoriasis and eczema carry a substantial psychological burden, yet patient-reported experiences remain under-used in clinical assessment. Social media listening (SML), the systematic analysis of unsolicited user-generated online content, can capture these experiences at scale. This study aimed to characterise the psychosocial impact of these conditions from the patient perspective.<h4>Methods</h4>English-language posts published between January 2022 and December 2023 across 162 social media platforms, online forums and blogs were retrieved using the Digimind platform. Eligible posts referred to a chronic dry or inflammatory skin condition (including psoriasis, eczema/dermatitis and xerosis), a mental health outcome and a first-person experience. Topics were identified using rapid automated keyword extraction, and a random sample stratified by topic and platform was analysed using inductive thematic analysis.<h4>Results</h4>From 189,785 candidate posts, 6080 posts from 4092 unique contributors were analysed. Four themes emerged: (i) connectivity and relationships; (ii) mental, emotional and social wellbeing; (iii) stigma and discrimination; and (iv) sleep. Contributors described low self-esteem and fear of being unlovable, withdrawal from dating and intimacy, suicidal ideation, refusal of services due to perceived contagiousness, and sleep disruption affecting patients, partners and parents of affected children.<h4>Conclusions</h4>SML captured a rich, multi-dimensional picture of the psychosocial burden of chronic dry skin conditions, extending to partners and caregivers. Several reported experiences, notably suicidal ideation and discrimination in everyday settings, are not explicitly addressed by commonly used instruments such as the Dermatology Life Quality Index. SML is a scalable, patient-centred approach that may complement established patient-reported outcome measures and inform their future refinement. Infographic available for this article.<h4>Infographic</h4>A social media listening study of chronic dry skin conditions identified four themes: relationships and self-esteem; mental, emotional and social wellbeing, including suicidal ideation; stigma and discrimination; and itch-related sleep loss. Researchers analyzed 6,080 posts from 4,092 contributors, selected from 189,785 candidate posts. The study notes that commonly used tools such as the Dermatology Life Quality Index do not explicitly address suicidal ideation or discrimination in everyday settings, and that social media listening may complement established patient-reported outcome measures.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "Journal Article",
+   "grants": [],
+   "citedBy": 0,
+   "openAccess": false,
+   "streams": [
+    "03",
+    "04",
+    "06",
+    "15",
+    "19"
+   ],
+   "foundBy": [
+    "europepmc"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 2,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [
+     "+5 \\bsocial media\\b",
+     "+3 \\bself-?harm|suicid",
+     "+2 \\bsleep\\b"
+    ],
+    "method": [],
+    "penalty": [
+     "-4 \\bprimary care|clinician|physician",
+     "-4 \\bveterinar|dental|dermatolog|opht"
+    ],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-12",
+    "until": "2026-12-15"
+   },
+   "studyId": "GDC-RR-491cf14eca",
+   "version": 1,
+   "firstFound": "2026-12-15T09:30:29.705Z",
+   "lastChecked": "2026-12-15T09:30:29.705Z",
+   "changeReason": "discovery run, streams 03,04,06,15,19",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-7cc62f11d5": {
+   "title": "Baseline emotional distress predicts psychological response to a social media reduction intervention in distressed youth: a precision mental health approach.",
+   "doi": "10.1016/j.jad.2026.122426",
+   "pmid": "42648555",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/42648555/",
+   "journal": "Journal of affective disorders",
+   "published": "2026-12-15",
+   "authors": "Lopes MVV, Davis CG, Goldfield GS",
+   "abstract": "",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "Journal Article; Randomized Controlled Trial",
+   "grants": [],
+   "streams": [
+    "03",
+    "22"
+   ],
+   "foundBy": [
+    "pubmed"
+   ],
+   "status": "VERIFIED",
+   "relevanceScore": 5,
+   "relevanceBand": "ADJACENT",
+   "relevanceParts": {
+    "core": [
+     "+5 \\bsocial media\\b"
+    ],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-12",
+    "until": "2026-12-15"
+   },
+   "studyId": "GDC-RR-7cc62f11d5",
+   "version": 2,
+   "firstFound": "2026-12-15T09:30:29.725Z",
+   "lastChecked": "2026-12-15T09:30:30.912Z",
+   "changeReason": "automatic dossier: RECORD CONFIRMED",
+   "changedBy": "radar:dossier",
+   "dossier": {
+    "studyId": "GDC-RR-7cc62f11d5",
+    "checkedAt": "2026-12-15T09:30:30.670Z",
+    "doi": "10.1016/j.jad.2026.122426",
+    "doiResolves": true,
+    "canonicalTitle": "Baseline emotional distress predicts psychological response to a social media reduction intervention in distressed youth: a precision mental health approach.",
+    "indexedDate": "2026-12-15",
+    "crossrefOnlineDate": "2026-12",
+    "datesAgree": true,
+    "peerReviewed": true,
+    "isPreprint": false,
+    "journal": "Journal of affective disorders",
+    "sampleSize": null,
+    "ageRange": null,
+    "country": null,
+    "design": "randomised controlled trial",
+    "followUp": null,
+    "exposureStated": null,
+    "statistics": {
+     "hasConfidenceInterval": false,
+     "hasPValue": false,
+     "hasEffectSize": false,
+     "hasAbsoluteRisk": false,
+     "quotedNumbers": []
+    },
+    "limitationsStated": false,
+    "attritionStated": false,
+    "funding": [],
+    "conflictsStated": false,
+    "preregistered": false,
+    "abstractClaimsCause": false,
+    "abstractHedges": true,
+    "abstractAvailable": false,
+    "fullTextChecked": false,
+    "automaticChecks": [
+     "DOI resolved through Crossref",
+     "a dated, identifiable primary record exists"
+    ],
+    "requiresClaude": [
+     "C. whether the causal inference is justified",
+     "D. the strongest contradictory or null study",
+     "E. whether media coverage overstates the finding",
+     "G. UK relevance, policy status and safeguarding implications",
+     "H. a claim by claim VERIFIED / QUALIFIED / UNSUPPORTED / REQUIRES SOURCE verdict"
+    ],
+    "claudeStatus": "PENDING",
+    "notes": [
+     "no usable abstract reached this container, so sample size, design and statistics could not be extracted. Full text needed before any figure is quoted.",
+     "sample size not extractable: do not quote an N",
+     "no effect size found in the available text: do not describe the size of the finding",
+     "no confidence interval found: do not present the estimate as precise"
+    ],
+    "citedBy": 0,
+    "automaticVerdict": "RECORD CONFIRMED"
+   },
+   "claudeStatus": "PENDING"
+  },
+  "GDC-RR-4b0101897b": {
+   "title": "Sustainable digital advertising and eco-conscious responses among Generation Alpha and late Generation Z",
+   "doi": "10.1108/yc-07-2026-3406",
+   "pmid": null,
+   "url": "https://doi.org/10.1108/yc-07-2026-3406",
+   "journal": "Young Consumers",
+   "published": "2026-12-15",
+   "authors": "Aman Sharma, Bhuvanesh Kumar Sharma",
+   "abstract": "Purpose This study aims to examine how exposure to sustainable digital advertising relates to the environmental knowledge, perceived authenticity and trust, eco-conscious attitudes and eco-conscious outcomes of Indian children aged 6–15 years and the social conditions that govern this process. Design/methodology/approach Study 1 comprises 26 interviews with parents, children and educators in India. Study 2 tests a Stimulus–Organism–Response and ABC attitude model on 468 Indian children aged 6–15 years (parent-proxy reports for ages 6–10 years; supervised self-reports for ages 11–15 years), using covariance-based SEM. Findings Advertising exposure predicted environmental knowledge and perceived authenticity, both associated with eco-conscious attitudes; attitudes and knowledge predicted the eco-conscious outcome, which reflects self-reported green purchase preferences, intentions and choices at ages 11–15 years but parent-observed preferences at ages 6–10 years, with family advocacy in both. Exposure is also indirectly associated with the outcome through knowledge and attitude in series. Social influence is associated with a stronger attitude–outcome relationship in both groups, and parental mediation with a stronger exposure–knowledge relationship, reaching significance only at ages 6–10 years, although a direct test showed no significant group difference. All findings are cross-sectional associations, and because reporter type changes with age, group differences cannot be attributed to reporter type or age alone. Practical implications Marketers and policymakers gain guidance for authentic, developmentally appropriate sustainability communication that credibly educates children, substantiates green claims and mobilises parental and peer engagement. Originality/value This study specifies a serial cognitive–affective–behavioural mechanism, positions perceived authenticity as an early credibility safeguard against greenwashing and models parental mediation, drawing on consumer socialisation, for digitally native minors.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "05",
+    "08",
+    "19",
+    "23"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 2,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [
+     "+2 \\bparent(al)? report|self-?report|"
+    ],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-12",
+    "until": "2026-12-15"
+   },
+   "studyId": "GDC-RR-4b0101897b",
+   "version": 1,
+   "firstFound": "2026-12-15T09:30:29.745Z",
+   "lastChecked": "2026-12-15T09:30:29.745Z",
+   "changeReason": "discovery run, streams 05,08,19,23",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-63739b1d71": {
+   "title": "Designing Against Disparities: Equity Considerations for Pediatric Hospital at Home.",
+   "doi": "10.1542/hpeds.2026-009608",
+   "pmid": "43181373",
+   "pmcid": null,
+   "url": "https://doi.org/10.1542/hpeds.2026-009608",
+   "journal": "Hospital pediatrics",
+   "published": "2026-12-14",
+   "authors": "Slemmer A, Tyler A, Sprauer S, Hoff M.",
+   "abstract": "Pediatric Hospital at Home (HaH) is an emerging model of acute care delivery that provides hospital-level services in the home as a substitute for conventional hospitalization. Although HaH offers a promising alternative, experience from other health care innovations demonstrates how new models of care may perpetuate existing disparities or introduce new ones if equity is not considered from the beginning. This Health Equity Rounds uses the case of a child hospitalized with pneumonia and an asthma exacerbation to illustrate how factors beyond clinical eligibility may influence participation in HaH. Caregiver work constraints, language and digital access, housing and household circumstances, and trust and privacy concerns may all shape a family's ability to participate. Drawing on lessons from telehealth and adult HaH, we describe multilevel domains that may influence equitable pediatric HaH design and implementation. We propose an equity-focused implementation framework and principles of cocreation to guide program development by incorporating perspectives from patients, caregivers, communities, and clinical and operational partners. We also describe program-design opportunities to mitigate potential inequities, including standardized eligibility processes, caregiver support, accessible technology and language services, and equity-focused evaluation. As health systems explore pediatric HaH, intentional attention to equity throughout program design, implementation, and evaluation can help expand access while minimizing the risk of reinforcing or introducing disparities.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "Journal Article",
+   "grants": [],
+   "citedBy": 0,
+   "openAccess": false,
+   "streams": [
+    "05",
+    "06",
+    "13",
+    "19",
+    "21"
+   ],
+   "foundBy": [
+    "europepmc"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": -4,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [
+     "-4 \\bprimary care|clinician|physician"
+    ],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-12",
+    "until": "2026-12-15"
+   },
+   "studyId": "GDC-RR-63739b1d71",
+   "version": 1,
+   "firstFound": "2026-12-15T09:30:29.760Z",
+   "lastChecked": "2026-12-15T09:30:29.760Z",
+   "changeReason": "discovery run, streams 05,06,13,19,21",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-5429fdbed3": {
+   "title": "Family routines and co-occurring high screen time, short sleep, and low outdoor play in US preschool children: repeated cross-sectional analyses of the National Survey of Children’s Health, 2023–2025",
+   "doi": "10.3389/fpubh.2026.2034147",
+   "pmid": null,
+   "url": "https://doi.org/10.3389/fpubh.2026.2034147",
+   "journal": "Frontiers in Public Health",
+   "published": "2026-12-15",
+   "authors": "Li Liu, Weining Fei, Zile Fan",
+   "abstract": "Background Screen time, sleep, and outdoor play share a young child’s day, which family routines structure. Whether the number of infrequent routines is associated with how many of these behaviors reach unfavorable levels has not been tested nationally. Methods We analyzed children aged 3–5 years in the 2023 ( n = 11,691) and 2024 ( n = 7,287) National Survey of Children’s Health. The primary outcome was two or more of high screen time (≥3 h on most weekdays), short sleep (≤8 h/day including naps), and low outdoor play (≤1 h/day on weekdays or weekend days). The exposure was the number of infrequent routines: reading, storytelling or singing, and family meals on 0–3 days a week, and irregular bedtime. Survey-weighted Poisson regression analyses yielded ratios (adjusted prevalence ratios [aPRs]) adjusted for child age, sex, race and ethnicity, poverty ratio, adult education, and family structure. The 2025 survey ( n = 6,398) omitted outdoor play and could test only screen time and sleep, under a prior plan. Results Two or more unfavorable behaviors affected 17.4% of children in 2023 and 17.5% in 2024, as well as approximately 40% with guideline-aligned cut-points. Against no infrequent routine, aPRs for one, two, and three or four were 1.63 (95% confidence interval [CI]: 1.30–2.10), 2.15 (1.73–2.86), and 3.44 (2.66–4.49) in 2023 and 1.57 (95% CI 1.16–2.20), 2.23 (1.63–3.12), and 3.68 (2.69–5.22) in 2024. The share with two or more increased from 8.5% and 8.1% with no infrequent routine to 41.8% and 45.9% with three or four. All three behaviors were associated with routines; estimates were smallest for low outdoor play on the relative scale and short sleep on the absolute scale. In 2025, per-routine aPRs were 1.30 (95% CI 1.20–1.41) for high screen time and 1.27 (1.14–1.44) for short sleep, meeting both pre-stated criteria; the primary outcome was unavailable. Conclusion In two national samples, infrequent routines were associated in a graded way with co-occurring unfavorable screen time, sleep, and outdoor play, including after adjustment for preschool or school attendance. Associations with screen time and sleep were in the same direction in 2025. Longitudinal studies with device-based measures and independent informants are needed to establish direction.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "01",
+    "04",
+    "08",
+    "19",
+    "21"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "EDITORIAL READY",
+   "relevanceScore": 10,
+   "relevanceBand": "CORE",
+   "relevanceParts": {
+    "core": [
+     "+5 \\bscreen time\\b",
+     "+2 \\bsleep\\b"
+    ],
+    "method": [
+     "+3 \\blongitudinal|cohort|prospective|"
+    ],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-12",
+    "until": "2026-12-15"
+   },
+   "studyId": "GDC-RR-5429fdbed3",
+   "version": 10,
+   "firstFound": "2026-12-15T09:30:29.782Z",
+   "lastChecked": "2026-12-15T09:32:43.147Z",
+   "changeReason": "handoff tied to the review it was built from",
+   "changedBy": "radar:daily",
+   "dossier": {
+    "studyId": "GDC-RR-5429fdbed3",
+    "checkedAt": "2026-12-15T09:30:30.093Z",
+    "doi": "10.3389/fpubh.2026.2034147",
+    "doiResolves": true,
+    "canonicalTitle": "Family routines and co-occurring high screen time, short sleep, and low outdoor play in US preschool children: repeated cross-sectional analyses of the National Survey of Children’s Health, 2023–2025",
+    "indexedDate": "2026-12-15",
+    "crossrefOnlineDate": "2026-12-15",
+    "datesAgree": true,
+    "peerReviewed": true,
+    "isPreprint": false,
+    "journal": "Frontiers in Public Health",
+    "sampleSize": null,
+    "ageRange": "3 to 5",
+    "country": "US",
+    "design": "longitudinal cohort",
+    "followUp": null,
+    "exposureStated": null,
+    "statistics": {
+     "hasConfidenceInterval": true,
+     "hasPValue": false,
+     "hasEffectSize": true,
+     "hasAbsoluteRisk": true,
+     "quotedNumbers": [
+      "n = 11,691",
+      "n = 7,287",
+      "n = 6,398",
+      "17.4%",
+      "17.5%",
+      "40%",
+      "95%",
+      "8.5%",
+      "8.1%",
+      "41.8%",
+      "45.9%"
+     ]
+    },
+    "limitationsStated": false,
+    "attritionStated": false,
+    "funding": [],
+    "conflictsStated": false,
+    "preregistered": false,
+    "abstractClaimsCause": false,
+    "abstractHedges": true,
+    "abstractAvailable": true,
+    "fullTextChecked": false,
+    "automaticChecks": [
+     "DOI resolved through Crossref",
+     "a dated, identifiable primary record exists"
+    ],
+    "requiresClaude": [
+     "C. whether the causal inference is justified",
+     "D. the strongest contradictory or null study",
+     "E. whether media coverage overstates the finding",
+     "G. UK relevance, policy status and safeguarding implications",
+     "H. a claim by claim VERIFIED / QUALIFIED / UNSUPPORTED / REQUIRES SOURCE verdict"
+    ],
+    "claudeStatus": "PENDING",
+    "notes": [
+     "sample size not extractable: do not quote an N"
+    ],
+    "citedBy": 0,
+    "automaticVerdict": "RECORD CONFIRMED"
+   },
+   "claudeStatus": "CLAUDE REVIEWED",
+   "gate": {
+    "verdict": "PASS",
+    "stage": "HANDOFF",
+    "reasons": [],
+    "at": "2026-12-15T09:32:43.122Z"
+   },
+   "claudeReview": {
+    "studyId": "GDC-RR-5429fdbed3",
+    "reviewedAt": "2026-12-15T09:32:38.000Z",
+    "reviewedBy": "Claude Code, scheduled morning run, 15 December 2026",
+    "reviewBasis": "The full text on the Frontiers in Public Health page (doi 10.3389/fpubh.2026.2034147), read in this run: abstract, methods, results, sensitivity analyses, limitations and conclusions, the first 100,000 of about 161,000 characters. The remainder is supplementary tables and references and was not read.",
+    "verdict": "EDIT",
+    "editorialPriority": "MEDIUM",
+    "proposedTitle": "In a US national survey of 3 to 5 year olds, the fewer family routines a child had, the more often screens, short sleep and little outdoor play showed up together.",
+    "proposedAngle": "Open on the finding with its numbers, then be exact: parent reported answers from one survey, children aged 3 to 5 in the United States, an association and not a cause. The routines in question are reading, storytelling or singing, family meals and a regular bedtime. Say plainly that we build a routines tool, so the finding suits us, and that is why the limits come first. The takeaway for a parent is small and practical: routines are things a family can change, but this study does not show that changing them changes the screen time. Land on the stage check as the place to start, never on a promise.",
+    "oneStory": "Children with more infrequent family routines were far more likely to have two or more of high screen time, short sleep and low outdoor play.",
+    "oneTension": "The pattern is strong and graded, but it is one parent describing both the routines and the child, so it cannot say which causes which.",
+    "oneBelief": "Routines are something a family can shape together, without a ban and without surrender.",
+    "oneTakeaway": "A regular bedtime and a shared meal or story are worth looking at, and the research so far says they travel together with the other habits, not that they fix them.",
+    "claims": [
+     {
+      "claim": "The study analysed the National Survey of Children's Health for children aged 3 to 5: 11,691 in 2023, 7,287 in 2024 and 6,398 in 2025.",
+      "status": "VERIFIED",
+      "basis": "Methods, full text: public use topical files, parent reported, address based US household survey, child survey weights. Samples of 11,691, 7,287 and 6,398."
+     },
+     {
+      "claim": "Two or more unfavourable behaviours affected 17.4 percent of children in 2023 and 17.5 percent in 2024, and about 40 percent with guideline aligned cut points.",
+      "status": "VERIFIED",
+      "basis": "Results: 17.4 and 17.5 percent on the study's own cut points, 39.8 and 40.3 percent on guideline aligned cut points. The study's cut points are more permissive than guidelines, which the authors say."
+     },
+     {
+      "claim": "Against no infrequent routine, adjusted prevalence ratios for one, two and three or four infrequent routines were 1.63, 2.15 and 3.44 in 2023, and 1.57, 2.23 and 3.68 in 2024.",
+      "status": "VERIFIED",
+      "basis": "Results table, full text. 2023: 1.63 (95 percent CI 1.30 to 2.10), 2.15 (1.73 to 2.86), 3.44 (2.66 to 4.49). 2024: 1.57 (1.16 to 2.20), 2.23 (1.63 to 3.12), 3.68 (2.69 to 5.22). Adjusted for age, sex, race and ethnicity, poverty ratio, adult education and family structure."
+     },
+     {
+      "claim": "The share with two or more unfavourable behaviours rose from 8.5 percent with no infrequent routine to 41.8 percent with three or four in 2023, and from 8.1 to 45.9 percent in 2024.",
+      "status": "VERIFIED",
+      "basis": "Results, full text, stated in both the abstract and the prevalence gradient paragraph."
+     },
+     {
+      "claim": "In 2025 each additional infrequent routine was associated with a higher prevalence of high screen time (aPR 1.30) and short sleep (aPR 1.27), with outdoor play not asked that year.",
+      "status": "VERIFIED",
+      "basis": "Results, 2025 analysis: per routine aPR 1.30 (95 percent CI 1.20 to 1.41) for high screen time and 1.27 (1.14 to 1.44) for short sleep. Ratios, not odds. The 2025 plan was written after the file was downloaded and before any records were read, and was not registered on an independent platform."
+     },
+     {
+      "claim": "The routines counted were reading, storytelling or singing and family meals on 0 to 3 days a week, and an irregular bedtime.",
+      "status": "VERIFIED",
+      "basis": "Methods, full text, exposure definition."
+     },
+     {
+      "claim": "The design is repeated cross sectional, so it cannot show that routines cause the other behaviours or that changing routines changes them.",
+      "status": "VERIFIED",
+      "basis": "The authors state they cannot show change within children and that reverse causation cannot be ruled out. Their own conclusion calls for longitudinal and intervention research with device based measures."
+     }
+    ],
+    "verifiedStatistics": [
+     "11,691 children aged 3 to 5 in 2023 and 7,287 in 2024, National Survey of Children's Health",
+     "17.4 percent in 2023 and 17.5 percent in 2024 had two or more of high screen time, short sleep and low outdoor play",
+     "8.5 percent with no infrequent routine rose to 41.8 percent with three or four, in 2023",
+     "8.1 percent with no infrequent routine rose to 45.9 percent with three or four, in 2024",
+     "adjusted prevalence ratios 1.63, 2.15 and 3.44 in 2023, and 1.57, 2.23 and 3.68 in 2024, for one, two and three or four infrequent routines",
+     "published in Frontiers in Public Health on 15 December 2026"
+    ],
+    "notQuotable": [
+     "that routines cause lower screen time or better sleep, the study is cross sectional",
+     "that fixing routines fixes screen time, sleep or outdoor play",
+     "any claim about children aged 6 and over, the sample is 3 to 5 year olds",
+     "any claim about UK children, the sample is US",
+     "that the 2025 result confirms the earlier years as a pre registered test, the plan was not independently registered",
+     "any outcome for a child using our product"
+    ],
+    "recommendedPlatforms": [
+     "LinkedIn post"
+    ],
+    "urgency": "Medium. Published today, so it is current. It does not expire, but it is best used in the week it is new.",
+    "evidenceConfidence": "HIGH that the paper says what is written here: the full text was read. MODERATE as a picture of US children aged 3 to 5: large weighted national samples, but single parent reported items and one respondent for both routines and outcomes. LOW as a guide to UK children, to older children, or to what a family would see by changing routines.",
+    "limitations": [
+     "Every measure is one parent reported item, with no device measured sleep or activity.",
+     "The same parent reports routines and outcomes, so shared method variance may inflate the association.",
+     "Cross sectional, so reverse causation is open, and residual confounding such as work schedules, household chaos and temperament is likely.",
+     "The study's cut points are more permissive than guidelines, and outdoor play has no guideline threshold.",
+     "Many sensitivity analyses were run without correction for multiple comparisons.",
+     "Ages 3 to 5 in the United States only."
+    ],
+    "contradictoryEvidence": [
+     "No outside work was searched in this run. The authors themselves list reverse causation and confounding as live explanations, and note that the association held across their own sensitivity checks, which does not remove either."
+    ],
+    "whatThisDoesNotProve": [
+     "That a family which adds a bedtime or a shared meal will see less screen time.",
+     "That the routines are the cause and the screen time the effect, or the other way round.",
+     "That anything about this applies to UK families or to children of 6 and over.",
+     "That Guided Childhood's approach works. The study did not test any product."
+    ],
+    "mediaMisrepresentation": "Coverage was not searched. The likely misreading is a headline that family routines protect children from screens, when the paper reports an association in parent reported survey answers.",
+    "gdcBeliefs": [
+     "Connection is the protection, and a routine is something a parent and child set up together. The study sits beside that belief and does not prove it.",
+     "This finding flatters what we sell, because we build routines and a shared plan. That earns more scrutiny, so the limits and the cause line lead the post and the product comes last, once, as a place to start."
+    ],
+    "productImplications": {
+     "digitalPathwayOS": "No change.",
+     "schoolLesson": "No change.",
+     "parentTool": "The proof path is the stage check and the family plan: a routine is something the parent and child set and the check in tracks. The post may say that our tool helps a family set a routine. It must not say routines fix screen time.",
+     "digi": "No change. DiGi never allows or denies and must not cite this study as evidence that our routines work.",
+     "historyChecker": "No change."
+    },
+    "recommendedAudience": "Parents of children from 4 to 8, the end of the age range this sample touches. Not school leads.",
+    "unresolvedQuestions": [
+     "Whether Justin wants a US preschool sample as a lead at all, since the customer is a UK parent of a child from 4 to 16 and the overlap is only the youngest end."
+    ],
+    "verification": {
+     "originalSource": "Read the Frontiers in Public Health article at doi 10.3389/fpubh.2026.2034147 in this run: abstract, methods, results, sensitivity analyses, limitations and conclusions. The last part of the page, supplementary material and references, was not read.",
+     "publicationDate": "Published 15 December 2026 on the Frontiers page and in the Crossref record read by the dossier. That is today and not in the future.",
+     "statisticsAndDenominators": "Denominators are 11,691 children in 2023, 7,287 in 2024 and 6,398 in 2025, with co occurrence models on 11,403 and 7,093. Prevalence is 17.4 and 17.5 percent for two or more behaviours. Ratios are adjusted prevalence ratios with 95 percent bootstrap confidence intervals, and they are relative, not absolute risks.",
+     "sampleAndPopulation": "Children aged 3 to 5 in the United States whose parents answered the National Survey of Children's Health, weighted to represent US children. Not UK, and not children of 6 and over.",
+     "researchDesign": "Repeated cross sectional survey analysis with survey weighted Poisson regression. The 2025 analysis used a plan written after downloading the file and before reading records, not independently registered.",
+     "correlationOrCausation": "Association only. Word it as: children with more infrequent routines were more likely to have these habits together. Never as routines cause or prevent them.",
+     "counterEvidence": "None searched in this run. The authors themselves name reverse causation and residual confounding, and the shared parent respondent, as unresolved.",
+     "strongestObjection": "A careful sceptic would say that busy or stressed households have both fewer routines and more screen time and less sleep, and that one parent answering every question will tend to describe the household in a consistent way, so the gradient may reflect the household and not the routines.",
+     "practicalImplications": "A parent can look at bedtime, shared meals and a story as habits worth noticing. Nothing here says adding them will change screen time, so the practical line is a place to start looking, not a fix.",
+     "claimsNotToMake": "Do not say routines cause or reduce screen time, that this applies to UK or older children, that the 2025 result was pre registered, or that it shows our product works. Never claim an outcome for a child."
+    },
+    "storedAt": "scripts/radar/reviews/GDC-RR-5429fdbed3.json"
+   },
+   "editorialPriority": "BANK",
+   "gdcPostNumber": "107",
+   "handoff": {
+    "json": "content/research-register/handoffs/handoff-GDC-RR-5429fdbed3.json",
+    "doc": "content/research-register/handoffs/handoff-GDC-RR-5429fdbed3.txt",
+    "version": 1,
+    "schemaVersion": "1.1.0",
+    "sourceCommit": "2a740fb9289671ceb1f0a0531c0ee792c173a634",
+    "builtAt": "2026-12-15T09:32:43.086Z",
+    "reviewDigest": "5e8d7bce4c8a25db",
+    "gdcPostNumber": "107"
+   }
+  },
+  "GDC-RR-e62fad3c55": {
+   "title": "An engaged research partnership for developing questionnaires on caregiver knowledge seeking and engagement with illness management in parents of children and young people with type 1 diabetes",
+   "doi": "10.14324/rfa.10.1.21",
+   "pmid": null,
+   "url": "https://doi.org/10.14324/rfa.10.1.21",
+   "journal": "Research for All",
+   "published": "2026-12-15",
+   "authors": "Vivienne Howard, Rebecca Maguire, Siobhán Corrigan",
+   "abstract": "Type 1 diabetes is a high-burden condition, commonly diagnosed in childhood. Parent caregivers vary considerably in their levels of knowledge seeking and engagement with illness management practice. Enabling researchers/clinicians to better quantify these dimensions of illness management in parent caregivers would support caregivers and drive better health outcomes. Using engaged research methodologies, involving a research partnership with a public and patient involvement panel of experts by lived experience, this study aimed to capture community knowledge and co-design two novel questionnaires to quantify: (1) knowledge seeking and (2) level of engagement with illness management practice in type 1 diabetes parent caregivers. The research collaboration was multi-staged and iterative. An expert public and patient involvement panel (n=6) was formed to review the existing tools. A long-list of candidate items for potential inclusion in novel tools was generated. Following this, a Delphi-method procedure was used to finalise the selection of items. Questionnaires were piloted using an online survey with type 1 diabetes parent caregivers (n=123). The research partnership effectively embedded lived experience expertise to optimise the development of two robust questionnaires that met patient expectations. Exploratory factor analyses and Cronbach’s alpha established reliability and validity for both questionnaires. This study illustrates the value of meaningful, community-based, participatory research for delivering robust questionnaires that are closely aligned to lived experience.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "19"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": -4,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [
+     "-4 \\bprimary care|clinician|physician"
+    ],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-12",
+    "until": "2026-12-15"
+   },
+   "studyId": "GDC-RR-e62fad3c55",
+   "version": 1,
+   "firstFound": "2026-12-15T09:30:29.796Z",
+   "lastChecked": "2026-12-15T09:30:29.796Z",
+   "changeReason": "discovery run, streams 19",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-29464bc814": {
+   "title": "Digital device screen time and myopia among primary school children in Indonesia: A cross-sectional study in Banda Aceh",
+   "doi": "10.52225/narra.v6i3.3164",
+   "pmid": null,
+   "url": "https://doi.org/10.52225/narra.v6i3.3164",
+   "journal": "Narra J",
+   "published": "2026-12-15",
+   "authors": "Siti Hajar, Alifia A. Anha, Sakdiah Sakdiah",
+   "abstract": "Childhood myopia is an increasing public health concern, with prolonged digital screen exposure considered a potential contributing factor. Extended screen time may increase near-work demands and displace outdoor activities, potentially influencing ocular growth and refractive development. However, evidence regarding the association between daily screen time and childhood myopia remains limited, particularly in Indonesian school populations. The aim of this study was to investigate the association between daily digital screen time and myopia among primary school students in Banda Aceh, Indonesia. A cross-sectional study was conducted in 2024 at Al-Azhar Cairo Islamic Elementary School, Banda Aceh, Indonesia, involving 120 students in grades 5 and 6 recruited through total sampling. Daily digital device screen time at home was reported by parents or legal guardians using a structured questionnaire and categorized as prolonged (&gt;5 hours/day) or non-prolonged (≤5 hours/day). Myopia status was determined through visual acuity screening followed by refractive assessment when indicated. The association between screen-time and myopia was assessed using chi-squared test and summarized as a crude odds ratio (OR) with a 95% confidence interval (CI). In the present study, 51 participants (42.5%) had myopia, while 34 (28.3%) reported daily digital device screen time exceeding 5 hours. Myopia was identified in 25 of 34 participants (73.5%) with screen time exceeding 5 hours/day, compared with 26 of 86 participants (30.2%) with screen time of 5 hours/day or less. Students in the higher screen-time group had greater odds of myopia (crude OR: 6.41, 95%CI: 2.63–15.61, p&lt;0.001). In conclusion, these findings indicate that prolonged daily digital screen time was associated with myopia among primary school students. Further longitudinal studies are needed to clarify the temporal relationship and account for other potential risk factors.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "01",
+    "08",
+    "19",
+    "23"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "VERIFIED",
+   "relevanceScore": 8,
+   "relevanceBand": "ADJACENT",
+   "relevanceParts": {
+    "core": [
+     "+5 \\bscreen time\\b"
+    ],
+    "method": [
+     "+3 \\blongitudinal|cohort|prospective|"
+    ],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-12",
+    "until": "2026-12-15"
+   },
+   "studyId": "GDC-RR-29464bc814",
+   "version": 2,
+   "firstFound": "2026-12-15T09:30:29.812Z",
+   "lastChecked": "2026-12-15T09:30:30.399Z",
+   "changeReason": "automatic dossier: RECORD CONFIRMED",
+   "changedBy": "radar:dossier",
+   "dossier": {
+    "studyId": "GDC-RR-29464bc814",
+    "checkedAt": "2026-12-15T09:30:30.246Z",
+    "doi": "10.52225/narra.v6i3.3164",
+    "doiResolves": true,
+    "canonicalTitle": "Digital device screen time and myopia among primary school children in Indonesia: A cross-sectional study in Banda Aceh",
+    "indexedDate": "2026-12-15",
+    "crossrefOnlineDate": "2026-12-15",
+    "datesAgree": true,
+    "peerReviewed": true,
+    "isPreprint": false,
+    "journal": "Narra J",
+    "sampleSize": 120,
+    "ageRange": "not stated, described as primary school",
+    "country": null,
+    "design": "longitudinal cohort",
+    "followUp": null,
+    "exposureStated": null,
+    "statistics": {
+     "hasConfidenceInterval": true,
+     "hasPValue": false,
+     "hasEffectSize": true,
+     "hasAbsoluteRisk": false,
+     "quotedNumbers": [
+      "95%",
+      "42.5%",
+      "28.3%",
+      "73.5%",
+      "30.2%"
+     ]
+    },
+    "limitationsStated": false,
+    "attritionStated": false,
+    "funding": [],
+    "conflictsStated": false,
+    "preregistered": false,
+    "abstractClaimsCause": false,
+    "abstractHedges": true,
+    "abstractAvailable": true,
+    "fullTextChecked": false,
+    "automaticChecks": [
+     "DOI resolved through Crossref",
+     "a dated, identifiable primary record exists"
+    ],
+    "requiresClaude": [
+     "C. whether the causal inference is justified",
+     "D. the strongest contradictory or null study",
+     "E. whether media coverage overstates the finding",
+     "G. UK relevance, policy status and safeguarding implications",
+     "H. a claim by claim VERIFIED / QUALIFIED / UNSUPPORTED / REQUIRES SOURCE verdict"
+    ],
+    "claudeStatus": "PENDING",
+    "notes": [],
+    "citedBy": 0,
+    "automaticVerdict": "RECORD CONFIRMED"
+   },
+   "claudeStatus": "PENDING"
+  },
+  "GDC-RR-92bdeb1a72": {
+   "title": "Metaphorical Pathologization of Urban Attachment: A Study of the Seoul Syndrome Phenomenon in Short Video Meme Communication",
+   "doi": "10.70267/1nf4db62",
+   "pmid": null,
+   "url": "https://doi.org/10.70267/1nf4db62",
+   "journal": "Exploring Science Academic Conference Series",
+   "published": "2026-12-15",
+   "authors": "Junze Sun",
+   "abstract": "Based on place attachment theory and meme communication theory, this study adopts digital ethnography and semi-structured interviews to explore the underlying mechanism whereby positive urban attachment evolves into metaphorical pathological discourse within digital subcultural contexts. Taking the viral “Seoul Syndrome” phenomenon as a typical case, this study examines how short video meme reproduction reshapes youth spatial imagination, reconstructs affective order, and facilitates symbolic identity building. The findings demonstrate that templated short video memes transform Seoul from a physical city into a mediated symbolic simulacrum, while fan-centered spatial practices reorganize individual emotional experiences, generating recurring fluctuations between therapeutic travel immersion and post-travel psychological withdrawal. This study argues that the so-called “urban disease” does not refer to a clinical mental disorder or blind cultural admiration; instead, it constitutes a unique rhetorical strategy, affective release mechanism, and subcultural identity marker among contemporary young internet users. Representing a newly emerging form of mediated place attachment, this phenomenon expands the theoretical boundary of traditional people-place research and provides practical insights for cross-cultural urban communication, viral cultural governance, and youth emotional intervention.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "08",
+    "22",
+    "23"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-12",
+    "until": "2026-12-15"
+   },
+   "studyId": "GDC-RR-92bdeb1a72",
+   "version": 1,
+   "firstFound": "2026-12-15T09:30:29.828Z",
+   "lastChecked": "2026-12-15T09:30:29.828Z",
+   "changeReason": "discovery run, streams 08,22,23",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-f77b3dfaba": {
+   "title": "When Does Kindergarten Executive Function Assessment Improve Later Reading Prediction?",
+   "doi": "10.21203/rs.3.rs-11646551/v1",
+   "pmid": null,
+   "pmcid": null,
+   "url": "https://doi.org/10.21203/rs.3.rs-11646551/v1",
+   "journal": "Research Square",
+   "published": "2026-12-14",
+   "authors": "Zhang H.",
+   "abstract": "<title>Abstract</title> <p>Does assessing executive function improve later reading prediction when early reading and background information are already available? We studied 10,242 children in the Early Childhood Longitudinal Study, Kindergarten Class of 2010–11, comparing predictions of spring 2014 reading from kindergarten measurements. Linear ridge regression, a flexible spline model, and boosted trees were evaluated with and without direct working-memory and cognitive-flexibility scores. Repeated school-grouped internal validation compared the same children, with survey-weighted uncertainty estimates. Adding executive function reduced the spline model's root mean squared error from 10.839 to 10.520, an improvement of 0.319 scale points (95% interval 0.258–0.380; 2.94%). With mathematics, basic reading, and oral language added to the baseline, the improvement was 0.059 points (0.022–0.097; 0.58%). A post hoc comparison adding mathematics alone yielded a similarly small increment of 0.066 points (0.032–0.099). Boosted trees did not reliably outperform the spline model. Core-baseline increments were positive in the major home-language and socioeconomic groups; stronger-baseline increments were uncertain for children with a non-English main home language and those with lower socioeconomic status. Group differences in residual error and calibration also remained. These findings show that the predictive value of additional cognitive assessment depends on the existing academic information. Evaluating measurement gains, model gains, and group reliability separately can inform educational prediction using artificial intelligence.</p>",
+   "isPreprint": true,
+   "peerReviewed": false,
+   "pubTypes": "Preprint",
+   "grants": [],
+   "citedBy": 0,
+   "openAccess": false,
+   "streams": [
+    "01",
+    "05",
+    "06",
+    "08",
+    "21"
+   ],
+   "foundBy": [
+    "europepmc"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 1,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [
+     "+3 \\blongitudinal|cohort|prospective|"
+    ],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-12",
+    "until": "2026-12-15"
+   },
+   "studyId": "GDC-RR-f77b3dfaba",
+   "version": 1,
+   "firstFound": "2026-12-15T09:30:29.842Z",
+   "lastChecked": "2026-12-15T09:30:29.842Z",
+   "changeReason": "discovery run, streams 01,05,06,08,21",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-f985542372": {
+   "title": "When Parents Have Dementia and Are Far Away-A Web-Based Chatbot for Overseas Adult Children: Randomized Waitlist-Controlled Trial and Acceptability Study.",
+   "doi": "10.2196/87336",
+   "pmid": "43186185",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43186185/",
+   "journal": "JMIR aging",
+   "published": "2026-12-14",
+   "authors": "Cheng ST",
+   "abstract": "",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "Journal Article",
+   "grants": [],
+   "streams": [
+    "11",
+    "19",
+    "22"
+   ],
+   "foundBy": [
+    "pubmed"
+   ],
+   "status": "VERIFIED",
+   "relevanceScore": 8,
+   "relevanceBand": "ADJACENT",
+   "relevanceParts": {
+    "core": [
+     "+4 \\bAI companion|chatbot|conversatio"
+    ],
+    "method": [
+     "+4 \\brandomis(ed|ation)|randomiz(ed|a"
+    ],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-12",
+    "until": "2026-12-15"
+   },
+   "studyId": "GDC-RR-f985542372",
+   "version": 2,
+   "firstFound": "2026-12-15T09:30:29.857Z",
+   "lastChecked": "2026-12-15T09:30:30.662Z",
+   "changeReason": "automatic dossier: RECORD CONFIRMED",
+   "changedBy": "radar:dossier",
+   "dossier": {
+    "studyId": "GDC-RR-f985542372",
+    "checkedAt": "2026-12-15T09:30:30.406Z",
+    "doi": "10.2196/87336",
+    "doiResolves": true,
+    "canonicalTitle": "When Parents Have Dementia and Are Far Away-A Web-Based Chatbot for Overseas Adult Children: Randomized Waitlist-Controlled Trial and Acceptability Study.",
+    "indexedDate": "2026-12-14",
+    "crossrefOnlineDate": "2026-12-14",
+    "datesAgree": true,
+    "peerReviewed": true,
+    "isPreprint": false,
+    "journal": "JMIR aging",
+    "sampleSize": null,
+    "ageRange": null,
+    "country": null,
+    "design": null,
+    "followUp": null,
+    "exposureStated": null,
+    "statistics": {
+     "hasConfidenceInterval": false,
+     "hasPValue": false,
+     "hasEffectSize": false,
+     "hasAbsoluteRisk": false,
+     "quotedNumbers": []
+    },
+    "limitationsStated": false,
+    "attritionStated": false,
+    "funding": [],
+    "conflictsStated": false,
+    "preregistered": false,
+    "abstractClaimsCause": false,
+    "abstractHedges": false,
+    "abstractAvailable": false,
+    "fullTextChecked": false,
+    "automaticChecks": [
+     "DOI resolved through Crossref",
+     "a dated, identifiable primary record exists"
+    ],
+    "requiresClaude": [
+     "C. whether the causal inference is justified",
+     "D. the strongest contradictory or null study",
+     "E. whether media coverage overstates the finding",
+     "G. UK relevance, policy status and safeguarding implications",
+     "H. a claim by claim VERIFIED / QUALIFIED / UNSUPPORTED / REQUIRES SOURCE verdict"
+    ],
+    "claudeStatus": "PENDING",
+    "notes": [
+     "no usable abstract reached this container, so sample size, design and statistics could not be extracted. Full text needed before any figure is quoted.",
+     "sample size not extractable: do not quote an N",
+     "no effect size found in the available text: do not describe the size of the finding",
+     "no confidence interval found: do not present the estimate as precise"
+    ],
+    "citedBy": 0,
+    "automaticVerdict": "RECORD CONFIRMED"
+   },
+   "claudeStatus": "PENDING"
+  },
+  "GDC-RR-5b5a0137f8": {
+   "title": "Culturally competent digital mental health platforms for mental health disorders among youth and young adults: A systematic review.",
+   "doi": "10.1371/journal.pmen.0000761",
+   "pmid": "43186008",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43186008/",
+   "journal": "PLOS mental health",
+   "published": "2026-12-14",
+   "authors": "Alakshar S, Bursac K, Desai H, Elsahli N, Bhawra J, Katapally TR",
+   "abstract": "",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "Journal Article",
+   "grants": [],
+   "streams": [
+    "02",
+    "03"
+   ],
+   "foundBy": [
+    "pubmed"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 3,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [
+     "+3 \\bsystematic review|umbrella revie"
+    ],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-12",
+    "until": "2026-12-15"
+   },
+   "studyId": "GDC-RR-5b5a0137f8",
+   "version": 1,
+   "firstFound": "2026-12-15T09:30:29.915Z",
+   "lastChecked": "2026-12-15T09:30:29.915Z",
+   "changeReason": "discovery run, streams 02,03",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-ffed3e47fc": {
+   "title": "Impacts of the Double Reduction policy and COVID-19 containment measures on psychiatric outpatient visits among children and adolescents aged 6 to 16 years in Inner Mongolia China an interrupted time series study",
+   "doi": "10.21203/rs.3.rs-11653827/v1",
+   "pmid": null,
+   "pmcid": null,
+   "url": "https://doi.org/10.21203/rs.3.rs-11653827/v1",
+   "journal": "Research Square",
+   "published": "2026-12-14",
+   "authors": "Chen Y, Ren R, Sun Y, Jing L, Que J, Chen L.",
+   "abstract": "<title>Abstract</title> <p>Background Child and adolescent mental-health burden has grown globally. In China, both the “Double Reduction” policy and COVID-19 public-health restrictions may influence mental health and healthcare-seeking behaviours among young people aged 6–16 years. This study aimed to examine long-term outpatient visit trends and diagnostic patterns at a provincial psychiatric hospital and quantify the separate impacts of the policy and pandemic-related school-closure measures. Methods We conducted a retrospective review of first-visit medical records for children and adolescents aged 6–16 years from September 2018 to August 2024. An interrupted time-series design with four predefined intervention breakpoints was applied to analyse monthly outpatient counts. Segmented linear regression was used to evaluate immediate level shifts and long-term slope changes in service utilisation. Stratified analyses by sex and age group (6–12 years versus 13–16 years) were performed. Sensitivity analyses including seasonal adjustment and placebo testing were carried out to assess model robustness. Results A total of 9189 participants were included. Outpatient visits increased year-by-year before 2021, dropped notably in the 2021–2022 academic year, and rose continuously afterwards. Depressive disorders became the most frequent diagnosis from the 2019–2020 academic year onward. Baseline monthly attendance showed an upward trend. After the implementation of the “Double Reduction” policy, the growth slope of visits decreased; however, this effect lost statistical significance after adjusting for seasonal variation. Pandemic-driven full-time online schooling was associated with a steeper rising trend of outpatient attendance. Females and adolescents aged 13–16 years experienced larger increases in visits for depressive disorders. Conclusions Depressive disorders, anxiety disorders and neurodevelopmental disorders constitute the three leading diagnostic categories for 6-16-year-old psychiatric outpatients. Visits for depressive and anxiety disorders were already rising before policy interventions. The “Double Reduction” policy was linked to reduced-growth outpatient trends, though seasonal factors could not be ruled out. COVID-19-related isolation measures further accelerated the rising service utilisation, with females and older adolescents disproportionately affected. Sex- and age-specific mental-health resources are urgently required for children and adolescents. Trial registration Not applicable – this study is a retrospective observational hospital-based study without health-care intervention.</p>",
+   "isPreprint": true,
+   "peerReviewed": false,
+   "pubTypes": "Preprint",
+   "grants": [],
+   "citedBy": 0,
+   "openAccess": false,
+   "streams": [
+    "03",
+    "08",
+    "22",
+    "23",
+    "24"
+   ],
+   "foundBy": [
+    "europepmc"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": -6,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [
+     "-4 \\bprimary care|clinician|physician"
+    ],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-12",
+    "until": "2026-12-15"
+   },
+   "studyId": "GDC-RR-ffed3e47fc",
+   "version": 1,
+   "firstFound": "2026-12-15T09:30:29.927Z",
+   "lastChecked": "2026-12-15T09:30:29.927Z",
+   "changeReason": "discovery run, streams 03,08,22,23,24",
    "changedBy": "radar:discover"
   }
  },
@@ -30513,6 +31605,47 @@
   "title:feasibility and acceptability of a 12 week probiotic intervention for people with multiple sclerosis": "GDC-RR-b49a9d3665",
   "doi:10.64898/2026.12.09.26369851": "GDC-RR-4642bc824d",
   "url:doi.org/10.64898/2026.12.09.26369851": "GDC-RR-4642bc824d",
-  "title:multimodal at home sleep monitoring in children feasibility cross modal agreement and complementary measures": "GDC-RR-4642bc824d"
+  "title:multimodal at home sleep monitoring in children feasibility cross modal agreement and complementary measures": "GDC-RR-4642bc824d",
+  "doi:10.1007/s13555-026-02012-5": "GDC-RR-491cf14eca",
+  "pmid:43181008": "GDC-RR-491cf14eca",
+  "url:doi.org/10.1007/s13555-026-02012-5": "GDC-RR-491cf14eca",
+  "title:leveraging insights from social media to enhance understanding of the psychological impact of dermatological": "GDC-RR-491cf14eca",
+  "doi:10.1016/j.jad.2026.122426": "GDC-RR-7cc62f11d5",
+  "pmid:42648555": "GDC-RR-7cc62f11d5",
+  "url:pubmed.ncbi.nlm.nih.gov/42648555": "GDC-RR-7cc62f11d5",
+  "title:baseline emotional distress predicts psychological response to a social media reduction intervention in distressed": "GDC-RR-7cc62f11d5",
+  "doi:10.1108/yc-07-2026-3406": "GDC-RR-4b0101897b",
+  "url:doi.org/10.1108/yc-07-2026-3406": "GDC-RR-4b0101897b",
+  "title:sustainable digital advertising and eco conscious responses among generation alpha and late generation z": "GDC-RR-4b0101897b",
+  "doi:10.1542/hpeds.2026-009608": "GDC-RR-63739b1d71",
+  "pmid:43181373": "GDC-RR-63739b1d71",
+  "url:doi.org/10.1542/hpeds.2026-009608": "GDC-RR-63739b1d71",
+  "title:designing against disparities equity considerations for pediatric hospital at home": "GDC-RR-63739b1d71",
+  "doi:10.3389/fpubh.2026.2034147": "GDC-RR-5429fdbed3",
+  "url:doi.org/10.3389/fpubh.2026.2034147": "GDC-RR-5429fdbed3",
+  "title:family routines and co occurring high screen time short sleep and low outdoor play": "GDC-RR-5429fdbed3",
+  "doi:10.14324/rfa.10.1.21": "GDC-RR-e62fad3c55",
+  "url:doi.org/10.14324/rfa.10.1.21": "GDC-RR-e62fad3c55",
+  "title:an engaged research partnership for developing questionnaires on caregiver knowledge seeking and engagement with": "GDC-RR-e62fad3c55",
+  "doi:10.52225/narra.v6i3.3164": "GDC-RR-29464bc814",
+  "url:doi.org/10.52225/narra.v6i3.3164": "GDC-RR-29464bc814",
+  "title:digital device screen time and myopia among primary school children in indonesia a cross": "GDC-RR-29464bc814",
+  "doi:10.70267/1nf4db62": "GDC-RR-92bdeb1a72",
+  "url:doi.org/10.70267/1nf4db62": "GDC-RR-92bdeb1a72",
+  "title:metaphorical pathologization of urban attachment a study of the seoul syndrome phenomenon in short": "GDC-RR-92bdeb1a72",
+  "doi:10.21203/rs.3.rs-11646551/v1": "GDC-RR-f77b3dfaba",
+  "url:doi.org/10.21203/rs.3.rs-11646551/v1": "GDC-RR-f77b3dfaba",
+  "title:when does kindergarten executive function assessment improve later reading prediction": "GDC-RR-f77b3dfaba",
+  "doi:10.2196/87336": "GDC-RR-f985542372",
+  "pmid:43186185": "GDC-RR-f985542372",
+  "url:pubmed.ncbi.nlm.nih.gov/43186185": "GDC-RR-f985542372",
+  "title:when parents have dementia and are far away a web based chatbot for overseas": "GDC-RR-f985542372",
+  "doi:10.1371/journal.pmen.0000761": "GDC-RR-5b5a0137f8",
+  "pmid:43186008": "GDC-RR-5b5a0137f8",
+  "url:pubmed.ncbi.nlm.nih.gov/43186008": "GDC-RR-5b5a0137f8",
+  "title:culturally competent digital mental health platforms for mental health disorders among youth and young": "GDC-RR-5b5a0137f8",
+  "doi:10.21203/rs.3.rs-11653827/v1": "GDC-RR-ffed3e47fc",
+  "url:doi.org/10.21203/rs.3.rs-11653827/v1": "GDC-RR-ffed3e47fc",
+  "title:impacts of the double reduction policy and covid 19 containment measures on psychiatric outpatient": "GDC-RR-ffed3e47fc"
  }
 }

@@ -1,6 +1,6 @@
 {
  "schemaVersion": "1.1.0",
- "generatedAt": "2026-12-14T09:32:49.703Z",
+ "generatedAt": "2026-12-15T09:32:43.160Z",
  "purpose": "Stage 1 to Stage 2 queue. Take queue[0], open its handoffDoc, produce the pack, save it back to Drive. Nothing publishes without Justin.",
  "rules": [
   "Do not assign a GDC post number here. content/gdc-post-register.md is the only place a number is claimed.",
@@ -12,17 +12,42 @@
   "At most three personal LinkedIn posts per calendar week. A pack completed beyond that is held in reserve, never scheduled until Justin approves it."
  ],
  "counts": {
-  "total": 333,
+  "total": 345,
   "byStatus": {
-   "DISCOVERED": 211,
+   "DISCOVERED": 219,
    "APPROVED": 6,
-   "HOLD": 40,
-   "REJECTED": 10,
-   "VERIFIED": 65,
-   "EDITORIAL READY": 1
+   "HOLD": 41,
+   "REJECTED": 11,
+   "VERIFIED": 66,
+   "EDITORIAL READY": 2
   }
  },
  "queue": [
+  {
+   "researchId": "GDC-RR-5429fdbed3",
+   "title": "Family routines and co-occurring high screen time, short sleep, and low outdoor play in US preschool children: repeated cross-sectional analyses of the National Survey of Children’s Health, 2023–2025",
+   "proposedTitle": "In a US national survey of 3 to 5 year olds, the fewer family routines a child had, the more often screens, short sleep and little outdoor play showed up together.",
+   "editorialPriority": "BANK",
+   "urgency": "Medium. Published today, so it is current. It does not expire, but it is best used in the week it is new.",
+   "claudeStatus": "CLAUDE REVIEWED",
+   "claudeVerdict": "EDIT",
+   "recommendedPlatforms": [
+    "LinkedIn post"
+   ],
+   "gdcPostNumber": "107",
+   "primaryUrl": "https://doi.org/10.3389/fpubh.2026.2034147",
+   "doi": "10.3389/fpubh.2026.2034147",
+   "publishedDate": "2026-12-15",
+   "design": "longitudinal cohort",
+   "figuresCleared": 6,
+   "handoffDoc": null,
+   "handoffJsonDriveFileId": null,
+   "handoffVersion": 1,
+   "handoffSourceCommit": "2a740fb9289671ceb1f0a0531c0ee792c173a634",
+   "handoffJsonInRepo": "content/research-register/handoffs/handoff-GDC-RR-5429fdbed3.json",
+   "firstFound": "2026-12-15T09:30:29.782Z",
+   "registerVersion": 10
+  },
   {
    "researchId": "GDC-RR-27ae08eb23",
    "title": "Digital media exposure and young children's socio-emotional development: A meta-analysis",
