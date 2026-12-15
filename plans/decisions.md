@@ -423,3 +423,21 @@ Three gap questions from the 15 December engines check: r5 earn screen time by j
 
 - Justin: the film "takes up too much screen" and he liked the banners that pop over the film on the Pillow Fit page. The film is now a rounded window about 470 wide beside the headline.
 - Three banners pop in over it, in step with the film. Each is a push the app really sends, in its real words (script week, job waiting for a yes, all five done). Change the wording in those routes and change `NOTES` in `components/marketing/HeroFilm.tsx`.
+
+## 15 December 2026: hero type smaller on phones
+
+- Justin's iPhone screenshot: the hero copy alone filled the screen and the film sat under the fold. Under 600 wide the headline is two lines, the sub line is body size, the button is full width, and the film starts on the first screen of a large iPhone.
+- The brand word in the nav now hides under 520 wide (was 430), because at 440 it pushed Get Started off the edge.
+
+## 15 December 2026: the hero film opens on the family photo; Planet Friends are back
+
+- Justin asked whether the first homepage was better than the film. The film explains the product but has no faces, so it now opens on the family on the grass photo for about two seconds ("More of this, less of the fight"), and three Planet Friends peek over the window.
+- To settle film against the old hero properly, compare `home-hero` taps per homepage visit before and after 15 December in PostHog, after a week of traffic.
+
+## 15 December 2026: hero film cut 4, glass checks, "What parents ask most"
+
+- Justin asked for the hand to really press the buttons, glass pop ups showing what DiGi checks, and the settings, jobs and timer in the film. Cut 4 (`videos/2026-12-15-hero-film/build4.sh`) does that with three real presses.
+- The glass ticks use DiGi's own thinking lines (`ThinkingReassurance.tsx`), nothing new claimed. Reword there first.
+- New homepage section `#asked`: the four questions parents ask most, each linked to the page that answers it. The count is ours from Mumsnet (`content/seo/question-bank.md`, 14 Dec); Reddit could not be read from the session.
+- Not done: a DiGi answer to "what age for social media" inside the film.
+- Later the same evening, Justin asked for a real lesson with its curriculum mapping shown. The lesson shot is now the real Builder lesson "Why stopping feels hard, and how to win at it" with its KS2 and Education for a Connected World chips, and the child answers its check.

@@ -1,6 +1,9 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
+import Image from 'next/image'
+import HeroPhoto from '@/components/marketing/HeroPhoto'
+import { STAGE_CHARACTERS } from '@/lib/content/stage-characters'
 
 // THE HERO FILM (15 December 2026).
 //
@@ -24,16 +27,27 @@ import { useEffect, useRef, useState } from 'react'
 //   starts muted and the second button turns the music on.
 // - A visitor who has asked their device for less motion gets the still.
 
-// Start times follow the join in videos/2026-12-15-hero-film/build3.sh.
+// THE WARMTH (Justin, 15 December 2026, asking whether the first homepage was
+// better than the film). The film explains the product but shows hands and
+// screens, no faces. So two things from the old hero came back:
+// - The film opens on the family photo for a beat before the app screens
+//   start, so the first thing a parent sees is what all of this is for.
+// - Three Planet Friends peek over the top of the window.
+const INTRO_MS = 1900
+const INTRO = { part: 'The goal', line: 'More of this, less of the fight' }
+
+// Start times follow the join in videos/2026-12-15-hero-film/build4.sh.
 const CUES: { at: number; part: string; line: string }[] = [
-  { at: 0, part: 'The problem', line: 'The same fight every day' },
-  { at: 4.3, part: 'The fix', line: 'The words to say tonight' },
-  { at: 8.4, part: 'The fix', line: 'Jobs done, stars on the way' },
-  { at: 12.9, part: 'The fix', line: 'Stars become screen time' },
-  { at: 15.05, part: 'The fix', line: 'A timer you both see' },
-  { at: 17.4, part: 'The system', line: 'A check in until it is sorted' },
-  { at: 21.9, part: 'The system', line: 'Lessons for their age' },
-  { at: 24.85, part: 'The system', line: 'A Passport they earn' },
+  { at: 0, part: 'The problem', line: 'Tell DiGi what is hard' },
+  { at: 5.1, part: 'The fix', line: 'The words to say tonight' },
+  { at: 9.0, part: 'The fix', line: 'Settings, step by step' },
+  { at: 11.95, part: 'The fix', line: 'Jobs done in real life' },
+  { at: 16.65, part: 'The fix', line: 'Stars become screen time' },
+  { at: 18.2, part: 'The fix', line: 'A timer you start together' },
+  { at: 22.3, part: 'The system', line: 'A check in until it is sorted' },
+  { at: 26.8, part: 'The system', line: 'A real lesson for their age' },
+  { at: 28.0, part: 'The system', line: 'Mapped to the framework schools use' },
+  { at: 31.7, part: 'The system', line: 'A Passport they earn' },
 ]
 
 // THE NOTIFICATIONS (Justin, 15 December 2026, after the banners that pop over
@@ -46,9 +60,24 @@ const CUES: { at: number; part: string; line: string }[] = [
 //   done:  lib/kid/day-store.ts
 // Change the wording there and it must change here.
 const NOTES: { from: number; to: number; title: string; body: string }[] = [
-  { from: 5.0, to: 8.2, title: 'Your words for this week 💬', body: '“The hard bit is always the stopping, so let’s decide the stopping before we start.” Tap for what to say if they push back.' },
-  { from: 9.4, to: 12.7, title: 'Ava is waiting for your yes', body: 'One job ticked today. One tap and the star lands.' },
-  { from: 18.4, to: 21.6, title: 'Ava finished all five today 🌟', body: 'Your jobs, A lesson, Ten minutes reading, Homework done, Move about.' }, // design-ok: the real push title, emoji and all (lib/kid/day-store.ts)
+  { from: 5.5, to: 8.7, title: 'Your words for this week 💬', body: '“The hard bit is always the stopping, so let’s decide the stopping before we start.” Tap for what to say if they push back.' },
+  { from: 14.6, to: 17.6, title: 'Ava is waiting for your yes', body: 'One job ticked today. One tap and the star lands.' },
+  { from: 23.0, to: 26.0, title: 'Ava finished all five today 🌟', body: 'Your jobs, A lesson, Ten minutes reading, Homework done, Move about.' }, // design-ok: the real push title, emoji and all (lib/kid/day-store.ts)
+]
+
+// WHAT DIGI CHECKS (Justin, 15 December 2026: glass pop ups "saying checking
+// the science, peer review data, checking parent feedback loop, AI with child
+// philosophy guard rails, not the Wild West"). While the film shows DiGi
+// thinking, these stack up over it. Each line is one DiGi itself shows while
+// it thinks (components/digi/ThinkingReassurance.tsx), where every line was
+// checked against what the code does. Reword there first, then here.
+const CHECKS_FROM = 2.5
+const CHECKS_TO = 5.3
+const CHECKS: { at: number; line: string }[] = [
+  { at: 2.5, line: 'Checking our reviewed research first' },
+  { at: 3.1, line: 'What worked for other families' },
+  { at: 3.7, line: 'Never a flat yes or no' },
+  { at: 4.3, line: 'Every answer is checked afterwards' },
 ]
 
 const ROUND: React.CSSProperties = {
@@ -57,7 +86,7 @@ const ROUND: React.CSSProperties = {
   display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer', padding: 0,
 }
 
-export default function HeroFilm() {
+export default function HeroFilm({ photo, photoAlt }: { photo: string; photoAlt: string }) {
   const ref = useRef<HTMLVideoElement>(null)
   const box = useRef<HTMLElement>(null)
   const [still, setStill] = useState(false)
@@ -66,6 +95,8 @@ export default function HeroFilm() {
   const [ended, setEnded] = useState(false)
   const [cue, setCue] = useState(0)
   const [note, setNote] = useState(-1)
+  const [intro, setIntro] = useState(true)
+  const [now, setNow] = useState(0)
 
   useEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { setStill(true); return }
@@ -75,14 +106,16 @@ export default function HeroFilm() {
     // Once, and only when most of it can be seen: on a phone the film sits
     // under the headline, and a film that plays once must not play unseen.
     let started = false
+    let timer: ReturnType<typeof setTimeout> | undefined
     const io = new IntersectionObserver(entries => {
       if (started || !entries[0]?.isIntersecting) return
       started = true
-      v.play().catch(() => { /* the poster stays */ })
+      // The photo holds for a beat, then the film takes over.
+      timer = setTimeout(() => { setIntro(false); v.play().catch(() => { /* the poster stays */ }) }, INTRO_MS)
       io.disconnect()
     }, { threshold: 0.6 })
     io.observe(el)
-    return () => io.disconnect()
+    return () => { io.disconnect(); if (timer) clearTimeout(timer) }
   }, [])
 
   const onTime = () => {
@@ -90,12 +123,14 @@ export default function HeroFilm() {
     let i = 0
     for (let k = 0; k < CUES.length; k++) if (t >= CUES[k].at) i = k
     setCue(i)
+    setNow(t)
     setNote(NOTES.findIndex(n => t >= n.from && t < n.to))
   }
 
   const togglePlay = () => {
     const v = ref.current
     if (!v) return
+    setIntro(false)
     if (ended) { v.currentTime = 0; setEnded(false); v.play().catch(() => {}); return }
     if (v.paused) v.play().catch(() => {})
     else v.pause()
@@ -108,7 +143,7 @@ export default function HeroFilm() {
     setSound(!sound)
   }
 
-  const shown = still ? CUES[1] : CUES[cue]
+  const shown = still ? CUES[1] : intro ? INTRO : CUES[cue]
   const playLabel = ended ? 'Play the film again' : playing ? 'Pause the film' : 'Play the film'
 
   return (
@@ -126,6 +161,21 @@ export default function HeroFilm() {
           </div>
         </div>
       ))}
+      {!still && (
+        <div className="hero-checks" aria-hidden>
+          {CHECKS.map(c => (
+            <div key={c.line} className="hero-check" data-on={!ended && !intro && now >= c.at && now < CHECKS_TO && now >= CHECKS_FROM}>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>
+              {c.line}
+            </div>
+          ))}
+        </div>
+      )}
+      <div className="hero-friends" aria-hidden>
+        {STAGE_CHARACTERS.slice(0, 3).map((c, i) => (
+          <Image key={c.key} src={c.cutout} alt="" width={512} height={512} sizes="64px" style={{ width: 62, height: 62, objectFit: 'contain', marginLeft: i ? -12 : 0, transform: `rotate(${[-7, 3, 9][i]}deg)` }} />
+        ))}
+      </div>
       <div className="hero-film-card">
       <div className="hero-film-stage" style={{ position: 'relative', flex: '1 1 auto', minHeight: 0, background: 'var(--cream)', overflow: 'hidden' }}>
         {still ? (
@@ -144,12 +194,17 @@ export default function HeroFilm() {
             onPlay={() => { setPlaying(true); setEnded(false) }}
             onPause={() => setPlaying(false)}
             onEnded={() => { setPlaying(false); setEnded(true) }}
-            aria-label="The app in use: the same fight every day, the words to say tonight, jobs ticked off for stars, the timer your child sees, the check in until it is sorted, a lesson, and the Passport"
+            aria-label="The app in use: the same fight every day, the words to say tonight, jobs ticked off for stars, the timer you start together, the check in until it is sorted, a lesson mapped to the framework schools use, and the Passport"
             style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
           >
             <source src="/hero-film/how-it-works.webm" type="video/webm" />
             <source src="/hero-film/how-it-works.mp4" type="video/mp4" />
           </video>
+        )}
+        {!still && (
+          <div className="hero-intro" data-on={intro} aria-hidden={!intro}>
+            <HeroPhoto src={photo} alt={photoAlt} sizes="(max-width: 960px) 90vw, 470px" priority />
+          </div>
         )}
       </div>
 

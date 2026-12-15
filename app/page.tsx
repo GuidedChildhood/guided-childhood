@@ -133,6 +133,14 @@ const TESTIMONIALS = [
 const HF = 'https://d8j0ntlcm91z4.cloudfront.net/user_3DfAawD3Umi5iqU3oLyR59j3JKD/'
 const PHOTO_FAMILY_GRASS = HF + 'hf_20260812_114033_5c4f1927-62b5-4b85-98a7-f11dd12dc2cd.png'
 
+// The four questions parents ask most, each with the page that answers it.
+const ASKED = [
+  { key: 'phone', tint: '--stage-1-bold', ask: 'What age should my child get a phone?', answer: 'It is less about the number and more about the stage they are at. See where your child is, and what comes before the phone.', cta: 'Is my child ready', href: '/should-my-child-have-a-phone' },
+  { key: 'meltdown', tint: '--stage-2-bold', ask: 'He melts down every time screen time ends.', answer: 'Jobs earn stars, stars become minutes, and a timer you both agreed ends it. You get the words for the moment it does.', cta: 'Why it happens, and what to try', href: '/guides/meltdown-when-screen-time-ends' },
+  { key: 'apps', tint: '--stage-3-bold', ask: 'Is my 12 year old allowed Snapchat or TikTok?', answer: 'The age each app sets, what it is like at your child’s stage, and the settings to switch on first.', cta: 'App age limits', href: '/app-age-limits' },
+  { key: 'settings', tint: '--stage-4-bold', ask: 'What do I lock on their first phone?', answer: 'Every step in order, with the menus to tap, checked against the maker’s own help pages.', cta: 'Settings, step by step', href: '/parental-controls' },
+]
+
 // The three cards under the hero. One real screen each, a heading and a line.
 const INSIDE = [
   { title: 'What to say tonight.', line: 'The words for the hard moment, one line at a time.', bg: 'color-mix(in srgb, var(--stage-2-bold) 42%, white)', src: '/marketing/inside-script.png', h: 1180, alt: 'A script card in the app: Say this, with the words to use tonight in short lines' },
@@ -210,7 +218,7 @@ export default function HomePage() {
   return (
     <div className="home-v2" style={{ background: '#fff', overflowX: 'hidden' }}>
 
-      <style>{`.home-v2 .eyebrow{font-size:var(--text-xs)} .home-v2 h1,.home-v2 h2{text-wrap:balance} .home-v2 p{text-wrap:pretty} @media(max-width:640px){.home-v2 .stage-row{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:20px;gap:12px!important;margin:0 -20px;padding:0 20px 10px;scrollbar-width:none}.home-v2 .stage-row::-webkit-scrollbar{display:none}.home-v2 .stage-row>*{flex:0 0 80%;scroll-snap-align:start}} @media(max-width:600px){.home-v2>section,.home-v2>footer{padding-left:20px!important;padding-right:20px!important}.home-v2>section:not(#hero):not([aria-label="Guides for parents"]){padding-top:56px!important;padding-bottom:56px!important}} @media(max-width:600px){.home-v2 .eyebrow{letter-spacing:.06em}} html:has(.home-v2){scroll-behavior:smooth} @media(prefers-reduced-motion:reduce){html:has(.home-v2){scroll-behavior:auto}} .home-v2 .stage-outcomes li:nth-child(n+2){display:none} .home-v2>section#hero{padding:0!important} .home-v2 h2{font-family:var(--font-display);font-size:clamp(1.9rem,3.2vw,2.7rem);font-weight:900;letter-spacing:-.03em;line-height:1.08;color:var(--ink)} .home-v2 .lead{font-size:var(--text-md)} .home-v2 .body-lg{font-size:var(--text-base)} .hero-circle .chip-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px} .hero-circle .chip{position:static;max-width:100%} @media(max-width:819px){.hero-circle .chip-row{gap:8px} .hero-circle .chip{padding:7px 12px 7px 10px!important;gap:8px!important} .hero-circle .chip span:last-child{font-size:var(--text-sm)!important} .hero-passport{top:-110px!important;left:2px!important;right:auto!important;transform:rotate(-6deg)!important;padding:9px 11px!important} .hero-passport .hero-passport-word{font-size:.85rem!important}} @media(min-width:820px){.hero-passport{top:26px!important;right:-14px!important}} .home-v2 .faq details{border-bottom:1px solid var(--border)} .home-v2 .faq details:last-child{border-bottom:none} .home-v2 .faq summary{cursor:pointer;font-family:var(--font-display);font-weight:800;font-size:var(--text-md);color:var(--ink);padding:16px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px} .home-v2 .faq summary::-webkit-details-marker{display:none} .home-v2 .faq summary::after{content:"+";display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--terracotta-lt);font-weight:800;font-size:1.1rem;line-height:1;color:var(--ink);flex-shrink:0;transition:transform .18s ease} @media(min-width:768px){.home-v2 footer .footer-grid a{padding:6px 0!important}} .home-v2 footer a:hover{color:var(--white)!important;text-decoration:underline!important} .home-v2 .faq details[open] summary::after{transform:rotate(45deg)} @media(max-width:430px){.home-v2 .brand-word{display:none}} @media(min-width:900px){.home-v2 .home-apps{justify-content:flex-start!important;margin:0!important}}`}</style>
+      <style>{`.home-v2 .eyebrow{font-size:var(--text-xs)} .home-v2 h1,.home-v2 h2{text-wrap:balance} .home-v2 p{text-wrap:pretty} @media(max-width:640px){.home-v2 .stage-row{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:20px;gap:12px!important;margin:0 -20px;padding:0 20px 10px;scrollbar-width:none}.home-v2 .stage-row::-webkit-scrollbar{display:none}.home-v2 .stage-row>*{flex:0 0 80%;scroll-snap-align:start}} @media(max-width:600px){.home-v2>section,.home-v2>footer{padding-left:20px!important;padding-right:20px!important}.home-v2>section:not(#hero):not([aria-label="Guides for parents"]){padding-top:56px!important;padding-bottom:56px!important}} @media(max-width:600px){.home-v2 .eyebrow{letter-spacing:.06em}} html:has(.home-v2){scroll-behavior:smooth} @media(prefers-reduced-motion:reduce){html:has(.home-v2){scroll-behavior:auto}} .home-v2 .stage-outcomes li:nth-child(n+2){display:none} .home-v2>section#hero{padding:0!important} .home-v2 h2{font-family:var(--font-display);font-size:clamp(1.9rem,3.2vw,2.7rem);font-weight:900;letter-spacing:-.03em;line-height:1.08;color:var(--ink)} .home-v2 .lead{font-size:var(--text-md)} .home-v2 .body-lg{font-size:var(--text-base)} .hero-circle .chip-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px} .hero-circle .chip{position:static;max-width:100%} @media(max-width:819px){.hero-circle .chip-row{gap:8px} .hero-circle .chip{padding:7px 12px 7px 10px!important;gap:8px!important} .hero-circle .chip span:last-child{font-size:var(--text-sm)!important} .hero-passport{top:-110px!important;left:2px!important;right:auto!important;transform:rotate(-6deg)!important;padding:9px 11px!important} .hero-passport .hero-passport-word{font-size:.85rem!important}} @media(min-width:820px){.hero-passport{top:26px!important;right:-14px!important}} .home-v2 .faq details{border-bottom:1px solid var(--border)} .home-v2 .faq details:last-child{border-bottom:none} .home-v2 .faq summary{cursor:pointer;font-family:var(--font-display);font-weight:800;font-size:var(--text-md);color:var(--ink);padding:16px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px} .home-v2 .faq summary::-webkit-details-marker{display:none} .home-v2 .faq summary::after{content:"+";display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--terracotta-lt);font-weight:800;font-size:1.1rem;line-height:1;color:var(--ink);flex-shrink:0;transition:transform .18s ease} @media(min-width:768px){.home-v2 footer .footer-grid a{padding:6px 0!important}} .home-v2 footer a:hover{color:var(--white)!important;text-decoration:underline!important} .home-v2 .faq details[open] summary::after{transform:rotate(45deg)} @media(max-width:520px){.home-v2 .brand-word{display:none}} @media(min-width:900px){.home-v2 .home-apps{justify-content:flex-start!important;margin:0!important}}`}</style>
 
       <AnnouncementBar />
       <HomeReveals />
@@ -326,7 +334,7 @@ export default function HomePage() {
       <section id="hero" aria-label="Hero" style={{ background: 'var(--cream)', overflow: 'hidden', borderBottom: '1px solid var(--border)' }}>
         <div className="hero-split">
           <div className="hero-copy">
-            <p className="fu eyebrow" style={{ marginBottom: '18px' }}>
+            <p className="fu eyebrow hero-eyebrow" style={{ marginBottom: '18px' }}>
               For parents of children aged 4 to 16
             </p>
             {/* Mobile floor is 2rem, not 2.9: at 46px the 48 character
@@ -336,7 +344,7 @@ export default function HomePage() {
                 Stripe and Duolingo 36), which this long headline needs, and
                 it holds up when iOS text size is set larger than default.
                 Laptops never use the floor, so only phones change. */}
-            <h1 className="fu" style={{ fontSize: 'clamp(2.4rem, 5.2vw, 4.2rem)', fontWeight: 900, lineHeight: 1.05, letterSpacing: '-.035em', color: 'var(--ink)', maxWidth: '560px', marginBottom: '18px' }}>
+            <h1 className="fu hero-h1" style={{ fontSize: 'clamp(2.4rem, 5.2vw, 4.2rem)', fontWeight: 900, lineHeight: 1.05, letterSpacing: '-.035em', color: 'var(--ink)', maxWidth: '560px', marginBottom: '18px' }}>
               From first tablet to first phone.
             </h1>
             {/* What the parent gets, not what the product contains. The line
@@ -344,7 +352,7 @@ export default function HomePage() {
                 an outside review on 24 September 2026 said the hero should
                 carry the benefit, and the benefit is our own one line story
                 (THE-STORY.md, section 1). The features are the sections below. */}
-            <p className="fu" style={{ fontSize: 'var(--text-lg)', color: 'var(--ink-soft)', lineHeight: 1.65, maxWidth: '490px', marginBottom: '26px' }}>
+            <p className="fu hero-sub" style={{ fontSize: 'var(--text-lg)', color: 'var(--ink-soft)', lineHeight: 1.65, maxWidth: '490px', marginBottom: '26px' }}>
               Ready before 16, one stage at a time. Lessons for their age, the right words, and a Passport they earn.
             </p>
             {/* The stage check, named. Every CTA routes to /starter-pack, the
@@ -353,7 +361,7 @@ export default function HomePage() {
                 which asks a parent to decide on a product; "Find my child's
                 stage" asks the question they arrived with. */}
             <div className="fu" style={{ marginBottom: '12px' }}>
-              <Link href="/starter-pack" data-track="home-hero" className="btn btn-gold" style={{ fontSize: 'var(--text-lg)', padding: '17px 42px' }}>
+              <Link href="/starter-pack" data-track="home-hero" className="btn btn-gold hero-btn" style={{ fontSize: 'var(--text-lg)', padding: '17px 42px' }}>
                 Find my child&rsquo;s stage
               </Link>
             </div>
@@ -373,7 +381,7 @@ export default function HomePage() {
                 resolving by picking a side. */}
             <FounderBadge />
           </div>
-          <HeroFilm />
+          <HeroFilm photo={PHOTO_FAMILY_GRASS} photoAlt="A mum and two children lying on the grass laughing, a phone and a tablet left face down beside them" />
         </div>
       </section>
 
@@ -412,6 +420,31 @@ export default function HomePage() {
                   </div>
                 </div>
               </article>
+            ))}
+          </div>
+        </div>
+      </section>
+      {/* ================================================================
+          WHAT PARENTS ASK MOST (15 December 2026). Justin: "research top
+          Reddit parent issues and answer with our service". Reddit could not
+          be read from the build session, so these are the four most repeated
+          questions in our own Mumsnet count (content/seo/question-bank.md,
+          14 December 2026), in the words parents use. Each card opens the
+          page of ours that answers it, so every line has a proof path.
+          ================================================================ */}
+      <section id="asked" aria-label="What parents ask most" style={{ background: 'var(--cream)', padding: 'clamp(56px, 7vw, 88px) 24px' }}>
+        <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
+          <p className="fu eyebrow" style={{ marginBottom: '10px' }}>What parents ask most</p>
+          <h2 className="fu" style={{ marginBottom: 'clamp(22px, 3vw, 34px)', maxWidth: '620px' }}>The same four questions. Here is what we do about each.</h2>
+          <div className="asked-grid">
+            {ASKED.map(q => (
+              <Link key={q.href} href={q.href} data-track={`home-asked-${q.key}`} className="fu asked-card" style={{ display: 'flex', flexDirection: 'column', gap: '10px', background: 'var(--white)', border: '1px solid var(--border)', borderRadius: 'var(--radius-card)', padding: 'clamp(18px, 2.2vw, 26px)', textDecoration: 'none', color: 'var(--ink)' }}>
+                <span style={{ alignSelf: 'flex-start', background: `color-mix(in srgb, var(${q.tint}) 46%, white)`, borderRadius: '18px 18px 18px 6px', padding: '10px 14px', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', lineHeight: 1.3 }}>
+                  &ldquo;{q.ask}&rdquo;
+                </span>
+                <span style={{ fontSize: 'var(--text-base)', lineHeight: 1.5, color: 'var(--ink-soft)' }}>{q.answer}</span>
+                <span style={{ marginTop: 'auto', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-sm)' }}>{q.cta} &rarr;</span>
+              </Link>
             ))}
           </div>
         </div>
