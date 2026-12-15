@@ -353,7 +353,7 @@ export default function HomePage() {
                 carry the benefit, and the benefit is our own one line story
                 (THE-STORY.md, section 1). The features are the sections below. */}
             <p className="fu hero-sub" style={{ fontSize: 'var(--text-lg)', color: 'var(--ink-soft)', lineHeight: 1.65, maxWidth: '490px', marginBottom: '26px' }}>
-              Ready before 16, one stage at a time. Lessons for their age, the right words, and a Passport they earn.
+              Less of the nightly fight over screens. The words to say tonight, lessons for their age, and a plan that has them ready before 16.
             </p>
             {/* The stage check, named. Every CTA routes to /starter-pack, the
                 three question stage check, and THE-STORY.md says the hook is
@@ -368,18 +368,6 @@ export default function HomePage() {
             <p className="fu hero-fine" style={{ fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', fontWeight: 600, marginBottom: '18px' }}>
               Three questions. Two minutes. Free for 4 days. No card, so nothing is ever charged unless you pick a plan.
             </p>
-            {/* The badge reads the REAL seat count now. It used to be this
-                sentence hardcoded, which meant that after the fiftieth sale the
-                shopfront would have gone on advertising 7.99 for life while
-                checkout refused to sell it. See FounderBadge for why it counts
-                in the browser rather than on the server.
-
-                Merge note, 12 August 2026: main bumped this line from .86rem to
-                .96rem while this branch was replacing the block. That size is
-                carried forward inside FounderBadge rather than lost, which is
-                the whole reason this conflict was worth reading rather than
-                resolving by picking a side. */}
-            <FounderBadge />
           </div>
           <HeroFilm photo={PHOTO_FAMILY_GRASS} photoAlt="A mum and two children lying on the grass laughing, a phone and a tablet left face down beside them" />
         </div>
@@ -425,167 +413,6 @@ export default function HomePage() {
         </div>
       </section>
       {/* ================================================================
-          WHAT PARENTS ASK MOST (15 December 2026). Justin: "research top
-          Reddit parent issues and answer with our service". Reddit could not
-          be read from the build session, so these are the four most repeated
-          questions in our own Mumsnet count (content/seo/question-bank.md,
-          14 December 2026), in the words parents use. Each card opens the
-          page of ours that answers it, so every line has a proof path.
-          ================================================================ */}
-      <section id="asked" aria-label="What parents ask most" style={{ background: 'var(--cream)', padding: 'clamp(56px, 7vw, 88px) 24px' }}>
-        <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
-          <p className="fu eyebrow" style={{ marginBottom: '10px' }}>What parents ask most</p>
-          <h2 className="fu" style={{ marginBottom: 'clamp(22px, 3vw, 34px)', maxWidth: '620px' }}>The same four questions. Here is what we do about each.</h2>
-          <div className="asked-grid">
-            {ASKED.map(q => (
-              <Link key={q.href} href={q.href} data-track={`home-asked-${q.key}`} className="fu asked-card" style={{ display: 'flex', flexDirection: 'column', gap: '10px', background: 'var(--white)', border: '1px solid var(--border)', borderRadius: 'var(--radius-card)', padding: 'clamp(18px, 2.2vw, 26px)', textDecoration: 'none', color: 'var(--ink)' }}>
-                <span style={{ alignSelf: 'flex-start', background: `color-mix(in srgb, var(${q.tint}) 46%, white)`, borderRadius: '18px 18px 18px 6px', padding: '10px 14px', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', lineHeight: 1.3 }}>
-                  &ldquo;{q.ask}&rdquo;
-                </span>
-                <span style={{ fontSize: 'var(--text-base)', lineHeight: 1.5, color: 'var(--ink-soft)' }}>{q.answer}</span>
-                <span style={{ marginTop: 'auto', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-sm)' }}>{q.cta} &rarr;</span>
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ================================================================
-          2 · THE CURRICULUM — what children their age learn this year.
-          Justin, 25 November 2026: lead with the curriculum and the
-          Passport, "ready before 16". Each line is a lesson's own outcome,
-          quoted word for word from content/modules through
-          lib/content/stage-outcomes.ts, which the stage outcomes guard holds
-          to the lessons, so this section can only say what we teach.
-          ================================================================ */}
-      <section id="stages" aria-label="What children learn at each stage" style={{ padding: 'clamp(80px, 10vw, 120px) 24px', background: 'var(--white)', borderTop: '1px solid var(--border)', scrollMarginTop: '70px' }}>
-        <div style={{ maxWidth: '1040px', margin: '0 auto' }}>
-          <div className="sec-head" style={{ textAlign: 'center', marginBottom: '48px' }}>
-            <Problem n={1} topic="What school teaches">
-              You find out what they covered about phones and the internet after it has happened, if you find out at all.
-            </Problem>
-            <h2 className="fu" style={{ margin: '0 0 14px' }}>
-              Know what school teaches, and <span className="hl">get there first</span>
-            </h2>
-            <p className="fu" style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.75, maxWidth: '560px', margin: '0 auto' }}>
-              Short lessons for each age that follow the RSHE guidance schools use, so you can do them together at home first. Here is some of what each stage covers. The lessons are in the app, in a set order for your child&rsquo;s age.
-            </p>
-          </div>
-
-          <div className="stage-row" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(190px, 1fr))', gap: '16px' }}>
-            {STAGES.map((s, i) => {
-              const friend = STAGE_CHARACTERS[i]
-              const outcomes = STAGE_OUTCOMES[(i + 1) as 1 | 2 | 3 | 4 | 5] ?? []
-              return (
-                <div key={s.num} className="fu" style={{ background: s.bg, border: '1px solid var(--border)', borderRadius: 'var(--radius-card)', overflow: 'hidden', display: 'flex', flexDirection: 'column' }}>
-                  <div style={{ background: s.bold, padding: '14px 18px 12px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '8px' }}>
-                    <div>
-                      <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.06em', color: s.text, whiteSpace: 'nowrap' }}>{s.ages}</div>
-                      <div style={{ fontFamily: 'var(--font-display)', fontSize: 'var(--text-md)', fontWeight: 800, color: s.text, letterSpacing: '-.02em' }}>{s.name}</div>
-                    </div>
-                    {friend && (
-                      <Image src={friend.cutout} alt={`${friend.name}, the ${s.ages} Planet Friend`} width={512} height={512} sizes="44px" loading="lazy" style={{ width: '44px', height: 'auto', flexShrink: 0 }} />
-                    )}
-                  </div>
-                  <div style={{ padding: '16px 18px 18px', display: 'flex', flexDirection: 'column', flex: 1 }}>
-                    <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.08em', textTransform: 'uppercase', color: s.text, marginBottom: '10px' }}>
-                      Lessons include
-                    </div>
-                    {/* Lesson titles only, three a stage (Justin, 15 December
-                        2026: one sample of a bit of a lesson, and the others
-                        "just short text to show what's covered"). The titles
-                        are the lessons' own, from lib/content/stage-outcomes. */}
-                    <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'flex', flexDirection: 'column', gap: '8px', flex: 1 }}>
-                      {outcomes.map(o => (
-                        <li key={o.moduleId} style={{ fontSize: 'var(--text-base)', color: 'var(--ink)', fontWeight: 600, lineHeight: 1.4 }}>{o.title}</li>
-                      ))}
-                    </ul>
-                    <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.08em', textTransform: 'uppercase', color: 'var(--ink-muted)', marginTop: '14px' }}>
-                      {s.ks}
-                    </div>
-                  </div>
-                </div>
-              )
-            })}
-          </div>
-
-          <div className="fu" style={{ textAlign: 'center', marginTop: '36px' }}>
-            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', justifyContent: 'center' }}>
-              <Link href="/starter-pack" data-track="home-curriculum" className="btn btn-gold" style={{ fontSize: 'var(--text-md)', padding: '15px 34px' }}>
-                Find my child&rsquo;s stage
-              </Link>
-              <Link href={`/try/${TRY_LESSONS[2]}`} data-track="home-try-2" className="btn btn-outline" style={{ fontSize: 'var(--text-md)', padding: '15px 34px' }}>
-                Try a sample lesson
-              </Link>
-            </div>
-            <p style={{ fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', margin: '12px 0 0' }}>
-              The sample is the first part of a Builder lesson, ages 8 to 10. No account.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* ================================================================
-          2 · GETTING THE BALANCE RIGHT — the stars and the timer,
-          in Justin's words (25 November 2026). The allowance comes first
-          and earning is the extra, because a Mumsnet parent read earning as
-          "screens to avoid screens". Every tile is a setting that exists:
-          core daily minutes and the bedtime window are in
-          lib/quests/time-tiers.ts.
-          ================================================================ */}
-      <section aria-label="Getting the balance right" style={{ background: 'var(--cream)', borderTop: '1px solid var(--border)', padding: 'clamp(72px, 9vw, 108px) 24px' }}>
-        <div className="sec-split" style={{ maxWidth: '1040px', margin: '0 auto' }}>
-          <div className="sec-head" style={{ textAlign: 'center', marginBottom: '40px' }}>
-            <Problem n={2} topic="Screen time">
-              &ldquo;It&rsquo;s utterly miserable constantly policing screen time.&rdquo;
-            </Problem>
-            <h2 className="fu" style={{ margin: '0 0 14px' }}>
-              Getting the balance right
-            </h2>
-            <p className="fu" style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.75, maxWidth: '560px', margin: '0 auto' }}>
-Real jobs, a star chart for the fridge and a timer you can both see. Screen time ends because the timer says so, not because you&rsquo;re the bad guy.
-            </p>
-          </div>
-          <div className="sec-media" style={{ marginBottom: '36px' }}>
-            <Phone src="/marketing/kid-page.png" alt="The child app: star bank, daily goal, a saving goal for film night, and today's jobs" />
-          </div>
-          <div className="three-col">
-            {[
-              ['A daily allowance you set', 'Pick the minutes for each child. The timer counts them down where you can both see it.'],
-              ['Extra minutes, if you want them', 'Real jobs and outside time can earn more, and outside play pays the most. It works from your phone if they have no device yet.'],
-              ['Screens rest before bed', 'Bedtime starts an hour before they sleep, set for their age, and you can change it any time.'],
-            ].map(([title, body]) => (
-              <div key={title} className="fu" style={{ background: 'var(--white)', borderRadius: 'var(--radius-card)', border: '1px solid var(--border)', padding: '24px' }}>
-                <h3 style={{ fontFamily: 'var(--font-display)', fontSize: 'var(--text-lg)', fontWeight: 800, color: 'var(--ink)', letterSpacing: '-.02em', margin: '0 0 8px' }}>{title}</h3>
-                <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.7, margin: 0 }}>{body}</p>
-              </div>
-            ))}
-          </div>
-
-          {/* The star chart, named and shown (2 December 2026, Justin, looking
-              at this page on his phone: "surely we should have quests").
-              The picture is the real print page with a made up family. Every
-              line is something the product does: the chart prints from Jobs
-              and star chart, a tick in the child's app or a photo of the
-              paper adds the stars, and one star is five minutes. */}
-          <div className="fu" style={{ marginTop: '16px', background: 'var(--white)', borderRadius: 'var(--radius-card)', border: '1px solid var(--border)', padding: '24px', display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '24px' }}>
-            <div style={{ flex: '1 1 280px', minWidth: 0 }}>
-              <h3 style={{ fontFamily: 'var(--font-display)', fontSize: 'var(--text-lg)', fontWeight: 800, color: 'var(--ink)', letterSpacing: '-.02em', margin: '0 0 8px' }}>A star chart for the fridge</h3>
-              <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.7, margin: 0, maxWidth: '52ch' }}>
-                Their jobs print on one page, in the order the day runs: shoes away, homework, teeth. It goes on the fridge. They colour a star when a job is done. Tick it in the app or take a photo of the paper, and the stars count towards screen time.
-              </p>
-            </div>
-            <Image src="/marketing/star-chart-fridge.png" alt="A printed weekly star chart: a child's jobs down the side, a star to colour for each day, and a line saying one star is five minutes of screen time" width={1100} height={1554} sizes="(max-width: 640px) 80vw, 300px" loading="lazy" style={{ flex: '0 1 300px', width: '100%', maxWidth: '300px', height: 'auto', margin: '0 auto', borderRadius: 'var(--radius-tile)', border: '1px solid var(--border)' }} />
-          </div>
-        </div>
-      </section>
-
-      {/* ================================================================
-          3 · THE PASSPORT — earned stage by stage, done by 16
-          ================================================================ */}
-      <PassportSection problem={<Problem n={3} topic="The road to 16">The phone and the apps arrive at once, and nothing before it felt like getting ready.</Problem>} />
-
-      {/* ================================================================
           4 · DIGI THAT REMEMBERS — back in on 26 November 2026. The
           pricing review named it the part a parent is most likely to pay
           for, and the 25 November rebuild had cut it. The conversation is
@@ -594,7 +421,7 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
           below in the testimonials.
           ================================================================ */}
       <section aria-label="DiGi remembers your family" style={{ background: 'var(--cream)', borderTop: '1px solid var(--border)', padding: 'clamp(72px, 9vw, 108px) 24px' }}>
-        <div className="sec-split" style={{ maxWidth: '1040px', margin: '0 auto' }}>
+        <div className="sec-split" style={{ maxWidth: '1100px', margin: '0 auto' }}>
           <div className="sec-head" style={{ textAlign: 'center', marginBottom: '36px' }}>
             <Problem n={4} topic="DiGi">
               It&rsquo;s eleven at night, you&rsquo;ve just seen something on their phone, and there&rsquo;s nobody to ring.
@@ -625,29 +452,171 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
       </section>
 
       {/* ================================================================
-          5 · SCHOOL AND HOMEWORK — the school week and homework help, as
-          the child sees them (dev previews with made up names, captured
-          26 November 2026; no real child is shown).
+          WHAT PARENTS ASK MOST (15 December 2026). Justin: "research top
+          Reddit parent issues and answer with our service". Reddit could not
+          be read from the build session, so these are the four most repeated
+          questions in our own Mumsnet count (content/seo/question-bank.md,
+          14 December 2026), in the words parents use. Each card opens the
+          page of ours that answers it, so every line has a proof path.
           ================================================================ */}
-      <section aria-label="School and homework" style={{ background: '#fff', borderTop: '1px solid var(--border)', padding: 'clamp(72px, 9vw, 108px) 24px' }}>
-        <div className="sec-split" style={{ maxWidth: '1040px', margin: '0 auto' }}>
-          <div className="sec-head" style={{ textAlign: 'center', marginBottom: '40px' }}>
-            <Problem n={5} topic="School and homework">
-              PE kit, the reading record, the trip letter, and the homework they forgot to mention until bedtime.
-            </Problem>
-            <h2 className="fu" style={{ margin: '0 0 14px' }}>
-              The school week and homework, in one place
-            </h2>
-            <p className="fu" style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.75, maxWidth: '560px', margin: '0 auto' }}>
-              Forward the school emails and the reminders land on the right day, for you and for them. Homework goes in one place, and when they&rsquo;re stuck DiGi gives a hint, never the answer.
-            </p>
+      <section id="asked" aria-label="What parents ask most" style={{ background: 'var(--white)', borderTop: '1px solid var(--border)', padding: 'clamp(56px, 7vw, 88px) 24px' }}>
+        <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
+          <p className="fu eyebrow" style={{ marginBottom: '10px' }}>What parents ask most</p>
+          <h2 className="fu" style={{ marginBottom: 'clamp(22px, 3vw, 34px)', maxWidth: '620px' }}>The same four questions. Here is what we do about each.</h2>
+          <div className="asked-grid">
+            {ASKED.map(q => (
+              <Link key={q.href} href={q.href} data-track={`home-asked-${q.key}`} className="fu asked-card" style={{ display: 'flex', flexDirection: 'column', gap: '10px', background: 'var(--white)', border: '1px solid var(--border)', borderRadius: 'var(--radius-card)', padding: 'clamp(18px, 2.2vw, 26px)', textDecoration: 'none', color: 'var(--ink)' }}>
+                <span style={{ alignSelf: 'flex-start', background: `color-mix(in srgb, var(${q.tint}) 46%, white)`, borderRadius: '18px 18px 18px 6px', padding: '10px 14px', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', lineHeight: 1.3 }}>
+                  &ldquo;{q.ask}&rdquo;
+                </span>
+                <span style={{ fontSize: 'var(--text-base)', lineHeight: 1.5, color: 'var(--ink-soft)' }}>{q.answer}</span>
+                <span style={{ marginTop: 'auto', fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-sm)' }}>{q.cta} &rarr;</span>
+              </Link>
+            ))}
           </div>
-          <div className="sec-media" style={{ display: 'flex', flexWrap: 'wrap', gap: '48px', justifyContent: 'center', alignItems: 'flex-start' }}>
-            <Phone src="/marketing/kid-school-week.png" alt="The child app's school week: the days, and what is coming up from school" width={240} inRow />
-            <Phone src="/marketing/homework-help.png" alt="Homework help in the child app: today's homework written down in one place" width={240} inRow />
+          <div className="fu" style={{ textAlign: 'center', marginTop: '28px' }}>
+            <Link href="/starter-pack" data-track="home-asked-cta" className="btn btn-gold" style={{ fontSize: 'var(--text-md)', padding: '15px 34px' }}>
+              Find my child&rsquo;s stage
+            </Link>
           </div>
         </div>
       </section>
+
+      {/* ================================================================
+          2 · THE CURRICULUM — what children their age learn this year.
+          Justin, 25 November 2026: lead with the curriculum and the
+          Passport, "ready before 16". Each line is a lesson's own outcome,
+          quoted word for word from content/modules through
+          lib/content/stage-outcomes.ts, which the stage outcomes guard holds
+          to the lessons, so this section can only say what we teach.
+          ================================================================ */}
+      <section id="stages" aria-label="What children learn at each stage" style={{ padding: 'clamp(80px, 10vw, 120px) 24px', background: 'var(--white)', borderTop: '1px solid var(--border)', scrollMarginTop: '70px' }}>
+        <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
+          <div className="sec-head" style={{ textAlign: 'center', marginBottom: '48px' }}>
+            <Problem n={1} topic="What school teaches">
+              You find out what they covered about phones and the internet after it has happened, if you find out at all.
+            </Problem>
+            <h2 className="fu" style={{ margin: '0 0 14px' }}>
+              Know what school teaches, and <span className="hl">get there first</span>
+            </h2>
+            <p className="fu" style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.75, maxWidth: '560px', margin: '0 auto' }}>
+              Short lessons for each age that follow the RSHE guidance schools use, so you can do them together at home first. Here is some of what each stage covers. The lessons are in the app, in a set order for your child&rsquo;s age.
+            </p>
+          </div>
+
+          <div className="stage-row" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(190px, 1fr))', gap: '16px' }}>
+            {STAGES.map((s, i) => {
+              const friend = STAGE_CHARACTERS[i]
+              const outcomes = STAGE_OUTCOMES[(i + 1) as 1 | 2 | 3 | 4 | 5] ?? []
+              return (
+                <div key={s.num} className="fu" style={{ background: s.bg, border: '1px solid var(--border)', borderRadius: 'var(--radius-card)', overflow: 'hidden', display: 'flex', flexDirection: 'column' }}>
+                  <div style={{ background: s.bold, padding: '14px 18px 12px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '8px' }}>
+                    <div>
+                      <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.06em', color: s.text }}>{s.ages}</div>
+                      <div style={{ fontFamily: 'var(--font-display)', fontSize: 'var(--text-md)', fontWeight: 800, color: s.text, letterSpacing: '-.02em' }}>{s.name}</div>
+                    </div>
+                    {friend && (
+                      <Image src={friend.cutout} alt={`${friend.name}, the ${s.ages} Planet Friend`} width={512} height={512} sizes="44px" loading="lazy" style={{ width: '44px', height: 'auto', flexShrink: 0 }} />
+                    )}
+                  </div>
+                  <div style={{ padding: '16px 18px 18px', display: 'flex', flexDirection: 'column', flex: 1 }}>
+                    <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.08em', textTransform: 'uppercase', color: s.text, marginBottom: '10px' }}>
+                      Lessons include
+                    </div>
+                    {/* Lesson titles only, three a stage (Justin, 15 December
+                        2026: one sample of a bit of a lesson, and the others
+                        "just short text to show what's covered"). The titles
+                        are the lessons' own, from lib/content/stage-outcomes. */}
+                    <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'flex', flexDirection: 'column', gap: '8px', flex: 1 }}>
+                      {outcomes.map(o => (
+                        <li key={o.moduleId} style={{ fontSize: 'var(--text-base)', color: 'var(--ink)', fontWeight: 600, lineHeight: 1.4 }}>{o.title}</li>
+                      ))}
+                    </ul>
+                    <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.08em', textTransform: 'uppercase', color: 'var(--ink-muted)', marginTop: '14px' }}>
+                      {s.ks}
+                    </div>
+                  </div>
+                </div>
+              )
+            })}
+          </div>
+
+          <p className="swipe-hint" aria-hidden>Swipe for all five stages</p>
+          <div className="fu" style={{ textAlign: 'center', marginTop: '36px' }}>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px', justifyContent: 'center' }}>
+              <Link href="/starter-pack" data-track="home-curriculum" className="btn btn-gold" style={{ fontSize: 'var(--text-md)', padding: '15px 34px' }}>
+                Find my child&rsquo;s stage
+              </Link>
+              <Link href={`/try/${TRY_LESSONS[2]}`} data-track="home-try-2" className="btn btn-outline" style={{ fontSize: 'var(--text-md)', padding: '15px 34px' }}>
+                Try a sample lesson
+              </Link>
+            </div>
+            <p style={{ fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', margin: '12px 0 0' }}>
+              The sample is the first part of a Builder lesson, ages 8 to 10. No account.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* ================================================================
+          2 · GETTING THE BALANCE RIGHT — the stars and the timer,
+          in Justin's words (25 November 2026). The allowance comes first
+          and earning is the extra, because a Mumsnet parent read earning as
+          "screens to avoid screens". Every tile is a setting that exists:
+          core daily minutes and the bedtime window are in
+          lib/quests/time-tiers.ts.
+          ================================================================ */}
+      <section aria-label="Getting the balance right" style={{ background: 'var(--cream)', borderTop: '1px solid var(--border)', padding: 'clamp(72px, 9vw, 108px) 24px' }}>
+        <div className="sec-split" style={{ maxWidth: '1100px', margin: '0 auto' }}>
+          <div className="sec-head" style={{ textAlign: 'center', marginBottom: '40px' }}>
+            <Problem n={2} topic="Screen time">
+              &ldquo;It&rsquo;s utterly miserable constantly policing screen time.&rdquo;
+            </Problem>
+            <h2 className="fu" style={{ margin: '0 0 14px' }}>
+              Getting the balance right
+            </h2>
+            <p className="fu" style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.75, maxWidth: '560px', margin: '0 auto' }}>
+Real jobs, a star chart for the fridge and a timer you can both see. Screen time ends because the timer says so, not because you&rsquo;re the bad guy.
+            </p>
+          </div>
+          <div className="sec-media" style={{ marginBottom: '36px' }}>
+            <Phone src="/marketing/kid-page.png" alt="The child app: star bank, daily goal, a saving goal for film night, and today's jobs" />
+          </div>
+          <div className="three-col balance-points">
+            {[
+              ['A daily allowance you set', 'Pick the minutes for each child. The timer counts them down where you can both see it.'],
+              ['Extra minutes, if you want them', 'Real jobs and outside time can earn more, and outside play pays the most. It works from your phone if they have no device yet.'],
+              ['Screens rest before bed', 'Bedtime starts an hour before they sleep, set for their age, and you can change it any time.'],
+            ].map(([title, body]) => (
+              <div key={title} className="fu" style={{ background: 'var(--white)', borderRadius: 'var(--radius-card)', border: '1px solid var(--border)', padding: '24px' }}>
+                <h3 style={{ fontFamily: 'var(--font-display)', fontSize: 'var(--text-lg)', fontWeight: 800, color: 'var(--ink)', letterSpacing: '-.02em', margin: '0 0 8px' }}>{title}</h3>
+                <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.7, margin: 0 }}>{body}</p>
+              </div>
+            ))}
+          </div>
+
+          {/* The star chart, named and shown (2 December 2026, Justin, looking
+              at this page on his phone: "surely we should have quests").
+              The picture is the real print page with a made up family. Every
+              line is something the product does: the chart prints from Jobs
+              and star chart, a tick in the child's app or a photo of the
+              paper adds the stars, and one star is five minutes. */}
+          <div className="fu" style={{ marginTop: '16px', background: 'var(--white)', borderRadius: 'var(--radius-card)', border: '1px solid var(--border)', padding: '24px', display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '24px' }}>
+            <div style={{ flex: '1 1 280px', minWidth: 0 }}>
+              <h3 style={{ fontFamily: 'var(--font-display)', fontSize: 'var(--text-lg)', fontWeight: 800, color: 'var(--ink)', letterSpacing: '-.02em', margin: '0 0 8px' }}>A star chart for the fridge</h3>
+              <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.7, margin: 0, maxWidth: '52ch' }}>
+                Their jobs print on one page, in the order the day runs: shoes away, homework, teeth. It goes on the fridge. They colour a star when a job is done. Tick it in the app or take a photo of the paper, and the stars count towards screen time.
+              </p>
+            </div>
+            <Image src="/marketing/star-chart-fridge.png" alt="A printed weekly star chart: a child's jobs down the side, a star to colour for each day, and a line saying one star is five minutes of screen time" width={1100} height={1554} sizes="(max-width: 640px) 80vw, 420px" loading="lazy" style={{ flex: '0 1 420px', width: '100%', maxWidth: '420px', height: 'auto', margin: '0 auto', borderRadius: 'var(--radius-tile)', border: '1px solid var(--border)' }} />
+          </div>
+        </div>
+      </section>
+
+      {/* ================================================================
+          3 · THE PASSPORT — earned stage by stage, done by 16
+          ================================================================ */}
+      <PassportSection problem={<Problem n={3} topic="The road to 16">The phone and the apps arrive at once, and nothing before it felt like getting ready.</Problem>} />
 
       {/* ================================================================
           6 · SAFE SETTINGS BY AGE — last, because settings guides are free
@@ -655,7 +624,7 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
           settings growing with the child and a check every two weeks.
           ================================================================ */}
       <section aria-label="Safe settings by age" style={{ background: 'var(--cream)', borderTop: '1px solid var(--border)', padding: 'clamp(72px, 9vw, 108px) 24px' }}>
-        <div style={{ maxWidth: '1040px', margin: '0 auto' }}>
+        <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
           <div className="sec-head" style={{ textAlign: 'center', marginBottom: '0' }}>
             <Problem n={6} topic="Phone settings">
               &ldquo;This was a huge waste of money time and energy.&rdquo; A parent, on a parental control app.
@@ -697,7 +666,7 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
           teacher.
           ================================================================ */}
       <section id="about" aria-label="Founder and research" style={{ background: '#fff', borderTop: '1px solid var(--border)', padding: 'clamp(72px, 9vw, 108px) 24px', scrollMarginTop: '70px' }}>
-        <div style={{ maxWidth: '1040px', margin: '0 auto' }}>
+        <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
           <div className="two-col-wide" style={{ marginBottom: '40px' }}>
             <div style={{ textAlign: 'center' }}>
               <div style={{
@@ -725,7 +694,7 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
 
             <div>
               <p className="eyebrow fu" style={{ marginBottom: '12px' }}>Who is behind this</p>
-              <h2 className="fu" style={{ fontSize: 'clamp(1.7rem, 2.4vw, 2.4rem)', fontWeight: 800, lineHeight: 1.15, marginBottom: '18px' }}>
+              <h2 className="fu" style={{ marginBottom: '18px' }}>
                 The dad who did the homework
               </h2>
               <p className="fu" style={{ fontSize: 'var(--text-base)', color: 'var(--ink)', lineHeight: 1.85, marginBottom: '14px' }}>
@@ -758,7 +727,7 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
           9 · REAL WORDS, REAL PRICE
           ================================================================ */}
       <section aria-label="Testimonials and pricing" style={{ background: '#fff', borderTop: '1px solid var(--border)', padding: 'clamp(72px, 9vw, 108px) 24px' }}>
-        <div style={{ maxWidth: '1040px', margin: '0 auto' }}>
+        <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
 
           <p className="sec-head-el eyebrow fu" style={{ textAlign: 'center', marginBottom: '10px' }}>From our first families</p>
           <h2 className="sec-head-el fu" style={{ textAlign: 'center', margin: '0 0 12px' }}>
@@ -782,22 +751,15 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
             ))}
           </div>
 
-          <div id="pricing" style={{ scrollMarginTop: '84px' }} />
-          <div className="fu" style={{ background: 'var(--terracotta)', borderRadius: 'var(--radius-tile)', padding: '14px 22px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '16px', marginBottom: '16px', flexWrap: 'wrap' }}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
-              <span style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase', color: 'var(--ink)', flexShrink: 0 }}>Limited</span>
-              <span style={{ fontSize: 'var(--text-base)', fontWeight: 600, color: 'var(--ink)' }}>
-                Founder Rate: first 50 members only. Lock in{' '}
-                <strong>£7.99/month for life.</strong>
-              </span>
-            </div>
-            <Link href="/starter-pack" style={{
-              background: 'var(--white)', color: 'var(--ink)', fontFamily: 'var(--font-display)', fontWeight: 800,
-              fontSize: 'var(--text-sm)', boxShadow: '0 4px 0 var(--terracotta-dark)',
-              padding: '12px 20px', borderRadius: 'var(--radius-btn)', textDecoration: 'none', whiteSpace: 'nowrap', flexShrink: 0,
-            }}>
-              Claim founder rate
-            </Link>
+          {/* Pricing has its own heading now (the homepage review, 15 December
+              2026: the nav's Pricing link landed on an empty anchor). The
+              founder badge moved here from the hero, where a struck through
+              price sat beside a free, no card button. It still reads the real
+              seat count, see FounderBadge. */}
+          <div id="pricing" style={{ scrollMarginTop: '84px', textAlign: 'center', marginBottom: '24px' }}>
+            <p className="eyebrow fu" style={{ marginBottom: '12px' }}>Pricing</p>
+            <h2 className="fu" style={{ margin: '0 0 16px' }}>Start free, pick a plan only if it helps</h2>
+            <div style={{ display: 'inline-block', textAlign: 'left' }}><FounderBadge /></div>
           </div>
 
           <div className="price-grid fu">
@@ -811,13 +773,13 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
                   ['✓', 'A starter set of scripts'],
                   ['✓', 'Your age stage roadmap'],
                 ],
-                cta: 'Start free trial', href: '/starter-pack',
+                cta: 'Find my child\u2019s stage', href: '/starter-pack',
                 note: 'The founder rate is offered after your first check in, first 50 families only. Start free and see it working first.',
                 ctaBg: 'transparent', ctaColor: 'var(--ink)', ctaBorder: '2px solid var(--border)', ctaShadow: 'none',
                 cardStyle: {},
               },
               {
-                tier: 'Best value', name: 'Annual OS', price: '£99', period: '/year',
+                tier: 'Best value', name: 'Annual plan', price: '£99', period: '/year',
                 save: '£8.25 a month. Save £56.88 against paying monthly.',
                 // The full product, star quest first, per THE-STORY §10: the
                 // star quest leads every list of what is inside. This list was
@@ -836,26 +798,26 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
                   ['✓', 'Ask DiGi, unlimited'],
                   ['✓', 'The wellbeing tracker, and what is working'],
                 ],
-                cta: 'Start now', href: '/starter-pack',
+                cta: 'Find my child\u2019s stage', href: '/starter-pack',
                 note: '',
                 ctaBg: 'var(--terracotta)', ctaColor: 'var(--ink)', ctaBorder: 'none', ctaShadow: '0 5px 0 var(--terracotta-dark)',
                 cardStyle: { background: 'var(--stage-1)', border: '2px solid rgba(61,115,154,.25)', transform: 'scale(1.025)' },
               },
               {
-                tier: 'Monthly', name: 'Guided Childhood OS', price: '£12.99', period: '/month',
+                tier: 'Monthly', name: 'Monthly plan', price: '£12.99', period: '/month',
                 save: 'First 50: lock in £7.99/month for life.',
                 features: [
                   ['✓', 'Everything in annual'],
                   ['✓', 'Pay month to month'],
                   ['✓', 'Cancel any time'],
                 ],
-                cta: 'Start now', href: '/starter-pack',
+                cta: 'Find my child\u2019s stage', href: '/starter-pack',
                 note: '',
                 ctaBg: 'var(--terracotta)', ctaColor: 'var(--ink)', ctaBorder: 'none', ctaShadow: '0 5px 0 var(--terracotta-dark)',
                 cardStyle: {},
               },
             ].map((plan, i) => (
-              <div key={i} style={{ background: '#fff', border: '1px solid var(--border)', borderRadius: 'var(--radius-card)', padding: '28px', display: 'flex', flexDirection: 'column', ...plan.cardStyle }}>
+              <div key={i} className="plan-card" style={{ background: '#fff', border: '1px solid var(--border)', borderRadius: 'var(--radius-card)', padding: '28px', display: 'flex', flexDirection: 'column', ...plan.cardStyle }}>
                 <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 600, letterSpacing: '.12em', textTransform: 'uppercase', color: 'var(--ink-muted)', marginBottom: '6px', minHeight: '2em' }}>
                   {plan.tier}
                 </div>
@@ -873,7 +835,7 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
                   {plan.save}
                 </div>
                 <div style={{ height: '1px', background: 'var(--border)', margin: '0 0 18px' }} />
-                <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '9px', marginBottom: '24px', flex: 1 }}>
+                <ul className="plan-features" style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: '9px', marginBottom: '24px', flex: 1 }}>
                   {plan.features.map(([check, label], fi) => (
                     <li key={fi} style={{ display: 'flex', gap: '9px', fontSize: 'var(--text-base)', color: 'var(--ink-soft)', alignItems: 'flex-start' }}>
                       <span style={{ fontWeight: 900, fontSize: 'var(--text-xs)', marginTop: '2px', flexShrink: 0, color: 'var(--stage-1-text)' }}>{check}</span>
@@ -962,10 +924,10 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
           above it (plans/2026-11-02-guides-plan.md). Three cards, no feed.
           ================================================================ */}
       <section aria-label="Guides for parents" style={{ background: 'var(--cream)', borderTop: '1px solid var(--border)', padding: 'clamp(48px, 6vw, 72px) 16px' }}>
-        <div style={{ maxWidth: '1040px', margin: '0 auto' }}>
+        <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
           <div style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', gap: '12px', flexWrap: 'wrap', marginBottom: '18px' }}>
             <h2 style={{ fontSize: 'var(--text-xl)', fontWeight: 800, letterSpacing: '-.02em', margin: 0 }}>Guides for the questions parents ask most</h2>
-            <Link href="/guides" data-track="home-guides-all" style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase', color: 'var(--terracotta-dark)' }}>All guides</Link>
+            <Link href="/guides" data-track="home-guides-all" style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase', color: 'var(--stage-1-text)' }}>All guides</Link>
           </div>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '14px' }}>
             {GUIDES.slice(0, 3).map(g => (
@@ -982,7 +944,7 @@ Real jobs, a star chart for the fridge and a timer you can both see. Screen time
           FOOTER — the Digital Health Check's one and only link lives here
           ================================================================ */}
       <footer style={{ background: 'var(--deep-teal)', padding: 'clamp(48px, 6vw, 72px) 32px 32px' }}>
-        <div style={{ maxWidth: '1040px', margin: '0 auto' }}>
+        <div style={{ maxWidth: '1100px', margin: '0 auto' }}>
           <div className="footer-grid" style={{ display: 'grid', gridTemplateColumns: '1.6fr 1fr 1fr 1fr', gap: '40px', marginBottom: '48px' }}>
 
             <div>

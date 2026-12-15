@@ -32,7 +32,7 @@ export default function PassportSection({ problem }: { problem?: React.ReactNode
         <div className="passport-book fu" style={{ display: 'flex', gap: '18px', alignItems: 'stretch', marginBottom: '36px', flexWrap: 'wrap', justifyContent: 'center' }}>
 
           {/* Cover: a real passport book, burgundy with gold foil */}
-          <div style={{
+          <div className="passport-cover" style={{
             // A passport is about 5 by 7; stretched to the row it was 300 by 770.
             flex: '1 1 240px', minWidth: 240, maxWidth: 320, alignSelf: 'flex-start', aspectRatio: '5 / 7',
             background: 'linear-gradient(160deg, #6B2333 0%, #571C2A 55%, #4A1723 100%)',
@@ -94,7 +94,7 @@ export default function PassportSection({ problem }: { problem?: React.ReactNode
         </div>
 
         {/* Two supporting points: device settings, and catch up at any age */}
-        <div className="fu" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '14px', marginBottom: '34px' }}>
+        <div className="fu passport-notes" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '14px', marginBottom: '34px' }}>
           <div style={{ background: 'var(--stage-2)', border: '1.5px solid var(--stage-2)', borderRadius: 'var(--radius-btn)', padding: '20px 22px' }}>
             <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--stage-2-text)', marginBottom: '8px' }}>
               Settings that grow with them
