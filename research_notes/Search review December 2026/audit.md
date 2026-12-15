@@ -304,6 +304,35 @@ check so parents search for it. **Effort:** none in code.
 
 ---
 
+## What Justin's Search Console showed, 14 December
+
+Three things the audit could not see, read the same afternoon.
+
+- **URL Inspection, `/guides/screen-time-arguments`: "Discovered, currently
+  not indexed".** Found through the sitemap and linked from the home page.
+  Google knows the page exists and has not fetched it. Finding 1 stands.
+- **Search generative AI: Include.** The default, unchanged. Nothing to do.
+- **Crawl stats, 22 November to 12 December** (the export, 6,575 requests):
+  - Nothing technical is in the way. 98.7 percent answered OK, 0.3 percent not
+    found, 1.1 percent redirects, every host "No problems", responses in 108
+    to 277 ms. robots.txt valid.
+  - 5,059 of the requests (77 percent) came on one day, 23 November. Leave that
+    day out and Google asks for about 70 files a day, falling: 5 to 130 a day
+    in December.
+  - 94.5 percent of requests are Refresh and 5.5 percent Discovery. Google is
+    rechecking what it has and spending almost nothing on finding new pages.
+  - Only 9.3 percent of requests are HTML, about 610 pages in three weeks for
+    a site of some 290 addresses. 64 percent are "Other file type" and 22
+    percent JavaScript.
+  - Reading: a quality judgement, as the audit said. Google can reach
+    everything and chooses not to look further.
+- **Still open: what the "Other file type" requests are.** The export gives
+  ratios and no addresses. If the examples under that row are `?_rsc=`
+  addresses (the data files Next.js loads between pages) or the
+  `/starter-pack?` hand offs, the 23 November burst was Google crawling
+  plumbing, and a robots rule would stop it. One click on that row in the
+  report shows which. Compare on 24 December either way.
+
 ## What I could not verify
 
 - **Whether any guide is indexed.** No Search Console access. Finding 1 rests
@@ -311,8 +340,9 @@ check so parents search for it. **Effort:** none in code.
 - **Live `<head>` tags.** WebFetch returns the page as text, so title,
   canonical, robots and JSON-LD were read from the 10 December local build,
   not the live response. Live content and structure matched the build.
-- **Whether Googlebot is fetching the `/starter-pack?` addresses.** Needs the
-  Crawl stats report.
+- **Whether Googlebot is fetching the `/starter-pack?` addresses.** The Crawl
+  stats export of 14 December gives ratios only; the example addresses under
+  "Other file type" would settle it (see above).
 - **The default of the AI features setting**, and anything in Bing Webmaster
   Tools.
 - **Core Web Vitals.** No field data in the repo. Thresholds are unchanged:

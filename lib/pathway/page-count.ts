@@ -42,3 +42,14 @@ export function pageCount(p: PageCountInput | null | undefined, checkPassed: boo
 export function pageCountLine(c: Pick<PageCount, 'done' | 'total'>): string {
   return `${c.done} of ${c.total} done`
 }
+
+/**
+ * How many are left on the page: the same total and the same done the page
+ * prints, so "0 of 80 done" and "80 left" can never disagree. Until
+ * 15 December 2026 the pace line counted lessons and talks only and said 79
+ * beside a page that said 80, because the big check was in one and not the
+ * other.
+ */
+export function pageLeft(c: Pick<PageCount, 'done' | 'total'>): number {
+  return Math.max(0, c.total - c.done)
+}

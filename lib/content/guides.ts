@@ -70,6 +70,32 @@ export type Guide = {
   steps?: { q: string; items: { title: string; body: string }[] }
   /** The pages the guide builds on, listed first under More guides. */
   links?: { href: string; label: string }[]
+  /**
+   * THE FULL ANSWER (Justin, 14 December 2026: "yes" to rewriting the short
+   * guides). The search audit found 19 guides carried about 136 words of
+   * their own under headings that were the same on every page, with the words
+   * a parent came for locked. A rewritten guide sets the fields below: its
+   * headings name the topic, it says what changes by age and what makes it
+   * worse, and it shows one script in full. A guide without them renders as
+   * it always has, so the rewrite can go five guides at a time.
+   */
+  /** The heading over what works, in place of "What works". */
+  worksHeading?: string
+  /** The heading over the younger child section, in place of "If your child is younger". */
+  youngerHeading?: string
+  /** What changes by age. Every line is guidance, never a yes or a no. */
+  byAge?: { q: string; items: { age: string; body: string }[] }
+  /** What makes it worse, each with the reason. */
+  avoid?: { q: string; items: { title: string; body: string }[] }
+  /**
+   * The one script shown in full: its id in public.scripts and the heading
+   * over it. The words are read from the database when the page is built
+   * (scripts never live in the app's code), and they are the same words the
+   * script's public page at /say/<id> already shows.
+   */
+  script?: { id: string; heading: string }
+  /** Sources beyond the issue's own, for a claim the issue does not carry. */
+  sources?: { name: string; url: string }[]
 }
 
 export const GUIDES: Guide[] = [
@@ -247,21 +273,85 @@ export const GUIDES: Guide[] = [
     question: 'How do I stop the screen time argument every night?',
     description: 'Why the five more minutes fight comes back every evening, and the change that ends it: agree the structure once, then let the timer be the referee.',
     ages: 'Ages 8 to 13',
-    intro: 'If every evening ends in the same row about five more minutes, you are not doing it wrong and you are not on your own. Ofcom found a third of parents find it hard to control their child\'s screen time. The fight is usually not about the minutes at all.',
+    intro: 'If every evening ends in the same row about five more minutes, you are not on your own. Ofcom found that 32 percent of parents find it hard to control their child\'s screen time. The short answer is to agree the amount once, at a calm time, and let a timer call the end. What you are really arguing about each night is who decides, and at the moment that gets decided fresh every evening.',
     issueKey: 'negotiation',
     published: '2026-11-02',
-    updated: '2026-11-02',
+    updated: '2026-12-14',
+    // The full answer, 14 December 2026 (plans/2026-12-14-guides-full-answer-plan.md).
+    worksHeading: 'What stops the five more minutes argument',
+    plain: { response: 'Agree the structure once, with your child in the room, on a day when nobody is cross. It has three parts. Some time that is theirs every day without asking. Extra time they can earn, through jobs or homework done. And times when screens are off for everyone, such as meals and the hour before bed, that nothing can buy. Write it down where you can both see it. After that a timer ends the session, and you are out of the doorway.', prevent: 'Start at five or six, when the amounts are small and the stakes are a cartoon. Some time that is theirs, some they earn, and times when screens are off for everyone. By the time a console or a phone arrives the rules already exist, and nothing has to be renegotiated the week it comes out of the box.' },
+    steps: {
+      q: 'What can I try tonight to stop the screen time argument?',
+      items: [
+        { title: 'Pick a calm moment, away from a screen', body: 'Have the conversation at the weekend or over tea. In the last five minutes of a game, neither of you can think straight.' },
+        { title: 'Ask them what they think is fair', body: 'Start with their number, then say yours. A rule they helped set is harder for them to argue with at half past seven.' },
+        { title: 'Set a timer they can see', body: 'A kitchen timer or the one on the device, started by them. When it goes, the timer has ended the session and you are only the person who noticed.' },
+        { title: 'Agree the ending before the start', body: 'Before the screen goes on, settle what happens when the timer goes: stop there, or finish the level. A game with no pause needs the second, and saying so up front saves the row at the end.' },
+        { title: 'Hold it once, without a speech', body: 'The first night they will test it. Say it once, calmly, and do what you agreed. A lecture reopens the negotiation you have just closed.' },
+      ],
+    },
+    byAge: {
+      q: 'How do screen time limits change between 8 and 13?',
+      items: [
+        { age: 'Ages 8 to 10', body: 'You set the amounts and they choose how to spend them. Keep it simple enough to fit on one sheet on the fridge, and let them start the timer themselves.' },
+        { age: 'Ages 11 to 13', body: 'This is usually when the first phone arrives, and the agreement needs to exist before it does. Give them more say over when they use their time, keep the screen free times fixed, and look at it again each term.' },
+        { age: 'Age 13 and over', body: 'Move towards them managing it, with a weekly check in from you. The aim by 16 is a child who can stop without being told, and that takes practice while you are still nearby.' },
+      ],
+    },
+    avoid: {
+      q: 'What makes the screen time argument worse?',
+      items: [
+        { title: 'Changing the amount when you are tired', body: 'If five more minutes works on a Tuesday, it will be asked for every night after. Your child is being sensible. It is why the amount has to live on paper.' },
+        { title: 'Taking the screen away for everything', body: 'When the screen is the penalty for an untidy room, a bad mark and answering back, it becomes the most valuable thing in the house. Keep screen rules about screens.' },
+        { title: 'Being the timer yourself', body: 'Calling out the minutes from the kitchen makes you the thing that ended the fun. A clock can do that job without the feelings.' },
+      ],
+    },
+    why: { q: 'Why does the screen time argument come back every night?', a: 'Because a rule that can be argued with will be. If the limit moves when someone asks nicely, or loudly, then asking is worth a try every evening, and your child has learned that from results. Add a game with no natural place to stop, and you are being asked to referee at the end of your own long day. Nobody wins that nightly. An agreed structure takes away the thing being argued over. There is still a grumble when the timer goes. A grumble at a clock is a much smaller thing than a row with you.' },
+    youngerHeading: 'How do I get ahead of this with a younger child?',
+    script: { id: 'd0304dbe-df42-47d2-8feb-e42cc8159643', heading: 'What do I say when they ask for five more minutes again?' },
   },
   {
     slug: 'when-should-my-child-get-a-phone',
     question: 'When should my child get their first phone?',
     description: 'Most UK children get a phone at ten or eleven. What to decide before the box is opened, so the phone lands on a plan rather than an argument.',
     ages: 'Ages 9 to 12',
-    intro: 'In the UK, phone ownership jumps from 56 percent at ten to 83 percent at eleven, the same year as the move to secondary school. So when your child says everyone in the class has one, they are close to right. The question worth your time is what the phone arrives into.',
+    intro: 'There is no right age, and most UK families decide in Year 6. Ofcom found smartphone ownership jumps from 56 percent at ten to 83 percent at eleven, the year children move to secondary school. So when your child says everyone in the class has one, they are close to right. The question that will matter more a year from now is what the phone arrives into.',
     issueKey: 'first_phone',
     published: '2026-11-02',
-    updated: '2026-11-02',
+    updated: '2026-12-14',
     apps: ['whatsapp', 'snapchat', 'tiktok'],
+    // The full answer, 14 December 2026 (plans/2026-12-14-guides-full-answer-plan.md).
+    worksHeading: 'What to decide before the first phone',
+    plain: { response: 'Settle three things before the box is opened, and settle them with your child. What the phone is for to begin with: the journey to school, calls home, messages to a few friends. Where it sleeps at night, which is outside the bedroom. And a promise from you, said out loud: if they ever show you something bad on it, the phone stays theirs. A child who fears losing the phone will hide the very thing you most need to see.', prevent: 'Let them practise on a family device in a shared room: sending a message to a grandparent, looking something up, switching it off when the time is up. A child who has done those small things with you nearby arrives at the first phone with habits, and the plan you write in Year 5 has something to build on.' },
+    steps: {
+      q: 'What should I do before buying a first phone?',
+      items: [
+        { title: 'Write the plan a year early', body: 'Year 5 is the time, while it is still a plan and nobody is asking daily. Put it on one sheet and both sign it.' },
+        { title: 'Decide which phone does the job', body: 'A basic phone covers the journey and the calls. A smartphone can be set up to start the same way, with downloads needing your approval and the screen time settings on from the first day.' },
+        { title: 'Set it up before they see it', body: 'Do the settings the night before, with the box closed. Changing them later, with your child watching, feels like something being taken away.' },
+        { title: 'Agree what gets added, and when', body: 'Start with calls, texts and maps. Name what comes next and what you want to see first, so each new app is a step they reached and you are not deciding from scratch every time they ask.' },
+        { title: 'Say the promise', body: 'Telling you about something bad never costs them the phone. Say it before the first day, and say it again.' },
+      ],
+    },
+    byAge: {
+      q: 'What is a child ready for at 9, 10, 11 and 12?',
+      items: [
+        { age: 'Age 9', body: 'The asking starts. Borrowed time on a family device, with you nearby, lets them practise messaging without owning anything. It is the year to start writing the plan.' },
+        { age: 'Ages 10 to 11', body: 'When most phones arrive. A basic phone, or a smartphone set up to work like one, gives them the journey and the calls home while the apps wait.' },
+        { age: 'Age 12', body: 'Most of the class has a phone and the group chat is where plans get made. Add things one at a time, and keep the night rule fixed.' },
+      ],
+    },
+    avoid: {
+      q: 'What makes a first phone go wrong?',
+      items: [
+        { title: 'Handing it over as a surprise', body: 'A phone unwrapped on a birthday arrives with no rules, and every rule after that is a thing you took away. Agree first, then give.' },
+        { title: 'Using it as the threat', body: 'If the phone is what gets confiscated for everything, your child learns to keep quiet about what happens on it.' },
+        { title: 'Waiting on your own', body: 'Holding out is a fair choice, and it goes better with company. If you plan to wait, find two or three other parents in the class doing the same, so your child is one of a group.' },
+      ],
+    },
+    why: { q: 'Why does the phone question arrive in Year 6?', a: 'Because in that year the line your child uses is close to true. Smartphone ownership goes from just over half of children at ten to more than four in five at eleven. The same year brings a new school, a longer journey, a new set of friends and plans made in a group chat. So the phone gets tied to belonging as well as safety, and saying no starts to feel like keeping them out of something. The date matters less than what is agreed before it. Rules that exist before the first day are far easier to keep than rules added after.' },
+    youngerHeading: 'What can I do years before the first phone?',
+    script: { id: '7c9229cc-875c-46a1-b3cf-596828ae85fb', heading: 'What do I say when the phone question starts?' },
   },
   {
     slug: 'roblox-robux-spending',
@@ -285,12 +375,44 @@ export const GUIDES: Guide[] = [
     question: 'Should my child have their phone in their bedroom at night?',
     description: 'Why the phone in the bedroom keeps them up, and the change that works without a fight: the phone gets its own bed, outside theirs, from the first night.',
     ages: 'Ages 11 to 15',
-    intro: 'If you have ever seen the glow under the door at one in the morning, you already know the question. The answer most families land on has less to do with rules than with where the phone sleeps.',
+    intro: 'For most families the answer is that the phone sleeps somewhere else, and that it is easier to start that way than to change it later. A study that tracked teenagers\' phones on school nights found 52 percent used them between midnight and 4am at least once. If you have ever seen the glow under the door at one in the morning, you already know the question.',
     issueKey: 'night_phone',
-    plain: { mechanism: 'Mostly it is not the light from the screen. Sleep gets pushed later and cut shorter: a conversation that carried on without them, and a device within reach of the pillow.' },
     published: '2026-11-28',
-    updated: '2026-11-28',
+    updated: '2026-12-14',
     apps: ['tiktok', 'snapchat', 'youtube'],
+    // The full answer, 14 December 2026 (plans/2026-12-14-guides-full-answer-plan.md).
+    worksHeading: 'Where the phone goes at night',
+    plain: { response: 'The phone charges outside the bedroom overnight, in the same place every night, and so does yours. Pick the spot together: the kitchen, the landing, a shelf in the hall. Buy a cheap alarm clock so the phone has no job to do in the bedroom. Start it as a two week trial with a date to look at it again. A trial with an end date is easier to say yes to than a rule for ever.', prevent: 'Then this is the easy version. Decide where the phone will sleep before it is bought, and make it true from the first night. The same goes for a tablet now: a screen that has never lived in a bedroom does not have to be moved out of one.' },
+    steps: {
+      q: 'How do I get the phone out of the bedroom tonight?',
+      items: [
+        { title: 'Talk about sleep first', body: 'Start from how tired they have been this week and leave the phone out of it for a minute. A conversation about sleep is one you are both on the same side of.' },
+        { title: 'Move yours first', body: 'If your phone is on your bedside table, theirs will be on theirs. Charge yours in the kitchen from tonight, and say that you are doing it.' },
+        { title: 'Let them choose the spot and the time', body: 'Anywhere outside the bedrooms, at a time you agree. Choosing makes it their plan as well as yours.' },
+        { title: 'Replace what the phone was doing', body: 'An alarm clock for the morning. A radio or a speaker if they fall asleep to music. A book by the bed. Each one removes a reason for the phone to come back.' },
+        { title: 'Set a date to look at it again', body: 'Two weeks, then ask how the mornings have been and decide together what happens next.' },
+      ],
+    },
+    byAge: {
+      q: 'How does the bedroom phone question change from 11 to 15?',
+      items: [
+        { age: 'Ages 11 to 12', body: 'This is usually the first phone, so make the charging spot part of how it arrives. A phone that has never slept in the bedroom never has to be moved out of it.' },
+        { age: 'Ages 13 to 14', body: 'Group chats run late and nobody wants to be the one who missed something. Agree a time the phone goes down, and let them tell friends they are off at ten, so the silence has a reason.' },
+        { age: 'Age 15 and over', body: 'Hand more of it over. Ask them to notice their own sleep for a fortnight with the phone in the room and a fortnight with it out, and let them draw the conclusion.' },
+      ],
+    },
+    avoid: {
+      q: 'What makes the bedroom phone harder to shift?',
+      items: [
+        { title: 'Announcing it as a punishment', body: 'If the phone leaves the bedroom because of a bad report or a row, it will come back the moment the punishment ends. Sleep is the reason, so keep it the reason.' },
+        { title: 'A rule for them and none for you', body: 'Teenagers notice. A parent scrolling in bed while the child\'s phone sits in the kitchen has lost the argument already.' },
+        { title: 'Collecting it at the door every night', body: 'If you have to go and get it, you are back to a nightly negotiation. The phone goes to its spot by a set time, and they are the one who puts it there.' },
+      ],
+    },
+    why: { q: 'Why does a phone in the bedroom cost so much sleep?', a: 'Mostly it is not the light from the screen. Sleep gets pushed later and cut shorter: a conversation that carried on without them, and a device within reach of the pillow. A review of 20 studies covering 125,198 children found that using a device at bedtime was linked to roughly double the odds of too little sleep. Children were also more likely to get too little sleep when a device was in the bedroom at night and not being used. That is why a promise not to use it in bed tends to fail where moving it works. Willpower at midnight is a lot to ask of anyone, and most adults would struggle with it too.' },
+    youngerHeading: 'What if they do not have a phone yet?',
+    script: { id: 'ff89f533-9983-4634-b232-2d10d2e7628f', heading: 'What do I say to a teenager who takes their phone to bed?' },
+    sources: [{ name: 'Carter and others, bedtime media device use and sleep, JAMA Pediatrics 2016', url: 'https://jamanetwork.com/journals/jamapediatrics/fullarticle/2571467' }],
   },
   {
     slug: 'child-cannot-stop-gaming',
@@ -308,11 +430,43 @@ export const GUIDES: Guide[] = [
     question: 'Why does my child melt down when screen time ends?',
     description: 'Children learn to stay on a task long before they learn to leave one. Hand the ending to the episode or the timer, so you stop being the bad guy.',
     ages: 'Ages 4 to 10',
-    intro: 'The tears when the tablet goes off are not a sign you have got it all wrong. They are very common at this age, and the fix is smaller than it feels.',
+    intro: 'The tears when the tablet goes off do not mean you have got it wrong. They are very common between four and ten, and the fix is smaller than it feels: let the episode or a timer end the screen, and stop counting down. When researchers asked families with children aged one to five to log every screen time ending for two weeks, the endings that came after a two minute warning were followed by more upset than the ones without.',
     issueKey: 'transition_off',
     published: '2026-11-28',
-    updated: '2026-11-28',
+    updated: '2026-12-14',
     apps: ['youtube-kids', 'youtube', 'roblox'],
+    // The full answer, 14 December 2026 (plans/2026-12-14-guides-full-answer-plan.md).
+    worksHeading: 'What helps when the tablet goes off',
+    plain: { response: 'Agree the stopping point before the screen goes on: one episode, two levels, or when the timer rings. Then let that thing end it. Sit with them for the last minute if you can, and let them be the one to press the button. A child who presses the button has finished something. One who has it taken away has lost something.', prevent: 'From the first tablet, let the ending belong to the episode or the timer and never to a countdown. It costs nothing at three, and it is the same rule a console and a phone will need later.' },
+    steps: {
+      q: 'What can I try tonight when screen time ends?',
+      items: [
+        { title: 'Choose the ending before the start', body: 'Say it while the tablet is still in your hand: one episode, then tea. A named ending is easier to keep than a number of minutes a four year old cannot feel.' },
+        { title: 'Turn off autoplay', body: 'The next episode starting by itself undoes the deal you have just made. It is one switch in the settings of most video apps, and it makes the end of the episode a real end.' },
+        { title: 'Watch the last bit with them', body: 'Come in for the final two minutes and watch the ending together. You arrive as company, and the screen finishes with you already beside them.' },
+        { title: 'Let them press the button', body: 'Hand them the job of switching it off. It is a small thing, and it turns the ending into something they did.' },
+        { title: 'Have the next thing ready', body: 'Tea on the table, shoes by the door, the bath running. Going from a screen to nothing is the hardest drop, so give them somewhere to land.' },
+      ],
+    },
+    byAge: {
+      q: 'Does the screen time meltdown change with age?',
+      items: [
+        { age: 'Ages 4 to 5', body: 'Use episodes, never minutes. Keep sessions short and at the same times each day, so the ending is part of a routine they can predict.' },
+        { age: 'Ages 6 to 7', body: 'A timer they can see starts to work. Let them set it, and agree what happens when it rings before they begin.' },
+        { age: 'Ages 8 to 10', body: 'Games replace episodes, and many have no natural end. Agree whether the timer means stop now or finish this round, and say which before they start.' },
+      ],
+    },
+    avoid: {
+      q: 'What makes the meltdown worse?',
+      items: [
+        { title: 'Counting down', body: 'Two minutes, one minute, thirty seconds. It feels kind, and in that study it went with more upset. A countdown keeps reminding them that you are about to take it.' },
+        { title: 'Threatening tomorrow\'s screen time', body: 'A child in the middle of a meltdown cannot weigh tomorrow. The threat adds a second loss on top of the first, and you then have to carry it out.' },
+        { title: 'Giving it back to stop the crying', body: 'It works within seconds, which is the trouble. Your child learns that crying brings the tablet back.' },
+      ],
+    },
+    why: { q: 'Why does my child melt down when the screen goes off?', a: 'Children get good at staying on a task years before they get good at leaving one. Stopping something you enjoy because someone else said so is a skill, and at five it has barely started. So when you call time you become the thing that ended the fun, however gently you do it. Researchers at the University of Washington asked families of under sixes to log every screen time ending for two weeks. Endings went more smoothly when the screen reached a natural stopping point or the ending was part of a routine, and they went worse after a two minute warning from a parent. The upset is real and it passes. Stay near, say little, and let the feeling run out. You do not need to explain the rule again while they are crying.' },
+    youngerHeading: 'How do I set this up from the first tablet?',
+    script: { id: 'c6510bcb-5ffa-4bb2-a80d-d0116e6c6be6', heading: 'What do I say when the warning is not working?' },
   },
   {
     slug: 'angry-after-screen-time',
@@ -341,11 +495,45 @@ export const GUIDES: Guide[] = [
     question: 'What age should my child have social media?',
     description: 'The ask comes years before the age the apps set. Instead of a flat no: what each app does at this age, and the plan you both work towards.',
     ages: 'Ages 9 to 13',
-    intro: 'Most big apps set their own minimum age at 13, and the asking often starts at nine or ten, because a friend already has it. A flat no tends to teach a child to set the account up without you. A plan keeps it in the open.',
+    intro: 'Most big apps set their own minimum age at 13, and the government has said that from 26 May 2027 the UK minimum rises to 16. The asking starts well before either, often at nine or ten, because a friend already has it. A flat no tends to teach a child to set the account up without you. A plan keeps it in the open.',
     issueKey: 'social_media_request',
     published: '2026-11-28',
-    updated: '2026-11-28',
+    updated: '2026-12-14',
     apps: ['tiktok', 'instagram', 'snapchat', 'bereal'],
+    // The full answer, 14 December 2026 (plans/2026-12-14-guides-full-answer-plan.md).
+    worksHeading: 'What to do when they ask for social media',
+    plain: { response: 'Take the ask seriously and find out what is behind it. Usually it is one app and one reason: the group chat, the videos everyone quotes, a friend who posts. Then look at that app together and read out its own age limit, so the no for now comes from the app and the law, and you are free to be on your child\'s side. Finish with what they can have today and what you are both working towards.', prevent: 'Talk about what you see online while they are small enough to be curious: who made this video, why it showed up, what it wants you to do next. A child who has had those conversations at seven is easier to talk to at nine, when the ask arrives.' },
+    steps: {
+      q: 'What can I do tonight when my child asks for TikTok or Snapchat?',
+      items: [
+        { title: 'Ask who has it and what they do on it', body: 'You will learn which app, which friends and what your child thinks they are missing. That is the thing you are really answering.' },
+        { title: 'Look up the app\'s own age together', body: 'Put it on the screen between you. A rule you both read carries more weight than one you announce.' },
+        { title: 'Solve the thing underneath', body: 'If it is being left out of plans, sort out how they hear about plans: a text to one friend, a call, a message between parents. If it is the videos, watch some together on your account.' },
+        { title: 'Name what comes first', body: 'Messaging a few known friends comes before a public feed. Say what you want to see them handle on the way, such as coming to you when a chat turns unkind.' },
+        { title: 'Ask whether an account already exists', body: 'Ask calmly, and say they are not in trouble. Ofcom found in 2025 that four in ten children under 13 have a profile. If there is one, you would rather know.' },
+      ],
+    },
+    byAge: {
+      q: 'What does getting ready for social media look like at 9, 11 and 13?',
+      items: [
+        { age: 'Ages 9 to 10', body: 'The ask is about belonging. No accounts yet, and plenty of watching together: let them show you what their friends share, and talk about who made it and why.' },
+        { age: 'Ages 11 to 12', body: 'The phone arrives and group chats begin. This is practice for the feed: what to do when something unkind is posted, when to leave a chat, when to come to you.' },
+        { age: 'Age 13 and over', body: 'Thirteen is the age the apps set today, and the law is due to move it to 16 in May 2027. Whatever the date, the skills are the same, and they are learned with you alongside.' },
+      ],
+    },
+    avoid: {
+      q: 'What makes the social media ask harder?',
+      items: [
+        { title: 'A flat no with no reason', body: 'It ends the conversation and leaves the wanting where it was. Ofcom research in 2022 found that up to half of the 8 to 12 year olds with a profile had set one up themselves.' },
+        { title: 'Signing them up with an older birthday', body: 'The platform then treats the account as an older user, so protections meant for younger users may not apply.' },
+        { title: 'Saying yes because you are worn down', body: 'If the answer changes on the fortieth ask, the lesson is to keep asking. Change your answer when something about your child has changed, and tell them what it was.' },
+      ],
+    },
+    why: { q: 'Why does my child want social media years before the age limit?', a: 'Because their friends are there, or say they are. Ofcom found in 2025 that four in ten children under 13 already have a profile, so the claim that everyone has it is partly true by Year 5. At this age the pull is belonging: the jokes, the plans, the things everyone has seen. That is a real need and it deserves a real answer, which is why sorting out how they stay in touch matters more than winning the argument about the app. Waiting gives a child time to practise on smaller things first.' },
+    youngerHeading: 'What can I do before they ask?',
+    script: { id: '20272456-fbc5-443e-b4e4-f0894082e6f4', heading: 'What do I say when they ask for an account too young?' },
+    sources: [{ name: 'UK Government (DCMS), Childhood first: Government raises social media age to 16 from May 2027, 7 December 2026', url: 'https://www.gov.uk/government/news/childhood-first-government-raises-social-media-age-to-16-from-may-2027' }, { name: 'Ofcom, Children\'s Media Use and Attitudes 2025', url: 'https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/media-literacy-research/children/childrens-media-use-and-attitudes-report-2025/childrens-media-literacy-report-2025.pdf' }, { name: 'Ofcom, children\'s online user ages, 2022', url: 'https://www.ofcom.org.uk/online-safety/protecting-children/a-third-of-children-have-false-social-media-age-of-18' }],
+    links: [{ href: '/guides/uk-social-media-ban-2027', label: 'The UK social media ban starts in May 2027. What now?' }],
   },
   {
     slug: 'class-whatsapp-group',

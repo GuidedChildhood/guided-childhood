@@ -1,0 +1,82 @@
+{
+  "studyId": "GDC-RR-29accf2d4b",
+  "reviewedAt": "2026-12-15T09:32:38.000Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 15 December 2026",
+  "verdict": "REJECT",
+  "editorialPriority": "LOW",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "reviewBasis": "The PLOS Mental Health article page (3(12): e0000617, doi 10.1371/journal.pmen.0000617), read in this run: abstract, methods, results, limitations and conclusions as returned by the page. Tables of the individual studies were not read.",
+  "claims": [
+    {
+      "claim": "The review was pre registered (PROSPERO CRD42024464980), searched four databases to 14 January 2026 and included 15 studies published between 1997 and 2025.",
+      "status": "VERIFIED",
+      "basis": "Methods and results, article page: PubMed, Embase, PsycINFO and Scopus, 1,261 unique records screened, 47 full texts, 15 included."
+    },
+    {
+      "claim": "Caregivers generally accepted lethal means counselling and safe storage devices, and implementation ranged from 50 to 91 percent depending on the means.",
+      "status": "VERIFIED",
+      "basis": "Abstract and results: acceptance of 65 to 97 percent for storage practices in the abstract, 89 to 96 percent for a medication lockbox or lock bag and 65 percent for a cable lock in the results. The abstract and the results text give slightly different ranges, which is a reason not to quote either without the tables."
+    },
+    {
+      "claim": "None of the included studies reported effects on suicidal ideation, attempts or suicide.",
+      "status": "VERIFIED",
+      "basis": "Results and conclusions: the authors state there is no data regarding clinical effectiveness."
+    },
+    {
+      "claim": "The studies were set in emergency departments and hospitals for children presenting with suicidal ideation, mostly in the USA, with follow up mostly under one month.",
+      "status": "VERIFIED",
+      "basis": "Included studies and limitations, article page."
+    }
+  ],
+  "verifiedStatistics": [],
+  "notQuotable": [
+    "any figure from this review, the topic is not one we post on and the figures differ between abstract and results",
+    "that restricting access to means prevents suicide, the review found no effectiveness data",
+    "any detail of methods or means",
+    "any claim connecting this to screens, social media or our product"
+  ],
+  "recommendedPlatforms": [],
+  "urgency": "None.",
+  "evidenceConfidence": "HIGH that the review says its evidence base has no effectiveness data. NONE as support for anything we make or say.",
+  "limitations": [
+    "Clinical settings, children already presenting with suicidal ideation, mostly in the USA.",
+    "Short follow up, mostly 30 days or less.",
+    "Studies too varied to pool, so there is no meta analysis.",
+    "No study measured whether suicidal behaviour fell."
+  ],
+  "contradictoryEvidence": [
+    "No outside work was searched in this run. Broader evidence on means restriction exists outside this review and was not weighed."
+  ],
+  "whatThisDoesNotProve": [
+    "That means restriction does or does not prevent suicide in children.",
+    "That any parent tool, ours included, has a role in suicide prevention.",
+    "Anything about screens, phones or social media."
+  ],
+  "mediaMisrepresentation": "Coverage was not searched. The likely misreading is that the review found means restriction works, when it found only that parents accept it and that no study measured the outcome.",
+  "gdcBeliefs": [
+    "Evidence or silence. This is a clinical suicide prevention review with no proof path in our product, and we do not post about methods of self harm. Linking it to us would be unsafe and would not be evidence of anything we built.",
+    "Nothing we make diagnoses, treats or prevents. A post here would sit outside what the product does."
+  ],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change. A parent who is worried about their child's safety is pointed to a professional and to emergency help, not to a post.",
+    "digi": "No change. DiGi points a serious worry to a professional.",
+    "historyChecker": "No change."
+  },
+  "recommendedAudience": "Nobody.",
+  "unresolvedQuestions": [],
+  "verification": {
+    "originalSource": "Read the PLOS Mental Health article page in this run, abstract, methods, results, limitations and conclusions. The tables of individual studies were not read.",
+    "publicationDate": "Published 11 December 2026 per the article page, matching the dossier. Not in the future.",
+    "statisticsAndDenominators": "15 studies from 1,261 unique records, sample sizes 49 to 1,675 per study. Acceptance ranges are quoted differently in the abstract and the results, so no percentage is cleared.",
+    "sampleAndPopulation": "Children and adolescents, mostly under 18, who came to an emergency department or hospital with suicidal ideation, mostly in the USA and mostly White or unreported.",
+    "researchDesign": "Pre registered systematic review under PRISMA, with no meta analysis because the studies were too varied.",
+    "correlationOrCausation": "Not applicable. The review reports acceptability and uptake, and no outcome data.",
+    "counterEvidence": "None searched in this run.",
+    "strongestObjection": "A careful sceptic would say a review that found no effectiveness data supports no conclusion about prevention, and that quoting its acceptance figures would imply a benefit it did not measure.",
+    "practicalImplications": "None for a post. A parent with a safety worry should speak to a professional.",
+    "claimsNotToMake": "Do not say means restriction prevents suicide, do not describe any means, and do not link this to screens or to our product. Never claim an outcome for a child."
+  }
+}
