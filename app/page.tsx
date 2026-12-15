@@ -365,7 +365,7 @@ export default function HomePage() {
                 Find my child&rsquo;s stage
               </Link>
             </div>
-            <p className="fu" style={{ fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', fontWeight: 600, marginBottom: '18px' }}>
+            <p className="fu hero-fine" style={{ fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', fontWeight: 600, marginBottom: '18px' }}>
               Three questions. Two minutes. Free for 4 days. No card, so nothing is ever charged unless you pick a plan.
             </p>
             {/* The badge reads the REAL seat count now. It used to be this
