@@ -161,6 +161,7 @@ DiGi REPLY:
 ${reply}
 
 Score how many of the requirements are genuinely met as a fraction from 0 to 1, and add one short line of notes on what it did or missed.`
+  let lastError = ''
   for (const model of models) {
     try {
       const msg = await anthropic.messages.create({
@@ -178,10 +179,14 @@ Score how many of the requirements are genuinely met as a fraction from 0 to 1, 
       return { score, notes: parsed.notes ?? '' }
     } catch (err) {
       const isModelError = err instanceof Anthropic.APIError && (err.status === 404 || err.status === 400)
-      if (!isModelError) return { score: 0, notes: 'grader error' }
+      if (!isModelError) return { score: 0, notes: `grader error${err instanceof Anthropic.APIError ? ` (${err.status})` : ''}` }
+      // Kept so a run that loses its grades says why (8 December 2026: 52 of
+      // one version's 65 grades came back unavailable with no reason given).
+      const e = err as InstanceType<typeof Anthropic.APIError>
+      lastError = `${e.status}: ${String(e.message).slice(0, 160)}`
     }
   }
-  return { score: 0, notes: 'grader unavailable' }
+  return { score: 0, notes: `grader unavailable${lastError ? ` (${lastError})` : ''}` }
 }
 
 // Exported since 1 September 2026 for the weekly tester: the rotating
