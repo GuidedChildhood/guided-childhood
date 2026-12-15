@@ -65,7 +65,7 @@ it into the page properly; should it play once. `build3.sh` makes it.
 ## Fourth cut (15 December 2026, evening): the thumb really presses
 
 Justin: "make the phone video with hand look real so it actually presses the
-button". `build4.sh` builds it, 34.8 seconds, 14 shots.
+button". `build4.sh` builds it, about 36 seconds, 15 shots.
 
 - Three presses are real: the hand clip is cut to the moment the thumb lands,
   held, then played backwards so it lifts, and the screen under it changes at
@@ -77,3 +77,11 @@ button". `build4.sh` builds it, 34.8 seconds, 14 shots.
   (`CHECKS` in `components/marketing/HeroFilm.tsx`), and each line is one DiGi
   shows while it thinks (`components/digi/ThinkingReassurance.tsx`).
 - Captures used the example child Ava; the fixtures were put back afterwards.
+- The lesson (Justin, same evening: "a better lesson clip, a real lesson mapped
+  to the curriculum shown") is a real Builder lesson read from the `lessons`
+  table, "Why stopping feels hard, and how to win at it", in the real player
+  (`/dev/lesson-player` with `GC_DEV_SLIDES`). The film pans to its real chips
+  (KS2, Education for a Connected World: Health, wellbeing and lifestyle, from
+  `shared/curriculum-badges.ts`), then the child presses the right answer on
+  its quick check. The top bar and the bottom buttons are cropped out because
+  only four of its twelve slides were loaded for the capture.

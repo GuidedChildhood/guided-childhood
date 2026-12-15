@@ -440,3 +440,4 @@ Three gap questions from the 15 December engines check: r5 earn screen time by j
 - The glass ticks use DiGi's own thinking lines (`ThinkingReassurance.tsx`), nothing new claimed. Reword there first.
 - New homepage section `#asked`: the four questions parents ask most, each linked to the page that answers it. The count is ours from Mumsnet (`content/seo/question-bank.md`, 14 Dec); Reddit could not be read from the session.
 - Not done: a DiGi answer to "what age for social media" inside the film.
+- Later the same evening, Justin asked for a real lesson with its curriculum mapping shown. The lesson shot is now the real Builder lesson "Why stopping feels hard, and how to win at it" with its KS2 and Education for a Connected World chips, and the child answers its check.

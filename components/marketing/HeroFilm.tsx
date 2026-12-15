@@ -43,10 +43,11 @@ const CUES: { at: number; part: string; line: string }[] = [
   { at: 9.0, part: 'The fix', line: 'Settings, step by step' },
   { at: 11.95, part: 'The fix', line: 'Jobs done in real life' },
   { at: 16.65, part: 'The fix', line: 'Stars become screen time' },
-  { at: 18.6, part: 'The fix', line: 'A timer you start together' },
-  { at: 23.1, part: 'The system', line: 'A check in until it is sorted' },
-  { at: 27.6, part: 'The system', line: 'Lessons for their age' },
-  { at: 30.35, part: 'The system', line: 'A Passport they earn' },
+  { at: 18.2, part: 'The fix', line: 'A timer you start together' },
+  { at: 22.3, part: 'The system', line: 'A check in until it is sorted' },
+  { at: 26.8, part: 'The system', line: 'A real lesson for their age' },
+  { at: 28.0, part: 'The system', line: 'Mapped to the framework schools use' },
+  { at: 31.7, part: 'The system', line: 'A Passport they earn' },
 ]
 
 // THE NOTIFICATIONS (Justin, 15 December 2026, after the banners that pop over
@@ -61,7 +62,7 @@ const CUES: { at: number; part: string; line: string }[] = [
 const NOTES: { from: number; to: number; title: string; body: string }[] = [
   { from: 5.5, to: 8.7, title: 'Your words for this week 💬', body: '“The hard bit is always the stopping, so let’s decide the stopping before we start.” Tap for what to say if they push back.' },
   { from: 14.6, to: 17.6, title: 'Ava is waiting for your yes', body: 'One job ticked today. One tap and the star lands.' },
-  { from: 23.8, to: 26.8, title: 'Ava finished all five today 🌟', body: 'Your jobs, A lesson, Ten minutes reading, Homework done, Move about.' }, // design-ok: the real push title, emoji and all (lib/kid/day-store.ts)
+  { from: 23.0, to: 26.0, title: 'Ava finished all five today 🌟', body: 'Your jobs, A lesson, Ten minutes reading, Homework done, Move about.' }, // design-ok: the real push title, emoji and all (lib/kid/day-store.ts)
 ]
 
 // WHAT DIGI CHECKS (Justin, 15 December 2026: glass pop ups "saying checking
@@ -193,7 +194,7 @@ export default function HeroFilm({ photo, photoAlt }: { photo: string; photoAlt:
             onPlay={() => { setPlaying(true); setEnded(false) }}
             onPause={() => setPlaying(false)}
             onEnded={() => { setPlaying(false); setEnded(true) }}
-            aria-label="The app in use: the same fight every day, the words to say tonight, jobs ticked off for stars, the timer your child sees, the check in until it is sorted, a lesson, and the Passport"
+            aria-label="The app in use: the same fight every day, the words to say tonight, jobs ticked off for stars, the timer you start together, the check in until it is sorted, a lesson mapped to the framework schools use, and the Passport"
             style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
           >
             <source src="/hero-film/how-it-works.webm" type="video/webm" />

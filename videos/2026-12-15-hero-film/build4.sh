@@ -58,22 +58,26 @@ ffmpeg -v error -y -loop 1 -i screens/settings-parental-controls-iphone.png -fil
  -map "[v]" -t 3.2 $X $W/s5.mp4
 press s6 child 565 66 790 1790 screens/jobs1-before.png screens/jobs1-after.png 1.70 2.80 1.0 0.5 3.0
 tight s7 "-loop 1 -i screens/jobs1-after.png" "crop=1170:1170:0:1362" 2.2
-tight s8 "-loop 1 -i screens/kid-home.png" "crop=1170:1170:0:0" 2.2
+tight s8 "-loop 1 -i screens/kid-home.png" "crop=1170:1170:0:0" 1.8
 press s9 adult 545 70 830 1780 screens/timer-before.png screens/timer-before.png 0.55 1.50 1.0 0.45 2.6
-tight s10 "-i $R/timer-running.mp4" "trim=0:3,setpts=PTS-STARTPTS,crop=1170:1170:0:0" 2.4
+tight s10 "-i $R/timer-running.mp4" "trim=0:3,setpts=PTS-STARTPTS,crop=1170:1170:0:0" 2.0
 # THE SYSTEM
 hands s11 adult 545 70 830 1780 "-i $R/checkin-great.mp4" "trim=0.6:3.8,setpts=PTS-STARTPTS,crop=1170:2532:0:468" 0 2.8
 tight s12 "-i $R/checkin-great.mp4" "trim=6.9:7.9,setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration=3,crop=1065:1065:52:1935" 2.2
-ffmpeg -v error -y -i $R/lesson-remembers.mp4 -filter_complex \
- "[0:v]trim=1.8:5.2,setpts=PTS-STARTPTS,fps=30,scale=1080:-2:flags=lanczos,pad=1080:1080:0:(oh-ih)/2:color=0xF6F7F5,setsar=1[v]" \
- -map "[v]" -t 3.0 $X $W/s13.mp4
+# A real Builder lesson from the lessons table ("Why stopping feels hard, and
+# how to win at it"), in the real player: the title card, down to its Key Stage
+# and Education for a Connected World chips, then the child answers its check.
+ffmpeg -v error -y -loop 1 -i screens/lesson-title.png -filter_complex \
+ "[0:v]fps=30,crop=1170:1170:0:'258+872*(1-cos(PI*clip((t-0.45)/1.1,0,1)))/2',scale=1080:1080:flags=lanczos,setsar=1[v]" \
+ -map "[v]" -t 2.6 $X $W/s13.mp4
+press s14 child 565 66 790 1790 screens/lesson-q-before.png screens/lesson-q-after.png 1.70 2.80 1.0 0.5 2.8
 ffmpeg -v error -y -loop 1 -i screens/passport-stamped.png -filter_complex \
  "[0:v]fps=30,crop=1170:1170:0:'640+2000*(1-cos(PI*clip((t-1.4)/0.9,0,1)))/2',scale=1080:1080:flags=lanczos,setsar=1[v]" \
- -map "[v]" -t 4.4 $X $W/s14.mp4
+ -map "[v]" -t 4.0 $X $W/s15.mp4
 
 # Join with short dissolves. The caption times in HeroFilm.tsx follow these.
 D=0.25
-set -- 2.6 3.0 1.8 2.6 3.2 3.0 2.2 2.2 2.6 2.4 2.8 2.2 3.0 4.4
+set -- 2.6 3.0 1.8 2.6 3.2 3.0 2.2 1.8 2.6 2.0 2.8 2.2 2.6 2.8 4.0
 N=$#
 IN=""; FC=""; i=0; off=0; prev="[0:v]"
 for d in "$@"; do IN="$IN -i $W/s$((i+1)).mp4"; i=$((i+1)); done
@@ -85,8 +89,8 @@ for d in "$@"; do
 done
 ffmpeg -v error -y $IN -filter_complex "${FC}${prev}format=yuv420p[v]" -map "[v]" $X cut4/master.mp4
 
-# The bed is 30 seconds and the film is nearly 35, so it is slowed a touch.
-A="-i music/bed.mp3 -af atempo=0.86,afade=t=in:d=0.4,afade=t=out:st=33.0:d=1.7,volume=0.8 -shortest"
+# The bed is 30 seconds and the film is nearly 36, so it is slowed a touch.
+A="-i music/bed.mp3 -af atempo=0.84,afade=t=in:d=0.4,afade=t=out:st=34.0:d=1.7,volume=0.8 -shortest"
 ffmpeg -v error -y -i cut4/master.mp4 $A -map 0:v -map 1:a -vf scale=800:-2:flags=lanczos -c:v libx264 -crf 27 -preset slow -pix_fmt yuv420p -c:a aac -b:a 112k -movflags +faststart $OUT/how-it-works.mp4
 ffmpeg -v error -y -i cut4/master.mp4 $A -map 0:v -map 1:a -vf scale=800:-2:flags=lanczos -c:v libvpx-vp9 -crf 40 -b:v 0 -row-mt 1 -c:a libopus -b:a 80k $OUT/how-it-works.webm
 ffmpeg -v error -y -ss 7.6 -i cut4/master.mp4 -frames:v 1 -vf scale=900:-2 -q:v 3 $OUT/how-it-works.jpg
