@@ -22,8 +22,8 @@ Made for kids, thumbnail and English subtitles on. The Stage 1 series playlist i
 - Thumbnail and settings: the same. It is a new upload, because YouTube cannot
   swap the file on an old one. https://youtu.be/3UGX7BibPQE, read back as Public,
   5:17, English subtitles on, made for kids.
-- Still to answer: Studio's "AI use" question, left blank because it is
-  Justin's to answer. YouTube's copyright check came back clear: no claims.
+- Still to answer: Studio's "AI use" question, still blank. Justin's
+  answer is **no** (15 December); to be entered once Chrome is signed in again. YouTube's copyright check came back clear: no claims.
 - Two DiGi faults in the first upload are repaired here: his face smeared
   during the goodbye, and he folded into a blob as he said hello.
 - Description: as below, "A five minute film", with these chapters instead:
