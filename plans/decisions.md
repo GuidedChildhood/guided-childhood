@@ -233,7 +233,7 @@ Titles only. Open the archive at the line number in its own index for the full e
 - 1.4 is on YouTube unlisted: https://youtu.be/8TG9pCCYLnY. Made for kids,
   thumbnail and subtitles on, YouTube's checks clean. Public on Justin's word.
 
-### 15 December 2026, YouTube growth: checked weekly, judged at 100 views
+## 15 December 2026: YouTube growth is checked weekly, judged at 100 views
 
 - Ed Lawrence and the teaching channels weighed in
   `content/child-films/youtube-growth-playbook.md`. Adopted: titles that answer
