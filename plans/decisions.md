@@ -394,6 +394,12 @@ Three gap questions from the 15 December engines check: r5 earn screen time by j
 - 433 and 434 checked by object, not by row: the 1.4 slides hold none of the old wording, and `digi_casebook` exists with RLS and its match function.
 - Repo and ledger now agree to 435.
 
+## 15 December 2026: guides week 3, five more full answers (PR 2032)
+
+- Justin pressed Request indexing on the second five and asked for the next: angry after screens, video after video, the class WhatsApp group, sneaking the phone, the teenage battle. Fifteen of 19 are now full answers. Four left for week 4.
+- Every figure went through the citation verifier first. Two corrections worth knowing: the Radesky study never counted autoplay, so the guide says so, and Ofcom's WhatsApp figure is 52 percent of 8 to 12s (no 8 to 11 figure exists).
+- The same check corrected three older lines: "one switch in most video apps" on the meltdown guide, and two lines in `device-issues.ts`.
+- Stattin and Kerr, Hawk and Smetana were confirmed from abstracts only.
 ## 15 December 2026: short lines carried to the reader, the moment card and the fridge card
 
 - Justin: "carry it to the other three script screens". `components/scripts/ScriptLines.tsx` (SayLines, NotLines, StepLines) is the one split now used by ScriptReader, MomentCard and the printed ScriptFridgeCard, on the same helper as the deck.

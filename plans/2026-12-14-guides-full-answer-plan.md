@@ -74,11 +74,26 @@ heading.
 | child-saw-something-upsetting-online | When They See Something Violent or Disturbing Online |
 | child-got-round-parental-controls | Talking about parental controls |
 
-## Weeks 3 and 4
+## Week 3 (15 December 2026)
 
-The remaining nine, five then four, in the order Search Console gives if it
-gives one by then. The five dated guides (Christmas, the ban, shouted) are
-already long and are left alone.
+Justin pressed Request indexing on the second five the day they went live and
+asked for the next five. Search Console still shows no guide at all (data to
+12 December), so there is no order to follow. Chosen as before: the questions
+parents type most, each with a script that answers its heading.
+
+| Guide | Script shown |
+| --- | --- |
+| angry-after-screen-time | Aggressive behaviour after gaming |
+| stop-autoplay-video-after-video | Asking for more screen time |
+| class-whatsapp-group | The class group at eleven at night |
+| child-sneaking-phone | Sneaking screen time |
+| teenager-screen-time-battle | Negotiating screen time limits |
+
+## Week 4
+
+The last four: group-chat-turned-nasty, phone-and-homework,
+phones-at-the-dinner-table, child-talks-to-ai-chatbot-like-a-friend. The five
+dated guides (Christmas, the ban, shouted) are already long and are left alone.
 
 ## How we will know
 
