@@ -47,3 +47,17 @@ lines, see `DeckViewer.tsx`), then filmed from `/ref-script-deck`
 (`screens/script-say.png`). The check in is now shown being tapped before the
 row that says it is sorted. `music/bed.mp3` is a generated instrumental, 30
 seconds. The homepage plays the film muted with a round button for the sound.
+
+## Third cut (15 December 2026, afternoon): the child's side, square, plays once
+
+Justin: more of the timer started, jobs ticked off and how time is earned; fit
+it into the page properly; should it play once. `build3.sh` makes it.
+
+- New screens in `screens/`: `jobs-before.png` and `jobs-ticked.png` are the
+  real child jobs page (`/ref-kid-jobs`) before and after two ticks, and
+  `kid-home.png` is the child's home (`/ref-kid-home`). The fixtures were set
+  to Ava for the capture only. The timer is `timer-running.mp4`.
+- Square, 800 wide, no caption strip. `HeroFilm.tsx` draws the captions in
+  step with the film; its cue times follow the join at the foot of `build3.sh`,
+  so change both together.
+- It plays once when it scrolls into view and stops on the Passport.
