@@ -428,3 +428,8 @@ Three gap questions from the 15 December engines check: r5 earn screen time by j
 
 - Justin's iPhone screenshot: the hero copy alone filled the screen and the film sat under the fold. Under 600 wide the headline is two lines, the sub line is body size, the button is full width, and the film starts on the first screen of a large iPhone.
 - The brand word in the nav now hides under 520 wide (was 430), because at 440 it pushed Get Started off the edge.
+
+## 15 December 2026: the hero film opens on the family photo; Planet Friends are back
+
+- Justin asked whether the first homepage was better than the film. The film explains the product but has no faces, so it now opens on the family on the grass photo for about two seconds ("More of this, less of the fight"), and three Planet Friends peek over the window.
+- To settle film against the old hero properly, compare `home-hero` taps per homepage visit before and after 15 December in PostHog, after a week of traffic.

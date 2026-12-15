@@ -500,6 +500,11 @@ body.gc-input-focused .gc-dash:has(.digi-chat) > main { padding-bottom: 0 !impor
 .hero-film { position: relative; width: 100%; max-width: 440px; justify-self: end; box-sizing: border-box; }
 .hero-film-card { border-radius: 26px; overflow: hidden; background: var(--white); border: 1px solid var(--border); box-shadow: 0 18px 44px -22px color-mix(in srgb, var(--ink) 38%, transparent); display: flex; flex-direction: column; }
 .hero-film-stage { aspect-ratio: 1 / 1; flex: none !important; }
+.hero-film-card { position: relative; z-index: 1; }
+/* The family photo the film opens on, and the friends peeking over the top. */
+.hero-intro { position: absolute; inset: 0; opacity: 0; transition: opacity .6s ease; pointer-events: none; }
+.hero-intro[data-on="true"] { opacity: 1; }
+.hero-friends { position: absolute; z-index: 0; top: -44px; right: 22px; display: flex; align-items: flex-end; }
 /* The notifications the app really sends, popping in over the film at the
    moment the film shows what caused them. They hang off the left edge on a
    wide screen, the way a phone banner floats over what is behind it. */

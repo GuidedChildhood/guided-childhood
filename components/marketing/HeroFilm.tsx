@@ -1,6 +1,9 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
+import Image from 'next/image'
+import HeroPhoto from '@/components/marketing/HeroPhoto'
+import { STAGE_CHARACTERS } from '@/lib/content/stage-characters'
 
 // THE HERO FILM (15 December 2026).
 //
@@ -23,6 +26,15 @@ import { useEffect, useRef, useState } from 'react'
 // - A browser will only start a film by itself with the sound off, so it
 //   starts muted and the second button turns the music on.
 // - A visitor who has asked their device for less motion gets the still.
+
+// THE WARMTH (Justin, 15 December 2026, asking whether the first homepage was
+// better than the film). The film explains the product but shows hands and
+// screens, no faces. So two things from the old hero came back:
+// - The film opens on the family photo for a beat before the app screens
+//   start, so the first thing a parent sees is what all of this is for.
+// - Three Planet Friends peek over the top of the window.
+const INTRO_MS = 1900
+const INTRO = { part: 'The goal', line: 'More of this, less of the fight' }
 
 // Start times follow the join in videos/2026-12-15-hero-film/build3.sh.
 const CUES: { at: number; part: string; line: string }[] = [
@@ -57,7 +69,7 @@ const ROUND: React.CSSProperties = {
   display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer', padding: 0,
 }
 
-export default function HeroFilm() {
+export default function HeroFilm({ photo, photoAlt }: { photo: string; photoAlt: string }) {
   const ref = useRef<HTMLVideoElement>(null)
   const box = useRef<HTMLElement>(null)
   const [still, setStill] = useState(false)
@@ -66,6 +78,7 @@ export default function HeroFilm() {
   const [ended, setEnded] = useState(false)
   const [cue, setCue] = useState(0)
   const [note, setNote] = useState(-1)
+  const [intro, setIntro] = useState(true)
 
   useEffect(() => {
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { setStill(true); return }
@@ -75,14 +88,16 @@ export default function HeroFilm() {
     // Once, and only when most of it can be seen: on a phone the film sits
     // under the headline, and a film that plays once must not play unseen.
     let started = false
+    let timer: ReturnType<typeof setTimeout> | undefined
     const io = new IntersectionObserver(entries => {
       if (started || !entries[0]?.isIntersecting) return
       started = true
-      v.play().catch(() => { /* the poster stays */ })
+      // The photo holds for a beat, then the film takes over.
+      timer = setTimeout(() => { setIntro(false); v.play().catch(() => { /* the poster stays */ }) }, INTRO_MS)
       io.disconnect()
     }, { threshold: 0.6 })
     io.observe(el)
-    return () => io.disconnect()
+    return () => { io.disconnect(); if (timer) clearTimeout(timer) }
   }, [])
 
   const onTime = () => {
@@ -96,6 +111,7 @@ export default function HeroFilm() {
   const togglePlay = () => {
     const v = ref.current
     if (!v) return
+    setIntro(false)
     if (ended) { v.currentTime = 0; setEnded(false); v.play().catch(() => {}); return }
     if (v.paused) v.play().catch(() => {})
     else v.pause()
@@ -108,7 +124,7 @@ export default function HeroFilm() {
     setSound(!sound)
   }
 
-  const shown = still ? CUES[1] : CUES[cue]
+  const shown = still ? CUES[1] : intro ? INTRO : CUES[cue]
   const playLabel = ended ? 'Play the film again' : playing ? 'Pause the film' : 'Play the film'
 
   return (
@@ -126,6 +142,11 @@ export default function HeroFilm() {
           </div>
         </div>
       ))}
+      <div className="hero-friends" aria-hidden>
+        {STAGE_CHARACTERS.slice(0, 3).map((c, i) => (
+          <Image key={c.key} src={c.cutout} alt="" width={512} height={512} sizes="64px" style={{ width: 62, height: 62, objectFit: 'contain', marginLeft: i ? -12 : 0, transform: `rotate(${[-7, 3, 9][i]}deg)` }} />
+        ))}
+      </div>
       <div className="hero-film-card">
       <div className="hero-film-stage" style={{ position: 'relative', flex: '1 1 auto', minHeight: 0, background: 'var(--cream)', overflow: 'hidden' }}>
         {still ? (
@@ -150,6 +171,11 @@ export default function HeroFilm() {
             <source src="/hero-film/how-it-works.webm" type="video/webm" />
             <source src="/hero-film/how-it-works.mp4" type="video/mp4" />
           </video>
+        )}
+        {!still && (
+          <div className="hero-intro" data-on={intro} aria-hidden={!intro}>
+            <HeroPhoto src={photo} alt={photoAlt} sizes="(max-width: 960px) 90vw, 470px" priority />
+          </div>
         )}
       </div>
 

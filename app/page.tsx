@@ -373,7 +373,7 @@ export default function HomePage() {
                 resolving by picking a side. */}
             <FounderBadge />
           </div>
-          <HeroFilm />
+          <HeroFilm photo={PHOTO_FAMILY_GRASS} photoAlt="A mum and two children lying on the grass laughing, a phone and a tablet left face down beside them" />
         </div>
       </section>
 
