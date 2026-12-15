@@ -11,7 +11,7 @@
   "engines": {
     "chatgpt": { "env": "OPENAI_API_KEY", "model": "gpt-6.2-sol", "usdPerCall": 0.03 },
     "claude": { "env": "ANTHROPIC_API_KEY", "model": "claude-sonnet-5-5", "usdPerCall": 0.03 },
-    "gemini": { "env": "GEMINI_API_KEY", "model": "gemini-2.5-flash", "usdPerCall": 0.04 },
+    "gemini": { "env": "GEMINI_API_KEY", "model": "gemini-3.5-flash", "usdPerCall": 0.04 },
     "perplexity": { "env": "PERPLEXITY_API_KEY", "model": "perplexity/sonar", "usdPerCall": 0.01 }
   }
 }
