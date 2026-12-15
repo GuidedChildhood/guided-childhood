@@ -17,3 +17,24 @@ timer, check in until it is sorted.
 
 This is a hero loop, so it has no end card, music or tracker rail. A film for
 social still goes through the full product-shorts checklist.
+
+## Second cut (15 December 2026): problem, solution, system
+
+Justin asked for moving hands, a zoom onto the part that matters, the Passport
+with its stages stamped, a lesson running, and the order problem, solution,
+system. `build2.sh` makes it; `make-strips.py` draws the caption strips.
+
+- `hands/adult.mp4`, `hands/child.mp4`: the two plates turned into five second
+  clips (a thumb scrolls, a thumb taps). The green is keyed out of every frame,
+  so the thumb passes in front of the real screen.
+- Each hands shot is followed by a tight shot of the same recording, cropped to
+  the one thing worth reading: the parent's own words, "Say this", the row that
+  says "Sorted, off your list".
+- `screens/passport-stamped.png` is the real passport page (`/ref-passport-book`)
+  with the fixture set to Ava and every stage earned for the capture only. The
+  fixture in the repo is unchanged.
+- The lesson is `lesson-remembers.mp4` from the shorts folder, playing.
+
+Order: the problem (the fight, in the parent's words), the solution (the words
+to say, the child's timer), the system (the check in, the lessons, the
+Passport). 24 seconds, 1080 by 1250, silent, loops.

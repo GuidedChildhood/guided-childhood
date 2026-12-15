@@ -281,3 +281,14 @@ recordings (ask DiGi, the words, the child's timer, the check in to Sorted) in
 generated hands with no faces, which Justin chose ("ai hands is ok"). Labelled
 "An example family. Real app screens." on every frame. No reviews invented, no
 face shown. Plan: plans/2026-12-15-hero-film-plan.md.
+
+## 15 December 2026: the hero film is recut as problem, solution, system
+
+- Justin asked for moving hands, a zoom onto the key line, the Passport stamped
+  and a lesson running. The film now runs in three labelled parts: the problem
+  (the parent's own words), the solution (the words to say, the child's timer),
+  the system (the check in, a lesson, the Passport).
+- Hands are generated clips with the real recordings keyed in; every screen is
+  the real app with the film family's made up data.
+- Same files in public/hero-film, so the homepage code is unchanged.
+- Build: videos/2026-12-15-hero-film/build2.sh.
