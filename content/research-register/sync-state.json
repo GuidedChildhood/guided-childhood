@@ -3,18 +3,18 @@
   "manifest": {
    "role": "manifest",
    "studyId": null,
-   "fileId": "1a4Xnm6AtFZVkoUWjVFaRBwo7RQWR4Yvq",
-   "title": "manifest.json [3a4f5438] 2026-12-15 09:34",
-   "commit": "3a4f54383c8cdc6bea5754cc7af8a9901c8a6c1a",
-   "factsSha256": "27412d39d21ab5f56ba07ed4371893652bf09bb1ec8bd2a2d779f6b2693d1a8e",
-   "sha256": "86489d946eb3d9a248352f5e5f91946d30534be8f755f8fc3612dc7a4399322b",
+   "fileId": "1kWk31l7QEsS30KTVxWQD48auxGxR-cp5",
+   "title": "manifest.json [8e7bccfe] 2026-12-15 13:27",
+   "commit": "8e7bccfe14d6ab47d4a21a749fb20afe3c10f8fc",
+   "factsSha256": "2011a68c2aeab426da698f85e230f6e7b63fb35bc593081a6e38b121e949ac2f",
+   "sha256": "815045ccc55029fdb40894e8319e2af075e631a8e51c8a3690eaeb4fe163f93e",
    "verification": {
     "ok": true,
     "level": "BYTE IDENTICAL",
     "problems": [],
-    "sha256": "86489d946eb3d9a248352f5e5f91946d30534be8f755f8fc3612dc7a4399322b"
+    "sha256": "815045ccc55029fdb40894e8319e2af075e631a8e51c8a3690eaeb4fe163f93e"
    },
-   "at": "2026-12-15T09:34:42.265Z"
+   "at": "2026-12-15T13:27:21.399Z"
   },
   "handoff:GDC-RR-0754a1641c": {
    "role": "handoff",
@@ -35,26 +35,26 @@
   "postRegister": {
    "role": "postRegister",
    "studyId": null,
-   "fileId": "1S3eOoCLBmcHKDjw1XufjptIJUQXnrbE_",
-   "title": "GDC POST REGISTER mirror [3a4f5438] 2026-12-15 09:34",
-   "commit": "3a4f54383c8cdc6bea5754cc7af8a9901c8a6c1a",
-   "factsSha256": "4a6af671e8357443ca8926d50d5a7eadd63c102727b87b3de36dcec2100407e0",
-   "sha256": "db6b6379b5a770a55969947e65c0e355424e98fc30ddd79eca731415b116face",
+   "fileId": "1p1n2n0NC4pBwpyw_XLGzMDd7tOsu_0S4",
+   "title": "GDC POST REGISTER mirror [8e7bccfe] 2026-12-15 13:27",
+   "commit": "8e7bccfe14d6ab47d4a21a749fb20afe3c10f8fc",
+   "factsSha256": "f949a03dc6f75a4fae39eb7dff5ca9b056c084270a10144899d632dc43a89772",
+   "sha256": "140e2863c59fc5edc279d38c77f6a29f2df341ab6fcdaf0e8036f4f04329e77e",
    "verification": {
     "ok": true,
     "level": "BYTE IDENTICAL",
     "problems": [],
-    "sha256": "db6b6379b5a770a55969947e65c0e355424e98fc30ddd79eca731415b116face"
+    "sha256": "140e2863c59fc5edc279d38c77f6a29f2df341ab6fcdaf0e8036f4f04329e77e"
    },
-   "at": "2026-12-15T09:34:42.268Z"
+   "at": "2026-12-15T13:27:21.401Z"
   },
   "stage2Brief": {
    "role": "stage2Brief",
-   "fileId": "1mKnGTZbJ8Flth_MbCgCpKdbNmcuw3mODA_cn7lWLxZ8",
-   "title": "GDC STAGE 2 START HERE [3a4f5438] 2026-12-15 09:35, CURRENT",
+   "fileId": "1eJPLHXM0FWXPJTINu809jVD0ptbRviNscgPhwAdvCMU",
+   "title": "GDC STAGE 2 START HERE [8e7bccfe] 2026-12-15 13:27, CURRENT",
    "links": {
-    "manifest": "1a4Xnm6AtFZVkoUWjVFaRBwo7RQWR4Yvq",
-    "postRegister": "1S3eOoCLBmcHKDjw1XufjptIJUQXnrbE_",
+    "manifest": "1kWk31l7QEsS30KTVxWQD48auxGxR-cp5",
+    "postRegister": "1p1n2n0NC4pBwpyw_XLGzMDd7tOsu_0S4",
     "handoffJsons": {
      "GDC-RR-27ae08eb23": "1XO-MU5TvXD7N44rLkZhDCfVaIBN1IhWp",
      "GDC-RR-5429fdbed3": "1_Sq3vkgAxkURyt7Lc0MBG0oFHZawZ9lT"
@@ -64,16 +64,16 @@
      "GDC-RR-5429fdbed3": "1FRpUg0dwg2DMKt821PwwL5OYtLOjcWXBD_k_J4fzq5U"
     }
    },
-   "commit": "3a4f54383c8cdc6bea5754cc7af8a9901c8a6c1a",
-   "factsSha256": "7d9b197d02f2d30b0b2426a4eff1c2d430fa3bc3726a663b0b9f67d65129a039",
-   "sha256": "923faa6a4461fb674e989af0ebedab39f7fc30555ae28ceb4157ca797c84bb53",
+   "commit": "8e7bccfe14d6ab47d4a21a749fb20afe3c10f8fc",
+   "factsSha256": "b4dbdbe898575d6b2a49ffa1928801642a0dcd453cb87452c5bb373eebf43cc9",
+   "sha256": "91fecbbd8e01efb3f3b9446ff731e3f09f3dad6505f50eb2e04f530afd1dba9f",
    "verification": {
     "ok": true,
     "level": "TEXT IDENTICAL",
     "problems": [],
     "note": "Every line of the document matches the text it was made from. Only the byte order mark, line endings and blank line spacing differ, which Drive changes on every Doc."
    },
-   "at": "2026-12-15T09:35:34.679Z"
+   "at": "2026-12-15T13:28:07.056Z"
   },
   "handoff:GDC-RR-3d31eb1683": {
    "role": "handoff",
@@ -189,18 +189,18 @@
   }
  },
  "failures": [],
- "lastSuccessAt": "2026-12-15T09:35:34.679Z",
+ "lastSuccessAt": "2026-12-15T13:28:07.056Z",
  "approvalDesk": {
-  "fileId": "1z0DBZQbM3xDxPBGM4RXBXprzFwBPZp8PwiG4uY6IKlM",
-  "title": "GDC APPROVAL DESK [04a841b0] 2026-12-11 09:26, CURRENT, for Justin",
-  "sha256": "dcf11145fc58a763c3e209f8d3535ab82fc2dbffa95925913701c12f63349f0c",
-  "commit": "04a841b0ba3bc7b82b092e30a690bb5520e269b3",
+  "fileId": "1Rd6N2mUX384HqRfPjOhxhT0KKBIjEnOMspi9pt3QidE",
+  "title": "GDC APPROVAL DESK [8e7bccfe] 2026-12-15 13:27, CURRENT, for Justin",
+  "sha256": "d0260f77fd37d65a8024535933315a2a86473ef13cb8766583f0241ce10a780b",
+  "commit": "8e7bccfe14d6ab47d4a21a749fb20afe3c10f8fc",
   "verification": {
    "ok": true,
    "level": "TEXT IDENTICAL",
    "problems": [],
    "note": "Every line of the document matches the text it was made from. Only the byte order mark, line endings and blank line spacing differ, which Drive changes on every Doc."
   },
-  "at": "2026-12-11T09:26:40.303Z"
+  "at": "2026-12-15T13:28:07.096Z"
  }
 }

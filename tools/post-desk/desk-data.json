@@ -1,6 +1,46 @@
 {
  "posts": [
   {
+   "n": "107",
+   "title": "Fewer family routines travelled with more screen, sleep and play problems in US 3 to 5 year olds",
+   "body": "Frontiers in Public Health has published a study of 11,691 US children aged 3 to 5 in 2023 and 7,287 in 2024.\n\nIn 2023, 17.4 percent had two or more of high screen time, short sleep and low outdoor play. In 2024, it was 17.5 percent.\n\nThe clearest pattern was the routine gradient. In 2023, the share rose from 8.5 percent among children with no infrequent routine to 41.8 percent among those with three or four. In 2024, it rose from 8.1 to 45.9 percent.\n\nThe routines were reading, storytelling or singing, family meals and a regular bedtime.\n\nThis is a strong association, but it is not evidence that routines caused the difference. It was a repeated cross sectional survey. One parent reported both the routines and the child’s habits. Work schedules, household pressure or temperament may explain part of the pattern, and the direction could run either way.\n\nThat distinction matters because Guided Childhood includes routines in its family plan. This paper does not prove that changing one will reduce screen time or improve sleep.\n\nIf you know a parent who has been handed a bedtime as the answer to screens, this one is worth sending on.\n\nWhich family routine actually holds in your house?",
+   "comment": "Source: Frontiers in Public Health, published 15 December 2026.\n\nhttps://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.2034147/abstract\n\nThe study covers US children aged 3 to 5. It reports associations from parent survey answers, not causal effects.",
+   "checked": "Afternoon radar run, 15 December. ChatGPT pack v1, Claude edit v3 (house style only: repost ask then question, product link out of the first comment). Automatic checks passed, Claude pack review PASS, founder voice review CHANGES MADE, figures cleared against the source, association only. Research card (still and 14 second film) made and checked. NOT APPROVED until Justin says so.",
+   "card": true,
+   "chars": 1197,
+   "hook": "Frontiers in Public Health has published a study of 11,691 US children aged 3 to 5 in 2023 and 7,287 in 2024."
+  },
+  {
+   "n": "106",
+   "title": "Of 40 social media experiments, the youngest participant in any of them was 16",
+   "body": "Of the 40 social media experiments one 2026 paper looked at, the youngest participant in any of them was 16.\n\nThat's Lind, Schueller and Odgers, in Frontiers in Developmental Psychology. Not one study had an average age under 18.\n\nThose experiments are the ones people reach for when they argue that taking children off social media will help. It came up again on Trigonometry this month: a week off, and anxiety and depression go down.\n\nSome adult trials do find that, and the companies' own documents show design built to keep people scrolling. That part deserves to be taken seriously.\n\nA separate review of ten abstinence studies, 4,674 people, found no significant effect on mood or life satisfaction. Every sample was adults, mostly students.\n\nSo whichever result you prefer, it's a result about grown ups. Nobody has yet tested what a ten year old gains from being kept off until a birthday, or from being let in a step at a time, and those are the two choices families are actually making.\n\nWe build for the second, five stages from 4 to 16. It's untested too. I'd rather say that than borrow a trial on students.\n\nIf it helps someone deciding at a school or at home, repost it.\n\nWhat would you want a study of children to measure first?",
+   "comment": "Lind, Schueller and Odgers (2026), Frontiers in Developmental Psychology: https://www.frontiersin.org/journals/developmental-psychology/articles/10.3389/fdpys.2026.1805989/full\n\nLemahieu et al (2025), Scientific Reports, social media abstinence and wellbeing: https://www.nature.com/articles/s41598-025-90984-3",
+   "checked": "Monday LinkedIn pass, 14 December. v1, written by Claude. Job: build authority, answers the week off claim from Haidt's December Trigonometry episode without making him the villain. CTA: repost. Slot: Thu 31 Dec 12:30; it says this month, so it must go out in December. Both papers read in full by the citation verifier. If someone raises the authors' declared interests, say so plainly. 220 words. No scene from your own house. Text only. Not approved until you say so. Drive: 106 NOT POSTED YET.",
+   "card": false,
+   "chars": 1245,
+   "hook": "Of the 40 social media experiments one 2026 paper looked at, the youngest participant in any of them was 16."
+  },
+  {
+   "n": "105",
+   "title": "Six months into Australia's rules, more parents did not know their child was on social media",
+   "body": "Six months into Australia's under 16 rules, more parents did not know their child was using social media than before they began.\n\neSafety, the regulator, is following 1,427 children aged 10 to 15 with a parent. The share of parents who didn't know their child was on social media went from 23.2 percent to 28.4 percent. Nearly all of that rise was in the 13 to 15 year olds.\n\nTo be fair to the rules, the same report has good news. Fewer children held a restricted account, and more said they hadn't argued with their parents about time online. Some families will say that's the point. They may be right.\n\nIt's a parent's own report with no comparison group, so it proves nothing on its own, but it fits something most of us remember from being teenagers ourselves: an account you're not allowed to have is an account you don't mention at tea.\n\nThe UK's version starts on 26 May. Whatever you think of it, the talk at home is the part no regulator can do, including the one where an account has to go.\n\nIf your child had an account they weren't allowed, would they tell you?",
+   "comment": "eSafety, Social Media Minimum Age evaluation, Six Months On (December 2026): https://www.esafety.gov.au/sites/default/files/2026-12/SMMA-evaluation_Six-Months-on.pdf",
+   "checked": "Monday LinkedIn pass, 14 December. v1, written by Claude. Job: recruit strangers, ban lane, ban neutral. CTA: none. Slot: Tue 29 Dec 12:30, a week clear of 074, 099 and 100. Figures checked by the citation verifier, but eSafety blocks automated reading: open the PDF and confirm 23.2 and 28.4 before posting. 198 words. No scene from your own house. Text only. Not approved until you say so. Drive: 105 NOT POSTED YET.",
+   "card": false,
+   "chars": 1074,
+   "hook": "Six months into Australia's under 16 rules, more parents did not know their child was using social media than before they began."
+  },
+  {
+   "n": "104",
+   "title": "Eight in ten UK children have used an AI chatbot. Only 64 percent of adults have.",
+   "body": "Eight in ten UK children aged 8 to 17 have used an AI chatbot in the last six months. Only 64 percent of adults have.\n\nThat's Ofcom, in a survey of about 2,000 children and their parents published last month. Among the children who use one, about a third use it every day.\n\nThree in four of their parents say they're confident they understand how their child uses it.\n\nMaybe they do. Ofcom's figure is a feeling, though, and it can't tell us whether the feeling is right. \"Used a chatbot\" also covers a lot: homework help, a quick question, a long chat with a character. Mostly dull.\n\nBut the dull kind is where the habit forms, because a child who asks for the answer every night is learning something different from a child who asks for a hint and then checks whether the AI got it wrong.\n\nThat second habit can start at eight, at the kitchen table, with a parent sitting beside them. It's one of the scripts in what we've built, and the free stage check at the top of my profile shows where your child is.\n\nDo you know which chatbot your child last used, and what they asked it?",
+   "comment": "Ofcom, 24 November 2026, children and AI chatbots: https://www.ofcom.org.uk/online-safety/protecting-children/eight-in-10-uk-children-now-using-ai-chatbots-vs.-two-thirds-of-adults\n\nThe discussion paper published alongside it, Artificial Intimacy: https://www.ofcom.org.uk/internet-based-services/technology/artificial-intimacy-understanding-the-emergence-of-ai-companions-in-the-digital-age",
+   "checked": "Monday LinkedIn pass, 14 December. v1, written by Claude. Job: recruit strangers, children and AI lane. CTA: profile. Slot: Fri 18 Dec 12:30 if 074 v2 is not approved, else Mon 28 Dec. Figures checked by the citation verifier, but Ofcom blocks automated reading: open the Ofcom page and confirm 81, 64, 35 and 76 before posting. 204 words for this week's short post experiment. No scene from your own house. Text only. Not approved until you say so. Drive: 104 NOT POSTED YET.",
+   "card": false,
+   "chars": 1081,
+   "hook": "Eight in ten UK children aged 8 to 17 have used an AI chatbot in the last six months. Only 64 percent of adults have."
+  },
+  {
    "n": "075",
    "title": "The ban splits parents and children, but 75 and 76 percent agree on switching off features",
    "body": "The ban debate splits parents and children, but 75 percent of parents and 76 percent of young people agree on one thing.\n\nSwitching off certain features would make social media safer.\n\nThat's from a survey Savanta ran for the Department for Science, Innovation and Technology this spring: 5,010 parents and 9,017 young people aged 10 to 21. On the ban itself they were miles apart. On features they were almost level.\n\nAnd they named the same feature first.\n\n64 percent of parents said talking to strangers worried them. Asked what they'd block for under 16s, 76 percent of young people picked contact with strangers. Location sharing came next for both. 50 percent of parents worried about it, and 69 percent of young people would block it.\n\nTime limits too. 89 percent of parents and 84 percent of young people backed a daily limit on apps, an overnight cut off, or both.\n\nSo here's the argument I'd like to have.\n\nIf we already agree on the features, why does almost all the public energy go on the age?\n\nAn age is one decision, made once, by someone else. Features are decisions a parent makes every week. Who can message. Who can see where you are. When the phone goes quiet. Many of those settings already exist inside the apps today.\n\nThe honest counterpoint is a big one. Agreeing in a survey isn't the same as leaving a setting switched on. Young people in the same research said age checks were easy to get round, and some described parents logging in for their children. A survey answer is where the conversation at home starts, not where it ends.\n\nThat's why we put the talk first. Our free guides go through the settings app by app, and the scripts give a parent the words for the conversation that has to come with them.\n\nIf you know a parent stuck on the age question, repost this. The age might be the least useful decision in the house.\n\nIf you could switch off one feature on your child's phone tonight, which would it be?",
@@ -119,7 +159,7 @@
    "s": "A Cambridge led UK trial, the IRL trial, randomly assigns students to one hour a day on TikTok and Instagram. It starts this month. Results are expected summer 2027.",
    "a": "The ban is reported to start March 2027. The first proper test of the thing it is banning reports months later. We are legislating first and testing second, and that is the whole Wrong Villain argument in one timeline.",
    "p": "Our thesis that a delay is not preparation, and the stage check.",
-   "v": "Out of date: the date is 26 May 2027 (gov.uk, 7 December 2026), not March"
+   "v": "Needs verifying"
   },
   {
    "t": "The thing already in the toy box",
@@ -133,7 +173,7 @@
    "s": "Reporting from the Labour Conference says the Culture Secretary named March 2027 as the start date, firmer than the spring 2027 our own documents carry.",
    "a": "Not a post. A fact to check and correct in docs/11 and anywhere else we say spring.",
    "p": "Internal accuracy, which is what the whole account is built on.",
-   "v": "Settled 15 December 2026: 26 May 2027 (gov.uk, 7 December 2026), fixed in PR 2017"
+   "v": "Needs verifying"
   },
   {
    "t": "Twenty five thousand children, three years",
