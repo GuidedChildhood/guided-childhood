@@ -474,3 +474,9 @@ screen ("worksheet verdicts... printed pack"). On /try the last screen now says
 "That is the sample", that the whole lesson and every one after it up to 16 is
 in the app, and leads to the stage check. The homepage keeps the sample only;
 whole lessons live in the app.
+
+## 15 December 2026: one sample on the homepage, the rest is short text
+Justin: "one sample of a bit of the lesson and other ones just short text to
+show what's covered". The stage cards list three lesson titles each and carry
+no button. One "Try a sample lesson" button under the row opens the first part
+of the Builder lesson (ks2-06). The other /try pages still exist for old links.
