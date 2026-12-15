@@ -458,3 +458,12 @@ homepage steps its type tokens down one notch (body 15px, lead 16px), section
 headings to 25px, card headings 17px, buttons slimmer but still 44px to tap,
 sections 44px top and bottom. Fields stay 16px so iOS does not zoom. Desktop
 unchanged. One rule block in app/globals.css, no inline style edits. PR 2038.
+
+## 15 December 2026: the DiGi pop up becomes Meet DiGi
+Justin asked whether the homepage DiGi pop up was worth keeping. It waited five
+minutes and 5 of 349 homepage visits in thirty days lasted that long, so nobody
+saw it; it also drew a flat star, not the approved DiGi. Kept, rebuilt: comes up
+once per visit after "What parents ask most", the real star, three lines on how
+DiGi differs from a usual chatbot (each one checked against the route), one
+button to the stage check tracked as home-digi-greeter. Remove it if the taps
+do not come.
