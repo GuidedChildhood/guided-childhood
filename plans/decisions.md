@@ -299,3 +299,6 @@ face shown. Plan: plans/2026-12-15-hero-film-plan.md.
 - Removed, not softened: 69 percent of 8 to 11s gaming online (Ofcom's 2022 report, 2021 fieldwork), 97 percent of 8 to 17s playing online (not in the report it was credited to), and the 32 percent regret figure credited to 5Rights (it is Ofcom's).
 - Migration 435 corrects script 9651 and one `expert_knowledge` row. Written, not applied: it waits for Justin's yes.
 - `scripts/check-device-issues.mjs` section E holds the old wordings out. Ofcom and NSPCC refuse automated reads, so four details still want a human look at the PDFs; they are listed in PR 2014.
+
+### 15 December 2026: Monday AI gaps loop, first run
+Three gap questions from the 15 December engines check: r5 earn screen time by jobs (/kids-app, PR 2023), r4 first phone (/guides/new-phone-for-christmas, PR 2021), r2 what to say (/scripts, PR 2022). The five guides for a7 to a10 were already rewritten in PR 1999 today, so the guide slot went to the Christmas phone guide. Posts GDC-108 to 110 plus three family Facebook pieces and VIDEOS TO MAKE 15 December 2026 are in Drive, each held until its page merges. Claude engine row not run: no ANTHROPIC_API_KEY in the environment.
