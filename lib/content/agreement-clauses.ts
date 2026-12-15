@@ -258,7 +258,7 @@ export const SCIENCE_BY_TYPE: Record<string, DealScience[]> = {
   ],
   'tablet-games': [
     BEDROOM,
-    { claim: 'Real money arrives at this age, a full stage before the phone: 53 percent of UK children who play online games spend money in them, and a third of recent spenders often regret it.', source: 'Ofcom, Children\'s Online Experiences 2026' },
+    { claim: 'Real money arrives at this age, a full stage before the phone. In Ofcom\'s March 2025 survey, 53 percent of UK 8 to 17 year olds who had played games in the last month had spent money while gaming, and 32 percent of those who spent said they regretted purchases.', source: 'Ofcom, Children\'s online spending and potential financial harm, 2025' },
     { claim: 'Structure beats willpower. On unstructured days, sleep, movement and screen habits slide in about four studies out of five, which is why the deal names when, not just how much.', source: 'Brazendale and colleagues, the structured days hypothesis, 2017' },
   ],
   'first-phone': [

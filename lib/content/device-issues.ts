@@ -22,6 +22,16 @@ import type { AgeBand } from '@/lib/content/stages'
 // extracts, so a figure only enters public copy once someone has opened the
 // paper; here they steer DiGi and the loop.
 //
+// 15 December 2026: the citation check for the guides rewrite went back to
+// the primary sources for five of these lines. Each one now says who the
+// figure covers and which year. Two figures could not be traced to a report
+// and are gone: 69 percent of 8 to 11s gaming online (that is Ofcom's 2022
+// report, 2021 fieldwork) and a 32 percent regret figure credited to 5Rights
+// (it is Ofcom's). scripts/check-device-issues.mjs, section E, holds the old
+// wordings out. Ofcom and the NSPCC refuse automated reads, so their figures
+// were confirmed against the indexed text of the primary pages; only the
+// Children's Commissioner report was read page by page.
+//
 // ── WHAT ONE ROW IS ─────────────────────────────────────────────────────────
 //
 // The parent's words, the mechanism in one sentence, the response as a
@@ -99,7 +109,7 @@ const MCDANIEL: IssueSource = { name: 'McDaniel and Radesky, Technoference, Pedi
 const MUMSNET_MORNING: IssueSource = { name: 'Mumsnet, screen time before school threads', url: 'https://www.mumsnet.com/talk/parenting/4750984-screen-time', kind: 'forum' }
 const MUMSNET_XBOX: IssueSource = { name: 'Mumsnet, Xbox Wars', url: 'https://www.mumsnet.com/talk/stepparenting/5358881-xbox-wars', kind: 'forum' }
 const AAP_PLAN: IssueSource = { name: 'AAP, The Family Media Plan, Pediatrics 2024', url: 'https://publications.aap.org/pediatrics/article/154/6/e2024067417/199968/The-Family-Media-Plan', kind: 'official_report' }
-const OFCOM_SPEND: IssueSource = { name: "Ofcom, Children's online spending and potential financial harm", url: 'https://www.ofcom.org.uk/siteassets/resources/documents/online-safety/research-statistics-and-data/online-services-research/childrens-online-spending-and-potential-financial-harm-quantitative-research.pdf', kind: 'official_report' }
+const OFCOM_SPEND: IssueSource = { name: "Ofcom, Children's online spending and potential financial harm: quantitative research, 2025", url: 'https://www.ofcom.org.uk/siteassets/resources/documents/online-safety/research-statistics-and-data/online-services-research/childrens-online-spending-and-potential-financial-harm-quantitative-research.pdf', kind: 'official_report' }
 const MUMSNET_PHONE: IssueSource = { name: "Mumsnet, Child's First Mobile Phone", url: 'https://www.mumsnet.com/talk/am_i_being_unreasonable/4961251-childs-first-mobile-phone', kind: 'forum' }
 const MUMSNET_WHATSAPP: IssueSource = { name: 'Mumsnet, Yr6 class WhatsApp groups', url: 'https://www.mumsnet.com/talk/am_i_being_unreasonable/4784882-yr6-class-whatsapp-groups', kind: 'forum' }
 const OFCOM_2025_CAS: IssueSource = { name: 'Ofcom 2025 media literacy, via Computing at School', url: 'https://www.computingatschool.org.uk/forum-news-blogs/2025/may/understanding-media-use-among-children-aged-3-11-key-insights-from-ofcom-s-2025-media-literacy-report/', kind: 'official_report' }
@@ -109,8 +119,12 @@ const MUMSNET_HIDDEN: IssueSource = { name: "Mumsnet, AIBU to block DD12's hidde
 const JAMA_NIGHT: IssueSource = { name: 'JAMA Pediatrics, objective night time phone use in adolescents, May 2026 (via CNN)', url: 'https://www.cnn.com/2026/05/26/health/teen-nighttime-phone-use-study-wellness', kind: 'peer_reviewed' }
 const CARTER: IssueSource = { name: 'Carter et al, bedtime media device use and sleep, JAMA Pediatrics 2016', url: 'https://jamanetwork.com/journals/jamapediatrics/fullarticle/2571467', kind: 'peer_reviewed' }
 const MUMSNET_SNEAK: IssueSource = { name: 'Mumsnet, What to do with teen sneaking around with phone', url: 'https://www.mumsnet.com/talk/am_i_being_unreasonable/4094765-What-to-do-with-teen-sneaking-around-with-phone', kind: 'forum' }
-const CC_PORN: IssueSource = { name: "Children's Commissioner, pornography and harmful sexual behaviour", url: 'https://www.childrenscommissioner.gov.uk/resource/pornography-and-harmful-sexual-behaviour/', kind: 'official_report' }
-const NSPCC: IssueSource = { name: 'NSPCC, private messaging grooming data 2025', url: 'https://www.nspcc.org.uk/about-us/news-opinion/2025/data-shows-how-criminals-are-using-private-messaging-platforms-to-manipulate-and-groom-children/', kind: 'official_report' }
+// The figures (first seen at 13 on average; of those who had seen it, 27
+// percent by 11) are in the January 2023 report, a survey of 16 to 21 year
+// olds in England. This constant pointed at the May 2023 evidence page, which
+// only repeats them (citation check, 15 December 2026).
+const CC_PORN: IssueSource = { name: "Children's Commissioner for England, A lot of it is actually just abuse: young people and pornography, 2023", url: 'https://www.childrenscommissioner.gov.uk/resource/a-lot-of-it-is-actually-just-abuse-young-people-and-pornography/', kind: 'official_report' }
+const NSPCC: IssueSource = { name: 'NSPCC, freedom of information data from 44 UK police forces on Sexual Communication with a Child offences, November 2025', url: 'https://www.nspcc.org.uk/about-us/news-opinion/2025/data-shows-how-criminals-are-using-private-messaging-platforms-to-manipulate-and-groom-children/', kind: 'official_report' }
 const CSM_COMPANION: IssueSource = { name: 'Common Sense, Constant Companion 2023', url: 'https://www.commonsensemedia.org/research/constant-companion-a-week-in-the-life-of-a-young-persons-smartphone-use', kind: 'official_report' }
 const IM_AI: IssueSource = { name: 'Internet Matters, Me, Myself and AI, 2025', url: 'https://www.internetmatters.org/hub/research/me-myself-and-ai-chatbot-research/', kind: 'official_report' }
 const MUMSNET_BATTLE: IssueSource = { name: 'Mumsnet, me and 13 yr old, the constant awful battle over screen time', url: 'https://www.mumsnet.com/talk/am_i_being_unreasonable/5046965-me-and-13-yr-old-the-constant-awful-battle-over-screen-time', kind: 'forum' }
@@ -242,7 +256,7 @@ export const DEVICE_ISSUES: DeviceIssue[] = [
   {
     key: 'in_game_spending', bands: ['8-10', '11-13'],
     name: 'Roblox and the Robux',
-    words: 'Ofcom: 53 percent of 8 to 17 year old gamers spend money in games; 5Rights: 32 percent of children regret money spent in games.',
+    words: 'Ofcom, survey of 2,205 UK 8 to 17 year olds, March 2025: 53 percent of those who had played games in the last month had spent money while gaming in that month; 32 percent of those who had spent said they regretted purchases.',
     mechanism: 'Games ask the child, never the parent, and none of the top grossing games with loot boxes sought parental consent.',
     response: 'A fixed monthly amount agreed before the first ask, the gift card bought together, one tap purchase off on every store, and loot boxes named for what they are.',
     prevent: 'The first gift card conversation at eight, before the first spend, so the first real money is a plan rather than a shock on a statement.',
@@ -319,7 +333,7 @@ export const DEVICE_ISSUES: DeviceIssue[] = [
   {
     key: 'gaming_stop', bands: ['8-10', '11-13'],
     name: 'They cannot stop in the middle of a match',
-    words: 'VERBATIM thread title: "Gaming Rage". Ofcom: 69 percent of 8 to 11s game online.',
+    words: 'VERBATIM thread title: "Gaming Rage". Ofcom, report published May 2026: 72 percent of UK 8 to 17 year olds play games online.',
     mechanism: 'A match has no pause and a leaver penalty, so a clock time landing in the middle of one asks the child to lose on purpose.',
     response: 'Stop at the real finishing line: the end of the match, agreed before it starts, with the timer set to the match rather than the minute, and the console guide\'s settings doing the holding.',
     prevent: 'Getting the first console with the natural stopping point already the rule, the same rule the tablet taught at five.',
@@ -386,7 +400,7 @@ export const DEVICE_ISSUES: DeviceIssue[] = [
   {
     key: 'content_shock', bands: ['11-13', '13-15'],
     name: 'What has he seen',
-    words: 'Children\'s Commissioner: average first exposure to pornography at thirteen, 27 percent by eleven; Ofcom: nearly three quarters of 11 to 17s have seen harmful content.',
+    words: 'Children\'s Commissioner for England, survey of 1,014 16 to 21 year olds in England, November 2022: those who had seen online pornography first saw it at 13 on average, and of those who had seen it, 27 percent had seen it by 11. Ofcom, Children\'s Online Experiences, fieldwork November to December 2025: 73 percent of UK 11 to 17 year olds who go online said they had seen or heard at least one form of harmful content in a four week period.',
     mechanism: 'Exposure arrives through a friend\'s phone or a feed that got dark without a choice, years before the age anyone planned for.',
     response: 'The conversation before the exposure, and after it the door left open: what they saw, that it was not their fault, and that showing you never costs the phone.',
     prevent: 'The feed got dark script and the algorithm lessons at eleven, and the promise, so the first frightening thing is shown rather than carried alone.',
@@ -397,7 +411,7 @@ export const DEVICE_ISSUES: DeviceIssue[] = [
   {
     key: 'strangers', bands: ['11-13', '13-15', '16+'],
     name: 'Strangers messaging her',
-    words: 'NSPCC: 7,263 sexual communication with a child offences in a year, 40 percent on Snapchat where the platform was known, 80 percent of victims girls.',
+    words: 'NSPCC: 44 UK police forces recorded 7,263 Sexual Communication with a Child offences in the year to March 2025. Of the 2,111 offences where police could identify the platform, 40 percent took place on Snapchat. Where gender was known, 80 percent of the children targeted were girls.',
     mechanism: 'Contact arrives inside games and disappearing message apps, and a child who fears losing the phone tells nobody.',
     response: 'Private accounts, no disappearing message apps at this stage, the report and block steps done together, and a child who knows telling you costs nothing.',
     prevent: 'Online gaming with strangers handled at eight to ten, and the promise, so the first message from a stranger at twelve comes straight to you.',
@@ -467,7 +481,7 @@ export const DEVICE_ISSUES: DeviceIssue[] = [
   {
     key: 'sextortion', bands: ['13-15', '16+'],
     name: 'Someone has a photo and is demanding money',
-    words: 'NSPCC: Snapchat named in 40 percent of grooming offences where the platform was known.',
+    words: 'NSPCC: of the 2,111 Sexual Communication with a Child offences where police could identify the platform, recorded by 44 UK forces in the year to March 2025, 40 percent took place on Snapchat.',
     mechanism: 'The threat works because the child believes telling costs them everything; it is the promise, not the settings, that breaks it.',
     response: 'Do not pay, do not delete, screenshot the messages and the account name and report, and say out loud that they are not in trouble. A nude or sexual image of anyone under 18 is never screenshotted, copied or forwarded, even to report it, so keep it out of the shot. The script walks the first hour.',
     prevent: 'The no confiscation promise and the report and block steps practised at eleven, so the first threat comes to you within the hour.',
