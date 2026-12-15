@@ -113,8 +113,9 @@ id `1b4ee002-35d4-477d-95ce-a81a20dafd65`.
   TikTok, YouTube, Instagram, Facebook and X among others, with messaging apps
   like WhatsApp, online games and audio streaming outside it."
 - source_name and url moved from the 15 June 2026 release to the 7 December
-  2026 release. The rest of the finding is unchanged, and its embedding was not
-  regenerated because the meaning is the same.
+  2026 release. The rest of the finding is unchanged. Its embedding was not
+  regenerated, so search on this row still reflects the old games clause
+  until the next embedding run.
 
 ## Left for Justin
 
@@ -125,10 +126,13 @@ id `1b4ee002-35d4-477d-95ce-a81a20dafd65`.
 - `public.kid_nudges` 8368a9c9: "when it closes to under 16s next spring". One
   family's own DiGi message from 1 October 2026, not shared text, so it is left
   as written rather than edited in someone's account.
-- Old static pages still served from `public/`: in index.html, schools.html,
-  evidence.html, evidence-report.html and financial-forecast.html the ban
-  sentences now give 26 May 2027 and none calls the ban law (PR 2017; the
-  evidence page no longer speaks of "the Act's passage"). The ban line in
+- Old static pages still served from `public/`: the ban sentences changed in
+  index.html, schools.html, evidence.html, evidence-report.html and
+  financial-forecast.html now give 26 May 2027 and none calls the ban law
+  (PR 2017; the evidence page no longer speaks of "the Act's passage"). The
+  forecast's quarter cards were left as Justin's projection: they still put
+  "Ban announced" in January to March 2027, though it was announced on
+  7 December 2026. The ban line in
   social-billboard-landing.html gives no date and calls nothing law, so it was
   left alone. Whether to retire the pages is Justin's.
 - The four Readiness Papers (newsletters for 11 January to 1 February 2027)

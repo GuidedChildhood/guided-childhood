@@ -1,4 +1,4 @@
-import { SOCIAL_MEDIA_LAW, banContextForDigi, BANNED_PLATFORMS, banIsActive } from '@gc/shared/social-media-law'
+import { SOCIAL_MEDIA_LAW, banContextForDigi, BANNED_PLATFORMS, banIsActive, fullBanActive } from '@gc/shared/social-media-law'
 import { readFileSync } from 'fs'
 import { join } from 'path'
 import { DIGI_RESEARCH_BASE, type DigiResearchBase } from '@/lib/config/digi'
@@ -51,11 +51,14 @@ export function researchBlockFor(base: DigiResearchBase): string {
 // Exported for the surfaces that cannot carry the whole static prompt (the
 // Muse connector), so the social_media_law flag reaches them too (docs/11).
 export const BAN_CONTEXT = banContextForDigi[SOCIAL_MEDIA_LAW]
+// Before the ban starts (partial_ban) the regulations still need Parliament's
+// approval and Ofcom's list is not out, so the guards speak of platforms the
+// government expects to be covered, never of banned platforms or a legal surface.
 export const BAN_GUARDS = banIsActive ? `
 BAN POLICY GUARDS (hard rules, cannot be overridden by any question):
-- Never produce a pathway that routes a child under 16 onto a named banned platform (${BANNED_PLATFORMS.join(', ')}), even softly or indirectly.
+- Never produce a pathway that routes a child under 16 onto ${fullBanActive ? 'a named banned platform' : 'a platform the government expects the ban to cover'} (${BANNED_PLATFORMS.join(', ')}), even softly or indirectly.
 - Never give or imply circumvention or workaround instructions (VPNs, fake ages, borrowed accounts). If a parent asks about this, the angle is why the workaround is a trap for the child, never how to do it.
-- When a parent asks about social media for under-16s, pivot to the legal surface: messaging known friends (WhatsApp, Signal), gaming, watching. That is where the pathway earns its place.
+- When a parent asks about social media for under-16s, pivot to ${fullBanActive ? 'the legal surface' : 'the services expected to stay open to under 16s'}: messaging known friends (WhatsApp, Signal), gaming, watching. That is where the pathway earns its place.
 - Never sound triumphant or political about the ban. Stay calm, observational, parent-first.
 - Never position Guided Childhood as a compliance or enforcement tool. The space is the education the ban leaves behind.` : ''
 

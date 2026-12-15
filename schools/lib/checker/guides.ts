@@ -117,7 +117,7 @@ export const CHECKER_GUIDES: Guide[] = [
       },
       {
         q: 'What does personal development and wellbeing look for?',
-        answer: 'Inspectors gather evidence on whether pupils can recognise the dangers of using technology and social media inappropriately, and on whether they are taught online and offline risks.',
+        answer: 'Inspectors gather evidence on how the school enables pupils to recognise the dangers of using technology and social media inappropriately, and on whether pupils are taught online and offline risks.',
         blocks: [
           { kind: 'quote', text: 'enabling pupils to recognise the dangers of using technology and social media inappropriately', where: 'Personal development and wellbeing, factors inspectors gather evidence on', source: 'toolkit' },
           { kind: 'quote', text: 'pupils are taught to recognise online and offline risks to their wellbeing, such as the dangers of sharing personal information and the impact of viewing harmful content online', where: 'Personal development and wellbeing, the personal development programme (what inspectors gather evidence on)', source: 'toolkit' },
@@ -159,7 +159,7 @@ export const CHECKER_GUIDES: Guide[] = [
   },
   {
     slug: 'mobile-phones-in-schools',
-    // Every fact on this guide (D1 to D6, the Ofsted blog, F5 to F12) re-read at
+    // Every fact on this guide (D1 to D6, the Ofsted blog, F5 to F13) re-read at
     // source on 15 December 2026, when its ban answer changed.
     checked: '2026-12-15',
     metaTitle: 'Mobile phones in schools guidance: what it asks',

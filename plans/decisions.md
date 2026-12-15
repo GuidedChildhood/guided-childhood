@@ -300,7 +300,7 @@ face shown. Plan: plans/2026-12-15-hero-film-plan.md.
 - The 22 December school reminder (28 schools) moves to Wednesday 6 January, 09:30: schools break up on 18 December. Its "Two weeks ago" now reads "Before Christmas", and the reminder template says 35 lessons, not 34.
 - The optional LinkedIn touches (unasked follow up, cold InMail) stay off; look again from 2 February 2027.
 - The privacy notice draft (content/campaigns/school-linkedin/privacy-notice-draft.md) covers LinkedIn and two older gaps: emails we send first, and open and click tracking on the 24 school journey emails. Not live until Justin approves; he also chooses whether tracking goes off. PR 2017.
-- After two independent reviews, the parent pages, app pages, schools guide, DiGi and the two parent scripts say "once Parliament approves" (the explanatory memorandum: draft affirmative, to be made in March 2027), the schools guide quotes the DfE schools guidance of 8 December (schools do not monitor pupils' use), and the C3 and OFSTED-03 toolkit labels match the toolkit. The four January Readiness Papers still say March: Justin's call.
+- After three independent reviews, the ban guide, the workarounds page, all 46 app answers (now tested), the schools guide, DiGi (context and hard rules) and one parent script add "once Parliament approves"; elsewhere the date stands alone, and nothing calls the ban law (the explanatory memorandum: draft affirmative, to be made in March 2027), the schools guide quotes the DfE schools guidance of 8 December (schools do not monitor pupils' use), and the C3 and OFSTED-03 toolkit labels match the toolkit. The four January Readiness Papers still say March: Justin's call.
 
 ## 15 December 2026: the hero film is recut as problem, solution, system
 

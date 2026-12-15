@@ -57,13 +57,13 @@ export function banAnswer(app: Pick<AppEntry, 'name' | 'maker' | 'category'>, ex
     case 'expected-in':
       return `The government expects ${n} to be one of the platforms that will have to keep under 16s off from 26 May 2027, under regulations laid in Parliament on 8 December 2026 that both Houses still have to approve. The duty falls on ${app.maker}, which will have to use highly effective age checks, and nothing in the rules falls on you or your child. ${OFCOM} The months before 16 are practice time, and the settings on this page are where to start.`
     case 'named-out':
-      return `No, not as announced. The rules that start on 26 May 2027 leave out audio streaming, and the government names ${n} as one of the services that carry on for under 16s. ${OFCOM} ${n}'s own minimum age and settings, on this page, stay as they are.`
+      return `No, not as announced. The rules due to start on 26 May 2027, once Parliament approves them, leave out audio streaming, and the government names ${n} as one of the services that carry on for under 16s. ${OFCOM} ${n}'s own minimum age and settings, on this page, stay as they are.`
     case 'messaging':
-      return `Not as announced. From 26 May 2027 platforms with endless feeds, likes or recommendations will have to keep under 16s off, but the government has said messaging and video calls sit outside the rules, so ${n} is expected to stay open to under 16s. ${OFCOM} That is why group chats are where much of the pull will move, and why the settings on this page matter.`
+      return `Not as announced. From 26 May 2027, once Parliament approves the rules, platforms with endless feeds, likes or recommendations will have to keep under 16s off, but the government has said messaging and video calls sit outside the rules, so ${n} is expected to stay open to under 16s. ${OFCOM} That is why group chats are where much of the pull will move, and why the settings on this page matter.`
     case 'gaming':
-      return `Not as announced. The government has said online games sit outside the rules that start on 26 May 2027, so ${n} is expected to stay open to under 16s, with its own age rules and settings as they are now. ${OFCOM}`
+      return `Not as announced. The government has said online games sit outside the rules due to start on 26 May 2027, once Parliament approves them, so ${n} is expected to stay open to under 16s, with its own age rules and settings as they are now. ${OFCOM}`
     case 'not-named':
-      return `The government has not named ${n} either way. From 26 May 2027 the rules cover services where people see content from other users and that have an endless feed, or features built to keep you engaged such as likes, stories or recommendations, alongside the ability to interact with other people. ${OFCOM_SETTLES}`
+      return `The government has not named ${n} either way. The rules due to start on 26 May 2027, once Parliament approves them, cover services where people see content from other users and that have an endless feed, or features built to keep you engaged such as likes, stories or recommendations, alongside the ability to interact with other people. ${OFCOM_SETTLES}`
   }
 }
 
