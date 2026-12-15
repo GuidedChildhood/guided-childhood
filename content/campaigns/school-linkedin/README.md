@@ -45,7 +45,8 @@ Not legal advice. The two ICO pages:
 * A reply, or interest, is not a specific ask. A yes, when you offer the
   link, is.
 * So a link or an offer goes only to someone who asked for it or said yes.
-  The optional touches are your decision.
+  The optional touches are off (Justin, 15 December 2026), to be looked
+  at again from 2 February 2027.
 * Names, stages and conversations are personal data, so the privacy notice
   needs its LinkedIn line before 5 January (Before you start).
 
@@ -225,10 +226,11 @@ Featured checklist clicks. Allow for it when the CTA test in
   A trial may be more limited; its length shows at sign up.
 * [ ] **The privacy notice.** A line about LinkedIn outreach in the schools
   privacy notice, before 5 January (UK GDPR applies to the default too, ICO
-  electronic mail page). Claude drafts it, you approve it.
-* [ ] **The ban line.** The checklist's ban line still says expected spring
-  2027; it needs updating to 26 May 2027 (gov.uk, 7 December 2026;
-  regulations laid 8 December) before 5 January.
+  electronic mail page). Drafted in `privacy-notice-draft.md`, with two older
+  gaps it found; you approve it, then Claude puts it live.
+* [x] **The ban line.** The checklist's ban line said expected spring 2027;
+  updated to 26 May 2027 (gov.uk, 7 December 2026; regulations laid
+  8 December) on 15 December, with the parent pages that said the same.
 * [ ] **Headline.** The 7 November draft
   (`content/linkedin/profile-landing-page.md`) is parents only, and whether it
   went live is unknown. Add schools in your own words: founder, the schools

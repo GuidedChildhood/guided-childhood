@@ -118,8 +118,10 @@ the legal note).
 
 ## Only if you decide to (see the legal note)
 
-The default does not use these. Each one is unasked marketing to someone who
-has not replied, so read the legal note in the README first.
+Off. Justin, 15 December 2026: neither is used for now; look again after
+four weeks of the default, from Tuesday 2 February 2027, with the accept and
+reply rates in hand. Each one is unasked marketing to someone who has not
+replied, so read the legal note in the README first.
 
 ### The follow up
 
