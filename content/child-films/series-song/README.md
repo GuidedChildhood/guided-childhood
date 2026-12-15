@@ -1,18 +1,51 @@
 # The series song
 
-One take holds the opening and the sign off, so both share a tune. Made 15
-December 2026 with ElevenLabs Music v2.5 on Higgsfield, 16 seconds, four takes,
-9.32 credits. Nothing is chosen yet: Justin picks by ear.
+The sung opening (8.85 s) and sign off (5 s) that every Stage 1 lesson film
+shares. Made once, 15 December 2026. Justin chose version 2 (take C) and kept
+the line "Ready for the screens as we grow".
 
-| Take | Job | Cut at | Words check (speech to text, not an ear) |
+## Build
+
+```
+node passport.mjs     the passport page and the star stamp, in the app's sticker style
+python3 build.py      the sung words, then work/open.mp4 and work/close.mp4
+cd ../animation-pilot-1.4/build && python3 build.py song && python3 build.py songsrt
+```
+
+`pics/`, `shots/` and `work/` stay on the laptop. Every picture is remade from
+the job ids below. No music goes under the teaching: only these two parts sing.
+
+## The song: ElevenLabs Music v2.5, four takes, 9.32 credits
+
+| Take | Job | Cut at | |
 | --- | --- | --- | --- |
+| C, version 2 | 8fced423-1e17-47d1-8a0a-ee5178d6dc9d | 8.85 s | **Chosen** |
+| B, version 1 | 9d1d6286-76e0-4669-b0bc-2a914476bc12 | 8.31 s | |
+| D, version 3 | 9c2a8932-3a69-4984-b618-60c4bf19134f | 8.24 s | |
 | A | f691f039-6712-4800-b8d7-a999be63f484 | out | Line four is missing |
-| B, version 1 | 9d1d6286-76e0-4669-b0bc-2a914476bc12 | 8.31 s | All lines there. DiGi's name heard as "the edgy" |
-| C, version 2 | 8fced423-1e17-47d1-8a0a-ee5178d6dc9d | 8.85 s | Clearest name. An extra sound before "screens" |
-| D, version 3 | 9c2a8932-3a69-4984-b618-60c4bf19134f | 8.24 s | All lines there. Name heard as "DG" once, "screens" as "screams" |
 
-"Ready for the screens" was misheard in every take that has it. If it is also
-unclear to a person, change the line before paying for more.
+Speech to text still mishears two places in take C: "screens", which Justin
+heard clearly, and "one more done", which it hears as "one more time".
 
-`song-version-N.m4a` plays the opening into the film's real first 15 seconds,
-then the film's goodbye into the sign off.
+## The pictures: 49.75 credits (64.5 agreed)
+
+| Piece | Job | |
+| --- | --- | --- |
+| Still 1, the line up | 13951b8c-bcaa-4843-aff5-024f94a14060 | Nano Banana 2.1, 2k |
+| Still 2, round the passport | 897208cc-fcbf-4928-b80b-5b4aae40cc10 | pages left blank on purpose |
+| Still 3, the wave | a809b79e-0ec5-4b16-a327-8c55ad7d8635 | |
+| Shot 1 | aeebfe80-44b6-44b1-aeaf-6379cf59f095 | Kling 3.0 pro, second go |
+| Shot 2 | 31dce7c7-0455-4cb7-af5a-a61d58f842ae | Kling 3.0 pro, second go |
+| Shot 3 | f13be072-9cb2-424b-b758-05af3ed598c8 | Kling 3.0 pro, first go |
+| Shot 1, not used | 3ec791a0-9354-409c-8158-1d2a9f31e7be | Nova grew pointed teeth, DiGi flapped |
+| Shot 2, not used | 92e9288a-4d66-44fd-9965-6a11f2feef9e | Nova grew pointed teeth |
+
+What made the second goes work, for every later shot with the Planet Friends:
+
+- DiGi: "one solid piece of hard plastic, like a toy star; its five points are
+  stiff and stay exactly where they are; it has no limbs".
+- Nova: "its mouth is a thin closed curved line that never opens". Any laughing
+  or talking in the prompt brings the teeth.
+- Ask for small slow movements. "Skip and bounce" is what broke the first go.
+- DiGi drifts from gold to mustard over five seconds. `build.py` lifts only his
+  colour back.
