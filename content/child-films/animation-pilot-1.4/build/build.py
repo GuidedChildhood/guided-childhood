@@ -323,6 +323,12 @@ WORDS = {
     'w_chant3': ('chant', 'Turn it over. Go and tell!', 1.32),
     'card1': ('card', 'Pause here', 'Where do YOU feel a wobbly feeling? Point to it.'),
     'card2': ('card', 'Pause here. Grown up, you say it', 'If a screen ever gives you the uh oh feeling, you can always come to me. You will never be in trouble.'),
+    # The public cut only. It speaks to the grown up, never the child: a made
+    # for kids film on YouTube has no end screen and no cards, so the one way
+    # on is a line the grown up reads. YouTube marks children's films down for
+    # selling, so the card leads with the thing to do tonight and the stage
+    # check is the small line under it.
+    'card_end': ('card', 'For your grown up', 'Tonight, play the High Five Game.', 'What stage is your child at?  guidedchildhood.com/starter-pack'),
 }
 
 def overlay_specs(beats):
@@ -336,7 +342,9 @@ def overlay_specs(beats):
         else:
             h = (f'<div class="card" style="left:260px;top:250px;width:1400px;height:500px;padding:70px 90px;display:flex;flex-direction:column;justify-content:center">'
                  f'<div class="eye" style="font-size:30px">{e(v[1])}</div>'
-                 f'<div class="h" style="font-size:{72 if len(v[2]) < 60 else 60}px;margin-top:26px">{e(v[2])}</div></div>')
+                 f'<div class="h" style="font-size:{72 if len(v[2]) < 60 else 60}px;margin-top:26px">{e(v[2])}</div>'
+                 + (f'<div class="eye" style="font-size:38px;margin-top:34px;letter-spacing:.04em;text-transform:none;color:#1A1A2E">{e(v[3])}</div>' if len(v) > 3 else '')
+                 + '</div>')
         specs[k] = h
     for b in beats:
         for (t0, t1, text) in b.caps:
@@ -352,7 +360,7 @@ ENC = ['-r', str(FPS), '-c:v', 'libx264', '-crf', '18', '-preset', 'medium', '-p
 
 def derived_stills():
     """Frames taken from the shots, used as stills (a6-last and the like)."""
-    want = {'a6-last': ('shots/a6-uh-oh.mp4', -0.05), 's1-last': (TEST / 's1.mp4', -0.05), 'b2-mid': ('shots/b2-go-and-tell.mp4', 2.0)}
+    want = {'a6-last': ('shots/a6-uh-oh.mp4', -0.05), 's1-last': (TEST / 's1.mp4', -0.05), 'b2-mid': ('shots/b2-go-and-tell.mp4', 2.0), 'c5-last': ('shots/c5-goodbye.mp4', -0.05)}
     for name, (src, t) in want.items():
         out = HERE / 'pics' / f'{name}.png'
         if out.exists():
@@ -482,7 +490,10 @@ def render_beat(b):
     afilt += ''.join(f'[a{k}]' for k in range(len(b.audio)))
     afilt += f'amix=inputs={len(b.audio)}:normalize=0:duration=longest,apad=whole_dur={b.t:.3f},atrim=0:{b.t:.3f}[a]'
     wav = W / f'{b.name}.wav'
-    run(['ffmpeg', '-v', 'error', '-y', *ain, '-filter_complex', afilt, '-map', '[a]', '-ar', '48000', '-ac', '2', str(wav)])
+    if b.audio:
+        run(['ffmpeg', '-v', 'error', '-y', *ain, '-filter_complex', afilt, '-map', '[a]', '-ar', '48000', '-ac', '2', str(wav)])
+    else:  # the end card: no voice, and no music, so true silence
+        run(['ffmpeg', '-v', 'error', '-y', '-f', 'lavfi', '-t', f'{b.t:.3f}', '-i', 'anullsrc=r=48000:cl=stereo', str(wav)])
     inputs += ['-i', str(wav)]
     vf = filt + f'[{last}]trim=duration={b.t:.3f},format=yuv420p[v]'
     out = W / f'{b.name}.mp4'
@@ -490,9 +501,21 @@ def render_beat(b):
          '-t', f'{b.t:.3f}', *ENC, '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', str(out)])
     return out
 
-def film(only=None):
+def end_beat():
+    b = Beat('end')
+    b.t = 7.0
+    b.word('card_end', 0.4, b.t)
+    b.show(0, b.t, ('blur', 'c5-last'))
+    return b
+
+def film(only=None, public=False):
     derived_stills()
     beats = film_beats()
+    if public:
+        # The YouTube cut stands alone: A3 ("Last time, we sent a kind
+        # message") points at a film that is not up yet, so it goes, and the
+        # film ends on the stage check card for the grown up.
+        beats = [b for b in beats if b.name != 'a3'] + [end_beat()]
     outs = []
     for b in beats:
         if only and b.name not in only:
@@ -503,7 +526,7 @@ def film(only=None):
     lst.write_text(''.join(f"file '{p}'\n" for p in outs))
     raw = W / 'film_raw.mp4'
     run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', str(lst), '-c', 'copy', str(raw)])
-    final = OUT / '1.4-animated-pilot.mp4'
+    final = OUT / ('when-screens-make-you-sad-youtube-16x9.mp4' if public else '1.4-animated-pilot.mp4')
     # crf 24 with faststart: about 43 MB, light enough to watch on a phone.
     run(['ffmpeg', '-v', 'error', '-y', '-i', str(raw), '-c:v', 'libx264', '-crf', '24', '-preset', 'slow',
          '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000',
@@ -517,6 +540,22 @@ if __name__ == '__main__':
         print(len(specs), 'overlays')
     elif sys.argv[1] == 'film':
         film(set(sys.argv[2:]) or None)
+    elif sys.argv[1] == 'public':
+        film({'end'}, public=True)
+    elif sys.argv[1] == 'srt':
+        # Subtitles for the public cut, from the same words and times as the
+        # captions on screen, so "DiGi" is spelt right (a transcript says Digi).
+        beats = [b for b in film_beats() if b.name != 'a3']
+        t, n, out = 0.0, 0, []
+        stamp = lambda x: '%02d:%02d:%02d,%03d' % (x // 3600, x % 3600 // 60, x % 60, round(x % 1 * 1000) % 1000)
+        for b in beats:
+            for (t0, t1, text) in sorted(b.caps):
+                for (a0, z0, c) in cap_spans(t0, t1, text):
+                    n += 1
+                    out.append(f'{n}\n{stamp(t + a0)} --> {stamp(t + z0)}\n{c}\n')
+            t += b.t
+        (OUT / 'when-screens-make-you-sad.en-GB.srt').write_text('\n'.join(out))
+        print(n, 'subtitle lines')
     elif sys.argv[1] == 'times':
         tot = 0
         for b in film_beats():

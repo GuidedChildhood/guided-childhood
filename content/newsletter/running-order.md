@@ -63,6 +63,16 @@ thirteen depends on them. It would free GDC-050, 051 and 052, which are posts.
 happened when this was written, the ban issues get more urgent and the order
 should compress: move "The one number" and "What to do before March" forward.
 
+**15 December 2026: they were laid, and the date moved.** The regulations were
+laid in Parliament on 8 December 2026 and the government set 26 May 2027 (gov.uk,
+7 December 2026), not March. Both Houses still have to approve them. So every
+"the Culture Secretary has named March 2027" and "had not been laid when I wrote
+this" line in the four Readiness Papers is now out of date, and paper four's
+title and its "six weeks before the date" timing rest on March. Update those
+lines, and decide with Justin whether paper four keeps its slot, before 11
+January (facts: content/packs/2026-11-30-schools-ofsted-series/facts-checked.md,
+F5 to F10). Nothing else here moves.
+
 **If the Bradford trial reports**, which has no published date, stop and write a
 new issue. The first UK randomised result on this question is worth breaking any
 schedule for.

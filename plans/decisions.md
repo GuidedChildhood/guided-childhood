@@ -218,6 +218,33 @@ Titles only. Open the archive at the line number in its own index for the full e
 - permissions.E_automatic_publishing is now "on" by his instruction (two radar tests now follow the switch instead of assuming off). Claude reads METRICOOL LOG before new content each day, answers in a Drive doc CLAUDE REPLY, keeps 14 days of reserve, and works the unpublished backlog the same way. Fridays: FRIDAY FEEDBACK applied to next week.
 - Justin is involved only for strategy, unresolved facts, paid spend, real publishing failures and newsletters. Standing instructions: .claude/skills/content-engine/autonomous-loop.md; config autonomousLoop; scheduled task "Daily content engine loop". PR 1991.
 
+## 2026-12-14, the weekly lesson film series is planned, 1.4 leads it
+
+- Justin wants every lesson made like the animated 1.4, one a week, on YouTube,
+  Instagram, Facebook, the app and the passport. Plan:
+  `plans/2026-12-14-weekly-lesson-film-series-plan.md`.
+- A made for kids film has no end screens, cards or comments, so the way on is
+  a series playlist, the description and DiGi saying it. The film never sells;
+  the stage check sits in the description and on a small card for the grown up.
+- 1.4 has a public cut, a thumbnail, subtitles and its words
+  (`youtube-post.md`). It goes up unlisted first.
+- Open for Justin: the sung opening (it changes the no music rule), the app
+  swap, and a standing weekly credit figure. PR 1996.
+- 1.4 is on YouTube unlisted: https://youtu.be/8TG9pCCYLnY. Made for kids,
+  thumbnail and subtitles on, YouTube's checks clean. Public on Justin's word.
+
+## 15 December 2026: YouTube growth is checked weekly, judged at 100 views
+
+- Ed Lawrence and the teaching channels weighed in
+  `content/child-films/youtube-growth-playbook.md`. Adopted: titles that answer
+  a question people ask, reposting our own best clips recut, long films first.
+  Declined: adverts on children's films, daily posting.
+- No video is a proven winner yet. The 191 view Short was watched for about two
+  seconds. Nothing under 100 views gets a verdict.
+- The check joins the Friday review; Monday's review keeps the Shorts. Children's films go up with searchable
+  titles. Stop rule: four films, then look at whether YouTube earns its effort.
+- Song for the series agreed by Justin; words and a cap of about 83 credits are
+  in the series plan, waiting for his yes to the cost.
 ### 14 December 2026: weekly ad loop, nothing ran, no round 4, the ban film shares the paid code
 - Round 3 has still not run (Meta: 0 reached, £0, ad sets ended 30 November). No verdicts, no variants and no new cards for a third week. Paid is parked by the traffic report of 14 December until a free route produces a sign up; left out stays the control. The stored Round 3 brief on the scheduled task was met on 23 November and was not rebuilt.
 - The ban film went out on 12 December. The Facebook Reel carries `/v/ban-ad`, the code kept for the paid cut, so a paid load of that cut needs a fresh code first. Logged in `content/ads/results-log.md`.
@@ -228,6 +255,7 @@ Titles only. Open the archive at the line number in its own index for the full e
 - Justin: "go for recommended". 51 draft model answers from the scenario library (lib/digi/casebook-drafts.ts), in DiGi's shape, no dashes, no allow or deny, no figures from memory, evidence marked honestly (professional judgement: the library cites nothing). The three safeguarding scenarios stay with the incident route.
 - Migration 434 (digi_casebook, service role only, seeded as drafts). Justin reads them at /dashboard/insights/casebook, edits a line if needed, approves; the edit is held to the same rules. The founder sign in replaced the plan's signed link: no email needed, a forwarded link decides nothing.
 - DiGi sees the one or two nearest approved answers as examples, never rules, and never on a crisis, safeguarding, photo, app check or setup turn. Off until DIGI_CASEBOOK=on, which waits for the evals run both ways (Day 15). PR 2003.
+
 ## 14 December 2026: guides become full answers, five a week; one script shown in full
 
 - Justin: "yes". Search Console the same day: `/guides/screen-time-arguments` is "Discovered, currently not indexed" (in the sitemap, linked from home, never fetched). Crawl stats show nothing technical in the way: 98.7 percent OK, 5.5 percent of requests are discovery. It is a judgement on the pages.
@@ -236,6 +264,7 @@ Titles only. Open the archive at the line number in its own index for the full e
 - Every figure went back to its primary source. Four were reworded (Hiniker is ages one to five by parent diary; Carter is "linked to"; four in ten under 13s is Ofcom 2025; no TikTok specific set up figure exists, so the 2022 all platform one is used).
 - The remaining 14 follow five a week. No new pages, so the pause to 7 January stands. Read on 24 December: are the five indexed.
 - Plan: plans/2026-12-14-guides-full-answer-plan.md. PR 1999.
+
 ## 15 December 2026: the weekly digest's counts agree, and a long page gets a way through
 
 - Root cause shown to Justin first: the digest is per family (his 18 August rule) and no child's data crossed. The row said "0 of 80 done" and the pace line "79 left" because the big check was in one and not the other. One count now (`pageLeft`, lib/pathway/page-count.ts), read by the digest and the passport page.
@@ -249,12 +278,14 @@ Titles only. Open the archive at the line number in its own index for the full e
 ## 15 December 2026: the AI check leads the content loop every Monday
 
 - The daily loop (`content-engine/autonomous-loop.md`) gains a Monday step: the newest AI visibility check picks three gap questions; each gets a page as a draft PR (strengthen the guide that exists, or draft a new one held until the freeze ends 7 January), posts pointing at it, and a script in a weekly `VIDEOS TO MAKE` Drive doc for Shorts, Reels and YouTube. Pages because assistants quote pages, not posts. Settings in `config/content-engine.json` under `autonomousLoop.aiGaps`.
+
 ## 15 December 2026: AI visibility checker, first live proof, two engines still blocked
 
 - The one question proof in the cloud session found three faults, none of them the laptop's key problem. Fixed two in the checker: ChatGPT now asks `gpt-6.2-sol` (OpenAI retired `gpt-5` on 11 December) and Perplexity now calls `/v1/responses` with `perplexity/sonar` (the old Sonar endpoint was retired). ChatGPT answers.
 - Still blocked, both outside the code: Perplexity's new API needs paid credits on the account, and the proxy sends the Gemini key as a bearer token where Google wants it in the `x-goog-api-key` header. No full run and no baseline yet.
 - Second proof the same day: the Gemini key now works and Gemini asks `gemini-3.5-flash` (Justin's choice; `gemini-2.5-flash` is closed to new users). ChatGPT and Gemini answer. Perplexity still returns the paid credits 403, so still no full run. PR 2006.
 - First full baseline, same day, once Perplexity credits landed: 20 questions, three engines, no errors. Perplexity named us on 1 of 20 and cited us on 2; ChatGPT and Gemini 0. Two sessions ran it by mistake within the hour; the second gave ChatGPT 1, Gemini 0, Perplexity 1, so a swing of one answer between runs is noise. The first run is the file kept. PR 2018.
+
 ## 15 December 2026: Make my week chains the content skills and stops at the Post Desk
 
 - New skill `.claude/skills/make-my-week`: one recording, transcribed locally, three to five moments, drafted through content-engine, family-social, sb-carousel, talking-head-video and evidence-reveal, checked by founder-voice-review, put on the Post Desk marked READY FOR REVIEW, then stops. Client details in `brand.md` and `voice.md` so it can be reused. Each correction is asked "one off or forever?". Guarded by `scripts/check-make-my-week.mjs` in wiring. Plan item 3.
@@ -286,6 +317,7 @@ order exists yet (no guide had been shown at all, data to 12 December), so the
 five were chosen as week 1 was: the questions parents type most, each with a
 script that answers its heading. Every figure went through the citation
 verifier before the push. Nine short guides remain, for weeks 3 and 4.
+
 ## 15 December 2026: the homepage hero shows the app in use
 
 A 19 second silent loop replaces the family photo in the hero: four real app
@@ -303,6 +335,14 @@ no longer reviews the Triggernometry interview: nobody has read a transcript,
 so it uses the episode title only. Carousel A, short S1, the clip shorts, the
 newsletter and the quote cards stay on hold. Wording and what was removed:
 research/2026-12-14-phone-is-not-the-worry/05-verification-15-dec.md.
+## 15 December 2026: the ban date is 26 May 2027 everywhere, and the school LinkedIn choices
+
+- Justin: "yes go ahead with all four". The schools checklist (two live rows), nine parent surfaces, a parent script and DiGi's forecast now give 26 May 2027 instead of spring 2027. Nothing calls it law: the draft regulations are affirmative and neither House has approved them (facts F5 to F10). Discord is off the outside the ban list. Before and after: content/campaigns/2026-12-08-ban-date/live-text-fixes-2026-12-15.md. Left for Justin: the KS4 readiness lesson, and whether to retire the old static pages in public/ (their ban lines are fixed).
+- The 22 December school reminder (28 schools) moves to Wednesday 6 January, 09:30: schools break up on 18 December. Its "Two weeks ago" now reads "Before Christmas", and the reminder template says 35 lessons, not 34.
+- The optional LinkedIn touches (unasked follow up, cold InMail) stay off; look again from 2 February 2027.
+- The privacy notice draft (content/campaigns/school-linkedin/privacy-notice-draft.md) covers LinkedIn and two older gaps: emails we send first, and open and click tracking on the 24 school journey emails. Not live until Justin approves; he also chooses whether tracking goes off. PR 2017.
+- After three independent reviews, the ban guide, the workarounds page, all 46 app answers (now tested), the schools guide, DiGi (context and hard rules) and one parent script add "once Parliament approves"; elsewhere the date stands alone, and nothing calls the ban law (the explanatory memorandum: draft affirmative, to be made in March 2027), the schools guide quotes the DfE schools guidance of 8 December (schools do not monitor pupils' use), and the C3 and OFSTED-03 toolkit labels match the toolkit. The four January Readiness Papers still say March: Justin's call.
+
 ## 15 December 2026: the hero film is recut as problem, solution, system
 
 - Justin asked for moving hands, a zoom onto the key line, the Passport stamped
@@ -332,6 +372,8 @@ research/2026-12-14-phone-is-not-the-worry/05-verification-15-dec.md.
 - Migration 435 corrects script 9651 and one `expert_knowledge` row. Written, not applied: it waits for Justin's yes.
 - `scripts/check-device-issues.mjs` section E holds the old wordings out. Ofcom and NSPCC refuse automated reads, so four details still want a human look at the PDFs; they are listed in PR 2014.
 
+### 15 December 2026: Monday AI gaps loop, first run
+Three gap questions from the 15 December engines check: r5 earn screen time by jobs (/kids-app, PR 2023), r4 first phone (/guides/new-phone-for-christmas, PR 2021), r2 what to say (/scripts, PR 2022). The five guides for a7 to a10 were already rewritten in PR 1999 today, so the guide slot went to the Christmas phone guide. Posts GDC-108 to 110 plus three family Facebook pieces and VIDEOS TO MAKE 15 December 2026 are in Drive, each held until its page merges. Claude engine row not run: no ANTHROPIC_API_KEY in the environment.
 ## 15 December 2026: 435 applied (it had merged but never run); 432 recorded
 
 - 435 merged at 11:20 today and was never applied. Script 9651 still told parents "97 percent of 8 to 17 year olds play games online", a figure not in the report it credited, and DiGi's knowledge row named the wrong report. Applied as one transaction that would have rolled back unless the new wording landed and every trace of the 97 percent line was gone: now 0 in scripts and 0 in the knowledge bank. The knowledge row's embedding is null by design until the 06:40 sweep.

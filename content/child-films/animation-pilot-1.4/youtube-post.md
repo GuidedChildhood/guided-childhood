@@ -1,0 +1,81 @@
+# 1.4 on YouTube: the words and the settings
+
+Uploaded 14 December 2026 to the Guided Childhood channel: https://youtu.be/8TG9pCCYLnY
+Made for kids, thumbnail and English subtitles on. **Not public.** It becomes
+public only on Justin's word. No playlist yet: the Stage 1 series playlist is
+made when the film goes public.
+
+- Video: `films/when-screens-make-you-sad-youtube-16x9.mp4` (4:59). The public
+  cut: the "last time" line is out so the film stands alone, and it ends on a
+  seven second card for the grown up.
+- Thumbnail: `films/when-screens-make-you-sad-thumbnail-1280x720.png`
+- Subtitles: `films/when-screens-make-you-sad.en-GB.srt` (English, United Kingdom)
+- Audience: **Yes, it's made for kids.**
+- Playlist: "DiGi and Pebble: Stage 1, ages 4 to 7" (a series playlist, in lesson order)
+- Visibility: **Unlisted**, checked in Studio on 14 December after YouTube found no issues.
+
+## Title
+
+For the version with the song (searchable words first, 15 December):
+
+```
+Online Safety for Kids: What to Do When a Screen Upsets You | DiGi and Pebble, Ages 4 to 7
+```
+
+On the unlisted upload now:
+
+```
+The Uh Oh Feeling | When a screen upsets your child | DiGi and Pebble, ages 4 to 7
+```
+
+## Description
+
+```
+A five minute film to watch with your 4 to 7 year old.
+
+WHY IT MATTERS
+One day a screen will show your child something that upsets them. A young child can think that bad feeling means they did something naughty, so they keep it to themselves. This film gives them something to do instead, and gives you the words that make it safe to do it.
+
+WHAT YOUR CHILD LEARNS
+The uh oh feeling: a wobbly tummy, a hot face, a heart going fast. It is a helper. It tells you it is time to get help.
+Two steps: turn it over, go and tell.
+Telling is not telling tales. Tell the very first time.
+
+HOW TO MAKE IT WORK
+1. Watch it together and stop at the two pause cards.
+2. At the second card, say this out loud: "If a screen ever gives you the uh oh feeling, you can always come to me. You will never be in trouble."
+3. Tonight, play the High Five Game. You say "uh oh". They turn their hands over, hurry to you and high five.
+4. The first time they tell you for real, thank them before you look at the screen. That is the promise being kept.
+
+0:00 Hello from DiGi and Pebble
+0:28 All feelings are okay
+0:49 Pebble gets the uh oh feeling
+1:54 Step one: turn it over
+2:16 Step two: go and tell
+3:19 Your grown up's promise
+3:33 Blow the worry away
+3:48 Say it with us
+4:09 The High Five Game
+4:52 For your grown up
+
+WHAT STAGE IS YOUR CHILD AT?
+Three questions, no sign up.
+https://guidedchildhood.com/starter-pack?utm_source=youtube&utm_medium=social&utm_campaign=1214-uh-oh-feeling
+
+This film is one lesson in Stage 1 of Guided Childhood, which gets children ready for a phone and social media by 16. In the app, finishing it counts towards your child's Stage 1 passport.
+
+It covers part of the primary RSHE guidance on online safety: that things online can upset children, and where to go for help.
+
+Watch the films in order: [the playlist link goes here]
+```
+
+## What each line stands on
+
+- "A young child can think that bad feeling means they did something naughty":
+  the misconception named on the live `parent_lessons` 1.4 row.
+- The promise and the High Five Game: the say card, the after prompt and lines
+  43 and 44 of the film.
+- "counts towards your child's Stage 1 passport":
+  `app/api/parent-lessons/complete/route.ts`.
+- The RSHE line: `RSHE-P-OSA-6` in `shared/schools-rshe-2026.ts`.
+- The link tag uses the four utm values the site already keeps (migration 388).

@@ -21,7 +21,7 @@ export default function GuidePage({ guide: g }: { guide: Guide }) {
       '@type': 'Article',
       headline: g.h1,
       description: g.description,
-      dateModified: GUIDES_CHECKED,
+      dateModified: g.checked ?? GUIDES_CHECKED,
       author: { '@type': 'Person', name: 'Justin Phillips' },
       publisher: PUBLISHER,
       mainEntityOfPage: `${SCHOOLS_BASE}${path}`,
@@ -72,7 +72,7 @@ export default function GuidePage({ guide: g }: { guide: Guide }) {
 
         <CheckSearch heading="Every line that applies to your school, on one page" id="guide-q-end" />
         <PilotCard />
-        <GuideFoot current={path} />
+        <GuideFoot current={path} checked={g.checked ?? GUIDES_CHECKED} />
       </article>
     </main>
   )

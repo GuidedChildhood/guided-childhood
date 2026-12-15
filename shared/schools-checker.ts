@@ -35,7 +35,7 @@ export const TOPICS: { id: Topic; title: string; intro: string }[] = [
   { id: 'phones', title: 'Phones', intro: 'The mobile phones in schools guidance, which became statutory on 29 June 2026.' },
   { id: 'filtering_monitoring', title: 'Filtering, monitoring and digital standards', intro: 'What KCSIE asks of your filtering and monitoring, and the DfE standards that show how.' },
   { id: 'ofsted', title: 'What Ofsted looks at', intro: 'From the school inspection toolkit, version 2.0, in use from 7 September 2026.' },
-  { id: 'u16_ban', title: 'Coming next: the under 16 social media ban', intro: 'Announced by the government. It binds the platforms, not schools, and it is not law yet.' },
+  { id: 'u16_ban', title: 'Coming next: the under 16 social media ban', intro: 'From 26 May 2027, under regulations laid in Parliament on 8 December 2026 that both Houses still have to approve. They bind the platforms, not schools.' },
   { id: 'other', title: 'Also on the way, and good to know', intro: 'Changes with a date still to come, and rules for platforms that shape what you teach.' },
 ]
 
