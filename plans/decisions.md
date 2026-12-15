@@ -391,3 +391,9 @@ Three gap questions from the 15 December engines check: r5 earn screen time by j
 - 432 was already live (both corrected sentences in script 9671, neither old one left); only its ledger row was missing.
 - 433 and 434 checked by object, not by row: the 1.4 slides hold none of the old wording, and `digi_casebook` exists with RLS and its match function.
 - Repo and ledger now agree to 435.
+
+## 15 December 2026: short lines carried to the reader, the moment card and the fridge card
+
+- Justin: "carry it to the other three script screens". `components/scripts/ScriptLines.tsx` (SayLines, NotLines, StepLines) is the one split now used by ScriptReader, MomentCard and the printed ScriptFridgeCard, on the same helper as the deck.
+- Layout only: a script's words still come from the table, broken where a sentence ends. The reader keeps Why it works behind its tap, with the first sentence in bold when open.
+- The fridge card still prints on one side of A4 (checked with the longest card). Fixture: /ref-script-reader.
