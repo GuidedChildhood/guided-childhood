@@ -1,0 +1,115 @@
+{
+ "schemaVersion": "1.0.0",
+ "date": "2026-12-16",
+ "startedAt": "2026-12-16T09:20:46.720Z",
+ "stages": [
+  {
+   "stage": "PREFLIGHT",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": null,
+   "at": "2026-12-16T09:20:46.720Z",
+   "commit": "1470a59a",
+   "attempts": 1
+  },
+  {
+   "stage": "INBOX",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "documents": 1,
+    "batches": [
+     {
+      "file": "1IA80c9YGTQxo9s1ekFKq9U7l2QGfmKqzYnF18H5SUzs__candidates",
+      "verdict": "PASS",
+      "batchId": "2026-12-16-chatgpt-0800",
+      "alreadyIngested": false,
+      "results": [
+       {
+        "candidateId": "C-2026-12-16-01",
+        "outcome": "INGESTED",
+        "researchId": "GDC-RR-f31abf9dfb",
+        "reasons": []
+       },
+       {
+        "candidateId": "C-2026-12-16-02",
+        "outcome": "INGESTED",
+        "researchId": "GDC-RR-135a153bd0",
+        "reasons": []
+       }
+      ]
+     }
+    ],
+    "postingPackRead": true
+   },
+   "at": "2026-12-16T09:20:47.542Z",
+   "commit": "1470a59a",
+   "attempts": 1
+  },
+  {
+   "stage": "DISCOVER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "newRecords": 15,
+    "total": 362
+   },
+   "at": "2026-12-16T09:32:21.650Z",
+   "commit": "1470a59a",
+   "attempts": 1
+  },
+  {
+   "stage": "DOSSIER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": 9,
+    "confirmed": 8,
+    "unconfirmed": [
+     "GDC-RR-52018bb703"
+    ]
+   },
+   "at": "2026-12-16T09:32:23.626Z",
+   "commit": "1470a59a",
+   "attempts": 1
+  },
+  {
+   "stage": "REVIEW",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "2 reviewed, both from the inbox: GDC-RR-f31abf9dfb HOLD (BMC Medicine chatbot cognition, abstract only, body blocked), GDC-RR-135a153bd0 REJECT (Frontiers Gen-AI overuse, one school, authors' own sensitivity analysis fragile). A third was not taken: the next CORE record is a young adult platform review with no clear proof path. 73 wait."
+   ],
+   "detail": null,
+   "at": "2026-12-16T09:32:58.375Z",
+   "commit": "1470a59a",
+   "attempts": 2
+  },
+  {
+   "stage": "HANDOFFS",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": [],
+    "alreadyCurrent": [
+     "GDC-RR-27ae08eb23"
+    ],
+    "duplicateCheck": {
+     "GDC-RR-27ae08eb23": "OVERLAP"
+    },
+    "queue": [
+     "GDC-RR-27ae08eb23"
+    ]
+   },
+   "at": "2026-12-16T09:32:59.077Z",
+   "commit": "1470a59a",
+   "attempts": 1
+  }
+ ],
+ "updatedAt": "2026-12-16T09:32:59.113Z"
+}
