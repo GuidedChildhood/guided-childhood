@@ -4,7 +4,7 @@
 on Justin's word: https://youtu.be/3UGX7BibPQE
 
 The first version, now replaced and set to private, was uploaded 14 December 2026 to the Guided Childhood channel: https://youtu.be/8TG9pCCYLnY
-Made for kids, thumbnail and English subtitles on. The Stage 1 series playlist is still to make.
+Made for kids, thumbnail and English subtitles on.
 
 - Video: `films/when-screens-make-you-sad-youtube-16x9.mp4` (4:59). The public
   cut: the "last time" line is out so the film stands alone, and it ends on a
@@ -22,8 +22,15 @@ Made for kids, thumbnail and English subtitles on. The Stage 1 series playlist i
 - Thumbnail and settings: the same. It is a new upload, because YouTube cannot
   swap the file on an old one. https://youtu.be/3UGX7BibPQE, read back as Public,
   5:17, English subtitles on, made for kids.
-- Still to answer: Studio's "AI use" question, still blank. Justin's
-  answer is **no** (15 December); to be entered once Chrome is signed in again. YouTube's copyright check came back clear: no claims.
+- Studio's "AI use" question is answered **no**, on Justin's word, saved 16 December.
+  It asks about faking a real person, altering real footage, a realistic scene
+  that never happened, or music as the main focus. None is this film.
+- YouTube's copyright check came back clear: no claims.
+- Playlist, public, made 16 December, films in lesson order:
+  https://www.youtube.com/playlist?list=PLOITZRbnJbEM. Put each new Stage 1 film in by hand, in its lesson place.
+- Paid promotion: looked at on 16 December, not run. Claude's advice is no for
+  this film: it is made for kids, and our one paid test bought 20 stage checks
+  and no sign ups (`content/ads/results-log.md`).
 - Two DiGi faults in the first upload are repaired here: his face smeared
   during the goodbye, and he folded into a blob as he said hello.
 - Description: as below, "A five minute film", with these chapters instead:
@@ -94,7 +101,7 @@ This film is one lesson in Stage 1 of Guided Childhood, which gets children read
 
 It covers part of the primary RSHE guidance on online safety: that things online can upset children, and where to go for help.
 
-Watch the films in order: [the playlist link goes here]
+Watch the films in order: https://www.youtube.com/playlist?list=PLOITZRbnJbEM
 ```
 
 ## What each line stands on
