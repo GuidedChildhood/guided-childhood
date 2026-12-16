@@ -15,3 +15,9 @@ Order, about 42 seconds, every shot a real screen with the example child Ava:
 
 Not done: a lesson about social media itself (needs its slides read from the
 lessons table); the film is 6 seconds longer than cut four.
+
+## Seventh cut: Apple's films as the reference
+
+1. Study three of Apple's own how to films (from apple.com) frame by frame.
+2. Take structure only: upward travel between beats, a three panel recap before the Passport, accent colour on caption key words.
+3. Rebuild (`build7.sh`), move the last cues in `HeroFilm.tsx`, check in the page at phone width, send to Justin.

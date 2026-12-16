@@ -36,33 +36,38 @@ import { STAGE_CHARACTERS } from '@/lib/content/stage-characters'
 const INTRO_MS = 1900
 const INTRO = { part: 'The goal', line: 'More of this, less of the fight' }
 
-// Start times follow the join in videos/2026-12-15-hero-film/build6.sh (the sixth cut is the fifth
-// re-finished: the same shots as cards on cream, cut on a half second grid).
+// Start times follow the join in videos/2026-12-15-hero-film/build7.sh (the sixth cut re-finished
+// the fifth as cards on cream, cut on a half second grid; the seventh adds the recap).
 //
 // THE FIFTH CUT (Justin, 16 December 2026): open on the check in that
 // remembers what was tried, keep finding the next thing until the worry comes
 // off the list, show the path a family walks each day, and end on how a child
 // learns social media before 16. Every line names something on the screen
 // under it at that moment.
-const CUES: { at: number; part: string; line: string }[] = [
-  { at: 0, part: 'The check in', line: 'We remember what you tried' },
-  { at: 2.5, part: 'The check in', line: 'Still hard? It stays on your list' },
-  { at: 5.5, part: 'The fix', line: 'DiGi finds the next thing to try' },
-  { at: 10.5, part: 'The fix', line: 'The words to say tonight' },
-  { at: 13.0, part: 'The fix', line: 'Phone settings, step by step' },
-  { at: 15.5, part: 'The fix', line: 'Jobs done in real life' },
-  { at: 20.0, part: 'The fix', line: 'Stars become screen time' },
-  { at: 24.5, part: 'Sorted', line: 'Going great, and it comes off your list' },
-  { at: 29.0, part: 'Every day', line: 'One path, ten minutes a day' },
-  { at: 34.0, part: 'The learning', line: 'Lessons for every age, mapped to school' },
+// THE SEVENTH CUT (16 December 2026). Justin asked for Apple's own demo films
+// as the reference. Two things came from them, as structure only: one or two
+// words of each line carry the accent colour (`em`), and a three panel recap
+// sits before the Passport (videos/2026-12-15-hero-film/build7.sh).
+const CUES: { at: number; part: string; line: string; em?: string }[] = [
+  { at: 0, part: 'The check in', line: 'We remember what you tried', em: 'remember' },
+  { at: 2.5, part: 'The check in', line: 'Still hard? It stays on your list', em: 'stays on your list' },
+  { at: 5.5, part: 'The fix', line: 'DiGi finds the next thing to try', em: 'the next thing' },
+  { at: 10.5, part: 'The fix', line: 'The words to say tonight', em: 'words to say' },
+  { at: 13.0, part: 'The fix', line: 'Phone settings, step by step', em: 'step by step' },
+  { at: 15.5, part: 'The fix', line: 'Jobs done in real life', em: 'real life' },
+  { at: 20.0, part: 'The fix', line: 'Stars become screen time', em: 'screen time' },
+  { at: 24.5, part: 'Sorted', line: 'Going great, and it comes off your list', em: 'comes off your list' },
+  { at: 29.0, part: 'Every day', line: 'One path, ten minutes a day', em: 'ten minutes' },
+  { at: 34.0, part: 'The learning', line: 'Lessons for every age, mapped to school', em: 'mapped to school' },
+  { at: 39.0, part: 'In short', line: 'One loop, all the way to 16', em: 'all the way to 16' },
   // THE GOAL, in Justin's words (16 December 2026): the law holds social
   // media back until 16, so on that day they are ready, with a Passport that
   // shows they were taught and prepared. No cliff edge. The film holds on the
   // Passport cover, "The journey to 16", so the last line stays under it. The
   // Passport line says what it records (what they learned), never an outcome
   // promised for a child.
-  { at: 39.0, part: 'The goal', line: 'A Passport that shows what they have learned' },
-  { at: 41.3, part: 'The goal', line: 'Social media opens at 16. No cliff edge.' },
+  { at: 42.0, part: 'The goal', line: 'A Passport that shows what they have learned', em: 'what they have learned' },
+  { at: 44.3, part: 'The goal', line: 'Social media opens at 16. No cliff edge.', em: 'No cliff edge.' },
 ]
 
 // THE NOTIFICATIONS (Justin, 15 December 2026, after the banners that pop over
@@ -157,7 +162,8 @@ export default function HeroFilm({ photo, photoAlt }: { photo: string; photoAlt:
     setSound(!sound)
   }
 
-  const shown = still ? CUES[1] : intro ? INTRO : CUES[cue]
+  const shown: { part: string; line: string; em?: string } = still ? CUES[1] : intro ? INTRO : CUES[cue]
+  const emAt = shown.em ? shown.line.indexOf(shown.em) : -1
   const playLabel = ended ? 'Play the film again' : playing ? 'Pause the film' : 'Play the film'
 
   return (
@@ -231,7 +237,7 @@ export default function HeroFilm({ photo, photoAlt }: { photo: string; photoAlt:
             {shown.part}
           </div>
           <div data-hero-line style={{ fontFamily: 'var(--font-display)', fontSize: '1.08rem', fontWeight: 800, letterSpacing: '-.02em', lineHeight: 1.2, color: 'var(--ink)' }}>
-            {shown.line}
+            {emAt < 0 || !shown.em ? shown.line : <>{shown.line.slice(0, emAt)}<span style={{ color: 'var(--stage-1-text)' }}>{shown.em}</span>{shown.line.slice(emAt + shown.em.length)}</>}
           </div>
           <div style={{ fontSize: 'var(--text-xs)', color: 'var(--ink-muted)', marginTop: 3 }}>
             An example family. Real app screens.

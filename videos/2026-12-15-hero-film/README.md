@@ -121,3 +121,32 @@ the finish follows `.claude/skills/talking-head-video/motion-standard.md`.
 - The Passport holds for 4.5 seconds at the end.
 - Not done: cutting to the music's beat (the bed's tempo was not measured), and
   a HyperFrames rebuild, which would add drawn motion between screens.
+
+## Seventh cut (16 December 2026): Apple's own films as the reference
+
+Justin asked for Apple's demo films as the reference. YouTube refuses video
+downloads to the cloud machine, so the films came from Apple's own site, where
+the Apple Pay page serves them directly: three how to films (contactless, pay
+online, in store), 17 to 20 seconds each, studied at three frames a second.
+
+What they do:
+
+- One instruction a beat, about three seconds, three to five words, with the
+  key words in one accent colour.
+- No dissolves. The whole canvas travels in one direction from beat to beat,
+  and the type travels with the device.
+- A plain white field, the device drawn as simply as it can be, one accent
+  colour on the thing to touch.
+- A three panel recap in three short lines ("Click. Touch. Done."), held about
+  three seconds, then the logo held for two.
+- Each film is three steps and under twenty seconds.
+
+What the seventh cut takes, as structure only, in our own cream, ink, butter
+and Nunito (`build7.sh`, 46.5 seconds):
+
+- Inside a chapter the canvas now travels up instead of dissolving.
+- A recap before the Passport: "Check in. Fix it. Learn." (`make-recap.mjs`).
+- The key words of each caption carry the accent colour (`HeroFilm.tsx`, `em`).
+
+Not taken: their length. Ours is still more than twice as long as theirs; a
+twenty second version means dropping shots, which is Justin's call.
