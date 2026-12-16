@@ -15,12 +15,14 @@ import type { RecordRow } from '@/lib/pathway/record-book-server'
 //   ?v=quiet  nothing to do this week, so the catch up check is the next step
 //   ?v=check  every lesson and talk done, the big check is ready
 //   (none)    a seven year old on the first page, a lesson this week
+//   ?name=    the example child, so a capture never carries a real one
+//   ?mini=all the small passport with all five pages stamped (the film's last shot)
 
-export default async function DevPassportHowTo({ searchParams }: { searchParams: Promise<{ v?: string }> }) {
-  const { v } = await searchParams
+export default async function DevPassportHowTo({ searchParams }: { searchParams: Promise<{ v?: string; name?: string; mini?: string }> }) {
+  const { v, name, mini } = await searchParams
   const late = v === 'late' || v === 'quiet'
   const n = late ? 2 : 1
-  const kid = 'Teo'
+  const kid = name || 'Teo'
   const count = v === 'check'
     ? pageCount({ lessonsDone: 12, lessonsTotal: 12, scriptsDone: 6, scriptsTotal: 6 }, false)
     : pageCount({ lessonsDone: late ? 4 : 3, lessonsTotal: late ? 14 : 12, scriptsDone: 2, scriptsTotal: late ? 8 : 6 }, false)
@@ -53,7 +55,7 @@ export default async function DevPassportHowTo({ searchParams }: { searchParams:
             <p style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--ink-muted)', margin: '0 0 2px' }}>Road to sixteen</p>
             <h1 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-2xl)', color: 'var(--ink)', margin: 0, lineHeight: 1.15 }}>{kid}&rsquo;s passport</h1>
           </div>
-          <PassportMini kid={kid} stamped={[1]} />
+          <PassportMini kid={kid} stamped={mini === 'all' ? [1, 2, 3, 4, 5] : [1]} />
         </header>
         <a href="#steps" style={{
           display: 'flex', gap: 10, alignItems: 'center', minHeight: 48, boxSizing: 'border-box', padding: '10px 14px', margin: '0 0 12px', textDecoration: 'none',

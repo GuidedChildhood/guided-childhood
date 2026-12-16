@@ -104,8 +104,9 @@ function films(): WatchItem[] {
   }))
 }
 
-export default async function LessonsFilterFixture({ searchParams }: { searchParams: Promise<{ child?: string }> }) {
-  const { child } = await searchParams
+export default async function LessonsFilterFixture({ searchParams }: { searchParams: Promise<{ child?: string; name?: string }> }) {
+  // ?name= swaps in the example child, so a capture never carries a real one.
+  const { child, name } = await searchParams
   const n = Number(child)
   const childStageNum = Number.isInteger(n) && n >= 1 && n <= 5 ? n : 4
   // The same 20px gutters the real page has. Without them this fixture
@@ -117,7 +118,7 @@ export default async function LessonsFilterFixture({ searchParams }: { searchPar
     <div style={{ maxWidth: 560, margin: '0 auto', padding: '0 20px' }}>
       <LessonsBrowser
         childId="fixture-child"
-        childName="Teo"
+        childName={name || 'Teo'}
         childStageNum={childStageNum}
         watchItems={films()}
         libraryItems={[...lessons(), ...moduleLessons()]}
