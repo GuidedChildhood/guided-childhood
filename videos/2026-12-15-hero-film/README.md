@@ -215,3 +215,19 @@ tenth cut's shots into a 42.5 second vertical film (1080 by 1920) with the
 homepage's captions baked in above it (`make-ad-captions.mjs`) and the stage
 check hook word for word on the end card. It lands in
 `content/packs/2026-12-16-hero-film-ad/`, whose README has the rest.
+
+## Tenth cut, last pass (16 December 2026): colours, close ups, the hand
+
+Justin: the three panels need much nicer colours, the close ups should still
+look like a phone screen, zoomed in with motion, and the hand must look real.
+
+- "Check in. Fix it. Learn." is in the site's pastel stage colours (yellow,
+  sky, coral from `shared/tokens.css`) with ink words and a white badge
+  (`make-recap.mjs`). It was ink, white and butter.
+- Every close up is the phone itself, zoomed in: the screen between two dark
+  rails that run off the frame (`cardkit/phone-frame.png`), with a slow push.
+  It was a white card with an ink outline. `card()` and `node()` in
+  `build10.sh`.
+- The thumb moves at the speed it was filmed. `press()` plays the clip forwards
+  then the same stretch backwards, with no slowed stretch and no frozen hold,
+  which is what had read as fake.

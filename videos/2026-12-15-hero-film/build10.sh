@@ -8,6 +8,11 @@
 # same day: the site's colours, the squiggle, the marks, at Justin's ask).
 # Run make-mini.mjs (dev server on 3111) and make-fin.mjs first.
 #
+# Later the same day, on Justin's notes: the three panels take the site's
+# pastel stage colours; every close up is the phone itself, zoomed in, its
+# rails running off the frame, with a slow push (it was a white card); and the
+# thumb moves at the speed it was filmed, in and out, with no frozen hold.
+#
 # Ninth cut (16 December 2026). Justin: after the opening show the path, open
 # each part from its stop on the path, show the lessons by class, and end on
 # the small passport flicking open slowly, a page a stage, each friend stamped,
@@ -57,20 +62,25 @@ W=cut10/work; mkdir -p $W
 X="-r 30 -c:v libx264 -crf 15 -pix_fmt yuv420p"
 
 # press: out who x y w h before after handfrom handto slow hold seconds
+# press: out hand X Y W H before after start end swap _ dur
+# The thumb comes in, presses and goes back at the speed it was filmed, with
+# no frozen hold: the clip plays forwards from start to end, then the same
+# stretch backwards, so the turn is seamless. (It used to be a short stretch
+# slowed to half speed and frozen, which is what read as fake. Justin, 16
+# December 2026: "make sure the hand movement looks real".) The screen swaps
+# at `swap` seconds, when the thumb is down.
 press(){
- P=0$(echo "(${10} - $9) * ${11} + 0.10" | bc -l)
  ffmpeg -v error -y -loop 1 -t ${13} -i $7 -loop 1 -t ${13} -i $8 -ss $9 -t 0$(echo "${10} - $9" | bc -l) -i hands/$2.mp4 -filter_complex \
  "[0:v]fps=30,scale=$5:$6:force_original_aspect_ratio=increase,crop=$5:$6:(iw-$5)/2:0,setsar=1[a];\
   [1:v]fps=30,scale=$5:$6:force_original_aspect_ratio=increase,crop=$5:$6:(iw-$5)/2:0,setsar=1[b];\
-  [a][b]xfade=transition=fade:duration=0.18:offset=$P[r];\
+  [a][b]xfade=transition=fade:duration=0.14:offset=${11}[r];\
   color=black:s=1920x1920:r=30[bg];[bg][r]overlay=$3:$4:shortest=1[u];\
-  [2:v]setpts=${11}*PTS,fps=30,scale=1920:1920:flags=lanczos,split[f][f2];[f2]reverse[rv];\
-  [f]tpad=stop_mode=clone:stop_duration=${12}[fh];[fh][rv]concat=n=2:v=1,tpad=stop_mode=clone:stop_duration=6,\
+  [2:v]fps=30,scale=1920:1920:flags=lanczos,split[f][f2];[f2]reverse[rv];\
+  [f][rv]concat=n=2:v=1,tpad=stop_mode=clone:stop_duration=6,\
   chromakey=0x20F020:0.20:0.06,despill=green[p];\
   [u][p]overlay=shortest=1,scale=w='2*trunc(540*(1+0.14*t/${13}))':h=-1:eval=frame:flags=bicubic,crop=1080:1080,setsar=1[v]" \
  -map "[v]" -t ${13} $X $W/$1.mp4
 }
-# hands: out who x y w h source prefilter handstart seconds  (a thumb scrolling)
 hands(){
  ffmpeg -v error -y $7 -ss $9 -i hands/$2.mp4 -filter_complex \
  "[0:v]$8,fps=30,scale=$5:$6:force_original_aspect_ratio=increase,crop=$5:$6:(iw-$5)/2:0,setsar=1[r];\
@@ -84,12 +94,10 @@ hands(){
 # cosine ease, and in the last 0.3s the card lifts away so the cut is in motion.
 card(){
  T=$4
- ffmpeg -v error -y $2 -loop 1 -i cardkit/mask.png -loop 1 -i cardkit/under.png -loop 1 -i cardkit/outline.png -loop 1 -i cardkit/bg.png -filter_complex \
- "[0:v]$3,fps=30,scale=780:900:flags=lanczos,format=rgba[c];[1:v]format=gray[m];[c][m]alphamerge[cm];\
-  [2:v][cm]overlay=10:10:shortest=1[u];[u][3:v]overlay=0:0,fade=t=in:st=0:d=0.28:alpha=1,fade=t=out:st=$(echo "$T - 0.3" | bc):d=0.3:alpha=1[cardv];\
-  [4:v]fps=30,crop=1080:1080:60:60[bg];\
-  [bg][cardv]overlay=x=140:y='78+70*pow(1-min(t/0.5,1),3)-90*pow(max(t-($T-0.3),0)/0.3,2)':shortest=1[f];\
-  [f]scale=w='2*trunc(540*(1+0.04*(1-cos(PI*min(t/$T,1)))/2))':h=-1:eval=frame:flags=bicubic,crop=1080:1080,setsar=1[v]" \
+ ffmpeg -v error -y $2 -loop 1 -i cardkit/phone-frame.png -loop 1 -i cardkit/bg.png -filter_complex \
+ "[0:v]$3,fps=30,scale=936:1080:flags=lanczos,setsar=1[c];[2:v]fps=30,crop=1080:1080:60:60[bg];\
+  [bg][c]overlay=72:0:shortest=1[u];[u][1:v]overlay=0:0[f];\
+  [f]scale=w='2*trunc(540*(1+0.09*(1-cos(PI*min(t/$T,1)))/2))':h=-1:eval=frame:flags=bicubic,crop=1080:1080,setsar=1[v]" \
  -map "[v]" -t $T $X $W/$1.mp4
 }
 
@@ -109,10 +117,10 @@ ffmpeg -v error -y -loop 1 -i cardkit/bg.png -loop 1 -i cardkit/open-1.png -loop
 # that stop and a butter ring opens on it (cardkit/ring-*.png).
 node(){
  Y0=$(echo "y=$3-675; if (y<0) y=0; if (y>3186) y=3186; y" | bc)
- ffmpeg -v error -y -loop 1 -i screens/today-path.png -itsoffset 0.3 -framerate 30 -i cardkit/ring-%02d.png -loop 1 -i cardkit/mask.png -loop 1 -i cardkit/under.png -loop 1 -i cardkit/outline.png -loop 1 -i cardkit/bg.png -filter_complex \
- "[0:v]crop=1170:1350:0:$Y0,fps=30[s];[s][1:v]overlay=x=$2-180:y=$3-$Y0-180:eof_action=pass,scale=780:900:flags=lanczos,format=rgba[c];[2:v]format=gray[m];[c][m]alphamerge[cm];\
-  [3:v][cm]overlay=10:10:shortest=1[u];[u][4:v]overlay=0:0[cardv];[5:v]fps=30,crop=1080:1080:60:60[bg];\
-  [bg][cardv]overlay=x=140:y=78:shortest=1,setsar=1[v]" \
+ ffmpeg -v error -y -loop 1 -i screens/today-path.png -itsoffset 0.3 -framerate 30 -i cardkit/ring-%02d.png -loop 1 -i cardkit/phone-frame.png -loop 1 -i cardkit/bg.png -filter_complex \
+ "[0:v]crop=1170:1350:0:$Y0,fps=30[s];[s][1:v]overlay=x=$2-180:y=$3-$Y0-180:eof_action=pass,scale=936:1080:flags=lanczos,setsar=1[c];[3:v]fps=30,crop=1080:1080:60:60[bg];\
+  [bg][c]overlay=72:0:shortest=1[u];[u][2:v]overlay=0:0,\
+  scale=w='2*trunc(540*(1+0.05*min(t/1.3,1)))':h=-1:eval=frame:flags=bicubic,crop=1080:1080,setsar=1[v]" \
  -map "[v]" -t 1.3 $X $W/$1.mp4
 }
 
@@ -121,32 +129,32 @@ node(){
 # with Guided Childhood home page then clicking get started"). The real
 # homepage at phone width in the hand; the thumb presses its button, Find my
 # child's stage, and the real first question of the stage check answers it.
-press o0 adult 545 70 830 1780 screens/homepage-top.png screens/stage-check-q1.png 0.55 0.96 1.9 0.45 3.3
+press o0 adult 545 70 830 1780 screens/homepage-top.png screens/stage-check-q1.png 0.30 1.60 0.72 0 3.3
 
 card pA "-loop 1 -i screens/today-path.png" "crop=1170:1350:0:'20+2900*(1-cos(PI*clip((t-0.7)/2.0,0,1)))/2'" 3.3
 # CHECK IN
 node n1 399 816
 card c1 "-i $R/followup.mp4" "trim=0:2.4,setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration=3,crop=1170:1350:0:1130" 2.8
-press c2 adult 545 70 830 1780 screens/checkin-ask-before.png screens/checkin-ask-after.png 0.55 0.96 1.9 0.45 3.3
+press c2 adult 545 70 830 1780 screens/checkin-ask-before.png screens/checkin-ask-after.png 0.30 1.60 0.72 0 3.3
 # FIX IT: ask DiGi, the words, quests and the time they earn
 node n2 399 3516
-press s1 adult 545 70 830 1780 screens/digi-before.png screens/digi-after.png 0.55 0.96 1.9 0.45 2.8
+press s1 adult 545 70 830 1780 screens/digi-before.png screens/digi-after.png 0.30 1.60 0.72 0 2.8
 card s2 "-i $R/short-chat.mp4" "trim=3.4:7,setpts=PTS-STARTPTS,crop=1170:1350:0:40" 2.8
 node n3 429 2190
 card s4 "-loop 1 -i screens/script-say.png" "crop=1170:1350:0:810" 2.8
 node n4 750 2634
-press s6 child 565 66 790 1790 screens/jobs1-before.png screens/jobs1-after.png 1.70 2.80 1.0 0.5 2.8
-press s9 adult 545 70 830 1780 screens/timer-before.png screens/timer-before.png 0.55 1.50 1.0 0.45 2.8
+press s6 child 565 66 790 1790 screens/jobs1-before.png screens/jobs1-after.png 1.30 2.72 1.15 0 2.8
+press s9 adult 545 70 830 1780 screens/timer-before.png screens/timer-before.png 0.30 1.60 0.72 0 2.8
 # OFF THE LIST
 hands s11 adult 545 70 830 1780 "-i $R/checkin-great.mp4" "trim=0.6:3.8,setpts=PTS-STARTPTS,crop=1170:2532:0:468" 0 2.8
 card s12 "-i $R/checkin-great.mp4" "trim=6.9:7.9,setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration=3,crop=1170:1350:0:1650" 2.3
 # LEARN: the lessons by age and key stage, then a lesson's quick check
 card L1 "-loop 1 -i screens/lessons-classes.png" "crop=1170:1350:0:'30+3870*(1-cos(PI*clip((t-1.0)/1.7,0,1)))/2'" 3.8
-press s14 child 565 66 790 1790 screens/lesson-q-before.png screens/lesson-q-after.png 1.70 2.80 1.0 0.5 2.8
+press s14 child 565 66 790 1790 screens/lesson-q-before.png screens/lesson-q-after.png 1.30 2.72 1.15 0 2.8
 # THE PASSPORT: its stop, then the page for every stage with its school year
 node n5 585 3078
 card pp "-loop 1 -i screens/passport-years.png" "crop=1170:1350:0:'280+440*(1-cos(PI*clip((t-0.8)/1.2,0,1)))/2'" 3.3
-# The recap: three panels rise one after another, ink, white, butter.
+# The recap: three panels rise one after another, in the site's pastel stage colours.
 ffmpeg -v error -y -loop 1 -i cardkit/bg.png -loop 1 -i cardkit/recap-1.png -loop 1 -i cardkit/recap-2.png -loop 1 -i cardkit/recap-3.png -filter_complex \
  "[0:v]fps=30,crop=1080:1080:60:60[bg];\
   [bg][1:v]overlay=x=0:y='1080*pow(1-clip(t/0.5,0,1),3)'[a];\

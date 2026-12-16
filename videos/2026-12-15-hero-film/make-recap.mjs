@@ -5,17 +5,19 @@
 import { chromium } from 'playwright'
 import { readFileSync } from 'fs'
 const font = readFileSync('../2026-09-29-penny-smart-glasses/full/assets/fonts/captured-nunito_latin_wght_normal-s.p.1wzrasd95pxo_.woff2').toString('base64')
+// Colours (Justin, 16 December 2026: "needs much nicer colours"): the site's
+// pastel stage colours from shared/tokens.css, ink words, a white badge.
 const P = [
-  { n: '1', word: 'Check in.', bg: '#1A1A2E', fg: '#FFFBEE', badge: '#FFFBEE', badgeFg: '#1A1A2E' },
-  { n: '2', word: 'Fix it.', bg: '#FFFFFF', fg: '#1A1A2E', badge: '#1A1A2E', badgeFg: '#FFFFFF' },
-  { n: '3', word: 'Learn.', bg: '#F0C050', fg: '#1A1A2E', badge: '#1A1A2E', badgeFg: '#F0C050' },
+  { n: '1', word: 'Check in.', bg: '#FEF08A', fg: '#1A1A2E', badge: '#FFFFFF', badgeFg: '#1A1A2E' },
+  { n: '2', word: 'Fix it.', bg: '#BAE6FD', fg: '#1A1A2E', badge: '#FFFFFF', badgeFg: '#1A1A2E' },
+  { n: '3', word: 'Learn.', bg: '#FECDD3', fg: '#1A1A2E', badge: '#FFFFFF', badgeFg: '#1A1A2E' },
 ]
 const b = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium-1243/chrome-linux64/chrome' })
 const pg = await b.newPage({ viewport: { width: 360, height: 1080 } })
 for (const p of P) {
   await pg.setContent(`<style>@font-face{font-family:N;src:url(data:font/woff2;base64,${font});font-weight:200 1000}
   body{margin:0;width:360px;height:1080px;background:${p.bg};color:${p.fg};font-family:N;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:54px}
-  i{font-style:normal;width:150px;height:150px;border-radius:50%;background:${p.badge};color:${p.badgeFg};display:flex;align-items:center;justify-content:center;font-weight:900;font-size:84px}
+  i{font-style:normal;width:150px;height:150px;border-radius:50%;box-shadow:0 10px 24px -12px rgba(26,26,46,.45);background:${p.badge};color:${p.badgeFg};display:flex;align-items:center;justify-content:center;font-weight:900;font-size:84px}
   b{font-weight:900;font-size:66px;letter-spacing:-.02em}</style><i>${p.n}</i><b>${p.word}</b>`)
   await pg.evaluate(() => document.fonts.ready)
   await pg.screenshot({ path: `cardkit/recap-${p.n}.png` })
