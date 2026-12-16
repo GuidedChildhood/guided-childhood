@@ -54,6 +54,28 @@ the calendar full.
 When a piece is corrected after ChatGPT held it, save the corrected version as a
 new document with the same markers and retitle the old one `OLD do not use`.
 
+## Justin's personal LinkedIn profile: his words, not the engine's
+
+LinkedIn recovery, 16 December 2026 (`plans/linkedin-recovery/`). The posts that
+stopped travelling were engine drafts in one shape; the post he drafted himself
+reached 1,241. So for his personal profile:
+
+- **Claude never gives CLAUDE REVIEWED to a LinkedIn post for his profile that
+  Claude drafted.** A post for his profile earns the title only when it starts
+  from his raw words (saved verbatim in `content/voice-samples/raw/`), passes
+  `npm run own-words -- --profile` at 85 percent or more with the first and last sentence
+  his, and he has read it aloud and said go.
+- **The test window, 6 January to 4 February 2027:** those posts also carry
+  RECOVERY in the Drive title and go out at 08:00 on their named slot
+  (`config/content-engine.json` `linkedin.recoveryExperiment.slots`).
+- **No raw words, no post.** A slot without them two days ahead is reported in
+  the CLAUDE REPLY as empty, with the reserve offered to Justin. It is never
+  filled with an engine draft.
+- What does not change: every figure at its primary source, the citation
+  verifier, the privacy levels, the proof path check, the Drive review, both
+  title markers, ChatGPT's holds. The company page, Instagram, Facebook and
+  TikTok keep the process above.
+
 ## Every day, before any new content
 
 1. **Read METRICOOL LOG in Drive, newest day first.** If it is missing or has no

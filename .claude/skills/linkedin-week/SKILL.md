@@ -76,7 +76,21 @@ does nothing.
 
 ## Step 4. Write them
 
-Through `viral-post` and `content-engine`. Then the hard checks:
+**Justin's personal profile, from 16 December 2026: he supplies the words.**
+The LinkedIn recovery (`plans/linkedin-recovery/10-root-cause.md`) found the
+breakouts stopped when every post became one engine shape with no position;
+his own draft reached 1,241 and 25 engine posts since 16 November none over
+1,000. So for his profile this step produces a **brief**, not a draft: the
+cleared facts, the audience, the one idea, the objective, the opening kind
+and three recording questions (`plans/linkedin-recovery/13-next-15-posts.md`
+is the model). The post is made from his raw words by the own words process
+there. The rules below that shape sentences (the honest pivot as mandatory,
+one closing question on every post, the length band, the required opening)
+do not apply to his own words posts. The facts rules and the mechanics (no
+link in the body, no keyword bait, no dashes, every figure traced) still do.
+
+For the company page and other accounts, write through `viral-post` and
+`content-engine`. Then the hard checks:
 
 - Hook inside 140 characters and a complete sentence.
 - Body 1,300 to 2,500 characters, up to 3,000 when every line earns it.
