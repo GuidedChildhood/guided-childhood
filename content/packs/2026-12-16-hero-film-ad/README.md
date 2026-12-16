@@ -48,23 +48,10 @@ child's face, no invented screen. The hands are generated and show no face.
   companies endorse us. Meta reviews adverts that show its marks, so if a paid
   load is refused this card is the first thing to look at.
 
-## Draft words to go with it (Justin posts, after the voice review)
+## The posts
 
-Facebook (link in the body):
-
-> Screens off. Same fight, every single day. We built the thing we wanted for
-> our own three: a short check in, the words for tonight, and lessons that
-> take them all the way to 16. What stage is your child? Three questions, no
-> sign up. guidedchildhood.com/v/film-ad
-
-Instagram (link in bio):
-
-> Screens off. Same fight, every single day. This is how we get out of it at
-> home: check in, fix it, learn, all the way to 16. What stage is your child?
-> Three questions, no sign up. Link in bio.
-
-These are drafts. Nobody has checked them yet: they go through
-`founder-voice-review` and `family-social` before they are posted.
+One post per platform, checked, in `posts.md` (16 December). They replace the
+two draft captions that stood here.
 
 ## The test rule (ad studio, Phase 5)
 
