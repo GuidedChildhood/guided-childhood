@@ -270,3 +270,9 @@ or zooms".
   logo, the middle of the app grid and the cover carry the 3D DiGi, not the flat
   app icon. The signature line under the 16 on the small passport is hidden in
   the recording (`make-mini.mjs`); the component in the app is unchanged.
+- **The passport's cover.** Justin: "a bold title, Guided Childhood Passport,
+  glistening gold writing like a real passport cover". This one is a change to
+  the app, not only the film: `PassportCover` takes `foilTitle`, and
+  `PassportMini` sets it and runs one glint across the letters before the cover
+  opens. The other covers (stage check result, order card) are unchanged and
+  still read "Digital Childhood Passport".

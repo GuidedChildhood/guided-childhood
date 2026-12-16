@@ -54,13 +54,17 @@ export default function PassportMini({ kid, stamped, titles = FALLBACK_TITLES }:
     const sign = el.querySelector<SVGPathElement>('[data-sign]')
     const len = sign?.getTotalLength?.() ?? 60
     if (sign) gsap.set(sign, { strokeDasharray: len, strokeDashoffset: len })
-    const t = gsap.timeline({ delay: 0.5, defaults: { ease: 'power2.inOut' } })
+    const foil = el.querySelector<HTMLElement>('[data-foil]')
+    const t = gsap.timeline({ delay: 0.1, defaults: { ease: 'power2.inOut' } })
+    // The cover holds for a second while the light runs across its gold
+    // title, as it does when a real passport is tilted. Then it opens.
+    if (foil) t.fromTo(foil, { backgroundPosition: '100% 0' }, { backgroundPosition: '0% 0', duration: 0.9, ease: 'power1.inOut' }, 0)
     // The cover, then a page per stage. Each leaf turns on the spine; past
     // ninety degrees its back is hidden, so the page beneath is what shows.
     // As a leaf turns away the page under it is seen for the first time: its
     // friend pops up, then its name settles, and it holds long enough to read.
     leaves.forEach((leaf, i) => {
-      t.to(leaf, { rotateY: -180, duration: i === 0 ? 0.6 : 0.42 }, i === 0 ? 0 : '+=0.62')
+      t.to(leaf, { rotateY: -180, duration: i === 0 ? 0.6 : 0.42 }, i === 0 ? 0.95 : '+=0.62')
       const friend = el.querySelector<HTMLElement>(`[data-friend="${i + 1}"]`)
       const name = el.querySelector<HTMLElement>(`[data-title="${i + 1}"]`)
       if (friend) t.fromTo(friend, { scale: 0.4, rotate: -14 }, { scale: 1, rotate: 0, duration: 0.42, ease: 'power3.out' }, '<0.12')
@@ -71,6 +75,7 @@ export default function PassportMini({ kid, stamped, titles = FALLBACK_TITLES }:
     t.to({}, { duration: 1.3 })
     t.to(leaves.slice().reverse(), { rotateY: 0, duration: 0.22, stagger: 0.05, ease: 'power1.inOut' })
     if (sign) t.set(sign, { strokeDashoffset: len })
+    if (foil) t.set(foil, { backgroundPosition: '50% 0' })
     tl.current = t
     return () => { t.kill() }
   }, [])
@@ -129,7 +134,7 @@ export default function PassportMini({ kid, stamped, titles = FALLBACK_TITLES }:
 
       {/* The cover on top. */}
       <span data-leaf={0} aria-hidden style={{ ...leafBase, ...turning, zIndex: 8, boxShadow: 'none', border: 'none', background: 'transparent' }}>
-        <PassportCover kid={null} stamped={stamped} width={W} tilt={0} />
+        <PassportCover kid={null} stamped={stamped} width={W} tilt={0} foilTitle />
       </span>
     </button>
   )

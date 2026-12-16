@@ -440,3 +440,4 @@ and declined points are in plans/2026-12-15-homepage-four-reviews-plan.md.
 - The film's poster and the advert's cover are now a drawn cover, "Explore Guided Childhood from 4 to 16" with the five Planet Friends and their stage ages (`make-cover.mjs`), at Justin's ask.
 - Shots no longer all push in: seven camera moves, a zoom through from a tapped stop, two blurred whips. Shot lengths unchanged, so no cue moved.
 - The `film-ad` link was added to `video_links` on Justin's yes. Detail in PR 2045.
+- Same evening: the small passport's cover carries a bold gold foil title, Guided Childhood Passport, with one glint before it opens (`PassportCover foilTitle`, set by `PassportMini`). The film uses the adult hand throughout and the 3D DiGi. PR 2045.

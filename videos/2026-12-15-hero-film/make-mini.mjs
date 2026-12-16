@@ -21,7 +21,7 @@ const m = q.locator('[data-passport-mini]')
 await m.click(); await q.clock.runFor(34)
 const box = await m.boundingBox()
 const clip = { x: box.x - 112, y: box.y - 14, width: box.width + 112 + 16, height: box.height + 34 }
-for (let i = 0; i < 228; i++) {
+for (let i = 0; i < 244; i++) {
   await q.screenshot({ path: `mini/f${String(i).padStart(3, '0')}.png`, clip, omitBackground: true })
   await q.clock.runFor(1000 / 30)
 }
