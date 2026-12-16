@@ -36,7 +36,8 @@ import { STAGE_CHARACTERS } from '@/lib/content/stage-characters'
 const INTRO_MS = 1900
 const INTRO = { part: 'The goal', line: 'More of this, less of the fight' }
 
-// Start times follow the join in videos/2026-12-15-hero-film/build5.sh.
+// Start times follow the join in videos/2026-12-15-hero-film/build6.sh (the sixth cut is the fifth
+// re-finished: the same shots as cards on cream, cut on a half second grid).
 //
 // THE FIFTH CUT (Justin, 16 December 2026): open on the check in that
 // remembers what was tried, keep finding the next thing until the worry comes
@@ -45,21 +46,23 @@ const INTRO = { part: 'The goal', line: 'More of this, less of the fight' }
 // under it at that moment.
 const CUES: { at: number; part: string; line: string }[] = [
   { at: 0, part: 'The check in', line: 'We remember what you tried' },
-  { at: 2.95, part: 'The check in', line: 'Still hard? It stays on your list' },
-  { at: 5.7, part: 'The fix', line: 'DiGi finds the next thing to try' },
-  { at: 10.4, part: 'The fix', line: 'The words to say tonight' },
-  { at: 12.75, part: 'The fix', line: 'Phone settings, step by step' },
-  { at: 15.3, part: 'The fix', line: 'Jobs done in real life' },
-  { at: 19.6, part: 'The fix', line: 'Stars become screen time' },
-  { at: 23.5, part: 'Sorted', line: 'Going great, and it comes off your list' },
-  { at: 28.0, part: 'Every day', line: 'One path, ten minutes a day' },
-  { at: 33.3, part: 'The learning', line: 'Lessons for every age, mapped to school' },
+  { at: 2.5, part: 'The check in', line: 'Still hard? It stays on your list' },
+  { at: 5.5, part: 'The fix', line: 'DiGi finds the next thing to try' },
+  { at: 10.5, part: 'The fix', line: 'The words to say tonight' },
+  { at: 13.0, part: 'The fix', line: 'Phone settings, step by step' },
+  { at: 15.5, part: 'The fix', line: 'Jobs done in real life' },
+  { at: 20.0, part: 'The fix', line: 'Stars become screen time' },
+  { at: 24.5, part: 'Sorted', line: 'Going great, and it comes off your list' },
+  { at: 29.0, part: 'Every day', line: 'One path, ten minutes a day' },
+  { at: 34.0, part: 'The learning', line: 'Lessons for every age, mapped to school' },
   // THE GOAL, in Justin's words (16 December 2026): the law holds social
   // media back until 16, so on that day they are ready, with a Passport that
-  // shows they were taught and prepared. No cliff edge. The film stops on the
-  // Passport cover, "The journey to 16", so the last line stays under it.
-  { at: 38.2, part: 'The goal', line: 'A Passport that shows they are ready' },
-  { at: 40.0, part: 'The goal', line: 'Social media opens at 16. No cliff edge.' },
+  // shows they were taught and prepared. No cliff edge. The film holds on the
+  // Passport cover, "The journey to 16", so the last line stays under it. The
+  // Passport line says what it records (what they learned), never an outcome
+  // promised for a child.
+  { at: 39.0, part: 'The goal', line: 'A Passport that shows what they have learned' },
+  { at: 41.3, part: 'The goal', line: 'Social media opens at 16. No cliff edge.' },
 ]
 
 // THE NOTIFICATIONS (Justin, 15 December 2026, after the banners that pop over
@@ -72,8 +75,8 @@ const CUES: { at: number; part: string; line: string }[] = [
 //   done:  lib/kid/day-store.ts
 // Change the wording there and it must change here.
 const NOTES: { from: number; to: number; title: string; body: string }[] = [
-  { from: 10.7, to: 12.6, title: 'Your words for this week 💬', body: '“The hard bit is always the stopping, so let’s decide the stopping before we start.” Tap for what to say if they push back.' },
-  { from: 17.2, to: 19.5, title: 'Ava is waiting for your yes', body: 'One job ticked today. One tap and the star lands.' },
+  { from: 10.9, to: 12.8, title: 'Your words for this week 💬', body: '“The hard bit is always the stopping, so let’s decide the stopping before we start.” Tap for what to say if they push back.' },
+  { from: 17.6, to: 19.8, title: 'Ava is waiting for your yes', body: 'One job ticked today. One tap and the star lands.' },
 ]
 
 // WHAT DIGI CHECKS (Justin, 15 December 2026: glass pop ups "saying checking
@@ -83,12 +86,12 @@ const NOTES: { from: number; to: number; title: string; body: string }[] = [
 // it thinks (components/digi/ThinkingReassurance.tsx), where every line was
 // checked against what the code does. Reword there first, then here.
 const CHECKS_FROM = 8.0
-const CHECKS_TO = 10.3
+const CHECKS_TO = 10.4
 const CHECKS: { at: number; line: string }[] = [
-  { at: 8.0, line: 'Checking our reviewed research first' },
-  { at: 8.5, line: 'What worked for other families' },
-  { at: 9.0, line: 'Never a flat yes or no' },
-  { at: 9.5, line: 'Every answer is checked afterwards' },
+  { at: 8.2, line: 'Checking our reviewed research first' },
+  { at: 8.7, line: 'What worked for other families' },
+  { at: 9.2, line: 'Never a flat yes or no' },
+  { at: 9.7, line: 'Every answer is checked afterwards' },
 ]
 
 const ROUND: React.CSSProperties = {

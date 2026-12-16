@@ -105,3 +105,19 @@ media. `build5.sh` builds it, about 42 seconds, 17 shots.
   slides read from the lessons table.
 - Dropped to make room: the thumb over the script card and the child's home.
 - Two copies of the bed are crossfaded because the film outruns it.
+
+## Sixth cut (16 December 2026): the same film, finished
+
+Justin: "use all editing techniques to make it look super finished, as if Apple
+created it." `build6.sh` builds it, 43.5 seconds. The story is the fifth cut's;
+the finish follows `.claude/skills/talking-head-video/motion-standard.md`.
+
+- Every screen that is not in a hand is a white card with the ink outline and
+  the hard shadow, on cream with the faint dot grid (`make-card.py` draws the
+  kit into `cardkit/`). The card rises into place on an ease out, the camera
+  pushes in 4% on a cosine ease, and the card lifts away into the cut.
+- Every shot starts on a half second. A short dissolve inside a chapter, a
+  slide where the chapter changes.
+- The Passport holds for 4.5 seconds at the end.
+- Not done: cutting to the music's beat (the bed's tempo was not measured), and
+  a HyperFrames rebuild, which would add drawn motion between screens.
