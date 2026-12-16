@@ -157,7 +157,8 @@ checked on a real device on the day of filming.
 
 **Guided Childhood**
 
-1. **Your Child's First iPhone: Every Setting to Change Before They Open It**
+1. **Your Child's First iPhone: 8 Settings to Change Before They Open It**
+   Script written: `content/youtube/01-first-iphone/script.md`.
    Timely: Christmas is nine days away, and it works all year after that.
 2. **The Under 16 Social Media Ban: What UK Parents Should Do Before 26 May**
    The news covers the rule. Few say what to do at home. Say the rules still need
