@@ -1,0 +1,163 @@
+{
+ "schemaVersion": "1.0.0",
+ "date": "2026-12-16",
+ "startedAt": "2026-12-16T09:20:46.720Z",
+ "stages": [
+  {
+   "stage": "PREFLIGHT",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": null,
+   "at": "2026-12-16T09:20:46.720Z",
+   "commit": "1470a59a",
+   "attempts": 1
+  },
+  {
+   "stage": "INBOX",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "documents": 1,
+    "batches": [
+     {
+      "file": "1IA80c9YGTQxo9s1ekFKq9U7l2QGfmKqzYnF18H5SUzs__candidates",
+      "verdict": "PASS",
+      "batchId": "2026-12-16-chatgpt-0800",
+      "alreadyIngested": false,
+      "results": [
+       {
+        "candidateId": "C-2026-12-16-01",
+        "outcome": "INGESTED",
+        "researchId": "GDC-RR-f31abf9dfb",
+        "reasons": []
+       },
+       {
+        "candidateId": "C-2026-12-16-02",
+        "outcome": "INGESTED",
+        "researchId": "GDC-RR-135a153bd0",
+        "reasons": []
+       }
+      ]
+     }
+    ],
+    "postingPackRead": true
+   },
+   "at": "2026-12-16T09:20:47.542Z",
+   "commit": "1470a59a",
+   "attempts": 1
+  },
+  {
+   "stage": "DISCOVER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "newRecords": 15,
+    "total": 362
+   },
+   "at": "2026-12-16T09:32:21.650Z",
+   "commit": "1470a59a",
+   "attempts": 1
+  },
+  {
+   "stage": "DOSSIER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": 9,
+    "confirmed": 8,
+    "unconfirmed": [
+     "GDC-RR-52018bb703"
+    ]
+   },
+   "at": "2026-12-16T09:32:23.626Z",
+   "commit": "1470a59a",
+   "attempts": 1
+  },
+  {
+   "stage": "REVIEW",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "2 reviewed, both from the inbox: GDC-RR-f31abf9dfb HOLD (BMC Medicine chatbot cognition, abstract only, body blocked), GDC-RR-135a153bd0 REJECT (Frontiers Gen-AI overuse, one school, authors' own sensitivity analysis fragile). A third was not taken: the next CORE record is a young adult platform review with no clear proof path. 73 wait."
+   ],
+   "detail": null,
+   "at": "2026-12-16T09:32:58.375Z",
+   "commit": "1470a59a",
+   "attempts": 2
+  },
+  {
+   "stage": "HANDOFFS",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": [],
+    "alreadyCurrent": [
+     "GDC-RR-27ae08eb23"
+    ],
+    "duplicateCheck": {
+     "GDC-RR-27ae08eb23": "OVERLAP"
+    },
+    "queue": [
+     "GDC-RR-27ae08eb23"
+    ]
+   },
+   "at": "2026-12-16T09:32:59.077Z",
+   "commit": "1470a59a",
+   "attempts": 1
+  },
+  {
+   "stage": "DRIVE SYNC",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "Start here document regenerated and verified TEXT IDENTICAL (1Yw6-YXxtO5a8A1yvN_ZEExaAbRKLoORfiWskU49RWp4), old one retitled ZZ SUPERSEDED. Queue and post register mirrors were already current, approval desk current. Nothing cleared so no new handoff. The inbox document could not be retitled ZZ INGESTED: Drive gave this connector no edit right on it."
+   ],
+   "detail": null,
+   "at": "2026-12-16T09:34:31.442Z",
+   "commit": "a6cb45a0",
+   "attempts": 1
+  },
+  {
+   "stage": "APPROVAL DESK",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "7 on the desk, unchanged. GDC-107 ready for Justin; 6 approved awaiting links."
+   ],
+   "detail": null,
+   "at": "2026-12-16T09:34:31.525Z",
+   "commit": "a6cb45a0",
+   "attempts": 1
+  },
+  {
+   "stage": "PACK QA",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "no pack was waiting: Stage 2 folder holds no PACK document today; ChatGPT's 11:00 write status says GDC-089 v3 already exists and no new story was listed under WHAT TO WRITE"
+   ],
+   "detail": null,
+   "at": "2026-12-16T13:25:23.468Z",
+   "commit": "5706f5cb",
+   "attempts": 1
+  },
+  {
+   "stage": "FLOW CHECK",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "1 CANDIDATES today ingested at 09:20 (inbox read in morning run); 2 morning stages and start here a6cb45a0 CURRENT dated today; 3 WHAT TO WRITE listed only GDC-089, its pack v3 exists; 4 no pack waiting, nothing new reached READY, Approval Desk unchanged; 5 yesterday's 14:30 ChatGPT step cannot be seen from here"
+   ],
+   "detail": null,
+   "at": "2026-12-16T13:25:23.570Z",
+   "commit": "5706f5cb",
+   "attempts": 1
+  }
+ ],
+ "updatedAt": "2026-12-16T13:25:23.602Z"
+}
