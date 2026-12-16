@@ -499,3 +499,4 @@ and declined points are in plans/2026-12-15-homepage-four-reviews-plan.md.
 - Justin: open on the check in that remembers, follow the worry until it drops off the list, show the daily path, end on how children learn social media.
 - Built with `videos/2026-12-15-hero-film/build5.sh`, about 42 seconds. New real screens: the follow up check in, the path on Home, the day's tick. Captions in `HeroFilm.tsx` follow its join.
 - `/ref-today-path` and `/ref-day-tick` take `?name=` for the example child.
+- Same day, Justin on the goal: the law holds social media until 16, so on that day they are fully ready, with a Passport that shows they were taught and prepared, no cliff edge. The film's last two captions now say exactly that over the Passport cover. This is the line every film and page ends on.

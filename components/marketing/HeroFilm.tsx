@@ -53,8 +53,13 @@ const CUES: { at: number; part: string; line: string }[] = [
   { at: 19.6, part: 'The fix', line: 'Stars become screen time' },
   { at: 23.5, part: 'Sorted', line: 'Going great, and it comes off your list' },
   { at: 28.0, part: 'Every day', line: 'One path, ten minutes a day' },
-  { at: 33.3, part: 'The learning', line: 'A lesson for their age, mapped to school' },
-  { at: 38.2, part: 'The learning', line: 'A Passport to social media at 16' },
+  { at: 33.3, part: 'The learning', line: 'Lessons for every age, mapped to school' },
+  // THE GOAL, in Justin's words (16 December 2026): the law holds social
+  // media back until 16, so on that day they are ready, with a Passport that
+  // shows they were taught and prepared. No cliff edge. The film stops on the
+  // Passport cover, "The journey to 16", so the last line stays under it.
+  { at: 38.2, part: 'The goal', line: 'A Passport that shows they are ready' },
+  { at: 40.0, part: 'The goal', line: 'Social media opens at 16. No cliff edge.' },
 ]
 
 // THE NOTIFICATIONS (Justin, 15 December 2026, after the banners that pop over
