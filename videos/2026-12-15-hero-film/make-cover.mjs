@@ -14,7 +14,8 @@ const F = '../2026-09-29-penny-smart-glasses/full/assets/fonts/'
 const nunito = b64(F + 'captured-nunito_latin_wght_normal-s.p.1wzrasd95pxo_.woff2')
 const mono = b64(F + 'captured-ibm_plex_mono_latin_600_normal-s.p.30e0eqd5fxn92.woff2')
 const png = f => `data:image/png;base64,${b64(f)}`
-const LOGO = png('../../public/icons/icon-512.png')
+// The 3D DiGi, not the flat app icon (Justin: "the proper DiGi Pixar version").
+const LOGO = png('../../public/digi-squad/DiGi-star-3d.png')
 const STAGES = [
   ['pebble', '#FEF08A', '4 to 7'],
   ['bloop', '#BAE6FD', '8 to 10'],
@@ -31,7 +32,7 @@ body{width:${w}px;height:${h}px;overflow:hidden;font-family:N;color:#1A1A2E;back
 .blob{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55}
 .wrap{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:${44 * k}px}
 .brand{display:flex;align-items:center;gap:20px;font-family:M;font-weight:600;font-size:30px;letter-spacing:.16em;text-transform:uppercase;color:#52526A}
-.brand img{width:76px;height:76px;border-radius:19px;box-shadow:0 12px 22px -12px rgba(26,26,46,.5)}
+.brand img{width:92px;height:92px;object-fit:contain;filter:drop-shadow(0 10px 12px rgba(26,26,46,.22))}
 h1{margin:0;text-align:center;font-weight:900;font-size:${124 * k}px;line-height:1.12;letter-spacing:-.035em}
 h1 small{display:block;font-size:${92 * k}px;font-weight:900;color:#713F12;letter-spacing:-.02em;margin-bottom:${6 * k}px}
 .ages{display:flex;align-items:center;justify-content:center;gap:${30 * k}px;font-weight:900;font-size:${96 * k}px;letter-spacing:-.03em}

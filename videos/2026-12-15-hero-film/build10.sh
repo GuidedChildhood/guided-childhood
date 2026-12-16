@@ -16,6 +16,11 @@
 # are a blurred whip. No shot changed length, so HeroFilm.tsx's cues stand.
 # The poster is now a drawn cover (make-cover.mjs), not a frame of the film.
 #
+# Same evening: Justin prefers the adult hand, so the two presses that used
+# the child's hand (the job tick and the lesson answer) use the adult clip, and
+# the opening and the cover carry the 3D DiGi rather than the flat app icon.
+# The signature line on the passport's 16 page is hidden in the recording.
+#
 # Later the same day, on Justin's notes: the three panels take the site's
 # pastel stage colours; every close up is the phone itself, zoomed in, its
 # rails running off the frame, with a slow push (it was a white card); and the
@@ -168,14 +173,14 @@ card s2 "-i $R/short-chat.mp4" "trim=3.4:7,setpts=PTS-STARTPTS,crop=1170:1350:0:
 node n3 429 2190
 card s4 "-loop 1 -i screens/script-say.png" "crop=1170:1350:0:810" 2.8 punch
 node n4 750 2634
-press s6 child 565 66 790 1790 screens/jobs1-before.png screens/jobs1-after.png 1.30 2.72 1.15 out 2.8
+press s6 adult 545 70 830 1780 screens/jobs1-before.png screens/jobs1-after.png 0.30 1.60 0.72 out 2.8
 press s9 adult 545 70 830 1780 screens/timer-before.png screens/timer-before.png 0.30 1.60 0.72 right 2.8
 # OFF THE LIST
 hands s11 adult 545 70 830 1780 "-i $R/checkin-great.mp4" "trim=0.6:3.8,setpts=PTS-STARTPTS,crop=1170:2532:0:468" 0 2.8
 card s12 "-i $R/checkin-great.mp4" "trim=6.9:7.9,setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration=3,crop=1170:1350:0:1650" 2.3 out
 # LEARN: the lessons by age and key stage, then a lesson's quick check
 card L1 "-loop 1 -i screens/lessons-classes.png" "crop=1170:1350:0:'30+3870*(1-cos(PI*clip((t-1.0)/1.7,0,1)))/2'" 3.8 left
-press s14 child 565 66 790 1790 screens/lesson-q-before.png screens/lesson-q-after.png 1.30 2.72 1.15 in 2.8
+press s14 adult 545 70 830 1780 screens/lesson-q-before.png screens/lesson-q-after.png 0.30 1.60 0.72 in 2.8
 # THE PASSPORT: its stop, then the page for every stage with its school year
 node n5 585 3078
 card pp "-loop 1 -i screens/passport-years.png" "crop=1170:1350:0:'280+440*(1-cos(PI*clip((t-0.8)/1.2,0,1)))/2'" 3.3 right

@@ -265,3 +265,8 @@ or zooms".
   one. A tapped stop on the path zooms through into the part it opens, and two
   chapter changes are a blurred whip. No shot changed length, so the cues in
   `HeroFilm.tsx` did not move.
+- **Later that evening.** Justin prefers the adult hand, so every press now uses
+  it (the job tick and the lesson answer were the child's hand). The opening
+  logo, the middle of the app grid and the cover carry the 3D DiGi, not the flat
+  app icon. The signature line under the 16 on the small passport is hidden in
+  the recording (`make-mini.mjs`); the component in the app is unchanged.
