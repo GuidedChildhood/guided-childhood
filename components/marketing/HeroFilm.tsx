@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react'
 import Image from 'next/image'
+import Link from 'next/link'
 import HeroPhoto from '@/components/marketing/HeroPhoto'
 import { STAGE_CHARACTERS } from '@/lib/content/stage-characters'
 
@@ -36,7 +37,7 @@ import { STAGE_CHARACTERS } from '@/lib/content/stage-characters'
 const INTRO_MS = 1900
 const INTRO = { part: 'The goal', line: 'More of this, less of the fight' }
 
-// Start times follow the join in videos/2026-12-15-hero-film/build9.sh (the sixth cut re-finished
+// Start times follow the join in videos/2026-12-15-hero-film/build10.sh (the sixth cut re-finished
 // the fifth as cards on cream, cut on a half second grid; the seventh adds the recap).
 //
 // THE FIFTH CUT (Justin, 16 December 2026): open on the check in that
@@ -78,6 +79,13 @@ const CUES: { at: number; part: string; line: string; em?: string }[] = [
   // THE GOAL, in Justin's words: the law holds social media back until 16, so
   // on that day they have been taught and prepared. No cliff edge.
   { at: 54.1, part: 'The goal', line: 'Social media opens at 16. No cliff edge.', em: 'No cliff edge.' },
+  // THE TENTH CUT (Justin, 16 December 2026): the ending is "more like a CTA,
+  // check your child's stage". The 16 lands with the apps floating round it
+  // and two ticks (videos/2026-12-15-hero-film/make-fin.mjs), then the
+  // homepage's own button. The ticks name what a family has done, never that
+  // a child is safe or ready. Once the film has ended the window is a link.
+  { at: 57.3, part: 'By then', line: 'Settings set up, taught what to look out for', em: 'what to look out for' },
+  { at: 59.4, part: 'Start here', line: 'Check your child\u2019s stage', em: 'your child\u2019s stage' },
 ]
 
 // THE NOTIFICATIONS (Justin, 15 December 2026, after the banners that pop over
@@ -224,12 +232,16 @@ export default function HeroFilm({ photo, photoAlt }: { photo: string; photoAlt:
             onPlay={() => { setPlaying(true); setEnded(false) }}
             onPause={() => setPlaying(false)}
             onEnded={() => { setPlaying(false); setEnded(true) }}
-            aria-label="The app in use: the same fight every day, the words to say tonight, jobs ticked off for stars, the timer you start together, the check in until it is sorted, a lesson mapped to the framework schools use, and the Passport"
+            aria-label="The app in use: the same fight every day, the words to say tonight, jobs ticked off for stars, the timer you start together, the check in until it is sorted, a lesson mapped to the framework schools use, the Passport, and a button to check your child's stage"
             style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
           >
             <source src="/hero-film/how-it-works.webm" type="video/webm" />
             <source src="/hero-film/how-it-works.mp4" type="video/mp4" />
           </video>
+        )}
+        {ended && (
+          // The film stops on its own button, so the whole window is that button.
+          <Link href="/starter-pack" data-track="home-film-cta" aria-label="Check your child's stage" style={{ position: 'absolute', inset: 0, zIndex: 2 }} />
         )}
         {!still && (
           <div className="hero-intro" data-on={intro} aria-hidden={!intro}>

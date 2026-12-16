@@ -1,0 +1,183 @@
+#!/bin/sh
+# Tenth cut (16 December 2026). Justin: "perfect", and make the ending "more
+# like a CTA, check your child's stage", with the 16, the apps floating round
+# it, device settings now set up and a child taught what to look out for. So a
+# new last shot (fin, drawn by make-fin.mjs) follows the small passport: the 16
+# lands, four app names float in, two ticks, then the homepage's own button.
+# Run make-mini.mjs (dev server on 3111) and make-fin.mjs first.
+#
+# Ninth cut (16 December 2026). Justin: after the opening show the path, open
+# each part from its stop on the path, show the lessons by class, and end on
+# the small passport flicking open slowly, a page a stage, each friend stamped,
+# with the years. The path is now the spine: a ring opens on a stop, and the
+# part it leads to follows. The settings guide, the day's tick and two follow
+# up shots are out to keep the length.
+#
+# Eighth cut (16 December 2026). Justin on the seventh: "I love the check in,
+# fix it, learn", the first screen needs to grip, and the check in screen sat
+# off centre in the phone. So the film now opens on the fight in the parent's
+# own words, answered by the three panels, and closes on the same three; and
+# the check in screens are recut from the recording with a vertical scroll
+# only, so they sit square in the phone.
+#
+# Seventh cut (16 December 2026). Justin asked for Apple's own demo films as the
+# reference. Three of Apple's how to films were studied frame by frame (README,
+# "Seventh cut"). Taken from them, as structure only: the canvas travels in one
+# direction between beats instead of dissolving, and the film closes on a three
+# panel recap in three short lines before the last hold. Everything else is the
+# sixth cut.
+#
+# Sixth cut (16 December 2026). Justin: "use all editing techniques to make it
+# look super finished, as if Apple created it". Same story as the fifth cut,
+# finished to the house motion standard: every screen that is not in a hand is
+# a white card on cream that lands, drifts and leaves on eased curves; cuts sit
+# on a half second grid; chapters change with a slide, shots inside a chapter
+# with a short dissolve; the Passport holds at the end.
+#
+# Fifth cut of the homepage hero film (16 December 2026). Justin: open on a
+# quick walk through of the check in that remembers, keep finding solutions
+# until the worry drops off the list, show the daily path, and end on how
+# children learn social media. Built on the fourth cut's real presses:
+# In the earlier cuts a thumb drifted over the screen. Here every thumb shot is
+# a press: the hand clip is cut to the moment the thumb lands, held, then run
+# backwards so it lifts away, and the real screen is placed so the button the
+# app really has sits under the thumb. The screen changes to what the app
+# really shows after that press, at the moment of the press.
+#
+# Thumb landing points were measured from the clips (fraction of the screen):
+#   adult: (0.63, 0.49) at 0.96s, (0.53, 0.57) at 1.50s.  child: (0.59, 0.54) at 2.8s.
+# Also new: the settings guide (the real /parental-controls/iphone page).
+# Run from this folder.
+set -e
+R=../2026-10-09-digi-shorts/assets/rec
+OUT=../../public/hero-film
+W=cut10/work; mkdir -p $W
+X="-r 30 -c:v libx264 -crf 15 -pix_fmt yuv420p"
+
+# press: out who x y w h before after handfrom handto slow hold seconds
+press(){
+ P=0$(echo "(${10} - $9) * ${11} + 0.10" | bc -l)
+ ffmpeg -v error -y -loop 1 -t ${13} -i $7 -loop 1 -t ${13} -i $8 -ss $9 -t 0$(echo "${10} - $9" | bc -l) -i hands/$2.mp4 -filter_complex \
+ "[0:v]fps=30,scale=$5:$6:force_original_aspect_ratio=increase,crop=$5:$6:(iw-$5)/2:0,setsar=1[a];\
+  [1:v]fps=30,scale=$5:$6:force_original_aspect_ratio=increase,crop=$5:$6:(iw-$5)/2:0,setsar=1[b];\
+  [a][b]xfade=transition=fade:duration=0.18:offset=$P[r];\
+  color=black:s=1920x1920:r=30[bg];[bg][r]overlay=$3:$4:shortest=1[u];\
+  [2:v]setpts=${11}*PTS,fps=30,scale=1920:1920:flags=lanczos,split[f][f2];[f2]reverse[rv];\
+  [f]tpad=stop_mode=clone:stop_duration=${12}[fh];[fh][rv]concat=n=2:v=1,tpad=stop_mode=clone:stop_duration=6,\
+  chromakey=0x20F020:0.20:0.06,despill=green[p];\
+  [u][p]overlay=shortest=1,scale=w='2*trunc(540*(1+0.14*t/${13}))':h=-1:eval=frame:flags=bicubic,crop=1080:1080,setsar=1[v]" \
+ -map "[v]" -t ${13} $X $W/$1.mp4
+}
+# hands: out who x y w h source prefilter handstart seconds  (a thumb scrolling)
+hands(){
+ ffmpeg -v error -y $7 -ss $9 -i hands/$2.mp4 -filter_complex \
+ "[0:v]$8,fps=30,scale=$5:$6:force_original_aspect_ratio=increase,crop=$5:$6:(iw-$5)/2:0,setsar=1[r];\
+  color=black:s=1920x1920:r=30[bg];[bg][r]overlay=$3:$4:shortest=1[u];\
+  [1:v]fps=30,scale=1920:1920:flags=lanczos,chromakey=0x20F020:0.20:0.06,despill=green[p];\
+  [u][p]overlay=shortest=1,scale=w='2*trunc(540*(1+0.14*t/${10}))':h=-1:eval=frame:flags=bicubic,crop=1080:1080,setsar=1[v]" \
+ -map "[v]" -t ${10} $X $W/$1.mp4
+}
+# card: out source prefilter(ends in a 1170x1350 crop) seconds
+# The card rises 70px into place on an ease out, the camera pushes in 4% on a
+# cosine ease, and in the last 0.3s the card lifts away so the cut is in motion.
+card(){
+ T=$4
+ ffmpeg -v error -y $2 -loop 1 -i cardkit/mask.png -loop 1 -i cardkit/under.png -loop 1 -i cardkit/outline.png -loop 1 -i cardkit/bg.png -filter_complex \
+ "[0:v]$3,fps=30,scale=780:900:flags=lanczos,format=rgba[c];[1:v]format=gray[m];[c][m]alphamerge[cm];\
+  [2:v][cm]overlay=10:10:shortest=1[u];[u][3:v]overlay=0:0,fade=t=in:st=0:d=0.28:alpha=1,fade=t=out:st=$(echo "$T - 0.3" | bc):d=0.3:alpha=1[cardv];\
+  [4:v]fps=30,crop=1080:1080:60:60[bg];\
+  [bg][cardv]overlay=x=140:y='78+70*pow(1-min(t/0.5,1),3)-90*pow(max(t-($T-0.3),0)/0.3,2)':shortest=1[f];\
+  [f]scale=w='2*trunc(540*(1+0.04*(1-cos(PI*min(t/$T,1)))/2))':h=-1:eval=frame:flags=bicubic,crop=1080:1080,setsar=1[v]" \
+ -map "[v]" -t $T $X $W/$1.mp4
+}
+
+# THE OPENING: three lines land one after another, then the three panels rise over them.
+ffmpeg -v error -y -loop 1 -i cardkit/bg.png -loop 1 -i cardkit/open-1.png -loop 1 -i cardkit/open-2.png -loop 1 -i cardkit/open-3.png \
+ -loop 1 -i cardkit/recap-1.png -loop 1 -i cardkit/recap-2.png -loop 1 -i cardkit/recap-3.png -filter_complex \
+ "[0:v]fps=30,crop=1080:1080:60:60[bg];\
+  [1:v]format=rgba,fade=t=in:st=0.10:d=0.3:alpha=1[l1];[2:v]format=rgba,fade=t=in:st=0.45:d=0.3:alpha=1[l2];[3:v]format=rgba,fade=t=in:st=0.80:d=0.3:alpha=1[l3];\
+  [bg][l1]overlay=x=0:y='255+40*pow(1-clip((t-0.10)/0.45,0,1),3)'[a];\
+  [a][l2]overlay=x=0:y='445+40*pow(1-clip((t-0.45)/0.45,0,1),3)'[b];\
+  [b][l3]overlay=x=0:y='635+40*pow(1-clip((t-0.80)/0.45,0,1),3)'[c];\
+  [c][4:v]overlay=x=0:y='1080*pow(1-clip((t-2.5)/0.5,0,1),3)'[d];\
+  [d][5:v]overlay=x=360:y='1080*pow(1-clip((t-2.62)/0.5,0,1),3)'[e];\
+  [e][6:v]overlay=x=720:y='1080*pow(1-clip((t-2.74)/0.5,0,1),3)',setsar=1[v]" \
+ -map "[v]" -t 4.3 $X $W/o1.mp4
+# node: out x y   A stop on the path is tapped: the path card sits still on
+# that stop and a butter ring opens on it (cardkit/ring-*.png).
+node(){
+ Y0=$(echo "y=$3-675; if (y<0) y=0; if (y>3186) y=3186; y" | bc)
+ ffmpeg -v error -y -loop 1 -i screens/today-path.png -itsoffset 0.3 -framerate 30 -i cardkit/ring-%02d.png -loop 1 -i cardkit/mask.png -loop 1 -i cardkit/under.png -loop 1 -i cardkit/outline.png -loop 1 -i cardkit/bg.png -filter_complex \
+ "[0:v]crop=1170:1350:0:$Y0,fps=30[s];[s][1:v]overlay=x=$2-180:y=$3-$Y0-180:eof_action=pass,scale=780:900:flags=lanczos,format=rgba[c];[2:v]format=gray[m];[c][m]alphamerge[cm];\
+  [3:v][cm]overlay=10:10:shortest=1[u];[u][4:v]overlay=0:0[cardv];[5:v]fps=30,crop=1080:1080:60:60[bg];\
+  [bg][cardv]overlay=x=140:y=78:shortest=1,setsar=1[v]" \
+ -map "[v]" -t 1.3 $X $W/$1.mp4
+}
+
+# THE PATH, the spine of the film: every part below is opened from a stop on it.
+card pA "-loop 1 -i screens/today-path.png" "crop=1170:1350:0:'20+2900*(1-cos(PI*clip((t-0.7)/2.0,0,1)))/2'" 3.3
+# CHECK IN
+node n1 399 816
+card c1 "-i $R/followup.mp4" "trim=0:2.4,setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration=3,crop=1170:1350:0:1130" 2.8
+press c2 adult 545 70 830 1780 screens/checkin-ask-before.png screens/checkin-ask-after.png 0.55 0.96 1.9 0.45 3.3
+# FIX IT: ask DiGi, the words, quests and the time they earn
+node n2 399 3516
+press s1 adult 545 70 830 1780 screens/digi-before.png screens/digi-after.png 0.55 0.96 1.9 0.45 2.8
+card s2 "-i $R/short-chat.mp4" "trim=3.4:7,setpts=PTS-STARTPTS,crop=1170:1350:0:40" 2.8
+node n3 429 2190
+card s4 "-loop 1 -i screens/script-say.png" "crop=1170:1350:0:810" 2.8
+node n4 750 2634
+press s6 child 565 66 790 1790 screens/jobs1-before.png screens/jobs1-after.png 1.70 2.80 1.0 0.5 2.8
+press s9 adult 545 70 830 1780 screens/timer-before.png screens/timer-before.png 0.55 1.50 1.0 0.45 2.8
+# OFF THE LIST
+hands s11 adult 545 70 830 1780 "-i $R/checkin-great.mp4" "trim=0.6:3.8,setpts=PTS-STARTPTS,crop=1170:2532:0:468" 0 2.8
+card s12 "-i $R/checkin-great.mp4" "trim=6.9:7.9,setpts=PTS-STARTPTS,tpad=stop_mode=clone:stop_duration=3,crop=1170:1350:0:1650" 2.3
+# LEARN: the lessons by age and key stage, then a lesson's quick check
+card L1 "-loop 1 -i screens/lessons-classes.png" "crop=1170:1350:0:'30+3870*(1-cos(PI*clip((t-1.0)/1.7,0,1)))/2'" 3.8
+press s14 child 565 66 790 1790 screens/lesson-q-before.png screens/lesson-q-after.png 1.70 2.80 1.0 0.5 2.8
+# THE PASSPORT: its stop, then the page for every stage with its school year
+node n5 585 3078
+card pp "-loop 1 -i screens/passport-years.png" "crop=1170:1350:0:'280+440*(1-cos(PI*clip((t-0.8)/1.2,0,1)))/2'" 3.3
+# The recap: three panels rise one after another, ink, white, butter.
+ffmpeg -v error -y -loop 1 -i cardkit/bg.png -loop 1 -i cardkit/recap-1.png -loop 1 -i cardkit/recap-2.png -loop 1 -i cardkit/recap-3.png -filter_complex \
+ "[0:v]fps=30,crop=1080:1080:60:60[bg];\
+  [bg][1:v]overlay=x=0:y='1080*pow(1-clip(t/0.5,0,1),3)'[a];\
+  [a][2:v]overlay=x=360:y='1080*pow(1-clip((t-0.12)/0.5,0,1),3)'[b];\
+  [b][3:v]overlay=x=720:y='1080*pow(1-clip((t-0.24)/0.5,0,1),3)',setsar=1[v]" \
+ -map "[v]" -t 3.3 $X $W/r1.mp4
+# THE LAST SHOT: the small passport from the passport page (PassportMini, the
+# real component, recorded frame by frame into mini/), slowed to 0.8 speed. It
+# opens a page a stage, each friend stamped, and rests on sixteen, signed.
+ffmpeg -v error -y -loop 1 -i cardkit/bg.png -framerate 30 -i mini/f%03d.png -filter_complex \
+ "[0:v]fps=30,crop=1080:1080:60:60[bg];[1:v]setpts=1.25*PTS,fps=30,scale=1360:-1:flags=lanczos,format=rgba,fade=t=in:st=0:d=0.4:alpha=1,tpad=stop_mode=clone:stop_duration=3[m];\
+  [bg][m]overlay=x=-412:y='20+40*pow(1-min(t/0.6,1),3)':shortest=1[f];\
+  [f]scale=w='2*trunc(540*(1+0.06*(1-cos(PI*min(t/9.5,1)))/2))':h=-1:eval=frame:flags=bicubic,crop=1080:1080,setsar=1[v]" \
+ -map "[v]" -t 9.3 $X $W/pm.mp4
+
+# The call to action (make-fin.mjs): already a finished 1080 square frame.
+ffmpeg -v error -y -framerate 30 -i fin/f%03d.png -t 6.5 $X $W/fin.mp4
+
+# The join. Every shot starts on a half second: its length is a multiple of
+# 0.5 plus the overlap into the next. Inside a chapter the canvas travels up (0.3), a
+# slide (0.3) where the chapter changes. HeroFilm.tsx follows these starts.
+NAMES="o1 pA n1 c1 c2 n2 s1 s2 n3 s4 n4 s6 s9 s11 s12 L1 s14 n5 pp r1 pm fin"
+DUR="4.3 3.3 1.3 2.8 3.3 1.3 2.8 2.8 1.3 2.8 1.3 2.8 2.8 2.8 2.3 3.8 2.8 1.3 3.3 3.3 9.3 6.5"
+I=${INSIDE:-smoothup}
+TR="smoothleft fade $I $I fade $I $I fade $I fade $I $I smoothleft $I smoothleft $I fade $I smoothleft smoothleft smoothleft"
+D=0.3
+IN=""; for n in $NAMES; do IN="$IN -i $W/$n.mp4"; done
+set -- $DUR; N=$#
+FC=""; i=1; off=0; prev="[0:v]"
+for d in "$@"; do
+ [ $i -eq $N ] && break
+ off=$(echo "$off + $d - $D" | bc)
+ tr=$(echo $TR | cut -d' ' -f$i)
+ echo "shot $((i+1)) starts $off ($tr)"
+ FC="$FC${prev}[$i:v]xfade=transition=$tr:duration=$D:offset=$off[x$i];"; prev="[x$i]"; i=$((i+1))
+done
+ffmpeg -v error -y $IN -filter_complex "${FC}${prev}format=yuv420p[v]" -map "[v]" $X cut10/master.mp4
+
+A="-i music/bed.mp3 -i music/bed.mp3 -i music/bed.mp3 -filter_complex [1:a][2:a]acrossfade=d=3[m];[m][3:a]acrossfade=d=3,afade=t=in:d=0.5,afade=t=out:st=59.4:d=2.5,volume=0.8[a]"
+ffmpeg -v error -y -i cut10/master.mp4 $A -map 0:v -map "[a]" -shortest -vf scale=800:-2:flags=lanczos -c:v libx264 -crf 26 -preset slow -pix_fmt yuv420p -c:a aac -b:a 112k -movflags +faststart $OUT/how-it-works.mp4
+ffmpeg -v error -y -i cut10/master.mp4 $A -map 0:v -map "[a]" -shortest -vf scale=800:-2:flags=lanczos -c:v libvpx-vp9 -crf 38 -b:v 0 -row-mt 1 -c:a libopus -b:a 80k $OUT/how-it-works.webm
+ffmpeg -v error -y -ss 21.4 -i cut10/master.mp4 -frames:v 1 -vf scale=900:-2 -q:v 3 $OUT/how-it-works.jpg

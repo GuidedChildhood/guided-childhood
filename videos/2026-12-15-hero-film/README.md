@@ -183,3 +183,27 @@ flicking open slowly, a page a stage, each friend stamped, with the years.
   speed. The years sit in the page captions, taken from the passport page.
 - Out, to keep the length: the settings guide, the day's tick, the lesson
   title and two follow up shots.
+
+## Tenth cut (16 December 2026): the ending is the call to action
+
+Justin on the ninth: "perfect", and make the ending "more like a CTA, check
+your child's stage", with the 16, floating apps, device settings now set up
+and a child taught what to look out for. `build10.sh`, 62 seconds.
+
+- A new last shot, `fin`, drawn and stepped frame by frame by `make-fin.mjs`:
+  the 16 lands, Instagram, WhatsApp, Roblox and Facebook float in round it,
+  two ticks ("Device settings set up", "Taught what to look out for"), then
+  everything steps back for the homepage's own button, which presses once.
+- The apps are name pills, the way the homepage shows them. Another company's
+  logo in our film is theirs to object to, and adds nothing a name does not.
+- The ticks say what a family has done. Never "safe" or "ready".
+- On the page, once the film has ended the whole window is a link to the stage
+  check (`data-track="home-film-cta"`).
+
+## The advert cut (16 December 2026)
+
+Justin: add the film to the advert engine. `build-ad.sh` joins ten of the
+tenth cut's shots into a 38.5 second vertical film (1080 by 1920) with the
+homepage's captions baked in above it (`make-ad-captions.mjs`) and the stage
+check hook word for word on the end card. It lands in
+`content/packs/2026-12-16-hero-film-ad/`, whose README has the rest.
