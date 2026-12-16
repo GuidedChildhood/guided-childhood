@@ -80,12 +80,13 @@ const CUES: { at: number; part: string; line: string; em?: string }[] = [
   // on that day they have been taught and prepared. No cliff edge.
   { at: 54.1, part: 'The goal', line: 'Social media opens at 16. No cliff edge.', em: 'No cliff edge.' },
   // THE TENTH CUT (Justin, 16 December 2026): the ending is "more like a CTA,
-  // check your child's stage". The 16 lands with the apps floating round it
-  // and two ticks (videos/2026-12-15-hero-film/make-fin.mjs), then the
-  // homepage's own button. The ticks name what a family has done, never that
-  // a child is safe or ready. Once the film has ended the window is a link.
-  { at: 57.3, part: 'By then', line: 'Settings set up, taught what to look out for', em: 'what to look out for' },
-  { at: 59.4, part: 'Start here', line: 'Check your child\u2019s stage', em: 'your child\u2019s stage' },
+  // check your child's stage". "Ready at 16" with a squiggle under it, four
+  // glass notifications with the platforms' marks and a tick
+  // (videos/2026-12-15-hero-film/make-fin.mjs), then the homepage's own
+  // button. The ticks name what a family has done, never that a child is
+  // safe. Once the film has ended the window is a link.
+  { at: 56.4, part: 'By then', line: 'Secure settings done, taught what to watch out for', em: 'what to watch out for' },
+  { at: 60.6, part: 'Start here', line: 'Check your child\u2019s stage', em: 'your child\u2019s stage' },
 ]
 
 // THE NOTIFICATIONS (Justin, 15 December 2026, after the banners that pop over

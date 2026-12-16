@@ -188,22 +188,26 @@ flicking open slowly, a page a stage, each friend stamped, with the years.
 
 Justin on the ninth: "perfect", and make the ending "more like a CTA, check
 your child's stage", with the 16, floating apps, device settings now set up
-and a child taught what to look out for. `build10.sh`, 62 seconds.
+and a child taught what to look out for. `build10.sh`.
 
-- A new last shot, `fin`, drawn and stepped frame by frame by `make-fin.mjs`:
-  the 16 lands, Instagram, WhatsApp, Roblox and Facebook float in round it,
-  two ticks ("Device settings set up", "Taught what to look out for"), then
-  everything steps back for the homepage's own button, which presses once.
-- The apps are name pills, the way the homepage shows them. Another company's
-  logo in our film is theirs to object to, and adds nothing a name does not.
-- The ticks say what a family has done. Never "safe" or "ready".
+- A new last shot, `fin`, drawn and stepped frame by frame by `make-fin.mjs`.
+  Second pass the same day, on Justin's note (better colours to match the
+  site, a squiggle under "Ready at 16", glass notifications with the real
+  platform marks, ticked): the site's own tokens, four glass notifications
+  that drop in with the mark of WhatsApp, Instagram, Roblox and Facebook and a
+  tick, then a row of ticked marks, two lines and the homepage's own button.
+  63 seconds.
+- The marks are in `cardkit/app-icons.json` (Simple Icons). They name the apps
+  a family meets. Nothing says those companies endorse us.
+- The ticks say what a family has done. "Ready at sixteen" is the name of the
+  Passport's last page. Never "safe".
 - On the page, once the film has ended the whole window is a link to the stage
   check (`data-track="home-film-cta"`).
 
 ## The advert cut (16 December 2026)
 
 Justin: add the film to the advert engine. `build-ad.sh` joins ten of the
-tenth cut's shots into a 38.5 second vertical film (1080 by 1920) with the
+tenth cut's shots into a 39.5 second vertical film (1080 by 1920) with the
 homepage's captions baked in above it (`make-ad-captions.mjs`) and the stage
 check hook word for word on the end card. It lands in
 `content/packs/2026-12-16-hero-film-ad/`, whose README has the rest.

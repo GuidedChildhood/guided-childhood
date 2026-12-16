@@ -7,7 +7,7 @@ homepage film (tenth cut) recut for a feed, the way the ban film got its
 
 | Piece | File | Status |
 |---|---|---|
-| The film | `films/hero-film-ad-38s.mp4`, 38.5s, 1080 by 1920, music, captions baked in | built, not posted |
+| The film | `films/hero-film-ad.mp4`, 39.5s, 1080 by 1920, music, captions baked in | built, not posted |
 | The cover | `films/hero-film-ad-cover.jpg` | built |
 | How it is made | `videos/2026-12-15-hero-film/build-ad.sh` | |
 | Link | `/v/film-ad` | NOT in `video_links` yet. Until it is, visits land on the stage check uncounted |
@@ -30,18 +30,21 @@ child's face, no invented screen. The hands are generated and show no face.
 | 19.5 | Lessons | Lessons by age and key stage |
 | 23 | The small Passport, a page a stage | First steps, from Reception, through to Ready at sixteen, from Year 12 |
 | 30.6 | The page signed at 16 | Social media opens at 16. No cliff edge. |
-| 33.8 | The 16, the apps, two ticks | Settings set up, taught what to look out for |
-| 35.9 | The button | What stage is your child? Three questions, no sign up. |
+| 32.9 | "Ready at 16", four glass notifications with the app marks, each ticked | Secure settings done, taught what to watch out for |
+| 37.1 | The button | What stage is your child? Three questions, no sign up. |
 
 ## The claims, and where each is proved
 
 - We remember what you tried: the follow up check in (`/checkin`).
 - Words to say tonight: the scripts. Jobs for stars: quests.
 - Lessons by age and key stage: the lessons browser.
-- Device settings set up: the settings walks. Taught what to look out for:
+- Secure settings done: the settings walks. Taught what to watch out for:
   the Social Media Ready module and the lessons before it.
 - No outcome is promised for a child. The ticks are things a family did.
-- The apps are named in words. No other company's logo appears.
+- The marks of WhatsApp, Instagram, Roblox and Facebook appear on the end
+  card, at Justin's ask, to name the apps a family meets. Nothing says those
+  companies endorse us. Meta reviews adverts that show its marks, so if a paid
+  load is refused this card is the first thing to look at.
 
 ## Draft words to go with it (Justin posts, after the voice review)
 

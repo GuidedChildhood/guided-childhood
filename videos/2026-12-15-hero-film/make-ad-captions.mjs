@@ -25,7 +25,7 @@ export const LINES = [
   ['The Passport', 'Making choices, from Year 10', 'Year 10'],
   ['The Passport', 'Ready at sixteen, from Year 12', 'Year 12'],
   ['The goal', 'Social media opens at 16. No cliff edge.', 'No cliff edge.'],
-  ['By then', 'Settings set up, taught what to look out for', 'what to look out for'],
+  ['By then', 'Secure settings done, taught what to watch out for', 'what to watch out for'],
   ['guidedchildhood.com', 'What stage is your child?', 'your child'],
 ]
 const b = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium-1243/chrome-linux64/chrome' })

@@ -1,94 +1,119 @@
-// The last shot of the tenth cut (16 December 2026). Justin: make the ending
-// "more like a CTA, check your child's stage", with "better motion graphics
-// of 16, floating apps like Instagram, WhatsApp, Roblox, Facebook, with some
-// illustration of now secure device settings and educated what to look out
-// for".
+// The last shot (tenth cut, second pass, 16 December 2026). Justin on the
+// first pass: "needs much better colours to match the look of the whole site
+// on the last 16 page, a squiggle line under just Ready at 16, and glass pop
+// up notifications with actual platform logos like WhatsApp, Facebook, ticked
+// with secure settings done for each age and educated in how to use, what to
+// watch out for".
 //
-// A motion graphic, drawn here and stepped a thirtieth of a second at a time,
-// so every frame is exact. Three choices worth knowing:
-// - The apps are name pills, the way the homepage shows them (app/page.tsx,
-//   "home-apps"). Another company's logo in our advert is theirs, not ours.
-// - The two ticks say what a family has DONE (settings set up, lessons
-//   taught). Never that a child is safe or ready: we do not claim an outcome.
-// - The button is the homepage's own: Check your child's stage.
+// So this shot is drawn in the site's own tokens (shared/tokens.css: cream
+// F9F8F6, butter EDC35F with its darker edge, the pastel stage colours, the
+// sage tick) and the site's own button. Four glass notifications drop in the
+// way the ones over the film do on the page (.hero-note, .hero-check), each
+// with the platform's mark and a tick, then they settle into a row of ticked
+// marks above the button.
+// - The marks are the platforms' own glyphs (cardkit/app-icons.json, from the
+//   Simple Icons set), used to name the apps a family meets. Justin asked for
+//   them by name. Nothing says those companies endorse us.
+// - "Ready at sixteen" is the name of the Passport's last page
+//   (shared/stage-map.ts). The ticks say what a family has DONE. We never say
+//   a child is safe.
 //   node make-fin.mjs   (frames land in fin/, not committed)
+//   DIR=fin-ad BG='#FFFBEE' SUB='Three questions, no sign up.' node make-fin.mjs  (advert)
 import { chromium } from 'playwright'
 import { readFileSync, mkdirSync } from 'fs'
-// The advert cut (build-ad.sh) closes on the hook, word for word:
-//   DIR=fin-ad SUB='Three questions, no sign up.' node make-fin.mjs
 const DIR = process.env.DIR || 'fin'
+// BG: the advert sits this shot on the film's cream, so its edges melt into it.
+const BG = process.env.BG || ''
 const SUB = process.env.SUB || 'Three questions. Two minutes.'
 mkdirSync(DIR, { recursive: true })
 const font = readFileSync('../2026-09-29-penny-smart-glasses/full/assets/fonts/captured-nunito_latin_wght_normal-s.p.1wzrasd95pxo_.woff2').toString('base64')
-const FRAMES = Number(process.env.FRAMES || 195) // 6.5 seconds
+const mono = readFileSync('../../app/fonts/ibm-plex-mono-latin-600-normal.woff2').toString('base64')
+const ICON = JSON.parse(readFileSync('cardkit/app-icons.json', 'utf8'))
+const FRAMES = Number(process.env.FRAMES || 225) // 7.5 seconds
+const APPS = [
+  ['WhatsApp', 'background:#25D366', 'Secure settings done'],
+  ['Instagram', 'background:radial-gradient(circle at 28% 108%,#FFD600 0%,#FF7A00 26%,#FF0069 52%,#D300C5 76%,#7638FA 100%)', 'Taught what to watch out for'],
+  ['Roblox', 'background:#121215', 'Secure settings done'],
+  ['Facebook', 'background:#0866FF', 'Taught what to watch out for'],
+]
+const glyph = (n, s) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="#fff"><path d="${ICON[n]}"/></svg>`
+const tick = (s, w = 3.4) => `<svg width="${s}" height="${s}" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>`
 const html = `<style>
 @font-face{font-family:N;src:url(data:font/woff2;base64,${font});font-weight:200 1000}
+@font-face{font-family:M;src:url(data:font/woff2;base64,${mono});font-weight:600}
+:root{--cream:#F9F8F6;--ink:#1A1A2E;--soft:#52526A;--butter:#EDC35F;--butter-dk:#C99A28;--butter-lt:#FEF7E0;--amber:#713F12;--sage:#2D5016;--border:#EAEAF0}
 html,body{margin:0}
-body{width:1080px;height:1080px;overflow:hidden;font-family:N;color:#1A1A2E;background:#FFFBEE;
-  background-image:radial-gradient(rgba(26,26,46,.09) 2px,transparent 2.4px);background-size:36px 36px;position:relative}
-#g{position:absolute;inset:0;transform-origin:540px 30px}
+body{width:1080px;height:1080px;overflow:hidden;font-family:N;color:var(--ink);background:${BG || 'var(--cream)'};position:relative}
 .abs{position:absolute;will-change:transform,opacity}
-#ring{left:340px;top:150px;width:400px;height:400px;border-radius:50%;border:5px dashed rgba(26,26,46,.22);box-sizing:border-box}
-#badge{left:390px;top:200px;width:300px;height:300px;border-radius:50%;background:#1A1A2E;border:6px solid #1A1A2E;box-shadow:0 12px 0 #F0C050;box-sizing:border-box;
-  display:flex;align-items:center;justify-content:center;color:#F0C050;font-weight:900;font-size:168px;letter-spacing:-.04em}
-.pill{height:92px;padding:0 38px;border-radius:999px;background:#fff;border:4px solid #1A1A2E;box-shadow:0 8px 0 #1A1A2E;
-  display:flex;align-items:center;font-weight:900;font-size:46px;letter-spacing:-.02em;white-space:nowrap}
-.row{left:100px;width:880px;height:124px;border-radius:28px;background:#fff;border:4px solid #1A1A2E;box-shadow:0 8px 0 #1A1A2E;box-sizing:border-box;
-  display:flex;align-items:center;gap:24px;padding:0 30px;font-weight:900;font-size:48px;white-space:nowrap;letter-spacing:-.02em}
-.row svg{flex-shrink:0}
-.tick{margin-left:auto;width:64px;height:64px;border-radius:50%;background:#F0C050;border:4px solid #1A1A2E;box-sizing:border-box;display:flex;align-items:center;justify-content:center}
-#btn{left:140px;top:800px;width:800px;height:132px;border-radius:32px;background:#F0C050;border:5px solid #1A1A2E;box-shadow:0 12px 0 #1A1A2E;box-sizing:border-box;
+.blob{border-radius:50%;filter:blur(80px);opacity:.6}
+#eye{left:0;top:64px;width:1080px;text-align:center;font:600 30px M;letter-spacing:.14em;text-transform:uppercase;color:var(--amber)}
+#h{left:0;top:104px;width:1080px;text-align:center;font-weight:900;font-size:132px;letter-spacing:-.04em;line-height:1.1}
+#sq{left:250px;top:248px}
+.note{left:70px;top:330px;width:940px;height:152px;border-radius:40px;box-sizing:border-box;padding:0 30px 0 24px;display:flex;align-items:center;gap:26px;
+  background:rgba(255,255,255,.66);backdrop-filter:blur(26px) saturate(1.6);border:2px solid rgba(255,255,255,.92);box-shadow:0 26px 50px -24px rgba(26,26,46,.5)}
+.logo{width:104px;height:104px;border-radius:26px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.note b{display:block;font-weight:900;font-size:44px;letter-spacing:-.02em;line-height:1.1}
+.note span{display:block;font-weight:700;font-size:37px;color:var(--soft);letter-spacing:-.01em;margin-top:4px;white-space:nowrap}
+.ok{margin-left:auto;width:66px;height:66px;border-radius:50%;background:var(--sage);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.tile{top:324px;width:150px;height:150px;border-radius:38px;display:flex;align-items:center;justify-content:center;box-shadow:0 18px 34px -18px rgba(26,26,46,.55)}
+.tile i{position:absolute;right:-14px;bottom:-14px;width:58px;height:58px;border-radius:50%;background:var(--sage);border:5px solid var(--cream);display:flex;align-items:center;justify-content:center}
+.line{left:0;width:1080px;display:flex;align-items:center;justify-content:center;gap:18px;font-weight:900;font-size:50px;letter-spacing:-.025em}
+.line i{width:52px;height:52px;border-radius:50%;background:var(--sage);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+#btn{left:150px;top:790px;width:780px;height:128px;border-radius:32px;background:var(--butter);box-shadow:0 12px 0 var(--butter-dk);
   display:flex;align-items:center;justify-content:center;font-weight:900;font-size:60px;letter-spacing:-.025em}
-#sub{left:0;top:968px;width:1080px;text-align:center;font-weight:800;font-size:40px;color:#713F12}
+#sub{left:0;top:962px;width:1080px;text-align:center;font-weight:800;font-size:40px;color:var(--amber)}
 </style>
-<div id="g">
-  <div id="ring" class="abs"></div>
-  <div id="badge" class="abs">16</div>
-  <div class="pill abs" data-x="96" data-y="150" data-fx="-420" data-fy="-200" data-p="0">Instagram</div>
-  <div class="pill abs" data-x="718" data-y="128" data-fx="420" data-fy="-220" data-p="1.7">WhatsApp</div>
-  <div class="pill abs" data-x="70" data-y="452" data-fx="-440" data-fy="160" data-p="3.1">Roblox</div>
-  <div class="pill abs" data-x="742" data-y="474" data-fx="440" data-fy="180" data-p="4.6">Facebook</div>
-  <div class="row abs" id="r1" style="top:636px">
-    <svg width="72" height="72" viewBox="0 0 72 72" fill="none" stroke="#1A1A2E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><rect x="17" y="5" width="38" height="62" rx="9" fill="#FFFBEE"/><rect x="26" y="34" width="20" height="16" rx="4" fill="#F0C050"/><path d="M30 34v-6a6 6 0 0 1 12 0v6"/></svg>
-    Device settings set up
-    <span class="tick"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1A1A2E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path id="t1" d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
-  </div>
-  <div class="row abs" id="r2" style="top:782px">
-    <svg width="72" height="72" viewBox="0 0 72 72" fill="none" stroke="#1A1A2E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 36s11-19 31-19 31 19 31 19-11 19-31 19S5 36 5 36z" fill="#FFFBEE"/><circle cx="36" cy="36" r="10" fill="#F0C050"/></svg>
-    Taught what to look out for
-    <span class="tick"><svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#1A1A2E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path id="t2" d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
-  </div>
-</div>
+<div class="blob abs" id="b1" style="left:-140px;top:300px;width:560px;height:560px;background:#FEF08A"></div>
+<div class="blob abs" id="b2" style="left:640px;top:180px;width:560px;height:560px;background:#BAE6FD"></div>
+<div class="blob abs" id="b3" style="left:300px;top:640px;width:600px;height:520px;background:#FECDD3"></div>
+${BG ? `<div class="abs" style="inset:0;box-shadow:inset 0 0 110px 70px ${BG}"></div>` : ''}
+<div id="eye" class="abs">The goal</div>
+<div id="h" class="abs">Ready at 16</div>
+<svg id="sq" class="abs" width="580" height="44" viewBox="0 0 580 44" fill="none"><path id="sqp" d="M8 26c36-26 60-26 96 0s60 26 96 0 60-26 96 0 60 26 96 0 60-26 96 0 52 22 84 2" stroke="#EDC35F" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg>
+${APPS.map(([n, bg, say], i) => `<div class="note abs" data-i="${i}"><div class="logo" style="${bg}">${glyph(n, 62)}</div><div><b>${n}</b><span>${say}</span></div><div class="ok">${tick(38)}</div></div>`).join('')}
+${APPS.map(([n, bg], i) => `<div class="tile abs" data-i="${i}" style="left:${150 + i * 210}px;${bg}">${glyph(n, 88)}<i>${tick(30, 4)}</i></div>`).join('')}
+<div class="line abs" id="l1" style="top:540px"><i>${tick(30, 4)}</i>Secure settings, done for each age</div>
+<div class="line abs" id="l2" style="top:628px"><i>${tick(30, 4)}</i>Taught what to watch out for</div>
 <div id="btn" class="abs">Check your child&rsquo;s stage</div>
 <div id="sub" class="abs">${SUB}</div>
 <script>
 const cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v))
 const out=x=>1-Math.pow(1-cl(x),3)
 const io=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2}
-const back=x=>{x=cl(x);const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)}
-const $=s=>document.querySelector(s)
-for(const id of ['t1','t2']){const p=$('#'+id);p.L=p.getTotalLength();p.style.strokeDasharray=p.L}
+const back=x=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)}
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)]
+const sp=$('#sqp'); sp.L=sp.getTotalLength(); sp.style.strokeDasharray=sp.L
+const T0=[.9,1.45,2.0,2.55], STEP=170, OUT=3.75
 window.render=t=>{
-  // The 16 lands first, then the apps drift in around it and keep floating.
-  const b=back((t-.1)/.6); $('#badge').style.transform='scale('+b+')'; $('#badge').style.opacity=cl((t-.1)/.2)
-  const r=out((t-.3)/.7); $('#ring').style.opacity=r; $('#ring').style.transform='scale('+(.7+.3*r)+') rotate('+(t*7)+'deg)'
-  document.querySelectorAll('.pill').forEach((el,i)=>{
-    const d=el.dataset,e=out((t-.5-i*.16)/.8),ph=+d.p
-    const x=+d.x+(1-e)*+d.fx+Math.sin(t*1.5+ph)*9, y=+d.y+(1-e)*+d.fy+Math.cos(t*1.25+ph)*13
-    el.style.transform='translate('+x+'px,'+y+'px) rotate('+(Math.sin(t*1.1+ph)*2.4)+'deg)'; el.style.opacity=cl(e*2.5)
+  // The pastel light behind the glass drifts, slowly.
+  $('#b1').style.transform='translate('+Math.sin(t*.5)*40+'px,'+Math.cos(t*.4)*30+'px)'
+  $('#b2').style.transform='translate('+Math.cos(t*.45)*36+'px,'+Math.sin(t*.5)*34+'px)'
+  $('#b3').style.transform='translate('+Math.sin(t*.4+2)*44+'px,'+Math.cos(t*.5+1)*24+'px)'
+  // The headline lands, and the squiggle is drawn under it.
+  const e=out((t-.05)/.45); $('#eye').style.opacity=e
+  const h=out((t-.1)/.55); $('#h').style.opacity=cl(h*1.6); $('#h').style.transform='translateY('+((1-h)*34)+'px)'
+  sp.style.strokeDashoffset=sp.L*(1-io((t-.5)/.6))
+  // A notification a platform drops in at the top and pushes the others down.
+  const gone=io((t-OUT)/.45)
+  all('.note').forEach((el,i)=>{
+    const a=back((t-T0[i])/.5); let y=-70*(1-a)
+    for(let k=i+1;k<4;k++) y+=STEP*io((t-T0[k])/.42)
+    el.style.opacity=cl((t-T0[i])/.16)*(1-gone)
+    el.style.transform='translateY('+(y-gone*40)+'px) scale('+((.9+.1*a)*(1-.08*gone))+')'
+    const ok=el.querySelector('.ok'); ok.style.transform='scale('+back((t-T0[i]-.3)/.3)+')'
   })
-  // The two things a family has done by then, ticked one after the other.
-  ;[['#r1','#t1',1.8],['#r2','#t2',2.35]].forEach(([row,tk,at])=>{
-    const e=out((t-at)/.5); $(row).style.transform='translateY('+((1-e)*46)+'px)'; $(row).style.opacity=cl(e*1.6)
-    const p=$(tk); p.style.strokeDashoffset=p.L*(1-out((t-at-.35)/.3))
+  // They settle into a row of ticked marks, with the two things done.
+  all('.tile').forEach((el,i)=>{
+    const a=back((t-OUT-.25-i*.09)/.45); el.style.opacity=cl((t-OUT-.25-i*.09)/.15)
+    el.style.transform='translateY('+((1-a)*60+Math.sin(t*1.6+i*1.3)*5)+'px) scale('+(.7+.3*a)+')'
+    el.querySelector('i').style.transform='scale('+back((t-OUT-.6-i*.09)/.3)+')'
   })
-  // Everything steps back and up, and the button takes the floor.
-  const m=io((t-3.5)/.7); $('#g').style.transform='scale('+(1-.18*m)+')'
-  const k=out((t-3.9)/.55), press=t>5.3&&t<5.62?Math.sin((t-5.3)/.32*Math.PI):0
+  ;[['#l1',OUT+.75],['#l2',OUT+1.0]].forEach(([s,at])=>{const a=out((t-at)/.45); $(s).style.opacity=a; $(s).style.transform='translateY('+((1-a)*26)+'px)'})
+  const k=out((t-OUT-1.35)/.5), press=t>6.5&&t<6.82?Math.sin((t-6.5)/.32*Math.PI):0
   const bt=$('#btn'); bt.style.opacity=cl(k*1.8)
-  bt.style.transform='translateY('+((1-k)*60+press*9)+'px) scale('+(.94+.06*back((t-3.9)/.55))+')'
-  bt.style.boxShadow='0 '+(12-press*9)+'px 0 #1A1A2E'
-  const s=out((t-4.4)/.5); $('#sub').style.opacity=s; $('#sub').style.transform='translateY('+((1-s)*20)+'px)'
+  bt.style.transform='translateY('+((1-k)*50+press*9)+'px) scale('+(.95+.05*back((t-OUT-1.35)/.5))+')'
+  bt.style.boxShadow='0 '+(12-press*9)+'px 0 #C99A28'
+  const s=out((t-OUT-1.75)/.45); $('#sub').style.opacity=s; $('#sub').style.transform='translateY('+((1-s)*18)+'px)'
 }
 </script>`
 const b = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium-1243/chrome-linux64/chrome' })
