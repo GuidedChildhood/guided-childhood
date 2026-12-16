@@ -127,6 +127,11 @@ Title, for the version with the song:
 
 The thumbnail keeps "The uh oh feeling", so the phrase is still learned.
 
+## 8. Parent videos and the references to copy
+
+See `content/youtube/outlier-reference-guide.md` (16 December 2026): the outliers,
+who each brand's videos are for, and the first six to make.
+
 ## Log
 
 | Date read | Video | Kind | Day | Views | Average watched | Verdict | What we changed |

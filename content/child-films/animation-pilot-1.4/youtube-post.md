@@ -1,9 +1,10 @@
 # 1.4 on YouTube: the words and the settings
 
-Uploaded 14 December 2026 to the Guided Childhood channel: https://youtu.be/8TG9pCCYLnY
-Made for kids, thumbnail and English subtitles on. **Not public.** It becomes
-public only on Justin's word. No playlist yet: the Stage 1 series playlist is
-made when the film goes public.
+**The one to use:** the version with the song, **public since 15 December 2026**
+on Justin's word: https://youtu.be/3UGX7BibPQE
+
+The first version, now replaced and set to private, was uploaded 14 December 2026 to the Guided Childhood channel: https://youtu.be/8TG9pCCYLnY
+Made for kids, thumbnail and English subtitles on.
 
 - Video: `films/when-screens-make-you-sad-youtube-16x9.mp4` (4:59). The public
   cut: the "last time" line is out so the film stands alone, and it ends on a
@@ -14,27 +15,38 @@ made when the film goes public.
 - Playlist: "DiGi and Pebble: Stage 1, ages 4 to 7" (a series playlist, in lesson order)
 - Visibility: **Unlisted**, checked in Studio on 14 December after YouTube found no issues.
 
-## The version with the song (15 December, not uploaded yet)
+## The version with the song (uploaded and made public 15 December)
 
-- Video: `films/when-screens-make-you-sad-song-youtube-16x9.mp4` (5:12)
-- Subtitles: `films/when-screens-make-you-sad-song.en-GB.srt`, 82 lines, sung words included
+- Video: `films/when-screens-make-you-sad-song-youtube-16x9.mp4` (5:17)
+- Subtitles: `films/when-screens-make-you-sad-song.en-GB.srt`, 83 lines, sung words included
 - Thumbnail and settings: the same. It is a new upload, because YouTube cannot
-  swap the file on an old one. Unlisted first.
+  swap the file on an old one. https://youtu.be/3UGX7BibPQE, read back as Public,
+  5:17, English subtitles on, made for kids.
+- Studio's "AI use" question is answered **no**, on Justin's word, saved 16 December.
+  It asks about faking a real person, altering real footage, a realistic scene
+  that never happened, or music as the main focus. None is this film.
+- YouTube's copyright check came back clear: no claims.
+- Playlist, public, made 16 December, films in lesson order:
+  https://www.youtube.com/playlist?list=PLOITZRbnJbEM. Put each new Stage 1 film in by hand, in its lesson place.
+- Paid promotion: looked at on 16 December, and Justin said leave it. This
+  film is made for kids, and our one paid test bought 20 stage checks
+  and no sign ups (`content/ads/results-log.md`).
 - Two DiGi faults in the first upload are repaired here: his face smeared
   during the goodbye, and he folded into a blob as he said hello.
 - Description: as below, "A five minute film", with these chapters instead:
 
 ```
-0:00 The song, and hello from DiGi and Pebble
-0:37 All feelings are okay
-0:58 Pebble gets the uh oh feeling
-2:03 Step one: turn it over
-2:25 Step two: go and tell
-3:28 Your grown up's promise
-3:42 Blow the worry away
-3:57 Say it with us
-4:18 The High Five Game
-5:00 The goodbye song, and one for your grown up
+0:00 The DiGi and Planet Friends song
+0:11 Hello from DiGi and Pebble
+0:39 All feelings are okay
+1:00 Pebble gets the uh oh feeling
+2:05 Step one: turn it over
+2:27 Step two: go and tell
+3:30 Your grown up's promise
+3:43 Blow the worry away
+3:58 Say it with us
+4:20 The High Five Game
+5:02 The goodbye song, and one for your grown up
 ```
 
 ## Title
@@ -45,7 +57,7 @@ For the version with the song (searchable words first, 15 December):
 Online Safety for Kids: What to Do When a Screen Upsets You | DiGi and Pebble, Ages 4 to 7
 ```
 
-On the unlisted upload now:
+On the first version, 14 December:
 
 ```
 The Uh Oh Feeling | When a screen upsets your child | DiGi and Pebble, ages 4 to 7
@@ -89,7 +101,7 @@ This film is one lesson in Stage 1 of Guided Childhood, which gets children read
 
 It covers part of the primary RSHE guidance on online safety: that things online can upset children, and where to go for help.
 
-Watch the films in order: [the playlist link goes here]
+Watch the films in order: https://www.youtube.com/playlist?list=PLOITZRbnJbEM
 ```
 
 ## What each line stands on
