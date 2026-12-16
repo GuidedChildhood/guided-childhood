@@ -356,11 +356,11 @@ export const DEVICE_ISSUES: DeviceIssue[] = [
   {
     key: 'group_chat_nasty', bands: ['11-13', '13-15'],
     name: 'The group chat turned nasty',
-    words: 'Ofcom 2026: 23 percent of 8 to 17s experienced nasty or hurtful behaviour online; of the 39 percent bullied, 84 percent of it on a device.',
+    words: 'Ofcom 2026: 23 percent of 8 to 17s said someone had been nasty or hurtful to them in the past year, online or off, and 88 percent of those said it happened online.',
     mechanism: 'Being taken out of a group on purpose, pile ons and screenshots travelling are the first social injuries of the phone, and they happen where no adult can see.',
     response: 'The words for leaving a chat, the screenshot as evidence rather than shame, the school route used early, and a parent who does not look shocked, so the door stays open.',
     prevent: 'Group chat skills taught before the first group, and the no confiscation promise, so the first nasty chat is shown to you rather than hidden.',
-    source: OFCOM_EXP_2026,
+    source: OFCOM_2026,
     proof: { scripts: ['Taken out of the group on purpose', 'Screenshots of group chat exclusion', 'They are being bullied online'], category: 'social-media', mechanic: ['fair_play'], href: '/dashboard/scripts?cat=social-media' },
     keywords: ['bullied', 'bullying', 'bully', 'pile on', 'left out', 'kicked out of the group', 'removed from the group', 'nasty', 'mean messages', 'screenshot'],
   },
@@ -422,7 +422,7 @@ export const DEVICE_ISSUES: DeviceIssue[] = [
   {
     key: 'ai_friend', bands: ['11-13', '13-15', '16+'],
     name: 'Talking to an AI like it is a friend',
-    words: 'Internet Matters 2025: 64 percent of 9 to 17s have used a chatbot and 35 percent say it is like talking to a friend; Ofcom 2026: one in ten 8 to 17s has used AI as someone to talk to.',
+    words: 'Internet Matters 2025: 64 percent of 9 to 17s have used a chatbot and 35 percent say it is like talking to a friend; Ofcom 2026: one in ten AI users aged 8 to 17 has used AI as someone to talk to.',
     mechanism: 'A voice that is always patient and never critical is easier than a person, and the lonely child leans hardest.',
     response: 'Treat it as a stage topic, not a crisis: ask what they use it for and who else they talk to, then increase real contact before asking them to stop.',
     prevent: 'The first AI conversation at eight, together, with the rule that AI may explain and quiz but not answer, so AI arrives as a tool before it arrives as a friend.',

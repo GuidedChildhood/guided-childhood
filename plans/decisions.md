@@ -493,3 +493,12 @@ and declined points are in plans/2026-12-15-homepage-four-reviews-plan.md.
 - Justin: "Say yes if you recommend". Recommended, built: the real stage check result sits under the proof line, and the real settings walk (step 4 of 13) sits in the safe settings section.
 - Reason: every button asks for the stage check and the page never showed what comes back. Both were the top parked items from the four reviews.
 - Captures use the example child Ava through `?name=` on `/ref-reveal` and `/dev/setup-walk`; recapture from there when either screen changes.
+
+## 16 December 2026: guides week 4, the last four full answers (PR 2044)
+
+- Justin: "start the last four guides". Group chat turned nasty, phone and homework, phones at the dinner table, and the AI chatbot friend now carry the full answer, each with one script from the database. All 19 short guides are done.
+- Script ids were read from the scripts table by query and the local fixture was built from that query, per the week 3 rule.
+- The citation check corrected two lines at source in `device-issues.ts`: the Ofcom 23 percent counts nasty or hurtful treatment online or off (88 percent of those said online), and is from the 2025 to 2026 Children and Parents report; the 39 and 84 percent were Ofcom 2022 and are gone. Ofcom's one in ten is one in ten AI users, not of all 8 to 17s.
+- No Ofcom figure on being removed from a group chat exists; the guide uses the 33 percent added to a group without an invitation instead.
+- Ahrefs' failed crawl on 14 December was its free monthly credits running out (Justin's screenshot), nothing on the site. No spend.
+
