@@ -1,0 +1,89 @@
+{
+  "reviewedAt": "2026-12-16T09:32:36Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 16 December 2026",
+  "editorialPriority": "LOW",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "recommendedPlatforms": [],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "studyId": "GDC-RR-135a153bd0",
+  "verdict": "REJECT",
+  "urgency": "None. Rejected.",
+  "reviewBasis": "The full text of the Frontiers in Psychiatry article, doi 10.3389/fpsyt.2026.2025119, was read in this run: abstract, methods, Table 3, results, the sensitivity analysis, the discussion and the limitations section.",
+  "claims": [
+    {
+      "claim": "The interaction between intrinsic motivation and active parental mediation was negative.",
+      "status": "QUALIFIED",
+      "basis": "Verified: the interaction coefficient is minus 0.14, p below 0.05, in Table 3 Model 3. Qualified because the added variance is 2 percent (R squared 0.21, change 0.02), and the authors' own sensitivity analysis found it fragile."
+    },
+    {
+      "claim": "The interaction with restrictive mediation was not statistically significant.",
+      "status": "VERIFIED",
+      "basis": "Table 3 and results text: minus 0.05, not significant. The paper says this does not show that restrictions are ineffective."
+    },
+    {
+      "claim": "The main association of intrinsic motivation was not statistically significant.",
+      "status": "VERIFIED",
+      "basis": "Results, Model 3: 0.05, not significant. The first hypothesis was not supported."
+    },
+    {
+      "claim": "Active parental mediation protects teenagers from AI overuse.",
+      "status": "UNSUPPORTED",
+      "basis": "This is the reading that would suit us, since it favours talking over rules, so it was checked hardest. The authors call it preliminary. Overuse was measured once, at the second wave, so change was not measured. The sensitivity analysis found that an omitted variable only 0.98 percent as strongly related as the strongest measured one could push the confidence interval across zero."
+    }
+  ],
+  "verifiedStatistics": [],
+  "notQuotable": [
+    "that active mediation protects against AI overuse",
+    "that restrictive mediation does not work",
+    "the interaction coefficient as a finding about AI guidance, the mediation items covered general internet practice",
+    "any claim about UK children"
+  ],
+  "evidenceConfidence": "HIGH that the paper says what is written here. LOW as evidence: one school, self report, a significant interaction adding 2 percent of variance, and a robustness value of 0.98 percent.",
+  "limitations": [
+    "232 matched pupils of 310 recruited, 213 in the regression, one high school in Maoming, Guangdong, convenience sample.",
+    "Mean age 16.21, range 15 to 18.",
+    "Overuse was measured only at the second wave.",
+    "Self reports only, parents aware of the study.",
+    "Parental mediation items covered general internet practice, not AI.",
+    "The digital maturity measure was built and tested in the same sample.",
+    "Interpreted by the authors as preliminary."
+  ],
+  "contradictoryEvidence": [
+    "The authors' sensitivity analysis: a robustness value of 13.88 percent to reduce the estimate to zero and 0.98 percent to make the interval include zero.",
+    "The first hypothesis, a main effect of motivation, was not supported."
+  ],
+  "whatThisDoesNotProve": [
+    "That talking with a teenager about AI prevents overuse.",
+    "That rules do not work.",
+    "Anything about UK pupils or younger children.",
+    "Anything about causation."
+  ],
+  "mediaMisrepresentation": "Coverage was not searched in this run. The likely misreading is talk beats rules.",
+  "gdcBeliefs": [
+    "Connection is the protection is our view and this paper leans our way. That is a reason for more scrutiny, and the paper's own sensitivity analysis does not survive it.",
+    "Evidence or silence."
+  ],
+  "recommendedAudience": "Nobody.",
+  "unresolvedQuestions": [
+    "A UK or larger replication that measures AI overuse at both waves."
+  ],
+  "verification": {
+    "originalSource": "The full text on frontiersin.org, read in this run, with the DOI resolving to the same article.",
+    "publicationDate": "Received 11 October 2026, accepted 26 November 2026, published 14 December 2026 in Frontiers in Psychiatry, volume 17.",
+    "statisticsAndDenominators": "310 pupils recruited, 232 matched across two waves, 213 complete cases in all three regressions. Interaction minus 0.14 with p below 0.05, restrictive interaction minus 0.05, motivation main effect 0.05. R squared 0.21, change 0.02.",
+    "sampleAndPopulation": "Tenth grade pupils from one high school in Maoming, Guangdong, China, a convenience sample, mean age 16.21, range 15 to 18, 53.45 percent female.",
+    "researchDesign": "Two wave survey with OLS regression. Motivation and mediation at the first wave, overuse at the second only, so it is not a change analysis despite the title's word prospective.",
+    "correlationOrCausation": "Association only, and a moderation term, not a protective effect. The authors say causal direction and stable confounding remain unresolved.",
+    "counterEvidence": "The authors' own sensitivity analysis, robustness value 0.98 percent for the interval, and the unsupported main effect. No outside study was searched in this run.",
+    "strongestObjection": "A 2 percent gain in explained variance in 213 pupils at one school, which the authors' own test says a very weak omitted variable could erase.",
+    "practicalImplications": "None that stands alone. It is consistent with talking over rules but cannot support saying so.",
+    "claimsNotToMake": "Do not say active mediation protects, do not say restriction fails, do not call it a prospective finding about AI guidance, do not apply it to UK or younger children."
+  }
+}

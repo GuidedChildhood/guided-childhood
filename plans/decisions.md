@@ -164,16 +164,16 @@ Titles only. Open the archive at the line number in its own index for the full e
 
 <!-- roll:index:end -->
 
-## 15 December 2026: the series song is version 2, with its own pictures
+## 15 December 2026: the series song is "Ready, steady, DiGi" (song B)
 
-Justin chose version 2 and kept "Ready for the screens as we grow". The opening
-(8.85 s) and sign off (5 s) are made once and go round every Stage 1 film: 59.07
-credits in all. The passport page and stamp are drawn in code in the app's
-sticker style. 1.4 with the song is 5:12, not uploaded: he watches it first.
-Two DiGi faults found in the cut already unlisted on YouTube (a smeared face in
-the goodbye, a blob at hello) are repaired in every local cut. The unlisted one
-still has them, so it must not go public. Job ids and prompt lessons:
-`content/child-films/series-song/README.md`.
+Justin asked for better words than round one, then chose song B. The opening
+(11.2 s) and sign off (7.8 s) go round every Stage 1 film; the 48 s full song is
+kept for a sing along film. 88.15 credits in all, pictures reused. 1.4 with it is
+5:17, public at https://youtu.be/3UGX7BibPQE on his word (15 December); the first upload is private. "Earn a stage" is sung as "stamp by
+stamp and stage by stage", because one film counts towards the passport and does
+not earn a stage. Two DiGi faults in the cut already unlisted on YouTube (a
+smeared face in the goodbye, a blob at hello) are repaired in every local cut, so
+the unlisted one must not go public. `content/child-films/series-song/README.md`.
 
 ## 2026-12-14, animated 1.4 made fully animated and checked against the lesson data
 
@@ -507,3 +507,11 @@ and declined points are in plans/2026-12-15-homepage-four-reviews-plan.md.
 - Tenth cut, same day: Justin asked for the ending to be the call to action, then for the site's colours and glass notifications with the real platform marks, ticked. Built: four glass notifications (WhatsApp, Instagram, Roblox, Facebook, each ticked for secure settings done or taught what to watch out for), then "Check your child's stage" (`make-fin.mjs`, `build10.sh`, 66 seconds). The marks were Justin's ask; the ticks say what a family did, never "safe". The ended film is a link to the stage check, counted as `home-film-cta`. Last pass: it opens on the real homepage in a hand with the thumb pressing Find my child's stage; a squiggle under the headline was tried and dropped at his word. Then, on his notes: the three panels in the site's pastel stage colours, close ups as the phone itself zoomed in with a slow push, and the thumb at filmed speed with no frozen hold.
 - Opening, same day: Justin brought a reel that opens logo, what it does, a grid of objects, and asked for the same with the apps we help on. Structure taken, message ours (`make-intro.mjs`): our logo, "Guided Childhood gets your child ready for social media by 16", then a grid of the 21 apps we have a guide for. Homepage film 70.5 seconds, advert 44.
 - Advert cut, same day, at Justin's ask: `build-ad.sh` makes a 42 second vertical cut with the captions baked in and the hook word for word, packed in `content/packs/2026-12-16-hero-film-ad/`. Not posted, not loaded, no spend; its link code `film-ad` is not in the links table yet.
+## 16 December 2026: guides week 4, the last four full answers (PR 2044)
+
+- Justin: "start the last four guides". Group chat turned nasty, phone and homework, phones at the dinner table, and the AI chatbot friend now carry the full answer, each with one script from the database. All 19 short guides are done.
+- Script ids were read from the scripts table by query and the local fixture was built from that query, per the week 3 rule.
+- The citation check corrected two lines at source in `device-issues.ts`: the Ofcom 23 percent counts nasty or hurtful treatment online or off (88 percent of those said online), and is from the 2025 to 2026 Children and Parents report; the 39 and 84 percent were Ofcom 2022 and are gone. Ofcom's one in ten is one in ten AI users, not of all 8 to 17s.
+- No Ofcom figure on being removed from a group chat exists; the guide uses the 33 percent added to a group without an invitation instead.
+- Ahrefs' failed crawl on 14 December was its free monthly credits running out (Justin's screenshot), nothing on the site. No spend.
+

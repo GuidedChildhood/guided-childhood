@@ -1,0 +1,101 @@
+{
+  "reviewedAt": "2026-12-16T09:32:36Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 16 December 2026",
+  "editorialPriority": "LOW",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "recommendedPlatforms": [],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "studyId": "GDC-RR-f31abf9dfb",
+  "verdict": "HOLD",
+  "urgency": "None until the full text is read.",
+  "reviewBasis": "The Crossref record for DOI 10.1186/s12916-026-05464-w was read in this run, which carries the publisher's full abstract, dated 15 December 2026. The BMC Medicine and Springer pages and the DOI link all returned a bot challenge page, and Europe PMC has no record yet. So the claims were checked against the abstract only. Tables 1 and 2 were not reached.",
+  "claims": [
+    {
+      "claim": "The analytic sample contained 780 participants, of whom 40 used educational chatbot apps.",
+      "status": "QUALIFIED",
+      "basis": "The abstract gives 780 participants with complete data and educational chatbot use in 5.1 percent, which is about 40. The count of 40 itself is in Table 1, which was not read, so only the 780 and the 5.1 percent are cleared."
+    },
+    {
+      "claim": "Educational chatbot use was associated with lower composite cognition scores after adjustment and multiple testing correction.",
+      "status": "QUALIFIED",
+      "basis": "The abstract gives composite B = minus 8.83, 95 percent CI minus 14.45 to minus 3.21, p = 0.002, with crystallized (p = 0.003) and fluid (p = 0.02) also lower. The abstract does not mention a multiple testing correction, so that phrase is not cleared. The adjustment covers age, sex, race and ethnicity, household income, parental education and study site."
+    },
+    {
+      "claim": "General purpose and companion chatbot use had no statistically significant cognitive associations.",
+      "status": "VERIFIED",
+      "basis": "Abstract, Results and Conclusions."
+    },
+    {
+      "claim": "The data are Android app records from 2022 to 2024 and exclude browser use.",
+      "status": "UNSUPPORTED",
+      "basis": "The abstract says passive smartphone app level data from a subset of participants. Android and the years are the sender's, not in the abstract, and were not read in the body."
+    },
+    {
+      "claim": "Educational chatbots lower children's cognition.",
+      "status": "UNSUPPORTED",
+      "basis": "The authors' own conclusion asks for longitudinal research to clarify direction and mechanisms. Pupils who already find school harder may be the ones who use educational tools."
+    }
+  ],
+  "verifiedStatistics": [
+    "780 participants with complete covariate and outcome data",
+    "mean age 16.0 years, SD 0.7, 59 percent male",
+    "any chatbot app use 17.9 percent, general purpose 8.1 percent, companion 7.4 percent, educational 5.1 percent",
+    "educational chatbot use and composite cognition: B minus 8.83, 95 percent CI minus 14.45 to minus 3.21, p 0.002",
+    "crystallized cognition B minus 7.53, p 0.003; fluid cognition B minus 7.32, p 0.02"
+  ],
+  "notQuotable": [
+    "that educational chatbots harm or lower thinking",
+    "the count of 40 users, until Table 1 is read",
+    "multiple testing correction, until the body is read",
+    "Android and 2022 to 2024, until the methods are read",
+    "any claim about UK children or children under 16, the sample averages 16.0",
+    "anything about Guided Childhood, the study does not test it"
+  ],
+  "evidenceConfidence": "HIGH that the abstract says what is written here. LOW as a basis for a post: abstract only, observational, one assessment wave, roughly 40 educational chatbot users.",
+  "limitations": [
+    "Abstract only, the body was not reachable.",
+    "Observational, so it cannot show cause or direction.",
+    "Roughly 40 educational chatbot users, so a small group.",
+    "App records say nothing about how a pupil used the tool.",
+    "US cohort with a mean age of 16.0, not UK children and not a readiness threshold."
+  ],
+  "contradictoryEvidence": [
+    "The paper's own conclusion: longitudinal research is needed to clarify direction and mechanisms.",
+    "General purpose and companion chatbots, which are the most used, showed no significant association.",
+    "No outside study was searched in this run."
+  ],
+  "whatThisDoesNotProve": [
+    "That educational chatbots lower cognition.",
+    "That less able pupils do not simply seek more help.",
+    "That any AI homework tool is harmful or safe for a child of any age.",
+    "Anything about UK pupils."
+  ],
+  "mediaMisrepresentation": "Coverage was not searched in this run. A headline that AI study tools lower thinking is the likely misreading.",
+  "gdcBeliefs": [
+    "Evidence or silence. A study with about 40 users in the group that matters, read only in abstract, does not carry a post.",
+    "Do not exaggerate the evidence."
+  ],
+  "recommendedAudience": "Nobody yet.",
+  "unresolvedQuestions": [
+    "Table 1 count, whether a multiple testing correction was applied, and the exact app records used. Re-run when the full text is reachable."
+  ],
+  "verification": {
+    "originalSource": "Crossref record for doi.org/10.1186/s12916-026-05464-w, carrying the BMC Medicine abstract, read in this run. The journal pages returned a block page, so the abstract is the only source read.",
+    "publicationDate": "Published online 15 December 2026 in BMC Medicine according to Crossref. The record is a day old and has no PubMed or Europe PMC entry yet.",
+    "statisticsAndDenominators": "780 participants with complete data. Educational use 5.1 percent, about 40 people. Composite B minus 8.83 with interval minus 14.45 to minus 3.21 and p 0.002. The group is small, so the interval is wide.",
+    "sampleAndPopulation": "A subset of the US Adolescent Brain Cognitive Development cohort who had passive smartphone data, mean age 16.0, SD 0.7, 59 percent male. Not UK, not a general sample.",
+    "researchDesign": "Observational regression of app records against NIH Toolbox cognitive scores, adjusted for age, sex, ethnicity, income, parental education and site. Cross sectional in effect.",
+    "correlationOrCausation": "Association only. Direction is unknown: lower scoring pupils may seek educational help. The authors ask for longitudinal work.",
+    "counterEvidence": "General purpose and companion chatbot use showed no significant association in the same data. No outside study was searched in this run.",
+    "strongestObjection": "About 40 educational users, no direction of effect and no information on how the tools were used, so the result may describe who seeks help rather than what help does.",
+    "practicalImplications": "A reason to talk with a teenager about how they use an AI study tool, not a reason to stop it. Nothing here is a threshold or a rule.",
+    "claimsNotToMake": "Do not say educational chatbots lower cognition, do not give the count of 40 or a correction claim until the body is read, do not apply it to under 16s or the UK, do not link it to our product."
+  }
+}
