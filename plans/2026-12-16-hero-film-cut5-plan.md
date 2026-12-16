@@ -1,0 +1,17 @@
+# Hero film, fifth cut (16 December 2026)
+
+Justin: open on a quick walk through of the check in that remembers, keep
+finding solutions until the worry drops off the list, show the daily path
+(the part like a language app), and make it the film that covers phones,
+online and how children learn social media.
+
+Order, about 42 seconds, every shot a real screen with the example child Ava:
+
+1. The check in: "DiGi suggested... Did you get to try it?", the parent presses Getting there, it stays on the list.
+2. The fix: DiGi, the words to say, phone settings, a job ticked, the timer.
+3. Sorted: Going great, and it comes off the list.
+4. Every day: the path on Home, then the day's tick and its streak.
+5. The learning: a lesson with its curriculum chips, the child answers, the Passport to 16.
+
+Not done: a lesson about social media itself (needs its slides read from the
+lessons table); the film is 6 seconds longer than cut four.

@@ -24,8 +24,9 @@ const STEPS: Omit<TodayLoopTask, 'done'>[] = [
 
 export default async function RefTodayPath({
   searchParams,
-}: { searchParams: Promise<{ done?: string; clear?: string }> }) {
-  const { done, clear } = await searchParams
+}: { searchParams: Promise<{ done?: string; clear?: string; name?: string }> }) {
+  // ?name=Ava: the example child, for any frame that leaves this repo.
+  const { done, clear, name = 'Teo' } = await searchParams
   const allDone = done === '1'
   const showClear = clear === '1'
 
@@ -43,7 +44,7 @@ export default async function RefTodayPath({
   return (
     <main style={{ background: 'var(--app-bg)', minHeight: '100vh', padding: '20px 16px' }}>
       <div style={{ maxWidth: 640, margin: '0 auto' }}>
-        <TodayPathBig tasks={tasks} dailyMinutes={10} childName="Teo" streakCount={4} />
+        <TodayPathBig tasks={tasks} dailyMinutes={10} childName={name} streakCount={4} />
       </div>
     </main>
   )

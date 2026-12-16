@@ -493,3 +493,9 @@ and declined points are in plans/2026-12-15-homepage-four-reviews-plan.md.
 - Justin: "Say yes if you recommend". Recommended, built: the real stage check result sits under the proof line, and the real settings walk (step 4 of 13) sits in the safe settings section.
 - Reason: every button asks for the stage check and the page never showed what comes back. Both were the top parked items from the four reviews.
 - Captures use the example child Ava through `?name=` on `/ref-reveal` and `/dev/setup-walk`; recapture from there when either screen changes.
+
+## 16 December 2026: hero film, fifth cut
+
+- Justin: open on the check in that remembers, follow the worry until it drops off the list, show the daily path, end on how children learn social media.
+- Built with `videos/2026-12-15-hero-film/build5.sh`, about 42 seconds. New real screens: the follow up check in, the path on Home, the day's tick. Captions in `HeroFilm.tsx` follow its join.
+- `/ref-today-path` and `/ref-day-tick` take `?name=` for the example child.

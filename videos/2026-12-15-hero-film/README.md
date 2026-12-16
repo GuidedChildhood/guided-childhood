@@ -85,3 +85,23 @@ button". `build4.sh` builds it, about 36 seconds, 15 shots.
   `shared/curriculum-badges.ts`), then the child presses the right answer on
   its quick check. The top bar and the bottom buttons are cropped out because
   only four of its twelve slides were loaded for the capture.
+
+## Fifth cut (16 December 2026): the check in first, then the path
+
+Justin: open on a quick walk through of the check in that remembers, keep
+finding solutions until the worry drops off the list, show the daily path, and
+make it the film that covers phones, online and how children learn social
+media. `build5.sh` builds it, about 42 seconds, 17 shots.
+
+- Opens on the real follow up check in (`followup.mp4` from the shorts
+  folder): "DiGi suggested... Did you get to try it?", then the parent presses
+  Getting there and it stays on the list.
+- The middle is the fourth cut's fixes (DiGi, the words, settings, jobs, the
+  timer), then Going great takes the worry off the list.
+- New: the path on Home (`/ref-today-path?name=Ava`, `screens/today-path.png`)
+  and the day's tick with its streak (`/ref-day-tick?name=Ava`).
+- Ends on the lesson and the Passport, as before. The lesson is still "Why
+  stopping feels hard"; a lesson about social media itself would need its
+  slides read from the lessons table.
+- Dropped to make room: the thumb over the script card and the child's home.
+- Two copies of the bed are crossfaded because the film outruns it.

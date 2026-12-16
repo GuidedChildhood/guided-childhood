@@ -36,18 +36,25 @@ import { STAGE_CHARACTERS } from '@/lib/content/stage-characters'
 const INTRO_MS = 1900
 const INTRO = { part: 'The goal', line: 'More of this, less of the fight' }
 
-// Start times follow the join in videos/2026-12-15-hero-film/build4.sh.
+// Start times follow the join in videos/2026-12-15-hero-film/build5.sh.
+//
+// THE FIFTH CUT (Justin, 16 December 2026): open on the check in that
+// remembers what was tried, keep finding the next thing until the worry comes
+// off the list, show the path a family walks each day, and end on how a child
+// learns social media before 16. Every line names something on the screen
+// under it at that moment.
 const CUES: { at: number; part: string; line: string }[] = [
-  { at: 0, part: 'The problem', line: 'Tell DiGi what is hard' },
-  { at: 5.1, part: 'The fix', line: 'The words to say tonight' },
-  { at: 9.0, part: 'The fix', line: 'Settings, step by step' },
-  { at: 11.95, part: 'The fix', line: 'Jobs done in real life' },
-  { at: 16.65, part: 'The fix', line: 'Stars become screen time' },
-  { at: 18.2, part: 'The fix', line: 'A timer you start together' },
-  { at: 22.3, part: 'The system', line: 'A check in until it is sorted' },
-  { at: 26.8, part: 'The system', line: 'A real lesson for their age' },
-  { at: 28.0, part: 'The system', line: 'Mapped to the framework schools use' },
-  { at: 31.7, part: 'The system', line: 'A Passport they earn' },
+  { at: 0, part: 'The check in', line: 'We remember what you tried' },
+  { at: 2.95, part: 'The check in', line: 'Still hard? It stays on your list' },
+  { at: 5.7, part: 'The fix', line: 'DiGi finds the next thing to try' },
+  { at: 10.4, part: 'The fix', line: 'The words to say tonight' },
+  { at: 12.75, part: 'The fix', line: 'Phone settings, step by step' },
+  { at: 15.3, part: 'The fix', line: 'Jobs done in real life' },
+  { at: 19.6, part: 'The fix', line: 'Stars become screen time' },
+  { at: 23.5, part: 'Sorted', line: 'Going great, and it comes off your list' },
+  { at: 28.0, part: 'Every day', line: 'One path, ten minutes a day' },
+  { at: 33.3, part: 'The learning', line: 'A lesson for their age, mapped to school' },
+  { at: 38.2, part: 'The learning', line: 'A Passport to social media at 16' },
 ]
 
 // THE NOTIFICATIONS (Justin, 15 December 2026, after the banners that pop over
@@ -60,9 +67,8 @@ const CUES: { at: number; part: string; line: string }[] = [
 //   done:  lib/kid/day-store.ts
 // Change the wording there and it must change here.
 const NOTES: { from: number; to: number; title: string; body: string }[] = [
-  { from: 5.5, to: 8.7, title: 'Your words for this week 💬', body: '“The hard bit is always the stopping, so let’s decide the stopping before we start.” Tap for what to say if they push back.' },
-  { from: 14.6, to: 17.6, title: 'Ava is waiting for your yes', body: 'One job ticked today. One tap and the star lands.' },
-  { from: 23.0, to: 26.0, title: 'Ava finished all five today 🌟', body: 'Your jobs, A lesson, Ten minutes reading, Homework done, Move about.' }, // design-ok: the real push title, emoji and all (lib/kid/day-store.ts)
+  { from: 10.7, to: 12.6, title: 'Your words for this week 💬', body: '“The hard bit is always the stopping, so let’s decide the stopping before we start.” Tap for what to say if they push back.' },
+  { from: 17.2, to: 19.5, title: 'Ava is waiting for your yes', body: 'One job ticked today. One tap and the star lands.' },
 ]
 
 // WHAT DIGI CHECKS (Justin, 15 December 2026: glass pop ups "saying checking
@@ -71,13 +77,13 @@ const NOTES: { from: number; to: number; title: string; body: string }[] = [
 // thinking, these stack up over it. Each line is one DiGi itself shows while
 // it thinks (components/digi/ThinkingReassurance.tsx), where every line was
 // checked against what the code does. Reword there first, then here.
-const CHECKS_FROM = 2.5
-const CHECKS_TO = 5.3
+const CHECKS_FROM = 8.0
+const CHECKS_TO = 10.3
 const CHECKS: { at: number; line: string }[] = [
-  { at: 2.5, line: 'Checking our reviewed research first' },
-  { at: 3.1, line: 'What worked for other families' },
-  { at: 3.7, line: 'Never a flat yes or no' },
-  { at: 4.3, line: 'Every answer is checked afterwards' },
+  { at: 8.0, line: 'Checking our reviewed research first' },
+  { at: 8.5, line: 'What worked for other families' },
+  { at: 9.0, line: 'Never a flat yes or no' },
+  { at: 9.5, line: 'Every answer is checked afterwards' },
 ]
 
 const ROUND: React.CSSProperties = {
