@@ -434,3 +434,9 @@ and declined points are in plans/2026-12-15-homepage-four-reviews-plan.md.
 - The citation check corrected two lines at source in `device-issues.ts`: the Ofcom 23 percent counts nasty or hurtful treatment online or off (88 percent of those said online), and is from the 2025 to 2026 Children and Parents report; the 39 and 84 percent were Ofcom 2022 and are gone. Ofcom's one in ten is one in ten AI users, not of all 8 to 17s.
 - No Ofcom figure on being removed from a group chat exists; the guide uses the 33 percent added to a group without an invitation instead.
 - Ahrefs' failed crawl on 14 December was its free monthly credits running out (Justin's screenshot), nothing on the site. No spend.
+
+## 16 December 2026: hero film cover and varied camera
+
+- The film's poster and the advert's cover are now a drawn cover, "Explore Guided Childhood from 4 to 16" with the five Planet Friends and their stage ages (`make-cover.mjs`), at Justin's ask.
+- Shots no longer all push in: seven camera moves, a zoom through from a tapped stop, two blurred whips. Shot lengths unchanged, so no cue moved.
+- The `film-ad` link was added to `video_links` on Justin's yes. Detail in PR 2045.

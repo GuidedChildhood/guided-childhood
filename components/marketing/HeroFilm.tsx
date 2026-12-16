@@ -227,7 +227,7 @@ export default function HeroFilm({ photo, photoAlt }: { photo: string; photoAlt:
       <div className="hero-film-stage" style={{ position: 'relative', flex: '1 1 auto', minHeight: 0, background: 'var(--cream)', overflow: 'hidden' }}>
         {still ? (
           // eslint-disable-next-line @next/next/no-img-element
-          <img src="/hero-film/how-it-works.jpg" alt="The script card in the Guided Childhood app: Say this, with the words to use tonight" width={900} height={900} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
+          <img src="/hero-film/how-it-works.jpg" alt="Explore Guided Childhood from 4 to 16: the five Planet Friends, one for each stage" width={900} height={900} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
         ) : (
           <video
             ref={ref}
