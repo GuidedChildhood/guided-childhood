@@ -18,7 +18,9 @@ mkdirSync('intro', { recursive: true })
 const b64 = f => readFileSync(f).toString('base64')
 const font = b64('../2026-09-29-penny-smart-glasses/full/assets/fonts/captured-nunito_latin_wght_normal-s.p.1wzrasd95pxo_.woff2')
 const png = f => `data:image/png;base64,${b64(f)}`
-const LOGO = png('../../public/icons/icon-512.png')
+// The 3D DiGi on a white tile, not the flat app icon (Justin, same evening:
+// "the proper DiGi Pixar version").
+const ORB = png('../../public/digi-squad/friends/orbit.png')
 const DIGI = png('../../public/digi-squad/DiGi-star-3d.png')
 const PEB = png('../../public/digi-squad/friends/pebble.png')
 const BLO = png('../../public/digi-squad/friends/bloop.png')
@@ -32,9 +34,9 @@ const pic = src => `<div class="t pic"><img src="${src}"></div>`
 const cells = []
 let k = 0
 for (let i = 0; i < 25; i++) {
-  if (i === 12) cells.push(`<div class="t me"><img src="${LOGO}"></div>`)
+  if (i === 12) cells.push(`<div class="t me"><img src="${DIGI}"></div>`)
   else if (i === 3) cells.push(pic(PEB))
-  else if (i === 10) cells.push(pic(DIGI))
+  else if (i === 10) cells.push(pic(ORB))
   else if (i === 21) cells.push(pic(BLO))
   else cells.push(tile(APPS[k++]))
 }
@@ -45,7 +47,7 @@ html,body{margin:0}
 body{width:1080px;height:1080px;overflow:hidden;font-family:N;color:#1A1A2E;background:linear-gradient(#F9F8F6 62%,#FEF7E0);position:relative}
 .abs{position:absolute;will-change:transform,opacity}
 #logo{left:390px;top:390px;width:300px;height:300px;border-radius:70px;overflow:hidden;box-shadow:0 34px 60px -26px rgba(26,26,46,.5)}
-#logo img{width:100%;height:100%;display:block}
+#logo{background:#fff;display:flex;align-items:center;justify-content:center}#logo img{width:82%;height:82%;object-fit:contain;display:block}
 #line{left:0;top:236px;width:1080px;text-align:center;font-weight:900;font-size:108px;line-height:1.36;white-space:nowrap;letter-spacing:-.035em}
 #line span{display:inline-block;will-change:transform,opacity}
 #line img{height:128px;vertical-align:-30px;margin:0 6px}
@@ -53,11 +55,11 @@ body{width:1080px;height:1080px;overflow:hidden;font-family:N;color:#1A1A2E;back
 #grid{left:-60px;top:-60px;width:1200px;height:1200px;display:grid;grid-template-columns:repeat(5,1fr);place-items:center}
 .t{width:150px;height:150px;border-radius:38px;display:flex;align-items:center;justify-content:center;box-shadow:0 18px 30px -18px rgba(26,26,46,.5);will-change:transform,opacity}
 .t.pic{background:none;box-shadow:none}.t.pic img{width:170px;height:170px;object-fit:contain}
-.t.me{overflow:hidden;width:176px;height:176px;border-radius:42px}.t.me img{width:100%;height:100%}
+.t.me{overflow:hidden;width:176px;height:176px;border-radius:42px}.t.me{background:#fff}.t.me img{width:82%;height:82%;object-fit:contain}
 </style>
 <div id="grid" class="abs">${cells.join('')}</div>
 <div id="line" class="abs"><span>Guided</span> <span><img src="${DIGI}"></span> <span>Childhood</span><br><span>gets</span> <span>your</span> <span>child</span> <span><img src="${NOV}"></span><br><span>ready</span> <span>for</span> <span>social</span><br><span>media</span> <span>by</span> <span class="six">16</span></div>
-<div id="logo" class="abs"><img src="${LOGO}"></div>
+<div id="logo" class="abs"><img src="${DIGI}"></div>
 <script>
 const cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v))
 const out=x=>1-Math.pow(1-cl(x),3)

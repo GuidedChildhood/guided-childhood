@@ -248,3 +248,36 @@ ours (`make-intro.mjs`, 4.5 seconds, before the hand on the homepage):
 
 The homepage film is 70.5 seconds. The advert cut uses this opening in place of
 the hand on the homepage and is 44 seconds.
+
+## The cover and the camera (16 December, evening)
+
+Justin: "should we have a better thumbnail that says explore the Guided
+Childhood from 4 to 16", and "we always zoom in, are there better types of cuts
+or zooms".
+
+- **The cover.** `make-cover.mjs` draws it: "Explore Guided Childhood from 4 to
+  16", the two ages as butter badges, the five Planet Friends on their stage
+  colours with the ages the homepage's stage cards print. Square for the
+  homepage poster, tall for the advert's cover. It replaces a frame lifted from
+  the middle of the film.
+- **The camera.** `cam` in `build10.sh` has seven moves (push, pull back, drift
+  left or right, tilt up or down, a snap in) and neighbouring shots never share
+  one. A tapped stop on the path zooms through into the part it opens, and two
+  chapter changes are a blurred whip. No shot changed length, so the cues in
+  `HeroFilm.tsx` did not move.
+- **Later that evening.** Justin prefers the adult hand, so every press now uses
+  it (the job tick and the lesson answer were the child's hand). The opening
+  logo, the middle of the app grid and the cover carry the 3D DiGi, not the flat
+  app icon. The signature line under the 16 on the small passport is hidden in
+  the recording (`make-mini.mjs`); the component in the app is unchanged.
+- **The passport's cover.** Justin: "a bold title, Guided Childhood Passport,
+  glistening gold writing like a real passport cover". This one is a change to
+  the app, not only the film: `PassportCover` takes `foilTitle`, and
+  `PassportMini` sets it and runs one glint across the letters before the cover
+  opens. The other covers (stage check result, order card) are unchanged and
+  still read "Digital Childhood Passport".
+- **A pop up for each page.** Justin: "just a pop up for each page, what each
+  stage means, key points". `make-pops.mjs` draws five glass cards (stage, ages,
+  device, three key points), every word from the homepage's own stage cards
+  (`HOME_STAGES` in `app/page.tsx`). `build10.sh` raises one under each page of
+  the small passport as it lands. Film only.

@@ -43,4 +43,4 @@ ffmpeg -v error -y -f lavfi -i color=c=0xFFFBEE:s=1080x1920:r=30:d=44 -i $A/squa
  -i music/bed.mp3 -i music/bed.mp3 \
  -filter_complex "${G}[b20]format=yuv420p[v];[22:a][23:a]acrossfade=d=3,afade=t=in:d=0.5,afade=t=out:st=41.5:d=2.4,volume=0.8[a]" \
  -map "[v]" -map "[a]" -t 44 -c:v libx264 -crf 21 -preset slow -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart $OUT/hero-film-ad.mp4
-ffmpeg -v error -y -ss 2.6 -i $OUT/hero-film-ad.mp4 -frames:v 1 -q:v 3 $OUT/hero-film-ad-cover.jpg
+ffmpeg -v error -y -i cut10/cover-tall.png -q:v 2 $OUT/hero-film-ad-cover.jpg

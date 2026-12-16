@@ -15,8 +15,11 @@ import Image from 'next/image'
 // stay ghosted in foil, so the cover itself fills up as the stages do.
 
 export default function PassportCover({
-  kid, stamped = [], width = 214, tilt = -2,
+  kid, stamped = [], width = 214, tilt = -2, foilTitle = false,
 }: {
+  /** The bold foil title, Guided Childhood Passport, as on a real passport's
+   *  cover. The small passport sets it; its timeline runs the glint. */
+  foilTitle?: boolean
   kid?: string | null
   /** Stage numbers 1 to 5 already stamped. */
   stamped?: number[]
@@ -39,14 +42,27 @@ export default function PassportCover({
       WebkitPrintColorAdjust: 'exact', printColorAdjust: 'exact',
     }}>
       <div>
-        {!tiny && <div style={{ fontFamily: 'var(--font-mono)', fontSize: width < 180 ? 9 : 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.3em', textTransform: 'uppercase', color: 'var(--terracotta)' }}>
+        {/* Justin, 16 December 2026: the cover needs "a bold title, Guided
+            Childhood Passport, glistening gold writing like a real passport
+            cover". Stamped foil: the gold tokens run light to dark across the
+            letters, and PassportMini slides that band once to make the glint.
+            design-ok: foil lettering on a passport cover, gold tokens only. */}
+        {foilTitle && <div data-foil style={{
+          fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: Math.max(11, Math.round(26 * scale)), lineHeight: 1.05, letterSpacing: '0.01em',
+          backgroundImage: 'linear-gradient(100deg, var(--terracotta-dark) 0%, var(--terracotta) 32%, var(--terracotta-lt) 50%, var(--terracotta) 68%, var(--terracotta-dark) 100%)',
+          backgroundSize: '260% 100%', backgroundPosition: '50% 0', WebkitBackgroundClip: 'text', backgroundClip: 'text', color: 'transparent', // design-ok: gold foil lettering on the passport cover, as a real passport has
+        }}>
+          Guided<br />Childhood
+          <span style={{ display: 'block', marginTop: Math.max(3, Math.round(6 * scale)), fontFamily: 'var(--font-mono)', fontWeight: 700, fontSize: Math.max(7, Math.round(13 * scale)), letterSpacing: '0.32em', marginRight: '-0.32em', textTransform: 'uppercase' }}>Passport</span>
+        </div>}
+        {!foilTitle && !tiny && <div style={{ fontFamily: 'var(--font-mono)', fontSize: width < 180 ? 9 : 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.3em', textTransform: 'uppercase', color: 'var(--terracotta)' }}>
           Digital Childhood Passport
         </div>}
-        <div style={{ width: 36 * scale, height: 1.5, background: 'var(--passport-foil-rule)', margin: '8px auto 0' }} />
+        <div style={{ width: 36 * scale, height: 1.5, background: 'var(--passport-foil-rule)', margin: `${foilTitle && tiny ? 5 : 8}px auto 0` }} />
       </div>
       <div>
         <div style={{
-          width: 58 * scale, height: 58 * scale, borderRadius: '50%', margin: `0 auto ${12 * scale}px`,
+          width: 58 * scale * (foilTitle && tiny ? 0.8 : 1), height: 58 * scale * (foilTitle && tiny ? 0.8 : 1), borderRadius: '50%', margin: `0 auto ${12 * scale}px`,
           border: '2px solid var(--passport-foil)', boxShadow: 'inset 0 0 0 3px var(--passport-foil-wash)',
           display: 'flex', alignItems: 'center', justifyContent: 'center',
         }}>
