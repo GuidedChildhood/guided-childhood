@@ -276,3 +276,8 @@ or zooms".
   `PassportMini` sets it and runs one glint across the letters before the cover
   opens. The other covers (stage check result, order card) are unchanged and
   still read "Digital Childhood Passport".
+- **A pop up for each page.** Justin: "just a pop up for each page, what each
+  stage means, key points". `make-pops.mjs` draws five glass cards (stage, ages,
+  device, three key points), every word from the homepage's own stage cards
+  (`HOME_STAGES` in `app/page.tsx`). `build10.sh` raises one under each page of
+  the small passport as it lands. Film only.

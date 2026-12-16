@@ -194,9 +194,17 @@ ffmpeg -v error -y -loop 1 -i cardkit/bg.png -loop 1 -i cardkit/recap-1.png -loo
 # THE LAST SHOT: the small passport from the passport page (PassportMini, the
 # real component, recorded frame by frame into mini/), slowed to 0.8 speed. It
 # opens a page a stage, each friend stamped, and rests on sixteen, signed.
-ffmpeg -v error -y -loop 1 -i cardkit/bg.png -framerate 30 -i mini/f%03d.png -filter_complex \
+# A pop up rises under each page as it lands (make-pops.mjs): the stage's
+# ages, its device and its three key points, in the homepage's own words.
+POPS=""; PF=""; prev="[f0]"; k=1
+for a in 2.0 3.3 4.6 5.9 7.2; do
+ POPS="$POPS -loop 1 -i cardkit/pop-$k.png"
+ PF="$PF[$((k+1)):v]format=rgba,fade=t=in:st=$a:d=0.18:alpha=1,fade=t=out:st=$(echo "$a+1.08" | bc):d=0.15:alpha=1[p$k];${prev}[p$k]overlay=x=0:y='770+34*pow(1-clip((t-$a)/0.3,0,1),3)':enable='between(t,$a,$(echo "$a+1.25" | bc))'[f$k];"
+ prev="[f$k]"; k=$((k+1))
+done
+ffmpeg -v error -y -loop 1 -i cardkit/bg.png -framerate 30 -i mini/f%03d.png $POPS -filter_complex \
  "[0:v]fps=30,crop=1080:1080:60:60[bg];[1:v]setpts=1.25*PTS,fps=30,scale=1360:-1:flags=lanczos,format=rgba,fade=t=in:st=0:d=0.4:alpha=1,tpad=stop_mode=clone:stop_duration=3[m];\
-  [bg][m]overlay=x=-412:y='20+40*pow(1-min(t/0.6,1),3)':shortest=1[f];\
+  [bg][m]overlay=x=-412:y='20+40*pow(1-min(t/0.6,1),3)':shortest=1[f0];${PF}${prev}null[f];\
   [f]scale=w='2*trunc(540*(1+0.06*(1-cos(PI*min(t/9.5,1)))/2))':h=-1:eval=frame:flags=bicubic,crop=1080:1080,setsar=1[v]" \
  -map "[v]" -t 9.3 $X $W/pm.mp4
 
