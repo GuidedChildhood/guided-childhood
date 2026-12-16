@@ -163,3 +163,23 @@ needs to grip, and the check in screen sat off centre in the phone.
 - `screens/checkin-ask-before.png` and `-after.png` are recut from
   `followup.mp4` with a vertical scroll only. The old ones had been shifted
   sideways to put the button under the thumb, which left the page off centre.
+
+## Ninth cut (16 December 2026): the path is the spine
+
+Justin on the eighth: after the opening show the path, open each part from its
+stop on the path, show the lessons by class, and end on the small passport
+flicking open slowly, a page a stage, each friend stamped, with the years.
+`build9.sh`, 56 seconds.
+
+- Opening, then the path on Home scrolls past. A butter ring opens on a stop
+  (`node()`, `cardkit/ring-*.png`) and the part it leads to follows: Check in,
+  Ask DiGi, The words, Quests, Passport.
+- New real screens: `screens/lessons-classes.png` (`/dev/lessons-filter?name=Ava`,
+  the Social Media Ready module and the lessons with their key stage) and
+  `screens/passport-years.png` (`/dev/passport-howto?name=Ava`, a page for
+  every stage with its school year).
+- The last shot is the real small passport (`PassportMini`) with all five
+  pages stamped, recorded frame by frame by `make-mini.mjs` and played at 0.8
+  speed. The years sit in the page captions, taken from the passport page.
+- Out, to keep the length: the settings guide, the day's tick, the lesson
+  title and two follow up shots.

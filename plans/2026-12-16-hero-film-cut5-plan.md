@@ -21,3 +21,9 @@ lessons table); the film is 6 seconds longer than cut four.
 1. Study three of Apple's own how to films (from apple.com) frame by frame.
 2. Take structure only: upward travel between beats, a three panel recap before the Passport, accent colour on caption key words.
 3. Rebuild (`build7.sh`), move the last cues in `HeroFilm.tsx`, check in the page at phone width, send to Justin.
+
+## Ninth cut: the path as the spine
+
+1. Opening, then the path; a ring on each stop opens its part (check in, DiGi, words, quests, Passport).
+2. Lessons by age and key stage from the real lessons browser; the Passport page with its school years.
+3. End on the real small passport opening a page a stage, recorded frame by frame; captions carry the years.
