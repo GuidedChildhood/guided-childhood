@@ -36,7 +36,7 @@ import { STAGE_CHARACTERS } from '@/lib/content/stage-characters'
 const INTRO_MS = 1900
 const INTRO = { part: 'The goal', line: 'More of this, less of the fight' }
 
-// Start times follow the join in videos/2026-12-15-hero-film/build7.sh (the sixth cut re-finished
+// Start times follow the join in videos/2026-12-15-hero-film/build8.sh (the sixth cut re-finished
 // the fifth as cards on cream, cut on a half second grid; the seventh adds the recap).
 //
 // THE FIFTH CUT (Justin, 16 December 2026): open on the check in that
@@ -49,25 +49,30 @@ const INTRO = { part: 'The goal', line: 'More of this, less of the fight' }
 // words of each line carry the accent colour (`em`), and a three panel recap
 // sits before the Passport (videos/2026-12-15-hero-film/build7.sh).
 const CUES: { at: number; part: string; line: string; em?: string }[] = [
-  { at: 0, part: 'The check in', line: 'We remember what you tried', em: 'remember' },
-  { at: 2.5, part: 'The check in', line: 'Still hard? It stays on your list', em: 'stays on your list' },
-  { at: 5.5, part: 'The fix', line: 'DiGi finds the next thing to try', em: 'the next thing' },
-  { at: 10.5, part: 'The fix', line: 'The words to say tonight', em: 'words to say' },
-  { at: 13.0, part: 'The fix', line: 'Phone settings, step by step', em: 'step by step' },
-  { at: 15.5, part: 'The fix', line: 'Jobs done in real life', em: 'real life' },
-  { at: 20.0, part: 'The fix', line: 'Stars become screen time', em: 'screen time' },
-  { at: 24.5, part: 'Sorted', line: 'Going great, and it comes off your list', em: 'comes off your list' },
-  { at: 29.0, part: 'Every day', line: 'One path, ten minutes a day', em: 'ten minutes' },
-  { at: 34.0, part: 'The learning', line: 'Lessons for every age, mapped to school', em: 'mapped to school' },
-  { at: 39.0, part: 'In short', line: 'One loop, all the way to 16', em: 'all the way to 16' },
+  // THE EIGHTH CUT opens on the fight in the parent's own words (the line the
+  // example parent types to DiGi later in the film), answered by the three
+  // panels the film also closes on. Justin: "the first screen needs to grip".
+  { at: 0, part: 'The fight', line: 'Sound familiar?', em: 'familiar' },
+  { at: 2.5, part: 'The way out', line: 'Here is how it works', em: 'how it works' },
+  { at: 4, part: 'The check in', line: 'We remember what you tried', em: 'remember' },
+  { at: 6.5, part: 'The check in', line: 'Still hard? It stays on your list', em: 'stays on your list' },
+  { at: 9.5, part: 'The fix', line: 'DiGi finds the next thing to try', em: 'the next thing' },
+  { at: 14.5, part: 'The fix', line: 'The words to say tonight', em: 'words to say' },
+  { at: 17, part: 'The fix', line: 'Phone settings, step by step', em: 'step by step' },
+  { at: 19.5, part: 'The fix', line: 'Jobs done in real life', em: 'real life' },
+  { at: 24, part: 'The fix', line: 'Stars become screen time', em: 'screen time' },
+  { at: 28.5, part: 'Sorted', line: 'Going great, and it comes off your list', em: 'comes off your list' },
+  { at: 33, part: 'Every day', line: 'One path, ten minutes a day', em: 'ten minutes' },
+  { at: 38, part: 'The learning', line: 'Lessons for every age, mapped to school', em: 'mapped to school' },
+  { at: 43, part: 'In short', line: 'One loop, all the way to 16', em: 'all the way to 16' },
   // THE GOAL, in Justin's words (16 December 2026): the law holds social
   // media back until 16, so on that day they are ready, with a Passport that
   // shows they were taught and prepared. No cliff edge. The film holds on the
   // Passport cover, "The journey to 16", so the last line stays under it. The
   // Passport line says what it records (what they learned), never an outcome
   // promised for a child.
-  { at: 42.0, part: 'The goal', line: 'A Passport that shows what they have learned', em: 'what they have learned' },
-  { at: 44.3, part: 'The goal', line: 'Social media opens at 16. No cliff edge.', em: 'No cliff edge.' },
+  { at: 46, part: 'The goal', line: 'A Passport that shows what they have learned', em: 'what they have learned' },
+  { at: 48.3, part: 'The goal', line: 'Social media opens at 16. No cliff edge.', em: 'No cliff edge.' },
 ]
 
 // THE NOTIFICATIONS (Justin, 15 December 2026, after the banners that pop over
@@ -80,8 +85,8 @@ const CUES: { at: number; part: string; line: string; em?: string }[] = [
 //   done:  lib/kid/day-store.ts
 // Change the wording there and it must change here.
 const NOTES: { from: number; to: number; title: string; body: string }[] = [
-  { from: 10.9, to: 12.8, title: 'Your words for this week 💬', body: '“The hard bit is always the stopping, so let’s decide the stopping before we start.” Tap for what to say if they push back.' },
-  { from: 17.6, to: 19.8, title: 'Ava is waiting for your yes', body: 'One job ticked today. One tap and the star lands.' },
+  { from: 14.9, to: 16.8, title: 'Your words for this week 💬', body: '“The hard bit is always the stopping, so let’s decide the stopping before we start.” Tap for what to say if they push back.' },
+  { from: 21.6, to: 23.8, title: 'Ava is waiting for your yes', body: 'One job ticked today. One tap and the star lands.' },
 ]
 
 // WHAT DIGI CHECKS (Justin, 15 December 2026: glass pop ups "saying checking
@@ -90,13 +95,13 @@ const NOTES: { from: number; to: number; title: string; body: string }[] = [
 // thinking, these stack up over it. Each line is one DiGi itself shows while
 // it thinks (components/digi/ThinkingReassurance.tsx), where every line was
 // checked against what the code does. Reword there first, then here.
-const CHECKS_FROM = 8.0
-const CHECKS_TO = 10.4
+const CHECKS_FROM = 12.0
+const CHECKS_TO = 14.4
 const CHECKS: { at: number; line: string }[] = [
-  { at: 8.2, line: 'Checking our reviewed research first' },
-  { at: 8.7, line: 'What worked for other families' },
-  { at: 9.2, line: 'Never a flat yes or no' },
-  { at: 9.7, line: 'Every answer is checked afterwards' },
+  { at: 12.2, line: 'Checking our reviewed research first' },
+  { at: 12.7, line: 'What worked for other families' },
+  { at: 13.2, line: 'Never a flat yes or no' },
+  { at: 13.7, line: 'Every answer is checked afterwards' },
 ]
 
 const ROUND: React.CSSProperties = {
@@ -162,7 +167,7 @@ export default function HeroFilm({ photo, photoAlt }: { photo: string; photoAlt:
     setSound(!sound)
   }
 
-  const shown: { part: string; line: string; em?: string } = still ? CUES[1] : intro ? INTRO : CUES[cue]
+  const shown: { part: string; line: string; em?: string } = still ? CUES[3] : intro ? INTRO : CUES[cue]
   const emAt = shown.em ? shown.line.indexOf(shown.em) : -1
   const playLabel = ended ? 'Play the film again' : playing ? 'Pause the film' : 'Play the film'
 

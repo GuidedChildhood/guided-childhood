@@ -150,3 +150,16 @@ and Nunito (`build7.sh`, 46.5 seconds):
 
 Not taken: their length. Ours is still more than twice as long as theirs; a
 twenty second version means dropping shots, which is Justin's call.
+
+## Eighth cut (16 December 2026): the opening, and the check in sat straight
+
+Justin on the seventh: he loves "Check in. Fix it. Learn.", the first screen
+needs to grip, and the check in screen sat off centre in the phone.
+`build8.sh`, 50.5 seconds.
+
+- Opens on "Screens off. Same fight, every single day." (the line the example
+  parent types to DiGi later in the film), then the three panels rise over it.
+  The film closes on the same three panels.
+- `screens/checkin-ask-before.png` and `-after.png` are recut from
+  `followup.mp4` with a vertical scroll only. The old ones had been shifted
+  sideways to put the button under the thumb, which left the page off centre.

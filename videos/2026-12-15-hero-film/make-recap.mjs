@@ -20,4 +20,14 @@ for (const p of P) {
   await pg.evaluate(() => document.fonts.ready)
   await pg.screenshot({ path: `cardkit/recap-${p.n}.png` })
 }
+// The opening (eighth cut): the fight in the parent's own words, the line the
+// example parent types to DiGi later in the film, one line a plate.
+const t = await b.newPage({ viewport: { width: 1080, height: 190 } })
+const L = [['Screens off.', '#1A1A2E'], ['Same fight,', '#1A1A2E'], ['every single day.', '#713F12']]
+for (let i = 0; i < L.length; i++) {
+  await t.setContent(`<style>@font-face{font-family:N;src:url(data:font/woff2;base64,${font});font-weight:200 1000}
+  html,body{margin:0;background:transparent}body{width:1080px;height:190px;display:flex;align-items:center;justify-content:center;font-family:N;font-weight:900;font-size:124px;letter-spacing:-.03em;color:${L[i][1]}}</style>${L[i][0]}`)
+  await t.evaluate(() => document.fonts.ready)
+  await t.screenshot({ path: `cardkit/open-${i + 1}.png`, omitBackground: true })
+}
 await b.close()
