@@ -33,20 +33,12 @@ when `npm run context-guard` says this file is over budget. Nothing is deleted.
 | `plans/decisions-archive/2026-09.md` | 2026-09-01 to 2026-09-30 | 297 |
 | `plans/decisions-archive/2026-10.md` | 2026-10-01 to 2026-10-22 | 128 |
 | `plans/decisions-archive/2026-11.md` | 2026-11-01 to 2026-11-30 | 234 |
-| `plans/decisions-archive/2026-12.md` | 2026-12-01 to 2026-12-12 | 91 |
+| `plans/decisions-archive/2026-12.md` | 2026-12-01 to 2026-12-14 | 99 |
 
 ## The last 120 decisions
 
 Titles only. Open the archive at the line number in its own index for the full entry.
 
-- 2026-11-28 · 28 November 2026: the upgrade page answers "why not a chatbot" first · `plans/decisions-archive/2026-11.md`
-- 2026-11-28 · 28 November 2026: eleven more games in the app safety guide, ahead of Christmas · `plans/decisions-archive/2026-11.md`
-- 2026-11-28 · 28 November 2026: nine social and AI apps in the safety guide · `plans/decisions-archive/2026-11.md`
-- 2026-11-28 · 28 November 2026: age pages for the phone question and the screen time question · `plans/decisions-archive/2026-11.md`
-- 2026-11-28 · 28 November 2026: the Christmas set, three search pages · `plans/decisions-archive/2026-11.md`
-- 2026-11-28 · 28 November 2026: DiGi reads photos, behind a gate, and the model trial says switch or keep · `plans/decisions-archive/2026-11.md`
-- 2026-11-28 · 28 November 2026: "Is this OK?" from a screenshot · `plans/decisions-archive/2026-11.md`
-- 2026-11-28 · 28 November 2026: "Something happened", the bad night entry · `plans/decisions-archive/2026-11.md`
 - 2026-11-28 · 28 November 2026: app check before they download · `plans/decisions-archive/2026-11.md`
 - 2026-11-29 · 29 November 2026: a founder's SEO playbook, weighed · `plans/decisions-archive/2026-11.md`
 - 2026-11-29 · 29 November 2026: the RSHE scheme that goes home, Phase 1 · `plans/decisions-archive/2026-11.md`
@@ -159,6 +151,14 @@ Titles only. Open the archive at the line number in its own index for the full e
 - 2026-12-12 · 12 December 2026: cold school emails stay on Mailchimp for now; a Sales Navigator pack for Justin to run by hand · `plans/decisions-archive/2026-12.md`
 - 2026-12-12 · 12 December 2026: Quests suggests what to add and why; free week back moves to the first win back · `plans/decisions-archive/2026-12.md`
 - 2026-12-12 · 12 December 2026: the plan is ready screen leads with their answers, the RSHE promise and the road to 16 · `plans/decisions-archive/2026-12.md`
+- 2026-12-14 · 2026-12-14, animated 1.4 made fully animated and checked against the lesson data · `plans/decisions-archive/2026-12.md`
+- 2026-12-14 · 2026-12-14, the 1.4 slides say what the film says (migration 433) · `plans/decisions-archive/2026-12.md`
+- 2026-12-14 · 14 December 2026: the account step asks for the email alone first; the share names the class WhatsApp group · `plans/decisions-archive/2026-12.md`
+- 2026-12-14 · 14 December 2026: weekly search, the ban question on every app page · `plans/decisions-archive/2026-12.md`
+- 2026-12-14 · 14 December 2026: search audit, the small fixes; the guides rewrite waits for Justin · `plans/decisions-archive/2026-12.md`
+- 2026-12-14 · 2026-12-14, the weekly lesson film series is planned, 1.4 leads it · `plans/decisions-archive/2026-12.md`
+- 2026-12-14 · 14 December 2026: guides become full answers, five a week; one script shown in full · `plans/decisions-archive/2026-12.md`
+- 2026-12-14 · 14 December 2026: the AI visibility checker asks the real engines · `plans/decisions-archive/2026-12.md`
 
 ## Not yet rolled (the last 2 days, in full)
 
@@ -174,75 +174,6 @@ stamp and stage by stage", because one film counts towards the passport and does
 not earn a stage. Two DiGi faults in the cut already unlisted on YouTube (a
 smeared face in the goodbye, a blob at hello) are repaired in every local cut, so
 the unlisted one must not go public. `content/child-films/series-song/README.md`.
-
-## 2026-12-14, animated 1.4 made fully animated and checked against the lesson data
-
-- Justin approved about 530 credits. Built from 44 Kling 3.0 pro shots, each
-  started from our own stills. Every beat now moves; the only stills are the
-  two pause cards.
-- The lesson data check is in `lesson-data-check.md`. Three gaps are closed by
-  new DiGi lines: the feeling is a helper, telling isn't telling tales, and
-  tell the first time.
-- Still waiting on Justin:
-  - his yes for the slide wording change (a database change);
-  - his watch with the sound on.
-- Nothing is live. PR 1950.
-
-## 2026-12-14, the 1.4 slides say what the film says (migration 433)
-
-- Justin said yes. The live 1.4 slides ("When screens make you sad") now teach
-  "turn it over, go and tell" and the "uh oh feeling", called a helper. They
-  used to teach "stop and tell", "tummy feeling" and "superpower". The change
-  is phrase swaps only, with a guard on the old words. Applied live.
-- Still open: "stop and tell" is in 10 other live lessons, including the
-  Foundation lesson "The stop and tell rule". It is Justin's call whether to
-  bridge the two names or leave them.
-
-## 14 December 2026: the account step asks for the email alone first; the share names the class WhatsApp group
-
-- Why: 19 Nov to 14 Dec, UK, about 30 parents reached their plan, 3 opened the account step, none finished, and the 4 accounts PostHog holds were 20 second walk throughs from abroad. The share link had never been opened. Traffic report: `reports/Traffic beyond Google search.md` (parent groups first, press second, schools and Safer Internet Day third, no volume blog, no paid until a free route signs someone up).
-- The account step is two beats: the email alone (the lead is saved with the answers at once), then the password, optional name and optional month. Still three boxes. New events `account_email_saved` and `account_error` (fixed kind, never the message).
-- The share reads "Send this to your class WhatsApp group", shows the exact message first, and counts taps. Same link, same place after the door.
-- Parked: magic link sign in, until the one box step has a fortnight of numbers. Read on 28 December. Plan: plans/2026-12-14-share-and-signup-plan.md. PR 1993 (the plan and research went in 1990).
-
-## 14 December 2026: weekly search, the ban question on every app page
-
-- Two of the three questions Muse said the connector must answer missed the library: "How long should they be on there?" found no script and "been on there too long" found "Too young for a first social media account" on the word too. Justin: "1 yes". A time question now leads with the free ending script for the child's age (lib/muse/time-intent.ts) and the Muse matcher drops too, long and much. Muse only, DiGi in the app and the Meta submission are untouched. The model written answers are still unread, there is no key in a cloud session. No migration.
-
-## 14 December 2026: search audit, the small fixes; the guides rewrite waits for Justin
-
-- Audit in research_notes/Search review December 2026/audit.md. Nothing blocks the guides: they are thin (median 136 words of their own) and shaped like a door into the stage check, and most likely not indexed.
-- Built: robots closes `/starter-pack?age=`, `?app=` and `?worry=` (1,282 handoff addresses against 287 real pages; `?src=`, `?utm_` and `?next=` stay open because LinkedIn and Facebook read robots before a link preview). Guides carry the founder as author, a published date and the author card. App pages date their sitemap entry by the later of the facts check and `APP_PAGES_REVISED`. `en-GB`, noindex on the sign in pages, canonical on `/say/<id>`.
-- Waiting on Justin: rewriting the 19 short guides to a full answer with one script shown in full, which moves the free and paid line. Parked to after 7 January: an /about page, the age pages still 62 percent their hub (decide 20 January).
-- Plan: plans/2026-12-14-search-small-fixes-plan.md. PR 1994.
-### 14 Dec 2026: The Phone Is Not The Worry series drafted; crinkled paper is the evidence default
-- Justin asked for a controversial but fact checked review of Haidt on TRIGGERnometry (12 Dec), built into a start, middle and end series on every platform. Pack: content/packs/2026-12-14-phone-is-not-the-worry/ (six LinkedIn posts, newsletter, family IG and FB, Shorts, quote cards, one page close, ChatGPT prompt). All DRAFT, none approved. Posture: concede first, criticise claims never motive, ban neutral.
-- Real clips are allowed under fair dealing (Justin, 14 Dec): 5 to 15 seconds, attributed, always followed by longer commentary, Justin's channels only. Rules in the pack's clip-sheet.md. No timestamps yet.
-- Metricool read (read only): the crinkled paper carousel as a Reel did 1,237 views against a median Reel of about 137, so it is the default for evidence stories, Instagram Reel first, LinkedIn text still leads. Recorded in config/content-engine.json and content/analytics/visual-performance-2026-12-14.md. One piece, so reviewed at two weeks.
-- Post 4 uses the same Ofcom 81% as GDC 104; do not run both in one week. Matt Gray and Donnelly early growth: content/linkedin/matt-gray-and-donnelly-early-growth.md.
-- Justin, 14 Dec, in his own words: "everything straight away as checked all". The ChatGPT prompt now tells ChatGPT to schedule everything in Drive since 3 Dec in Metricool from 27 Dec (Instagram, TikTok and Facebook daily, LinkedIn every other day), holding only a piece with a wrong number, a misquote, a feature that does not exist, or a missing asset. Existing scheduled posts are not touched.
-- Justin, 14 Dec: "render the carousels and put in drive". The four paper carousels (A to D) are rendered by our engine (slides, LinkedIn PDF, feed motion, portrait Reel) and sit in the Drive subfolder "Carousels rendered". ChatGPT does the Shorts, quote cards and clip films, never a remake of the carousels.
-- Justin, 14 Dec, wants out of the chain: ChatGPT checks Drive every day at 14:30 UK, uploads anything titled CLAUDE REVIEWED and NOT POSTED YET that is not in Metricool, books it with publishing on, and keeps a METRICOOL LOG doc. Four holds only (wrong number, misquote, feature that does not exist, missing asset). Rules: content/analytics/chatgpt-engine-rules.md section 5; config scheduling.standingRoutine; publishing is on for the pieces that routine books, newsletters stay manual; the manifest master switch E_automatic_publishing stays off (a guard requires exactly on or off). Claude's review title is now the only gate.
-
-### 14 December 2026: the autonomous content loop, permanent
-- Justin: he is no longer the messenger between Claude and ChatGPT; Drive is the control centre. Claude owns research to finished production and saves each finished piece to Drive titled CLAUDE REVIEWED and NOT POSTED YET, with copy, first comment, platform, sources, media links and restrictions. ChatGPT checks at 14:30 UK daily and schedules with automatic publishing enabled.
-- permissions.E_automatic_publishing is now "on" by his instruction (two radar tests now follow the switch instead of assuming off). Claude reads METRICOOL LOG before new content each day, answers in a Drive doc CLAUDE REPLY, keeps 14 days of reserve, and works the unpublished backlog the same way. Fridays: FRIDAY FEEDBACK applied to next week.
-- Justin is involved only for strategy, unresolved facts, paid spend, real publishing failures and newsletters. Standing instructions: .claude/skills/content-engine/autonomous-loop.md; config autonomousLoop; scheduled task "Daily content engine loop". PR 1991.
-
-## 2026-12-14, the weekly lesson film series is planned, 1.4 leads it
-
-- Justin wants every lesson made like the animated 1.4, one a week, on YouTube,
-  Instagram, Facebook, the app and the passport. Plan:
-  `plans/2026-12-14-weekly-lesson-film-series-plan.md`.
-- A made for kids film has no end screens, cards or comments, so the way on is
-  a series playlist, the description and DiGi saying it. The film never sells;
-  the stage check sits in the description and on a small card for the grown up.
-- 1.4 has a public cut, a thumbnail, subtitles and its words
-  (`youtube-post.md`). It goes up unlisted first.
-- Open for Justin: the sung opening (it changes the no music rule), the app
-  swap, and a standing weekly credit figure. PR 1996.
-- 1.4 is on YouTube unlisted: https://youtu.be/8TG9pCCYLnY. Made for kids,
-  thumbnail and subtitles on, YouTube's checks clean. Public on Justin's word.
 
 ## 15 December 2026: YouTube growth is checked weekly, judged at 100 views
 
@@ -267,24 +198,11 @@ the unlisted one must not go public. `content/child-films/series-song/README.md`
 - Migration 434 (digi_casebook, service role only, seeded as drafts). Justin reads them at /dashboard/insights/casebook, edits a line if needed, approves; the edit is held to the same rules. The founder sign in replaced the plan's signed link: no email needed, a forwarded link decides nothing.
 - DiGi sees the one or two nearest approved answers as examples, never rules, and never on a crisis, safeguarding, photo, app check or setup turn. Off until DIGI_CASEBOOK=on, which waits for the evals run both ways (Day 15). PR 2003.
 
-## 14 December 2026: guides become full answers, five a week; one script shown in full
-
-- Justin: "yes". Search Console the same day: `/guides/screen-time-arguments` is "Discovered, currently not indexed" (in the sitemap, linked from home, never fetched). Crawl stats show nothing technical in the way: 98.7 percent OK, 5.5 percent of requests are discovery. It is a judgement on the pages.
-- Week 1: screen-time-arguments, meltdown-when-screen-time-ends, phone-in-bedroom-at-night, when-should-my-child-get-a-phone, what-age-social-media. About 650 words each (from about 250): steps for tonight, by age, what makes it worse, and one script with say this and not this.
-- The free and paid line has not moved. The script block shows what `/say/<id>` already shows anyone; the comeback and the rest stay in the app. It is read from the scripts table at build time, never written into the page.
-- Every figure went back to its primary source. Four were reworded (Hiniker is ages one to five by parent diary; Carter is "linked to"; four in ten under 13s is Ofcom 2025; no TikTok specific set up figure exists, so the 2022 all platform one is used).
-- The remaining 14 follow five a week. No new pages, so the pause to 7 January stands. Read on 24 December: are the five indexed.
-- Plan: plans/2026-12-14-guides-full-answer-plan.md. PR 1999.
-
 ## 15 December 2026: the weekly digest's counts agree, and a long page gets a way through
 
 - Root cause shown to Justin first: the digest is per family (his 18 August rule) and no child's data crossed. The row said "0 of 80 done" and the pace line "79 left" because the big check was in one and not the other. One count now (`pageLeft`, lib/pathway/page-count.ts), read by the digest and the passport page.
 - With two or more children the subject is "Your family's week on the pathway" and the heading names them all. One child reads as before.
 - His ask: a long page should come with a plan. lib/pathway/catchup-plan.ts adds, under one child's row at most, the week's two small things, the lessons at one a week, how a talk counts and can be set aside, and why. Only when the page is past its birthday, beyond one a week, or 20 or more left with no clock. Every line is a thing the code does; no outcome is promised. PR 2002, no migration, no new send.
-
-## 14 December 2026: the AI visibility checker asks the real engines
-
-- `npm run ai-visibility` asks ChatGPT, Claude, Gemini and Perplexity (web search on) the top 20 parent questions from `content/seo/ai-prompts.json`, logs named, cited and who is cited instead, and diffs against the last run. Dry run by default; `--live` refuses over a $5 cap. Client details sit in `config/ai-visibility.json` so the script can be reused. Monthly, about $2 a run. Plan item 1, PR 2000.
 
 ## 15 December 2026: the AI check leads the content loop every Monday
 
@@ -401,6 +319,7 @@ Three gap questions from the 15 December engines check: r5 earn screen time by j
 - The same check corrected three older lines: "one switch in most video apps" on the meltdown guide, and two lines in `device-issues.ts`.
 - Stattin and Kerr, Hawk and Smetana were confirmed from abstracts only.
 - After the merge the teenage guide showed no script: its script id was mistyped, and the local fixture carried the same typo so the browser check passed. Fixed in the PR after 2032. A guide's script ids are now checked against the scripts table by query before the push, never by eye.
+
 ## 15 December 2026: short lines carried to the reader, the moment card and the fridge card
 
 - Justin: "carry it to the other three script screens". `components/scripts/ScriptLines.tsx` (SayLines, NotLines, StepLines) is the one split now used by ScriptReader, MomentCard and the printed ScriptFridgeCard, on the same helper as the deck.
@@ -507,6 +426,7 @@ and declined points are in plans/2026-12-15-homepage-four-reviews-plan.md.
 - Tenth cut, same day: Justin asked for the ending to be the call to action, then for the site's colours and glass notifications with the real platform marks, ticked. Built: four glass notifications (WhatsApp, Instagram, Roblox, Facebook, each ticked for secure settings done or taught what to watch out for), then "Check your child's stage" (`make-fin.mjs`, `build10.sh`, 66 seconds). The marks were Justin's ask; the ticks say what a family did, never "safe". The ended film is a link to the stage check, counted as `home-film-cta`. Last pass: it opens on the real homepage in a hand with the thumb pressing Find my child's stage; a squiggle under the headline was tried and dropped at his word. Then, on his notes: the three panels in the site's pastel stage colours, close ups as the phone itself zoomed in with a slow push, and the thumb at filmed speed with no frozen hold.
 - Opening, same day: Justin brought a reel that opens logo, what it does, a grid of objects, and asked for the same with the apps we help on. Structure taken, message ours (`make-intro.mjs`): our logo, "Guided Childhood gets your child ready for social media by 16", then a grid of the 21 apps we have a guide for. Homepage film 70.5 seconds, advert 44.
 - Advert cut, same day, at Justin's ask: `build-ad.sh` makes a 42 second vertical cut with the captions baked in and the hook word for word, packed in `content/packs/2026-12-16-hero-film-ad/`. Not posted, not loaded, no spend; its link code `film-ad` is not in the links table yet.
+
 ## 16 December 2026: guides week 4, the last four full answers (PR 2044)
 
 - Justin: "start the last four guides". Group chat turned nasty, phone and homework, phones at the dinner table, and the AI chatbot friend now carry the full answer, each with one script from the database. All 19 short guides are done.
@@ -514,4 +434,3 @@ and declined points are in plans/2026-12-15-homepage-four-reviews-plan.md.
 - The citation check corrected two lines at source in `device-issues.ts`: the Ofcom 23 percent counts nasty or hurtful treatment online or off (88 percent of those said online), and is from the 2025 to 2026 Children and Parents report; the 39 and 84 percent were Ofcom 2022 and are gone. Ofcom's one in ten is one in ten AI users, not of all 8 to 17s.
 - No Ofcom figure on being removed from a group chat exists; the guide uses the 33 percent added to a group without an invitation instead.
 - Ahrefs' failed crawl on 14 December was its free monthly credits running out (Justin's screenshot), nothing on the site. No spend.
-

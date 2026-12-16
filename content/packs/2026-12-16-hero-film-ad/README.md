@@ -10,7 +10,7 @@ homepage film (tenth cut) recut for a feed, the way the ban film got its
 | The film | `films/hero-film-ad.mp4`, 44s, 1080 by 1920, music, captions baked in | built, not posted |
 | The cover | `films/hero-film-ad-cover.jpg` | built |
 | How it is made | `videos/2026-12-15-hero-film/build-ad.sh` | |
-| Link | `/v/film-ad` | NOT in `video_links` yet. Until it is, visits land on the stage check uncounted |
+| Link | `/v/film-ad` | live in `video_links` since 16 December, visits counted |
 
 ## What is in it
 
