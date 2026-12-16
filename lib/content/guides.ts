@@ -737,11 +737,44 @@ export const GUIDES: Guide[] = [
     question: 'What do I do when my child is left out of a group chat?',
     description: 'Being taken out of the group on purpose, pile ons, screenshots going round. What helps in the first hour, and how to keep your child telling you.',
     ages: 'Ages 11 to 15',
-    intro: 'Being removed from a group on purpose hurts, and it happens where no adult can see. How you react in the first minute decides whether you hear about the next one. Calm, curious and unshocked keeps the door open.',
+    intro: 'Listen first, take it seriously, and save the screenshots before anything is deleted. Being removed from a group on purpose is meant to hurt, and it happens where no adult can see. How you react in the first minute decides whether you hear about the next one. When Ofcom asked 8 to 17 year olds in 2026, 23 percent said someone had been nasty or hurtful to them in the past year. Almost nine in ten of those said at least some of it happened online.',
     issueKey: 'group_chat_nasty',
     published: '2026-11-28',
-    updated: '2026-11-28',
+    updated: '2026-12-16',
     apps: ['whatsapp', 'snapchat', 'discord'],
+    // The full answer, 16 December 2026 (plans/2026-12-14-guides-full-answer-plan.md, week 4).
+    worksHeading: 'What helps when your child has been pushed out of a group chat',
+    plain: { response: 'Start by believing them and saying it was unkind. Ask what happened and who else is involved before you decide anything. Screenshots are evidence, so save them with the date showing, and make it clear that having them is nothing to be ashamed of. Then agree the next step together. Often that means muting the chat for a while and spending time with the friends who were kind. If it carries on, or others are being picked on too, talk to the school early and take the screenshots with you.', prevent: 'Teach the group chat before the group exists. At ten or eleven, practise in a family group: how to mute it, how to leave it, and what to do with a message that hurts. Make the promise early too. If something nasty happens and they show you, they keep the phone. Then the first unkind chat comes to you instead of staying on their screen.' },
+    steps: {
+      q: 'What can I do tonight if my child has been removed from a group chat?',
+      items: [
+        { title: 'Listen before you fix it', body: 'Let them tell the whole story, even the parts that make their friends look bad. Say that it sounds horrible, and wait before you offer an answer.' },
+        { title: 'Save the screenshots', body: 'Take them now, with the date showing, and keep them where your child can find them. Messages and groups can be gone by the morning.' },
+        { title: 'Hold off on the other parents', body: 'A message from you tonight can make tomorrow at school harder. Ask your child what they want to happen first.' },
+        { title: 'Plan tomorrow together', body: 'Ask who they will sit with and who was kind to them. A child who walks in knowing where to go feels less alone.' },
+        { title: 'Tell the school if it carries on', body: 'Keep it to what happened, with the screenshots and the dates. The school will want to know, and it is easier to sort out early.' },
+      ],
+    },
+    byAge: {
+      q: 'How does group chat trouble change between 11 and 15?',
+      items: [
+        { age: 'Ages 11 to 12', body: 'The first big groups arrive with secondary school, full of children who barely know each other. Being left out here is often careless as much as cruel. Help them find the two or three friends who matter.' },
+        { age: 'Ages 13 to 14', body: 'Groups get smaller and more deliberate, and taking someone out can be used as a punishment. Screenshots of chats they were never in start to travel. Ask about it calmly when it comes up.' },
+        { age: 'Age 15', body: 'They will usually want to handle it themselves. Offer help without taking over, and agree when you would step in, such as threats or anything sexual.' },
+      ],
+    },
+    avoid: {
+      q: 'What makes a nasty group chat worse?',
+      items: [
+        { title: 'Telling them to just leave', body: 'It sounds sensible and it lands as blame. The hurt is about being pushed away from their friends, and leaving the chat does nothing for that.' },
+        { title: 'Taking the phone away', body: 'It punishes the child who was hurt, and it cuts them off from the friends who were kind. Next time they will keep it from you.' },
+        { title: 'Replying in the chat yourself', body: 'A parent in a children\'s group chat gets screenshotted and passed round within minutes. Keep your words for your child, and for the school if it comes to that.' },
+      ],
+    },
+    why: { q: 'Why do group chats turn nasty so quickly?', a: 'A group chat is a room with no adult in it, and everyone in it can be watching. Removing someone takes one tap, and nobody has to see their face when it happens. Being left out has always been part of growing up. The phone adds two things. It happens in front of an audience, and the proof stays, so a child can read it again at midnight. Groups also gather children up without asking them. A third of 8 to 17 year olds told Ofcom in 2026 that they had been added to a group chat without an invitation. Most of it happens between children who know each other, often friends or former friends. That is why the school matters, and why the most useful thing a parent can be is calm. A child who knows you will not panic or take the phone will show you the next one.' },
+    youngerHeading: 'How do I prepare my child before their first group chat?',
+    script: { id: '724e9b61-554f-4693-b5d7-cb59606ed020', heading: 'What do I say when they have been taken out of the group?' },
+    sources: [{ name: 'Ofcom, Children and Parents: Media Use and Attitudes Report 2025 to 2026', url: 'https://www.ofcom.org.uk/siteassets/resources/documents/research-and-data/media-literacy-research/children/2026-children-and-parents-report/children-and-parents-media-use-and-attitudes-report-2025-6.pdf' }, { name: 'Ofcom, Children\'s Online Experiences 2026', url: 'https://www.ofcom.org.uk/siteassets/resources/documents/online-safety/research-statistics-and-data/protecting-children/childrens-online-experiences-research-report.pdf' }],
   },
   {
     slug: 'stranger-messaged-my-child',
@@ -837,11 +870,43 @@ export const GUIDES: Guide[] = [
     question: 'How do I stop the phone taking over homework?',
     description: 'Forty minutes of homework becomes three hours of switching. The phone in another room, a protected school hours window, and a way to help without policing.',
     ages: 'Ages 9 to 15',
-    intro: 'If homework stretches across the whole evening, the phone on the desk is usually why. Every buzz is a switch, and each switch costs more than the seconds it takes. The fix is where the phone is, not how strong your child is.',
+    intro: 'Put the phone in another room for homework, and help with the work instead of guarding the door. If homework stretches across the whole evening, the phone on the desk is usually part of why. Every buzz pulls them out of the work, and getting back in takes longer than the glance did. In a US study that tracked the phones of 203 children aged 11 to 17, the typical child received 237 notifications a day.',
     issueKey: 'homework_displacement',
-    plain: { mechanism: 'The claim that phones push out homework is made more often than it is measured, but a phone in the room during homework turns forty minutes into three hours of switching.' },
     published: '2026-11-28',
-    updated: '2026-11-28',
+    updated: '2026-12-16',
+    // The full answer, 16 December 2026 (plans/2026-12-14-guides-full-answer-plan.md, week 4).
+    worksHeading: 'What gets homework done with a phone in the house',
+    plain: { response: 'Move the phone out of the room for homework, every time, so nobody has to decide it each evening. Agree when homework happens and roughly how long it should take. Short blocks with a break work better than one long sit, and the phone can come back for the break. Your part is help, so sit nearby and ask what the task is. If they need a device for the work itself, use a laptop with messages closed and the phone still somewhere else.', prevent: 'Start at eight or nine, while homework is a spelling list. Pick a homework spot and a homework time, and keep tablets and the television away from it. When the first phone arrives, it comes into a house where homework already happens without one. Agree on day one where it goes during homework, before it has a place on the desk.' },
+    steps: {
+      q: 'What can I set up this week so homework gets done?',
+      items: [
+        { title: 'Give the phone a place outside the room', body: 'The kitchen counter or a charger on the landing. Out of reach works better than face down on the desk, because there is nothing to glance at.' },
+        { title: 'Agree a homework time', body: 'Pick the same time each school day, such as after a snack. When it is the same every day, there is less to argue about.' },
+        { title: 'Work in short blocks', body: 'Twenty five minutes of work, then five minutes on the phone, then back. A timer they can see does the telling for you.' },
+        { title: 'Silence it on a schedule', body: 'Most phones have a do not disturb or focus mode that can switch on at a set time. Set it up together so they know what is silenced and when.' },
+        { title: 'Sit nearby at first', body: 'Read, cook or do your own work in the same room. Being close lets you help with a stuck question before it becomes a reason to reach for the phone.' },
+      ],
+    },
+    byAge: {
+      q: 'How do homework and the phone change between 9 and 15?',
+      items: [
+        { age: 'Ages 9 to 10', body: 'Homework is short and the first phone may not have arrived yet. This is the time to make it normal that phones stay out of homework, while the stakes are a spelling test.' },
+        { age: 'Ages 11 to 13', body: 'Secondary school brings more homework, often set online, and the class chat is busiest in the evening. Keep the phone out and let them use a laptop for the work.' },
+        { age: 'Ages 14 to 15', body: 'Revision for exams needs long stretches of attention. Help them plan the blocks and let them choose the breaks. Rules they set themselves hold better at this age.' },
+      ],
+    },
+    avoid: {
+      q: 'What makes the phone and homework fight worse?',
+      items: [
+        { title: 'Face down on the desk', body: 'It feels like a fair compromise. The phone is still in reach, and every buzz still breaks the thread.' },
+        { title: 'Taking the phone for the whole evening', body: 'It turns homework into the thing that costs them their friends. A phone that comes back after each block is easier to give up.' },
+        { title: 'Standing over them', body: 'Checking every few minutes teaches a child to look busy. Sit nearby, offer help, and look at the work at the end.' },
+      ],
+    },
+    why: { q: 'Why does homework take three hours with the phone nearby?', a: 'Getting into a piece of work takes a few minutes, and every message pulls a child back out of it. They answer, scroll for a minute, come back and have to find their place again. Do that twenty times and a forty minute task fills the evening. In an American study, 263 students from middle school to university were watched while they studied at home for fifteen minutes. On average they lasted less than six minutes before switching to something else, most often messages or social media. Adults lose the thread the same way. Most of us have learnt to put the phone out of sight when something needs doing. A child needs that done for them first, until it becomes a habit. That is why where the phone sits matters more than how hard they try.' },
+    youngerHeading: 'How do I set up homework before the first phone?',
+    script: { id: '3b45d704-f91e-4590-b4a4-de963ba31887', heading: 'What do I say when the phone is right beside the homework?' },
+    sources: [{ name: 'Common Sense Media, Constant Companion: A Week in the Life of a Young Person\'s Smartphone Use, 2023', url: 'https://www.commonsensemedia.org/research/constant-companion-a-week-in-the-life-of-a-young-persons-smartphone-use' }, { name: 'Rosen, Carrier and Cheever, Facebook and texting made me do it: Media induced task switching while studying, Computers in Human Behavior 2013', url: 'https://doi.org/10.1016/j.chb.2012.12.001' }],
   },
   {
     slug: 'phones-at-the-dinner-table',
@@ -849,10 +914,43 @@ export const GUIDES: Guide[] = [
     question: 'How do we keep phones off the dinner table?',
     description: 'Mealtimes are the one time most families are in the same room. A protected mealtime that is the same for everyone, grown ups included, agreed together.',
     ages: 'Ages 4 to 15',
-    intro: 'Dinner is often the only time in the day when the whole family is in one room. A phone at the table takes away the easy talk that happens there. The rule works best when it is the same for every person sitting down, you included.',
+    intro: 'Make meals phone free for everyone at the table, grown ups included, and agree it together so it is a family rule. Dinner is often the only time in the day when the whole family is in one room. A phone at the table takes away the easy talk that happens there. The American Academy of Pediatrics names the dinner table as one of the places in a home to keep free of screens.',
     issueKey: 'mealtime_phones',
     published: '2026-11-28',
-    updated: '2026-11-28',
+    updated: '2026-12-16',
+    // The full answer, 16 December 2026 (plans/2026-12-14-guides-full-answer-plan.md, week 4).
+    worksHeading: 'What keeps phones off the table',
+    plain: { response: 'Make it a family rule and start with yourself. A child asked to put their phone away while a parent checks theirs hears that the rule is about who is in charge. Give every phone a place to go during meals, such as a basket or the charger in the hall. Agree what happens when someone has to take a call, because sometimes someone will. Then make the meal worth being at. One good question each does more than the rule does.', prevent: 'If a tablet comes to the table now, swap it for a story or a game of I spy, a little at a time. Keep your own phone away from meals while your children are small, so they never see it there. Then when the first phone arrives at ten or eleven, it comes into a house where nobody brings one to dinner.' },
+    steps: {
+      q: 'What can I do this week to get phones off the table?',
+      items: [
+        { title: 'Give the phones somewhere to go', body: 'A basket on the side or the charger in the hall. Everyone\'s goes there before the food is served, yours included.' },
+        { title: 'Agree it at a calm moment', body: 'Bring it up at a weekend breakfast, away from a row about it. Ask what they think is fair, and write down what you agree.' },
+        { title: 'Name the exceptions', body: 'A parent on call, or a lift that needs sorting out. Say what counts, so an exception does not turn up every night.' },
+        { title: 'Bring a question to the table', body: 'Something easy to answer, such as the best and worst part of the day. It fills the gap the phone leaves.' },
+        { title: 'Start with one meal a day', body: 'Tea on school days first, then weekends. One meal where the rule holds is worth more than three where it slips.' },
+      ],
+    },
+    byAge: {
+      q: 'How does the phone free table change between 4 and 15?',
+      items: [
+        { age: 'Ages 4 to 7', body: 'The screen at the table is usually a tablet that gets a meal eaten. Swap it for talk a little at a time, and keep the meal short.' },
+        { age: 'Ages 8 to 10', body: 'Set the rule before the first phone arrives, so the table is already phone free when it comes. Let them call it out when you break it. Being allowed to catch you makes the rule feel fair.' },
+        { age: 'Ages 11 to 15', body: 'Friends message at teatime and they will feel the pull. Keep the rule the same for everyone, and let them check their messages once the meal is over.' },
+      ],
+    },
+    avoid: {
+      q: 'What makes phones at the table harder to shift?',
+      items: [
+        { title: 'One rule for them, another for you', body: 'It is the quickest way to lose the rule. If you need your phone, say why and step away from the table to use it.' },
+        { title: 'Grabbing the phone mid meal', body: 'It turns dinner into the fight you were trying to avoid. A reminder of the rule, said once and calmly, works better.' },
+        { title: 'Turning the meal into an interview', body: 'If the only questions are about marks and untidy rooms, the phone is easier company. Keep the hard talks for another time.' },
+      ],
+    },
+    why: { q: 'Why does a phone at the table matter so much?', a: 'For many families dinner is the one part of the day when everyone is in the same room with nowhere else to be. The talk there is often small, and that is the point. It is where you hear about the friend who fell out with someone and the teacher who was unfair. In a Canadian experiment, 304 adults met friends or family for a meal at a cafe. The groups who kept their phones out on the table enjoyed it a little less, and felt more distracted, than the groups whose phones were silenced and put in a box. Those were adults, and the difference was modest. Dinner comes round every day, though, which is why it is worth protecting.' },
+    youngerHeading: 'How do I keep the table screen free before the first phone?',
+    script: { id: '07ab2111-5c25-4e58-87c4-dfbd9dd148aa', heading: 'What do I say when the phone keeps coming out at dinner?' },
+    sources: [{ name: 'American Academy of Pediatrics, HealthyChildren.org, How to Make a Family Media Plan', url: 'https://www.healthychildren.org/English/family-life/Media/Pages/How-to-Make-a-Family-Media-Use-Plan.aspx' }, { name: 'Dwyer, Kushlev and Dunn, Smartphone use undermines enjoyment of face to face social interactions, Journal of Experimental Social Psychology 2018', url: 'https://doi.org/10.1016/j.jesp.2017.10.007' }],
   },
   {
     slug: 'child-got-round-parental-controls',
@@ -990,11 +1088,44 @@ export const GUIDES: Guide[] = [
     question: 'What if my child talks to an AI chatbot like a friend?',
     description: 'A voice that is always patient and never critical is easy to lean on. What to ask first, and why more real contact comes before asking them to stop.',
     ages: 'Ages 11 to 16',
-    intro: 'Start with what they use it for and who else is in their week, then build more real contact before you ask them to stop. Treat it as a stage topic rather than a crisis. An AI chatbot is always available, always patient and never critical, so it is easy to see why a child might lean on one.',
+    intro: 'Start by asking what they use it for and who else is in their week, then build more real contact before you ask them to stop. A chatbot is always there and never loses patience, so it is easy to see why a child might lean on one. In an Internet Matters survey of 1,000 UK children in 2025, 64 percent of 9 to 17 year olds had used an AI chatbot. Of those, 35 percent said talking to one feels like talking to a friend.',
     issueKey: 'ai_friend',
     published: '2026-11-28',
-    updated: '2026-12-14',
+    updated: '2026-12-16',
     apps: ['character-ai', 'chatgpt', 'snapchat'],
+    // The full answer, 16 December 2026 (plans/2026-12-14-guides-full-answer-plan.md, week 4).
+    worksHeading: 'What helps when your child leans on an AI chatbot',
+    plain: { response: 'Be curious first. Ask them to show you the chatbot and what they talk to it about, and listen without laughing. Often it is homework help, or something to talk to when they are bored. If it has become where they take their worries, ask what makes it easier than a person. Then add people before you take anything away: a club, a cousin, time with you that has no agenda. Say plainly what a chatbot is. It can sound caring, but it cannot care back, and it can be wrong.', prevent: 'Have the first AI conversation together, at eight or nine. Ask it a question side by side and talk about how it got the answer. Agree that AI can explain and quiz, while the answers stay theirs. Say early what it is: clever with words and with no feelings at all. Then it arrives as a tool before it arrives as a friend.' },
+    steps: {
+      q: 'What can I do this week if my child talks to a chatbot like a friend?',
+      items: [
+        { title: 'Ask them to show you', body: 'Sit with them and let them show you the app and a chat they are happy to share. Ten minutes of watching tells you more than an hour of questions.' },
+        { title: 'Find out what it is for', body: 'Homework, boredom and worry are different problems. Ask which it is, and listen for loneliness underneath.' },
+        { title: 'Check the age rules together', body: 'Some companion apps are for adults only. Read the app\'s age rules with your child and decide together whether it stays.' },
+        { title: 'Add one real thing to the week', body: 'A club, or a regular evening out with you. The chatbot matters less when the week has more people in it.' },
+        { title: 'Keep it out of the bedroom at night', body: 'Late at night is when a worried child talks longest to something that never gets tired. Charge devices outside the bedroom.' },
+      ],
+    },
+    byAge: {
+      q: 'How does leaning on a chatbot change between 11 and 16?',
+      items: [
+        { age: 'Ages 11 to 12', body: 'It often starts with the AI built into Snapchat or a homework helper. Talk about what AI is before it turns into a friend: a program that predicts words, which can sound kind without feeling anything.' },
+        { age: 'Ages 13 to 14', body: 'Companion apps and role play bots appeal at this age, and some are built to keep them talking. Ask which ones they use and what they like about them.' },
+        { age: 'Ages 15 to 16', body: 'They may use it to rehearse a hard conversation or think through a feeling, and that can help. Ask whether it ever takes the place of talking to someone, and keep the door open for the times it does.' },
+      ],
+    },
+    avoid: {
+      q: 'What makes leaning on a chatbot worse?',
+      items: [
+        { title: 'Mocking it', body: 'Calling it weird or sad teaches them to hide it. The feeling behind it is real, even if the friend is not.' },
+        { title: 'Banning it overnight', body: 'If the chatbot has been their comfort, taking it away leaves a gap. Build up the people first, then talk about cutting down.' },
+        { title: 'Reading their chats in secret', body: 'If they find out, they stop telling you things. Ask to look together, and agree what you will look at.' },
+      ],
+    },
+    why: { q: 'Why would my child treat a chatbot like a friend?', a: 'A chatbot is always awake and never bored with you. It answers in seconds and it agrees easily. For a child who finds people hard, or who is lonely for a while, that is a strong pull. In the same survey, one in eight children who used chatbots said they did so because they had no one else to talk to. Among children with special educational needs or a health condition it was nearly a quarter, although that group was small. A chatbot cannot notice if your child stops eating or seems low, and it cannot ring anyone. It can also be wrong and sound completely sure. That is why the aim is to put more people around your child, and the app comes second.' },
+    youngerHeading: 'How do I introduce AI before it becomes a friend?',
+    script: { id: 'd41aac74-8cb0-49fe-81b8-d0b49fee4694', heading: 'What do I say when they talk to a chatbot like a friend?' },
+    sources: [{ name: 'Internet Matters, Me, Myself and AI, 2025', url: 'https://www.internetmatters.org/hub/research/me-myself-and-ai-chatbot-research/' }],
   },
   // THE PARENT WHO SHOUTED, 8 December 2026. Justin asked for this page after
   // his own evening (plans/2026-12-08-shouting-guilt-film-plan.md). It is not a
