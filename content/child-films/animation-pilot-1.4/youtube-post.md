@@ -28,8 +28,8 @@ Made for kids, thumbnail and English subtitles on.
 - YouTube's copyright check came back clear: no claims.
 - Playlist, public, made 16 December, films in lesson order:
   https://www.youtube.com/playlist?list=PLOITZRbnJbEM. Put each new Stage 1 film in by hand, in its lesson place.
-- Paid promotion: looked at on 16 December, not run. Claude's advice is no for
-  this film: it is made for kids, and our one paid test bought 20 stage checks
+- Paid promotion: looked at on 16 December, and Justin said leave it. This
+  film is made for kids, and our one paid test bought 20 stage checks
   and no sign ups (`content/ads/results-log.md`).
 - Two DiGi faults in the first upload are repaired here: his face smeared
   during the goodbye, and he folded into a blob as he said hello.
