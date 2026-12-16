@@ -58,38 +58,43 @@ const CUES: { at: number; part: string; line: string; em?: string }[] = [
   // Starts follow the join in videos/2026-12-15-hero-film/build9.sh.
   // The film opens on the real homepage in a hand, and the thumb presses its
   // button (Justin, 16 December 2026). Everything after it moved three seconds.
-  { at: 0, part: 'Guided Childhood', line: 'From first tablet to first phone', em: 'first phone' },
-  { at: 3, part: 'The fight', line: 'Sound familiar?', em: 'familiar' },
-  { at: 5.5, part: 'The way out', line: 'Here is how it works', em: 'how it works' },
-  { at: 7, part: 'Every day', line: 'One path, ten minutes a day', em: 'ten minutes' },
-  { at: 10, part: 'Check in', line: 'We remember what you tried', em: 'remember' },
-  { at: 13.5, part: 'Check in', line: 'Still hard? It stays on your list', em: 'stays on your list' },
-  { at: 16.5, part: 'Fix it', line: 'DiGi finds the next thing to try', em: 'the next thing' },
-  { at: 22.5, part: 'Fix it', line: 'The words to say tonight', em: 'words to say' },
-  { at: 26, part: 'Fix it', line: 'Jobs done in real life', em: 'real life' },
-  { at: 29.5, part: 'Fix it', line: 'Stars become screen time', em: 'screen time' },
-  { at: 32, part: 'Sorted', line: 'Going great, and it comes off your list', em: 'comes off your list' },
-  { at: 36.5, part: 'Learn', line: 'Lessons by age and key stage', em: 'age and key stage' },
-  { at: 40, part: 'Learn', line: 'A quick check after each one', em: 'quick check' },
-  { at: 42.5, part: 'The Passport', line: 'A page for every stage, by school year', em: 'by school year' },
-  { at: 46.5, part: 'In short', line: 'One loop, all the way to 16', em: 'all the way to 16' },
-  { at: 49.5, part: 'The Passport', line: 'The Passport, page by page', em: 'page by page' },
-  { at: 50.6, part: 'The Passport', line: 'First steps, from Reception', em: 'Reception' },
-  { at: 51.9, part: 'The Passport', line: 'Good habits, from Year 3', em: 'Year 3' },
-  { at: 53.2, part: 'The Passport', line: 'Asking questions, from Year 7', em: 'Year 7' },
-  { at: 54.5, part: 'The Passport', line: 'Making choices, from Year 10', em: 'Year 10' },
-  { at: 55.8, part: 'The Passport', line: 'Ready at sixteen, from Year 12', em: 'Year 12' },
+  // The first four and a half seconds (make-intro.mjs): the logo, what we do,
+  // then the apps we have a guide for. Justin, 16 December 2026, after a reel
+  // that opens that way: "the first second needs to be attention grabbing".
+  { at: 0, part: 'Guided Childhood', line: 'Ready for social media by 16', em: 'by 16' },
+  { at: 3, part: 'Every app', line: 'A guide for each app they ask for', em: 'each app' },
+  { at: 4.5, part: 'Start here', line: 'From first tablet to first phone', em: 'first phone' },
+  { at: 7.5, part: 'The fight', line: 'Sound familiar?', em: 'familiar' },
+  { at: 10, part: 'The way out', line: 'Here is how it works', em: 'how it works' },
+  { at: 11.5, part: 'Every day', line: 'One path, ten minutes a day', em: 'ten minutes' },
+  { at: 14.5, part: 'Check in', line: 'We remember what you tried', em: 'remember' },
+  { at: 18, part: 'Check in', line: 'Still hard? It stays on your list', em: 'stays on your list' },
+  { at: 21, part: 'Fix it', line: 'DiGi finds the next thing to try', em: 'the next thing' },
+  { at: 27, part: 'Fix it', line: 'The words to say tonight', em: 'words to say' },
+  { at: 30.5, part: 'Fix it', line: 'Jobs done in real life', em: 'real life' },
+  { at: 34, part: 'Fix it', line: 'Stars become screen time', em: 'screen time' },
+  { at: 36.5, part: 'Sorted', line: 'Going great, and it comes off your list', em: 'comes off your list' },
+  { at: 41, part: 'Learn', line: 'Lessons by age and key stage', em: 'age and key stage' },
+  { at: 44.5, part: 'Learn', line: 'A quick check after each one', em: 'quick check' },
+  { at: 47, part: 'The Passport', line: 'A page for every stage, by school year', em: 'by school year' },
+  { at: 51, part: 'In short', line: 'One loop, all the way to 16', em: 'all the way to 16' },
+  { at: 54, part: 'The Passport', line: 'The Passport, page by page', em: 'page by page' },
+  { at: 55.1, part: 'The Passport', line: 'First steps, from Reception', em: 'Reception' },
+  { at: 56.4, part: 'The Passport', line: 'Good habits, from Year 3', em: 'Year 3' },
+  { at: 57.7, part: 'The Passport', line: 'Asking questions, from Year 7', em: 'Year 7' },
+  { at: 59, part: 'The Passport', line: 'Making choices, from Year 10', em: 'Year 10' },
+  { at: 60.3, part: 'The Passport', line: 'Ready at sixteen, from Year 12', em: 'Year 12' },
   // THE GOAL, in Justin's words: the law holds social media back until 16, so
   // on that day they have been taught and prepared. No cliff edge.
-  { at: 57.1, part: 'The goal', line: 'Social media opens at 16. No cliff edge.', em: 'No cliff edge.' },
+  { at: 61.6, part: 'The goal', line: 'Social media opens at 16. No cliff edge.', em: 'No cliff edge.' },
   // THE TENTH CUT (Justin, 16 December 2026): the ending is "more like a CTA,
   // check your child's stage". "Ready at 16" with a squiggle under it, four
   // glass notifications with the platforms' marks and a tick
   // (videos/2026-12-15-hero-film/make-fin.mjs), then the homepage's own
   // button. The ticks name what a family has done, never that a child is
   // safe. Once the film has ended the window is a link.
-  { at: 59.4, part: 'By then', line: 'Secure settings done, taught what to watch out for', em: 'what to watch out for' },
-  { at: 63.6, part: 'Start here', line: 'Check your child\u2019s stage', em: 'your child\u2019s stage' },
+  { at: 63.9, part: 'By then', line: 'Secure settings done, taught what to watch out for', em: 'what to watch out for' },
+  { at: 68.1, part: 'Start here', line: 'Check your child\u2019s stage', em: 'your child\u2019s stage' },
 ]
 
 // THE NOTIFICATIONS (Justin, 15 December 2026, after the banners that pop over
@@ -102,8 +107,8 @@ const CUES: { at: number; part: string; line: string; em?: string }[] = [
 //   done:  lib/kid/day-store.ts
 // Change the wording there and it must change here.
 const NOTES: { from: number; to: number; title: string; body: string }[] = [
-  { from: 23.9, to: 25.8, title: 'Your words for this week 💬', body: '“The hard bit is always the stopping, so let’s decide the stopping before we start.” Tap for what to say if they push back.' },
-  { from: 28, to: 29.4, title: 'Ava is waiting for your yes', body: 'One job ticked today. One tap and the star lands.' },
+  { from: 28.4, to: 30.3, title: 'Your words for this week 💬', body: '“The hard bit is always the stopping, so let’s decide the stopping before we start.” Tap for what to say if they push back.' },
+  { from: 32.5, to: 33.9, title: 'Ava is waiting for your yes', body: 'One job ticked today. One tap and the star lands.' },
 ]
 
 // WHAT DIGI CHECKS (Justin, 15 December 2026: glass pop ups "saying checking
@@ -112,13 +117,13 @@ const NOTES: { from: number; to: number; title: string; body: string }[] = [
 // thinking, these stack up over it. Each line is one DiGi itself shows while
 // it thinks (components/digi/ThinkingReassurance.tsx), where every line was
 // checked against what the code does. Reword there first, then here.
-const CHECKS_FROM = 20
-const CHECKS_TO = 22.4
+const CHECKS_FROM = 24.5
+const CHECKS_TO = 26.9
 const CHECKS: { at: number; line: string }[] = [
-  { at: 20.2, line: 'Checking our reviewed research first' },
-  { at: 20.7, line: 'What worked for other families' },
-  { at: 21.2, line: 'Never a flat yes or no' },
-  { at: 21.7, line: 'Every answer is checked afterwards' },
+  { at: 24.7, line: 'Checking our reviewed research first' },
+  { at: 25.2, line: 'What worked for other families' },
+  { at: 25.7, line: 'Never a flat yes or no' },
+  { at: 26.2, line: 'Every answer is checked afterwards' },
 ]
 
 const ROUND: React.CSSProperties = {
@@ -184,7 +189,7 @@ export default function HeroFilm({ photo, photoAlt }: { photo: string; photoAlt:
     setSound(!sound)
   }
 
-  const shown: { part: string; line: string; em?: string } = still ? CUES[7] : intro ? INTRO : CUES[cue]
+  const shown: { part: string; line: string; em?: string } = still ? CUES[9] : intro ? INTRO : CUES[cue]
   const emAt = shown.em ? shown.line.indexOf(shown.em) : -1
   const playLabel = ended ? 'Play the film again' : playing ? 'Pause the film' : 'Play the film'
 

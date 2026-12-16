@@ -231,3 +231,20 @@ look like a phone screen, zoomed in with motion, and the hand must look real.
 - The thumb moves at the speed it was filmed. `press()` plays the clip forwards
   then the same stretch backwards, with no slowed stretch and no frozen hold,
   which is what had read as fake.
+
+## The opening (16 December 2026): logo, what we do, the apps
+
+Justin, with a reel for a new AI assistant as the reference: the first second
+has to grab, their film goes logo, then what it does, then a grid of objects,
+and ours could use the icons of the apps we help with. Structure taken, message
+ours (`make-intro.mjs`, 4.5 seconds, before the hand on the homepage):
+
+1. The logo alone, on screen from the first frame.
+2. "Guided Childhood gets your child ready for social media by 16", a word at
+   a time, with DiGi, a Planet Friend and the 16 set in the line.
+3. A grid of the apps we have a guide for (`cardkit/app-grid.json`, 21 marks,
+   each one a slug in `lib/app-safety/apps.ts`), pulling back, our icon in the
+   middle and three of our own characters among them.
+
+The homepage film is 70.5 seconds. The advert cut uses this opening in place of
+the hand on the homepage and is 44 seconds.

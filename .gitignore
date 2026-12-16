@@ -85,3 +85,11 @@ tools/radar-dashboard/
 
 # Evidence carousel portrait cuts: regenerated on demand (node scripts/carousel.mjs --portrait), uploaded to Drive, not kept in git.
 content/motion/**/carousel/*-portrait*
+
+# Hero film render folders: rebuilt by the scripts in that folder, never committed.
+videos/2026-12-15-hero-film/mini/
+videos/2026-12-15-hero-film/fin/
+videos/2026-12-15-hero-film/fin-ad/
+videos/2026-12-15-hero-film/intro/
+videos/2026-12-15-hero-film/adcap/
+videos/2026-12-15-hero-film/cut10/
