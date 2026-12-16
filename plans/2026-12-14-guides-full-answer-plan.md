@@ -89,7 +89,7 @@ parents type most, each with a script that answers its heading.
 | child-sneaking-phone | Sneaking screen time |
 | teenager-screen-time-battle | Negotiating screen time limits |
 
-## Week 4 (16 December 2026, in progress)
+## Week 4 (16 December 2026)
 
 The last four: group-chat-turned-nasty, phone-and-homework,
 phones-at-the-dinner-table, child-talks-to-ai-chatbot-like-a-friend. The five
@@ -97,6 +97,15 @@ dated guides (Christmas, the ban, shouted) are already long and are left alone.
 
 Same shape as weeks 1 to 3. Every script id is read from the scripts table by
 query and the local fixture is built from that query, never typed by eye.
+
+| Guide | Script shown in full |
+| --- | --- |
+| group-chat-turned-nasty | Taken out of the group on purpose |
+| phone-and-homework | Phone during homework |
+| phones-at-the-dinner-table | Phone constantly out at meals |
+| child-talks-to-ai-chatbot-like-a-friend | An AI chatbot as a friend |
+
+With these, all 19 short guides are full answers.
 
 ## How we will know
 
