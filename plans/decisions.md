@@ -441,3 +441,9 @@ and declined points are in plans/2026-12-15-homepage-four-reviews-plan.md.
 - Shots no longer all push in: seven camera moves, a zoom through from a tapped stop, two blurred whips. Shot lengths unchanged, so no cue moved.
 - The `film-ad` link was added to `video_links` on Justin's yes. Detail in PR 2045.
 - Same evening: the small passport's cover carries a bold gold foil title, Guided Childhood Passport, with one glint before it opens (`PassportCover foilTitle`, set by `PassportMini`). The film uses the adult hand throughout and the 3D DiGi. PR 2045.
+
+## 16 December 2026: the hero film advert as a post on each platform
+
+- Justin: "make advert a post across platforms". Five posts from the one 44 second film: Instagram Reel, Facebook Reel, TikTok, YouTube Short (family voice) and LinkedIn (Justin, GDC 111, product acquisition, direct link). In `content/packs/2026-12-16-hero-film-ad/posts.md`.
+- One link, `/v/film-ad`, with `utm_source` per platform, so no new `video_links` rows were needed.
+- Claude does not book: the family posts go through the Drive loop and LinkedIn waits for Justin's yes. Family screen arguments are AMBER, so the Facebook handover line is flagged to him.
