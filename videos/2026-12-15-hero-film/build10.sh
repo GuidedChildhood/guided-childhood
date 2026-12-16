@@ -117,6 +117,12 @@ node(){
 }
 
 # THE PATH, the spine of the film: every part below is opened from a stop on it.
+# The very first shot (Justin, 16 December 2026: "start with iPhone and hand
+# with Guided Childhood home page then clicking get started"). The real
+# homepage at phone width in the hand; the thumb presses its button, Find my
+# child's stage, and the real first question of the stage check answers it.
+press o0 adult 545 70 830 1780 screens/homepage-top.png screens/stage-check-q1.png 0.55 0.96 1.9 0.45 3.3
+
 card pA "-loop 1 -i screens/today-path.png" "crop=1170:1350:0:'20+2900*(1-cos(PI*clip((t-0.7)/2.0,0,1)))/2'" 3.3
 # CHECK IN
 node n1 399 816
@@ -162,10 +168,10 @@ ffmpeg -v error -y -framerate 30 -i fin/f%03d.png -t 7.5 $X $W/fin.mp4
 # The join. Every shot starts on a half second: its length is a multiple of
 # 0.5 plus the overlap into the next. Inside a chapter the canvas travels up (0.3), a
 # slide (0.3) where the chapter changes. HeroFilm.tsx follows these starts.
-NAMES="o1 pA n1 c1 c2 n2 s1 s2 n3 s4 n4 s6 s9 s11 s12 L1 s14 n5 pp r1 pm fin"
-DUR="4.3 3.3 1.3 2.8 3.3 1.3 2.8 2.8 1.3 2.8 1.3 2.8 2.8 2.8 2.3 3.8 2.8 1.3 3.3 3.3 9.3 7.5"
+NAMES="o0 o1 pA n1 c1 c2 n2 s1 s2 n3 s4 n4 s6 s9 s11 s12 L1 s14 n5 pp r1 pm fin"
+DUR="3.3 4.3 3.3 1.3 2.8 3.3 1.3 2.8 2.8 1.3 2.8 1.3 2.8 2.8 2.8 2.3 3.8 2.8 1.3 3.3 3.3 9.3 7.5"
 I=${INSIDE:-smoothup}
-TR="smoothleft fade $I $I fade $I $I fade $I fade $I $I smoothleft $I smoothleft $I fade $I smoothleft smoothleft smoothleft"
+TR="fade smoothleft fade $I $I fade $I $I fade $I fade $I $I smoothleft $I smoothleft $I fade $I smoothleft smoothleft smoothleft"
 D=0.3
 IN=""; for n in $NAMES; do IN="$IN -i $W/$n.mp4"; done
 set -- $DUR; N=$#
@@ -179,7 +185,7 @@ for d in "$@"; do
 done
 ffmpeg -v error -y $IN -filter_complex "${FC}${prev}format=yuv420p[v]" -map "[v]" $X cut10/master.mp4
 
-A="-i music/bed.mp3 -i music/bed.mp3 -i music/bed.mp3 -filter_complex [1:a][2:a]acrossfade=d=3[m];[m][3:a]acrossfade=d=3,afade=t=in:d=0.5,afade=t=out:st=60.4:d=2.5,volume=0.8[a]"
+A="-i music/bed.mp3 -i music/bed.mp3 -i music/bed.mp3 -filter_complex [1:a][2:a]acrossfade=d=3[m];[m][3:a]acrossfade=d=3,afade=t=in:d=0.5,afade=t=out:st=63.4:d=2.5,volume=0.8[a]"
 ffmpeg -v error -y -i cut10/master.mp4 $A -map 0:v -map "[a]" -shortest -vf scale=800:-2:flags=lanczos -c:v libx264 -crf 26 -preset slow -pix_fmt yuv420p -c:a aac -b:a 112k -movflags +faststart $OUT/how-it-works.mp4
 ffmpeg -v error -y -i cut10/master.mp4 $A -map 0:v -map "[a]" -shortest -vf scale=800:-2:flags=lanczos -c:v libvpx-vp9 -crf 38 -b:v 0 -row-mt 1 -c:a libopus -b:a 80k $OUT/how-it-works.webm
-ffmpeg -v error -y -ss 21.4 -i cut10/master.mp4 -frames:v 1 -vf scale=900:-2 -q:v 3 $OUT/how-it-works.jpg
+ffmpeg -v error -y -ss 24.4 -i cut10/master.mp4 -frames:v 1 -vf scale=900:-2 -q:v 3 $OUT/how-it-works.jpg

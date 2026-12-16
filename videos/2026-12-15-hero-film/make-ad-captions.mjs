@@ -9,6 +9,7 @@ const b64 = f => readFileSync(f).toString('base64')
 const nunito = b64('../2026-09-29-penny-smart-glasses/full/assets/fonts/captured-nunito_latin_wght_normal-s.p.1wzrasd95pxo_.woff2')
 const mono = b64('../../app/fonts/ibm-plex-mono-latin-600-normal.woff2')
 export const LINES = [
+  ['Guided Childhood', 'From first tablet to first phone', 'first phone'],
   ['The fight', 'Sound familiar?', 'familiar'],
   ['The way out', 'Here is how it works', 'how it works'],
   ['Every day', 'One path, ten minutes a day', 'ten minutes'],

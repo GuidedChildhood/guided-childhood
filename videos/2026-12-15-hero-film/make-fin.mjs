@@ -46,9 +46,8 @@ html,body{margin:0}
 body{width:1080px;height:1080px;overflow:hidden;font-family:N;color:var(--ink);background:${BG || 'var(--cream)'};position:relative}
 .abs{position:absolute;will-change:transform,opacity}
 .blob{border-radius:50%;filter:blur(80px);opacity:.6}
-#eye{left:0;top:64px;width:1080px;text-align:center;font:600 30px M;letter-spacing:.14em;text-transform:uppercase;color:var(--amber)}
-#h{left:0;top:104px;width:1080px;text-align:center;font-weight:900;font-size:132px;letter-spacing:-.04em;line-height:1.1}
-#sq{left:250px;top:248px}
+#eye{left:0;top:84px;width:1080px;text-align:center;font:600 30px M;letter-spacing:.14em;text-transform:uppercase;color:var(--amber)}
+#h{left:0;top:128px;width:1080px;text-align:center;font-weight:900;font-size:132px;letter-spacing:-.04em;line-height:1.1}
 .note{left:70px;top:330px;width:940px;height:152px;border-radius:40px;box-sizing:border-box;padding:0 30px 0 24px;display:flex;align-items:center;gap:26px;
   background:rgba(255,255,255,.66);backdrop-filter:blur(26px) saturate(1.6);border:2px solid rgba(255,255,255,.92);box-shadow:0 26px 50px -24px rgba(26,26,46,.5)}
 .logo{width:104px;height:104px;border-radius:26px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
@@ -69,7 +68,6 @@ body{width:1080px;height:1080px;overflow:hidden;font-family:N;color:var(--ink);b
 ${BG ? `<div class="abs" style="inset:0;box-shadow:inset 0 0 110px 70px ${BG}"></div>` : ''}
 <div id="eye" class="abs">The goal</div>
 <div id="h" class="abs">Ready at 16</div>
-<svg id="sq" class="abs" width="580" height="44" viewBox="0 0 580 44" fill="none"><path id="sqp" d="M8 26c36-26 60-26 96 0s60 26 96 0 60-26 96 0 60 26 96 0 60-26 96 0 52 22 84 2" stroke="#EDC35F" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg>
 ${APPS.map(([n, bg, say], i) => `<div class="note abs" data-i="${i}"><div class="logo" style="${bg}">${glyph(n, 62)}</div><div><b>${n}</b><span>${say}</span></div><div class="ok">${tick(38)}</div></div>`).join('')}
 ${APPS.map(([n, bg], i) => `<div class="tile abs" data-i="${i}" style="left:${150 + i * 210}px;${bg}">${glyph(n, 88)}<i>${tick(30, 4)}</i></div>`).join('')}
 <div class="line abs" id="l1" style="top:540px"><i>${tick(30, 4)}</i>Secure settings, done for each age</div>
@@ -82,17 +80,15 @@ const out=x=>1-Math.pow(1-cl(x),3)
 const io=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2}
 const back=x=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)}
 const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)]
-const sp=$('#sqp'); sp.L=sp.getTotalLength(); sp.style.strokeDasharray=sp.L
 const T0=[.9,1.45,2.0,2.55], STEP=170, OUT=3.75
 window.render=t=>{
   // The pastel light behind the glass drifts, slowly.
   $('#b1').style.transform='translate('+Math.sin(t*.5)*40+'px,'+Math.cos(t*.4)*30+'px)'
   $('#b2').style.transform='translate('+Math.cos(t*.45)*36+'px,'+Math.sin(t*.5)*34+'px)'
   $('#b3').style.transform='translate('+Math.sin(t*.4+2)*44+'px,'+Math.cos(t*.5+1)*24+'px)'
-  // The headline lands, and the squiggle is drawn under it.
+  // The headline lands. (A squiggle sat under it for one pass; Justin: not necessary.)
   const e=out((t-.05)/.45); $('#eye').style.opacity=e
   const h=out((t-.1)/.55); $('#h').style.opacity=cl(h*1.6); $('#h').style.transform='translateY('+((1-h)*34)+'px)'
-  sp.style.strokeDashoffset=sp.L*(1-io((t-.5)/.6))
   // A notification a platform drops in at the top and pushes the others down.
   const gone=io((t-OUT)/.45)
   all('.note').forEach((el,i)=>{

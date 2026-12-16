@@ -7,7 +7,7 @@ homepage film (tenth cut) recut for a feed, the way the ban film got its
 
 | Piece | File | Status |
 |---|---|---|
-| The film | `films/hero-film-ad.mp4`, 39.5s, 1080 by 1920, music, captions baked in | built, not posted |
+| The film | `films/hero-film-ad.mp4`, 42.5s, 1080 by 1920, music, captions baked in | built, not posted |
 | The cover | `films/hero-film-ad-cover.jpg` | built |
 | How it is made | `videos/2026-12-15-hero-film/build-ad.sh` | |
 | Link | `/v/film-ad` | NOT in `video_links` yet. Until it is, visits land on the stage check uncounted |
@@ -19,19 +19,20 @@ child's face, no invented screen. The hands are generated and show no face.
 
 | At | On screen | Caption |
 |---|---|---|
-| 0 | "Screens off. Same fight, every single day." | Sound familiar? |
-| 2.5 | Check in. Fix it. Learn. | Here is how it works |
-| 4 | The path on Home | One path, ten minutes a day |
-| 7 | The follow up check in | We remember what you tried |
-| 9.5 | DiGi | DiGi finds the next thing to try |
-| 12 | The script card | The words to say tonight |
-| 14.5 | Quests | Jobs done in real life |
-| 17 | The worry sorted | Going great, and it comes off your list |
-| 19.5 | Lessons | Lessons by age and key stage |
-| 23 | The small Passport, a page a stage | First steps, from Reception, through to Ready at sixteen, from Year 12 |
-| 30.6 | The page signed at 16 | Social media opens at 16. No cliff edge. |
-| 32.9 | "Ready at 16", four glass notifications with the app marks, each ticked | Secure settings done, taught what to watch out for |
-| 37.1 | The button | What stage is your child? Three questions, no sign up. |
+| 0 | The real homepage in a hand; the thumb presses Find my child's stage | From first tablet to first phone |
+| 3 | "Screens off. Same fight, every single day." | Sound familiar? |
+| 5.5 | Check in. Fix it. Learn. | Here is how it works |
+| 7 | The path on Home | One path, ten minutes a day |
+| 10 | The follow up check in | We remember what you tried |
+| 12.5 | DiGi | DiGi finds the next thing to try |
+| 15 | The script card | The words to say tonight |
+| 17.5 | Quests | Jobs done in real life |
+| 20 | The worry sorted | Going great, and it comes off your list |
+| 22.5 | Lessons | Lessons by age and key stage |
+| 26 | The small Passport, a page a stage | First steps, from Reception, through to Ready at sixteen, from Year 12 |
+| 33.6 | The page signed at 16 | Social media opens at 16. No cliff edge. |
+| 35.9 | "Ready at 16", four glass notifications with the app marks, each ticked | Secure settings done, taught what to watch out for |
+| 40.1 | The button | What stage is your child? Three questions, no sign up. |
 
 ## The claims, and where each is proved
 

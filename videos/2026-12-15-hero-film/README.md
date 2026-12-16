@@ -196,7 +196,11 @@ and a child taught what to look out for. `build10.sh`.
   platform marks, ticked): the site's own tokens, four glass notifications
   that drop in with the mark of WhatsApp, Instagram, Roblox and Facebook and a
   tick, then a row of ticked marks, two lines and the homepage's own button.
-  63 seconds.
+  A squiggle under the headline was tried and taken out at his word.
+- Third pass: the film opens on the real homepage at phone width in the hand
+  (`screens/homepage-top.png`), the thumb presses Find my child's stage and
+  the real first question (`screens/stage-check-q1.png`) answers it. Every
+  later start moved three seconds. 66 seconds.
 - The marks are in `cardkit/app-icons.json` (Simple Icons). They name the apps
   a family meets. Nothing says those companies endorse us.
 - The ticks say what a family has done. "Ready at sixteen" is the name of the
@@ -207,7 +211,7 @@ and a child taught what to look out for. `build10.sh`.
 ## The advert cut (16 December 2026)
 
 Justin: add the film to the advert engine. `build-ad.sh` joins ten of the
-tenth cut's shots into a 39.5 second vertical film (1080 by 1920) with the
+tenth cut's shots into a 42.5 second vertical film (1080 by 1920) with the
 homepage's captions baked in above it (`make-ad-captions.mjs`) and the stage
 check hook word for word on the end card. It lands in
 `content/packs/2026-12-16-hero-film-ad/`, whose README has the rest.
