@@ -133,7 +133,31 @@
    "at": "2026-12-16T09:34:31.525Z",
    "commit": "a6cb45a0",
    "attempts": 1
+  },
+  {
+   "stage": "PACK QA",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "no pack was waiting: Stage 2 folder holds no PACK document today; ChatGPT's 11:00 write status says GDC-089 v3 already exists and no new story was listed under WHAT TO WRITE"
+   ],
+   "detail": null,
+   "at": "2026-12-16T13:25:23.468Z",
+   "commit": "5706f5cb",
+   "attempts": 1
+  },
+  {
+   "stage": "FLOW CHECK",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "1 CANDIDATES today ingested at 09:20 (inbox read in morning run); 2 morning stages and start here a6cb45a0 CURRENT dated today; 3 WHAT TO WRITE listed only GDC-089, its pack v3 exists; 4 no pack waiting, nothing new reached READY, Approval Desk unchanged; 5 yesterday's 14:30 ChatGPT step cannot be seen from here"
+   ],
+   "detail": null,
+   "at": "2026-12-16T13:25:23.570Z",
+   "commit": "5706f5cb",
+   "attempts": 1
   }
  ],
- "updatedAt": "2026-12-16T09:34:31.561Z"
+ "updatedAt": "2026-12-16T13:25:23.602Z"
 }
