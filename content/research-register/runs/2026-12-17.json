@@ -87,30 +87,6 @@
    "attempts": 1
   },
   {
-   "stage": "DRIVE SYNC",
-   "verdict": "PASS",
-   "by": "claude",
-   "reasons": [
-    "post register mirror and start here document re-copied at commit 98b93d48 and verified (register BYTE IDENTICAL, start here TEXT IDENTICAL); manifest and approval desk already current; predecessors retitled ZZ SUPERSEDED"
-   ],
-   "detail": null,
-   "at": "2026-12-17T09:34:26.834Z",
-   "commit": "98b93d48",
-   "attempts": 1
-  },
-  {
-   "stage": "APPROVAL DESK",
-   "verdict": "PASS",
-   "by": "claude",
-   "reasons": [
-    "unchanged: 1 READY FOR JUSTIN (GDC-107) and 6 approved awaiting posting; Drive copy current"
-   ],
-   "detail": null,
-   "at": "2026-12-17T09:34:27.029Z",
-   "commit": "98b93d48",
-   "attempts": 1
-  },
-  {
    "stage": "PACK QA",
    "verdict": "PASS",
    "by": "script",
@@ -142,7 +118,43 @@
    "at": "2026-12-17T13:29:15.454Z",
    "commit": "08afa21f",
    "attempts": 1
+  },
+  {
+   "stage": "APPROVAL DESK",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "GDC-089 added, READY FOR JUSTIN on the Post Desk (version 27), not approved. GDC-107 also ready, 6 approved await posting links. Approval sheet TEXT IDENTICAL in Drive; Radar Desk republished"
+   ],
+   "detail": null,
+   "at": "2026-12-17T13:33:39.802Z",
+   "commit": "eeb8d996",
+   "attempts": 2
+  },
+  {
+   "stage": "DRIVE SYNC",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "afternoon at eeb8d996: manifest and post register mirror BYTE IDENTICAL, start here and approval sheet TEXT IDENTICAL, METRICOOL HANDOFF GDC-089 TEXT IDENTICAL, CURRENT handoff manifest json BYTE IDENTICAL, card still and film sizes match. Old copies retitled ZZ. One daily brief was uploaded as the start here by mistake and retitled ZZ WRONG DOCUMENT; the right one replaced it. ChatGPT own v4 pack Doc cannot be retitled (no edit right)"
+   ],
+   "detail": null,
+   "at": "2026-12-17T13:33:39.921Z",
+   "commit": "eeb8d996",
+   "attempts": 2
+  },
+  {
+   "stage": "FLOW CHECK",
+   "verdict": "HOLD",
+   "by": "claude",
+   "reasons": [
+    "ChatGPT did not write a CANDIDATES document today (newest in the inbox is 2026-12-16), owner ChatGPT 08:00 task. Other visible steps ran: morning stages and START HERE current, GDC-089 v4 pack written 11:01 and checked, METRICOOL HANDOFF GDC-089 in the Approval Desk. Yesterday 14:30 ChatGPT Metricool step cannot be seen from here"
+   ],
+   "detail": null,
+   "at": "2026-12-17T13:33:40.037Z",
+   "commit": "eeb8d996",
+   "attempts": 1
   }
  ],
- "updatedAt": "2026-12-17T13:29:15.501Z"
+ "updatedAt": "2026-12-17T13:33:40.092Z"
 }
