@@ -96,6 +96,8 @@
     "own-words": "node scripts/own-words.mjs",
     "openings": "node scripts/radar/openings.mjs",
     "forum-tells-test": "node --test scripts/forum-tells.test.mjs",
+    "queue-repeats": "node scripts/check-queue-repeats.mjs",
+    "queue-repeats-test": "node --test scripts/check-queue-repeats.test.mjs",
     "etsy-in-app": "node scripts/check-etsy-in-app.mjs",
     "social-cards": "node scripts/check-live-domain.mjs && node tools/social-cards/render.mjs",
     "live-domain-guard": "node scripts/check-live-domain.mjs",
