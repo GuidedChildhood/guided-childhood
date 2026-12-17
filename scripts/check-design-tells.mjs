@@ -27,18 +27,25 @@
 // pattern is the right call (a sticky header that genuinely needs the blur).
 // A bare design-ok with no reason does not count.
 //
-// Usage: node scripts/check-design-tells.mjs [--update] [--list]
+// Usage: node scripts/check-design-tells.mjs [--update] [--list] [--seed=rule,rule]
 //   --update  writes lower counts back (never raises one, never adds a file)
 //   --list    prints every current finding, for a cleanup pass
+//   --seed    records today's hits for a newly added rule (once, at the time it is added)
 
 import { readFileSync, readdirSync, statSync, writeFileSync, existsSync } from 'node:fs'
 import { join, relative } from 'node:path'
+import { pathToFileURL } from 'node:url'
 
 const ROOT = new URL('..', import.meta.url).pathname
 const BASELINE = join(ROOT, 'scripts/design-tells-baseline.json')
 const DIRS = ['app', 'components', 'shared', 'schools/app', 'schools/components']
 const EXT = /\.(tsx|css)$/
 const UPDATE = process.argv.includes('--update')
+// --seed=rule-a,rule-b records today's hits for a rule that has just been
+// added, so the new rule starts as a ratchet instead of failing old pages.
+// It refuses a rule that already has baseline entries: seeding can never be
+// used to raise an existing allowance.
+const SEED = (process.argv.find(a => a.startsWith('--seed=')) || '').slice(7).split(',').filter(Boolean)
 const LIST = process.argv.includes('--list')
 
 // A purple, indigo or violet hex: hue 240 to 290 degrees with real saturation.
@@ -148,6 +155,127 @@ export const RULES = [
     what: 'an "A · B · C" meta line (named as the next wave of generated defaults)',
     test: l => (l.match(/\s·\s/g) || []).length,
   },
+
+  // ── Added 17 December 2026, weighed from two public anti slop skills ──────
+  // leonxlnx/taste-skill and samber/cc-skills frontend-design-deslop (both MIT).
+  // Used as input only, through the feedback filter: the verdict table for
+  // every point they make is in design-tells.md. No wording or code is theirs.
+  {
+    id: 'pure-black',
+    what: 'pure black (#000) as a text or ground colour; our darkest ink is --ink, our darkest ground --deep-teal',
+    test: l => {
+      let n = (l.match(/(?:^|[\s{;'"`(,])(?:color|background(?:-color)?|backgroundColor)['"]?\s*[:=]\s*['"`]?(?:#000(?:000)?|black)(?![\w-])/gi) || []).length
+      n += (l.match(/(?<![\w:-])(?:[a-z]+:)*(?:bg|text)-black(?![\w/-])/g) || []).length
+      return n
+    },
+  },
+  {
+    id: 'transition-all',
+    what: 'transition on every property at once (animate everything), which also animates layout and colour by accident',
+    test: l => (l.match(/transition['"]?\s*[:=]\s*['"`]?all\b|\btransition-all\b/gi) || []).length,
+  },
+  {
+    id: 'layout-transition',
+    what: 'a transition on width, height, top, left, margin or padding, which reflows the page every frame (animate transform and opacity)',
+    test: l => {
+      let n = 0
+      for (const m of l.matchAll(/transition(?:-property|Property)?['"]?\s*[:=]\s*['"`]?([^;'"`}]+)/gi)) {
+        if (/(?:^|[\s,])(?:(?:max|min)-)?(?:width|height|top|left|right|bottom|margin|padding)(?:-\w+)?\b/i.test(m[1])) n++
+      }
+      return n + (l.match(/\btransition-\[(?:[\w-]*,)*(?:(?:max|min)-)?(?:width|height|top|left|margin|padding)/g) || []).length
+    },
+  },
+  {
+    id: 'scale-from-zero',
+    what: 'an element growing from scale 0 (start from about 0.95 so it already has a shape)',
+    test: l => (l.match(/\bscale['"]?\s*:\s*0(?![.\d])|\bscale\(\s*0\s*\)|(?<![\w-])scale-0(?![\w.-])/g) || []).length,
+  },
+  {
+    id: 'crushed-tracking',
+    what: 'letter spacing tighter than -0.03em, which squeezes Nunito until the letters lose their shape',
+    test: l => {
+      let n = 0
+      for (const m of l.matchAll(/letter-?spacing['"]?\s*[:=]\s*['"`]?(-\d*\.?\d+)em\b|letterSpacing:\s*['"`](-\d*\.?\d+)em/gi)) {
+        if (parseFloat(m[1] ?? m[2]) < -0.03) n++
+      }
+      return n + (l.match(/\btracking-tighter\b/g) || []).length
+    },
+  },
+  {
+    id: 'justified-text',
+    what: 'justified text, which opens rivers of white on a phone width',
+    test: l => (l.match(/text-?align['"]?\s*[:=]\s*['"`]?justify|textAlign:\s*['"`]justify|\btext-justify\b/gi) || []).length,
+  },
+  {
+    id: 'pattern-ground',
+    what: 'a decorative stripe or grid line background with no job (graph paper, diagonal stripes)',
+    test: l => (l.match(/repeating-(?:linear|radial)-gradient\(|linear-gradient\([^)]*\b1px,\s*transparent\s+1px/gi) || []).length,
+  },
+  {
+    id: 'blur-blob',
+    what: 'a heavily blurred blob or orb used as ambient decoration (filter blur of 24px or more)',
+    test: l => {
+      let n = 0
+      for (const m of l.matchAll(/(?<!backdrop-?)(?<!backdrop)filter['"]?\s*[:=]\s*['"`]?[^;'"`]*?blur\((\d*\.?\d+)(px|rem)\)/gi)) {
+        if (remToPx(parseFloat(m[1]), m[2]) >= 24) n++
+      }
+      return n + (l.match(/(?<![\w-])blur-(?:2xl|3xl)\b/g) || []).length
+    },
+  },
+  {
+    id: 'default-indigo',
+    what: 'a flat Tailwind indigo, violet or purple class, the stock accent of generated sites (our lavender is the --stage-5 token)',
+    test: l => (l.match(/(?<![\w-])(?:[a-z]+:)*(?:bg|text|border|ring|fill|stroke|outline|decoration|accent|shadow|divide|placeholder)-(?:indigo|violet|purple)-\d{2,3}\b/g) || []).length,
+  },
+  {
+    id: 'stock-font',
+    what: 'a stock or system face set as the first family (Open Sans, Lato, Montserrat, Poppins, Instrument Serif, system-ui, Helvetica)',
+    test: l => {
+      let n = 0
+      for (const m of l.matchAll(/font-?family['"]?\s*[:=]\s*['"`]?\s*([^;`]+)|fontFamily:\s*([^,}\n]+)/gi)) {
+        const first = (m[1] ?? m[2] ?? '').replace(/^[\s'"`]+/, '').split(/[,;]/)[0].replace(/['"`]/g, '').trim()
+        if (/^(?:Open Sans|Lato|Montserrat|Poppins|Instrument Serif|system-ui|-apple-system|BlinkMacSystemFont|Helvetica(?: Neue)?|sans-serif|serif)$/i.test(first)) n++
+      }
+      return n
+    },
+  },
+  {
+    id: 'hover-weight',
+    what: 'font weight changing on hover, which shifts the layout under the pointer',
+    test: l => (l.match(/(?<![\w-])(?:group-|peer-)?hover:font-(?:thin|light|normal|medium|semibold|bold|extrabold|black)\b/g) || []).length,
+  },
+  {
+    id: 'autofocus',
+    what: 'autofocus, which throws the iPhone keyboard over the screen before the person has read it',
+    test: l => (l.match(/\bautoFocus\b|\bautofocus\b/g) || []).length,
+  },
+  {
+    id: 'scroll-jack',
+    what: 'a smooth scroll library or scroll hijack (Lenis, Locomotive, ScrollSmoother)',
+    test: l => (l.match(/from\s+['"](?:lenis|@studio-freight\/lenis|locomotive-scroll)['"]|\bScrollSmoother\b/g) || []).length,
+  },
+  {
+    id: 'fake-live',
+    what: 'a ping, marquee or ticker that suggests something live when nothing is changing',
+    test: l => (l.match(/(?<![\w-])animate-(?:ping|marquee)\b|@keyframes\s+(?:marquee|ticker)\b|<marquee\b/g) || []).length,
+  },
+  {
+    id: 'outline-none',
+    what: 'the focus outline removed; keyboard users lose their place unless a ring replaces it on the same line',
+    test: l => (/focus(?:-visible)?:(?:ring|shadow|outline-(?!none))|box-?[sS]hadow|outline-?offset|outlineOffset/.test(l)
+      ? 0
+      : (l.match(/(?<![\w-])outline['"]?\s*:\s*['"`]?(?:none|0)\b(?!\.)|(?<![\w-])(?:[a-z-]+:)*outline-none\b/g) || []).length),
+  },
+  {
+    id: 'stock-icon-set',
+    what: 'a starter kit icon library (Lucide, Heroicons, react-icons, Tabler, Phosphor) in place of our drawn icons',
+    test: l => (l.match(/from\s+['"](?:lucide-react|@heroicons\/[\w/-]+|react-icons(?:\/\w+)?|@tabler\/icons-react|@phosphor-icons\/react|phosphor-react)['"]/g) || []).length,
+  },
+  {
+    id: 'hover-zoom',
+    what: 'a hover zoom past 1.03, the stock card and image grow (a lift of 2px or a 1.02 zoom inside the frame is enough)',
+    test: l => (l.match(/(?<![\w-])(?:group-)?hover:scale-(?:10[5-9]|1[1-9]\d)\b/g) || []).length,
+  },
 ]
 
 function* walk(dir) {
@@ -185,6 +313,12 @@ export function findings(src) {
   return out
 }
 
+// Run as a script only. Imported (by the test file), it hands over RULES and
+// findings without scanning the repo or touching the baseline.
+const IS_MAIN = process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href
+if (IS_MAIN) main()
+
+function main() {
 const current = {}
 const where = {}
 for (const dir of DIRS) {
@@ -203,6 +337,20 @@ for (const dir of DIRS) {
 
 const baseline = existsSync(BASELINE) ? JSON.parse(readFileSync(BASELINE, 'utf8')) : null
 const WHAT = Object.fromEntries(RULES.map(r => [r.id, r.what]))
+
+if (baseline && SEED.length) {
+  const known = new Set(RULES.map(r => r.id))
+  const used = new Set(Object.values(baseline).flatMap(r => Object.keys(r)))
+  for (const rule of SEED) {
+    if (!known.has(rule)) { console.error(`design-tells: no rule called ${rule}.`); process.exit(1) }
+    if (used.has(rule)) { console.error(`design-tells: ${rule} already has a baseline; --seed only starts a new rule.`); process.exit(1) }
+    let n = 0
+    for (const [file, rules] of Object.entries(current)) if (rules[rule]) { (baseline[file] ||= {})[rule] = rules[rule]; n += rules[rule] }
+    console.log(`design-tells: seeded ${rule} with ${n} existing hits.`)
+  }
+  writeFileSync(BASELINE, JSON.stringify(baseline, null, 2) + '\n')
+  process.exit(0)
+}
 
 if (!baseline) {
   writeFileSync(BASELINE, JSON.stringify(current, null, 2) + '\n')
@@ -248,3 +396,4 @@ if (problems.length) {
 }
 
 console.log(`design-tells: no new machine made design.${fewer ? ` ${fewer} fewer than the baseline${UPDATE ? ', written back' : ': run with --update to lock that in'}.` : ''}`)
+}
