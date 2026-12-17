@@ -19565,7 +19565,7 @@
    "foundBy": [
     "europepmc"
    ],
-   "status": "VERIFIED",
+   "status": "HOLD",
    "relevanceScore": 15,
    "relevanceBand": "ADJACENT",
    "relevanceParts": {
@@ -19585,11 +19585,11 @@
     "until": "2026-12-02"
    },
    "studyId": "GDC-RR-8d7211dcad",
-   "version": 2,
+   "version": 5,
    "firstFound": "2026-12-02T09:26:50.619Z",
-   "lastChecked": "2026-12-02T09:26:51.369Z",
-   "changeReason": "automatic dossier: RECORD CONFIRMED",
-   "changedBy": "radar:dossier",
+   "lastChecked": "2026-12-17T09:32:20.296Z",
+   "changeReason": "REVIEW: PASS",
+   "changedBy": "radar:pipeline",
    "dossier": {
     "studyId": "GDC-RR-8d7211dcad",
     "checkedAt": "2026-12-02T09:26:51.133Z",
@@ -19651,7 +19651,100 @@
     "citedBy": 0,
     "automaticVerdict": "RECORD CONFIRMED"
    },
-   "claudeStatus": "PENDING"
+   "claudeStatus": "CLAUDE REVIEWED",
+   "gate": {
+    "verdict": "PASS",
+    "stage": "REVIEW",
+    "reasons": [],
+    "at": "2026-12-17T09:32:20.285Z"
+   },
+   "claudeReview": {
+    "studyId": "GDC-RR-8d7211dcad",
+    "reviewedAt": "2026-12-17T09:30:19Z",
+    "reviewedBy": "Claude Code, scheduled morning run, 17 December 2026",
+    "verdict": "HOLD",
+    "editorialPriority": "LOW",
+    "proposedTitle": null,
+    "proposedAngle": null,
+    "verifiedStatistics": [],
+    "recommendedPlatforms": [],
+    "storedAt": "scripts/radar/reviews/GDC-RR-8d7211dcad.json",
+    "reviewBasis": "The full text of the open access article at doi.org/10.2196/101385 (JMIR Formative Research, Perea del Olmo and Coyle, published 30 November 2026, PMC13819432), fetched through PubMed Central in this run: authors' methods, sample, results, limitations, funding and conclusions. The last portion of the page (references, appendices) was not read. Figures below come from that fetch.",
+    "claims": [
+     {
+      "claim": "An anonymous online survey of 106 people aged 18 to 28 in the UK (57) and Ireland (49) asked how they meet and check mental health information online.",
+      "status": "VERIFIED",
+      "basis": "Methods and sample table. Recruited through Instagram, Facebook, TikTok and LinkedIn ads, posters, WhatsApp groups and snowballing, excluding people with severe difficulties."
+     },
+     {
+      "claim": "All 106 reported passively encountering mental health content, and 56 of 106 (52.8 percent) rarely or never checked it.",
+      "status": "VERIFIED",
+      "basis": "Results, verification section. 24 (22.6 percent) usually or always checked it. Active seekers checked more often than passive (Wilcoxon W=380.5, P<.001, n=98)."
+     },
+     {
+      "claim": "Social media was trusted by 4 of 106 (3.8 percent) and found engaging by 93 (87.7 percent).",
+      "status": "QUALIFIED",
+      "basis": "Results as stated, but the later trust against engagement correlation across eight sources was r minus 0.55 with P=.16, not significant."
+     },
+     {
+      "claim": "80 of 106 (75.5 percent) had self diagnosed to some degree, and 78 (73.6 percent) had self diagnosed or strongly suspected a condition.",
+      "status": "QUALIFIED",
+      "basis": "Results. Mostly 'suspected but hesitant' (62), only 16 firmly self diagnosed, in a self selected sample that over represents education and academia (57 of 106)."
+     }
+    ],
+    "limitations": [
+     "N of 106, a convenience sample recruited on social media, so it over represents digitally active people.",
+     "Adults aged 18 to 28, not children or teenagers.",
+     "More than half work in education or academia (57 of 106).",
+     "Self report, with recall and social desirability bias, and people with severe difficulties excluded.",
+     "Descriptive and cross sectional, so no cause."
+    ],
+    "contradictoryEvidence": [
+     "Larger UK youth surveys give different shares for how much teenagers meet and trust health content on social media, so these figures are not a population estimate.",
+     "The authors' own trust against engagement result was not significant."
+    ],
+    "whatThisDoesNotProve": [
+     "Anything about children or under 18s.",
+     "That social media content causes self diagnosis.",
+     "That three quarters of young people self diagnose."
+    ],
+    "mediaMisrepresentation": "Not searched. The likely misreading is '75 percent of young people self diagnose from TikTok', which the sample cannot support.",
+    "gdcBeliefs": [
+     "Evidence or silence: honest about a small adult sample, so we stay quiet.",
+     "Connection is the protection: it touches 'checking what you see', which we teach, but only with adults, so it proves nothing about our lessons."
+    ],
+    "productImplications": {
+     "digitalPathwayOS": "No change.",
+     "schoolLesson": "No change.",
+     "parentTool": "No change.",
+     "digi": "No change.",
+     "historyChecker": "No change."
+    },
+    "evidenceConfidence": "HIGH that the paper says what is written here. LOW as a GDC story: 106 self selected adults is too far from a 4 to 16 year old and their parent.",
+    "urgency": "None. Held.",
+    "recommendedAudience": "Nobody.",
+    "unresolvedQuestions": [
+     "Is there a UK sample of 11 to 16 year olds on how often they check content they meet passively?"
+    ],
+    "verification": {
+     "originalSource": "Read through PubMed Central (PMC13819432) in this run, the open access version of doi.org/10.2196/101385. The text matches the abstract in the register. A summariser read the page and the last 42,000 characters, mostly references, were not read.",
+     "publicationDate": "Published 30 November 2026, received 14 May, revised 26 August and accepted 1 October 2026, as shown on the article page.",
+     "statisticsAndDenominators": "Every figure has a denominator of 106 unless stated: 106 passive exposure, 56 (52.8 percent) rarely or never checked it, 4 (3.8 percent) trust social media, 80 (75.5 percent) self diagnosed to some degree. Sub groups use n of 48, 77, 80, 98 or 99, which the paper states.",
+     "sampleAndPopulation": "106 adults aged 18 to 28 living in the UK (57) or Ireland (49), recruited by social media ads, posters, WhatsApp and snowballing. Not children, not representative, and over represents education and academia.",
+     "researchDesign": "Anonymous cross sectional online survey with descriptive statistics, non parametric tests and Holm Bonferroni correction. It describes habits at one moment and cannot show cause.",
+     "correlationOrCausation": "Descriptive and associational. The paper does not claim that content causes self diagnosis. Copy would say 'said they', never 'because of'.",
+     "counterEvidence": "No outside search was run in this run. The authors give no direct counter finding, and their own trust against engagement correlation was not significant.",
+     "strongestObjection": "A careful sceptic would say it is 106 self selected adults, many of them academics, so it says nothing about children and little about young adults in general.",
+     "practicalImplications": "Nothing for a parent of a child aged 4 to 16 can safely be drawn. At most it hints that checking what you see is rare, which is a point we make from other evidence.",
+     "claimsNotToMake": "Do not say young people self diagnose from social media, quote 75 percent as a rate, apply any figure to children or teenagers, or claim any outcome for a child."
+    },
+    "notQuotable": [
+     "That young people self diagnose from social media",
+     "75 percent as a rate for young people",
+     "Any figure applied to children or teenagers"
+    ]
+   },
+   "editorialPriority": "LOW"
   },
   "GDC-RR-b790f8fd98": {
    "title": "A National Pediatric Primary Care Research Agenda.",
@@ -29594,13 +29687,13 @@
     "uk": []
    },
    "windowSearched": {
-    "since": "2026-12-13",
-    "until": "2026-12-16"
+    "since": "2026-12-14",
+    "until": "2026-12-17"
    },
    "studyId": "GDC-RR-7cc62f11d5",
-   "version": 3,
+   "version": 4,
    "firstFound": "2026-12-15T09:30:29.725Z",
-   "lastChecked": "2026-12-16T09:32:21.430Z",
+   "lastChecked": "2026-12-17T09:26:47.716Z",
    "changeReason": "discovery run, streams 03,22",
    "changedBy": "radar:discover",
    "dossier": {
@@ -30345,26 +30438,21 @@
    "title": "When Parents Have Dementia and Are Far Away-A Web-Based Chatbot for Overseas Adult Children: Randomized Waitlist-Controlled Trial and Acceptability Study.",
    "doi": "10.2196/87336",
    "pmid": "43186185",
-   "url": "https://doi.org/10.2196/87336",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43186185/",
    "journal": "JMIR aging",
    "published": "2026-12-14",
-   "authors": "Cheng ST.",
-   "abstract": "<h4>Background</h4>Family members of people with dementia often care deeply about their relative's well-being. Even if they are not providing direct care, they may struggle to connect with their loved one. However, they are rarely included in support interventions.<h4>Objective</h4>Using a chatbot designed for caregivers, this study explored its extension to noncaregiving family members and its acceptability and impacts.<h4>Methods</h4>The fully automated J-PDC30 Chatbot, built using the GPT-4o large language model for English-speaking caregivers, was constrained to generate output in Japanese. Its responses to common caregiver questions were examined. A self-referred snowball sample of 56 Japanese expatriates in China having relatives with dementia in Japan were randomized into intervention (n=37) and waitlist control (n=19) groups in a 2:1 ratio. Intervention participants used the chatbot for 1 month. Baseline and postintervention data were obtained through self-administered questionnaires for caregiving preparedness (primary outcome) and 2 filial anxiety measures (secondary outcomes). Intervention participants also provided ratings of chatbot acceptability.<h4>Results</h4>All participants completed baseline and postintervention assessments. The intervention had a moderate effect on caregiving preparedness (mean difference 0.46 points, 95% CI 0.19 to 0.73; Cohen <i>d</i>=0.64) but no effects on filial anxiety. Intervention participants rated chatbot responses to be readily comprehensible and helpful. They found the chatbot satisfactory and believed it should be available for long-term public consumption. Those who found the chatbot messages clear and helpful reported more improvements in preparedness.<h4>Conclusions</h4>AI-powered chatbots with multilingual capability can be a useful tool to disseminate dementia care knowledge to diverse audiences. Using the J-PDC30 Chatbot improved adult children's felt readiness to take on the caregiving role.",
+   "authors": "Cheng ST",
+   "abstract": "",
    "isPreprint": false,
    "peerReviewed": true,
-   "pubTypes": "research-article; Journal Article",
+   "pubTypes": "Journal Article",
    "grants": [],
    "streams": [
-    "03",
-    "06",
-    "08",
     "11",
-    "18",
     "19",
     "22"
    ],
    "foundBy": [
-    "europepmc",
     "pubmed"
    ],
    "status": "VERIFIED",
@@ -30381,14 +30469,14 @@
     "uk": []
    },
    "windowSearched": {
-    "since": "2026-12-13",
-    "until": "2026-12-16"
+    "since": "2026-12-14",
+    "until": "2026-12-17"
    },
    "studyId": "GDC-RR-f985542372",
-   "version": 3,
+   "version": 4,
    "firstFound": "2026-12-15T09:30:29.857Z",
-   "lastChecked": "2026-12-16T09:32:21.413Z",
-   "changeReason": "discovery run, streams 03,06,08,11,18,19,22",
+   "lastChecked": "2026-12-17T09:26:47.907Z",
+   "changeReason": "discovery run, streams 11,19,22",
    "changedBy": "radar:discover",
    "dossier": {
     "studyId": "GDC-RR-f985542372",
@@ -30445,67 +30533,49 @@
     "citedBy": 0,
     "automaticVerdict": "RECORD CONFIRMED"
    },
-   "claudeStatus": "PENDING",
-   "pmcid": "PMC13869190",
-   "citedBy": 0,
-   "openAccess": true
+   "claudeStatus": "PENDING"
   },
   "GDC-RR-5b5a0137f8": {
    "title": "Culturally competent digital mental health platforms for mental health disorders among youth and young adults: A systematic review.",
    "doi": "10.1371/journal.pmen.0000761",
    "pmid": "43186008",
-   "url": "https://doi.org/10.1371/journal.pmen.0000761",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43186008/",
    "journal": "PLOS mental health",
    "published": "2026-12-14",
-   "authors": "Alakshar S, Bursac K, Desai H, Elsahli N, Bhawra J, Katapally TR.",
-   "abstract": "Mental disorders are a major contributor to illness and disability among adolescents and young adults. Access to care remains inequitable for racialized, Indigenous, immigrant, and refugee youth, partly because services are built largely on Western, English-language frameworks. Digital platforms could address this gap through culturally adapted design. This review examines how cultural competence is operationalized within digital mental health interventions for youth. We searched MEDLINE, PsycINFO, Embase, and CINAHL for primary studies published between January 2013 and September 2026 (original search to April 2025; updated search run on 1 October 2026). The search focused on digital mental health platforms incorporating culturally competent features and addressing stress, anxiety, depression, or suicidal ideation in studies focusing on people aged 10-29. The review followed the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) 2020 statement, with the protocol registered on the Open Science Framework (https://doi.org/10.17605/OSF.IO/N4WH6). Two reviewers independently screened articles, and data were extracted on study design, platform features, and cultural adaptations. Study quality was appraised with a modified version of Hawker's checklist. Fourteen studies (19 reports) from nine countries met inclusion criteria, spanning high-income (n = 9) and low- and middle-income (n = 5) settings. Most platforms were mobile apps (n = 8). Cultural competence was enacted through language adaptation, community co-design across development stages, and access-focused delivery. Reported improvements were most consistent for well-being and psychological distress, mainly from uncontrolled studies, with limited evidence for reduced depressive symptoms and emerging gains in mental health literacy and self-compassion. Co-design approaches were reported with Indigenous, immigrant, refugee, and other minority groups; however, no study developed a culturally specific assessment tool, relying instead on adapted Western measures. Device access, connectivity, and digital literacy were recurring barriers. Eight of the fourteen studies were qualitative or design-focused and only three were randomized trials, so findings on intervention effectiveness remain preliminary. The evidence is also concentrated in high-income settings and limited to short-term evaluations. Studies of culturally competent, community-designed digital platforms generally reported high acceptability and engagement among youth. Future work should prioritize co-creation with immigrant and refugee communities, culturally grounded measurement, and longer-term evaluation across diverse global contexts.<h4>Trial registration</h4>The protocol for this review was registered on the Open Science Framework on 27 May 2025, before full-text screening commenced (registration DOI: https://doi.org/10.17605/OSF.IO/N4WH6). The registration is publicly accessible.",
+   "authors": "Alakshar S, Bursac K, Desai H, Elsahli N, Bhawra J, Katapally TR",
+   "abstract": "",
    "isPreprint": false,
    "peerReviewed": true,
-   "pubTypes": "research-article; Journal Article",
+   "pubTypes": "Journal Article",
    "grants": [],
    "streams": [
     "02",
-    "03",
-    "06",
-    "08",
-    "09",
-    "15",
-    "20",
-    "22"
+    "03"
    ],
    "foundBy": [
-    "europepmc",
     "pubmed"
    ],
    "status": "VERIFIED",
-   "relevanceScore": 17,
-   "relevanceBand": "CORE",
+   "relevanceScore": 3,
+   "relevanceBand": "PERIPHERAL",
    "relevanceParts": {
-    "core": [
-     "+3 \\bself-?harm|suicid",
-     "+3 \\bdigital literacy|media literacy\\"
-    ],
+    "core": [],
     "method": [
-     "+4 \\brandomis(ed|ation)|randomiz(ed|a",
-     "+4 \\bmeta-?analy",
      "+3 \\bsystematic review|umbrella revie"
     ],
     "penalty": [],
     "uk": []
    },
    "windowSearched": {
-    "since": "2026-12-13",
-    "until": "2026-12-16"
+    "since": "2026-12-14",
+    "until": "2026-12-17"
    },
    "studyId": "GDC-RR-5b5a0137f8",
-   "version": 3,
+   "version": 4,
    "firstFound": "2026-12-15T09:30:29.915Z",
-   "lastChecked": "2026-12-16T09:32:21.941Z",
-   "changeReason": "automatic dossier: RECORD CONFIRMED",
-   "changedBy": "radar:dossier",
-   "pmcid": "PMC13869130",
-   "citedBy": 0,
-   "openAccess": true,
+   "lastChecked": "2026-12-17T09:26:47.956Z",
+   "changeReason": "discovery run, streams 02,03",
+   "changedBy": "radar:discover",
    "dossier": {
     "studyId": "GDC-RR-5b5a0137f8",
     "checkedAt": "2026-12-16T09:32:21.807Z",
@@ -31389,7 +31459,7 @@
    "foundBy": [
     "europepmc"
    ],
-   "status": "VERIFIED",
+   "status": "HOLD",
    "relevanceScore": 14,
    "relevanceBand": "CORE",
    "relevanceParts": {
@@ -31409,11 +31479,11 @@
     "until": "2026-12-16"
    },
    "studyId": "GDC-RR-cb1aaba184",
-   "version": 2,
+   "version": 5,
    "firstFound": "2026-12-16T09:32:21.359Z",
-   "lastChecked": "2026-12-16T09:32:22.116Z",
-   "changeReason": "automatic dossier: RECORD CONFIRMED",
-   "changedBy": "radar:dossier",
+   "lastChecked": "2026-12-17T09:32:20.014Z",
+   "changeReason": "REVIEW: PASS",
+   "changedBy": "radar:pipeline",
    "dossier": {
     "studyId": "GDC-RR-cb1aaba184",
     "checkedAt": "2026-12-16T09:32:21.950Z",
@@ -31469,7 +31539,99 @@
     "citedBy": 0,
     "automaticVerdict": "RECORD CONFIRMED"
    },
-   "claudeStatus": "PENDING"
+   "claudeStatus": "CLAUDE REVIEWED",
+   "gate": {
+    "verdict": "PASS",
+    "stage": "REVIEW",
+    "reasons": [],
+    "at": "2026-12-17T09:32:20.005Z"
+   },
+   "claudeReview": {
+    "studyId": "GDC-RR-cb1aaba184",
+    "reviewedAt": "2026-12-17T09:30:19Z",
+    "reviewedBy": "Claude Code, scheduled morning run, 17 December 2026",
+    "verdict": "HOLD",
+    "editorialPriority": "LOW",
+    "proposedTitle": null,
+    "proposedAngle": null,
+    "verifiedStatistics": [],
+    "recommendedPlatforms": [],
+    "storedAt": "scripts/radar/reviews/GDC-RR-cb1aaba184.json",
+    "reviewBasis": "Abstract only, from the register record of doi.org/10.1111/jcpp.70281 (Journal of Child Psychology and Psychiatry, online 14 December 2026). The Wiley full text answered 403 in this run and the paper is not in PubMed Central or Europe PMC open access, so no method detail, effect size or limitation beyond the abstract was read. Nothing from it can be cleared until the full text is read.",
+    "claims": [
+     {
+      "claim": "85 adolescents aged 12 to 18 wore a wrist actigraph for 14 days, answered phone based mood checks and had social media use time tracked objectively.",
+      "status": "REQUIRES SOURCE",
+      "basis": "Abstract states it. Recruitment, setting, country and attrition were not read."
+     },
+     {
+      "claim": "Shorter average sleep and bigger weekday to weekend swings in sleep were associated with more psychopathology symptoms, mainly externalising problems.",
+      "status": "REQUIRES SOURCE",
+      "basis": "Abstract states it with no figures. Effect sizes and confidence intervals not read."
+     },
+     {
+      "claim": "Social media use duration neither moderated nor directly predicted psychopathology or sleep.",
+      "status": "REQUIRES SOURCE",
+      "basis": "Abstract states it. With 85 participants this may be a null from low power, which only the full text can show."
+     },
+     {
+      "claim": "Within person next day links between sleep, mood and social media use did not survive multiple comparison correction.",
+      "status": "QUALIFIED",
+      "basis": "Abstract says so. It is a non significant result and must not be turned into proof of no effect."
+     }
+    ],
+    "limitations": [
+     "Only 85 adolescents, so a null on duration may be low power rather than proof of no link.",
+     "Duration of use is not content, timing or what the child was doing, and the paper's own title concedes that.",
+     "Cross sectional models for the main association, so no order of events.",
+     "Abstract only was read, so every other limitation is unknown."
+    ],
+    "contradictoryEvidence": [
+     "Larger studies in the register link heavy or night time use to poorer sleep, so one small null on duration does not settle the question.",
+     "The abstract itself reports that sleep disruption tracked psychopathology, which is a finding about sleep, not about screens."
+    ],
+    "whatThisDoesNotProve": [
+     "That screen time or social media never affects sleep or mood.",
+     "That time limits do not matter.",
+     "Anything about children under 12."
+    ],
+    "mediaMisrepresentation": "Not searched. The likely misreading is 'time on social media does not matter', which a small null cannot support.",
+    "gdcBeliefs": [
+     "Evidence or silence: the full text has not been read, so we stay silent.",
+     "This sits close to our line that how and when matters more than how long, which is the reason it gets more scrutiny, not less."
+    ],
+    "productImplications": {
+     "digitalPathwayOS": "No change.",
+     "schoolLesson": "No change.",
+     "parentTool": "No change.",
+     "digi": "No change.",
+     "historyChecker": "No change."
+    },
+    "evidenceConfidence": "LOW. Only the abstract was reached. Re-review when the full text can be read, because the topic is a core fit.",
+    "urgency": "None. Held for access.",
+    "recommendedAudience": "Nobody yet.",
+    "unresolvedQuestions": [
+     "What were the sample, power and confidence intervals for the null on duration?"
+    ],
+    "verification": {
+     "originalSource": "The paper is at doi.org/10.1111/jcpp.70281. The publisher page answered 403 and no open copy exists, so only the abstract in the register was read in this run. That is why the verdict is HOLD.",
+     "publicationDate": "Online 14 December 2026 per the Europe PMC index entry read in this run. The issue date was not seen.",
+     "statisticsAndDenominators": "No figure is quoted. The only number in the abstract is a sample of 85 adolescents aged 12 to 18, and no effect size or interval was read.",
+     "sampleAndPopulation": "85 adolescents aged 12 to 18 from a school year sample. Country, recruitment and how they were chosen were not read, so it cannot be called representative or UK.",
+     "researchDesign": "Two weeks of actigraphy, phone based mood checks and tracked use. Cross sectional models for the main question and multilevel daily models for next day links. It can show association, not cause.",
+     "correlationOrCausation": "Association only, and for the key result a null. Copy would have to say 'was not associated with in this small sample', never 'does not influence'.",
+     "counterEvidence": "No outside search was run in this run. Larger studies elsewhere in our register link late or heavy use to shorter sleep, so the paper would need to be set against those.",
+     "strongestObjection": "A careful sceptic would say 85 teenagers is too few to detect a modest effect, and that total minutes is the wrong measure, so a null on duration says little.",
+     "practicalImplications": "None can be drawn until the full text is read. The abstract's own headline, that sleep disruption tracked mental health symptoms, is about sleep rather than screens.",
+     "claimsNotToMake": "Do not say time online does not matter, that screens do not affect sleep, or that limits are pointless. Do not quote any figure. Do not claim an outcome for a child."
+    },
+    "notQuotable": [
+     "That time online does not matter for sleep or mood",
+     "Any figure from the abstract as a rate",
+     "That screen limits are pointless"
+    ]
+   },
+   "editorialPriority": "LOW"
   },
   "GDC-RR-47a84d9c1e": {
    "title": "LGBTQ+ Youth Preferences on Family Support, Social Support Strategies, and Dissemination Settings",
@@ -31753,15 +31915,15 @@
     "uk": []
    },
    "windowSearched": {
-    "since": "2026-12-13",
-    "until": "2026-12-16"
+    "since": "2026-12-14",
+    "until": "2026-12-17"
    },
    "studyId": "GDC-RR-3db449f942",
-   "version": 2,
+   "version": 3,
    "firstFound": "2026-12-16T09:32:21.512Z",
-   "lastChecked": "2026-12-16T09:32:23.617Z",
-   "changeReason": "automatic dossier: RECORD CONFIRMED",
-   "changedBy": "radar:dossier",
+   "lastChecked": "2026-12-17T09:26:47.886Z",
+   "changeReason": "discovery run, streams 11",
+   "changedBy": "radar:discover",
    "dossier": {
     "studyId": "GDC-RR-3db449f942",
     "checkedAt": "2026-12-16T09:32:23.374Z",
@@ -31844,7 +32006,7 @@
    "foundBy": [
     "europepmc"
    ],
-   "status": "VERIFIED",
+   "status": "HOLD",
    "relevanceScore": 9,
    "relevanceBand": "CORE",
    "relevanceParts": {
@@ -31861,11 +32023,11 @@
     "until": "2026-12-16"
    },
    "studyId": "GDC-RR-61f74a0f1e",
-   "version": 2,
+   "version": 5,
    "firstFound": "2026-12-16T09:32:21.545Z",
-   "lastChecked": "2026-12-16T09:32:22.366Z",
-   "changeReason": "automatic dossier: RECORD CONFIRMED",
-   "changedBy": "radar:dossier",
+   "lastChecked": "2026-12-17T09:32:20.159Z",
+   "changeReason": "REVIEW: PASS",
+   "changedBy": "radar:pipeline",
    "dossier": {
     "studyId": "GDC-RR-61f74a0f1e",
     "checkedAt": "2026-12-16T09:32:22.125Z",
@@ -31923,7 +32085,94 @@
     "citedBy": 0,
     "automaticVerdict": "RECORD CONFIRMED"
    },
-   "claudeStatus": "PENDING"
+   "claudeStatus": "CLAUDE REVIEWED",
+   "gate": {
+    "verdict": "PASS",
+    "stage": "REVIEW",
+    "reasons": [],
+    "at": "2026-12-17T09:32:20.149Z"
+   },
+   "claudeReview": {
+    "studyId": "GDC-RR-61f74a0f1e",
+    "reviewedAt": "2026-12-17T09:30:19Z",
+    "reviewedBy": "Claude Code, scheduled morning run, 17 December 2026",
+    "verdict": "HOLD",
+    "editorialPriority": "LOW",
+    "proposedTitle": null,
+    "proposedAngle": null,
+    "verifiedStatistics": [],
+    "recommendedPlatforms": [],
+    "storedAt": "scripts/radar/reviews/GDC-RR-61f74a0f1e.json",
+    "reviewBasis": "Abstract only, from the register record of doi.org/10.1016/j.bodyim.2026.102242 (Body Image, online 14 December 2026). The Elsevier page returned only a redirect in this run and the paper is not open access, so the quotations, method and limitations were not read. Nothing can be cleared on an abstract.",
+    "claims": [
+     {
+      "claim": "47 adolescents with current eating disorders in the United States were interviewed about social media.",
+      "status": "REQUIRES SOURCE",
+      "basis": "Abstract states it. Recruitment, setting and ages were not read."
+     },
+     {
+      "claim": "68 percent of them considered social media use part of the cause of their eating disorder.",
+      "status": "QUALIFIED",
+      "basis": "Abstract states it. It is the adolescents' own belief in a self selected clinical group, and not evidence that social media caused any disorder. It must never be worded as a cause."
+     },
+     {
+      "claim": "Photo filters, algorithmic targeting, endless scroll, engagement metrics and notifications came up as features they linked to symptoms.",
+      "status": "REQUIRES SOURCE",
+      "basis": "Abstract lists the themes. How many people raised each, and how the themes were built, were not read."
+     }
+    ],
+    "limitations": [
+     "Qualitative, 47 people, all with a current eating disorder, so it cannot say how common any experience is.",
+     "Self reported cause, looking back, with no comparison group.",
+     "Sensitive topic about children's health, where wording errors do real harm.",
+     "Abstract only was read."
+    ],
+    "contradictoryEvidence": [
+     "Large reviews describe the social media and eating disorder link as small to moderate and mostly correlational, so a belief held by patients does not show cause.",
+     "The abstract itself says the link is 'robustly linked', which is stronger than many reviews and was not checked."
+    ],
+    "whatThisDoesNotProve": [
+     "That social media causes eating disorders.",
+     "That 68 percent of teenagers with eating disorders were harmed by it.",
+     "Anything about children without a diagnosis."
+    ],
+    "mediaMisrepresentation": "Not searched. The likely misreading is '68 percent of teens with eating disorders were caused by social media'.",
+    "gdcBeliefs": [
+     "Evidence or silence: not read in full, so silence.",
+     "The design feature angle fits our teaching of how feeds work, which is why it needs the full paper before any claim."
+    ],
+    "productImplications": {
+     "digitalPathwayOS": "No change.",
+     "schoolLesson": "No change.",
+     "parentTool": "No change.",
+     "digi": "No change.",
+     "historyChecker": "No change."
+    },
+    "evidenceConfidence": "LOW for any clearance. Only the abstract was reached. Sensitive subject, so this should be reviewed with the full text and a safeguarding read before anything is made from it.",
+    "urgency": "None. Held for access.",
+    "recommendedAudience": "Nobody yet.",
+    "unresolvedQuestions": [
+     "How many of the 47 raised each feature, and how were they recruited?"
+    ],
+    "verification": {
+     "originalSource": "The paper is at doi.org/10.1016/j.bodyim.2026.102242 in Body Image. The publisher page gave no text in this run and there is no open copy, so only the register abstract was read. That is why the verdict is HOLD.",
+     "publicationDate": "Online 14 December 2026 per the Europe PMC index entry read in this run. Volume and issue were not seen.",
+     "statisticsAndDenominators": "Only two numbers appear in the abstract: 47 adolescents, and 68 percent of them (about 32 of 47) who said social media was part of the cause. Both are of a clinical group, not of teenagers generally. No other figure was read.",
+     "sampleAndPopulation": "47 adolescents in the United States who currently have an eating disorder. How they were found was not read. Not UK, not a general sample.",
+     "researchDesign": "A mixed methods study that is mainly qualitative, built on adolescents' own accounts. It can describe how they understand their experience and cannot show cause or how common it is.",
+     "correlationOrCausation": "The adolescents' own causal belief is reported, which is not causal evidence. Copy would have to say 'said they believed', never 'caused'.",
+     "counterEvidence": "No outside search was run in this run. Published reviews generally describe small to moderate, mostly correlational links, which would temper the abstract's 'robustly linked'.",
+     "strongestObjection": "A careful sceptic would say people with an eating disorder looking for a reason will name what they were using, and 47 people cannot tell us what drives the illness.",
+     "practicalImplications": "None can be drawn from an abstract. A later read might support a gentle point about noticing which features of an app make a child feel worse about their body, never a claim about outcomes.",
+     "claimsNotToMake": "Do not say social media causes eating disorders, quote 68 percent as a rate for teenagers, name any platform feature as a cause, or claim any outcome for a child. Nothing on this subject goes out without a safeguarding read."
+    },
+    "notQuotable": [
+     "That social media causes eating disorders",
+     "68 percent as a rate for teenagers",
+     "Any named platform feature as a cause"
+    ]
+   },
+   "editorialPriority": "LOW"
   },
   "GDC-RR-e6fb9fca7e": {
    "title": "Social media influencers as sexual health ambassadors: a content analysis of how influencers shape engagement with sexual health promotion on YouTube",
@@ -32170,6 +32419,746 @@
     "automaticVerdict": "RECORD CONFIRMED"
    },
    "claudeStatus": "PENDING"
+  },
+  "GDC-RR-44768162d4": {
+   "title": "WHO/Europe's Online Forum to Explore How to Protect Youth Mental Health on Digital Platforms.",
+   "doi": "10.2196/119246",
+   "pmid": "43194266",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43194266/",
+   "journal": "Journal of medical Internet research",
+   "published": "2026-12-15",
+   "authors": "Spichak S",
+   "abstract": "",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "Journal Article",
+   "grants": [],
+   "streams": [
+    "03"
+   ],
+   "foundBy": [
+    "pubmed"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 1,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": [
+     "+1 \\bEurope|European\\b"
+    ]
+   },
+   "windowSearched": {
+    "since": "2026-12-14",
+    "until": "2026-12-17"
+   },
+   "studyId": "GDC-RR-44768162d4",
+   "version": 1,
+   "firstFound": "2026-12-17T09:26:47.686Z",
+   "lastChecked": "2026-12-17T09:26:47.686Z",
+   "changeReason": "discovery run, streams 03",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-152a50e38e": {
+   "title": "Beyond the Screen: Shaping the Next Generation of Digital Entrepreneurs",
+   "doi": "10.61132/icmeb.v3i2.402",
+   "pmid": null,
+   "url": "https://doi.org/10.61132/icmeb.v3i2.402",
+   "journal": "Proceeding of the International Conference on Management, Entrepreneurship, and Business",
+   "published": "2026-12-17",
+   "authors": "Dina Elsa, Suarman Suarman, Sumarno Sumarno, Neni Hermita",
+   "abstract": "The development of the digital economy has led to increased attention to digital entrepreneurship education (DEE) as a strategy for youth empowerment. Along with this growth, a systematic mapping is needed to understand the development, intellectual structure, and direction of research in this field. This study aims to map the DEE research landscape for youth through a bibliometric analysis approach. Data were collected from reputable scientific databases and analyzed using the Bibliometrix package through Biblioshiny and visualized with VOSviewer. The analysis covered publication and citation trends, author, institutional, and country productivity, collaboration networks, and thematic mapping and intellectual structure of the literature. The results show that the field of DEE has experienced significant growth in publications over the past decade. Research contributions are dominated by China as the most productive country, reflecting strong research investment and national policies in the development of digital education and entrepreneurship. At the institutional level, the National Economics University emerged as the most relevant and productive affiliation, confirming its role as an active research center in DEE studies. Thematic mapping reveals three main clusters, namely digital entrepreneurship pedagogy, psychological and behavioral factors of youth, and institutional context and educational ecosystems. Overall, these findings provide a comprehensive overview of the development and structure of DEE research and offer directions for future research to strengthen digital entrepreneurship education focused on youth engagement.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "05",
+    "09",
+    "23"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-14",
+    "until": "2026-12-17"
+   },
+   "studyId": "GDC-RR-152a50e38e",
+   "version": 1,
+   "firstFound": "2026-12-17T09:26:47.737Z",
+   "lastChecked": "2026-12-17T09:26:47.737Z",
+   "changeReason": "discovery run, streams 05,09,23",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-b4a85c9a56": {
+   "title": "Support from child health nurses and friends predicts positive coparenting relationships: a prospective longitudinal path analysis of fathers during early parenthood",
+   "doi": "10.3389/fpsyg.2026.2012837",
+   "pmid": null,
+   "url": "https://doi.org/10.3389/fpsyg.2026.2012837",
+   "journal": "Frontiers in Psychology",
+   "published": "2026-12-17",
+   "authors": "Åsa Gottfridsson, Jingyi Wang, Gunilla Lönnberg, Eva Elvin, Michael B. Wells",
+   "abstract": "Introduction Coparenting is an important family process associated with parental wellbeing, father involvement, and positive child outcomes, yet relatively little is known about factors that promote the development of positive coparenting among fathers during the transition to parenthood. This longitudinal study aimed to examine whether fathers’ perceived professional and informal social support predicted subsequent coparenting relationship quality beyond baseline coparenting levels. Methods Data were drawn from a national longitudinal survey of fathers with children aged 0–12 months at baseline. Fathers completed measures of social support from family, friends, and the internet, and professional support from midwives and child health nurses, together with coparenting relationship quality, depressive symptoms, and demographic characteristics. Path analyses were conducted among 467 fathers who completed baseline and 6-month follow-up surveys. Results Results from the adjusted path model indicated that greater perceived support from friends and child health nurses, respectively, predicted more a positive coparenting relationship at follow-up, whereas greater family support, higher depressive symptoms, and not living with the child’s mother predicted a less positive coparenting relationship. Post hoc analyses suggested that fathers experiencing greater coparenting relationship conflict were more likely to receive support from family members. Discussion These findings highlight the importance of both informal peer networks and father-inclusive child health services as potential resources for strengthening coparenting relationships. Supporting fathers through friendships and ongoing professional clinical contact may represent promising pathways for promoting positive family functioning during early parenthood.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [
+    "Stockholm läns landsting"
+   ],
+   "citedBy": 0,
+   "streams": [
+    "01",
+    "03",
+    "08",
+    "19"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": -1,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [
+     "+3 \\blongitudinal|cohort|prospective|"
+    ],
+    "penalty": [
+     "-4 \\bprimary care|clinician|physician"
+    ],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-14",
+    "until": "2026-12-17"
+   },
+   "studyId": "GDC-RR-b4a85c9a56",
+   "version": 1,
+   "firstFound": "2026-12-17T09:26:47.759Z",
+   "lastChecked": "2026-12-17T09:26:47.759Z",
+   "changeReason": "discovery run, streams 01,03,08,19",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-7db3711435": {
+   "title": "The smart device as the third: digital displacement and the parent-child relationship",
+   "doi": "10.1080/0075417x.2026.2779028",
+   "pmid": null,
+   "url": "https://doi.org/10.1080/0075417x.2026.2779028",
+   "journal": "Journal of Child Psychotherapy",
+   "published": "2026-12-16",
+   "authors": "Charlotte Armitage",
+   "abstract": "",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "19"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-14",
+    "until": "2026-12-17"
+   },
+   "studyId": "GDC-RR-7db3711435",
+   "version": 1,
+   "firstFound": "2026-12-17T09:26:47.779Z",
+   "lastChecked": "2026-12-17T09:26:47.779Z",
+   "changeReason": "discovery run, streams 19",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-097f4eeafd": {
+   "title": "“Today we are all in lockdown,” Expressions of connection and pedagogical practices in WhatsApp videos sent by kindergarten teachers to preschool children during the COVID-19 lockdown periods",
+   "doi": "10.1177/1476718x261514218",
+   "pmid": null,
+   "url": "https://doi.org/10.1177/1476718x261514218",
+   "journal": "Journal of Early Childhood Research",
+   "published": "2026-12-16",
+   "authors": "Sigal Achituv",
+   "abstract": "This study investigates expressions of connection and pedagogical practices embedded in WhatsApp videos sent by Israeli kindergarten teachers to preschool children (aged 3–6) during the COVID-19 pandemic lockdowns. The pandemic necessitated an abrupt shift to remote learning in early childhood education, challenging existing pedagogical models and communication norms. Utilizing an interpretive approach based on literary reading analysis, seven WhatsApp videos created and sent by kindergarten teachers during the three national lockdowns (2020–2021) were analyzed. Unlike much COVID-19 research in early childhood education that has relied on retrospective teacher surveys and interviews, this approach provides direct insight into kindergarten teachers’ authentic communicative practices as they unfolded. Findings revealed that kindergarten teachers used the short, accessible video format to maintain a sense of belonging and continuity for the children, employing affectionate language, references to shared kindergarten memories, and attempts to stimulate curiosity despite the sensory limitations of digital interaction. Key instructional content focused on concepts of time and “home.” A significant finding was the kindergarten teachers’ pervasive avoidance of explicitly addressing the presence of parents, who were essential for mediating the learning, and minimizing the use of terminology related to the COVID-19 pandemic or lockdown restrictions. This avoidance suggests a discomfort with the parental scrutiny inherent in remote teaching and a preference for adhering to familiar, in-class pedagogical styles. The study underscores the complexity of remote learning in the early years and offers insights relevant for future emergency situations.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "06",
+    "19"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-14",
+    "until": "2026-12-17"
+   },
+   "studyId": "GDC-RR-097f4eeafd",
+   "version": 1,
+   "firstFound": "2026-12-17T09:26:47.797Z",
+   "lastChecked": "2026-12-17T09:26:47.797Z",
+   "changeReason": "discovery run, streams 06,19",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-725a7e7cfc": {
+   "title": "Evidence for representations of caregiving behavior in early childhood: A novel pointing paradigm",
+   "doi": "10.1371/journal.pone.0364612",
+   "pmid": null,
+   "url": "https://doi.org/10.1371/journal.pone.0364612",
+   "journal": "PLOS One",
+   "published": "2026-12-16",
+   "authors": "Jessica A. Stern, Caroline M. Kelsey, Tobias Grossmann",
+   "abstract": "This study tests the link between parents’ responses to distress and children’s representations of attachment-related caregiving behavior, using a novel online paradigm. Fifty-three mothers and their 3-year-old children (22 female, 31 male sex assigned at birth) participated in a video session from their homes; mothers reported on their responses to children’s emotional distress, and children completed a video task using abstract shapes to assess their expectations of caregiving responses to distress (crying) and non-distress (laughing). Mothers’ emotion-focused responses to child distress were positively associated with children’s expectations of responsive caregiving in the Crying condition ( b = .20, p = .004), but not in the Laughing condition ( b = .004, p = .949). Results held when accounting for maternal education and depressive symptoms, as well as dimensions of child temperament. Findings provide evidence for experience-based, context-specific representations of attachment-related caregiving behavior in early childhood.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [
+    "Danone Institute North America",
+    "University of Virginia",
+    "Jefferson Scholars Foundation",
+    "National Science Foundation",
+    "Brain Institute, University of Virginia",
+    "Brain Institute, University of Virginia",
+    "National Institute of Child Health and Human Development",
+    "National Institute of Child Health and Human Development"
+   ],
+   "citedBy": 0,
+   "streams": [
+    "03",
+    "19"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-14",
+    "until": "2026-12-17"
+   },
+   "studyId": "GDC-RR-725a7e7cfc",
+   "version": 1,
+   "firstFound": "2026-12-17T09:26:47.814Z",
+   "lastChecked": "2026-12-17T09:26:47.814Z",
+   "changeReason": "discovery run, streams 03,19",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-71c1665ee6": {
+   "title": "School- and Community-Based Intervention Increased Physical Activity and Decreased Screen Time in Children From High-Risk Families in Europe: Findings From the Feel4Diabetes Study.",
+   "doi": "10.1123/jpah.2026-0102",
+   "pmid": "43198512",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43198512/",
+   "journal": "Journal of physical activity & health",
+   "published": "2026-12-16",
+   "authors": "Argyropoulou M, Karaglani E, Vitoratou DI, Arnaoutis G, Androutsos O, Cardon G, Latomme J, Bazdarska Y, Tankova T, Moreno LA, Rurik I, Lindström J, Makrilakis K, Iotova V, Manios Y",
+   "abstract": "",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "Journal Article",
+   "grants": [],
+   "streams": [
+    "07",
+    "22"
+   ],
+   "foundBy": [
+    "pubmed"
+   ],
+   "status": "VERIFIED",
+   "relevanceScore": 6,
+   "relevanceBand": "ADJACENT",
+   "relevanceParts": {
+    "core": [
+     "+5 \\bscreen time\\b"
+    ],
+    "method": [],
+    "penalty": [],
+    "uk": [
+     "+1 \\bEurope|European\\b"
+    ]
+   },
+   "windowSearched": {
+    "since": "2026-12-14",
+    "until": "2026-12-17"
+   },
+   "studyId": "GDC-RR-71c1665ee6",
+   "version": 2,
+   "firstFound": "2026-12-17T09:26:47.831Z",
+   "lastChecked": "2026-12-17T09:26:48.373Z",
+   "changeReason": "automatic dossier: RECORD CONFIRMED",
+   "changedBy": "radar:dossier",
+   "dossier": {
+    "studyId": "GDC-RR-71c1665ee6",
+    "checkedAt": "2026-12-17T09:26:48.231Z",
+    "doi": "10.1123/jpah.2026-0102",
+    "doiResolves": true,
+    "canonicalTitle": "School- and Community-Based Intervention Increased Physical Activity and Decreased Screen Time in Children From High-Risk Families in Europe: Findings From the Feel4Diabetes Study.",
+    "indexedDate": "2026-12-16",
+    "crossrefOnlineDate": "2026",
+    "datesAgree": false,
+    "peerReviewed": true,
+    "isPreprint": false,
+    "journal": "Journal of physical activity & health",
+    "sampleSize": null,
+    "ageRange": null,
+    "country": null,
+    "design": null,
+    "followUp": null,
+    "exposureStated": null,
+    "statistics": {
+     "hasConfidenceInterval": false,
+     "hasPValue": false,
+     "hasEffectSize": false,
+     "hasAbsoluteRisk": false,
+     "quotedNumbers": []
+    },
+    "limitationsStated": false,
+    "attritionStated": false,
+    "funding": [
+     "European Union’s Horizon 2020 research and innovation program"
+    ],
+    "conflictsStated": false,
+    "preregistered": false,
+    "abstractClaimsCause": false,
+    "abstractHedges": false,
+    "abstractAvailable": false,
+    "fullTextChecked": false,
+    "automaticChecks": [
+     "DOI resolved through Crossref",
+     "a dated, identifiable primary record exists"
+    ],
+    "requiresClaude": [
+     "C. whether the causal inference is justified",
+     "D. the strongest contradictory or null study",
+     "E. whether media coverage overstates the finding",
+     "G. UK relevance, policy status and safeguarding implications",
+     "H. a claim by claim VERIFIED / QUALIFIED / UNSUPPORTED / REQUIRES SOURCE verdict"
+    ],
+    "claudeStatus": "PENDING",
+    "notes": [
+     "date disagreement: index says 2026-12-16, Crossref online date is 2026",
+     "no usable abstract reached this container, so sample size, design and statistics could not be extracted. Full text needed before any figure is quoted.",
+     "sample size not extractable: do not quote an N",
+     "no effect size found in the available text: do not describe the size of the finding",
+     "no confidence interval found: do not present the estimate as precise"
+    ],
+    "citedBy": 0,
+    "automaticVerdict": "RECORD CONFIRMED"
+   },
+   "claudeStatus": "PENDING"
+  },
+  "GDC-RR-ae1420b0e7": {
+   "title": "Social media usage and level of physical activity among school-going adolescents in Karachi, Pakistan",
+   "doi": "10.12669/pjms.43.1.14656",
+   "pmid": null,
+   "url": "https://doi.org/10.12669/pjms.43.1.14656",
+   "journal": "Pakistan Journal of Medical Sciences",
+   "published": "2026-12-17",
+   "authors": "Zainab Mohammad Anjarwala, Anum Arshad Beg, Naveen Khawaja, Aqsa Sami",
+   "abstract": "Background and Objective: According to WHO Children and adolescents should do at least an average of 60 minutes per day of moderate to vigorous-intensity, mostly aerobic, physical activity, across the week. Social media use has been identified as a risk factor for low physical activity. This study aimed to determine the association between social media use and the level of physical activity among school-going adolescents in Karachi, Pakistan. Methodology: A cross-sectional study was conducted in 2025 in public and private schools located in Saddar town of Karachi. Data was collected using a self-administered structured questionnaire and the level of physical activity were measured using short version of International Physical Activity Questionnaire (IPAC). Data was analyzed using SPSS version 24 Results: A total of 374 school going adolescents were included in this study including 182 students from public schools and 192 students from private schools. Approximately 35%(n=6) of adolescents in private schools while, 20.6% (n=35) of adolescents from public schools, were found to have high social media use. Of all adolescents 44.2% (n=19) with HEPA found to have high level of social media use as compared to 28.7% (n=29) for minimally active and 24.1% (n=49) for inactive adolescents. This finding was statistically significant. The study found no statistically significant differences in the level of physical activity among adolescents from public and private schools. Conclusion: Greater physical activity was positively associated with high social media use. The number of social media platforms was related to higher activity (p = 0.002). Hence, social media cannot be seen as a barrier to physical activity considering the sociodemographic context of Karachi.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "07"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "VERIFIED",
+   "relevanceScore": 5,
+   "relevanceBand": "ADJACENT",
+   "relevanceParts": {
+    "core": [
+     "+5 \\bsocial media\\b"
+    ],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-14",
+    "until": "2026-12-17"
+   },
+   "studyId": "GDC-RR-ae1420b0e7",
+   "version": 2,
+   "firstFound": "2026-12-17T09:26:47.847Z",
+   "lastChecked": "2026-12-17T09:26:48.542Z",
+   "changeReason": "automatic dossier: RECORD CONFIRMED",
+   "changedBy": "radar:dossier",
+   "dossier": {
+    "studyId": "GDC-RR-ae1420b0e7",
+    "checkedAt": "2026-12-17T09:26:48.381Z",
+    "doi": "10.12669/pjms.43.1.14656",
+    "doiResolves": true,
+    "canonicalTitle": "Social media usage and level of physical activity among school-going adolescents in Karachi, Pakistan",
+    "indexedDate": "2026-12-17",
+    "crossrefOnlineDate": "2026-12-17",
+    "datesAgree": true,
+    "peerReviewed": true,
+    "isPreprint": false,
+    "journal": "Pakistan Journal of Medical Sciences",
+    "sampleSize": 182,
+    "ageRange": "not stated, described as adolescents",
+    "country": null,
+    "design": "cross-sectional",
+    "followUp": null,
+    "exposureStated": null,
+    "statistics": {
+     "hasConfidenceInterval": false,
+     "hasPValue": true,
+     "hasEffectSize": false,
+     "hasAbsoluteRisk": false,
+     "quotedNumbers": [
+      "35%",
+      "n=6",
+      "20.6%",
+      "n=35",
+      "44.2%",
+      "n=19",
+      "28.7%",
+      "n=29",
+      "24.1%",
+      "n=49"
+     ]
+    },
+    "limitationsStated": false,
+    "attritionStated": false,
+    "funding": [],
+    "conflictsStated": false,
+    "preregistered": false,
+    "abstractClaimsCause": false,
+    "abstractHedges": true,
+    "abstractAvailable": true,
+    "fullTextChecked": false,
+    "automaticChecks": [
+     "DOI resolved through Crossref",
+     "a dated, identifiable primary record exists"
+    ],
+    "requiresClaude": [
+     "C. whether the causal inference is justified",
+     "D. the strongest contradictory or null study",
+     "E. whether media coverage overstates the finding",
+     "G. UK relevance, policy status and safeguarding implications",
+     "H. a claim by claim VERIFIED / QUALIFIED / UNSUPPORTED / REQUIRES SOURCE verdict"
+    ],
+    "claudeStatus": "PENDING",
+    "notes": [
+     "no effect size found in the available text: do not describe the size of the finding",
+     "no confidence interval found: do not present the estimate as precise"
+    ],
+    "citedBy": 0,
+    "automaticVerdict": "RECORD CONFIRMED"
+   },
+   "claudeStatus": "PENDING"
+  },
+  "GDC-RR-c0c7b1f96f": {
+   "title": "Artificial intelligence and new ways of producing and consuming news: an exploratory study on young people and the risk of illiberal public spheres in democracies",
+   "doi": "10.3389/fsoc.2026.2054001",
+   "pmid": null,
+   "url": "https://doi.org/10.3389/fsoc.2026.2054001",
+   "journal": "Frontiers in Sociology",
+   "published": "2026-12-17",
+   "authors": "Andrea Maria Rapisarda Mattarella, Marilena Macaluso, Gianna Maria Cappello",
+   "abstract": "Introduction The first generation to grow up within the digital ecosystem gets its news through platforms, in a fragmented information environment where trust in professional journalism has weakened. Generative artificial intelligence (AI) now arrives in this environment, able to produce information as well as circulate it. This article presents an exploratory study of how generative AI is entering the news diet of young Italians. Materials and methods The study is based on a survey of 370 people aged 16 to 29. It brings together three dimensions, measured on the same respondents: the place of chatbots in their news practices, their views on the use of AI in news production, and the gap between the competence they attribute to themselves and the competence they actually demonstrate. The latter was measured with a test in which respondents had to distinguish authentic photographs from AI-generated images. The results are compared with the main national surveys. Results The findings describe a relationship with AI in which use runs ahead of awareness. Chatbots come in at the point where news is followed up, AI is accepted as a tool for journalists rather than as the author of the news, and confidence in one’s own judgment is not matched by performance in the test. Discussion The gap between familiarity and competence makes AI literacy a condition for democratic debate to hold in an information environment exposed to the risk of illiberal public spheres.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "08",
+    "11"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "VERIFIED",
+   "relevanceScore": 4,
+   "relevanceBand": "ADJACENT",
+   "relevanceParts": {
+    "core": [
+     "+4 \\bAI companion|chatbot|conversatio"
+    ],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-14",
+    "until": "2026-12-17"
+   },
+   "studyId": "GDC-RR-c0c7b1f96f",
+   "version": 2,
+   "firstFound": "2026-12-17T09:26:47.866Z",
+   "lastChecked": "2026-12-17T09:26:48.795Z",
+   "changeReason": "automatic dossier: RECORD CONFIRMED",
+   "changedBy": "radar:dossier",
+   "dossier": {
+    "studyId": "GDC-RR-c0c7b1f96f",
+    "checkedAt": "2026-12-17T09:26:48.551Z",
+    "doi": "10.3389/fsoc.2026.2054001",
+    "doiResolves": true,
+    "canonicalTitle": "Artificial intelligence and new ways of producing and consuming news: an exploratory study on young people and the risk of illiberal public spheres in democracies",
+    "indexedDate": "2026-12-17",
+    "crossrefOnlineDate": "2026-12-17",
+    "datesAgree": true,
+    "peerReviewed": true,
+    "isPreprint": false,
+    "journal": "Frontiers in Sociology",
+    "sampleSize": null,
+    "ageRange": "16 to 29",
+    "country": null,
+    "design": "survey",
+    "followUp": null,
+    "exposureStated": null,
+    "statistics": {
+     "hasConfidenceInterval": false,
+     "hasPValue": false,
+     "hasEffectSize": false,
+     "hasAbsoluteRisk": false,
+     "quotedNumbers": []
+    },
+    "limitationsStated": false,
+    "attritionStated": false,
+    "funding": [],
+    "conflictsStated": false,
+    "preregistered": false,
+    "abstractClaimsCause": false,
+    "abstractHedges": false,
+    "abstractAvailable": true,
+    "fullTextChecked": false,
+    "automaticChecks": [
+     "DOI resolved through Crossref",
+     "a dated, identifiable primary record exists"
+    ],
+    "requiresClaude": [
+     "C. whether the causal inference is justified",
+     "D. the strongest contradictory or null study",
+     "E. whether media coverage overstates the finding",
+     "G. UK relevance, policy status and safeguarding implications",
+     "H. a claim by claim VERIFIED / QUALIFIED / UNSUPPORTED / REQUIRES SOURCE verdict"
+    ],
+    "claudeStatus": "PENDING",
+    "notes": [
+     "sample size not extractable: do not quote an N",
+     "no effect size found in the available text: do not describe the size of the finding",
+     "no confidence interval found: do not present the estimate as precise"
+    ],
+    "citedBy": 0,
+    "automaticVerdict": "RECORD CONFIRMED"
+   },
+   "claudeStatus": "PENDING"
+  },
+  "GDC-RR-48b3b91a76": {
+   "title": "Criminal Risks Associated with the Creation and Dissemination of Content Involving Minors via Online Platforms: Problem Setting",
+   "doi": "10.18572/1812-3783-2026-12-29-33",
+   "pmid": null,
+   "url": "https://doi.org/10.18572/1812-3783-2026-12-29-33",
+   "journal": "RUSSIAN INVESTIGATOR",
+   "published": "2026-12-17",
+   "authors": "Dinara Zh. Gostkova, Tatyana A. Dalgaly",
+   "abstract": "An analysis of legislation, theoretical principles and official statistical data enables us to identify the criminal risks involved in the creation and dissemination of content involving minors. It is noted that a minor may act as an active, passive or indirect participant. Whilst there is a sufficient body of research on the first type of activity, the latter two require closer attention from both academics and practitioners.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "05",
+    "08",
+    "23"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-14",
+    "until": "2026-12-17"
+   },
+   "studyId": "GDC-RR-48b3b91a76",
+   "version": 1,
+   "firstFound": "2026-12-17T09:26:47.923Z",
+   "lastChecked": "2026-12-17T09:26:47.923Z",
+   "changeReason": "discovery run, streams 05,08,23",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-704f240893": {
+   "title": "Efficacy of an internet-based parent management training in the treatment of affective dysregulation and coexisting conditions in children (ADOPT-Online): a randomized controlled trial.",
+   "doi": "10.1111/jcpp.70275",
+   "pmid": "43194627",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43194627/",
+   "journal": "Journal of child psychology and psychiatry, and allied disciplines",
+   "published": "2026-12-15",
+   "authors": "Schottel M, Ritschel A, Becker I, Hellmich M, Görtz-Dorten A, Treier AK, Plück J, Banaschewski T, Aggensteiner PM, Fegert JM, Kölch M, Ravens-Sieberer U, Roessner V, Kohls G, Döpfner M, Hanisch C, ADOPT Consortium",
+   "abstract": "",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "Journal Article",
+   "grants": [],
+   "streams": [
+    "19",
+    "22",
+    "23"
+   ],
+   "foundBy": [
+    "pubmed"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 4,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [
+     "+4 \\brandomis(ed|ation)|randomiz(ed|a"
+    ],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-14",
+    "until": "2026-12-17"
+   },
+   "studyId": "GDC-RR-704f240893",
+   "version": 1,
+   "firstFound": "2026-12-17T09:26:47.939Z",
+   "lastChecked": "2026-12-17T09:26:47.939Z",
+   "changeReason": "discovery run, streams 19,22,23",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-c27a7d90b5": {
+   "title": "Digital Tools in Youth-Friendly Health Care Services: Scoping Review.",
+   "doi": "10.2196/88612",
+   "pmid": "43198073",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43198073/",
+   "journal": "Online journal of public health informatics",
+   "published": "2026-12-16",
+   "authors": "Crispim J, Nova MJ, Rego N",
+   "abstract": "",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "Journal Article; Review",
+   "grants": [],
+   "streams": [
+    "02"
+   ],
+   "foundBy": [
+    "pubmed"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-14",
+    "until": "2026-12-17"
+   },
+   "studyId": "GDC-RR-c27a7d90b5",
+   "version": 1,
+   "firstFound": "2026-12-17T09:26:47.973Z",
+   "lastChecked": "2026-12-17T09:26:47.973Z",
+   "changeReason": "discovery run, streams 02",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-b389957149": {
+   "title": "When Is Maltreatment 'Acceptable'? Cross-Cultural Patterns in Child Maltreatment Exposure and its Perceived Social Acceptability Across 13 Countries and Regions",
+   "doi": "10.64898/2026.10.07.26364967",
+   "pmid": null,
+   "url": "https://doi.org/10.64898/2026.10.07.26364967",
+   "journal": "medRxiv (preprint)",
+   "published": "2026-12-14",
+   "authors": "Jenkins, D.; Langevin, R.; Balle, S. R.; O, J.; Makhasvili, N.; Porat-Butman, S.; Levy-Gigi, E.; Ayas, G.; Ceylan, D.; Natalia E., F.-O.; Fernandez-Boente, M.; Sarah L, H.; Jansson, B.; Kamari Songhorabadi, S.; Khayati, G.; Khormaei, F.; Martin-Soelch, C.; Pfaltz, M.; Piccolo, M.; Sar, V.; Schnyder, U.; Seedat, S.; Tandon, T.; Turk Kurtca, T.; Bartoli, E.; Spies, G.; Iqbal, N.; Oe, M.; GCTS Child Trauma Network,",
+   "abstract": "Child maltreatment (CM) is a global phenomenon, yet its prevalence, acceptability, and psychosocial consequences vary across cultures. This study examined self-reported CM, its perceived acceptability, and associations with psychosocial outcomes among 1,617 adults (Mage = 25.21, SD = 6.74) across 13 countries and regions. Participants completed an online survey assessing physical neglect, physical abuse, emotional maltreatment, sexual abuse, and witnessing domestic violence, alongside perceived acceptability, post-traumatic growth, resilience, perceived social support, post-traumatic symptoms, and psychological distress. Country/region differences were tested via mixed-effects; whether CM-outcome associations varied by country/region was tested via fixed-effects interaction models. Significant cross-country/region variability emerged for most CM subtypes, especially for emotional maltreatment. Witnessing domestic violence rates did not differ significantly, though its acceptability still varied significantly, as did all other types. Greater CM exposure was linked to poorer mental health for several subtypes and to greater acceptability of maltreatment, raising concerns about intergenerational normalisation. CM-outcome associations were largely consistent across countries/regions, with only isolated, exploratory exceptions. Findings show that while CM's adverse psychosocial impact shows little cross-national variation, its prevalence and normative framing are culturally shaped, underscoring the need for culturally sensitive assessment and intervention.",
+   "isPreprint": true,
+   "peerReviewed": false,
+   "pubTypes": "preprint",
+   "grants": [],
+   "streams": [
+    "03",
+    "08",
+    "16",
+    "21",
+    "22"
+   ],
+   "foundBy": [
+    "medrxiv"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [
+     "+2 \\bparent(al)? report|self-?report|"
+    ],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-14",
+    "until": "2026-12-17"
+   },
+   "studyId": "GDC-RR-b389957149",
+   "version": 1,
+   "firstFound": "2026-12-17T09:26:47.992Z",
+   "lastChecked": "2026-12-17T09:26:47.992Z",
+   "changeReason": "discovery run, streams 03,08,16,21,22",
+   "changedBy": "radar:discover"
   }
  },
  "keys": {
@@ -33447,6 +34436,49 @@
   "doi:10.1080/07399332.2026.2754747": "GDC-RR-7883a1e932",
   "pmid:43186113": "GDC-RR-7883a1e932",
   "url:doi.org/10.1080/07399332.2026.2754747": "GDC-RR-7883a1e932",
-  "title:intimate partner violence among married women during the covid 19 lockdown in turkey associated": "GDC-RR-7883a1e932"
+  "title:intimate partner violence among married women during the covid 19 lockdown in turkey associated": "GDC-RR-7883a1e932",
+  "doi:10.2196/119246": "GDC-RR-44768162d4",
+  "pmid:43194266": "GDC-RR-44768162d4",
+  "url:pubmed.ncbi.nlm.nih.gov/43194266": "GDC-RR-44768162d4",
+  "title:who europe s online forum to explore how to protect youth mental health on": "GDC-RR-44768162d4",
+  "doi:10.61132/icmeb.v3i2.402": "GDC-RR-152a50e38e",
+  "url:doi.org/10.61132/icmeb.v3i2.402": "GDC-RR-152a50e38e",
+  "title:beyond the screen shaping the next generation of digital entrepreneurs": "GDC-RR-152a50e38e",
+  "doi:10.3389/fpsyg.2026.2012837": "GDC-RR-b4a85c9a56",
+  "url:doi.org/10.3389/fpsyg.2026.2012837": "GDC-RR-b4a85c9a56",
+  "title:support from child health nurses and friends predicts positive coparenting relationships a prospective longitudinal": "GDC-RR-b4a85c9a56",
+  "doi:10.1080/0075417x.2026.2779028": "GDC-RR-7db3711435",
+  "url:doi.org/10.1080/0075417x.2026.2779028": "GDC-RR-7db3711435",
+  "title:the smart device as the third digital displacement and the parent child relationship": "GDC-RR-7db3711435",
+  "doi:10.1177/1476718x261514218": "GDC-RR-097f4eeafd",
+  "url:doi.org/10.1177/1476718x261514218": "GDC-RR-097f4eeafd",
+  "title:today we are all in lockdown expressions of connection and pedagogical practices in whatsapp": "GDC-RR-097f4eeafd",
+  "doi:10.1371/journal.pone.0364612": "GDC-RR-725a7e7cfc",
+  "url:doi.org/10.1371/journal.pone.0364612": "GDC-RR-725a7e7cfc",
+  "title:evidence for representations of caregiving behavior in early childhood a novel pointing paradigm": "GDC-RR-725a7e7cfc",
+  "doi:10.1123/jpah.2026-0102": "GDC-RR-71c1665ee6",
+  "pmid:43198512": "GDC-RR-71c1665ee6",
+  "url:pubmed.ncbi.nlm.nih.gov/43198512": "GDC-RR-71c1665ee6",
+  "title:school and community based intervention increased physical activity and decreased screen time in children": "GDC-RR-71c1665ee6",
+  "doi:10.12669/pjms.43.1.14656": "GDC-RR-ae1420b0e7",
+  "url:doi.org/10.12669/pjms.43.1.14656": "GDC-RR-ae1420b0e7",
+  "title:social media usage and level of physical activity among school going adolescents in karachi": "GDC-RR-ae1420b0e7",
+  "doi:10.3389/fsoc.2026.2054001": "GDC-RR-c0c7b1f96f",
+  "url:doi.org/10.3389/fsoc.2026.2054001": "GDC-RR-c0c7b1f96f",
+  "title:artificial intelligence and new ways of producing and consuming news an exploratory study on": "GDC-RR-c0c7b1f96f",
+  "doi:10.18572/1812-3783-2026-12-29-33": "GDC-RR-48b3b91a76",
+  "url:doi.org/10.18572/1812-3783-2026-12-29-33": "GDC-RR-48b3b91a76",
+  "title:criminal risks associated with the creation and dissemination of content involving minors via online": "GDC-RR-48b3b91a76",
+  "doi:10.1111/jcpp.70275": "GDC-RR-704f240893",
+  "pmid:43194627": "GDC-RR-704f240893",
+  "url:pubmed.ncbi.nlm.nih.gov/43194627": "GDC-RR-704f240893",
+  "title:efficacy of an internet based parent management training in the treatment of affective dysregulation": "GDC-RR-704f240893",
+  "doi:10.2196/88612": "GDC-RR-c27a7d90b5",
+  "pmid:43198073": "GDC-RR-c27a7d90b5",
+  "url:pubmed.ncbi.nlm.nih.gov/43198073": "GDC-RR-c27a7d90b5",
+  "title:digital tools in youth friendly health care services scoping review": "GDC-RR-c27a7d90b5",
+  "doi:10.64898/2026.10.07.26364967": "GDC-RR-b389957149",
+  "url:doi.org/10.64898/2026.10.07.26364967": "GDC-RR-b389957149",
+  "title:when is maltreatment acceptable cross cultural patterns in child maltreatment exposure and its perceived": "GDC-RR-b389957149"
  }
 }

@@ -1,0 +1,127 @@
+{
+ "schemaVersion": "1.0.0",
+ "date": "2026-12-17",
+ "startedAt": "2026-12-17T09:23:20.499Z",
+ "stages": [
+  {
+   "stage": "PREFLIGHT",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": null,
+   "at": "2026-12-17T09:23:20.499Z",
+   "commit": "a4ed83ab",
+   "attempts": 1
+  },
+  {
+   "stage": "INBOX",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "documents": 0,
+    "note": "the inbox held no new document"
+   },
+   "at": "2026-12-17T09:23:20.544Z",
+   "commit": "a4ed83ab",
+   "attempts": 1
+  },
+  {
+   "stage": "DISCOVER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "newRecords": 13,
+    "total": 375
+   },
+   "at": "2026-12-17T09:26:48.025Z",
+   "commit": "a4ed83ab",
+   "attempts": 1
+  },
+  {
+   "stage": "DOSSIER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": 3,
+    "confirmed": 3,
+    "unconfirmed": []
+   },
+   "at": "2026-12-17T09:26:48.805Z",
+   "commit": "a4ed83ab",
+   "attempts": 1
+  },
+  {
+   "stage": "REVIEW",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "3 reviewed, all HOLD, 0 cleared. cb1aaba184 and 61f74a0f1e (both core) held because only the abstract could be reached (paywalled); 8d7211dcad read in full, held as adults aged 18 to 28, N 106, convenience sample. 73 wait for tomorrow"
+   ],
+   "detail": null,
+   "at": "2026-12-17T09:32:23.833Z",
+   "commit": "a4ed83ab",
+   "attempts": 2
+  },
+  {
+   "stage": "HANDOFFS",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": [],
+    "alreadyCurrent": [
+     "GDC-RR-27ae08eb23"
+    ],
+    "duplicateCheck": {
+     "GDC-RR-27ae08eb23": "OVERLAP"
+    },
+    "queue": [
+     "GDC-RR-27ae08eb23"
+    ]
+   },
+   "at": "2026-12-17T09:32:27.566Z",
+   "commit": "a4ed83ab",
+   "attempts": 1
+  },
+  {
+   "stage": "DRIVE SYNC",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "post register mirror and start here document re-copied at commit 98b93d48 and verified (register BYTE IDENTICAL, start here TEXT IDENTICAL); manifest and approval desk already current; predecessors retitled ZZ SUPERSEDED"
+   ],
+   "detail": null,
+   "at": "2026-12-17T09:34:26.834Z",
+   "commit": "98b93d48",
+   "attempts": 1
+  },
+  {
+   "stage": "PACK QA",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "no new pack in the Stage 2 folder since the GDC-107 v1 and v3 handled on 15 and 16 December; GDC-089 is still with ChatGPT"
+   ],
+   "detail": null,
+   "at": "2026-12-17T09:34:26.945Z",
+   "commit": "98b93d48",
+   "attempts": 1
+  },
+  {
+   "stage": "APPROVAL DESK",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "unchanged: 1 READY FOR JUSTIN (GDC-107) and 6 approved awaiting posting; Drive copy current"
+   ],
+   "detail": null,
+   "at": "2026-12-17T09:34:27.029Z",
+   "commit": "98b93d48",
+   "attempts": 1
+  }
+ ],
+ "updatedAt": "2026-12-17T09:34:27.064Z"
+}
