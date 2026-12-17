@@ -1285,7 +1285,11 @@ export default function StarterPackPage() {
                 margin: '0 0 16px', color: 'var(--ink)', fontFamily: 'var(--font-display)', fontWeight: 800,
                 fontSize: 'clamp(1.15rem, 3.4vw, 1.4rem)', letterSpacing: '-0.02em', lineHeight: 1.25, maxWidth: '30ch',
               }}>
-                We get your child ready for a phone and social media by sixteen, ten minutes a day.
+                {/* The one line story as of 17 December 2026 (THE-STORY.md section 1,
+                    PR 2060): each step, the first phone whenever it comes, then
+                    social media at 16, ten minutes at a time. It was "by sixteen,
+                    ten minutes a day", which the homepage no longer says. */}
+                We get your child ready for each step: their first phone, then social media at 16. Ten minutes at a time.
               </p>
               <p style={{ margin: '0 0 8px', color: 'var(--ink-soft)', fontSize: 'var(--text-sm)', fontWeight: 700 }}>
                 Three questions, no sign up. You get, free:

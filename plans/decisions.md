@@ -485,3 +485,7 @@ Justin chose hero line B: "The words for tonight's screen fight, and a plan for 
 
 - Justin approved weighing taste-skill (Leonxlnx) and frontend-design-deslop (samber/cc-skills), both MIT, as input only: nothing installed, run or copied. 30 points already covered, 23 adopted, 12 adapted, 15 declined (cream, 16px radius, mono caps, Nunito, Stage 5 lavender, drawn icons are ours), dark mode parked. Verdicts: `plans/2026-12-17-design-tells-sources-weighed.md`.
 - 17 new ratchet rules in `npm run design-tells` (existing hits seeded with the new `--seed` flag, so main passes), 18 new screenshot checks in design-tells.md, unit tests in `npm run design-tells-test` and CI. Branch `claude/design-tells-upgrade`.
+## 17 December 2026: hero film re-cut to the homepage as it is now (PR 2064)
+
+- The film's opening hand shot now shows the current homepage (logo, menu, Log in; the each step line; the drawn cover), then the stage check's first question. Its promise line in the app was "by sixteen, ten minutes a day" and now matches the one line story.
+- The logo alone on cream is cut from the film, so HeroFilm.tsx plays from 0 with the cover still first; every cue moved a second earlier. The panels after "Screens off" no longer rise over half faded text. Build: `videos/2026-12-15-hero-film/build11.sh`.
