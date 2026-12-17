@@ -1,0 +1,799 @@
+{
+  "schema": 1,
+  "updated": "2026-12-17",
+  "about": "Guided Childhood hook and retention register, engine readable. Built from short form recovery lenses 04 (hooks), 05 (retention), 03 (competitors), 06 (creative) and 12 (independent review); where the review downgrades a lens claim, the review's grade is used. Grades: strong, moderate, weak, folklore (the review's \"speculation\" is shown as weak). Indexes are views over the creator's own median, from lens 04. Every seed is a draft for Justin, not a finished line. The TikTok account is a Business account (Justin, 17 December 2026); from now on TikTok completion, watch time and traffic source can be read, so hooks are judged on hold, not views. Companion: content/short-form/creative-register.json (one entry per analysed post).",
+  "openingTypes": [
+    {
+      "type": "question",
+      "definition": "A question the viewer wants answered, asked in the first line.",
+      "outsideEvidence": {
+        "n": 18,
+        "medianIndex": 1.11,
+        "aboveOwnMedian": 9,
+        "atTwiceMedianOrMore": "22%",
+        "examples": "H048 What color notebook is math? (5.37); H097 answering a viewer's question (2.91); H016 How old would you be on each planet? (2.01). Bottom: H042 vague question to a guest (0.18), H049 (0.25).",
+        "basis": "footage plus first 8 s transcript, 104 TikTok openings from 15 creators, index against each creator's own median (lens 04 F1)"
+      },
+      "ourEvidence": {
+        "posts": [
+          "H122 0.99",
+          "H128 1.37",
+          "H130 2.33",
+          "H131 2.18",
+          "H134 1.0",
+          "H139 0.85"
+        ],
+        "reading": "Voiced lesson clips with the full parent question on screen at 0.2 s: H130 2.33 and H131 2.18 reached the higher tier; H134 1.00 and H139 0.85 did not. The silent serif card question H122 sat at 0.99."
+      },
+      "grade": "weak",
+      "gradeNote": "No type differs from the others beyond noise (permutation p 0.31 to 0.85). The review adds that the test is underpowered at 9 to 19 per type: it shows no large effect, not no effect. Rank no type above another on this evidence."
+    },
+    {
+      "type": "demonstration",
+      "definition": "Showing a real thing working, or being used, from the first frame.",
+      "outsideEvidence": {
+        "n": 9,
+        "medianIndex": 1.03,
+        "aboveOwnMedian": 5,
+        "atTwiceMedianOrMore": "22%",
+        "examples": "H012 Disney's Holotile named and shown (11.6); H062 a new phone in the hand (2.86). Bottom: H061 (0.30), H064 (0.52). Lens 03: Internet Matters' full screen settings recording, 42 times median (titles only).",
+        "basis": "footage plus first 8 s transcript, 104 TikTok openings from 15 creators, index against each creator's own median (lens 04 F1)"
+      },
+      "ourEvidence": {
+        "posts": [
+          "H133 2.12"
+        ],
+        "reading": "H133 founder bedtime story told through app screens, no voice in the first 5 s, 2.12 (one post). No raw voiced screen recording of the real app has ever been posted (lens 06 F8)."
+      },
+      "grade": "weak",
+      "gradeNote": "No type differs from the others beyond noise (permutation p 0.31 to 0.85). The review adds that the test is underpowered at 9 to 19 per type: it shows no large effect, not no effect. Rank no type above another on this evidence."
+    },
+    {
+      "type": "unexpected observation",
+      "definition": "A surprising fact or angle stated plainly at the start.",
+      "outsideEvidence": {
+        "n": 10,
+        "medianIndex": 1.12,
+        "aboveOwnMedian": 5,
+        "atTwiceMedianOrMore": "20%",
+        "examples": "H047 a Swedish word for work injury (2.35); H024 why kids cannot jump straight to happy (2.24). Bottom: H043 (0.38), H013 (0.63).",
+        "basis": "footage plus first 8 s transcript, 104 TikTok openings from 15 creators, index against each creator's own median (lens 04 F1)"
+      },
+      "ourEvidence": {
+        "posts": [
+          "H121 0.12",
+          "H137 2.66"
+        ],
+        "reading": "H137 \"A photo of your child only ever shows a slice of them\", voiced lesson clip, 2.66, our best TikTok video. H121 54 s founder clip opening on a statistic, 0.12."
+      },
+      "grade": "weak",
+      "gradeNote": "No type differs from the others beyond noise (permutation p 0.31 to 0.85). The review adds that the test is underpowered at 9 to 19 per type: it shows no large effect, not no effect. Rank no type above another on this evidence."
+    },
+    {
+      "type": "relatable situation",
+      "definition": "A moment the viewer recognises from their own life.",
+      "outsideEvidence": {
+        "n": 19,
+        "medianIndex": 0.92,
+        "aboveOwnMedian": 7,
+        "atTwiceMedianOrMore": "16%",
+        "examples": "Worked when a specific real moment and a person were in the first line: H055 (4.76), H077 (2.75), H002 (1.50). Failed on a general mood: H026 (0.40), H025 (0.69), H086 (0.54).",
+        "basis": "footage plus first 8 s transcript, 104 TikTok openings from 15 creators, index against each creator's own median (lens 04 F1)"
+      },
+      "ourEvidence": {
+        "posts": [
+          "H115 0.99",
+          "H117 1.02",
+          "H118 1.0",
+          "H119 1.02",
+          "H124 0.97",
+          "H126 1.04"
+        ],
+        "reading": "Most of our silent serif cards are this type (\"Five o'clock. The tablet's still on.\", \"You found the second account.\"): all at the regime median, none above it."
+      },
+      "grade": "weak",
+      "gradeNote": "No type differs from the others beyond noise (permutation p 0.31 to 0.85). The review adds that the test is underpowered at 9 to 19 per type: it shows no large effect, not no effect. Rank no type above another on this evidence."
+    },
+    {
+      "type": "visual challenge",
+      "definition": "A prop, a contest or a puzzle on screen that invites the viewer to guess or watch for the answer.",
+      "outsideEvidence": {
+        "n": 12,
+        "medianIndex": 1.0,
+        "aboveOwnMedian": 6,
+        "atTwiceMedianOrMore": "25%",
+        "examples": "H067 which AI can guess the jelly beans in the jar (34.33); H014 This is Jonathan. How is he alive? (2.38). The Dr Julie prop series sits here: eight of eight between 40,300 and 304,100 views.",
+        "basis": "footage plus first 8 s transcript, 104 TikTok openings from 15 creators, index against each creator's own median (lens 04 F1)"
+      },
+      "ourEvidence": {
+        "posts": [
+          "H138 0.8"
+        ],
+        "reading": "H138 \"This photo got two million shares\", 0.80; the file behind it never closes its loop (lens 05 F4)."
+      },
+      "grade": "weak",
+      "gradeNote": "No type differs from the others beyond noise (permutation p 0.31 to 0.85). The review adds that the test is underpowered at 9 to 19 per type: it shows no large effect, not no effect. Rank no type above another on this evidence."
+    },
+    {
+      "type": "useful discovery",
+      "definition": "A practical thing the viewer can use, named in the first line.",
+      "outsideEvidence": {
+        "n": 15,
+        "medianIndex": 1.14,
+        "aboveOwnMedian": 8,
+        "atTwiceMedianOrMore": "27%",
+        "examples": "H089 10 before 10, a named rule for parents (16.61); H069 six things one phone beats the other at (23.51); H084 learned helplessness explained (5.03). Bottom: H057 a dry report (0.09), H007 (0.39).",
+        "basis": "footage plus first 8 s transcript, 104 TikTok openings from 15 creators, index against each creator's own median (lens 04 F1)"
+      },
+      "ourEvidence": {
+        "posts": [
+          "H114 0.94",
+          "H123 0.93",
+          "H129 1.22",
+          "H132 2.12",
+          "H135 1.04",
+          "H136 0.96"
+        ],
+        "reading": "H132 the internet remembers (2.12) reached the higher tier; H129 1.22, H135 1.04, H136 0.96 did not. H114 and H123 still image or card openings, about 0.93."
+      },
+      "grade": "weak",
+      "gradeNote": "No type differs from the others beyond noise (permutation p 0.31 to 0.85). The review adds that the test is underpowered at 9 to 19 per type: it shows no large effect, not no effect. Rank no type above another on this evidence."
+    },
+    {
+      "type": "claim",
+      "definition": "A position or verdict stated in the first line.",
+      "outsideEvidence": {
+        "n": 19,
+        "medianIndex": 1.05,
+        "aboveOwnMedian": 10,
+        "atTwiceMedianOrMore": "26%",
+        "examples": "H046 a strong view on children's content online (5.74, 14,100 shares); H010 unpopular parenting opinion (2.85); H088 (2.55). Bottom: H005 a generic claim (0.13), H056 (0.07).",
+        "basis": "footage plus first 8 s transcript, 104 TikTok openings from 15 creators, index against each creator's own median (lens 04 F1)"
+      },
+      "ourEvidence": {
+        "posts": [
+          "H116 1.0",
+          "H120 0.91",
+          "H140 0.79"
+        ],
+        "reading": "H116 \"The ban stops at the gate.\" 1.00, H120 0.91, H140 0.79. All silent or card led; none spoken by Justin."
+      },
+      "grade": "weak",
+      "gradeNote": "No type differs from the others beyond noise (permutation p 0.31 to 0.85). The review adds that the test is underpowered at 9 to 19 per type: it shows no large effect, not no effect. Rank no type above another on this evidence."
+    },
+    {
+      "type": "fear",
+      "definition": "Opens on a threat or a warning.",
+      "outsideEvidence": {
+        "n": 2,
+        "medianIndex": 0.34,
+        "aboveOwnMedian": 0,
+        "atTwiceMedianOrMore": "0%",
+        "examples": "H073 Is your smartphone spying on you? (0.43); H092 Parents, never ever forget... (0.25). Lens 03: Bark's fear titles mostly 17 to 900 views against a median of 832.",
+        "basis": "footage plus first 8 s transcript, 104 TikTok openings from 15 creators, index against each creator's own median (lens 04 F1)"
+      },
+      "ourEvidence": {
+        "posts": [
+          "H125 0.97",
+          "H127 1.01"
+        ],
+        "reading": "H125 \"Laughing with someone I've never met\" 0.97 and H127 \"When the chatbot is their friend\" 1.01: at the regime median, no better."
+      },
+      "grade": "weak",
+      "gradeNote": "Four items in all. Weak as performance evidence; banned anyway as policy (connection, not panic)."
+    },
+    {
+      "type": "named rule",
+      "definition": "A rule short enough to say in one breath, given as the first line (a subtype of useful discovery the lens found and proposed as a seed type).",
+      "outsideEvidence": {
+        "examples": "H089 \"10 before 10\" (16.61, 344 shares, 374 saves on 10,000 views). The same rule on YouTube did 43 views, lowest of 48 (lens 03).",
+        "basis": "one breakout, post hoc"
+      },
+      "ourEvidence": {
+        "posts": [
+          "H135 1.04",
+          "H136 0.96",
+          "GCIG04 Instagram 566, 9 shares"
+        ],
+        "reading": "Turn it over and tell drew 9 of the account's 22 Reel shares on Instagram."
+      },
+      "grade": "weak",
+      "gradeNote": "One outside breakout and one of ours; a direction worth a seed, not a finding."
+    },
+    {
+      "type": "decision question",
+      "definition": "The decision a parent is facing, in the parent's own words, as the title and first line.",
+      "outsideEvidence": {
+        "examples": "Knibbs \"Make Sure Your Child Feels Safe Coming to You\" 48 times her median; Family IT Guy \"What Age Should a Kid Get a Phone?\" 3.53; lens 03 finding 5 (Mr Salles, Dr Siggie).",
+        "basis": "YouTube titles and counts only (lens 04 F10, lens 03 finding 5)"
+      },
+      "ourEvidence": {
+        "posts": [
+          "Y085 12.73",
+          "Y081 3.07",
+          "Y080 1.27"
+        ],
+        "reading": "Our best YouTube Short names one decision (how to end the screen at five o'clock)."
+      },
+      "grade": "weak",
+      "gradeNote": "Lens 04 grades it weak to moderate; titles are not spoken openings and recency is not controlled."
+    },
+    {
+      "type": "the words",
+      "definition": "The exact sentence a parent can say tonight, as the first line, then the moment it is for.",
+      "outsideEvidence": {
+        "examples": "Good Inside \"My Favorite Parenting Strategy: I believe you.\" 4.55 times median; the only proven paid creative of ours was a parent's sentence on a plain card (lens 06).",
+        "basis": "one YouTube title plus one paid test"
+      },
+      "ourEvidence": {
+        "posts": [],
+        "reading": "Not yet tested as an organic opening."
+      },
+      "grade": "weak",
+      "gradeNote": "Thin but cheap; review ranks the words to use lane third, test in week 1."
+    },
+    {
+      "type": "position",
+      "definition": "A clear view from a person, to camera, in under 20 seconds.",
+      "outsideEvidence": {
+        "examples": "H046 (5.74), H010 (2.85). LinkedIn root cause 1: positions travel, digests do not.",
+        "basis": "two breakouts plus a different platform's finding"
+      },
+      "ourEvidence": {
+        "posts": [
+          "GCIG03 Instagram 703, 13 shares (relaunch week)"
+        ],
+        "reading": "Founder Reels won on watch time and shares in a novelty week, not on the opening (review)."
+      },
+      "grade": "weak",
+      "gradeNote": "Possibly the biggest lever and the least proven (review cause 6)."
+    }
+  ],
+  "rules": [
+    {
+      "id": "R01",
+      "rule": "The opening rule: one concrete thing on screen and spoken from frame one. The question, the rule, the setting or the sentence to say, in words a stranger understands, with the thing itself in shot.",
+      "why": "The review's rank 1 cause and its single most important change. The breakouts share a named object, rule or number in frame one, spoken from 0 s (lens 04 F2). Instagram's 3 s hold tracks views at 0.61 across our 36 Reels (lens 01).",
+      "grade": "moderate",
+      "gradeNote": "Review: moderate to strong for the cause; lens 04 F2 is a post hoc reading of 12 outliers. Test it as E1 before treating it as proven."
+    },
+    {
+      "id": "R02",
+      "rule": "No logo intro. The brand never takes the first seconds; the name appears in the end line and the profile.",
+      "why": "TikTok's own guidance: introduce the content proposition in the first 3 seconds, the hook in the first 6 (official, ads page). Instagram and YouTube measure early skips directly.",
+      "grade": "moderate",
+      "gradeNote": "Derived from official guidance on the first seconds (strong); no test of a logo intro itself."
+    },
+    {
+      "id": "R03",
+      "rule": "No empty first frame. Frame one carries the full first line and an image, never a near blank card that builds one or two words at a time.",
+      "why": "14 of 27 of our TikTok videos opened on a near empty cream card with no voice for up to five seconds; after 16 November none of those reached the higher tier (0 of 7) against 4 of 12 voiced lesson clips (lens 04 F8, F9).",
+      "grade": "moderate",
+      "gradeNote": "Strong as an observation of our files; moderate as a cause because length and date move with format."
+    },
+    {
+      "id": "R04",
+      "rule": "No fear opener.",
+      "why": "Fear openings sat at the bottom (lens 04 F4) and cut against connection is the protection and evidence or silence. The fear lane stays at one post in ten and never as the opening (hidden-thread.md).",
+      "grade": "weak",
+      "gradeNote": "Four items as performance evidence. Kept as policy whatever a test shows."
+    },
+    {
+      "id": "R05",
+      "rule": "No other people's children as bait. No real child's face, name or distress as the attraction, no reused clips of babies or toddlers, no synthetic child presented as real.",
+      "why": "Several parenting openings depend on reused footage of other people's children, and one was the top of its account (lens 04 F7). We never chase that attention.",
+      "grade": "strong",
+      "gradeNote": "Strong as an observation (lens 04 F7); a rule, not a test."
+    },
+    {
+      "id": "R06",
+      "rule": "No unattributed first person testimonial on faceless video. A line like \"I was the strict one about screens\" over a film with no face reads as a testimonial nobody gave. Use it only when Justin says it on camera about himself.",
+      "why": "Review cause 9 and precondition P5; our own silent-ugc rule against a synthetic person presented as a real parent.",
+      "grade": "strong",
+      "gradeNote": "Strong as a policy gap (review); a must fix before the test, not an experiment."
+    },
+    {
+      "id": "R07",
+      "rule": "AI label on every cloned voice film, applied on the platform at upload. Rewrite or drop \"he\" and \"she\" openings in Justin's cloned voice.",
+      "why": "TikTok asks for a label on realistic AI audio; Meta says it may require one, with recommendation eligibility at risk (review cause 9). 20 DiGi films share one caption and a cloned voice with no label step.",
+      "grade": "strong",
+      "gradeNote": "Platform documentation as cited in the review; the reach effect is unmeasured."
+    },
+    {
+      "id": "R08",
+      "rule": "The loop must close inside the video. Whatever the opening promises (three checks, the answer, the words) is shown before the end. No part 2, no wait for it.",
+      "why": "Curiosity holds only if the question is answered; the Zeigarnik memory advantage did not hold up in a 2025 meta analysis (lens 05 R4). One posted school film promises three checks and never shows them (lens 05 F4, H138). Views fell with every part of a series on our Instagram.",
+      "grade": "moderate",
+      "gradeNote": "Lens 05 R4 moderate; the H138 fact is strong."
+    },
+    {
+      "id": "R09",
+      "rule": "Still tail of 2 seconds or less, with the stage check line laid over the last live frame for about 1.5 seconds, never a separate still card.",
+      "why": "Every one of 48 audited files ends on a static card: 2.75 s on 11 to 17 s clips (16 to 23 percent), and 11 to 12 s on the carousel motion Reels (lens 05 F1). Platforms compare watch against videos of the same length (official).",
+      "grade": "weak",
+      "gradeNote": "Strong as a fact about the files, weak as a cause: no completion data exists. Worth testing because it is cheap (E2)."
+    },
+    {
+      "id": "R10",
+      "rule": "Never lead a title or opening with a character name or a label. No \"DiGi for ages 4 to 7\", no \"This is a lesson from inside our app\", no \"He's 8\".",
+      "why": "Character led YouTube titles did 1 to 3 views (lens 04 F10); 10 of 11 Instagram lesson captions opened \"This is a lesson from inside our app\" and the DiGi films opening \"He's 8\" held 27 percent (lens 06).",
+      "grade": "weak",
+      "gradeNote": "Titles and caption openings only."
+    },
+    {
+      "id": "R11",
+      "rule": "Reading speed a tired parent can manage: hold each line 0.8 s plus words divided by 2.5, never under 1.8 s; one block of text on screen at a time.",
+      "why": "TikTok's 5 to 10 words a second is far faster than a tired parent reads; our product-shorts rule respects the reader (lens 05 R7). The DiGi films carry three text layers at once (lens 05 F6).",
+      "grade": "moderate",
+      "gradeNote": "Captions moderate; the reading rule is house policy, not tested."
+    },
+    {
+      "id": "R12",
+      "rule": "Captions burned in on every voiced film.",
+      "why": "Access for deaf and hard of hearing parents first; captions raised view time in Facebook's own tests (lens 05 R7).",
+      "grade": "moderate",
+      "gradeNote": "Effect size weak; access reason stands alone."
+    },
+    {
+      "id": "R13",
+      "rule": "Calm pacing on anything a 4 to 7 year old may watch. Do not speed up or add fast cuts to lesson clips for the feed.",
+      "why": "\"A cut every two seconds\" is folklore; fast pacing has a measured short term cost for four year olds (Lillard and Peterson 2011, small study) (lens 05 R3). Our best lesson clips have one to three visual changes in 12 to 17 s.",
+      "grade": "moderate",
+      "gradeNote": "Moderate for the cost; the cut rate rule itself is folklore."
+    },
+    {
+      "id": "R14",
+      "rule": "No product line in the video body. The stage check line is the only ask, at the end; the product lives in the caption.",
+      "why": "Paid and product pitch Shorts sit at or near the bottom across four unrelated creators (lens 03 finding 2).",
+      "grade": "moderate",
+      "gradeNote": "Review downgrades lens 03's strong to moderate; our own version is untested (lens 03 test 6)."
+    },
+    {
+      "id": "R15",
+      "rule": "No template more than twice in seven days on one platform.",
+      "why": "LinkedIn showed views falling as one template repeated; a creator's second go at a format sat at 0.43 after the first at 1.22 (lens 04 H019); TikTok says similar consecutive videos may be swapped out.",
+      "grade": "weak",
+      "gradeNote": "Different platform plus one outside pair."
+    }
+  ],
+  "lengthBands": [
+    {
+      "band": "10 to 15 seconds",
+      "suits": "One line and one answer: the lesson clip, the words to use, a named rule, a silent text hook if silent at all.",
+      "ourEvidence": "TikTok lesson clips of 11 to 17 s were the only post 16 November format to reach the higher tier more than once: 4 of 12, views 222 to 749 (lens 04 F8). The best two, 749 (12 s) and 657 (16 s), complete their arc in about ten seconds (lens 05 F3).",
+      "outsideEvidence": "No platform names an ideal length. The silent-ugc 10 to 15 s shape is untested on our account (lens 06 F12).",
+      "grade": "moderate",
+      "gradeNote": "Moderate as a pattern, weak as a cause: length, format, voice and date move together (lens 05 R6)."
+    },
+    {
+      "band": "20 to 30 seconds",
+      "suits": "One problem, one answer, one proof: the device or app walkthrough (one setting, then the sentence to say), a DiGi film cut so the payoff lands by about 12 s.",
+      "ourEvidence": "Our 26 to 43 s silent iPhone films and 33 s branded DiGi films are the weakest video formats (DiGi films median 137 on Instagram, 27 percent 3 s hold; payoff at about 26 of 33 s). No 20 to 30 s raw walkthrough has been posted.",
+      "outsideEvidence": "Internet Matters' settings recording did 42 times its median (length not measured, lens 03). Category 2 guidance from lens 06: 20 to 30 s.",
+      "grade": "weak",
+      "gradeNote": "Our evidence here is about long films failing, not about this band succeeding."
+    },
+    {
+      "band": "45 to 60 seconds",
+      "suits": "Only a person talking with a story that keeps turning: Justin to camera answering a parent question, or one true scene.",
+      "ourEvidence": "Founder to camera Reels: median 285 on Instagram, 223 on Facebook, all in the relaunch week (lens 01). The 54 s founder clip opening on a statistic did 34 on TikTok. On TikTok our 33 to 54 s pieces did 34 to 285, except the 36 s founder bedtime story at 597 (lens 05 R6).",
+      "outsideEvidence": "Outside breakouts in lens 04 run 25 to 101 s (H048 25 s, H046 55 s, H023 101 s); length is not what separated them.",
+      "grade": "weak",
+      "gradeNote": "Few posts, one novelty week, confounded with topic."
+    }
+  ],
+  "lengthNotes": [
+    {
+      "note": "Instagram compares a Reel's watch against Reels of the same length; YouTube says there is no ideal length; TikTok's own pages give no length guidance.",
+      "grade": "strong"
+    },
+    {
+      "note": "No band wins in itself; length matters only through holding people. Buffer's study of 2.7 million Reels found under 90 s barely changes reach relative to an account's own baseline.",
+      "grade": "moderate"
+    },
+    {
+      "note": "The \"21 to 34 seconds\" figure credited to TikTok could not be traced to a current TikTok page.",
+      "grade": "folklore"
+    },
+    {
+      "note": "Since 31 March 2025 a YouTube Shorts view counts every start or replay; read engaged views instead.",
+      "grade": "strong"
+    }
+  ],
+  "retention": {
+    "scenePlanFields": [
+      {
+        "field": "firstFrame",
+        "meaning": "What is in shot at 0.0 s. One concrete, real thing a parent recognises (a phone face down, the paper star chart, the timer, the real settings screen, Justin holding the printed source). Never a blank card, a logo or a regenerated character.",
+        "rule": "R01, R02, R03"
+      },
+      {
+        "field": "openingWords",
+        "meaning": "The first line, on screen and spoken from 0 s, in the parent's words. The question, the rule, the setting or the sentence to say.",
+        "rule": "R01, R10"
+      },
+      {
+        "field": "spokenScript",
+        "meaning": "The full spoken line per scene, Justin's own words or the lesson voice. Plain, warm, no dashes. If a cloned voice, the AI label is set.",
+        "rule": "R06, R07, R12"
+      },
+      {
+        "field": "visualAction",
+        "meaning": "What changes on screen in this scene: a new line, a new image, a reveal, a tap on the real screen. Something new about every 3 s on adult pieces; native calm pace on child lesson pieces.",
+        "rule": "R11, R13"
+      },
+      {
+        "field": "captionPlacement",
+        "meaning": "Where the burned in caption sits, inside the platform safe zones, one block of text at a time, held by the reading rule.",
+        "rule": "R11, R12"
+      },
+      {
+        "field": "scenePurpose",
+        "meaning": "Why the scene exists: hook, problem, answer, proof, the words, ending. A scene with no purpose is cut.",
+        "rule": null
+      },
+      {
+        "field": "payoffDelivery",
+        "meaning": "The second the promised thing lands. Target about 60 percent of the runtime, and whatever follows it under 3 s.",
+        "rule": "R08",
+        "grade": "weak",
+        "gradeNote": "Working hypothesis from lens 05 R5, not a published figure."
+      },
+      {
+        "field": "ending",
+        "meaning": "The stage check line laid over the last live frame for about 1.5 s; still tail 2 s or less; the loop closed; no product line in the body.",
+        "rule": "R08, R09, R14"
+      }
+    ],
+    "principles": [
+      {
+        "principle": "Platforms rank on staying relative to length, not on length itself.",
+        "grade": "strong",
+        "source": "Meta system cards, TikTok recommendation page, YouTube viewed against swiped away (lens 05 R1)"
+      },
+      {
+        "principle": "The first seconds decide most swipes; exact percentages are folklore.",
+        "grade": "strong",
+        "source": "TikTok ads guidance, Instagram 3 s skip measure (lens 05 R2)"
+      },
+      {
+        "principle": "On our Instagram the 3 s view rate correlates with log views at 0.61 across 36 Reels.",
+        "grade": "moderate",
+        "source": "lens 01; correlation, a strong topic raises both"
+      },
+      {
+        "principle": "Give the useful thing early and completely: question at 0 s, problem by about 4 s, answer by about 60 percent.",
+        "grade": "moderate",
+        "source": "lens 05 F3 and R5"
+      },
+      {
+        "principle": "A human voice with captions is the safer default; silent text only works very short.",
+        "grade": "weak",
+        "source": "lens 05 R8"
+      },
+      {
+        "principle": "Loops are a secret signal.",
+        "grade": "folklore",
+        "source": "lens 05 R9; a seamless engineered loop is banned anyway"
+      },
+      {
+        "principle": "Shares and sends are official ranking inputs, but at our scale reach came with hold, not sends: our two biggest Reels had zero shares.",
+        "grade": "moderate",
+        "source": "review section 1, items 12 and 13"
+      }
+    ],
+    "exampleScenePlan": {
+      "name": "E1 arm B, lesson clip opening split (draft)",
+      "lengthSec": 16,
+      "proofPath": "The Turn it over lesson, Stage 1, ages 4 to 7",
+      "scenes": [
+        {
+          "t": "0.0 to 3.5",
+          "firstFrame": "A real phone lying face down on a kitchen table",
+          "openingWords": "Your child just saw something on a screen that upset them. Here is what to say.",
+          "spokenScript": "Your child just saw something on a screen that upset them. Here is what to say.",
+          "visualAction": "The parent question on screen from frame one",
+          "captionPlacement": "Upper third, inside the safe zone",
+          "scenePurpose": "hook"
+        },
+        {
+          "t": "3.5 to 7.0",
+          "spokenScript": "Screens can give us big feelings.",
+          "visualAction": "Cut to the lesson frame, full frame not inset",
+          "captionPlacement": "Lower third",
+          "scenePurpose": "problem"
+        },
+        {
+          "t": "7.0 to 13.0",
+          "spokenScript": "Turn it over. Go and tell. Two steps a five year old can remember.",
+          "visualAction": "Hand turns the phone over; the two steps appear one at a time",
+          "captionPlacement": "Lower third, one step at a time",
+          "scenePurpose": "answer",
+          "payoffDelivery": "Answer complete by about 10 s, about 60 percent of 16"
+        },
+        {
+          "t": "13.0 to 16.0",
+          "spokenScript": "That is the whole lesson.",
+          "visualAction": "Last live frame holds",
+          "captionPlacement": "Stage check line over the last live frame",
+          "scenePurpose": "ending",
+          "ending": "What stage is your child? Three questions, no sign up. Tail under 2 s."
+        }
+      ]
+    }
+  },
+  "seeds": [
+    {
+      "id": "SEED01",
+      "line": "Turn it over. Go and tell. Two steps a five year old can remember.",
+      "type": "named rule",
+      "frameOne": "A phone face down on a table",
+      "proofPath": "The Turn it over lesson, Stage 1, ages 4 to 7",
+      "from": "lens 04 T3, review E1",
+      "status": "draft for Justin in his own words; founder-voice-review, the claim check and the proof path check before use"
+    },
+    {
+      "id": "SEED02",
+      "line": "Stop. Ask. Then share. One rule before a photo goes anywhere.",
+      "type": "named rule",
+      "frameOne": "A finger over a share button on a real phone",
+      "proofPath": "The internet remembers lesson",
+      "from": "lens 04 T3",
+      "status": "draft for Justin in his own words; founder-voice-review, the claim check and the proof path check before use"
+    },
+    {
+      "id": "SEED03",
+      "line": "A screen shows a slice of you. A mirror shows the whole you.",
+      "type": "named rule",
+      "frameOne": "A real hand mirror beside a phone",
+      "proofPath": "The screen and mirror lesson, Stage 1",
+      "from": "lens 04 T3",
+      "status": "draft for Justin in his own words; founder-voice-review, the claim check and the proof path check before use"
+    },
+    {
+      "id": "SEED04",
+      "line": "Three kinds of time. One of them can't be bought.",
+      "type": "named rule",
+      "frameOne": "The paper star chart",
+      "proofPath": "Protected time in the star quest",
+      "from": "lens 04 T3",
+      "status": "draft for Justin in his own words; founder-voice-review, the claim check and the proof path check before use"
+    },
+    {
+      "id": "SEED05",
+      "line": "What age should my child get a phone? Ask what stage instead.",
+      "type": "decision question",
+      "frameOne": "Justin to camera",
+      "proofPath": "The three question stage check",
+      "from": "lens 04 T4",
+      "status": "draft for Justin in his own words; founder-voice-review, the claim check and the proof path check before use"
+    },
+    {
+      "id": "SEED06",
+      "line": "Your child says everyone else has a phone. Here is what to say.",
+      "type": "decision question",
+      "frameOne": "Justin to camera",
+      "proofPath": "The scripts library and the stage check",
+      "from": "lens 04 T4",
+      "status": "draft for Justin in his own words; founder-voice-review, the claim check and the proof path check before use"
+    },
+    {
+      "id": "SEED07",
+      "line": "You found a second account. The first thing to say is not a punishment.",
+      "type": "the words",
+      "frameOne": "Justin to camera, phone in hand",
+      "proofPath": "The scripts library",
+      "from": "lens 04 T4",
+      "status": "draft for Justin in his own words; founder-voice-review, the claim check and the proof path check before use"
+    },
+    {
+      "id": "SEED08",
+      "line": "Taking the phone away works tonight. It teaches nothing for tomorrow.",
+      "type": "position",
+      "frameOne": "Justin to camera",
+      "proofPath": "The calibrated pathway, never allow or deny",
+      "from": "lens 04 T5, review E3 and E4 (a prompt to react to, not a line to read)",
+      "status": "draft for Justin in his own words; founder-voice-review, the claim check and the proof path check before use"
+    },
+    {
+      "id": "SEED09",
+      "line": "A ban is a deadline. It is not a plan.",
+      "type": "position",
+      "frameOne": "Justin to camera",
+      "proofPath": "The stage pathway and the star quest plan",
+      "from": "lens 04 T5 (a prompt to react to)",
+      "status": "draft for Justin in his own words; founder-voice-review, the claim check and the proof path check before use"
+    },
+    {
+      "id": "SEED10",
+      "line": "Five o'clock. Tablet on the shelf, then tea.",
+      "type": "relatable situation, made concrete",
+      "frameOne": "A real tablet going onto a shelf",
+      "proofPath": "The five o'clock card and the timer",
+      "from": "lens 04 seeds",
+      "status": "draft for Justin in his own words; founder-voice-review, the claim check and the proof path check before use"
+    },
+    {
+      "id": "SEED11",
+      "line": "I set up a teen account last night. Three things surprised me.",
+      "type": "useful discovery (I tested it)",
+      "frameOne": "The real phone screen",
+      "proofPath": "The devices guides and scripts for that app; only after Justin has really done it",
+      "from": "lens 03 test 1",
+      "status": "draft for Justin in his own words; founder-voice-review, the claim check and the proof path check before use"
+    },
+    {
+      "id": "SEED12",
+      "line": "This one setting stops the endless scroll. Here is what to say when you switch it on.",
+      "type": "useful discovery (one setting plus the words)",
+      "frameOne": "Full screen recording of the real settings page",
+      "proofPath": "The devices guides plus a script from the scripts table",
+      "from": "lens 03 test 2, lens 06, review E3",
+      "status": "draft for Justin in his own words; founder-voice-review, the claim check and the proof path check before use"
+    },
+    {
+      "id": "SEED13",
+      "line": "Is Roblox safe for a 7 year old? Here is what I would check tonight.",
+      "type": "decision question",
+      "frameOne": "The real Roblox settings screen",
+      "proofPath": "The Roblox safety page and devices guide",
+      "from": "review E3, search led",
+      "status": "draft for Justin in his own words; founder-voice-review, the claim check and the proof path check before use"
+    },
+    {
+      "id": "SEED14",
+      "line": "New iPhone under the tree? Do these three things first.",
+      "type": "useful discovery",
+      "frameOne": "A real boxed phone",
+      "proofPath": "The devices guides, Christmas setup",
+      "from": "review shakedown",
+      "status": "draft for Justin in his own words; founder-voice-review, the claim check and the proof path check before use"
+    },
+    {
+      "id": "SEED15",
+      "line": "Everyone in my class has it.",
+      "type": "the child's sentence",
+      "frameOne": "Text on a real school bag or a lunchbox, no child in shot",
+      "proofPath": "The stage check",
+      "from": "lens 03 test 3",
+      "status": "draft for Justin in his own words; founder-voice-review, the claim check and the proof path check before use"
+    },
+    {
+      "id": "SEED16",
+      "line": "You have probably heard this one. Here is what the study actually found.",
+      "type": "myth check",
+      "frameOne": "Justin holding the real printed study",
+      "proofPath": "The evidence-reveal source chain",
+      "from": "lens 03 test 4",
+      "status": "draft for Justin in his own words; founder-voice-review, the claim check and the proof path check before use"
+    },
+    {
+      "id": "SEED17",
+      "line": "A parent asked me this last night. Here is what I would say.",
+      "type": "question",
+      "frameOne": "Justin to camera, the paraphrased question on screen",
+      "proofPath": "The scripts library; only when a parent really asked",
+      "from": "lens 06 category 1",
+      "status": "draft for Justin in his own words; founder-voice-review, the claim check and the proof path check before use"
+    },
+    {
+      "id": "SEED18",
+      "line": "Your little one just saw something that upset them. Pebble knows what to do.",
+      "type": "relatable situation, made concrete",
+      "frameOne": "Pebble full frame from the 3D pilot",
+      "proofPath": "The Turn it over lesson",
+      "from": "lens 06 category 3",
+      "status": "draft for Justin in his own words; founder-voice-review, the claim check and the proof path check before use"
+    },
+    {
+      "id": "SEED19",
+      "line": "It is not a no to you. It is a not yet to the app.",
+      "type": "the words",
+      "frameOne": "One sentence on screen over a calm still, or Justin saying it",
+      "proofPath": "The scripts table",
+      "from": "lens 06 category 4, review E3",
+      "status": "draft for Justin in his own words; founder-voice-review, the claim check and the proof path check before use"
+    },
+    {
+      "id": "SEED20",
+      "line": "Three things give this picture away. Can you find them?",
+      "type": "visual challenge",
+      "frameOne": "The labelled fake from the free taster lesson",
+      "proofPath": "The free taster lesson artefact (Made for this lesson badge)",
+      "from": "lens 06 category 5",
+      "status": "draft for Justin in his own words; founder-voice-review, the claim check and the proof path check before use"
+    },
+    {
+      "id": "SEED21",
+      "line": "Your child just saw something on a screen that upset them. Here is what to say.",
+      "type": "relatable situation, made concrete",
+      "frameOne": "A real phone face down",
+      "proofPath": "The Turn it over lesson",
+      "from": "review E1 arm B, lens 05 T3",
+      "status": "draft for Justin in his own words; founder-voice-review, the claim check and the proof path check before use"
+    },
+    {
+      "id": "SEED22",
+      "line": "Say this tonight. It makes sense that it feels good to talk to. It cannot care back.",
+      "type": "the words",
+      "frameOne": "Justin to camera or the real script card",
+      "proofPath": "The DiGi chatbot friendship script",
+      "from": "lens 05 T2 payoff line",
+      "status": "draft for Justin in his own words; founder-voice-review, the claim check and the proof path check before use"
+    },
+    {
+      "id": "SEED23",
+      "line": "Who made it. What do other places say. How is it trying to make me feel.",
+      "type": "loop close",
+      "frameOne": "The fake photo with three rings drawn",
+      "proofPath": "The school three checks lesson",
+      "from": "lens 05 T6",
+      "status": "draft for Justin in his own words; founder-voice-review, the claim check and the proof path check before use"
+    },
+    {
+      "id": "SEED24",
+      "line": "That is the whole lesson. What stage is your child? Three questions, no sign up.",
+      "type": "ending line",
+      "frameOne": "The last live frame",
+      "proofPath": "The three question stage check",
+      "from": "review E2, lens 05",
+      "status": "draft for Justin in his own words; founder-voice-review, the claim check and the proof path check before use"
+    },
+    {
+      "id": "SEED25",
+      "line": "Comment STAGE and I will send you the link.",
+      "type": "CTA, test only",
+      "frameOne": null,
+      "proofPath": "The stage check",
+      "from": "review E7 arm C",
+      "status": "test once in the CTA experiment only, Justin replies by hand; Meta may treat comment keywords as engagement bait. Not a default"
+    }
+  ],
+  "banned": [
+    {
+      "pattern": "Generic fear hooks",
+      "examples": "\"Is your smartphone spying on you?\" (H073, 0.43); \"Parents, never ever forget...\" (H092, 0.25); Bark's \"Snapchat is killing our kids\", \"Porn is in every kid's pocket\"",
+      "why": "Bottom of the sample and against connection is the protection. The fear lane is one in ten and never the opening."
+    },
+    {
+      "pattern": "Manufactured suspense",
+      "examples": "\"Wait for it\", \"part 2\", a promise of three checks that never shows them (H138)",
+      "why": "A loop must close inside the video (R08). Views fell with every part of a series on our Instagram."
+    },
+    {
+      "pattern": "Exaggerated claims",
+      "examples": "\"This will change everything\", outcome claims for children, any number without a named source",
+      "why": "Evidence or silence. Never claim outcomes for children; every claim needs a proof path in the product."
+    },
+    {
+      "pattern": "Repetitive formulas",
+      "examples": "One caption body on 20 films; ten of eleven lesson captions opening the same way; the same template three times in a week",
+      "why": "R15; TikTok may swap out similar consecutive videos; the LinkedIn template fall."
+    },
+    {
+      "pattern": "Compulsive viewing tricks",
+      "examples": "Engineered seamless loops to force a replay, fake countdowns, cut every two seconds pacing on child pieces",
+      "why": "We would not want a children's app to behave like a slot machine (lens 05 section C). Loops as a signal are folklore anyway."
+    },
+    {
+      "pattern": "Children's faces or distress as the attraction",
+      "examples": "Reused clips of crying babies or toddlers (H080, H082, H085), a real child on camera, a synthetic child or parent presented as real",
+      "why": "R05. Drawn children and the Planet Friends carry lessons; real children never carry attention."
+    },
+    {
+      "pattern": "Unattributed first person testimonials on faceless video",
+      "examples": "\"I was the strict one about screens\" over a film with no face",
+      "why": "R06."
+    },
+    {
+      "pattern": "Character name or app label first",
+      "examples": "\"DiGi for ages 4 to 7\", \"This is a lesson from inside our app\", \"He's 8\"",
+      "why": "R10."
+    },
+    {
+      "pattern": "Celebrity podcast clips, acted scenes with actors, sponsored monitoring",
+      "examples": "Good Inside and DOAC guest clips; Dr Julie's acted scenes; Bark partner posts",
+      "why": "Not ours to borrow, close to the synthetic parent line, or not what we are (lens 03)."
+    }
+  ]
+}

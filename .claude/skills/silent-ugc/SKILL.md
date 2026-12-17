@@ -170,6 +170,28 @@ exactly what you want to learn.
 Roughly a pound a video at current Higgsfield rates, so a thirty video account is
 around thirty pounds plus the hour it takes. Check `balance` before a batch.
 
+## Short form recovery rules (17 December 2026)
+
+From the short form investigation (`plans/short-form-recovery/`, PR 2054). These
+apply to every vertical piece this skill makes, and win over anything above
+that disagrees.
+
+- **Frame one is not empty.** Our TikToks that opened on a near empty card with
+  a silent word build were the weakest. The one concrete thing (the question,
+  the rule, the setting, the sentence to say) is readable from frame one. If the
+  piece has a voice, it says that line from 0 seconds.
+- **Silent only when very short.** Ten to fifteen seconds. Anything longer
+  carries a human voice with captions (Justin's own, never an unlabelled clone).
+- **No first person hook on a faceless video.** "I was the strict one about
+  screens" over hands reads as a testimonial nobody gave.
+- **The ending is the stage check line over the last live frame**, about 1.5
+  seconds, and the still tail is two seconds or less.
+- **Read `content/short-form/hook-register.json`** for the opening types, the
+  banned openings and the seeds, and tag every piece with its shape (category,
+  opening type, face, voice, look, length band) so the register can read it.
+- During the 30 day test (5 January to 3 February 2027) make only pieces that
+  fill a named arm in `plans/short-form-recovery/17-30-day-experiment.md`.
+
 ## Hard rules
 
 1. No synthetic person presented as a real parent or user. Ever.

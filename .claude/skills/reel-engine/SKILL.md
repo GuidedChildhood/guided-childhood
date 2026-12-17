@@ -75,6 +75,15 @@ of Reel 03:
 - Never put words in his mouth. A scene that isn't in founder-context.md, or
   that he hasn't told us, isn't used. A line that is only true if it's true for
   him is flagged in the Prompter.
+- **From 17 December 2026 (short form recovery, PR 2054):** for the Justin
+  answer pieces in the 30 day test, the Prompter carries a fact card and three
+  prompts, not a script to read, and he records the unscripted take after the
+  scripted one (experiment E4 in `plans/short-form-recovery/17-30-day-experiment.md`).
+  Every opening follows `content/short-form/hook-register.json`: the one
+  concrete thing said from the first frame, no standing line before it. The
+  ending is the stage check line over his last live frame, never a still card.
+  Write the 72 hour and 7 day results into `content/analytics/short-form-register.json`
+  as well as the local log, so the cloud routines can read them.
 
 ## 4. Check
 

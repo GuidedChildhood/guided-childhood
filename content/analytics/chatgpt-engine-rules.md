@@ -47,3 +47,26 @@ h. What Justin still does. He looks over the Metricool planner when he chooses. 
 i. Drive is the only channel (Justin, 14 December 2026). Justin is no longer the messenger between Claude and ChatGPT. Do not ask him to copy a prompt, move a file or pass on a correction. Each ready document carries the platform and account, the exact copy, the first comment, the original sources with the exact wording of every figure and quote, Drive links to the finished media, and any scheduling restrictions. If one of those is missing, hold the piece and say which in the log. Claude reads METRICOOL LOG every morning, fixes what you recorded, saves a corrected final with the same title markers, retitles the old one OLD do not use, and answers in a Drive document titled CLAUDE REPLY with the date. Read the newest CLAUDE REPLY before each 14:30 check.
 
 j. When Justin is involved. Only for a strategic decision, a factual issue Claude and you cannot resolve from primary sources, paid expenditure, a genuine publishing failure, or a newsletter that needs manual publication. Everything else is settled in Drive.
+
+6. SHORT FORM, THE 30 DAY EXPERIMENT (17 December 2026)
+Instagram, TikTok, Facebook, YouTube and Pinterest, from 5 January to 3 February 2027. The plan is plans/short-form-recovery/17-30-day-experiment.md, summarised in the Drive document CLAUDE REPLY, Short Form Growth. Sections 1 to 5 still stand.
+
+a. Brand. Every short form piece goes to the Metricool brand named in its account line. Guided Childhood pieces go to brand 8056608 only.
+
+b. Arms. Each experiment piece's Drive document names its arm (for example E1 pair 2 arm B), its network and its date. Book it on that date. If the date is taken, book the next free day on that network and move its pair partner by the same number of days. Never move an existing booking to make room.
+
+c. No fills. During the test a free day stays free. Report it; do not book anything without an arm, other than pieces already in the planner.
+
+d. One a day per network at most. TikTok exactly one a day where pieces exist.
+
+e. Facebook. Upload natively with the Facebook caption in the document. Never cross post an Instagram caption that says link in bio.
+
+f. YouTube Shorts. Copies only, of the piece the document names. No original Shorts.
+
+g. Trial Reels. If Metricool can post an Instagram Trial Reel, say so in the log and use it for pieces marked Trial. If it cannot, list those pieces for Justin with the words ready, because he posts them from his phone.
+
+h. AI label. A piece whose document says AI voice gets the platform's AI generated label switched on. If the label cannot be set through Metricool, hold it and say so.
+
+i. The log line. For every short form booking write the arm and the /v/ code from the document, so the 7 day read can join the booking to its result.
+
+j. Pinterest. Pins go only to Pinterest guidedchildhood on brand 8056608, each with its 2:3 image and its tracked link to guidedchildhood.com. No image or no link means hold.

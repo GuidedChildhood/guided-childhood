@@ -43,6 +43,18 @@ The body carries, under plain headings:
 6. **Scheduling restrictions**: earliest date, order in a series, pieces it must
    not share a week with, anything time sensitive.
 
+Short form pieces (Instagram, TikTok, Facebook Reels, YouTube Shorts, Pinterest)
+also carry, from 17 December 2026: the **experiment arm** (or "not an arm"), the
+**shape tag** (category, opening type, face, voice, look, length band), the
+**first frame text**, the **`/v/<code>`** for the piece, and **AI voice yes or
+no**. During the main test (5 January to 3 February 2027) the daily loop makes
+only pieces that fill a named arm in
+`plans/short-form-recovery/17-30-day-experiment.md`; it never fills a free short
+form day with an engine piece. Every short form script follows
+`content/short-form/hook-register.json`: the one concrete thing on screen and
+spoken from frame one, the stage check line over the last live frame, a still
+tail of two seconds or less.
+
 A piece only earns the title after the checks it always needed: every figure at
 its primary source (the citation verifier for anything new), the Drive post
 review (`drive-post-review.md`), the founder voice review, `npm run ai-tells`,
