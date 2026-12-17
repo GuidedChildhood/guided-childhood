@@ -1,15 +1,10 @@
 {
- "verdict": "HOLD",
+ "verdict": "PASS",
  "researchId": "GDC-RR-27ae08eb23",
  "gdcPostNumber": "089",
  "checked": 34,
- "failedCount": 1,
- "failures": [
-  {
-   "check": "every figure in the copy was cleared by the review",
-   "why": "not cleared: 4. Cleared figures are: 82 studies of children from birth to six, 61,571 children in total | 71 observational studies, 59,963 children, correlation r = 0.112, p below .001, small | 12 experimental studies, 1,658 children, g = 0.122, p = .250, not statistically significant | one study contributed to both designs | association stronger for difficulties than for strengths"
-  }
- ],
+ "failedCount": 0,
+ "failures": [],
  "checks": [
   {
    "name": "carries a research ID",
@@ -19,7 +14,7 @@
   {
    "name": "the research ID exists in the register",
    "pass": true,
-   "detail": "found, register version 22"
+   "detail": "found, register version 25"
   },
   {
    "name": "carries a source commit",
@@ -118,8 +113,8 @@
   },
   {
    "name": "every figure in the copy was cleared by the review",
-   "pass": false,
-   "detail": "not cleared: 4. Cleared figures are: 82 studies of children from birth to six, 61,571 children in total | 71 observational studies, 59,963 children, correlation r = 0.112, p below .001, small | 12 experimental studies, 1,658 children, g = 0.122, p = .250, not statistically significant | one study contributed to both designs | association stronger for difficulties than for strengths"
+   "pass": true,
+   "detail": "11 figure(s) checked, all cleared"
   },
   {
    "name": "no prohibited claim appears",
@@ -182,6 +177,6 @@
    "detail": "no publishedUrl claimed"
   }
  ],
- "checkedAt": "2026-12-10T13:20:50.715Z",
+ "checkedAt": "2026-12-17T13:24:17.866Z",
  "ceiling": "This pass checks the pack against the handoff and the house rules. It cannot tell whether a claim is true, cannot see an image, and cannot read LinkedIn."
 }

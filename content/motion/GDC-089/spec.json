@@ -1,0 +1,36 @@
+{
+  "draft": false,
+  "gdcPostNumber": "089",
+  "researchId": "GDC-RR-27ae08eb23",
+  "notForPublication": false,
+  "eyebrow": "NEW RESEARCH",
+  "headline": "The experiments did not confirm the link.",
+  "finding": {
+    "figure": "82",
+    "text": "71 observational studies found a small association. 12 experiments found no statistically significant effect."
+  },
+  "context": "82 studies, 61,571 children from birth to six.",
+  "source": "SOURCE  Child Development, 23 November 2026",
+  "limitation": "Few experiments, parent reported exposure, mostly Western samples.",
+  "backgroundVideo": null,
+  "objectImage": null,
+  "durationSeconds": 14,
+  "builtFrom": {
+    "at": "2026-12-17T13:24:52.693Z",
+    "clearedFigures": [
+      "82 studies of children from birth to six, 61,571 children in total",
+      "71 observational studies, 59,963 children, correlation r = 0.112, p below .001, small",
+      "12 experimental studies, 1,658 children, g = 0.122, p = .250, not statistically significant",
+      "one study contributed to both designs",
+      "association stronger for difficulties than for strengths"
+    ],
+    "limitations": [
+      "Effect sizes are small, and the authors partly put that down to inconsistent methods and variable study quality.",
+      "Exposure was measured mostly by parent report, and few studies report that the measure was reliable or valid. The authors say measurement error may push the estimates toward zero.",
+      "Over 100 studies could not be included because their data were not obtainable, and the publication bias tests cannot show whether they differ from the included ones.",
+      "Most studies did not separate prosocial from violent content or device type, which limited tests of content and age.",
+      "Most samples are Western, educated, industrialised, rich and democratic, and the search was limited to English language literature.",
+      "Only 12 experimental studies, so the experimental estimate is imprecise."
+    ]
+  }
+}

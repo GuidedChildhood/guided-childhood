@@ -17762,7 +17762,7 @@
    "foundBy": [
     "chatgpt-inbox"
    ],
-   "status": "EDITORIAL READY",
+   "status": "ASSETS READY",
    "candidate": {
     "candidateId": "C-2026-11-30-02",
     "batchId": "2026-11-30-chatgpt-0800",
@@ -17811,18 +17811,16 @@
    },
    "childIsTheSubject": true,
    "studyId": "GDC-RR-27ae08eb23",
-   "version": 25,
+   "version": 41,
    "firstFound": "2026-12-02T09:21:20.789Z",
-   "lastChecked": "2026-12-10T13:20:50.774Z",
-   "changeReason": "pack digest recorded so a rerun does not submit it twice",
-   "changedBy": "radar:daily",
+   "lastChecked": "2026-12-17T13:29:15.372Z",
+   "changeReason": "ASSETS READY: PASS",
+   "changedBy": "radar:pipeline",
    "gate": {
-    "verdict": "HOLD",
-    "stage": "QA",
-    "reasons": [
-     "every figure in the copy was cleared by the review: not cleared: 4. Cleared figures are: 82 studies of children from birth to six, 61,571 children in total | 71 observational studies, 59,963 children, correlation r = 0.112, p below .001, small | 12 experimental studies, 1,658 children, g = 0.122, p = .250, not statistically significant | one study contributed to both designs | association stronger for difficulties than for strengths"
-    ],
-    "at": "2026-12-10T13:20:50.747Z"
+    "verdict": "PASS",
+    "stage": "ASSETS READY",
+    "reasons": [],
+    "at": "2026-12-17T13:29:15.359Z"
    },
    "dossier": {
     "studyId": "GDC-RR-27ae08eb23",
@@ -18002,27 +18000,106 @@
    },
    "pack": {
     "file": "content/research-register/packs/pack-GDC-RR-27ae08eb23.json",
-    "submittedAt": "2026-12-10T13:20:50.724Z",
+    "submittedAt": "2026-12-17T13:24:17.878Z",
     "sourceCommit": "9090d2582ca978727869805210ca39dcb15cbdec",
     "gdcPostNumber": "089",
-    "digest": "62eab127e131c89f",
-    "driveFile": "1DECi4c32RoQYzsMgV3ls66xZKxhEJnPWz-GNx9Nvz-0__pack.txt"
+    "digest": "a9ad4b2562f2c8b9",
+    "driveFile": "1dk4rVry7y9DmjExnh744PY4yEnHfZp0YGuMwE6fz_JI__pack.txt"
    },
    "packQa": {
-    "verdict": "HOLD",
+    "verdict": "PASS",
     "checked": 34,
-    "failedCount": 1,
-    "failures": [
-     {
-      "check": "every figure in the copy was cleared by the review",
-      "why": "not cleared: 4. Cleared figures are: 82 studies of children from birth to six, 61,571 children in total | 71 observational studies, 59,963 children, correlation r = 0.112, p below .001, small | 12 experimental studies, 1,658 children, g = 0.122, p = .250, not statistically significant | one study contributed to both designs | association stronger for difficulties than for strengths"
-     }
-    ],
-    "checkedAt": "2026-12-10T13:20:50.715Z"
+    "failedCount": 0,
+    "failures": [],
+    "checkedAt": "2026-12-17T13:24:17.866Z"
    },
-   "packReview": null,
-   "voiceReview": null,
-   "packDrive": null
+   "packReview": {
+    "verdict": "PASS",
+    "notes": "ChatGPT kept to the cleared figures (82 studies, 61,571 children, 71 observational at r = 0.112, 12 experimental at g = 0.122 and p = .250), said association is not cause and a non significant result is not proof of no effect, named the limits (parent reported exposure, few experiments, Western samples) and did not apply an under six result to older children. The v4 change was only the production numerals, as ChatGPT said, and the held check now passes. I made no edit, so the editor and the reviewer are not the same person here. The mechanical checks (34 QA checks, ai-tells, dash count, Doc export compared by code) are independent. Rhythm is more even than his (sentence spread 50 against 79 percent), a soft meter I left because the plain careful register suits a limits led study post. No invented scene. Whether it sounds like Justin is his to judge.",
+    "reviewedBy": "Claude Code, directed run",
+    "reviewedAt": "2026-12-17T13:29:10.079Z"
+   },
+   "voiceReview": {
+    "verdict": "PASS",
+    "notes": "Guard: ai-tells PASS, no dashes. Rhythm meter 50 percent sentence spread against his 79, soft, left as is. No edit made. Read aloud: plain and careful, names the journal and scale first, states the limits, no invented scene, no causal claim, ends on one open question, no product CTA.",
+    "by": "Claude Code, founder voice review",
+    "at": "2026-12-17T13:29:10.266Z",
+    "packVersion": "2026-12-17T13:24:17.878Z"
+   },
+   "packDrive": {
+    "verified": true,
+    "fileId": "1dk4rVry7y9DmjExnh744PY4yEnHfZp0YGuMwE6fz_JI",
+    "level": "TEXT IDENTICAL",
+    "at": "2026-12-17T13:29:10.141Z"
+   },
+   "visualDecision": {
+    "choice": "motion",
+    "reason": "An evidence post gets a research card by default. The story has one clean pair of findings, 71 observational studies with a small association and 12 experiments with no significant effect, and the card carries both beside their limit.",
+    "decidedBy": "Claude Code, directed run",
+    "at": "2026-12-17T13:29:09.183Z"
+   },
+   "assets": [
+    {
+     "kind": "motion",
+     "role": "optional",
+     "file": "content/motion/GDC-089/gdc-089.mp4",
+     "sha256": "ef5c63b1cfba0313140e25833211c216e46c3b34379192ad030a1c5e8281b4e9",
+     "source": "tools/motion-engine research card",
+     "facts": {
+      "bytes": 1523542,
+      "seconds": 14,
+      "width": 1080,
+      "height": 1350,
+      "fps": "30/1",
+      "codec": "h264",
+      "pixelFormat": "yuv420p",
+      "audio": "none, silent",
+      "playsThrough": true
+     },
+     "verified": true,
+     "problems": [],
+     "review": {
+      "verdict": "PASS",
+      "notes": "Looked at the final PNG and the 2 second and 12 second frames. Ivory paper card, headline The experiments did not confirm the link, a large 82 with a gold rule, the line 71 observational studies found a small association and 12 experiments found no statistically significant effect, 82 studies and 61,571 children from birth to six, source Child Development 23 November 2026, limitation few experiments, parent reported exposure, mostly Western samples. Nothing clipped, legible, no causal wording. The footer carries the label GDC 089, which the engine always prints and the gate requires, although the pack brief asks for no public number: Justin to decide.",
+      "reviewedBy": "Claude Code, directed run",
+      "at": "2026-12-17T13:29:09.944Z"
+     },
+     "drive": {
+      "fileId": "1mqRH-sT9qRLJJ0ax0-jOV1KBxPBUNV1t",
+      "verified": true,
+      "level": "SIZE MATCHES",
+      "bytesInDrive": 1523542,
+      "at": "2026-12-17T13:29:10.017Z"
+     },
+     "at": "2026-12-17T13:29:09.947Z"
+    },
+    {
+     "kind": "still image",
+     "role": "optional",
+     "file": "content/motion/GDC-089/gdc-089.png",
+     "sha256": "8e040ec73dd2cb0bb2f4371edf012dfe87e8bbef2bdb3ee99e83f769b4bb3814",
+     "source": "tools/motion-engine research card",
+     "facts": {
+      "bytes": 1783224
+     },
+     "verified": true,
+     "problems": [],
+     "review": {
+      "verdict": "PASS",
+      "notes": "Looked at the final PNG and the 2 second and 12 second frames. Ivory paper card, headline The experiments did not confirm the link, a large 82 with a gold rule, the line 71 observational studies found a small association and 12 experiments found no statistically significant effect, 82 studies and 61,571 children from birth to six, source Child Development 23 November 2026, limitation few experiments, parent reported exposure, mostly Western samples. Nothing clipped, legible, no causal wording. The footer carries the label GDC 089, which the engine always prints and the gate requires, although the pack brief asks for no public number: Justin to decide.",
+      "reviewedBy": "Claude Code, directed run",
+      "at": "2026-12-17T13:29:09.983Z"
+     },
+     "drive": {
+      "fileId": "1KhdWCAZp58l_eVXDy28jpxYGhyN0wP1l",
+      "verified": true,
+      "level": "SIZE MATCHES",
+      "bytesInDrive": 1783224,
+      "at": "2026-12-17T13:29:10.049Z"
+     },
+     "at": "2026-12-17T13:29:09.986Z"
+    }
+   ]
   },
   "GDC-RR-5581c185b8": {
    "title": "Qualitative development of the daily identity-related stress and resilience model using daily diaries from LGBTQ+ youth in the southeastern United States.",
