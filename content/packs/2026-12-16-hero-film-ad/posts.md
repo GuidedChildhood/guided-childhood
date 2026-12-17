@@ -102,3 +102,10 @@ and the master here is 7.9 MB.
 - TikTok: https://docs.google.com/document/d/1Ot7zxiw5ZxSu_zdebnXi9f9KmtUrVxhNaxaRu8AOdSg/edit
 - YouTube: https://docs.google.com/document/d/1XGT5Y9MmsdBKpOvqzkXppm1tr5Zg0xF4LyaGKhgHNBk/edit
 - LinkedIn: https://docs.google.com/document/d/1jwgCC5bb7OWB-VAtD5798CS_SokKGPHUz1kbuieFbA8/edit
+
+**LinkedIn on hold, 17 December.** The LinkedIn recovery (PR 2048, merged the
+same evening) settled that Justin's profile runs on his own words and that
+Claude never marks a profile post it drafted as reviewed. The LinkedIn document
+is retitled HOLD so it is not booked. The four family posts are unaffected. If
+Justin wants the film on his profile, he writes the words and `own-words
+--profile` checks them.
