@@ -550,7 +550,7 @@ body.gc-input-focused .gc-dash:has(.digi-chat) > main { padding-bottom: 0 !impor
 @media (hover: hover) { .asked-card:hover { transform: translateY(-3px); border-color: var(--ink-light); } }
 .asked-card:active, .guide-card:active { transform: scale(.98); }
 @media (max-width: 980px) and (min-width: 641px) { .asked-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-.inside-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.inside-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; align-items: start; }
 .inside-card { background: var(--cream); border-radius: var(--radius-card); overflow: hidden; display: flex; flex-direction: column; min-width: 0; }
 .inside-phone-wrap { margin-top: auto; padding: 28px clamp(28px, 4vw, 48px) 0; height: clamp(320px, 32vw, 420px); overflow: hidden; }
 .inside-phone { border-radius: var(--radius-device) var(--radius-device) 0 0; border: 4px solid var(--ink); border-bottom: none; overflow: hidden; background: var(--white); max-width: 300px; margin: 0 auto; }
@@ -1113,6 +1113,14 @@ body.gc-input-focused .gc-dash:has(.digi-chat) > main { padding-bottom: 0 !impor
    tap inside the dashboard. A stranger's Log in is never hidden. */
 @media (max-width: 470px) {
   .hdr-actions.is-member .hdr-login { display: none; }
+}
+/* Phones: a stranger's header keeps the logo, the menu and Log in only. On
+   Justin's iPhone (17 December 2026) Safari drew the text larger than the
+   emulator and Find my stage ran off the right edge. The hero's own gold
+   button is right below it, and StickyStageBar pins the same link to the
+   bottom once that button scrolls away, so nothing is lost. */
+@media (max-width: 640px) {
+  .hdr-actions:not(.is-member) .hdr-cta { display: none; }
 }
 
 /* ── PATHWAY GRID (stage walkthrough) ── */
