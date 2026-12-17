@@ -113,6 +113,35 @@ and do not repeat it. Here: every lesson film at day 7 and day 28, one verdict
 each in the log at the foot of that file, and the next step for any winner. Report at most one winner and
 one fix. If nothing has 100 views, say "too early" and stop.
 
+## 1d. Short form (from 18 December 2026)
+
+Instagram Reels and feed, TikTok, Facebook Reels and feed, YouTube Shorts and
+Pinterest, read by this same routine so there is one Friday, not two. The plan
+is `plans/short-form-recovery/17-30-day-experiment.md`; the register is
+`content/analytics/short-form-register.json`.
+
+- **Which posts.** Every short form post that turned 7 days old this week (and
+  72 hours for any Instagram Trial Reel). Pinterest pins at 7, 14 and 30 days.
+- **Read from Metricool** the fields in `plans/short-form-recovery/01-analytics.md`
+  (views, reach, three second rate, average watch, shares, saves, comments,
+  follows where offered; TikTok For You and search share). Write MISSING for a
+  null, never a zero. Save the raw response to
+  `content/analytics/imports/metricool-<date>-<network>.json`.
+- **Read from Supabase and PostHog** opened, started and signed up per
+  `/v/<code>`, and UK stage checks by utm_source, internal traffic excluded.
+- **Read Justin's screenshots** in the Drive analytics inbox (profile visits,
+  link taps, follows per Reel, non follower share, TikTok Studio completion).
+- **Write one row per post** into the register with its shape tag (platform,
+  date, time, category, arm, opening type, first frame text, face, voice, look,
+  length, seconds to payoff, still tail, code) and the 24h, 72h and 7d reads.
+- **Verdicts** only by the decision rule in the experiment plan: two of three
+  pairs and a median at least a fifth higher. Never rank a group under five.
+  One line per network into `content/analytics/short-form-learning-log.md`.
+- **Report** at most one winner and one fix per network. Before 5 January
+  everything is shakedown: log it, do not judge it.
+- This section replaces the Monday Shorts review the YouTube playbook mentions;
+  no such routine exists.
+
 ## 2. Learn from previous content
 
 Five strongest and five weakest posts in the 30 days, by impressions and by

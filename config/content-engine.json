@@ -1,7 +1,7 @@
 {
   "schema": "gdc.content-engine-settings/1.0",
   "about": "The one place the content engine's settings live (Justin, 24 November 2026). The radar code, START HERE, the Metricool handoff and the skills read this file. Change a setting here, not in code. config/README.md says what each part does and where it takes effect. GitHub's post register stays the only place a GDC number is claimed.",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "pause": {
     "all": false,
     "scheduling": false,
@@ -299,7 +299,12 @@
       "platform",
       "original sources",
       "finished media links",
-      "scheduling restrictions"
+      "scheduling restrictions",
+      "short form: experiment arm",
+      "short form: shape tag",
+      "short form: first frame text",
+      "short form: video link code",
+      "short form: AI voice yes or no"
     ],
     "claudeDaily": "scheduled task Daily content engine loop: read METRICOOL LOG first, resolve what ChatGPT recorded, save corrected finals to Drive, review the backlog, keep the reserve",
     "claudeFriday": "scheduled task Friday LinkedIn review: read FRIDAY FEEDBACK, apply it to next week, track hooks, subjects, formats, animations, calls to action and conversions",
@@ -369,5 +374,102 @@
     ],
     "otherStages": "write status to the shared operating system; no separate routine notices",
     "ifNothing": "say so"
+  },
+  "shortForm": {
+    "about": "Short form recovery, 17 December 2026 (PR 2054). Instagram Reels, TikTok, Facebook Reels, YouTube Shorts, Pinterest. Evidence: plans/short-form-recovery/ files 01 to 17; the critic's grades in file 12 win.",
+    "experiment": {
+      "plan": "plans/short-form-recovery/17-30-day-experiment.md",
+      "shakedown": {
+        "from": "2026-12-18",
+        "to": "2027-01-04",
+        "counts": false
+      },
+      "main": {
+        "from": "2027-01-05",
+        "to": "2027-02-03"
+      },
+      "finalRead": "2027-02-10",
+      "reads": [
+        "24h",
+        "72h",
+        "7d"
+      ],
+      "decideOn": "7d",
+      "decisionRule": "a variant wins if it beats its control on the primary metric in at least two of three pairs and its median is at least a fifth higher; under five posts is a direction, never a rule; medians only",
+      "noUnplannedFills": true,
+      "maxPerNetworkPerDay": 1,
+      "tiktokPerDay": 1
+    },
+    "primaryMetric": {
+      "instagram": "three second view rate",
+      "tiktok": "share of posts with 500 or more views at 7 days",
+      "facebook": "median Reel views, native against cross posted",
+      "youtube": "engaged views",
+      "pinterest": "outbound clicks to guidedchildhood.com per pin at 7, 14 and 30 days",
+      "business": "UK stage checks from tagged short form sessions, internal traffic excluded"
+    },
+    "rules": {
+      "opening": "the one concrete thing (question, rule, setting, sentence to say) on screen and spoken from the first frame; no empty first frame, no logo intro",
+      "ending": "stage check line over the last live frame for about 1.5 seconds; still tail two seconds or less",
+      "facebook": "native upload with its own caption; never an Instagram caption that says link in bio",
+      "youtube": "copies of the week's best Instagram Reel only, read on engaged views",
+      "aiVoice": "every cloned voice film carries the platform AI label; no he or she openings in Justin's cloned voice",
+      "testimonials": "no unattributed first person hook on faceless video",
+      "loops": "any loop closes inside the video",
+      "children": "no children's faces or distress as the attraction, no fear openings"
+    },
+    "paperLane": {
+      "about": "crinkled paper research Reels are one capped lane, not the default (review file 12 section 6)",
+      "instagramMaxPerWeek": 2,
+      "onlyWhen": "a decision parents face that week",
+      "size": "1080x1920",
+      "tiktok": "photo post, not motion video",
+      "facebook": "native upload or not at all",
+      "neverAsLinkedInDocument": true,
+      "maxSameTemplatePer7DaysPerPlatform": 2
+    },
+    "stopped": [
+      "single card TikTok photos",
+      "the branded DiGi app film in its current shape",
+      "research text Reels on Facebook",
+      "Instagram captioned cross posts on Facebook",
+      "original YouTube Shorts",
+      "more than one feed carousel a week"
+    ],
+    "categoriesInTestOrder": [
+      "device and app walkthroughs",
+      "Justin answering a parent question (unscripted, from a fact card and three prompts)",
+      "words to use",
+      "Pebble, Bloop and DiGi lesson clips (the control)",
+      "digital literacy challenge",
+      "building in public (deferred)"
+    ],
+    "pinterest": {
+      "account": "guidedchildhood on brand 8056608",
+      "freshSitePinsPerWeek": 10,
+      "size": "1000x1500",
+      "link": "guidedchildhood.com page with utm_source=pinterest",
+      "control": "the Etsy pins already running",
+      "termMap": "plans/short-form-recovery/13-pinterest.md section 4"
+    },
+    "registers": {
+      "creative": "content/short-form/creative-register.json",
+      "hooks": "content/short-form/hook-register.json",
+      "posts": "content/analytics/short-form-register.json",
+      "learningLog": "content/analytics/short-form-learning-log.md"
+    },
+    "watchList": [
+      "Family IT Guy",
+      "Good Inside",
+      "Dad Advice From Bo",
+      "Common Sense Media",
+      "Protect Young Eyes",
+      "Internet Matters",
+      "Smartphone Free Childhood",
+      "NSPCC",
+      "Dr Catherine Knibbs",
+      "Chris Donnelly"
+    ],
+    "neverCopy": "learn techniques only; never a competitor's script, identity or distinctive creative assets"
   }
 }

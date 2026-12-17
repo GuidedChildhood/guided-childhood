@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "about": "One row per short form post per network, read at 24 hours, 72 hours and 7 days by the Friday review section 1d. Nulls are MISSING, never zero. Never rank a group under five. Plan: plans/short-form-recovery/17-30-day-experiment.md",
+  "updated": "2026-12-17",
+  "fields": ["id", "network", "brand", "date", "time", "pieceTitle", "category", "experimentArm", "openingType", "firstFrameText", "face", "voice", "aiVoice", "look", "lengthSec", "secondsToPayoff", "stillTailSec", "videoLinkCode", "metricoolId", "reads"],
+  "readFields": ["views", "reach", "threeSecondRate", "averageWatchSec", "fullWatchedRate", "shares", "saves", "comments", "follows", "forYouShare", "searchShare", "outboundClicks", "linkOpened", "linkStarted", "stageChecksUK"],
+  "rows": []
+}
