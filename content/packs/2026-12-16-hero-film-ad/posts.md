@@ -87,3 +87,25 @@ point). No first comment. Needs Justin's approval.
   checks pass, with check 2 not applying (no figure or citation in any of them).
   No scene invented.
 - Not posted, not booked, not spent on.
+
+## In Drive, 16 December (Justin: "Approved")
+
+All five are in the booking folder, titled NOT POSTED YET and CLAUDE REVIEWED,
+with the film and the cover linked in each. The Drive copy of the film is the
+same cut at a lower bitrate (6.6 MB), because the connector takes about 7.5 MB
+and the master here is 7.9 MB.
+
+- Film: https://drive.google.com/file/d/13SZpNDj485S5I14udCakF2Dx6hi6cBiH/view
+- Cover: https://drive.google.com/file/d/1qxnTyU8u19io3vcwCn6u165yqaJLQgAA/view
+- Instagram: https://docs.google.com/document/d/19kfB6NaWwJ51LHgQCSHXHDK71hKQk7UWKXmiXsS7wBE/edit
+- Facebook: https://docs.google.com/document/d/1sQ-L8FJdMKQO7WMPENVXu64hxzI7lt57biOIIFEKl08/edit
+- TikTok: https://docs.google.com/document/d/1Ot7zxiw5ZxSu_zdebnXi9f9KmtUrVxhNaxaRu8AOdSg/edit
+- YouTube: https://docs.google.com/document/d/1XGT5Y9MmsdBKpOvqzkXppm1tr5Zg0xF4LyaGKhgHNBk/edit
+- LinkedIn: https://docs.google.com/document/d/1jwgCC5bb7OWB-VAtD5798CS_SokKGPHUz1kbuieFbA8/edit
+
+**LinkedIn on hold, 17 December.** The LinkedIn recovery (PR 2048, merged the
+same evening) settled that Justin's profile runs on his own words and that
+Claude never marks a profile post it drafted as reviewed. The LinkedIn document
+is retitled HOLD so it is not booked. The four family posts are unaffected. If
+Justin wants the film on his profile, he writes the words and `own-words
+--profile` checks them.
