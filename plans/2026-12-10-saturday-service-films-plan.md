@@ -14,7 +14,7 @@ verifier has passed it.
 | 19 Dec | The passport: how it works, how a child earns each stamp, the road to 16 | /passport, the in app passport book |
 | 26 Dec | App settings, step by step (the Christmas phone and tablet): built 11 Dec, cuts/settings-sat.json, 62.9s, /v/settings, drafts in Metricool | /parental-controls, /dev/setup-walk |
 | 2 Jan | The timer and the time tiers, opened on the third most asked worry, the meltdown when the game ends: built 14 Dec, cuts/timer-sat.json, 54.2s, /v/timer | the time tiers card, the screen timer, script 9671 (study wording corrected, migration 432) |
-| 9 Jan | What age for a first phone (the most asked worry in the 14 Dec report) | /should-my-child-have-a-phone, lib/age-questions/phone.ts, the stage check |
+| 9 Jan | What age for a first phone (the most asked worry in the 14 Dec report): building 17 Dec, cuts/phone-sat.json, /v/phone | /should-my-child-have-a-phone, lib/age-questions/phone.ts, the stage check |
 | 16 Jan | Is my child allowed this app? Age limits for Snapchat, TikTok, WhatsApp, YouTube (fourth most asked) | /app-age-limits, lib/app-safety/age-table.ts |
 | 23 Jan | Balance, online and offline | the balance screen |
 | 30 Jan | The Friday chart: quests, jobs and earned time | the kid jobs board, the week |

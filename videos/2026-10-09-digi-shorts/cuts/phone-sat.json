@@ -1,0 +1,554 @@
+{
+ "name": "phone-sat",
+ "ground": "white",
+ "music": {
+  "file": "music-ren-style-66.mp3",
+  "mediaStart": 0,
+  "lane": [
+   [
+    0,
+    0.5
+   ],
+   [
+    52.0,
+    0.5
+   ],
+   [
+    53.0,
+    0
+   ]
+  ]
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "dur": 5.4,
+   "fadeIn": 0,
+   "overlays": [
+    {
+     "kind": "label",
+     "text": "The question",
+     "y": 440,
+     "t0": 0,
+     "instant": true
+    },
+    {
+     "kind": "pill",
+     "text": "Everyone in their class has a phone. What age is right?",
+     "y": 560,
+     "t0": 0,
+     "instant": true,
+     "size": 84
+    },
+    {
+     "kind": "marker",
+     "text": "Year 6",
+     "y": 1120,
+     "t0": 0.8
+    },
+    {
+     "kind": "eyebrow",
+     "text": "An example family. Real app screens.",
+     "y": 1300,
+     "t0": 1.4
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-tap",
+     "at": 0.3,
+     "vol": 0.16
+    }
+   ]
+  },
+  {
+   "id": "pathway",
+   "dur": 5.6,
+   "src": "captures/phone/hub.png",
+   "srcH": 3269,
+   "cropTop": 125,
+   "clipH": 520,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.4,
+     "fx": 195,
+     "fy": 200,
+     "py": 700
+    },
+    {
+     "t": 0.4,
+     "S": 2.6,
+     "fx": 195,
+     "fy": 200,
+     "py": 700,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "No single right age. *A* *pathway*.",
+     "y": 1330,
+     "t0": 0.6
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "underline",
+     "x": 17,
+     "y": 331,
+     "w": 261,
+     "h": 3,
+     "t0": 1.6
+    },
+    {
+     "cls": "underline",
+     "x": 200,
+     "y": 435,
+     "w": 158,
+     "h": 3,
+     "t0": 2.0
+    },
+    {
+     "cls": "underline",
+     "x": 17,
+     "y": 504,
+     "w": 198,
+     "h": 3,
+     "t0": 2.4
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "ages",
+   "dur": 4.4,
+   "src": "captures/phone/hub.png",
+   "srcH": 3269,
+   "cropTop": 590,
+   "clipH": 1340,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 1.8,
+     "fx": 195,
+     "fy": 375,
+     "py": 820
+    },
+    {
+     "t": 0.4,
+     "S": 1.9,
+     "fx": 195,
+     "fy": 375,
+     "py": 820,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Pick *their* *age*.",
+     "y": 1620,
+     "t0": 0.6
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "hl",
+     "x": 17,
+     "y": 812,
+     "w": 356,
+     "h": 95,
+     "t0": 1.2
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    },
+    {
+     "name": "sfx-tap",
+     "at": 1.3,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "id": "answer",
+   "dur": 5.0,
+   "src": "captures/phone/p10.png",
+   "srcH": 5113,
+   "cropTop": 125,
+   "clipH": 475,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.4,
+     "fx": 195,
+     "fy": 175,
+     "py": 700
+    },
+    {
+     "t": 0.4,
+     "S": 2.6,
+     "fx": 195,
+     "fy": 175,
+     "py": 700,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "At ten, a *basic* *first* *phone*.",
+     "y": 1280,
+     "t0": 0.6
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "hl",
+     "x": 11,
+     "y": 271,
+     "w": 347,
+     "h": 32,
+     "t0": 1.6
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "research",
+   "dur": 7.0,
+   "src": "captures/phone/p10.png",
+   "srcH": 5113,
+   "cropTop": 1060,
+   "clipH": 1240,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.4,
+     "fx": 195,
+     "fy": 90,
+     "py": 760
+    },
+    {
+     "t": 0.5,
+     "S": 2.7,
+     "fx": 195,
+     "fy": 90,
+     "py": 760,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "eyebrow",
+     "text": "Ofcom, 2026. Named on the page.",
+     "y": 1360,
+     "t0": 0.8
+    },
+    {
+     "kind": "caption",
+     "text": "Ofcom: *56%* *at* *ten*, *83%* *at* *eleven*.",
+     "y": 1110,
+     "t0": 2.4
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "hl",
+     "x": 187,
+     "y": 1138,
+     "w": 100,
+     "h": 28,
+     "t0": 1.6
+    },
+    {
+     "cls": "hl",
+     "x": 11,
+     "y": 1169,
+     "w": 179,
+     "h": 28,
+     "t0": 2.0
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    },
+    {
+     "name": "sfx-tap",
+     "at": 1.7,
+     "vol": 0.26
+    }
+   ]
+  },
+  {
+   "id": "swap",
+   "dur": 5.0,
+   "overlays": [
+    {
+     "kind": "swap",
+     "top": "Before the box is opened",
+     "size": 72,
+     "lines": [
+      "a plan you write together",
+      "where it sleeps",
+      "the words to say"
+     ],
+     "y": 760,
+     "t0": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.24
+    }
+   ]
+  },
+  {
+   "id": "three",
+   "dur": 5.4,
+   "src": "captures/phone/p10.png",
+   "srcH": 5113,
+   "cropTop": 1500,
+   "clipH": 2180,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 1.8,
+     "fx": 195,
+     "fy": 340,
+     "py": 820
+    },
+    {
+     "t": 0.4,
+     "S": 1.95,
+     "fx": 195,
+     "fy": 340,
+     "py": 820,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Three things *first*.",
+     "y": 1600,
+     "t0": 0.6
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "hl",
+     "x": 62,
+     "y": 1698,
+     "w": 220,
+     "h": 32,
+     "t0": 1.0
+    },
+    {
+     "cls": "hl",
+     "x": 62,
+     "y": 1957,
+     "w": 244,
+     "h": 32,
+     "t0": 1.5
+    },
+    {
+     "cls": "hl",
+     "x": 62,
+     "y": 2122,
+     "w": 290,
+     "h": 32,
+     "t0": 2.0
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "say",
+   "dur": 5.0,
+   "src": "captures/phone/say.png",
+   "srcH": 1787,
+   "cropTop": 330,
+   "clipH": 541,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 3.0,
+     "fx": 195,
+     "fy": 105,
+     "py": 760
+    },
+    {
+     "t": 0.4,
+     "S": 3.15,
+     "fx": 195,
+     "fy": 105,
+     "py": 760,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "The words, *word* *for* *word*.",
+     "y": 1240,
+     "t0": 0.6
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "hl",
+     "x": 32,
+     "y": 507,
+     "w": 210,
+     "h": 39,
+     "t0": 1.8
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "promise",
+   "dur": 5.2,
+   "src": "captures/phone/say.png",
+   "srcH": 1787,
+   "cropTop": 709,
+   "clipH": 925,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 3.0,
+     "fx": 195,
+     "fy": 108,
+     "py": 760
+    },
+    {
+     "t": 0.4,
+     "S": 3.15,
+     "fx": 195,
+     "fy": 108,
+     "py": 760,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Telling you never *costs* *them* *the* *phone*.",
+     "y": 1240,
+     "t0": 0.6
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "hl",
+     "x": 32,
+     "y": 844,
+     "w": 277,
+     "h": 39,
+     "t0": 1.4
+    },
+    {
+     "cls": "hl",
+     "x": 32,
+     "y": 877,
+     "w": 182,
+     "h": 39,
+     "t0": 1.6
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    },
+    {
+     "name": "sfx-shimmer",
+     "at": 1.4,
+     "vol": 0.16
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "dur": 5.0,
+   "overlays": [
+    {
+     "kind": "digi",
+     "x": 405,
+     "y": 120,
+     "size": 270,
+     "t0": 0
+    },
+    {
+     "kind": "end",
+     "y": 420,
+     "eyebrow": "A first phone this year?",
+     "line": "What stage is your child?",
+     "sub": "Three questions, no sign up. See what to do tonight.",
+     "button": "Find my child's stage",
+     "url": "guidedchildhood.com/v/phone",
+     "slate": "An example family. Real app screens.",
+     "t0": 0.3,
+     "pressAt": 2.6,
+     "tagline": "One plan for screens, phones and AI."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.25,
+     "vol": 0.35
+    },
+    {
+     "name": "sfx-tap",
+     "at": 2.9,
+     "vol": 0.4
+    }
+   ]
+  }
+ ]
+}
