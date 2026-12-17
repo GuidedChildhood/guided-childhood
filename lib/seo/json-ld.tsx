@@ -1,4 +1,5 @@
 import { SITE_URL } from '@/lib/config/site'
+import { BRAND_PROFILES } from '@/lib/content/brand-profiles'
 
 // STRUCTURED DATA, WRITTEN ONCE.
 //
@@ -52,13 +53,9 @@ export const ORGANIZATION: Thing = {
   // The profiles that are the same brand, so search and AI engines join them
   // into one entity (lever 3 of plans/seo/ai-search-plan.md). Links from
   // Justin, 1 December 2026; none guessed. The company page is its public
-  // address, not the admin dashboard link.
-  sameAs: [
-    'https://www.instagram.com/guidedchildhood/',
-    'https://www.facebook.com/Guidedchildhood',
-    'https://www.linkedin.com/company/116054379/',
-    'https://www.linkedin.com/newsletters/guided-digital-childhood-7439250109919465472/',
-  ],
+  // address, not the admin dashboard link. The list lives in
+  // lib/content/brand-profiles.ts, which the visible homepage footer reads too.
+  sameAs: BRAND_PROFILES.map(p => p.url),
   areaServed: { '@type': 'Country', name: 'United Kingdom' },
   email: 'hello@guidedchildhood.com',
   knowsAbout: ['digital parenting', 'screen time', 'online safety', 'children and social media', 'parental controls', 'digital wellbeing', 'AI literacy for children', 'digital literacy curriculum', 'under 16 social media ban'],
