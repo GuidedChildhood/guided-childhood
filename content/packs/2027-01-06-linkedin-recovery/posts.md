@@ -215,7 +215,7 @@ I still find it more useful than another argument about minutes. With a three ye
 
 Justin: no voice notes for 116, 121, 122 and 123. Their four slots get engine
 posts that need no story of his: two research posts with his documented view
-and two practical ones. **DRAFT, waiting on his yes.** 116, 121, 122 and 123
+and two practical ones. **APPROVED by Justin 17 December ("Yes"); the finals are the numbered 127 to 130 documents in Drive.** 116, 121, 122 and 123
 stay parked as recording briefs for whenever he chooses to record.
 
 ## GDC 127 · Thu 14 Jan 08:00 · image (the real page, highlighted)
