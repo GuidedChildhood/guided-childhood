@@ -97,7 +97,7 @@ export function NextStep({ heading, next, href, track }: { heading: string; next
     <section aria-labelledby="next" style={{ ...CARD, marginTop: '56px', padding: 'clamp(22px, 4vw, 32px)' }}>
       <h2 id="next" style={{ ...H2, margin: '0 0 10px' }}>{heading}</h2>
       <p style={P}>{next}</p>
-      <p style={P}>Then find your child&apos;s stage. Guided Childhood is the plan for all of it, ten minutes a day from 4 to 16: the words for the arguments, a plan for your child&apos;s age, and their own app where jobs earn the screen time you agree.</p>
+      <p style={P}>Then find your child&apos;s stage. Guided Childhood is the plan for all of it, ten minutes at a time from 4 to 16: the words for the arguments, a plan for your child&apos;s age, and their own app where jobs earn the screen time you agree.</p>
       <Link href={href} className="btn btn-gold" data-track={track} style={{ minHeight: '48px' }}>Find your child&apos;s stage</Link>
       <p style={{ ...SMALL, margin: '12px 0 0' }}>{STAGE_CHECK_HOOK}</p>
     </section>

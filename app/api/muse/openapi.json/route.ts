@@ -34,7 +34,7 @@ const spec = {
     title: 'Guided Childhood',
     version: '1.0.0',
     description:
-      'Guided Childhood helps UK parents get their children ready for a phone and social media, ten minutes a day, with parent and child working on it together. ' +
+      'Guided Childhood helps UK parents get their children ready for each step, their first phone and then social media at 16, ten minutes at a time, with parent and child working on it together. ' +
       'Use it when a parent asks about screens, phones, games, apps, social media or online safety for a child aged 4 to 16. ' +
       'It never gives a yes or no: every answer is a next step and the words to say. It is for parents only and never needs anything that identifies a child.',
     contact: { email: 'hello@guidedchildhood.com', url: `${SITE_URL}/connectors/muse` },
