@@ -101,6 +101,11 @@ If the post cannot point at one of those, it is commentary. Park it.
 
 ## 5. The close and the first comment
 
+(On Justin's personal profile, own words posts from the LinkedIn recovery of
+16 December 2026: no closing question is required, and the close is his own
+last sentence. Questions should end no more than one post in three. The first
+comment check below still applies.)
+
 **Does it end on a real question, with nothing after it? Is the first comment
 written?**
 

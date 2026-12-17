@@ -5,6 +5,16 @@ description: The proven formula for a Justin Phillips LinkedIn post that perform
 
 # Viral Post, the Wrong Villain formula
 
+> **LinkedIn recovery, 16 December 2026.** On Justin's personal profile this
+> skill no longer drafts the post. The recovery found the breakouts stopped
+> once every post took one engine shape with no position, while the post he
+> drafted himself reached 1,241 (`plans/linkedin-recovery/10-root-cause.md`).
+> His profile posts start from his raw words
+> (`plans/linkedin-recovery/13-next-15-posts.md`). Use this skill for the
+> research card image spec, for scoring a draft he wrote, and for the company
+> page. The "honest pivot, mandatory" and "one closing question" rules below
+> are not applied to his own words; at most one limit line goes in the post.
+
 This skill exists to duplicate one specific success: Justin's highest performing LinkedIn post,
 the Wrong Villain "beta = 0.061" post, which reached about 75,842 impressions. It reverse
 engineers exactly what made that post and its image work, turns it into a repeatable template,

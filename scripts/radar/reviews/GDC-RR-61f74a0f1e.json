@@ -1,0 +1,80 @@
+{
+  "studyId": "GDC-RR-61f74a0f1e",
+  "reviewedAt": "2026-12-17T09:30:19Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 17 December 2026",
+  "verdict": "HOLD",
+  "editorialPriority": "LOW",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "verifiedStatistics": [],
+  "recommendedPlatforms": [],
+  "storedAt": "scripts/radar/reviews/GDC-RR-61f74a0f1e.json",
+  "reviewBasis": "Abstract only, from the register record of doi.org/10.1016/j.bodyim.2026.102242 (Body Image, online 14 December 2026). The Elsevier page returned only a redirect in this run and the paper is not open access, so the quotations, method and limitations were not read. Nothing can be cleared on an abstract.",
+  "claims": [
+    {
+      "claim": "47 adolescents with current eating disorders in the United States were interviewed about social media.",
+      "status": "REQUIRES SOURCE",
+      "basis": "Abstract states it. Recruitment, setting and ages were not read."
+    },
+    {
+      "claim": "68 percent of them considered social media use part of the cause of their eating disorder.",
+      "status": "QUALIFIED",
+      "basis": "Abstract states it. It is the adolescents' own belief in a self selected clinical group, and not evidence that social media caused any disorder. It must never be worded as a cause."
+    },
+    {
+      "claim": "Photo filters, algorithmic targeting, endless scroll, engagement metrics and notifications came up as features they linked to symptoms.",
+      "status": "REQUIRES SOURCE",
+      "basis": "Abstract lists the themes. How many people raised each, and how the themes were built, were not read."
+    }
+  ],
+  "limitations": [
+    "Qualitative, 47 people, all with a current eating disorder, so it cannot say how common any experience is.",
+    "Self reported cause, looking back, with no comparison group.",
+    "Sensitive topic about children's health, where wording errors do real harm.",
+    "Abstract only was read."
+  ],
+  "contradictoryEvidence": [
+    "Large reviews describe the social media and eating disorder link as small to moderate and mostly correlational, so a belief held by patients does not show cause.",
+    "The abstract itself says the link is 'robustly linked', which is stronger than many reviews and was not checked."
+  ],
+  "whatThisDoesNotProve": [
+    "That social media causes eating disorders.",
+    "That 68 percent of teenagers with eating disorders were harmed by it.",
+    "Anything about children without a diagnosis."
+  ],
+  "mediaMisrepresentation": "Not searched. The likely misreading is '68 percent of teens with eating disorders were caused by social media'.",
+  "gdcBeliefs": [
+    "Evidence or silence: not read in full, so silence.",
+    "The design feature angle fits our teaching of how feeds work, which is why it needs the full paper before any claim."
+  ],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "evidenceConfidence": "LOW for any clearance. Only the abstract was reached. Sensitive subject, so this should be reviewed with the full text and a safeguarding read before anything is made from it.",
+  "urgency": "None. Held for access.",
+  "recommendedAudience": "Nobody yet.",
+  "unresolvedQuestions": [
+    "How many of the 47 raised each feature, and how were they recruited?"
+  ],
+  "verification": {
+    "originalSource": "The paper is at doi.org/10.1016/j.bodyim.2026.102242 in Body Image. The publisher page gave no text in this run and there is no open copy, so only the register abstract was read. That is why the verdict is HOLD.",
+    "publicationDate": "Online 14 December 2026 per the Europe PMC index entry read in this run. Volume and issue were not seen.",
+    "statisticsAndDenominators": "Only two numbers appear in the abstract: 47 adolescents, and 68 percent of them (about 32 of 47) who said social media was part of the cause. Both are of a clinical group, not of teenagers generally. No other figure was read.",
+    "sampleAndPopulation": "47 adolescents in the United States who currently have an eating disorder. How they were found was not read. Not UK, not a general sample.",
+    "researchDesign": "A mixed methods study that is mainly qualitative, built on adolescents' own accounts. It can describe how they understand their experience and cannot show cause or how common it is.",
+    "correlationOrCausation": "The adolescents' own causal belief is reported, which is not causal evidence. Copy would have to say 'said they believed', never 'caused'.",
+    "counterEvidence": "No outside search was run in this run. Published reviews generally describe small to moderate, mostly correlational links, which would temper the abstract's 'robustly linked'.",
+    "strongestObjection": "A careful sceptic would say people with an eating disorder looking for a reason will name what they were using, and 47 people cannot tell us what drives the illness.",
+    "practicalImplications": "None can be drawn from an abstract. A later read might support a gentle point about noticing which features of an app make a child feel worse about their body, never a claim about outcomes.",
+    "claimsNotToMake": "Do not say social media causes eating disorders, quote 68 percent as a rate for teenagers, name any platform feature as a cause, or claim any outcome for a child. Nothing on this subject goes out without a safeguarding read."
+  },
+  "notQuotable": [
+    "That social media causes eating disorders",
+    "68 percent as a rate for teenagers",
+    "Any named platform feature as a cause"
+  ]
+}

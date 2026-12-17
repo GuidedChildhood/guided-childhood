@@ -1,0 +1,86 @@
+{
+  "studyId": "GDC-RR-8d7211dcad",
+  "reviewedAt": "2026-12-17T09:30:19Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 17 December 2026",
+  "verdict": "HOLD",
+  "editorialPriority": "LOW",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "verifiedStatistics": [],
+  "recommendedPlatforms": [],
+  "storedAt": "scripts/radar/reviews/GDC-RR-8d7211dcad.json",
+  "reviewBasis": "The full text of the open access article at doi.org/10.2196/101385 (JMIR Formative Research, Perea del Olmo and Coyle, published 30 November 2026, PMC13819432), fetched through PubMed Central in this run: authors' methods, sample, results, limitations, funding and conclusions. The last portion of the page (references, appendices) was not read. Figures below come from that fetch.",
+  "claims": [
+    {
+      "claim": "An anonymous online survey of 106 people aged 18 to 28 in the UK (57) and Ireland (49) asked how they meet and check mental health information online.",
+      "status": "VERIFIED",
+      "basis": "Methods and sample table. Recruited through Instagram, Facebook, TikTok and LinkedIn ads, posters, WhatsApp groups and snowballing, excluding people with severe difficulties."
+    },
+    {
+      "claim": "All 106 reported passively encountering mental health content, and 56 of 106 (52.8 percent) rarely or never checked it.",
+      "status": "VERIFIED",
+      "basis": "Results, verification section. 24 (22.6 percent) usually or always checked it. Active seekers checked more often than passive (Wilcoxon W=380.5, P<.001, n=98)."
+    },
+    {
+      "claim": "Social media was trusted by 4 of 106 (3.8 percent) and found engaging by 93 (87.7 percent).",
+      "status": "QUALIFIED",
+      "basis": "Results as stated, but the later trust against engagement correlation across eight sources was r minus 0.55 with P=.16, not significant."
+    },
+    {
+      "claim": "80 of 106 (75.5 percent) had self diagnosed to some degree, and 78 (73.6 percent) had self diagnosed or strongly suspected a condition.",
+      "status": "QUALIFIED",
+      "basis": "Results. Mostly 'suspected but hesitant' (62), only 16 firmly self diagnosed, in a self selected sample that over represents education and academia (57 of 106)."
+    }
+  ],
+  "limitations": [
+    "N of 106, a convenience sample recruited on social media, so it over represents digitally active people.",
+    "Adults aged 18 to 28, not children or teenagers.",
+    "More than half work in education or academia (57 of 106).",
+    "Self report, with recall and social desirability bias, and people with severe difficulties excluded.",
+    "Descriptive and cross sectional, so no cause."
+  ],
+  "contradictoryEvidence": [
+    "Larger UK youth surveys give different shares for how much teenagers meet and trust health content on social media, so these figures are not a population estimate.",
+    "The authors' own trust against engagement result was not significant."
+  ],
+  "whatThisDoesNotProve": [
+    "Anything about children or under 18s.",
+    "That social media content causes self diagnosis.",
+    "That three quarters of young people self diagnose."
+  ],
+  "mediaMisrepresentation": "Not searched. The likely misreading is '75 percent of young people self diagnose from TikTok', which the sample cannot support.",
+  "gdcBeliefs": [
+    "Evidence or silence: honest about a small adult sample, so we stay quiet.",
+    "Connection is the protection: it touches 'checking what you see', which we teach, but only with adults, so it proves nothing about our lessons."
+  ],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "evidenceConfidence": "HIGH that the paper says what is written here. LOW as a GDC story: 106 self selected adults is too far from a 4 to 16 year old and their parent.",
+  "urgency": "None. Held.",
+  "recommendedAudience": "Nobody.",
+  "unresolvedQuestions": [
+    "Is there a UK sample of 11 to 16 year olds on how often they check content they meet passively?"
+  ],
+  "verification": {
+    "originalSource": "Read through PubMed Central (PMC13819432) in this run, the open access version of doi.org/10.2196/101385. The text matches the abstract in the register. A summariser read the page and the last 42,000 characters, mostly references, were not read.",
+    "publicationDate": "Published 30 November 2026, received 14 May, revised 26 August and accepted 1 October 2026, as shown on the article page.",
+    "statisticsAndDenominators": "Every figure has a denominator of 106 unless stated: 106 passive exposure, 56 (52.8 percent) rarely or never checked it, 4 (3.8 percent) trust social media, 80 (75.5 percent) self diagnosed to some degree. Sub groups use n of 48, 77, 80, 98 or 99, which the paper states.",
+    "sampleAndPopulation": "106 adults aged 18 to 28 living in the UK (57) or Ireland (49), recruited by social media ads, posters, WhatsApp and snowballing. Not children, not representative, and over represents education and academia.",
+    "researchDesign": "Anonymous cross sectional online survey with descriptive statistics, non parametric tests and Holm Bonferroni correction. It describes habits at one moment and cannot show cause.",
+    "correlationOrCausation": "Descriptive and associational. The paper does not claim that content causes self diagnosis. Copy would say 'said they', never 'because of'.",
+    "counterEvidence": "No outside search was run in this run. The authors give no direct counter finding, and their own trust against engagement correlation was not significant.",
+    "strongestObjection": "A careful sceptic would say it is 106 self selected adults, many of them academics, so it says nothing about children and little about young adults in general.",
+    "practicalImplications": "Nothing for a parent of a child aged 4 to 16 can safely be drawn. At most it hints that checking what you see is rare, which is a point we make from other evidence.",
+    "claimsNotToMake": "Do not say young people self diagnose from social media, quote 75 percent as a rate, apply any figure to children or teenagers, or claim any outcome for a child."
+  },
+  "notQuotable": [
+    "That young people self diagnose from social media",
+    "75 percent as a rate for young people",
+    "Any figure applied to children or teenagers"
+  ]
+}
