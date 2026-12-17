@@ -175,3 +175,11 @@ product fix, not a LinkedIn one.
 | Justin | Raw words two days before each slot (three sittings of about 25 minutes); reads each final aloud; present in the first hour; the section 7 checks |
 | Claude | Fact sheets, the light edit, the gates, the Drive documents with the RECOVERY marker, the day 14 and day 30 reads in the Friday review |
 | ChatGPT | Books RECOVERY pieces at 08:00 on their named slot, keeps every other LinkedIn piece off the test slots, logs each in METRICOOL LOG, reports any missed post |
+
+## 10. Justin's decisions, 17 December 2026
+
+- **The six December bookings with auto publish off:** publish them (ChatGPT told in Drive). They are comparison arm A.
+- **Schools series 090 to 097:** off his personal profile, onto the Guided Childhood company page (held as drafts until that page is connected in Metricool). 26 January becomes an ordinary test slot, so GDC 122 runs then and 126 runs on 3 February.
+- **Engagement target:** 3 percent counting likes, comments and reposts (weighted rate), pooled, read at 7 days; alongside it, at least 20 real comments (10 words or more, by others) in the month. The meaningful rate is still reported.
+- **Signature visual:** a real photograph of a research page with his own pen notes, on the findings posts. Never a generated page, fake handwriting or a replica of a journal page; without a photograph, a plain card that says it is a card.
+- **Where readers go:** the newsletter first, one tracked link per post; GDC 125 alone points to the stage check. Claude's recommendation, adopted by default; Justin can change it.
