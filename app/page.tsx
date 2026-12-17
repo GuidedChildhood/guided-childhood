@@ -598,7 +598,7 @@ export default function HomePage() {
           one line and the fridge chart: the three tiles and the child app
           phone repeated what the line and the chart already show.
           ================================================================ */}
-      <section aria-label="Screen time that ends without a fight" className="ground-ease" style={{ background: 'var(--cream)' }}>
+      <section aria-label="Screen time that ends without a fight" style={{ background: 'var(--cream)' }}>
         <div className="shot-split wrap">
           <div className="sec-head">
             <Problem n={2}>
@@ -1006,11 +1006,13 @@ export default function HomePage() {
                   read, lib/content/brand-profiles.ts, so the page and what
                   search engines are told cannot drift apart. rel="me" says
                   these profiles are this site's own. */}
+              <div className="ft-follow ft-label">Follow us</div>
               <ul className="ft-social" aria-label="Guided Childhood elsewhere">
                 {BRAND_PROFILES.map(p => (
                   <li key={p.key}>
                     <a href={p.url} target="_blank" rel="me noopener" aria-label={p.label} title={p.name} data-track={`home-social-${p.key}`}>
                       <SocialGlyph kind={p.key} />
+                      <span>{p.name}</span>
                     </a>
                   </li>
                 ))}
@@ -1041,7 +1043,7 @@ export default function HomePage() {
 
             <div className="ft-company">
               <div className="ft-label">Company</div>
-              {[['About', '/pathway'], ['Contact', 'mailto:hello@guidedchildhood.com'], ['Privacy', '/privacy'], ['Terms', '/terms'], ['Login', '/login']].map(([label, href]) => (
+              {[['About', '/pathway'], ['Contact', '/contact'], ['Privacy', '/privacy'], ['Terms', '/terms'], ['Login', '/login']].map(([label, href]) => (
                 <div key={label}>
                   <Link href={href} className="ft-link">{label}</Link>
                 </div>
