@@ -208,3 +208,73 @@ I still find it more useful than another argument about minutes. With a three ye
 ## Still recording briefs (his stories only)
 
 116, 121, 122 and 123: `plans/linkedin-recovery/13-next-15-posts.md`. A two minute voice note each, or the slot stays empty.
+
+---
+
+# Four more, for the story slots (17 December 2026)
+
+Justin: no voice notes for 116, 121, 122 and 123. Their four slots get engine
+posts that need no story of his: two research posts with his documented view
+and two practical ones. **DRAFT, waiting on his yes.** 116, 121, 122 and 123
+stay parked as recording briefs for whenever he chooses to record.
+
+## GDC 127 · Thu 14 Jan 08:00 · image (the real page, highlighted)
+
+Girls and boys seem to be most sensitive to social media at different ages.
+
+A study of young people in the UK, published in Nature Communications in 2022, looked for the ages when using more social media went with lower life satisfaction a year later. For girls it was around 11 to 13. For boys, around 14 to 15. For both, again around 19.
+
+The effects were small, and they ran both ways. Young people whose life satisfaction dropped also went on to use more social media.
+
+It's one more reason I don't think a single birthday can be the answer. A 12 year old girl and a 12 year old boy may be at very different points, and so may two girls in the same class.
+
+**Image:** page 1 of the paper, key line highlighted (CC BY).
+**First comment:** Orben, Przybylski, Blakemore and Kievit, Nature Communications, 2022: https://doi.org/10.1038/s41467-022-29296-3. "These windows occur at different ages for males (14 to 15 and 19 years old) and females (11 to 13 and 19 years old)." Sunday newsletter: link (127).
+**Source:** verified at source 17 Dec (citation verifier). UK panels, 17,409 participants aged 10 to 21; self reported use.
+**His view, to confirm:** the last paragraph.
+
+## GDC 128 · Sun 24 Jan 08:00 · text
+
+Two teams of researchers analysed the same three large surveys of teenagers in the US and UK and reached different conclusions.
+
+The first, Amy Orben and Andrew Przybylski in 2019, found that digital technology use explained at most 0.4 percent of the variation in teenagers' wellbeing.
+
+The second, Jean Twenge, Jonathan Haidt and colleagues in 2022, found that among girls there was "a consistent and substantial association" between social media use and mental health.
+
+Same data, different choices about what to count and how to slice it.
+
+As a parent I don't need them to agree before I do anything. I need a plan that makes sense whichever of them turns out to be right, and for me that's getting a child ready for these apps a step at a time.
+
+**First comment:** Orben and Przybylski, Nature Human Behaviour, 2019: https://doi.org/10.1038/s41562-018-0506-1 ("explaining at most 0.4% of the variation in well-being"). Twenge, Haidt, Lozano and Cummins, Acta Psychologica, 2022: https://doi.org/10.1016/j.actpsy.2022.103512 ("among girls, there is a consistent and substantial association between mental health and social media use"). Sunday newsletter: link (128).
+**Source:** both verified at source 17 Dec (citation verifier); the 2022 paper reanalyses the same three datasets.
+**His view, to confirm:** the last paragraph.
+
+## GDC 129 · Tue 26 Jan 08:00 · text
+
+If your child under 16 already has an account on an app the new rules will close to them, the conversation is coming whether you start it or not.
+
+The rules are due to start on 26 May, once Parliament approves them. Children are already talking about it at school.
+
+The words we give parents start with what's true so far, then say plainly whose side the parent is on:
+
+"I did not make this rule. I am not going to pretend I am sad about all of it. But losing where your friends are is a real loss and I am not going to tell you it is not."
+
+That last sentence matters. A child who feels their loss is being dismissed stops telling you things, and May is when you'll most want them talking.
+
+**First comment:** The full script, with what to say if they push back, is in the app. Sunday newsletter: link (129).
+**Source:** script "The account they already have is going to have to go" (public.scripts dff3e98f), quoted word for word. The date: gov.uk explanatory memorandum, published 8 December 2026, start intended 26 May 2027 subject to Parliamentary approval.
+**His view, to confirm:** the last paragraph.
+
+## GDC 130 · Thu 28 Jan 08:00 · text
+
+Before the game goes on, agree what happens when the timer goes.
+
+Stop there, or finish the level. Either can work. What doesn't work is deciding it at the moment the timer goes off, with a child halfway through a match that has no pause button.
+
+Some games can't be paused. If that's the game, agree "finish the level" up front and the row at the end mostly goes away.
+
+The first night they'll test it. Say it once, calmly, and do what you agreed. A lecture reopens the negotiation you've just closed.
+
+**First comment:** The full guide to ending the five more minutes fight: https://guidedchildhood.com/guides/screen-time-arguments?utm_source=linkedin&utm_medium=post&utm_campaign=130. Sunday newsletter: link (130).
+**Source:** the live guide on ending the screen time argument (`lib/content/guides.ts`, "Agree the ending before the start" and "Hold it once, without a speech"). No figures.
+**His view, to confirm:** none beyond the guide.
