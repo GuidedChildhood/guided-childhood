@@ -74,6 +74,37 @@ Profile traffic is the three `utm_medium=profile` links. Record the week's group
 in the learning log. Four weeks before any conclusion; small groups are reported
 as counts, never as rates.
 
+## 1b2. The recovery experiment (6 January to 4 February 2027)
+
+LinkedIn recovery, 16 December 2026: `plans/linkedin-recovery/12-30-day-experiment.md`.
+This is the one place the experiment is read. No second routine.
+
+- **Read each post once, at seven days old.** Impressions, reactions,
+  comments, reposts from Metricool; qualifying comments counted by hand from
+  the post page.
+- **Meaningful engagement rate (MER)** = (comments of ten words or more by
+  anyone outside the business, at most three per person per post, plus
+  reposts) divided by impressions, pooled across the test posts. Reactions,
+  Justin's own comments, short or emoji comments and clicks are excluded.
+  Under 20 qualifying events, report counts only. MER plus adds saves and
+  sends from Justin's export when he gives it.
+- **Three columns every week:** the test posts (GDC 112 to 126, Drive title
+  carries RECOVERY), comparison arm A (the 17 Dec to 5 Jan bookings),
+  comparison arm B (090, 091, 092 if they ran). Median, average, count over
+  1,000, MER, weighted rate.
+- **The process line:** raw words on file for each test post, own words share,
+  first and last sentence his, Justin present in the first hour (from his
+  Friday feedback), any slot filled by an engine draft (must be zero).
+- **The shape ledger:** a row per post in `content/analytics/linkedin-post-tags.json`
+  with opening kind, limit in the body or not, product named or not, ending
+  kind, word count, format, author (own words or engine).
+- **Day 14 (22 January): process only.** No change of course on the numbers.
+- **Day 30 (12 February): apply the decision table** in section 8 of the
+  experiment document as written, and record the verdict at the top of
+  `linkedin-learning-log.md`.
+- Targets shown against the floor and stretch in `config/content-engine.json`
+  `linkedin.recoveryExperiment.targets`, never moved after the start.
+
 ## 1c. YouTube (from 18 December 2026)
 
 Read the channel with `content/child-films/youtube-growth-playbook.md`, section
@@ -98,6 +129,17 @@ running; any format or subject that has now beaten or fallen below its baseline.
 
 ## 4. Prepare next week
 
+**From 6 January 2027, Justin's personal profile works differently** (LinkedIn
+recovery, 16 December 2026). His posts start from his own words: next week's
+work here is to check the raw words for the next slots have arrived (Drive
+folder LINKEDIN RECOVERY RAW WORDS), turn each into a post by the own words
+process in `plans/linkedin-recovery/13-next-15-posts.md`, and remind him once
+of any slot still missing them. Claude writes no sentence in his name and never
+fills an empty slot with an engine draft. Schools compliance posts go to the
+company page, not his profile. The paragraph below applies to the company
+page, Instagram and Facebook, and to his profile only after the day 30
+verdict says so.
+
 Four LinkedIn posts, Monday to Thursday at 12:30 unless Justin has set other
 days: one founder story (true GREEN scenes only, never invented), one research
 led, one practical for parents, one for schools and the pilot. Instagram and
@@ -111,6 +153,14 @@ touched.
 The founder voice review, the human voice pass and `npm run ai-tells` on every
 post. 120 to 220 words, one call to action, no pointer to the comments, no
 manufactured anecdote, no outcome claimed for a child.
+
+For Justin's own words posts the measured gates replace the style checks:
+`npm run own-words -- --profile raw.md final.md` at 85 percent or more, first and last
+sentence his, every figure as cleared, his read aloud as the approval. No
+length band, no required closing question, at most one limit line in the post
+(the rest in the first comment). `npm run ai-tells` still runs for artefacts
+(dashes, placeholders, citation debris), not as a style target, and a model
+never writes "Read aloud: PASS".
 
 ## 6. One experiment a week
 

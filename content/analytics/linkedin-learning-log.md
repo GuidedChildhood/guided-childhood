@@ -4,6 +4,30 @@ Newest entry first. Each Friday review adds one entry: what the numbers said,
 which patterns held, the experiment and its result. The procedure is
 `content/analytics/friday-review.md`.
 
+## LinkedIn recovery, 16 December 2026 (investigation, not a Friday review)
+
+Eight independent reports and a critic: `plans/linkedin-recovery/`. The verdict:
+
+- **The typical post never fell; the breakouts stopped.** Median about 250 at
+  8 days in every period. 13 of 78 posts passed 1,000 from 19 August to
+  15 November; 0 of 25 since 16 November.
+- **Ranked causes:** 1 the posts stopped taking a position; 2 one engine shape
+  with nothing only Justin could say; 3 weak formats (video, documents,
+  carousels: 24 posts, median 148, none over 500) took 44 percent of slots;
+  4 out of network reach fell away after LinkedIn's 9 November change; 5 nobody
+  there when posts go out.
+- **Cleared as causes:** Metricool publishing, "the source is in the comments",
+  posting volume, the repost ask, a number in line one, length.
+- **Business:** LinkedIn sent 5 stage checks begun and 0 accounts in four weeks;
+  every channel loses people at the account screen.
+- **Rules retired on his profile:** the required opening; the mandatory honest
+  pivot; a closing question on every post; the 120 to 220 word band; the paper
+  carousel and PDF document as default; Claude drafting in his name.
+- **The experiment:** 6 January to 4 February 2027, GDC 112 to 126 in his own
+  words, every other day at 08:00; read at 7 days; decision table fixed in
+  `plans/linkedin-recovery/12-30-day-experiment.md`. Meaningful engagement rate
+  defined there and in the Friday review section 1b2.
+
 ## Baseline, 10 December 2026 (90 days, Metricool, given by Justin)
 
 - Followers: 10,734.

@@ -1,7 +1,7 @@
 {
   "schema": "gdc.content-engine-settings/1.0",
   "about": "The one place the content engine's settings live (Justin, 24 November 2026). The radar code, START HERE, the Metricool handoff and the skills read this file. Change a setting here, not in code. config/README.md says what each part does and where it takes effect. GitHub's post register stays the only place a GDC number is claimed.",
-  "updated": "2026-11-24",
+  "updated": "2026-12-16",
   "pause": {
     "all": false,
     "scheduling": false,
@@ -95,13 +95,70 @@
       "hard": 3000
     },
     "sourceLine": "never point at the comments in the post; name the source in the post and on the card, link plainly in the first comment (Justin, 2 December 2026, the reach diagnosis)",
-    "opening": "the named study or body and its finding, in one complete sentence (Justin's numbers of 11 November)",
+    "opening": "no required opening kind on Justin's profile: a number in line one made no difference across 103 posts (214 with, 258 without; plans/linkedin-recovery/01, 08). Openings rotate by kind and no two posts running open the same way. The named study first remains one option among several (LinkedIn recovery, 16 December 2026; replaces the 11 November rule drawn from six posts)",
     "closingQuestion": "optional: only a real question a parent or teacher answers from experience, and then the last sentence; never by reflex (Justin, 24 and 26 November 2026)",
     "repostAsk": "optional: only when the post truly calls for one, never on two posts running",
     "linkInBody": false,
     "commentKeyword": false,
     "followAsk": false,
-    "duplicationThreshold": 0.75
+    "duplicationThreshold": 0.75,
+    "recoveryExperiment": {
+      "about": "LinkedIn recovery, 16 December 2026: plans/linkedin-recovery/12-30-day-experiment.md and 13-next-15-posts.md",
+      "window": {
+        "from": "2027-01-06",
+        "to": "2027-02-04"
+      },
+      "slots": [
+        "2027-01-06",
+        "2027-01-08",
+        "2027-01-10",
+        "2027-01-12",
+        "2027-01-14",
+        "2027-01-16",
+        "2027-01-18",
+        "2027-01-20",
+        "2027-01-22",
+        "2027-01-24",
+        "2027-01-26",
+        "2027-01-28",
+        "2027-01-30",
+        "2027-02-01",
+        "2027-02-03"
+      ],
+      "time": "08:00",
+      "posts": "GDC 112 to 126",
+      "driveTitleMarker": "RECOVERY, in addition to CLAUDE REVIEWED and NOT POSTED YET",
+      "author": "Justin's own words only on his personal profile: raw words saved verbatim first, a light edit from the fixed list, own words 85 percent or more (npm run own-words), first and last sentence his, his read aloud is the approval. Claude writes no sentence in his name",
+      "noRawWordsNoPost": "a slot without raw words two days ahead is reported as empty and the reserve is offered to Justin; it is never filled with an engine draft",
+      "formats": "text in at least 11 of 15; real artefact images only; at most two face to camera; no card films, paper carousels or PDF documents",
+      "readAt": "seven days old",
+      "meaningfulEngagementRate": "(comments of ten words or more by anyone outside the business, at most three per person per post, plus reposts) divided by impressions, pooled across the test posts; excludes reactions, Justin's own comments, short and emoji comments, clicks",
+      "targets": {
+        "justin": {
+          "medianImpressions": 500,
+          "averageImpressions": 750,
+          "engagementRatePercent": 3
+        },
+        "floor": {
+          "medianImpressions": 300,
+          "averageImpressions": 400,
+          "postsOver1000": 1,
+          "meaningfulEngagementRatePercent": 0.5,
+          "qualifyingComments": 20
+        },
+        "stretch": {
+          "medianImpressions": 400,
+          "averageImpressions": 750,
+          "postsOver1000": 2,
+          "meaningfulEngagementRatePercent": 1.0,
+          "weightedEngagementRatePercent": 3
+        }
+      },
+      "reads": {
+        "day14": "2027-01-22, process only",
+        "day30": "2027-02-12, decision table in the experiment document"
+      }
+    }
   },
   "formats": {
     "linkedin": "required",
@@ -150,7 +207,7 @@
         "instagram": "lead with the portrait motion Reel (--motion --portrait); GDC 064 as a Reel did 1,237 views against a median Reel of about 137 and feed carousels of 43 to 163",
         "linkedin": "the text post stays the lead; the carousel PDF goes out as a document on another day (GDC 064 was the best document at 467, text posts reach up to 5,607)",
         "tiktok": "post the portrait motion as a test and log it against the Reel",
-        "default": "every evidence led story gets the crinkled paper carousel unless the pack says NOT RECOMMENDED with a reason",
+        "default": "every evidence led story gets the crinkled paper carousel for Instagram unless the pack says NOT RECOMMENDED with a reason. On Justin's LinkedIn profile the carousel and the PDF document are paused (LinkedIn recovery, 16 December 2026: 14 documents and multi image posts on his profile, none over 500)",
         "standing": "one proven piece, topic and look not yet separated; review at two weeks"
       }
     }

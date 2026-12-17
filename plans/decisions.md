@@ -447,3 +447,10 @@ and declined points are in plans/2026-12-15-homepage-four-reviews-plan.md.
 - Justin: "make advert a post across platforms". Five posts from the one 44 second film: Instagram Reel, Facebook Reel, TikTok, YouTube Short (family voice) and LinkedIn (Justin, GDC 111, product acquisition, direct link). In `content/packs/2026-12-16-hero-film-ad/posts.md`.
 - One link, `/v/film-ad`, with `utm_source` per platform, so no new `video_links` rows were needed.
 - Claude does not book: the family posts go through the Drive loop and LinkedIn waits for Justin's yes. Family screen arguments are AMBER, so the Facebook handover line is flagged to him.
+
+## 16 December 2026: LinkedIn recovery, own words on Justin's profile
+
+- Eight independent reports and a critic (`plans/linkedin-recovery/`): the typical post never fell; posts over 1,000 stopped on 16 Nov (13 of 78 before, 0 of 25 since). Top causes: no position, one engine shape, weak formats. Metricool and the comments line cleared.
+- His profile now runs on his own words: Claude never gives CLAUDE REVIEWED to a profile post Claude drafted; `own-words --profile` at 85 percent; no raw words, no post.
+- 30 day test 6 Jan to 4 Feb 2027, every other day at 08:00, GDC 112 to 126 as briefs, decision table fixed in advance. Read in the Friday review (section 1b2).
+- Six Drive docs beside METRICOOL LOG. Nothing in Metricool touched. PR 2048.

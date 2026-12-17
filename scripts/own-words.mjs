@@ -11,10 +11,17 @@
 // an added comma costs almost nothing and a rewritten sentence costs a lot.
 //
 // Usage: npm run own-words -- <justin's draft> <final post>
+//        npm run own-words -- --profile <raw words> <final post>
+//
+// --profile is for posts on Justin's own LinkedIn profile (LinkedIn recovery,
+// 16 December 2026, plans/linkedin-recovery/13-next-15-posts.md): 85 percent,
+// because a research post may swap his approximate figure for the cleared one.
+// Other people's spaces stay at 90.
 
 import { readFileSync } from 'node:fs'
 
 export const THRESHOLD = 0.9
+export const PROFILE_THRESHOLD = 0.85
 const tokens = (s) => s.toLowerCase().replace(/[’']/g, '').split(/[^a-z0-9]+/).filter(Boolean)
 
 /** Share of the final's words that appear, in order, in the draft (longest common subsequence). */
@@ -31,11 +38,15 @@ export function ownShare(draft, final) {
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
-  const [draftPath, finalPath] = process.argv.slice(2)
-  if (!draftPath || !finalPath) { console.log('usage: npm run own-words -- <justin\'s draft> <final post>'); process.exit(2) }
+  const args = process.argv.slice(2)
+  const profile = args.includes('--profile')
+  const [draftPath, finalPath] = args.filter((a) => a !== '--profile')
+  if (!draftPath || !finalPath) { console.log('usage: npm run own-words -- [--profile] <justin\'s draft> <final post>'); process.exit(2) }
+  const threshold = profile ? PROFILE_THRESHOLD : THRESHOLD
+  const needs = Math.round(threshold * 100)
   const share = ownShare(readFileSync(draftPath, 'utf8'), readFileSync(finalPath, 'utf8'))
   const pct = Math.round(share * 100)
-  if (share >= THRESHOLD) console.log(`PASS  ${pct} percent of the post is Justin's own words (needs 90)`)
-  else console.log(`FAIL  only ${pct} percent of the post is Justin's own words (needs 90). It goes back to him: suggest, do not rewrite.`)
-  process.exit(share >= THRESHOLD ? 0 : 1)
+  if (share >= threshold) console.log(`PASS  ${pct} percent of the post is Justin's own words (needs ${needs})`)
+  else console.log(`FAIL  only ${pct} percent of the post is Justin's own words (needs ${needs}). It goes back to him: suggest, do not rewrite.`)
+  process.exit(share >= threshold ? 0 : 1)
 }
