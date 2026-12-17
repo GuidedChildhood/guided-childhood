@@ -149,8 +149,10 @@ export default function HeroFilm({ photo, photoAlt }: { photo: string; photoAlt:
     const v = ref.current
     const el = box.current
     if (!v || !el) return
-    // Once, and only when most of it can be seen: on a phone the film sits
-    // under the headline, and a film that plays once must not play unseen.
+    // Once, and only when a good part of it can be seen: on a phone the film
+    // sits under the headline, and a film that plays once must not play unseen.
+    // A third rather than most since 17 December 2026: on a small phone the
+    // square sits half under the fold, and at 60 per cent it never started.
     let started = false
     let timer: ReturnType<typeof setTimeout> | undefined
     const io = new IntersectionObserver(entries => {
@@ -159,7 +161,7 @@ export default function HeroFilm({ photo, photoAlt }: { photo: string; photoAlt:
       // The photo holds for a beat, then the film takes over.
       timer = setTimeout(() => { setIntro(false); v.play().catch(() => { /* the poster stays */ }) }, INTRO_MS)
       io.disconnect()
-    }, { threshold: 0.6 })
+    }, { threshold: 0.35 })
     io.observe(el)
     return () => { io.disconnect(); if (timer) clearTimeout(timer) }
   }, [])
@@ -200,11 +202,11 @@ export default function HeroFilm({ photo, photoAlt }: { photo: string; photoAlt:
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/icons/icon-192.png" alt="" width={36} height={36} style={{ borderRadius: 9, flexShrink: 0 }} />
           <div style={{ minWidth: 0, flex: 1 }}>
-            <div style={{ display: 'flex', justifyContent: 'space-between', gap: 8, fontFamily: 'var(--font-mono)', fontSize: 10.5, fontWeight: 700, letterSpacing: '.08em', textTransform: 'uppercase', color: 'var(--ink-muted)' }}>
+            <div style={{ display: 'flex', justifyContent: 'space-between', gap: 8, fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.08em', textTransform: 'uppercase', color: 'var(--ink-muted)' }}>
               <span>Guided Childhood</span><span style={{ textTransform: 'none', letterSpacing: 0 }}>now</span>
             </div>
-            <div style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 14.5, lineHeight: 1.25, color: 'var(--ink)', marginTop: 1 }}>{n.title}</div>
-            <div style={{ fontSize: 13, lineHeight: 1.35, color: 'var(--ink-soft)', display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}>{n.body}</div>
+            <div style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)', lineHeight: 1.25, color: 'var(--ink)', marginTop: 1 }}>{n.title}</div>
+            <div style={{ fontSize: 'var(--text-sm)', lineHeight: 1.35, color: 'var(--ink-soft)', display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}>{n.body}</div>
           </div>
         </div>
       ))}
@@ -267,10 +269,10 @@ export default function HeroFilm({ photo, photoAlt }: { photo: string; photoAlt:
           <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.1em', textTransform: 'uppercase', color: 'var(--stage-1-text)', marginBottom: 2 }}>
             {shown.part}
           </div>
-          <div data-hero-line style={{ fontFamily: 'var(--font-display)', fontSize: '1.08rem', fontWeight: 800, letterSpacing: '-.02em', lineHeight: 1.2, color: 'var(--ink)' }}>
+          <div data-hero-line style={{ fontFamily: 'var(--font-display)', fontSize: 'var(--text-md)', fontWeight: 800, letterSpacing: '-.02em', lineHeight: 1.2, color: 'var(--ink)' }}>
             {emAt < 0 || !shown.em ? shown.line : <>{shown.line.slice(0, emAt)}<span style={{ color: 'var(--stage-1-text)' }}>{shown.em}</span>{shown.line.slice(emAt + shown.em.length)}</>}
           </div>
-          <div style={{ fontSize: 'var(--text-xs)', color: 'var(--ink-muted)', marginTop: 3 }}>
+          <div style={{ fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', marginTop: 3 }}>
             An example family. Real app screens.
           </div>
         </div>
@@ -285,7 +287,7 @@ export default function HeroFilm({ photo, photoAlt }: { photo: string; photoAlt:
                     : <path d="M8 5.5v13l10.5-6.5z" />}
               </svg>
             </button>
-            <button type="button" data-hero-sound onClick={toggleSound} aria-pressed={sound} aria-label={sound ? 'Turn the music off' : 'Turn the music on'} style={{ ...ROUND, background: sound ? 'var(--butter, #F0C050)' : 'var(--white)' }}>
+            <button type="button" data-hero-sound onClick={toggleSound} aria-pressed={sound} aria-label={sound ? 'Turn the music off' : 'Turn the music on'} style={{ ...ROUND, background: sound ? 'var(--terracotta)' : 'var(--white)' }}>
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
                 <path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4z" fill="currentColor" />
                 {sound

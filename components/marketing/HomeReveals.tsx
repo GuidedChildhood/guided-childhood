@@ -34,11 +34,13 @@ export default function HomeReveals() {
         .filter(el => el.getBoundingClientRect().top > window.innerHeight * 0.9)
 
       if (rest.length) {
+        // power2.out at 0.6s, the house curve (design-tells.md, bouncy-ease),
+        // since 17 December 2026; it was power3.out at 0.7s.
         gsap.set(rest, { opacity: 0, y: 22 })
         ScrollTrigger.batch(rest, {
           start: 'top 88%',
           once: true,
-          onEnter: batch => gsap.to(batch, { opacity: 1, y: 0, duration: 0.7, ease: 'power3.out', stagger: 0.09, clearProps: 'transform,opacity' }),
+          onEnter: batch => gsap.to(batch, { opacity: 1, y: 0, duration: 0.6, ease: 'power2.out', stagger: 0.09, clearProps: 'transform,opacity' }),
         })
       }
 
