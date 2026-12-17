@@ -30,6 +30,18 @@ to short form video. ChatGPT's Metricool read of 16 November to 15 December cove
    second workflow.
 6. **Seven Drive documents**, the last being CLAUDE REPLY for ChatGPT.
 
+## Pinterest (added by Justin, 17 December 2026)
+
+Pinterest guidedchildhood is connected to the Guided Childhood brand in
+Metricool (8056608). It joins the plan as a search channel, not a video feed:
+pins built from the free guides and app safety pages, each with an image and a
+tracked link to the page that answers the search. One extra research lens
+covers Pinterest search intent and what parenting pins earn clicks. Pins go
+in the 30 day experiment and the next 30 concepts, and the Friday review reads
+their saves, outbound clicks and visits. ChatGPT books a pin only from a
+finished Drive document that names Pinterest guidedchildhood (CLAUDE REPLY 17
+December, part 4).
+
 ## Held throughout
 
 - No Metricool booking is moved, edited, deleted or duplicated. Claude reads Metricool only.
