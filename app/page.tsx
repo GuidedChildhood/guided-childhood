@@ -830,7 +830,7 @@ export default function HomePage() {
                 </div>
                 <div style={{ display: 'flex', alignItems: 'baseline', gap: '2px', marginBottom: '6px' }}>
                   {plan.period && <span style={{ fontSize: 'var(--text-base)', fontWeight: 700, color: 'var(--ink)' }}>£</span>}
-                  <span style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(1.75rem, 1.2rem + 1.6vw, 2.6rem)', fontWeight: 900, color: 'var(--ink)', lineHeight: 1, letterSpacing: '-.04em', fontVariantNumeric: 'tabular-nums' }}>
+                  <span style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(1.5rem, 1.1rem + 1.6vw, 2.6rem)', fontWeight: 900, color: 'var(--ink)', lineHeight: 1, letterSpacing: '-.04em', fontVariantNumeric: 'tabular-nums' }}>
                     {plan.price.replace('£', '')}
                   </span>
                   <span style={{ fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', marginLeft: '2px' }}>{plan.period}</span>
@@ -1037,7 +1037,7 @@ export default function HomePage() {
             </div>
             <div className="ft-quiet" style={{ display: 'flex', flexWrap: 'wrap', gap: '6px 16px' }}>
               {['Online Safety Act 2023', 'DfE', 'Ofcom', 'Statutory RSE'].map(tag => (
-                <span key={tag} style={{ fontSize: 'var(--text-xs)', fontWeight: 600 }}>{tag}</span>
+                <span key={tag} style={{ fontSize: 'var(--text-sm)', fontWeight: 600 }}>{tag}</span>
               ))}
             </div>
           </div>

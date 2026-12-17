@@ -735,7 +735,7 @@ body.gc-input-focused .gc-dash:has(.digi-chat) > main { padding-bottom: 0 !impor
 .announcement-bar:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
 .announcement-bar .ann-short { display: none; }
 @media (max-width: 900px) {
-  .announcement-bar { padding: 12px; font-size: .8125rem; }
+  .announcement-bar { padding: 12px; font-size: .875rem; }
   .announcement-bar .ann-long { display: none; }
   .announcement-bar .ann-short { display: inline; }
 }
@@ -1391,6 +1391,10 @@ html[data-play] [data-play-only] { display: revert; }
 
 /* One phone frame for every real screen: a 4px ink bezel at the one device
    radius, no shadow on top of it. */
+/* The example DiGi conversation: the bubbles read at body size on the page
+   (the shared bubble classes are .85rem for the app's dense chat). */
+.home-v2 .home-bubble { font-size: var(--text-base); }
+.home-v2 .bubble-digi.home-bubble { background: var(--white); border-radius: 4px var(--radius-tile) var(--radius-tile) var(--radius-tile); }
 .home-v2 .phone-frame { border: 4px solid var(--ink); border-radius: var(--radius-device); overflow: hidden; background: var(--white); }
 
 /* Buttons: one primary beside one secondary, wrapping on a phone. */
