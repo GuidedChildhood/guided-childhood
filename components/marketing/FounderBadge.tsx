@@ -82,21 +82,42 @@ const TEXT: React.CSSProperties = {
   color: 'var(--ink)',
 }
 
-export default function FounderBadge() {
+// One read of the seat count, shared by the badge and the monthly card's line:
+// the first caller starts the request and the second waits on the same one.
+let pending: Promise<Spots | null> | null = null
+function readSpots(): Promise<Spots | null> {
+  pending ??= fetch('/api/founder-spots')
+    .then(r => (r.ok ? r.json() : null))
+    .then(d => (d && typeof d.remaining === 'number' ? { remaining: d.remaining, sold_out: !!d.sold_out } : null))
+    .catch(() => null) // the plain line stands, and it is still true
+  return pending
+}
+
+function useFounderSpots() {
   const [spots, setSpots] = useState<Spots | null>(null)
 
   useEffect(() => {
     let live = true
-    fetch('/api/founder-spots')
-      .then(r => (r.ok ? r.json() : null))
-      .then(d => {
-        if (live && d && typeof d.remaining === 'number') {
-          setSpots({ remaining: d.remaining, sold_out: !!d.sold_out })
-        }
-      })
-      .catch(() => { /* the plain line stands, and it is still true */ })
+    readSpots().then(s => { if (live && s) setSpots(s) })
     return () => { live = false }
   }, [])
+
+  return spots
+}
+
+// The line under the monthly price (homepage finish, 17 December 2026). It was
+// typed into the pricing card, so after the fiftieth seat the card would have
+// gone on offering 7.99 for life beside a badge that had stopped. It now reads
+// the same count as the badge: the true plain line until the count lands, and
+// nothing once the places are gone.
+export function FounderSaveLine() {
+  const spots = useFounderSpots()
+  if (spots?.sold_out) return null
+  return <>First 50: lock in £7.99/month for life.</>
+}
+
+export default function FounderBadge() {
+  const spots = useFounderSpots()
 
   // Sold out: stop advertising something nobody can buy.
   if (spots?.sold_out) {

@@ -33,9 +33,11 @@ export default function PassportPages() {
         {STAGES.map((s, i) => {
           const isFinal = s.id === 5
           const active = open === s.id
+          // The wrapper is what HomeReveals stamps down as the book crosses
+          // the screen, so its transform never fights the tab's own tilt.
           return (
+            <span key={s.id} className="pp-stamp" style={{ display: 'inline-flex' }}>
             <button
-              key={s.id}
               role="tab"
               aria-selected={active}
               aria-label={`Open the ${s.name} page, ${s.ages}`}
@@ -58,11 +60,12 @@ export default function PassportPages() {
                 {s.id}
               </span>
               {isFinal && (
-                <span style={{ fontFamily: 'var(--font-mono)', fontSize: '.6875rem', fontWeight: 700, letterSpacing: '0.04em', color: 'var(--stage-1-text)', textTransform: 'uppercase' }}>
+                <span style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.04em', color: 'var(--stage-1-text)', textTransform: 'uppercase' }}>
                   Ready
                 </span>
               )}
             </button>
+            </span>
           )
         })}
       </div>
@@ -87,7 +90,7 @@ export default function PassportPages() {
           <p style={{ fontSize: '.98rem', color: 'var(--ink-soft)', lineHeight: 1.7, margin: '0 0 12px' }}>
             {r.body}
           </p>
-          <p style={{ fontSize: '.92rem', color: 'var(--ink)', lineHeight: 1.65, margin: 0, paddingTop: '10px', borderTop: '1px dashed var(--border)' }}>
+          <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink)', lineHeight: 1.6, margin: 0, paddingTop: '10px', borderTop: '1px dashed var(--border)' }}>
             <strong style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', letterSpacing: '.08em', textTransform: 'uppercase', color: 'var(--ink-muted)', display: 'block', marginBottom: '4px' }}>This stage in one habit</strong>
             {r.focus}
           </p>

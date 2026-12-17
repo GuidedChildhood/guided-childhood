@@ -84,8 +84,10 @@ export default function HeaderActions() {
       <Link href={member ? '/dashboard/settings' : '/login'} className="hdr-login">
         {member ? 'Settings' : 'Log in'}
       </Link>
+      {/* On a phone the short label is the same hook as every other button,
+          cut to fit beside Log in (17 December 2026; it said Get Started). */}
       <Link href={member ? '/dashboard' : '/starter-pack'} className="btn btn-green hdr-cta">
-        {member ? 'My dashboard' : (<><span className="hdr-long">Find my child&rsquo;s stage</span><span className="hdr-short">Get Started</span></>)}
+        {member ? 'My dashboard' : (<><span className="hdr-long">Find my child&rsquo;s stage</span><span className="hdr-short">Find my stage</span></>)}
       </Link>
     </div>
   )
