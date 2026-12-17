@@ -281,3 +281,23 @@ or zooms".
   device, three key points), every word from the homepage's own stage cards
   (`HOME_STAGES` in `app/page.tsx`). `build10.sh` raises one under each page of
   the small passport as it lands. Film only.
+
+## Eleventh cut (17 December 2026): the homepage as it is now
+
+Justin: the opening hand shot showed the old homepage ("Get Started" in the
+header, "ready before 16"). `build11.sh`, 69.5 seconds.
+
+- `screens/homepage-top.png` is the homepage from main at 390 wide (PR 2055,
+  PR 2060): logo, menu and Log in, the new line, the small print and the drawn
+  cover. `screens/stage-check-q1.png` is the stage check's first question,
+  whose promise line was changed in the app to match ("ready for each step:
+  their first phone, then social media at 16. Ten minutes at a time.").
+  Same hand plate, same press, same camera move.
+- The intro starts at its line (`START=1.0 FRAMES=114 node make-intro.mjs`),
+  now "ready for each step up to 16". The logo alone on cream is gone from
+  the film, so `HeroFilm.tsx` plays from 0 again (the cover still comes
+  first) and every cue moved a second earlier.
+- The three panels after "Screens off" rose over half faded text, which read
+  as a broken frame. The text now clears first and the panels rise into an
+  empty field, as the recap near the end does.
+- The poster `how-it-works.jpg` is untouched. Sizes: mp4 5.9 MB, webm 5.6 MB.

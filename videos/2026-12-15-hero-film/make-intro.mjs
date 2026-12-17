@@ -7,7 +7,9 @@
 // Their structure, our message (the ad studio rule): the logo lands alone, a
 // line says what we do with our own characters set inside it, then a grid of
 // the apps we have a guide for pulls back with our icon in the middle.
-// - The line is the stage check's own first line, shortened.
+// - The line is the stage check's own first line, shortened. 17 December
+//   2026: "ready for each step up to 16", the one line story since PR 2060
+//   (it was "ready for social media by 16").
 // - Every mark in the grid is an app with a page in lib/app-safety/apps.ts
 //   (cardkit/app-grid.json, glyphs from Simple Icons). They name the apps a
 //   family meets. Nothing says those companies endorse us.
@@ -41,6 +43,10 @@ for (let i = 0; i < 25; i++) {
   else cells.push(tile(APPS[k++]))
 }
 const FRAMES = Number(process.env.FRAMES || 144) // 4.8 seconds
+// START (17 December 2026): the homepage window now opens on the drawn cover,
+// so the logo alone on cream for the first second was a second of nothing.
+// build11.sh renders from START=1.0, the moment the line begins.
+const START = Number(process.env.START || 0)
 const html = `<style>
 @font-face{font-family:N;src:url(data:font/woff2;base64,${font});font-weight:200 1000}
 html,body{margin:0}
@@ -58,7 +64,7 @@ body{width:1080px;height:1080px;overflow:hidden;font-family:N;color:#1A1A2E;back
 .t.me{overflow:hidden;width:176px;height:176px;border-radius:42px}.t.me{background:#fff}.t.me img{width:82%;height:82%;object-fit:contain}
 </style>
 <div id="grid" class="abs">${cells.join('')}</div>
-<div id="line" class="abs"><span>Guided</span> <span><img src="${DIGI}"></span> <span>Childhood</span><br><span>gets</span> <span>your</span> <span>child</span> <span><img src="${NOV}"></span><br><span>ready</span> <span>for</span> <span>social</span><br><span>media</span> <span>by</span> <span class="six">16</span></div>
+<div id="line" class="abs"><span>Guided</span> <span><img src="${DIGI}"></span> <span>Childhood</span><br><span>gets</span> <span>your</span> <span>child</span> <span><img src="${NOV}"></span><br><span>ready</span> <span>for</span> <span>each</span><br><span>step</span> <span>up</span> <span>to</span> <span class="six">16</span></div>
 <div id="logo" class="abs"><img src="${DIGI}"></div>
 <script>
 const cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v))
@@ -86,7 +92,7 @@ await pg.setContent(html)
 await pg.evaluate(() => document.fonts.ready)
 await pg.waitForTimeout(400)
 for (let i = 0; i < FRAMES; i++) {
-  await pg.evaluate(t => window.render(t), i / 30)
+  await pg.evaluate(t => window.render(t), START + i / 30)
   await pg.screenshot({ path: `intro/f${String(i).padStart(3, '0')}.png` })
 }
 await b.close()
