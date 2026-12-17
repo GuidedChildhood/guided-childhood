@@ -454,3 +454,7 @@ and declined points are in plans/2026-12-15-homepage-four-reviews-plan.md.
 - His profile now runs on his own words: Claude never gives CLAUDE REVIEWED to a profile post Claude drafted; `own-words --profile` at 85 percent; no raw words, no post.
 - 30 day test 6 Jan to 4 Feb 2027, every other day at 08:00, GDC 112 to 126 as briefs, decision table fixed in advance. Read in the Friday review (section 1b2).
 - Six Drive docs beside METRICOOL LOG. Nothing in Metricool touched. PR 2048.
+
+## 17 December 2026: LinkedIn recovery, Justin's decisions
+
+- Publish the six December posts with auto publish off; schools series 090 to 097 off his profile to the company page; engagement target 3 percent including likes plus 20 real comments; signature visual is a real photo of a research page he has marked, never generated; first comments point to the newsletter. Detail: `plans/linkedin-recovery/12-30-day-experiment.md` section 10. ChatGPT told in Drive.
