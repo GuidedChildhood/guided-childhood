@@ -477,6 +477,10 @@ and declined points are in plans/2026-12-15-homepage-four-reviews-plan.md.
 ## 17 December 2026: the one line story, each step and ten minutes at a time
 
 Justin chose hero line B: "The words for tonight's screen fight, and a plan for each step: their first phone, then social media at 16. Ten minutes at a time, together." "A day" read as a duty that busy families fail; "ready for a phone by 16" read as wait until 16, when most children get a first phone around 9 to 11 and 16 is the social media age. THE-STORY section 1 and the plan is ready screen now say the same. Never promise to keep a child safe online; promise the words, the plan and being ready.
+## 17 December 2026: no voice notes, four engine drafts fill the story slots
+
+- Justin confirmed the eSafety (112) and Ofcom (115) figures at source ("2 confirmed"). Both Drive documents were replaced and the first versions retitled OLD do not use.
+- He will not record voice notes, so 116, 121, 122 and 123 are parked as briefs. Four engine drafts, GDC 127 to 130, take the 14, 24, 26 and 28 January slots, each built on a real source (Orben 2022, the 2019 and 2022 papers side by side, the ban script, the timer guide). Justin approved all four the same afternoon ("Yes"); they are in Drive with CLAUDE REVIEWED, NOT POSTED YET and RECOVERY.
 ## 17 December 2026: design guard upgraded from two outside skills
 
 - Justin approved weighing taste-skill (Leonxlnx) and frontend-design-deslop (samber/cc-skills), both MIT, as input only: nothing installed, run or copied. 30 points already covered, 23 adopted, 12 adapted, 15 declined (cream, 16px radius, mono caps, Nunito, Stage 5 lavender, drawn icons are ours), dark mode parked. Verdicts: `plans/2026-12-17-design-tells-sources-weighed.md`.
