@@ -1,5 +1,4 @@
 import Link from 'next/link'
-import { PASSPORT_ANALOGY } from '@/lib/content/passport'
 import PassportPages from '@/components/marketing/PassportPages'
 
 // The passport, on the homepage. The one idea the whole platform turns on,
@@ -28,7 +27,7 @@ export default function PassportSection({ problem }: { problem?: React.ReactNode
             <span className="hl">social media passport</span>
           </h2>
           <p className="fu sec-lead">
-            {PASSPORT_ANALOGY} The point is getting them ready, with the skills to use the digital world well rather than hide from it. Your child earns the passport page by page: safe digital usage, healthy habits from the start, no matter what age they join.
+            Earned one stage at a time, like a driving licence. Each stamp is a skill they have learned, and it still completes by 16 if you join late.
           </p>
         </div>
 
@@ -42,7 +41,6 @@ export default function PassportSection({ problem }: { problem?: React.ReactNode
             background: 'linear-gradient(160deg, var(--passport-cover-hi) 0%, var(--passport-cover) 55%, var(--passport-cover-lo) 100%)',
             borderRadius: '14px 18px 18px 14px',
             padding: '30px 26px', color: 'var(--terracotta)', position: 'relative',
-            display: 'flex', flexDirection: 'column', justifyContent: 'space-between',
             boxShadow: 'inset 0 0 0 2px var(--passport-foil-rule), inset 0 0 0 5px var(--passport-foil-line), inset 12px 0 24px rgba(0,0,0,0.25)',
           }}>
             <div style={{ textAlign: 'center' }}>
@@ -78,10 +76,7 @@ export default function PassportSection({ problem }: { problem?: React.ReactNode
           <PassportPages />
 
           {/* The real thing: the passport as it looks in the app today */}
-          <div style={{
-            flex: '0 1 240px', minWidth: 200, maxWidth: 250, alignSelf: 'flex-start',
-            display: 'flex', flexDirection: 'column', gap: '8px', alignItems: 'center',
-          }}>
+          <div className="passport-live-col">
             <div className="phone-frame">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
@@ -97,35 +92,19 @@ export default function PassportSection({ problem }: { problem?: React.ReactNode
           </div>
         </div>
 
-        {/* Two supporting points: device settings, and catch up at any age */}
-        <div className="fu passport-notes">
-          <div className="passport-note">
-            <div className="passport-note-label">
-              Settings that grow with them
-            </div>
-            <p style={{ fontSize: 'var(--text-base)', lineHeight: 1.6, margin: 0 }}>
-              The parental device settings relax as each stamp is earned, so freedom is age related and earned, never handed over all at once. A feature phone around 9, a guided smartphone later, real social media at 16.
-            </p>
-          </div>
-          <div className="passport-note">
-            <div className="passport-note-label">
-              Start at any age
-            </div>
-            <p style={{ fontSize: 'var(--text-base)', lineHeight: 1.6, margin: 0 }}>
-              Joining when your child is 13 or 15? You never miss a stamp. We start where they are and build a catch up plan to get them up to speed, so the passport still completes by 16.
-            </p>
-          </div>
-        </div>
+        {/* One supporting line (17 December 2026). The settings note left: it
+            repeated the next section's heading word for word. Catch up at any
+            age stays, as one line, because the lead above promises it. */}
+        <p className="fu passport-note">
+          <span className="passport-note-label">Start at any age</span>
+          We start where they are and build a catch up plan.
+        </p>
 
-        {/* CTAs */}
-        <div className="fu btn-pair">
-          <Link href="/starter-pack" className="btn btn-gold btn-lg">
-            Find my child&rsquo;s stage
-          </Link>
-          <Link href="/passport" className="btn-secondary passport-more">
-            See how it works
-          </Link>
-        </div>
+        {/* One link on (17 December 2026): the stage check buttons sit above
+            and below, so this section hands on to the full passport page. */}
+        <Link href="/passport" className="fu btn-secondary passport-more">
+          See how it works
+        </Link>
       </div>
     </section>
   )

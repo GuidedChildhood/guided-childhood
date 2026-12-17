@@ -336,9 +336,11 @@ export default function HomePage() {
                 used to list features (lessons, habits, quests, the passport);
                 an outside review on 24 September 2026 said the hero should
                 carry the benefit, and the benefit is our own one line story
-                (THE-STORY.md, section 1). The features are the sections below. */}
+                (THE-STORY.md, section 1). The features are the sections below.
+                Since 17 December 2026 it says the story itself: ten minutes a
+                day, together, ready for a phone and social media by 16. */}
             <p className="fu hero-sub" style={{ fontSize: 'clamp(.9375rem, .8rem + .55vw, 1.1875rem)', color: 'var(--ink-soft)', lineHeight: 1.5, maxWidth: '490px', marginBottom: 'clamp(16px, 2vw, 26px)' }}>
-              Less of the nightly fight over screens. The words to say tonight, lessons for their age, and a plan that has them ready before 16.
+              Ten minutes a day, together. Fewer fights over screens, and ready for a phone and social media by 16.
             </p>
             {/* The stage check, named. Every CTA routes to /starter-pack, the
                 three question stage check, and THE-STORY.md says the hook is
@@ -351,7 +353,7 @@ export default function HomePage() {
               </Link>
             </div>
             <p className="fu hero-fine" style={{ fontSize: 'var(--text-sm)', lineHeight: 1.45, maxWidth: '46ch', color: 'var(--ink-muted)', fontWeight: 600, marginBottom: '14px' }}>
-              Three questions, two minutes, and you see your child&rsquo;s stage and what comes next. Free for 4 days. No card, so nothing is ever charged unless you pick a plan.
+              Three questions, two minutes. Free for 4 days, no card.
             </p>
           </div>
           <HeroFilm photo={PHOTO_FAMILY_GRASS} photoAlt="A mum and two children lying on the grass laughing, a phone and a tablet left face down beside them" />
@@ -360,12 +362,10 @@ export default function HomePage() {
 
       {/* The proof line and the one real quote, moved out of the hero so the
           first screen is one message and one button. A strip, so it gets the
-          strip padding, not a feature section's. */}
+          strip padding, not a feature section's. Quote only since 17 December
+          2026: the RSHE line was its third copy on the page. */}
       <section aria-label="Proof" className="home-strip" style={{ background: 'var(--white)', borderTop: '1px solid var(--border)', borderBottom: '1px solid var(--border)' }}>
         <div className="proof-bar">
-          <p className="proof-line">
-            Every lesson shows its source and follows the RSHE guidance schools use. Schools teach the same lessons, so home and class say the same thing.
-          </p>
           <p className="proof-quote">
             &ldquo;I do not feel like a bad parent anymore.&rdquo; <span style={{ fontStyle: 'normal', fontWeight: 700 }}>Joanne Reed, parent</span>
           </p>
@@ -382,7 +382,6 @@ export default function HomePage() {
       <section aria-label="What the stage check gives you" style={{ background: 'var(--cream)' }}>
         <div className="shot-split wrap">
           <div>
-            <p className="fu eyebrow" style={{ color: 'var(--stage-1-text)', margin: '0 0 12px' }}>Three questions, two minutes</p>
             <h2 className="fu" style={{ margin: '0 0 12px' }}>This is what you get back</h2>
             <p className="fu sec-lead" style={{ maxWidth: '46ch', margin: '0 0 32px' }}>
               Your child&rsquo;s stage, a plan that starts from the worry you told us about, and one conversation to have this week with the words written out.
@@ -446,7 +445,7 @@ export default function HomePage() {
               Ask DiGi, and it remembers your family
             </h2>
             <p className="fu sec-lead">
-              It knows your child&rsquo;s age and stage and what you told it last week, so the answer starts from your family, with the words to say tonight. A free chatbot starts from zero every night.
+              It knows your child&rsquo;s age and what you told it last week. A free chatbot starts from zero every night.
             </p>
           </div>
           <div className="fu sec-media" style={{ maxWidth: '520px', background: 'var(--white)', borderRadius: 'var(--radius-card)', boxShadow: CARD_SHADOW, overflow: 'hidden' }}>
@@ -478,8 +477,7 @@ export default function HomePage() {
           ================================================================ */}
       <section id="asked" aria-label="What parents ask most" style={{ background: 'var(--white)' }}>
         <div className="wrap">
-          <p className="fu eyebrow" style={{ marginBottom: '12px' }}>What parents ask most</p>
-          <h2 className="fu" style={{ margin: '0 0 32px', maxWidth: '620px' }}>The same four questions. Here is what we do about each.</h2>
+          <h2 className="fu" style={{ margin: '0 0 32px', maxWidth: '620px' }}>Four questions every parent asks</h2>
           <div className="asked-grid swipe-row">
             {ASKED.map(q => (
               <Link key={q.href} href={q.href} data-track={`home-asked-${q.key}`} className="fu asked-card">
@@ -490,11 +488,6 @@ export default function HomePage() {
             ))}
           </div>
           <SwipeDots count={ASKED.length} />
-          <div className="fu" style={{ marginTop: '32px' }}>
-            <Link href="/starter-pack" data-track="home-asked-cta" className="btn btn-gold btn-lg">
-              Find my child&rsquo;s stage
-            </Link>
-          </div>
         </div>
       </section>
 
@@ -516,7 +509,7 @@ export default function HomePage() {
               Know what school teaches, and <span className="hl">get there first</span>
             </h2>
             <p className="fu sec-lead">
-              Short lessons for each age that follow the RSHE guidance schools use, so you can do them together at home first. Here is some of what each stage covers. The lessons are in the app, in a set order for your child&rsquo;s age.
+              Short lessons on the RSHE topics school covers, in order for their age, so you get there first at home.
             </p>
           </div>
 
@@ -560,7 +553,6 @@ export default function HomePage() {
           </div>
           <SwipeDots count={STAGES.length} />
 
-          <p className="swipe-hint" aria-hidden>Swipe for all five stages</p>
           <div className="fu" style={{ marginTop: '32px' }}>
             <div className="btn-pair">
               <Link href="/starter-pack" data-track="home-curriculum" className="btn btn-gold btn-lg">
@@ -581,55 +573,41 @@ export default function HomePage() {
           2 · GETTING THE BALANCE RIGHT — the stars and the timer,
           in Justin's words (25 November 2026). The allowance comes first
           and earning is the extra, because a Mumsnet parent read earning as
-          "screens to avoid screens". Every tile is a setting that exists:
-          core daily minutes and the bedtime window are in
-          lib/quests/time-tiers.ts.
+          "screens to avoid screens". Since 17 December 2026 it is the heading,
+          one line and the fridge chart: the three tiles and the child app
+          phone repeated what the line and the chart already show.
           ================================================================ */}
-      <section aria-label="Getting the balance right" style={{ background: 'var(--cream)' }}>
-        <div className="sec-split wrap">
+      <section aria-label="Screen time that ends without a fight" style={{ background: 'var(--cream)' }}>
+        <div className="shot-split wrap">
           <div className="sec-head">
             <Problem n={2}>
               &ldquo;It&rsquo;s utterly miserable constantly policing screen time.&rdquo;
             </Problem>
+            {/* Was "Getting the balance right" (17 December 2026): the new
+                heading carries a phrase parents search, the fight at the end
+                of screen time, and the section still answers it. */}
             <h2 className="fu" style={{ margin: '0 0 12px' }}>
-              Getting the balance right
+              Screen time that ends without a fight
             </h2>
             <p className="fu sec-lead">
-              Real jobs, a star chart for the fridge and a timer you can both see. Screen time ends because the timer says so, not because you&rsquo;re the bad guy.
+              Jobs earn stars, stars become minutes, and a timer you both see ends it. The timer is the bad guy, not you.
+            </p>
+
+            {/* The star chart, named and shown (2 December 2026, Justin, looking
+                at this page on his phone: "surely we should have quests").
+                The picture is the real print page with a made up family. Every
+                line is something the product does: the chart prints from Jobs
+                and star chart, a tick in the child's app or a photo of the
+                paper adds the stars, and one star is five minutes. Beside the
+                words since 17 December 2026, not in a card under them, where
+                the text sat over a blank beside a tall picture. */}
+            <h3 className="fu" style={{ fontFamily: 'var(--font-display)', fontSize: 'var(--text-lg)', fontWeight: 800, color: 'var(--ink)', letterSpacing: '-.02em', margin: '32px 0 8px' }}>A star chart for the fridge</h3>
+            <p className="fu body-copy" style={{ color: 'var(--ink-soft)', margin: 0, maxWidth: '52ch' }}>
+              Their jobs print on one page, in the order the day runs: shoes away, homework, teeth. It goes on the fridge. They colour a star when a job is done. Tick it in the app or take a photo of the paper, and the stars count towards screen time.
             </p>
           </div>
-          <div className="sec-media">
-            <div className="fu phone-frame" style={{ width: 260, maxWidth: '100%' }}>
-              <Image src="/marketing/kid-page.png" alt="The child app: star bank, daily goal, a saving goal for film night, and today's jobs" width={780} height={1460} sizes="260px" loading="lazy" style={{ width: '100%', height: 'auto', display: 'block' }} />
-            </div>
-          </div>
-          <ul className="balance-points">
-            {[
-              ['A daily allowance you set', 'Pick the minutes for each child. The timer counts them down where you can both see it.'],
-              ['Extra minutes, if you want them', 'Real jobs and outside time can earn more, and outside play pays the most. It works from your phone if they have no device yet.'],
-              ['Screens rest before bed', 'Bedtime starts an hour before they sleep, set for their age, and you can change it any time.'],
-            ].map(([title, body]) => (
-              <li key={title} className="fu">
-                <h3 style={{ fontFamily: 'var(--font-display)', fontSize: 'var(--text-lg)', fontWeight: 800, color: 'var(--ink)', letterSpacing: '-.02em', margin: '0 0 6px' }}>{title}</h3>
-                <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.6, margin: 0 }}>{body}</p>
-              </li>
-            ))}
-          </ul>
-
-          {/* The star chart, named and shown (2 December 2026, Justin, looking
-              at this page on his phone: "surely we should have quests").
-              The picture is the real print page with a made up family. Every
-              line is something the product does: the chart prints from Jobs
-              and star chart, a tick in the child's app or a photo of the
-              paper adds the stars, and one star is five minutes. */}
-          <div className="fu star-card" style={{ boxShadow: CARD_SHADOW }}>
-            <div style={{ flex: '1 1 280px', minWidth: 0 }}>
-              <h3 style={{ fontFamily: 'var(--font-display)', fontSize: 'var(--text-lg)', fontWeight: 800, color: 'var(--ink)', letterSpacing: '-.02em', margin: '0 0 8px' }}>A star chart for the fridge</h3>
-              <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.6, margin: 0, maxWidth: '52ch' }}>
-                Their jobs print on one page, in the order the day runs: shoes away, homework, teeth. It goes on the fridge. They colour a star when a job is done. Tick it in the app or take a photo of the paper, and the stars count towards screen time.
-              </p>
-            </div>
-            <Image src="/marketing/star-chart-fridge.png" alt="A printed weekly star chart: a child's jobs down the side, a star to colour for each day, and a line saying one star is five minutes of screen time" width={1100} height={1554} sizes="(max-width: 640px) 80vw, 340px" loading="lazy" style={{ flex: '0 1 340px', width: '100%', maxWidth: '340px', height: 'auto', borderRadius: 'var(--radius-tile)', border: '1px solid var(--border)' }} />
+          <div className="shot-media">
+            <Image src="/marketing/star-chart-fridge.png" alt="A printed weekly star chart: a child's jobs down the side, a star to colour for each day, and a line saying one star is five minutes of screen time" width={1100} height={1554} sizes="(max-width: 640px) 80vw, 300px" loading="lazy" className="fu star-img" style={{ width: '100%', height: 'auto', display: 'block', margin: '0 auto', borderRadius: 'var(--radius-tile)', boxShadow: CARD_SHADOW }} />
           </div>
         </div>
       </section>
@@ -642,7 +620,10 @@ export default function HomePage() {
       {/* ================================================================
           6 · SAFE SETTINGS BY AGE — last, because settings guides are free
           elsewhere (Internet Matters, the phone makers). What we add is the
-          settings growing with the child and a check every two weeks.
+          settings growing with the child, and a walk through for anything new
+          the day it arrives (lib/home/next-up.ts, devices-new). The old line
+          promised a check every two weeks, which no code sends, so it went
+          on 17 December 2026.
           ================================================================ */}
       <section aria-label="Safe settings by age" style={{ background: 'var(--cream)' }}>
         <div className="wrap">
@@ -655,13 +636,8 @@ export default function HomePage() {
               Safe settings that grow with them
             </h2>
             <p className="fu sec-lead">
-              Step by step settings for their age on the phone, tablet and console they actually have, each menu checked on the maker&rsquo;s own help page. Every two weeks DiGi asks if anything new has arrived, and the settings loosen as they show they&rsquo;re ready.
+              Step by step, for the phone, tablet and console they actually have. Add anything new the day it arrives and we walk you through it, and the settings loosen as they are ready.
             </p>
-            <div className="fu" style={{ marginTop: '32px' }}>
-              <Link href="/starter-pack" data-track="home-settings-cta" className="btn btn-gold btn-lg">
-                Find my child&rsquo;s stage
-              </Link>
-            </div>
           </div>
           <div className="shot-media">
             <div className="fu shot-phone phone-frame">
@@ -703,17 +679,9 @@ export default function HomePage() {
           ================================================================ */}
       <section id="about" aria-label="Founder and research" style={{ background: 'var(--white)' }}>
         <div className="wrap">
-          <div className="two-col-wide">
+          <div className="two-col-wide" style={{ alignItems: 'center' }}>
             <div className="founder-photo-col">
-              <div style={{
-                position: 'relative',
-                width: '200px',
-                height: '250px',
-                maxWidth: '100%',
-                borderRadius: 'var(--radius-card)',
-                overflow: 'hidden',
-                boxShadow: CARD_SHADOW,
-              }}>
+              <div className="founder-photo" style={{ boxShadow: CARD_SHADOW }}>
                 <HeroPhoto
                   src={HF + 'hf_20260630_110934_b98c5da7-a06d-414d-b320-72540a7cc384.png'}
                   alt="Justin Phillips, founder of Guided Childhood"
@@ -721,35 +689,37 @@ export default function HomePage() {
                   position="center 20%"
                 />
               </div>
-              <p style={{ fontFamily: 'var(--font-display)', fontSize: 'var(--text-base)', fontWeight: 800, color: 'var(--ink)', marginTop: '14px' }}>
-                Justin Phillips
-              </p>
-              <p style={{ fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', marginTop: '2px' }}>Founder, Guided Childhood</p>
+              <div className="founder-name">
+                <p style={{ fontFamily: 'var(--font-display)', fontSize: 'var(--text-base)', fontWeight: 800, color: 'var(--ink)', margin: 0 }}>
+                  Justin Phillips
+                </p>
+                <p style={{ fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', margin: '2px 0 0' }}>Founder, Guided Childhood</p>
+              </div>
             </div>
 
             <div>
-              <p className="eyebrow fu" style={{ marginBottom: '12px' }}>Who is behind this</p>
               <h2 className="fu" style={{ marginBottom: '12px' }}>
                 The dad who did the homework
               </h2>
-              <p className="fu body-copy" style={{ marginBottom: '14px' }}>
+              <p className="fu body-copy" style={{ margin: 0 }}>
                 I am Justin Phillips. I have three children and my wife is a teacher. I am not a researcher or a clinician. I read the researchers, and turned what they found into lessons and words you can use this week.
               </p>
-              <p className="fu body-copy" style={{ marginBottom: '32px' }}>
-                Every lesson shows where it comes from. The lessons follow the RSHE guidance schools work to, and schools teach the same ones, so what your child hears at home matches what they hear in class.
-              </p>
-              <Link href="/starter-pack" data-track="home-about" className="btn btn-gold btn-lg fu">
-                Find my child&rsquo;s stage
-              </Link>
             </div>
           </div>
 
+          {/* Every line here has a proof path (17 December 2026). The research
+              library refresh runs on the 1st and 15th with a founder gate
+              (app/api/cron/knowledge-refresh); the safety check is the live
+              verifier on every DiGi reply, whose flags go out every Monday
+              (app/api/cron/digi-live-flags). The old line said DiGi is tested
+              every Monday: that suite moved to twice a year on 1 December 2026,
+              so the claim went. */}
           <div className="fu science-box">
             <p style={{ fontFamily: 'var(--font-display)', fontSize: 'var(--text-md)', fontWeight: 800, color: 'var(--ink)', margin: '0 0 6px' }}>
-              The science moves. So do we.
+              How we keep it current
             </p>
             <p className="body-copy" style={{ color: 'var(--ink-soft)', margin: '0 0 8px' }}>
-              The leading researchers in children, social media and mental health, and live data from national bodies, NHS and NSPCC among them. DiGi is tested every Monday against a fixed set of hard cases and the research library is refreshed twice a month with a human deciding what goes in.
+              We read the leading researchers and live data from national bodies, the NHS and NSPCC among them. A safety check runs on every DiGi answer and we read what it flags each week. A person decides what joins the research library, twice a month.
             </p>
             <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink-soft)', margin: 0 }}>
               For schools: <Link href="https://schools.guidedchildhood.com" className="inline-link">see the school programme</Link>
@@ -764,9 +734,8 @@ export default function HomePage() {
       <section aria-label="Testimonials and pricing" style={{ background: 'var(--cream)' }}>
         <div className="wrap">
 
-          <p className="sec-head-el eyebrow fu" style={{ marginBottom: '12px' }}>From our first families</p>
           <h2 className="sec-head-el fu" style={{ margin: '0 0 12px' }}>
-            Real words from real parents
+            What parents tell us
           </h2>
           <p className="sec-head-el fu sec-lead" style={{ maxWidth: '440px', margin: '0 0 32px' }}>
             You are not doing this wrong, and you are not doing it alone.
@@ -793,7 +762,6 @@ export default function HomePage() {
               price sat beside a free, no card button. It still reads the real
               seat count, see FounderBadge. */}
           <div id="pricing" className="pricing-head">
-            <p className="eyebrow fu" style={{ marginBottom: '12px' }}>Pricing</p>
             <h2 className="fu" style={{ margin: '0 0 16px' }}>Start free, pick a plan only if it helps</h2>
             <div style={{ display: 'inline-block', textAlign: 'left' }}><FounderBadge /></div>
           </div>
@@ -898,7 +866,6 @@ export default function HomePage() {
           ================================================================ */}
       <section id="faqs" aria-label="Questions parents ask" style={{ background: 'var(--white)' }}>
         <div style={{ maxWidth: '760px', margin: '0 auto' }}>
-          <p className="sec-head-el eyebrow fu" style={{ marginBottom: '12px' }}>FAQs</p>
           <h2 className="sec-head-el fu" style={{ margin: '0 0 24px' }}>
             Questions parents ask us
           </h2>
@@ -916,25 +883,18 @@ export default function HomePage() {
       {/* ================================================================
           10 · FINAL CTA — one button, said once
           ================================================================ */}
-      {/* The family photo is back (15 December 2026, Justin: "can we use the
-          images of children we had before"). It left the hero for the film and
-          sits here, beside the line about the evenings still ahead. */}
+      {/* One heading, one line, one button (17 December 2026). The family
+          photo that sat here was the hero photo again, so it went, and the
+          close reads as the last word rather than a second hero. */}
       <section aria-label="Start today" style={{ background: 'var(--cream)', borderTop: '1px solid var(--border)' }}>
-        <div className="close-split">
-        <div className="fu close-photo" style={{ position: 'relative', aspectRatio: '4 / 3', borderRadius: 'var(--radius-card)', overflow: 'hidden', boxShadow: CARD_SHADOW }}>
-          <HeroPhoto src={PHOTO_FAMILY_GRASS} alt="A mum and two children lying on the grass laughing, a phone and a tablet left face down beside them" sizes="(max-width: 860px) 90vw, 520px" />
-        </div>
+        <div className="close-split close-solo">
         <div className="close-copy">
-          {/* A plain line, not a badge pill over the heading (one of the tells). */}
-          <p style={{ fontFamily: 'var(--font-display)', fontSize: 'var(--text-sm)', fontWeight: 700, color: 'var(--stage-1-text)', margin: '0 0 12px' }}>
-            Your family&rsquo;s pathway starts free today
-          </p>
           <h2 className="fu" style={{ marginBottom: '12px' }}>
             It is not too late.<br />
             It is not too <span className="hl">early</span> either.
           </h2>
           <p className="fu sec-lead" style={{ color: 'var(--ink)', marginBottom: '32px' }}>
-            There are more school pickups, more car journeys, more evenings ahead of you than behind you. Start tonight. One account covers all your children.
+            Start tonight. One account covers all your children.
           </p>
           <div style={{ marginBottom: '14px' }}>
             <Link href="/starter-pack" className="btn btn-gold btn-lg fu">
@@ -942,7 +902,7 @@ export default function HomePage() {
             </Link>
           </div>
           <p style={{ fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', margin: 0 }}>
-            Free for 4 days. No card, so nothing is ever charged unless you pick a plan.
+            Free for 4 days, no card.
           </p>
         </div>
         </div>
@@ -958,7 +918,7 @@ export default function HomePage() {
             <h2 style={{ fontSize: 'var(--text-xl)', fontWeight: 800, letterSpacing: '-.02em', margin: 0 }}>Guides for the questions parents ask most</h2>
             <Link href="/guides" data-track="home-guides-all" className="text-link">All guides</Link>
           </div>
-          <div className="guides-row">
+          <div className="guides-row swipe-row">
             {GUIDES.slice(0, 3).map(g => (
               <Link key={g.slug} href={`/guides/${g.slug}`} data-track={`home-guide-${g.slug}`} className="guide-card">
                 <span style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.08em', textTransform: 'uppercase', color: 'var(--ink-muted)', marginBottom: '6px' }}>{g.ages}</span>
@@ -966,6 +926,7 @@ export default function HomePage() {
               </Link>
             ))}
           </div>
+          <SwipeDots count={Math.min(3, GUIDES.length)} />
         </div>
       </section>
 
@@ -1016,7 +977,7 @@ export default function HomePage() {
               </address>
             </div>
 
-            <div>
+            <div className="ft-guides">
               <div className="ft-label">Guides</div>
               {PRODUCT_STAGES.map(st => [`Stage ${st.id}, ${st.ages.replace('Ages ', 'ages ')}`, '#stages']).map(([label, href]) => (
                 <div key={label}>
@@ -1025,7 +986,7 @@ export default function HomePage() {
               ))}
             </div>
 
-            <div>
+            <div className="ft-tools">
               <div className="ft-label">Tools</div>
               {[['Free Trial', '/starter-pack'], ['Digital Health Check', 'https://www.guidedchildhood.com/digitalwellbeing'], ['Ask DiGi', '/starter-pack'], ['For Schools', 'https://schools.guidedchildhood.com'], ['Parent pack for schools', '/schools/parent-pack'], ['Five questions before a screen', '/five-questions'], ['Free family week pack', '/free/family-week'], ['The evidence', '/evidence'], ['Pricing', '#pricing']].map(([label, href]) => (
                 <div key={label}>
@@ -1038,7 +999,7 @@ export default function HomePage() {
               ))}
             </div>
 
-            <div>
+            <div className="ft-company">
               <div className="ft-label">Company</div>
               {[['About', '/pathway'], ['Contact', 'mailto:hello@guidedchildhood.com'], ['Privacy', '/privacy'], ['Terms', '/terms'], ['Login', '/login']].map(([label, href]) => (
                 <div key={label}>
