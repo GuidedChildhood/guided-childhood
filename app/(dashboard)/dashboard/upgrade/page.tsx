@@ -380,7 +380,7 @@ export default async function UpgradePage(
             },
             {
               q: 'How much time does it take?',
-              a: 'Five minutes a day is the goal. Weekly actions, a quick DiGi conversation, and the tracker once a week. The platform moves even when you are busy.',
+              a: 'About ten minutes at a time is all it asks. Weekly actions, a quick DiGi conversation, and the tracker once a week. The platform moves even when you are busy.',
             },
             {
               q: 'What if my partner is not on board?',

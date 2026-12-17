@@ -1543,11 +1543,13 @@ html[data-play] [data-play-only] { display: revert; }
 .hdr-short { display: none; }
 @media (max-width: 760px) { .hdr-long { display: none; } .hdr-short { display: inline; } }
 
-/* Under 640px the passport cover steps aside, and so does the live app
-   screen beside the stamps, which is the same screen the third Inside card
-   shows a few scrolls up. The stamp pages stay. */
+/* Under 640px the live app screen beside the stamps steps aside (the third
+   Inside card shows the same screen a few scrolls up). The burgundy cover
+   stays, smaller and centred above the stamps, so a phone sees the same
+   passport as a desktop (Justin, 17 December 2026). */
 @media (max-width: 640px) {
-  .home-v2 .passport-cover, .home-v2 .passport-live-col { display: none; }
+  .home-v2 .passport-live-col { display: none; }
+  .home-v2 .passport-cover { flex: 0 0 auto !important; width: min(220px, 62vw); min-width: 0 !important; margin: 0 auto; padding: 24px 20px !important; }
 }
 
 /* ONE SWIPE ROW (17 December 2026). On a phone the Inside cards, the asked
