@@ -33,9 +33,11 @@ export default function PassportPages() {
         {STAGES.map((s, i) => {
           const isFinal = s.id === 5
           const active = open === s.id
+          // The wrapper is what HomeReveals stamps down as the book crosses
+          // the screen, so its transform never fights the tab's own tilt.
           return (
+            <span key={s.id} className="pp-stamp" style={{ display: 'inline-flex' }}>
             <button
-              key={s.id}
               role="tab"
               aria-selected={active}
               aria-label={`Open the ${s.name} page, ${s.ages}`}
@@ -63,6 +65,7 @@ export default function PassportPages() {
                 </span>
               )}
             </button>
+            </span>
           )
         })}
       </div>

@@ -8,6 +8,7 @@ import HomeReveals from '@/components/marketing/HomeReveals'
 import PassportSection from '@/components/marketing/PassportSection'
 import DigiGreeter from '@/components/marketing/DigiGreeter'
 import BackToTop from '@/components/marketing/BackToTop'
+import StickyStageBar from '@/components/marketing/StickyStageBar'
 import MarketingNav from '@/components/marketing/MarketingNav'
 import HeaderActions from '@/components/marketing/HeaderActions'
 import FounderBadge, { FounderSaveLine } from '@/components/marketing/FounderBadge'
@@ -392,7 +393,9 @@ export default function HomePage() {
             </Link>
           </div>
           <div className="shot-media">
-            <div className="fu shot-phone phone-frame">
+            {/* Arrives with a small scrubbed scale (HomeReveals), transform
+                only, so it is not in the fade batch as well. */}
+            <div className="shot-phone phone-frame result-phone">
               <Image src="/marketing/stage-result.png" alt="The stage check result in the app: Ava's plan is ready, Stage 3 Explorer, starting from the worry the parent chose" width={780} height={1400} sizes="(max-width: 640px) 70vw, 280px" loading="lazy" style={{ width: '100%', height: 'auto', display: 'block' }} />
             </div>
             <p className="shot-cap">The real result screen, with an example child.</p>
@@ -449,17 +452,22 @@ export default function HomePage() {
               It knows your child&rsquo;s age and what you told it last week. A free chatbot starts from zero every night.
             </p>
           </div>
-          <div className="fu sec-media" style={{ maxWidth: '520px', background: 'var(--white)', borderRadius: 'var(--radius-card)', boxShadow: CARD_SHADOW, overflow: 'hidden' }}>
+          {/* The conversation plays once as it arrives (HomeReveals): the
+              parent's message, DiGi typing, the answer. Every bubble is in the
+              page and visible without JavaScript; the typing dots are hidden
+              unless the script shows them. */}
+          <div className="sec-media digi-convo" style={{ maxWidth: '520px', background: 'var(--white)', borderRadius: 'var(--radius-card)', boxShadow: CARD_SHADOW, overflow: 'hidden' }}>
             <div style={{ background: 'var(--cream)', padding: '14px 18px', display: 'flex', alignItems: 'center', gap: '12px', borderBottom: '1px solid var(--border)' }}>
               <DigiCharacter mood="speak" size={44} />
               <div style={{ fontFamily: 'var(--font-display)', fontSize: 'var(--text-md)', fontWeight: 800, color: 'var(--ink)' }}>DiGi</div>
               <span style={{ marginLeft: 'auto', fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.08em', textTransform: 'uppercase', color: 'var(--ink-muted)' }}>An example</span>
             </div>
-            <div style={{ padding: '18px 16px', display: 'flex', flexDirection: 'column', gap: '12px' }}>
-              <div style={{ display: 'flex', justifyContent: 'flex-end' }}>
+            <div style={{ padding: '18px 16px', display: 'flex', flexDirection: 'column', gap: '12px', position: 'relative' }}>
+              <div className="digi-ask" style={{ display: 'flex', justifyContent: 'flex-end' }}>
                 <div className="bubble-parent home-bubble">Every day he comes in from school and wants the TV on straight away. If I say no it&rsquo;s a meltdown.</div>
               </div>
-              <div className="bubble-digi home-bubble">
+              <div className="digi-typing" aria-hidden><span /><span /><span /></div>
+              <div className="bubble-digi home-bubble digi-answer">
                 That&rsquo;s really common at nine, and it was bedtime you told me about last week, so let&rsquo;s keep the same idea: one routine he knows by heart. Say it once, warmly: &ldquo;Shoes off, snack, five minutes outside, then TV.&rdquo; Then hold it.
               </div>
             </div>
@@ -516,6 +524,15 @@ export default function HomePage() {
 
           {/* The stage row is where the stage pastels mean something, so it
               keeps them: one tint per stage, the band and the label. */}
+          {/* The gold road through the five stages, wide screens only, where
+              the row is one line of five. Drawn by default; HomeReveals draws
+              it along as the row arrives. Decoration, so hidden from readers. */}
+          <div className="stage-road" aria-hidden>
+            <svg viewBox="0 0 400 40" preserveAspectRatio="none" focusable="false">
+              <path className="stage-road-path" d="M0 20 Q50 2 100 20 T200 20 T300 20 T400 20" pathLength={1} />
+            </svg>
+            {STAGES.map(s => <span key={s.num} className="stage-road-dot" />)}
+          </div>
           <div className="stage-row swipe-row">
             {STAGES.map((s, i) => {
               const friend = STAGE_CHARACTERS[i]
@@ -528,7 +545,7 @@ export default function HomePage() {
                       <div style={{ fontFamily: 'var(--font-display)', fontSize: 'var(--text-md)', fontWeight: 800, color: s.text, letterSpacing: '-.02em' }}>{s.name}</div>
                     </div>
                     {friend && (
-                      <Image src={friend.cutout} alt={`${friend.name}, the ${s.ages} Planet Friend`} width={512} height={512} sizes="44px" loading="lazy" style={{ width: '44px', height: 'auto', flexShrink: 0 }} />
+                      <Image src={friend.cutout} alt={`${friend.name}, the ${s.ages} Planet Friend`} width={512} height={512} sizes="44px" loading="lazy" className="stage-friend" style={{ width: '44px', height: 'auto', flexShrink: 0 }} />
                     )}
                   </div>
                   <div style={{ padding: '16px 18px 18px', display: 'flex', flexDirection: 'column', flex: 1 }}>
@@ -578,7 +595,7 @@ export default function HomePage() {
           one line and the fridge chart: the three tiles and the child app
           phone repeated what the line and the chart already show.
           ================================================================ */}
-      <section aria-label="Screen time that ends without a fight" style={{ background: 'var(--cream)' }}>
+      <section aria-label="Screen time that ends without a fight" className="ground-ease" style={{ background: 'var(--cream)' }}>
         <div className="shot-split wrap">
           <div className="sec-head">
             <Problem n={2}>
@@ -628,7 +645,7 @@ export default function HomePage() {
           ================================================================ */}
       <section aria-label="Safe settings by age" style={{ background: 'var(--cream)' }}>
         <div className="wrap">
-          <div className="shot-split">
+          <div className="shot-split settings-split">
           <div className="sec-head">
             <Problem n={6} topic="Phone settings">
               &ldquo;This was a huge waste of money time and energy.&rdquo; A parent, on a parental control app.
@@ -646,12 +663,14 @@ export default function HomePage() {
             </div>
             <p className="shot-cap">One step a screen. Here, step 4 of 13 for an iPad.</p>
           </div>
-          </div>
           {/* The ten apps parents look up most (lib/app-safety/home-apps.ts), so
               the homepage passes its trust to the app pages that answer
               "is it safe" (search plan step 4, 10 December 2026). On a phone
               the chips are one swipe row (17 December 2026) rather than hidden,
-              so a parent sees them there too. */}
+              so a parent sees them there too. Inside the split since 17
+              December 2026: on a wide screen the chips sit under the words in
+              the left column, beside the phone, where a tall phone beside a
+              short paragraph left an empty block (.settings-split). */}
           <nav aria-labelledby="home-apps" className="home-apps-nav">
             <p id="home-apps" className="eyebrow" style={{ margin: '0 0 12px' }}>Is it safe? The apps parents look up most</p>
             <ul className="home-apps">
@@ -667,6 +686,7 @@ export default function HomePage() {
             </ul>
             <Link href={HUB_PATH} data-track="home-apps-all" className="text-link">Every app, by age</Link>
           </nav>
+          </div>
         </div>
       </section>
 
@@ -1044,6 +1064,7 @@ export default function HomePage() {
         </div>
       </footer>
 
+      <StickyStageBar />
       <DigiGreeter />
       <BackToTop />
     </div>

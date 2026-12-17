@@ -31,8 +31,10 @@ export default function PassportSection({ problem }: { problem?: React.ReactNode
           </p>
         </div>
 
-        {/* The passport book: a deep teal cover beside a stamped page */}
-        <div className="passport-book fu" style={{ display: 'flex', gap: '18px', alignItems: 'stretch', marginBottom: '36px', flexWrap: 'wrap', justifyContent: 'center' }}>
+        {/* The passport book: a deep teal cover beside a stamped page. Not in
+            the fade batch: its motion is the stamps landing and the foil line
+            drawing as it crosses the screen (HomeReveals). */}
+        <div className="passport-book" style={{ display: 'flex', gap: '18px', alignItems: 'stretch', marginBottom: '36px', flexWrap: 'wrap', justifyContent: 'center' }}>
 
           {/* Cover: a real passport book, burgundy with gold foil */}
           <div className="passport-cover" style={{
@@ -50,7 +52,7 @@ export default function PassportSection({ problem }: { problem?: React.ReactNode
               <div style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-2xl)', letterSpacing: '0.02em', lineHeight: 1.05 }}>
                 Digital Childhood Passport
               </div>
-              <div style={{ width: '46px', height: '1px', background: 'var(--passport-foil-rule)', margin: '12px auto 0' }} />
+              <div className="pp-foil" style={{ width: '46px', height: '1px', background: 'var(--passport-foil-rule)', margin: '12px auto 0' }} />
             </div>
             <div style={{ margin: '26px 0', display: 'flex', justifyContent: 'center' }}>
               {/* Gold foil crest: the rising bars in a ring */}

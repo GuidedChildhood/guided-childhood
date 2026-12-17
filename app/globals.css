@@ -1556,3 +1556,101 @@ html[data-play] [data-play-only] { display: revert; }
   .swipe-dots span { width: 6px; height: 6px; border-radius: 50%; background: var(--ink-light); transition: width .2s ease, background .2s ease; }
   .swipe-dots span[data-on="true"] { width: 18px; border-radius: var(--radius-pill); background: var(--ink); }
 }
+
+/* HOMEPAGE MOTION AND DEPTH (phase 2, 17 December 2026, approved by Justin;
+   plans/2026-12-17-homepage-finish-notes.md, "Motion (phase 2)"). The
+   scripted motion lives in components/marketing/HomeReveals.tsx; this is the
+   half CSS does alone. Every curve is power2.out in CSS terms
+   (cubic-bezier(.25,.46,.45,.94)), 0.3s or less, and nothing here hides
+   content: without JavaScript or with reduced motion the page is finished. */
+
+/* The header: no hairline while the page sits at the top, a hairline and a
+   faint shadow once it has moved 8px (HomeReveals sets data-top). No blur. */
+.home-header { transition: border-color .18s ease, box-shadow .18s ease; }
+.home-header[data-top="true"] { border-bottom-color: transparent; }
+.home-header[data-top="false"] { box-shadow: 0 1px 2px rgba(26,26,46,.04), 0 4px 12px rgba(26,26,46,.04); }
+
+/* Headings reveal by line inside a clip; the clip gets room for the butter
+   underline on .hl so the reveal never trims it. */
+.home-v2 .h2-line-mask { padding-bottom: .16em; margin-bottom: -.16em; }
+
+/* The gold road through the five stages, on a wide screen where the row is
+   five across. The SVG runs from the middle of the first card to the middle
+   of the last, so its four bends meet a dot over every card. Drawn by default
+   (dashoffset 0); HomeReveals draws it along with the scroll. */
+.home-v2 .stage-road { display: none; }
+@media (min-width: 1024px) {
+  .home-v2 .stage-row { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .home-v2 .stage-road { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 16px; position: relative; height: 32px; margin-bottom: 14px; align-items: center; justify-items: center; }
+  .home-v2 .stage-road svg { position: absolute; top: 0; left: calc((100% - 64px) / 10); width: calc(100% - (100% - 64px) / 5); height: 100%; overflow: visible; }
+  .home-v2 .stage-road-path { fill: none; stroke: var(--terracotta); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 0; }
+  .home-v2 .stage-road-dot { position: relative; width: 14px; height: 14px; border-radius: 50%; background: var(--terracotta); box-shadow: 0 0 0 3px var(--white); }
+}
+
+/* DiGi typing, shown only by the script while the example conversation plays. */
+.home-v2 .digi-typing { display: none; position: absolute; left: 16px; top: 0; gap: 5px; align-items: center; padding: 14px 16px; background: var(--white); border: 1px solid var(--border); border-radius: 4px var(--radius-tile) var(--radius-tile) var(--radius-tile); }
+.home-v2 .digi-typing span { width: 7px; height: 7px; border-radius: 50%; background: var(--ink-muted); animation: digiTyping 1s ease-in-out infinite; }
+.home-v2 .digi-typing span:nth-child(2) { animation-delay: .15s; }
+.home-v2 .digi-typing span:nth-child(3) { animation-delay: .3s; }
+@keyframes digiTyping { 0%, 100% { opacity: .35; } 50% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .home-v2 .digi-typing span { animation: none; } }
+
+/* The ground eases from cream into the passport's espresso along the last
+   few pixels of the section before it, as that edge rises up the screen.
+   A scroll driven opacity where the browser has it; flat cream otherwise. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .home-v2 .ground-ease { position: relative; }
+    .home-v2 .ground-ease::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 48px; pointer-events: none; background: linear-gradient(to bottom, transparent, var(--deep-teal)); opacity: 0; animation: groundEase linear both; animation-timeline: view(); animation-range: entry 100% cover 55%; }
+  }
+}
+@keyframes groundEase { to { opacity: 1; } }
+
+/* Hover lifts, for a pointer that can hover; a press for touch. */
+@media (hover: hover) {
+  .home-v2 :is(.inside-card, .stage-card, .quote-card, .plan-card, .guide-card, .asked-card) { transition: transform .18s cubic-bezier(.25,.46,.45,.94), border-color .18s ease; }
+  .home-v2 :is(.inside-card, .stage-card, .quote-card, .plan-card, .guide-card, .asked-card):hover { transform: translateY(-3px); }
+  .home-v2 .stage-friend { transition: transform .18s cubic-bezier(.25,.46,.45,.94); }
+  .home-v2 .stage-card:hover .stage-friend { transform: translateY(-3px) rotate(-6deg); }
+}
+.home-v2 :is(.inside-card, .stage-card, .quote-card, .guide-card, .asked-card):active { transform: scale(.98); }
+@media (prefers-reduced-motion: reduce) {
+  .home-v2 :is(.inside-card, .stage-card, .quote-card, .plan-card, .guide-card, .asked-card, .stage-friend) { transition: none; }
+}
+
+/* Counters never jitter as they count. */
+.home-v2 .stat-num { font-variant-numeric: tabular-nums; }
+
+/* Safe settings on a wide screen: the words and the app chips stack in the
+   left column, centred as one block beside the tall phone, where the words
+   alone left an empty block above them. A phone keeps words, phone, chips. */
+.home-v2 .settings-split > .home-apps-nav { min-width: 0; } /* the chip row scrolls, it must never widen the column */
+@media (min-width: 761px) {
+  .home-v2 .settings-split { grid-template-areas: "head media" "apps media"; align-content: center; row-gap: 0; }
+  .home-v2 .settings-split > .sec-head { grid-area: head; align-self: end; }
+  .home-v2 .settings-split > .shot-media { grid-area: media; align-self: center; }
+  .home-v2 .settings-split > .home-apps-nav { grid-area: apps; align-self: start; }
+}
+
+/* The sticky stage check bar, phones only (components/marketing/
+   StickyStageBar.tsx). Out of view and out of the tab order until the hero
+   button has gone, and away again while another gold button or the footer
+   is on screen. The DiGi card lifts above it; back to top steps aside on a
+   phone, where the bar is the way on. */
+.sticky-stage { display: none; }
+@media (max-width: 640px) {
+  .sticky-stage { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 95; padding: 10px max(16px, env(safe-area-inset-right)) calc(14px + env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left)); background: var(--white); border-top: 1px solid var(--border); transform: translateY(110%); visibility: hidden; transition: transform .3s cubic-bezier(.25,.46,.45,.94), visibility 0s linear .3s; }
+  .sticky-stage[data-on="true"] { transform: none; visibility: visible; transition: transform .3s cubic-bezier(.25,.46,.45,.94), visibility 0s; }
+  .sticky-stage .btn { display: flex; width: 100%; min-height: 52px; justify-content: center; align-items: center; }
+  /* Lifted by a transform, never a new bottom, so it is not a layout shift. */
+  .home-v2 .digi-greeter { transition: transform .3s cubic-bezier(.25,.46,.45,.94); }
+  .home-v2:has(.sticky-stage[data-on="true"]) .digi-greeter { transform: translateY(-80px); }
+  .back-to-top { display: none !important; }
+}
+@media (prefers-reduced-motion: reduce) { .sticky-stage, .sticky-stage[data-on="true"], .home-v2 .digi-greeter { transition: none; } }
+
+/* The film's caption line holds two lines' room, so a short cue after a long
+   one never changes the hero's height while the film plays on, off screen,
+   and moves the whole page under the reader (a layout shift measured on the
+   iPhone pass, 17 December 2026). The film itself is untouched. */
+.hero-film [data-hero-line] { min-height: 2.4em; }
