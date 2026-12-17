@@ -501,8 +501,13 @@ body.gc-input-focused .gc-dash:has(.digi-chat) > main { padding-bottom: 0 !impor
 .hero-film-card { border-radius: 26px; overflow: hidden; background: var(--white); border: 1px solid var(--border); box-shadow: 0 18px 44px -22px color-mix(in srgb, var(--ink) 38%, transparent); display: flex; flex-direction: column; }
 .hero-film-stage { aspect-ratio: 1 / 1; flex: none !important; }
 .hero-film-card { position: relative; z-index: 1; }
-/* The family photo the film opens on, and the friends peeking over the top. */
-.hero-intro { position: absolute; inset: 0; opacity: 0; transition: opacity .6s ease; pointer-events: none; }
+/* The cover the film opens on, and the friends peeking over the top. */
+.hero-intro { position: absolute; inset: 0; z-index: 2; opacity: 0; transition: opacity .6s ease; pointer-events: none; }
+/* While the film runs, a cream fade along the top edge, so its close ups,
+   filmed with the app header running off the top, never show a line of text
+   sliced by the window's edge (17 December 2026). */
+.hero-film-stage::after { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 9%; z-index: 1; pointer-events: none; background: linear-gradient(var(--cream) 30%, transparent); opacity: 0; transition: opacity .3s ease; }
+.hero-film-stage[data-cut="true"]::after { opacity: 1; }
 .hero-intro[data-on="true"] { opacity: 1; }
 /* What DiGi checks, as frosted glass chips stacked over the film. Anchored
    to the bottom since 17 December 2026: from the top they covered the app

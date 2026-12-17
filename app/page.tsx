@@ -146,7 +146,6 @@ const TESTIMONIALS = [
 //    the URL. The bright 12 Aug batch lives in the Higgsfield gallery. ───────
 
 const HF = 'https://d8j0ntlcm91z4.cloudfront.net/user_3DfAawD3Umi5iqU3oLyR59j3JKD/'
-const PHOTO_FAMILY_GRASS = HF + 'hf_20260812_114033_5c4f1927-62b5-4b85-98a7-f11dd12dc2cd.png'
 
 // The four questions parents ask most, each with the page that answers it.
 const ASKED = [
@@ -358,7 +357,7 @@ export default function HomePage() {
               Three questions, two minutes. Free for 4 days, no card.
             </p>
           </div>
-          <HeroFilm photo={PHOTO_FAMILY_GRASS} photoAlt="A mum and two children lying on the grass laughing, a phone and a tablet left face down beside them" />
+          <HeroFilm />
         </div>
       </section>
 
