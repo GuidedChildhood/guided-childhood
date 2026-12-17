@@ -132,7 +132,7 @@ export default function AppSafetyGuide() {
         <section style={{ marginTop: '56px', background: 'var(--white)', border: '1.5px solid var(--border)', borderRadius: 'var(--radius-card)', padding: 'clamp(22px, 4vw, 32px)' }}>
           <h2 style={{ ...H2, margin: '0 0 10px' }}>The plan behind every app</h2>
           <p style={{ fontSize: 'var(--text-md)', lineHeight: 1.7, color: 'var(--ink-soft)', margin: '0 0 16px', maxWidth: '62ch' }}>
-            Guided Childhood gets children to sixteen ready for a phone and social media, ten minutes a day, with you and your child working on it together.
+            Guided Childhood gets children ready for each step, their first phone whenever it comes and social media at 16, ten minutes at a time, with you and your child working on it together.
           </p>
           <Link href="/starter-pack" className="btn btn-gold" data-track="app-guide-cta" style={{ minHeight: '48px' }}>Find your child&apos;s stage</Link>
           <p style={{ ...SMALL, margin: '12px 0 0' }}>Three questions, no sign up.</p>

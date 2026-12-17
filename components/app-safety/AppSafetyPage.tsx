@@ -416,7 +416,7 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
           screen of every app page was a list of links; they now come first. */}
       <section aria-labelledby="next" style={{ marginTop: '56px', background: 'var(--white)', border: '1.5px solid var(--border)', borderRadius: 'var(--radius-card)', padding: 'clamp(22px, 4vw, 32px)' }}>
         <h2 id="next" style={{ ...H2, margin: '0 0 10px' }}>One app is one part of it</h2>
-        <p style={P}>Guided Childhood is the plan for all of it, ten minutes a day from 4 to 16: the words for the arguments, a plan for your child&apos;s age, and their own app where jobs earn the screen time you agree.</p>
+        <p style={P}>Guided Childhood is the plan for all of it, ten minutes at a time from 4 to 16: the words for the arguments, a plan for your child&apos;s age, and their own app where jobs earn the screen time you agree.</p>
         <Link href={checkHref(app.slug, age)} className="btn btn-gold" data-track="app-page-cta" style={{ minHeight: '48px' }}>Find your child&apos;s stage</Link>
         <p style={{ ...SMALL, margin: '12px 0 0' }}>Three questions, no sign up.</p>
       </section>

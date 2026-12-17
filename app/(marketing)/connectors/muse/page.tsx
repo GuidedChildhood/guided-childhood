@@ -55,7 +55,7 @@ export default function MuseConnectorPage() {
       <p style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.14em', textTransform: 'uppercase', color: 'var(--terracotta)', marginBottom: '10px' }}>Connector</p>
       <h1 style={H1}>Guided Childhood for Muse</h1>
       <p style={P}>
-        Guided Childhood helps UK parents get their children ready for a phone and social media, ten minutes a day, with parent and child working on it together. This connector lets a parent ask DiGi, our guide, a question inside Meta’s Muse and get back a next step and the actual words to say.
+        Guided Childhood helps UK parents get their children ready for each step, their first phone and then social media at 16, ten minutes at a time, with parent and child working on it together. This connector lets a parent ask DiGi, our guide, a question inside Meta’s Muse and get back a next step and the actual words to say.
       </p>
 
       <h2 style={H2}>What it will never do</h2>

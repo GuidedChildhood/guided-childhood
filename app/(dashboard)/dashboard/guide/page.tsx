@@ -56,7 +56,7 @@ export default function GuidePage() {
         How Guided Childhood works
       </h1>
       <p style={{ color: 'var(--ink-soft)', fontSize: 'var(--text-lg)', lineHeight: 1.7, marginBottom: '28px', maxWidth: '62ch' }}>
-        Ten minutes a day, and a childhood ready for the phone rather than broken by it.
+        Ten minutes at a time, and a childhood ready for the phone rather than broken by it.
       </p>
 
       {/* How it works, the parts and what they are for */}

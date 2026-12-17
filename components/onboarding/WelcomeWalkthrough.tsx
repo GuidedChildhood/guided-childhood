@@ -556,7 +556,7 @@ export default function WelcomeWalkthrough({ childName, onFinish, onEnableNotifi
             {name} is on the team.
           </h1>
           <p data-part style={{ fontSize: 'var(--text-md)', lineHeight: 1.5, color: 'var(--ink-soft)', textAlign: 'center', maxWidth: 320, marginTop: -6, textWrap: 'pretty' }}>
-            Ten minutes a day, the two of you, and a phone that arrives when they are ready for it.
+            Ten minutes at a time, the two of you, and a phone that arrives when they are ready for it.
           </p>
         </div>
         <div style={{ padding: '12px 20px 28px', position: 'relative', maxWidth: 480, width: '100%', margin: '0 auto' }}>

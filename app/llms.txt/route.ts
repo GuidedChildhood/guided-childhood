@@ -31,7 +31,7 @@ export function GET() {
   const lines = [
     '# Guided Childhood',
     '',
-    '> Guided Childhood helps UK parents get their children to sixteen ready for a phone and social media, ten minutes a day, with the parent and child working on it together instead of fighting about it. For families with children aged 4 to 16.',
+    '> Guided Childhood helps UK parents get their children ready for each step, their first phone whenever it comes and social media at 16, ten minutes at a time, with the parent and child working on it together instead of fighting about it. For families with children aged 4 to 16.',
     '',
     'Guided Childhood is not parental control software. It does not block or monitor. It gives a parent the words for the hard conversations, a plan for their child\'s age, and a daily check in that shows whether things are getting better. The approach is evidence led and calm: connection between parent and child is treated as the strongest protection, and advice is given as a pathway for a child\'s stage rather than a yes or no.',
     '',
