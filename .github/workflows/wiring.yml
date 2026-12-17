@@ -33,6 +33,7 @@ jobs:
       # parts of Apple's HIG: old pages keep what they have, new code adds none.
       # The checklist is .claude/skills/uiux-pro-max/design-tells.md.
       - run: node scripts/check-design-tells.mjs
+      - run: node --test scripts/design-tells.test.mjs
       - run: node --test scripts/seo-gum.test.mjs
       # The IndexNow ping and its key file (public/<key>.txt): without the file
       # Bing refuses every ping with 403, so the test checks it is there.
