@@ -30,6 +30,8 @@ import { GUIDES } from '@/lib/content/guides'
 import { HOME_APPS } from '@/lib/app-safety/home-apps'
 import { appBySlug } from '@/lib/app-safety/apps'
 import { HUB_PATH, appPath } from '@/lib/app-safety/content'
+import { BRAND_PROFILES } from '@/lib/content/brand-profiles'
+import SocialGlyph from '@/components/marketing/SocialGlyph'
 
 // The homepage's own viewport (homepage finish, 17 December 2026). The root
 // layout pins maximumScale to 1 for the apps; a marketing page should let a
@@ -975,6 +977,22 @@ export default function HomePage() {
                   {CONTACT.email}
                 </a>
               </address>
+
+              {/* WHERE ELSE TO FIND US (Justin, 17 December 2026: the links
+                  had been built but nobody could see them). The same list
+                  the Organization structured data's sameAs and /llms.txt
+                  read, lib/content/brand-profiles.ts, so the page and what
+                  search engines are told cannot drift apart. rel="me" says
+                  these profiles are this site's own. */}
+              <ul className="ft-social" aria-label="Guided Childhood elsewhere">
+                {BRAND_PROFILES.map(p => (
+                  <li key={p.key}>
+                    <a href={p.url} target="_blank" rel="me noopener" aria-label={p.label} title={p.name} data-track={`home-social-${p.key}`}>
+                      <SocialGlyph kind={p.key} />
+                    </a>
+                  </li>
+                ))}
+              </ul>
             </div>
 
             <div className="ft-guides">

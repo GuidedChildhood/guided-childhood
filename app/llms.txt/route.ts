@@ -1,4 +1,5 @@
 import { SITE_URL } from '@/lib/config/site'
+import { BRAND_PROFILES } from '@/lib/content/brand-profiles'
 import { GUIDES } from '@/lib/content/guides'
 import { listedTasters } from '@/lib/magnets/tasters'
 import { APPS } from '@/lib/app-safety/apps'
@@ -82,10 +83,7 @@ export function GET() {
     '',
     '## Elsewhere',
     '',
-    '- Instagram: https://www.instagram.com/guidedchildhood/',
-    '- Facebook: https://www.facebook.com/Guidedchildhood',
-    '- LinkedIn: https://www.linkedin.com/company/116054379/',
-    '- LinkedIn newsletter, Guided Digital Childhood: https://www.linkedin.com/newsletters/guided-digital-childhood-7439250109919465472/',
+    ...BRAND_PROFILES.map(p => `- ${p.llms}: ${p.url}`),
     '- Founder, Justin Phillips: https://www.linkedin.com/in/justinphillipsuk/ and https://justiniphillips.substack.com/',
     '',
   ]
