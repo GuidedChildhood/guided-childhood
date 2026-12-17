@@ -191,6 +191,10 @@ length band, no required closing question, at most one limit line in the post
 (dashes, placeholders, citation debris), not as a style target, and a model
 never writes "Read aloud: PASS".
 
+Across the week as a whole: `npm run queue-repeats --` on every post that
+went out, all platforms, and list in the learning log any pattern it found, so
+next week's pieces avoid it.
+
 ## 6. One experiment a week
 
 Name one change, its target (impressions, weighted engagement, comments of
