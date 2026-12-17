@@ -1114,6 +1114,14 @@ body.gc-input-focused .gc-dash:has(.digi-chat) > main { padding-bottom: 0 !impor
 @media (max-width: 470px) {
   .hdr-actions.is-member .hdr-login { display: none; }
 }
+/* Phones: a stranger's header keeps the logo, the menu and Log in only. On
+   Justin's iPhone (17 December 2026) Safari drew the text larger than the
+   emulator and Find my stage ran off the right edge. The hero's own gold
+   button is right below it, and StickyStageBar pins the same link to the
+   bottom once that button scrolls away, so nothing is lost. */
+@media (max-width: 640px) {
+  .hdr-actions:not(.is-member) .hdr-cta { display: none; }
+}
 
 /* ── PATHWAY GRID (stage walkthrough) ── */
 .pathway-grid {
