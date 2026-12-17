@@ -90,6 +90,16 @@ reached 1,241. So for his personal profile:
 4. **Write a short reply in Drive** titled `CLAUDE REPLY <date>` in the same
    folder as the log: what was fixed, what was withdrawn, what is new. ChatGPT
    reads it at 14:30. Nothing goes through Justin.
+5a. **Check the batch for repeats across the queue** (Justin, 17 December
+   2026). Before titling the day's pieces, run `npm run queue-repeats --` on
+   the new pieces together with the last week's posts on the same platform
+   (the pack files, or a text export of the Metricool planner). It reports what
+   repeats across posts rather than inside one: the same closer, a five word
+   phrase in three or more posts, the same opening kind twice running, stacked
+   clipped openers, tidy threes, colon reveals, announced honesty, too many
+   question endings, each with a swap to try. Make the swaps, in the platform's
+   voice, before the CLAUDE REVIEWED title. It never bans a phrase; the founder
+   voice review decides.
 5. **Count the reserve.** At least 14 days of finished pieces ahead of
    publication on each platform wherever possible (Instagram, TikTok and
    Facebook daily, LinkedIn every other day). If it is short, produce pieces to
