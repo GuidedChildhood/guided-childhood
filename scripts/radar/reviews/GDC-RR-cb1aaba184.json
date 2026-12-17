@@ -1,0 +1,85 @@
+{
+  "studyId": "GDC-RR-cb1aaba184",
+  "reviewedAt": "2026-12-17T09:30:19Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 17 December 2026",
+  "verdict": "HOLD",
+  "editorialPriority": "LOW",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "verifiedStatistics": [],
+  "recommendedPlatforms": [],
+  "storedAt": "scripts/radar/reviews/GDC-RR-cb1aaba184.json",
+  "reviewBasis": "Abstract only, from the register record of doi.org/10.1111/jcpp.70281 (Journal of Child Psychology and Psychiatry, online 14 December 2026). The Wiley full text answered 403 in this run and the paper is not in PubMed Central or Europe PMC open access, so no method detail, effect size or limitation beyond the abstract was read. Nothing from it can be cleared until the full text is read.",
+  "claims": [
+    {
+      "claim": "85 adolescents aged 12 to 18 wore a wrist actigraph for 14 days, answered phone based mood checks and had social media use time tracked objectively.",
+      "status": "REQUIRES SOURCE",
+      "basis": "Abstract states it. Recruitment, setting, country and attrition were not read."
+    },
+    {
+      "claim": "Shorter average sleep and bigger weekday to weekend swings in sleep were associated with more psychopathology symptoms, mainly externalising problems.",
+      "status": "REQUIRES SOURCE",
+      "basis": "Abstract states it with no figures. Effect sizes and confidence intervals not read."
+    },
+    {
+      "claim": "Social media use duration neither moderated nor directly predicted psychopathology or sleep.",
+      "status": "REQUIRES SOURCE",
+      "basis": "Abstract states it. With 85 participants this may be a null from low power, which only the full text can show."
+    },
+    {
+      "claim": "Within person next day links between sleep, mood and social media use did not survive multiple comparison correction.",
+      "status": "QUALIFIED",
+      "basis": "Abstract says so. It is a non significant result and must not be turned into proof of no effect."
+    }
+  ],
+  "limitations": [
+    "Only 85 adolescents, so a null on duration may be low power rather than proof of no link.",
+    "Duration of use is not content, timing or what the child was doing, and the paper's own title concedes that.",
+    "Cross sectional models for the main association, so no order of events.",
+    "Abstract only was read, so every other limitation is unknown."
+  ],
+  "contradictoryEvidence": [
+    "Larger studies in the register link heavy or night time use to poorer sleep, so one small null on duration does not settle the question.",
+    "The abstract itself reports that sleep disruption tracked psychopathology, which is a finding about sleep, not about screens."
+  ],
+  "whatThisDoesNotProve": [
+    "That screen time or social media never affects sleep or mood.",
+    "That time limits do not matter.",
+    "Anything about children under 12."
+  ],
+  "mediaMisrepresentation": "Not searched. The likely misreading is 'time on social media does not matter', which a small null cannot support.",
+  "gdcBeliefs": [
+    "Evidence or silence: the full text has not been read, so we stay silent.",
+    "This sits close to our line that how and when matters more than how long, which is the reason it gets more scrutiny, not less."
+  ],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "evidenceConfidence": "LOW. Only the abstract was reached. Re-review when the full text can be read, because the topic is a core fit.",
+  "urgency": "None. Held for access.",
+  "recommendedAudience": "Nobody yet.",
+  "unresolvedQuestions": [
+    "What were the sample, power and confidence intervals for the null on duration?"
+  ],
+  "verification": {
+    "originalSource": "The paper is at doi.org/10.1111/jcpp.70281. The publisher page answered 403 and no open copy exists, so only the abstract in the register was read in this run. That is why the verdict is HOLD.",
+    "publicationDate": "Online 14 December 2026 per the Europe PMC index entry read in this run. The issue date was not seen.",
+    "statisticsAndDenominators": "No figure is quoted. The only number in the abstract is a sample of 85 adolescents aged 12 to 18, and no effect size or interval was read.",
+    "sampleAndPopulation": "85 adolescents aged 12 to 18 from a school year sample. Country, recruitment and how they were chosen were not read, so it cannot be called representative or UK.",
+    "researchDesign": "Two weeks of actigraphy, phone based mood checks and tracked use. Cross sectional models for the main question and multilevel daily models for next day links. It can show association, not cause.",
+    "correlationOrCausation": "Association only, and for the key result a null. Copy would have to say 'was not associated with in this small sample', never 'does not influence'.",
+    "counterEvidence": "No outside search was run in this run. Larger studies elsewhere in our register link late or heavy use to shorter sleep, so the paper would need to be set against those.",
+    "strongestObjection": "A careful sceptic would say 85 teenagers is too few to detect a modest effect, and that total minutes is the wrong measure, so a null on duration says little.",
+    "practicalImplications": "None can be drawn until the full text is read. The abstract's own headline, that sleep disruption tracked mental health symptoms, is about sleep rather than screens.",
+    "claimsNotToMake": "Do not say time online does not matter, that screens do not affect sleep, or that limits are pointless. Do not quote any figure. Do not claim an outcome for a child."
+  },
+  "notQuotable": [
+    "That time online does not matter for sleep or mood",
+    "Any figure from the abstract as a rate",
+    "That screen limits are pointless"
+  ]
+}
