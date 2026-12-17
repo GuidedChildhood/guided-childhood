@@ -61,7 +61,8 @@ stopped travelling were engine drafts in one shape; the post he drafted himself
 reached 1,241. So for his personal profile:
 
 - **Claude never gives CLAUDE REVIEWED to a LinkedIn post for his profile that
-  Claude drafted.** A post for his profile earns the title only when it starts
+  Claude drafted.** The one exception is a draft Justin approves by name or by batch in
+  his own words (17 December 2026: "yes approve all 11", GDC 112 to 126). A post for his profile earns the title only when it starts
   from his raw words (saved verbatim in `content/voice-samples/raw/`), passes
   `npm run own-words -- --profile` at 85 percent or more with the first and last sentence
   his, and he has read it aloud and said go.

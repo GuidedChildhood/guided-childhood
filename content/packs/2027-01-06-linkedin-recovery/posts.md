@@ -9,8 +9,8 @@ his own stories and the engine may not invent them: **116** (a change of mind),
 **121** (the garage), **122** (a building mistake he chooses), **123** (his AI
 question).
 
-**Status of every draft: DRAFT, NOT CLAUDE REVIEWED.** Each goes to Drive with
-both markers only after Justin's yes on the draft. Lines that state his view
+**Status: APPROVED by Justin on 17 December 2026 ("yes approve all 11").** All
+eleven are in Drive titled CLAUDE REVIEWED, NOT POSTED YET and RECOVERY. Lines that state his view
 are listed under each post so he can strike any he does not hold.
 
 House shape for all eleven, from the investigation: one idea; a position; at
