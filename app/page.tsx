@@ -339,10 +339,13 @@ export default function HomePage() {
                 an outside review on 24 September 2026 said the hero should
                 carry the benefit, and the benefit is our own one line story
                 (THE-STORY.md, section 1). The features are the sections below.
-                Since 17 December 2026 it says the story itself: ten minutes a
-                day, together, ready for a phone and social media by 16. */}
+                Since 17 December 2026 it says the story itself, problem first:
+                the words for tonight, a plan for each step (the first phone
+                comes around 9 to 11, social media at 16), ten minutes at a
+                time. Justin chose this line; "a day" read as a duty and "a phone
+                by 16" read as wait until 16. */}
             <p className="fu hero-sub" style={{ fontSize: 'clamp(.9375rem, .8rem + .55vw, 1.1875rem)', color: 'var(--ink-soft)', lineHeight: 1.5, maxWidth: '490px', marginBottom: 'clamp(16px, 2vw, 26px)' }}>
-              Ten minutes a day, together. Fewer fights over screens, and ready for a phone and social media by 16.
+              The words for tonight’s screen fight, and a plan for each step: their first phone, then social media at 16. Ten minutes at a time, together.
             </p>
             {/* The stage check, named. Every CTA routes to /starter-pack, the
                 three question stage check, and THE-STORY.md says the hook is

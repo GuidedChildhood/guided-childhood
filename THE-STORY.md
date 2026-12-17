@@ -18,9 +18,9 @@ That is the pitch, the customer and the promise. The rest is the machine room.
 
 ## 1. The story in one line
 
-We get children to sixteen ready for a phone and social media, ten minutes a
-day, with the parent and child working on it together instead of fighting
-about it.
+We get children ready for each step, their first phone whenever it comes and
+social media at sixteen, ten minutes at a time, with the parent and child
+working on it together instead of fighting about it.
 
 Said at the school gate: *it is a bit like Duolingo, but for getting your kid
 ready for a phone, and it gives you the actual words for the arguments.*
