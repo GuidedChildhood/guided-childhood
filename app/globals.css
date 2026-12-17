@@ -1530,8 +1530,9 @@ html[data-play] [data-play-only] { display: revert; }
 .home-footer .ft-email { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 0; color: var(--terracotta); font-weight: 700; text-decoration: none; }
 /* The brand profiles: four 44px round targets, the glyph in the footer's
    soft white, white with a faint ring on hover and focus. */
-.home-footer .ft-social { list-style: none; margin: 16px 0 0 -10px; padding: 0; display: flex; gap: 4px; }
-.home-footer .ft-social a { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%; color: rgba(255,255,255,.78); transition: color .15s ease, background .15s ease; }
+.home-footer .ft-follow { margin-top: 20px; }
+.home-footer .ft-social { list-style: none; margin: 4px 0 0 -10px; padding: 0; display: flex; flex-wrap: wrap; gap: 0 4px; }
+.home-footer .ft-social a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 12px 0 10px; border-radius: var(--radius-pill); font-size: var(--text-sm); font-weight: 600; text-decoration: none; color: rgba(255,255,255,.78); transition: color .15s ease, background .15s ease; }
 .home-footer .ft-social a:hover { color: var(--white); background: rgba(255,255,255,.08); }
 .home-footer .ft-social a:focus-visible { outline: 2px solid var(--terracotta); outline-offset: 2px; color: var(--white); }
 .home-footer .footer-base { border-top: 1px solid rgba(255,255,255,.12); padding-top: 24px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
@@ -1603,16 +1604,12 @@ html[data-play] [data-play-only] { display: revert; }
 @keyframes digiTyping { 0%, 100% { opacity: .35; } 50% { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .home-v2 .digi-typing span { animation: none; } }
 
-/* The ground eases from cream into the passport's espresso along the last
-   few pixels of the section before it, as that edge rises up the screen.
-   A scroll driven opacity where the browser has it; flat cream otherwise. */
-@supports (animation-timeline: view()) {
-  @media (prefers-reduced-motion: no-preference) {
-    .home-v2 .ground-ease { position: relative; }
-    .home-v2 .ground-ease::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 48px; pointer-events: none; background: linear-gradient(to bottom, transparent, var(--deep-teal)); opacity: 0; animation: groundEase linear both; animation-timeline: view(); animation-range: entry 100% cover 55%; }
-  }
-}
-@keyframes groundEase { to { opacity: 1; } }
+/* The passport sits on the cream as one dark tile with rounded corners, the
+   way Apple sets a product panel on its page: a clean edge, no fade. Justin,
+   17 December 2026: the shaded fade into the espresso read as a smudge. The
+   two flat cream shadows fill the corner cut outs with the neighbours' cream,
+   so the rounding shows on cream rather than on the page's white. */
+.home-v2 .passport-sec { border-radius: clamp(28px, 4vw, 48px); box-shadow: 0 -48px 0 var(--cream), 0 48px 0 var(--cream); position: relative; }
 
 /* Hover lifts, for a pointer that can hover; a press for touch. */
 @media (hover: hover) {
