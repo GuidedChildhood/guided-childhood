@@ -431,6 +431,86 @@
           }
         }
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "report": "plans/review-board/runs/2026-12-18.md",
+      "did": [
+        "Pushed the started file to GitHub before any lens ran",
+        "Read the real numbers through the Supabase connector: 1810 stage check starts, but about 7 finished checks, 2 saves and no new child since 1 December",
+        "Found the start counter counts any visitor that keeps no cookies, so last week's 177 and this week's 1810 are mostly bots, and retracted the double the bet claim",
+        "Confirmed the day done route now shows a failed save, and that no day row has been written since 28 September",
+        "Read 87 merges on main since 11 December, almost all homepage, hero film, guides and social recovery",
+        "Closed 1 task a merge had finished: close merged now reads the whole day",
+        "Ran all eleven lenses: will pay rose to 8, marketing fell to 6, search fell to 4, business running fell to 5",
+        "No nine or ten and no rise of two, so the skeptic had nothing to challenge"
+      ],
+      "lessons": [
+        "When a demand number jumps tenfold in a week with no rise in finished checks, saves or new children, the board should check it for bots before any lens scores on it or any headline repeats it.",
+        "Judge the week by whether any merge touched the priority 1 tasks, not by the merge count: 87 merges with none on the top fault is a stalled week, not a busy one.",
+        "A routine that has saved nothing for five weeks after a proof run task should be moved onto a routine already proven to push its file, rather than given another proof run."
+      ],
+      "one_thing": "Read the day done failure and fix its cause, and make the stage check count only real parents, before any more homepage or film work.",
+      "roundup": "Big week on the surface. The homepage is rebuilt around a film of the app in use, the one line story is sharper, all 19 guides are full answers, the ban date is right everywhere, and the short form and LinkedIn recovery drafts are approved. Checkout now has a test on every push, and the day done route finally shouts when a save fails.\n\nBut I have to be straight. Last week I said 177 stage checks and double the bet. That number was wrong. The counter counts bots, and this week it read 1810 starts against about seven finished checks, two saves and no new children. So I do not yet know what any post did. And still nobody has finished a day in the app since 28 September. We now log the failure, but nobody has read it.\n\nWhat is stuck and why: the work went where it was enjoyable and visible, the homepage and the film, not to the two faults that decide whether this business works.\n\nThe one thing this week: find out why no day gets finished, and make the stage check count only real parents. Until both are true, every score is a score for code, not for a family.\n\nWhat I need from me: merge the pull requests Claude opens for those two fixes the day they land, and hold any new homepage or film work until they are in. Nothing else is waiting on me.",
+      "scores": {
+        "value-above-ai": 8,
+        "solves-problem": 8,
+        "right-audience": 8,
+        "will-pay": 8,
+        "simplicity-flow": 7,
+        "keeps-coming-back": 8,
+        "marketing": 6,
+        "ux-expert": 7,
+        "competitor-watch": 8,
+        "ai-tools-watch": 7,
+        "search": 4,
+        "business-running": 5
+      },
+      "headlines": {
+        "value-above-ai": "The things a chatbot cannot do are built and named in a parent's words, but a worry with one rating still gets no where you started line in the Sunday email, and no family has yet felt three of them.",
+        "solves-problem": "The loop from naming a worry to words for tonight to a tracked measure to a before and after is built for the big worries, but a family in week one still gets no where you started line, and no family has finished a day since September.",
+        "right-audience": "The home page now leads with a hero film and a stage check that starts from the parent's worry, but the FAQ answer to what this is still opens on our own words, and real traffic is bots, not yet proof of parents.",
+        "will-pay": "Checkout is now proven by a test that runs on every push and the founder cap of 50 is enforced in code, but no family has paid, so what a parent would lose by not paying is still untested.",
+        "simplicity-flow": "Home still has one lead from one picker and sign up asks for the date of birth once, but there are 92 dashboard pages, and Pathway still names the passport page and the road.",
+        "keeps-coming-back": "The pull is built on both sides, with a forgiving streak, a capped nudge and a tomorrow line at the end of the day, but no family has finished a day since 28 September, so it is unproven in real use.",
+        "marketing": "The funnel, the hook and the content engine are right, but the number the whole game rests on, stage checks begun, is inflated by clients that keep no cookies, so this week's 1,810 starts are not parents and no channel is truly measured.",
+        "ux-expert": "The system is consistent and the contrast guard passes, but the hex ratchet is still not locked and 2,850 hand typed colours remain.",
+        "competitor-watch": "A quiet fortnight for our core loop: nobody ships staged lessons, tested words or a child who earns, but the two sightings we promised to log are still missing.",
+        "ai-tools-watch": "The main DiGi models and fallbacks are current, with caching and batching in use, but the cheap tier for mechanical jobs is still Haiku 4.5 while a cheaper, better Haiku 5.5 has been out since 7 October.",
+        "search": "The pages, sitemap and crawler access are sound, but no AI assistant names us, nobody can say how many search visitors start a stage check, and the figure we do have is inflated by bots.",
+        "business-running": "A big week of output, 87 merges, but almost none of it touched the two things that decide the goal: why no day has been finished since 28 September, and whether the stage check count means real parents. It does not."
+      },
+      "top_gap": {
+        "value-above-ai": "In weeklyReviewEmail, when a worry has one scored point, render a Where you started line with the band, the date and next look on Sunday, and have the cron pass single point worries.",
+        "solves-problem": "In the weekly review cron, stop filtering out worries with one scored point, and have weeklyReviewEmail print a Where you started line from startScore with the next look on Sunday.",
+        "right-audience": "Rewrite the FAQ answer 'What is Guided Childhood and how does it work?' to open with her child's age and tonight's worry, then one line on the pathway, and move the feature list out of the opening.",
+        "will-pay": "Run the checkout test as a named CI step in .github/workflows/wiring.yml beside the other test lines, installing node_modules there if the job lacks them.",
+        "simplicity-flow": "Finish the one word rename: make /dashboard/passport the real page, redirect /dashboard/pathway, /pathway/check and /pathway/moments, and update the links. Today passport and road forward to pathway.",
+        "keeps-coming-back": "Read one real day done write against the live schema as a test family, read the new log line, and fix the cause: 36 rows ever and nothing since 28 September.",
+        "marketing": "Make the started count human only: skip known bot user agents, and when no started cookie comes back count one start per day per code, then show finished checks per channel beside starts.",
+        "ux-expert": "Run the hex ratchet and design tells with --update and commit the baselines, so the 114 hex fixes and 4 design fixes cannot creep back.",
+        "competitor-watch": "Add Ask Family Link (1 December 2026, US English only) and Ginko ($12.99 a month AI parenting copilot) to the sightings log, set against DiGi, with source and date read.",
+        "ai-tools-watch": "Change the DIGI_MODEL_FAST default to claude-haiku-5-5, let supportsEffort allow it, update the guard lines that assert Haiku 4.5, and run the DiGi evals on the fast tasks once before merging.",
+        "search": "Add utm_source=search and utm_medium=organic in checkHref and the guide stage check links, and show a weekly count of search starts on the product pulse.",
+        "business-running": "Read the new day done log line or prove no day done request arrives, then fix the cause; no daily_sessions row since 28 September."
+      },
+      "skeptic": {},
+      "fix_outcomes": [
+        {
+          "id": "indexed-count-in-answers",
+          "moved": {
+            "search": -1
+          }
+        },
+        {
+          "id": "supabase-connector-on-board-routine",
+          "moved": {
+            "marketing": -2,
+            "keeps-coming-back": 0,
+            "business-running": -2
+          }
+        }
+      ]
     }
   ]
 }
