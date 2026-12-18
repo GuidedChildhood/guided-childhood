@@ -1,6 +1,6 @@
 {
  "schemaVersion": "1.1.0",
- "generatedAt": "2026-12-17T09:32:27.556Z",
+ "generatedAt": "2026-12-18T09:28:05.151Z",
  "purpose": "Stage 1 to Stage 2 queue. Take queue[0], open its handoffDoc, produce the pack, save it back to Drive. Nothing publishes without Justin.",
  "rules": [
   "Do not assign a GDC post number here. content/gdc-post-register.md is the only place a number is claimed.",
@@ -12,43 +12,16 @@
   "At most three personal LinkedIn posts per calendar week. A pack completed beyond that is held in reserve, never scheduled until Justin approves it."
  ],
  "counts": {
-  "total": 375,
+  "total": 381,
   "byStatus": {
-   "DISCOVERED": 236,
+   "DISCOVERED": 241,
    "APPROVED": 6,
-   "HOLD": 46,
-   "REJECTED": 12,
-   "VERIFIED": 73,
-   "EDITORIAL READY": 1,
-   "ASSETS READY": 1
+   "HOLD": 47,
+   "REJECTED": 14,
+   "VERIFIED": 71,
+   "ASSETS READY": 2
   }
  },
- "queue": [
-  {
-   "researchId": "GDC-RR-27ae08eb23",
-   "title": "Digital media exposure and young children's socio-emotional development: A meta-analysis",
-   "proposedTitle": "A meta-analysis of 82 studies of children under six found small links between screen time and socio-emotional difficulties. The experiments did not find one.",
-   "editorialPriority": "LOW",
-   "urgency": "Low to moderate. Published 23 November 2026, current for a few weeks, and a bank story rather than a lead.",
-   "claudeStatus": "CLAUDE REVIEWED",
-   "claudeVerdict": "EDIT",
-   "recommendedPlatforms": [
-    "LinkedIn post"
-   ],
-   "gdcPostNumber": "089",
-   "primaryUrl": "https://academic.oup.com/chidev/advance-article/doi/10.1093/chidev/aacag215/9116341",
-   "doi": "10.1093/chidev/aacag215",
-   "publishedDate": "2026-11-23",
-   "design": "meta-analysis",
-   "figuresCleared": 5,
-   "handoffDoc": null,
-   "handoffJsonDriveFileId": null,
-   "handoffVersion": 2,
-   "handoffSourceCommit": "9090d2582ca978727869805210ca39dcb15cbdec",
-   "handoffJsonInRepo": "content/research-register/handoffs/handoff-GDC-RR-27ae08eb23.json",
-   "firstFound": "2026-12-02T09:21:20.789Z",
-   "registerVersion": 25
-  }
- ],
+ "queue": [],
  "blockedSources": "see scripts/radar/sources.mjs BLOCKED_SOURCES for what the radar cannot reach and why"
 }

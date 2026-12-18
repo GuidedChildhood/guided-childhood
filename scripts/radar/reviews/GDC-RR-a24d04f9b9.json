@@ -1,0 +1,88 @@
+{
+  "studyId": "GDC-RR-a24d04f9b9",
+  "reviewedAt": "2026-12-18T09:25:57Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 18 December 2026",
+  "verdict": "HOLD",
+  "editorialPriority": "LOW",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "verifiedStatistics": [
+    "27,588 children aged 7 to 18, Henan, China",
+    "prevalence 27.3 percent (weighted 26.8 percent, 95 percent CI 26.2 to 27.4)",
+    "screen time over 2 hours a day, OR 3.67 (2.42 to 5.58)",
+    "very short sleep, OR 3.28 (2.34 to 4.59)"
+  ],
+  "recommendedPlatforms": [],
+  "storedAt": "scripts/radar/reviews/GDC-RR-a24d04f9b9.json",
+  "reviewBasis": "The full Research Square preprint page at doi.org/10.21203/rs.3.rs-11452625/v1 was fetched in this run: abstract, methods and results. It is a preprint and not peer reviewed. The cleared figures below are the ones in the abstract, read on that page.",
+  "claims": [
+    {
+      "claim": "27,588 children and adolescents aged 7 to 18 in Henan, China, were surveyed in 200 schools by stratified multistage cluster sampling.",
+      "status": "VERIFIED",
+      "basis": "Abstract, Methods."
+    },
+    {
+      "claim": "Overweight or obesity prevalence was 27.3 percent (weighted 26.8 percent, 95 percent CI 26.2 to 27.4).",
+      "status": "VERIFIED",
+      "basis": "Abstract, Results."
+    },
+    {
+      "claim": "Screen time over 2 hours a day was associated with overweight or obesity, OR 3.67 (2.42 to 5.58).",
+      "status": "QUALIFIED",
+      "basis": "Abstract. A cross sectional association among other predictors, with E values of 1.96 to 3.24 given by the authors, and the authors state the results do not support causal claims."
+    },
+    {
+      "claim": "Sleep duration outranks maternal BMI as a predictor.",
+      "status": "UNSUPPORTED",
+      "basis": "The authors report the difference was small and statistically indistinguishable (0.014, 95 percent CI minus 0.006 to 0.034), and the ranking was unstable."
+    }
+  ],
+  "limitations": [
+    "Preprint, not peer reviewed.",
+    "Cross sectional, one province in China, not UK children.",
+    "Outcome is weight status, which is outside our lane (habits, readiness and connection, not body measures).",
+    "Screen time was one predictor in a machine learning ranking, and the authors say the rankings support risk stratification, not causal or intervention claims."
+  ],
+  "contradictoryEvidence": [
+    "Large UK and international studies on screen time and weight give mixed and smaller associations than an odds ratio of 3.67, so this figure should not be quoted without them. None were searched in this run."
+  ],
+  "whatThisDoesNotProve": [
+    "That screen time causes overweight or obesity.",
+    "Anything about UK children.",
+    "Anything about our product or lessons."
+  ],
+  "mediaMisrepresentation": "Not searched. The likely misreading is 'screens triple the chance a child is overweight', which the design cannot support.",
+  "gdcBeliefs": [
+    "Evidence or silence: unreviewed and off lane, so we stay quiet."
+  ],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "evidenceConfidence": "HIGH that the preprint says what is written here. LOW as a GDC story: unreviewed, one Chinese province, and a body weight outcome.",
+  "urgency": "None. Held.",
+  "recommendedAudience": "Nobody.",
+  "unresolvedQuestions": [
+    "Is there a peer reviewed UK study on screen time, sleep and weight in children that says the same, so we do not lean on a preprint?"
+  ],
+  "verification": {
+    "originalSource": "The Research Square preprint page, fetched in this run: abstract, methods and results read. Marked as a preprint, not peer reviewed by a journal.",
+    "publicationDate": "Posted 23 November 2026 as version 1, matching Crossref in the stored record.",
+    "statisticsAndDenominators": "N is 27,588 children aged 7 to 18. Prevalence 27.3 percent (weighted 26.8 percent, 95 percent CI 26.2 to 27.4). Odds ratios: very short sleep 3.28, screen time over 2 hours 3.67, maternal obesity 2.87, each with its interval in the abstract.",
+    "sampleAndPopulation": "Children and adolescents aged 7 to 18 in 200 schools across 20 cities in Henan, China, by stratified multistage cluster sampling. Not UK, not representative of UK children.",
+    "researchDesign": "Cross sectional survey analysed with machine learning ranking (CatBoost best, AUC 0.801) and logistic regression with E values. It describes one moment and cannot show cause.",
+    "correlationOrCausation": "Association only. The authors state the rankings support risk stratification, not causal or intervention priority claims. Copy would say 'linked with', never 'causes'.",
+    "counterEvidence": "No outside search was run in this run, so the wider screen time and weight literature is not weighed. The authors' own finding that sleep and maternal BMI could not be ranked is internal counter evidence to any headline ranking.",
+    "strongestObjection": "A careful sceptic would say an unreviewed preprint from one Chinese province, with a self reported screen time item, cannot say anything about UK children or about cause.",
+    "practicalImplications": "Nothing for a parent of a child aged 4 to 16 can safely be drawn. At most it points the same way as sleep guidance we already teach from better evidence.",
+    "claimsNotToMake": "Do not say screen time causes obesity, quote 3.67 as a UK or general figure, rank sleep above anything, or claim any outcome for a child."
+  },
+  "notQuotable": [
+    "That screen time causes overweight",
+    "3.67 as a general odds ratio",
+    "Sleep outranks maternal BMI"
+  ]
+}

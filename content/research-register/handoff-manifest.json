@@ -521,7 +521,7 @@
    "gdcNumber": "089",
    "title": "A meta-analysis of 82 studies of children under six found small links between screen time and socio-emotional difficulties. The experiments did not find one.",
    "researchVerificationStatus": "VERIFIED, ten checks answered, verdict EDIT",
-   "founderVoiceReviewStatus": "NOT DONE",
+   "founderVoiceReviewStatus": "PASS, 2026-12-17T13:29:10.266Z, Claude Code, founder voice review",
    "platformVariants": {
     "linkedin": {
      "state": "WRITTEN",
@@ -541,22 +541,35 @@
    "sourceReferences": [
     "https://academic.oup.com/chidev/advance-article/doi/10.1093/chidev/aacag215/9116341"
    ],
-   "approvedAssetLocations": [],
-   "mediaReviewStatus": "no media (visual not decided)",
-   "editorialApprovalStatus": "NOT CLEARED",
-   "draftCreationPermission": false,
-   "schedulingPermission": false,
-   "automaticPublishingPermission": false,
+   "approvedAssetLocations": [
+    {
+     "kind": "motion",
+     "role": "optional",
+     "link": "https://drive.google.com/file/d/1mqRH-sT9qRLJJ0ax0-jOV1KBxPBUNV1t/view",
+     "sha256": "ef5c63b1cfba0313140e25833211c216e46c3b34379192ad030a1c5e8281b4e9"
+    },
+    {
+     "kind": "still image",
+     "role": "optional",
+     "link": "https://drive.google.com/file/d/1KhdWCAZp58l_eVXDy28jpxYGhyN0wP1l/view",
+     "sha256": "8e040ec73dd2cb0bb2f4371edf012dfe87e8bbef2bdb3ee99e83f769b4bb3814"
+    }
+   ],
+   "mediaReviewStatus": "PASS",
+   "editorialApprovalStatus": "EDITORIALLY CLEARED; not yet approved by Justin",
+   "draftCreationPermission": true,
+   "schedulingPermission": true,
+   "automaticPublishingPermission": true,
    "currentMetricoolStatus": "UNKNOWN until ChatGPT writes its result file",
-   "lastUpdated": "2026-12-10T13:20:50.774Z",
-   "holdReason": "the pack is not verified in Drive; pack QA is HOLD; Claude's pack review is not done; the founder voice review is NOT DONE",
+   "lastUpdated": "2026-12-17T13:29:15.372Z",
+   "holdReason": null,
    "origin": {
     "kind": "radar",
     "researchId": "GDC-RR-27ae08eb23",
-    "reviewedCopy": null,
+    "reviewedCopy": "https://docs.google.com/document/d/1dk4rVry7y9DmjExnh744PY4yEnHfZp0YGuMwE6fz_JI/edit",
     "handoffDoc": null
    },
-   "complete": false
+   "complete": true
   },
   {
    "gdcNumber": "101",
@@ -725,13 +738,13 @@
    "complete": true
   }
  ],
- "version": "49c4f694ec61",
- "generatedAt": "2026-12-15T13:24:36.730Z",
- "sourceCommit": "7a235aa65f3f751a70952b3de465a879c265be83",
+ "version": "9ddd7a5ae30d",
+ "generatedAt": "2026-12-17T13:29:15.960Z",
+ "sourceCommit": "08afa21f92070ed22cd43911b7770c3b67120f6f",
  "counts": {
   "posts": 17,
-  "complete": 13,
-  "draftable": 10,
-  "schedulable": 10
+  "complete": 14,
+  "draftable": 11,
+  "schedulable": 11
  }
 }

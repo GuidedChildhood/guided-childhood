@@ -1,0 +1,71 @@
+{
+  "studyId": "GDC-RR-010ddbeba6",
+  "reviewedAt": "2026-12-18T09:25:57Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 18 December 2026",
+  "verdict": "REJECT",
+  "editorialPriority": "LOW",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "verifiedStatistics": [
+    "6 research teams, 12 individuals, interviews June to September 2025"
+  ],
+  "recommendedPlatforms": [],
+  "storedAt": "scripts/radar/reviews/GDC-RR-010ddbeba6.json",
+  "reviewBasis": "The stored Europe PMC abstract was checked in this run against Crossref (DOI 10.2196/96675, online 24 November 2026, Journal of Medical Internet Research, title matches). The journal page and the full text did not load from this session, so the claims were checked against the abstract only. The paper is about researchers, not children.",
+  "claims": [
+    {
+      "claim": "Six UK research teams (12 people) who had met fraudulent participants in remote studies were interviewed between June and September 2025.",
+      "status": "VERIFIED",
+      "basis": "Abstract, Methods."
+    },
+    {
+      "claim": "Fraud looks different depending on study design, recruitment and population, and one size fits all detection does not work.",
+      "status": "VERIFIED",
+      "basis": "Abstract, Results and Conclusions. A qualitative theme from 12 people, not a measured rate."
+    }
+  ],
+  "limitations": [
+    "Abstract only, the full text was not reachable.",
+    "Qualitative, 12 people, purposively selected.",
+    "About research methods, nothing about what children do online."
+  ],
+  "contradictoryEvidence": [
+    "None needed. The paper makes no claim about children's digital lives."
+  ],
+  "whatThisDoesNotProve": [
+    "Anything about how often children or teenagers fake answers online.",
+    "Anything about our product or what we teach."
+  ],
+  "mediaMisrepresentation": "Not searched. No reading of this paper would support a headline about children.",
+  "gdcBeliefs": [
+    "Evidence or silence: nothing here touches a child, so we stay quiet."
+  ],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "evidenceConfidence": "HIGH that the abstract says what is written here. NONE as a GDC story.",
+  "urgency": "None. Rejected.",
+  "recommendedAudience": "Nobody.",
+  "unresolvedQuestions": [
+    "Is there any child facing finding in this paper? None in the abstract."
+  ],
+  "verification": {
+    "originalSource": "Crossref record for DOI 10.2196/96675 read in this run, which agrees with the stored Europe PMC abstract. The journal page and full text did not load, so only the abstract was read.",
+    "publicationDate": "Published online 24 November 2026 according to Crossref, which matches the stored record.",
+    "statisticsAndDenominators": "The only numbers are the sample: 6 teams and 12 individuals. There are no rates and no denominators to quote.",
+    "sampleAndPopulation": "Twelve UK researchers from six teams who had met fraudulent participants between 2009 and 2026. The people studied are researchers, not children or parents.",
+    "researchDesign": "Exploratory qualitative study with semistructured interviews and open questionnaires, analysed by reflexive thematic analysis.",
+    "correlationOrCausation": "No causal claim is made or needed. It reports how researchers described a problem in their work.",
+    "counterEvidence": "No outside search was run for this record. It has no empirical claim about children that could be contradicted.",
+    "strongestObjection": "A careful sceptic would say twelve self selected researchers describing their own studies is an account of experience, not evidence of how common fraud is.",
+    "practicalImplications": "None for a parent of a child aged 4 to 16 and none for our lessons or product.",
+    "claimsNotToMake": "Do not say children or teenagers fake survey answers, quote any rate of online research fraud, or use this paper as evidence for anything we sell."
+  },
+  "notQuotable": [
+    "Any claim about children, parents or online safety"
+  ]
+}

@@ -1,0 +1,133 @@
+{
+ "schemaVersion": "1.0.0",
+ "date": "2026-12-18",
+ "startedAt": "2026-12-18T09:22:56.355Z",
+ "stages": [
+  {
+   "stage": "PREFLIGHT",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": null,
+   "at": "2026-12-18T09:22:56.355Z",
+   "commit": "a964bfc0",
+   "attempts": 1
+  },
+  {
+   "stage": "INBOX",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "documents": 0,
+    "note": "the inbox held no new document"
+   },
+   "at": "2026-12-18T09:22:56.382Z",
+   "commit": "a964bfc0",
+   "attempts": 1
+  },
+  {
+   "stage": "DISCOVER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "newRecords": 6,
+    "total": 381
+   },
+   "at": "2026-12-18T09:26:15.649Z",
+   "commit": "a964bfc0",
+   "attempts": 1
+  },
+  {
+   "stage": "DOSSIER",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": 1,
+    "confirmed": 1,
+    "unconfirmed": []
+   },
+   "at": "2026-12-18T09:26:15.941Z",
+   "commit": "a964bfc0",
+   "attempts": 1
+  },
+  {
+   "stage": "REVIEW",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "3 reviewed, 0 cleared. 010ddbeba6 REJECT (researcher fraud study, nothing about children, abstract only), 224d98c21f REJECT (Sri Lanka vape sellers preprint, read in full, not peer reviewed), a24d04f9b9 HOLD (Henan obesity preprint read in full, screen time odds ratio is association in an unreviewed preprint). 70 wait for tomorrow, none CORE, all ADJACENT"
+   ],
+   "detail": null,
+   "at": "2026-12-18T09:28:04.556Z",
+   "commit": "a964bfc0",
+   "attempts": 2
+  },
+  {
+   "stage": "HANDOFFS",
+   "verdict": "PASS",
+   "by": "script",
+   "reasons": [],
+   "detail": {
+    "built": [],
+    "alreadyCurrent": [],
+    "duplicateCheck": {},
+    "queue": []
+   },
+   "at": "2026-12-18T09:28:05.164Z",
+   "commit": "a964bfc0",
+   "attempts": 1
+  },
+  {
+   "stage": "PACK QA",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "No new pack waiting: the only PACK document in the Stage 2 folder, GDC-089 v4, was checked and reviewed on 17 December and is unchanged"
+   ],
+   "detail": null,
+   "at": "2026-12-18T09:28:18.864Z",
+   "commit": "a964bfc0",
+   "attempts": 1
+  },
+  {
+   "stage": "DRIVE SYNC",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "morning at c4f3bdaa: post register mirror BYTE IDENTICAL (next free number 131), start here TEXT IDENTICAL, old copies retitled ZZ SUPERSEDED. Manifest and handoffs unchanged and current. Approval sheet already current"
+   ],
+   "detail": null,
+   "at": "2026-12-18T09:30:12.949Z",
+   "commit": "c4f3bdaa",
+   "attempts": 1
+  },
+  {
+   "stage": "APPROVAL DESK",
+   "verdict": "PASS",
+   "by": "claude",
+   "reasons": [
+    "Unchanged: GDC-089 and GDC-107 READY FOR JUSTIN, 6 approved await posting links. Approval sheet current in Drive, desks not republished as nothing changed"
+   ],
+   "detail": null,
+   "at": "2026-12-18T09:30:13.026Z",
+   "commit": "c4f3bdaa",
+   "attempts": 1
+  },
+  {
+   "stage": "FLOW CHECK",
+   "verdict": "HOLD",
+   "by": "claude",
+   "reasons": [
+    "ChatGPT wrote no CANDIDATES document on 17 or 18 December (newest in the inbox is 2026-12-16) and no daily brief since 16 November is in the briefs folder, owner ChatGPT 08:00 task"
+   ],
+   "detail": null,
+   "at": "2026-12-18T09:30:23.962Z",
+   "commit": "c4f3bdaa",
+   "attempts": 1
+  }
+ ],
+ "updatedAt": "2026-12-18T09:30:23.990Z"
+}
