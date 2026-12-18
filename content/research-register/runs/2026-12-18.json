@@ -81,18 +81,6 @@
    "attempts": 1
   },
   {
-   "stage": "PACK QA",
-   "verdict": "SKIPPED",
-   "by": "claude",
-   "reasons": [
-    "No new pack waiting: the only PACK document in the Stage 2 folder, GDC-089 v4, was checked and reviewed on 17 December and is unchanged"
-   ],
-   "detail": null,
-   "at": "2026-12-18T09:28:18.864Z",
-   "commit": "a964bfc0",
-   "attempts": 1
-  },
-  {
    "stage": "DRIVE SYNC",
    "verdict": "PASS",
    "by": "claude",
@@ -127,7 +115,19 @@
    "at": "2026-12-18T09:30:23.962Z",
    "commit": "c4f3bdaa",
    "attempts": 1
+  },
+  {
+   "stage": "PACK QA",
+   "verdict": "SKIPPED",
+   "by": "claude",
+   "reasons": [
+    "Afternoon 18 Dec: no pack waiting. Only PACK document in Stage 2 is GDC-089 v4, checked 17 Dec and unchanged. ChatGPT's 11:00 write status says WHAT TO WRITE was Nothing, no packs created"
+   ],
+   "detail": null,
+   "at": "2026-12-18T13:22:40.480Z",
+   "commit": "9b027801",
+   "attempts": 2
   }
  ],
- "updatedAt": "2026-12-18T09:30:23.990Z"
+ "updatedAt": "2026-12-18T13:22:42.408Z"
 }
