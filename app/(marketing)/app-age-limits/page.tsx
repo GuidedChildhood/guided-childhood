@@ -220,7 +220,7 @@ export default function AppAgeLimits() {
           <section aria-labelledby="next" style={{ marginTop: '56px', background: 'var(--white)', border: '1.5px solid var(--border)', borderRadius: 'var(--radius-card)', padding: 'clamp(22px, 4vw, 32px)' }}>
             <h2 id="next" style={{ ...H2, margin: '0 0 10px' }}>The age is the start, not the answer</h2>
             <p style={P}>
-              A birthday tells you when a company will let your child sign up. It does not tell you whether they are ready, or what to set up before they start. Guided Childhood begins with your child&apos;s stage, and gives you a plan for the apps that come next, ten minutes a day from 4 to 16.
+              A birthday tells you when a company will let your child sign up. It does not tell you whether they are ready, or what to set up before they start. Guided Childhood begins with your child&apos;s stage, and gives you a plan for the apps that come next, ten minutes at a time from 4 to 16.
             </p>
             <Link href="/starter-pack" className="btn btn-gold" data-track="app-ages-cta" style={{ minHeight: '48px' }}>Find your child&apos;s stage</Link>
             <p style={{ ...SMALL, margin: '12px 0 0' }}>Three questions, no sign up.</p>

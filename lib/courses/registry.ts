@@ -152,7 +152,7 @@ export const COURSES: Course[] = [
           "This is the last email of the week.",
           "You now have a promise your child has heard out loud, three lines you wrote together, a place where the phone sleeps, and a child who can mute a group without leaving it. That is more of a plan than most of us had when the first phone arrived.",
           "The group chat is the first of these moments. The next ones are already on their way: the first game with strangers in it, the first account, the first time something they sent travels further than they meant.",
-          "That is what Guided Childhood is for. Ten minutes a day, you and your child together, working through what comes at their stage before it arrives. Your child earns stars for it. You get the words for each argument, and DiGi, our guide, for the questions that come up late at night.",
+          "That is what Guided Childhood is for. Ten minutes at a time, you and your child together, working through what comes at their stage before it arrives. Your child earns stars for it. You get the words for each argument, and DiGi, our guide, for the questions that come up late at night.",
           "If this week helped, your child's stage is where it carries on. If you would rather stop here, keep the three lines on the fridge. They will still work."
         ],
         "tonight": "read the three lines back together and ask your child whether any of them needs changing.",

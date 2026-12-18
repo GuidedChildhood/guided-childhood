@@ -1,4 +1,5 @@
 import { SITE_URL } from '@/lib/config/site'
+import { BRAND_PROFILES } from '@/lib/content/brand-profiles'
 import { GUIDES } from '@/lib/content/guides'
 import { listedTasters } from '@/lib/magnets/tasters'
 import { APPS } from '@/lib/app-safety/apps'
@@ -30,7 +31,7 @@ export function GET() {
   const lines = [
     '# Guided Childhood',
     '',
-    '> Guided Childhood helps UK parents get their children to sixteen ready for a phone and social media, ten minutes a day, with the parent and child working on it together instead of fighting about it. For families with children aged 4 to 16.',
+    '> Guided Childhood helps UK parents get their children ready for each step, their first phone whenever it comes and social media at 16, ten minutes at a time, with the parent and child working on it together instead of fighting about it. For families with children aged 4 to 16.',
     '',
     'Guided Childhood is not parental control software. It does not block or monitor. It gives a parent the words for the hard conversations, a plan for their child\'s age, and a daily check in that shows whether things are getting better. The approach is evidence led and calm: connection between parent and child is treated as the strongest protection, and advice is given as a pathway for a child\'s stage rather than a yes or no.',
     '',
@@ -82,10 +83,7 @@ export function GET() {
     '',
     '## Elsewhere',
     '',
-    '- Instagram: https://www.instagram.com/guidedchildhood/',
-    '- Facebook: https://www.facebook.com/Guidedchildhood',
-    '- LinkedIn: https://www.linkedin.com/company/116054379/',
-    '- LinkedIn newsletter, Guided Digital Childhood: https://www.linkedin.com/newsletters/guided-digital-childhood-7439250109919465472/',
+    ...BRAND_PROFILES.map(p => `- ${p.llms}: ${p.url}`),
     '- Founder, Justin Phillips: https://www.linkedin.com/in/justinphillipsuk/ and https://justiniphillips.substack.com/',
     '',
   ]

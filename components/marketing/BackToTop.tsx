@@ -31,6 +31,7 @@ export default function BackToTop() {
     <button
       type="button"
       aria-label="Back to top"
+      className="back-to-top"
       onClick={() => {
         const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
         window.scrollTo({ top: 0, behavior: reduced ? 'auto' : 'smooth' })

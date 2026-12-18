@@ -76,7 +76,7 @@ export default function ParentalControlsHub() {
       <section aria-labelledby="half" style={{ marginTop: '56px', background: 'var(--white)', border: '1.5px solid var(--border)', borderRadius: 'var(--radius-card)', padding: 'clamp(22px, 4vw, 32px)' }}>
         <h2 id="half" style={{ ...H2, margin: '0 0 10px' }}>The settings are half of it</h2>
         <p style={P}>
-          A setting carries out what you have agreed. The <Link href="/agreement" data-track="devices-hub-agreement" style={{ color: 'var(--ink)', textDecorationColor: 'var(--terracotta-dark)', textUnderlineOffset: '3px' }}>family agreement</Link>{' '}is where you agree it: when screens go off, where devices sleep, and what happens if something goes wrong online. Guided Childhood is the plan for all of it, ten minutes a day from 4 to 16.
+          A setting carries out what you have agreed. The <Link href="/agreement" data-track="devices-hub-agreement" style={{ color: 'var(--ink)', textDecorationColor: 'var(--terracotta-dark)', textUnderlineOffset: '3px' }}>family agreement</Link>{' '}is where you agree it: when screens go off, where devices sleep, and what happens if something goes wrong online. Guided Childhood is the plan for all of it, ten minutes at a time from 4 to 16.
         </p>
         <Link href="/starter-pack" className="btn btn-gold" data-track="devices-hub-cta" style={{ minHeight: '48px' }}>Find your child&apos;s stage</Link>
         <p style={{ ...SMALL, margin: '12px 0 0' }}>Three questions, no sign up.</p>

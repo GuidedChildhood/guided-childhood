@@ -83,7 +83,7 @@ export const WHY_IT_WORKS: { key: string; line: string }[] = [
   { key: 'repair', line: 'Repair over punishment. The minute after you lose it is the minute that teaches, and it is the one the scripts are written for.' },
   { key: 'plan', line: 'A plan beats a ban. Whatever the law does about phones, a child who reaches sixteen ready is the goal, and ready is built a day at a time.' },
   { key: 'evidence', line: 'Every nugget in these emails comes from a named source. If we cannot say who found it, we do not say it.' },
-  { key: 'small', line: 'Ten minutes a day, not a new regime. The families who get there are the ones who do the small thing on the ordinary days.' },
+  { key: 'small', line: 'Ten minutes at a time, not a new regime. The families who get there are the ones who do the small thing on the ordinary days.' },
 ]
 
 // ── FOR THE PARENT ───────────────────────────────────────────────────────────

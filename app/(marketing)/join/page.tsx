@@ -87,7 +87,7 @@ const FEATURES = [
     icon: '◔',
     title: 'Daily moments',
     desc: 'The friction points of the day: the morning routine, homework, the gaming handover, bedtime. The exact words for each one, and what your child is learning from the moment.',
-    tag: 'Five minutes a day',
+    tag: 'Ten minutes at a time',
     tagColor: 'var(--terracotta)',
     tagBg: 'var(--stage-2)',
   },
@@ -200,7 +200,7 @@ const TESTIMONIALS = [
 export const metadata: Metadata = pageMetadata({
   title: 'Join Guided Childhood: plans from age 4 to 16',
   absoluteTitle: true,
-  description: 'Five minutes a day, from age 4 to 16: the exact words for tonight\'s argument, a plan for the day the phone arrives, and your child\'s own app. Start with the free stage check.',
+  description: 'Ten minutes at a time, from age 4 to 16: the exact words for tonight\'s argument, a plan for the day the phone arrives, and your child\'s own app. Start with the free stage check.',
   path: '/join',
 })
 
@@ -275,7 +275,7 @@ export default async function JoinPage() {
           </h1>
 
           <p style={{ fontSize: 'clamp(.98rem, 1.6vw, 1.12rem)', color: 'var(--ink-soft)', lineHeight: 1.88, maxWidth: '620px', margin: '0 auto 36px' }}>
-            Five minutes a day, from age 4 to 16. You get the exact words for tonight&apos;s argument, a plan for the day the phone arrives, and DiGi at 11pm when it all kicks off. Your child takes part too, with their own app and their own stars, so it stops being you against them.
+            Ten minutes at a time, from age 4 to 16. You get the exact words for tonight&apos;s argument, a plan for the day the phone arrives, and DiGi at 11pm when it all kicks off. Your child takes part too, with their own app and their own stars, so it stops being you against them.
           </p>
 
           <div style={{ display: 'flex', gap: '12px', justifyContent: 'center', flexWrap: 'wrap', marginBottom: '20px' }}>

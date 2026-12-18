@@ -225,6 +225,7 @@
   --radius-btn:   16px;
   --radius-card:  20px;
   --radius-tile:  14px;
+  --radius-device: 28px;  /* every phone frame on a marketing page, one radius for all of them */
   --edge:         2px solid var(--ink);
   --lift:         0 4px 0 var(--ink);
   --lift-deep:    0 5px 0 var(--ink);
@@ -380,7 +381,7 @@ h3 { font-size: clamp(1.2rem, 2vw, 1.5rem); }
   font-family: var(--font-mono);
   font-size: 0.6875rem;
   font-weight: 600;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--ink-muted);
 }
@@ -424,6 +425,23 @@ h3 { font-size: clamp(1.2rem, 2vw, 1.5rem); }
 }
 .btn:hover  { transform: translateY(-1px); box-shadow: 0 5px 0 var(--terracotta-dark); }
 .btn:active { transform: translateY(2px);  box-shadow: 0 2px 0 var(--terracotta-dark); }
+
+/* The one large size, for the main action in a section (homepage finish,
+   17 December 2026). One class instead of a padding and a font size typed
+   inline on every button, which had left the homepage with four sizes. */
+.btn-lg { font-size: var(--text-md); padding: 16px 32px; min-height: 52px; }
+
+/* The one secondary button: white, a 1px hairline, no ledge, so it never
+   competes with the butter action beside it. */
+.btn-secondary {
+  display: inline-flex; align-items: center; justify-content: center;
+  background: var(--white); color: var(--ink);
+  border: 1px solid var(--border); border-radius: var(--radius-btn);
+  font-family: var(--font-body); font-weight: 700; font-size: var(--text-md);
+  padding: 15px 31px; min-height: 52px; text-decoration: none; cursor: pointer;
+  transition: background var(--dur-press), border-color var(--dur-press);
+}
+.btn-secondary:hover { background: var(--cream); border-color: var(--ink-light); }
 
 /* variant aliases — all butter gold */
 .btn-gold, .btn-green, .btn-coral {

@@ -495,8 +495,8 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
               // rules say when, we say how to get ready for it. The younger
               // stages still hear about now first, never a teen product.
               : stage.id <= 2
-                ? 'Ten minutes a day, together, from now to 16. Start small, while habits are still forming.'
-                : 'From 26 May 2027, social media waits until 16. This gets them ready for the day it opens, ten minutes a day, together.'}
+                ? 'Ten minutes at a time, together, from now to 16. Start small, while habits are still forming.'
+                : 'From 26 May 2027, social media waits until 16. This gets them ready for the day it opens, ten minutes at a time, together.'}
           </p>
           {/* ── THE REVEAL, ABOVE THE FOLD (12 December 2026) ─────────────
               Justin: the first page they see must be really clear, solve
