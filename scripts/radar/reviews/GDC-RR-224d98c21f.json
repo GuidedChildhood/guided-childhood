@@ -1,0 +1,81 @@
+{
+  "studyId": "GDC-RR-224d98c21f",
+  "reviewedAt": "2026-12-18T09:25:57Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 18 December 2026",
+  "verdict": "REJECT",
+  "editorialPriority": "LOW",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "verifiedStatistics": [
+    "214 platforms, 108 on Facebook (50.5 percent), 57 on Instagram (26.6 percent)",
+    "age checks absent on 79.8 percent of platforms",
+    "three test purchasing attempts"
+  ],
+  "recommendedPlatforms": [],
+  "storedAt": "scripts/radar/reviews/GDC-RR-224d98c21f.json",
+  "reviewBasis": "The full Research Square preprint page at doi.org/10.21203/rs.3.rs-11672645/v1 was fetched in this run: abstract, methods, results and the limitations paragraph. It is a preprint, shown as under review and not peer reviewed by a journal.",
+  "claims": [
+    {
+      "claim": "214 online platforms selling prohibited tobacco products in Sri Lanka were found between January and April 2026, 108 (50.5 percent) on Facebook and 57 (26.6 percent) on Instagram.",
+      "status": "VERIFIED",
+      "basis": "Abstract, Results, as stated in the preprint."
+    },
+    {
+      "claim": "Basic age checks were absent on 79.8 percent of platforms.",
+      "status": "VERIFIED",
+      "basis": "Abstract, Results. Denominator is the 214 platforms found."
+    },
+    {
+      "claim": "Products are easily accessible to minors.",
+      "status": "QUALIFIED",
+      "basis": "Stated in the Conclusions. The study ran three test purchases and recorded whether an age check was asked. It did not measure what minors actually buy."
+    }
+  ],
+  "limitations": [
+    "Preprint, not peer reviewed.",
+    "Sri Lanka only, so it says nothing about UK children.",
+    "The authors say the search results are shaped by platform algorithms and may carry selection bias.",
+    "It counts sellers and listings, not children exposed or harmed."
+  ],
+  "contradictoryEvidence": [
+    "The authors' own limitations paragraph names selection bias from platform search algorithms."
+  ],
+  "whatThisDoesNotProve": [
+    "That minors in the UK can buy vapes on social media.",
+    "How many children buy or use these products.",
+    "Anything about our lessons or product."
+  ],
+  "mediaMisrepresentation": "Not searched. The likely misreading is that most vape sellers on Instagram sell to children, which the study did not measure.",
+  "gdcBeliefs": [
+    "Evidence or silence: wrong country, unreviewed preprint, so we stay quiet."
+  ],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "evidenceConfidence": "HIGH that the preprint says what is written here. LOW as a GDC story: wrong country, unreviewed, and about tobacco retail.",
+  "urgency": "None. Rejected.",
+  "recommendedAudience": "Nobody.",
+  "unresolvedQuestions": [
+    "Is there peer reviewed UK evidence on vape sales to under 18s through social media? Not for this record."
+  ],
+  "verification": {
+    "originalSource": "The Research Square preprint page, fetched in this run, abstract, methods, results and limitations read. The platform marks it Under Review, version 1.",
+    "publicationDate": "Posted 24 November 2026 as version 1, which matches Crossref in the stored record.",
+    "statisticsAndDenominators": "214 platforms is the denominator for the shares: Facebook 108 (50.5 percent), Instagram 57 (26.6 percent), age checks absent on 79.8 percent. Product shares use the same 214.",
+    "sampleAndPopulation": "Online sellers found by keyword search in Sri Lanka from January to April 2026. No children were studied.",
+    "researchDesign": "Cross sectional descriptive content analysis of platforms, with three test purchases.",
+    "correlationOrCausation": "Descriptive only. It makes no causal claim and none should be added.",
+    "counterEvidence": "No outside search was run for this record. The authors' own limitation is selection bias from platform search algorithms.",
+    "strongestObjection": "A careful sceptic would say it counts seller listings in one country from an unreviewed preprint, which cannot show what any child can buy or does buy.",
+    "practicalImplications": "Nothing for a UK parent or our lessons can safely be drawn. Platform age checks being weak is a point we do not need this study to make.",
+    "claimsNotToMake": "Do not say UK children can buy vapes on Instagram, quote 79.8 percent as a UK figure, or claim any outcome for a child."
+  },
+  "notQuotable": [
+    "Any figure applied to UK children",
+    "That minors buy these products at any rate"
+  ]
+}

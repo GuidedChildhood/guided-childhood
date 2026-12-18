@@ -13176,7 +13176,7 @@
    "foundBy": [
     "europepmc"
    ],
-   "status": "VERIFIED",
+   "status": "HOLD",
    "relevanceScore": 8,
    "relevanceBand": "ADJACENT",
    "relevanceParts": {
@@ -13195,11 +13195,11 @@
     "until": "2026-11-26"
    },
    "studyId": "GDC-RR-a24d04f9b9",
-   "version": 3,
+   "version": 6,
    "firstFound": "2026-11-25T09:33:09.774Z",
-   "lastChecked": "2026-11-26T09:30:28.523Z",
-   "changeReason": "discovery run, streams 01,04,07,22",
-   "changedBy": "radar:discover",
+   "lastChecked": "2026-12-18T09:27:57.387Z",
+   "changeReason": "REVIEW: PASS",
+   "changedBy": "radar:pipeline",
    "dossier": {
     "studyId": "GDC-RR-a24d04f9b9",
     "checkedAt": "2026-11-25T09:33:10.896Z",
@@ -13257,7 +13257,102 @@
     "citedBy": 0,
     "automaticVerdict": "RECORD CONFIRMED"
    },
-   "claudeStatus": "PENDING"
+   "claudeStatus": "CLAUDE REVIEWED",
+   "gate": {
+    "verdict": "PASS",
+    "stage": "REVIEW",
+    "reasons": [],
+    "at": "2026-12-18T09:27:57.381Z"
+   },
+   "claudeReview": {
+    "studyId": "GDC-RR-a24d04f9b9",
+    "reviewedAt": "2026-12-18T09:25:57Z",
+    "reviewedBy": "Claude Code, scheduled morning run, 18 December 2026",
+    "verdict": "HOLD",
+    "editorialPriority": "LOW",
+    "proposedTitle": null,
+    "proposedAngle": null,
+    "verifiedStatistics": [
+     "27,588 children aged 7 to 18, Henan, China",
+     "prevalence 27.3 percent (weighted 26.8 percent, 95 percent CI 26.2 to 27.4)",
+     "screen time over 2 hours a day, OR 3.67 (2.42 to 5.58)",
+     "very short sleep, OR 3.28 (2.34 to 4.59)"
+    ],
+    "recommendedPlatforms": [],
+    "storedAt": "scripts/radar/reviews/GDC-RR-a24d04f9b9.json",
+    "reviewBasis": "The full Research Square preprint page at doi.org/10.21203/rs.3.rs-11452625/v1 was fetched in this run: abstract, methods and results. It is a preprint and not peer reviewed. The cleared figures below are the ones in the abstract, read on that page.",
+    "claims": [
+     {
+      "claim": "27,588 children and adolescents aged 7 to 18 in Henan, China, were surveyed in 200 schools by stratified multistage cluster sampling.",
+      "status": "VERIFIED",
+      "basis": "Abstract, Methods."
+     },
+     {
+      "claim": "Overweight or obesity prevalence was 27.3 percent (weighted 26.8 percent, 95 percent CI 26.2 to 27.4).",
+      "status": "VERIFIED",
+      "basis": "Abstract, Results."
+     },
+     {
+      "claim": "Screen time over 2 hours a day was associated with overweight or obesity, OR 3.67 (2.42 to 5.58).",
+      "status": "QUALIFIED",
+      "basis": "Abstract. A cross sectional association among other predictors, with E values of 1.96 to 3.24 given by the authors, and the authors state the results do not support causal claims."
+     },
+     {
+      "claim": "Sleep duration outranks maternal BMI as a predictor.",
+      "status": "UNSUPPORTED",
+      "basis": "The authors report the difference was small and statistically indistinguishable (0.014, 95 percent CI minus 0.006 to 0.034), and the ranking was unstable."
+     }
+    ],
+    "limitations": [
+     "Preprint, not peer reviewed.",
+     "Cross sectional, one province in China, not UK children.",
+     "Outcome is weight status, which is outside our lane (habits, readiness and connection, not body measures).",
+     "Screen time was one predictor in a machine learning ranking, and the authors say the rankings support risk stratification, not causal or intervention claims."
+    ],
+    "contradictoryEvidence": [
+     "Large UK and international studies on screen time and weight give mixed and smaller associations than an odds ratio of 3.67, so this figure should not be quoted without them. None were searched in this run."
+    ],
+    "whatThisDoesNotProve": [
+     "That screen time causes overweight or obesity.",
+     "Anything about UK children.",
+     "Anything about our product or lessons."
+    ],
+    "mediaMisrepresentation": "Not searched. The likely misreading is 'screens triple the chance a child is overweight', which the design cannot support.",
+    "gdcBeliefs": [
+     "Evidence or silence: unreviewed and off lane, so we stay quiet."
+    ],
+    "productImplications": {
+     "digitalPathwayOS": "No change.",
+     "schoolLesson": "No change.",
+     "parentTool": "No change.",
+     "digi": "No change.",
+     "historyChecker": "No change."
+    },
+    "evidenceConfidence": "HIGH that the preprint says what is written here. LOW as a GDC story: unreviewed, one Chinese province, and a body weight outcome.",
+    "urgency": "None. Held.",
+    "recommendedAudience": "Nobody.",
+    "unresolvedQuestions": [
+     "Is there a peer reviewed UK study on screen time, sleep and weight in children that says the same, so we do not lean on a preprint?"
+    ],
+    "verification": {
+     "originalSource": "The Research Square preprint page, fetched in this run: abstract, methods and results read. Marked as a preprint, not peer reviewed by a journal.",
+     "publicationDate": "Posted 23 November 2026 as version 1, matching Crossref in the stored record.",
+     "statisticsAndDenominators": "N is 27,588 children aged 7 to 18. Prevalence 27.3 percent (weighted 26.8 percent, 95 percent CI 26.2 to 27.4). Odds ratios: very short sleep 3.28, screen time over 2 hours 3.67, maternal obesity 2.87, each with its interval in the abstract.",
+     "sampleAndPopulation": "Children and adolescents aged 7 to 18 in 200 schools across 20 cities in Henan, China, by stratified multistage cluster sampling. Not UK, not representative of UK children.",
+     "researchDesign": "Cross sectional survey analysed with machine learning ranking (CatBoost best, AUC 0.801) and logistic regression with E values. It describes one moment and cannot show cause.",
+     "correlationOrCausation": "Association only. The authors state the rankings support risk stratification, not causal or intervention priority claims. Copy would say 'linked with', never 'causes'.",
+     "counterEvidence": "No outside search was run in this run, so the wider screen time and weight literature is not weighed. The authors' own finding that sleep and maternal BMI could not be ranked is internal counter evidence to any headline ranking.",
+     "strongestObjection": "A careful sceptic would say an unreviewed preprint from one Chinese province, with a self reported screen time item, cannot say anything about UK children or about cause.",
+     "practicalImplications": "Nothing for a parent of a child aged 4 to 16 can safely be drawn. At most it points the same way as sleep guidance we already teach from better evidence.",
+     "claimsNotToMake": "Do not say screen time causes obesity, quote 3.67 as a UK or general figure, rank sleep above anything, or claim any outcome for a child."
+    },
+    "notQuotable": [
+     "That screen time causes overweight",
+     "3.67 as a general odds ratio",
+     "Sleep outranks maternal BMI"
+    ]
+   },
+   "editorialPriority": "LOW"
   },
   "GDC-RR-c81d77aa2e": {
    "title": "Young People’s Work Attitudes in Russia and China: A Cross‑Cultural Analysis",
@@ -14496,7 +14591,7 @@
    "foundBy": [
     "europepmc"
    ],
-   "status": "VERIFIED",
+   "status": "REJECTED",
    "relevanceScore": 10,
    "relevanceBand": "ADJACENT",
    "relevanceParts": {
@@ -14514,11 +14609,11 @@
     "until": "2026-11-27"
    },
    "studyId": "GDC-RR-224d98c21f",
-   "version": 4,
+   "version": 7,
    "firstFound": "2026-11-25T09:33:09.884Z",
-   "lastChecked": "2026-11-27T09:29:27.505Z",
-   "changeReason": "discovery run, streams 17,23",
-   "changedBy": "radar:discover",
+   "lastChecked": "2026-12-18T09:27:57.294Z",
+   "changeReason": "REVIEW: PASS",
+   "changedBy": "radar:pipeline",
    "dossier": {
     "studyId": "GDC-RR-224d98c21f",
     "checkedAt": "2026-11-25T09:33:10.639Z",
@@ -14586,7 +14681,95 @@
     "citedBy": 0,
     "automaticVerdict": "RECORD CONFIRMED"
    },
-   "claudeStatus": "PENDING"
+   "claudeStatus": "CLAUDE REVIEWED",
+   "gate": {
+    "verdict": "PASS",
+    "stage": "REVIEW",
+    "reasons": [],
+    "at": "2026-12-18T09:27:57.287Z"
+   },
+   "claudeReview": {
+    "studyId": "GDC-RR-224d98c21f",
+    "reviewedAt": "2026-12-18T09:25:57Z",
+    "reviewedBy": "Claude Code, scheduled morning run, 18 December 2026",
+    "verdict": "REJECT",
+    "editorialPriority": "LOW",
+    "proposedTitle": null,
+    "proposedAngle": null,
+    "verifiedStatistics": [
+     "214 platforms, 108 on Facebook (50.5 percent), 57 on Instagram (26.6 percent)",
+     "age checks absent on 79.8 percent of platforms",
+     "three test purchasing attempts"
+    ],
+    "recommendedPlatforms": [],
+    "storedAt": "scripts/radar/reviews/GDC-RR-224d98c21f.json",
+    "reviewBasis": "The full Research Square preprint page at doi.org/10.21203/rs.3.rs-11672645/v1 was fetched in this run: abstract, methods, results and the limitations paragraph. It is a preprint, shown as under review and not peer reviewed by a journal.",
+    "claims": [
+     {
+      "claim": "214 online platforms selling prohibited tobacco products in Sri Lanka were found between January and April 2026, 108 (50.5 percent) on Facebook and 57 (26.6 percent) on Instagram.",
+      "status": "VERIFIED",
+      "basis": "Abstract, Results, as stated in the preprint."
+     },
+     {
+      "claim": "Basic age checks were absent on 79.8 percent of platforms.",
+      "status": "VERIFIED",
+      "basis": "Abstract, Results. Denominator is the 214 platforms found."
+     },
+     {
+      "claim": "Products are easily accessible to minors.",
+      "status": "QUALIFIED",
+      "basis": "Stated in the Conclusions. The study ran three test purchases and recorded whether an age check was asked. It did not measure what minors actually buy."
+     }
+    ],
+    "limitations": [
+     "Preprint, not peer reviewed.",
+     "Sri Lanka only, so it says nothing about UK children.",
+     "The authors say the search results are shaped by platform algorithms and may carry selection bias.",
+     "It counts sellers and listings, not children exposed or harmed."
+    ],
+    "contradictoryEvidence": [
+     "The authors' own limitations paragraph names selection bias from platform search algorithms."
+    ],
+    "whatThisDoesNotProve": [
+     "That minors in the UK can buy vapes on social media.",
+     "How many children buy or use these products.",
+     "Anything about our lessons or product."
+    ],
+    "mediaMisrepresentation": "Not searched. The likely misreading is that most vape sellers on Instagram sell to children, which the study did not measure.",
+    "gdcBeliefs": [
+     "Evidence or silence: wrong country, unreviewed preprint, so we stay quiet."
+    ],
+    "productImplications": {
+     "digitalPathwayOS": "No change.",
+     "schoolLesson": "No change.",
+     "parentTool": "No change.",
+     "digi": "No change.",
+     "historyChecker": "No change."
+    },
+    "evidenceConfidence": "HIGH that the preprint says what is written here. LOW as a GDC story: wrong country, unreviewed, and about tobacco retail.",
+    "urgency": "None. Rejected.",
+    "recommendedAudience": "Nobody.",
+    "unresolvedQuestions": [
+     "Is there peer reviewed UK evidence on vape sales to under 18s through social media? Not for this record."
+    ],
+    "verification": {
+     "originalSource": "The Research Square preprint page, fetched in this run, abstract, methods, results and limitations read. The platform marks it Under Review, version 1.",
+     "publicationDate": "Posted 24 November 2026 as version 1, which matches Crossref in the stored record.",
+     "statisticsAndDenominators": "214 platforms is the denominator for the shares: Facebook 108 (50.5 percent), Instagram 57 (26.6 percent), age checks absent on 79.8 percent. Product shares use the same 214.",
+     "sampleAndPopulation": "Online sellers found by keyword search in Sri Lanka from January to April 2026. No children were studied.",
+     "researchDesign": "Cross sectional descriptive content analysis of platforms, with three test purchases.",
+     "correlationOrCausation": "Descriptive only. It makes no causal claim and none should be added.",
+     "counterEvidence": "No outside search was run for this record. The authors' own limitation is selection bias from platform search algorithms.",
+     "strongestObjection": "A careful sceptic would say it counts seller listings in one country from an unreviewed preprint, which cannot show what any child can buy or does buy.",
+     "practicalImplications": "Nothing for a UK parent or our lessons can safely be drawn. Platform age checks being weak is a point we do not need this study to make.",
+     "claimsNotToMake": "Do not say UK children can buy vapes on Instagram, quote 79.8 percent as a UK figure, or claim any outcome for a child."
+    },
+    "notQuotable": [
+     "Any figure applied to UK children",
+     "That minors buy these products at any rate"
+    ]
+   },
+   "editorialPriority": "LOW"
   },
   "GDC-RR-b8288ca73d": {
    "title": "Violent Innocence: The Discursive Production of Dangerous Children in Justifications for Seclusion Rooms",
@@ -15504,7 +15687,7 @@
    "foundBy": [
     "europepmc"
    ],
-   "status": "VERIFIED",
+   "status": "REJECTED",
    "relevanceScore": 11,
    "relevanceBand": "ADJACENT",
    "relevanceParts": {
@@ -15524,11 +15707,11 @@
     "until": "2026-11-27"
    },
    "studyId": "GDC-RR-010ddbeba6",
-   "version": 3,
+   "version": 6,
    "firstFound": "2026-11-26T09:30:28.501Z",
-   "lastChecked": "2026-11-27T09:29:27.330Z",
-   "changeReason": "discovery run, streams 01,03,08,09,20,22",
-   "changedBy": "radar:discover",
+   "lastChecked": "2026-12-18T09:27:57.202Z",
+   "changeReason": "REVIEW: PASS",
+   "changedBy": "radar:pipeline",
    "dossier": {
     "studyId": "GDC-RR-010ddbeba6",
     "checkedAt": "2026-11-26T09:30:29.411Z",
@@ -15585,7 +15768,85 @@
     "citedBy": 0,
     "automaticVerdict": "RECORD CONFIRMED"
    },
-   "claudeStatus": "PENDING"
+   "claudeStatus": "CLAUDE REVIEWED",
+   "gate": {
+    "verdict": "PASS",
+    "stage": "REVIEW",
+    "reasons": [],
+    "at": "2026-12-18T09:27:57.195Z"
+   },
+   "claudeReview": {
+    "studyId": "GDC-RR-010ddbeba6",
+    "reviewedAt": "2026-12-18T09:25:57Z",
+    "reviewedBy": "Claude Code, scheduled morning run, 18 December 2026",
+    "verdict": "REJECT",
+    "editorialPriority": "LOW",
+    "proposedTitle": null,
+    "proposedAngle": null,
+    "verifiedStatistics": [
+     "6 research teams, 12 individuals, interviews June to September 2025"
+    ],
+    "recommendedPlatforms": [],
+    "storedAt": "scripts/radar/reviews/GDC-RR-010ddbeba6.json",
+    "reviewBasis": "The stored Europe PMC abstract was checked in this run against Crossref (DOI 10.2196/96675, online 24 November 2026, Journal of Medical Internet Research, title matches). The journal page and the full text did not load from this session, so the claims were checked against the abstract only. The paper is about researchers, not children.",
+    "claims": [
+     {
+      "claim": "Six UK research teams (12 people) who had met fraudulent participants in remote studies were interviewed between June and September 2025.",
+      "status": "VERIFIED",
+      "basis": "Abstract, Methods."
+     },
+     {
+      "claim": "Fraud looks different depending on study design, recruitment and population, and one size fits all detection does not work.",
+      "status": "VERIFIED",
+      "basis": "Abstract, Results and Conclusions. A qualitative theme from 12 people, not a measured rate."
+     }
+    ],
+    "limitations": [
+     "Abstract only, the full text was not reachable.",
+     "Qualitative, 12 people, purposively selected.",
+     "About research methods, nothing about what children do online."
+    ],
+    "contradictoryEvidence": [
+     "None needed. The paper makes no claim about children's digital lives."
+    ],
+    "whatThisDoesNotProve": [
+     "Anything about how often children or teenagers fake answers online.",
+     "Anything about our product or what we teach."
+    ],
+    "mediaMisrepresentation": "Not searched. No reading of this paper would support a headline about children.",
+    "gdcBeliefs": [
+     "Evidence or silence: nothing here touches a child, so we stay quiet."
+    ],
+    "productImplications": {
+     "digitalPathwayOS": "No change.",
+     "schoolLesson": "No change.",
+     "parentTool": "No change.",
+     "digi": "No change.",
+     "historyChecker": "No change."
+    },
+    "evidenceConfidence": "HIGH that the abstract says what is written here. NONE as a GDC story.",
+    "urgency": "None. Rejected.",
+    "recommendedAudience": "Nobody.",
+    "unresolvedQuestions": [
+     "Is there any child facing finding in this paper? None in the abstract."
+    ],
+    "verification": {
+     "originalSource": "Crossref record for DOI 10.2196/96675 read in this run, which agrees with the stored Europe PMC abstract. The journal page and full text did not load, so only the abstract was read.",
+     "publicationDate": "Published online 24 November 2026 according to Crossref, which matches the stored record.",
+     "statisticsAndDenominators": "The only numbers are the sample: 6 teams and 12 individuals. There are no rates and no denominators to quote.",
+     "sampleAndPopulation": "Twelve UK researchers from six teams who had met fraudulent participants between 2009 and 2026. The people studied are researchers, not children or parents.",
+     "researchDesign": "Exploratory qualitative study with semistructured interviews and open questionnaires, analysed by reflexive thematic analysis.",
+     "correlationOrCausation": "No causal claim is made or needed. It reports how researchers described a problem in their work.",
+     "counterEvidence": "No outside search was run for this record. It has no empirical claim about children that could be contradicted.",
+     "strongestObjection": "A careful sceptic would say twelve self selected researchers describing their own studies is an account of experience, not evidence of how common fraud is.",
+     "practicalImplications": "None for a parent of a child aged 4 to 16 and none for our lessons or product.",
+     "claimsNotToMake": "Do not say children or teenagers fake survey answers, quote any rate of online research fraud, or use this paper as evidence for anything we sell."
+    },
+    "notQuotable": [
+     "Any claim about children, parents or online safety"
+    ]
+   },
+   "editorialPriority": "LOW"
   },
   "GDC-RR-6893dafa4d": {
    "title": "Alzheimer Disease and Related Dementias Caregiver Burden on Reddit: Large Language Model-Assisted Measurement Study.",
@@ -29764,13 +30025,13 @@
     "uk": []
    },
    "windowSearched": {
-    "since": "2026-12-14",
-    "until": "2026-12-17"
+    "since": "2026-12-15",
+    "until": "2026-12-18"
    },
    "studyId": "GDC-RR-7cc62f11d5",
-   "version": 4,
+   "version": 5,
    "firstFound": "2026-12-15T09:30:29.725Z",
-   "lastChecked": "2026-12-17T09:26:47.716Z",
+   "lastChecked": "2026-12-18T09:26:15.497Z",
    "changeReason": "discovery run, streams 03,22",
    "changedBy": "radar:discover",
    "dossier": {
@@ -31992,13 +32253,13 @@
     "uk": []
    },
    "windowSearched": {
-    "since": "2026-12-14",
-    "until": "2026-12-17"
+    "since": "2026-12-15",
+    "until": "2026-12-18"
    },
    "studyId": "GDC-RR-3db449f942",
-   "version": 3,
+   "version": 4,
    "firstFound": "2026-12-16T09:32:21.512Z",
-   "lastChecked": "2026-12-17T09:26:47.886Z",
+   "lastChecked": "2026-12-18T09:26:15.607Z",
    "changeReason": "discovery run, streams 11",
    "changedBy": "radar:discover",
    "dossier": {
@@ -32528,13 +32789,13 @@
     ]
    },
    "windowSearched": {
-    "since": "2026-12-14",
-    "until": "2026-12-17"
+    "since": "2026-12-15",
+    "until": "2026-12-18"
    },
    "studyId": "GDC-RR-44768162d4",
-   "version": 1,
+   "version": 2,
    "firstFound": "2026-12-17T09:26:47.686Z",
-   "lastChecked": "2026-12-17T09:26:47.686Z",
+   "lastChecked": "2026-12-18T09:26:15.473Z",
    "changeReason": "discovery run, streams 03",
    "changedBy": "radar:discover"
   },
@@ -32794,15 +33055,15 @@
     ]
    },
    "windowSearched": {
-    "since": "2026-12-14",
-    "until": "2026-12-17"
+    "since": "2026-12-15",
+    "until": "2026-12-18"
    },
    "studyId": "GDC-RR-71c1665ee6",
-   "version": 2,
+   "version": 3,
    "firstFound": "2026-12-17T09:26:47.831Z",
-   "lastChecked": "2026-12-17T09:26:48.373Z",
-   "changeReason": "automatic dossier: RECORD CONFIRMED",
-   "changedBy": "radar:dossier",
+   "lastChecked": "2026-12-18T09:26:15.584Z",
+   "changeReason": "discovery run, streams 07,22",
+   "changedBy": "radar:discover",
    "dossier": {
     "studyId": "GDC-RR-71c1665ee6",
     "checkedAt": "2026-12-17T09:26:48.231Z",
@@ -33143,13 +33404,13 @@
     "uk": []
    },
    "windowSearched": {
-    "since": "2026-12-14",
-    "until": "2026-12-17"
+    "since": "2026-12-15",
+    "until": "2026-12-18"
    },
    "studyId": "GDC-RR-704f240893",
-   "version": 1,
+   "version": 2,
    "firstFound": "2026-12-17T09:26:47.939Z",
-   "lastChecked": "2026-12-17T09:26:47.939Z",
+   "lastChecked": "2026-12-18T09:26:15.618Z",
    "changeReason": "discovery run, streams 19,22,23",
    "changedBy": "radar:discover"
   },
@@ -33182,13 +33443,13 @@
     "uk": []
    },
    "windowSearched": {
-    "since": "2026-12-14",
-    "until": "2026-12-17"
+    "since": "2026-12-15",
+    "until": "2026-12-18"
    },
    "studyId": "GDC-RR-c27a7d90b5",
-   "version": 1,
+   "version": 2,
    "firstFound": "2026-12-17T09:26:47.973Z",
-   "lastChecked": "2026-12-17T09:26:47.973Z",
+   "lastChecked": "2026-12-18T09:26:15.629Z",
    "changeReason": "discovery run, streams 02",
    "changedBy": "radar:discover"
   },
@@ -33235,6 +33496,327 @@
    "firstFound": "2026-12-17T09:26:47.992Z",
    "lastChecked": "2026-12-17T09:26:47.992Z",
    "changeReason": "discovery run, streams 03,08,16,21,22",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-d34e5e63db": {
+   "title": "After-hours online parent–teacher communication, work-related burnout, and sleep quality among preschool teachers: a cross-sectional study of indirect associations through work-to-family conflict",
+   "doi": "10.3389/fpubh.2026.2039724",
+   "pmid": null,
+   "url": "https://doi.org/10.3389/fpubh.2026.2039724",
+   "journal": "Frontiers in Public Health",
+   "published": "2026-12-18",
+   "authors": "Xiaofan Wang, Chengzhao Li",
+   "abstract": "Introduction Digital platforms have made communication between preschools and families more efficient, yet parent messages that continue beyond regular hours may intrude on teachers' family and recovery time. This study examined associations of after-hours online parent-teacher communication (AHC) with work-related burnout and sleep quality, tested work-to-family conflict (WFC) as a statistical mediator, and explored perceived organizational support (POS) as a first-stage moderator. Methods A cross-sectional online survey was conducted among preschool teachers in China. Of 492 questionnaires received, 438 passed quality screening. Measures included a contextualized after-hours work-related smartphone-use scale, the work-to-family conflict scale, the perceived organizational support scale, the work-related subscale of the Copenhagen Burnout Inventory, and the Pittsburgh Sleep Quality Index (PSQI). Analyses used IBM SPSS Statistics 27 and PROCESS v5, with heteroskedasticity-consistent type 3 (HC3) robust standard errors and 5,000 bootstrap samples. Results After-hours communication was positively associated with work-related burnout (B = 7.367, 95% CI [5.911, 8.822]) and PSQI scores (B = 0.707, 95% CI [0.401, 1.013]). Indirect effects through work-to-family conflict were 2.949 for burnout (95% bootstrap CI [2.100, 3.866]) and 0.301 for PSQI scores (95% bootstrap CI [0.155, 0.462]). Perceived organizational support was associated with less work-to-family conflict, but its interaction with after-hours communication was nonsignificant ( p = 0.465), and both indices of moderated mediation included zero. Discussion After-hours online parent-teacher communication was associated with greater burnout and poorer sleep quality, partly through its statistical association with work-to-family conflict. General organizational support showed a favorable main association but no clear buffering effect. Future research should test whether explicit response windows, reasonable turnaround times for nonurgent messages, and demand-specific digital-boundary policies reduce these associations.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "04",
+    "08",
+    "19",
+    "23"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "VERIFIED",
+   "relevanceScore": 6,
+   "relevanceBand": "ADJACENT",
+   "relevanceParts": {
+    "core": [
+     "+4 \\bsmartphone|mobile phone\\b",
+     "+2 \\bsleep\\b"
+    ],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-15",
+    "until": "2026-12-18"
+   },
+   "studyId": "GDC-RR-d34e5e63db",
+   "version": 2,
+   "firstFound": "2026-12-18T09:26:15.514Z",
+   "lastChecked": "2026-12-18T09:26:15.932Z",
+   "changeReason": "automatic dossier: RECORD CONFIRMED",
+   "changedBy": "radar:dossier",
+   "dossier": {
+    "studyId": "GDC-RR-d34e5e63db",
+    "checkedAt": "2026-12-18T09:26:15.802Z",
+    "doi": "10.3389/fpubh.2026.2039724",
+    "doiResolves": true,
+    "canonicalTitle": "After-hours online parent–teacher communication, work-related burnout, and sleep quality among preschool teachers: a cross-sectional study of indirect associations through work-to-family conflict",
+    "indexedDate": "2026-12-18",
+    "crossrefOnlineDate": "2026-12-18",
+    "datesAgree": true,
+    "peerReviewed": true,
+    "isPreprint": false,
+    "journal": "Frontiers in Public Health",
+    "sampleSize": null,
+    "ageRange": "not stated, described as preschool",
+    "country": "China",
+    "design": "cross-sectional",
+    "followUp": null,
+    "exposureStated": null,
+    "statistics": {
+     "hasConfidenceInterval": true,
+     "hasPValue": true,
+     "hasEffectSize": false,
+     "hasAbsoluteRisk": false,
+     "quotedNumbers": [
+      "95%"
+     ]
+    },
+    "limitationsStated": false,
+    "attritionStated": false,
+    "funding": [],
+    "conflictsStated": false,
+    "preregistered": false,
+    "abstractClaimsCause": false,
+    "abstractHedges": true,
+    "abstractAvailable": true,
+    "fullTextChecked": false,
+    "automaticChecks": [
+     "DOI resolved through Crossref",
+     "a dated, identifiable primary record exists"
+    ],
+    "requiresClaude": [
+     "C. whether the causal inference is justified",
+     "D. the strongest contradictory or null study",
+     "E. whether media coverage overstates the finding",
+     "G. UK relevance, policy status and safeguarding implications",
+     "H. a claim by claim VERIFIED / QUALIFIED / UNSUPPORTED / REQUIRES SOURCE verdict"
+    ],
+    "claudeStatus": "PENDING",
+    "notes": [
+     "sample size not extractable: do not quote an N",
+     "no effect size found in the available text: do not describe the size of the finding"
+    ],
+    "citedBy": 0,
+    "automaticVerdict": "RECORD CONFIRMED"
+   },
+   "claudeStatus": "PENDING"
+  },
+  "GDC-RR-6d10f2a266": {
+   "title": "Joint parent-child play from the cultural-historical perspective",
+   "doi": "10.3389/fpsyg.2026.2053772",
+   "pmid": null,
+   "url": "https://doi.org/10.3389/fpsyg.2026.2053772",
+   "journal": "Frontiers in Psychology",
+   "published": "2026-12-18",
+   "authors": "Vera Sukhikh, Irina Surilova, Margarita Gavrilova, Patrik Drid, Tatjana Trivic",
+   "abstract": "Introduction This study examines parent-child joint play activities with preschoolers through a cultural-historical lens. A parental questionnaire designed within this framework captured three dimensions of the child's play ecology: children's independent play, joint parent-child play, and the parental beliefs mediating both. Methods The sample comprised 293 children aged 5–7 years ( M = 69.09 months, SD = 7.27; 139 boys, 154 girls) attending kindergarten groups in Moscow; questionnaires were predominantly completed by mothers (91.5%). Data were analyzed using non-parametric tests and correlation analysis with false discovery rate control. Results Parents most frequently reported play with other children (77.2% of ratings fell in the 4–5 range of a 5-point scale), whereas play with adults was the least frequent context outside preschool. The median duration of joint parent-child play was 30 min per session. Comparison of the child's independent and joint play repertoires showed that joint play was concentrated in structured, educationally framed forms: only for board games did joint play exceed independent play, while symbolic, sensory, and digital play occurred predominantly without parental involvement. Longer joint play sessions were associated with parents' enjoyment of child-led play (ρ = 0.33) and with recollections of their own parents playing with them in childhood ( r = 0.40), pointing to intergenerational transmission of play involvement. Beliefs devaluing play were unrelated to actual engagement. Discussion The findings clarify how parent-child play interactions serve as a context for cognitive and social development and have implications for early childhood education practices and family intervention programs.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "05",
+    "08",
+    "19",
+    "22"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-15",
+    "until": "2026-12-18"
+   },
+   "studyId": "GDC-RR-6d10f2a266",
+   "version": 1,
+   "firstFound": "2026-12-18T09:26:15.533Z",
+   "lastChecked": "2026-12-18T09:26:15.533Z",
+   "changeReason": "discovery run, streams 05,08,19,22",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-d4b7ad9cf5": {
+   "title": "THE RELATIONSHIP BETWEEN DIFFICULTIES IN EMOTION REGULATION, THE PARENT–CHILD RELATIONSHIP, AND PROBLEM-SOLVING SKILLS AMONG SINGLE-PARENT WOMEN",
+   "doi": "10.48166/ejaes.2098498",
+   "pmid": null,
+   "url": "https://doi.org/10.48166/ejaes.2098498",
+   "journal": "Journal of Advanced Education Studies",
+   "published": "2026-12-17",
+   "authors": "Zeliha Karadağ, Burhan Çapri",
+   "abstract": "This study aimed to examine the relationships between difficulties in emotion regulation, the parent-child relationship, and problem-solving skills among single-parent women. The study was conducted with 400 single-parent women selected from across Türkiye through simple random sampling. Data were collected via an online survey comprising a Personal Information Form, the Difficulties in Emotion Regulation Scale-Brief Form, the Parent-Child Relationship Scale, and the Problem Solving Inventory. Descriptive statistics, reliability analyses, normality tests, correlation analyses, and regression analyses were performed. The correlation analysis revealed significant negative relationships between single-parent women’s difficulties in emotion regulation and both the parent-child relationship and problem-solving skills. The regression analyses further showed that difficulties in emotion regulation significantly predicted the parent-child relationship and problem-solving skills; as difficulties in emotion regulation increased, the quality of the parent-child relationship and problem-solving skills decreased. Moreover, in the multiple regression models, the lack of emotional clarity (clarity) and difficulties in impulse control (impulse) subscales emerged as common and significant predictors of both the parent-child relationship and problem-solving skills. The findings and conclusions are discussed in light of the literature from a gender perspective, and recommendations are offered for future emotion regulation-focused psychosocial interventions and holistic support policies.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "08",
+    "09",
+    "19",
+    "22",
+    "23"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-15",
+    "until": "2026-12-18"
+   },
+   "studyId": "GDC-RR-d4b7ad9cf5",
+   "version": 1,
+   "firstFound": "2026-12-18T09:26:15.547Z",
+   "lastChecked": "2026-12-18T09:26:15.547Z",
+   "changeReason": "discovery run, streams 08,09,19,22,23",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-c481243fe6": {
+   "title": "Supporting Parent–Child Privacy Co-Learning through Experiential Learning",
+   "doi": "10.1145/3859430",
+   "pmid": null,
+   "url": "https://doi.org/10.1145/3859430",
+   "journal": "Proceedings of the ACM on Human-Computer Interaction",
+   "published": "2026-12-17",
+   "authors": "Lanjing Liu, Chaoran Chen, Toby Jia-Jun Li, Yaxing Yao",
+   "abstract": "Children grow up surrounded by constant data collection, yet many struggle to understand and manage privacy risks in their daily digital lives. Existing privacy education primarily focuses on teaching concepts and rules while providing limited support for contextual privacy decision-making and family-based co-learning. To address these gaps, we present a family-based privacy learning approach grounded in Experiential Learning. We first conducted a co-design study with 11 children and 8 parents to identify design considerations for family-based privacy learning. Guided by these insights, we developed SafeshareQuest, a tool that integrated Experiential Learning into family-based privacy education for children and evaluated it with parent–child dyads. Our findings suggest that SafeshareQuest supports parent–child co-learning and helps children explore, reflect on, and reason about privacy decisions through safe simulated experiences. We discuss implications for strengthening children's privacy literacy, supporting parent–child co-learning, and fostering children's digital autonomy in broader digital education contexts.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [
+    "NSF",
+    "NSF",
+    "NSF",
+    "NSF",
+    "Google"
+   ],
+   "citedBy": 0,
+   "streams": [
+    "08",
+    "13",
+    "19"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-15",
+    "until": "2026-12-18"
+   },
+   "studyId": "GDC-RR-c481243fe6",
+   "version": 1,
+   "firstFound": "2026-12-18T09:26:15.560Z",
+   "lastChecked": "2026-12-18T09:26:15.560Z",
+   "changeReason": "discovery run, streams 08,13,19",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-736df71d90": {
+   "title": "Rules Are Not Given: How Parents Construct and Sustain Digital Rules for Children",
+   "doi": "10.1145/3859426",
+   "pmid": null,
+   "url": "https://doi.org/10.1145/3859426",
+   "journal": "Proceedings of the ACM on Human-Computer Interaction",
+   "published": "2026-12-17",
+   "authors": "Hanieh Atashpanjeh, Mahdi Nasrullah Al-Ameen",
+   "abstract": "Parents are expected to set digital rules that govern their children's digital lives. Existing research on parental mediation largely proceeds as if such digital rules are already defined, leaving under-examined how they are determined and sustained in everyday family life. To address this gap, we examine how parents construct and sustain digital rules in practice under conditions of uncertainty. Through semi-structured interviews with 26 parents in the United States, we find that parents rarely begin with stable or well-defined digital rules. Instead, they determine what constitutes an appropriate boundary and adjust these decisions over time as technologies and children evolve: we conceptualize this as digital rule stabilization work. We further show that sustaining these digital rules requires a distinct but interconnected process of legitimacy work, through which parents justify, negotiate, and repair rules. By shifting attention from rule enforcement to rule stabilization and legitimacy, our findings outline a design agenda to support the full life cycle of digital rules in everyday family life.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "01",
+    "05",
+    "08",
+    "19",
+    "23"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-15",
+    "until": "2026-12-18"
+   },
+   "studyId": "GDC-RR-736df71d90",
+   "version": 1,
+   "firstFound": "2026-12-18T09:26:15.572Z",
+   "lastChecked": "2026-12-18T09:26:15.572Z",
+   "changeReason": "discovery run, streams 01,05,08,19,23",
+   "changedBy": "radar:discover"
+  },
+  "GDC-RR-6fabd94e37": {
+   "title": "Pengaruh Hedonic Shopping Motivation Terhadap Impulsive Buying Blind Box Pop Mart Dengan Positive Emotions Sebagai Variabel Mediasi",
+   "doi": "10.25124/jibr.v4i2.12218",
+   "pmid": null,
+   "url": "https://doi.org/10.25124/jibr.v4i2.12218",
+   "journal": "Journal of Indonesia Business Research (JIBR)",
+   "published": "2026-12-18",
+   "authors": "Wulandari, Rah Utami Nugrahani",
+   "abstract": "The development of the blind box collection has driven Pop Mart to become a popular brand among consumers, especially among young people and toy collectors. Buying a blind box not only involves purchasing a product but also involves the consumer's search experience, curiosity, and emotional satisfaction. This condition indicates that hedonic motivation and feelings of pleasure during shopping have a significant impact on purchasing behavior at Pop Mart, which can ultimately lead to Impulsive Buying. In addition, Positive Emotions can also stimulate people to engage in Impulsive Buying because they describe someone feeling enthusiastic when shopping. The analysis was conducted using a quantitative approach with a purposive sampling technique. Pop Mart customers in Indonesia are the population and sample used in this study. Data were obtained from an online survey of approximately 100 respondents. PLS-SEM is the data analysis technique used in this study. The conclusion of this study is that Hedonic Shopping Motivation has a positive and significant influence on Impulsive Buying through Positive Emotions.",
+   "isPreprint": false,
+   "peerReviewed": true,
+   "pubTypes": "journal-article",
+   "grants": [],
+   "citedBy": 0,
+   "streams": [
+    "05"
+   ],
+   "foundBy": [
+    "crossref"
+   ],
+   "status": "DISCOVERED",
+   "relevanceScore": 0,
+   "relevanceBand": "PERIPHERAL",
+   "relevanceParts": {
+    "core": [],
+    "method": [],
+    "penalty": [],
+    "uk": []
+   },
+   "windowSearched": {
+    "since": "2026-12-15",
+    "until": "2026-12-18"
+   },
+   "studyId": "GDC-RR-6fabd94e37",
+   "version": 1,
+   "firstFound": "2026-12-18T09:26:15.595Z",
+   "lastChecked": "2026-12-18T09:26:15.595Z",
+   "changeReason": "discovery run, streams 05",
    "changedBy": "radar:discover"
   }
  },
@@ -34556,6 +35138,24 @@
   "title:digital tools in youth friendly health care services scoping review": "GDC-RR-c27a7d90b5",
   "doi:10.64898/2026.10.07.26364967": "GDC-RR-b389957149",
   "url:doi.org/10.64898/2026.10.07.26364967": "GDC-RR-b389957149",
-  "title:when is maltreatment acceptable cross cultural patterns in child maltreatment exposure and its perceived": "GDC-RR-b389957149"
+  "title:when is maltreatment acceptable cross cultural patterns in child maltreatment exposure and its perceived": "GDC-RR-b389957149",
+  "doi:10.3389/fpubh.2026.2039724": "GDC-RR-d34e5e63db",
+  "url:doi.org/10.3389/fpubh.2026.2039724": "GDC-RR-d34e5e63db",
+  "title:after hours online parent teacher communication work related burnout and sleep quality among preschool": "GDC-RR-d34e5e63db",
+  "doi:10.3389/fpsyg.2026.2053772": "GDC-RR-6d10f2a266",
+  "url:doi.org/10.3389/fpsyg.2026.2053772": "GDC-RR-6d10f2a266",
+  "title:joint parent child play from the cultural historical perspective": "GDC-RR-6d10f2a266",
+  "doi:10.48166/ejaes.2098498": "GDC-RR-d4b7ad9cf5",
+  "url:doi.org/10.48166/ejaes.2098498": "GDC-RR-d4b7ad9cf5",
+  "title:the relationship between difficulties in emotion regulation the parent child relationship and problem solving": "GDC-RR-d4b7ad9cf5",
+  "doi:10.1145/3859430": "GDC-RR-c481243fe6",
+  "url:doi.org/10.1145/3859430": "GDC-RR-c481243fe6",
+  "title:supporting parent child privacy co learning through experiential learning": "GDC-RR-c481243fe6",
+  "doi:10.1145/3859426": "GDC-RR-736df71d90",
+  "url:doi.org/10.1145/3859426": "GDC-RR-736df71d90",
+  "title:rules are not given how parents construct and sustain digital rules for children": "GDC-RR-736df71d90",
+  "doi:10.25124/jibr.v4i2.12218": "GDC-RR-6fabd94e37",
+  "url:doi.org/10.25124/jibr.v4i2.12218": "GDC-RR-6fabd94e37",
+  "title:pengaruh hedonic shopping motivation terhadap impulsive buying blind box pop mart dengan positive emotions": "GDC-RR-6fabd94e37"
  }
 }
