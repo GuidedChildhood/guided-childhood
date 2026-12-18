@@ -5,9 +5,10 @@ new stories on smart phones, social media, online education", add the best to
 founder posts ("the granny post did well as relates"), family posts, the long
 form newsletter, and tell him and ChatGPT in Drive.
 
-**Status: every piece here is a DRAFT waiting on Justin's yes.** Nothing carries
-CLAUDE REVIEWED or NOT POSTED YET until he approves it in his own words. Justin
-posts. Metricool is ChatGPT's.
+**Status: APPROVED by Justin on 18 December ("im happy with all").** 131 to
+136 are in Drive as their own documents titled CLAUDE REVIEWED and NOT POSTED
+YET. F1 and F2: copy approved, cards not built, so no markers until the cards
+exist. The newsletter: Justin publishes it on Substack. Metricool is ChatGPT's.
 
 ## What the sweep found (18 December)
 
