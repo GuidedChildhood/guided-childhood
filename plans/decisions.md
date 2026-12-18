@@ -489,3 +489,8 @@ Justin chose hero line B: "The words for tonight's screen fight, and a plan for 
 
 - The film's opening hand shot now shows the current homepage (logo, menu, Log in; the each step line; the drawn cover), then the stage check's first question. Its promise line in the app was "by sixteen, ten minutes a day" and now matches the one line story.
 - The logo alone on cream is cut from the film, so HeroFilm.tsx plays from 0 with the cover still first; every cue moved a second earlier. The panels after "Screens off" no longer rise over half faded text. Build: `videos/2026-12-15-hero-film/build11.sh`.
+
+## 18 December 2026: the news sweep, GDC 131 to 136 and Sunday's newsletter
+
+- Justin asked for new posts from Google Alerts and the week's news, founder posts like the Gran post, family posts and the newsletter. No alerts reach hello@guidedchildhood.com, so the sweep ran on the web; the fix is in the CLAUDE REPLY.
+- Five stories survived the verifier (YouGov Christmas phones, Ofcom draft age checks, NSPCC on messaging, the Frontiers longitudinal review, the Stony Brook sleep study with its minute figures demoted). Six LinkedIn drafts (131 to 136, 20 Dec to 2 Jan), two family posts and a newsletter wait on his yes, in Drive without markers. Pack: content/packs/2026-12-18-christmas-and-the-rules/.
