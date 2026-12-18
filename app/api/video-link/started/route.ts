@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from 'next/server'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { VIDEO_LINK_COOKIE, VIDEO_STARTED_COOKIE, VIDEO_LINK_MAX_AGE_SECONDS, startCode } from '@/lib/video/link'
 import { UTM_COOKIE, utmFromCookie } from '@/lib/video/utm'
+import { looksLikeMachine } from '@/lib/video/human'
 import { insertLinkEvent } from '@/lib/video/follow'
 import { REF_COOKIE } from '@/lib/referrals'
 import { SCHOOL_LINK_COOKIE } from '@/lib/school/link'
@@ -23,6 +24,10 @@ import { SCHOOL_LINK_COOKIE } from '@/lib/school/link'
 // the post's UTMs and the time.
 
 export async function POST(req: NextRequest) {
+  // A machine is never a parent starting the check (lib/video/human.ts). It
+  // gets the same quiet ok, so nothing on the page changes, and no cookie.
+  if (looksLikeMachine(req.headers.get('user-agent'))) return NextResponse.json({ ok: true, counted: false })
+
   const code = startCode({
     video: req.cookies.get(VIDEO_LINK_COOKIE)?.value,
     started: req.cookies.get(VIDEO_STARTED_COOKIE)?.value,
