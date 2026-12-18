@@ -90,6 +90,9 @@ export default function StarterPackPage() {
   // what those apps do. The intro screen still exists for the welcome back
   // card and for starting over, which is where a returning parent needs it.
   const [step, setStep] = useState<Step>('q1')
+  // The stage check start, counted once (EVERY START, COUNTED, further down).
+  const startCounted = useRef(false)
+  const startNeedsTap = useRef(false)
   // The query string as the visitor arrived, read once. The ?src= effect
   // below takes src and via out of the address bar, and the restore effect
   // still needs to know they were there.
@@ -483,6 +486,9 @@ export default function StarterPackPage() {
           setAgeYears(hand.age)
           setDobYear(null)
           setAgeBand(bandForYears(hand.age))
+          // Opened on question two with no tap, so the start waits for one
+          // (see EVERY START, COUNTED below).
+          startNeedsTap.current = true
           setStep('q2')
         }
       }
@@ -539,12 +545,25 @@ export default function StarterPackPage() {
   // referral link, a school link or no link at all, once per browser per
   // follow. It is how the founder page reads checks per channel, the Friday
   // number, rather than views.
-  const startCounted = useRef(false)
-  useEffect(() => {
-    if (step !== 'q2' || startCounted.current) return
+  //
+  // A visit from a guide, an age page or an app page (?age=) skips question
+  // one and opens on question two with no tap. Counting that on load made
+  // every crawler that renders those links a start: 1810 in a week against
+  // about 7 finished checks (review board, 18 December 2026). So a handed off
+  // visit counts on its first tap on question two instead. lib/video/human.ts
+  // has the server's half.
+  const countStart = () => {
+    if (startCounted.current) return
     startCounted.current = true
     fetch('/api/video-link/started', { method: 'POST', keepalive: true }).catch(() => {})
+  }
+  useEffect(() => {
+    if (step !== 'q2' || startNeedsTap.current) return
+    countStart()
   }, [step])
+  const tappedOnQ2 = () => {
+    if (startNeedsTap.current) countStart()
+  }
 
   // And the two steps after it (migration 398): their pathway reached, and the
   // save screen opened. Round 1 of the paid adverts had 8 starts and no
@@ -610,6 +629,8 @@ export default function StarterPackPage() {
 
   /** Question one: their age, one tap, then on to the worries. */
   function chooseAge(years: number) {
+    // A tapped age is a real answer, so question two counts the start on arrival.
+    startNeedsTap.current = false
     setAgeYears(years)
     setDobYear(null)
     setAgeBand(bandForYears(years))
@@ -626,6 +647,7 @@ export default function StarterPackPage() {
   // Untick and retick changes the order, which is two taps and needs no
   // chrome on nine tiles to explain.
   function toggleChallenge(c: string) {
+    tappedOnQ2()
     setPicks(prev => prev.includes(c) ? prev.filter(x => x !== c) : [...prev, c])
   }
   function selectTimeCommitment(t: TimeCommitmentId) {
@@ -1476,7 +1498,7 @@ export default function StarterPackPage() {
                 on a screen that should take fifteen seconds. */}
 
             <button
-              onClick={() => picks.length > 0 && setStep('q4')}
+              onClick={() => { if (picks.length > 0) { tappedOnQ2(); setStep('q4') } }}
               disabled={picks.length === 0}
               style={{
                 marginTop: '14px', width: '100%',
@@ -1514,7 +1536,7 @@ export default function StarterPackPage() {
             {picks.length === 0 && (
               <button
                 type="button"
-                onClick={() => { setPicks(['wont_put_down']); setStep('q4') }}
+                onClick={() => { tappedOnQ2(); setPicks(['wont_put_down']); setStep('q4') }}
                 style={{ marginTop: '10px', width: '100%', minHeight: 44, background: 'none', border: 'none', cursor: 'pointer', font: 'inherit', fontSize: 'var(--text-base)', fontWeight: 700, color: 'var(--ink)', textDecoration: 'underline', textUnderlineOffset: 3 }}
               >
                 Not sure yet? We will start on the most common one
