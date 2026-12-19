@@ -494,3 +494,8 @@ Justin chose hero line B: "The words for tonight's screen fight, and a plan for 
 
 - Justin asked for new posts from Google Alerts and the week's news, founder posts like the Gran post, family posts and the newsletter. No alerts reach hello@guidedchildhood.com, so the sweep ran on the web; the fix is in the CLAUDE REPLY.
 - Five stories survived the verifier (YouGov Christmas phones, Ofcom draft age checks, NSPCC on messaging, the Frontiers longitudinal review, the Stony Brook sleep study with its minute figures demoted). Six LinkedIn drafts (131 to 136, 20 Dec to 2 Jan), two family posts and a newsletter were approved the same afternoon ("im happy with all"): 131 to 136 carry the markers in Drive, F1 and F2 wait for their cards, Justin posts the newsletter. Pack: content/packs/2026-12-18-christmas-and-the-rules/.
+
+## 19 December 2026: the stage check's lost button, and Opal style onboarding (PR 2075)
+
+- The stage check saved nothing after 30 November. Cause: on a phone the continue button on question 2 sat about 1,400px down a 660px screen. Week of 13 December: 298 parents reached question 2, 6 reached the next. It now stays in view from the first tick. No sign up errors were ever logged, so the account step is not shown to be broken; five people reaching it is too few to say.
+- Justin weighed the Opal growth video (feedback filter, table in plans/2026-12-19-opal-onboarding-plan.md) and decided: the promise is fewer screen fights; the felt number is arguments before 16, with a year view of the cost only on sources we have verified; the payment ask moves to straight after the report behind a flag; a hard paywall is declined; "proven" waits for 30 families with 14 days of check ins.
