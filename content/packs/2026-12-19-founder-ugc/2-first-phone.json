@@ -1,0 +1,102 @@
+{
+ "name": "founder-ugc-2-first-phone",
+ "size": "portrait",
+ "lead": "nova",
+ "wordmark": "Guided Childhood",
+ "cards": [
+  {
+   "name": "hook",
+   "type": "hook",
+   "lead": "nova",
+   "tag": "1 / 8",
+   "eyebrow": "Our first phone",
+   "headline": "Alma has a phone. Here is what we did <mark>first.</mark>",
+   "second": "Before she opened it."
+  },
+  {
+   "name": "why",
+   "type": "big",
+   "tone": "ink",
+   "tag": "2 / 8",
+   "eyebrow": "Why",
+   "headline": "A delay is not preparation.",
+   "body": "Waiting puts the day off. It doesn't get her ready for it."
+  },
+  {
+   "name": "rules",
+   "type": "hook",
+   "lead": "nova",
+   "tag": "3 / 8",
+   "eyebrow": "1",
+   "headline": "We agreed what it is for, and the rules, <mark>first.</mark>"
+  },
+  {
+   "name": "night",
+   "type": "hook",
+   "lead": "nova",
+   "tag": "4 / 8",
+   "eyebrow": "2",
+   "headline": "It charges outside her bedroom <mark>at night.</mark>"
+  },
+  {
+   "name": "groups",
+   "type": "screen",
+   "lead": null,
+   "tag": "5 / 8",
+   "eyebrow": "3",
+   "steps": [
+    "Anyone with her number could add her to a group.",
+    "Now only her contacts can. Then we talked about <mark>group chats.</mark>"
+   ],
+   "image": "public/marketing/settings-walk.png",
+   "caption": "A real screen, a settings walk in the app"
+  },
+  {
+   "name": "lessons",
+   "type": "screen",
+   "lead": null,
+   "tag": "6 / 8",
+   "eyebrow": "4",
+   "steps": [
+    "A phone is not a lesson.",
+    "She did the lessons <mark>alongside it.</mark>"
+   ],
+   "image": "public/marketing/passport-mobile-stage.png",
+   "caption": "A real screen, a child's passport"
+  },
+  {
+   "name": "wales",
+   "type": "quote",
+   "tag": "7 / 8",
+   "eyebrow": "The part I nearly missed",
+   "quote": "A friend of hers moved to Wales. WhatsApp kept the friendship going.",
+   "attrib": "The thing I worried about was also looking after something that mattered to her."
+  },
+  {
+   "name": "ask",
+   "type": "ask",
+   "eyebrow": "Before you go",
+   "headline": "Keep this one",
+   "save": "Save it for the phone conversation.",
+   "send": "Send it to a parent with a child in Year 6."
+  }
+ ],
+ "post": {
+  "day": "Draft, not scheduled",
+  "time": "to be set",
+  "date": "2026-12-19",
+  "channels": [
+   "Instagram",
+   "Facebook",
+   "LinkedIn"
+  ],
+  "instagram": "Alma has a phone. Before she opened it, we did four things.\n\nWe agreed what it is for and the rules first. It charges outside her bedroom at night. We set WhatsApp so only her contacts can add her to a group, and we talked about group chats. And she did the lessons alongside it.\n\nThe part I nearly missed: a friend of hers moved to Wales, and WhatsApp is how that friendship kept going. The thing I was worried about was also looking after something that mattered to her.\n\nA delay is not preparation. Waiting puts the day off. It doesn't get them ready for it.\n\nWhat stage is your child? Three questions, no sign up. Link in bio.",
+  "facebook": "Alma has a phone. Before she opened it, we agreed what it is for and the rules, decided it charges outside her bedroom at night, set WhatsApp so only her contacts can add her to a group, and she did the lessons alongside it.\n\nAnd one thing I nearly missed. A friend of hers moved to Wales, and WhatsApp is how that friendship kept going.\n\nWhat stage is your child? Three questions, no sign up: guidedchildhood.com/v/fb-1219-first-phone",
+  "linkedin": "Alma has a phone now. Before she opened it, we did four things.\n\nWe agreed what it is for and the rules, before the box was open. It charges outside her bedroom at night. We set WhatsApp so only people in her contacts can add her to a group, and we talked about group chats before she was in one. And she did the lessons alongside it.\n\nI don't think the question is ban or no ban. Delaying something and preparing a child for it are two different jobs. A delay gives you time. What matters is what they learn in it.\n\nWhat stage is your child? Three questions, no sign up. You'll find it in the Featured section on my profile.",
+  "first_comment": "The WhatsApp setting, if you want it: Settings, Privacy, Groups, My contacts. From WhatsApp's own help page.",
+  "alt": "Guided Childhood carousel in Justin's voice: Alma has a phone. Here is what we did before she opened it.",
+  "linkedin_pdf_skip": [
+   "wales"
+  ]
+ }
+}
