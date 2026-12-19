@@ -89,7 +89,7 @@ Sizes: 0 small to medium, 1 medium, 2 small, 3 medium.
 
 ## Built, 19 December 2026 (step 1)
 
-- The felt cost flow is in the stage check behind `FELT_FLOW_SHARE` in lib/starter/felt-flow.ts, set to 0. Preview with /starter-pack?flow=felt.
+- The felt cost flow is in the stage check behind `FELT_FLOW_SHARE` in lib/starter/felt-flow.ts, set to 0.5 on Justin's say the same evening (half of new visits). Preview with /starter-pack?flow=felt.
 - It stays three questions: nights a week takes the place of the time question and the plan starts at ten minutes.
 - The year view of what arguing costs did not pass. Six sources were opened: none measures a yearly count, one small study is about screens, all are correlation. Only the LSE survey line (2,032 UK parents, screen time among the three biggest causes of conflict) is on the screen.
 - Still to build: the payment ask after the report (step 2) and the day 14 comparison (step 3).

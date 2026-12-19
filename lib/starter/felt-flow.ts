@@ -11,11 +11,11 @@
 // the plan starts at ten minutes, the pace every other page already promises.
 // The parent can still change the pace in setup.
 
-/** The share of new visits that get the felt cost flow, 0 to 1. 0 until
- *  Justin has seen the screens. The old flow reports step q4 and the new one
+/** The share of new visits that get the felt cost flow, 0 to 1. Half, on
+ *  Justin's say on 19 December 2026 ("merge 2076 at half"). The old flow reports step q4 and the new one
  *  reports step nights, so the two can be compared in PostHog without a
  *  cookie or a flag service (flags are off by policy, see Analytics.tsx). */
-export const FELT_FLOW_SHARE = 0
+export const FELT_FLOW_SHARE = 0.5
 
 const KEY = 'gc_starter_flow'
 
