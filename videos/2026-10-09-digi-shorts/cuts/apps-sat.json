@@ -1,0 +1,436 @@
+{
+ "name": "apps-sat",
+ "ground": "white",
+ "music": {
+  "file": "music-cinematic-hiphop-66.mp3",
+  "mediaStart": 0,
+  "lane": [
+   [
+    0,
+    0.5
+   ],
+   [
+    47.6,
+    0.5
+   ],
+   [
+    48.6,
+    0
+   ]
+  ]
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "dur": 5.4,
+   "fadeIn": 0,
+   "overlays": [
+    {
+     "kind": "label",
+     "text": "The question",
+     "y": 440,
+     "t0": 0,
+     "instant": true
+    },
+    {
+     "kind": "pill",
+     "text": "Everyone is on Snapchat. Is my child allowed it?",
+     "y": 560,
+     "t0": 0,
+     "instant": true,
+     "size": 84
+    },
+    {
+     "kind": "marker",
+     "text": "Aged 10",
+     "y": 1120,
+     "t0": 0.8
+    },
+    {
+     "kind": "eyebrow",
+     "text": "An example family. Real app screens.",
+     "y": 1300,
+     "t0": 1.4
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-tap",
+     "at": 0.3,
+     "vol": 0.16
+    }
+   ]
+  },
+  {
+   "id": "table",
+   "dur": 5.6,
+   "src": "captures/apps/table-top.png",
+   "srcH": 900,
+   "cropTop": 85,
+   "clipH": 535,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.3,
+     "fx": 195,
+     "fy": 225.0,
+     "py": 780
+    },
+    {
+     "t": 0.4,
+     "S": 2.46,
+     "fx": 195,
+     "fy": 225.0,
+     "py": 780,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Every app's *own* *age*. *One* *table*.",
+     "y": 1560,
+     "t0": 0.6
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "underline",
+     "x": 17,
+     "y": 253,
+     "w": 301,
+     "h": 3,
+     "t0": 1.6
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "row",
+   "dur": 5.4,
+   "src": "captures/apps/table-snap.png",
+   "srcH": 610,
+   "cropTop": 58,
+   "clipH": 174,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.45,
+     "fx": 195,
+     "fy": 58,
+     "py": 700
+    },
+    {
+     "t": 0.4,
+     "S": 2.6,
+     "fx": 195,
+     "fy": 58,
+     "py": 700,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Snapchat sets *13*.",
+     "y": 1150,
+     "t0": 0.6
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "hl",
+     "x": 11,
+     "y": 128,
+     "w": 50,
+     "h": 40,
+     "t0": 1.3
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    },
+    {
+     "name": "sfx-tap",
+     "at": 1.4,
+     "vol": 0.28
+    }
+   ]
+  },
+  {
+   "id": "source",
+   "dur": 5.6,
+   "src": "captures/apps/snap-a.png",
+   "srcH": 2350,
+   "cropTop": 140,
+   "clipH": 345,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.6,
+     "fx": 195,
+     "fy": 102.5,
+     "py": 720
+    },
+    {
+     "t": 0.4,
+     "S": 2.78,
+     "fx": 195,
+     "fy": 102.5,
+     "py": 720,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Every age has *a* *source*.",
+     "y": 1220,
+     "t0": 0.6
+    },
+    {
+     "kind": "eyebrow",
+     "text": "Checked against Snap's own terms.",
+     "y": 1460,
+     "t0": 0.9
+    }
+   ],
+   "inScreen": [],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "under",
+   "dur": 5.6,
+   "src": "captures/apps/snap-a.png",
+   "srcH": 2350,
+   "cropTop": 400,
+   "clipH": 775,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.3,
+     "fx": 195,
+     "fy": 187.5,
+     "py": 720
+    },
+    {
+     "t": 0.4,
+     "S": 2.46,
+     "fx": 195,
+     "fy": 187.5,
+     "py": 720,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Under 13s are *not* *allowed* an account.",
+     "y": 1420,
+     "t0": 0.6
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "underline",
+     "x": 35,
+     "y": 628,
+     "w": 303,
+     "h": 3,
+     "t0": 1.5
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "swap",
+   "dur": 5.0,
+   "overlays": [
+    {
+     "kind": "swap",
+     "top": "And when they do turn 13",
+     "size": 72,
+     "lines": [
+      "the settings to switch on first",
+      "set up side by side",
+      "the words for tonight"
+     ],
+     "y": 760,
+     "t0": 0.1
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.24
+    }
+   ]
+  },
+  {
+   "id": "setup",
+   "dur": 5.8,
+   "src": "captures/apps/snap-a.png",
+   "srcH": 2350,
+   "cropTop": 1530,
+   "clipH": 2290,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 1.75,
+     "fx": 195,
+     "fy": 380.0,
+     "py": 820
+    },
+    {
+     "t": 0.4,
+     "S": 1.87,
+     "fx": 195,
+     "fy": 380.0,
+     "py": 820,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Set it up *side* *by* *side*.",
+     "y": 1640,
+     "t0": 0.6
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "underline",
+     "x": 17,
+     "y": 1658,
+     "w": 252,
+     "h": 3,
+     "t0": 1.4
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "words",
+   "dur": 5.2,
+   "src": "captures/apps/snap-b.png",
+   "srcH": 900,
+   "cropTop": 25,
+   "clipH": 400,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.4,
+     "fx": 195,
+     "fy": 187.5,
+     "py": 720
+    },
+    {
+     "t": 0.4,
+     "S": 2.57,
+     "fx": 195,
+     "fy": 187.5,
+     "py": 720,
+     "dur": 1
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "And the *words* *for* *tonight*.",
+     "y": 1400,
+     "t0": 0.6
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "underline",
+     "x": 17,
+     "y": 179,
+     "w": 224,
+     "h": 3,
+     "t0": 1.6
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "dur": 5.0,
+   "overlays": [
+    {
+     "kind": "digi",
+     "x": 405,
+     "y": 120,
+     "size": 270,
+     "t0": 0
+    },
+    {
+     "kind": "end",
+     "y": 420,
+     "eyebrow": "Asking for an app?",
+     "line": "What stage is your child?",
+     "sub": "Three questions, no sign up. See what to do tonight.",
+     "button": "Find my child's stage",
+     "url": "guidedchildhood.com/v/apps",
+     "slate": "An example family. Real app screens.",
+     "t0": 0.3,
+     "pressAt": 2.6,
+     "tagline": "One plan for screens, phones and AI."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.25,
+     "vol": 0.35
+    },
+    {
+     "name": "sfx-tap",
+     "at": 2.9,
+     "vol": 0.4
+    }
+   ]
+  }
+ ]
+}
