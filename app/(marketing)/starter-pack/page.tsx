@@ -1,4 +1,5 @@
 'use client'
+import { pickFlow, argumentSums } from '@/lib/starter/felt-flow'
 import { useState, useEffect, useRef, type ReactNode, type CSSProperties } from 'react'
 import Link from 'next/link'
 import dynamic from 'next/dynamic'
@@ -53,7 +54,7 @@ import {
 // Calm Sleep, Brilliant and Life Reset all do it this way: the questions, then
 // the personalised result, then the account framed as the thing that saves it.
 // See plans/2026-09-10-starter-account-last.md for the numbers.
-type Step = 'intro' | 'q1' | 'q2' | 'q4' | 'reassure' | 'result' | 'account'
+type Step = 'intro' | 'q1' | 'q2' | 'q4' | 'nights' | 'news' | 'cost' | 'reassure' | 'result' | 'account'
 
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June',
   'July', 'August', 'September', 'October', 'November', 'December'] as const
@@ -82,6 +83,17 @@ const STAGE_ACCENT: Record<number, { bold: string; text: string }> = {
 // The same bands the pathway uses: 4 to 7, 8 to 10, 11 to 12, 13 to 15, 16.
 const stageOfAge = (years: number) => (years <= 7 ? 1 : years <= 10 ? 2 : years <= 12 ? 3 : years <= 15 ? 4 : 5)
 const STAGE_KEY: [string, number][] = [['Foundation', 1], ['Builder', 2], ['Explorer', 3], ['Shaper', 4], ['Independent', 5]]
+
+// The felt cost screens share one eyebrow and one button (19 December 2026).
+const feltEyebrow: React.CSSProperties = {
+  fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700,
+  letterSpacing: '0.16em', textTransform: 'uppercase', color: 'var(--ink-muted)', marginBottom: 12,
+}
+const feltButton: React.CSSProperties = {
+  width: '100%', padding: '16px 22px', borderRadius: 'var(--radius-btn)', border: 'none', cursor: 'pointer',
+  background: 'var(--terracotta)', color: 'var(--ink)', boxShadow: '0 5px 0 var(--terracotta-dark)',
+  fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)',
+}
 
 export default function StarterPackPage() {
   // QUESTION ONE FIRST, FOR EVERYONE NEW (26 November 2026). Duolingo, Vevo and
@@ -410,7 +422,7 @@ export default function StarterPackPage() {
       // record like that is thrown away here, and the save below no longer
       // writes one.
       const raw = localStorage.getItem('gc_starter_progress')
-      const QUIZ_STEPS = ['q1', 'q2', 'q4', 'details', 'q3', 'email']
+      const QUIZ_STEPS = ['q1', 'q2', 'q4', 'nights', 'details', 'q3', 'email']
       const saved = raw && QUIZ_STEPS.includes((JSON.parse(raw) as { step?: string }).step ?? '') ? raw : null
       if (raw && !saved) localStorage.removeItem('gc_starter_progress')
       if (saved) {
@@ -440,7 +452,7 @@ export default function StarterPackPage() {
         // exists (details, q3, email). Those resume at the first question
         // rather than at a blank page, and their answers are still restored
         // above, so nobody who was mid quiz when this shipped loses anything.
-        const LIVE: Step[] = ['intro', 'q1', 'q2', 'q4']
+        const LIVE: Step[] = ['intro', 'q1', 'q2', 'q4', 'nights']
         if (parsed.step && (LIVE as string[]).includes(parsed.step)) setStep(parsed.step as Step)
         else if (parsed.step) setStep('q1')
       }
@@ -500,7 +512,7 @@ export default function StarterPackPage() {
   // an accidental close does not throw away answers already given.
   // Only while on a question: see the note on the restore above.
   useEffect(() => {
-    if (!restored || (step !== 'q1' && step !== 'q2' && step !== 'q4')) return
+    if (!restored || (step !== 'q1' && step !== 'q2' && step !== 'q4' && step !== 'nights')) return
     try {
       localStorage.setItem('gc_starter_progress', JSON.stringify({ step, ageBand, ageYears, dobMonth, dobYear, picks, worryOther, feeling, timeCommitment }))
     } catch {}
@@ -600,6 +612,24 @@ export default function StarterPackPage() {
   // a timer now, which reduced motion does not touch: each line still arrives
   // in turn, and only the small slide up is dropped for those phones.
   const [built, setBuilt] = useState(0)
+  // ── THE FELT COST FLOW (19 December 2026, lib/starter/felt-flow.ts) ─────────
+  // Which flow this visit gets is decided after mount, so the server render
+  // and the first paint agree. nights is the one new answer: how many nights a
+  // week a screen ends in an argument, null until asked or when not sure.
+  const [flow, setFlow] = useState<'felt' | 'classic'>('classic')
+  const [nights, setNights] = useState<number | null>(null)
+  useEffect(() => { setFlow(pickFlow(window.location.search)) }, [])
+  // The question after the worries: nights in the felt flow, time in the old.
+  const afterWorries: Step = flow === 'felt' ? 'nights' : 'q4'
+  function chooseNights(n: number | null) {
+    setNights(n)
+    // Ten minutes is the pace every page promises; setup still lets them change it.
+    const pace = timeCommitment ?? '10min'
+    setTimeCommitment(pace)
+    captureLead({ ageBand, concerns: picks, challenge, feeling, timeCommitment: pace, nightsPerWeek: n })
+    // No hard news for a parent with no arguments, or who is not sure.
+    setTimeout(() => setStep(n ? 'news' : 'reassure'), 280)
+  }
   useEffect(() => {
     if (step !== 'reassure') return
     setBuilt(0)
@@ -664,7 +694,7 @@ export default function StarterPackPage() {
   // email beat and the account beat send the same thing. captureLead({}) after
   // sign up used to replace whatever was saved with the name alone.
   function leadAnswers(): Record<string, unknown> {
-    return { ageBand, concerns: picks, challenge, feeling, timeCommitment }
+    return { ageBand, concerns: picks, challenge, feeling, timeCommitment, ...(nights != null ? { nightsPerWeek: nights } : {}) }
   }
 
   // The first beat of the account step. A valid email is all it needs: the
@@ -849,7 +879,7 @@ export default function StarterPackPage() {
   // screen for a beat; a first visit has none, so it never waits.
   const showCard = !!member || (returning && step === 'intro')
   const holding = !authChecked && (resumed || returning)
-  const progress = showCard || holding ? 0 : step === 'q1' ? 1 : step === 'q2' ? 2 : step === 'q4' ? 3 : step === 'account' ? 3 : 0
+  const progress = showCard || holding ? 0 : step === 'q1' ? 1 : step === 'q2' ? 2 : step === 'q4' || step === 'nights' ? 3 : step === 'account' ? 3 : 0
 
   if (step === 'result' && stage && ageBand && challenge) {
     return (
@@ -866,6 +896,7 @@ export default function StarterPackPage() {
         needsConfirm={needsConfirm}
         childName={childName.trim()}
         ageYears={ageYears}
+        nights={flow === 'felt' ? nights : null}
       />
     )
   }
@@ -927,7 +958,8 @@ export default function StarterPackPage() {
             <div style={{
               height: '100%', borderRadius: '4px',
               background: 'var(--terracotta)',
-              width: progress >= n ? '100%' : '0%',
+              // The news and the sums come after all three questions, so the bar stays full.
+              width: progress >= n || step === 'news' || step === 'cost' ? '100%' : '0%',
               transition: 'width 0.35s ease',
             }} />
           </div>
@@ -1511,7 +1543,7 @@ export default function StarterPackPage() {
               background: picks.length ? 'linear-gradient(to bottom, transparent, var(--white) 18px)' : 'none',
             }}>
             <button
-              onClick={() => { if (picks.length > 0) { tappedOnQ2(); setStep('q4') } }}
+              onClick={() => { if (picks.length > 0) { tappedOnQ2(); setStep(afterWorries) } }}
               disabled={picks.length === 0}
               style={{
                 width: '100%',
@@ -1549,7 +1581,7 @@ export default function StarterPackPage() {
             {picks.length === 0 && (
               <button
                 type="button"
-                onClick={() => { tappedOnQ2(); setPicks(['wont_put_down']); setStep('q4') }}
+                onClick={() => { tappedOnQ2(); setPicks(['wont_put_down']); setStep(afterWorries) }}
                 style={{ marginTop: '10px', width: '100%', minHeight: 44, background: 'none', border: 'none', cursor: 'pointer', font: 'inherit', fontSize: 'var(--text-base)', fontWeight: 700, color: 'var(--ink)', textDecoration: 'underline', textUnderlineOffset: 3 }}
               >
                 Not sure yet? We will start on the most common one
@@ -1571,6 +1603,128 @@ export default function StarterPackPage() {
             ever see. The feeling VALUE stays, defaulted to unsure, because
             the reveal copy reads it and the lead row carries it. */}
         {/* Q4 — Time commitment */}
+
+        {/* ── THE FELT COST FLOW: QUESTION THREE, THE NEWS, THE SUMS ──────────
+            Opal's order in our words (plans/2026-12-19-opal-onboarding-plan.md):
+            one number the parent knows, a beat, what it adds up to, and the
+            good news straight after so nobody is left holding the sum. Every
+            figure is their own answer multiplied out, and the working is on
+            the screen. */}
+        {step === 'nights' && !showCard && (
+          <>
+            <h1 style={{
+              fontFamily: 'var(--font-display)', fontSize: 'clamp(1.7rem, 4.5vw, 2.4rem)',
+              fontWeight: 900, letterSpacing: '-0.03em', lineHeight: 1.1,
+              color: 'var(--ink)', marginBottom: '10px',
+            }}>
+              How many nights a week does a screen end in an argument?
+            </h1>
+            <p style={{ color: 'var(--ink-soft)', fontSize: 'var(--text-base)', marginBottom: '24px', lineHeight: 1.55 }}>
+              A rough guess for a normal week is fine.
+            </p>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '10px' }}>
+              {[0, 1, 2, 3, 4, 5, 6, 7].map(n => {
+                const on = nights === n
+                return (
+                  <button
+                    key={n}
+                    onClick={() => chooseNights(n)}
+                    aria-label={n === 1 ? '1 night a week' : `${n} nights a week`}
+                    style={{
+                      minHeight: 64, borderRadius: 'var(--radius-btn)', cursor: 'pointer',
+                      background: on ? 'var(--terracotta)' : 'var(--white)',
+                      border: `2px solid ${on ? 'var(--terracotta-dark)' : 'var(--ink)'}`,
+                      boxShadow: `0 5px 0 ${on ? 'var(--terracotta-dark)' : 'var(--ink)'}`,
+                      fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-xl)', color: 'var(--ink)',
+                    }}
+                  >
+                    {n}
+                  </button>
+                )
+              })}
+            </div>
+            <button
+              type="button"
+              onClick={() => chooseNights(null)}
+              style={{ marginTop: '18px', width: '100%', minHeight: 44, background: 'none', border: 'none', cursor: 'pointer', font: 'inherit', fontSize: 'var(--text-base)', fontWeight: 700, color: 'var(--ink)', textDecoration: 'underline', textUnderlineOffset: '3px' }}
+            >
+              Not sure
+            </button>
+            <button onClick={() => setStep('q2')} style={{ marginTop: '12px', background: 'none', border: 'none', cursor: 'pointer', fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', color: 'var(--ink-muted)', letterSpacing: '0.06em', padding: '8px 0', textAlign: 'left' }}>
+              ← Back
+            </button>
+          </>
+        )}
+
+        {step === 'news' && (
+          <div style={{ textAlign: 'center' }}>
+            <h1 style={{
+              fontFamily: 'var(--font-display)', fontSize: 'clamp(1.9rem, 6vw, 2.6rem)',
+              fontWeight: 900, letterSpacing: '-0.03em', lineHeight: 1.12,
+              color: 'var(--ink)', margin: '0 auto 36px', maxWidth: '14em',
+            }}>
+              Some hard news, and some good news.
+            </h1>
+            <button onClick={() => setStep('cost')} style={feltButton}>
+              Go on
+            </button>
+          </div>
+        )}
+
+        {step === 'cost' && nights != null && (() => {
+          const sums = argumentSums(nights, ageYears)
+          const who = childName.trim() || 'your child'
+          return (
+            <>
+              <div style={feltEyebrow}>The hard news</div>
+              <p style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'clamp(3.2rem, 15vw, 4.6rem)', letterSpacing: '-0.03em', lineHeight: 1, color: 'var(--ink)', margin: '0 0 8px' }}>
+                {sums.perYear.toLocaleString('en-GB')}
+              </p>
+              <h1 style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-lg)', lineHeight: 1.3, color: 'var(--ink)', margin: '0 0 10px' }}>
+                About {sums.perYear.toLocaleString('en-GB')} screen arguments a year.
+              </h1>
+              <p style={{ color: 'var(--ink-soft)', fontSize: 'var(--text-base)', lineHeight: 1.55, margin: 0 }}>
+                {sums.toSixteen != null
+                  ? `If nothing changes, that is about ${sums.toSixteen.toLocaleString('en-GB')} before ${who} is 16.`
+                  : 'That is most of the evenings you have together.'}
+              </p>
+              <p style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', color: 'var(--ink-muted)', lineHeight: 1.6, letterSpacing: '0.02em', margin: '10px 0 0' }}>
+                Your answer, multiplied out: {nights} {nights === 1 ? 'night' : 'nights'} a week, 52 weeks a year{sums.toSixteen != null ? `, ${sums.yearsLeft} years to go` : ''}.
+              </p>
+
+              {/* THE ONLY OUTSIDE FACT ON THIS SCREEN. Justin asked for a line
+                  on what a year of arguing costs the child, the parent and the
+                  family. The sources were opened on 19 December 2026 and none
+                  of them carries it: nothing measures a yearly count, almost
+                  nothing is about screens, and all of it is correlation. What
+                  does stand is that this is common: Livingstone, Blum-Ross,
+                  Pavlick and Olafsson (2018), Parenting for a Digital Future,
+                  Survey Report 1, LSE, 2,032 UK parents of children 0 to 17. */}
+              <p style={{ color: 'var(--ink-soft)', fontSize: 'var(--text-sm)', lineHeight: 1.55, margin: '14px 0 0' }}>
+                You are far from alone. In an LSE survey of 2,032 UK parents, screen time was one of the three biggest causes of conflict with a child.
+              </p>
+
+              <div style={{ background: 'var(--butter-lt)', border: '2px solid var(--ink)', borderRadius: 'var(--radius-card)', boxShadow: '0 5px 0 var(--ink)', padding: '18px 18px 20px', marginTop: '28px' }}>
+                <div style={{ ...feltEyebrow, marginBottom: 8 }}>The good news</div>
+                <p style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', lineHeight: 1.4, color: 'var(--ink)', margin: '0 0 8px' }}>
+                  It is nearly always the same argument, so one plan can end it.
+                </p>
+                <p style={{ color: 'var(--ink)', fontSize: 'var(--text-base)', lineHeight: 1.55, margin: 0 }}>
+                  You get the words for tonight, and a plan you and {who} work on together, ten minutes at a time. Each day you tap how it went, so you can see it change.
+                </p>
+              </div>
+
+              {/* In view from the start, for the reason question two's button
+                  is: a button under the fold is a button nobody presses. */}
+              <div style={{ position: 'sticky', bottom: 0, zIndex: 5, margin: '14px -8px 0', padding: '10px 8px calc(12px + env(safe-area-inset-bottom))', background: 'linear-gradient(to bottom, transparent, var(--white) 18px)' }}>
+                <button onClick={() => setStep('reassure')} style={feltButton}>
+                  Build {childName.trim() ? `${childName.trim()}’s` : 'my'} plan
+                </button>
+              </div>
+            </>
+          )
+        })()}
+
         {step === 'q4' && !showCard && (
           <>
             <h1 style={{

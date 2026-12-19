@@ -63,7 +63,7 @@ export const TRACKED_PATHS = [
 export const TRACKED_PATTERN = /^\/(?:is-[a-z0-9-]+-safe(?:-for-\d{1,2}-year-old)?|should-my-\d{1,2}-year-old-have-a-phone|how-much-screen-time-for-an?-\d{1,2}-year-old)$/
 
 /** The stage check's steps, the only values stage_check_step may carry. */
-export const STAGE_CHECK_STEPS = ['intro', 'q1', 'q2', 'q4', 'reassure', 'result', 'account'] as const
+export const STAGE_CHECK_STEPS = ['intro', 'q1', 'q2', 'q4', 'nights', 'news', 'cost', 'reassure', 'result', 'account'] as const
 
 /** Why the account step refused to go on: a fixed word, never the message, which can carry the address. */
 export const ACCOUNT_ERROR_KINDS = ['invalid_email', 'short_password', 'exists', 'offline', 'other'] as const
