@@ -99,6 +99,9 @@ type Props = {
    *  course offered (lib/courses/registry.ts). A run saved before the age
    *  question has none, and falls back to the stage's youngest age. */
   ageYears?: number | null
+  /** Felt cost flow only: nights a week a screen ends in an argument, as the
+   *  parent told us on question three. Null in the old flow or when not sure. */
+  nights?: number | null
 }
 
 const WRAP: React.CSSProperties = { maxWidth: 640, margin: '0 auto', padding: '0 20px' }
@@ -287,7 +290,7 @@ function whatYouGet(they: string, ages: string): { icon: MethodId; problem: stri
 const TRIAL_LINE = 'Free for 4 days. No card, and we email you before it ends.'
 
 
-export default function ResultScreen({ stage, accent, challenge, worry, worries, worryOther, email, needsConfirm, childName, onJoin, ageYears }: Props) {
+export default function ResultScreen({ stage, accent, challenge, worry, worries, worryOther, email, needsConfirm, childName, onJoin, ageYears, nights }: Props) {
   // The topic course for this age, if there is one. No age at all (a run saved
   // before question one asked it) reads Explorer as 11, its youngest year.
   const course = courseForAge(ageYears ?? (stage.ageBand === '11-13' ? 11 : null))
@@ -574,6 +577,36 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
           )}
         </div>
       </div>
+
+      {/* ── YOUR BEFORE AND AFTER (19 December 2026) ────────────────────────
+          The proof we can keep today, said plainly: the number they gave is
+          the before, the first check in sets the starting point the product
+          measures from, and the daily tap is how they see it move. No claim
+          about other families until we hold their numbers
+          (plans/2026-12-19-opal-onboarding-plan.md). */}
+      {nights != null && nights > 0 && (
+        <div style={WRAP}>
+          <section style={SECTION} aria-labelledby="ready-before">
+            <div className="wow-fu" style={EYEBROW}>Your before and after</div>
+            <h2 id="ready-before" className="wow-fu" style={H2}>See it change for yourself.</h2>
+            <div className="wow-fu" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12 }}>
+              <div style={{ background: 'var(--white)', border: 'var(--edge)', borderRadius: 'var(--radius-card)', boxShadow: 'var(--lift)', padding: '16px 16px 18px' }}>
+                <div style={{ ...EYEBROW, color: 'var(--ink-soft)', marginBottom: 6 }}>Today</div>
+                <p style={{ margin: 0, fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-2xl)', lineHeight: 1, color: 'var(--ink)' }}>{nights}</p>
+                <p style={{ ...BODY, fontSize: 'var(--text-base)', color: 'var(--ink)', margin: '6px 0 0' }}>{nights === 1 ? 'night' : 'nights'} a week end in an argument</p>
+              </div>
+              <div style={{ background: 'var(--butter-lt)', border: 'var(--edge)', borderRadius: 'var(--radius-card)', boxShadow: 'var(--lift)', padding: '16px 16px 18px' }}>
+                <div style={{ ...EYEBROW, color: 'var(--ink-soft)', marginBottom: 6 }}>Day 14</div>
+                <p style={{ margin: 0, fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-2xl)', lineHeight: 1, color: 'var(--ink)' }}>?</p>
+                <p style={{ ...BODY, fontSize: 'var(--text-base)', color: 'var(--ink)', margin: '6px 0 0' }}>yours to fill in, one tap a day</p>
+              </div>
+            </div>
+            <p className="wow-fu" style={{ ...BODY, fontSize: 'var(--text-base)', margin: '14px 0 0' }}>
+              Your first check in sets the starting point. After that you tap how each day went, and every later day is measured against that first one.
+            </p>
+          </section>
+        </div>
+      )}
 
       {/* ── THE CURRICULUM, THE CONVERSATION, WHAT HAPPENS NEXT ─────────────
           Justin, 25 November 2026: lead with the curriculum. Never drawn when
