@@ -79,3 +79,10 @@ Sizes: 0 small to medium, 1 medium, 2 small, 3 medium.
 2. The felt number: arguments before 16 (recommended), years on screens by 18, both, or none.
 3. The ask for payment: straight after the report (recommended), as now after the first check in, or a hard paywall.
 4. Order: fix the broken stage check first (recommended), or rebuild it as the new flow in one go.
+
+## Decided, 19 December 2026 (Justin)
+
+1. The promise is fewer screen fights.
+2. The felt number is arguments before 16, plus a year view of what that much arguing costs the child, the parent and the family. The year view ships only with sources we have opened and verified (citation verifier first). No source, no line.
+3. The payment ask moves to straight after the report, the same two doors as now (founder with a card and four days free, or the free trial with no card), behind a flag so it can be compared with today.
+4. Fix the broken stage check first.
