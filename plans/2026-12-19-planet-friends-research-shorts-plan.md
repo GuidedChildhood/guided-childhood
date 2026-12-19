@@ -110,15 +110,18 @@ Chosen because the finding is verified, the app footage and the tracked link
 already exist, and it was the strongest hook of the three DiGi films.
 
 - **Hook, on screen:** "A stranger messaged her on Roblox. She's 9."
-- **Bloop** (controller in hand, taps it twice on a palm, to camera): "I'm Bloop. I help with gaming and keeping personal things private. We practise what to do when someone you do not know says hello in a game."
+- **Bloop** (controller in hand, taps it twice on a palm, to camera): "I'm Bloop. I help with gaming, routines and keeping personal things private. In my lessons, children practise deciding what not to share."
 - **Research card:** "6,400 parents. Children aged 6 to 14. Restricting cut the risks and the good together. Guiding opened the good." Source line: Livingstone and colleagues, 2017, Journal of Communication. Limit line: taken word for word from the 22 November verification note.
 - **Felt number:** cut. No honest number for this one.
 - **DiGi:** "I never say ban it, and I never say it is fine. I start with your child, give you two plain steps and the exact words, then check back until it is sorted."
 - **The app:** the steps from `films/roblox-strangers.mp4`, recut to 18 seconds.
 - **End card:** "What stage is your child? Three questions, no sign up." Link `guidedchildhood.com/v/yt-roblox-strangers` (to make).
 
-Proof paths: Bloop's first sentence is its canon line, shortened. The second
-must be checked against the Stage 2 lesson before it is recorded. DiGi's lines
+Proof paths: Bloop's first sentence is its canon line, whole. The second is the
+outcome of Bloop's own lesson, Privacy and digital reputation ("I can decide
+what not to share"). The first draft had Bloop teaching what to do when a
+stranger says hello in a game; that lesson is Pebble's (ks1-33), so the line
+was changed before anything was recorded. DiGi's lines
 are the approved caption of 22 November. Example family, labelled on screen.
 
 ## How a friend clip is made on Muse 2
@@ -157,3 +160,17 @@ is for.
 2. **The pilot:** Bloop on Roblox strangers (recommended), or another of the ten ready films.
 3. **Spend:** 20 credits for the pilot now, the batch only after you have watched it.
 4. **Channel:** Shorts on the Guided Childhood YouTube first (recommended), with Reels and TikTok cuts after the pilot.
+
+## Decided, 19 December 2026 (Justin)
+
+1. The friend opens and DiGi closes. The character guide stands.
+2. The pilot is Bloop on Roblox strangers.
+3. YouTube Shorts on the Guided Childhood channel first; Reels and TikTok cuts after the pilot.
+4. 20 credits for the pilot. The batch waits until he has watched it.
+
+## The pilot clip, 19 December 2026
+
+- Bloop, take 1: `content/packs/2026-12-19-planet-friends-research-shorts/clips/bloop-take1.mp4`. Muse Video 2.0, Higgsfield job `3a9dea4d`, 10 seconds, 720 by 1280, 10 credits. Reference: `public/digi-squad/friends/bloop.png`.
+- Checked: the spoken words match the script word for word (transcribed), speech runs 1.4 to 9.5 seconds, the mouth moves with it, the classroom is empty, no text on screen.
+- Drift to judge: the face, colour, leaf and freckles hold. The body is taller than the art, with a waist and fingered hands, because the shot is framed from the waist up holding a controller.
+- Not done yet: the film around it (hook, research card, DiGi, the app steps, end card) and the YouTube link. Both wait for Justin's word on Bloop's voice, because the approved take becomes the voice reference for every later Bloop clip.
