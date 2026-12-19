@@ -1497,11 +1497,24 @@ export default function StarterPackPage() {
                 a third card saying it a third way was one more thing to read
                 on a screen that should take fifteen seconds. */}
 
+            {/* 19 December 2026: this button sat about 1,400px down a 660px
+                phone screen, under the grid, three paragraphs and a card. In
+                the week of 13 December 298 parents reached this question and 6
+                reached the next one. It now stays in view at the foot of the
+                screen from the first tick, and rests in its old place once the
+                parent scrolls that far. */}
+            <div style={{
+              // Only once something is ticked: before that the bar and its
+              // "not sure" line would cover a third of the grid on a phone.
+              position: picks.length ? 'sticky' : 'static', bottom: 0, zIndex: 5,
+              margin: '14px -8px 0', padding: '10px 8px calc(12px + env(safe-area-inset-bottom))',
+              background: picks.length ? 'linear-gradient(to bottom, transparent, var(--white) 18px)' : 'none',
+            }}>
             <button
               onClick={() => { if (picks.length > 0) { tappedOnQ2(); setStep('q4') } }}
               disabled={picks.length === 0}
               style={{
-                marginTop: '14px', width: '100%',
+                width: '100%',
                 padding: '16px 22px', borderRadius: 'var(--radius-btn)', border: 'none',
                 display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '10px',
                 background: picks.length ? 'var(--terracotta)' : 'var(--border)',
@@ -1542,6 +1555,7 @@ export default function StarterPackPage() {
                 Not sure yet? We will start on the most common one
               </button>
             )}
+            </div>
             <button onClick={() => setStep('q1')} style={{ marginTop: '12px', background: 'none', border: 'none', cursor: 'pointer', fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', color: 'var(--ink-muted)', letterSpacing: '0.06em', padding: '8px 0', textAlign: 'left' }}>
               ← Back
             </button>
