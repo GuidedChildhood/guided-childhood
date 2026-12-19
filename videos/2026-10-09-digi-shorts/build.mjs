@@ -81,7 +81,7 @@ for (const [i, sh] of C.shots.entries()) {
     // A motion caption (the three films, 22 November 2026): one plain line on
     // how it works, its words arriving at reading pace, with a butter sweep
     // behind the words wrapped in *stars*. Sits at the foot, inside the safe zone.
-    else if (o.kind === 'caption') html += `<div id="${id}-o${j}" class="ov capwrap" style="top:${o.y ?? 1400}px">${o.eyebrow ? `<div class="cap-eye">${esc(o.eyebrow)}</div>` : ''}<div class="cap">${String(o.text).split(' ').map((w) => { const hl = /^\*.*\*[.,]?$/.test(w); const t = w.replace(/\*/g, ''); return `<span class="cw${hl ? ' chl' : ''}">${hl ? '<i class="sweep"></i>' : ''}<b>${esc(t)}</b></span>` }).join(' ')}</div></div>`
+    else if (o.kind === 'caption') html += `<div id="${id}-o${j}" class="ov capwrap${o.bare ? ' bare' : ''}" style="top:${o.y ?? 1400}px">${o.eyebrow ? `<div class="cap-eye">${esc(o.eyebrow)}</div>` : ''}<div class="cap">${String(o.text).split(' ').map((w) => { const hl = /^\*.*\*[.,]?$/.test(w); const t = w.replace(/\*/g, ''); return `<span class="cw${hl ? ' chl' : ''}">${hl ? '<i class="sweep"></i>' : ''}<b>${esc(t)}</b></span>` }).join(' ')}</div></div>`
     // What DiGi starts from: the family's own inputs, one row at a time, then the guardrails line.
     else if (o.kind === 'inputs') html += `<div id="${id}-o${j}" class="ov inputs" style="top:${o.y ?? 330}px"><div class="in-eye">${esc(o.eyebrow)}</div><div class="in-title">${esc(o.title)}</div>${o.rows.map((r, k) => `<div class="in-row" id="${id}-o${j}-r${k}"><span class="in-k">${esc(r.k)}</span><span class="in-v">${esc(r.v)}</span></div>`).join('')}${o.note ? `<div class="in-note" id="${id}-o${j}-n">${esc(o.note)}</div>` : ''}${o.sub ? `<div class="in-sub" id="${id}-o${j}-s">${esc(o.sub)}</div>` : ''}</div>`
     // The science card: one verified study whose ages match the film's child.
@@ -402,6 +402,8 @@ html,body{width:${OW}px;height:${OH}px;overflow:hidden;background:#FDF6DE}
 .capwrap{isolation:isolate;left:70px;width:940px;display:flex;flex-direction:column;align-items:center;text-align:center}
 /* A soft ground under the caption so no line of the app shows through behind it (22 November 2026). */
 .capwrap::before{content:'';position:absolute;left:-70px;width:1080px;top:-150px;height:760px;background:linear-gradient(rgba(249,248,246,0),#F9F8F6 26%);z-index:-1}
+/* bare: no ground, for a caption over a full frame film clip (a friend speaking), where the ground would hide the picture. */
+.capwrap.bare::before{display:none}
 .cap-eye{font-family:plexMono,monospace;font-weight:600;font-size:28px;letter-spacing:.14em;text-transform:uppercase;color:#7A5A0E;margin-bottom:14px}
 .cap{background:#FFFFFF;border:3px solid #1A1A2E;border-radius:34px;box-shadow:0 6px 0 #1A1A2E,0 30px 70px rgba(26,26,46,.14);padding:30px 46px;font-weight:800;font-size:72px;line-height:1.18;color:#1A1A2E;max-width:940px}
 .cw{display:inline-block;position:relative}.cw b{position:relative;font-weight:inherit}

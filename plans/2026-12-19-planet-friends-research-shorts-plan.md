@@ -173,4 +173,13 @@ is for.
 - Bloop, take 1: `videos/2026-10-09-digi-shorts/assets/friends/bloop-take1.mp4`. Muse Video 2.0, Higgsfield job `3a9dea4d`, 10 seconds, 720 by 1280, 10 credits. Reference: `public/digi-squad/friends/bloop.png`.
 - Checked: the spoken words match the script word for word (transcribed), speech runs 1.4 to 9.5 seconds, the mouth moves with it, the classroom is empty, no text on screen.
 - Drift to judge: the face, colour, leaf and freckles hold. The body is taller than the art, with a waist and fingered hands, because the shot is framed from the waist up holding a controller.
-- Not done yet: the film around it (hook, research card, DiGi, the app steps, end card) and the YouTube link. Both wait for Justin's word on Bloop's voice, because the approved take becomes the voice reference for every later Bloop clip.
+- Justin approved this take, voice and look, on 19 December. It is the voice reference for every later Bloop clip.
+
+## The pilot film, 19 December 2026
+
+- `content/packs/2026-12-19-planet-friends-research-shorts/films/yt-roblox-strangers.mp4`, 53.3 seconds, with its posting plan beside it.
+- Built in the walkthrough engine: `cuts/make-friend.py` writes the cut, `tools/mix-friend.py` lays Bloop's own sound and the shared film voice after the render. A caption can now be `bare` (no ground), so a friend's body shows under it.
+- DiGi's beat uses the existing recorded line ("DiGi draws on reviewed research, and what works in homes like yours") rather than the new lines drafted above, so no new voice was recorded.
+- The link `yt-roblox-strangers` is live on the YouTube channel.
+- Checked: every frame sheet read, every spoken line transcribed and matched. Not checked: how the voices sound to the ear. That is Justin's watch.
+- Spent: 10 credits of the 20 approved.

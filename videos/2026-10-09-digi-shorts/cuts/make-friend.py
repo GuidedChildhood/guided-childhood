@@ -29,7 +29,7 @@ for name, f in FILMS.items():
         shots.append(dict(id=f'friend{i + 1}', dur=d, src=f['clip'], mediaStart=m, srcH=round(FH), clipH=round(FH), fadeIn=0.2 if i == 0 else 0,
                           cam=[dict(t=0, S=S, fx=195, fy=FH / 2, px=540, py=960)],
                           overlays=[dict(kind='label', text=f['credit'], y=250, t0=0, instant=i > 0),
-                                    dict(kind='caption', text=text, y=1395, t0=1.3 if i == 0 else 0.1)]))
+                                    dict(kind='caption', text=text, y=1395, t0=1.3 if i == 0 else 0.1, bare=True)]))
     sci = copy.deepcopy(by['science']); sci['dur'] = 6.0; shots.append(sci)
     shots.append(dict(id='digi', dur=4.9, fadeIn=0.3, overlays=[
         dict(kind='band', text='Then DiGi gives you the plan.', y=330, t0=0.2),
