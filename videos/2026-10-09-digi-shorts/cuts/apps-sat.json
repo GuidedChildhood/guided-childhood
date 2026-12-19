@@ -118,21 +118,21 @@
    "src": "captures/apps/table-snap.png",
    "srcH": 610,
    "cropTop": 58,
-   "clipH": 190,
+   "clipH": 174,
    "fadeIn": 0.15,
    "cam": [
     {
      "t": 0,
-     "S": 2.75,
+     "S": 2.45,
      "fx": 195,
-     "fy": 66.0,
+     "fy": 58,
      "py": 700
     },
     {
      "t": 0.4,
-     "S": 2.94,
+     "S": 2.6,
      "fx": 195,
-     "fy": 66.0,
+     "fy": 58,
      "py": 700,
      "dur": 1
     }
@@ -244,7 +244,7 @@
    "overlays": [
     {
      "kind": "caption",
-     "text": "Under 13? *No* *account*.",
+     "text": "Under 13s are *not* *allowed* an account.",
      "y": 1420,
      "t0": 0.6
     }
