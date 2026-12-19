@@ -170,7 +170,7 @@ is for.
 
 ## The pilot clip, 19 December 2026
 
-- Bloop, take 1: `content/packs/2026-12-19-planet-friends-research-shorts/clips/bloop-take1.mp4`. Muse Video 2.0, Higgsfield job `3a9dea4d`, 10 seconds, 720 by 1280, 10 credits. Reference: `public/digi-squad/friends/bloop.png`.
+- Bloop, take 1: `videos/2026-10-09-digi-shorts/assets/friends/bloop-take1.mp4`. Muse Video 2.0, Higgsfield job `3a9dea4d`, 10 seconds, 720 by 1280, 10 credits. Reference: `public/digi-squad/friends/bloop.png`.
 - Checked: the spoken words match the script word for word (transcribed), speech runs 1.4 to 9.5 seconds, the mouth moves with it, the classroom is empty, no text on screen.
 - Drift to judge: the face, colour, leaf and freckles hold. The body is taller than the art, with a waist and fingered hands, because the shot is framed from the waist up holding a controller.
 - Not done yet: the film around it (hook, research card, DiGi, the app steps, end card) and the YouTube link. Both wait for Justin's word on Bloop's voice, because the approved take becomes the voice reference for every later Bloop clip.
