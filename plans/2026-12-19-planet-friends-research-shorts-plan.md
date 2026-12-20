@@ -197,3 +197,4 @@ Justin, 19 December: "Pilot film approved, make the first batch of five."
 - Each film has its own link on the YouTube channel: `yt-group-chat`, `yt-bedroom-phone`, `yt-social-media-16`, `yt-switch-off`, `yt-robux`. All five answer on the live site.
 - Found while checking: the pilot's link ran onto a second line on its end card, and the first report missed it. The engine now sets a link longer than 38 characters a little smaller, on one line. The pilot was rendered again with that one change.
 - Still open: the stage check saving an account is not confirmed. Nothing is posted.
+- Justin approved all five on 20 December ("All five approved"). The Orbit and Nova takes are now the voice reference for their later clips. The six test visits made while checking the links were removed from the link log, so every link starts at zero.

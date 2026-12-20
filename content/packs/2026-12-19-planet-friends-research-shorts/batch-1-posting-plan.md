@@ -47,8 +47,8 @@ be recut with Nova's first sentence alone.
 
 | Clip | Higgsfield job | Notes |
 |---|---|---|
-| `orbit-take1` | `9c151615` | First Orbit voice. Needs Justin's ear. |
-| `nova-take1` | `25bc36ef` | First Nova voice. Needs Justin's ear. |
+| `orbit-take1` | `9c151615` | First Orbit voice. Approved by Justin, 20 December. |
+| `nova-take1` | `25bc36ef` | First Nova voice. Approved by Justin, 20 December. |
 | `bloop-age` | `1419da62` | Made with the approved Bloop take as the voice reference. |
 | `bloop-routine` | `b608babe` | The same. |
 | `bloop-spend` | `d5b66b42` | The same. |
@@ -80,5 +80,5 @@ You don't want to be the one who always says no. DiGi gives you a plan, and the 
 
 ## Before posting
 
-- Justin watches each with sound on, above all the two new voices.
+- Justin approved all five on 20 December.
 - The stage check is confirmed saving an account (the Opal plan's step 0). Not confirmed by this batch.
