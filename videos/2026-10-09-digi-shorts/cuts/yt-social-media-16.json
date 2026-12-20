@@ -1,0 +1,568 @@
+{
+ "name": "yt-social-media-16",
+ "music": {
+  "file": "music-leberch.mp3",
+  "mediaStart": 12.3,
+  "lane": [
+   [
+    0,
+    0
+   ],
+   [
+    0.8,
+    0.2
+   ],
+   [
+    3.6,
+    0.2
+   ],
+   [
+    4.2,
+    0.05
+   ],
+   [
+    13.1,
+    0.05
+   ],
+   [
+    13.700000000000001,
+    0.16
+   ],
+   [
+    41.9,
+    0.16
+   ],
+   [
+    42.4,
+    0.24
+   ],
+   [
+    46.099999999999994,
+    0.24
+   ],
+   [
+    48.3,
+    0
+   ]
+  ]
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "dur": 3.6,
+   "overlays": [
+    {
+     "kind": "label",
+     "text": "The question",
+     "y": 440,
+     "t0": 0,
+     "instant": true
+    },
+    {
+     "kind": "pill",
+     "text": "Social media waits until 16 now. What do I teach her first?",
+     "y": 560,
+     "t0": 0,
+     "typed": 0.12,
+     "typedFrom": 6,
+     "instant": true,
+     "size": 84
+    },
+    {
+     "kind": "marker",
+     "text": "UK rules from 26 May 2027",
+     "y": 1120,
+     "t0": 0.8
+    },
+    {
+     "kind": "eyebrow",
+     "text": "An example family. Real app screens, example replies.",
+     "y": 1300,
+     "t0": 1.4
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-tap",
+     "at": 0.3,
+     "vol": 0.16
+    },
+    {
+     "name": "sfx-tap",
+     "at": 0.9,
+     "vol": 0.14
+    }
+   ],
+   "fadeIn": 0
+  },
+  {
+   "id": "friend1",
+   "dur": 2.3,
+   "src": "friends/bloop-age.mp4",
+   "mediaStart": 0.0,
+   "srcH": 693,
+   "clipH": 693,
+   "fadeIn": 0.2,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.769230769230769,
+     "fx": 195,
+     "fy": 346.6666666666667,
+     "px": 540,
+     "py": 960
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "label",
+     "text": "Bloop, from our lessons. Animated with AI.",
+     "y": 250,
+     "t0": 0,
+     "instant": false
+    },
+    {
+     "kind": "caption",
+     "text": "I'm *Bloop*.",
+     "y": 1395,
+     "t0": 1.3,
+     "bare": true
+    }
+   ]
+  },
+  {
+   "id": "friend2",
+   "dur": 3.5,
+   "src": "friends/bloop-age.mp4",
+   "mediaStart": 2.3,
+   "srcH": 693,
+   "clipH": 693,
+   "fadeIn": 0,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.769230769230769,
+     "fx": 195,
+     "fy": 346.6666666666667,
+     "px": 540,
+     "py": 960
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "label",
+     "text": "Bloop, from our lessons. Animated with AI.",
+     "y": 250,
+     "t0": 0,
+     "instant": true
+    },
+    {
+     "kind": "caption",
+     "text": "I help with gaming, routines and keeping personal things *private*.",
+     "y": 1395,
+     "t0": 0.1,
+     "bare": true
+    }
+   ]
+  },
+  {
+   "id": "friend3",
+   "dur": 4.0,
+   "src": "friends/bloop-age.mp4",
+   "mediaStart": 5.8,
+   "srcH": 693,
+   "clipH": 693,
+   "fadeIn": 0,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.769230769230769,
+     "fx": 195,
+     "fy": 346.6666666666667,
+     "px": 540,
+     "py": 960
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "label",
+     "text": "Bloop, from our lessons. Animated with AI.",
+     "y": 250,
+     "t0": 0,
+     "instant": true
+    },
+    {
+     "kind": "caption",
+     "text": "In my lessons, children practise saying what the number on an app is *protecting*.",
+     "y": 1395,
+     "t0": 0.1,
+     "bare": true
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "dur": 5.4,
+   "fadeIn": 0.3,
+   "overlays": [
+    {
+     "kind": "science",
+     "y": 420,
+     "t0": 0.1,
+     "eyebrow": "The rule",
+     "claim": "The age for social media rises to 16.",
+     "cite": "UK government, 7 December 2026. From 26 May 2027."
+    }
+   ]
+  },
+  {
+   "id": "digi",
+   "dur": 4.9,
+   "fadeIn": 0.3,
+   "overlays": [
+    {
+     "kind": "band",
+     "text": "Then DiGi gives you the plan.",
+     "y": 330,
+     "t0": 0.2
+    },
+    {
+     "kind": "digi",
+     "x": 390,
+     "y": 560,
+     "size": 300,
+     "t0": 0
+    },
+    {
+     "kind": "caption",
+     "text": "Built on reviewed *research*.",
+     "y": 1395,
+     "t0": 1.0
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "id": "answer",
+   "dur": 3.4,
+   "overlays": [
+    {
+     "kind": "label",
+     "text": "DiGi answers",
+     "y": 440,
+     "t0": 0.1
+    },
+    {
+     "kind": "pill",
+     "white": true,
+     "left": true,
+     "size": 100,
+     "text": "At nine, the date matters less than the practice.",
+     "y": 580,
+     "t0": 0.1,
+     "typed": 0.1
+    },
+    {
+     "kind": "eyebrow",
+     "text": "An example reply, in DiGi's words.",
+     "y": 1300,
+     "t0": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-pop",
+     "at": 0.1,
+     "vol": 0.4
+    }
+   ],
+   "fadeIn": 0.2
+  },
+  {
+   "id": "advice",
+   "dur": 4.0,
+   "src": "captures/ban/chat-checkin.png",
+   "fadeIn": 0.15,
+   "cropTop": 100,
+   "clipH": 265,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.3,
+     "fx": 195,
+     "fy": 0,
+     "py": 520
+    },
+    {
+     "t": 1.0,
+     "S": 2.9,
+     "fx": 195,
+     "fy": 28,
+     "py": 560,
+     "dur": 0.9
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Practise where she *already is*.",
+     "y": 1330,
+     "t0": 1.6
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "hl",
+     "x": 64,
+     "y": 110,
+     "w": 258,
+     "h": 28,
+     "t0": 1.3
+    },
+    {
+     "cls": "underline",
+     "x": 66,
+     "y": 170,
+     "w": 236,
+     "h": 3,
+     "t0": 2.0
+    },
+    {
+     "cls": "underline",
+     "x": 66,
+     "y": 203,
+     "w": 300,
+     "h": 3,
+     "t0": 2.2
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    },
+    {
+     "name": "sfx-pop",
+     "at": 1.6,
+     "vol": 0.3
+    }
+   ],
+   "srcH": 844
+  },
+  {
+   "id": "tonight",
+   "dur": 3.4,
+   "src": "captures/ban/chat-tonight.png",
+   "fadeIn": 0.15,
+   "cropTop": 180,
+   "clipH": 326,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.3,
+     "fx": 195,
+     "fy": 0,
+     "py": 560
+    },
+    {
+     "t": 0.6,
+     "S": 2.8,
+     "fx": 195,
+     "fy": 40,
+     "py": 600,
+     "dur": 0.9
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "One thing to try *tonight*.",
+     "y": 1260,
+     "t0": 0.9
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "hl",
+     "x": 45,
+     "y": 218,
+     "w": 318,
+     "h": 30,
+     "t0": 1.2
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ],
+   "srcH": 844
+  },
+  {
+   "id": "checkin",
+   "dur": 3.6,
+   "src": "captures/ban/chat-checkin.png",
+   "fadeIn": 0.15,
+   "cropTop": 280,
+   "clipH": 350,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.4,
+     "fx": 195,
+     "fy": 0,
+     "py": 600
+    },
+    {
+     "t": 0.6,
+     "S": 2.9,
+     "fx": 195,
+     "fy": 30,
+     "py": 620,
+     "dur": 0.9
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "It *checks in* a week later.",
+     "y": 1180,
+     "t0": 1.0
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "hl",
+     "x": 18,
+     "y": 287,
+     "w": 345,
+     "h": 30,
+     "t0": 1.1
+    },
+    {
+     "cls": "hl",
+     "x": 18,
+     "y": 320,
+     "w": 345,
+     "h": 30,
+     "t0": 1.4
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-notify",
+     "at": 0.2,
+     "vol": 0.24
+    }
+   ],
+   "srcH": 844
+  },
+  {
+   "id": "lesson",
+   "dur": 3.8,
+   "src": "rec/lesson-remembers.mp4",
+   "srcH": 293,
+   "cropTop": 0,
+   "clipH": 293,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.3,
+     "fx": 195,
+     "fy": 0,
+     "py": 470
+    },
+    {
+     "t": 0.4,
+     "S": 2.55,
+     "fx": 195,
+     "fy": 0,
+     "py": 470,
+     "dur": 3.2,
+     "ease": "none"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Lessons she *watches with you*.",
+     "y": 1260,
+     "t0": 0.6
+    },
+    {
+     "kind": "eyebrow",
+     "text": "From a real lesson film.",
+     "y": 1570,
+     "t0": 0.9
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "dur": 6.4,
+   "overlays": [
+    {
+     "kind": "digi",
+     "x": 405,
+     "y": 120,
+     "size": 270,
+     "t0": 0
+    },
+    {
+     "kind": "end",
+     "y": 420,
+     "eyebrow": "Social media?",
+     "line": "What stage is your child?",
+     "sub": "Three questions, no sign up. See what to do tonight.",
+     "button": "Find my child's stage",
+     "url": "guidedchildhood.com/v/yt-social-media-16",
+     "slate": "An example family. Real app screens, example replies.",
+     "t0": 0.3,
+     "pressAt": 2.4,
+     "tagline": "One plan for screens, phones and AI."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.25,
+     "vol": 0.35
+    },
+    {
+     "name": "sfx-tap",
+     "at": 2.7,
+     "vol": 0.4
+    }
+   ]
+  }
+ ],
+ "voice": [
+  [
+   "brain",
+   "digi",
+   0.4
+  ],
+  [
+   "end",
+   "end",
+   -0.4
+  ]
+ ]
+}

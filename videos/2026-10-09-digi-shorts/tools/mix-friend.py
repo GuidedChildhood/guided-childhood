@@ -10,8 +10,8 @@ C = json.load(open(f'cuts/{name}.json')); st, t = {}, 0
 for s in C['shots']: st[s['id']] = t; t += s['dur']
 TOTAL = t
 clip = 'assets/' + next(s['src'] for s in C['shots'] if s['id'] == 'friend1')
-LINES = [('brain', st['digi'] + 0.4), ('steps', st['reply1'] + 0.3), ('words', st['deck'] + 1.0), ('later', st['followup'] + 0.2),
-         ('sorted', st['great'] + 0.5), ('end', st['end'] - 0.4)]
+# the cut names its own lines and the shot each sits on: [line, shot, seconds into the shot]
+LINES = [(ln, st[shot] + off) for ln, shot, off in C['voice']]
 dur = lambda f: float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]))
 vol = lambda f: float([l for l in subprocess.run(['ffmpeg', '-i', f, '-af', 'volumedetect', '-f', 'null', '-'], capture_output=True, text=True).stderr.split('\n') if 'mean_volume' in l][0].split(':')[1].split()[0])
 cmd = ['ffmpeg', '-v', 'error', '-y', '-i', src, '-i', clip]

@@ -183,3 +183,17 @@ is for.
 - The link `yt-roblox-strangers` is live on the YouTube channel.
 - Checked: every frame sheet read, every spoken line transcribed and matched. Not checked: how the voices sound to the ear. That is Justin's watch.
 - Spent: 10 credits of the 20 approved.
+
+## The first batch of five, 20 December 2026
+
+Justin, 19 December: "Pilot film approved, make the first batch of five."
+
+- Made: group chat (Orbit), bedroom phone (Nova), social media waits until 16 (Bloop), the switch off fight (Bloop), asking for Robux (Bloop). Films and the YouTube titles and descriptions are in `content/packs/2026-12-19-planet-friends-research-shorts/`, see `batch-1-posting-plan.md`.
+- Chosen by footage: these are the problems with real app recordings already in the engine. Films 4, 12, 15 and 20 have a verified finding but no recording of the app solving them, so they need recordings first.
+- Two changes from the table above. Film 5 is Bloop, not Nova, because the recorded example child is 9. Film 16 is out: the Bastani trial was corrected on 23 November to one trial that a later one disagreed with, so its row above is no longer V.
+- Films 1 and 11 run on the verified Livingstone card, not on their unread figures.
+- Bloop's approved take was passed as the voice reference for the three new Bloop clips. Orbit and Nova are first takes and need Justin's ear.
+- Spent: 50 credits (five clips of 10 seconds). Running total 60.
+- Each film has its own link on the YouTube channel: `yt-group-chat`, `yt-bedroom-phone`, `yt-social-media-16`, `yt-switch-off`, `yt-robux`. All five answer on the live site.
+- Found while checking: the pilot's link ran onto a second line on its end card, and the first report missed it. The engine now sets a link longer than 38 characters a little smaller, on one line. The pilot was rendered again with that one change.
+- Still open: the stage check saving an account is not confirmed. Nothing is posted.

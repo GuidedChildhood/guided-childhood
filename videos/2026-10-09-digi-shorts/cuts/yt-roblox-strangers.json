@@ -46,36 +46,6 @@
    ]
   ]
  },
- "rail": {
-  "y": 236,
-  "from": "reply1",
-  "fromT": 0.1,
-  "until": "held",
-  "steps": [
-   {
-    "label": "Asked DiGi",
-    "shot": "reply1",
-    "t": 0.35,
-    "vol": 0.14
-   },
-   {
-    "label": "The words",
-    "shot": "deck",
-    "t": 1.5
-   },
-   {
-    "label": "Checked in",
-    "shot": "followup",
-    "t": 1.5
-   },
-   {
-    "label": "Sorted",
-    "shot": "great",
-    "t": 1.1,
-    "silent": true
-   }
-  ]
- },
  "shots": [
   {
    "id": "hook",
@@ -578,5 +548,67 @@
     }
    ]
   }
- ]
+ ],
+ "voice": [
+  [
+   "brain",
+   "digi",
+   0.4
+  ],
+  [
+   "steps",
+   "reply1",
+   0.3
+  ],
+  [
+   "words",
+   "deck",
+   1.0
+  ],
+  [
+   "later",
+   "followup",
+   0.2
+  ],
+  [
+   "sorted",
+   "great",
+   0.5
+  ],
+  [
+   "end",
+   "end",
+   -0.4
+  ]
+ ],
+ "rail": {
+  "y": 236,
+  "from": "reply1",
+  "fromT": 0.1,
+  "until": "held",
+  "steps": [
+   {
+    "label": "Asked DiGi",
+    "shot": "reply1",
+    "t": 0.35,
+    "vol": 0.14
+   },
+   {
+    "label": "The words",
+    "shot": "deck",
+    "t": 1.5
+   },
+   {
+    "label": "Checked in",
+    "shot": "followup",
+    "t": 1.5
+   },
+   {
+    "label": "Sorted",
+    "shot": "great",
+    "t": 1.1,
+    "silent": true
+   }
+  ]
+ }
 }
