@@ -1,0 +1,78 @@
+{
+  "name": "2026-12-21-mon-phone-under-the-tree",
+  "size": "portrait",
+  "lead": "digi",
+  "wordmark": "Guided Childhood",
+  "cards": [
+    {
+      "name": "hook",
+      "type": "hook",
+      "eyebrow": "Before the box is opened",
+      "headline": "Is there<br>a phone under<br>your tree<br><mark>this year?</mark>"
+    },
+    {
+      "name": "asked",
+      "type": "stat",
+      "eyebrow": "This Christmas",
+      "value": "1 in 5",
+      "body": "parents told YouGov their child asked for a smartphone. Fewer than 1 in 7 plan to give one.<span class=\"label\" style=\"display:block;margin-top:36px\">Source: YouGov, 704 British parents of under 18s, December 2026</span>"
+    },
+    {
+      "name": "step-1",
+      "type": "big",
+      "eyebrow": "Step 1 of 5",
+      "headline": "Set it up as<br>a child's phone,<br><mark>linked to yours.</mark>"
+    },
+    {
+      "name": "step-2",
+      "type": "big",
+      "eyebrow": "Step 2 of 5",
+      "headline": "Only the<br>essentials<br><mark>on day one.</mark>"
+    },
+    {
+      "name": "step-3",
+      "type": "big",
+      "eyebrow": "Step 3 of 5",
+      "headline": "A bedtime<br>for the phone.",
+      "body": "And it charges outside the bedroom."
+    },
+    {
+      "name": "step-4",
+      "type": "big",
+      "eyebrow": "Step 4 of 5",
+      "headline": "Agree what<br>it's for,<br><mark>to start with.</mark>"
+    },
+    {
+      "name": "step-5",
+      "type": "big",
+      "tone": "ink",
+      "eyebrow": "Step 5 of 5 · say it out loud",
+      "headline": "Telling us about something bad will never cost you the phone.",
+      "body": "That last one is the one we'd never skip."
+    },
+    {
+      "name": "close",
+      "type": "big",
+      "eyebrow": "Worth remembering",
+      "headline": "A phone is far easier to open up than to <mark>close down.</mark>"
+    },
+    {
+      "name": "ask",
+      "type": "ask",
+      "eyebrow": "Before you go",
+      "headline": "Keep this one",
+      "save": "Save it for the hour before the wrapping comes off.",
+      "send": "Send it to the parent who has a phone shaped box hidden upstairs."
+    }
+  ],
+  "post": {
+    "date": "2026-12-21",
+    "day": "Monday 21 December",
+    "time": "10:00",
+    "channels": ["Instagram", "Facebook"],
+    "photo": "Your real photo goes in front as card one, and is the Facebook image: a wrapped phone sized box under your own tree, no people, nothing readable. Portrait, 1080 x 1350, taken Sunday evening. If there is no photo, card one as built works on its own and goes on Facebook instead.",
+    "instagram": "If there's a phone under your tree, the hour before it's opened matters most.\n\n1. Set it up as a child's phone, linked to yours\n2. Only the essentials on day one\n3. A bedtime for the phone, and it charges outside the bedroom\n4. Agree what it's for, to start with\n5. Say it out loud: telling us about something bad will never cost you the phone\n\nThat last one is the one we'd never skip.\n\nWhat stage is your child? Three questions, no sign up. Link in bio.\n\nSource: YouGov, Christmas tech wish lists, 704 British parents, December 2026.",
+    "facebook": "Is there a phone under your tree this year?\n\nYouGov asked 704 British parents in early December. 21% said their child had asked for a smartphone. 13% plan to give one.\n\nIf yours is a yes, the hour before the box is opened is the one that matters. Set it up as a child's phone, linked to yours. Put only the essentials on it for the first day. Give the phone a bedtime, and a place to charge that isn't the bedroom.\n\nThen sit down together and agree what it's for to begin with. And say one thing out loud: telling us about something bad will never cost you the phone.\n\nA phone is far easier to open up than to close down.\n\nWhat stage is your child? Three questions, no sign up: guidedchildhood.com/starter-pack",
+    "alt": "A warm gold card with DiGi, the gold star, and the headline Is there a phone under your tree this year? The next cards say 1 in 5 parents told YouGov their child asked for a smartphone, then five steps for the hour before the box is opened, ending on telling us about something bad will never cost you the phone."
+  }
+}
