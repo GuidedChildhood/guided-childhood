@@ -247,3 +247,8 @@ Justin asked to record every comment and reply to learn from and build posts fro
 - Justin's choice. GitHub ignores the merge=union driver on `plans/decisions.md`, so PRs were marked conflicted whenever two sessions added a decision the same day, though a local merge is clean. It blocked PRs on four days, 3 of 4 open ones today, each cleared by hand.
 - `.github/workflows/decisions-union-merge.yml` runs `scripts/decisions-union-merge.sh` on every push to main and every PR update. It merges main into a PR only when the decisions log is its sole conflict, refuses unless every decision heading survives in the log or the archive, and pushes a plain fast forward. A conflict in code is left for a person, as a warning on the run.
 - Known cost: the merge commit is not re-checked, since pushes by the workflow token start no workflows. It only brings in main, already checked.
+
+## 21 December 2026: the weekly news sweep, and what goes straight to ChatGPT
+
+- Justin made the news sweep weekly, every Monday 07:42 UK (scheduled task in the Post engine session), and kept the one off on Wednesday 23 December.
+- Standing approval, his choice "Research posts auto, stories wait": verified research and practical posts with no founder scene and nothing AMBER go straight to Drive with CLAUDE REVIEWED and NOT POSTED YET for ChatGPT to book. Founder stories, AMBER items, the newsletter and unfinished family posts wait for his yes. Rule in `.claude/skills/content-engine/autonomous-loop.md`.
