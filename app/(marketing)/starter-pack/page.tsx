@@ -1752,7 +1752,7 @@ export default function StarterPackPage() {
                 // not enough day to build a habit on.
                 //
                 // Ten is also the number the whole product already promises:
-                // the welcome email says ten minutes a day and TASK_MINUTES
+                // the promise is ten minutes at a time and TASK_MINUTES
                 // budgets the road to ten. So this is not a nudge invented for
                 // the screen, it is the page finally agreeing with everything
                 // else.
