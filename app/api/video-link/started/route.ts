@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from 'next/server'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { VIDEO_LINK_COOKIE, VIDEO_STARTED_COOKIE, VIDEO_LINK_MAX_AGE_SECONDS, startCode } from '@/lib/video/link'
 import { UTM_COOKIE, utmFromCookie } from '@/lib/video/utm'
-import { looksLikeMachine } from '@/lib/video/human'
+import { looksLikeMachine, looksLikeFarm, type StartShape } from '@/lib/video/human'
 import { insertLinkEvent } from '@/lib/video/follow'
 import { REF_COOKIE } from '@/lib/referrals'
 import { SCHOOL_LINK_COOKIE } from '@/lib/school/link'
@@ -27,6 +27,12 @@ export async function POST(req: NextRequest) {
   // A machine is never a parent starting the check (lib/video/human.ts). It
   // gets the same quiet ok, so nothing on the page changes, and no cookie.
   if (looksLikeMachine(req.headers.get('user-agent'))) return NextResponse.json({ ok: true, counted: false })
+
+  // The machines that do not say so (21 December 2026): the page sends its
+  // window shape and the same quiet ok goes back. A start with no body, from a
+  // page loaded before this shipped, is counted as before.
+  const shape = await req.json().catch(() => null) as StartShape | null
+  if (looksLikeFarm(shape)) return NextResponse.json({ ok: true, counted: false })
 
   const code = startCode({
     video: req.cookies.get(VIDEO_LINK_COOKIE)?.value,
