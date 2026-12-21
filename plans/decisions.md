@@ -252,3 +252,11 @@ Justin asked to record every comment and reply to learn from and build posts fro
 
 - Justin made the news sweep weekly, every Monday 07:42 UK (scheduled task in the Post engine session), and kept the one off on Wednesday 23 December.
 - Standing approval, his choice "Research posts auto, stories wait": verified research and practical posts with no founder scene and nothing AMBER go straight to Drive with CLAUDE REVIEWED and NOT POSTED YET for ChatGPT to book. Founder stories, AMBER items, the newsletter and unfinished family posts wait for his yes. Rule in `.claude/skills/content-engine/autonomous-loop.md`.
+## 21 December 2026: the 97 percent taken out of the 6 September briefing
+
+- Justin: "fix the 97 percent in the 6 September briefing". The briefing said 97 percent of UK 8 to 17s play games online, in two places, and its ledger called it confirmed. It is not in the report it credited (PR 2014). Both lines now carry the 53 percent with its base and year, and the ledger says what was rechecked.
+- The content pack's card stat and the 27 December short's check note carry the same correction. Migration 435 was already live (applied 15 December).
+## 21 December 2026: the decisions log fixer handles stacked PRs and stops leaving empty failed runs
+
+- First live day: it cleared six PRs by itself. Two gaps showed. It only looked at PRs into main, so #2091, stacked on #2087's branch, went conflicted when the job updated #2087 and was never seen. And its pushes made GitHub start every workflow on the PR and then block them, leaving empty failed and approval required runs.
+- Now each PR is merged with its own base, a second pass catches a stacked PR whose base the first pass moved, and the job's merge commits carry `[skip ci]` (tested live: zero runs created). #2091 was cleared by hand.
