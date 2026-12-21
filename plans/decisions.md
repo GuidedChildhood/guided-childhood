@@ -224,6 +224,10 @@ Justin chose hero line B: "The words for tonight's screen fight, and a plan for 
 - Six films made and approved by Justin, with Bloop, Orbit and Nova takes now the voice reference for each friend. Chosen by which problems already have real app recordings. 60 credits spent.
 - The AI homework film is out until its evidence is re-read: the Bastani figure was corrected on 23 November. Nothing is posted, and the stage check saving an account is still to confirm first. Detail in plans/2026-12-19-planet-friends-research-shorts-plan.md.
 
+## 21 December 2026: weekly ad loop, nothing ran for a fourth week
+
+- Round 3 still at 0 reached and £0 (ad sets ended 30 November); no stage check begun on any ad code, only crawler opens. No verdicts, no variants, no round 4 built on an untested round: left out stays the control and the three round 3 cards stay the next test. The stage check save fix (PR 2075) means a paid test would now reach a page that saves, which it would not have from 30 November to 19 December.
+- Competitors: Qustodio holiday discount (14 Dec); Balance Phone's long running "everyone in the class" video logged as proof the moment keeps paying. No card needs a rewrite. Good Inside watchlist link moved to the exact phrase. Detail in content/ads/results-log.md.
 ## 21 December 2026: the 23 Jan balance film leaves the sources panel out
 The balance film (cuts/balance-sat.json, /v/balance) shows the parent balance report but not its "Where this guide comes from" panel. The citation verifier found AAP 2016 was replaced in January 2026 and RCPCH 2019 archived, and "never a hard cap" overstates against WHO and Canada. Evidence or silence, so the film stays silent and the panel is queued as its own task. PR 2085.
 ## 21 December 2026: most stage check traffic was automated, and DiGi hit the API spend limit
@@ -231,6 +235,11 @@ The balance film (cuts/balance-sat.json, /v/balance) shows the parent balance re
 - Correction to 19 December: the drop after question 2 was mostly automated visits (no referrer, 1920 by 720 desktop, South America), 201 of 422 visitors in the week of 13 December, none ever past question 2. Real visitors are few and do get through. The filter every stage check number now uses is plans/review-board/real-visitors.md (Justin: "filter the bots"). The server side start count is still inflated under `direct`.
 - The Anthropic account reached its monthly usage limit on 20 December ("regain access on 2027-01-01"), seen in cron_runs for digi-wisdom and script-refresh. DiGi cannot answer until Justin raises the limit in the Claude Console.
 
+## 21 December 2026: a handed off question two reaches PostHog on its first tap
+
+- Justin asked for the question two rate since the button went back (PR 2075). Raw: 140 reached question two, 5 went on. Of the 140, 135 arrived on it within a tenth of a second of the page opening, which only the `?age=` link from an app or age page does, and 130 of those are the 1920 by 720 visits. Of the 5 who tapped an age, 4 went on.
+- So the automated visits open the handed off link and tap nothing. The start count already waits for a tap there (10 starts under `direct` in the same two days, against 130 of those visits). PostHog did not, and now does: no question one for a screen never shown, and question two sent on the first tap.
+- The filter in plans/review-board/real-visitors.md is still needed for anything before this ships.
 ## 21 December 2026: a LinkedIn comment log, filled by the comment helper session
 Justin asked to record every comment and reply to learn from and build posts from. content/analytics/linkedin-comment-log.jsonl, one line per comment (first name and role only, the point paraphrased, a post seed), added each time he pastes a thread; seven from GDC-074 and GDC-131 to start. The Friday review reads it in section 1b3: qualifying comments, objections seen three times, replies that earned a reply. PR to follow.
 ## 21 December 2026: a GitHub job clears decisions log conflicts by itself
@@ -243,3 +252,15 @@ Justin asked to record every comment and reply to learn from and build posts fro
 
 - Five more films on reviewed question films: chatbot as a friend and AI homework (Orbit), the second account (Nova), YouTube alone and asking for a phone (Bloop). 40 credits, four new clips; "seen something upsetting" dropped because its lesson is DiGi's alone.
 - Justin asked for Opal's order: the pain, the cost, the plan, the win. From batch two a cost card shows arithmetic on the example family's number, only on a film about a fight that repeats, and a win card says what the app gives the parent. No film turns hours into years, and no cost is invented where there is no count. Detail in the pack's batch-2-posting-plan.md.
+## 21 December 2026: the weekly news sweep, and what goes straight to ChatGPT
+
+- Justin made the news sweep weekly, every Monday 07:42 UK (scheduled task in the Post engine session), and kept the one off on Wednesday 23 December.
+- Standing approval, his choice "Research posts auto, stories wait": verified research and practical posts with no founder scene and nothing AMBER go straight to Drive with CLAUDE REVIEWED and NOT POSTED YET for ChatGPT to book. Founder stories, AMBER items, the newsletter and unfinished family posts wait for his yes. Rule in `.claude/skills/content-engine/autonomous-loop.md`.
+## 21 December 2026: the 97 percent taken out of the 6 September briefing
+
+- Justin: "fix the 97 percent in the 6 September briefing". The briefing said 97 percent of UK 8 to 17s play games online, in two places, and its ledger called it confirmed. It is not in the report it credited (PR 2014). Both lines now carry the 53 percent with its base and year, and the ledger says what was rechecked.
+- The content pack's card stat and the 27 December short's check note carry the same correction. Migration 435 was already live (applied 15 December).
+## 21 December 2026: the decisions log fixer handles stacked PRs and stops leaving empty failed runs
+
+- First live day: it cleared six PRs by itself. Two gaps showed. It only looked at PRs into main, so #2091, stacked on #2087's branch, went conflicted when the job updated #2087 and was never seen. And its pushes made GitHub start every workflow on the PR and then block them, leaving empty failed and approval required runs.
+- Now each PR is merged with its own base, a second pass catches a stacked PR whose base the first pass moved, and the job's merge commits carry `[skip ci]` (tested live: zero runs created). #2091 was cleared by hand.

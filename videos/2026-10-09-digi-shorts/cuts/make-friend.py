@@ -31,9 +31,14 @@ FILMS = {
     'yt-bedroom-phone': dict(ABC, base='three-c', clip='nova-take1', friend='Nova', hook=dict(dur=4.4),
         said=[(0.0, 1.3, "I'm *Nova*."), (1.3, 4.0, 'I help you recognise pressure and think through difficult *choices* online.'),
               (5.3, 4.6, 'In my lessons, young people practise naming the *technique* being used on them.')], first=0.0),
-    'yt-social-media-16': dict(base='ban-muse', fade=True, music='three-a', clip='bloop-age', friend='Bloop', hook=dict(dur=3.6),
+    # 21 December 2026: the date is a plan until Parliament approves it (shared/social-media-law.ts), so the
+    # base film's hook is reworded here and the card says planned; each gains 0.8s for its extra words.
+    'yt-social-media-16': dict(base='ban-muse', fade=True, music='three-a', clip='bloop-age', friend='Bloop',
+        hook=dict(dur=4.4, swap={'Social media waits until 16 now. What do I teach her first?': 'Social media waits until 16 from May 2027. What do I teach her first?',
+                                 'UK rules from 26 May 2027': 'Planned UK rules from 26 May 2027'},
+                  ys={'UK rules from 26 May 2027': 1200, 'An example family. Real app screens, example replies.': 1360}, typedFrom=8),
         said=[(0.0, 2.3, "I'm *Bloop*."), (2.3, 3.5, BLOOP), (5.8, 4.0, 'In my lessons, children practise saying what the number on an app is *protecting*.')], first=1.3,
-        science=dict(eyebrow='The rule', claim='The age for social media rises to 16.', cite='UK government, 7 December 2026. From 26 May 2027.'),
+        science=dict(eyebrow='The plan', claim='The government plans to raise the social media age to 16.', cite='Draft UK rules, 8 December 2026. Parliament still to approve.'), science_dur=6.6,
         app=[('answer', None), ('advice', None), ('tonight', None), ('checkin', None), ('lesson', None)],
         voice=[('brain', 'digi', 0.4), ('end', 'end', -0.4)]),
     'yt-switch-off': dict(base='short-switch-off', fade=True, clip='bloop-routine', friend='Bloop', hook=dict(dur=4.4),
@@ -81,6 +86,10 @@ for name, f in FILMS.items():
         hook = copy.deepcopy(by['hook']); hook['dur'] = h['dur']
         for o in hook['overlays']:
             if o['kind'] == 'eyebrow': o['t0'] = min(o['t0'], 1.9)
+            if o.get('text') in h.get('ys', {}): o['y'] = h['ys'][o['text']]  # the five line question pushes what sits under it down
+            if o.get('kind') == 'pill' and 'typedFrom' in h: o['typedFrom'] = h['typedFrom']  # the first frame is a whole thought
+            o['text'] = h.get('swap', {}).get(o.get('text'), o.get('text'))
+            if o.get('text') is None: o.pop('text')
     shots = [hook]
     if 'cost' in f: shots.append(dict(id='cost', dur=4.8, fadeIn=0.3, overlays=[dict(kind='science', y=420, t0=0.1, **f['cost'])]))
     credit = f"{f['friend']}, from our lessons. Animated with AI."
@@ -91,7 +100,7 @@ for name, f in FILMS.items():
                                     dict(kind='caption', text=text, y=1395, t0=f['first'] if i == 0 else 0.1, bare=True)]))
     if 'science' in f: sci = dict(id='science', dur=5.4, fadeIn=0.3, overlays=[dict(kind='science', y=420, t0=0.1, **f['science'])])
     else: sci = copy.deepcopy(by['science'])
-    sci['dur'] = 6.0 if name == 'yt-roblox-strangers' else 5.4; shots.append(sci)
+    sci['dur'] = f.get('science_dur', 6.0 if name == 'yt-roblox-strangers' else 5.4); shots.append(sci)
     shots.append(dict(id='digi', dur=4.9, fadeIn=0.3, overlays=[
         dict(kind='band', text='Then DiGi gives you the plan.', y=330, t0=0.2),
         dict(kind='digi', x=390, y=560, size=300, t0=0),
