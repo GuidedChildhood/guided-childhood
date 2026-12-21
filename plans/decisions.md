@@ -238,3 +238,8 @@ Justin asked to record every comment and reply to learn from and build posts fro
 - Justin's choice. GitHub ignores the merge=union driver on `plans/decisions.md`, so PRs were marked conflicted whenever two sessions added a decision the same day, though a local merge is clean. It blocked PRs on four days, 3 of 4 open ones today, each cleared by hand.
 - `.github/workflows/decisions-union-merge.yml` runs `scripts/decisions-union-merge.sh` on every push to main and every PR update. It merges main into a PR only when the decisions log is its sole conflict, refuses unless every decision heading survives in the log or the archive, and pushes a plain fast forward. A conflict in code is left for a person, as a warning on the run.
 - Known cost: the merge commit is not re-checked, since pushes by the workflow token start no workflows. It only brings in main, already checked.
+
+## 21 December 2026: the 97 percent taken out of the 6 September briefing
+
+- Justin: "fix the 97 percent in the 6 September briefing". The briefing said 97 percent of UK 8 to 17s play games online, in two places, and its ledger called it confirmed. It is not in the report it credited (PR 2014). Both lines now carry the 53 percent with its base and year, and the ledger says what was rechecked.
+- The content pack's card stat and the 27 December short's check note carry the same correction. Migration 435 was already live (applied 15 December).
