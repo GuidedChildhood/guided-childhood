@@ -188,9 +188,26 @@ Titles only. Open the archive at the line number in its own index for the full e
 - What was live: the teaser had gone to 20 leads and the reveal to 1 account; paid 7 and week 19 had never sent. All are built at send time, so only future sends change. The guard now fails if RCPCH or "set under" returns to these files.
 - Verifier notes kept for later: the AAP statement text is still unread (403), so "no daily figure" rests on AAP's own release and explainer; Scotland and Wales have parent pages we have not read, so no copy says "no UK body".
 
+## 21 December 2026: weekly ad loop, nothing ran for a fourth week
+
+- Round 3 still at 0 reached and £0 (ad sets ended 30 November); no stage check begun on any ad code, only crawler opens. No verdicts, no variants, no round 4 built on an untested round: left out stays the control and the three round 3 cards stay the next test. The stage check save fix (PR 2075) means a paid test would now reach a page that saves, which it would not have from 30 November to 19 December.
+- Competitors: Qustodio holiday discount (14 Dec); Balance Phone's long running "everyone in the class" video logged as proof the moment keeps paying. No card needs a rewrite. Good Inside watchlist link moved to the exact phrase. Detail in content/ads/results-log.md.
 ## 21 December 2026: the 23 Jan balance film leaves the sources panel out
 The balance film (cuts/balance-sat.json, /v/balance) shows the parent balance report but not its "Where this guide comes from" panel. The citation verifier found AAP 2016 was replaced in January 2026 and RCPCH 2019 archived, and "never a hard cap" overstates against WHO and Canada. Evidence or silence, so the film stays silent and the panel is queued as its own task. PR 2085.
 ## 21 December 2026: most stage check traffic was automated, and DiGi hit the API spend limit
 
 - Correction to 19 December: the drop after question 2 was mostly automated visits (no referrer, 1920 by 720 desktop, South America), 201 of 422 visitors in the week of 13 December, none ever past question 2. Real visitors are few and do get through. The filter every stage check number now uses is plans/review-board/real-visitors.md (Justin: "filter the bots"). The server side start count is still inflated under `direct`.
 - The Anthropic account reached its monthly usage limit on 20 December ("regain access on 2027-01-01"), seen in cron_runs for digi-wisdom and script-refresh. DiGi cannot answer until Justin raises the limit in the Claude Console.
+
+## 21 December 2026: a handed off question two reaches PostHog on its first tap
+
+- Justin asked for the question two rate since the button went back (PR 2075). Raw: 140 reached question two, 5 went on. Of the 140, 135 arrived on it within a tenth of a second of the page opening, which only the `?age=` link from an app or age page does, and 130 of those are the 1920 by 720 visits. Of the 5 who tapped an age, 4 went on.
+- So the automated visits open the handed off link and tap nothing. The start count already waits for a tap there (10 starts under `direct` in the same two days, against 130 of those visits). PostHog did not, and now does: no question one for a screen never shown, and question two sent on the first tap.
+- The filter in plans/review-board/real-visitors.md is still needed for anything before this ships.
+## 21 December 2026: a LinkedIn comment log, filled by the comment helper session
+Justin asked to record every comment and reply to learn from and build posts from. content/analytics/linkedin-comment-log.jsonl, one line per comment (first name and role only, the point paraphrased, a post seed), added each time he pastes a thread; seven from GDC-074 and GDC-131 to start. The Friday review reads it in section 1b3: qualifying comments, objections seen three times, replies that earned a reply. PR to follow.
+## 21 December 2026: a GitHub job clears decisions log conflicts by itself
+
+- Justin's choice. GitHub ignores the merge=union driver on `plans/decisions.md`, so PRs were marked conflicted whenever two sessions added a decision the same day, though a local merge is clean. It blocked PRs on four days, 3 of 4 open ones today, each cleared by hand.
+- `.github/workflows/decisions-union-merge.yml` runs `scripts/decisions-union-merge.sh` on every push to main and every PR update. It merges main into a PR only when the decisions log is its sole conflict, refuses unless every decision heading survives in the log or the archive, and pushes a plain fast forward. A conflict in code is left for a person, as a warning on the run.
+- Known cost: the merge commit is not re-checked, since pushes by the workflow token start no workflows. It only brings in main, already checked.
