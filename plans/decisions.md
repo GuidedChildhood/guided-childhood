@@ -224,6 +224,8 @@ Justin chose hero line B: "The words for tonight's screen fight, and a plan for 
 - Six films made and approved by Justin, with Bloop, Orbit and Nova takes now the voice reference for each friend. Chosen by which problems already have real app recordings. 60 credits spent.
 - The AI homework film is out until its evidence is re-read: the Bastani figure was corrected on 23 November. Nothing is posted, and the stage check saving an account is still to confirm first. Detail in plans/2026-12-19-planet-friends-research-shorts-plan.md.
 
+## 21 December 2026: the 23 Jan balance film leaves the sources panel out
+The balance film (cuts/balance-sat.json, /v/balance) shows the parent balance report but not its "Where this guide comes from" panel. The citation verifier found AAP 2016 was replaced in January 2026 and RCPCH 2019 archived, and "never a hard cap" overstates against WHO and Canada. Evidence or silence, so the film stays silent and the panel is queued as its own task. PR 2085.
 ## 21 December 2026: most stage check traffic was automated, and DiGi hit the API spend limit
 
 - Correction to 19 December: the drop after question 2 was mostly automated visits (no referrer, 1920 by 720 desktop, South America), 201 of 422 visitors in the week of 13 December, none ever past question 2. Real visitors are few and do get through. The filter every stage check number now uses is plans/review-board/real-visitors.md (Justin: "filter the bots"). The server side start count is still inflated under `direct`.
