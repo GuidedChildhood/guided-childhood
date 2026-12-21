@@ -26,8 +26,7 @@ Drafts. Justin posts. Nothing is scheduled.
    question here with real search numbers: 237 times shown in Google since
    22 November for the 9 year old wording, and 328, 200, 199 and 182 for 7, 10,
    8 and 11. Our age page sits around position 9.
-2. Robux, then the switch off fight, then the group chat, then the bedroom phone.
-3. **The social media film waits for one small recut** (below).
+2. Robux, then the switch off fight, then the group chat, then the bedroom phone, then social media at 16.
 
 ## At every upload
 
@@ -130,7 +129,7 @@ Nova is an animated character, made with AI. An example family. Real app screens
 
 #Teenagers #ParentingUK #ScreenTime
 
-## 6. Social media at 16 (`films/yt-social-media-16.mp4`), after the recut
+## 6. Social media at 16 (`films/yt-social-media-16.mp4`), recut 21 December
 
 **Title:** UK under 16 social media ban: what to teach a 9 year old first
 
@@ -148,22 +147,23 @@ Bloop is an animated character, made with AI. An example family. Real app screen
 
 #SocialMedia #ParentingUK #OnlineSafety
 
-### The recut it needs first
+### The recut, 21 December 2026
 
-Two lines on screen say the change as if it were already law:
+Three lines on screen said the change as if it were already law. The house
+rule (`shared/social-media-law.ts`) is to attribute it and never call it law,
+because both Houses still have to approve the regulations. Now:
 
-- the parent's opening: "Social media waits until 16 now."
-- the card: "UK rules from 26 May 2027"
+| Where | Was | Now |
+|---|---|---|
+| The parent's opening | Social media waits until 16 now. What do I teach her first? | Social media waits until 16 from May 2027. What do I teach her first? |
+| The date marker | UK rules from 26 May 2027 | Planned UK rules from 26 May 2027 |
+| The card | The rule: The age for social media rises to 16. UK government, 7 December 2026. From 26 May 2027. | The plan: The government plans to raise the social media age to 16. Draft UK rules, 8 December 2026. Parliament still to approve. |
 
-The house rule (`shared/social-media-law.ts`) is to attribute it and never
-call it law, because both Houses still have to approve the regulations. The
-fix:
-
-- opening: "Social media waits until 16 from May 2027. What do I teach her first?"
-- card: "Planned UK rules from 26 May 2027"
-
-That is two text changes in `videos/2026-10-09-digi-shorts/cuts/yt-social-media-16.json`
-and one render. No credits, and no new voice.
+The opening and the card each hold 0.8 seconds longer for their extra words
+(reading rule). The question now types on from a whole first sentence ("Social
+media waits until 16 from May 2027."), and the date marker sits lower so it
+clears the five line question. 50.3 seconds, about minus 17 LUFS like the other five. Changed in `cuts/make-friend.py`, so a rebuild keeps it; the
+other five cuts came out unchanged. No credits, no new voice.
 
 The first description in `batch-1-posting-plan.md` says "The age for social
 media rises to 16 from 26 May 2027" with no attribution. The one above replaces it.
@@ -212,7 +212,7 @@ to the guide that answers it or, for Roblox, to the Search Console wording.
 ## Before posting
 
 - Justin approved the six films on 19 and 20 December.
-- The social media film recut, above.
+- The social media film recut on 21 December; Justin watches the new one before posting.
 - The stage check saving an account is still not confirmed (the Opal plan's step 0).
 
 ```
