@@ -1,0 +1,74 @@
+{
+  "reviewedAt": "2026-12-21T09:28:27Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 21 December 2026",
+  "editorialPriority": "NONE",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "recommendedPlatforms": [],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "studyId": "GDC-RR-7b0cb27185",
+  "verdict": "REJECT",
+  "urgency": "None.",
+  "reviewBasis": "The full text of the Frontiers in Psychology article was read in this run at frontiersin.org (doi 10.3389/fpsyg.2026.1894947, published 2 December 2026, received 29 May, accepted 13 November): abstract, methodology and the limitations section. It studies college students in Hebei Province, China, so it contains nothing about children aged 4 to 16 or their parents.",
+  "claims": [
+    {
+      "claim": "No single condition is necessary for high level value formation and five sufficient configurations converge into three pathways.",
+      "status": "QUALIFIED",
+      "basis": "Stated in the abstract and results. It concerns 202 college students, a pilot of 92 from one university by convenience sampling, so it says nothing about children."
+    },
+    {
+      "claim": "Robust external scaffolding and internal cognitive systems can act as compensatory mechanisms in youth value formation.",
+      "status": "UNSUPPORTED",
+      "basis": "The authors state cross sectional data cannot establish causation and that this is a configurational description. It is a framing, not a result we could use."
+    }
+  ],
+  "verifiedStatistics": [
+    "202 non elite college students in Hebei Province, China (formal sample)",
+    "92 respondents in the convenience pilot from one university"
+  ],
+  "notQuotable": [
+    "anything about children, parents or ages under 18",
+    "that social media forms values",
+    "that outside scaffolding protects young people, the design cannot show it"
+  ],
+  "evidenceConfidence": "HIGH that the paper says what is written here. NONE for any Guided Childhood use.",
+  "limitations": [
+    "College students in one Chinese province, not children.",
+    "Single source self report, cross sectional.",
+    "fsQCA describes combinations present in the sample and does not test effects.",
+    "Pilot by convenience sampling."
+  ],
+  "contradictoryEvidence": [
+    "The authors themselves say cross sectional data cannot establish causal direction."
+  ],
+  "whatThisDoesNotProve": [
+    "Anything about children or UK families.",
+    "That social media shapes values."
+  ],
+  "mediaMisrepresentation": "Not searched.",
+  "gdcBeliefs": [
+    "Evidence or silence. The paper is about adults at university, outside our customer."
+  ],
+  "recommendedAudience": "Nobody.",
+  "unresolvedQuestions": [
+    "None."
+  ],
+  "verification": {
+    "originalSource": "Full text at frontiersin.org for doi 10.3389/fpsyg.2026.1894947, read in this run, including methods and the limitations section.",
+    "publicationDate": "Published 2 December 2026, accepted 13 November 2026, read on the article page itself.",
+    "statisticsAndDenominators": "The formal sample is 202 college students and the pilot sample 92. No percentages that bear on children are used. Nothing is cleared for quotation.",
+    "sampleAndPopulation": "202 non elite college students from universities in Hebei Province, China, with a convenience pilot of 92 from one university. Adults, not children, and not UK.",
+    "researchDesign": "Cross sectional survey analysed with fuzzy set qualitative comparative analysis, which finds combinations of conditions in the sample and cannot show effect or direction.",
+    "correlationOrCausation": "The authors state cross sectional data cannot establish longitudinal causation. Copy must make no causal claim, and in any case there is no use for this paper.",
+    "counterEvidence": "None was needed because the paper is out of scope, and no outside study was searched in this run.",
+    "strongestObjection": "It is a small convenience based college sample in one province, with a method that describes patterns rather than tests them.",
+    "practicalImplications": "None for a parent of a child aged 4 to 16. It is about university students and value formation.",
+    "claimsNotToMake": "Do not quote it for children, parents or the UK, do not claim social media forms values, and do not use it in any post or lesson."
+  }
+}
