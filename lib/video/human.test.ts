@@ -1,6 +1,6 @@
 import { test } from 'node:test'
 import assert from 'node:assert/strict'
-import { looksLikeMachine } from './human'
+import { looksLikeMachine, looksLikeFarm } from './human'
 
 // The stage check start count is the Friday number. A machine counted as a
 // parent made 1810 starts out of about 7 real ones (review board, 18 December
@@ -39,4 +39,22 @@ test('crawlers, previewers, headless browsers and scripts do not count', () => {
   for (const ua of machines) assert.equal(looksLikeMachine(ua), true, ua)
   assert.equal(looksLikeMachine(null), true)
   assert.equal(looksLikeMachine(undefined), true)
+})
+
+test('the 1920 by 720 window with no referrer is not a start', () => {
+  assert.equal(looksLikeFarm({ screenWidth: 1920, viewportHeight: 720, outsideReferrer: false }), true)
+  assert.equal(looksLikeFarm({ screenWidth: 1920, viewportHeight: 720 }), true)
+})
+
+test('every other window, and anyone sent by a link, still counts', () => {
+  // The same window, but Google or LinkedIn sent them: a parent.
+  assert.equal(looksLikeFarm({ screenWidth: 1920, viewportHeight: 720, outsideReferrer: true }), false)
+  // An ordinary full HD desktop, a laptop, a phone.
+  assert.equal(looksLikeFarm({ screenWidth: 1920, viewportHeight: 953, outsideReferrer: false }), false)
+  assert.equal(looksLikeFarm({ screenWidth: 1440, viewportHeight: 720, outsideReferrer: false }), false)
+  assert.equal(looksLikeFarm({ screenWidth: 393, viewportHeight: 659, outsideReferrer: false }), false)
+  // An older page that sends no shape, or a body that is not what we expect.
+  assert.equal(looksLikeFarm(null), false)
+  assert.equal(looksLikeFarm({}), false)
+  assert.equal(looksLikeFarm({ screenWidth: '1920', viewportHeight: '720' }), false)
 })
