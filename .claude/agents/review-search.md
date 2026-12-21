@@ -53,7 +53,9 @@ five of six), and your past scores in `plans/review-board/scorecard.json`.
    `app/layout.tsx`) is installed; the field numbers come from Justin's Vercel
    dashboard. Installed with no figures yet is a 6, never a 10.
 8. **Search to stage check.** PostHog: visits to `/is-*` and `/guides` that
-   start `stage_check_step`, if the figure is known. Every search page must end
+   start `stage_check_step`, if the figure is known. Apply the filter in
+   `plans/review-board/real-visitors.md` first: most unfiltered stage check
+   traffic in December 2026 was automated. Every search page must end
    at the stage check (`components/app-safety/AppSafetyPage.tsx`,
    `app/(marketing)/guides/`).
 

@@ -1,6 +1,7 @@
 # Store listing copy
 
-Written 6 November 2026 for Google Play and the Microsoft Store. Justin's voice,
+Written 6 November 2026 for Google Play and the Microsoft Store. 21 December 2026:
+the promise lines follow the one line story (each step, ten minutes at a time). Justin's voice,
 no dashes, every line traceable to something the app really does (proof paths
 at the bottom). Checked with `node scripts/check-ai-tells.mjs app-stores/listing-copy.md`.
 
@@ -18,13 +19,13 @@ Guided Childhood
 
 **Short description** (80 max)
 
-Get your child ready for a phone by sixteen. Ten minutes a day, together.
+Ready for each step, first phone to social media at 16. Ten minutes at a time.
 
 **Full description** (4,000 max)
 
 If screens are a fight in your house most nights, you are not alone. Most of us were never told what to do instead of just taking the phone away.
 
-Guided Childhood is the plan. Ten minutes a day, parent and child working on it together, so your child reaches sixteen ready for a phone and social media.
+Guided Childhood is the plan for each step: their first phone, whenever it comes, then social media at 16. Ten minutes at a time, parent and child working on it together.
 
 FOR YOU
 
@@ -85,7 +86,7 @@ Guided Childhood
 
 **Short description** (shown on the listing, 1,000 max)
 
-Get your child ready for a phone by sixteen. Ten minutes a day, parent and child together, with the actual words for the hard conversations.
+Get your child ready for each step: their first phone, then social media at 16. Ten minutes at a time, parent and child together, with the actual words for the hard conversations.
 
 **Description** (10,000 max)
 
