@@ -176,3 +176,12 @@ Titles only. Open the archive at the line number in its own index for the full e
 - The closing line is now ours and says so: a steer for the age, not a rule to police, with the steps between the published figures named as our judgement. It no longer reads as a summary of bodies who word theirs as caps.
 - The minutes are unchanged. Plainly: 60 at 4 and 5 is the WHO and UK hour, 120 at 13 and up is Canada's figure, and 60 at 6 and 7, 75 and 90 are our own steps set under it. No body steps the figure by age. A guard now holds term time guides at or under 120 and keeps the two retired citations off the panel.
 - Still open: the UK promises advice for ages 5 to 18 "in the New Year", so the panel needs a re-read then. AAP 2016 and RCPCH 2019 are also cited elsewhere (starter pack result, guides, emails, schools philosophy page) and were not touched here.
+
+## 21 December 2026: AAP and RCPCH corrected on the other surfaces (PR 2091)
+
+- Follow up to PR 2087. Four live emails (balance teaser, balance reveal, paid 7, week 19), the starter pack result and the schools philosophy page still named the AAP and RCPCH as current backing. Each now says the guide is ours and "sits beside" the published figures: WHO for under fives, the England guidance for 2 to 5, Canada for 5 to 17, WHO and the AAP with no figure. Never "set under", because the holiday uplift goes past every figure.
+- RCPCH is off all of them. Its archived guide can only be had by email, so "no threshold" and "negotiate" can no longer be read at the source. The schools page entry is now the UK Chief Medical Officers 2019, live on GOV.UK, which says agree boundaries with the child (paragraph 7.1). The starter pack line leans on the same document.
+- Three headings went with it: "settled by the science", "by the science" and "Nobody made that number up" claimed more than the panel does.
+- The `11-13` line no longer says a couple of hours beside a 90 minute guide.
+- What was live: the teaser had gone to 20 leads and the reveal to 1 account; paid 7 and week 19 had never sent. All are built at send time, so only future sends change. The guard now fails if RCPCH or "set under" returns to these files.
+- Verifier notes kept for later: the AAP statement text is still unread (403), so "no daily figure" rests on AAP's own release and explainer; Scotland and Wales have parent pages we have not read, so no copy says "no UK body".

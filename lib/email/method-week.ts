@@ -29,9 +29,11 @@
 // ── What the emails are allowed to claim ─────────────────────────────────────
 //
 // The same rule as the rest of the programme. Research names stay inside the
-// set the code already carries (screen-balance.ts: WHO, the American Academy of
-// Pediatrics, the RCPCH, Sue Atkins), described only at the breadth of their
-// published positions. No studies, no percentages, no numbers we cannot trace.
+// set the code already carries (screen-balance.ts, as re-read on 21 December
+// 2026: WHO, the DfE and DHSC guidance for under 5s, the Canadian movement
+// guidelines, the American Academy of Pediatrics 2026 statement, Sue Atkins),
+// described only at the breadth of their published positions. RCPCH is not in
+// the set: it archived its 2019 guide and endorses nothing on screen time. No studies, no percentages, no numbers we cannot trace.
 // Where the honest claim is narrower than the impressive one, take the narrow
 // one. Everything about our own product is checkable in the app today.
 
