@@ -1,0 +1,88 @@
+{
+ "name": "founder-ugc-3-curriculum",
+ "size": "portrait",
+ "lead": "digi",
+ "wordmark": "Guided Childhood",
+ "cards": [
+  {
+   "name": "hook",
+   "type": "hook",
+   "lead": "digi",
+   "tag": "1 / 7",
+   "eyebrow": "Why I built it this way",
+   "headline": "I didn't need more tips. I needed <mark>a plan.</mark>",
+   "second": "What to teach, and when."
+  },
+  {
+   "name": "road",
+   "type": "road",
+   "tag": "2 / 7",
+   "eyebrow": "The road to 16",
+   "headline": "Every age has a job.",
+   "second": "Four is not ten. Ten is not thirteen."
+  },
+  {
+   "name": "efcw",
+   "type": "screen",
+   "lead": null,
+   "tag": "3 / 7",
+   "eyebrow": "A curriculum",
+   "steps": [
+    "Tips don't add up to a plan.",
+    "Every lesson sits on a strand of Education for a Connected World."
+   ],
+   "image": "public/marketing/passport-mobile-stage.png",
+   "caption": "A real screen, a child's passport"
+  },
+  {
+   "name": "rshe",
+   "type": "hook",
+   "lead": "digi",
+   "tag": "4 / 7",
+   "eyebrow": "The secondary stages",
+   "headline": "Mapped to the <mark>2025 RSHE</mark> guidance.",
+   "second": "Secondary stages."
+  },
+  {
+   "name": "passport",
+   "type": "hook",
+   "lead": "digi",
+   "tag": "5 / 7",
+   "eyebrow": "The passport",
+   "headline": "What they've learned, and <mark>what's next.</mark>",
+   "second": "In the passport."
+  },
+  {
+   "name": "straight",
+   "type": "big",
+   "tone": "ink",
+   "tag": "6 / 7",
+   "eyebrow": "To be straight about it",
+   "headline": "It isn't your school's scheme of work.",
+   "body": "It walks the same ground, so nothing is off on its own."
+  },
+  {
+   "name": "ask",
+   "type": "ask",
+   "eyebrow": "Before you go",
+   "headline": "Keep this one",
+   "save": "Save it for the next time someone sends you a list of tips.",
+   "send": "Send it to a parent who wants a plan, not another tip."
+  }
+ ],
+ "post": {
+  "day": "Draft, not scheduled",
+  "time": "to be set",
+  "date": "2026-12-19",
+  "channels": [
+   "Instagram",
+   "Facebook",
+   "LinkedIn"
+  ],
+  "instagram": "I didn't need more tips about screens. I had read plenty. What I didn't have was an answer to a simple question: what should my child understand at four, at ten, at thirteen?\n\nSo that is how Guided Childhood is built. Lessons in stages, each one sitting on a strand of Education for a Connected World, a framework schools can use to plan online safety, with the secondary stages mapped to the 2025 RSHE guidance. The passport shows what they've learned and what comes next.\n\nIt isn't your school's scheme of work. It walks the same ground, so nothing is off on its own.\n\nWhat stage is your child? Three questions, no sign up. Link in bio.",
+  "facebook": "I didn't need more tips about screens. I needed to know what my child should understand at four, at ten and at thirteen.\n\nSo the lessons come in stages, each one on a strand of Education for a Connected World, a framework schools can use for online safety, and the secondary stages are mapped to the 2025 RSHE guidance. It isn't your school's scheme of work. It walks the same ground.\n\nWhat stage is your child? Three questions, no sign up: guidedchildhood.com/v/fb-1219-curriculum",
+  "linkedin": "Most of what parents get about screens is tips. Set a limit. Keep it out of the bedroom. Talk to them.\n\nI had read plenty of them, and I still couldn't answer a plain question: what should my child understand about their digital world at four, at ten, at thirteen? Those are three different children facing three different sets of decisions.\n\nTips don't answer that. A curriculum does. So every lesson in Guided Childhood sits on a strand of Education for a Connected World, the UKCIS framework schools can use to plan online safety, and the secondary stages are mapped to the 2025 RSHE guidance that became compulsory in September. The passport makes it visible: what they have learned, what they have practised, what still needs an adult, and what comes next.\n\nIt isn't a school's scheme of work, and it doesn't replace one. It walks the same ground at home, so a parent and a teacher are teaching the same child the same thing.\n\nWhat stage is your child? Three questions, no sign up. The check is pinned on my profile.",
+  "first_comment": "Education for a Connected World (UKCIS, 2020 edition) and the DfE's statutory RSHE guidance (published July 2025, in force from 1 September 2026, replacing the 2019 guidance).",
+  "alt": "Guided Childhood carousel in Justin's voice: I didn't need more tips. I needed to know what to teach, and when."
+ }
+}
