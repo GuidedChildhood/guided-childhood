@@ -1,0 +1,76 @@
+{
+  "name": "2026-12-21-wed-the-group-chat",
+  "size": "portrait",
+  "lead": "nova",
+  "wordmark": "Guided Childhood",
+  "cards": [
+    {
+      "name": "hook",
+      "type": "hook",
+      "eyebrow": "The rules next May",
+      "headline": "They don't<br>cover<br><mark>messaging apps.</mark>",
+      "body": "So the group chat still needs teaching."
+    },
+    {
+      "name": "nspcc",
+      "type": "quote",
+      "eyebrow": "In the NSPCC's words",
+      "quote": "Messaging services and dedicated educational platforms will not be affected by the new rules.",
+      "attrib": "NSPCC Learning, December 2026"
+    },
+    {
+      "name": "mute",
+      "type": "big",
+      "eyebrow": "Teach it first · 1",
+      "headline": "How to<br><mark>mute</mark> a chat."
+    },
+    {
+      "name": "leave",
+      "type": "big",
+      "eyebrow": "Teach it first · 2",
+      "headline": "How to<br><mark>leave</mark> one."
+    },
+    {
+      "name": "show-us",
+      "type": "big",
+      "eyebrow": "Teach it first · 3",
+      "headline": "When it<br>turns nasty,<br><mark>show us.</mark>"
+    },
+    {
+      "name": "never-costs",
+      "type": "big",
+      "tone": "ink",
+      "eyebrow": "The promise that makes it work",
+      "headline": "Showing us never costs you the phone.",
+      "body": "And the phone sleeps downstairs."
+    },
+    {
+      "name": "guide",
+      "type": "shot",
+      "eyebrow": "Inside Guided Childhood",
+      "headline": "What to teach<br>before the <mark>first class group.</mark>",
+      "image": "content/packs/2026-12-21-social-week/images/guide-class-whatsapp-group.png",
+      "width": 380,
+      "top": 400,
+      "caption": "A real screen, the free guide"
+    },
+    {
+      "name": "ask",
+      "type": "ask",
+      "eyebrow": "Before you go",
+      "headline": "Keep this one",
+      "save": "Save it for the night the first class group arrives.",
+      "send": "Send it to the parent whose child just got added to one."
+    }
+  ],
+  "post": {
+    "date": "2026-12-23",
+    "day": "Wednesday 23 December",
+    "time": "10:00",
+    "channels": ["Instagram", "Facebook"],
+    "photo": "Your real photo goes in front as card one, and is the Facebook image: a phone face down and charging on the kitchen worktop at night, nothing on the screen, no people. Portrait, 1080 x 1350, taken Tuesday evening. If there is no photo, card one as built works on its own and goes on Facebook instead.",
+    "instagram": "When the under 16 rules start next May, messaging apps are not covered, the NSPCC says. So the group chat is still there.\n\nWhich means it still needs teaching, ideally before the first one arrives.\n\n1. How to mute a chat\n2. How to leave one\n3. What to do when it turns nasty: show us\n4. Showing us never costs you the phone\n5. The phone sleeps downstairs\n\nIs your child in a class group yet?\n\nWhat stage is your child? Three questions, no sign up. Link in bio.\n\nSource: NSPCC Learning, the social media ban explained, December 2026.",
+    "facebook": "When the under 16 social media rules start on 26 May next year, a class group chat on a messaging app will still be there.\n\nThe NSPCC's explainer puts it plainly: \"Messaging services and dedicated educational platforms will not be affected by the new rules.\"\n\nSo the group chat still needs teaching, and the best time is before the first one. Show them how to mute a chat and how to leave one. Agree that anything upsetting gets shown to you, and that showing you never costs them the phone. And give the phone a place to sleep downstairs, because a class group is often busiest after bedtime.\n\nAs the NSPCC says, \"It remains as important as ever to talk to children about their online lives...\"\n\nIs your child in a class group yet?\n\nWhat stage is your child? Three questions, no sign up: guidedchildhood.com/starter-pack",
+    "alt": "A soft lilac card with Nova, the purple planet friend, and the headline The rules next May don't cover messaging apps. The next cards quote the NSPCC, then three things to teach first: how to mute a chat, how to leave one, and when it turns nasty, show us. Showing us never costs you the phone."
+  }
+}

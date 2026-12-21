@@ -1,0 +1,81 @@
+{
+  "reviewedAt": "2026-12-21T09:28:27Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 21 December 2026",
+  "editorialPriority": "LOW",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "recommendedPlatforms": [],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "studyId": "GDC-RR-c632ab5610",
+  "verdict": "HOLD",
+  "urgency": "None.",
+  "reviewBasis": "The register's copy of the abstract and the Crossref record for doi 10.1177/18369391261513562 (Australasian Journal of Early Childhood, online 7 December 2026) were read in this run. The SAGE page returned a bot challenge and Crossref was rate limited, so the body, the sample size, the ages and the survey instrument were not reached. Nothing in the abstract is a number.",
+  "claims": [
+    {
+      "claim": "Young children increasingly access social media, messaging and gaming platforms before reaching the minimum age.",
+      "status": "QUALIFIED",
+      "basis": "Stated in the abstract as background. No figure is given and the source of the claim is not shown, so it is not cleared."
+    },
+    {
+      "claim": "Children articulate nuanced understandings of their online participation and show a degree of digital agency frequently underestimated in public discourse.",
+      "status": "QUALIFIED",
+      "basis": "This is the authors' conclusion in the abstract. The sample, the ages, how the survey asked and who answered are unknown, so it cannot be repeated as a finding."
+    },
+    {
+      "claim": "Children want support in developing social media literacies, from trusted sources and in preferred modes of learning.",
+      "status": "QUALIFIED",
+      "basis": "Abstract only, no detail on what preferences were found."
+    }
+  ],
+  "verifiedStatistics": [],
+  "notQuotable": [
+    "any number, none is in the abstract",
+    "that young children understand platforms well, the ages and sample are unknown",
+    "that children's digital agency means they need no limits",
+    "the phrase underestimated in public discourse as our own claim"
+  ],
+  "evidenceConfidence": "HIGH that the abstract says what is written here. NONE as the basis of a post: no figure, no sample, no method read.",
+  "limitations": [
+    "Abstract only, the body was not reachable.",
+    "No sample size, ages, country or recruitment known.",
+    "Survey data from children is self report, and the authors' own framing is of agency.",
+    "The journal's remit is early childhood, so ages may be under 8, below our core range."
+  ],
+  "contradictoryEvidence": [
+    "No outside study was searched in this run.",
+    "The phrase digital agency underestimated cuts against concern about under age access, which the paper also raises in the same abstract."
+  ],
+  "whatThisDoesNotProve": [
+    "That young children are safe on these platforms.",
+    "That children can judge platform risk themselves.",
+    "Any rate of under age use.",
+    "Anything about UK children."
+  ],
+  "mediaMisrepresentation": "Coverage was not searched in this run. A likely misreading is that children are digitally savvy so parents can relax, which the abstract does not say.",
+  "gdcBeliefs": [
+    "Evidence or silence. An abstract with no figure does not carry a post.",
+    "Don't make a ban the only respectable parenting choice: the child's voice is useful, but only once read."
+  ],
+  "recommendedAudience": "Nobody yet.",
+  "unresolvedQuestions": [
+    "Sample, ages, country and the questions asked. Re run if the full text is put in Drive."
+  ],
+  "verification": {
+    "originalSource": "Register copy of the abstract and Crossref listing for doi 10.1177/18369391261513562, read in this run. The SAGE page returned a bot challenge, so only the abstract was read.",
+    "publicationDate": "Online 7 December 2026 per Crossref and the register's dossier, which agree.",
+    "statisticsAndDenominators": "No figure is quoted in the abstract, so there is nothing to clear and no denominator to check.",
+    "sampleAndPopulation": "Survey data from young children about social media, messaging and gaming platforms. Ages, number, country and recruitment are not stated in the abstract and were not read. Not known to be UK.",
+    "researchDesign": "A survey with a qualitative framing of children's literacies. It could describe what children say, not what they do or how they are affected.",
+    "correlationOrCausation": "No causal or comparative claim is made in the abstract. Copy must not turn children's own accounts into effects on them.",
+    "counterEvidence": "No outside study was searched in this run. The abstract itself says children often access platforms before the minimum age, which sits against reading agency as safety.",
+    "strongestObjection": "Children's self reported understanding of platforms is not the same as being protected, and with no sample or ages read, the claim of agency cannot be weighed.",
+    "practicalImplications": "If the full text bears it out, asking a child what they already do on a platform before setting rules is consistent with connection first. Nothing can be told to a parent from the abstract.",
+    "claimsNotToMake": "Do not quote any number, do not say children are savvy or safe, do not give an under age use rate, and do not use this until the body has been read."
+  }
+}

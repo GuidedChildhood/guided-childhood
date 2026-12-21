@@ -130,7 +130,9 @@ function joinAnd(items: string[]): string {
 }
 
 /** The apps the opening answer names at 13: confirmed, at 13, in this order. */
-export const AT_THIRTEEN = ['instagram', 'tiktok', 'snapchat', 'whatsapp', 'youtube', 'discord']
+// Pinterest and Spotify joined on 21 December 2026: their minimum age searches
+// sat at positions 8 to 12 with no click, and the answer only lived in the table.
+export const AT_THIRTEEN = ['instagram', 'tiktok', 'snapchat', 'whatsapp', 'youtube', 'discord', 'pinterest', 'spotify']
 
 /**
  * The answer in the first fifty words, built from apps.ts so it cannot drift
@@ -142,7 +144,7 @@ export function openingAnswer(): string {
   const tg = must('telegram')
   const roblox = must('roblox')
   return [
-    `Most big social and messaging apps set their own minimum age at 13, including ${joinAnd(thirteen)}.`,
+    `Most big social, messaging and streaming apps set their own minimum age at 13, including ${joinAnd(thirteen)}.`,
     `Character.AI sets ${cai.minAge.value} in the UK and Telegram sets ${tg.minAge.value}.`,
     `${roblox.name} allows accounts from ${roblox.minAge.value}, set up with a parent.`,
     'Minecraft and Fortnite set no single age, but both put under 13s on a limited account run through a parent.',
@@ -150,7 +152,10 @@ export function openingAnswer(): string {
 }
 
 /** The apps the questions section answers, and the FAQPage data says the same. */
-export const FAQ_APPS = ['instagram', 'tiktok', 'snapchat', 'whatsapp', 'youtube', 'roblox', 'fortnite', 'minecraft', 'discord']
+// Pinterest, Spotify and CapCut added 21 December 2026 (plans/seo/2026-12-21-plan.md):
+// the most seen age searches with no click. CapCut reads as not confirmed in
+// its UK terms, the same as its table row, through minAgeLine.
+export const FAQ_APPS = ['instagram', 'tiktok', 'snapchat', 'whatsapp', 'youtube', 'pinterest', 'spotify', 'capcut', 'roblox', 'fortnite', 'minecraft', 'discord']
 
 export type AgeFaq = { q: string; a: string }
 
@@ -159,8 +164,19 @@ export function ageFaqs(): AgeFaq[] {
     q: `How old do you have to be to use ${app.name}?`,
     // With no single age (Minecraft, Fortnite) the rule leads: minAgeLine's
     // "does not set one minimum age" read twice beside a note that says it too.
-    a: `${app.minAge.value === null && app.minAge.basis !== 'rating' ? `${app.minAge.rule}. ${app.minAge.note}` : minAgeLine(app)} Source: ${app.minAge.sourceName}.`,
+    a: `${app.minAge.value === null && app.minAge.basis !== 'rating' ? `${app.minAge.rule}. ${app.minAge.note}` : minAgeLine(app)}${storeRatingLine(app)} Source: ${app.minAge.sourceName}.`,
   }))
+}
+
+/**
+ * The UK App Store rating, for searches that ask for an app's "age rating"
+ * (Spotify's was the most seen in December 2026). Only a confirmed rating of
+ * the form "13+" is stated; anything flagged in the table is left out.
+ */
+export function storeRatingLine(app: AppEntry): string {
+  const cell = ratingCell(app, app.ratings.appStore, 'appStore')
+  if (cell.unconfirmed || !/^\d+\+$/.test(cell.text)) return ''
+  return ` On the UK App Store it is rated ${cell.text}.`
 }
 
 /** Two real cases where the app's own age and its store rating disagree, from apps.ts. */
