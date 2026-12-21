@@ -249,10 +249,6 @@ export default function StarterPackPage() {
   // Not on the way back from a provider (?finish=1): the screen there is
   // Saving, but the step still starts on q1, and every Google sign up was
   // adding a question one that never happened (27 November 2026).
-  useEffect(() => {
-    if (new URLSearchParams(window.location.search).get('finish') === '1') return
-    track('stage_check_step', { step })
-  }, [step])
   const [schoolName, setSchoolName] = useState<string | null>(null)
   useEffect(() => {
     if (!new URLSearchParams(window.location.search).has('school')) return
@@ -262,6 +258,23 @@ export default function StarterPackPage() {
       .catch(() => { /* the page reads the same without it */ })
   }, [])
   const [restored, setRestored] = useState(false)
+  // Nor before the page has worked out where this visit starts, nor on a
+  // question two nobody has tapped (21 December 2026). A link from an app or
+  // age page (?age=) opens on question two, and the event used to fire on load:
+  // first a question one that was never shown, then a question two with no
+  // answer behind it. From 19 to 21 December that was 135 of the 140 visitors
+  // PostHog showed on question two, nearly all desktop, direct and outside the
+  // UK, against 5 who had tapped an age, so the funnel said 3 in 100 went on
+  // when 4 of those 5 did. The handed off question two is now sent on its
+  // first tap (tappedOnQ2), the same rule the start count already keeps.
+  const stepHeld = useRef(false)
+  useEffect(() => {
+    if (new URLSearchParams(window.location.search).get('finish') === '1') return
+    if (!restored) return
+    stepHeld.current = step === 'q2' && startNeedsTap.current
+    if (stepHeld.current) return
+    track('stage_check_step', { step })
+  }, [step, restored])
   // Set when a visit from a post or an ad skips the intro (see STRAIGHT TO
   // QUESTION ONE below), so question one can carry the promise the intro made.
   // True when this visit picked up a half finished quiz from an earlier one,
@@ -567,7 +580,15 @@ export default function StarterPackPage() {
   const countStart = () => {
     if (startCounted.current) return
     startCounted.current = true
-    fetch('/api/video-link/started', { method: 'POST', keepalive: true }).catch(() => {})
+    // The window shape goes with it so the route can leave out the automated
+    // visits that look like a browser (lib/video/human.ts looksLikeFarm).
+    let outsideReferrer = false
+    try { outsideReferrer = !!document.referrer && new URL(document.referrer).host !== window.location.host } catch {}
+    fetch('/api/video-link/started', {
+      method: 'POST', keepalive: true,
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ screenWidth: window.screen.width, viewportHeight: window.innerHeight, outsideReferrer }),
+    }).catch(() => {})
   }
   useEffect(() => {
     if (step !== 'q2' || startNeedsTap.current) return
@@ -575,6 +596,10 @@ export default function StarterPackPage() {
   }, [step])
   const tappedOnQ2 = () => {
     if (startNeedsTap.current) countStart()
+    if (stepHeld.current) {
+      stepHeld.current = false
+      track('stage_check_step', { step: 'q2' })
+    }
   }
 
   // And the two steps after it (migration 398): their pathway reached, and the
