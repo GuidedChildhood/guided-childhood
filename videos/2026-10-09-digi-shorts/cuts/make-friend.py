@@ -40,6 +40,25 @@ FILMS = {
         science=GUIDING,
         app=[('chat-plan', None), ('chat-tonight', 4.5), ('deck-say', None), ('followup2', None), ('great', None), ('great-hold', 3.0)],
         voice=[('brain', 'digi', 0.4), ('steps', 'chat-plan', 0.3), ('words', 'deck-say', 1.0), ('later', 'followup2', 0.2), ('sorted', 'great', 0.5), ('end', 'end', -0.4)]),
+    # The second batch, 21 December 2026. The app shots come from the question
+    # films (cuts/films.json, tools/make-film.sh), which are rebuilt, not kept:
+    # run make-films.py scenes and cut for d10, e08, d05, d02 and d09 first.
+    'yt-chatbot-friend': dict(ABC, base='film-d10', clip='orbit-friend', friend='Orbit', hook=dict(dur=4.4),
+        said=[(0.0, 2.0, "I'm *Orbit*."), (2.0, 2.2, 'I like a question that needs *checking*.'),
+              (4.2, 2.3, 'In my lessons, children practise explaining'), (6.5, 3.5, 'what a friend does that a machine *cannot*.')], first=0.3,
+        science=dict(eyebrow='The research', claim='1 in 8 children who use AI chatbots say they have no one else to speak to.',
+                     cite='Internet Matters, 2025. 1,000 UK children aged 9 to 17.')),
+    'yt-second-account': dict(ABC, base='film-e08', clip='nova-access', friend='Nova', hook=dict(dur=4.4),
+        said=[(0.0, 2.9, "I'm *Nova*."), (2.9, 3.6, 'I help you recognise pressure and think through difficult *choices* online.'),
+              (6.5, 3.5, 'In my lessons, young people plan how they will handle full *access* when it arrives.')], first=1.3,
+        science=GUIDING),
+    'yt-youtube-alone': dict(ABC, base='film-d05', clip='bloop-routine', friend='Bloop', hook=dict(dur=4.4),
+        said=[(0.0, 2.4, "I'm *Bloop*."), (2.4, 4.0, BLOOP), (6.4, 3.6, 'In my lessons, children set one screen routine of their *own*.')], first=1.1),
+    'yt-first-phone': dict(ABC, base='film-d02', clip='bloop-unkind', friend='Bloop', hook=dict(dur=4.4),
+        said=[(0.0, 2.7, "I'm *Bloop*."), (2.7, 3.1, BLOOP), (5.8, 4.2, 'In my lessons, children practise three things to do if someone is *unkind* online.')], first=1.5),
+    'yt-ai-homework': dict(ABC, base='film-d09', clip='orbit-task', friend='Orbit', hook=dict(dur=4.4),
+        said=[(0.0, 1.6, "I'm *Orbit*."), (1.6, 2.6, 'I like a question that needs *checking*.'),
+              (4.2, 2.3, 'In my lessons, children practise deciding'), (6.5, 3.5, 'which part of a task has to *stay* with them.')], first=0.3),
 }
 S, FH = 1080 / 390, 390 * 1280 / 720  # the scale that fills the frame, and the clip's height on the screen layer
 for name, f in FILMS.items():
