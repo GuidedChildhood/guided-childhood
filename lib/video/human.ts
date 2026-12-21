@@ -30,3 +30,24 @@ export function looksLikeMachine(userAgent: string | null | undefined): boolean 
   if (!ua) return true
   return MACHINE_UA.test(ua)
 }
+
+// THE SECOND KIND OF MACHINE (21 December 2026). The user agent test above
+// catches a crawler that says what it is. Through December most stage check
+// visits came from browsers that do not: ordinary Chrome, Edge and Firefox
+// user agents, no referrer, and always the same window, 1920 wide with a 720
+// high viewport. They tap an age and stop. 201 of 422 visitors in the week of
+// 13 December matched, and not one has ever gone past question two
+// (plans/review-board/real-visitors.md has the weekly table and the PostHog
+// rule, which this mirrors).
+//
+// The page sends its own window shape with the start and the route tests it
+// here. A real parent on that exact window with no link behind them is not
+// counted either, which is a rare screen and an accepted cost. Nothing is
+// stored: three values are read, tested and thrown away.
+export type StartShape = { screenWidth?: unknown; viewportHeight?: unknown; outsideReferrer?: unknown }
+
+/** True when a start has the shape of the automated visits: 1920 by 720, arrived from nowhere. */
+export function looksLikeFarm(shape: StartShape | null | undefined): boolean {
+  if (!shape) return false
+  return shape.screenWidth === 1920 && shape.viewportHeight === 720 && shape.outsideReferrer !== true
+}
