@@ -221,7 +221,12 @@ Three places the plan changed on contact:
    week from a prepared list into flow 749. Both work nearest first from BS25, so
    they compete for the same schools (the cloud one skips anyone already in
    Mailchimp). The local one also skips the school holidays and the cloud one does
-   not, so the cloud one will email closed schools on 22 December. Justin's call
-   which to keep.
+   not. Justin then chose to pause it until January: paused 21 December, and a
+   one time local task (resume-school-prospects-2027-01-04) switches it back on
+   at 08:00 on Monday 4 January. That morning's run had already booked an
+   invitation to 30 schools for 22 December 09:30 (campaign 6223668052) and a
+   reminder for 5 January (1f2c2de440); pausing does not cancel those. It also
+   cannot push its log.csv to GitHub (the repo is not in its sources), so the
+   weeks of 30 November to 21 December are in Mailchimp but not in the log.
 3. **The Sonnet test run flagged one "active" profile** created 12 July 2026 with
    no subscription tier. It reads as Justin's own checkout test, not a payer.
