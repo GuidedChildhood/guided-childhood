@@ -56,10 +56,8 @@ opens with an index giving the line number of every entry, so one decision is a
 ## CONTEXT BUDGET — what a session pays before it starts
 
 Every session reads CLAUDE.md, THE-STORY.md and the decisions index before it
-does any work, and carries them on every turn after that. On 16 September 2026
-the decisions log had reached 1 MB, roughly 250,000 tokens, so a session spent a
-quarter of a million tokens before the first question. That is what was reaching
-the daily model limit by the afternoon.
+does any work, and carries them on every turn after that (in September 2026 the
+decisions log alone was 250,000 tokens, which hit the daily limit by afternoon).
 
 - `npm run context-guard` prints what a session start costs and fails if any of
   those files is over budget. Run it before pushing a change that touches them.
@@ -67,14 +65,15 @@ the daily model limit by the afternoon.
   archive and rebuilds the index. Nothing is deleted. Run it at session end.
 - A decision entry is under a dozen lines: what was decided, the one reason
   worth knowing, and the PR number where the detail lives. The reasoning belongs
-  in the code comments and the pull request body, which is what the reporting
-  rule below has always said.
-- Detail that only some tasks need belongs in a skill or a doc that loads on
-  demand, never in CLAUDE.md.
-- Reserve the deep model for work that needs it. A copy change, a layout pass or
-  a guard script is Sonnet work, and `/model sonnet` draws on a different limit.
-  That is a Claude Code setting for the session, nothing to do with DIGI_MODEL,
-  which stays claude-fable-5-1 for DiGi.
+  in the code comments and the pull request body.
+- Detail only some tasks need goes in a skill or doc, not CLAUDE.md.
+- Copy changes, layout passes, guard scripts and mechanical routines are Sonnet
+  work (`/model sonnet`, a different limit). DIGI_MODEL is unaffected.
+- One task per session: an old session re-reads its whole history every message
+  (nine were 60% of usage, Dec 2026). Past 200k context or next day, start fresh.
+- No cloud PR check-in reminders: the app's PR monitor watches CI.
+- New schedule? Read plans/2026-12-21-schedules-and-tokens-review.md first;
+  `npm run token-audit` shows real costs.
 
 ## REVIEW STANDARD
 

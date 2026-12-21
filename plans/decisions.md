@@ -223,3 +223,9 @@ Justin chose hero line B: "The words for tonight's screen fight, and a plan for 
 - Justin asked for short YouTube explainers on the research, a Planet Friend as the talking head on Muse 2, then the app solving the problem. Decided: the friend opens and DiGi closes, so the character guide stands; Shorts first; one `/v/yt-` link per film.
 - Six films made and approved by Justin, with Bloop, Orbit and Nova takes now the voice reference for each friend. Chosen by which problems already have real app recordings. 60 credits spent.
 - The AI homework film is out until its evidence is re-read: the Bastani figure was corrected on 23 November. Nothing is posted, and the stage check saving an account is still to confirm first. Detail in plans/2026-12-19-planet-friends-research-shorts-plan.md.
+
+## 21 December 2026: schedules and tokens review, and `npm run token-audit`
+
+- Measured 14 days from the transcripts on the Mac: interactive sessions 65% of usage, local routines 35%. Nine sessions left open for days were 60% on their own, so "one task per session, fresh past 200k" is the biggest lever and is now in CLAUDE.md.
+- Every run starts with about 90k tokens, so a routine that only runs a script is mostly start up cost. The cloud DiGi safety routine has failed every 6 hours since at least 19 December (no repo access); 89 cloud PR check-ins in four weeks. Rule: no PR check-in reminders.
+- Per routine verdicts (pause, slow, merge, Sonnet) in plans/2026-12-21-schedules-and-tokens-review.md. None applied yet: they wait for Justin's yes.
