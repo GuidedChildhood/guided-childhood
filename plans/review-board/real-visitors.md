@@ -40,12 +40,14 @@ A real parent on a 1920 by 720 desktop with no referrer is dropped too. That is
 a rare screen and an accepted cost. If the pattern changes shape, update the
 rule and the table here, in one place.
 
-## What it does not fix
+## The server side count
 
-The server side count of stage check starts by source (migration 379,
-`/api/video-link/started`) counts these visits under `direct`. The Friday
-"stage checks started" number is inflated by them until that route is given
-the same test. Read `direct` starts with suspicion until then.
+The count of stage check starts by source (migration 379,
+`/api/video-link/started`) applies the same test since 21 December 2026: the
+page sends its window shape with the start and `looksLikeFarm` in
+lib/video/human.ts leaves the pattern out. Starts recorded under `direct`
+before that date still include these visits, so compare weeks across that date
+with care.
 
 ## Reporting
 
