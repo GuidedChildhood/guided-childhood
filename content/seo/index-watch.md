@@ -30,7 +30,7 @@ keep check of this from the routine.
 A page leaves this list when it shows one impression in the PostHog Search
 Console table by page, or when a later export no longer lists it.
 
-**Main site (37):**
+**Main site (36):**
 
 - /agreement
 - /ban-workarounds
@@ -56,7 +56,7 @@ Console table by page, or when a later export no longer lists it.
 - /free/star-chart
 - /free/star-swap-shop
 - /guides/roblox-robux-spending
-- /guides/screen-time-arguments
+
 - /guides/when-should-my-child-get-a-phone
 - /is-character-ai-safe-for-11-year-old
 - /is-chatgpt-safe-for-11-year-old
@@ -80,6 +80,13 @@ Console table by page, or when a later export no longer lists it.
 
 ## Off the list
 
+- 21 December: /guides/screen-time-arguments (first impression 16 December).
+- Age pages, 21 December: coming back. Google showed the age pages 52 times
+  on 11 December, 109 on 13 December and 414 on 18 December; the Roblox and
+  Fortnite age pages 12, 45 and 179 on the same days
+  (/is-fortnite-safe-for-10-year-old 79 in the week, against 22). The hubs
+  bottomed at 94 on 15 December and showed 324 on 18 December. One good day
+  is not a trend; read again 28 December.
 - 14 December: /is-spotify-safe (first impression 7 December),
   /schools/parent-pack (8 December), schools site / (3 December).
 - Age pages, 14 December: Google showed them 52 times on 11 December against
