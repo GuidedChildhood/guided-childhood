@@ -2,8 +2,8 @@
 
 Justin asked: are all the schedules necessary, and can Claude be used more
 efficiently on tokens? This is the full review, measured rather than guessed,
-and the changes proposed. Nothing on this list has been switched off yet; every
-change waits for his yes.
+and the changes proposed. Justin said "apply them all" the same day; what was
+done, and the three places it differs from the plan, are in "Applied" at the end.
 
 Measure again any time with `npm run token-audit` (add `-- --days 30` for a
 longer window). It reads the usage figures in the session transcripts on this
@@ -185,3 +185,43 @@ them:
    similar routines)? Mechanical work (booking, checking, counting) runs on Sonnet.
 4. **Monthly:** run `npm run token-audit -- --days 30` and pause anything that
    costs more than it returns.
+
+## Applied, 21 December 2026
+
+Justin: "Apply them all". Done the same day and checked in the schedule list
+afterwards. The original prompts are backed up outside the repo.
+
+- **Paused (local):** job-application-replies, ready-to-review, gc-founding-check.
+  Each one's description now says where its job went.
+- **Paused (cloud):** DiGi safety (every 6 hours, failing) and Top 20 parent
+  problems Monday refresh.
+- **Folded in:** daily-job-watch checks employer replies first (step 0, reading
+  ~/.claude/job-watch/replies-check.md); youtube-schedule-posts sends the
+  ready to review message as its step 4 (reading
+  ~/Carousels/_build/routines/ready-to-review.md), even on days with nothing to
+  upload; first-paying-parent runs the founding places check once payers exist.
+- **Slowed:** control-room-refresh to 07:00 once a day; daily-job-watch to weekdays.
+- **Sonnet 5.5:** sb-schedule-posts, tiktok-schedule-posts, youtube-schedule-posts,
+  sb-reels-autobook, sb-live-check, first-paying-parent, playlist-watch-reminder.
+  A test run of first-paying-parent on Sonnet finished cleanly with no permission
+  stop. weekly-safe-watch now asks for Sonnet on every Scout agent except the Red
+  Team and the Brain.
+- **Not touched:** connectors (Justin: leave Higgsfield for now), daily-agency-check
+  and the cloud chief of staff (both his call).
+
+Three places the plan changed on contact:
+
+1. **evidence-library-learn stays on.** It works on files that only exist on the
+   Mac (the evidence library under ~/.claude/skills and the scripts in
+   ~/Carousels), which a cloud routine cannot reach, so it cannot merge into the
+   cloud Monday research radar. It costs about 0.3M a week.
+2. **The cloud school prospects routine stays on.** It is not an older copy of
+   the local one: it finds 30 schools a week from the government GIAS data and
+   schedules its own invitation and reminder, while the local one imports 250 a
+   week from a prepared list into flow 749. Both work nearest first from BS25, so
+   they compete for the same schools (the cloud one skips anyone already in
+   Mailchimp). The local one also skips the school holidays and the cloud one does
+   not, so the cloud one will email closed schools on 22 December. Justin's call
+   which to keep.
+3. **The Sonnet test run flagged one "active" profile** created 12 July 2026 with
+   no subscription tier. It reads as Justin's own checkout test, not a payer.
