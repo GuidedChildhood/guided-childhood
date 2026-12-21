@@ -166,9 +166,11 @@ Facebook.
    corrected denominator. Epic and the $245 million are named honestly, then
    the camera turns to the child and the habit (the gift card as the lever, a
    fixed amount agreed in advance) or the post fails Haidt test line two. Card
-   stat: 97 percent play, 53 percent spend, 32 percent of recent spenders often
-   regret it, with the regret figure cited to Ofcom's spending report, not the
-   experiences report.
+   stat: in March 2025, 53 percent of UK 8 to 17s who had played games in the
+   last month had spent money while gaming, and 32 percent of those who spent
+   regretted purchases, both cited to Ofcom's spending report. The 97 percent
+   play figure is not in any report and must not be used (corrected 21
+   December 2026).
    Family: Research Wednesday, brick, or a Service Friday on the devices
    register. Proof path `/dashboard/devices`, migration
    `014_device_safety_hub.sql` (purchase PINs per device). The gift card rule

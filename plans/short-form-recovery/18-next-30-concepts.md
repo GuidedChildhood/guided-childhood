@@ -955,8 +955,10 @@ pipeline 1). Primary metric in E3 for this lane: saves.
 * **Proof path:** script "The first gift card, before the first spend"
   (migration 261, sort 9651, free); guide `/guides/roblox-robux-spending`.
 * **Who:** Claude visuals, Justin voice.
-* **Checks:** the script's figures ("97 percent of 8 to 17 year olds play games
-  online and 53 percent of them spend") stay off screen unless verified at Ofcom.
+* **Checks:** the script's figures were corrected on 15 December 2026 (migration
+  435). The 97 percent play figure is gone and must not be used. What may go on
+  screen: in March 2025, 53 percent of UK 8 to 17s who had played games in the
+  last month had spent money while gaming (Ofcom spending research).
 
 **Three openings**
 
