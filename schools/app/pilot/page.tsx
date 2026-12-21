@@ -23,7 +23,7 @@ import { PAGE, PAGE_SHELL } from '@gc/shared/page-scale'
 
 export const metadata: Metadata = {
   title: 'Request a free pilot',
-  description: `The online side of RSHE and bringing parents with you, without the extra staff time. Teach two lessons free for one term, with the parent pack. ${placesInWordsCap()} places, ${placesInWords(PILOT_LOCAL_PLACES)} kept for local schools ${PILOT_ROUND}, no card, no contract, no pupil data.`,
+  description: `Teach two lessons free for one term, with the parent pack. ${placesInWordsCap()} places, no card, no contract, no pupil data.`,
   alternates: { canonical: 'https://schools.guidedchildhood.com/pilot' },
 }
 

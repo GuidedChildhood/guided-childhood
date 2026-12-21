@@ -18,9 +18,12 @@ import { RefFold, JumpChips, RefGroup, RefPageKit } from '@/components/RefFold'
 // not go on this page.
 
 export const metadata: Metadata = {
-  title: 'Our Philosophy: Why Taught Beats Banned',
+  // Titles under 60 and descriptions under 160 characters, and a canonical on
+  // every open page (search review, 21 December 2026): past those lengths a
+  // search result cuts the line or writes its own.
+  title: { absolute: 'Why Taught Beats Banned: Our Philosophy | Guided Childhood' },
   description:
-    'Why the Guided Childhood curriculum teaches staged digital readiness: the statutory guidance, the Cambridge and Oxford research, the clinical voices, and the schools that restrict and teach at the same time. Every claim sourced, every difference stated.',
+    'Why the Guided Childhood curriculum teaches staged digital readiness: the statutory guidance, the research and the clinical voices. Every claim sourced.',
   alternates: { canonical: 'https://schools.guidedchildhood.com/philosophy' },
 }
 

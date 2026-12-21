@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     template: '%s | Guided Childhood Schools',
   },
   description:
-    `A complete digital literacy scheme of work for UK schools, Reception to Year 13, built on the Education for a Connected World framework and the 2025 RSHE guidance. ${MODULE_COUNT} modules, zero prep, one licence for the whole school.`,
+    `A digital literacy scheme of work for UK schools, Reception to Year 13. ${MODULE_COUNT} modules, zero prep, one licence for the whole school.`,
   // Launched 14 August 2026 on schools.guidedchildhood.com: indexable. The
   // open surface is home, pricing, the curriculum map, the RSHE mapping
   // matrix and the philosophy page (the open map decision, 30 August 2026,
@@ -54,8 +54,25 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${nunito.variable} ${plexMono.variable}`}>
-      <body>{children}</body>
+    <html lang="en-GB" className={`${nunito.variable} ${plexMono.variable}`}>
+      <body>
+        {/* Who publishes the site, on every page (search review, 21 December
+            2026): twelve of the 21 open pages carried no structured data at
+            all, pricing and the pilot among them. The home page adds its own
+            WebSite, Course and questions on top of this. */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'Organization',
+            '@id': 'https://schools.guidedchildhood.com/#organization',
+            name: 'Guided Childhood Schools',
+            url: 'https://schools.guidedchildhood.com',
+            parentOrganization: { '@type': 'Organization', name: 'Guided Childhood', url: 'https://www.guidedchildhood.com' },
+          }) }}
+        />
+        {children}
+      </body>
     </html>
   )
 }

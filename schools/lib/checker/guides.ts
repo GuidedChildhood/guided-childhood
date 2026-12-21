@@ -163,7 +163,7 @@ export const CHECKER_GUIDES: Guide[] = [
     // source on 15 December 2026, when its ban answer changed.
     checked: '2026-12-15',
     metaTitle: 'Mobile phones in schools guidance: what it asks',
-    description: 'The DfE mobile phones guidance became statutory on 29 June 2026 and is followed from 1 September. What it asks of heads, what Ofsted checks, and a free checklist.',
+    description: 'The DfE mobile phones guidance became statutory on 29 June 2026 and is followed from 1 September. What it asks of heads, what Ofsted checks, a free checklist.',
     eyebrow: 'For heads and behaviour leads',
     h1: 'The mobile phones in schools guidance, in plain words',
     lead: 'It is statutory now, and Ofsted has said how it will look at it. Here is what the guidance asks, what it leaves to you, and what inspectors check.',

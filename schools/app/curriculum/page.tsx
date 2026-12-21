@@ -25,9 +25,12 @@ import FriendMark from '@gc/shared/components/FriendMark'
 export const revalidate = 3600
 
 export const metadata: Metadata = {
-  title: 'The Curriculum Map, Reception to Year 13',
+  // Titles under 60 and descriptions under 160 characters, and a canonical on
+  // every open page (search review, 21 December 2026): past those lengths a
+  // search result cuts the line or writes its own.
+  title: { absolute: 'The Curriculum Map, Reception to Year 13 | Guided Childhood' },
   description:
-    'Every module of the Guided Childhood digital literacy curriculum on one page: what each year group covers, why it lands at that age, and the ten behaviours that spiral through the whole scheme. Free to read, mapped to the statutory RSHE guidance and all eight Education for a Connected World strands.',
+    'Every module of the Guided Childhood digital literacy curriculum on one page: what each year group covers and why it lands at that age. Free to read.',
   alternates: { canonical: 'https://schools.guidedchildhood.com/curriculum' },
 }
 

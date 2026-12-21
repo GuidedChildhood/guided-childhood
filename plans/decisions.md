@@ -228,3 +228,11 @@ Justin chose hero line B: "The words for tonight's screen fight, and a plan for 
 
 - Correction to 19 December: the drop after question 2 was mostly automated visits (no referrer, 1920 by 720 desktop, South America), 201 of 422 visitors in the week of 13 December, none ever past question 2. Real visitors are few and do get through. The filter every stage check number now uses is plans/review-board/real-visitors.md (Justin: "filter the bots"). The server side start count is still inflated under `direct`.
 - The Anthropic account reached its monthly usage limit on 20 December ("regain access on 2027-01-01"), seen in cron_runs for digi-wisdom and script-refresh. DiGi cannot answer until Justin raises the limit in the Claude Console.
+
+## 21 December 2026: the search review's seven small fixes (PR 2092)
+
+- Justin chose "Build fixes 1 to 7" on the review of 21 December, which finished the audit of 14 December against a crawl of all 287 live pages and the 21 schools pages.
+- `/say/<id>` is now noindex, follow: 41 pages of about 210 words on id addresses, shared rather than searched. A script becomes a search page only with a readable address and a full answer.
+- The schools site gains a robots file naming its sitemap, a canonical on every open page, titles under 60 and descriptions under 160 characters, en-GB and Organization data on every page.
+- No two pages of one app share a description (a test holds it), every sample lesson and /digi-squad is linked, 17 guides link the printables that belong with them, and public pages allow pinch zoom while the apps keep the root viewport.
+- Plan: plans/2026-12-21-search-review-fixes-plan.md.

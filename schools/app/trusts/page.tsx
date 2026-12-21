@@ -22,7 +22,7 @@ import { PAGE, PAGE_SHELL } from '@gc/shared/page-scale'
 
 export const metadata: Metadata = {
   title: 'For trusts and MATs',
-  description: 'One scheme for the online side of RSHE and parent engagement across every school in your trust. Priced per school, no pupil data, a free pilot in two of your schools first.',
+  description: 'One scheme for the online side of RSHE and parent engagement across your trust. Priced per school, no pupil data, a free pilot in two schools first.',
   alternates: { canonical: 'https://schools.guidedchildhood.com/trusts' },
 }
 

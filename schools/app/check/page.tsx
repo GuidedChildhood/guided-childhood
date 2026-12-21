@@ -19,8 +19,11 @@ import { CHECKER_AREAS, CHECKER_GUIDES, CHECKER_GUIDES_LIVE } from '@/lib/checke
 // out of it in one go (spec risk 10).
 
 export const metadata: Metadata = {
-  title: 'Free online safety checklist for schools: what your school needs in place',
-  description: 'Find your school and get a plain checklist of what it needs in place for online safety, RSHE, phones, filtering and monitoring, with the date and the official source for every line. Free, no sign up.',
+  // Titles under 60 and descriptions under 160 characters, and a canonical on
+  // every open page (search review, 21 December 2026): past those lengths a
+  // search result cuts the line or writes its own.
+  title: { absolute: 'Free online safety checklist for schools | Guided Childhood' },
+  description: 'Find your school and get a plain checklist of what it needs in place for online safety, RSHE and phones, with the official source for every line. Free.',
   alternates: { canonical: 'https://schools.guidedchildhood.com/check' },
 }
 
