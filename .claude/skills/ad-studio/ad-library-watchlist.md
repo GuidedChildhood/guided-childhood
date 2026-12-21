@@ -26,7 +26,7 @@ Why each is on the list is in `briefings/notes/competitor-sightings.md`.
 | Sylva | One named moment ("school morning battles"), real screen in hand | https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&q=sylva%20routines&search_type=keyword_unordered |
 | Neuly | AI for parents, "expert built" claim to avoid | https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&q=neuly&search_type=keyword_unordered |
 | FamilyWall | Real screen in a hand | https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&q=familywall&search_type=keyword_unordered |
-| Good Inside | The calm parenting voice we lean on for UX | https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&q=good%20inside&search_type=keyword_unordered |
+| Good Inside | The calm parenting voice we lean on for UX | https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&q=%22good%20inside%22&search_type=keyword_exact_phrase |
 | Greenlight / GoHenry | Children earning, the star loop audience | https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=GB&q=gohenry&search_type=keyword_unordered |
 
 ## Long runners outside our niche (check for mechanics, added 23 November 2026)

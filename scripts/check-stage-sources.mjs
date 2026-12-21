@@ -90,6 +90,12 @@ check('the start counter and the trial grant read the UTM cookie',
   /UTM_COOKIE/.test(started) && /UTM_COOKIE/.test(read('app/api/trial/start/route.ts')))
 check('/v/ and ?src= follow a link the same way', /followLink\(/.test(v) && /followLink\(/.test(follow)
   && /rememberLink\(/.test(v) && /rememberLink\(/.test(follow))
+// PostHog's half of the same rule (21 December 2026): 135 of 140 question twos
+// in two days were handed off visits nobody had tapped.
+check('a handed off question two reaches PostHog on its first tap, not on load',
+  /stepHeld\.current = step === 'q2' && startNeedsTap\.current/.test(pack)
+  && /if \(stepHeld\.current\) \{\s+stepHeld\.current = false\s+track\('stage_check_step', \{ step: 'q2' \}\)/.test(pack)
+  && /if \(!restored\) return\s+stepHeld/.test(pack))
 check('a follow only counts a live link', /\.eq\('active', true\)/.test(read('lib/video/follow.ts')))
 
 // ── THE FOUNDER PAGE AND THE SUNDAY BATCH ──────────────────────────────────
