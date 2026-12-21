@@ -1,0 +1,93 @@
+{
+  "reviewedAt": "2026-12-21T09:28:27Z",
+  "reviewedBy": "Claude Code, scheduled morning run, 21 December 2026",
+  "editorialPriority": "LOW",
+  "proposedTitle": null,
+  "proposedAngle": null,
+  "recommendedPlatforms": [],
+  "productImplications": {
+    "digitalPathwayOS": "No change.",
+    "schoolLesson": "No change.",
+    "parentTool": "No change.",
+    "digi": "No change.",
+    "historyChecker": "No change."
+  },
+  "studyId": "GDC-RR-3c63adade7",
+  "verdict": "HOLD",
+  "urgency": "None.",
+  "reviewBasis": "The Europe PMC record for PMID 43209973 (Robbins, St Martin, Page, Owens, Journal of Developmental and Behavioral Pediatrics, online 18 December 2026) and the register's copy of the abstract were read in this run. The publisher page at journals.lww.com returned a bot challenge and Europe PMC holds no open full text, so the claims were checked against the abstract only. The coding scheme, the sampling dates and the limitations section were not reached.",
+  "claims": [
+    {
+      "claim": "In a sample of 218 widely viewed TikTok videos about melatonin for children, 37.1 percent contained misinformation and 32.7 percent included commercial bias.",
+      "status": "QUALIFIED",
+      "basis": "Both figures are in the abstract Results. The way videos were chosen as widely viewed, the search dates and the coders are in the Methods, which was not read, so the figures cannot be generalised beyond this sample."
+    },
+    {
+      "claim": "Caregivers and influencers were more likely than medical professionals to post misinformation.",
+      "status": "QUALIFIED",
+      "basis": "Abstract: caregivers OR 4.6 (95 percent CI 1.0 to 20.7, p 0.05) and influencers OR 3.6 (CI 1.6 to 8.3, p 0.003). The caregiver interval touches 1.0 and rests on few videos, so only the influencer result is firm."
+    },
+    {
+      "claim": "Videos most often targeted caregivers of toddlers (41.1 percent) and influencers made 47.0 percent of the videos.",
+      "status": "VERIFIED",
+      "basis": "Abstract Results."
+    },
+    {
+      "claim": "TikTok melatonin videos put children at risk.",
+      "status": "UNSUPPORTED",
+      "basis": "The study counts how often content was coded as misinformation. It does not measure what any parent did, or any child's sleep or harm."
+    }
+  ],
+  "verifiedStatistics": [
+    "218 videos coded",
+    "37.1 percent contained misinformation",
+    "32.7 percent included commercial bias",
+    "influencers 47.0 percent of videos, caregivers of toddlers the most targeted audience at 41.1 percent",
+    "influencer misinformation odds ratio 3.6, 95 percent CI 1.6 to 8.3, p 0.003"
+  ],
+  "notQuotable": [
+    "that parents who watch these videos give children melatonin or are harmed by it",
+    "the caregiver odds ratio of 4.6 as a finding, its interval touches 1.0",
+    "anything about teenagers or UK families, the platform audience is not described in the abstract",
+    "any claim that Guided Childhood protects children from misinformation"
+  ],
+  "evidenceConfidence": "HIGH that the abstract says what is written here. LOW as the basis of a post: abstract only, a content analysis of videos rather than of children or parents, no outcome measured.",
+  "limitations": [
+    "Abstract only, the Methods and limitations were not reachable.",
+    "A content analysis of videos, not of viewers: it cannot say who saw them or what they did.",
+    "Coding by the authors of what counts as misinformation is a judgement.",
+    "Video sample is of the most widely viewed, so it may not describe the whole platform.",
+    "Where the sample comes from, and whether it covers UK users, is not stated in the abstract."
+  ],
+  "contradictoryEvidence": [
+    "No outside study was searched in this run.",
+    "The abstract itself notes that accurate and potentially beneficial information was found in some videos."
+  ],
+  "whatThisDoesNotProve": [
+    "That parents act on this content.",
+    "That TikTok is worse than other sources for health advice.",
+    "That melatonin is harmful or safe for children.",
+    "Anything about children's sleep outcomes."
+  ],
+  "mediaMisrepresentation": "Coverage was not searched in this run. The likely misreading is that nearly half of TikTok melatonin advice for children is dangerous, when the abstract says 37.1 percent contained misinformation of varying concern.",
+  "gdcBeliefs": [
+    "Do not exaggerate the evidence. An abstract of a video count is not a base for a post.",
+    "Give parents the information and tools to decide: a sleep post later could use it once the Methods are read."
+  ],
+  "recommendedAudience": "Nobody yet. Possible later for the sleep and bedtime parent problem, once the full text can be read.",
+  "unresolvedQuestions": [
+    "The sampling window, the search terms, how potential harm was scored 0 to 3, and the limitations. Re run when the full text is reachable or Justin puts the PDF in Drive."
+  ],
+  "verification": {
+    "originalSource": "Europe PMC record for PMID 43209973 and the register's abstract, read in this run. The publisher page for doi 10.1097/dbp.0000000000001549 returned a bot challenge, so the abstract is the only source read.",
+    "publicationDate": "Online 18 December 2026 per Europe PMC and the register's Crossref check, which agree. Three days old, no corrections seen.",
+    "statisticsAndDenominators": "218 videos is the denominator. 37.1 percent contained misinformation and 32.7 percent had commercial bias, both shares of the 218. Influencer odds ratio 3.6 with interval 1.6 to 8.3. The caregiver ratio 4.6 has an interval of 1.0 to 20.7, so it is imprecise.",
+    "sampleAndPopulation": "218 widely viewed TikTok videos about melatonin for children, coded for misinformation, creator type and commercial bias. No people were studied. The abstract does not say which country the videos or viewers come from.",
+    "researchDesign": "Mixed methods content analysis with chi square tests, ANOVA and logistic regression on video features. It can describe what was on the platform in the sample, not what viewers did.",
+    "correlationOrCausation": "Association between creator type and coded misinformation only. It says nothing about effects on parents or children, so copy may say videos in this sample contained misinformation, never that videos caused harm.",
+    "counterEvidence": "The abstract notes accurate and potentially beneficial videos existed. No outside study was searched in this run, so evidence for or against the platform being a worse source than others is not reviewed.",
+    "strongestObjection": "The authors decided what counts as misinformation and chose the videos, so the 37.1 percent describes their coding of a most viewed sample, not the typical video a parent sees.",
+    "practicalImplications": "A parent can check a health claim about a supplement with their paediatrician or pharmacist rather than a video, and can watch such videos with a child. Nothing here claims an outcome for any child.",
+    "claimsNotToMake": "Do not say parents give melatonin because of TikTok, do not say nearly half of videos are dangerous, do not give the caregiver odds ratio as a finding, do not link it to Guided Childhood, and do not use it until the body has been read."
+  }
+}
