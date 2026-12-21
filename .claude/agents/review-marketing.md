@@ -42,3 +42,5 @@ The rubric:
   has a proof path in the product.
 
 Return only the scorecard, lens id `marketing`.
+
+Any PostHog figure for the stage check (starts, steps, accounts) must use the filter in `plans/review-board/real-visitors.md`. Unfiltered, most December 2026 stage check traffic was automated and would be read as a broken funnel.
