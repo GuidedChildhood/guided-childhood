@@ -233,3 +233,8 @@ The balance film (cuts/balance-sat.json, /v/balance) shows the parent balance re
 
 ## 21 December 2026: a LinkedIn comment log, filled by the comment helper session
 Justin asked to record every comment and reply to learn from and build posts from. content/analytics/linkedin-comment-log.jsonl, one line per comment (first name and role only, the point paraphrased, a post seed), added each time he pastes a thread; seven from GDC-074 and GDC-131 to start. The Friday review reads it in section 1b3: qualifying comments, objections seen three times, replies that earned a reply. PR to follow.
+## 21 December 2026: a GitHub job clears decisions log conflicts by itself
+
+- Justin's choice. GitHub ignores the merge=union driver on `plans/decisions.md`, so PRs were marked conflicted whenever two sessions added a decision the same day, though a local merge is clean. It blocked PRs on four days, 3 of 4 open ones today, each cleared by hand.
+- `.github/workflows/decisions-union-merge.yml` runs `scripts/decisions-union-merge.sh` on every push to main and every PR update. It merges main into a PR only when the decisions log is its sole conflict, refuses unless every decision heading survives in the log or the archive, and pushes a plain fast forward. A conflict in code is left for a person, as a warning on the run.
+- Known cost: the merge commit is not re-checked, since pushes by the workflow token start no workflows. It only brings in main, already checked.
