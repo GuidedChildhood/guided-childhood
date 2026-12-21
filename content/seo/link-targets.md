@@ -36,6 +36,42 @@ reply, declined.
   PostHog in the week to 7 December (1 view). Our first link from a council
   site. Submitted by Justin 2 December.
 
+## The three to send first this week (Monday search session, 21 December)
+
+Nothing new landed. The only referring site in PostHog this week not seen in
+the 60 days before is Copilot (api.microsoft.ai, 1 visit), an assistant rather
+than a link. Livewell B&NES sent no visit. Nothing in the repo says the 14
+December three went, so they stay at the top; mark them sent here when they do.
+Google shows us about 2,250 times a week now against 5,100 the week before,
+with the age pages starting to come back, so links are still the lever.
+
+1. **Parent Zone and the ten school chasers** (drafts in hello@ Gmail since 7
+   December). Parent Zone is cited instead of us on five questions again this
+   week (a1, a8, a15, a18, r6). One school page linking `/schools/parent-pack`
+   beats everything else on this list.
+2. **The ban, app by app, to the three local papers.** Text below, under the
+   14 December heading, unchanged and still true.
+3. **New: Made For Mums, on its "will Roblox be banned" piece**
+   (madeformums.com/news/will-roblox-be-banned). The scout found it top for
+   a25 this week, asking our exact question. Send through the editor address
+   or contact form on the site (check it on the day; not verified from here).
+   Passed the machine guard and the rhythm meter; the Roblox answer quoted is
+   the one live on /is-roblox-safe today:
+
+> Subject: Will Roblox be banned? A source for the app by app answer
+>
+> Hello,
+>
+> I read your piece asking whether Roblox will be banned for under 16s. It is the question parents keep typing, and they ask it one app at a time.
+>
+> I am a dad in Winscombe and I run Guided Childhood, a small online service that helps parents with screens, phones and games. Our free pages on 46 apps and games each answer that question, taken from the government's announcement of 7 December. Online games like Roblox sit outside the rules as announced, and the page says so plainly, along with the settings worth checking whatever happens in May.
+>
+> The Roblox page is guidedchildhood.com/is-roblox-safe and the ban guide is guidedchildhood.com/guides/uk-social-media-ban-2027. Nothing to sign up for. If either is useful as a source when you update the piece, please use it.
+>
+> Thanks,
+> Justin Phillips
+> Guided Childhood, Winscombe
+
 ## The three to send first this week (Monday search session, 14 December)
 
 Nothing new landed this week. PostHog shows no new referring site in the 7
