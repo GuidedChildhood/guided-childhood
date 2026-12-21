@@ -382,8 +382,9 @@ export default function StarChartSheet({ name, weekLabel, jobs, starMinutes = 5,
 
           {/* THE THREE PANELS a fridge chart earns its place with. */}
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1.08fr', gap: 8, flex: 1, minHeight: 0 }}>
-            {/* Where our phones sleep. AAP and RCPCH both land on devices
-                charging outside the bedroom and off an hour before sleep. */}
+            {/* Where our phones sleep. The UK Chief Medical Officers (2019)
+                say phones out of the bedroom at bedtime, and the 2026 under 5s
+                guidance says no screens in the hour before bed. */}
             <div style={panel}>
               <div style={eyebrow}>Our family plan</div>
               <div style={panelTitle}>Where our phones sleep</div>

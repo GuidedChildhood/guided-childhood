@@ -884,7 +884,7 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
                 {/* Said rather than implied: there is no medical threshold
                     behind the number, and our own sources say so. */}
                 <p style={{ ...BODY, color: 'var(--ink-soft)', margin: '0 0 16px' }}>
-                  The RCPCH looked at the evidence in 2019 and decided there was not enough of it to set a limit, and the American Academy of Pediatrics dropped its old rule for this age in favour of a family plan, which is what this is. What the evidence is clearer about is sleep, meals and time outside, which is why those are the parts nobody can buy.
+                  Past age 5 there is no agreed number. The World Health Organization looked at ages 5 to 17 in 2020 and found too little evidence to set a limit, and in 2026 the American Academy of Pediatrics replaced its old hour limits with advice built around a family plan, which is what this is. What the evidence is clearer about is sleep, meals and time outside, which is why those are the parts nobody can buy.
                 </p>
                 <div style={{ margin: '4px 0 16px' }}><MockJars /></div>
                 <div style={{ display: 'grid', gap: 16 }}>
