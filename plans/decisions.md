@@ -223,3 +223,6 @@ Justin chose hero line B: "The words for tonight's screen fight, and a plan for 
 - Justin asked for short YouTube explainers on the research, a Planet Friend as the talking head on Muse 2, then the app solving the problem. Decided: the friend opens and DiGi closes, so the character guide stands; Shorts first; one `/v/yt-` link per film.
 - Six films made and approved by Justin, with Bloop, Orbit and Nova takes now the voice reference for each friend. Chosen by which problems already have real app recordings. 60 credits spent.
 - The AI homework film is out until its evidence is re-read: the Bastani figure was corrected on 23 November. Nothing is posted, and the stage check saving an account is still to confirm first. Detail in plans/2026-12-19-planet-friends-research-shorts-plan.md.
+
+## 21 December 2026: the 23 Jan balance film leaves the sources panel out
+The balance film (cuts/balance-sat.json, /v/balance) shows the parent balance report but not its "Where this guide comes from" panel. The citation verifier found AAP 2016 was replaced in January 2026 and RCPCH 2019 archived, and "never a hard cap" overstates against WHO and Canada. Evidence or silence, so the film stays silent and the panel is queued as its own task. PR 2085.
