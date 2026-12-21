@@ -248,6 +248,10 @@ Justin asked to record every comment and reply to learn from and build posts fro
 - `.github/workflows/decisions-union-merge.yml` runs `scripts/decisions-union-merge.sh` on every push to main and every PR update. It merges main into a PR only when the decisions log is its sole conflict, refuses unless every decision heading survives in the log or the archive, and pushes a plain fast forward. A conflict in code is left for a person, as a warning on the run.
 - Known cost: the merge commit is not re-checked, since pushes by the workflow token start no workflows. It only brings in main, already checked.
 
+## 21 December 2026: Planet Friends research shorts, the second five, in the Opal shape (PR 2099)
+
+- Five more films on reviewed question films: chatbot as a friend and AI homework (Orbit), the second account (Nova), YouTube alone and asking for a phone (Bloop). 40 credits, four new clips; "seen something upsetting" dropped because its lesson is DiGi's alone.
+- Justin asked for Opal's order: the pain, the cost, the plan, the win. From batch two a cost card shows arithmetic on the example family's number, only on a film about a fight that repeats, and a win card says what the app gives the parent. No film turns hours into years, and no cost is invented where there is no count. Detail in the pack's batch-2-posting-plan.md.
 ## 21 December 2026: the weekly news sweep, and what goes straight to ChatGPT
 
 - Justin made the news sweep weekly, every Monday 07:42 UK (scheduled task in the Post engine session), and kept the one off on Wednesday 23 December.

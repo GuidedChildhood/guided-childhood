@@ -198,3 +198,12 @@ Justin, 19 December: "Pilot film approved, make the first batch of five."
 - Found while checking: the pilot's link ran onto a second line on its end card, and the first report missed it. The engine now sets a link longer than 38 characters a little smaller, on one line. The pilot was rendered again with that one change.
 - Still open: the stage check saving an account is not confirmed. Nothing is posted.
 - Justin approved all five on 20 December ("All five approved"). The Orbit and Nova takes are now the voice reference for their later clips. The six test visits made while checking the links were removed from the link log, so every link starts at zero.
+
+## The second batch of five, 21 December 2026
+
+Justin, 21 December: "make the second batch of films", then: build them on
+Opal's order, the arguments, the cost, the win and what the app gives them.
+
+- Made: a chatbot as a best friend (Orbit), the second Instagram account (Nova), YouTube on his own (Bloop), asking for a phone every day (Bloop), AI wrote her homework (Orbit). See `batch-2-posting-plan.md` in the pack.
+- The beats are now pain, cost, friend, research, DiGi and the app, win, stage check. The cost card is arithmetic on the example family's number and appears only where the fight repeats (two of the five). The win card is on all five.
+- Still to make from the twenty: the films that need Cosmo or Pebble, a new voice each, and a newly reviewed reply.
