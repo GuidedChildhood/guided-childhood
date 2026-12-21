@@ -1,0 +1,625 @@
+{
+ "name": "yt-robux",
+ "music": {
+  "file": "music-leberch.mp3",
+  "mediaStart": 12.3,
+  "lane": [
+   [
+    0,
+    0
+   ],
+   [
+    0.8,
+    0.2
+   ],
+   [
+    4.4,
+    0.2
+   ],
+   [
+    5.0,
+    0.05
+   ],
+   [
+    13.9,
+    0.05
+   ],
+   [
+    14.500000000000002,
+    0.16
+   ],
+   [
+    49.3,
+    0.16
+   ],
+   [
+    49.8,
+    0.24
+   ],
+   [
+    53.49999999999999,
+    0.24
+   ],
+   [
+    55.699999999999996,
+    0
+   ]
+  ]
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "dur": 4.4,
+   "overlays": [
+    {
+     "kind": "band",
+     "text": "A thing parents say",
+     "y": 290,
+     "t0": 0,
+     "instant": true
+    },
+    {
+     "kind": "pill",
+     "text": "She asks for Robux every single day. I don't want to be the one who always says no.",
+     "y": 560,
+     "t0": 0,
+     "typed": 0.13,
+     "typedFrom": 7,
+     "instant": true
+    },
+    {
+     "kind": "eyebrow",
+     "text": "An example family. Real app screens, example replies.",
+     "y": 1360,
+     "t0": 1.9
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-tap",
+     "at": 0.25,
+     "vol": 0.16
+    },
+    {
+     "name": "sfx-tap",
+     "at": 0.9,
+     "vol": 0.14
+    },
+    {
+     "name": "sfx-tap",
+     "at": 1.6,
+     "vol": 0.16
+    }
+   ],
+   "fadeIn": 0
+  },
+  {
+   "id": "friend1",
+   "dur": 2.2,
+   "src": "friends/bloop-spend.mp4",
+   "mediaStart": 0.0,
+   "srcH": 693,
+   "clipH": 693,
+   "fadeIn": 0.2,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.769230769230769,
+     "fx": 195,
+     "fy": 346.6666666666667,
+     "px": 540,
+     "py": 960
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "label",
+     "text": "Bloop, from our lessons. Animated with AI.",
+     "y": 250,
+     "t0": 0,
+     "instant": false
+    },
+    {
+     "kind": "caption",
+     "text": "I'm *Bloop*.",
+     "y": 1395,
+     "t0": 1.2,
+     "bare": true
+    }
+   ]
+  },
+  {
+   "id": "friend2",
+   "dur": 3.5,
+   "src": "friends/bloop-spend.mp4",
+   "mediaStart": 2.2,
+   "srcH": 693,
+   "clipH": 693,
+   "fadeIn": 0,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.769230769230769,
+     "fx": 195,
+     "fy": 346.6666666666667,
+     "px": 540,
+     "py": 960
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "label",
+     "text": "Bloop, from our lessons. Animated with AI.",
+     "y": 250,
+     "t0": 0,
+     "instant": true
+    },
+    {
+     "kind": "caption",
+     "text": "I help with gaming, routines and keeping personal things *private*.",
+     "y": 1395,
+     "t0": 0.1,
+     "bare": true
+    }
+   ]
+  },
+  {
+   "id": "friend3",
+   "dur": 4.1,
+   "src": "friends/bloop-spend.mp4",
+   "mediaStart": 5.7,
+   "srcH": 693,
+   "clipH": 693,
+   "fadeIn": 0,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.769230769230769,
+     "fx": 195,
+     "fy": 346.6666666666667,
+     "px": 540,
+     "py": 960
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "label",
+     "text": "Bloop, from our lessons. Animated with AI.",
+     "y": 250,
+     "t0": 0,
+     "instant": true
+    },
+    {
+     "kind": "caption",
+     "text": "In my lessons, children practise spotting when a game is trying to get them to *spend*.",
+     "y": 1395,
+     "t0": 0.1,
+     "bare": true
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "dur": 5.4,
+   "fadeIn": 0.3,
+   "overlays": [
+    {
+     "kind": "science",
+     "y": 420,
+     "t0": 0.1,
+     "eyebrow": "The research",
+     "claim": "Rules alone cut the good too. Guiding keeps it.",
+     "cite": "Livingstone, 2017. 6,400 parents, children 6 to 14."
+    }
+   ]
+  },
+  {
+   "id": "digi",
+   "dur": 4.9,
+   "fadeIn": 0.3,
+   "overlays": [
+    {
+     "kind": "band",
+     "text": "Then DiGi gives you the plan.",
+     "y": 330,
+     "t0": 0.2
+    },
+    {
+     "kind": "digi",
+     "x": 390,
+     "y": 560,
+     "size": 300,
+     "t0": 0
+    },
+    {
+     "kind": "caption",
+     "text": "Built on reviewed *research*.",
+     "y": 1395,
+     "t0": 1.0
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "id": "chat-plan",
+   "dur": 5.0,
+   "src": "stills/robux-reply-full.png",
+   "srcH": 1500,
+   "cropTop": 465,
+   "clipH": 625,
+   "ground": "white",
+   "fadeIn": 0.2,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.75,
+     "fx": 200,
+     "fy": 80,
+     "py": 900
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "label",
+     "text": "Illustrative reply",
+     "y": 560,
+     "t0": 0,
+     "instant": true
+    }
+   ]
+  },
+  {
+   "id": "chat-tonight",
+   "dur": 4.5,
+   "src": "stills/robux-reply-full.png",
+   "ground": "white",
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.6,
+     "fx": 200,
+     "fy": 78,
+     "py": 900
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "label",
+     "text": "Illustrative reply",
+     "y": 620,
+     "t0": 0
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.14
+    }
+   ],
+   "srcH": 1500,
+   "cropTop": 955,
+   "clipH": 1118
+  },
+  {
+   "id": "deck-say",
+   "dur": 5.9,
+   "src": "rec/script-deck-9651.mp4",
+   "srcH": 1000,
+   "mediaStart": 3.0,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.7,
+     "fx": 195,
+     "fy": 303,
+     "py": 420
+    },
+    {
+     "t": 1.0,
+     "S": 3.0,
+     "fx": 195,
+     "fy": 640,
+     "py": 1050,
+     "dur": 0.7
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "underline",
+     "x": 158,
+     "y": 631,
+     "w": 180,
+     "h": 3,
+     "t0": 1.8,
+     "t1": 5.9
+    },
+    {
+     "cls": "underline",
+     "x": 47,
+     "y": 662,
+     "w": 194,
+     "h": 3,
+     "t0": 1.95,
+     "t1": 5.9
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "veil",
+     "h": 420,
+     "t0": 0
+    },
+    {
+     "kind": "veil",
+     "h": 780,
+     "t0": 1.0,
+     "fade": true
+    },
+    {
+     "kind": "band",
+     "text": "Say this in a calm moment",
+     "y": 430,
+     "t0": 1.4
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.18
+    },
+    {
+     "name": "sfx-shimmer",
+     "at": 1.8,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "followup2",
+   "dur": 4.6,
+   "src": "rec/followup-robux.mp4",
+   "mediaStart": 5.0,
+   "cropTop": 390,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.9,
+     "fx": 195,
+     "fy": 165,
+     "py": 1150
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "marker",
+     "text": "A few days on. Illustrative",
+     "y": 430,
+     "t0": 0,
+     "instant": true
+    },
+    {
+     "kind": "label",
+     "text": "This parent's own rating",
+     "y": 575,
+     "t0": 1.2
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "ripple",
+     "x": 234,
+     "y": 233,
+     "w": 44,
+     "h": 44,
+     "t0": 1.2
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-tap",
+     "at": 1.2,
+     "vol": 0.5
+    }
+   ],
+   "fadeIn": 0
+  },
+  {
+   "id": "great",
+   "dur": 1.8,
+   "src": "rec/checkin-great-robux.mp4",
+   "mediaStart": 0.9,
+   "srcH": 1000,
+   "clipH": 1000,
+   "cropTop": 748,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.9,
+     "fx": 195,
+     "fy": 125,
+     "py": 1150
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "marker",
+     "text": "A week on. Illustrative",
+     "y": 430,
+     "t0": 0
+    },
+    {
+     "kind": "label",
+     "text": "This parent's own rating",
+     "y": 660,
+     "t0": 0.6
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "ripple",
+     "x": 297,
+     "y": 52,
+     "w": 44,
+     "h": 44,
+     "t0": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-tap",
+     "at": 0.6,
+     "vol": 0.5
+    },
+    {
+     "name": "sfx-chime",
+     "at": 1.1,
+     "vol": 0.45
+    }
+   ]
+  },
+  {
+   "id": "great-hold",
+   "dur": 3.0,
+   "src": "stills/great-card-robux.png",
+   "srcH": 1000,
+   "clipH": 1000,
+   "cropTop": 748,
+   "fadeIn": 0,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.9,
+     "fx": 195,
+     "fy": 125,
+     "py": 1150
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "marker",
+     "text": "A week on. Illustrative",
+     "y": 430,
+     "t0": 0,
+     "instant": true
+    },
+    {
+     "kind": "label",
+     "text": "This parent's own rating",
+     "y": 660,
+     "t0": 0,
+     "instant": true
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "dur": 6.4,
+   "overlays": [
+    {
+     "kind": "digi",
+     "x": 405,
+     "y": 120,
+     "size": 270,
+     "t0": 0
+    },
+    {
+     "kind": "end",
+     "y": 420,
+     "eyebrow": "Gaming concerns?",
+     "line": "What stage is your child?",
+     "sub": "Three questions, no sign up. See what to do tonight.",
+     "button": "Find my child's stage",
+     "url": "guidedchildhood.com/v/yt-robux",
+     "slate": "An example family. Real app screens, example replies.",
+     "t0": 0.3,
+     "pressAt": 2.6,
+     "tagline": "One plan for screens, phones and AI."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.25,
+     "vol": 0.35
+    },
+    {
+     "name": "sfx-tap",
+     "at": 2.9,
+     "vol": 0.4
+    }
+   ]
+  }
+ ],
+ "voice": [
+  [
+   "brain",
+   "digi",
+   0.4
+  ],
+  [
+   "steps",
+   "chat-plan",
+   0.3
+  ],
+  [
+   "words",
+   "deck-say",
+   1.0
+  ],
+  [
+   "later",
+   "followup2",
+   0.2
+  ],
+  [
+   "sorted",
+   "great",
+   0.5
+  ],
+  [
+   "end",
+   "end",
+   -0.4
+  ]
+ ],
+ "rail": {
+  "y": 236,
+  "from": "deck-say",
+  "fromT": 0.1,
+  "until": "great-hold",
+  "steps": [
+   {
+    "label": "Asked DiGi",
+    "shot": "deck-say",
+    "t": 0.35,
+    "vol": 0.14
+   },
+   {
+    "label": "The words",
+    "shot": "deck-say",
+    "t": 1.8
+   },
+   {
+    "label": "Checked in",
+    "shot": "followup2",
+    "t": 1.5
+   },
+   {
+    "label": "Sorted",
+    "shot": "great",
+    "t": 1.1,
+    "silent": true
+   }
+  ]
+ }
+}

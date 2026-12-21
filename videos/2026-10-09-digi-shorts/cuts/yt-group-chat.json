@@ -1,0 +1,654 @@
+{
+ "name": "yt-group-chat",
+ "music": {
+  "file": "music-leberch.mp3",
+  "mediaStart": 12.3,
+  "lane": [
+   [
+    0,
+    0
+   ],
+   [
+    0.8,
+    0.2
+   ],
+   [
+    4.4,
+    0.2
+   ],
+   [
+    5.0,
+    0.05
+   ],
+   [
+    13.899999999999999,
+    0.05
+   ],
+   [
+    14.5,
+    0.16
+   ],
+   [
+    47.3,
+    0.16
+   ],
+   [
+    47.8,
+    0.24
+   ],
+   [
+    51.49999999999999,
+    0.24
+   ],
+   [
+    53.699999999999996,
+    0
+   ]
+  ]
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "dur": 4.4,
+   "overlays": [
+    {
+     "kind": "band",
+     "text": "Taken out of the class chat.",
+     "y": 300,
+     "t0": 0
+    },
+    {
+     "kind": "pill",
+     "text": "All hell has broken loose on the Year 6 group chat. Sam's been taken out of it.",
+     "y": 560,
+     "t0": 0.5,
+     "typed": 0.17
+    },
+    {
+     "kind": "eyebrow",
+     "text": "An example family. Real app screens, example replies.",
+     "y": 1300,
+     "t0": 1.9
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-tap",
+     "at": 0.3,
+     "vol": 0.15
+    },
+    {
+     "name": "sfx-tap",
+     "at": 1.1,
+     "vol": 0.14
+    }
+   ]
+  },
+  {
+   "id": "friend1",
+   "dur": 2.2,
+   "src": "friends/orbit-take1.mp4",
+   "mediaStart": 0.0,
+   "srcH": 693,
+   "clipH": 693,
+   "fadeIn": 0.2,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.769230769230769,
+     "fx": 195,
+     "fy": 346.6666666666667,
+     "px": 540,
+     "py": 960
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "label",
+     "text": "Orbit, from our lessons. Animated with AI.",
+     "y": 250,
+     "t0": 0,
+     "instant": false
+    },
+    {
+     "kind": "caption",
+     "text": "I'm *Orbit*.",
+     "y": 1395,
+     "t0": 0.6,
+     "bare": true
+    }
+   ]
+  },
+  {
+   "id": "friend2",
+   "dur": 2.4,
+   "src": "friends/orbit-take1.mp4",
+   "mediaStart": 2.2,
+   "srcH": 693,
+   "clipH": 693,
+   "fadeIn": 0,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.769230769230769,
+     "fx": 195,
+     "fy": 346.6666666666667,
+     "px": 540,
+     "py": 960
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "label",
+     "text": "Orbit, from our lessons. Animated with AI.",
+     "y": 250,
+     "t0": 0,
+     "instant": true
+    },
+    {
+     "kind": "caption",
+     "text": "I like a question that needs *checking*.",
+     "y": 1395,
+     "t0": 0.1,
+     "bare": true
+    }
+   ]
+  },
+  {
+   "id": "friend3",
+   "dur": 2.9,
+   "src": "friends/orbit-take1.mp4",
+   "mediaStart": 4.6,
+   "srcH": 693,
+   "clipH": 693,
+   "fadeIn": 0,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.769230769230769,
+     "fx": 195,
+     "fy": 346.6666666666667,
+     "px": 540,
+     "py": 960
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "label",
+     "text": "Orbit, from our lessons. Animated with AI.",
+     "y": 250,
+     "t0": 0,
+     "instant": true
+    },
+    {
+     "kind": "caption",
+     "text": "In my lessons, children practise naming what is *happening*,",
+     "y": 1395,
+     "t0": 0.1,
+     "bare": true
+    }
+   ]
+  },
+  {
+   "id": "friend4",
+   "dur": 2.3,
+   "src": "friends/orbit-take1.mp4",
+   "mediaStart": 7.5,
+   "srcH": 693,
+   "clipH": 693,
+   "fadeIn": 0,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.769230769230769,
+     "fx": 195,
+     "fy": 346.6666666666667,
+     "px": 540,
+     "py": 960
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "label",
+     "text": "Orbit, from our lessons. Animated with AI.",
+     "y": 250,
+     "t0": 0,
+     "instant": true
+    },
+    {
+     "kind": "caption",
+     "text": "and saying the thing that *ends* it.",
+     "y": 1395,
+     "t0": 0.1,
+     "bare": true
+    }
+   ]
+  },
+  {
+   "id": "science",
+   "dur": 5.4,
+   "fadeIn": 0.3,
+   "overlays": [
+    {
+     "kind": "science",
+     "y": 420,
+     "t0": 0.1,
+     "eyebrow": "The research",
+     "claim": "Children bullied online cope better with support at home.",
+     "cite": "Hellfeldt, 2020. 1,707 pupils aged 10 to 13."
+    }
+   ]
+  },
+  {
+   "id": "digi",
+   "dur": 4.9,
+   "fadeIn": 0.3,
+   "overlays": [
+    {
+     "kind": "band",
+     "text": "Then DiGi gives you the plan.",
+     "y": 330,
+     "t0": 0.2
+    },
+    {
+     "kind": "digi",
+     "x": 390,
+     "y": 560,
+     "size": 300,
+     "t0": 0
+    },
+    {
+     "kind": "caption",
+     "text": "Built on reviewed *research*.",
+     "y": 1395,
+     "t0": 1.0
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.2,
+     "vol": 0.3
+    }
+   ]
+  },
+  {
+   "id": "reply1",
+   "dur": 4.4,
+   "src": "rec/three-b-chat.mp4",
+   "mediaStart": 7.6,
+   "ground": "white",
+   "fadeIn": 0,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.8,
+     "fx": 195,
+     "fy": 467,
+     "py": 760
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "underline",
+     "x": 57,
+     "y": 429,
+     "w": 220,
+     "h": 3,
+     "t0": 1.0,
+     "t1": 4.3
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "label",
+     "text": "Example reply",
+     "y": 1270,
+     "t0": 0.2
+    },
+    {
+     "kind": "caption",
+     "text": "*Never* a yes or no.",
+     "y": 1395,
+     "t0": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-pop",
+     "at": 0.05,
+     "vol": 0.35
+    },
+    {
+     "name": "sfx-shimmer",
+     "at": 1.0,
+     "vol": 0.14
+    }
+   ]
+  },
+  {
+   "id": "reply2",
+   "dur": 3.0,
+   "src": "rec/three-b-chat.mp4",
+   "mediaStart": 12.6,
+   "ground": "white",
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.8,
+     "fx": 195,
+     "fy": 175,
+     "py": 760
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "underline",
+     "x": 57,
+     "y": 137,
+     "w": 220,
+     "h": 3,
+     "t0": 0.5,
+     "t1": 2.9
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "Two plain *steps*.",
+     "y": 1395,
+     "t0": 0.3
+    }
+   ]
+  },
+  {
+   "id": "deck",
+   "dur": 5.6,
+   "src": "rec/three-b-deck.mp4",
+   "srcH": 1000,
+   "mediaStart": 3.0,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.7,
+     "fx": 195,
+     "fy": 303,
+     "py": 420
+    },
+    {
+     "t": 1.0,
+     "S": 3.1,
+     "fx": 195,
+     "fy": 572,
+     "py": 1010,
+     "dur": 0.8
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "veil",
+     "h": 420,
+     "t0": 0
+    },
+    {
+     "kind": "veil",
+     "h": 640,
+     "t0": 1.0,
+     "fade": true
+    },
+    {
+     "kind": "caption",
+     "text": "The exact *words*.",
+     "y": 1395,
+     "t0": 1.8
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.16
+    },
+    {
+     "name": "sfx-shimmer",
+     "at": 1.6,
+     "vol": 0.16
+    }
+   ]
+  },
+  {
+   "id": "followup",
+   "dur": 5.0,
+   "src": "rec/three-b-followup.mp4",
+   "mediaStart": 5.0,
+   "cropTop": 390,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.9,
+     "fx": 195,
+     "fy": 165,
+     "py": 1050
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "marker",
+     "text": "A few days later",
+     "y": 430,
+     "t0": 0,
+     "instant": true
+    },
+    {
+     "kind": "caption",
+     "text": "How did it *go*?",
+     "y": 1395,
+     "t0": 1.6
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "ripple",
+     "x": 234,
+     "y": 233,
+     "w": 44,
+     "h": 44,
+     "t0": 1.2
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-tap",
+     "at": 1.2,
+     "vol": 0.45
+    }
+   ]
+  },
+  {
+   "id": "great",
+   "dur": 1.8,
+   "src": "rec/three-b-checkin.mp4",
+   "mediaStart": 0.9,
+   "srcH": 1000,
+   "clipH": 1000,
+   "cropTop": 748,
+   "fadeIn": 0.15,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.9,
+     "fx": 195,
+     "fy": 125,
+     "py": 1050
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "marker",
+     "text": "A week later",
+     "y": 430,
+     "t0": 0
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "ripple",
+     "x": 297,
+     "y": 52,
+     "w": 44,
+     "h": 44,
+     "t0": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-tap",
+     "at": 0.6,
+     "vol": 0.45
+    },
+    {
+     "name": "sfx-chime",
+     "at": 1.1,
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "id": "held",
+   "dur": 3.0,
+   "src": "rec/three-b-checkin.mp4",
+   "mediaStart": 4.2,
+   "srcH": 1000,
+   "clipH": 1000,
+   "cropTop": 748,
+   "fadeIn": 0,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.9,
+     "fx": 195,
+     "fy": 125,
+     "py": 1050
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "marker",
+     "text": "A week later",
+     "y": 430,
+     "t0": 0,
+     "instant": true
+    },
+    {
+     "kind": "caption",
+     "text": "*Sorted.*",
+     "y": 1395,
+     "t0": 0.2
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "dur": 6.4,
+   "overlays": [
+    {
+     "kind": "digi",
+     "x": 405,
+     "y": 120,
+     "size": 270,
+     "t0": 0
+    },
+    {
+     "kind": "end",
+     "y": 420,
+     "eyebrow": "Group chats?",
+     "line": "What stage is your child?",
+     "sub": "Three questions. No sign up.",
+     "button": "Find my child's stage",
+     "url": "guidedchildhood.com/v/yt-group-chat",
+     "slate": "An example family. Real app screens, example replies.",
+     "t0": 0.3,
+     "pressAt": 2.8,
+     "tagline": "One plan for screens, phones and AI."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.25,
+     "vol": 0.32
+    },
+    {
+     "name": "sfx-tap",
+     "at": 3.1,
+     "vol": 0.38
+    }
+   ]
+  }
+ ],
+ "voice": [
+  [
+   "brain",
+   "digi",
+   0.4
+  ],
+  [
+   "steps",
+   "reply1",
+   0.3
+  ],
+  [
+   "words",
+   "deck",
+   1.0
+  ],
+  [
+   "later",
+   "followup",
+   0.2
+  ],
+  [
+   "sorted",
+   "great",
+   0.5
+  ],
+  [
+   "end",
+   "end",
+   -0.4
+  ]
+ ],
+ "rail": {
+  "y": 236,
+  "from": "reply1",
+  "fromT": 0.1,
+  "until": "held",
+  "steps": [
+   {
+    "label": "Asked DiGi",
+    "shot": "reply1",
+    "t": 0.35,
+    "vol": 0.14
+   },
+   {
+    "label": "The words",
+    "shot": "deck",
+    "t": 1.5
+   },
+   {
+    "label": "Checked in",
+    "shot": "followup",
+    "t": 1.5
+   },
+   {
+    "label": "Sorted",
+    "shot": "great",
+    "t": 1.1,
+    "silent": true
+   }
+  ]
+ }
+}
