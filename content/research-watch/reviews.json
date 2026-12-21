@@ -152,5 +152,14 @@
     "limitations": "US only. The causal reading is the author's, from population trends, which is the inference our Odgers test exists to stop. She notes the unweighted analysis, the NSDUH mode change and the YRBS fieldwork during federal cuts. No figure read at source, so none is cleared.",
     "reason": "The trend is real and worth knowing: a fall since 2021 is not the end of the problem. The cause attached to it is where we differ, and an essay is not the evidence to argue that with. No proof path of ours turns on US national trends, so no candidate.",
     "parentProblem": "They're anxious and always on their phone"
+  },
+  "https://www.afterbabel.com/p/how-social-media-harms-society": {
+    "verdict": "CONTEXT",
+    "read": "full",
+    "design": "Essay by Kristina Lerman, informatics professor at Indiana University, reposted on After Babel on 15 December 2026 with an introduction by Zach Rausch and Jon Haidt. Not a study. Draws on her own arXiv analysis of #GymTok videos and links to work on engagement ranking, negativity bias and polarisation.",
+    "finding": "Argues that recommendation systems trained on engagement learn our attention biases toward threat, bad news and status, and that feedback loops magnify small individual biases into collective harms such as polarisation and body image pressure on boys and young men. Proposes optimising for wellbeing rather than engagement, randomised feeds and detecting amplified distress.",
+    "limitations": "An argument, framed conditionally by the author. She says her own GymTok result does not by itself show the algorithm amplifies harmful content. No sample sizes or methods on the page, and none of the linked findings was read at source, so nothing is cleared. About society and adults far more than children.",
+    "reason": "Sits beside our view that what the feed does with a child matters more than the hours, but it is about democracy and adults, the key evidence is not shown, and the feed design argument was made in the 14 December series. No proof path, no candidate.",
+    "parentProblem": "none"
   }
 }
