@@ -580,7 +580,15 @@ export default function StarterPackPage() {
   const countStart = () => {
     if (startCounted.current) return
     startCounted.current = true
-    fetch('/api/video-link/started', { method: 'POST', keepalive: true }).catch(() => {})
+    // The window shape goes with it so the route can leave out the automated
+    // visits that look like a browser (lib/video/human.ts looksLikeFarm).
+    let outsideReferrer = false
+    try { outsideReferrer = !!document.referrer && new URL(document.referrer).host !== window.location.host } catch {}
+    fetch('/api/video-link/started', {
+      method: 'POST', keepalive: true,
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ screenWidth: window.screen.width, viewportHeight: window.innerHeight, outsideReferrer }),
+    }).catch(() => {})
   }
   useEffect(() => {
     if (step !== 'q2' || startNeedsTap.current) return

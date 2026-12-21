@@ -1,0 +1,55 @@
+# Clears the decisions log conflict GitHub cannot (Justin, 21 December 2026).
+#
+# GitHub ignores the merge=union driver on plans/decisions.md, so a pull
+# request is marked conflicted whenever main gained a decision after the
+# branch was cut, although a local merge is clean. This runs
+# scripts/decisions-union-merge.sh, which merges main into any open pull
+# request whose ONLY conflict is that file, checks no decision entry is lost,
+# and pushes a plain fast forward. Anything else, including any conflict in
+# code, is left for a person and shows as a warning on the run.
+#
+# Pushes made with the workflow token do not start other workflows, so this
+# never triggers itself, and the checks on the pull request are not re-run
+# for the merge commit. The merge only brings in main, which has already
+# passed them.
+name: Decisions log merge
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    types: [opened, synchronize, reopened]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: read
+
+concurrency:
+  group: decisions-union-merge
+  cancel-in-progress: false
+
+jobs:
+  merge:
+    # Never for a fork: its branch is not ours to push to.
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # Always main's copy of the script, never a pull request's own edit of it.
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Merge main into pull requests blocked only by the decisions log
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ONLY_BRANCH: ${{ github.event.pull_request.head.ref }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # The pull request that adds this job runs it before main has the script.
+          if [ ! -f scripts/decisions-union-merge.sh ]; then echo "script not on main yet"; exit 0; fi
+          # Run a copy, because the script checks out other branches as it goes.
+          cp scripts/decisions-union-merge.sh "$RUNNER_TEMP/decisions-union-merge.sh"
+          bash "$RUNNER_TEMP/decisions-union-merge.sh"
