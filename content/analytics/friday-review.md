@@ -105,6 +105,18 @@ This is the one place the experiment is read. No second routine.
 - Targets shown against the floor and stretch in `config/content-engine.json`
   `linkedin.recoveryExperiment.targets`, never moved after the start.
 
+## 1b3. The comment log
+
+`content/analytics/linkedin-comment-log.jsonl` (fields in `linkedin-comment-log.md`).
+Read the week's lines and report three things, briefly:
+
+- **Qualifying comments per post** from the `words` field (ten or more, people
+  outside the business), as a cross check on the hand count in 1b2.
+- **Repeat objections.** Any point that has now come up three times across
+  posts, with its best `postSeed`, proposed as a register row.
+- **Replies that earned a reply back**, by comment type, once `repliedBack` is
+  filled in. Counts only until there are twenty.
+
 ## 1c. YouTube (from 18 December 2026)
 
 Read the channel with `content/child-films/youtube-growth-playbook.md`, section
