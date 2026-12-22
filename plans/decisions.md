@@ -291,3 +291,7 @@ Planet Friends pack, and `cuts/make-answer.py`. PR 2104.
 - The card leads with the opening sentences, then what to say if they push back, then what not to say. Words written for another age say so.
 - When nothing fits that a family can open, the sheet says so and asks for one line. Today that is homework on a trial at every age, because no homework script is in the starter set.
 - The "Did you get to say it?" step is held back: the check in changed the same day and its first 20 parents are still being judged.
+
+## 22 December 2026: the emails and alerts say only what the app then does
+
+- Three expert reviews of the win back track. Fixed: founder rate promised to parents who are refused it, "tomorrow" on the last day, praise for things a parent never did, daily alerts to a shut app, late onboarding to lapsed families, and the free week landing on a full Home. A new parent is asked once, after the plan choice, "Shall I ask how tonight went?". Plan and the five open questions: plans/2026-12-22-email-app-winback-plan.md. Nothing was sent.

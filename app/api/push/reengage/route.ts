@@ -47,7 +47,7 @@ async function handler(req: NextRequest) {
 
   const { data: profiles } = await supabase
     .from('profiles')
-    .select('id, created_at, last_reengage_push_at')
+    .select('id, created_at, last_reengage_push_at, home_last_at')
     .in('id', candidateIds)
 
   const { data: sessions } = await supabase
@@ -66,7 +66,10 @@ async function handler(req: NextRequest) {
 
   let sent = 0
   for (const profile of profiles ?? []) {
-    const lastActive = lastSessionByUser.get(profile.id) ?? profile.created_at
+    // Opening Home counts as showing up. Only finished days did, so a parent who
+    // looked in every morning was told "long time no see".
+    const lastActive = [lastSessionByUser.get(profile.id), profile.home_last_at, profile.created_at]
+      .filter((d): d is string => !!d).sort().at(-1)!
     const quietDays = daysSince(lastActive)
     if (!reengageDue(quietDays, profile.last_reengage_push_at ? daysSince(profile.last_reengage_push_at) : null)) continue
 

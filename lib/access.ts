@@ -392,3 +392,17 @@ export function needsMembership(pathname: string): boolean {
     p => pathname === p || pathname.startsWith(p + '/'),
   )
 }
+
+/**
+ * May a message still mention the founder rate to this family?
+ *
+ * The upgrade page has never offered it to a parent who took the no card path
+ * (Justin, 14 August 2026), but the last trial push and the third win back
+ * promised it to everybody, so a parent could tap "the founder rate holds
+ * everything open" and land on a page that refuses it (22 December 2026). One
+ * rule, read by the page and by every message. If Justin opens the rate to
+ * lapsed families again, this is the only line to change.
+ */
+export function founderStillOffered(profile: { plan_choice?: string | null } | null | undefined): boolean {
+  return profile?.plan_choice !== 'free'
+}

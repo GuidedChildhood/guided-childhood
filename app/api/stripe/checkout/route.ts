@@ -1,6 +1,8 @@
 import { createClient } from '@/lib/supabase/server'
 import { stripe, STRIPE_PRICES, FOUNDER_CAP, getFounderCount } from '@/lib/stripe'
 import { trialDaysToGrant, type AccessProfile } from '@/lib/access'
+import { COMEBACK_DAYS } from '@/lib/comeback'
+import { comebackDb } from '@/lib/comeback-db'
 import { getTrialConfig } from '@/lib/config/trial'
 import { NextResponse } from 'next/server'
 import { APP_ORIGIN } from '@/lib/config/site'
@@ -176,7 +178,10 @@ export async function POST(request: Request) {
   if (referral) await recordReferralStart(user.id, customerId, referral).catch(() => {})
 
   const isTrialDoor = body.from === 'onboarding' || body.from === 'choose'
-  const { days: configuredTrialDays } = await getTrialConfig()
+  const [{ days: usualDays }, onComeback] = await Promise.all([getTrialConfig(), comebackDb().used(user.id).catch(() => false)])
+  // The free week back is seven days, so a card taken during it is not charged
+  // on day four of a week the parent was told was free.
+  const configuredTrialDays = onComeback ? COMEBACK_DAYS : usualDays
   const trialDays = trialDaysToGrant(profile as AccessProfile | null, configuredTrialDays)
 
   let session

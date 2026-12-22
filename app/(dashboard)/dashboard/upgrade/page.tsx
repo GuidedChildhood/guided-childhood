@@ -9,7 +9,7 @@ import ChatbotCompare from '@/components/upgrade/ChatbotCompare'
 import WhatYouKeep from '@/components/upgrade/WhatYouKeep'
 import { getWhatYouKeep, KEEP_FALLBACK } from '@/lib/paywall/what-you-keep'
 import CheckoutError from '@/components/upgrade/CheckoutError'
-import { hasPaidPlan, inTrial, trialDaysLeft } from '@/lib/access'
+import { hasPaidPlan, inTrial, trialDaysLeft, founderStillOffered } from '@/lib/access'
 import { getPrintable } from '@/lib/printables/registry'
 import { getFounderCount, FOUNDER_CAP } from '@/lib/stripe'
 import SchoolCodeBox from '@/components/school/SchoolCodeBox'
@@ -132,7 +132,7 @@ export default async function UpgradePage(
   // Only plan_choice 'free' is excluded, not everyone without a subscription.
   // A parent who has not been asked yet, or who abandoned the card form, has
   // taken nothing and is still owed the offer.
-  const declinedFounder = profile?.plan_choice === 'free'
+  const declinedFounder = !founderStillOffered(profile)
   const [founderCount, keep] = await Promise.all([
     declinedFounder ? FOUNDER_CAP : getFounderCount().catch(() => 0),
     getWhatYouKeep(supabase, user.id),

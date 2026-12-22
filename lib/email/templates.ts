@@ -598,11 +598,11 @@ export function leadNurtureEmail(unsubscribe: string = LEAD_UNSUB, cta: string =
 // out. No pressure, a reminder of what they would keep, one clear door.
 export function trialEndingEmail(params: {
   childName: string
-  daysLeft: number
+  /** From trialEndsWord in lib/email/lifecycle.ts: today, tomorrow or in N days. */
+  when: string
   unsubscribe: string
 }): EmailContent {
-  const { childName, daysLeft, unsubscribe } = params
-  const when = daysLeft <= 1 ? 'tomorrow' : `in ${daysLeft} days`
+  const { childName, when, unsubscribe } = params
   return {
     subject: `Your free trial ends ${when}`,
     html: wrapper(
@@ -694,7 +694,7 @@ export function winBackEmail(params: {
       heading('No rush, just a hello.') +
       p(`Your free days wrapped up, and everything you set up for ${childName} is saved. No guilt here.`) +
       (comebackUrl
-        ? p(`If the four days went by before you had a proper go, here is a free week back, on me. One tap opens everything again for seven days, no card, and nothing is charged when it ends.`) +
+        ? p(`If the four days went by before you had a proper go, here is a free week back, on me. One tap opens the app again for seven days, no card, and nothing is charged when it ends.`) +
           p(`And can I ask one thing? What stopped you carrying on is the most useful thing I can learn right now. It is one tap, and I read every answer myself.`) +
           twoButtons('Give me a free week', comebackUrl, 'Tell me what stopped you', askUrl)
         : p(`Can I ask one thing? What stopped you carrying on is the most useful thing I can learn right now. It is one tap, and I read every answer myself.`) +
@@ -1939,18 +1939,18 @@ export function winBackUnusedEmail(params: {
 }): EmailContent {
   const { childName, stageName, comebackUrl, unsubscribe } = params
   const door = comebackUrl
-    ? p(`And if you would like to try it properly, here is a free week back, on me. One tap opens everything again for seven days, no card, and nothing is charged when it ends.`) +
+    ? p(`And if you would like to try it properly, here is a free week back, on me. One tap opens the app again for seven days, no card, and nothing is charged when it ends.`) +
       twoButtons('Give me a free week', comebackUrl, 'Open my dashboard', `${APP}/dashboard`)
     : button('Open your dashboard', `${APP}/dashboard`)
   return {
     subject: `What is still sitting there for ${childName}`,
     html: wrapper(
-      heading('Still yours, still free.') +
-      p(`Nothing was deleted when the free days ended. Every check in, job and stamp is saved for the day you come back, and most of it is the part parents tell me they miss without realising they had it.`) +
+      heading('Still yours.') +
+      p(`Nothing was deleted when the free days ended. Whatever you set up is saved for the day you come back, and here is what is waiting behind the door.`) +
       bullets([
         `The <strong>${stageName}</strong> stage scripts, the exact words for the moment you are actually in`,
-        `The printables, star charts and the offline pack, still free to print tonight`,
-        `${childName}'s passport, which keeps every stamp they earned`,
+        `The star chart and the printables, for the fridge rather than another screen`,
+        `${childName}'s Passport, one page for each stage, from now to 16`,
       ]) +
       p(`It is all where you left it. No setting up again, no starting over.`) +
       door +
@@ -1967,12 +1967,31 @@ export function winBackUnusedEmail(params: {
 // last one, and the copy does not pretend to be. The weekly teases follow.
 export function winBackLastEmail(params: {
   childName: string
-  remaining: number
+  /** Places left, or null when this family is not offered the rate (lib/access.ts founderStillOffered). */
+  remaining: number | null
   /** The free week back, or null once it is used (lib/comeback.ts). */
   comebackUrl: string | null
   unsubscribe: string
 }): EmailContent {
   const { childName, remaining, comebackUrl, unsubscribe } = params
+  // Not on offer to this family, so it is not mentioned at all: the door it
+  // would open refuses them (22 December 2026).
+  if (remaining === null) {
+    return {
+      subject: 'Still here, whenever you are',
+      html: wrapper(
+        heading('No countdown on any of this.') +
+        p(`Everything you set up for ${childName} is saved, and it opens again the day you want it.`) +
+        (comebackUrl
+          ? p(`If you never had a proper go, the free week is still there: seven days, no card, and nothing is charged when it ends.`) +
+            twoButtons('Give me the free week', comebackUrl, 'See the plans', `${APP}/dashboard/upgrade`)
+          : p(`It is £12.99 a month or £99 a year if you decide it is worth it, and you can cancel in one tap.`) +
+            button('See the plans', `${APP}/dashboard/upgrade`)) +
+        p(`And if it was not for you, reply and tell me why. One line is plenty, and I read every one.`),
+        unsubscribe
+      ),
+    }
+  }
   const week = comebackUrl
     ? p(remaining > 0
         ? `If you would rather try it again before deciding, the free week is still there for you: seven days, no card, and the founding rate stays open while places last.`
@@ -1986,7 +2005,7 @@ export function winBackLastEmail(params: {
     subject: 'The bit that actually runs out',
     html: wrapper(
       heading('One thing here has a limit.') +
-      p(`Almost nothing about this is urgent. Everything you set up is saved, ${childName}'s passport keeps every stamp, and there is no countdown on any of it.`) +
+      p(`Almost nothing about this is urgent. Everything you set up is saved, and there is no countdown on any of it.`) +
       founder +
       p(`That is the whole pitch and I am not going to dress it up. If the timing is wrong, the timing is wrong.`) +
       week +

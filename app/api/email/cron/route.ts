@@ -16,8 +16,8 @@ import { getTaster, etsyUrl, seriesPage, tasterPdf, tasterPreview } from '@/lib/
 import { tasterEmailDue, TASTER_STAGE_KEY, TASTER_STAGE_DAY, TASTER_NURTURE_WINDOW_DAYS, seriesEmailDue, seriesPageNumber, SERIES_STAGE_KEY, SERIES_FULL_PACK_KEY, SERIES_ORDER } from '@/lib/magnets/taster-nurture'
 import { getCourse, courseDayDue, courseDayKey, COURSE_WINDOW_DAYS } from '@/lib/courses/registry'
 import { courseEmailFor } from '@/lib/courses/email'
-import { lifecycleState, trialDaysLeft } from '@/lib/email/lifecycle'
-import { TRIAL_DAYS } from '@/lib/access'
+import { lifecycleState, trialDaysLeft, trialEndsWord } from '@/lib/email/lifecycle'
+import { TRIAL_DAYS, founderStillOffered } from '@/lib/access'
 import { STAGES, getStageFromAgeBand, type AgeBand } from '@/lib/content/stages'
 import { FOUNDER_CAP } from '@/lib/stripe'
 import { askUrl } from '@/lib/asks/stalled'
@@ -379,7 +379,7 @@ async function handler(req: NextRequest) {
     const trialEndingDue = state === 'trial_ending' && !alreadySent(profile.id, 'trial-ending')
     const trialEndingLeft = trialDaysLeft(profile.trial_ends_at) ?? 1
     const sendTrialEnding = () => deliver(profile.id, profile.email!, 'trial-ending', trialEndingEmail({
-      childName, daysLeft: Math.max(1, trialEndingLeft), unsubscribe,
+      childName, when: trialEndsWord(profile.trial_ends_at), unsubscribe,
     }), 'trialEnding', 'trial')
     if (trialEndingDue && trialEndingLeft <= 1) await sendTrialEnding()
 
@@ -431,7 +431,7 @@ async function handler(req: NextRequest) {
     if (state === 'lapsed' && !alreadySent(profile.id, 'winback-3')) {
       const since2 = daysSinceSent(profile.id, 'winback-2')
       if (since2 != null && since2 >= 21) {
-        const remaining = await getFounderRemaining()
+        const remaining = founderStillOffered(profile) ? await getFounderRemaining() : null
         await deliver(profile.id, profile.email, 'winback-3', winBackLastEmail({
           childName, remaining,
           comebackUrl: alreadySent(profile.id, COMEBACK_KEY) ? null : comebackUrl(profile.id),
@@ -492,7 +492,11 @@ async function handler(req: NextRequest) {
     // The 200 day guard is what the query filter used to be. It has to live
     // somewhere: without it, removing the window would start week 1 of the
     // programme over again for every member who joined before it existed.
-    if (days <= 200) {
+    //
+    // And never to a lapsed family (22 December 2026): the leftovers arrived
+    // weeks late, saying "three days in" with buttons that open the paywall.
+    // They have the win backs and the weekly tease above.
+    if (days <= 200 && state !== 'lapsed') {
 
     // Day 0 welcome, the moment onboarding is done. Held to genuinely new
     // accounts (first couple of days) so switching this on never lands a
