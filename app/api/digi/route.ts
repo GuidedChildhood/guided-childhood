@@ -34,6 +34,7 @@ import { renderHorizons } from '@/lib/digi/horizons'
 import type { AgeBand as HorizonBand } from '@/lib/content/stages'
 import { STATIC_SYSTEM } from '@/lib/digi/system'
 import { PRECEDENCE_RULES } from '@/lib/digi/precedence'
+import { CLAIM_STAYS_A_CLAIM } from '@/lib/digi/memory-rules'
 import { loadLearnedRules } from '@/lib/digi/learned-rules'
 import { casebookFor } from '@/lib/digi/casebook'
 import { schoolSubjectFor, learningContextFor, learningRules } from '@/lib/learning/digi-context'
@@ -1309,7 +1310,7 @@ When a parent asks whether or for how long their child should use any device, do
         max_tokens: 220,
         messages: [{
           role: 'user',
-          content: `From this parent coaching exchange, extract at most ONE durable fact worth remembering for future conversations (a concern, a win, a preference, or lasting context about the child or family). Skip small talk and one off logistics. If nothing durable, reply exactly NONE.\n\nParent: ${message}\nAdvisor: ${mainResponse.slice(0, 600)}\n\nThis family's existing tracked concerns (slug: label): ${existingConcernList}\n\nReply as JSON only: {"kind":"observation|concern|win|preference|context","content":"one sentence, third person","concern_slug":"kebab-case-2-to-4-words","concern_label":"Short label, sentence case, correctly spelled, never copy a typo from the parent"} or NONE. Only include concern_slug and concern_label when kind is concern: reuse an existing slug above verbatim if this is the same theme, otherwise invent a new short one.`,
+          content: `From this parent coaching exchange, extract at most ONE durable fact worth remembering for future conversations (a concern, a win, a preference, or lasting context about the child or family). Skip small talk and one off logistics. ${CLAIM_STAYS_A_CLAIM} If nothing durable, reply exactly NONE.\n\nParent: ${message}\nAdvisor: ${mainResponse.slice(0, 600)}\n\nThis family's existing tracked concerns (slug: label): ${existingConcernList}\n\nReply as JSON only: {"kind":"observation|concern|win|preference|context","content":"one sentence, third person","concern_slug":"kebab-case-2-to-4-words","concern_label":"Short label, sentence case, correctly spelled, never copy a typo from the parent"} or NONE. Only include concern_slug and concern_label when kind is concern: reuse an existing slug above verbatim if this is the same theme, otherwise invent a new short one.`,
         }],
       })
       const memText = extraction ? firstText(extraction).trim() || 'NONE' : 'NONE'

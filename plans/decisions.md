@@ -452,3 +452,4 @@ Planet Friends pack, and `cuts/make-answer.py`. PR 2104.
 
 - Fourteen days with everything open for families who drifted, once each, started from a signed link in a note Justin sends himself. `/dashboard/admin/families` groups every family by what it has done and writes the note. The app sends nothing. Plan and what it is judged on: plans/2026-12-22-founding-parents-plan.md.
 - Migrations 440 and 441 must be applied before this merges, because the app reads the new column.
+- Same day, DiGi plan Day 7: a claim stays a claim in memory. What someone online says about themselves is filed as a claim unless the parent checked it a real way (`lib/digi/memory-rules.ts`, used by the extraction step and the save_memory tool). Version D's scoring is waiting: run 51044397155 got 195 of 195 calls refused by the API usage limit, so it scored nothing. Re-run once the limit is raised.

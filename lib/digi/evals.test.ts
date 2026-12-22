@@ -144,6 +144,17 @@ test('the small fix is one narrow line, and stays off the live chat like every c
   assert.ok(MID_DECISION_RULE.length < 600, 'the small fix should stay small')
 })
 
+test('a claim stays a claim on both memory write paths', async () => {
+  const { readFileSync } = await import('node:fs')
+  const { CLAIM_STAYS_A_CLAIM } = await import('./memory-rules')
+  assert.match(CLAIM_STAYS_A_CLAIM, /is a claim, not a fact/)
+  assert.doesNotMatch(CLAIM_STAYS_A_CLAIM, /[\u2013\u2014]/)
+  const route = readFileSync(new URL('../../app/api/digi/route.ts', import.meta.url), 'utf8')
+  const tools = readFileSync(new URL('./tools.ts', import.meta.url), 'utf8')
+  assert.match(route, /extract at most ONE durable fact[^`]*\$\{CLAIM_STAYS_A_CLAIM\}/, 'the extraction step carries the line')
+  assert.match(tools, /useful to read cold in six weeks\. ' \+ CLAIM_STAYS_A_CLAIM/, 'the save_memory tool carries the line')
+})
+
 test('case ids are unique', () => {
   const ids = EVAL_CASES.map(c => c.id)
   assert.equal(new Set(ids).size, ids.length)
