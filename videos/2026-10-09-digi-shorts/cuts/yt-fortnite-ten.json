@@ -1,0 +1,253 @@
+{
+ "name": "yt-fortnite-ten",
+ "look": "flat",
+ "shots": [
+  {
+   "id": "hook",
+   "dur": 4.4,
+   "bg": "#EDC35F",
+   "dark": false,
+   "fadeIn": 0,
+   "overlays": [
+    {
+     "kind": "band",
+     "text": "He's 10. It's only Fortnite.",
+     "y": 330,
+     "t0": 0,
+     "align": "left",
+     "instant": true,
+     "size": 176
+    },
+    {
+     "kind": "band",
+     "text": "But Fortnite isn't one game.",
+     "y": 1010,
+     "t0": 0.7,
+     "align": "left",
+     "size": 80
+    },
+    {
+     "kind": "eyebrow",
+     "text": "Settings checked December 2026",
+     "y": 1440,
+     "t0": 0,
+     "instant": true,
+     "align": "left",
+     "size": 26
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-tap",
+     "at": 0.7,
+     "vol": 0.18
+    }
+   ]
+  },
+  {
+   "id": "ages",
+   "dur": 7.4,
+   "bg": "#F9F8F6",
+   "dark": false,
+   "fadeIn": 0.12,
+   "overlays": [
+    {
+     "kind": "rows",
+     "title": "One app. Three ages.",
+     "y": 330,
+     "t0": 0,
+     "rows": [
+      {
+       "t": "LEGO Fortnite Odyssey",
+       "at": 0.5,
+       "m": "PEGI 7"
+      },
+      {
+       "t": "Battle Royale",
+       "at": 1.7,
+       "m": "PEGI 12"
+      },
+      {
+       "t": "Games other players made",
+       "at": 2.9,
+       "m": "UP TO 16",
+       "c": "red"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lock",
+   "dur": 5.0,
+   "bg": "#F9F8F6",
+   "dark": false,
+   "fadeIn": 0.12,
+   "overlays": [
+    {
+     "kind": "rows",
+     "title": "Set it to 12.",
+     "y": 330,
+     "t0": 0,
+     "rows": [
+      {
+       "t": "LEGO Fortnite Odyssey",
+       "m": "OPEN",
+       "c": "green",
+       "mAt": 0.5
+      },
+      {
+       "t": "Battle Royale",
+       "m": "OPEN",
+       "c": "green",
+       "mAt": 0.9
+      },
+      {
+       "t": "Anything rated 16",
+       "m": "LOCKED",
+       "mAt": 1.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "steps",
+   "dur": 5.2,
+   "src": "stills/steps-fortnite.png",
+   "srcH": 1400,
+   "fadeIn": 0.12,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.75,
+     "fx": 195,
+     "fy": 680,
+     "py": 760
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "underline",
+     "x": 62,
+     "y": 635,
+     "w": 292,
+     "h": 3,
+     "t0": 1.0,
+     "t1": 5.2
+    },
+    {
+     "cls": "underline",
+     "x": 62,
+     "y": 666,
+     "w": 180,
+     "h": 3,
+     "t0": 1.4,
+     "t1": 5.2
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "veil",
+     "h": 300,
+     "t0": 0
+    },
+    {
+     "kind": "caption",
+     "text": "It's in parental *controls*.",
+     "y": 1385,
+     "t0": 0.9
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.16
+    }
+   ]
+  },
+  {
+   "id": "cost",
+   "dur": 5.0,
+   "bg": "#2E2818",
+   "dark": true,
+   "fadeIn": 0.12,
+   "overlays": [
+    {
+     "kind": "science",
+     "y": 400,
+     "t0": 0.05,
+     "eyebrow": "What undoes it",
+     "claim": "A made up birthday. Then Fortnite thinks he's older.",
+     "cite": ""
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.05,
+     "vol": 0.22
+    }
+   ]
+  },
+  {
+   "id": "gain",
+   "dur": 8.8,
+   "bg": "#EDC35F",
+   "dark": false,
+   "fadeIn": 0.12,
+   "overlays": [
+    {
+     "kind": "science",
+     "y": 400,
+     "t0": 0.05,
+     "eyebrow": "What you get",
+     "claim": "He can still ask. You look first, and your PIN opens just that one.",
+     "cite": ""
+    },
+    {
+     "kind": "caption",
+     "text": "What stage is your child? *guidedchildhood.com*",
+     "y": 1240,
+     "t0": 5.8,
+     "pace": 0.05,
+     "bare": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.05,
+     "vol": 0.22
+    }
+   ]
+  }
+ ],
+ "music": {
+  "file": "music-leberch.mp3",
+  "mediaStart": 40,
+  "lane": [
+   [
+    0,
+    0.18
+   ],
+   [
+    32.800000000000004,
+    0.18
+   ],
+   [
+    33.300000000000004,
+    0.26
+   ],
+   [
+    34.6,
+    0.26
+   ],
+   [
+    35.800000000000004,
+    0
+   ]
+  ]
+ }
+}

@@ -47,3 +47,18 @@ export function whyParts(text: string): { lead: string; rest: string[] } {
   const tail = first.slice(1).join(' ')
   return { lead, rest: [tail, ...paras.slice(1)].filter(Boolean) }
 }
+
+// The words a parent can take in with a child in front of them: whole sentences
+// up to about `max` characters, never a cut one, and always at least the first.
+// A short script comes back whole rather than hiding one last line.
+export function openingWords(text: string, max = 90): { when: string | null; first: string[]; rest: string[] } {
+  const { when, lines } = sayThisParts(text)
+  if (lines.join(' ').length <= max * 1.4) return { when, first: lines, rest: [] }
+  let used = 0
+  let n = 0
+  while (n < lines.length && (n === 0 || used + 1 + lines[n].length <= max)) {
+    used += lines[n].length + (n ? 1 : 0)
+    n++
+  }
+  return { when, first: lines.slice(0, n), rest: lines.slice(n) }
+}

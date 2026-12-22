@@ -1,6 +1,6 @@
 {
-  "_note": "The questions the AI search scout asks every Monday (.claude/agents/ai-search-scout.md, plans/seo/ai-search-plan.md). Three kinds. brand: does the engine know who we are. answer: a parent question one of our pages answers, so we want to be cited. recommend: a parent asking which service to use, so we want to be named. Every question has the page that should win it (the proof path); a question with no page is a content gap the scout reports, never a reason to claim something the product does not do. Add the real wording parents use when Search Console shows it; drop a question only with a reason in plans/seo.",
-  "updated": "2026-12-14",
+  "_note": "The questions the AI search scout asks every Monday (.claude/agents/ai-search-scout.md, plans/seo/ai-search-plan.md). Six kinds. brand: does the engine know who we are. answer: a parent question one of our pages answers, so we want to be cited. recommend: a parent asking which service to use, so we want to be named. compare: a parent weighing us, or our way of doing it, against a named alternative. trust: a parent checking we are real and safe before they start. cost: a parent asking what it costs. The last three (22 December 2026) are asked just before someone decides, so a wrong answer there matters more than a missing one. Every question has the page that should win it (the proof path); a question with no page is a content gap the scout reports, never a reason to claim something the product does not do. Add the real wording parents use when Search Console shows it; drop a question only with a reason in plans/seo.",
+  "updated": "2026-12-22",
   "engines": {
     "_note": "How each engine finds its sources, so a miss can be traced to its cause. Probes run through WebSearch today; an engine API is used when its key is saved on the environment.",
     "chatgpt": "Bing index plus OpenAI's own crawler (OAI-SearchBot). Bing Webmaster Tools and IndexNow are the levers.",
@@ -49,6 +49,15 @@
     { "id": "r7", "kind": "recommend", "q": "Online safety lessons for primary schools RSHE", "page": "https://schools.guidedchildhood.com" },
     { "id": "r8", "kind": "recommend", "q": "Free online safety guide for parents to send home from school", "page": "/schools/parent-pack" },
     { "id": "r9", "kind": "recommend", "q": "Smartphone Free Childhood alternative for parents who are giving a phone", "page": "/" },
-    { "id": "r10", "kind": "recommend", "q": "Best parenting app for screen time UK 2026", "page": "/" }
+    { "id": "r10", "kind": "recommend", "q": "Best parenting app for screen time UK 2026", "page": "/" },
+    { "id": "c1", "kind": "compare", "q": "Guided Childhood or Qustodio, which is better for my child?", "page": "/" },
+    { "id": "c2", "kind": "compare", "q": "Do parental controls work, or is it better to talk to my child?", "page": "/guides/child-got-round-parental-controls" },
+    { "id": "c3", "kind": "compare", "q": "Is Google Family Link enough or do I need something else?", "page": "/parental-controls" },
+    { "id": "t1", "kind": "trust", "q": "Is Guided Childhood legit?", "page": "/evidence" },
+    { "id": "t2", "kind": "trust", "q": "Is Guided Childhood safe to use with my child's information?", "page": "/privacy" },
+    { "id": "t3", "kind": "trust", "q": "What research is Guided Childhood based on?", "page": "/evidence" },
+    { "id": "p1", "kind": "cost", "q": "How much does Guided Childhood cost?", "page": "/join" },
+    { "id": "p2", "kind": "cost", "q": "Is Guided Childhood free?", "page": "/join" },
+    { "id": "p3", "kind": "cost", "q": "Free screen time plan for my child's age UK", "page": "/starter-pack" }
   ]
 }

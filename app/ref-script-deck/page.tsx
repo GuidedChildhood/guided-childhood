@@ -39,7 +39,7 @@ const SCRIPT_9651 = {
 
 
 // Scripts 204, 9611 and 417, word for word from the live scripts table
-// (checked 22 November 2026), for the three DiGi films of that week:
+// (checked 22 November 2026; 417 and 204 again on 22 December, after migrations 436 and 438), for the three DiGi films of that week:
 // Roblox strangers, the Year 6 group chat and the teen bedroom.
 const SCRIPT_204 = {
   "sort_order": 204,
@@ -47,10 +47,10 @@ const SCRIPT_204 = {
   "category": "gaming",
   "title": "Online gaming with strangers",
   "situation": "When a child mentions they have been playing games online with people they do not know in real life and chatting with them during gameplay.",
-  "say_this": "Who are you playing with? Tell me about them. I'm not going to stop you playing, but I want to make sure you know the rules about what's safe to share with people you only know online.",
+  "say_this": "Who are you playing with? Tell me about them. If you only know someone from a game, keep your real name, your school, where you live and your photos to yourself. If anyone asks for those, or asks you to keep a secret, come and tell me. Whatever has happened, I am here to help you.",
   "not_this": "You are not allowed to talk to strangers online, full stop.",
   "why_it_works": "A blanket ban without explanation does not build the judgement skills children need as they get older and gain more independence online. Teaching the specific rules around what to share and what to keep private is more durable and more honest. Children who understand why a rule exists are more likely to apply that thinking in new situations you have not anticipated.",
-  "tonight": "Play an online game with your child tonight and ask them to show you how they interact with other players so you can see exactly what is happening and have a real conversation about it."
+  "tonight": "Play an online game with your child tonight, in a shared space like the living room. Ask them to show you how they talk with other players, so you can see it for yourself and chat about it as you go.\n\nIf you ever think someone is grooming your child online, report it to your local police or call 101. Your child can also report it to the CEOP Safety Centre, and you can help them do it. If they are in immediate danger, call 999. Do not delete the messages or the other person's profile, as they could help the police. Tell your child it is never their fault."
 }
 
 const SCRIPT_9611 = {
@@ -71,7 +71,7 @@ const SCRIPT_417 = {
   "category": "family-rules",
   "title": "Renegotiating the phone-free bedroom",
   "situation": "When a teenager pushes back on the phone staying out of the bedroom at night, arguing they are old enough to manage it.",
-  "say_this": "You are older now, so let us talk about this properly rather than me just laying down the law. The reason is not trust, it is sleep. Your phone in arm's reach at night makes good sleep almost impossible for anyone, me included. Let us find a version of this that works for you.",
+  "say_this": "You are older now, so let us talk about this properly. This is about sleep, not trust, and a phone in arm's reach makes sleep harder for me too. What would work for you and still keep it out of reach at night?",
   "not_this": "\"The rule is the rule, you are not special.\" Refusing to revisit a rule they have outgrown invites them to break it the moment you are not looking.",
   "why_it_works": "As teenagers mature, rules imposed without negotiation lose their force, because autonomy is the developmental priority. The science on sleep, however, does not change: a phone in the bedroom disrupts sleep through notifications, late-night use, and the pull to check. Reopening the conversation respectfully, while holding the principle, models how to keep a sound boundary while honouring their growing independence. A charging spot just outside the room is a common compromise that keeps the principle intact.",
   "tonight": "Sit down and renegotiate the bedroom phone rule together, holding the sleep principle while updating the detail."

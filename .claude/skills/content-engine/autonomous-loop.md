@@ -74,7 +74,13 @@ reached 1,241. So for his personal profile:
 
 - **Claude never gives CLAUDE REVIEWED to a LinkedIn post for his profile that
   Claude drafted.** The one exception is a draft Justin approves by name or by batch in
-  his own words (17 December 2026: "yes approve all 11", GDC 112 to 126). A post for his profile earns the title only when it starts
+  his own words (17 December 2026: "yes approve all 11", GDC 112 to 126). The second is the weekly news sweep's
+  standing approval (21 December 2026, Justin chose "Research posts auto, stories wait"): a research or
+  practical post with no founder scene and nothing about his family, nothing AMBER, every claim CONFIRMED or
+  CORRECTED by the citation verifier, passing ai-tells, no dashes and queue-repeats, and finished, may be
+  marked CLAUDE REVIEWED and NOT POSTED YET by the sweep without a fresh yes. Founder story posts, AMBER
+  items, the newsletter and unfinished family posts still wait for his yes. The test window slots below
+  stay his own words. Otherwise a post for his profile earns the title only when it starts
   from his raw words (saved verbatim in `content/voice-samples/raw/`), passes
   `npm run own-words -- --profile` at 85 percent or more with the first and last sentence
   his, and he has read it aloud and said go.

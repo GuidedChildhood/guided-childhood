@@ -87,7 +87,6 @@ const FOLDERS = ['content/modules', 'content/standalone']
 const NUMBERS = [
   '116 123',        // Samaritans, any age
   '0800 1111',      // Childline, under 19
-  '0800 068 4141',  // HOPELINE247, under 35
   '0808 8020 133',  // National Gambling Helpline, no minimum age
   '85258',          // Shout, text line
 ]

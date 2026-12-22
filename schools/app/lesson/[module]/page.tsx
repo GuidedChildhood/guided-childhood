@@ -9,6 +9,7 @@ import { PASSPORT_STAGES, PLACEMENT_BY_KEY_STAGE } from '@gc/shared/passport-sta
 import { AREAS, areaOf } from '@gc/shared/passport-areas'
 import PassportPage from '@gc/shared/components/PassportPage'
 import { isStandaloneModule, isTasterModule } from '@/lib/taster'
+import { timedLesson } from '@gc/shared/timed-lessons'
 import { currentAccess } from '@/lib/licence'
 import { pilotModulesFor } from '@/lib/pilot'
 import PilotStrip from '@/components/PilotStrip'
@@ -784,7 +785,7 @@ export default async function LessonHomePage({ params }: { params: Promise<{ mod
             the buttons and filled a phone's first screen; the lesson is what
             earns the email, so it comes first and the form follows it (the
             schools review, 13 September 2026). */}
-        {showTaster && <div style={{ marginTop: '28px' }}><TasterBar moduleId={moduleId} moduleTitle={lesson.title} /></div>}
+        {showTaster && <div style={{ marginTop: '28px' }}><TasterBar moduleId={moduleId} moduleTitle={lesson.title} until={timedLesson(moduleId)?.lastDay} /></div>}
         {showStandalone && <div style={{ marginTop: '28px' }}><StandaloneBar moduleId={moduleId} /></div>}
         {/* The tracker records the scheme, so a standalone lesson has no row in it. */}
         {!standalone && (

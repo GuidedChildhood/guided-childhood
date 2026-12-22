@@ -95,7 +95,7 @@ export default function PathwayPage() {
         <p className="eyebrow" style={{ color: 'var(--terracotta)', marginBottom: '14px' }}>The complete programme</p>
         <h1 style={{ marginBottom: '20px', letterSpacing: '-.04em', lineHeight: 1.05 }}>
           Ages 4 to 16.<br />
-          <em style={{ fontStyle: 'italic', fontWeight: 300, color: 'var(--terracotta)' }}>Always a next step.</em>
+          Always a next step.
         </h1>
         <p style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.85, maxWidth: '580px', marginBottom: '28px' }}>
           Five stages. Twenty units. Ten minutes each. Every conversation your child needs, at exactly the right moment. From first screens at four to genuine independence at sixteen.
@@ -348,7 +348,7 @@ export default function PathwayPage() {
           padding: '40px 24px',
           marginBottom: '8px',
         }}>
-          <div style={{ width: '2px', height: '40px', background: 'linear-gradient(var(--terracotta), transparent)', margin: '0 auto 20px' }} />
+          <div style={{ width: '2px', height: '40px', background: 'var(--terracotta)', margin: '0 auto 20px' }} />
           <div style={{
             display: 'inline-flex',
             alignItems: 'center',
@@ -385,7 +385,7 @@ export default function PathwayPage() {
             <p className="eyebrow" style={{ color: 'var(--gold)', marginBottom: '12px' }}>Founder rate · First 50 members</p>
             <h2 style={{ color: '#fff', marginBottom: '14px', fontSize: 'clamp(1.5rem, 3.5vw, 2.2rem)', letterSpacing: '-.03em' }}>
               Unlock all 20 units.<br />
-              <em style={{ fontStyle: 'italic', fontWeight: 300 }}>£7.99 a month. For life.</em>
+              £7.99 a month. For life.
             </h2>
             <p style={{ color: 'rgba(255,255,255,.7)', fontSize: '.95rem', lineHeight: 1.82, marginBottom: '24px' }}>
               Every stage. Every unit. Every script. DiGi when you need it. The full pathway from wherever your child is now to genuine independence at 16. Locked in before the price goes up.

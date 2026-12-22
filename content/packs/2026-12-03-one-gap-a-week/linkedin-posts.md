@@ -188,7 +188,7 @@ Verdict: DRAFT, for Justin to read
 
 Checklist line: RSHE-07. On the checklist: Guided Childhood covers this. Format: text. Proposed slot: Tue 2 February 2027.
 
-**The one ask in the series: the free pilot.** Gate: re-read schools.guidedchildhood.com/pilot on the morning. On 3 December it said five places, 4 of 5 left, two kept for local schools this spring; the post never states places left. Same guidance line as GDC 069 (not posted yet): run one or the other, or keep them a month apart.
+**The one ask in the series: the free pilot.** Gate: re-read schools.guidedchildhood.com/pilot on the morning. On 3 December it said five places, 4 of 5 left, two kept for local schools this spring; the post never states places left. Same guidance line as GDC 069 (not posted yet): run one or the other, or keep them a month apart. **22 December 2026: all five places are now for West Country schools, so the words below say five (PR 2106).**
 
 ### The post
 
@@ -206,7 +206,7 @@ This is a line we teach. At Key Stage 3 there's a lesson called When an AI acts 
 
 One limit. A lesson being taught doesn't tell anyone what pupils do afterwards, and I won't claim it does.
 
-If you'd like to see it in a classroom, we're running a free one term pilot for two local schools this spring. Two lessons matched to your phase. No card, no contract, no pupil data.
+If you'd like to see it in a classroom, we're running a free one term pilot for five West Country schools this spring, as one group. Two lessons matched to your phase. No card, no contract, no pupil data.
 
 This is one gap a week: one line at a time from our free online safety checklist for schools. The pilot and the checklist are in the first comment.
 
@@ -218,7 +218,7 @@ Sources.
 
 The rule: Relationships education, RSE and health education statutory guidance, in effect from 1 September 2026. Secondary RSE, online safety and awareness, point 15. https://assets.publishing.service.gov.uk/media/6970e7e67e827090d02d42e0/Relationships_education_relationships_and_sex_education__RSE__and_health_education__for_intro_1_September_2026_.pdf
 
-The free pilot, two local schools this spring: schools.guidedchildhood.com/pilot
+The free pilot, five West Country schools this spring: schools.guidedchildhood.com/pilot
 
 The free online safety checklist, the lines that apply to your school with their dates and sources: schools.guidedchildhood.com/check
 For now it covers state funded schools in North Somerset, Bristol, Bath and North East Somerset, Somerset and South Gloucestershire. It is a guide to the official sources, not legal advice.
