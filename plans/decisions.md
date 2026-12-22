@@ -309,3 +309,7 @@ Planet Friends pack, and `cuts/make-answer.py`. PR 2104.
 ## 22 December 2026: three homework scripts open to trials (migration 439, applied)
 
 - Justin said yes to opening 1346, 108 and 1108 to families on a trial. Every Moment tile now has words a trial can open at every age. No wording changed.
+
+## 22 December 2026: the first page asks one thing
+
+- The stage check opens on one promise, one paragraph and all thirteen ages on a phone's first screen. The name box, ticks, stage colours and sibling box are gone. 7 of 30 real phone visits tapped an age before it. Plan and what it is judged on: plans/2026-12-22-first-page-plan.md.
