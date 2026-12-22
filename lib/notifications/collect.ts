@@ -7,8 +7,9 @@
 import { followUpOpener, newsOpener } from '@/lib/digi/followup-queue'
 import { deviceLabel } from '@/lib/quests/device-time'
 import { digiPromptHref, resealDigiHref } from '@/lib/digi/prompt-token'
-import { isSituationKey, PARENT_LINE, PARENT_DIGI_LINE, PHOTO_ASK_FIRST, ALERT_SHOW_HOURS } from '@/lib/kid/ask-before-tap'
+import { isSituationKey, PARENT_LINE, PARENT_DIGI_LINE, PHOTO_ASK_FIRST, ALERT_SHOW_HOURS, ALERT_KEEP_DAYS } from '@/lib/kid/ask-before-tap'
 import { parentShowLine } from '@/lib/kid/ask-box'
+import { SHOW_KEY, showHref, showPush } from '@/lib/kid/show-grown-up'
 import { showFrom, shortDate, toGo, daysBetween } from '@/lib/school/lead-up'
 
 type NotifClient = Pick<import('@supabase/supabase-js').SupabaseClient, 'from'>
@@ -44,7 +45,7 @@ export async function getNotifications(supabase: NotifClient, userId: string): P
   const weekAgo = new Date(Date.now() - 7 * 86400000).toISOString().slice(0, 10)
   const twoDaysAgo = new Date(Date.now() - 48 * 3600 * 1000).toISOString()
   const [childrenRes, questsRes, ticksRes, asksRes, schoolRes, digiRes, sessionsRes, printablesRes,
-    screenAsksRes, daysRes, lessonsRes, wellDoneRes, toldRes] = await Promise.all([
+    screenAsksRes, daysRes, lessonsRes, wellDoneRes, toldRes, showRes] = await Promise.all([
     supabase.from('children').select('id, name').eq('parent_id', userId),
     supabase.from('family_quests').select('id, title, emoji').eq('user_id', userId),
     supabase.from('quest_ticks').select('id, quest_id, child_id, tick_date').eq('user_id', userId).eq('status', 'pending').gte('tick_date', weekAgo),
@@ -74,6 +75,12 @@ export async function getNotifications(supabase: NotifClient, userId: string): P
     supabase.from('ask_before_tap_alerts').select('*').eq('user_id', userId).is('seen_at', null)
       .gte('created_at', new Date(Date.now() - ALERT_SHOW_HOURS * 3600 * 1000).toISOString())
       .order('created_at', { ascending: false }).limit(10),
+    // "I need to show you something" (migration 442). Not on the 72 hour clock:
+    // it stays until somebody opens it. Its own read, so ten newer worries can
+    // never push it off the list.
+    supabase.from('ask_before_tap_alerts').select('id, child_id, created_at').eq('user_id', userId).eq('situation_key', SHOW_KEY).is('seen_at', null)
+      .gte('created_at', new Date(Date.now() - ALERT_KEEP_DAYS * 86400000).toISOString())
+      .order('created_at', { ascending: false }).limit(20),
   ])
 
   const childName = new Map((childrenRes.data ?? []).map(c => [c.id as string, c.name as string]))
@@ -91,6 +98,23 @@ export async function getNotifications(supabase: NotifClient, userId: string): P
   const nameOf = (id: string | null) => (id && childName.get(id)) || 'Your child'
 
   const items: Notification[] = []
+
+  // "I need to show you something" goes above everything: no reason given, so
+  // it could be the worst one. One card per child, opening on what to do and
+  // say. Not marked seen by the tap: the page does that once it is on screen,
+  // because the child is told when it has been opened.
+  const shown = new Set<string>()
+  for (const t of showRes?.data ?? []) {
+    const child = t.child_id as string
+    if (shown.has(child)) continue
+    shown.add(child)
+    items.push({
+      id: `show-${t.id}`, kind: 'tell', icon: '🙋', urgent: true,
+      title: showPush(childName.get(child) ?? null).title,
+      body: 'Go to them now. Stay calm.',
+      href: showHref(String(t.id)), at: String(t.created_at),
+    })
+  }
 
   // A child chose to tell. Leads the feed: urgent, and the tap opens DiGi with
   // the situation in the parent's words (for a photo or a stranger, the
@@ -306,7 +330,8 @@ export async function getNotifications(supabase: NotifClient, userId: string): P
   }
 
   // Urgent first, then newest.
-  items.sort((a, b) => (Number(b.urgent) - Number(a.urgent)) || b.at.localeCompare(a.at))
+  const first = (n: Notification) => Number(n.id.startsWith('show-'))
+  items.sort((a, b) => (first(b) - first(a)) || (Number(b.urgent) - Number(a.urgent)) || b.at.localeCompare(a.at))
 
   return { items, count: items.length, urgentCount: items.filter(i => i.urgent).length }
 }

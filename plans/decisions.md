@@ -406,6 +406,19 @@ Planet Friends pack, and `cuts/make-answer.py`. PR 2104.
 - The long email programme is off behind `lib/email/lean.ts`. Marketing goes only to a ticked yes; a blank is a no.
 - Justin on the named quotes: friends who briefly tried the app. They are down, with the four on /join and the stage quotes. A quote returns when a family who used it says it, and a friend is named as one.
 - "Other families" is off (`lib/digi/family-evidence.ts`) until five real families stand behind a number.
+## 22 December 2026: the promise button, words approved and built (plan in PR 2125, code in the PR after it)
+
+Justin: "Yes" to the exact words and to migration 442. A child can tap "I need
+to show you something" with no reason asked, see the promise their parent made,
+and see honestly whether it has been opened. The parent lands on six lines, not
+on DiGi. Told again at 10 minutes, 1 hour and 12 hours, and it stays on Home
+until opened. The button is not pinned, because the line above it says when not
+to press it. The words are fixed in `lib/kid/show-grown-up.ts` and a test holds
+them to the plan, so changing one needs his yes again. The parent's
+screen is open to families whose free days have ended. Until 442 is applied the tile does not show. **442 must be applied
+before the merge.** A person still has to read the ICO, Childline and NSPCC
+pages first.
+
 ## 22 December 2026: yes to the seven search films and the promise button idea
 
 - Justin: "Yes to all". The seven films in `content/packs/2026-12-22-search-films/` go out 5 to 11 January at 19:00, so `config/content-engine.json` allows YouTube films he approves by name.

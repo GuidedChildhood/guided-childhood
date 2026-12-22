@@ -111,6 +111,19 @@ Rows are cleared only when the same family sends another alert, so "gone after
 NHS 111 (mental health option) goes into `lib/digi/uk-routes.ts`:
 [NHS](https://www.nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health/).
 
+## Built, 22 December 2026
+
+- Words: `lib/kid/show-grown-up.ts`. Child: `components/kid/KidShowGrownUp.tsx`.
+  Parent: `/dashboard/show/[id]`. Promise: Settings, and the share tab where
+  the app is handed over. Job: `app/api/cron/show-alerts`, every five minutes.
+- Decided in the build: phone told again at 10 minutes, 1 hour and 12 hours.
+  "Nobody has opened it yet" shows after 5 minutes. Line 4 shows only if that
+  promise stands. A promise made to a five year old never becomes the phone one:
+  the parent is asked again. Tapping an alert does not count as opening it, the
+  page being on screen does.
+- NHS 111: the page says to choose the mental health option. It gives no hours,
+  so we give none.
+
 ## Not checked
 
 - These pages refused to open: the ICO's standard on parental controls,

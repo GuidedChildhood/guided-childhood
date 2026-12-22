@@ -33,6 +33,10 @@ function ctaLabel(n: Notification): string {
 /** A child's Tell my grown up, opened by the parent. Best effort, keepalive so
  *  it lands as the page navigates to DiGi. */
 export function markToldSeen(notificationId: string) {
+  // "I need to show you something" tells the child when it is opened, so only
+  // the page itself says so, once it is on screen (MarkShowOpened). A tap that
+  // never lands must not tell a child somebody has seen it.
+  if (notificationId.startsWith('show-')) return
   try {
     fetch('/api/notifications/told', {
       method: 'PATCH', headers: { 'Content-Type': 'application/json' },
