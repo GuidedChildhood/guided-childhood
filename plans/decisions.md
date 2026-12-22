@@ -289,5 +289,5 @@ Justin asked to record every comment and reply to learn from and build posts fro
 
 ## 22 December 2026: the closed Papyrus line, out of the KS4 lesson
 
-- HOPELINE247 closed in September. DiGi was corrected in November (PR 1746) but ks4-29 still told teachers to read the number to a class. Shout by text takes its place (migration 437, waits for Justin's yes).
+- HOPELINE247 closed in September. DiGi was corrected in November (PR 1746) but ks4-29 still told teachers to read the number to a class. Shout by text takes its place (migration 437, applied live on Justin's yes).
 - `check-closed-helplines` now fails the build if a closed line is given to a child or a parent again. When a line closes, add it there.
