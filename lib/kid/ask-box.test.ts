@@ -147,6 +147,22 @@ test('the parent lines for the box are built from the key alone, with no dashes'
   }
 })
 
+test('a photo worry from the box never tells the parent to look at it or screenshot it', () => {
+  const p = parentPush('photo', 'Jonny', 'box')
+  assert.match(p.body, /Ask what it is before you look/)
+  assert.doesNotMatch(p.body, /Is this OK|Ask to see it|check it together/)
+  const collect = readFileSync(new URL('../notifications/collect.ts', import.meta.url), 'utf8')
+  assert.match(collect, /href: key === 'photo'\s*\? digiPromptHref\(userId, PARENT_DIGI_LINE\.photo/)
+})
+
+test('the child is told only that the message is saved, and where else to go', () => {
+  const ui = readFileSync(new URL('../../components/kid/KidAskBeforeTap.tsx', import.meta.url), 'utf8')
+  const told = ui.slice(ui.indexOf('data-told'), ui.indexOf('// PINNED'))
+  assert.doesNotMatch(told, /grown up knows/i)
+  assert.match(told, /may not have seen it yet/)
+  assert.match(told, /0800 1111/)
+})
+
 test('migration 414 adds no column that could hold what a child types', () => {
   const sql = readFileSync(new URL('../../supabase/migrations/414_ask_box.sql', import.meta.url), 'utf8')
   const code = sql.split('\n').filter(l => !l.trim().startsWith('--')).join('\n')

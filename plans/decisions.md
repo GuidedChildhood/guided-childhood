@@ -285,6 +285,11 @@ Planet Friends pack, and `cuts/make-answer.py`. PR 2104.
 - HOPELINE247 closed in September. DiGi was corrected in November (PR 1746) but ks4-29 still told teachers to read the number to a class. Shout by text takes its place (migration 437, applied live on Justin's yes).
 - `check-closed-helplines` now fails the build if a closed line is given to a child or a parent again. When a line closes, add it there.
 
+## 22 December 2026: yes to the seven search films and the promise button idea
+
+- Justin: "Yes to all". The seven films in `content/packs/2026-12-22-search-films/` go out 5 to 11 January at 19:00, so `config/content-engine.json` allows YouTube films he approves by name.
+- The promise button is planned, not built (`plans/2026-12-22-promise-button-plan.md`). It waits for his yes to the words and to one migration. "Never costs you the phone" is out, because it is not always true.
+- The check found a live fault. After Tell my grown up, a child read "Your grown up knows" when we only knew the message was saved. It now says so, and names Childline. A photo worry never sends a parent to look at the picture or screenshot it.
 ## 22 December 2026: script service, the right words for the moment and the age
 
 - Each Moment tile now names one to three scripts per age, chosen by hand (`lib/scripts/moment-picks.ts`), own age first. Keyword scoring is gone: when nothing fitted, it still served whichever script came top.
@@ -295,3 +300,6 @@ Planet Friends pack, and `cuts/make-answer.py`. PR 2104.
 ## 22 December 2026: the emails and alerts say only what the app then does
 
 - Three expert reviews of the win back track. Fixed: founder rate promised to parents who are refused it, "tomorrow" on the last day, praise for things a parent never did, daily alerts to a shut app, late onboarding to lapsed families, and the free week landing on a full Home. A new parent is asked once, after the plan choice, "Shall I ask how tonight went?". Plan and the five open questions: plans/2026-12-22-email-app-winback-plan.md. Nothing was sent.
+## 22 December 2026: three homework scripts open to trials (migration 439, applied)
+
+- Justin said yes to opening 1346, 108 and 1108 to families on a trial. Every Moment tile now has words a trial can open at every age. No wording changed.
