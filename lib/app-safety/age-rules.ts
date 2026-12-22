@@ -179,7 +179,7 @@ export const AGE_RULES: Record<string, AgeRule[]> = {
       set: [
         'Their real date of birth on the account, so it is a Teen Account.',
         'Supervision in Family Centre linked, so requests to loosen a setting come to you.',
-        'A daily limit and sleep hours chosen together, and whether time up means a reminder or a block.',
+        'A daily limit and sleep mode chosen together, and whether time up means a reminder or a block.',
         'A look together at Limited Content, the stricter setting that filters more and turns off comments.',
       ],
     },

@@ -32,6 +32,15 @@ const DIGI = b64('public/digi-squad/DiGi-star-3d.png')
 const esc = s => String(s).replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' })[c])
 const words = s => String(s).split(/\s+/).filter(Boolean).length
 const readFor = n => Math.max(1.8, 0.8 + n / 2.5)
+// A step that is only for some ages says so. The app hides it from the others,
+// and a film cannot. The bands of a step always run on from one another.
+const FROM = { '4-7': 4, '8-10': 8, '11-13': 11, '13-15': 13, '16+': 16 }
+const TO = { '4-7': 7, '8-10': 10, '11-13': 13, '13-15': 15 }
+const onlyFor = bands => {
+  if (!bands || bands.length >= 5) return ''
+  const last = bands[bands.length - 1]
+  return TO[last] ? `Ages ${FROM[bands[0]]} to ${TO[last]}` : `Ages ${FROM[bands[0]]} and up`
+}
 const BANDS = { '4-7': 'Ages 4 to 7', '8-10': 'Ages 8 to 10', '11-13': 'Ages 11 to 13', '13-15': 'Ages 13 to 15' }
 
 const CSS = `@font-face{font-family:N;src:url(data:font/woff2;base64,${NUNITO});font-weight:200 1000}
@@ -39,6 +48,7 @@ const CSS = `@font-face{font-family:N;src:url(data:font/woff2;base64,${NUNITO});
 .p{position:absolute;left:90px;width:900px}.top{top:285px;display:flex;align-items:center;gap:22px;font-weight:800;font-size:34px;color:#52526A}
 .top img{width:76px}.bar{top:392px;display:flex;gap:10px}.bar i{height:12px;flex:1;border-radius:6px;background:#E7E3DA}.bar i.on{background:#EDC35F}
 h1{font-weight:900;font-size:104px;line-height:1.04;letter-spacing:-3px}h2{font-weight:900;font-size:72px;line-height:1.08;letter-spacing:-1.8px}
+.only{display:inline-block;margin-top:22px;background:#FEF7E0;border-radius:18px;padding:8px 24px;font-size:36px;font-weight:800}
 .path{display:flex;flex-direction:column;gap:14px;margin-top:40px}.path div{opacity:0;align-self:flex-start;background:#fff;border:3px solid #1A1A2E;border-radius:22px;padding:14px 30px;font-weight:800;font-size:42px;line-height:1.2;box-shadow:0 7px 0 #1A1A2E}
 .path div.old{border-color:#D9D4C8;box-shadow:none;color:#65657C;font-size:34px;padding:10px 26px}.path div.last{background:#EDC35F}
 .d{opacity:0;margin-top:44px;font-size:41px;line-height:1.42;color:#3A3A50;font-weight:600}.age{margin-top:26px;background:#FEF7E0;border-radius:22px;padding:22px 30px;font-size:36px;line-height:1.45;font-weight:700}
@@ -87,7 +97,7 @@ async function film(browser, key) {
     while (same < s.path.length - 1 && s.path[same] === prev[same]) same++
     prev = s.path
     const ages = Object.entries(s.byBand ?? {}).map(([b, t]) => `<b>${BANDS[b] ?? b}.</b> ${esc(t.replace(/^For a child this age, /, '').replace(/^./, c => c.toUpperCase()))}`)
-    await show(`${top(pf.name, i + 1, total)}<div class="p body" style="top:450px"><h2>${esc(s.title)}</h2>
+    await show(`${top(pf.name, i + 1, total)}<div class="p body" style="top:450px"><h2>${esc(s.title)}</h2>${onlyFor(s.bands) ? `<span class="only">${onlyFor(s.bands)}</span>` : ''}
       <div class="path">${s.path.map((l, j) => `<div class="${j < same ? 'old' : ''} ${j === s.path.length - 1 ? 'last' : ''}">${esc(l)}</div>`).join('')}</div>
       <div class="d">${esc(s.detail)}${ages.length ? `<div class="age">${ages.join('<br>')}</div>` : ''}</div></div>
       <div class="p src">Menu names from ${esc(pf.maker)}'s help pages, read ${longDate(s.checked)}. Menus can move after an update.</div>`)
