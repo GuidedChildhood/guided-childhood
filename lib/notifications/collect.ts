@@ -7,7 +7,7 @@
 import { followUpOpener, newsOpener } from '@/lib/digi/followup-queue'
 import { deviceLabel } from '@/lib/quests/device-time'
 import { digiPromptHref, resealDigiHref } from '@/lib/digi/prompt-token'
-import { isSituationKey, PARENT_LINE, PARENT_DIGI_LINE, ALERT_SHOW_HOURS } from '@/lib/kid/ask-before-tap'
+import { isSituationKey, PARENT_LINE, PARENT_DIGI_LINE, PHOTO_ASK_FIRST, ALERT_SHOW_HOURS } from '@/lib/kid/ask-before-tap'
 import { parentShowLine } from '@/lib/kid/ask-box'
 import { showFrom, shortDate, toGo, daysBetween } from '@/lib/school/lead-up'
 
@@ -105,8 +105,12 @@ export async function getNotifications(supabase: NotifClient, userId: string): P
       items.push({
         id: `tell-${t.id}`, kind: 'tell', icon: '🙋', urgent: true,
         title: `${nameOf(t.child_id as string)} wants to show you something`,
-        body: `${PARENT_LINE[key]} They want to show you what is on their screen. Ask to see it, then check it together.`,
-        href: digiPromptHref(userId, parentShowLine(key), { child: t.child_id as string, mode: 'draft' }),
+        // A photo worry never opens the screenshot draft: it opens the Something
+        // happened playbook, the same as the photo tile does.
+        body: key === 'photo' ? `${PARENT_LINE.photo} ${PHOTO_ASK_FIRST}` : `${PARENT_LINE[key]} They want to show you what is on their screen. Ask to see it, then check it together.`,
+        href: key === 'photo'
+          ? digiPromptHref(userId, PARENT_DIGI_LINE.photo, { child: t.child_id as string })
+          : digiPromptHref(userId, parentShowLine(key), { child: t.child_id as string, mode: 'draft' }),
         at: String(t.created_at),
       })
       continue

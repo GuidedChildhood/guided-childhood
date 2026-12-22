@@ -143,6 +143,9 @@ export function helpLinesFor(key: SituationKey, stage: string): HelpLine[] {
 
 /** What the parent is told, in their words. Never the child's words, which are
  *  never kept: only which of the six they chose. */
+/** Said wherever a parent is told about a photo worry that came from the box. */
+export const PHOTO_ASK_FIRST = 'Ask what it is before you look. If it is a naked picture of a child, do not look at it, copy it or send it.'
+
 export const PARENT_LINE: Record<SituationKey, string> = {
   scam: 'They wanted to check whether something is a scam.',
   photo: 'Someone asked them for a photo.',
@@ -171,6 +174,10 @@ export function parentPush(key: SituationKey, childName: string | null, via: 'ta
   // Show my grown up, from the box (DiGi feature G): the same key, never the
   // words they typed, and the tap opens Is this OK? ready for the screenshot.
   if (via === 'box') {
+    // A photo is the one worry where "ask to see it" could be the wrong
+    // advice. UKCIS says parents must not intentionally view a nude of a child
+    // without good and clear reason, so they ask first and nothing is uploaded.
+    if (key === 'photo') return { title: `${who} wants to show you something`, body: `${PARENT_LINE.photo} ${PHOTO_ASK_FIRST}` }
     return {
       title: `${who} wants to show you something`,
       body: `${PARENT_LINE[key]} They want to show you what is on their screen. Ask to see it, then check it together with Is this OK?`,
