@@ -392,3 +392,20 @@ export function needsMembership(pathname: string): boolean {
     p => pathname === p || pathname.startsWith(p + '/'),
   )
 }
+
+/**
+ * May the app and its messages still offer the founder rate to this family?
+ *
+ * Everybody but a paying member, while places last. On 14 August 2026 a parent
+ * who took the no card path was refused it. Justin reopened it on 22 December
+ * 2026: nearly all 50 places were open and the families refused were the ones
+ * most likely to need a reason to come back. It holds during the free days as
+ * well as after them, because a price that drops once a family has left would
+ * reward leaving. The cap itself is enforced at checkout, never here.
+ *
+ * One rule, read by the upgrade page and by every message, so no email can
+ * promise a price the page then refuses.
+ */
+export function founderStillOffered(profile: { subscription_status?: string | null } | null | undefined): boolean {
+  return !(PAYING_STATUSES as readonly string[]).includes(profile?.subscription_status ?? '')
+}

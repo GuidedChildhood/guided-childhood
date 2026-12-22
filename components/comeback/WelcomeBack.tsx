@@ -18,10 +18,10 @@ const lede: React.CSSProperties = {
 }
 
 const OPENS = [
-  ['The words for the moment you are in', 'Scripts for screen time, bedtime and the hard conversations.'],
-  ['DiGi, any time', 'Ask about your child at 11pm and get a plan, not a lecture.'],
+  ['The words for tonight', 'The starter scripts, for screen time, bedtime and the hard conversations.'],
+  ['DiGi, a few questions a day', 'Ask about your child at 11pm and get a plan, not a lecture.'],
   ['Your child’s side', 'Their star chart, their jobs and their own app, all as you left them.'],
-  ['The lessons and the Passport', 'Every stamp they earned is still there.'],
+  ['The lessons and the Passport', 'Any stamps they earned are still there.'],
 ] as const
 
 export function Shell({ children }: { children: React.ReactNode }) {
@@ -58,7 +58,7 @@ export function WelcomeBackOffer({ u, k, e }: { u: string; k: string; e?: string
 
       <h1 style={h1}>A free week back, on me</h1>
       <p style={lede}>
-        One tap opens everything again for {COMEBACK_DAYS} days. No card, and nothing is charged when it ends.
+        One tap opens the app again for {COMEBACK_DAYS} days, the same way your free days worked. No card, and nothing is charged when it ends.
       </p>
 
       <section aria-label="What opens again" style={{ marginTop: 28, background: 'var(--white)', border: '1.5px solid var(--border)', borderRadius: 'var(--radius-card)', padding: '8px 20px' }}>
@@ -77,9 +77,9 @@ export function WelcomeBackOffer({ u, k, e }: { u: string; k: string; e?: string
         <p style={{ ...eyebrow, marginBottom: 14 }}>How the week works</p>
         <ol style={{ listStyle: 'none', margin: 0, padding: 0 }}>
           {[
-            ['Today', 'Tap the button and everything opens.'],
+            ['Today', 'Tap the button and the app opens.'],
             [`Day ${COMEBACK_DAYS}`, 'The week ends and the app simply closes again. Nothing is charged.'],
-            ['Any time', 'The founding rate stays open while places last, if you decide to stay.'],
+            ['Any time', 'If you decide to stay, you can join from inside the app.'],
           ].map(([when, what], i, all) => (
             <li key={when} style={{ display: 'flex', gap: 14 }}>
               <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
