@@ -107,8 +107,8 @@ export default function DigiStreakWidget({ count, aliveToday, firstName, total =
 
   const accent = s.warm ? 'var(--terracotta)' : 'var(--ink-light)'
   const surface = s.warm
-    ? 'radial-gradient(120% 90% at 82% -10%, rgba(237,195,95,0.30), transparent 55%), linear-gradient(160deg, #FFFDF7 0%, #FFF6E4 100%)'
-    : 'linear-gradient(160deg, #FFFFFF 0%, #F6F5F1 100%)'
+    ? 'var(--terracotta-lt)'
+    : 'var(--white)'
 
   return (
     <div

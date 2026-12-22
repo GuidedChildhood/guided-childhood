@@ -154,6 +154,21 @@ is `plans/short-form-recovery/17-30-day-experiment.md`; the register is
 - This section replaces the Monday Shorts review the YouTube playbook mentions;
   no such routine exists.
 
+## 1e. The right viewer scoreboard (from 8 January 2027)
+
+Views don't say who came. Fill the table in section 7 of
+`plans/reach/2026-12-22-right-viewers-system.md` and put it in the dated file.
+
+- Score each short form post at 7 days with the after table in
+  `.claude/skills/content-engine/right-viewer-gate.md`: shares per 1,000 views,
+  own child mentions in the first 50 comments (`ownChildComments50` in the
+  register, MISSING if the comments can't be read) and stage checks begun.
+- Stage checks and accounts use the filter in `plans/review-board/real-visitors.md`.
+- Under 1,000 views, "too early" and the counts.
+- Schools: pilot requests, schools willing to be named, families per school link.
+- Until 10 February this only scores. It never changes, fills or stops an
+  experiment arm. From 10 February it picks the next three shots.
+
 ## 2. Learn from previous content
 
 Five strongest and five weakest posts in the 30 days, by impressions and by

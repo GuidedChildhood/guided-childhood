@@ -74,6 +74,10 @@ Each post is assigned a **job before it is written**:
 Never write a post whose job you cannot name. Mixing all three is how a post
 does nothing.
 
+Each pick also passes `.claude/skills/content-engine/right-viewer-gate.md`: the
+parents list or the schools list, never both. It scores experiment posts, it
+doesn't change them.
+
 ## Step 4. Write them
 
 **Justin's personal profile, from 16 December 2026: he supplies the words.**

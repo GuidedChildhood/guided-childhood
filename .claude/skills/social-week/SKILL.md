@@ -56,6 +56,9 @@ The Monday the week starts on is `<monday>` (YYYY-MM-DD).
 Out of scope here: Justin's own LinkedIn (a real photo, or the `viral-post`
 research card), Substack, TikTok and video. Those have their own skills.
 
+Anything meant for reach passes `.claude/skills/content-engine/right-viewer-gate.md`
+first. A post that is already approved keeps its slot and its words.
+
 ## Phase 2 · One deck per post
 
 For each Instagram, Facebook or Guided Childhood LinkedIn page post:

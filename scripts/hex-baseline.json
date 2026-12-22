@@ -63,8 +63,6 @@
   "#fff": 1
  },
  "app/(dashboard)/dashboard/digi/DigiChat.tsx": {
-  "#1b2a4a": 1,
-  "#dce7fb": 1,
   "#fff": 4
  },
  "app/(dashboard)/dashboard/guide/page.tsx": {
@@ -77,11 +75,11 @@
   "#fff": 1
  },
  "app/(dashboard)/dashboard/keepsakes/passport-print/page.tsx": {
-  "#2a1f14": 2,
+  "#2a1f14": 1,
   "#4a3b25": 3,
-  "#6b5c42": 4,
+  "#6b5c42": 2,
   "#a08247": 5,
-  "#fff": 2,
+  "#fff": 1,
   "#fffcf3": 1
  },
  "app/(dashboard)/dashboard/keepsakes/passport-print/zine/page.tsx": {
@@ -113,13 +111,8 @@
  "app/(dashboard)/dashboard/new-script/NewScriptForm.tsx": {
   "#fff": 1
  },
- "app/(dashboard)/dashboard/notifications/page.tsx": {
-  "#b93b3f": 1
- },
  "app/(dashboard)/dashboard/page.tsx": {
-  "#fceac0": 1,
-  "#fff": 5,
-  "#fff7ea": 1
+  "#fff": 5
  },
  "app/(dashboard)/dashboard/phone-setup/page.tsx": {
   "#fff": 3
@@ -149,7 +142,7 @@
  "app/(dashboard)/dashboard/quests/QuestManager.tsx": {
   "#25d366": 1,
   "#c0533e": 2,
-  "#fff": 38
+  "#fff": 17
  },
  "app/(dashboard)/dashboard/quests/contract/page.tsx": {
   "#1a1a2e": 1,
@@ -186,9 +179,6 @@
  },
  "app/(dashboard)/dashboard/scripts/category/[slug]/page.tsx": {
   "#fff": 2
- },
- "app/(dashboard)/dashboard/scripts/page.tsx": {
-  "#fff": 6
  },
  "app/(dashboard)/dashboard/secondary/page.tsx": {
   "#fff": 1
@@ -233,14 +223,9 @@
   "#fff": 8
  },
  "app/(marketing)/digi-squad/lesson/page.tsx": {
-  "#0d2b1a": 1,
-  "#1a4a2e": 1,
   "#fff": 3
  },
  "app/(marketing)/digi-squad/page.tsx": {
-  "#0d2b1a": 1,
-  "#0f3320": 1,
-  "#1a4a2e": 1,
   "#fff": 8
  },
  "app/(marketing)/digitalwellbeing/page.tsx": {
@@ -355,10 +340,6 @@
  "app/dev/device-time/page.tsx": {
   "#3b3f47": 1
  },
- "app/dev/digi-answer/page.tsx": {
-  "#1b2a4a": 1,
-  "#dce7fb": 1
- },
  "app/dev/drawn-sheets/page.tsx": {
   "#1a1a2e": 3,
   "#3b3f47": 1,
@@ -458,8 +439,6 @@
   "#fff": 1
  },
  "app/globals.css": {
-  "#1b2a4a": 1,
-  "#dce7fb": 1,
   "#e5484d": 1,
   "#f9f8f6": 1,
   "#fff": 9
@@ -530,17 +509,6 @@
  },
  "app/onboarding/page.tsx": {
   "#fff": 14
- },
- "app/page.tsx": {
-  "#22c55e": 1,
-  "#4a1723": 1,
-  "#571c2a": 1,
-  "#6b2333": 1,
-  "#edc35f": 1,
-  "#faedc2": 1,
-  "#fdf6de": 1,
-  "#fff": 24,
-  "#fffbee": 2
  },
  "app/print-free/[slug]/page.tsx": {
   "#1a1a2e": 1,
@@ -711,9 +679,7 @@
  },
  "components/daily/ConcernCheckIn.tsx": {
   "#1f7a54": 1,
-  "#dcd7cb": 1,
-  "#fef7e0": 1,
-  "#fff": 5
+  "#fff": 4
  },
  "components/daily/DayTickFlow.tsx": {
   "#fff": 6
@@ -778,12 +744,6 @@
  },
  "components/digi/DigiScriptNudge.tsx": {
   "#fff": 1
- },
- "components/digi/DigiStreakWidget.tsx": {
-  "#f6f5f1": 1,
-  "#fff6e4": 1,
-  "#fffdf7": 1,
-  "#ffffff": 1
  },
  "components/digi/DigiWelcomeSheet.tsx": {
   "#fff": 2
@@ -874,9 +834,7 @@
   "#3e1220": 1,
   "#4a1723": 1,
   "#571c2a": 1,
-  "#6b2333": 1,
-  "#fceac0": 1,
-  "#fff7ea": 1
+  "#6b2333": 1
  },
  "components/home/PhoneBridgeCard.tsx": {
   "#fff": 3
@@ -894,9 +852,7 @@
   "#fff": 1
  },
  "components/home/SchoolWindowCard.tsx": {
-  "#fceac0": 1,
-  "#fff": 2,
-  "#fff7ea": 1
+  "#fff": 2
  },
  "components/home/StickerNewsCard.tsx": {
   "#fff": 1
@@ -935,9 +891,6 @@
  "components/kid/HappyNewsBits.tsx": {
   "#fef7e0": 1,
   "#fff": 4
- },
- "components/kid/HomeworkHelp.tsx": {
-  "#fff": 2
  },
  "components/kid/KidAskBanner.tsx": {
   "#fff": 8
@@ -1205,18 +1158,6 @@
   "#fbeaea": 1,
   "#fff": 4
  },
- "components/marketing/AnnouncementBar.tsx": {
-  "#fff": 1
- },
- "components/marketing/BackToTop.tsx": {
-  "#fff": 1
- },
- "components/marketing/DigiGreeter.tsx": {
-  "#1a1a2e": 3,
-  "#c99a28": 1,
-  "#edc35f": 1,
-  "#fff": 2
- },
  "components/marketing/FaqAccordion.tsx": {
   "#fff": 1
  },
@@ -1225,16 +1166,6 @@
  },
  "components/marketing/PassportPages.tsx": {
   "#fff": 1
- },
- "components/marketing/PassportSection.tsx": {
-  "#4a1723": 1,
-  "#571c2a": 1,
-  "#6b2333": 1,
-  "#fff": 1,
-  "#fffbee": 1
- },
- "components/marketing/SeeInside.tsx": {
-  "#fff": 2
  },
  "components/notifications/NotificationCard.tsx": {
   "#b93b3f": 3,
@@ -1351,7 +1282,6 @@
  "components/pathway/SocialMediaReadiness.tsx": {
   "#ffe9b8": 2,
   "#fff": 1,
-  "#fff6e4": 1,
   "#fff8ec": 2
  },
  "components/pathway/SocialRoadNova.tsx": {
@@ -1612,7 +1542,7 @@
   "#7e5ab0": 1,
   "#c4477e": 1,
   "#c96c25": 1,
-  "#c99a28": 3,
+  "#c99a28": 2,
   "#ce7328": 1,
   "#dcebf7": 2,
   "#ddf0ee": 1,
@@ -1620,13 +1550,11 @@
   "#e9f3df": 1,
   "#eae1f6": 1,
   "#ece3f7": 1,
-  "#edc35f": 1,
   "#fbe0ec": 1,
   "#fbe4d0": 1,
   "#fbe7d8": 1,
   "#fbeed0": 1,
-  "#fdf3d8": 1,
-  "#fff": 8
+  "#fdf3d8": 1
  },
  "components/printables/drawn/BalanceWheelSheet.tsx": {
   "#fff": 6
@@ -1814,7 +1742,7 @@
  },
  "components/quests/QuestStatusBoard.tsx": {
   "#b93b3f": 1,
-  "#fff": 3
+  "#fff": 2
  },
  "components/quests/ScreenGateBanner.tsx": {
   "#fff": 4
@@ -1854,7 +1782,7 @@
   "#fff": 10
  },
  "components/school/SchoolCatch.tsx": {
-  "#fff": 2
+  "#fff": 1
  },
  "components/school/SchoolLetterbox.tsx": {
   "#fff": 2
@@ -1868,15 +1796,7 @@
   "#fff": 2
  },
  "components/scripts/RehearseWithDigi.tsx": {
-  "#1b2a4a": 3,
-  "#dce7fb": 2,
-  "#fcefd2": 1,
-  "#fff": 2,
-  "#fff9ec": 1
- },
- "components/scripts/ScriptDepth.tsx": {
-  "#1b2a4a": 1,
-  "#dce7fb": 1
+  "#fff": 2
  },
  "components/scripts/ScriptFinder.tsx": {
   "#fff": 4
@@ -2010,7 +1930,7 @@
  "schools/app/curriculum/page.tsx": {
   "#7a5a0e": 1,
   "#fbeec9": 1,
-  "#fff": 5
+  "#fff": 3
  },
  "schools/app/draw/DrawForm.tsx": {
   "#b42318": 1,
@@ -2031,13 +1951,7 @@
  "schools/app/hub/computing-mapping/page.tsx": {
   "#fff": 2
  },
- "schools/app/hub/cpd/page.tsx": {
-  "#fff": 1
- },
  "schools/app/hub/data-protection/page.tsx": {
-  "#fff": 1
- },
- "schools/app/hub/dsl/page.tsx": {
   "#fff": 1
  },
  "schools/app/hub/faq/page.tsx": {
@@ -2046,23 +1960,11 @@
  "schools/app/hub/induction/page.tsx": {
   "#fff": 1
  },
- "schools/app/hub/page.tsx": {
-  "#fff": 2
- },
- "schools/app/hub/parents/page.tsx": {
-  "#fff": 1
- },
  "schools/app/hub/passport/HubPassport.tsx": {
   "#fff": 2
  },
  "schools/app/hub/policy/page.tsx": {
   "#fff": 1
- },
- "schools/app/hub/rshe-mapping/RequirementList.tsx": {
-  "#fff": 2
- },
- "schools/app/hub/rshe-mapping/page.tsx": {
-  "#fff": 2
  },
  "schools/app/hub/tracker/HubTracker.tsx": {
   "#fff": 4
@@ -2089,14 +1991,14 @@
   "#fff": 3
  },
  "schools/app/lesson/[module]/run/page.tsx": {
-  "#fff": 2
+  "#fff": 1
  },
  "schools/app/page.tsx": {
   "#173c46": 2,
   "#1e4652": 2,
   "#211c10": 1,
   "#2b5665": 2,
-  "#fff": 19
+  "#fff": 15
  },
  "schools/app/philosophy/page.tsx": {
   "#fff": 2
@@ -2209,7 +2111,7 @@
   "#fff": 42
  },
  "shared/components/LessonPlayer.tsx": {
-  "#fff": 19,
+  "#fff": 18,
   "#fff6dd": 1
  },
  "shared/components/PassportPage.tsx": {

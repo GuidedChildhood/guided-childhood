@@ -38,7 +38,31 @@ For every prompt in `ai-prompts.json`:
 - Never scrape a search engine's result pages with a script or a headless
   browser. WebSearch, WebFetch of ordinary public pages and official APIs only.
 
-## 2. Read the visits
+- For `compare`, `trust` and `cost` prompts also record `right`, `wrong` or
+  `silent`: does the answer say what the page says (what we are, that we do not
+  block or monitor, the price on `/join`)? Quote any wrong line word for word.
+  A wrong price or "parental control app" outranks a miss in the three fixes.
+  No page names a competitor yet, so a `c1` miss is a gap to report, never a
+  reason to claim we beat anyone.
+
+## 2. Count where the brand appears
+
+Assistants name a brand more readily when other sites talk about it, so count
+that weekly. Search for "Guided Childhood" with each place in turn, open what
+you can, and add one row to `content/seo/brand-presence.md`:
+
+- **YouTube**: our own films, from the public feed
+  (`youtube.com/feeds/videos.xml?channel_id=UCEFWXNDtTTn9LEcDKSZwhFw`, newest 15
+  only), and films by anyone else that name us.
+- **Reddit and Mumsnet**, **LinkedIn**, **press and blogs**, **directories**
+  (Crunchbase, AlternativeTo and the like): pages by someone else that name us.
+
+Count distinct pages, never results. Ours and other people's are separate
+numbers, and only other people's is the score. Give the address of every page
+counted. "Guided childhood" as an ordinary phrase does not count. Where a site
+could not be read, write "not readable", never 0.
+
+## 3. Read the visits
 
 From PostHog (EU project 358356, query API, the key is injected by the proxy):
 
@@ -49,7 +73,7 @@ From PostHog (EU project 358356, query API, the key is injected by the proxy):
   check). This is the number that matters; visits that never reach the stage
   check are a page problem, not a search problem.
 
-## 3. Find the cause of each miss
+## 4. Find the cause of each miss
 
 A miss is a prompt where we are neither cited nor named. Trace it to one cause,
 in this order, and say which:
@@ -69,20 +93,23 @@ in this order, and say which:
    them, from the link target list.
 5. **The brand is unknown.** For brand prompts only: the engine cannot say
    what Guided Childhood is. Fix: entity work (consistent profiles, directory
-   listings, `sameAs` in the Organization data).
+   listings, `sameAs` in the Organization data), and the count in step 2.
 
-## 4. Return
+## 5. Return
 
 Return markdown for `content/seo/ai-visibility/<date>.md`, under 60 lines:
 
-- **The score.** Cited and named counts per kind (brand, answer, recommend),
-  out of the prompt count, with last week's beside it.
+- **The score.** Cited and named counts per kind (brand, answer, recommend,
+  compare, trust, cost), out of the prompt count, with last week's beside it.
+  Compare totals only across the same kinds: the last three began 28 December.
+- **Said about us.** Every wrong line from step 1, or "nothing wrong".
+- **Brand presence.** The new row for `brand-presence.md`, and what changed.
 - **Visits.** AI visits by source, search visits by engine, and how many of
   each reached the stage check, this week against last.
 - **Wins and losses.** Prompts that changed since last week, with the URL.
 - **Who is cited instead.** The five domains cited most often across misses.
   These are the link and mention targets.
-- **The three fixes, ranked.** Each with the cause from step 3, the file or
+- **The three fixes, ranked.** Each with the cause from step 4, the file or
   page, the proof path in the product, and the prompt it should win by next
   Monday. Owner `claude` for code and content, `justin` for outreach,
   profiles and anything that needs his name.

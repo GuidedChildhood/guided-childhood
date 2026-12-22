@@ -89,7 +89,7 @@ export default function LessonPage() {
 
   if (phase === 'done') {
     return (
-      <div style={{ minHeight: '100vh', background: 'linear-gradient(160deg, #0d2b1a 0%, #1a4a2e 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '32px 24px' }}>
+      <div style={{ minHeight: '100vh', background: 'var(--retro-green-dark)', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '32px 24px' }}>
         <div style={{ maxWidth: '540px', width: '100%', textAlign: 'center' }}>
 
           {/* Trophy */}

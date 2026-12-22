@@ -1,0 +1,213 @@
+{
+ "name": "yt-robux-v2",
+ "look": "flat",
+ "music": {
+  "file": "music-leberch.mp3",
+  "mediaStart": 150,
+  "lane": [
+   [
+    0,
+    0.18
+   ],
+   [
+    24.2,
+    0.18
+   ],
+   [
+    24.7,
+    0.26
+   ],
+   [
+    26.0,
+    0.26
+   ],
+   [
+    27.2,
+    0
+   ]
+  ]
+ },
+ "shots": [
+  {
+   "id": "hook",
+   "dur": 3.4,
+   "bg": "#EDC35F",
+   "fadeIn": 0,
+   "overlays": [
+    {
+     "kind": "band",
+     "text": "Robux. Every. Single. Day.",
+     "y": 330,
+     "t0": 0,
+     "align": "left",
+     "instant": true,
+     "size": 190
+    },
+    {
+     "kind": "band",
+     "text": "And some days you give in.",
+     "y": 1110,
+     "t0": 0.6,
+     "align": "left",
+     "size": 72
+    },
+    {
+     "kind": "eyebrow",
+     "text": "Example family. Real app screens.",
+     "y": 1440,
+     "t0": 0,
+     "instant": true,
+     "align": "left",
+     "size": 26
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-tap",
+     "at": 0.6,
+     "vol": 0.15
+    }
+   ]
+  },
+  {
+   "id": "cost",
+   "dur": 5.6,
+   "bg": "#F9F8F6",
+   "dark": false,
+   "fadeIn": 0.12,
+   "overlays": [
+    {
+     "kind": "science",
+     "y": 400,
+     "t0": 0.05,
+     "eyebrow": "What that teaches",
+     "claim": "If the answer changes with your mood, asking again is always worth a try.",
+     "cite": ""
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.05,
+     "vol": 0.22
+    }
+   ]
+  },
+  {
+   "id": "deal",
+   "dur": 5.6,
+   "src": "stills/robux-reply-full.png",
+   "srcH": 1500,
+   "cropTop": 465,
+   "clipH": 725,
+   "bg": "#FFFFFF",
+   "fadeIn": 0.12,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.75,
+     "fx": 200,
+     "fy": 130,
+     "py": 760
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "caption",
+     "text": "One amount. One *day*.",
+     "y": 1385,
+     "t0": 0.4,
+     "bare": true
+    }
+   ]
+  },
+  {
+   "id": "say",
+   "dur": 6.2,
+   "src": "stills/deck-9651-say.png",
+   "srcH": 1000,
+   "fadeIn": 0.12,
+   "cam": [
+    {
+     "t": 0,
+     "S": 2.75,
+     "fx": 195,
+     "fy": 690,
+     "py": 760
+    }
+   ],
+   "inScreen": [
+    {
+     "cls": "underline",
+     "x": 59,
+     "y": 738,
+     "w": 268,
+     "h": 3,
+     "t0": 1.0,
+     "t1": 6.2
+    },
+    {
+     "cls": "underline",
+     "x": 59,
+     "y": 762,
+     "w": 90,
+     "h": 3,
+     "t0": 1.4,
+     "t1": 6.2
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "veil",
+     "h": 300,
+     "t0": 0
+    },
+    {
+     "kind": "caption",
+     "text": "When it's gone, it's *gone*.",
+     "y": 1385,
+     "t0": 0.9
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-whoosh",
+     "at": 0,
+     "vol": 0.16
+    }
+   ]
+  },
+  {
+   "id": "gain",
+   "dur": 6.4,
+   "bg": "#2E2818",
+   "dark": true,
+   "fadeIn": 0.12,
+   "overlays": [
+    {
+     "kind": "science",
+     "y": 400,
+     "t0": 0.05,
+     "eyebrow": "What you get",
+     "claim": "She asks. You both already know the answer.",
+     "cite": ""
+    },
+    {
+     "kind": "caption",
+     "text": "What stage is your child? *guidedchildhood.com*",
+     "y": 1240,
+     "t0": 3.4,
+     "pace": 0.05,
+     "bare": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.05,
+     "vol": 0.22
+    }
+   ]
+  }
+ ]
+}

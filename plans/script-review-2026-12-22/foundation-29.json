@@ -1,0 +1,266 @@
+{
+  "fixes": [
+    {
+      "id": "f9a5829d-9e2e-4395-aa5e-0e586f6e3b19",
+      "sort_order": 3004,
+      "title": "Scared of the dark",
+      "score": 5,
+      "field": "say_this",
+      "problem": "It tells a frightened four year old that their brain is looking for danger, which can sound like there is some. The naming idea is good and why_it_works depends on it, so it stays in gentler words. The child also gets something to do and a time you will be back.",
+      "before": "Your brain is doing the thing brains do at night, looking for danger. Nothing is here. I have checked and I am nearby.",
+      "after": "The dark can feel scary, because your brain works extra hard to look after you at night. I am close by. Let us take three slow breaths together, and then I will pop back in five minutes.",
+      "source": "Seattle Children's nighttime fears guide suggests slow breathing and a brief first check at five minutes. It also says checking closets is reasonable, so checking the room is not wrong: https://www.seattlechildrens.org/pe/sleep-medicine/nighttime-fears/",
+      "sensitive": false
+    },
+    {
+      "id": "8d7259d7-6bd5-48d7-8bcd-ff288e39ab84",
+      "sort_order": 3010,
+      "title": "Accidents after being dry",
+      "score": 5,
+      "field": "check_back",
+      "problem": "New wetting in a child who was dry, together with unusual thirst, can be a sign of type 1 diabetes, and Diabetes UK says to contact the GP straight away. This text puts it in the same sentence as waiting a few weeks, says only book the GP, and leaves out tiredness and weight loss.",
+      "before": "If it is still happening after a few weeks, or there is any pain, blood or unusual thirst, book the GP. Some regressions are medical and no amount of patience fixes those.",
+      "after": "Do not wait if they are also very thirsty, unusually tired, losing weight or weeing much more than usual. Ring the GP today and ask for a finger prick test for diabetes, or call 111 if the surgery is closed. If they are getting worse, go to A&E. If there is pain or blood, ring the GP today too. If it is only the accidents and they carry on for a few weeks, book the GP then.",
+      "source": "Diabetes UK, the 4 Ts, opened and checked: https://www.diabetes.org.uk/the4ts NHS bedwetting page names diabetes as a possible cause: https://www.nhs.uk/conditions/bedwetting/ The same day advice for pain and blood is cautious and was not found on those pages. A clinician should sign this off.",
+      "sensitive": true
+    },
+    {
+      "id": "cd43854f-95c2-4646-8667-4dc8f10362a3",
+      "sort_order": 3013,
+      "title": "They told a lie",
+      "score": 6,
+      "field": "why_it_works",
+      "problem": "The approach is good but the wording overclaims. Nothing shows this is the only thing that produces an honest child, or that questioning teaches a child to lie better.",
+      "before": "Most lying at this age is wish thinking or fear of your reaction rather than deception. Interrogation teaches a child to lie better, because it demonstrates that being caught is dangerous. Making honesty the safer option is the only thing that produces an honest child, and it costs you the satisfaction of the confrontation.",
+      "after": "A lot of lying at this age is wishing it had gone differently, or worry about what you will do. In one study of children aged 4 to 8, telling them they would feel good about being honest worked better when they were not expecting to be punished. So taking some of the worry out of the moment gives the truth more room. You can still wipe up the mess together once you both know what happened.",
+      "source": "Talwar, Arruda and Yachison 2015, 372 children aged 4 to 8, abstract read in full: https://pubmed.ncbi.nlm.nih.gov/25447716/ The punishment result was found for one kind of appeal to honesty, so the wording is kept to that.",
+      "sensitive": false
+    },
+    {
+      "id": "1aadd70d-9655-4fba-b613-3af25fb8cb88",
+      "sort_order": 3014,
+      "title": "They will not share",
+      "score": 5,
+      "field": "tonight",
+      "problem": "It contradicts the script. The line to say lets the child finish and choose to hand it over, then tonight tells the parent to let a timer end the turn.",
+      "before": "Try it once with a timer nobody controls, so it is the clock ending the turn and not you.",
+      "after": "Practise it at home with one of their toys. You ask for a turn, they say, 'I am not finished yet,' and you wait where they can see you. When they hand it over, say, 'You chose to give me a turn. Thank you.'",
+      "source": "The reason for this change is consistency inside the script. Loosely related: Chernyak and Kushnir 2013, children aged 3 to 5 who chose to give up something they valued shared more later than children told to. It used stickers and puppets, not turn taking: https://www.psychologicalscience.org/news/releases/giving-preschoolers-choice-increases-sharing-behavior.html",
+      "sensitive": false
+    },
+    {
+      "id": "b370118b-0ae3-4c49-bcb7-8f03fb3b772d",
+      "sort_order": 3015,
+      "title": "A new baby and the jealousy",
+      "score": 6,
+      "field": "if_they_push_back",
+      "problem": "The situation says the older child has turned on the baby, but no field gives the parent words for a hit, a pinch or a shove.",
+      "before": "If they say they hate the baby, do not correct it. Say, 'Right now you do. That is allowed. You are still allowed to love them later.' Corrected feelings go underground.",
+      "after": "If they say they hate the baby, do not correct it. Say, 'Right now you do. That is allowed. You are still allowed to love them later.' If they go to hit or pinch, put yourself between them and say, 'You can be cross. I will not let you hurt the baby. Come and be cross with me.' Stay close until it passes, and for now do not leave the two of them alone together.",
+      "source": "",
+      "sensitive": true
+    },
+    {
+      "id": "36ad9642-e6a7-40d9-b1a1-2641e630b183",
+      "sort_order": 3016,
+      "title": "Starting school",
+      "score": 6,
+      "field": "say_this",
+      "problem": "I will be here every day is a promise many working parents cannot keep, because of after school club, a grandparent or a childminder. It gets easier is a promised outcome.",
+      "before": "School uses up all your energy right now. You are not doing it wrong. It gets easier and I will be here every day when you come out.",
+      "after": "School is a lot when it is new, and you look worn out. You are not doing it wrong. Here is your snack. Tomorrow at breakfast I will tell you who is picking you up.",
+      "source": "",
+      "sensitive": false
+    },
+    {
+      "id": "5b0cedcd-cc62-4f80-9c59-957b92d58ca6",
+      "sort_order": 3019,
+      "title": "Private parts and body rules",
+      "score": 4,
+      "field": "say_this",
+      "problem": "No grown up should ever ask to see or touch is not true for a child who still needs help washing or sees a doctor. It also leaves out other children, being asked to look at someone else, and secrets. The NSPCC guide covers all four. The for_your_child note repeats the same rule and must be corrected at the same time.",
+      "before": "These parts are private. They have proper names. No grown up should ever ask to see or touch them, and if anyone does, you tell me and you will never be in trouble.",
+      "after": "The parts under your pants are private, and they have proper names. Nobody should ask to see them or touch them, or ask you to look at theirs. That means grown ups and children. Sometimes a doctor, or someone helping you wash, might need to, and they should tell you why and ask you first. If anything feels wrong, or someone says to keep it secret, tell me. You will never be in trouble.",
+      "source": "NSPCC PANTS parents guide, opened and checked: https://www.nspcc.org.uk/globalassets/documents/advice-and-info/pants/pants-2018/pants-parents-guide-online.pdf A safeguarding lead must sign this off.",
+      "sensitive": true
+    },
+    {
+      "id": "5b0cedcd-cc62-4f80-9c59-957b92d58ca6",
+      "sort_order": 3019,
+      "title": "Private parts and body rules",
+      "score": 4,
+      "field": "why_it_works",
+      "problem": "It says fear of blame is the single most common reason disclosure is delayed. The reviews list several barriers and the summaries checked do not rank one first. It also calls the conversation protective, which is a claim we avoid.",
+      "before": "Correct anatomical language and an explicit never in trouble clause are both associated with children being able to disclose. Nicknames and embarrassment make a child unable to describe what happened, and the fear of being blamed is the single most common reason disclosure is delayed. This conversation is protective and it is ordinary. It should sound ordinary.",
+      "after": "Proper names give a child words that any grown up will understand if they ever need to explain something. When researchers look at why children stay quiet about abuse, they find worries like these: feeling it was their fault, not being believed, and what might happen next. Children are more likely to tell when someone asks them. So say early, and more than once, that they will never be in trouble. It is an ordinary conversation, and it should sound like one.",
+      "source": "Summaries of two reviews, opened and checked: Lemaigre, Taylor and Gittoes 2017 https://www.judcom.nsw.gov.au/publications/benchbks/sexual_assault/abstract_lemaigre-barriers_facilitators_disclosure.html and Morrison, Bruce and Wilson 2018 https://www.judcom.nsw.gov.au/publications/benchbks/sexual_assault/abstract_morrison-childrens_disclosure_sexual_abuse_review.html",
+      "sensitive": true
+    },
+    {
+      "id": "f173fa56-b175-4b61-90c5-7bea68567ef3",
+      "sort_order": 9501,
+      "title": "They will not get up in the morning",
+      "score": 6,
+      "field": "tonight",
+      "problem": "It asks a worn out family for several changes at once, and says one early night usually repairs the whole rhythm, which is a promise with nothing behind it.",
+      "before": "Fix the night, not the morning. Tell them the plan this afternoon while everyone is calm, never at bedtime: screens off thirty minutes earlier than usual, wind down starts straight after dinner, and tomorrow morning gets ten extra minutes of buffer. One calm early night usually repairs the whole rhythm.",
+      "after": "Work on tonight, not the morning. At tea, while everyone is calm, say, 'Tonight the telly goes off after this one, and then it is bath, a story and an early bed.' Aim for screens off about an hour before sleep. If that is too much today, just get the telly off a bit sooner than last night.",
+      "source": "The hour before sleep was a sensible rule of thumb in the 2019 Royal College of Paediatrics and Child Health parent sheet, opened and checked: https://www.justonenorfolk.nhs.uk/media/q3mntxp4/rcpch_screen_time_parent_fact_sheet_-_final.pdf The college has since archived that guide, so do not present it as its current advice.",
+      "sensitive": false
+    },
+    {
+      "id": "954358c1-8839-45f6-a4b9-86552de2b786",
+      "sort_order": 9504,
+      "title": "Sibling fight over the device",
+      "score": 5,
+      "field": "if_they_push_back",
+      "problem": "The field is empty. Asking who was mid turn will bring two shouts of me, and the parent has no next line.",
+      "before": "",
+      "after": "If they both shout 'Me!', do not try to work out who is right. Say, 'I did not see, so we start again. Heads or tails for who goes first, and you both get ten minutes.' If the one waiting cries, sit with them and say, 'Waiting is hard. You are next. Shall we watch the timer together?'",
+      "source": "",
+      "sensitive": false
+    },
+    {
+      "id": "954358c1-8839-45f6-a4b9-86552de2b786",
+      "sort_order": 9504,
+      "title": "Sibling fight over the device",
+      "score": 5,
+      "field": "check_back",
+      "problem": "The field is empty, so the parent has no way to tell whether the turn rule is helping.",
+      "before": "",
+      "after": "In a week, notice whether they reach for the timer before they shout for you. If they do, say, 'You two sorted that out yourselves.' If the same row keeps coming, ask them both when they are calm, 'What would make turns feel fair?' and try one of their ideas.",
+      "source": "",
+      "sensitive": false
+    },
+    {
+      "id": "0e7ff85d-da8a-45c5-9273-56acfa7dac06",
+      "sort_order": 9630,
+      "title": "They launched a rocket and built it onto their planet",
+      "score": 4,
+      "field": "not_this",
+      "problem": "The words to avoid, a reply and a note about the product run together, so a parent cannot tell which part to leave out.",
+      "before": "That is not a real rocket. Of course it is not. Everything on the planet is built from something they did.",
+      "after": "That is not a real rocket, it is only a box.",
+      "source": "",
+      "sensitive": false
+    },
+    {
+      "id": "187c50fc-2cef-4fe6-a20d-36c42562f63c",
+      "sort_order": 9633,
+      "title": "Five minutes of stretching, with the ring to prove it",
+      "score": 4,
+      "field": "if_they_push_back",
+      "problem": "A child says their legs hurt and the parent is told to call it a good sign. That teaches a child not to mention pain. They will thank you tomorrow is also a promise.",
+      "before": "My legs hurt. That is your legs telling you they did something. They will thank you tomorrow.",
+      "after": "If they say, 'My legs hurt,' say, 'Thank you for telling me. Let us stop and have a look. Show me where.' A stretch should feel like a gentle pull, not a pain. If it still hurts after a rest, leave the stretching for today. If it carries on, or they are limping, speak to your GP.",
+      "source": "No study is claimed. A clinician should check the last two sentences.",
+      "sensitive": true
+    },
+    {
+      "id": "187c50fc-2cef-4fe6-a20d-36c42562f63c",
+      "sort_order": 9633,
+      "title": "Five minutes of stretching, with the ring to prove it",
+      "score": 4,
+      "field": "why_it_works",
+      "problem": "The first sentence is hard to follow, and it states as fact that five minutes of stretching builds a sense that screens switch off. No study is given for that.",
+      "before": "A child who feels time pass in their body is building the sense that screens are so good at switching off. Naming the feeling makes it a thing they own.",
+      "after": "Five minutes is hard to picture when you are small. Watching the ring fill while they stretch gives them something to remember next time you say five minutes. Asking which bit they felt most shows you are interested in what they did, as well as pleased they finished.",
+      "source": "",
+      "sensitive": false
+    },
+    {
+      "id": "a6524eec-f061-4d8d-9c5a-3f43307488fd",
+      "sort_order": 9634,
+      "title": "Helping hands, and a robot helper",
+      "score": 5,
+      "field": "say_this",
+      "problem": "The script says being noticed is what counts, then has the parent ask, Did anyone notice? That invites a sad no and hands the noticing back to the child.",
+      "before": "What made you pick that one? Did anyone notice?",
+      "after": "I noticed you did that job and nobody asked you to. It really helped me. What made you pick that one?",
+      "source": "",
+      "sensitive": false
+    },
+    {
+      "id": "c6510bcb-5ffa-4bb2-a80d-d0116e6c6be6",
+      "sort_order": 9650,
+      "title": "The two minute warning is making it worse",
+      "score": 8,
+      "field": "why_it_works",
+      "problem": "A strong script with one evidence slip. The study had 55 families in all, but 27 were interviewed and a different 28 kept the two week diary that recorded how endings went. A link in a small diary study is not proof of cause. Bereaved is too heavy a word for a tablet.",
+      "before": "The countdown feels like fairness, and for a four year old it is a slow burning threat with a parent attached to it. Researchers who studied 55 families of under sixes found that endings set by the technology, the episode finishing or the device timing itself out, went more smoothly than endings called by a parent, and endings with a spoken two minute warning were followed by more upset, not less. The child was not being defiant. A warning from you makes you the thing that ends the fun; an episode ending is just the world.\n\nSo the move is to hand the ending to the content. Pick programmes with a clear finish, set the device to stop itself where you can, and agree the stopping point before it starts, when they are calm enough to agree to anything. Then let them press the button. A child who ends it is competent; a child who has it ended on them is bereaved.\n\nThis is the first version of a rule that will follow them all the way to the console at ten and the phone at eleven: stop at the real finishing line, agreed in advance, never a clock time that lands in the middle of something.",
+      "after": "A countdown feels fair to you. To a four year old it can sound like something nice is about to be taken away, and you are the one taking it. In one small study, 28 families with children aged 1 to 5 kept a diary of screen endings for two weeks. Endings went more easily when the programme reached a natural stop or the device itself cut out, and a two minute warning was followed by more upset, not less. It is one small study, so treat it as something worth trying.\n\nSo the move is to hand the ending to the programme. Pick ones with a clear finish, turn off autoplay, and agree the stopping point before it starts, while they are calm. Then let them press the button. It is easier to end something yourself than to have it ended for you.\n\nThe same idea can grow with them, to the console and then the phone: agree the stopping point first, and make it a real finishing line, not a time that lands in the middle of something.",
+      "source": "Hiniker and colleagues, CHI 2016, University of Washington summary, opened and checked: https://www.washington.edu/news/2016/05/05/two-minute-warnings-make-kids-screen-time-tantrums-worse/",
+      "sensitive": false
+    },
+    {
+      "id": "295b8d1a-3458-46c0-856c-07a2509299b1",
+      "sort_order": 9660,
+      "title": "Bored is where it starts",
+      "score": 4,
+      "field": "why_it_works",
+      "problem": "The seven experiments were about grown people skipping between and within online videos, not small children, and the script does not say so. The three minutes are real, and almost every child finds something within a few minutes, have no source at all. The last line promises how a child will be at fifteen.",
+      "before": "Boredom is not the problem, it is the doorway, and the screen is what stops a child walking through it. Seven experiments with more than a thousand people found that skipping and switching to escape boredom made people more bored and less satisfied, not less. A child who is handed the tablet at the first whine learns that bored is unbearable, and the next whine comes sooner.\n\nThe three minutes are real. Almost every child who is left with nothing, kindly and calmly, finds something within a few minutes, and the finding is the skill. What breaks it is the parent filling the gap, with a screen or with themselves. So the move is to name the boredom out loud as ordinary, put a time on your own unavailability so it is not a rejection, and leave a hint in the room: the paper chart they made, a box, a window.\n\nThis is the first version of a rule that follows them to sixteen: the thing after the screen is theirs to find. A child who can be bored at five can be alone with their thoughts at fifteen.",
+      "after": "If the tablet comes back at the first whine, whining is what a child learns to try next time. Leaving a small gap, kindly, gives them a chance to come up with something themselves, and that takes practice.\n\nWe do not know of a study that says how long it takes a small child, so do not watch the clock. Some find something quickly and some need a hand to start. There is a hint from research with adults and university students: skipping around online videos to escape boredom tended to leave them more bored. That was not a study of four year olds, so take it as a clue.\n\nSo say that being bored is ordinary, tell them how long you will be busy so it does not feel like a no to them, and leave a hint in the room: the chart they made, a box, some crayons. If they are really stuck, start something with them for a minute and then go back to what you were doing.",
+      "source": "Tam and Inzlicht 2024, seven experiments, 1,223 participants, checked in search extracts of the paper and press release: https://www.apa.org/news/press/releases/2024/08/online-videos-boredom The full paper was not read.",
+      "sensitive": false
+    },
+    {
+      "id": "295b8d1a-3458-46c0-856c-07a2509299b1",
+      "sort_order": 9660,
+      "title": "Bored is where it starts",
+      "score": 4,
+      "field": "say_this",
+      "problem": "It promises about three minutes of boredom and then something will happen. If nothing does, the parent has broken their word. It is also a lot of words for a whining four year old.",
+      "before": "Bored is fine. Bored is the bit before you think of something. I am going to be in here for twenty minutes, and you are going to be bored for about three of them, and then something will happen. Your chart is on the fridge if your brain wants a hint.",
+      "after": "Bored is the bit before you think of something. I am cooking until the timer goes, and then I will come and find you. Your chart is on the fridge if you want an idea.",
+      "source": "",
+      "sensitive": false
+    },
+    {
+      "id": "c3d693b2-2bd0-48f1-8099-3365fa0faaac",
+      "sort_order": 9670,
+      "title": "The first twenty minutes home",
+      "score": 5,
+      "field": "why_it_works",
+      "problem": "Two evidence claims do not hold. The Children's Commissioner survey asked 8 to 17 year olds about stress in general, homework and exams came top, and the page says nothing about the edges of the school day or pick up. The university summary of the diary study does not say that endings agreed beforehand went best.",
+      "before": "A child who has held it together all day in a room of thirty lets go with the one person it is safe to let go with. The meltdown at the gate is a sign of trust, and it is one of the most common things parents describe about primary pick up. The hour after school is also when most children have not eaten for three or four hours, and hunger and tiredness look exactly like defiance.\n\nSo the move is to take the two biggest loads off before asking anything: food in the hand, and no questions. Children told us themselves, in the Children's Commissioner's survey of nearly two thousand, that the shouting and the rush are what they mind most about the school day edges. The question about their day will get a better answer at tea, when it is specific: who did you sit with at lunch, what was the worst bit.\n\nThis is also the moment the screen gets asked for, and in the one diary study of how screen time ends, the endings that went best were the ones agreed before the screen went on. If it goes on, say when it ends first.",
+      "after": "A child who has held it together all day in a busy classroom often lets go with the person they trust most. Falling apart at the gate does not mean you have done something wrong. Lunch was a few hours ago too, and hunger and tiredness can look a lot like defiance.\n\nSo take two loads off before asking anything: food in the hand, and no questions. There is nothing magic about twenty minutes, it is just easy to remember. Ask about their day at tea, and make it small: who did you sit with at lunch, what was the worst bit.\n\nThis is also when the screen gets asked for. In one small diary study of families with children aged 1 to 5, endings were easier when they were part of a routine, or when the programme itself finished. So if it goes on, say first what the ending will be, and pick something that has one.",
+      "source": "Hiniker and colleagues, CHI 2016, University of Washington summary, opened and checked: https://www.washington.edu/news/2016/05/05/two-minute-warnings-make-kids-screen-time-tantrums-worse/ Children's Commissioner survey, opened and checked: https://www.childrenscommissioner.gov.uk/blog/children-and-stress-whats-worrying-them-most/",
+      "sensitive": false
+    }
+  ],
+  "stars": [
+    {
+      "id": "16318ed4-a5cd-4288-b4d2-811d4333f499",
+      "sort_order": 3012,
+      "title": "After you lost your temper",
+      "score": 9,
+      "killer_line": "I shouted and that was not okay. It was not your fault.",
+      "why_wow": "Plenty of parents know the sick feeling after shouting. There is no but in it, a child of four can take it in, and it can be said tonight. It films easily: a quiet child, and a parent sitting down on the floor beside them."
+    },
+    {
+      "id": "89350c94-be91-4733-a6ba-ae59691edcd4",
+      "sort_order": 3017,
+      "title": "Reading is a battle",
+      "score": 9,
+      "killer_line": "We are going to read for five minutes and then we are going to stop, whatever happens.",
+      "why_wow": "It turns the reading book standoff round, because the parent is the one promising to stop. It costs a timer and five minutes, and the change shows on screen: the timer goes mid sentence, the book shuts, and the child looks up surprised."
+    },
+    {
+      "id": "42045026-4a78-4c22-a955-1d205b00d818",
+      "sort_order": 3020,
+      "title": "If you get lost",
+      "score": 8,
+      "killer_line": "If you cannot find me, stay exactly where you are and look for a grown up with a name badge, or another grown up with children.",
+      "why_wow": "It swaps do not talk to strangers for a plan a small child can repeat back, and it can be practised in the next shop by pointing out who counts as a helper. It is not about screens, so it suits a trust building film more than a sign up film."
+    },
+    {
+      "id": "c6510bcb-5ffa-4bb2-a80d-d0116e6c6be6",
+      "sort_order": 9650,
+      "title": "The two minute warning is making it worse",
+      "score": 8,
+      "killer_line": "When this episode finishes, the tablet finishes too.",
+      "why_wow": "It questions advice many parents have been given, with a real but small study behind it, and it is the star closest to what we offer. The change is easy to see: no countdown, the credits roll, and the child presses the button. Use it only after the evidence wording is corrected, and say one small study."
+    }
+  ]
+}
