@@ -279,3 +279,10 @@ Justin asked to record every comment and reply to learn from and build posts fro
 - A second panel of twelve chose "Ten seconds" as the design for the script service, in five pull requests: `plans/2026-12-22-script-service-plan.md`.
 - First one: a typed worry about blackmail, grooming or naked pictures in the Right Now box went to the model with no route to help. It now gets the fixed DiGi steps and UK routes before any model, and the same five guides open from a link on the sheet.
 - Reminders skip scripts about self harm, image abuse and a death unless a parent has told us, and reminders and first week emails only link to words that parent can open.
+## 22 December 2026: 130 script edits live, 97 wait for a specialist
+
+- All 343 scripts were read by nine reviewers and every edit challenged by nine sceptics. Average 6.3 out of 10, scored on the weakest part.
+- Justin approved the 130 everyday edits (107 scripts). Migration 436 is applied, checked word for word.
+- 97 edits (69 scripts) on abuse, self harm, health, consent or the law need a named clinician or safeguarding lead first: `plans/script-review-2026-12-22/for-specialists.md`.
+- A shared child note carried a test child's name. It is gone, and the generator is now told never to use one.
+- Found on the way: no script has an embedding, so nothing can match scripts by meaning yet.
