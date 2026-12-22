@@ -56,6 +56,7 @@
     "worry-guard": "node scripts/check-new-worry.mjs",
     "muted-guard": "node scripts/check-muted-contrast.mjs",
     "hex-guard": "node scripts/check-hex-ratchet.mjs",
+    "setup-tutorials": "node --disable-warning=ExperimentalWarning --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs scripts/setup-tutorial-films.mjs",
     "design-tells": "node scripts/check-design-tells.mjs",
     "design-tells-test": "node --test scripts/design-tells.test.mjs",
     "booklet-level-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test schools/lib/booklet-level.test.ts",
