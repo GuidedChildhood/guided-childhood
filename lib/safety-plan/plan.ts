@@ -14,6 +14,8 @@
 // NEVER A SCORE. There is no percentage, no total out of anything and no
 // colour that means bad. What is not done yet is simply not listed as done.
 
+import type { AppStatus } from '@/lib/apps-in-use/apps-in-use'
+
 export interface PlanDevice {
   id: string
   label: string
@@ -35,6 +37,8 @@ export interface PlanInput {
   /** Accounts and the broadband, walked without a screen in the house. */
   accounts: { key: string; name: string; status: 'done' | 'agreed' | null }[]
   apps: { slug: string; name: string; checkedAt: string }[]
+  /** The apps the parent told us the child uses. Absent before migration 443. */
+  appsInUse?: AppStatus[]
   scripts: { title: string; usedAt: string }[]
   lessons: { done: number; total: number; nextTitle: string | null; href: string; recent: string[] }
   agreement: { exists: boolean; signed: boolean }
@@ -104,12 +108,33 @@ export function nextStep(p: PlanInput): NextStep {
     }
   }
 
+  // An app only makes a next step when there is a setting to put in place. One
+  // the maker says is for older children is a talk, and stays in its own list.
+  const app = p.appsInUse?.find(a => ['new_age', 'update', 'half', 'todo'].includes(a.state))
+  if (app) {
+    return {
+      title: app.state === 'half' ? `Finish setting up ${app.name}` : app.state === 'todo' ? `Set up ${app.name} with ${who}` : `Go through ${app.name} again`,
+      why: app.state === 'half' ? `You are ${app.done} of ${app.total} steps in. It picks up where you left off.` : `${app.note}.`,
+      href: app.href,
+      cta: app.cta,
+    }
+  }
+
   if (!p.agreement.exists) {
     return {
       title: `Write your family agreement with ${who}`,
       why: 'The settings hold the line; the agreement is the line you chose together.',
       href: '/dashboard/agreement',
       cta: 'Start the agreement',
+    }
+  }
+
+  if (p.appsInUse?.length === 0) {
+    return {
+      title: `Tell DiGi which apps ${who} uses`,
+      why: 'Tap the ones you know about, and the right settings for their age come up one at a time.',
+      href: withQ('/dashboard/apps'),
+      cta: 'Pick the apps',
     }
   }
 
@@ -141,7 +166,7 @@ export function nextStep(p: PlanInput): NextStep {
 
 /** Nothing anywhere yet: the page shows one first step and nothing else. */
 export function isEmptyPlan(p: PlanInput): boolean {
-  return p.devices.length === 0 && p.accounts.length === 0 && p.apps.length === 0 &&
+  return p.devices.length === 0 && p.accounts.length === 0 && p.apps.length === 0 && !p.appsInUse?.length &&
     p.scripts.length === 0 && p.lessons.done === 0 && !p.agreement.exists && p.stamped.length === 0
 }
 

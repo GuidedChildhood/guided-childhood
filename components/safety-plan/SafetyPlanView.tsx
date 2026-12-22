@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { walkKeyFor } from '@/lib/apps-in-use/apps-in-use'
 import { nextStep, isEmptyPlan, stageStates, STAGE_PAGES, type PlanInput } from '@/lib/safety-plan/plan'
 
 // The family online safety plan, one page per child (DiGi feature E).
@@ -43,6 +44,10 @@ export default function SafetyPlanView({ plan, print = false }: Props) {
   }
 
   const states = stageStates(plan)
+  // An app the parent told us about has its own list below, so its walk is not
+  // shown a second time among the accounts.
+  const inUse = plan.appsInUse ?? []
+  const accounts = plan.accounts.filter(a => !inUse.some(u => walkKeyFor(u.slug) === a.key))
   return (
     <section>
       <Header who={who} print={print} q={q} />
@@ -96,7 +101,7 @@ export default function SafetyPlanView({ plan, print = false }: Props) {
       </Section>
 
       <Section title="Screens and accounts" print={print}>
-        {plan.devices.length + plan.accounts.length === 0 ? (
+        {plan.devices.length + accounts.length === 0 ? (
           <Quiet print={print} text="The screens you add will show here, with their settings." href={withChild('/dashboard/devices', plan.childId)} cta="Add a screen" />
         ) : (
           <ul style={LIST}>
@@ -107,13 +112,31 @@ export default function SafetyPlanView({ plan, print = false }: Props) {
                 href={!print && d.walkKey && !d.status ? `/dashboard/devices/setup/${d.walkKey}?device=${d.id}${plan.childId ? `&child=${plan.childId}` : ''}` : undefined}
                 cta={d.walkDone > 0 ? 'Carry on' : 'Set it up'} />
             ))}
-            {plan.accounts.map(a => (
+            {accounts.map(a => (
               <Item key={a.key} title={a.name} print={print} done={Boolean(a.status)}
                 note={a.status === 'done' ? 'Settings in place' : a.status === 'agreed' ? 'Agreed together' : 'Started'} />
             ))}
           </ul>
         )}
       </Section>
+
+      {plan.appsInUse && (
+        <Section title={who === 'Your child' ? 'Apps they use' : `Apps ${who} uses`} print={print}>
+          {inUse.length === 0 ? (
+            <Quiet print={print} text="Tap the apps you know about, and the settings for their age come up one at a time." href={withChild('/dashboard/apps', plan.childId)} cta="Pick the apps" />
+          ) : (
+            <>
+              <ul style={LIST}>
+                {inUse.map(a => {
+                  const settled = a.state === 'set' || a.state === 'agreed'
+                  return <Item key={a.slug} title={a.name} note={a.note} done={settled} print={print} href={print || settled ? undefined : a.href} cta={a.cta} />
+                })}
+              </ul>
+              {!print && <Link href={withChild('/dashboard/apps', plan.childId)} style={{ fontWeight: 800, color: 'var(--ink)', minHeight: 44, display: 'inline-flex', alignItems: 'center' }}>Add or change apps</Link>}
+            </>
+          )}
+        </Section>
+      )}
 
       <Section title="Apps checked before download" print={print}>
         {plan.apps.length === 0 ? (

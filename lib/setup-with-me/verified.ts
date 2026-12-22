@@ -123,27 +123,30 @@ const iphoneSteps: SetupStep[] = [
   },
 ]
 
+// Every Android step was read again on 22 December 2026, before its film.
+const ANDROID_READ = '2026-12-22'
+
 const androidSteps: SetupStep[] = [
   {
     id: 'and_add_child', first: true, bands: ['4-7', '8-10'],
     title: 'Create their Google Account in Family Link',
     path: ['Family Link', 'Add child'],
     detail: 'In the Family Link app on your phone, select your child\'s profile at the top left, tap Add child and follow the steps. Controls are added for children under 13.',
-    sourceUrl: 'https://support.google.com/families/answer/7103338?hl=en-GB', checked: C,
+    sourceUrl: 'https://support.google.com/families/answer/7103338?hl=en-GB', checked: ANDROID_READ,
   },
   {
     id: 'and_supervise', first: true, bands: ['11-13', '13-15', '16+'],
     title: 'Supervise the account they already have',
     path: ['Settings', 'Google', 'All services', 'Parental controls', 'Let\'s do this'],
     detail: 'On their Android phone, with them beside you, because they need to agree. Then choose the account to supervise.',
-    sourceUrl: 'https://support.google.com/families/answer/9055704?hl=en-GB', checked: C,
+    sourceUrl: 'https://support.google.com/families/answer/9055704?hl=en-GB', checked: ANDROID_READ,
   },
   {
     id: 'and_daily',
     title: 'Set a daily limit',
     path: ['Family Link', 'Screen time', 'Time limits', 'Daily limit', 'Weekly schedule'],
     detail: 'Select your child first. Turn on Daily limit, pick a day and enter the time, matched to what you have agreed.',
-    sourceUrl: 'https://support.google.com/families/answer/7103340?hl=en-GB', checked: C,
+    sourceUrl: 'https://support.google.com/families/answer/7103340?hl=en-GB', checked: ANDROID_READ,
   },
   {
     id: 'and_downtime',
@@ -151,7 +154,7 @@ const androidSteps: SetupStep[] = [
     path: ['Family Link', 'Screen time', 'Schedules', 'Downtime'],
     detail: 'Turn on Downtime, then use Weekly schedule to set when it starts and ends. School time works the same way.',
     agreement: 'bedtime',
-    sourceUrl: 'https://support.google.com/families/answer/15938652?hl=en-GB', checked: C,
+    sourceUrl: 'https://support.google.com/families/answer/15938652?hl=en-GB', checked: ANDROID_READ,
   },
   {
     id: 'and_app_limits',
@@ -159,14 +162,14 @@ const androidSteps: SetupStep[] = [
     path: ['Family Link', 'Screen time', 'Time limits', 'App limits'],
     detail: 'Pick any app to block it, give it its own time, or leave it unlimited. A good one to do together.',
     bands: ['4-7', '8-10', '11-13', '13-15'],
-    sourceUrl: 'https://support.google.com/families/answer/7103028?hl=en-GB', checked: C,
+    sourceUrl: 'https://support.google.com/families/answer/7103028?hl=en-GB', checked: ANDROID_READ,
   },
   {
     id: 'and_play_ratings',
     title: 'Set Google Play age ratings',
     path: ['Family Link', 'Controls', 'Google Play'],
     detail: 'For apps and games, films and TV, choose the highest rating you are happy with.',
-    sourceUrl: 'https://support.google.com/families/answer/1075738?hl=en-GB', checked: C,
+    sourceUrl: 'https://support.google.com/families/answer/1075738?hl=en-GB', checked: ANDROID_READ,
   },
   {
     id: 'and_approvals',
@@ -175,7 +178,7 @@ const androidSteps: SetupStep[] = [
     detail: 'Under Purchases & download approvals, All content means they ask before every download, free ones included. Paid content only is the looser step.',
     byBand: { '4-7': 'For a child this age, All content.', '8-10': 'For a child this age, All content.' },
     agreement: 'spending',
-    sourceUrl: 'https://support.google.com/families/answer/7039872?hl=en-GB', checked: C,
+    sourceUrl: 'https://support.google.com/families/answer/7039872?hl=en-GB', checked: ANDROID_READ,
   },
   {
     id: 'and_chrome',
@@ -183,14 +186,14 @@ const androidSteps: SetupStep[] = [
     path: ['Family Link', 'Controls', 'Google Chrome and Web'],
     detail: 'Try to block explicit sites suits most children. Only allow approved sites is the tighter one for younger children.',
     byBand: { '4-7': 'For a child this age, Only allow approved sites.' },
-    sourceUrl: 'https://support.google.com/families/answer/7087030?hl=en-GB', checked: C,
+    sourceUrl: 'https://support.google.com/families/answer/7087030?hl=en-GB', checked: ANDROID_READ,
   },
   {
     id: 'and_safesearch',
     title: 'Check SafeSearch is on',
     path: ['Family Link', 'Controls', 'Google Search'],
     detail: 'Keep SafeSearch on Filter. It is on and locked by default for supervised accounts, so this is a check, not a change.',
-    sourceUrl: 'https://support.google.com/families/answer/7086922?hl=en-GB', checked: C,
+    sourceUrl: 'https://support.google.com/families/answer/7086922?hl=en-GB', checked: ANDROID_READ,
   },
 ]
 

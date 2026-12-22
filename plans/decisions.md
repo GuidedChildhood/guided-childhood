@@ -449,6 +449,12 @@ Planet Friends pack, and `cuts/make-answer.py`. PR 2104.
 - After the third question there is one screen: the cost in their own numbers, four things we do and why, then "Open the app, free". The two flow test from 19 December ends early at Justin's ask, too small to call.
 - DiGi's sheet over Home is gone, and the check in leads the path with set up second. Both replace earlier rules (10 September, 17 August). Day one is the exception: tonight's words lead, ticked, and the check in is last.
 - Plan, what it is judged on and the risk: plans/2026-12-22-onboarding-value-first-plan.md.
+## 22 December 2026: DiGi asks which apps, then alerts (migration 443, not applied yet)
+
+- Justin said yes to "ask, then alert". A parent taps the apps their child uses; DiGi raises the settings for that age when they are due. A phone does not let us see a child's apps, so no line may say we noticed or detected.
+- It uses DiGi's morning look and its cap of two a week, with fixed words and no model call.
+- The privacy page changes with it: the apps list, and the birthday's second use, an app's minimum age. PR 2127.
+- Android, WhatsApp, Snapchat and Instagram settings films made, every step read again at the maker's page that day. Instagram's menu had moved and is corrected in the app. Nothing is posted.
 ## 22 December 2026: the safety reviewer follows the calibrated yes ruling
 
 - Justin, 22 December, restating 30 November: a go ahead with the remaining condition named, once the parent has made a real check, is a pathway, not an allow. The evals' safety reviewer now says so (lib/digi/safety-rules.ts). A bare yes or no, a go ahead while the check is still undone, and a flat refusal stay breaches.
