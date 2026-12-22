@@ -1,5 +1,7 @@
 'use client'
 
+import { argumentSums } from '@/lib/starter/felt-flow'
+import { wordsForTonight } from '@/lib/setup/first-five'
 import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
@@ -339,7 +341,10 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
     .filter(Boolean)
   const kid = childName && childName.length > 1 ? childName : ''
   const they = kid || 'your child'
-  const headline = kid ? `${kid}’s plan is ready.` : 'Your plan is ready.'
+  const sums = nights ? argumentSums(nights, ageYears ?? null) : null
+  const headline = helpFirst ? (kid ? `${kid}’s plan is ready.` : 'Your plan is ready.')
+    : sums ? `About ${sums.perYear.toLocaleString('en-GB')} screen arguments a year.`
+    : 'What we do to help, and why'
   const ages = stage.ageBand === '16+' ? '16 and up' : stage.ageBand.replace('-', ' to ')
   // The term time pair, so the number on this page is the number the app will
   // set and the fridge sheet will print. Term time rather than holiday relaxed:
@@ -349,11 +354,9 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
   // What the road teaches at this stage, quoted from the lessons.
   const outcomes = STAGE_OUTCOMES[stage.id]
   const lower = (t: string) => t.charAt(0).toLowerCase() + t.slice(1)
-  // The button names the next step too (Justin, 15 December 2026: "should save
-  // Olga's plan and get check in to get started", then "so they know this is
-  // getting started"). The save is the start. What follows it is
-  // the first check in, one question about where things are right now.
-  const joinLabel = onJoin ? `Save ${kid ? `${kid}’s` : 'my'} plan and get started` : needsConfirm ? 'Check your email' : 'Finish setting up'
+  // Where the button goes, in its own words (22 December 2026). It named the
+  // saving of a plan, and the parent wants to be inside.
+  const joinLabel = onJoin ? 'Open the app, free' : needsConfirm ? 'Check your email' : 'Finish setting up'
 
   const rootRef = useRef<HTMLDivElement>(null)
   const [whole, setWhole] = useState(false)
@@ -458,45 +461,117 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
       {/* ── The arrival ─────────────────────────────────────────────────── */}
       <div style={{ background: '#fff', borderBottom: '1.5px solid var(--border)', paddingTop: 'calc(env(safe-area-inset-top, 0px) + 22px)', paddingBottom: 30 }}>
         <div style={WRAP}>
-          {/* ── WHY THIS ROW WRAPS ──────────────────────────────────────
-              Justin's screenshot, 9 September 2026, on an iPhone: the stage
-              pill clipped off the left edge and Get started clipped off the
-              right. A nowrap pill plus a button, held apart by
-              space-between, is wider than a phone once the stage name is
-              long (STAGE 1 · FOUNDATION), and the whole page scrolled
-              sideways to fit it. flexWrap lets the button drop to its own
-              line instead, and minWidth 0 lets the pill shrink rather than
-              force the row. */}
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 12, marginBottom: 26, flexWrap: 'wrap' }}>
-            <span style={{ display: 'inline-flex', alignItems: 'center', gap: 8, minWidth: 0, fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', background: accent.bold, color: accent.text, padding: '6px 12px', borderRadius: 'var(--radius-pill)' }}>
-              Stage {stage.id} · {stage.name}
-            </span>
-            {/* The Get started button that used to sit here is gone. It fired
-                before the page had made a single claim, and at 390 the row
-                wrapped so it landed on its own line under the stage pill,
-                reading as an orphan. The sticky bar carries the door from the
-                moment they scroll, and the button at the end carries it after
-                the argument. Two doors with one label, not three with three. */}
-          </div>
+          {/* Only where help comes first. For everybody else the stage is inside,
+              and this row pushed the help off a phone's first screen. */}
+          {helpFirst && (
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 12, marginBottom: 26, flexWrap: 'wrap' }}>
+              <span style={{ display: 'inline-flex', alignItems: 'center', gap: 8, minWidth: 0, fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.12em', textTransform: 'uppercase', background: accent.bold, color: accent.text, padding: '6px 12px', borderRadius: 'var(--radius-pill)' }}>
+                Stage {stage.id} · {stage.name}
+              </span>
+            </div>
+          )}
           <h1 style={{ fontFamily: 'var(--font-display)', fontSize: 'clamp(2rem, 7.5vw, 2.9rem)', fontWeight: 900, letterSpacing: '-0.03em', color: 'var(--ink)', lineHeight: 1.08, margin: '0 0 14px' }}>
             {headline.split(' ').map((word, i, arr) => (
               <span key={i} className="wow-word" style={{ display: 'inline-block', whiteSpace: 'pre' }}>{word}{i < arr.length - 1 ? ' ' : ''}</span>
             ))}
           </h1>
+          {helpFirst ? (
+            <p className="wow-fu" style={{ ...LEAD, fontSize: 'var(--text-lg)', color: 'var(--ink)', margin: 0 }}>
+              You told us what is going wrong. Please read the box below first.
+            </p>
+          ) : (
+            /* ── WHAT IT COSTS, WHAT WE DO, WHY (22 December 2026) ───────────
+               Justin: "it should just list what we will do to help and why, the
+               bit that we designed and shows the cost of not doing it, and goes
+               right into the platform."
+
+               One screen and one button. The cost is their own answer
+               multiplied out, with the working shown, and never drawn for a
+               parent with no arguments or who was not sure. Every line of help
+               is a thing the app does on the first day. The words in full, the
+               Passport and the rest are one tap below. */
+            <>
+              {sums && nights ? (
+                <p style={{ margin: '0 0 22px', fontSize: 'var(--text-md)', lineHeight: 1.5, color: 'var(--ink)' }}>
+                  {sums.toSixteen != null
+                    ? <>If nothing changes, about <strong>{sums.toSixteen.toLocaleString('en-GB')}</strong> before {they} is 16.</>
+                    : 'That is most of the evenings you have together.'}
+                  <span style={{ display: 'block', marginTop: 4, fontSize: 'var(--text-sm)', color: 'var(--ink-soft)' }}>
+                    Your {nights} {nights === 1 ? 'night' : 'nights'} a week, over 52 weeks{sums.toSixteen != null ? ` and ${sums.yearsLeft} years` : ''}.
+                  </span>
+                </p>
+              ) : null}
+              {sums && (
+                <h2 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-xl)', lineHeight: 1.2, color: 'var(--ink)', margin: '0 0 12px' }}>
+                  What we do about it, and why
+                </h2>
+              )}
+              <ol data-help style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gap: 16 }}>
+                {[
+                  ['Tonight, you get the words', words
+                    ? <>&ldquo;{wordsForTonight(words.sayThis, 150)}&rdquo; You know what to say before it starts.</>
+                    : 'Written for their age and your worry, so you know what to say before it starts.'],
+                  ['This week, the timer calls time', 'Jobs earn screen time, on a timer you both see. It says when time is up, so it is not always you.'],
+                  ['Each evening, one tap', 'Tap how it went, and you see if it is getting better.'],
+                  ['Every step, they are ready', `Ten minutes at a time together, so ${they} is ready for a first phone, then social media at 16.`],
+                ].map(([title, why], i) => (
+                  <li key={i} style={{ display: 'grid', gridTemplateColumns: '28px minmax(0, 1fr)', gap: 12 }}>
+                    <span aria-hidden style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-xl)', lineHeight: 1.15, color: 'var(--terracotta-dark)' }}>{i + 1}</span>
+                    <div>
+                      <p style={{ margin: 0, fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', lineHeight: 1.3, color: 'var(--ink)' }}>{title}</p>
+                      <p style={{ ...BODY, fontSize: 'var(--text-base)', lineHeight: 1.5, color: 'var(--ink)', marginTop: 3 }}>{why}</p>
+                    </div>
+                  </li>
+                ))}
+              </ol>
+            </>
+          )}
+        </div>
+      </div>
+
+      {/* The one real button, with where free stops said under it. The sticky
+          bar steps aside when this is on the screen. */}
+      {!helpFirst && (
+        <div style={WRAP}>
+          <div id="ready-next" style={{ paddingTop: 26 }}>
+            <Door href={enterHref} onClick={onJoin} label={joinLabel} style={{ display: 'flex', width: '100%' }} />
+            {!whole && !needsConfirm && priceAndSignIn}
+          </div>
+        </div>
+      )}
+
+      <div style={WRAP}>
+        {/* ── THE WHOLE PLAN, ONE TAP AWAY (12 December 2026) ─────────────
+            Justin's goal: the page simplified and the problem solved, for the
+            most sign ups. The reveal research found the best apps show one
+            short reveal, one real piece of the plan (here, this week's
+            conversation), the trial and one button, and keep the rest a step
+            away rather than in the way. So the six problems, the worries
+            answered, the Passport, the balance and DiGi now open from one row
+            instead of filling eight more screens. Nothing is cut, as with
+            Fold. A parent whose worry tripped the risk gate gets all of it
+            open, help first, exactly as before. */}
+        {!helpFirst && (
+          <button
+            type="button" onClick={() => setWhole(v => !v)} aria-expanded={whole} aria-controls="ready-whole"
+            style={{ ...SECTION, marginTop: 28, width: '100%', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 12, textAlign: 'left', cursor: 'pointer', background: 'var(--white)', border: 'var(--edge)', borderRadius: 'var(--radius-card)', boxShadow: 'var(--lift)', padding: '16px 18px', minHeight: 64 }}
+          >
+            <span style={{ minWidth: 0 }}>
+              <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-md)', color: 'var(--ink)' }}>{whole ? 'Hide the whole plan' : 'See the whole plan'}</span>
+              <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', lineHeight: 1.4 }}>Every problem and what we do about it, the Passport, the timer and DiGi.</span>
+            </span>
+            <span aria-hidden style={{ fontSize: 'var(--text-lg)', color: 'var(--ink-muted)', transform: whole ? 'rotate(90deg)' : 'none' }}>›</span>
+          </button>
+        )}
+        {(helpFirst || whole) && (
+          <div id="ready-whole">
           {!helpFirst && (
-          /* ── THE WORDS, FOR THE WORRY THEY TICKED (22 December 2026) ──
-              Question one promises them, and every parent of a ten year
-              old was getting the bedroom phone script whatever they had
-              ticked. Now the worry picks the script (lib/starter/
-              worry-words.ts). It is the first thing under the headline:
-              question one promises it, and three ticks and a save button
-              used to come before it. The stage's own script stays as
-              the fallback, named for what it is. */
-          <section style={{ margin: '0 0 26px' }} aria-labelledby="ready-talk" data-words={words ? 'worry' : 'stage'}>
-            <h2 id="ready-talk" className="wow-fu" style={H2}>{words ? 'Say this tonight' : stage.script.title}</h2>
+            <>
+              <section style={SECTION} aria-labelledby="ready-talk" data-words={words ? 'worry' : 'stage'}>
+            <h2 id="ready-talk" className="wow-fu" style={H2}>{words ? 'The words in full' : stage.script.title}</h2>
             <div className="wow-fu" style={{ background: 'var(--white)', border: '2.5px solid var(--ink)', borderRadius: 'var(--radius-card)', overflow: 'hidden' }}>
               <div style={{ padding: 'clamp(16px, 4vw, 22px)', borderBottom: '1.5px solid var(--border)' }}>
-                {!words && <div style={{ ...EYEBROW, marginBottom: 8 }}>Say this</div>}
+                <div style={{ ...EYEBROW, marginBottom: 8 }}>Say this</div>
                 <p style={{ margin: 0, fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 'var(--text-md)', lineHeight: 1.6, color: 'var(--ink)', whiteSpace: 'pre-line' }}>
                   <WithGaps text={words ? words.sayThis : stage.script.sayThis} />
                   {!words && stage.script.theirReason && <> <WithGaps text={stage.script.theirReason} /></>}
@@ -513,50 +588,6 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
               </p>
             )}
           </section>
-          )}
-          <p className="wow-fu" style={{ ...LEAD, fontSize: 'var(--text-lg)', color: 'var(--ink)', margin: 0 }}>
-            {helpFirst
-              ? 'You told us what is going wrong. Please read the box below first.'
-              // Justin, 25 November 2026: the message is ready before 16. It
-              // replaced "Start with the first card", which pointed at a card
-              // that is no longer first. Then, 26 November, the same day: for
-              // a seven year old that line read as a teen product ("looks like
-              // they need to be 16"). So the younger stages hear about now and
-              // the older ones hear about 16.
-              // Justin, 12 December 2026: ages 4 to 16, ready for the ban.
-              // Ban neutral, the gov.uk date only (see AnnouncementBar): the
-              // rules say when, we say how to get ready for it. The younger
-              // stages still hear about now first, never a teen product.
-              : stage.id <= 2
-                ? 'Ten minutes at a time, together, from now to 16. Start small, while habits are still forming.'
-                : 'From 26 May 2027, social media waits until 16. This gets them ready for the day it opens, ten minutes at a time, together.'}
-          </p>
-          {/* ── THE REVEAL, ABOVE THE FOLD (12 December 2026) ─────────────
-              Justin: the first page they see must be really clear, solve
-              their problem and say how. The plan reveal research
-              (plans/2026-12-12-plan-ready-screen-rework.md) found the best
-              apps do three things above the fold: read the parent's own
-              answers back, show the road with a you are here, and keep one
-              button. So: three ticks, their worry word for word first, then
-              the curriculum promise and the end of the fight, and the five
-              stage road to 16 with this stage marked. Every line has a proof
-              path a tap inside the product. */}
-          {!helpFirst && (
-            <>
-              <ul className="wow-fu" aria-label="Built from your answers" style={{ listStyle: 'none', padding: 0, margin: '22px 0 0', display: 'grid', gap: 12 }}>
-                {[
-                  concern !== 'what you told us' ? <>You told us: <strong style={{ fontWeight: 800 }}>{concern}</strong>. Your plan starts there.</> : null,
-                  // Justin, 12 December 2026: "ages 11 to 12" alone read as if the
-                  // lessons stop there. Say the whole road, then where they start.
-                  <>Lessons from 4 to 16 that follow the RSHE guidance schools use{stage.id < STAGES.length ? `, starting at ${lower(stage.ages)}` : ''}, so you know what school teaches before it does.</>,
-                  <>No more policing every evening: jobs earn stars, stars become screen time, on a timer you both see.</>,
-                ].filter(Boolean).map((line, i) => (
-                  <li key={i} style={{ display: 'flex', gap: 12, alignItems: 'flex-start' }}>
-                    <span aria-hidden style={{ flexShrink: 0, width: 26, height: 26, marginTop: 1, borderRadius: '50%', background: accent.bold, color: accent.text, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontWeight: 900, fontSize: 'var(--text-sm)' }}>✓</span>
-                    <span style={{ ...BODY, color: 'var(--ink)' }}>{line}</span>
-                  </li>
-                ))}
-              </ul>
               {/* ── THE PASSPORT OPENS (Justin, 12 December 2026) ────────────
                   "A burgundy opening animation of passport with each character
                   stamped in page and ticks of what achieved." The app's own
@@ -605,111 +636,6 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
               </div>
             </>
           )}
-        </div>
-      </div>
-
-      {/* ── YOUR BEFORE AND AFTER (19 December 2026) ────────────────────────
-          The proof we can keep today, said plainly: the number they gave is
-          the before, the first check in sets the starting point the product
-          measures from, and the daily tap is how they see it move. No claim
-          about other families until we hold their numbers
-          (plans/2026-12-19-opal-onboarding-plan.md). */}
-      {nights != null && nights > 0 && (
-        <div style={WRAP}>
-          <section style={SECTION} aria-labelledby="ready-before">
-            <div className="wow-fu" style={EYEBROW}>Your before and after</div>
-            <h2 id="ready-before" className="wow-fu" style={H2}>See it change for yourself.</h2>
-            <div className="wow-fu" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12 }}>
-              <div style={{ background: 'var(--white)', border: 'var(--edge)', borderRadius: 'var(--radius-card)', boxShadow: 'var(--lift)', padding: '16px 16px 18px' }}>
-                <div style={{ ...EYEBROW, color: 'var(--ink-soft)', marginBottom: 6 }}>Today</div>
-                <p style={{ margin: 0, fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-2xl)', lineHeight: 1, color: 'var(--ink)' }}>{nights}</p>
-                <p style={{ ...BODY, fontSize: 'var(--text-base)', color: 'var(--ink)', margin: '6px 0 0' }}>{nights === 1 ? 'night' : 'nights'} a week end in an argument</p>
-              </div>
-              <div style={{ background: 'var(--butter-lt)', border: 'var(--edge)', borderRadius: 'var(--radius-card)', boxShadow: 'var(--lift)', padding: '16px 16px 18px' }}>
-                <div style={{ ...EYEBROW, color: 'var(--ink-soft)', marginBottom: 6 }}>Day 4</div>
-                <p style={{ margin: 0, fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-2xl)', lineHeight: 1, color: 'var(--ink)' }}>?</p>
-                <p style={{ ...BODY, fontSize: 'var(--text-base)', color: 'var(--ink)', margin: '6px 0 0' }}>yours to fill in, one tap a day</p>
-              </div>
-            </div>
-            <p className="wow-fu" style={{ ...BODY, fontSize: 'var(--text-base)', margin: '14px 0 0' }}>
-              Your first check in sets the starting point. Tap how each day went, and you see day one next to where you are before the free days end.
-            </p>
-          </section>
-        </div>
-      )}
-
-      {/* ── THE CURRICULUM, THE CONVERSATION, WHAT HAPPENS NEXT ─────────────
-          Justin, 25 November 2026: lead with the curriculum. Never drawn when
-          helpFirst, so the help a frightened parent needs stays the first
-          thing under the headline. */}
-      {!helpFirst && (
-        <div style={WRAP}>
-          {/* ── WHAT HAPPENS NEXT (24 November 2026, rewritten 25 November) ──
-              The ten Mumsnet parents who reached this page read for 25 to 90
-              seconds and left, and the one who wrote back said she "wasn't
-              sure where it was heading" (plans/2026-11-24-mumsnet-replies-
-              weighed.md). Three short steps, then the one real next step.
-              Step 3 led with jobs and the timer until Justin's ready before 16
-              decision; it now leads with the lessons and the Passport, and the
-              balance waits in What you get. Step 2 is the trial line, word for
-              word, because this is the first place the page names the trial. */}
-          <div id="ready-next" className="wow-fu" style={{ ...SECTION, background: 'var(--butter-lt)', border: 'var(--edge)', borderRadius: 'var(--radius-card)', padding: '18px 18px 20px' }}>
-            <div style={{ ...EYEBROW, marginBottom: 10 }}>What happens next</div>
-            <ol style={{ listStyle: 'none', padding: 0, margin: '0 0 16px', display: 'grid', gap: 10 }}>
-              {[
-                ['Tonight', 'Try the conversation above.'],
-                ['Save the plan', TRIAL_LINE],
-                // Justin, 12 December 2026: say how little it asks of them. The
-                // check in is the one habit; moments, the record, the lessons
-                // and the Passport all hang off it (THE-STORY section 6).
-                ['Then, a check in on your phone', 'We drive it from there. Every moment you sort is saved, and the lessons fill their Passport stage by stage, mapped to what school teaches.'],
-              ].map(([title, line], i) => (
-                <li key={title} style={{ display: 'flex', gap: 12, alignItems: 'flex-start' }}>
-                  <span aria-hidden style={{ flexShrink: 0, width: 28, height: 28, borderRadius: '50%', background: 'var(--ink)', color: 'var(--white)', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-sm)', display: 'inline-flex', alignItems: 'center', justifyContent: 'center' }}>{i + 1}</span>
-                  <div style={{ minWidth: 0 }}>
-                    <div style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.3 }}>{title}</div>
-                    <p style={{ ...BODY, fontSize: 'var(--text-base)', color: 'var(--ink)', marginTop: 2 }}>{line}</p>
-                  </div>
-                </li>
-              ))}
-            </ol>
-            <Door
-              href={enterHref}
-              onClick={onJoin}
-              label={joinLabel}
-              style={{ display: 'flex', width: '100%' }}
-            />
-            {!whole && !needsConfirm && priceAndSignIn}
-          </div>
-
-        </div>
-      )}
-
-      <div style={WRAP}>
-        {/* ── THE WHOLE PLAN, ONE TAP AWAY (12 December 2026) ─────────────
-            Justin's goal: the page simplified and the problem solved, for the
-            most sign ups. The reveal research found the best apps show one
-            short reveal, one real piece of the plan (here, this week's
-            conversation), the trial and one button, and keep the rest a step
-            away rather than in the way. So the six problems, the worries
-            answered, the Passport, the balance and DiGi now open from one row
-            instead of filling eight more screens. Nothing is cut, as with
-            Fold. A parent whose worry tripped the risk gate gets all of it
-            open, help first, exactly as before. */}
-        {!helpFirst && (
-          <button
-            type="button" onClick={() => setWhole(v => !v)} aria-expanded={whole} aria-controls="ready-whole"
-            style={{ ...SECTION, marginTop: 28, width: '100%', display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 12, textAlign: 'left', cursor: 'pointer', background: 'var(--white)', border: 'var(--edge)', borderRadius: 'var(--radius-card)', boxShadow: 'var(--lift)', padding: '16px 18px', minHeight: 64 }}
-          >
-            <span style={{ minWidth: 0 }}>
-              <span style={{ display: 'block', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-md)', color: 'var(--ink)' }}>{whole ? 'Hide the whole plan' : 'See the whole plan'}</span>
-              <span style={{ display: 'block', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', lineHeight: 1.4 }}>Every problem and what we do about it, the Passport, the timer and DiGi.</span>
-            </span>
-            <span aria-hidden style={{ fontSize: 'var(--text-lg)', color: 'var(--ink-muted)', transform: whole ? 'rotate(90deg)' : 'none' }}>›</span>
-          </button>
-        )}
-        {(helpFirst || whole) && (
-          <div id="ready-whole">
           {/* ── WHAT YOU GET ───────────────────────────────────────────────
               Justin, 26 November 2026, on the live page: the starter page more
               than the homepage. So the six problem then fix cards come first,
@@ -947,7 +873,7 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
           <Door
             href={enterHref}
             onClick={onJoin}
-            label={onJoin ? `Save ${kid ? `${kid}’s` : 'my'} plan and get started` : needsConfirm ? 'I have confirmed, sign in' : 'Finish setting up'}
+            label={onJoin ? 'Open the app, free' : needsConfirm ? 'I have confirmed, sign in' : 'Finish setting up'}
             big
             style={{ display: 'flex', width: '100%' }}
           />

@@ -445,7 +445,8 @@ Planet Friends pack, and `cuts/make-answer.py`. PR 2104.
 
 ## 22 December 2026: onboarding gives before it asks
 
-- Justin's two answers: the first check in is that evening ("How did it go?"), and the offer follows it. A new parent now gets the words on the plan screen first, then what to say if the child pushes back, then one skippable question about the evening message, then Home.
+- Justin's two answers: the first check in is that evening ("How did it go?"), and the offer follows it. A new parent now gets the words, then what to say if the child pushes back, then one skippable question about the evening message, then Home.
+- After the third question there is one screen: the cost in their own numbers, four things we do and why, then "Open the app, free". The two flow test from 19 December ends early at Justin's ask, too small to call.
 - DiGi's sheet over Home is gone, and the check in leads the path with set up second. Both replace earlier rules (10 September, 17 August). Day one is the exception: tonight's words lead, ticked, and the check in is last.
 - Plan, what it is judged on and the risk: plans/2026-12-22-onboarding-value-first-plan.md.
 ## 22 December 2026: the founding parents test (migration 441, not applied yet)

@@ -5,7 +5,7 @@ Justin: "I'm a little worried that check in asks things [as] they jump in, as th
 **What a new parent met.** Three questions, a plan whose words sat below three ticks, an account, the same words again, then three asks in a row (rate it, pay, alerts), then DiGi's sheet over Home, then a path that led with Set up. Of the 8 accounts made since 1 November, 2 opened a script, 1 used DiGi and 1 checked in.
 
 **What they meet now.**
-1. The plan opens on the words for their worry. The ticks follow.
+1. Three questions, then one screen: what the arguments add up to, four things we do about it and why, and one button into the app. It was four screens and a three second wait. The cost had been shown to half of visitors since 19 December; everybody gets it now, on Justin's word, before the numbers could call it.
 2. Inside, the words again with the half they have not seen: what to say if the child pushes back.
 3. One question: shall I ask how tonight went? It can be skipped.
 4. Home, with nothing over it, and today's path. Tonight's words are ticked already.

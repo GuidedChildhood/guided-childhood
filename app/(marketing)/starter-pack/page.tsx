@@ -1,5 +1,4 @@
 'use client'
-import { pickFlow, argumentSums } from '@/lib/starter/felt-flow'
 import { useState, useEffect, useRef, type ReactNode, type CSSProperties } from 'react'
 import Link from 'next/link'
 import dynamic from 'next/dynamic'
@@ -29,7 +28,6 @@ import WhatWeAreNot from '@/components/marketing/WhatWeAreNot'
 import { WORRIES, CATCH_ALL_ID, challengeFor, toWorryIds, worryLabel } from '@/lib/onboarding/worries'
 import {
   FEELING_OPTIONS,
-  TIME_COMMITMENT_OPTIONS,
   getStageFromAgeBand,
   type AgeBand,
   type ChallengeId,
@@ -54,7 +52,7 @@ import {
 // Calm Sleep, Brilliant and Life Reset all do it this way: the questions, then
 // the personalised result, then the account framed as the thing that saves it.
 // See plans/2026-09-10-starter-account-last.md for the numbers.
-type Step = 'intro' | 'q1' | 'q2' | 'q4' | 'nights' | 'news' | 'cost' | 'reassure' | 'result' | 'account'
+type Step = 'intro' | 'q1' | 'q2' | 'nights' | 'result' | 'account'
 
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June',
   'July', 'August', 'September', 'October', 'November', 'December'] as const
@@ -79,16 +77,6 @@ const STAGE_ACCENT: Record<number, { bold: string; text: string }> = {
   5: { bold: 'var(--stage-5-bold)', text: 'var(--stage-5-text)' },
 }
 
-// The felt cost screens share one eyebrow and one button (19 December 2026).
-const feltEyebrow: React.CSSProperties = {
-  fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700,
-  letterSpacing: '0.16em', textTransform: 'uppercase', color: 'var(--ink-muted)', marginBottom: 12,
-}
-const feltButton: React.CSSProperties = {
-  width: '100%', padding: '16px 22px', borderRadius: 'var(--radius-btn)', border: 'none', cursor: 'pointer',
-  background: 'var(--terracotta)', color: 'var(--ink)', boxShadow: '0 5px 0 var(--terracotta-dark)',
-  fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-base)',
-}
 
 export default function StarterPackPage() {
   // QUESTION ONE FIRST, FOR EVERYONE NEW (26 November 2026). Duolingo, Vevo and
@@ -272,7 +260,7 @@ export default function StarterPackPage() {
   useEffect(() => {
     if (new URLSearchParams(window.location.search).get('finish') === '1') return
     if (!restored) return
-    stepHeld.current = startNeedsTap.current && (step === 'q2' || step === 'q4' || step === 'nights')
+    stepHeld.current = startNeedsTap.current && (step === 'q2' || step === 'nights')
     if (stepHeld.current) return
     track('stage_check_step', { step })
   }, [step, restored])
@@ -466,8 +454,11 @@ export default function StarterPackPage() {
         // exists (details, q3, email). Those resume at the first question
         // rather than at a blank page, and their answers are still restored
         // above, so nobody who was mid quiz when this shipped loses anything.
-        const LIVE: Step[] = ['intro', 'q1', 'q2', 'q4', 'nights']
-        if (parsed.step && (LIVE as string[]).includes(parsed.step)) setStep(parsed.step as Step)
+        const LIVE: Step[] = ['intro', 'q1', 'q2', 'nights']
+        // q4 asked how much time they had. A run saved on it picks up at the
+        // question that took its place.
+        if ((parsed.step as string) === 'q4') setStep('nights')
+        else if (parsed.step && (LIVE as string[]).includes(parsed.step)) setStep(parsed.step as Step)
         else if (parsed.step) setStep('q1')
       }
       // A saved email plus a completed answer set means they have finished the
@@ -520,8 +511,8 @@ export default function StarterPackPage() {
           // two would ask it again (22 December 2026). In December about 28 of
           // 32 visits from app pages reached question two and some 18 stopped
           // there. Straight to question three, which says what they picked and
-          // lets them change it. pickFlow, not `flow`, which is not set yet.
-          if (hand.tapped) setStep(pickFlow(window.location.search) === 'felt' ? 'nights' : 'q4')
+          // lets them change it.
+          if (hand.tapped) setStep('nights')
           else setStep('q2')
         }
       }
@@ -533,7 +524,7 @@ export default function StarterPackPage() {
   // an accidental close does not throw away answers already given.
   // Only while on a question: see the note on the restore above.
   useEffect(() => {
-    if (!restored || (step !== 'q1' && step !== 'q2' && step !== 'q4' && step !== 'nights')) return
+    if (!restored || (step !== 'q1' && step !== 'q2' && step !== 'nights')) return
     try {
       localStorage.setItem('gc_starter_progress', JSON.stringify({ step, ageBand, ageYears, dobMonth, dobYear, picks, worryOther, feeling, timeCommitment }))
     } catch {}
@@ -599,7 +590,7 @@ export default function StarterPackPage() {
     }).catch(() => {})
   }
   useEffect(() => {
-    if ((step !== 'q2' && step !== 'q4' && step !== 'nights') || startNeedsTap.current) return
+    if ((step !== 'q2' && step !== 'nights') || startNeedsTap.current) return
     countStart()
   }, [step])
   const tappedOnQ2 = () => {
@@ -647,18 +638,13 @@ export default function StarterPackPage() {
   // at once and the beat that shows real work happening was gone. The reveal is
   // a timer now, which reduced motion does not touch: each line still arrives
   // in turn, and only the small slide up is dropped for those phones.
-  const [built, setBuilt] = useState(0)
-  // ── THE FELT COST FLOW (19 December 2026, lib/starter/felt-flow.ts) ─────────
-  // Which flow this visit gets is decided after mount, so the server render
-  // and the first paint agree. nights is the one new answer: how many nights a
-  // week a screen ends in an argument, null until asked or when not sure.
   // The words for the worry they put first (lib/starter/worry-words.ts), asked
   // for as soon as there is an age and a worry, so they are here before the
   // result is. Keyed, so a changed answer never shows the last one's words.
   const [words, setWords] = useState<{ key: string; title: string; sayThis: string; notThis: string } | null>(null)
   const firstPick = picks[0]
   const stageNo = stage?.id
-  const wantWords = step === 'q4' || step === 'nights' || step === 'reassure' || step === 'result'
+  const wantWords = step === 'nights' || step === 'result'
   useEffect(() => {
     if (!wantWords || !firstPick || !stageNo || firstPick === CATCH_ALL_ID) return
     let on = true
@@ -668,11 +654,9 @@ export default function StarterPackPage() {
       .catch(() => { /* the stage's own script shows instead */ })
     return () => { on = false }
   }, [wantWords, firstPick, stageNo])
-  const [flow, setFlow] = useState<'felt' | 'classic'>('classic')
+  // How many nights a week a screen ends in an argument. Null until asked, or
+  // when they are not sure.
   const [nights, setNights] = useState<number | null>(null)
-  useEffect(() => { setFlow(pickFlow(window.location.search)) }, [])
-  // The question after the worries: nights in the felt flow, time in the old.
-  const afterWorries: Step = flow === 'felt' ? 'nights' : 'q4'
   function chooseNights(n: number | null) {
     tappedOnQ2()
     setNights(n)
@@ -680,20 +664,12 @@ export default function StarterPackPage() {
     const pace = timeCommitment ?? '10min'
     setTimeCommitment(pace)
     captureLead({ ageBand, concerns: picks, challenge, feeling, timeCommitment: pace, nightsPerWeek: n })
-    // No hard news for a parent with no arguments, or who is not sure.
-    setTimeout(() => setStep(n ? 'news' : 'reassure'), 280)
+    setTimeout(() => { setStep('result'); window.scrollTo({ top: 0 }) }, 280)
   }
-  useEffect(() => {
-    if (step !== 'reassure') return
-    setBuilt(0)
-    const timers = [150, 950, 1750].map((ms, i) => setTimeout(() => setBuilt(i + 1), ms))
-    const t = setTimeout(() => setStep('result'), 2900)
-    return () => { clearTimeout(t); timers.forEach(clearTimeout) }
-  }, [step])
 
   function selectAge(band: AgeBand) {
     setAgeBand(band)
-    setTimeout(() => setStep(carried && picks.length ? afterWorries : 'q2'), 280)
+    setTimeout(() => setStep(carried && picks.length ? 'nights' : 'q2'), 280)
   }
 
   /** The first of the month they were born, which is all we ask for and all the
@@ -719,7 +695,7 @@ export default function StarterPackPage() {
     setAgeYears(years)
     setDobYear(null)
     setAgeBand(bandForYears(years))
-    setTimeout(() => setStep(carried && picks.length ? afterWorries : 'q2'), 280)
+    setTimeout(() => setStep(carried && picks.length ? 'nights' : 'q2'), 280)
   }
 
   // Tap adds or removes a worry. The first one ticked is the one tomorrow
@@ -735,17 +711,6 @@ export default function StarterPackPage() {
     tappedOnQ2()
     setPicks(prev => prev.includes(c) ? prev.filter(x => x !== c) : [...prev, c])
   }
-  function selectTimeCommitment(t: TimeCommitmentId) {
-    tappedOnQ2()
-    setTimeCommitment(t)
-    // The lead is saved with whatever we have, which at this point is the
-    // answers and no email. finishSetup does NOT run here any more: there is no
-    // account yet, and there will not be one until the parent has read their
-    // pathway and chosen to save it.
-    captureLead({ ageBand, concerns: picks, challenge, feeling, timeCommitment: t })
-    setTimeout(() => setStep('reassure'), 280)
-  }
-
   // What the lead carries: the answers, never the typed worry. One copy, so the
   // email beat and the account beat send the same thing. captureLead({}) after
   // sign up used to replace whatever was saved with the name alone.
@@ -936,7 +901,7 @@ export default function StarterPackPage() {
   // screen for a beat; a first visit has none, so it never waits.
   const showCard = !!member || (returning && step === 'intro')
   const holding = !authChecked && (resumed || returning)
-  const progress = showCard || holding ? 0 : step === 'q1' ? 1 : step === 'q2' ? 2 : step === 'q4' || step === 'nights' ? 3 : step === 'account' ? 3 : 0
+  const progress = showCard || holding ? 0 : step === 'q1' ? 1 : step === 'q2' ? 2 : step === 'nights' ? 3 : step === 'account' ? 3 : 0
 
   if (step === 'result' && stage && ageBand && challenge) {
     return (
@@ -953,7 +918,7 @@ export default function StarterPackPage() {
         needsConfirm={needsConfirm}
         childName={childName.trim()}
         ageYears={ageYears}
-        nights={flow === 'felt' ? nights : null}
+        nights={nights}
         words={words && words.key === `${picks[0]}:${stage.id}` ? words : null}
       />
     )
@@ -1016,8 +981,7 @@ export default function StarterPackPage() {
             <div style={{
               height: '100%', borderRadius: '4px',
               background: 'var(--terracotta)',
-              // The news and the sums come after all three questions, so the bar stays full.
-              width: progress >= n || step === 'news' || step === 'cost' ? '100%' : '0%',
+              width: progress >= n ? '100%' : '0%',
               transition: 'width 0.35s ease',
             }} />
           </div>
@@ -1173,7 +1137,7 @@ export default function StarterPackPage() {
               fontWeight: 900, letterSpacing: '-0.03em', lineHeight: 1.1,
               color: 'var(--ink)', marginBottom: '10px', textAlign: 'center',
             }}>
-              {emailKept ? 'Saved. One last thing.' : 'Where shall we send it?'}
+              {emailKept ? 'Choose a password' : 'Make your free account'}
             </h1>
             <p style={{ color: 'var(--ink-soft)', fontSize: 'var(--text-base)', marginBottom: '24px', lineHeight: 1.6, textAlign: 'center' }}>
               {/* The line has to tell the truth in whichever state ships. With a
@@ -1194,8 +1158,8 @@ export default function StarterPackPage() {
               {/* Two beats since 14 December 2026 (see emailKept above): the
                   email alone, then the password. Each line says only what its
                   own beat asks for. */}
-              {emailKept ? 'Choose a password and step straight in. Your plan is kept either way.'
-                : 'We’ll email you the words now and keep the rest of the plan. Free for four days, no card.'}
+              {emailKept ? 'Then you are in. Your plan is saved.'
+                : 'Then you are in. We email you tonight’s words as well. Free for four days, no card.'}
             </p>
 
             {/* Above the email, not below it. The Mobbin sweep of account
@@ -1299,7 +1263,7 @@ export default function StarterPackPage() {
               data-track={emailKept ? 'account-step-in' : 'account-keep-email'}
               style={{ width: '100%', justifyContent: 'center', fontSize: 'var(--text-base)', padding: '17px', opacity: savingEmail ? 0.7 : 1 }}
             >
-              {savingEmail ? 'One moment...' : emailKept ? 'Save it and step in' : 'Email me my plan'}
+              {savingEmail ? 'One moment...' : emailKept ? 'Open the app' : 'Continue'}
             </button>
             <p style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', color: 'var(--ink-muted)', textAlign: 'center', marginTop: '14px', letterSpacing: '0.05em', lineHeight: 1.6 }}>
               No card. You can stop the emails any time.
@@ -1310,60 +1274,6 @@ export default function StarterPackPage() {
           </>
         )}
 
-        {/* The build beat: the wait is used to show real work happening, the
-            way the best onboarding flows earn the pause instead of spinning a
-            blank loader. Three steps tick in, then it moves to the result. */}
-        {step === 'reassure' && (
-          <div style={{ textAlign: 'center' }}>
-            <div style={{ display: 'flex', justifyContent: 'center', marginBottom: '14px' }}>
-              <img src="/digi-squad/DiGi-star-3d.png" alt="" width={72} height={72} style={{ animation: 'gentleFloat 2.5s ease-in-out infinite' }} />
-            </div>
-            <h1 style={{
-              fontFamily: 'var(--font-display)', fontSize: 'clamp(1.7rem, 4.5vw, 2.2rem)',
-              fontWeight: 800, letterSpacing: '-0.02em', color: 'var(--ink)', marginBottom: '18px',
-            }}>
-              {childName.trim() ? `Building ${childName.trim()}’s plan.` : 'Building your child’s plan.'}
-            </h1>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', maxWidth: '360px', margin: '0 auto 20px' }}>
-              {[
-                { t: 'Finding their stage' },
-                { t: 'Picking the words for tonight' },
-                { t: 'Mapping each step to 16' },
-              ].map((row, i) => (
-                <div key={row.t} className="build-row" data-built={i < built ? 'yes' : 'no'} style={{
-                  display: 'flex', alignItems: 'center', gap: '11px', textAlign: 'left',
-                  background: 'var(--cream)', border: '1.5px solid var(--border)', borderRadius: 'var(--radius-tile)',
-                  padding: '12px 15px',
-                  visibility: i < built ? 'visible' : 'hidden',
-                  animation: i < built ? 'buildIn 0.5s ease' : 'none',
-                }}>
-                  <span style={{
-                    width: 22, height: 22, borderRadius: '50%', flexShrink: 0, background: 'var(--tint-sage)',
-                    display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#2D5016', fontSize: 'var(--text-sm)', fontWeight: 800,
-                  }}>✓</span>
-                  <span style={{ fontSize: 'var(--text-sm)', fontWeight: 600, color: 'var(--ink)' }}>{row.t}</span>
-                </div>
-              ))}
-            </div>
-            {/* Honest reassurance, no invented numbers: this really is the
-                thing parents raise most about growing up today. */}
-            <p style={{ color: 'var(--ink-soft)', fontSize: 'var(--text-sm)', lineHeight: 1.6, maxWidth: '360px', margin: '0 auto' }}>
-              You are far from alone. Screens are the hardest daily battle most UK parents name, and there is a calm way through.
-            </p>
-            {/* THE LINES ARE THE CONTENT, NOT THE ANIMATION. Which lines show
-                is decided by the timer above (built), so a phone with reduced
-                motion still sees them arrive one at a time; the keyframe is
-                only the slide up, and reduced motion drops just that. */}
-            <style>{`
-              @keyframes buildIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
-              @media (prefers-reduced-motion: reduce) {
-                .build-row { animation: none !important; transform: none !important; }
-              }
-            `}</style>
-          </div>
-        )}
-
-        {/* Q1: their age, one tap (14 November 2026, see ageYears above) */}
         {step === 'q1' && !showCard && (
           <>
             {/* ONE PROMISE, ONE QUESTION, EVERY AGE ON THE FIRST SCREEN (22
@@ -1509,7 +1419,7 @@ export default function StarterPackPage() {
               background: picks.length ? 'linear-gradient(to bottom, transparent, var(--white) 18px)' : 'none',
             }}>
             <button
-              onClick={() => { if (picks.length > 0) { tappedOnQ2(); setStep(afterWorries) } }}
+              onClick={() => { if (picks.length > 0) { tappedOnQ2(); setStep('nights') } }}
               disabled={picks.length === 0}
               style={{
                 width: '100%',
@@ -1547,7 +1457,7 @@ export default function StarterPackPage() {
             {picks.length === 0 && (
               <button
                 type="button"
-                onClick={() => { tappedOnQ2(); setPicks(['wont_put_down']); setStep(afterWorries) }}
+                onClick={() => { tappedOnQ2(); setPicks(['wont_put_down']); setStep('nights') }}
                 style={{ marginTop: '10px', width: '100%', minHeight: 44, background: 'none', border: 'none', cursor: 'pointer', font: 'inherit', fontSize: 'var(--text-base)', fontWeight: 700, color: 'var(--ink)', textDecoration: 'underline', textUnderlineOffset: 3 }}
               >
                 Not sure yet? We will start on the most common one
@@ -1570,12 +1480,11 @@ export default function StarterPackPage() {
             the reveal copy reads it and the lead row carries it. */}
         {/* Q4 — Time commitment */}
 
-        {/* ── THE FELT COST FLOW: QUESTION THREE, THE NEWS, THE SUMS ──────────
-            Opal's order in our words (plans/2026-12-19-opal-onboarding-plan.md):
-            one number the parent knows, a beat, what it adds up to, and the
-            good news straight after so nobody is left holding the sum. Every
-            figure is their own answer multiplied out, and the working is on
-            the screen. */}
+        {/* ── QUESTION THREE: THE ONE NUMBER THEY KNOW ───────────────────────
+            The plan multiplies it out (ResultScreen). Straight there: the
+            "hard news" screen, the cost on a screen of its own and a three
+            second build animation stood between this tap and the help until
+            22 December 2026. */}
         {step === 'nights' && !showCard && (
           <>
             {carried && picks[0] && (
@@ -1628,159 +1537,6 @@ export default function StarterPackPage() {
           </>
         )}
 
-        {step === 'news' && (
-          <div style={{ textAlign: 'center' }}>
-            <h1 style={{
-              fontFamily: 'var(--font-display)', fontSize: 'clamp(1.9rem, 6vw, 2.6rem)',
-              fontWeight: 900, letterSpacing: '-0.03em', lineHeight: 1.12,
-              color: 'var(--ink)', margin: '0 auto 36px', maxWidth: '14em',
-            }}>
-              Some hard news, and some good news.
-            </h1>
-            <button onClick={() => setStep('cost')} style={feltButton}>
-              Go on
-            </button>
-          </div>
-        )}
-
-        {step === 'cost' && nights != null && (() => {
-          const sums = argumentSums(nights, ageYears)
-          const who = childName.trim() || 'your child'
-          return (
-            <>
-              <div style={feltEyebrow}>The hard news</div>
-              <p style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'clamp(3.2rem, 15vw, 4.6rem)', letterSpacing: '-0.03em', lineHeight: 1, color: 'var(--ink)', margin: '0 0 8px' }}>
-                {sums.perYear.toLocaleString('en-GB')}
-              </p>
-              <h1 style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-lg)', lineHeight: 1.3, color: 'var(--ink)', margin: '0 0 10px' }}>
-                About {sums.perYear.toLocaleString('en-GB')} screen arguments a year.
-              </h1>
-              <p style={{ color: 'var(--ink-soft)', fontSize: 'var(--text-base)', lineHeight: 1.55, margin: 0 }}>
-                {sums.toSixteen != null
-                  ? `If nothing changes, that is about ${sums.toSixteen.toLocaleString('en-GB')} before ${who} is 16.`
-                  : 'That is most of the evenings you have together.'}
-              </p>
-              <p style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', color: 'var(--ink-muted)', lineHeight: 1.6, letterSpacing: '0.02em', margin: '10px 0 0' }}>
-                Your answer, multiplied out: {nights} {nights === 1 ? 'night' : 'nights'} a week, 52 weeks a year{sums.toSixteen != null ? `, ${sums.yearsLeft} years to go` : ''}.
-              </p>
-
-              {/* THE ONLY OUTSIDE FACT ON THIS SCREEN. Justin asked for a line
-                  on what a year of arguing costs the child, the parent and the
-                  family. The sources were opened on 19 December 2026 and none
-                  of them carries it: nothing measures a yearly count, almost
-                  nothing is about screens, and all of it is correlation. What
-                  does stand is that this is common: Livingstone, Blum-Ross,
-                  Pavlick and Olafsson (2018), Parenting for a Digital Future,
-                  Survey Report 1, LSE, 2,032 UK parents of children 0 to 17. */}
-              <p style={{ color: 'var(--ink-soft)', fontSize: 'var(--text-sm)', lineHeight: 1.55, margin: '14px 0 0' }}>
-                You are far from alone. In an LSE survey of 2,032 UK parents, screen time was one of the three biggest causes of conflict with a child.
-              </p>
-
-              <div style={{ background: 'var(--butter-lt)', border: '2px solid var(--ink)', borderRadius: 'var(--radius-card)', boxShadow: '0 5px 0 var(--ink)', padding: '18px 18px 20px', marginTop: '28px' }}>
-                <div style={{ ...feltEyebrow, marginBottom: 8 }}>The good news</div>
-                <p style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', lineHeight: 1.4, color: 'var(--ink)', margin: '0 0 8px' }}>
-                  It is nearly always the same argument, so one plan can end it.
-                </p>
-                <p style={{ color: 'var(--ink)', fontSize: 'var(--text-base)', lineHeight: 1.55, margin: 0 }}>
-                  You get the words for tonight, and a plan you and {who} work on together, ten minutes at a time. Each day you tap how it went, so you can see it change.
-                </p>
-              </div>
-
-              {/* In view from the start, for the reason question two's button
-                  is: a button under the fold is a button nobody presses. */}
-              <div style={{ position: 'sticky', bottom: 0, zIndex: 5, margin: '14px -8px 0', padding: '10px 8px calc(12px + env(safe-area-inset-bottom))', background: 'linear-gradient(to bottom, transparent, var(--white) 18px)' }}>
-                <button onClick={() => setStep('reassure')} style={feltButton}>
-                  Build {childName.trim() ? `${childName.trim()}’s` : 'my'} plan
-                </button>
-              </div>
-            </>
-          )
-        })()}
-
-        {step === 'q4' && !showCard && (
-          <>
-            {carried && picks[0] && (
-              <p data-carried style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '0 10px', margin: '0 0 14px', fontSize: 'var(--text-base)', color: 'var(--ink)', lineHeight: 1.5 }}>
-                <span>You picked: <strong>{worryLabel(picks[0])}</strong>. One more question, then your plan.</span>
-                <button type="button" onClick={() => setStep('q2')} style={{ background: 'none', border: 'none', cursor: 'pointer', padding: '10px 0', minHeight: 44, font: 'inherit', fontWeight: 700, color: 'var(--ink)', textDecoration: 'underline', textUnderlineOffset: 3 }}>Change this</button>
-              </p>
-            )}
-            <h1 style={{
-              fontFamily: 'var(--font-display)', fontSize: 'clamp(1.7rem, 4.5vw, 2.4rem)',
-              fontWeight: 900, letterSpacing: '-0.03em', lineHeight: 1.1,
-              color: 'var(--ink)', marginBottom: '10px',
-            }}>
-              How much time can you give this each day?
-            </h1>
-            <p style={{ color: 'var(--ink)', fontSize: 'var(--text-base)', marginBottom: '32px', lineHeight: 1.55 }}>
-              You can change it any time.
-            </p>
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
-              {TIME_COMMITMENT_OPTIONS.map(opt => {
-                const on = timeCommitment === opt.value
-                // ── TEN MINUTES IS THE RECOMMENDATION, AND IT SAYS SO ────────
-                //
-                // Justin, 13 August 2026: "this page should highlight the 10
-                // minutes as recommended."
-                //
-                // The three read as equals with a faint tint on the middle one,
-                // and "the pace most families use" is doing the persuading in
-                // grey uppercase underneath, which is where a reader's eye goes
-                // last. A parent picking blind here picks 5, and 5 minutes is
-                // not enough day to build a habit on.
-                //
-                // Ten is also the number the whole product already promises:
-                // the promise is ten minutes at a time and TASK_MINUTES
-                // budgets the road to ten. So this is not a nudge invented for
-                // the screen, it is the page finally agreeing with everything
-                // else.
-                const recommended = opt.value === '10min'
-                return (
-                  <button
-                    key={opt.value}
-                    onClick={() => selectTimeCommitment(opt.value)}
-                    style={{
-                      display: 'flex', alignItems: 'center', gap: '14px', width: '100%',
-                      padding: '15px 16px',
-                      background: recommended && !on ? 'var(--stage-1)' : '#fff',
-                      border: `${recommended ? 2 : 1.5}px solid ${on || recommended ? 'var(--terracotta)' : 'var(--border)'}`,
-                      borderRadius: 'var(--radius-btn)', cursor: 'pointer', textAlign: 'left',
-                      boxShadow: on
-                        ? '0 8px 22px rgba(220,88,50,0.18)'
-                        : recommended ? '0 5px 0 var(--terracotta-dark)' : '0 1px 2px rgba(26,26,46,0.05)',
-                      transition: 'border-color 0.15s, box-shadow 0.15s',
-                    }}
-                  >
-                    <span style={{ flex: 1, minWidth: 0 }}>
-                      <span style={{ display: 'flex', alignItems: 'center', gap: '8px', flexWrap: 'wrap' }}>
-                        <span style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', color: 'var(--ink)', letterSpacing: '-0.01em' }}>
-                          {opt.label}
-                        </span>
-                        {recommended && (
-                          <span style={{
-                            fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700,
-                            letterSpacing: '0.1em', textTransform: 'uppercase',
-                            color: 'var(--ink)', background: 'var(--gold)',
-                            borderRadius: 'var(--radius-pill)', padding: '3px 9px',
-                          }}>
-                            Recommended
-                          </span>
-                        )}
-                      </span>
-                      <span style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', color: 'var(--ink-muted)', marginTop: '2px', letterSpacing: '0.08em', textTransform: 'uppercase' }}>
-                        {opt.sub}
-                      </span>
-                    </span>
-                    <span style={{ color: on ? 'var(--terracotta)' : 'var(--ink-light)', fontSize: 'var(--text-xl)', flexShrink: 0, lineHeight: 1, fontWeight: 300 }}>›</span>
-                  </button>
-                )
-              })}
-            </div>
-            <button onClick={() => setStep('q2')} style={{ marginTop: '24px', background: 'none', border: 'none', cursor: 'pointer', fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', color: 'var(--ink-muted)', letterSpacing: '0.06em', padding: '8px 0', textAlign: 'left' }}>
-              ← Back
-            </button>
-          </>
-        )}
         </div>
       </div>
     </div>
