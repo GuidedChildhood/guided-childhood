@@ -291,3 +291,8 @@ Justin asked to record every comment and reply to learn from and build posts fro
 - 97 edits (69 scripts) on abuse, self harm, health, consent or the law need a named clinician or safeguarding lead first: `plans/script-review-2026-12-22/for-specialists.md`.
 - A shared child note carried a test child's name. It is gone, and the generator is now told never to use one.
 - Found on the way: no script has an embedding, so nothing can match scripts by meaning yet.
+
+## 22 December 2026: the closed Papyrus line, out of the KS4 lesson
+
+- HOPELINE247 closed in September. DiGi was corrected in November (PR 1746) but ks4-29 still told teachers to read the number to a class. Shout by text takes its place (migration 437, applied live on Justin's yes).
+- `check-closed-helplines` now fails the build if a closed line is given to a child or a parent again. When a line closes, add it there.
