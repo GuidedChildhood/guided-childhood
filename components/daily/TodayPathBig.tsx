@@ -856,7 +856,8 @@ export default function TodayPathBig({ tasks, dailyMinutes = 10, childName, stre
                 {isCurrent && celebrating && (
                   <span style={{
                     // Above the bubble that says where to go next, never over it.
-                    position: 'absolute', top: -46, left: '50%', width: 'max-content',
+                    // Grows upwards when it wraps, and never wider than its lean allows.
+                    position: 'absolute', bottom: 'calc(100% + 8px)', left: '50%', width: 'max-content',
                     transform: `translateX(calc(-50% + ${x}px))`,
                     background: CRAYON.green, color: 'var(--ink)',
                     fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-sm)',
@@ -864,10 +865,10 @@ export default function TodayPathBig({ tasks, dailyMinutes = 10, childName, stre
                     // Wraps, and never wider than the phone. It was nowrap, and at
                     // Larger Text a centred chip that will not wrap runs off both
                     // sides at once.
-                    maxWidth: 'calc(100vw - 32px)', textAlign: 'center', lineHeight: 1.25,
+                    maxWidth: `calc(100% - ${2 * Math.abs(x)}px)`, textAlign: 'center', lineHeight: 1.25,
                     border: 'var(--edge)', boxShadow: 'var(--lift)', zIndex: 3,
                   }}>
-                    {celebrating} done, lovely
+                    Done, lovely
                   </span>
                 )}
               </div>
