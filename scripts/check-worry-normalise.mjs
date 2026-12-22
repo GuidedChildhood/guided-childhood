@@ -16,7 +16,7 @@
 //
 // Usage: node --experimental-strip-types scripts/check-worry-normalise.mjs
 
-import { resolveWorry, matchWorry, tidyWorry } from '../lib/concerns/normalise.ts'
+import { resolveWorry, matchWorry, tidyWorry, resolveOwn, ownLines } from '../lib/concerns/normalise.ts'
 
 let failures = 0
 const check = (name, ok, detail = '') => {
@@ -28,8 +28,18 @@ const labelOf = s => resolveWorry(s).label
 
 // ── 1. Their words, our worry ───────────────────────────────────────────────
 const KNOWN = [
-  ['wont get off fortnite', 'controller-fights'],
-  ['Xbox every night', 'controller-fights'],
+  ['wont get off fortnite', 'wont-put-down'],
+  ['Xbox every night', 'wont-put-down'],
+  ['Getting off the Switch at teatime', 'wont-put-down'],
+  ['huge meltdowns after Roblox', 'wont-put-down'],
+  ['spending money on Roblox', 'game-spending'],
+  ['strangers on Roblox', 'game-chat'],
+  ['who he talks to on Fortnite', 'game-chat'],
+  ['the class WhatsApp group', 'group-chats'],
+  ['youtube shorts for hours', 'endless-youtube'],
+  ['homework on the laptop', 'homework-screens'],
+  ['he gets round the screen limits', 'getting-round-rules'],
+  ['uses a VPN', 'getting-round-rules'],
   ['tiktok all evening', 'social-media'],
   ['snapchat streaks', 'social-media'],
   ['always on her phone', 'phones-and-messaging'],
@@ -48,7 +58,7 @@ check('and it carries OUR spelling, not theirs',
 // ── 2. One slip still lands ─────────────────────────────────────────────────
 const TYPOS = [
   ['tikok every night', 'social-media'],
-  ['fornite until midnight', 'controller-fights'],
+  ['fornite until midnight', 'wont-put-down'],
   ['instgram', 'social-media'],
   ['obssessed with it', 'wont-put-down'],
 ]
@@ -68,6 +78,13 @@ check('a real word near a brand name is left alone',
   matchWorry('we agreed a fortnight away from it') === null,
   JSON.stringify(matchWorry('we agreed a fortnight away from it')))
 check('a short word is never edit matched', matchWorry('bad day') === null, JSON.stringify(matchWorry('bad day')))
+check('likes and social are ordinary words', matchWorry('she likes to be alone, some social anxiety') === null)
+// A typed worry is filed under a tile a parent can still tap, never a retired one.
+const { WORRIES } = await import('../lib/onboarding/worries.ts')
+const { ONBOARDING_TO_SLUG } = await import('../lib/concerns/worry-map.ts')
+const live = new Set(WORRIES.map(w => ONBOARDING_TO_SLUG[w.id]).filter(Boolean))
+check('games never file under a retired tile', live.has(slugOf('always on his xbox')))
+for (const slug of live) check(`typed words can reach ${slug}`, KNOWN.some(k => k[1] === slug))
 check('an unrelated worry stays their own',
   matchWorry('she will not talk to me about any of it') === null)
 
@@ -91,6 +108,14 @@ check('the slug is kebab and clean', slugOf('Ollie and his DISCORD server!') ===
 check('a matched worry never keeps the typed slug',
   slugOf('tikok') === 'social-media', slugOf('tikok'))
 
+// ── 5b. As many of their own as they like ───────────────────────────────────
+const slugsOf = t => resolveOwn(t).map(w => w.slug).join(',')
+check('each line is a worry', slugsOf("Ollie's Discord server\nspending on Roblox") === 'ollie-s-discord-server,game-spending', slugsOf("Ollie's Discord server\nspending on Roblox"))
+check('three of ours in one line are three', slugsOf('Robux, strangers and homework') === 'game-spending,game-chat,homework-screens', slugsOf('Robux, strangers and homework'))
+check('a sentence with an and stays whole', resolveOwn('Tears, shouting and slammed doors').length === 1, slugsOf('Tears, shouting and slammed doors'))
+check('the same worry twice is one row', resolveOwn('tiktok\ninstagram').length === 1)
+check('repeats and blanks go', ownLines('a\n\nA \nb').length === 2)
+
 // ── 6. The doors it has to be fitted to ─────────────────────────────────────
 //
 // A normaliser nothing calls is a comment. Read as text, because these are
@@ -100,13 +125,13 @@ const strip = src => src.replace(/\/\*[\s\S]*?\*\//g, '')
   .split('\n').map(l => (l.trim().startsWith('//') ? '' : l)).join('\n')
 
 const baseline = strip(readFileSync(new URL('../lib/concerns/baseline.ts', import.meta.url), 'utf8'))
-check('the signup worry goes through resolveWorry', /resolveWorry\(/.test(baseline))
+check('the signup worry goes through resolveOwn', /resolveOwn\(/.test(baseline))
 check('and the raw typed line is no longer the slug',
   !/otherSlug\(/.test(baseline), 'otherSlug is back, so a typo is a database key again')
 
 const picker = strip(readFileSync(new URL('../components/onboarding/WorryPicker.tsx', import.meta.url), 'utf8'))
 check('and the parent is told which worry it is kept with',
-  /resolveWorry\(/.test(picker) && /matched/.test(picker),
+  /resolveOwn\(/.test(picker) && /matched/.test(picker),
   'filing their words under one of ours silently is how they think we lost it')
 
 console.log(failures === 0 ? '\nall passed' : `\n${failures} failed`)

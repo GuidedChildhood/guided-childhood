@@ -1265,10 +1265,6 @@ body.gc-input-focused .rightnow-fab { display: none; }
    8 Aug). The welcome component removes the attribute the moment it is on
    screen, and the script carries its own timeout so a stalled hydration can
    never hold the cover forever. */
-html[data-gc-hold='parent'] body::before {
-  content: ''; position: fixed; inset: 0; z-index: 2147483000;
-  background: var(--cream);
-}
 html[data-gc-hold='kid'] body::before {
   content: ''; position: fixed; inset: 0; z-index: 2147483000;
   /* The paper page, the child's default since 14 September 2026 (lib/kid/theme.ts).

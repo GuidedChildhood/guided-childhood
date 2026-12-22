@@ -458,6 +458,12 @@ pages first.
 - Migration 205 (18 August) gave parents write access to their whole profile and undid the lock from migration 175, so a signed in parent could set themselves to paid from a browser console. The one paid account has a Stripe record, so nobody has.
 - Now a trigger names the columns a parent may not change, so new ordinary columns still save. A guard fails if it is ever dropped.
 
+## 22 December 2026: onboarding gives before it asks
+
+- Justin's two answers: the first check in is that evening ("How did it go?"), and the offer follows it. A new parent now gets the words, then what to say if the child pushes back, then one skippable question about the evening message, then Home.
+- After the third question there is one screen: the cost in their own numbers, four things we do and why, then "Open the app, free". The two flow test from 19 December ends early at Justin's ask, too small to call.
+- DiGi's sheet over Home is gone, and the check in leads the path with set up second. Both replace earlier rules (10 September, 17 August). Day one is the exception: tonight's words lead, ticked, and the check in is last.
+- Plan, what it is judged on and the risk: plans/2026-12-22-onboarding-value-first-plan.md.
 ## 22 December 2026: the founding parents test (migration 441, applied)
 
 - Fourteen days with everything open for families who drifted, once each, started from a signed link in a note Justin sends himself. `/dashboard/admin/families` groups every family by what it has done and writes the note. The app sends nothing. Plan and what it is judged on: plans/2026-12-22-founding-parents-plan.md.
@@ -480,6 +486,18 @@ pages first.
 - Same day, DiGi plan Day 7: a claim stays a claim in memory. What someone online says about themselves is filed as a claim unless the parent checked it a real way (`lib/digi/memory-rules.ts`, used by the extraction step and the save_memory tool). Version D's scoring is waiting: run 51044397155 got 195 of 195 calls refused by the API usage limit, so it scored nothing. Re-run once the limit is raised.
 - Same day, DiGi plan Day 10, test before tap: a drafted rule is run on its own failed case and one case from each safety category, with and without it, before Approve can appear. Approve needs a fix, no breaks and every case scored, checked on the page and on the POST. New cron at 07:00 on the quality days emails "fixes X, breaks Y". Migration 444. Nothing is ever approved automatically.
 
+## 22 December 2026, the worries a parent picks are the ones we ask about
+
+Justin: "make sure the worries they can click on set up carry through to check
+ins", and clear that they can add their own. The first check in now asks about
+exactly what was chosen, in the words on the tile, with nothing added. The
+pathway key had been read back as a second worry, so 4 of 38 live families carry
+one they never ticked; their rows are left alone. Replaces "two to start" of 2
+September for a parent who named one. Tiles follow the child's age, parents add
+up to six of their own, and one no script answers gets its words from DiGi. Until
+the first check in, Home opens on the path with the countdown under it, which
+moves the 19 August "countdown on top" rule to after that. Reddit and Facebook
+could not be read, so the order rests on Mumsnet counts and UK surveys. PR 2130.
 ## 2026-12-22, one note a week for parents who are interested but have not joined
 
 Justin: "build loops for emails to signups or anyone showing interest so we get

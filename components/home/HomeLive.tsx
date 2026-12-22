@@ -40,7 +40,10 @@ import { markToldSeen } from '@/components/notifications/NotificationCard'
 
 export default function HomeLive({
   childName = null,
+  quiet = false,
 }: {
+  /** Say nothing when nobody is waiting. A new parent's first Home. */
+  quiet?: boolean
   // Whether the daily concern check in is still waiting today, resolved by
   // the server from the same reading the path uses, so the two can never
   // disagree about whether the day still needs it.
@@ -150,7 +153,7 @@ export default function HomeLive({
             </span>
           </div>
         </Link>
-      ) : (
+      ) : quiet ? null : (
         <div style={{
           display: 'flex', alignItems: 'center', gap: 10,
           background: '#fff', border: 'var(--edge)', borderRadius: 'var(--radius-btn)',

@@ -5,13 +5,12 @@ import Link from 'next/link'
 import { enablePush, isApplePhoneOrTablet, pushSupport } from '@/lib/push/enable'
 import { getDeviceId } from '@/lib/push/device-id'
 
-// ONE QUESTION, STRAIGHT AFTER THE PLAN CHOICE (22 December 2026).
+// ONE QUESTION, STRAIGHT AFTER THE FIRST WORDS (22 December 2026).
 //
-// The day one score is only worth something if there is a day two, and nothing
-// in the first minutes asked for the alert that brings a parent back to give
-// it: the card sat low on Home and the install banner waited for a second
-// visit. So it is asked once, here, when they have just seen what it is for
-// and the payment question is already behind them.
+// A new parent has just been given something to say tonight, and the first
+// check in is how it went. Nothing in the first minutes asked for the message
+// that brings them back to say so: the card sat low on Home and the install
+// banner waited for a second visit. So it is asked once, here.
 //
 // An iPhone cannot show alerts until the app is on the home screen, so there
 // the two steps come first and nothing pretends otherwise.
@@ -71,7 +70,7 @@ export default function EveningAsk({ userId, start }: { userId: string; /** Fixt
       {view === 'ask' && (
         <>
           <h1 style={H1}>Shall I ask how tonight went?</h1>
-          <p style={TEXT}>One message in the evening. One tap, and you will see day one next to today.</p>
+          <p style={TEXT}>One message this evening, one tap to answer.</p>
           <button type="button" style={{ ...BUTTON, opacity: busy ? 0.6 : 1 }} onClick={yes} disabled={busy}>{busy ? 'Turning on' : 'Yes, remind me'}</button>
           {message && <p role="alert" style={{ ...TEXT, fontSize: 'var(--text-base)', color: 'var(--ink)', fontWeight: 700, margin: '16px 0 0' }}>{message}</p>}
           <Link href="/dashboard" style={QUIET}>{message ? 'Carry on without it' : 'Not now'}</Link>
@@ -102,7 +101,7 @@ export default function EveningAsk({ userId, start }: { userId: string; /** Fixt
       {view === 'no' && (
         <>
           <h1 style={H1}>You are all set.</h1>
-          <p style={TEXT}>This browser cannot show reminders, so open us on your phone tomorrow evening and tap how it went.</p>
+          <p style={TEXT}>This browser cannot show reminders, so open us on your phone this evening and tap how it went.</p>
           <Link href="/dashboard" style={BUTTON}>See today</Link>
         </>
       )}

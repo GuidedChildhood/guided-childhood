@@ -7,16 +7,10 @@
 
 const LOCK_KEY = 'gc_popup_open'
 
-// A shared, staggered delay so nothing pops on load. DiGi's greeting is the one
-// families want first, so it comes up right after login, the way it used to.
-// The toast and the coach mark still hold well back and take the lock behind it,
-// so only one is ever up at a time and they never stack on load.
+// A shared, staggered delay so nothing pops on load. DiGi's greeting sheet used
+// to come up right after login and went on 22 December 2026: Home opens on the
+// check in and the path.
 export const POPUP_DELAY = {
-  // The first few logins DiGi greets right away, the warm front door. After a
-  // family knows the app, the greeting eases back to five minutes in so it
-  // never interrupts a parent the second they land.
-  welcome: 700,
-  welcomeSettled: 300_000,
   toast: 63_000,
   coach: 66_000,
 } as const

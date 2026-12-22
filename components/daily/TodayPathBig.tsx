@@ -510,7 +510,8 @@ export default function TodayPathBig({ tasks, dailyMinutes = 10, childName, stre
             {pathDone ? 'Today, done' : 'Today'}
           </span>
           <span style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, color: 'var(--ink)' }}>
-            {investedMinutes} of {minutes} min
+            {/* Not on day one: nothing has taken any minutes yet. */}
+            {lead?.key === 'checkin' && lead.note ? '' : `${investedMinutes} of ${minutes} min`}
           </span>
         </div>
         <h2 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-xl)', color: 'var(--ink)', letterSpacing: '-0.015em', lineHeight: 1.15, margin: '0 0 4px' }}>
@@ -529,7 +530,10 @@ export default function TodayPathBig({ tasks, dailyMinutes = 10, childName, stre
             : streakDone
               ? `Today counts. You are readier for ${kid} than yesterday.`
               : lead
-                ? `One tick makes today count: ${lead.label.toLowerCase()}.`
+                ? lead.key === 'checkin' && lead.note
+                  // Day one: the tick is this evening's, so the line says when.
+                  ? 'Try the words tonight, then tell us how it went.'
+                  : `One tick makes today count: ${lead.label.toLowerCase().replace(/\?$/, '')}.`
                 : 'Understand one moment, and walk away with the exact words for it.'}
         </p>
 
@@ -590,7 +594,7 @@ export default function TodayPathBig({ tasks, dailyMinutes = 10, childName, stre
               {/* The seam between the day's one thing and the extras. One
                   quiet line, so the road reads as a small promise followed by
                   an open invitation rather than one long list of homework. */}
-              {tasks.findIndex(t => t.lead) >= 0 && i === tasks.findIndex(t => t.lead) + 1 && (
+              {tasks.findIndex(t => t.lead) >= 0 && i === tasks.findIndex(t => t.lead) + 1 && task.key !== 'done' && (
                 // Duolingo's section break: a hairline either side of a few
                 // quiet words (mobbin.com/flows/08dc9b37-c078-458f-98ae-9c71fe8fd85f).
                 // It replaced a bordered pill, which was one more box on a

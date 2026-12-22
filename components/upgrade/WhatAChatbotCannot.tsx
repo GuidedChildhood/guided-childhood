@@ -96,7 +96,7 @@ function IconPlate({ name, size }: { name: HappyIconName; size: number }) {
   )
 }
 
-export default function WhatAChatbotCannot({ variant = 'card' }: { variant?: 'card' | 'section' }) {
+export default function WhatAChatbotCannot({ variant = 'card', brief = false }: { variant?: 'card' | 'section'; /** Headlines only, under the two doors. */ brief?: boolean }) {
   if (variant === 'section') {
     return (
       <section aria-label="What a free chatbot cannot do" style={{
@@ -136,24 +136,24 @@ export default function WhatAChatbotCannot({ variant = 'card' }: { variant?: 'ca
       background: 'var(--white)', border: 'var(--edge)', boxShadow: 'var(--lift)',
       borderRadius: 'var(--radius-card)', padding: '18px 20px', marginBottom: '24px',
     }}>
-      <p className="eyebrow" style={{ color: 'var(--terracotta-dark)', marginBottom: '6px' }}>
+      {!brief && <p className="eyebrow" style={{ color: 'var(--terracotta-dark)', marginBottom: '6px' }}>
         Why not just ask a chatbot?
-      </p>
+      </p>}
       <h2 style={{
         fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-xl)',
         color: 'var(--ink)', lineHeight: 1.15, letterSpacing: '-0.01em', margin: '0 0 14px',
       }}>
-        What a free chatbot cannot do
+        {brief ? 'What this does that a free chatbot cannot' : 'What a free chatbot cannot do'}
       </h2>
       {/* One column in the 640 upgrade column, two side by side under the
           wider choose screen, from the same rule. */}
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(300px, 100%), 1fr))', gap: '12px 20px' }}>
         {CHATBOT_CANNOT.map(l => (
-          <div key={l.icon} style={{ display: 'flex', gap: '12px', alignItems: 'flex-start' }}>
+          <div key={l.icon} style={{ display: 'flex', gap: '12px', alignItems: brief ? 'center' : 'flex-start' }}>
             <IconPlate name={l.icon} size={26} />
             <div>
               <p style={{ ...SAID, fontSize: 'var(--text-md)', marginBottom: '2px' }}>{l.said}</p>
-              <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.5, margin: 0 }}>{l.why}</p>
+              {!brief && <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.5, margin: 0 }}>{l.why}</p>}
             </div>
           </div>
         ))}

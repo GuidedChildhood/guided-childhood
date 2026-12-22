@@ -11,6 +11,7 @@
 // Pure in the first half so a fixture and a test can run it; the reader in
 // the second half does the three small reads it needs.
 
+import { WORRY_SCRIPTS } from '@/lib/email/worry-script'
 import type { SupabaseClient } from '@supabase/supabase-js'
 import { getTimeSettings } from '@/lib/quests/time-tiers'
 import { DEVICE_ISSUES } from '@/lib/content/device-issues'
@@ -174,7 +175,9 @@ export function worryScriptTitles(slug: string, ageBand?: string | null): string
   const issues = DEVICE_ISSUES.filter(i => i.proof.concernSlug === slug)
   const fits = (i: (typeof issues)[number]) => !!ageBand && (i.bands as string[]).includes(ageBand)
   const ordered = [...issues.filter(fits), ...issues.filter(i => !fits(i))]
-  return [...new Set(ordered.flatMap(i => i.proof.scripts))]
+  // Then the emails' own list, which names scripts for all twelve tiles. Six of
+  // them have no device issue and opened a whole shelf (22 December 2026).
+  return [...new Set([...ordered.flatMap(i => i.proof.scripts), ...(WORRY_SCRIPTS[slug] ?? [])])]
 }
 
 /**

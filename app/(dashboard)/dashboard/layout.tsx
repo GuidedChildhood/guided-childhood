@@ -8,6 +8,7 @@ import MobileTabBar from '@/components/dashboard/MobileTabBar'
 import OpenAtTheTop from '@/components/dashboard/OpenAtTheTop'
 import FixedBarKeeper from '@/components/dashboard/FixedBarKeeper'
 import RightNowButton from '@/components/rightnow/RightNowButton'
+import WaitingTap from '@/components/checkin/WaitingTap'
 import InstallPrompt from '@/components/pwa/InstallPrompt'
 import AppBadge from '@/components/pwa/AppBadge'
 import SetupNextBar from '@/components/setup/SetupNextBar'
@@ -293,6 +294,7 @@ export default async function DashboardLayout({ children }: { children: React.Re
       {/* Help now: a floating action just above the tab bar on mobile (and the
           pill on desktop), so crisis words stay one tap away from any page. */}
       <RightNowButton variant="fab" />
+      <WaitingTap />
 
       <style>{`
         @media (min-width: 768px) {

@@ -12,9 +12,15 @@ import { ONBOARDING_TO_SLUG } from '@/lib/concerns/worry-map'
 // the stamp, and no family who joined after 15 November was ever shown the
 // offer. They landed on a list of setup jobs instead, and most left there.
 //
+// THE SAME DAY, CHANGED. Justin: "I'm a little worried that check in asks
+// things as they jump in, as this does not entice sign ups with value." So day
+// one gives the words and what to say if the child pushes back, and asks for
+// nothing but whether to send the evening message. The one tap is that
+// evening, "How did it go?", on /dashboard/checkin, and the offer follows it.
+//
 // BOTH RULES HOLD. The tracker page still asks for nothing on day one. This
-// asks about ONE worry, the first they named, after they have been given the
-// words for it. One considered answer is a baseline; seven in a row was not.
+// asks about ONE worry, the first they named, once they have had the words for
+// an evening. One considered answer is a baseline; seven in a row was not.
 
 export type FirstConcern = { id: string; slug: string | null; label: string; status?: string | null; times_flagged?: number | null }
 
@@ -49,10 +55,14 @@ export function owedFirstFive(profile: { onboarding_complete?: boolean | null; f
 
 /**
  * The words, short enough to read on a phone and never cut mid sentence. Whole
- * sentences up to the limit, and always at least the first one.
+ * sentences up to the limit, and always at least the first one. A sentence with
+ * a gap for the parent to fill ("[their thing tomorrow]") is left for the script
+ * page, which draws the gap: here it would read as a mistake.
  */
 export function wordsForTonight(sayThis: string, limit = 260): string {
-  const sentences = sayThis.replace(/\s+/g, ' ').trim().match(/[^.!?]+(?:[.!?]+["'\u201d\u2019)]*|$)\s*/g) ?? []
+  const all: string[] = sayThis.replace(/\s+/g, ' ').trim().match(/[^.!?]+(?:[.!?]+["'\u201d\u2019)]*|$)\s*/g) ?? []
+  const plain = all.filter(x => !x.includes('['))
+  const sentences = plain.length ? plain : all
   let out = ''
   for (const s of sentences) {
     if (out && (out + s).trim().length > limit) break

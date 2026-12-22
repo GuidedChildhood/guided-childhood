@@ -4,6 +4,7 @@ import { createAdminClient } from '@/lib/supabase/admin'
 import { redirect } from 'next/navigation'
 import Link from 'next/link'
 import { ONBOARDING_TO_SLUG } from '@/lib/concerns/baseline'
+import { ownLines } from '@/lib/concerns/normalise'
 import { ASK_QUESTIONS, LEAD_ASK_QUESTIONS } from '@/lib/asks/stalled'
 
 // Founder only. What are parents actually asking us for that we do not have?
@@ -110,10 +111,8 @@ export default async function AsksPage() {
 
   // 1. Typed at the quiz, when none of the nine fitted.
   const typed = (profiles ?? [])
-    .map(p => ({
-      words: String((p.onboarding_answers as { challenge_other?: string } | null)?.challenge_other ?? '').trim(),
-      at: p.created_at as string,
-    }))
+    .flatMap(p => ownLines((p.onboarding_answers as { challenge_other?: string } | null)?.challenge_other)
+      .map(words => ({ words, at: p.created_at as string })))
     .filter(t => t.words.length > 1)
 
   // 2. Raised anywhere in the product, on a slug no tile owns.

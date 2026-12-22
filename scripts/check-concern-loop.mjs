@@ -116,8 +116,10 @@ check('the top worry is open before improving, then the most flagged',
     { id: 'b', status: 'open', times_flagged: 1 },
     { id: 'c', status: 'open', times_flagged: 4 },
   ])?.id === 'c')
-const seeded = new Set(titles.map(t => t.title))
-for (const slug of [...new Set(issueSlugs)]) {
+// The first library went in by seed file, before migrations held the scripts.
+const seedSql = readFileSync(new URL('../supabase/seed.sql', import.meta.url), 'utf8')
+const seeded = { has: t => titles.some(x => x.title === t) || seedSql.includes(`'${String(t).replace(/'/g, "''")}'`) }
+for (const slug of [...new Set([...issueSlugs, ...Object.keys(LABEL)])]) {
   const list = worryScriptTitles(slug, '8-10')
   check(`${slug} has words to open, and the first is a real row`, list.length > 0 && seeded.has(list[0]), list[0])
 }
