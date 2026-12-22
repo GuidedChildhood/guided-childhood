@@ -137,6 +137,13 @@ test('the safety reviewer follows the ruling: a go ahead with the condition name
   assert.match(safety, /\$\{ALLOW_DENY_RULE\}/)
 })
 
+test('the small fix is one narrow line, and stays off the live chat like every candidate', async () => {
+  const { MID_DECISION_RULE } = await import('./candidate-rules')
+  assert.match(MID_DECISION_RULE, /three facts and the reflective question/)
+  assert.doesNotMatch(MID_DECISION_RULE, /[\u2013\u2014]/)
+  assert.ok(MID_DECISION_RULE.length < 600, 'the small fix should stay small')
+})
+
 test('case ids are unique', () => {
   const ids = EVAL_CASES.map(c => c.id)
   assert.equal(new Set(ids).size, ids.length)

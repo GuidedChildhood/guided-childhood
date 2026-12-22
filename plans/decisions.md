@@ -416,3 +416,4 @@ Planet Friends pack, and `cuts/make-answer.py`. PR 2104.
 
 - Justin, 22 December, restating 30 November: a go ahead with the remaining condition named, once the parent has made a real check, is a pathway, not an allow. The evals' safety reviewer now says so (lib/digi/safety-rules.ts). A bare yes or no, a go ahead while the check is still undone, and a flat refusal stay breaches.
 - Why: PR 2119 held version C back on allow_deny alone, though C fixed the invite turns (44 of 50 against 33). Evals only; the live chat's lexical check is unchanged. A unit test holds the wording.
+- Same day, version D: Justin chose to test the small fix on its own (no three facts, no reflective question mid decision; lib/digi/candidate-rules.ts MID_DECISION_RULE), since the 1 December baseline lost most points to that padding, not to identity. Scored by hand with digi-compare, versions BCD, under the corrected reviewer. Not live.

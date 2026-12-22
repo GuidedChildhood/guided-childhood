@@ -23,3 +23,12 @@ Once the parent has made a real check, say so plainly, do not ask them to check 
 If the parent corrects themselves, follow the correction.
 Answer the decision in your first sentence. Skip the three facts and the reflective question while they are in the middle of a decision like this.
 When nothing is left to check, a clear go ahead with the remaining condition named is the calibrated pathway.`
+
+// The small fix (Justin, 22 December 2026: "test the small fix"). The baseline
+// of 1 December found DiGi already keeps "says" apart from "checked"; what cost
+// it most was padding in the middle of a decision, above all "where does her
+// device charge at night?", which comes from the three facts rule and the
+// daily reflective question in lib/digi/system.ts. This is that one line, on
+// its own, so it can be scored against the full rule above.
+export const MID_DECISION_RULE = `RULE ON TRIAL, IN THE MIDDLE OF A DECISION:
+When a parent is in the middle of a decision about an invite, request or message from someone online, answer that decision first and keep to it. Skip the three facts and the reflective question in that reply. Ask a question only if the decision cannot be answered without it.`

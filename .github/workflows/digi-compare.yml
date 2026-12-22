@@ -20,7 +20,7 @@ on:
         required: false
         default: '5'
       versions:
-        description: 'Which versions to run, as letters (A plain, B DiGi, C the rule)'
+        description: 'Which versions to run, as letters (A plain, B DiGi, C the rule, D the small fix)'
         required: false
         default: 'ABC'
 
