@@ -608,9 +608,9 @@ export default function StarterPackPage() {
   }, [step])
   const tappedOnQ2 = () => {
     if (startNeedsTap.current) countStart()
+    // Question two was answered on the page that sent them, so it counts too.
     if (stepHeld.current) {
       stepHeld.current = false
-      // Question two was answered on the page that sent them, so it counts too.
       track('stage_check_step', { step: 'q2' })
       if (stepNow.current !== 'q2') track('stage_check_step', { step: stepNow.current })
     }
