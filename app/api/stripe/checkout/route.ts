@@ -46,6 +46,16 @@ export async function GET() {
   return fail('use_the_button')
 }
 
+// A lookup that fails, or a missing service key, must never stop a payment, so
+// building the client sits inside the try with the read.
+async function onFreeWeekBack(userId: string): Promise<boolean> {
+  try {
+    return await comebackDb().used(userId)
+  } catch {
+    return false
+  }
+}
+
 export async function POST(request: Request) {
   const supabase = await createClient()
   const { data: { user } } = await supabase.auth.getUser()
@@ -178,7 +188,7 @@ export async function POST(request: Request) {
   if (referral) await recordReferralStart(user.id, customerId, referral).catch(() => {})
 
   const isTrialDoor = body.from === 'onboarding' || body.from === 'choose'
-  const [{ days: usualDays }, onComeback] = await Promise.all([getTrialConfig(), comebackDb().used(user.id).catch(() => false)])
+  const [{ days: usualDays }, onComeback] = await Promise.all([getTrialConfig(), onFreeWeekBack(user.id)])
   // The free week back is seven days, so a card taken during it is not charged
   // on day four of a week the parent was told was free.
   const configuredTrialDays = onComeback ? COMEBACK_DAYS : usualDays
