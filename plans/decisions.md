@@ -291,3 +291,7 @@ Planet Friends pack, and `cuts/make-answer.py`. PR 2104.
 - The card leads with the opening sentences, then what to say if they push back, then what not to say. Words written for another age say so.
 - When nothing fits that a family can open, the sheet says so and asks for one line. Today that is homework on a trial at every age, because no homework script is in the starter set.
 - The "Did you get to say it?" step is held back: the check in changed the same day and its first 20 parents are still being judged.
+
+## 22 December 2026: three homework scripts open to trials (migration 439, applied)
+
+- Justin said yes to opening 1346, 108 and 1108 to families on a trial. Every Moment tile now has words a trial can open at every age. No wording changed.
