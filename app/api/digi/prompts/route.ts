@@ -1,9 +1,10 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { createClient } from '@/lib/supabase/server'
 import { readMoment } from '@/lib/digi/moment'
+import { cardHolds } from '@/lib/digi/holding'
 import { resealDigiHref } from '@/lib/digi/prompt-token'
 
-// GET: the parent's pending proactive prompts. When nothing is pending, DiGi
+// GET: the parent's pending proactive prompts. When nothing recent is pending, DiGi
 // reads the moment (lib/digi/moment.ts) and steps in only if there is
 // something worth saying, under the cap. This runs on dashboard visits, so
 // DiGi leads without needing the parent to ask, and stays quiet most days.
@@ -24,7 +25,9 @@ export async function GET() {
     rows.map(r => ({ ...r, href: resealDigiHref(r.href, user.id) }))
 
   const shown = await withoutWorryFollowUps(supabase, pending ?? [])
-  if (shown.length > 0) return NextResponse.json({ prompts: sealed(shown) })
+  // A card from the last week is enough for today. An older one, or the weekly
+  // fridge chart, still shows but no longer keeps DiGi quiet (lib/digi/holding.ts).
+  if (shown.some(p => cardHolds(p))) return NextResponse.json({ prompts: sealed(shown) })
 
   // ── THE MOMENT READER, NOT THE CALENDAR ────────────────────────────────────
   //

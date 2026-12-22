@@ -466,6 +466,14 @@ because only 2 of 60 saved leads had ever said yes to emails. Members, stops,
 blanks and taster parents get none. Spam complaints and dead addresses now go
 on the shared stop list too. Look at the numbers on 31 January. PR 2135.
 
+## 2026-12-22, an old card stops silencing DiGi after seven days
+
+DiGi never stacks a card on one still waiting, and that had no end: 36 of 38
+families had one, mostly research from 30 November, so the morning look had
+stepped in once, ever. Justin: "yes build the 7 day fix." A waiting card now
+holds DiGi for seven days, then stays on Home without holding (lib/digi/holding.ts).
+The Sunday fridge chart never holds, because it is replaced weekly and would
+silence 12 families for good. Two a week and never two days running are unchanged.
 ## 22 December 2026, a password never becomes a name, and Tonight says why and how
 
 A password typed into the first name box at sign up was saved as the parent's
