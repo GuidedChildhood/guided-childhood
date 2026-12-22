@@ -32,7 +32,7 @@ import DigiCharacter from '@gc/shared/components/DigiCharacter'
 
 const POINTS = [
   'I know your child’s age and stage, and I remember what you told me last week.',
-  'My answers start from research we have reviewed and what has worked for other families.',
+  'My answers start from research we have reviewed, and from what you have already tried.',
   'You never get a flat yes or no. You get a plan, and the words to say tonight.',
 ]
 

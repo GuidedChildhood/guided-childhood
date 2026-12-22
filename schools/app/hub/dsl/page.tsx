@@ -10,7 +10,14 @@ import { PAGE_SHELL } from '@gc/shared/page-scale'
 import InShort from '@/components/InShort'
 import { RefFold, JumpChips, RefGroup, RefPageKit } from '@/components/RefFold'
 
-export const metadata = { title: 'Safeguarding crosswalk' }
+export const metadata = {
+  // Titles under 60 and descriptions under 160 characters, and a canonical on
+  // every open page (search review, 21 December 2026): past those lengths a
+  // search result cuts the line or writes its own.
+  title: 'Safeguarding crosswalk',
+  description: 'Every safeguarding flagged module in the scheme on one page, with its statutory hook and its disclosure guidance for the designated safeguarding lead.',
+  alternates: { canonical: 'https://schools.guidedchildhood.com/hub/dsl' },
+}
 
 // The DSL crosswalk: every safeguarding flagged module, its statutory
 // hook and its disclosure guidance on one page. DSL notes pull live from

@@ -16,6 +16,7 @@ import { APP_ORIGIN } from '@/lib/config/site'
 import type { MonthProgress } from '@/lib/email/month-progress'
 import { bandWordOf, type MomentumBlock } from '@/lib/email/momentum'
 import { bandOf } from '@/lib/concerns/bands'
+import { BAND_WORDS } from '@/lib/concerns/outcome'
 
 const INK = '#1A1A2E'
 const INK_SOFT = '#52526A'
@@ -94,6 +95,50 @@ export function triedTheWordsEmail(params: { worry: EmailWorry; unsubscribe: str
       answer('Not yet', 'notyet') +
       p(`Not yet is a perfectly good answer. Most evenings do not go to plan, and the words will keep until the next one.`),
       unsubscribe,
+    ),
+  }
+}
+
+// ── DAY 1: HOW DID IT GO? (22 December 2026) ───────────────────────────────
+//
+// One question, five answers, no sign in (lib/asks/how-did-it-go.ts). Worded so
+// it is true whether or not they opened anything we sent.
+export function howDidItGoEmail(params: { worry: string; url: (band: number) => string; unsubscribe: string }): EmailContent {
+  const worry = escapeHtml(params.worry.trim())
+  const answer = (label: string, band: number) =>
+    `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 10px"><tr><td style="background:#fff;border:2px solid ${INK};border-radius:14px;box-shadow:0 3px 0 ${INK}">
+    <a href="${params.url(band).replace(/&/g, '&amp;')}" style="display:block;padding:13px 20px;font-size:16px;font-weight:700;color:${INK};text-decoration:none">${label}</a>
+  </td></tr></table>`
+  return {
+    subject: `How was last night? (${params.worry.trim()})`,
+    html: wrapper(
+      heading('How was last night?') +
+      p(`You told us about <strong>${worry}</strong>. Whether or not you tried anything, how did it go? Tap one. You don&rsquo;t need to sign in.`) +
+      BAND_WORDS.map((w, i) => answer(w, i + 1)).reverse().join('') +
+      p(`We keep each answer, so you can see if it moves. If it was a bad night, the page you land on has more words to try.`),
+      params.unsubscribe,
+    ),
+  }
+}
+
+// ── THE WORDS, SENT THE MOMENT THEY ASK (22 December 2026) ─────────────────
+//
+// The stage check offers to email the plan, and until now nothing was sent for
+// at least a day. This is what they asked for, so it goes at once, once.
+export function starterWordsEmail(params: { worry: string | null; sayThis: string; notThis: string; cta: string; unsubscribe: string }): EmailContent {
+  const worry = params.worry?.toLowerCase()
+  return {
+    subject: worry ? `The words for ${worry}` : 'The words to try first',
+    html: wrapper(
+      heading('Here are your words') +
+      p(worry ? `You said <strong>${escapeHtml(worry)}</strong> is the one to start with. Try this the next time it comes up:` : `This is the one we&rsquo;d start with at their age. Anything in square brackets is yours to fill in:`) +
+      `<p style="margin:0 0 16px;padding:16px 18px;background:${CREAM};border-left:4px solid ${BUTTER};border-radius:12px;font-size:18px;line-height:1.55;color:${INK};white-space:pre-line">&ldquo;${escapeHtml(params.sayThis)}&rdquo;</p>` +
+      p(`<strong>Not this:</strong> ${escapeHtml(params.notThis)}`) +
+      p(`Pick a calm moment, say it once, then let them answer.`) +
+      p(`If you haven&rsquo;t finished making your account, the rest of the plan is waiting. It&rsquo;s free for 4 days and we don&rsquo;t ask for a card.`) +
+      button('Open my plan', params.cta) +
+      p(`If it doesn&rsquo;t work, reply and tell me what they said back. It comes to me.`),
+      params.unsubscribe,
     ),
   }
 }
@@ -356,8 +401,7 @@ export function day4DigiEmail(params: {
       heading(`The question you cannot ask anyone else.`) +
       p(`Every parent has one. The thing with ${childName} and screens that feels too small for a professional and too specific for a book.`) +
       p(`That is exactly what DiGi is for. Ask it the real question, the messy one, at 11pm if that is when it surfaces. It knows ${childName}'s stage and it answers with the actual words to say, not theory.`) +
-      button('Ask DiGi now', `${APP}/dashboard/digi`) +
-      p(`Parents tell us the first real question is the moment this stops feeling like an app.`),
+      button('Ask DiGi now', `${APP}/dashboard/digi`),
       unsubscribe
     ),
   }
@@ -396,7 +440,7 @@ export function childPhoneEmail(params: { childName: string; unsubscribe: string
     subject: `Give ${childName} their own version`,
     html: wrapper(
       heading(`${childName} can have their own app.`) +
-      p(`It is the piece parents tell us changes the mood at home the most. ${childName} ${verb(childName, 'opens', 'open')} their own screen and ${verb(childName, 'sees', 'see')} their jobs, ${verb(childName, 'ticks', 'tick')} them off, and ${verb(childName, 'watches', 'watch')} their stars grow into screen time they earned.`) +
+      p(`${childName} ${verb(childName, 'opens', 'open')} their own screen and ${verb(childName, 'sees', 'see')} their jobs, ${verb(childName, 'ticks', 'tick')} them off, and ${verb(childName, 'watches', 'watch')} their stars grow into screen time they earned.`) +
       p(`No app store, no logins, nothing to install. You hold up a code, they point their tablet or phone at it, and they are in. You approve everything from your side, and there is nothing they can break.`) +
       button('Set up their app', `${APP}/dashboard/quests`) +
       p(`For a little one with no device, the same app opens on your phone and you do it together.`),
@@ -1147,7 +1191,6 @@ export function digiTeaserEmail(unsubscribe: string = LEAD_UNSUB, cta: string = 
       friendMark({ src: emailDigi().src, alt: emailDigi().alt, line: `This is DiGi, the golden star that answers your questions.` }) +
       p(`Most advice on screens comes down to take it away. That teaches a child nothing for the day they get it back.`) +
       p(`DiGi is different. Ask it anything, the 11pm worry, the game you have never heard of, the friend who just got a phone, and it hands you a calm pathway for your child's exact age. Never allow or deny, always one small step you can actually take tonight.`) +
-      p(`It is the part parents tell us they did not know they were missing.`) +
       starterButton(cta, reader),
       unsubscribe
     ),
@@ -1160,8 +1203,7 @@ export function scriptsTeaserEmail(unsubscribe: string = LEAD_UNSUB, cta: string
     html: wrapper(
       heading('When you do not know what to say.') +
       p(`The tablet goes off, the morning falls apart, and every calm plan you had goes with it. In that moment you do not need a theory, you need the next sentence.`) +
-      p(`Guided Childhood gives you the actual words. Short scripts for the meltdowns, the handovers and the hard nos, written with child psychologists, ready to read off your phone while it is happening.`) +
-      p(`Warm, firm, and tested on real mornings.`) +
+      p(`Guided Childhood gives you the actual words. Short scripts for the meltdowns, the handovers and the hard nos, ready to read off your phone while it is happening.`) +
       starterButton(cta, reader),
       unsubscribe
     ),
@@ -1344,8 +1386,8 @@ export function balanceTeaserEmail(unsubscribe: string = LEAD_UNSUB, cta: string
   return {
     subject: 'An hour a day, is that ok?',
     html: wrapper(
-      heading('The number, settled by the science.') +
-      p(`Every parent asks it and no one gives a straight answer. Guided Childhood does. It shows our guide for recreational screen at your child's exact age, per day and per week, set under what the WHO, the American Academy of Pediatrics, the Canadian movement guidelines and the RCPCH say.`) +
+      heading('The number, and where it comes from.') +
+      p(`Every parent asks it and no one gives a straight answer. Guided Childhood does. It shows our guide for recreational screen at your child's exact age, per day and per week, and says where it starts: the World Health Organization and the UK government's hour a day for under 5s, and Canada's 2 hours for ages 5 to 17. The steps in between are our own.`) +
       p(`Then it sets your child's real usage against it, so you can see at a glance where an hour a day actually sits. A calm steer for their age, never a hard cap.`) +
       starterButton(cta, reader),
       unsubscribe
@@ -1470,7 +1512,7 @@ export function balanceRevealEmail(params: { childName: string; unsubscribe: str
     subject: `Where ${childName}'s screen time actually sits`,
     html: wrapper(
       heading('The balance, by the science.') +
-      p(`Your balance and stats now show our guide for recreational screen at ${childName}'s age, per day and per week, set under what the WHO, the American Academy of Pediatrics, the Canadian movement guidelines and the RCPCH say.`) +
+      p(`Your balance and stats now show our guide for recreational screen at ${childName}'s age, per day and per week. It starts from the published figures: the World Health Organization and the UK government's hour a day for under 5s, and Canada's 2 hours for ages 5 to 17. The steps in between are our own.`) +
       p(`It sets ${childName}'s real usage against that guide, so you can see in one glance whether a day sits inside it. A steer for their age, never a hard cap.`) +
       button('See the balance', `${APP}/dashboard/quests`),
       unsubscribe
@@ -2221,9 +2263,9 @@ export function paidTheNumbersEmail(params: {
   return {
     subject: 'Where the screen time number comes from',
     html: wrapper(
-      heading('Nobody made that number up.') +
-      p(`The guide you see against ${childName}'s usage is ours, set under the guidance of the World Health Organization, the American Academy of Pediatrics, the Canadian movement guidelines and the Royal College of Paediatrics and Child Health. Four bodies, not one opinion.`) +
-      p(`Here is the part most apps leave out. Those bodies do not agree with each other on a single magic number, and the RCPCH in particular is careful to say the evidence does not support one. What the research actually supports is a different question: not how many hours, but what the hours are displacing. Sleep, moving about, being with people, the stuff a childhood is made of.`) +
+      heading('Where the number starts.') +
+      p(`The guide you see against ${childName}'s usage is ours, and it starts from the published figures. The World Health Organization and the UK government both say about an hour a day for under 5s. Canada's movement guidelines say no more than 2 hours for ages 5 to 17. The steps between those two are our own judgement, and we would rather say so.`) +
+      p(`Here is the part most apps leave out. Past age 5 the bodies who publish this do not agree on a number. The World Health Organization looked at ages 5 to 17 and found too little evidence to set one, and in 2026 the American Academy of Pediatrics replaced its old hour limits with guidance that gives no daily figure. What they keep coming back to is a different question: not how many hours, but what the hours are displacing. Sleep, moving about, being with people, the stuff a childhood is made of.`) +
       p(`Which is why it is drawn as a range and called a steer, and why nothing here ever hard stops a child at a number. A cap tells you when to have a fight. A range tells you whether the shape of the week is right, and that is the thing you can actually act on.`) +
       button('See the balance', `${APP}/dashboard/quests`) +
       p(`If a day sits outside the range, that is information, not a verdict. Some weeks are like that and the sky stays up.`),

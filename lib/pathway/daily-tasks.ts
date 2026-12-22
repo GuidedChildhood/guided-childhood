@@ -195,7 +195,7 @@ export async function getTodayLoop(
     // PostgREST treats more than one row as an error, so the answer came back
     // null and every child's day read as not started. A legacy row with no
     // child still counts for everybody, which is what it meant when written.
-    supabase.from('daily_sessions').select('completed_at, cards_completed, child_id').eq('user_id', userId).eq('session_date', today),
+    supabase.from('daily_sessions').select('completed_at, cards_completed, child_id, focus').eq('user_id', userId).eq('session_date', today),
     getRecommendedScript(supabase, userId, stageId, challenge, { preferFree: !isPaid, childId: child?.id ?? null }),
     // THIS child's script today (or a household row), so Jody's bedtime read
     // ticks Jody's day and Tray's stays open. Key per child since 219.
@@ -333,7 +333,7 @@ export async function getTodayLoop(
   // when it picks the row to stamp. The household row still counts for
   // everybody, as it always meant, but only when this child has none of their
   // own.
-  type SessionRow = { completed_at: string | null; cards_completed: number | null; child_id: string | null }
+  type SessionRow = { completed_at: string | null; cards_completed: number | null; child_id: string | null; focus?: string | null }
   const sessionsToday = (sessionRows ?? []) as SessionRow[]
   const session = sessionsToday.find(r => r.child_id === (child?.id ?? null))
     ?? sessionsToday.find(r => r.child_id === null)
@@ -910,8 +910,10 @@ export async function getTodayLoop(
       // is opened from the road. Every other day keeps the honest reading the
       // page itself shows: nothing outstanding on the parent's side.
       // Every other day it is the named job's own row, not the whole book.
+      // The day row alone no longer proves the look: a check in finishes the
+      // day too (lib/daily/record-day), and it must not tick the passport.
       done: focus === 'passport'
-        ? (!!session?.completed_at || passportOutstanding === 0)
+        ? ((!!session?.completed_at && session.focus === 'passport') || passportOutstanding === 0)
         : passportJob ? passportJob.pct >= 100 || markedToday('passport') : passportOutstanding === 0,
       // A job marked as looked at today, not finished: the tick is for the
       // look, and the note says so, so a green "Devices set up" never claims
@@ -1015,10 +1017,11 @@ export async function getTodayLoop(
     key: 'done',
     label: 'Done',
     href: withChild('/dashboard/pathway'),
-    // The day completes on the ONE tick. Before the rotation this required
-    // every rung, which made the road a checklist; now the lead alone decides
-    // and the rest of the ticks are bonuses that never gate the day.
-    done: lead ? lead.done : tasks.every(t => t.done),
+    // The day completes on ONE tick: the rotation's lead, or the check in
+    // (22 December 2026, lib/daily/record-day). Before that a parent who
+    // checked in on a lesson day was never counted, so the rotation never
+    // moved and no day was recorded for three months.
+    done: lead ? (lead.done || tasks.some(t => t.key === 'checkin' && t.done)) : tasks.every(t => t.done),
   })
 
   return tasks

@@ -256,13 +256,17 @@ export default function BalanceReport({ report }: { report: ParentReport }) {
           </summary>
           <ul style={{ margin: '9px 0 0', padding: 0, listStyle: 'none', display: 'flex', flexDirection: 'column', gap: 7 }}>
             {SCREEN_GUIDE_SOURCES.map(src => (
-              <li key={src.body} style={{ fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', lineHeight: 1.45 }}>
+              <li key={`${src.body} ${src.year}`} style={{ fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', lineHeight: 1.45 }}>
                 <b style={{ color: 'var(--ink)' }}>{src.body}</b> ({src.year}): {src.note}
               </li>
             ))}
           </ul>
           <p style={{ fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', lineHeight: 1.45, margin: '8px 0 0' }}>
-            A steer for the age, never a hard cap. What screens crowd out, sleep, movement and real play, matters more than the clock.
+            {/* Our stance, said as ours. Three of the bodies above word theirs
+                as a cap, so this must never read as a summary of them. It also
+                must not claim the guide sits under the guidance: the holiday
+                uplift takes the oldest band past Canada's figure. */}
+            Our guide is our own steer for the age, not a rule to police. Past age 5 only Canada, of these, names a figure, 2 hours for every age up to 17, so the steps in between are our judgement. What we care about most is what screens crowd out: sleep, movement and real play.
           </p>
         </details>
       </div>

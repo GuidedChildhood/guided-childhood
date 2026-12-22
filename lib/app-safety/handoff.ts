@@ -79,7 +79,7 @@ export const HANDOFF_WORRIES = new Set([
   'game_spending', 'ai_chatbots',
 ])
 
-export function appHandoff(params: { get(name: string): string | null }): { age: number | null; worry: string | null; worries: string[] } {
+export function appHandoff(params: { get(name: string): string | null }): { age: number | null; worry: string | null; worries: string[]; tapped: boolean } {
   const rawAge = params.get('age')
   const n = rawAge && /^\d{1,2}$/.test(rawAge) ? Number(rawAge) : NaN
   const age = Number.isInteger(n) && n >= YOUNGEST_AGE && n <= OLDEST_AGE ? n : null
@@ -88,7 +88,7 @@ export function appHandoff(params: { get(name: string): string | null }): { age:
   // The worry they tapped leads; the app's own worry follows, once.
   const tapped = params.get('worry')
   const worries = [...new Set([tapped && HANDOFF_WORRIES.has(tapped) ? tapped : null, worry].filter((w): w is string => !!w))]
-  return { age, worry, worries }
+  return { age, worry, worries, tapped: !!tapped && HANDOFF_WORRIES.has(tapped) }
 }
 
 /** The stage check link from an app page, carrying what the page knows. */
