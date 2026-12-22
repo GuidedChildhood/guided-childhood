@@ -89,7 +89,7 @@ test('the tips box is optional, unticked, and never gates the download', () => {
 // A blank was a yes until 22 December 2026, which was every stage check lead.
 test('every lead programme goes only to a yes, and never to a stop', () => {
   const cron = readFileSync('app/api/email/cron/route.ts', 'utf8')
-  for (const q of ['tasterQuery', 'nurtureQuery', 'teaserQuery']) {
+  for (const q of ['tasterQuery', 'noteQuery']) {
     assert.match(cron, new RegExp(`${q}\\(\\)\\.is\\('unsubscribed_at', null\\)\\.eq\\('marketing_consent', true\\)`), `${q} needs a yes`)
     assert.equal(cron.split(`await ${q}()`).length, 2, `${q} has no fallback that drops the filter`)
   }

@@ -13,6 +13,7 @@ import {
 } from '@/lib/email/blocks'
 import { emailFriend, emailDigi } from '@/lib/email/friends'
 import { APP_ORIGIN } from '@/lib/config/site'
+import type { Note } from '@/lib/email/note-content'
 import type { MonthProgress } from '@/lib/email/month-progress'
 import { bandWordOf, type MomentumBlock } from '@/lib/email/momentum'
 import { bandOf } from '@/lib/concerns/bands'
@@ -181,7 +182,7 @@ function twoButtons(yesLabel: string, yesUrl: string, noLabel: string, noUrl: st
   </tr></table>`
 }
 
-function wrapper(body: string, unsubscribe: string): string {
+function wrapper(body: string, unsubscribe: string, why = 'You get these because you joined Guided Childhood.'): string {
   return `<!doctype html><html><body style="margin:0;padding:0;background:${CREAM}">
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:${CREAM};padding:32px 16px"><tr><td align="center">
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:540px;background:#ffffff;border:1px solid ${BORDER};border-radius:20px">
@@ -197,7 +198,7 @@ function wrapper(body: string, unsubscribe: string): string {
     </table>
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:540px"><tr><td style="padding:18px 8px;text-align:center">
       <span style="font-family:'IBM Plex Mono',Menlo,monospace;font-size:11px;color:${INK_MUTED}">
-        You get these because you joined Guided Childhood.
+        ${why}
         <a href="${unsubscribe}" style="color:${INK_MUTED}">Stop the emails</a>
       </span>
     </td></tr></table>
@@ -621,19 +622,26 @@ export function weeklyDigestEmail(params: {
   }
 }
 
-// 10 · Lead nurture, sent once to an email captured before an account exists
-// (a magnet download or a quiz drop off). Warm, no hard sell, one door to the
-// free trial. No account yet, so unsubscribe is a plain reply address.
-export function leadNurtureEmail(unsubscribe: string = LEAD_UNSUB, cta: string = `${APP}/starter-pack`): EmailContent {
+// 10 · The weekly note to a parent who said yes to emails and has not joined
+// (lib/email/note-plan.ts has when, lib/email/note-content.ts has the words).
+// It replaced the generic "start the free trial" nudge on 22 December 2026.
+export function interestNoteEmail(params: { note: Note; cta: string; unsubscribe: string }): EmailContent {
+  const { note, cta, unsubscribe } = params
+  const source = note.sources
+    .map(s => `<a href="${escapeHtml(s.url)}" style="color:${INK_SOFT}">${escapeHtml(s.name)}</a>`).join('<br>')
   return {
-    subject: 'Your pathway is a couple of minutes away',
+    subject: note.subject,
     html: wrapper(
-      heading('Whenever you are ready.') +
-      p(`You grabbed something from us recently, thank you. If it was useful, there is a whole calm plan behind it, matched to your child's age.`) +
-      p(`It takes about two minutes to set up, no card needed, and the free trial opens everything: the scripts for the hard conversations, the daily moments, and DiGi whenever you want the exact words.`) +
-      button('Start the free trial', cta) +
-      p(`No rush, and no pressure. The door stays open whenever the timing feels right.`),
-      unsubscribe
+      `<div style="display:none;max-height:0;overflow:hidden;opacity:0">${escapeHtml(note.preview)}</div>` +
+      heading(escapeHtml(note.subject)) +
+      note.paragraphs.map(t => p(escapeHtml(t))).join('') +
+      (note.tryThis ? p(`<strong>Try this:</strong> ${escapeHtml(note.tryThis)}`) : '') +
+      (note.say ? `<p style="margin:0 0 16px;padding:16px 18px;background:${CREAM};border-radius:12px;font-size:18px;line-height:1.55;color:${INK}">&ldquo;${escapeHtml(note.say)}&rdquo;</p>` : '') +
+      p(`${escapeHtml(note.inApp)} It&rsquo;s free for 4 days and we don&rsquo;t ask for a card.`) +
+      button('See the plan for their age', cta) +
+      (source ? `<p style="margin:0 0 16px;font-size:13px;line-height:1.6;color:${INK_SOFT}">Where the figures come from:<br>${source}</p>` : ''),
+      unsubscribe,
+      'You asked for these notes.',
     ),
   }
 }
@@ -1408,31 +1416,6 @@ export function mentalHealthTeaserEmail(unsubscribe: string = LEAD_UNSUB, cta: s
   }
 }
 
-// THE APP GUIDE TEASER (Justin, 23 November 2026: put the free app safety
-// guide and the school parent pack into the emails). Second in the lead
-// sequence, so it lands in the second week (leadTeaserDay in
-// lib/email/floor.ts): it gives something free and useful before the later
-// teasers ask for anything, and the teacher line is how a parent becomes the route
-// into a school while there are no pilots yet. Every fact is on the guide:
-// twenty apps, each app's own minimum age with its source, the settings to
-// switch on first, ages 6 to 15, no sign up.
-export function appsTeaserEmail(unsubscribe: string = LEAD_UNSUB, cta: string = `${APP}/starter-pack`, reader: Reader = 'lead'): EmailContent {
-  const tag = 'utm_source=email&utm_medium=nurture&utm_campaign=teaser-apps'
-  const link = (href: string, text: string) => `<a href="${href}" style="color:${BUTTER_DARK};font-weight:700">${text}</a>`
-  return {
-    subject: 'Is that app safe for your child?',
-    html: wrapper(
-      heading('Is that app safe, at their age?') +
-      p(`Every new app arrives with the same question, and the answers online are either a scare story or a shrug.`) +
-      p(`So we wrote a free guide to the 20 apps children ask for most, from Roblox and Minecraft to TikTok and WhatsApp. For each one: the app's own minimum age, with where it comes from, the settings to switch on first, and what it means for your child's exact age, from 6 to 15. There is nothing to sign up to.`) +
-      button('Open the app guide', `${APP}/app-safety-guide?${tag}`) +
-      p(`Know a teacher or a head? Their school can make its own free parent pack in a minute, with a short piece for the newsletter and a QR code for a poster: ${link(`${APP}/schools/parent-pack?${tag}`, 'the school parent pack')}.`) +
-      starterButton(cta, reader),
-      unsubscribe
-    ),
-  }
-}
-
 export function safetyTeaserEmail(unsubscribe: string = LEAD_UNSUB, cta: string = `${APP}/starter-pack`, reader: Reader = 'lead'): EmailContent {
   return {
     subject: 'The talk about deepfakes and scams, done for you',
@@ -1454,21 +1437,6 @@ export function passportTeaserEmail(unsubscribe: string = LEAD_UNSUB, cta: strin
       p(`Digital parenting feels like a hundred separate decisions. Guided Childhood turns it into one clear map, a passport your child grows along from their first safe steps at 4 to full readiness at 16.`) +
       p(`Every job done, every lesson learned and every calm screen off earns a stamp. You always know where you are, and where you are heading next.`) +
       starterButton(cta, reader),
-      unsubscribe
-    ),
-  }
-}
-
-export function founderLeadEmail(params: { remaining: number; unsubscribe?: string; cta?: string }): EmailContent {
-  const { remaining, unsubscribe = LEAD_UNSUB } = params
-  return {
-    subject: `${remaining} founding places left`,
-    html: wrapper(
-      heading('Before the founder rate closes.') +
-      p(`You had a look at Guided Childhood but have not started yet, so here is the one nudge worth sending.`) +
-      p(`The founder rate opens the whole platform for £7.99 a month, held for life, and it is capped at 50 families. Right now there are <strong>${remaining}</strong> places left. When they are gone the price goes up and stays up.`) +
-      p(`The starter pack still picks your child's first move in about two minutes, free.`) +
-      button('Claim a founding place', params.cta ?? `${APP}/starter-pack`),
       unsubscribe
     ),
   }

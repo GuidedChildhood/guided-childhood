@@ -410,7 +410,7 @@ export const GUIDES: Guide[] = [
     question: 'How do I stop my child spending money on Roblox?',
     description: 'Robux, skins and loot boxes are built to ask your child, not you. A simple monthly plan that stops the surprise on your card statement.',
     ages: 'Ages 8 to 13',
-    intro: 'The short answer is one fixed amount a month, agreed before the next ask, with your card taken off the account. Robux, skins and loot boxes are built to ask your child, and you only hear about it afterwards. Ofcom found in 2025 that 53 percent of UK 8 to 17 year olds who play games spend money in them. A plan your child helped set holds better than a lock they are trying to get round.',
+    intro: 'The short answer is one fixed amount a month, agreed before the next ask, with your card taken off the account. Robux, skins and loot boxes are built to ask your child, and you only hear about it afterwards. Ofcom found in 2025 that 53 percent of UK 8 to 17 year olds who had played a game in the last month had spent money in one. A plan your child helped set holds better than a lock they are trying to get round.',
     issueKey: 'in_game_spending',
     printables: ['star-swap-shop'],
     published: '2026-11-02',

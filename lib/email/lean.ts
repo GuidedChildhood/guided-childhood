@@ -14,6 +14,7 @@
 //
 // What waits behind this switch: the day 3 tour, the day 4 DiGi note, the
 // method week, the service drip, the reveals, the curriculum and DiGi notes,
-// the ten weekly essays, the lapsed teases and the lead teasers. Turn it on
+// the ten weekly essays and the lapsed teases. (A lead now gets five weekly
+// notes instead of teasers: lib/email/note-plan.ts.) Turn it on
 // again when there are families still here in week three to read them.
 export const LONG_PROGRAMME: boolean = false
