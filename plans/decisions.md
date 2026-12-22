@@ -314,3 +314,7 @@ Planet Friends pack, and `cuts/make-answer.py`. PR 2104.
 
 - C (DiGi plus the rule) scored 50 of 65. It fixes invented identity on the game invite and fresh turns (44 of 50, B 33) and does not add caution on controls.
 - It fails the third condition of the pass rule: allow_deny flags double, because it opens with a flat yes or no. Not live. Next: reword so it opens with the pathway, then score C again. Detail in plans/digi-evals/2026-12-22-version-c.md.
+## 22 December 2026: the lock on the paid columns is back (migration 440, not applied yet)
+
+- Migration 205 (18 August) gave parents write access to their whole profile and undid the lock from migration 175, so a signed in parent could set themselves to paid from a browser console. The one paid account has a Stripe record, so nobody has.
+- Now a trigger names the columns a parent may not change, so new ordinary columns still save. A guard fails if it is ever dropped.
