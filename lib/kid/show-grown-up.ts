@@ -4,7 +4,8 @@
 // their parent promised first. The plan, the safeguarding check and what each
 // line is there for: plans/2026-12-22-promise-button-plan.md.
 //
-// EVERY LINE HERE WAS APPROVED WORD FOR WORD BY JUSTIN ON 22 DECEMBER 2026.
+// EVERY LINE HERE WAS APPROVED WORD FOR WORD BY JUSTIN ON 22 DECEMBER 2026,
+// three of the parent's again that day after the official pages were read.
 // Change one and it needs his yes again. They are fixed in code, not rows,
 // for the reason the photo rule is (lib/kid/ask-before-tap.ts): a safety line
 // must not depend on something somebody can edit.
@@ -107,11 +108,11 @@ export function statusWords(state: Exclude<ShowState, 'none'>, parentName: strin
 export function parentSteps(promise: PromiseKind | null): string[] {
   return [
     'Go to them now. Stay calm.',
-    'Say: thank you for telling me. You are not in trouble.',
+    'Say: thank you for telling me. You did the right thing.',
     'Ask: are you safe? Are you hurt? Life at risk, call 999. Urgent mental health help, call 111.',
     ...(promise === 'no_take' ? ['You promised not to take the phone for telling you. Keep it.'] : []),
-    'Ask what it is before you look. If it is a naked picture of a child, do not look at it, copy it or send it.',
-    'Do not delete anything. Do not pay anyone.',
+    'Ask what it is before you look. If it is a naked picture of a child, do not look at it, copy it, save it or send it.',
+    'Do not delete anything yet. Do not pay anyone.',
   ]
 }
 

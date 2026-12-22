@@ -416,7 +416,8 @@ until opened. The button is not pinned, because the line above it says when not
 to press it. The words are fixed in `lib/kid/show-grown-up.ts` and a test holds
 them to the plan, so changing one needs his yes again. The parent's
 screen is open to families whose free days have ended. **442 was applied
-and checked on 22 December.** A person still has to read the ICO, Childline and NSPCC
+and checked on 22 December.** Three parent lines changed the same day with his
+yes, against UKCIS and the IWF (reasons in the plan). A person still has to read the ICO, Childline and NSPCC
 pages first.
 
 ## 22 December 2026: yes to the seven search films and the promise button idea

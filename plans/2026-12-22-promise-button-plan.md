@@ -82,13 +82,25 @@ grown up or call Childline."
 **The parent, in this order:**
 
 1. "Go to them now. Stay calm."
-2. "Say: thank you for telling me. You are not in trouble."
+2. "Say: thank you for telling me. You did the right thing."
 3. "Ask: are you safe? Are you hurt? Life at risk, call 999. Urgent mental
    health help, call 111."
 4. "You promised not to take the phone for telling you. Keep it."
 5. "Ask what it is before you look. If it is a naked picture of a child, do not
-   look at it, copy it or send it."
-6. "Do not delete anything. Do not pay anyone."
+   look at it, copy it, save it or send it."
+6. "Do not delete anything yet. Do not pay anyone."
+
+Lines 2, 5 and 6 were changed on 22 December with Justin's yes ("Make all three
+changes"), after reading what official pages say:
+
+- **Line 2** was "You are not in trouble". A parent says it before they know
+  what happened, so it may not be one they can keep. [UKCIS](https://www.gov.uk/government/publications/sharing-nudes-and-semi-nudes-advice-for-education-settings-working-with-children-and-young-people/sharing-nudes-and-semi-nudes-advice-for-education-settings-working-with-children-and-young-people)
+  says reassure them "they have done the right thing by speaking to an adult".
+- **Line 5** gains "save it": the [UKCIS overview](https://www.gov.uk/government/publications/sharing-nudes-and-semi-nudes-advice-for-education-settings-working-with-children-and-young-people/sharing-nudes-and-semi-nudes-how-to-respond-to-an-incident-overview)
+  says never "copy, print, share, store or save".
+- **Line 6** gains "yet": the [IWF](https://www.iwf.org.uk/resources/sextortion/parents-and-carers/)
+  says do not delete, and UKCIS has parents help a child delete later what the
+  child posted.
 
 ## By age
 
