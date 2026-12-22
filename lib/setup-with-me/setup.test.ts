@@ -46,7 +46,8 @@ test('walks built on the app safety guide never name a menu the guide does not',
     }).join(' ').toLowerCase().replace(/[’]/g, "'")
     for (const s of p.steps) {
       for (const label of s.path) assert.ok(text.includes(label.toLowerCase()), `${p.key}/${s.id}: "${label}" is not in the guide`)
-      assert.ok(slugs.some(slug => appBySlug(slug)!.checked === s.checked), `${p.key}/${s.id} check date`)
+      // The entry's own day, or later when a step was read again on its own.
+      assert.ok(slugs.some(slug => s.checked >= appBySlug(slug)!.checked), `${p.key}/${s.id} check date`)
     }
   }
 })

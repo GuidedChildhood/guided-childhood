@@ -5,6 +5,7 @@ import { sessionUser } from '@/lib/supabase/session'
 import BackTo from '@/components/nav/BackTo'
 import { redirect } from 'next/navigation'
 import type { AgeBand } from '@/lib/content/stages'
+import { loadAppsInUse } from '@/lib/apps-in-use/load'
 import DeviceHub from './DeviceHub'
 import DeviceSweepCard from '@/components/devices/DeviceSweepCard'
 import type { DeviceGuide } from './DeviceList'
@@ -81,7 +82,7 @@ export default async function DevicesPage({
     return { rows: (legacy.data ?? []) as ProgressRow[], perDevice: false }
   }
 
-  const [{ data: devicesData }, { data: stageNote }, progress] = await Promise.all([
+  const [{ data: devicesData }, { data: stageNote }, progress, appsInUse] = await Promise.all([
     supabase
       .from('device_guides')
       .select('device_key, name, category, emoji, min_age, subtitle, why, steps, note, sort_order')
@@ -92,6 +93,7 @@ export default async function DevicesPage({
       .eq('stage_id', stage.id)
       .maybeSingle(),
     readProgress(),
+    loadAppsInUse(supabase, user.id, child ?? null).catch(() => null),
   ])
 
   const devices = (devicesData ?? []) as DeviceGuide[]
@@ -169,6 +171,23 @@ export default async function DevicesPage({
         from={from ?? null}
         initialGuide={guide ?? null}
       />
+
+      {/* The apps on those screens (22 December 2026). A screen's settings and
+          an app's settings are two jobs, so this is a door to the second one
+          and not another list here. Hidden until migration 443 is run. */}
+      {appsInUse?.ready && child && (
+        <Link href={`/dashboard/apps?child=${child.id}`} style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 14, background: 'var(--tint-butter)', border: 'var(--edge)', boxShadow: 'var(--lift)', borderRadius: 'var(--radius-btn)', padding: '16px 18px', marginTop: '20px', color: 'var(--ink)', textDecoration: 'none' }}>
+          <span>
+            <span style={{ display: 'block', fontWeight: 900, fontSize: 'var(--text-lg)', lineHeight: 1.25 }}>
+              {appsInUse.uses.length === 0 ? `Which apps does ${child.name && child.name !== 'Your child' ? child.name : 'your child'} use?` : 'The apps on them'}
+            </span>
+            <span style={{ display: 'block', fontSize: 'var(--text-base)', lineHeight: 1.5, color: 'var(--ink-soft)' }}>
+              {appsInUse.uses.length === 0 ? 'Tell DiGi, and get the settings for each one at this age.' : appsInUse.uses.slice(0, 3).map(a => a.name).join(', ') + (appsInUse.uses.length > 3 ? ` and ${appsInUse.uses.length - 3} more` : '')}
+            </span>
+          </span>
+          <span style={{ fontWeight: 800, textDecoration: 'underline', flexShrink: 0 }}>{appsInUse.uses.length === 0 ? 'Pick' : 'Open'}</span>
+        </Link>
+      )}
 
       {/* The stage's research, AFTER the screens (25 September 2026). It used
           to open the page, so a parent sent here to set up their devices read

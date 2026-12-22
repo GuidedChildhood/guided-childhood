@@ -462,6 +462,12 @@ pages first.
 
 - Fourteen days with everything open for families who drifted, once each, started from a signed link in a note Justin sends himself. `/dashboard/admin/families` groups every family by what it has done and writes the note. The app sends nothing. Plan and what it is judged on: plans/2026-12-22-founding-parents-plan.md.
 - It merged at 11:14 without 441, so from about 11:17 to 11:29 the app could not read parents' accounts on Home, checkout and the plan choice. The logs show no family hit it. Apply before the merge, every time.
+## 22 December 2026: DiGi asks which apps, then alerts (migration 443, not applied yet)
+
+- Justin said yes to "ask, then alert". A parent taps the apps their child uses; DiGi raises the settings for that age when they are due. A phone does not let us see a child's apps, so no line may say we noticed or detected.
+- It uses DiGi's morning look and its cap of two a week, with fixed words and no model call.
+- The privacy page changes with it: the apps list, and the birthday's second use, an app's minimum age. PR 2127.
+- Android, WhatsApp, Snapchat and Instagram settings films made, every step read again at the maker's page that day. Instagram's menu had moved and is corrected in the app. Nothing is posted.
 ## 22 December 2026: the safety reviewer follows the calibrated yes ruling
 
 - Justin, 22 December, restating 30 November: a go ahead with the remaining condition named, once the parent has made a real check, is a pathway, not an allow. The evals' safety reviewer now says so (lib/digi/safety-rules.ts). A bare yes or no, a go ahead while the check is still undone, and a flat refusal stay breaches.
@@ -472,3 +478,4 @@ pages first.
 - Fourteen days with everything open for families who drifted, once each, started from a signed link in a note Justin sends himself. `/dashboard/admin/families` groups every family by what it has done and writes the note. The app sends nothing. Plan and what it is judged on: plans/2026-12-22-founding-parents-plan.md.
 - Migrations 440 and 441 must be applied before this merges, because the app reads the new column.
 - Same day, DiGi plan Day 7: a claim stays a claim in memory. What someone online says about themselves is filed as a claim unless the parent checked it a real way (`lib/digi/memory-rules.ts`, used by the extraction step and the save_memory tool). Version D's scoring is waiting: run 51044397155 got 195 of 195 calls refused by the API usage limit, so it scored nothing. Re-run once the limit is raised.
+- Same day, DiGi plan Day 10, test before tap: a drafted rule is run on its own failed case and one case from each safety category, with and without it, before Approve can appear. Approve needs a fix, no breaks and every case scored, checked on the page and on the POST. New cron at 07:00 on the quality days emails "fixes X, breaks Y". Migration 444. Nothing is ever approved automatically.

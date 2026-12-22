@@ -86,3 +86,17 @@ how we work.
 1. Batch 1 films, after Justin has seen the Roblox one.
 2. Step A and Step C together. Step B once the privacy line is agreed.
 3. Batches 2 to 5.
+
+## Built on 22 December 2026 (part 2, step A)
+
+- `/dashboard/apps`: tap the apps they use, then a list with where each one's
+  settings are. Reached from the devices page and the safety plan.
+- Two answers, Yes and Not yet. Not sure was dropped: skipping does the same.
+- The alert goes through DiGi's morning look (`lib/digi/moment.ts`), so the cap
+  of two a week holds. Fixed words, no model call. Each app and reason once.
+- It speaks when: an app was ticked three days ago with no settings, a walk
+  stopped half way, their age changed what fits, they reached the maker's
+  minimum age (only with a birthday), a big update, or an app asked about a
+  week ago with no answer.
+- Not built: the screenshot (step B), and any message to every family asking
+  which apps they use. Both are Justin's to decide.

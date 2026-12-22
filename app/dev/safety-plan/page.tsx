@@ -17,6 +17,10 @@ const ALMA: PlanInput = {
     { id: 'd3', label: 'Living room TV', walkKey: null, status: 'agreed', walkDone: 0, walkTotal: 0, recheck: null },
   ],
   accounts: [{ key: 'home_broadband', name: 'Home broadband filter', status: 'done' }],
+  appsInUse: [
+    { slug: 'roblox', name: 'Roblox', state: 'half', note: '2 of 6 steps done', cta: 'Carry on', href: '/dashboard/devices/setup/roblox?child=demo', done: 2, total: 6 },
+    { slug: 'minecraft', name: 'Minecraft', state: 'set', note: 'Settings in place', cta: 'Look again', href: '/dashboard/devices/setup/minecraft?child=demo', done: 5, total: 5 },
+  ],
   apps: [
     { slug: 'roblox', name: 'Roblox', checkedAt: '2026-11-21T18:00:00Z' },
     { slug: 'youtube-kids', name: 'YouTube Kids', checkedAt: '2026-11-02T18:00:00Z' },

@@ -49,6 +49,8 @@ const ORIGINS: Record<string, { href: string; label: string }> = {
   // halfway down.
   today: { href: '/dashboard#today', label: 'Today' },
   school: { href: '/dashboard/school', label: 'School' },
+  // From the list of apps a child uses, back to that list for the next one.
+  apps: { href: '/dashboard/apps', label: 'Their apps' },
 }
 
 export default function BackTo({

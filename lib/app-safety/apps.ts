@@ -227,7 +227,7 @@ export const APPS: AppEntry[] = [
       },
       {
         "name": "Daily limit and sleep mode",
-        "what": "Sets a daily time limit and sleep hours, and lets you choose whether your teen is reminded or blocked from Instagram when time is up.",
+        "what": "Sets a daily time limit and sleep mode, and lets you choose whether your teen is reminded or blocked from Instagram when time is up.",
         "sourceUrl": "https://familycenter.meta.com/uk/supervision/"
       },
       {
@@ -249,7 +249,7 @@ export const APPS: AppEntry[] = [
         "On your profile, tap Menu at the top right, then below For families, tap Supervision.",
         "Tap Create invitation, review the information, then tap Continue.",
         "Choose Find your teen on Instagram or Send your teen a link, and ask your teen to accept within 7 days.",
-        "Once supervision is on, set a daily limit and sleep hours, and look at the stricter Limited Content setting."
+        "Once supervision is on, tap Menu, Supervision for Teen Accounts, your teen's account, then Time management to set the Daily limit and Sleep mode. Then look at the stricter Limited Content setting."
       ]
     },
     "underAge": {
