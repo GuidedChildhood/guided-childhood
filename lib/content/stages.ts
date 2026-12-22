@@ -35,7 +35,6 @@ export interface Stage {
   // claim that would need a source.
   yourPhone: string
   warningSigns: string[]
-  parentQuote: string
   digiContext: string
   challengeActions: Partial<Record<ChallengeId, string>>
   // Rendered when social_media_law flag is partial_ban or full_ban_u16
@@ -78,7 +77,6 @@ export const STAGES: Stage[] = [
       'Choosing screens over play every time they have a choice',
       'No longer interested in activities they loved before devices',
     ],
-    parentQuote: '"I did not realise how much the routine would help. The timer changed everything for us."',
     digiContext: 'Stage 1 parent. Child aged 4 to 7. Focus on first device rules, family norms, routine building. Never recommend unsupervised screen time. Bedroom rule applies from day one.',
     challengeActions: {
       screens_takeover: 'Set a visual timer (sand timer or Alexa) and agree together when screens stop. Screen time ends because the timer says so, not because you are the bad guy.',
@@ -113,7 +111,6 @@ export const STAGES: Stage[] = [
       'Starting to compare themselves to what they see online',
       'Mood changes around device removal that feel out of proportion',
     ],
-    parentQuote: '"I thought the bedroom rule would cause a fight. They actually seemed relieved someone had decided."',
     digiContext: 'Stage 2 parent. Child aged 8 to 10. Focus on habits, bedroom rule, transitions, early comparison. Bedroom rule is essential. Supervised personal device may be appropriate, feature phone not smartphone.',
     challengeActions: {
       screens_takeover: 'Agree on two zones in your home where screens never go: mealtimes and bedrooms. Agreed once, kept every day, no exceptions.',
@@ -160,7 +157,6 @@ export const STAGES: Stage[] = [
     // formulations for Sunday night distress at this age, and they are the
     // ones a parent must not miss. The quote now shows the record doing its
     // real job, which is producing a better question rather than a verdict.
-    parentQuote: '"Her mood dropped every Sunday evening. Writing it down for a month is what got us asking her the right question."',
     digiContext: 'Stage 3 parent. Child aged 11 to 12. CRITICAL DEVELOPMENTAL WINDOW. Orben research applies, adolescent girls especially at risk. Focus on the algorithm conversation, bedroom rule, comparison culture. Social media requires readiness conversation, not just age.',
     challengeActions: {
       screens_takeover: 'The bedroom rule is your most powerful tool right now. If it is not in place, start there tonight.',
@@ -197,7 +193,6 @@ export const STAGES: Stage[] = [
       'Online relationships that feel more real than offline ones',
       'Withdrawal from activities they previously enjoyed',
     ],
-    parentQuote: '"He finally told me what had happened because I had said that line. Months earlier. I did not even remember saying it."',
     digiContext: 'Stage 4 parent. Child aged 13 to 15. Focus on identity, footprint, open-door safety, gaming culture. Relationship is the protection at this stage. LGBTQ+ youth: never suggest restriction. Online community may be essential.',
     challengeActions: {
       screens_takeover: 'Shift the frame from time to what it does for them, and start with the good: "What are the best bits of your phone at the moment?" Listen properly. Another day, ask when it feels good and when it does not.',
@@ -252,7 +247,6 @@ export const STAGES: Stage[] = [
       'Significant anxiety when without phone access',
       'No meaningful offline friendships or activities',
     ],
-    parentQuote: '"I stopped trying to limit it and started asking different questions. That is when everything shifted."',
     digiContext: 'Stage 5 parent. Young person aged 16 and above. Focus on digital literacy, identity, footprint, independence. AI literacy, deepfakes, and vibe coding are relevant topics. The goal is genuine readiness, not compliance.',
     challengeActions: {
       screens_takeover: 'Start with what they enjoy: "What are the best things you get from your phone?" Then how it feels: when is it good, and when is it not? Only then say your side, as a worry rather than a verdict: "I worry it has become a habit. What do you think?"',
@@ -330,7 +324,7 @@ export const FEELING_OPTIONS: { label: string; value: FeelingId; sub: string }[]
 
 export const TIME_COMMITMENT_OPTIONS: { label: string; value: TimeCommitmentId; sub: string }[] = [
   { label: '5 minutes', value: '5min', sub: 'Quick daily check ins' },
-  { label: '10 minutes', value: '10min', sub: 'The pace most families use' },
+  { label: '10 minutes', value: '10min', sub: 'Where we would start' },
   { label: '15 minutes or more', value: '15plus', sub: 'I want to go deeper' },
 ]
 

@@ -16,7 +16,7 @@ export const TERMS: LegalDoc = {
   slug: 'terms',
   eyebrow: 'Schools licence terms',
   title: 'The terms for schools',
-  description: 'The terms between a school and Guided Digital Childhood Ltd for a pilot or a licence of Guided Childhood Schools: one code, every teacher, a year, one invoice, no pupil data.',
+  description: 'The terms between a school and Guided Digital Childhood Ltd for a pilot or a licence: one code, every teacher, a year, one invoice, no pupil data.',
   version: LEGAL_VERSION,
   dated: LEGAL_DATED,
   plain: [

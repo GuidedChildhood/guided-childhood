@@ -40,9 +40,7 @@ export default function DigiSquadPage() {
       </header>
 
       {/* Hero */}
-      <section style={{ background: 'linear-gradient(160deg, #0d2b1a 0%, #1a4a2e 60%, #0f3320 100%)', padding: 'clamp(64px, 9vw, 112px) 24px clamp(56px, 8vw, 96px)', position: 'relative', overflow: 'hidden' }}>
-        <div style={{ position: 'absolute', top: '18%', right: '10%', width: '300px', height: '300px', borderRadius: '50%', background: 'rgba(242,201,76,.08)', pointerEvents: 'none' }} />
-        <div style={{ position: 'absolute', bottom: '10%', left: '5%', width: '200px', height: '200px', borderRadius: '50%', background: 'rgba(175,220,162,.05)', pointerEvents: 'none' }} />
+      <section style={{ background: 'var(--retro-green-dark)', padding: 'clamp(64px, 9vw, 112px) 24px clamp(56px, 8vw, 96px)', position: 'relative', overflow: 'hidden' }}>
         <div className="container" style={{ textAlign: 'center', position: 'relative', zIndex: 1 }}>
           <Image src="/digi-squad/DiGi-star-3d.png" alt="DiGi" width={92} height={92} style={{ margin: '0 auto 20px', display: 'block', animation: 'gentleFloat 3.5s ease-in-out infinite' }} />
           <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', background: 'rgba(242,201,76,.14)', border: '1px solid rgba(242,201,76,.3)', borderRadius: 'var(--radius-pill)', padding: '5px 14px', fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 600, letterSpacing: '.12em', textTransform: 'uppercase', color: 'var(--gold)', marginBottom: '24px' }}>
@@ -51,11 +49,11 @@ export default function DigiSquadPage() {
           <h1 style={{ color: '#fff', fontSize: 'clamp(2.4rem, 6vw, 4rem)', lineHeight: 1.08, marginBottom: '20px' }}>
             DiGi and the Planet Friends
           </h1>
-          <p style={{ color: 'rgba(255,255,255,.75)', fontSize: 'clamp(1rem, 2vw, 1.2rem)', lineHeight: 1.65, maxWidth: '580px', margin: '0 auto 16px' }}>
+          <p style={{ color: 'var(--white)', fontSize: 'clamp(1rem, 2vw, 1.2rem)', lineHeight: 1.65, maxWidth: '580px', margin: '0 auto 16px' }}>
             DiGi the star guides every child. A new Planet Friend grows up alongside them at each stage, so no child ever walks the digital world alone.
           </p>
-          <p style={{ color: 'rgba(255,255,255,.45)', fontFamily: 'var(--font-mono)', fontSize: '.78rem', letterSpacing: '.06em', marginBottom: '40px' }}>
-            Five Friends · Powered by real research · Built for ages 4 to 16
+          <p style={{ color: 'rgba(255,255,255,.85)', fontFamily: 'var(--font-mono)', fontSize: '.78rem', letterSpacing: '.06em', marginBottom: '40px' }}>
+            Five Friends, built on real research, for ages 4 to 16
           </p>
 
           {/* Friends preview strip */}
@@ -64,7 +62,7 @@ export default function DigiSquadPage() {
               <div key={f.key} style={{ background: 'rgba(255,255,255,.07)', border: '1px solid rgba(255,255,255,.12)', borderRadius: 'var(--radius-btn)', padding: '16px 18px', minWidth: '132px', textAlign: 'center' }}>
                 <Image src={f.img} alt={f.name} width={64} height={64} style={{ borderRadius: '50%', objectFit: 'cover', margin: '0 auto 8px', display: 'block', border: `2px solid ${f.colour}` }} />
                 <div style={{ fontFamily: 'var(--font-display)', fontWeight: 800, color: '#fff', fontSize: 'var(--text-md)' }}>{f.name}</div>
-                <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 600, letterSpacing: '.1em', textTransform: 'uppercase', color: 'rgba(255,255,255,.5)', marginTop: '4px' }}>{f.ages}</div>
+                <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 600, letterSpacing: '.1em', textTransform: 'uppercase', color: 'rgba(255,255,255,.85)', marginTop: '4px' }}>{f.ages}</div>
               </div>
             ))}
           </div>
@@ -204,7 +202,6 @@ export default function DigiSquadPage() {
 
       {/* Final CTA */}
       <section style={{ background: 'var(--gold-dark)', padding: 'clamp(64px, 9vw, 104px) 32px', position: 'relative', overflow: 'hidden' }}>
-        <div style={{ position: 'absolute', top: '-60px', right: '-60px', width: '280px', height: '280px', borderRadius: '50%', background: 'rgba(255,255,255,.06)', pointerEvents: 'none' }} />
         <div className="container" style={{ textAlign: 'center', position: 'relative', zIndex: 1 }}>
           <p className="eyebrow" style={{ color: '#fff', opacity: .8, marginBottom: '16px' }}>DiGi and the Planet Friends</p>
           <h2 style={{ color: '#fff', marginBottom: '20px' }}>
@@ -217,7 +214,7 @@ export default function DigiSquadPage() {
             <Link href="/starter-pack" className="btn btn-ink">
               Start my pathway free
             </Link>
-            <Link href="/join" className="btn btn-outline" style={{ color: '#fff', borderColor: 'rgba(255,255,255,.45)' }}>
+            <Link href="/#pricing" className="btn btn-outline" style={{ color: '#fff', borderColor: 'rgba(255,255,255,.45)' }}>
               Full membership
             </Link>
           </div>
@@ -228,7 +225,7 @@ export default function DigiSquadPage() {
       <footer style={{ padding: '32px 24px', borderTop: '1px solid var(--border)', display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '12px' }}>
         <Link href="/" style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: '.88rem', color: 'var(--ink)', textDecoration: 'none' }}>Guided Childhood</Link>
         <div style={{ display: 'flex', gap: '20px', flexWrap: 'wrap' }}>
-          {[['Home', '/'], ['For schools', 'https://schools.guidedchildhood.com'], ['Join', '/join'], ['Ban workarounds', '/ban-workarounds']].map(([label, href]) => (
+          {[['Home', '/'], ['For schools', 'https://schools.guidedchildhood.com'], ['Pricing', '/#pricing'], ['Ban workarounds', '/ban-workarounds']].map(([label, href]) => (
             <Link key={label} href={href} style={{ fontFamily: 'var(--font-body)', fontSize: '.78rem', color: 'var(--ink-muted)', textDecoration: 'none' }}>{label}</Link>
           ))}
         </div>

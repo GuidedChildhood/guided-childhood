@@ -867,7 +867,7 @@
       "asked": null,
       "snooze_until": null,
       "closed": null,
-      "note": ""
+      "note": "Cause found 22 December 2026: only the lead rung counted and the rotation only moves when a day counts, so a check in on a lesson day was never a day. The check in now writes the day itself (lib/daily/record-day.ts). Close when one new daily_sessions row shows live."
     },
     {
       "id": "reminders-promise-matches-cap",

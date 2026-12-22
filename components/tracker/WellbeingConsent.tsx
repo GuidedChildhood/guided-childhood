@@ -52,7 +52,7 @@ export default function WellbeingConsent({ onAgreed }: { onAgreed: () => void })
           That is the most personal thing we hold, and the law treats it as health information. So we ask properly, on its own, rather than burying it in the terms you clicked when you signed up.
         </p>
         <p style={{ fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.6, margin: '0 0 12px' }}>
-          We use it for one thing: so DiGi knows what your week has actually been like and gives you advice that fits it. Never sold, never shared, and never used to make a judgement about your child. DiGi will tell you what you have logged and what has helped other families. It will not tell you what is wrong with your child.
+          We use it for one thing: so DiGi knows what your week has actually been like and gives you advice that fits it. Never sold, never shared, and never used to make a judgement about your child. DiGi will tell you what you have logged. It will not tell you what is wrong with your child.
         </p>
         <p style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.6, margin: '0 0 18px' }}>
           You can stop any time in Settings, and when you do, what we hold is deleted. The rest of Guided Childhood works fine without this.

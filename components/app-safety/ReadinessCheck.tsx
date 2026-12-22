@@ -38,6 +38,13 @@ const tick = (on: boolean): CSSProperties => ({
   background: on ? 'var(--terracotta-dark)' : 'transparent', display: 'flex', alignItems: 'center', justifyContent: 'center',
 })
 
+// The stage check's own worry for the first one ticked here, so a parent who has
+// just said what worries them is not asked again (22 December 2026). Only where
+// the two really mean the same thing; the rest carry nothing.
+const CHECK_WORRY: Partial<Record<Worry, string>> = {
+  content: 'seen_something', time: 'wont_put_down', spending: 'game_spending', sleep: 'bedtime_screens',
+}
+
 export default function ReadinessCheck({ app, slug, presetAge }: { app: CheckApp; slug: string; presetAge: number | null }) {
   const [step, setStep] = useState<Step>(presetAge ? 'use' : 'age')
   const [age, setAge] = useState<number | null>(presetAge)
@@ -45,6 +52,7 @@ export default function ReadinessCheck({ app, slug, presetAge }: { app: CheckApp
   const [worries, setWorries] = useState<Worry[]>([])
 
   const at = STEPS.indexOf(step)
+  const carried = worries.map(w => CHECK_WORRY[w]).find(Boolean) ?? null
   const result = step === 'result' && age && use ? checkTrust(app, { age, use, worries }) : null
 
   function finish() {
@@ -145,7 +153,7 @@ export default function ReadinessCheck({ app, slug, presetAge }: { app: CheckApp
           </ol>
           <p style={{ ...sub, marginBottom: '14px' }}>This covers one app. Your child&apos;s stage covers all of it: the words for the arguments, a plan for their age and their own app where jobs earn screen time.</p>
           <div style={{ display: 'flex', gap: '12px', alignItems: 'center', flexWrap: 'wrap' }}>
-            <Link href={checkHref(slug, age)} className="btn btn-gold" data-track="app-check-result" style={{ minHeight: '48px' }}>Find your child&apos;s stage</Link>
+            <Link href={checkHref(slug, age, carried)} className="btn btn-gold" data-track="app-check-result" style={{ minHeight: '48px' }}>{carried ? 'Get the words for this worry' : <>Find your child&apos;s stage</>}</Link>
             <button type="button" onClick={() => { setStep(presetAge ? 'use' : 'age'); setUse(null); setWorries([]) }} style={{ background: 'none', border: 'none', color: 'var(--ink-soft)', textDecoration: 'underline', cursor: 'pointer', font: 'inherit', minHeight: '44px' }}>Start again</button>
           </div>
         </div>

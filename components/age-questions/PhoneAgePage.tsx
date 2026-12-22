@@ -72,7 +72,7 @@ export default function PhoneAgePage({ age }: { age: PhoneAge }) {
             <p style={{ ...P, margin: 0 }}>{n.sleeps}</p>
           </Step>
           <Step n={3} title="The words for the first phone">
-            <p style={{ ...P, marginBottom: '8px' }}>Word for word scripts other parents use for this moment, written for this stage.</p>
+            <p style={{ ...P, marginBottom: '8px' }}>Word for word scripts for this moment, written for this stage.</p>
             <ScriptLinks keys={n.scripts} track="phone-age-script" />
           </Step>
         </ol>

@@ -17,7 +17,7 @@ import { AGE_NOTES, gapSentence } from '@/lib/app-safety/ages'
 import { ageHref, agesCoveredBy } from '@/lib/app-safety/age-keepers'
 import { ageRuleFor, nextChangeLine } from '@/lib/app-safety/age-rules'
 import { ageBands } from '@/lib/app-safety/age-bands'
-import { HUB_PATH, agePath, appPath, directAnswer, faqs, leadAnswer, leadControl, notListed, shortRating, stageFor } from '@/lib/app-safety/content'
+import { HUB_PATH, agePath, appPath, directAnswer, faqs, leadAnswer, leadControl, notListed, shortRating, stageFor, appLastModified } from '@/lib/app-safety/content'
 import { aAge, type Age, type AppEntry, type Sourced } from '@/lib/app-safety/types'
 import { AGE_TABLE_PATH } from '@/lib/app-safety/age-table'
 import { CONSOLE_PAGES_FOR_APP, devicePage, devicePath } from '@/lib/device-setup/pages'
@@ -94,7 +94,11 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
       <JsonLd data={[
         faqPage(qa),
         {
-          '@context': 'https://schema.org', '@type': 'Article', headline: title, description: answer, dateModified: app.checked,
+          '@context': 'https://schema.org', '@type': 'Article', headline: title, description: answer,
+          // The same date the sitemap gives (search review, 21 December 2026): this
+          // said 22 November while the sitemap said 14 December, two answers to
+          // one question. The "Checked" date a parent sees is still the facts.
+          dateModified: appLastModified(app),
           mainEntityOfPage: url, author: FOUNDER_AUTHOR, publisher: { '@id': `${SITE_URL}/#organization` },
           about: { '@type': 'SoftwareApplication', name: app.name, author: { '@type': 'Organization', name: app.maker } },
         },
@@ -134,7 +138,7 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
         <h2 id="worry-q" style={{ fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-xl)', lineHeight: 1.25, color: 'var(--ink)', margin: '0 0 6px' }}>
           What worries you most about {app.name}{age ? ` at ${age}` : ''}?
         </h2>
-        <p style={{ ...SMALL, margin: '0 0 14px' }}>Tap one and see the plan for your child. Free, no sign up.</p>
+        <p style={{ ...SMALL, margin: '0 0 14px' }}>Tap one, answer {age ? 'one more question' : 'two quick questions'}, and see your plan. Free, no sign up.</p>
         <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '8px' }}>
           {WORRIES_FOR_CATEGORY[app.category].map(w => (
             <li key={w.id}>
@@ -375,7 +379,7 @@ export default function AppSafetyPage({ app, age }: { app: AppEntry; age: Age | 
       {pageScripts.length > 0 && (
         <section aria-labelledby="words" style={{ marginTop: '56px' }}>
           <h2 id="words" style={{ ...H2, margin: '0 0 10px' }}>The words for tonight</h2>
-          <p style={P}>Scripts other parents use for this, written for {age ? `${age} year olds` : 'this age'}. Open one, read it once, and you have the first line ready.</p>
+          <p style={P}>Scripts for this, written for {age ? `${age} year olds` : 'this age'}. Open one, read it once, and you have the first line ready.</p>
           <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gap: '8px' }}>
             {pageScripts.map(s => (
               <li key={s.id}>

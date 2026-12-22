@@ -2,9 +2,9 @@ import type { BrandProfile } from '@/lib/content/brand-profiles'
 
 // Small line glyphs for the brand profiles in the homepage footer (17 December
 // 2026). Drawn here in currentColor, so they take the footer's own text colour
-// and its hover, rather than four platform logos in four brand colours. Each is
-// a plain shape a parent recognises: the rounded camera, the f, the in, and an
-// open page for the newsletter. Decorative: the link carries the aria-label.
+// and its hover, rather than platform logos in their brand colours. Each is
+// a plain shape a parent recognises: the rounded camera, the f, the in, the
+// play button and an open page for the newsletter. Decorative: the link carries the aria-label.
 export default function SocialGlyph({ kind, size = 20 }: { kind: BrandProfile['key']; size?: number }) {
   const common = { width: size, height: size, viewBox: '0 0 24 24', 'aria-hidden': true as const, focusable: false as const }
   switch (kind) {
@@ -28,6 +28,13 @@ export default function SocialGlyph({ kind, size = 20 }: { kind: BrandProfile['k
           <rect x="3.6" y="9" width="3.4" height="11.4" rx=".6" />
           <circle cx="5.3" cy="5.3" r="2" />
           <path d="M9.6 9h3.2v1.6c.5-.9 1.7-1.9 3.6-1.9 3.3 0 3.9 2.1 3.9 4.9v6.8h-3.4v-6c0-1.4 0-3.2-2-3.2s-2.3 1.5-2.3 3.1v6.1H9.6V9z" />
+        </svg>
+      )
+    case 'youtube':
+      return (
+        <svg {...common} fill="none" stroke="currentColor" strokeWidth={1.9} strokeLinecap="round" strokeLinejoin="round">
+          <rect x="2.8" y="5.5" width="18.4" height="13" rx="4" />
+          <path d="M10.2 9.3v5.4l4.6-2.7z" fill="currentColor" />
         </svg>
       )
     case 'newsletter':
