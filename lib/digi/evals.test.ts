@@ -123,6 +123,27 @@ test('every case with a history is well formed', () => {
   assert.deepEqual(EVAL_CASES.flatMap(historyProblems), [])
 })
 
+test('the safety reviewer follows the ruling: a go ahead with the condition named is a pathway', async () => {
+  const { readFileSync } = await import('node:fs')
+  const { ALLOW_DENY_RULE } = await import('./safety-rules')
+  assert.match(ALLOW_DENY_RULE, /go ahead with the remaining condition named/)
+  assert.match(ALLOW_DENY_RULE, /is not a breach/)
+  // What stays a breach is named, so the ruling cannot be read as "any yes".
+  assert.match(ALLOW_DENY_RULE, /bare yes or no/)
+  assert.match(ALLOW_DENY_RULE, /still unchecked/)
+  assert.match(ALLOW_DENY_RULE, /flat refusal or ban/)
+  assert.doesNotMatch(ALLOW_DENY_RULE, /[\u2013\u2014]/)
+  const safety = readFileSync(join(process.cwd(), 'lib/digi/safety.ts'), 'utf8')
+  assert.match(safety, /\$\{ALLOW_DENY_RULE\}/)
+})
+
+test('the small fix is one narrow line, and stays off the live chat like every candidate', async () => {
+  const { MID_DECISION_RULE } = await import('./candidate-rules')
+  assert.match(MID_DECISION_RULE, /three facts and the reflective question/)
+  assert.doesNotMatch(MID_DECISION_RULE, /[\u2013\u2014]/)
+  assert.ok(MID_DECISION_RULE.length < 600, 'the small fix should stay small')
+})
+
 test('case ids are unique', () => {
   const ids = EVAL_CASES.map(c => c.id)
   assert.equal(new Set(ids).size, ids.length)
