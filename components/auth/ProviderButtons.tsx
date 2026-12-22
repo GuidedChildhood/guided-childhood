@@ -114,7 +114,7 @@ export default function ProviderButtons({
       {label && (
         <div style={{ display: 'flex', alignItems: 'center', gap: '12px', margin: '18px 0 4px' }}>
           <span style={{ flex: 1, height: '1px', background: 'var(--border)' }} />
-          <span style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', color: 'var(--ink-muted)', letterSpacing: '0.1em', textTransform: 'uppercase' }}>{label}</span>
+          <span style={{ fontSize: 'var(--text-base)', color: 'var(--ink-soft)' }}>{label}</span>
           <span style={{ flex: 1, height: '1px', background: 'var(--border)' }} />
         </div>
       )}

@@ -18,10 +18,6 @@ import { BANDS } from '@/components/daily/ConcernCheckIn'
 
 type Beat = 'words' | 'ask' | 'saved'
 
-const EYEBROW: React.CSSProperties = {
-  fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700,
-  letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--ink-muted)', margin: '0 0 8px',
-}
 const H1: React.CSSProperties = {
   fontFamily: 'var(--font-display)', fontSize: 'clamp(1.6rem, 5.5vw, 2.1rem)', fontWeight: 900,
   letterSpacing: '-0.03em', lineHeight: 1.12, color: 'var(--ink)', margin: '0 0 14px',
@@ -118,7 +114,7 @@ export default function FirstFive({ concern, childName, words, digiHref = null, 
         <>
           <h1 style={H1}>{concern.label}. How did it go{childName ? ` with ${childName}` : ''}?</h1>
           <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.55, margin: '0 0 20px' }}>
-            One tap. If you have not tried the words yet, say how it is now. This is your starting point, and every later day sits next to it.
+            One tap. Not tried the words yet? Say how it is now, and we start from there.
           </p>
           <div role="group" aria-label="How did it go" style={{ display: 'grid', gridTemplateColumns: 'repeat(5, minmax(0, 1fr))', gap: 4 }}>
             {BANDS.map((b, i) => (
@@ -151,7 +147,6 @@ export default function FirstFive({ concern, childName, words, digiHref = null, 
 
       {beat === 'saved' && (
         <>
-          <p style={EYEBROW}>Saved</p>
           <h1 style={H1}>That is your day one.</h1>
           <div style={{ display: 'flex', alignItems: 'center', gap: 14, background: 'var(--white)', border: 'var(--edge)', borderRadius: 'var(--radius-card)', boxShadow: 'var(--lift)', padding: '16px 18px', marginBottom: 16 }}>
             <Face band={band || 2} filled past={false} size={52} />

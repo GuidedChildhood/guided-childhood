@@ -114,7 +114,7 @@ export default function StickyJoin({
             fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-md)',
           }}
         >
-          {label} <span aria-hidden>→</span>
+          {label}
         </CTA>
         <p style={{
           margin: '6px 0 0', textAlign: 'center',

@@ -460,3 +460,16 @@ Planet Friends pack, and `cuts/make-answer.py`. PR 2104.
 - Migrations 440 and 441 must be applied before this merges, because the app reads the new column.
 - Same day, DiGi plan Day 7: a claim stays a claim in memory. What someone online says about themselves is filed as a claim unless the parent checked it a real way (`lib/digi/memory-rules.ts`, used by the extraction step and the save_memory tool). Version D's scoring is waiting: run 51044397155 got 195 of 195 calls refused by the API usage limit, so it scored nothing. Re-run once the limit is raised.
 - Same day, DiGi plan Day 10, test before tap: a drafted rule is run on its own failed case and one case from each safety category, with and without it, before Approve can appear. Approve needs a fix, no breaks and every case scored, checked on the page and on the POST. New cron at 07:00 on the quality days emails "fixes X, breaks Y". Migration 444. Nothing is ever approved automatically.
+
+## 22 December 2026, the worries a parent picks are the ones we ask about
+
+Justin: "make sure the worries they can click on set up carry through to check
+ins", and clear that they can add their own. The first check in now asks about
+exactly what was chosen, in the words on the tile, with nothing added. The
+pathway key had been read back as a second worry, so 4 of 38 live families carry
+one they never ticked; their rows are left alone. Replaces "two to start" of 2
+September for a parent who named one. Tiles follow the child's age, parents add
+up to six of their own, and one no script answers gets its words from DiGi. Until
+the first check in, Home opens on the path with the countdown under it, which
+moves the 19 August "countdown on top" rule to after that. Reddit and Facebook
+could not be read, so the order rests on Mumsnet counts and UK surveys. PR 2130.

@@ -77,13 +77,14 @@ export default function WorryPicker({
   const catchAll = all.filter(w => w.id === CATCH_ALL_ID)
   const folds = initial !== undefined && !open && named.length > initial
   const shown = folds
-    ? [...named.filter((w, i) => i < initial || selected.includes(w.id)), ...catchAll]
-    : all
-  const hiddenCount = named.length - shown.filter(w => w.id !== CATCH_ALL_ID).length
-  return (
-    <div>
+    ? named.filter((w, i) => i < initial || selected.includes(w.id))
+    : named
+  const hiddenCount = named.length - shown.length
+  // Two grids from one drawing: the worries, then Add your own on its own under
+  // See more, with its box directly beneath it.
+  const grid = (list: typeof all) => (
     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 9em), 1fr))', gap: '10px', alignItems: 'stretch' }}>
-      {shown.map(w => {
+      {list.map(w => {
         const on = selected.includes(w.id)
         const first = primary === w.id
         return (
@@ -166,6 +167,10 @@ export default function WorryPicker({
         )
       })}
     </div>
+  )
+  return (
+    <div>
+    {grid(shown)}
 
     {folds && hiddenCount > 0 && (
       <button
@@ -181,6 +186,8 @@ export default function WorryPicker({
         See {hiddenCount} more
       </button>
     )}
+
+    <div style={{ marginTop: 10 }}>{grid(catchAll)}</div>
 
     {/* ── SOMETHING ELSE, IN THEIR OWN WORDS ────────────────────────────────
         Justin, 9 September 2026: "How do we deal with something else? Note

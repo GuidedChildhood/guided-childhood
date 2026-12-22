@@ -166,7 +166,7 @@ export function keepsItems(k: WhatYouKeep): string[] {
       : `${k.worry}, the worry you are tracking`)
   }
   if (k.checkIns > 0) {
-    items.push(`${plural(k.checkIns, 'check in', 'check ins')} so far, each one measured against the first`)
+    items.push(k.checkIns === 1 ? 'Your day one, to measure from' : `${plural(k.checkIns, 'check in', 'check ins')} so far, each one measured against the first`)
   }
   if (k.questJobs > 0) {
     const whose = possessive(k.childName)

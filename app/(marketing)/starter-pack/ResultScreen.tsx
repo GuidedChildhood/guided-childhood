@@ -146,13 +146,13 @@ function Door({ href, label, big = false, style, onClick }: { href: string; labe
   if (onClick) {
     return (
       <button type="button" onClick={onClick} style={{ ...look, border: 'none', cursor: 'pointer' }}>
-        {label} <span aria-hidden>→</span>
+        {label}
       </button>
     )
   }
   return (
     <Link href={href} style={look}>
-      {label} <span aria-hidden>→</span>
+      {label}
     </Link>
   )
 }

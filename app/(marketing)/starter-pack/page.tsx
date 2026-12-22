@@ -354,6 +354,14 @@ export default function StarterPackPage() {
     setChildName('')
   }
 
+  // Every screen opens at its top. Next on question two is tapped a long way
+  // down, and question three used to open with its heading off the screen.
+  const lastStep = useRef(step)
+  useEffect(() => {
+    if (lastStep.current !== step) window.scrollTo({ top: 0 })
+    lastStep.current = step
+  }, [step])
+
   const stage = ageBand ? getStageFromAgeBand(ageBand) : null
   // Is there a faster way in on this deployment? Only the copy needs to know;
   // ProviderButtons decides for itself whether to draw anything.
@@ -665,7 +673,7 @@ export default function StarterPackPage() {
     const pace = timeCommitment ?? '10min'
     setTimeCommitment(pace)
     captureLead({ ageBand, concerns: picks, challenge, feeling, timeCommitment: pace, nightsPerWeek: n })
-    setTimeout(() => { setStep('result'); window.scrollTo({ top: 0 }) }, 280)
+    setTimeout(() => setStep('result'), 280)
   }
 
   function selectAge(band: AgeBand) {
@@ -902,6 +910,8 @@ export default function StarterPackPage() {
   // screen for a beat; a first visit has none, so it never waits.
   const showCard = !!member || (returning && step === 'intro')
   const holding = !authChecked && (resumed || returning)
+  // What they ticked plus what they typed, for the number on Next.
+  const chosenCount = picks.filter(p => p !== CATCH_ALL_ID).length + ownLines(worryOther).length
   const progress = showCard || holding ? 0 : step === 'q1' ? 1 : step === 'q2' ? 2 : step === 'nights' ? 3 : step === 'account' ? 3 : 0
 
   if (step === 'result' && stage && ageBand && challenge) {
@@ -931,8 +941,6 @@ export default function StarterPackPage() {
   // components/starter/SavingPathway.tsx and /dev/starter-finishing.
   if (finishing) return <SavingPathway childName={childName} />
 
-
-
   return (
     <div style={{ minHeight: '100dvh', background: '#fff', display: 'flex', flexDirection: 'column' }}>
       {/* Segmented progress at the very top, one bar per question, the way
@@ -952,8 +960,10 @@ export default function StarterPackPage() {
       </div>
 
       <div style={{
-        flex: 1, display: 'flex', flexDirection: 'column', justifyContent: 'center',
-        padding: '32px 24px 48px', maxWidth: '520px', margin: '0 auto', width: '100%',
+        // From the top, not centred: centred, each screen's heading landed at a
+        // different height and the page jumped between questions.
+        flex: 1, display: 'flex', flexDirection: 'column',
+        padding: 'clamp(28px, 5vw, 72px) 24px 48px', maxWidth: '520px', margin: '0 auto', width: '100%',
       }}>
         <style>{`
           @keyframes stepIn {
@@ -1091,17 +1101,14 @@ export default function StarterPackPage() {
             so the conversion argument and the email are both satisfied. */}
         {step === 'account' && (
           <>
-            <div style={{ display: 'flex', justifyContent: 'center', marginBottom: '18px' }}>
-              <img src="/digi-squad/DiGi-star-3d.png" alt="" width={60} height={60} style={{ animation: 'gentleFloat 3.5s ease-in-out infinite' }} />
-            </div>
             <h1 style={{
               fontFamily: 'var(--font-display)', fontSize: 'clamp(1.7rem, 4.5vw, 2.4rem)',
               fontWeight: 900, letterSpacing: '-0.03em', lineHeight: 1.1,
-              color: 'var(--ink)', marginBottom: '10px', textAlign: 'center',
+              color: 'var(--ink)', marginBottom: '10px',
             }}>
               {emailKept ? 'Choose a password' : 'Make your free account'}
             </h1>
-            <p style={{ color: 'var(--ink-soft)', fontSize: 'var(--text-base)', marginBottom: '24px', lineHeight: 1.6, textAlign: 'center' }}>
+            <p style={{ color: 'var(--ink-soft)', fontSize: 'var(--text-base)', marginBottom: '24px', lineHeight: 1.6 }}>
               {/* The line has to tell the truth in whichever state ships. With a
                   provider switched on it is one tap, and "two boxes" is then a
                   worse promise than the one we are actually making. Found by
@@ -1169,9 +1176,9 @@ export default function StarterPackPage() {
                 {/* What was kept, and a way to put it right. A parent who
                     mistyped finds out here, not from an email that never
                     comes. */}
-                <p data-kept-email style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'center', gap: '4px 10px', background: 'var(--cream)', border: '1.5px solid var(--border)', borderRadius: 'var(--radius-tile)', padding: '10px 14px', margin: '0 0 16px', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', lineHeight: 1.5, overflowWrap: 'anywhere' }}>
-                  <span>Kept for {email.trim().toLowerCase()}</span>
-                  <button type="button" onClick={() => { setEmailKept(false); setEmailError('') }} style={{ background: 'none', border: 'none', cursor: 'pointer', padding: '10px 4px', minHeight: 44, fontFamily: 'inherit', fontSize: 'var(--text-sm)', fontWeight: 700, color: 'var(--ink)', textDecoration: 'underline' }}>
+                <p data-kept-email style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '0 12px', margin: '-14px 0 10px', fontSize: 'var(--text-base)', color: 'var(--ink)', lineHeight: 1.5, overflowWrap: 'anywhere' }}>
+                  <span>{email.trim().toLowerCase()}</span>
+                  <button type="button" onClick={() => { setEmailKept(false); setEmailError('') }} style={{ background: 'none', border: 'none', cursor: 'pointer', padding: '10px 0', minHeight: 44, fontFamily: 'inherit', fontSize: 'var(--text-base)', fontWeight: 700, color: 'var(--ink)', textDecoration: 'underline', textUnderlineOffset: 3 }}>
                     Change
                   </button>
                 </p>
@@ -1321,18 +1328,6 @@ export default function StarterPackPage() {
                 shows it back rather than asking again. */}
             <WorryPicker selected={picks} onToggle={toggleChallenge} primary={picks[0] ?? null} other={worryOther} onOther={setWorryOther} initial={6} age={ageYears} />
 
-            {/* What the marker on the first tile means, in words, once. */}
-            {picks.length > 1 && (
-              <p style={{
-                marginTop: '14px', fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.5,
-              }}>
-                {/* Their words, not our label. A parent who has just typed
-                    their worry and watched the tile take it should not read a
-                    sentence underneath calling it "Something else" again. */}
-                We open on {picks[0] === CATCH_ALL_ID && worryOther.trim() ? ownLines(worryOther)[0] : worryLabel(picks[0])} first.
-              </p>
-            )}
-
             {/* The sage "you are choosing where to start" note stood here
                 until 9 September 2026. Its two jobs, that ticking one is not
                 choosing against the rest and that the list stays open, are
@@ -1373,17 +1368,16 @@ export default function StarterPackPage() {
               ) : (
                 <>
                   <span>Next</span>
-                  {picks.length > 1 && (
+                  {chosenCount > 1 && (
                     <span style={{
                       minWidth: '22px', height: '22px', padding: '0 7px', borderRadius: 'var(--radius-pill)',
                       background: 'rgba(26,26,46,0.16)', color: 'var(--ink)',
                       fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700,
                       display: 'inline-flex', alignItems: 'center', justifyContent: 'center',
                     }}>
-                      {picks.length}
+                      {chosenCount}
                     </span>
                   )}
-                  <span aria-hidden style={{ fontSize: 'var(--text-md)' }}>→</span>
                 </>
               )}
             </button>

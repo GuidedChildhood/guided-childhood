@@ -510,7 +510,8 @@ export default function TodayPathBig({ tasks, dailyMinutes = 10, childName, stre
             {pathDone ? 'Today, done' : 'Today'}
           </span>
           <span style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, color: 'var(--ink)' }}>
-            {investedMinutes} of {minutes} min
+            {/* Not on day one: nothing has taken any minutes yet. */}
+            {lead?.key === 'checkin' && lead.note ? '' : `${investedMinutes} of ${minutes} min`}
           </span>
         </div>
         <h2 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-xl)', color: 'var(--ink)', letterSpacing: '-0.015em', lineHeight: 1.15, margin: '0 0 4px' }}>

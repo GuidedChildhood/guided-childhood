@@ -98,7 +98,8 @@ export default function RightNowButton({ variant = 'tab' }: { variant?: 'tab' | 
   // And off the keepsakes shop (14 September 2026): Justin's screenshot had
   // the button sat on top of a product's own copy, and a shop page has its
   // basket bar at the foot already.
-  const hideFab = pathname?.startsWith('/dashboard/digi') || pathname?.startsWith('/dashboard/keepsakes')
+  // Nor on a new parent's two one button screens, where it sat on the button.
+  const hideFab = pathname?.startsWith('/dashboard/setup') || pathname?.startsWith('/dashboard/evening') || pathname?.startsWith('/dashboard/digi') || pathname?.startsWith('/dashboard/keepsakes')
   const [open, setOpen] = useState(false)
   const [entered, setEntered] = useState(false)
   const [mounted, setMounted] = useState(false)

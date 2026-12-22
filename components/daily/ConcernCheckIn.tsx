@@ -1,6 +1,6 @@
 'use client'
 
-import { useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import { categoryForConcern } from '@/lib/content/signal-map'
@@ -340,6 +340,21 @@ export default function ConcernCheckIn({
   // rather than what the closure captured.
   const liveValue = useRef<Record<string, number>>({})
 
+  // A tap waits a second so it can be changed, and a parent who tapped and shut
+  // the app inside that second lost the answer (22 December 2026, found by
+  // walking four days of check ins). Leaving saves whatever is still waiting.
+  const flush = useRef<() => void>(() => {})
+  useEffect(() => {
+    const leave = () => { if (document.visibilityState === 'hidden') flush.current() }
+    const gone = () => flush.current()
+    document.addEventListener('visibilitychange', leave)
+    window.addEventListener('pagehide', gone)
+    return () => {
+      document.removeEventListener('visibilitychange', leave)
+      window.removeEventListener('pagehide', gone)
+    }
+  }, [])
+
   if (concerns.length === 0) return null
 
   const allSaved = concerns.every(c => saved[c.id])
@@ -467,6 +482,8 @@ export default function ConcernCheckIn({
     // is now a paint that can be TAKEN BACK.
     fetch('/api/daily/concern-check', {
       method: 'POST',
+      // Finishes even when the page is on its way out. See flush.
+      keepalive: true,
       headers: { 'Content-Type': 'application/json' },
       // slug rides along for the route's legacy guard. Dropping it in the
       // re key is what turned every save into a 400 on 19 August.
@@ -502,6 +519,11 @@ export default function ConcernCheckIn({
     if (timers.current[id]) clearTimeout(timers.current[id])
     setPending(prev => ({ ...prev, [id]: true }))
     timers.current[id] = setTimeout(() => post(id, { score }), saveBeatMs)
+    flush.current = () => {
+      for (const [waiting, n] of Object.entries(liveValue.current)) {
+        if (!posted.current[waiting]) post(waiting, { score: n })
+      }
+    }
   }
 
   // Change, while the save beat is still running: the tap is taken back and
