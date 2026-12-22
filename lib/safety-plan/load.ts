@@ -2,6 +2,7 @@
 //
 //   devices and accounts   family_devices, device_setup_progress (169, 217, 306)
 //   settings done          device_setup_walks (411, feature D)
+//   apps they use          child_apps (443), as the parent told us
 //   apps checked           child_app_checks (415, feature C's checks)
 //   hard conversations     script_completions, titles from scripts
 //   lessons                getJourney (the child's school path) and lesson_completions
@@ -19,6 +20,7 @@ import { listStarLessons } from '@/lib/quests/star-lesson-catalogue'
 import { appBySlug } from '@/lib/app-safety/apps'
 import { platformByKey, recheckDue, stepsFor, asBand, asVariant } from '@/lib/setup-with-me/walk'
 import { getStageFromAgeBand, type AgeBand } from '@/lib/content/stages'
+import { loadAppsInUse } from '@/lib/apps-in-use/load'
 import type { PlanDevice, PlanInput } from './plan'
 
 type Db = Awaited<ReturnType<typeof createClient>>
@@ -38,7 +40,7 @@ export async function loadSafetyPlan(
     try { const r = await p; return r.error ? null : r.data } catch { return null }
   }
 
-  const [devices, progress, walks, apps, scriptRows, agreements, stamps, journey, completions] = await Promise.all([
+  const [devices, progress, walks, apps, scriptRows, agreements, stamps, journey, completions, inUse] = await Promise.all([
     safe(forChild(supabase.from('family_devices').select('id, label, guide_key, child_id, retired_at').eq('user_id', userId).is('retired_at', null))),
     safe(supabase.from('device_setup_progress').select('device_key, status, family_device_id, child_id').eq('user_id', userId)),
     safe(supabase.from('device_setup_walks').select('platform_key, family_device_id, child_id, variant, steps_done, finished_at').eq('user_id', userId)),
@@ -48,6 +50,7 @@ export async function loadSafetyPlan(
     childId ? safe(supabase.from('passport_pages').select('stage_num, stamped_at').eq('child_id', childId).not('stamped_at', 'is', null)) : Promise.resolve(null),
     getJourney(supabase, userId, STAGE_IDS[stage - 1], childId).catch(() => null),
     childId ? safe(supabase.from('lesson_completions').select('lesson_id, passed, completed_at, child_id').eq('user_id', userId).eq('child_id', childId).eq('passed', true).order('completed_at', { ascending: false }).limit(20)) : Promise.resolve(null),
+    loadAppsInUse(supabase, userId, child).catch(() => null),
   ])
 
   type Prog = { device_key: string; status: string | null; family_device_id: string | null; child_id: string | null }
@@ -112,6 +115,7 @@ export async function loadSafetyPlan(
     devices: planDevices,
     accounts,
     apps: appList,
+    ...(inUse?.ready ? { appsInUse: inUse.uses } : {}),
     scripts,
     lessons: {
       done: journey?.lessons.done ?? 0,

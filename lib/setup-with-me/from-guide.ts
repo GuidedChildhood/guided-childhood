@@ -73,6 +73,10 @@ const robloxSteps: SetupStep[] = [
   },
 ]
 
+// Steps read again at the maker's own page after the app's whole entry was. The
+// entry keeps its own date, because its ratings and terms were not reread.
+const REREAD = '2026-12-22'
+
 const tiktok = guide('tiktok')
 const TT = tiktok.setupSteps.sourceUrl
 const tiktokSteps: SetupStep[] = [
@@ -81,7 +85,7 @@ const tiktokSteps: SetupStep[] = [
     title: 'Pair your account with theirs',
     path: ['Profile', 'Menu', 'Settings and privacy', 'Family Pairing'],
     detail: 'On your own phone. Tap Continue as guardian and follow the steps to send your teen the invite. Once paired, your teen can make settings stricter but cannot loosen them.',
-    sourceUrl: TT, checked: tiktok.checked,
+    sourceUrl: TT, checked: REREAD,
   },
   {
     id: 'tiktok_time',
@@ -123,21 +127,21 @@ const snapchatSteps: SetupStep[] = [
     title: 'Get Snapchat on your own phone',
     path: ['Snapchat', 'Sign up'],
     detail: 'Download Snapchat and sign up for your own account. Swap usernames with your teen and accept each other as friends.',
-    sourceUrl: SC, checked: snapchat.checked,
+    sourceUrl: SC, checked: REREAD,
   },
   {
     id: 'snap_invite',
     title: 'Invite them to Family Centre',
     path: ['Profile', 'Settings', 'Family Centre'],
     detail: 'You can also find it by searching for family or parent. Invite your teen and ask them to tap Accept. You will see their friends and who they chat with, never the messages themselves.',
-    sourceUrl: SC, checked: snapchat.checked,
+    sourceUrl: SC, checked: REREAD,
   },
   {
     id: 'snap_sensitive',
     title: 'Hide sensitive content',
     path: ['Family Centre', 'Settings', 'Hide Sensitive Content'],
     detail: 'Turn it on. It limits sensitive or suggestive content in Stories and Spotlight. Snap says no filter is perfect, so the talk still matters.',
-    sourceUrl: SC, checked: snapchat.checked,
+    sourceUrl: 'https://help.snapchat.com/hc/en-gb/articles/13904198624276-How-do-I-restrict-content-for-my-teen-in-Family-Centre', checked: REREAD,
   },
   {
     id: 'snap_ghost',
@@ -145,7 +149,7 @@ const snapchatSteps: SetupStep[] = [
     path: ['Snap Map', 'Gear icon', 'Ghost Mode'],
     detail: 'With your teen, choose Until turned off, so their location is hidden from everyone on the map.',
     agreement: 'contact',
-    sourceUrl: SC, checked: snapchat.checked,
+    sourceUrl: 'https://help.snapchat.com/hc/en-gb/articles/7012322854932-How-do-I-turn-on-Ghost-Mode', checked: REREAD,
   },
 ]
 
@@ -256,31 +260,31 @@ const instagramSteps: SetupStep[] = [
   {
     id: 'insta_invite',
     title: 'Invite them to supervision',
-    path: ['Menu', 'For families', 'Supervision', 'Create invitation'],
-    detail: 'On your own Instagram, and you must follow their account first. Review the information, tap Continue, then choose Find your teen on Instagram or Send your teen a link. Ask them to accept within 7 days.',
-    sourceUrl: IG, checked: instagram.checked,
+    path: ['Menu', 'Supervision', 'Create invitation'],
+    detail: 'On your own Instagram. Follow their account first, then find Supervision below For families. Review the information, tap Continue, then choose Find your teen on Instagram or Send your teen a link. Ask them to accept within 7 days.',
+    sourceUrl: IG, checked: REREAD,
   },
   {
     id: 'insta_limit',
     title: 'Set a daily limit',
-    path: ['Supervision', 'Daily limit'],
-    detail: 'Set the time you have agreed together, and choose whether your teen is reminded or blocked from Instagram when time is up.',
-    sourceUrl: control(instagram, 'Daily limit and sleep mode'), checked: instagram.checked,
+    path: ['Menu', 'Supervision for Teen Accounts', 'Time management', 'Daily limit'],
+    detail: 'When the list opens, tap your teen\'s account. Set the time you have agreed together, and choose whether your teen is reminded or blocked from Instagram when time is up.',
+    sourceUrl: 'https://help.instagram.com/iphone-app/414934160431303', checked: REREAD,
   },
   {
     id: 'insta_sleep',
-    title: 'Set sleep hours',
-    path: ['Supervision', 'Sleep hours'],
-    detail: 'Choose the hours Instagram goes quiet at night, matched to the bedtime you have agreed.',
+    title: 'Set sleep mode',
+    path: ['Menu', 'Supervision for Teen Accounts', 'Time management', 'Sleep mode'],
+    detail: 'When the list opens, tap your teen\'s account. Choose the hours Instagram goes quiet at night, matched to the bedtime you have agreed.',
     agreement: 'bedtime',
-    sourceUrl: control(instagram, 'Daily limit and sleep mode'), checked: instagram.checked,
+    sourceUrl: 'https://help.instagram.com/iphone-app/414934160431303', checked: REREAD,
   },
   {
     id: 'insta_content',
     title: 'Look at Limited Content',
     path: ['Limited Content'],
     detail: 'Teen Accounts start on a 13+ content setting that a teen cannot loosen without you. Limited Content is the stricter option: it filters more and turns off comments.',
-    sourceUrl: control(instagram, '13+ content setting and Limited Content'), checked: instagram.checked,
+    sourceUrl: control(instagram, '13+ content setting and Limited Content'), checked: REREAD,
   },
 ]
 
@@ -293,7 +297,7 @@ const whatsappSteps: SetupStep[] = [
     path: ['Settings', 'Privacy', 'Privacy Checkup', 'Choose who can contact you', 'Silence unknown callers'],
     detail: 'On your child\'s phone. Calls from unknown numbers stop ringing.',
     agreement: 'contact',
-    sourceUrl: WA, checked: whatsapp.checked,
+    sourceUrl: WA, checked: REREAD,
   },
   {
     id: 'wa_groups',
@@ -301,35 +305,35 @@ const whatsappSteps: SetupStep[] = [
     path: ['Settings', 'Privacy', 'Groups', 'My contacts'],
     detail: 'With My contacts, only saved contacts can add your child to a group. Anyone else has to send an invite they can refuse.',
     agreement: 'social',
-    sourceUrl: control(whatsapp, 'Group privacy'), checked: whatsapp.checked,
+    sourceUrl: control(whatsapp, 'Group privacy'), checked: REREAD,
   },
   {
     id: 'wa_info',
     title: 'Keep their profile to people they know',
     path: ['Privacy Checkup', 'Control your personal info'],
     detail: 'Set profile photo, last seen and online to My contacts.',
-    sourceUrl: WA, checked: whatsapp.checked,
+    sourceUrl: WA, checked: REREAD,
   },
   {
     id: 'wa_timer',
     title: 'Check the message timer is off',
     path: ['Privacy Checkup', 'Add more privacy to your chats'],
     detail: 'Check the default message timer is off.',
-    sourceUrl: WA, checked: whatsapp.checked,
+    sourceUrl: WA, checked: REREAD,
   },
   {
     id: 'wa_two_step',
     title: 'Set up two step verification',
     path: ['Privacy Checkup', 'Add more protection to your account'],
     detail: 'Set up two step verification, and keep the PIN somewhere you can both find it.',
-    sourceUrl: WA, checked: whatsapp.checked,
+    sourceUrl: WA, checked: REREAD,
   },
   {
     id: 'wa_parent',
     title: 'Link Parental controls if you see it',
     path: ['Settings', 'Parental controls'],
     detail: 'If Parental controls appears in Settings, link it to your own account and create a parent PIN. Loosening their privacy settings then needs your PIN. You cannot read their messages.',
-    sourceUrl: control(whatsapp, 'Parental controls for teens'), checked: whatsapp.checked,
+    sourceUrl: 'https://faq.whatsapp.com/1761199628372670', checked: REREAD,
   },
 ]
 
@@ -496,7 +500,7 @@ export const GUIDE_PLATFORMS: SetupPlatform[] = [
   {
     key: 'snapchat', name: 'Snapchat', maker: 'Snap', fromGuide: 'snapchat',
     youNeed: 'Your phone, and your teen beside you with theirs.',
-    minutes: 10, sourceHosts: ['parents.snapchat.com'],
+    minutes: 10, sourceHosts: ['parents.snapchat.com', 'help.snapchat.com'],
     steps: snapchatSteps,
     limits: 'Family Centre shows who they talk to, not what is said. That is on purpose, and it is why the open door matters more than the dashboard.',
   },

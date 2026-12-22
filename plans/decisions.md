@@ -443,6 +443,12 @@ Planet Friends pack, and `cuts/make-answer.py`. PR 2104.
 - Migration 205 (18 August) gave parents write access to their whole profile and undid the lock from migration 175, so a signed in parent could set themselves to paid from a browser console. The one paid account has a Stripe record, so nobody has.
 - Now a trigger names the columns a parent may not change, so new ordinary columns still save. A guard fails if it is ever dropped.
 
+## 22 December 2026: DiGi asks which apps, then alerts (migration 443, not applied yet)
+
+- Justin said yes to "ask, then alert". A parent taps the apps their child uses; DiGi raises the settings for that age when they are due. A phone does not let us see a child's apps, so no line may say we noticed or detected.
+- It uses DiGi's morning look and its cap of two a week, with fixed words and no model call.
+- The privacy page changes with it: the apps list, and the birthday's second use, an app's minimum age. PR 2127.
+- Android, WhatsApp, Snapchat and Instagram settings films made, every step read again at the maker's page that day. Instagram's menu had moved and is corrected in the app. Nothing is posted.
 ## 22 December 2026: the safety reviewer follows the calibrated yes ruling
 
 - Justin, 22 December, restating 30 November: a go ahead with the remaining condition named, once the parent has made a real check, is a pathway, not an allow. The evals' safety reviewer now says so (lib/digi/safety-rules.ts). A bare yes or no, a go ahead while the check is still undone, and a flat refusal stay breaches.

@@ -48,3 +48,15 @@ test('no step carries a dash or a score', () => {
     }
   }
 })
+
+test('an app they use with settings to put in place comes before the agreement, and one for older children does not', () => {
+  const devices = [{ id: 'd1', label: 'iPhone', walkKey: 'iphone', status: 'done' as const, walkDone: 9, walkTotal: 9, recheck: null }]
+  const app = (state: 'todo' | 'under_age' | 'set') => ({ slug: 'roblox', name: 'Roblox', state, note: 'About 10 minutes, side by side', cta: 'Set it up', href: '/dashboard/devices/setup/roblox?child=c1', done: 0, total: 5 })
+  const home = { ...base, devices }
+  assert.match(nextStep({ ...home, appsInUse: [app('todo')] }).title, /Roblox/)
+  assert.match(nextStep({ ...home, appsInUse: [app('under_age')] }).title, /agreement/)
+  const signed = { ...home, agreement: { exists: true, signed: true } }
+  assert.match(nextStep({ ...signed, appsInUse: [] }).title, /which apps/)
+  // Before migration 443 the plan reads exactly as it did.
+  assert.doesNotMatch(nextStep(signed).title, /which apps/)
+})
