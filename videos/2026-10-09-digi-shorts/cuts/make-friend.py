@@ -14,6 +14,12 @@
 import copy, json
 BLOOP = "I help with gaming, routines and keeping personal things *private*."
 GUIDING = dict(eyebrow='The research', claim='Rules alone cut the good too. Guiding keeps it.', cite='Livingstone, 2017. 6,400 parents, children 6 to 14.')
+# The Opal shape (Justin, 21 December 2026): the pain in the parent's words, the
+# cost, the plan, the win. The cost card is arithmetic on a number the card
+# itself states for the example family, shown as arithmetic, and only on a film
+# about a fight that repeats. The win card says what the app gives the parent,
+# never an outcome for a child. Batch two onwards; batch one stays as approved.
+WIN = dict(eyebrow='What you get', claim='The words for tonight. A plan, ten minutes at a time.', cite='See your own before and after in 14 days.')
 ABC = dict(app=[('reply1', None), ('reply2', None), ('deck', 5.6), ('followup', None), ('great', None), ('held', 3.0)],
            voice=[('brain', 'digi', 0.4), ('steps', 'reply1', 0.3), ('words', 'deck', 1.0), ('later', 'followup', 0.2), ('sorted', 'great', 0.5), ('end', 'end', -0.4)])
 FILMS = {
@@ -45,6 +51,27 @@ FILMS = {
         science=GUIDING,
         app=[('chat-plan', None), ('chat-tonight', 4.5), ('deck-say', None), ('followup2', None), ('great', None), ('great-hold', 3.0)],
         voice=[('brain', 'digi', 0.4), ('steps', 'chat-plan', 0.3), ('words', 'deck-say', 1.0), ('later', 'followup2', 0.2), ('sorted', 'great', 0.5), ('end', 'end', -0.4)]),
+    # The second batch, 21 December 2026. The app shots come from the question
+    # films (cuts/films.json, tools/make-film.sh), which are rebuilt, not kept:
+    # run make-films.py scenes and cut for d10, e08, d05, d02 and d09 first.
+    'yt-chatbot-friend': dict(ABC, base='film-d10', clip='orbit-friend', friend='Orbit', hook=dict(dur=4.4),
+        said=[(0.0, 2.0, "I'm *Orbit*."), (2.0, 2.2, 'I like a question that needs *checking*.'),
+              (4.2, 2.3, 'In my lessons, children practise explaining'), (6.5, 3.5, 'what a friend does that a machine *cannot*.')], first=0.3,
+        science=dict(eyebrow='The research', claim='1 in 8 children who use AI chatbots say they have no one else to speak to.',
+                     cite='Internet Matters, 2025. 1,000 UK children aged 9 to 17.')),
+    'yt-second-account': dict(ABC, base='film-e08', clip='nova-access', friend='Nova', hook=dict(dur=4.4),
+        said=[(0.0, 2.9, "I'm *Nova*."), (2.9, 3.6, 'I help you recognise pressure and think through difficult *choices* online.'),
+              (6.5, 3.5, 'In my lessons, young people plan how they will handle full *access* when it arrives.')], first=1.3,
+        science=GUIDING),
+    'yt-youtube-alone': dict(ABC, base='film-d05', clip='bloop-routine', friend='Bloop', hook=dict(dur=4.4),
+        said=[(0.0, 2.4, "I'm *Bloop*."), (2.4, 4.0, BLOOP), (6.4, 3.6, 'In my lessons, children set one screen routine of their *own*.')], first=1.1,
+        cost=dict(eyebrow='The cost', claim='Four nights a week it ends in an argument. About 210 arguments a year.', cite="This example family's number, multiplied out: 4 nights, 52 weeks.")),
+    'yt-first-phone': dict(ABC, base='film-d02', clip='bloop-unkind', friend='Bloop', hook=dict(dur=4.4),
+        said=[(0.0, 2.7, "I'm *Bloop*."), (2.7, 3.1, BLOOP), (5.8, 4.2, 'In my lessons, children practise three things to do if someone is *unkind* online.')], first=1.5,
+        cost=dict(eyebrow='The cost', claim='Every single day is 365 asks a year.', cite="This example family's number, multiplied out.")),
+    'yt-ai-homework': dict(ABC, base='film-d09', clip='orbit-task', friend='Orbit', hook=dict(dur=4.4),
+        said=[(0.0, 1.6, "I'm *Orbit*."), (1.6, 2.6, 'I like a question that needs *checking*.'),
+              (4.2, 2.3, 'In my lessons, children practise deciding'), (6.5, 3.5, 'which part of a task has to *stay* with them.')], first=0.3),
 }
 S, FH = 1080 / 390, 390 * 1280 / 720  # the scale that fills the frame, and the clip's height on the screen layer
 for name, f in FILMS.items():
@@ -63,7 +90,9 @@ for name, f in FILMS.items():
             if o.get('kind') == 'pill' and 'typedFrom' in h: o['typedFrom'] = h['typedFrom']  # the first frame is a whole thought
             o['text'] = h.get('swap', {}).get(o.get('text'), o.get('text'))
             if o.get('text') is None: o.pop('text')
-    shots = [hook]; credit = f"{f['friend']}, from our lessons. Animated with AI."
+    shots = [hook]
+    if 'cost' in f: shots.append(dict(id='cost', dur=4.8, fadeIn=0.3, overlays=[dict(kind='science', y=420, t0=0.1, **f['cost'])]))
+    credit = f"{f['friend']}, from our lessons. Animated with AI."
     for i, (m, d, text) in enumerate(f['said']):
         shots.append(dict(id=f'friend{i + 1}', dur=d, src=f"friends/{f['clip']}.mp4", mediaStart=m, srcH=round(FH), clipH=round(FH), fadeIn=0.2 if i == 0 else 0,
                           cam=[dict(t=0, S=S, fx=195, fy=FH / 2, px=540, py=960)],
@@ -82,6 +111,7 @@ for name, f in FILMS.items():
         if d: sh['dur'] = d
         if j == 0 and f.get('fade') and not sh.get('fadeIn'): sh['fadeIn'] = 0.2  # a soft way in from DiGi's beat
         shots.append(sh)
+    if f['base'].startswith('film-'): shots.append(dict(id='win', dur=4.8, fadeIn=0.3, overlays=[dict(kind='science', y=420, t0=0.1, **WIN)]))
     end = copy.deepcopy(by['end']); end['dur'] = 6.4
     next(o for o in end['overlays'] if o['kind'] == 'end')['url'] = f'guidedchildhood.com/v/{name}'; shots.append(end)
     st, t = {}, 0

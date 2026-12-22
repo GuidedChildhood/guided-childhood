@@ -8,6 +8,7 @@ import { currentAccess } from '@/lib/licence'
 import { pilotModulesFor } from '@/lib/pilot'
 import PilotStrip from '@/components/PilotStrip'
 import { TasterStrip } from '@/app/taster/TasterBar'
+import { timedLesson } from '@gc/shared/timed-lessons'
 import { characterKeyFor, registerFor } from '@gc/shared/friend-register'
 import type { PassportPlacement } from '@gc/shared/passport-stages'
 import { CURRICULUM as MODULE_MANIFEST, FLAGGED_MODULES, positionLabel } from '@gc/shared/schools-curriculum'
@@ -145,7 +146,7 @@ export default async function TeachLessonPage({
             to get a teacher to, so putting a lead capture on top of it would
             wreck the one thing they came to see. The form is on the prep page
             they arrived through, and on the pack at the end. */}
-        {showTaster && <TasterStrip />}
+        {showTaster && <TasterStrip until={timedLesson(moduleId)?.lastDay} />}
         {showPilot && <PilotStrip compact />}
         {/* The player, wrapped so the two signals a classroom actually gives
             off are recorded: the board is ready the moment this route opens,

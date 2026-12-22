@@ -122,7 +122,7 @@ export default function PassportPeek({ childId, preview = null }: {
         role="status"
         style={{
           display: 'flex', alignItems: 'flex-start', gap: 14,
-          background: 'linear-gradient(135deg, #FFF7EA 0%, #FCEAC0 100%)',
+          background: 'var(--terracotta-lt)',
           border: 'var(--edge)', boxShadow: 'var(--lift)', borderRadius: 'var(--radius-card)',
           padding: '16px 18px',
         }}
@@ -169,7 +169,7 @@ export default function PassportPeek({ childId, preview = null }: {
             <Link href={href} style={{
               display: 'inline-flex', alignItems: 'center', gap: 6, textDecoration: 'none', minHeight: 44,
               fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)', color: 'var(--ink)',
-              background: 'var(--gold)', borderRadius: 'var(--radius-tile)', padding: '9px 18px', boxShadow: '0 4px 0 var(--gold-dark)',
+              background: 'var(--terracotta)', borderRadius: 'var(--radius-tile)', padding: '9px 18px', boxShadow: '0 4px 0 var(--terracotta-dark)',
             }}>
               Open the page <span aria-hidden>→</span>
             </Link>

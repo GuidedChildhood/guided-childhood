@@ -184,6 +184,9 @@ All from live code. `shared/tokens.css` wins over every document, including
 Trap: `--gold` in tokens.css is the stage 1 pastel yellow, not the brand gold.
 Use `#EDC35F`.
 
+**Flat, never faded (Justin, 22 December 2026).** One solid colour fills the
+frame. No glow, no fade from one pale colour to another, no floating shadow.
+
 ### One friend, one tint
 
 When a friend leads a card, the card may take that friend's `soft` as its

@@ -369,8 +369,8 @@ export default function RehearseWithDigi({ sortOrder, scriptTitle, situation, sa
           scrolls beneath it, so the parent never loses what they are
           rehearsing. */}
       <div style={{ padding: '14px 18px 12px', background: '#fff' }}>
-        <div style={{ background: '#DCE7FB', color: '#1B2A4A', borderRadius: 'var(--radius-card)', padding: '12px 16px' }}>
-          <div style={{ ...eyebrow, fontSize: 'var(--text-sm)', color: '#1B2A4A', opacity: 0.65, marginBottom: 4 }}>
+        <div style={{ background: 'var(--app-bg)', color: 'var(--ink)', borderRadius: 'var(--radius-card)', padding: '12px 16px' }}>
+          <div style={{ ...eyebrow, fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', marginBottom: 4 }}>
             You are rehearsing
           </div>
           <div style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 'var(--text-md)', lineHeight: 1.5 }}>
@@ -391,7 +391,7 @@ export default function RehearseWithDigi({ sortOrder, scriptTitle, situation, sa
               <div style={{
                 maxWidth: '82%', padding: '12px 16px', fontSize: 'var(--text-md)', lineHeight: 1.5,
                 whiteSpace: 'pre-wrap', borderRadius: '18px 18px 6px 18px',
-                background: '#DCE7FB', color: '#1B2A4A',
+                background: 'var(--speech)', color: 'var(--speech-ink)',
                 fontFamily: 'var(--font-display)', fontWeight: 700,
               }}>
                 {m.content}
@@ -400,7 +400,7 @@ export default function RehearseWithDigi({ sortOrder, scriptTitle, situation, sa
               <div style={{
                 maxWidth: '86%', padding: '12px 15px', fontSize: 'var(--text-md)', lineHeight: 1.55,
                 whiteSpace: 'pre-wrap', fontWeight: 500, borderRadius: 'var(--radius-btn)',
-                background: 'linear-gradient(180deg,#FFF9EC,#FCEFD2)', color: 'var(--ink)',
+                background: 'var(--terracotta-lt)', color: 'var(--ink)',
                 border: 'var(--edge)',
               }}>
                 {m.content}

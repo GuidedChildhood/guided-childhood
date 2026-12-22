@@ -208,7 +208,7 @@ function DoneFace() {
   return (
     <div style={{
       height: '100%',
-      background: 'var(--tint-green)',
+      background: 'var(--white)',
       border: 'var(--edge)',
       borderRadius: '28px',
       boxShadow: CARD_SHADOW,
@@ -217,9 +217,9 @@ function DoneFace() {
     }}>
       <div style={{
         width: 76, height: 76, borderRadius: '50%',
-        background: 'var(--tint-sage)', border: 'var(--edge)',
+        background: 'var(--retro-green-dark)', border: 'var(--edge)',
         display: 'flex', alignItems: 'center', justifyContent: 'center',
-        fontSize: 'var(--text-3xl)', color: 'var(--ink)',
+        fontSize: 'var(--text-3xl)', color: 'var(--white)',
       }}>✓</div>
       <div style={{
         fontFamily: 'var(--font-mono)', fontSize: 'var(--text-sm)', fontWeight: 700,
@@ -396,10 +396,10 @@ export default function DailyDeckViewer({
         <div style={{ textAlign: 'center', marginBottom: '32px' }}>
           <div style={{
             width: 72, height: 72, borderRadius: '50%',
-            background: 'var(--tint-green)',
+            background: 'var(--retro-green-dark)',
             border: 'var(--edge)',
             display: 'flex', alignItems: 'center', justifyContent: 'center',
-            fontSize: 'var(--text-2xl)', color: 'var(--ink)', margin: '0 auto 16px',
+            fontSize: 'var(--text-2xl)', color: 'var(--white)', margin: '0 auto 16px',
           }}>✓</div>
           <h2 style={{
             fontFamily: 'var(--font-display)', fontWeight: 900,
@@ -419,7 +419,7 @@ export default function DailyDeckViewer({
             background: '#fff', border: 'var(--edge)', boxShadow: 'var(--lift)',
             borderRadius: 'var(--radius-card)', padding: '22px', marginBottom: '16px',
           }}>
-            <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.12em', textTransform: 'uppercase', color: 'var(--stage-2-text)', marginBottom: '10px' }}>
+            <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.12em', textTransform: 'uppercase', color: 'var(--ink-soft)', marginBottom: '10px' }}>
               Quick tracker check in
             </div>
             <p style={{ fontSize: 'var(--text-lg)', fontWeight: 600, color: 'var(--ink)', lineHeight: 1.5, marginBottom: '16px' }}>
@@ -453,7 +453,7 @@ export default function DailyDeckViewer({
           </div>
         ) : (
           <div style={{
-            background: 'var(--stage-2)', border: 'var(--edge)', boxShadow: 'var(--lift)',
+            background: 'var(--white)', border: 'var(--edge)', boxShadow: 'var(--lift)',
             borderRadius: 'var(--radius-btn)', padding: '14px 18px', marginBottom: '16px',
             fontFamily: 'var(--font-body)', fontSize: 'var(--text-md)', fontWeight: 600, color: 'var(--ink-soft)',
           }}>
@@ -467,7 +467,7 @@ export default function DailyDeckViewer({
             background: '#fff', border: 'var(--edge)', boxShadow: 'var(--lift)',
             borderRadius: 'var(--radius-card)', padding: '22px', marginBottom: '16px',
           }}>
-            <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.12em', textTransform: 'uppercase', color: 'var(--stage-2-text)', marginBottom: '8px' }}>
+            <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '.12em', textTransform: 'uppercase', color: 'var(--ink-soft)', marginBottom: '8px' }}>
               What came up today?
             </div>
             <p style={{ fontSize: 'var(--text-md)', color: 'var(--ink-soft)', lineHeight: 1.55, marginBottom: '18px' }}>
@@ -496,7 +496,7 @@ export default function DailyDeckViewer({
           </div>
         ) : (
           <div style={{
-            background: 'var(--stage-2)', border: 'var(--edge)', boxShadow: 'var(--lift)',
+            background: 'var(--white)', border: 'var(--edge)', boxShadow: 'var(--lift)',
             borderRadius: 'var(--radius-btn)', padding: '14px 18px', marginBottom: '16px',
             fontFamily: 'var(--font-mono)', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)',
           }}>
@@ -602,7 +602,7 @@ export default function DailyDeckViewer({
           <div style={{
             width: `${((cardIndex + 1) / Math.max(1, cards.length)) * 100}%`,
             height: '100%', borderRadius: 'var(--radius-pill)',
-            background: 'var(--stage-2-text)',
+            background: 'var(--ink)',
             transition: 'width 0.5s cubic-bezier(0.22, 1, 0.36, 1)',
           }} />
         </div>

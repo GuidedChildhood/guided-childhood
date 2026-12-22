@@ -18,43 +18,46 @@ type ScriptData = {
   stage_id: string
 }
 
-// Card tints rotate through the Good Inside blue and green pastels.
+// Flat brand colour, and each colour means one thing (22 December 2026, Justin:
+// "can we fix the AI look"): green for the two cards you do, red for the one
+// you do not, ink for the reason. They were four pale blue and mint washes that
+// said nothing and read as generated. The body is white so the words lead.
 // Butter stays reserved for the primary action button.
 const CARDS = [
   {
     key: 'say_this' as const,
     label: 'Say this',
     step: 1,
-    header: 'var(--stage-2-bold)',
-    bg: 'var(--stage-2)',
-    text: 'var(--stage-2-text)',
+    header: 'var(--retro-green-dark)',
+    bg: 'var(--white)',
+    text: 'var(--white)',
     tip: 'Use these words tonight',
   },
   {
     key: 'not_this' as const,
     label: 'Not this',
     step: 2,
-    header: 'var(--tint-blue)',
-    bg: 'var(--tint-sage)',
-    text: 'var(--stage-2-text)',
+    header: 'var(--danger)',
+    bg: 'var(--white)',
+    text: 'var(--white)',
     tip: 'Easy to say, hard to come back from',
   },
   {
     key: 'why_it_works' as const,
     label: 'Why it works',
     step: 3,
-    header: 'var(--stage-2-bold)',
-    bg: 'var(--tint-green)',
-    text: 'var(--stage-2-text)',
+    header: 'var(--ink)',
+    bg: 'var(--white)',
+    text: 'var(--white)',
     tip: 'The reason behind the approach',
   },
   {
     key: 'tonight' as const,
     label: 'Tonight',
     step: 4,
-    header: 'var(--tint-blue)',
-    bg: 'var(--stage-2)',
-    text: 'var(--stage-2-text)',
+    header: 'var(--retro-green-dark)',
+    bg: 'var(--white)',
+    text: 'var(--white)',
     tip: 'One thing to do right now',
   },
 ]
@@ -88,16 +91,16 @@ function ScriptCardFace({ card, script, quiet }: { card: CardDef; script: Script
       {/* Curved header band */}
       <div style={{
         background: card.header,
-        padding: '22px 26px 26px',
-        borderRadius: '0 0 32px 32px',
+        padding: '20px 24px 20px',
+        borderBottom: 'var(--edge)',
       }}>
-        <div style={{ color: card.text, opacity: 0.75, fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.14em', textTransform: 'uppercase', marginBottom: '6px' }}>
+        <div style={{ color: card.text, fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700, letterSpacing: '0.14em', textTransform: 'uppercase', marginBottom: '6px' }}>
           Step {card.step} of {CARDS.length}
         </div>
         <div style={{ color: card.text, fontFamily: 'var(--font-display)', fontSize: 'var(--text-2xl)', fontWeight: 800, letterSpacing: '-0.02em', lineHeight: 1.1, marginBottom: '4px' }}>
           {card.label}
         </div>
-        <div style={{ color: card.text, opacity: 0.85, fontFamily: 'var(--font-body)', fontSize: 'var(--text-base)', fontWeight: 600 }}>
+        <div style={{ color: card.text, fontFamily: 'var(--font-body)', fontSize: 'var(--text-base)', fontWeight: 600 }}>
           {card.tip}
         </div>
       </div>
@@ -198,7 +201,7 @@ function DoneFace() {
   return (
     <div style={{
       height: '100%',
-      background: 'var(--tint-green)',
+      background: 'var(--white)',
       border: 'var(--edge)',
       borderRadius: '28px',
       boxShadow: CARD_SHADOW,
@@ -207,9 +210,9 @@ function DoneFace() {
     }}>
       <div style={{
         width: 76, height: 76, borderRadius: '50%',
-        background: 'var(--tint-sage)', border: 'var(--edge)',
+        background: 'var(--retro-green-dark)', border: 'var(--edge)',
         display: 'flex', alignItems: 'center', justifyContent: 'center',
-        fontSize: 'var(--text-3xl)', color: 'var(--ink)',
+        fontSize: 'var(--text-3xl)', color: 'var(--white)',
       }}>✓</div>
       <div style={{
         fontFamily: 'var(--font-mono)', fontSize: 'var(--text-sm)', fontWeight: 700,
@@ -365,7 +368,7 @@ export default function DeckViewer({
           <div key={i} style={{
             width: i === cardIndex ? 20 : 7,
             height: 7, borderRadius: 'var(--radius-pill)',
-            background: i <= cardIndex ? 'var(--stage-2-text)' : 'var(--border)',
+            background: i <= cardIndex ? 'var(--ink)' : 'var(--border)',
             transition: 'width 0.5s ease, background 0.5s ease',
           }} />
         ))}
@@ -394,6 +397,9 @@ export default function DeckViewer({
                   transformOrigin: 'top center',
                   transition: underRaised ? `transform ${exitMs}ms cubic-bezier(0.22, 1, 0.36, 1)` : 'none',
                   overflow: 'hidden', borderRadius: '28px',
+                  // Clipped to the top card's height, so while it waits it needs
+                  // its own ink edge or its foot shows as a white sliver.
+                  outline: underRaised ? undefined : 'var(--edge)', outlineOffset: -2,
                 }}
               >
                 <ScriptCardFace card={underCard} script={script} quiet={!underRaised} />
@@ -558,25 +564,26 @@ function CompletionCard({
         }
       `}</style>
       <div style={{
-        background: 'var(--tint-sage)',
+        background: 'var(--white)',
+        border: 'var(--edge)',
         borderRadius: '28px',
         overflow: 'hidden',
         boxShadow: CARD_SHADOW,
         marginBottom: '16px',
       }}>
-        <div style={{ background: 'var(--tint-green)', padding: '22px 26px 26px', borderRadius: '0 0 32px 32px', display: 'flex', alignItems: 'center', gap: '12px' }}>
+        <div style={{ background: 'var(--retro-green-dark)', padding: '20px 24px', borderBottom: 'var(--edge)', display: 'flex', alignItems: 'center', gap: '12px' }}>
           <div style={{
             width: '36px', height: '36px', borderRadius: '50%',
-            background: 'var(--tint-sage)', border: 'var(--edge)',
+            background: 'var(--white)', border: 'var(--edge)',
             display: 'flex', alignItems: 'center', justifyContent: 'center',
             fontSize: 'var(--text-lg)', color: 'var(--ink)',
           }}>✓</div>
-          <div style={{ color: 'var(--ink)', fontFamily: 'var(--font-display)', fontSize: 'var(--text-xl)', fontWeight: 800, letterSpacing: '-0.02em' }}>
+          <div style={{ color: 'var(--white)', fontFamily: 'var(--font-display)', fontSize: 'var(--text-xl)', fontWeight: 800, letterSpacing: '-0.02em' }}>
             Script complete
           </div>
         </div>
-        <div style={{ padding: '30px 26px', background: 'var(--tint-sage)' }}>
-          <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', color: 'var(--stage-2-text)', letterSpacing: '0.1em', textTransform: 'uppercase', marginBottom: '10px', fontWeight: 700 }}>
+        <div style={{ padding: '26px 24px', background: 'var(--white)' }}>
+          <div style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', color: 'var(--ink-soft)', letterSpacing: '0.1em', textTransform: 'uppercase', marginBottom: '10px', fontWeight: 700 }}>
             Keep this in mind
           </div>
           <p style={{ fontSize: 'clamp(19px, 4vw, 22px)', fontWeight: 700, lineHeight: 1.5, color: 'var(--ink)', margin: 0, letterSpacing: '-0.01em' }}>
