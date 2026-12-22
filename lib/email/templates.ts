@@ -40,7 +40,8 @@ function button(label: string, url: string): string {
 // opened a script, so the welcome and day 2 emails now open with the script for
 // a worry they gave us (lib/email/worry-script.ts picks it). The say line is cut
 // at a whole sentence so a long one still reads as a line, not a wall.
-export type EmailWorry = { worry: string; title: string; sayThis: string; sortOrder: number }
+/** `path` is where the button goes when the script page is not open to them (worryPath). */
+export type EmailWorry = { worry: string; title: string; sayThis: string; sortOrder: number; path?: string }
 
 function firstSentences(text: string, max = 240): string {
   const t = text.replace(/\s+/g, ' ').trim()
@@ -63,7 +64,7 @@ function worryBlock(w: EmailWorry, second = false): string {
   const lead = second ? `You also told us ${worry} is hard.` : `You told us ${worry} is the hard one.`
   return p(`${lead} Here are the words for tonight, from <strong>${escapeHtml(w.title)}</strong>:`) +
     `<p style="margin:0 0 6px;padding:16px 18px;background:${CREAM};border-left:4px solid ${BUTTER};border-radius:12px;font-size:18px;line-height:1.55;color:${INK}">&ldquo;${escapeHtml(firstSentences(w.sayThis))}&rdquo;</p>` +
-    button('Use it tonight', `${APP}/dashboard/scripts/${w.sortOrder}`)
+    button('Use it tonight', `${APP}${w.path ?? `/dashboard/scripts/${w.sortOrder}`}`)
 }
 
 // ── DAY 3: DID YOU TRY THE WORDS? (28 November 2026) ────────────────────────

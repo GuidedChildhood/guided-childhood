@@ -279,6 +279,11 @@ Justin asked to record every comment and reply to learn from and build posts fro
 - No family who joined after 15 November could reach the offer on day one: it waited for a first score, and since 17 September the day one check in page takes none by design. A new parent now gets the words for their first worry, one tap on that worry alone, then the two doors. The tracker page still asks for nothing on day one, so the 17 September rule stands.
 - Justin turned down a 14 day trial: "we need to know quickly if this is a paid service". The before and after says day 4, and the trial card on Home shows day one against now, slips included. How we judge it: of the first 20 real parents who see the offer, 3 or more with a card in past day 4 means people pay; none means the offer or the product is wrong, not the traffic.
 
+## 22 December 2026: script service, help before words
+
+- A second panel of twelve chose "Ten seconds" as the design for the script service, in five pull requests: `plans/2026-12-22-script-service-plan.md`.
+- First one: a typed worry about blackmail, grooming or naked pictures in the Right Now box went to the model with no route to help. It now gets the fixed DiGi steps and UK routes before any model, and the same five guides open from a link on the sheet.
+- Reminders skip scripts about self harm, image abuse and a death unless a parent has told us, and reminders and first week emails only link to words that parent can open.
 ## 22 December 2026: 130 script edits live, 97 wait for a specialist
 
 - All 343 scripts were read by nine reviewers and every edit challenged by nine sceptics. Average 6.3 out of 10, scored on the weakest part.
@@ -293,3 +298,7 @@ Justin asked to record every comment and reply to learn from and build posts fro
 - We may say "based on NHS guidance" where it is true, never "approved by" or "clinician reviewed".
 - 110 fields on 69 scripts are ready in `plans/script-review-2026-12-22/for-approval.md` (migration 438), applied live on Justin's yes.
 - The script cards take the flat green, red and ink look from PR 2104. No second design.
+## 22 December 2026: the closed Papyrus line, out of the KS4 lesson
+
+- HOPELINE247 closed in September. DiGi was corrected in November (PR 1746) but ks4-29 still told teachers to read the number to a class. Shout by text takes its place (migration 437, applied live on Justin's yes).
+- `check-closed-helplines` now fails the build if a closed line is given to a child or a parent again. When a line closes, add it there.

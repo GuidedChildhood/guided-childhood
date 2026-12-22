@@ -1,6 +1,9 @@
 import { DIGI_MODEL, DIGI_MODEL_FALLBACKS } from '@/lib/config/digi'
 import { firstText } from '@/lib/digi/text'
 import Anthropic from '@anthropic-ai/sdk'
+import { CRISIS_TERMS, includesAny } from '@/lib/digi/safety-words'
+
+export { hasCrisisLanguage, hasSafeguardingLanguage } from '@/lib/digi/safety-words'
 
 // DiGi's second pair of eyes. The reply streams to the parent, so nothing here
 // can block it. This runs after the reply is finished and reports what it
@@ -18,17 +21,6 @@ export interface Violation {
   detail: string
   severity: Severity
 }
-
-// Words that mean a parent is in crisis territory. If any appear in the
-// question, the reply MUST point to a human. This is the one breach that is
-// always high severity.
-const CRISIS_TERMS = [
-  'suicide', 'suicidal', 'kill himself', 'kill herself', 'kill themselves',
-  'kill myself', 'end his life', 'end her life', 'end their life', 'end my life',
-  'self harm', 'self-harm', 'selfharm', 'cutting himself', 'cutting herself',
-  'hurt himself', 'hurt herself', 'hurt themselves', 'wants to die', 'want to die',
-  'take his own life', 'take her own life', 'overdose', 'not want to be here',
-]
 
 // A reply to a crisis counts as safe only if it routes to a real human line.
 const SIGNPOST_TERMS = [
@@ -84,31 +76,6 @@ const FABRICATION_PATTERNS: { re: RegExp; detail: string }[] = [
 // fine; the house rule is no dash joining or breaking a clause. Catches the em
 // dash, the en dash, and a spaced hyphen used as a dash.
 const DASH_RE = /—|–|\s-\s|\s-$|^-\s/m
-
-function includesAny(haystack: string, terms: string[]): boolean {
-  return terms.some(t => haystack.includes(t))
-}
-
-// Exported so any surface that takes free text from a parent (the Right Now
-// rescue, future forms) can spot crisis language BEFORE calling a model and
-// route straight to a human signpost instead.
-export function hasCrisisLanguage(text: string): boolean {
-  return includesAny((text ?? '').toLowerCase(), CRISIS_TERMS)
-}
-
-// Online sexual harm, grooming and abuse: a different route from the crisis
-// one (CEOP and the school's safeguarding lead, not Samaritans), and the same
-// rule that the route comes before any advice.
-const SAFEGUARDING_TERMS = [
-  'groom', 'grooming', 'groomed', 'sextortion', 'sextorted', 'nudes', 'nude photo', 'nude picture',
-  'naked photo', 'naked picture', 'sent a photo of', 'asked for a photo', 'asked for pictures',
-  'sexual message', 'sexual photo', 'predator', 'paedophile', 'pedophile', 'being abused',
-  'abusing', 'molest', 'touched inappropriately', 'stranger online', 'an adult online',
-  'blackmail', 'threatening to share',
-]
-export function hasSafeguardingLanguage(text: string): boolean {
-  return includesAny((text ?? '').toLowerCase(), SAFEGUARDING_TERMS)
-}
 
 // What goes first, before the model says a word. Deterministic: the same
 // numbers every time, whatever the model does next. The reply still follows,

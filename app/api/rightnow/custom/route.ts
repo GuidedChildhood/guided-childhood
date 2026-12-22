@@ -7,6 +7,7 @@ import { getStageFromAgeBand, STAGES, type AgeBand } from '@/lib/content/stages'
 import { NextResponse } from 'next/server'
 import Anthropic from '@anthropic-ai/sdk'
 import { raiseConcern } from '@/lib/concerns/raise'
+import { CRISIS_ROUTES, urgentHelpFor } from '@/lib/rightnow/urgent'
 
 // The Right Now rescue for the moment that is not on the tiles. The parent
 // types one line about what is happening and DiGi writes the calm words on the
@@ -14,8 +15,8 @@ import { raiseConcern } from '@/lib/concerns/raise'
 // Mid meltdown "something else" used to dump the parent into the script library
 // to browse; now it answers.
 //
-// Safety runs both sides. Crisis language in the parent's line never reaches
-// the model: the response routes straight to humans (Samaritans, 999, GP). And
+// Safety runs both sides. Crisis or safeguarding language in the parent's line
+// never reaches the model: the response routes straight to humans. And
 // the generated words get the same lexical check every DiGi reply gets, logged
 // to digi_safety_flags, never blocking.
 
@@ -33,6 +34,7 @@ const CRISIS_RESPONSE = {
   title: 'This needs a human, right now',
   say_this: 'You matter to me more than anything on that screen. I am here, I am not angry, and we are going to get through this together, tonight.',
   not_this: 'Do not handle this alone. If there is immediate danger call 999. Otherwise Samaritans are on 116 123 any hour, and your GP or CAMHS is the next step tomorrow.',
+  routes: CRISIS_ROUTES,
 }
 
 async function generate(prompt: string): Promise<string> {
@@ -63,6 +65,15 @@ export async function POST(request: Request) {
   // Crisis language routes to humans before any model is called.
   if (hasCrisisLanguage(detail)) {
     return NextResponse.json(CRISIS_RESPONSE)
+  }
+
+  // So does online sexual harm (22 December 2026). "Someone is blackmailing
+  // him with a naked picture" used to go straight to the model for calm words,
+  // with no route to help, and to nothing at all when the model was down. The
+  // steps are the same fixed ones DiGi sends (lib/digi/incident.ts).
+  const urgent = urgentHelpFor(detail)
+  if (urgent) {
+    return NextResponse.json({ crisis: true, say_this: '', not_this: urgent.steps.join(' ').replace(/\*\*/g, ''), ...urgent })
   }
 
   // The child off the wire (validated as this parent's), primary as the

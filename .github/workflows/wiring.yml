@@ -50,6 +50,10 @@ jobs:
       # only the key and the time, every stage has all six answers, and the
       # photo rule holds on every photo, stranger and mean answer.
       - run: npm run kid-safety-test
+      # Help before words (22 December 2026): a typed worry about blackmail,
+      # naked pictures, grooming or self harm gets fixed help before any model,
+      # and no email or reminder links a parent to a script they cannot open.
+      - run: npm run script-safety-test
       # Every Etsy download is in the app, free for parent and child (Justin,
       # 6 November 2026). A new pack fails here until it has an app edition.
       - run: node scripts/check-etsy-in-app.mjs
@@ -237,6 +241,8 @@ jobs:
       # Our link is guidedchildhood.com. The .co.uk 404ed under every post in the
       # 19 October social week pack, so it may not come back into the copy.
       - run: node scripts/check-live-domain.mjs
+      # A crisis line that has closed is never given to a child or a parent.
+      - run: node scripts/check-closed-helplines.mjs
       # Every parent piece ends at the stage check: the hook line plus its /v/
       # link. Schools and playlists pieces name their own audience.
       - run: node scripts/check-stage-check-ending.mjs
