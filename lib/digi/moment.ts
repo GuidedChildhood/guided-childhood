@@ -59,7 +59,8 @@ export const STEP_IN_KINDS = ['watch_for', 'tip', 'parent_care', 'celebration', 
 type StepInKind = (typeof STEP_IN_KINDS)[number]
 
 export type MomentResult =
-  | { ok: true; prompt: { id: string; kind: string; title: string; body: string; href: string | null } }
+  // app: raised from the apps the parent told us about, so no model was asked.
+  | { ok: true; app?: boolean; prompt: { id: string; kind: string; title: string; body: string; href: string | null } }
   | { ok: false; reason: string }
 
 type Kid = { id: string; name: string | null; age_band: string | null; stage_id: string | null; date_of_birth: string | null; streak_weeks: number | null; is_primary: boolean | null }
@@ -395,7 +396,7 @@ async function sayAppAlert(client: SupabaseClient, userId: string, kids: Kid[], 
     try {
       await sendPush({ userId, title: 'DiGi stepped in', body: alert.title, url: alert.href })
     } catch { /* the card on Home still carries it */ }
-    return { ok: true, prompt: row as { id: string; kind: string; title: string; body: string; href: string | null } }
+    return { ok: true, app: true, prompt: row as { id: string; kind: string; title: string; body: string; href: string | null } }
   }
   return null
 }

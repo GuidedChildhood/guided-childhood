@@ -50,6 +50,7 @@ const CSS = `@font-face{font-family:N;src:url(data:font/woff2;base64,${NUNITO});
 h1{font-weight:900;font-size:104px;line-height:1.04;letter-spacing:-3px}h2{font-weight:900;font-size:72px;line-height:1.08;letter-spacing:-1.8px}
 .only{display:inline-block;margin-top:22px;background:#FEF7E0;border-radius:18px;padding:8px 24px;font-size:36px;font-weight:800}
 .path{display:flex;flex-direction:column;gap:14px;margin-top:40px}.path div{opacity:0;align-self:flex-start;background:#fff;border:3px solid #1A1A2E;border-radius:22px;padding:14px 30px;font-weight:800;font-size:42px;line-height:1.2;box-shadow:0 7px 0 #1A1A2E}
+.tight .path{gap:8px;margin-top:26px}.tight .path div{padding:7px 26px}.tight .d{margin-top:28px}
 .path div.old{border-color:#D9D4C8;box-shadow:none;color:#65657C;font-size:34px;padding:10px 26px}.path div.last{background:#EDC35F}
 .d{opacity:0;margin-top:44px;font-size:41px;line-height:1.42;color:#3A3A50;font-weight:600}.age{margin-top:26px;background:#FEF7E0;border-radius:22px;padding:22px 30px;font-size:36px;line-height:1.45;font-weight:700}
 .src{opacity:0;top:1488px;font-size:28px;font-weight:700;color:#65657C;line-height:1.4}.btn{display:inline-block;margin-top:56px;background:#EDC35F;border-radius:26px;box-shadow:0 10px 0 #C99A28;padding:28px 46px;font-weight:900;font-size:46px}`
@@ -101,7 +102,10 @@ async function film(browser, key) {
       <div class="path">${s.path.map((l, j) => `<div class="${j < same ? 'old' : ''} ${j === s.path.length - 1 ? 'last' : ''}">${esc(l)}</div>`).join('')}</div>
       <div class="d">${esc(s.detail)}${ages.length ? `<div class="age">${ages.join('<br>')}</div>` : ''}</div></div>
       <div class="p src">Menu names from ${esc(pf.maker)}'s help pages, read ${longDate(s.checked)}. Menus can move after an update.</div>`)
-    const bottom = await page.$eval('.body', e => e.getBoundingClientRect().bottom)
+    const end = () => page.$eval('.body', e => e.getBoundingClientRect().bottom)
+    // A long menu path closes up a little before it is called too long.
+    if (await end() > 1476) await page.$eval('.body', e => e.classList.add('tight'))
+    const bottom = await end()
     if (bottom > 1476) overflow.push(`step ${i + 1} ends at ${Math.round(bottom)}`)
     if (same) await page.$$eval('.path .old', els => els.forEach(x => { x.style.opacity = 1 }))
     await shot(readFor(words(s.title)))

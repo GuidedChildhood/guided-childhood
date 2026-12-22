@@ -1,4 +1,4 @@
-import { withHeartbeat } from '@/lib/ops/heartbeat'
+import { modelRefusal, withHeartbeat } from '@/lib/ops/heartbeat'
 import { NextRequest, NextResponse } from 'next/server'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { readMoment } from '@/lib/digi/moment'
@@ -67,14 +67,22 @@ async function handler(req: NextRequest) {
   let spoke = 0
   let quiet = 0
   const reasons: Record<string, number> = {}
+  // The tally keeps only the word before the colon, so the full reasons are
+  // held here for the one question that needs them: was the model refused.
+  const full: string[] = []
+  // Counted apart from the app alerts, which need no model: one of those going
+  // out says nothing about whether the model answered.
+  let modelSpoke = 0
   const looks = [...userIds.map(id => ({ id, appsOnly: false })), ...appUserIds.map(id => ({ id, appsOnly: true }))]
   for (const { id: userId, appsOnly } of looks) {
     try {
       const result = await readMoment(admin, userId, { force, appsOnly })
       if (result.ok) {
         spoke++
+        if (!result.app) modelSpoke++
       } else {
         quiet++
+        if (!appsOnly) full.push(result.reason)
         const key = result.reason.split(':')[0]
         reasons[key] = (reasons[key] ?? 0) + 1
       }
@@ -84,7 +92,8 @@ async function handler(req: NextRequest) {
       reasons[why] = (reasons[why] ?? 0) + 1
     }
   }
-  return NextResponse.json({ ok: true, families: userIds.length, appFamilies: appUserIds.length, spoke, quiet, reasons })
+  const error = modelRefusal(full, modelSpoke)
+  return NextResponse.json({ ok: !error, families: userIds.length, appFamilies: appUserIds.length, spoke, quiet, reasons, ...(error ? { error } : {}) })
 }
 
 export const GET = withHeartbeat('/api/cron/digi-step-in', handler)

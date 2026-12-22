@@ -38,6 +38,8 @@ export type AccessProfile = {
   trial_ends_at?: string | null
   /** Which path they took: 'founder', 'free', or null while still owed. */
   plan_choice?: string | null
+  /** Founding parents test: no trial limits until then (lib/founding-test.ts). */
+  open_access_until?: string | null
   /** Setup finished. With a first check in, that makes the choice owed. */
   onboarding_complete?: boolean | null
   /** Their first ever check in. */
@@ -306,8 +308,17 @@ export function needsPlanChoice(profile: AccessProfile | null | undefined): bool
  * product and that exemption belongs at the caller, said out loud.
  */
 export function inStarterTrial(profile: AccessProfile | null | undefined): boolean {
-  if (!profile?.trial_ends_at) return false
+  if (!profile?.trial_ends_at || hasOpenAccess(profile)) return false
   return new Date(profile.trial_ends_at).getTime() > Date.now()
+}
+
+/**
+ * Is this a family on the founding parents test, with every limit lifted? The
+ * scripts policy asks the same date (migration 441). Whether the app is open at
+ * all stays with hasFullAccess and trial_ends_at.
+ */
+export function hasOpenAccess(profile: { open_access_until?: string | null } | null | undefined): boolean {
+  return Boolean(profile?.open_access_until) && new Date(profile!.open_access_until!).getTime() > Date.now()
 }
 
 /**
