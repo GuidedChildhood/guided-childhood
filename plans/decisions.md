@@ -291,5 +291,5 @@ Justin asked to record every comment and reply to learn from and build posts fro
 
 - Justin: "we are not getting clinician on board yet so need a better solution". The 97 held edits are sorted by risk. Everyday ones need no specialist. Sensitive ones may only follow a published UK professional page (NHS, NSPCC, CEOP, YoungMinds and similar). Active danger carries no advice of ours, only official help.
 - We may say "based on NHS guidance" where it is true, never "approved by" or "clinician reviewed".
-- 110 fields on 69 scripts are ready in `plans/script-review-2026-12-22/for-approval.md` (migration 438). Not live until Justin says yes.
+- 110 fields on 69 scripts are ready in `plans/script-review-2026-12-22/for-approval.md` (migration 438), applied live on Justin's yes.
 - The script cards take the flat green, red and ink look from PR 2104. No second design.

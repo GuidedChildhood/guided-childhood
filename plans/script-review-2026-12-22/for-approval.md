@@ -1,6 +1,6 @@
 # The 97 held script edits, ready to approve
 
-22 December 2026. 110 fields on 69 scripts: the 97 edits that were waiting for a clinician, plus 13 matching lines. Nothing here is live until Justin says yes.
+22 December 2026. 110 fields on 69 scripts: the 97 edits that were waiting for a clinician, plus 13 matching lines. Justin approved all of them on 22 December 2026 and they are live (migration 438). "Live now" below means the words they replaced.
 
 Each was matched to guidance, then challenged by a second reviewer. Anything reworded after that was read a third time. The matching lines were written last and read once.
 
