@@ -293,6 +293,13 @@ Justin asked to record every comment and reply to learn from and build posts fro
 - First live day: it cleared six PRs by itself. Two gaps showed. It only looked at PRs into main, so #2091, stacked on #2087's branch, went conflicted when the job updated #2087 and was never seen. And its pushes made GitHub start every workflow on the PR and then block them, leaving empty failed and approval required runs.
 - Now each PR is merged with its own base, a second pass catches a stacked PR whose base the first pass moved, and the job's merge commits carry `[skip ci]` (tested live: zero runs created). #2091 was cleared by hand.
 
+## 22 December 2026: films use real footage, nothing generated
+
+Justin, after approving the Planet Friends batch: new films "can not look AI, so
+make human". New conversion films use filmed hands and rooms, the live script
+card, plain type and hard cuts: no generated pictures, people or voices. First
+two in content/packs/2026-12-22-real-footage-films, not yet watched by him. The
+five approved Planet Friends shorts are booked on YouTube, 22 to 30 December.
 ## 22 December 2026: the right viewers system, reach that brings parents and schools
 
 - Justin asked how to reach 100,000 views from people who would sign up, and how to bring parents and schools together. One plan joins the routines we have: `plans/reach/2026-12-22-right-viewers-system.md`. New one page gate, `right-viewer-gate.md`; scoreboard in the Friday review, section 1e.
