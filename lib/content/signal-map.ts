@@ -19,6 +19,13 @@
  * failure: it falls back to the other signals rather than guessing.
  */
 export const CONCERN_TO_CATEGORY: Record<string, string> = {
+  // The six worries added on 16 November 2026, which had no exact shelf.
+  'game-chat': 'staying-safe',
+  'group-chats': 'social-media',
+  'getting-round-rules': 'family-rules',
+  'homework-screens': 'school-and-ai',
+  'endless-youtube': 'screen-time',
+  'game-spending': 'gaming',
   screen_time: 'screen-time',
   // Sleep sits in screen time rather than routines because on this platform a
   // sleep concern is almost always a device in a bedroom, and that is where

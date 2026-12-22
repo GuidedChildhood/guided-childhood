@@ -35,7 +35,7 @@ export default async function WordPage({ searchParams }: { searchParams: Promise
         Something worth knowing
       </h1>
       <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.5, margin: '0 0 20px' }}>
-        Twice a week DiGi reads how the fortnight went, the research for this age and what has worked for other families, and says one thing.
+        Twice a week DiGi reads how the fortnight went and the research for this age, then says one thing.
       </p>
 
       {words.length === 0 ? (

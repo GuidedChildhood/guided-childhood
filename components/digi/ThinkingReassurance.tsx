@@ -63,8 +63,6 @@ const LINES = [
   'Never a flat yes or no. Working out your next step.',
   'Connection before control. Keeping your bond at the centre.',
   'Weighing it against the scientists we trust.',
-  'Seeing what worked for other families with a child this age.',
-  'What other parents found, never who they are.',
   'Your own family history is part of this answer.',
   'Looking for the words you can actually use.',
   'If it is ever serious, DiGi points you to real people first.',

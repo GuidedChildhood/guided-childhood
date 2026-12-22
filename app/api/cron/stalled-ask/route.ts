@@ -137,7 +137,7 @@ async function leadAsks(
     .gte('created_at', since)
     .limit(300)
   if (error || !leads || leads.length === 0) return
-  const live = leads.filter(l => l.email && !l.unsubscribed_at && l.marketing_consent !== false)
+  const live = leads.filter(l => l.email && !l.unsubscribed_at && l.marketing_consent === true)
   if (live.length === 0) return
 
   const emails = live.map(l => l.email as string)

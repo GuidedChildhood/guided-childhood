@@ -18,9 +18,12 @@ import { RefFold, JumpChips, RefGroup, RefPageKit } from '@/components/RefFold'
 // not go on this page.
 
 export const metadata: Metadata = {
-  title: 'Our Philosophy: Why Taught Beats Banned',
+  // Titles under 60 and descriptions under 160 characters, and a canonical on
+  // every open page (search review, 21 December 2026): past those lengths a
+  // search result cuts the line or writes its own.
+  title: { absolute: 'Why Taught Beats Banned: Our Philosophy | Guided Childhood' },
   description:
-    'Why the Guided Childhood curriculum teaches staged digital readiness: the statutory guidance, the Cambridge and Oxford research, the clinical voices, and the schools that restrict and teach at the same time. Every claim sourced, every difference stated.',
+    'Why the Guided Childhood curriculum teaches staged digital readiness: the statutory guidance, the research and the clinical voices. Every claim sourced.',
   alternates: { canonical: 'https://schools.guidedchildhood.com/philosophy' },
 }
 
@@ -131,10 +134,10 @@ const SCIENTISTS: Voice[] = [
   {
     name: 'The Royal College of Paediatrics and Child Health',
     who: 'The UK professional body for children’s doctors',
-    holds: 'Its screen time guidance found no evidence for a single safe or harmful threshold and recommends families negotiate screen use around each child’s needs, protecting sleep, activity and time together.',
+    holds: 'Its 2019 screen time guidance set no single threshold and recommended that families negotiate screen use around each child’s needs, protecting sleep, activity and time together. The College archived that guidance in 2026 and does not currently endorse resources on screen time.',
     align: 'Negotiated, child specific screen agreements are what our routines modules teach children to build with their families.',
-    differ: 'The guidance predates the ban debate, so we cite it for the negotiation principle, not for any position on the ban.',
-    source: { label: 'RCPCH guidance', href: 'https://www.rcpch.ac.uk/resources/screen-time-online-harms-resources-members' },
+    differ: 'The guidance is archived and predates the ban debate, so we cite it as the origin of the negotiation principle, not as the College’s current position or any view on the ban.',
+    source: { label: 'RCPCH, screen time resources', href: 'https://www.rcpch.ac.uk/resources/screen-time-online-harms-resources-members' },
   },
 ]
 

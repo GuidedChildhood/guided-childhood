@@ -612,9 +612,6 @@ export default function StageRoad({
                         </span>
                       ))}
                     </div>
-                    <p style={{ fontSize: 'var(--text-base)', fontStyle: 'italic', color: 'var(--ink-soft)', lineHeight: 1.55, margin: '0 0 10px' }}>
-                      &ldquo;{stage.parentQuote.replace(/^"/, '').replace(/"$/, '')}&rdquo;
-                    </p>
                     <Link href={`/dashboard/scripts/next?stage=${STAGE_SLUGS[stage.id - 1]}`} style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-sm)', fontWeight: 700, color: 'var(--terracotta-dark)', textDecoration: 'none' }}>
                       See the scripts →
                     </Link>
