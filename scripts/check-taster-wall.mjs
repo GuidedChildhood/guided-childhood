@@ -12,6 +12,7 @@
 
 import { readFileSync } from 'node:fs'
 import { TASTER_MODULES, isTasterModule, isTasterPath, STANDALONE_MODULES, isStandaloneModule, isStandalonePath, standaloneYears } from '../schools/lib/taster.ts'
+import { TIMED_LESSONS, timedLesson } from '../shared/timed-lessons.ts'
 import { isOpenPath, OPEN_PATHS, OPEN_PREFIXES } from '../schools/lib/access.ts'
 
 // EXACTLY what schools/proxy.ts does to decide whether a request needs a
@@ -32,6 +33,25 @@ const ok = (name, cond, detail = '') => {
 // ── The hole stays small ────────────────────────────────────────────
 ok('the taster list is short', TASTER_MODULES.length <= 2,
   `${TASTER_MODULES.length} modules are outside the wall. Every entry is a lesson given away, and the reason it works is that it is the exception. Widen this on purpose or not at all.`)
+// A lesson opened until a date counts towards the same limit while it is open,
+// and every one must actually shut (22 December 2026).
+ok('at most one timed lesson', TIMED_LESSONS.length <= 1,
+  `${TIMED_LESSONS.length} timed lessons. One at a time; take the finished one out before adding the next.`)
+for (const t of TIMED_LESSONS) {
+  const closes = Date.parse(t.closesAt)
+  const during = new Date(closes - 1000)
+  const after = new Date(closes)
+  ok(`${t.moduleId} has a real closing date`, Number.isFinite(closes))
+  const london = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', timeZone: 'Europe/London' })
+  ok(`${t.moduleId} says the day it really closes`, london.format(during) === t.lastDay && london.format(after) !== t.lastDay,
+    `the page says ${t.lastDay} and the last open day in London is ${london.format(during)}`)
+  ok(`${t.moduleId} is not already the standing sample`, !TASTER_MODULES.includes(t.moduleId))
+  for (const path of [`/lesson/${t.moduleId}`, `/lesson/${t.moduleId}/run`, `/teach/${t.moduleId}`, `/print/${t.moduleId}`, `/print/${t.moduleId}/booklet`]) {
+    ok(`open until its date: ${path}`, isTasterPath(path, during))
+    ok(`shut after its date: ${path}`, !isTasterPath(path, after), 'a timed lesson that never shuts is a second free lesson for ever')
+  }
+  ok(`${t.moduleId} stops being named free after its date`, timedLesson(t.moduleId, after) === null && !isTasterModule(t.moduleId, after))
+}
 ok('the taster list is not empty', TASTER_MODULES.length >= 1,
   'with nothing on the list the sample link Justin sends is a 404')
 

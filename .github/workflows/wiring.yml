@@ -662,7 +662,7 @@ jobs:
       # a lesson link Justin sends actually opens. A deliberate hole is exactly
       # the kind that gets quietly widened, and every school that pays is
       # paying for the other twenty two staying shut.
-      - run: node --experimental-strip-types scripts/check-taster-wall.mjs
+      - run: node --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs scripts/check-taster-wall.mjs
       # The pilot request is a page of our own (13 September 2026): no door
       # back out to Mailchimp, /pilot open and in the sitemap, and the pilot
       # word the same at both ends of the letterbox. See check-pilot-door.mjs.

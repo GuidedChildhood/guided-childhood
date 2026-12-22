@@ -264,6 +264,10 @@ Justin asked to record every comment and reply to learn from and build posts fro
 
 - First live day: it cleared six PRs by itself. Two gaps showed. It only looked at PRs into main, so #2091, stacked on #2087's branch, went conflicted when the job updated #2087 and was never seen. And its pushes made GitHub start every workflow on the PR and then block them, leaving empty failed and approval required runs.
 - Now each PR is merged with its own base, a second pass catches a stacked PR whose base the first pass moved, and the job's merge commits carry `[skip ci]` (tested live: zero runs created). #2091 was cleared by hand.
+## 22 December 2026: How algorithms work free until 12 February, and the pilots become one West Country group
+
+- Justin said yes to both. `ks2-06` opens to any school until 12 February for Safer Internet Day (Tuesday 9 February) and shuts by itself: the date sits in `shared/timed-lessons.ts`, the pages and the pack letter both say it, and the taster guard checks it opens and closes. One timed lesson at a time.
+- All five pilot places are now for schools in the five areas, not two of them, with one short call each half term. Schools consult schools far more than suppliers, so five that know each other are worth more than five scattered. A school elsewhere can still ask, for the next round. The terms say the same.
 
 ## 22 December 2026: three additions to the weekly AI check, and the six search films go in as drafts
 
@@ -295,3 +299,10 @@ Planet Friends pack, and `cuts/make-answer.py`. PR 2104.
 - Left alone: the home page film (he approved its pastel cover on 16 December), the Passport cover, the child's own wallpapers, the green done ticks.
 - Films now show the cost of getting it wrong and what you get. PR 2104.
 
+## 22 December 2026: 130 script edits live, 97 wait for a specialist
+
+- All 343 scripts were read by nine reviewers and every edit challenged by nine sceptics. Average 6.3 out of 10, scored on the weakest part.
+- Justin approved the 130 everyday edits (107 scripts). Migration 436 is applied, checked word for word.
+- 97 edits (69 scripts) on abuse, self harm, health, consent or the law need a named clinician or safeguarding lead first: `plans/script-review-2026-12-22/for-specialists.md`.
+- A shared child note carried a test child's name. It is gone, and the generator is now told never to use one.
+- Found on the way: no script has an embedding, so nothing can match scripts by meaning yet.
