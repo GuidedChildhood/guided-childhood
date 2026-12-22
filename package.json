@@ -47,7 +47,7 @@
     "watch-bookings-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/lessons/watch-bookings.test.ts",
     "posthog-test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs --test lib/analytics/posthog-policy.test.ts lib/analytics/ai-source.test.ts lib/analytics/speed-policy.test.ts",
     "answer-beat-test": "node --experimental-strip-types scripts/answer-beat.test.mjs",
-    "taster-guard": "node --experimental-strip-types scripts/check-taster-wall.mjs",
+    "taster-guard": "node --experimental-strip-types --import ./scripts/lib/ts-resolve.mjs scripts/check-taster-wall.mjs",
     "picker-guard": "node scripts/check-job-picker.mjs",
     "auth-guard": "node scripts/check-auth-honesty.mjs",
     "kidbook-guard": "node scripts/check-passport-readonly.mjs",

@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { MODULE_COUNT, FLAGGED_MODULES } from '@gc/shared/schools-curriculum'
-import { PILOT_AREA, PILOT_LOCAL_PLACES, PILOT_PLACES, PILOT_ROUND, placesInWords, placesInWordsCap } from '@/lib/pilot'
+import { PILOT_AREA, PILOT_PLACES, PILOT_REGION, PILOT_ROUND, placesInWords, placesInWordsCap } from '@/lib/pilot'
 import { pilotPlacesLeft } from '@/lib/pilot-places'
 import { TASTER_MODULES } from '@/lib/taster'
 import PilotForm from './PilotForm'
@@ -14,8 +14,8 @@ import { PAGE, PAGE_SHELL } from '@gc/shared/page-scale'
 //
 // A pilot is two lessons, free, for one term, matched to the phase the school
 // teaches (Justin, 14 September 2026: the pilot has to make paying customers,
-// not give the scheme away). Five places, two kept for local schools this
-// spring (Justin, 30 November and 1 December 2026). The number, the round and the area are read from
+// not give the scheme away). Five places, all for West Country schools this
+// spring, run as one group (Justin, 22 December 2026). The number, the round and the area are read from
 // lib/pilot.ts and the places left are counted from the requests themselves,
 // so the page can never claim a place it does not have. When the places are
 // gone the form stays open and says so: the next round starts with whoever
@@ -23,7 +23,7 @@ import { PAGE, PAGE_SHELL } from '@gc/shared/page-scale'
 
 export const metadata: Metadata = {
   title: 'Request a free pilot',
-  description: `The online side of RSHE and bringing parents with you, without the extra staff time. Teach two lessons free for one term, with the parent pack. ${placesInWordsCap()} places, ${placesInWords(PILOT_LOCAL_PLACES)} kept for local schools ${PILOT_ROUND}, no card, no contract, no pupil data.`,
+  description: `The online side of RSHE and bringing parents with you, without the extra staff time. Teach two lessons free for one term, with the parent pack. ${placesInWordsCap()} places for ${PILOT_REGION} schools ${PILOT_ROUND}, no card, no contract, no pupil data.`,
   alternates: { canonical: 'https://schools.guidedchildhood.com/pilot' },
 }
 
@@ -54,6 +54,7 @@ export default async function PilotPage({ searchParams }: { searchParams: Promis
     `The compliance Hub, the RSHE mapping matrix and the ${FLAGGED_MODULES.length} staff briefings`,
     `The map of all ${MODULE_COUNT} modules, Reception to Year 13, open to read`,
     'The parent pack for your newsletter: what each lesson covers and the question to ask at home, so parents hear at home what pupils hear in class',
+    'One short call each half term with Justin and the other pilot schools',
     'A reply within two working days, usually the same day',
   ]
 
@@ -73,7 +74,10 @@ export default async function PilotPage({ searchParams }: { searchParams: Promis
             Two parts of RSHE take far more staff time than they should: teaching the online safety content well when it is not your specialism, and bringing parents with you on phones and social media. This is built for both.
           </p>
           <p style={{ ...body, marginBottom: '14px' }}>
-            The first {placesInWords(PILOT_PLACES)} schools get two lessons free for a term, matched to the phase they teach, with every printable and the Hub. {placesInWordsCap(PILOT_LOCAL_PLACES)} of those places are kept for local schools {PILOT_ROUND}: {PILOT_AREA}. No card, no contract, no pupil data.
+            The first {placesInWords(PILOT_PLACES)} {PILOT_REGION} schools get two lessons free for a term, matched to the phase they teach, with every printable and the Hub. No card, no contract, no pupil data.
+          </p>
+          <p style={{ ...body, marginBottom: '14px' }}>
+            All {placesInWords(PILOT_PLACES)} run as one group {PILOT_ROUND}, so you can compare notes with a school near you: {PILOT_AREA}. Somewhere else? Ask anyway, and you are first in line for the next round.
           </p>
           <p style={{ ...body, marginBottom: '22px' }}>
             At the end of the term you carry on with a licence or you stop, and either way we will have learned something from you.

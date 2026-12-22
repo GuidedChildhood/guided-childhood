@@ -1,5 +1,6 @@
 import { db as supabase } from '@/lib/supabase/server-db'
 import { isTasterModule, TASTER_MODULES } from '@/lib/taster'
+import { openTimedLessons, timedLesson } from '@gc/shared/timed-lessons'
 import { currentAccess } from '@/lib/licence'
 import { pilotModulesFor } from '@/lib/pilot'
 import Link from 'next/link'
@@ -71,6 +72,15 @@ export default async function CurriculumMapPage() {
           <Link href={`/lesson/${TASTER_MODULES[0]}`} style={{ color: 'var(--ink)', fontWeight: 800 }}>
             {CURRICULUM.find(m => m.moduleId === TASTER_MODULES[0])?.title ?? 'the free sample'}
           </Link>.
+          {openTimedLessons().map(t => (
+            <span key={t.moduleId}>
+              {' '}For {t.occasion},{' '}
+              <Link href={`/lesson/${t.moduleId}`} style={{ color: 'var(--ink)', fontWeight: 800 }}>
+                {CURRICULUM.find(m => m.moduleId === t.moduleId)?.title}
+              </Link>{' '}
+              is free too, until {t.lastDay}.
+            </span>
+          ))}
           {liveCount < CURRICULUM.length ? ` ${liveCount} of ${CURRICULUM.length} are live.` : ''}
         </p>
         {/* Jump nav: straight to your key stage. */}
@@ -208,7 +218,7 @@ export default async function CurriculumMapPage() {
                               border: '1.5px solid var(--retro-green-dark)', borderRadius: 'var(--radius-pill)',
                               padding: '5px 11px',
                             }}>
-                              Free sample
+                              {timedLesson(m.moduleId) ? `Free until ${timedLesson(m.moduleId)?.lastDay}` : 'Free sample'}
                             </span>
                           )}
                           {live ? (
