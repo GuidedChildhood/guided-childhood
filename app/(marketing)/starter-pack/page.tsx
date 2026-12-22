@@ -79,10 +79,6 @@ const STAGE_ACCENT: Record<number, { bold: string; text: string }> = {
   5: { bold: 'var(--stage-5-bold)', text: 'var(--stage-5-text)' },
 }
 
-// The stage an age belongs to, for the colour of its button on question one.
-// The same bands the pathway uses: 4 to 7, 8 to 10, 11 to 12, 13 to 15, 16.
-const stageOfAge = (years: number) => (years <= 7 ? 1 : years <= 10 ? 2 : years <= 12 ? 3 : years <= 15 ? 4 : 5)
-
 // The felt cost screens share one eyebrow and one button (19 December 2026).
 const feltEyebrow: React.CSSProperties = {
   fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700,
@@ -1042,7 +1038,13 @@ export default function StarterPackPage() {
             50%      { transform: translateY(-8px); }
           }
         `}</style>
-        {progress > 0 && (
+        {step === 'q1' && progress > 0 && (
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 12, marginBottom: '22px' }}>
+            <span style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-md)', color: 'var(--ink)' }}>Guided Childhood</span>
+            <a href="/login" className="tap-target" style={{ fontSize: 'var(--text-base)', fontWeight: 700, color: 'var(--ink)' }}>Sign in</a>
+          </div>
+        )}
+        {step !== 'q1' && progress > 0 && (
           <div style={{
             display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', gap: 12,
             marginBottom: '36px', animation: 'stepIn 0.45s ease both',
@@ -1364,91 +1366,30 @@ export default function StarterPackPage() {
         {/* Q1: their age, one tap (14 November 2026, see ageYears above) */}
         {step === 'q1' && !showCard && (
           <>
-            {/* THE PROMISE, FOR A PARENT WHO NEVER SAW THE INTRO (24 November
-                2026). Since tracking began on 19 November every visit from an
-                ad landed here, on a bare question with no word of what it is
-                for, and none tapped an age. Justin: "3 yes". The intro's
-                promise, said once, only to the visits that skipped it. */}
-            {/* Said by DiGi, the way Duo opens with one line ("Just 7 quick
-                questions before we start your first lesson!"). One line of what
-                this is for, now that every new visit opens here. */}
-            {/* WHAT THIS IS, AND WHAT THE THREE QUESTIONS BUY (15 December 2026).
-                In the thirty days to 15 December about 1,700 visits opened on
-                this screen and about 470 tapped an age. The old line said how
-                many questions there were and that it was free, but never what
-                Guided Childhood is or what a parent holds at the end. Justin:
-                "someone gets to the starter page and wonders what they are
-                actually entering the info for". So the one line story comes
-                first, then the three things the result screen really shows
-                (the stage, the words, the plan), then the question. Kept to
-                a height that leaves every age button on a phone's first
-                screen. */}
-            {/* TIDIED, 15 December 2026 (Justin: "clearer and more simple how it
-                explains what they get", "a brief note of the problem we
-                solve", "better colours and look of stage colours"). One line
-                of the problem, one of what we do, then three short ticks at the
-                size the result screen uses. The speech bubble box went: three
-                boxes above a question was the clutter. */}
-            <div data-q1-promise style={{ marginBottom: '22px' }}>
-              <p style={{
-                fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700,
-                letterSpacing: '0.12em', textTransform: 'uppercase', color: 'var(--ink-soft)', margin: '0 0 10px',
-              }}>
-                Guided Childhood, ages 4 to 16
-              </p>
-              <p style={{ margin: '0 0 6px', color: 'var(--ink-soft)', fontSize: 'var(--text-base)', lineHeight: 1.45 }}>
-                Screens are a daily fight, and the first phone is coming.
-              </p>
-              <p style={{
-                margin: '0 0 16px', color: 'var(--ink)', fontFamily: 'var(--font-display)', fontWeight: 800,
-                fontSize: 'clamp(1.15rem, 3.4vw, 1.4rem)', letterSpacing: '-0.02em', lineHeight: 1.25, maxWidth: '30ch',
-              }}>
-                {/* The one line story as of 17 December 2026 (THE-STORY.md section 1,
-                    PR 2060): each step, the first phone whenever it comes, then
-                    social media at 16, ten minutes at a time. It was "by sixteen,
-                    ten minutes a day", which the homepage no longer says. */}
-                We get your child ready for each step: their first phone, then social media at 16. Ten minutes at a time.
-              </p>
-              <p style={{ margin: '0 0 8px', color: 'var(--ink-soft)', fontSize: 'var(--text-sm)', fontWeight: 700 }}>
-                Three questions, no sign up. You get, free:
-              </p>
-              <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gap: '8px' }}>
-                {[
-                  'Your child’s stage',
-                  'The words, settings and timer for your biggest worry',
-                  'A check in until it is sorted',
-                ].map(line => (
-                  <li key={line} style={{ display: 'flex', alignItems: 'center', gap: '10px', color: 'var(--ink)', fontSize: 'var(--text-base)', fontWeight: 600, lineHeight: 1.3 }}>
-                    <span aria-hidden="true" style={{
-                      width: 24, height: 24, borderRadius: '50%', background: 'var(--stage-1-bold)', color: 'var(--ink)',
-                      display: 'inline-flex', alignItems: 'center', justifyContent: 'center', fontSize: '13px', fontWeight: 900, flexShrink: 0,
-                    }}>✓</span>
-                    {line}
-                  </li>
-                ))}
-              </ul>
-            </div>
-            <h1 style={{
-              fontFamily: 'var(--font-display)', fontSize: 'clamp(1.7rem, 4.5vw, 2.4rem)',
-              fontWeight: 900, letterSpacing: '-0.03em', lineHeight: 1.1,
-              color: 'var(--ink)', marginBottom: '14px',
+            {/* ONE PROMISE, ONE QUESTION, EVERY AGE ON THE FIRST SCREEN (22
+                December 2026). Justin: "we want them to sign in quickly and get
+                into it but needs to be clear", "make sure non AI look".
+
+                Of 30 real visits on a phone from 15 to 22 December, 7 tapped an
+                age. The screen said seven lines and offered a name box before
+                the first button, so most of the ages were below the fold. Now
+                it opens on the fight they came about, says what they get, and
+                asks. The name is asked where it is needed, on the save screen.
+                The ages wear one colour: five pastels and a key explained our
+                stages to a parent who had not asked yet. */}
+            <h1 data-q1-promise style={{
+              fontFamily: 'var(--font-display)', fontSize: 'clamp(1.9rem, 7vw, 2.6rem)', fontWeight: 900,
+              letterSpacing: '-0.02em', lineHeight: 1.1, color: 'var(--ink)', margin: '0 0 12px', textWrap: 'balance',
             }}>
-              How old is your child?
+              Know what to say in the next screen fight
             </h1>
-            {/* Optional, and above the ages so the tap that moves on comes
-                last. Nothing waits on it: a parent who skips it is called
-                "your child" until the save screen, which asks again. */}
-            <input
-              className="input"
-              type="text"
-              autoComplete="off"
-              aria-label="Your child's first name, if you like"
-              placeholder="Their first name, if you like"
-              value={childName}
-              onChange={e => { setChildName(e.target.value); try { localStorage.setItem('gc_starter_child_name', e.target.value.trim()) } catch {} }}
-              style={{ fontSize: 'var(--text-md)', marginBottom: '16px' }}
-            />
-            <div role="group" aria-label="Their age" style={{ display: 'grid', gridTemplateColumns: 'repeat(5, minmax(0, 1fr))', gap: '8px', marginBottom: '12px' }}>
+            <p style={{ margin: '0 0 26px', color: 'var(--ink)', fontSize: 'var(--text-md)', lineHeight: 1.5 }}>
+              Answer three quick questions. You get the words to use tonight and a plan for your child’s age. It is free, and you see it before you sign up.
+            </p>
+            <h2 id="q1-age" style={{ fontFamily: 'var(--font-display)', fontSize: 'var(--text-xl)', fontWeight: 900, lineHeight: 1.2, color: 'var(--ink)', margin: '0 0 12px' }}>
+              How old is your child?
+            </h2>
+            <div role="group" aria-labelledby="q1-age" style={{ display: 'grid', gridTemplateColumns: 'repeat(5, minmax(0, 1fr))', gap: '8px' }}>
               {Array.from({ length: 16 - YOUNGEST_AGE + 1 }, (_, i) => YOUNGEST_AGE + i).map(years => (
                 <button
                   key={years}
@@ -1456,21 +1397,18 @@ export default function StarterPackPage() {
                   onClick={() => chooseAge(years)}
                   aria-pressed={ageYears === years}
                   style={{
-                    minHeight: 52, borderRadius: 'var(--radius-tile)', cursor: 'pointer',
-                    fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-lg)',
-                    color: 'var(--ink)',
-                    // Each age wears its stage's colour, so the five stages
-                    // are on the screen before anyone has explained them.
-                    background: ageYears === years ? `var(--stage-${stageOfAge(years)}-bold)` : `color-mix(in srgb, var(--stage-${stageOfAge(years)}-bold) 38%, white)`,
-                    border: ageYears === years ? '2.5px solid var(--ink)' : `1.5px solid var(--stage-${stageOfAge(years)}-bold)`,
+                    minHeight: 54, borderRadius: 'var(--radius-tile)', cursor: 'pointer',
+                    fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-lg)', color: 'var(--ink)',
+                    background: ageYears === years ? 'var(--butter)' : 'var(--butter-lt)',
+                    border: ageYears === years ? '2.5px solid var(--ink)' : '1.5px solid var(--butter-dark)',
                   }}
                 >
                   {years}
                 </button>
               ))}
             </div>
-            <p style={{ color: 'var(--ink-soft)', fontSize: 'var(--text-sm)', lineHeight: 1.5, margin: '0 0 6px' }}>
-              We start at {YOUNGEST_AGE}, the age the first stage is written for.
+            <p style={{ margin: '14px 0 0', fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.5 }}>
+              More than one? Start with the child on your mind. You can add the others later. We start at 4.
             </p>
 
             {/* THE STAGE IS NOT ANNOUNCED HERE ANY MORE.
@@ -1492,19 +1430,6 @@ export default function StarterPackPage() {
                 already exists and already says it. So the birthday screen goes
                 back to being a birthday screen, and the reveal lands once, on
                 the screen built for it. */}
-
-            {/* SIBLINGS, SAID PROPERLY. This was a grey line at the bottom that
-                read as small print, so a parent with three children could not
-                tell whether this product was for one of them. */}
-            <div style={{
-              display: 'flex', alignItems: 'flex-start', gap: '11px',
-              background: 'var(--cream)', border: '1.5px solid var(--border)',
-              borderRadius: 'var(--radius-tile)', padding: '13px 15px', marginTop: '16px',
-            }}>
-              <p style={{ margin: 0, fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.5 }}>
-                <strong style={{ color: 'var(--ink)' }}>More than one child?</strong> Start with whoever is on your mind today. You can add their brothers and sisters as soon as you are in, each with their own stage.
-              </p>
-            </div>
           </>
         )}
 

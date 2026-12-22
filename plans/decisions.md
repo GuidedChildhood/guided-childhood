@@ -426,6 +426,9 @@ Planet Friends pack, and `cuts/make-answer.py`. PR 2104.
 
 - Justin said yes to opening 1346, 108 and 1108 to families on a trial. Every Moment tile now has words a trial can open at every age. No wording changed.
 
+## 22 December 2026: the first page asks one thing
+
+- The stage check opens on one promise, one paragraph and all thirteen ages on a phone's first screen. The name box, ticks, stage colours and sibling box are gone. 7 of 30 real phone visits tapped an age before it. Plan and what it is judged on: plans/2026-12-22-first-page-plan.md.
 ## 22 December 2026: DiGi Day 6, version C scored and held back
 
 - C (DiGi plus the rule) scored 50 of 65. It fixes invented identity on the game invite and fresh turns (44 of 50, B 33) and does not add caution on controls.
