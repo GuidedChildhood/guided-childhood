@@ -46,6 +46,10 @@ test('day one opens on the words, ticked, and asks how it went last', async () =
   assert.equal(tasks[1].key, 'setup')
   assert.deepEqual(keys(tasks).slice(-2), ['checkin', 'done'])
   assert.equal(tasks.at(-2).label, 'How did it go?')
+  // The words are read, not used yet. Nothing may say today counts before the
+  // evening answer: that card stood over a new parent's first look at Home.
+  assert.equal(tasks.find(t => t.lead).key, 'checkin')
+  assert.equal(tasks.find(t => t.lead).done, false)
 })
 
 test('the next day the check in leads and set up is second', async () => {

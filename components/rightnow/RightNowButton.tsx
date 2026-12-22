@@ -15,6 +15,7 @@ import { urgentHelpForIncident, type HelpRoute } from '@/lib/rightnow/urgent'
 import type { IncidentKey } from '@/lib/digi/incident'
 import MomentWords from '@/components/rightnow/MomentWords'
 import HappyIcon from '@/components/kid/HappyIcon'
+import { TAB_BAR_READY } from '@/lib/ui/tab-bar'
 import { digiHeldHref, holdDigiPrompt } from '@/lib/digi/handoff'
 
 // The Right Now button: the emergency entry point in the centre of the
@@ -142,6 +143,17 @@ export default function RightNowButton({ variant = 'tab' }: { variant?: 'tab' | 
   }, [open])
 
   useEffect(() => { setMounted(true) }, [])
+  // Wait for the bar to be hydrated before moving into it (see MobileTabBar).
+  const [barReady, setBarReady] = useState(false)
+  useEffect(() => {
+    const look = () => {
+      const bar = document.querySelector('.bottom-tab-bar')
+      if (!bar || bar.hasAttribute('data-ready')) setBarReady(true)
+    }
+    look()
+    window.addEventListener(TAB_BAR_READY, look)
+    return () => window.removeEventListener(TAB_BAR_READY, look)
+  }, [])
 
   // Every new screen in the sheet starts at its top. The urgent list sits below
   // the tiles, so without this a tap landed a parent halfway down the steps.
@@ -510,7 +522,7 @@ export default function RightNowButton({ variant = 'tab' }: { variant?: 'tab' | 
       {/* Into the tab bar when there is one, so the button rides the sticky
           bar instead of drifting on its own fixed position (see .bottom-tab-bar
           in globals.css). The body is the fallback for pages with no bar. */}
-      {variant === 'fab' && mounted && !hideFab && createPortal(
+      {variant === 'fab' && mounted && barReady && !hideFab && createPortal(
         <button
           type="button"
           onClick={openSheet}

@@ -3,8 +3,8 @@
 import { useState } from 'react'
 
 import WorryIcon from '@/components/onboarding/WorryIcon'
-import { WORRIES, CATCH_ALL_ID } from '@/lib/onboarding/worries'
-import { resolveWorry } from '@/lib/concerns/normalise'
+import { worriesForAge, CATCH_ALL_ID } from '@/lib/onboarding/worries'
+import { OWN_WORRIES_MAX, ownLines, resolveOwn } from '@/lib/concerns/normalise'
 
 // The grid of worries, in the happy news finish.
 //
@@ -34,12 +34,14 @@ import { resolveWorry } from '@/lib/concerns/normalise'
 // wraps the longer phrase onto two lines inside the card, which looks like a
 // mistake. The full sentence is under the grid, where it has the width.
 //
-// The pill's row is reserved on EVERY tile whether or not it is filled, so
-// ticking a tile never nudges the grid under a thumb that is still choosing.
+// The pill sits beside the tick badge and takes no room, so ticking a tile
+// never nudges the grid under a thumb that is still choosing.
 
 export default function WorryPicker({
-  selected, onToggle, primary, other, onOther, initial,
+  selected, onToggle, primary, other, onOther, initial, age,
 }: {
+  /** Puts the likeliest worries for this age first. */
+  age?: number | null
   selected: string[]
   onToggle: (id: string) => void
   /** The worry tomorrow opens on. Omit for a plain grid with no marker. */
@@ -57,31 +59,26 @@ export default function WorryPicker({
    */
   initial?: number
 }) {
-  const savedOther = (other ?? '').trim()
+  const saved = ownLines(other)
   const showOther = onOther !== undefined && selected.includes(CATCH_ALL_ID)
-  // ── WHY THE FIELD HAS A DRAFT OF ITS OWN ──────────────────────────────────
-  //
-  // Justin, 9 September 2026: "can we make the something else box where they
-  // type in appear in the box and they click to save."
-  //
-  // It used to write every keystroke straight up to the quiz, which meant
-  // there was no such thing as saving and so no way to show it had been. A
-  // parent typed their worry into a bare box and got no answer back at all.
-  //
-  // So the field holds a draft, and Save is what commits it. `other` is the
-  // SAVED value and nothing else, which also means the value that reaches
-  // onboarding_answers is one the parent chose to keep rather than whatever
-  // they happened to have typed when they tapped Continue.
-  const [draft, setDraft] = useState(savedOther)
-  const dirty = draft.trim() !== savedOther
-  const commit = () => { if (draft.trim() !== savedOther) onOther?.(draft.trim()) }
+  // The box holds a draft and Add keeps it (Justin, 9 September 2026). What is
+  // kept leaves the box and joins the list under it, so adding another is the
+  // obvious next thing to do ("clear they can add more", 22 December 2026).
+  const [draft, setDraft] = useState('')
+  const keep = (lines: string[]) => onOther?.(lines.join('\n'))
+  const commit = () => {
+    if (!draft.trim()) return
+    keep([...saved, draft.trim()])
+    setDraft('')
+  }
   const [open, setOpen] = useState(false)
-  const named = WORRIES.filter(w => w.id !== CATCH_ALL_ID)
-  const catchAll = WORRIES.filter(w => w.id === CATCH_ALL_ID)
+  const all = worriesForAge(age)
+  const named = all.filter(w => w.id !== CATCH_ALL_ID)
+  const catchAll = all.filter(w => w.id === CATCH_ALL_ID)
   const folds = initial !== undefined && !open && named.length > initial
   const shown = folds
     ? [...named.filter((w, i) => i < initial || selected.includes(w.id)), ...catchAll]
-    : WORRIES
+    : all
   const hiddenCount = named.length - shown.filter(w => w.id !== CATCH_ALL_ID).length
   return (
     <div>
@@ -92,7 +89,7 @@ export default function WorryPicker({
         return (
           <button
             key={w.id}
-            onClick={() => onToggle(w.id)}
+            onClick={() => { if (on && w.id === CATCH_ALL_ID) keep([]); onToggle(w.id) }}
             aria-pressed={on}
             style={{
               background: on ? 'var(--terracotta-lt)' : '#fff',
@@ -103,7 +100,7 @@ export default function WorryPicker({
               // one word tile the same height as "Seeing things they should
               // not" so the grid never looks half built.
               padding: '13px 13px 15px',
-              minHeight: primary === undefined ? 118 : 132,
+              minHeight: 118,
               cursor: 'pointer',
               textAlign: 'left',
               display: 'flex', flexDirection: 'column', gap: '9px',
@@ -128,11 +125,7 @@ export default function WorryPicker({
               fontFamily: 'var(--font-display)', fontWeight: 800,
               fontSize: 'var(--text-md)', lineHeight: 1.25, color: 'var(--ink)',
             }}>
-              {/* Once they have saved their own words, the tile wears them.
-                  A parent who typed "getting off the Switch at teatime" and
-                  then sees a tile still reading "Something else" has been
-                  asked a question and shown our label back. */}
-              {w.id === CATCH_ALL_ID && savedOther ? savedOther : w.label}
+              {w.id === CATCH_ALL_ID && onOther ? 'Add your own' : w.label}
             </span>
             {/* What we bring for it (16 November 2026): the tile names the
                 problem and then what changes, so the grid reads as a menu of
@@ -141,26 +134,19 @@ export default function WorryPicker({
               fontSize: 'var(--text-sm)', fontWeight: 600, lineHeight: 1.35,
               color: 'var(--ink-soft)', marginTop: -4,
             }}>
-              {w.promise}
+              {w.id === CATCH_ALL_ID && onOther ? 'Not here? Type it in, as many as you like' : w.promise}
             </span>
-            {primary !== undefined && (
-              <span style={{ marginTop: 'auto', paddingTop: 6, minHeight: 19, display: 'block' }}>
-                {first && (
-                  <span style={{
-                    display: 'inline-block',
-                    fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700,
-                    letterSpacing: '0.08em', textTransform: 'uppercase',
-                    // Gold on ink, the house pairing. NOT var(--butter):
-                    // there is no such token, and a colour that does not
-                    // resolve inherits ink, which drew this pill as a solid
-                    // black blob with invisible words in it. Caught in the
-                    // 390 screenshot, which is the only place it shows.
-                    background: 'var(--ink)', color: 'var(--terracotta)',
-                    borderRadius: 'var(--radius-pill)', padding: '3px 9px',
-                  }}>
-                    First
-                  </span>
-                )}
+            {/* Beside the tick, not under the words: a row kept for it at the
+                foot of every tile was 30px of nothing on each one and pushed the
+                third row off a phone (22 December 2026). */}
+            {first && selected.length > 1 && (
+              <span style={{
+                position: 'absolute', top: 10, right: 40,
+                fontSize: 'var(--text-sm)', fontWeight: 800, lineHeight: 1,
+                background: 'var(--ink)', color: 'var(--terracotta)',
+                borderRadius: 'var(--radius-pill)', padding: '4px 9px',
+              }}>
+                First
               </span>
             )}
             {on && (
@@ -192,7 +178,7 @@ export default function WorryPicker({
           cursor: 'pointer',
         }}
       >
-        See {hiddenCount} more, from group chats to YouTube
+        See {hiddenCount} more
       </button>
     )}
 
@@ -212,96 +198,78 @@ export default function WorryPicker({
         else", which is worth hearing on its own. */}
     {showOther && (
       <div style={{ marginTop: 12 }}>
+        {saved.length > 0 && (
+          <ul data-own-worries style={{ listStyle: 'none', margin: '0 0 12px', padding: 0, display: 'grid', gap: 8 }}>
+            {saved.map(line => {
+              // Said out loud when we know the worry by another name: filing
+              // "tikok all evening" under Social media is right, and doing it
+              // silently is how a parent comes to think we lost their answer.
+              const known = resolveOwn(line).filter(w => w.matched).map(w => w.label)
+              return (
+                <li key={line} style={{
+                  display: 'flex', alignItems: 'center', gap: 10, background: 'var(--terracotta-lt)',
+                  border: 'var(--edge)', borderRadius: 'var(--radius-tile)', padding: '6px 6px 6px 14px',
+                }}>
+                  <span style={{ flex: 1, minWidth: 0, fontSize: 'var(--text-base)', color: 'var(--ink)', lineHeight: 1.35, overflowWrap: 'anywhere' }}>
+                    <strong>{line}</strong>
+                    {known.length > 0 && !known.some(k => k.toLowerCase() === line.toLowerCase()) && <><br />Kept with {known.join(' and ')}</>}
+                  </span>
+                  <button
+                    type="button"
+                    aria-label={`Remove ${line}`}
+                    onClick={() => keep(saved.filter(l => l !== line))}
+                    style={{ flexShrink: 0, width: 44, height: 44, background: 'none', border: 'none', cursor: 'pointer', fontSize: 'var(--text-lg)', fontWeight: 800, color: 'var(--ink)' }}
+                  >
+                    ×
+                  </button>
+                </li>
+              )
+            })}
+          </ul>
+        )}
+        {saved.length < OWN_WORRIES_MAX && (<>
         <label
           htmlFor="worry-other"
-          style={{
-            display: 'block', marginBottom: 7,
-            fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700,
-            letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--ink-muted)',
-          }}
+          style={{ display: 'block', marginBottom: 7, fontSize: 'var(--text-base)', fontWeight: 700, color: 'var(--ink)' }}
         >
-          What is it, in your words
+          {saved.length ? 'Anything else?' : 'What is it, in your words?'}
         </label>
-        <div style={{ display: 'flex', gap: 8, alignItems: 'stretch', flexWrap: 'wrap' }}>
+        <div style={{ display: 'flex', gap: 8, alignItems: 'stretch' }}>
           <input
             id="worry-other"
             type="text"
             value={draft}
             onChange={e => setDraft(e.target.value.slice(0, 80))}
-            // Saved on blur and on Enter as well as on the button. The button
-            // is the affordance a parent looks for; the other two stop the
-            // words being lost by someone who simply carried on.
+            // Kept on blur and on Enter as well as on the button, so nobody
+            // loses their words by carrying on.
             onBlur={commit}
             onKeyDown={e => { if (e.key === 'Enter') { e.preventDefault(); commit() } }}
-            placeholder="Getting off the Switch at teatime"
+            placeholder={saved.length ? 'Add another' : 'Getting off the Switch at teatime'}
             maxLength={80}
             style={{
-              flex: '1 1 190px', minWidth: 0, boxSizing: 'border-box',
-              padding: '13px 15px',
-              background: '#fff', border: 'var(--edge)', borderRadius: 'var(--radius-tile)',
-              boxShadow: 'var(--lift)',
+              flex: '1 1 0', minWidth: 0, boxSizing: 'border-box', padding: '13px 15px',
+              background: '#fff', border: 'var(--edge)', borderRadius: 'var(--radius-tile)', boxShadow: 'var(--lift)',
               fontFamily: 'var(--font-body)', fontSize: 'var(--text-md)', color: 'var(--ink)',
             }}
           />
           <button
             type="button"
             onClick={commit}
-            disabled={!dirty || !draft.trim()}
+            disabled={!draft.trim()}
             style={{
-              flexShrink: 0,
-              padding: '13px 20px',
-              background: dirty && draft.trim() ? 'var(--terracotta)' : 'var(--border)',
-              color: 'var(--ink)',
-              border: 'var(--edge)', borderRadius: 'var(--radius-tile)',
-              boxShadow: dirty && draft.trim() ? 'var(--lift)' : 'none',
+              flexShrink: 0, padding: '13px 20px', color: 'var(--ink)', border: 'var(--edge)', borderRadius: 'var(--radius-tile)',
+              background: draft.trim() ? 'var(--terracotta)' : 'var(--border)',
+              boxShadow: draft.trim() ? 'var(--lift)' : 'none',
               fontFamily: 'var(--font-display)', fontWeight: 800, fontSize: 'var(--text-md)',
-              cursor: dirty && draft.trim() ? 'pointer' : 'default',
-              opacity: dirty && draft.trim() ? 1 : 0.55,
+              cursor: draft.trim() ? 'pointer' : 'default',
             }}
           >
-            {dirty || !savedOther ? 'Save' : 'Saved'}
+            Add
           </button>
         </div>
-
-        {/* Their words, read back, so saving is a thing they can SEE having
-            happened rather than something they have to trust.
-            ── AND THE NAME IT WILL BE KEPT UNDER ────────────────────────────
-            Justin, 10 September 2026: "they can free type in Something else and
-            can have spelling mistakes and that carries through every time we
-            reference it."
-            Most typed worries are one of the tiles in the parent's own words,
-            so lib/concerns/normalise files them on that worry's slug, which
-            fixes the typo and puts the row on the scripts and pathway content
-            that already exist for it. This line is the half that must not be
-            skipped: filing "tikok all evening" under Social media is right,
-            doing it silently is how a parent comes to think we lost their
-            answer. When we do not recognise the words we keep them, and this
-            says that too, by saying them back. */}
-        {savedOther && !dirty && (
-          <div style={{
-            display: 'flex', alignItems: 'center', gap: 8, marginTop: 10,
-            background: 'var(--tint-sage)', border: 'var(--edge)',
-            borderRadius: 'var(--radius-tile)', padding: '10px 13px',
-          }}>
-            <span aria-hidden style={{
-              flexShrink: 0, width: 22, height: 22, borderRadius: '50%',
-              background: 'var(--terracotta)', border: 'var(--edge)', boxSizing: 'border-box',
-              display: 'flex', alignItems: 'center', justifyContent: 'center',
-            }}>
-              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="var(--ink)" strokeWidth="3.6" strokeLinecap="round" strokeLinejoin="round">
-                <path d="M5 12.5l4.5 4.5L19 7" />
-              </svg>
-            </span>
-            <span style={{ fontFamily: 'var(--font-body)', fontSize: 'var(--text-sm)', color: 'var(--ink)', lineHeight: 1.4 }}>
-              {resolveWorry(savedOther).matched
-                ? <>Saved. We keep this one with <strong>{resolveWorry(savedOther).label}</strong>, so you get the scripts we have already written for it.</>
-                : <>Saved. We will ask you about <strong>{resolveWorry(savedOther).label}</strong> at your check in.</>}
-            </span>
-          </div>
-        )}
-
-        <p style={{ margin: '8px 0 0', fontSize: 'var(--text-sm)', color: 'var(--ink-muted)', lineHeight: 1.5 }}>
-          Whatever you write becomes one of the worries you rate, the same as the tiles.
+        </>)}
+        <p style={{ margin: '8px 0 0', fontSize: 'var(--text-sm)', color: 'var(--ink-soft)', lineHeight: 1.5 }}>
+          We ask how each one is going, the same as the others.
         </p>
       </div>
     )}

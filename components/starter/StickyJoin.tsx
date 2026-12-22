@@ -118,8 +118,8 @@ export default function StickyJoin({
         </CTA>
         <p style={{
           margin: '6px 0 0', textAlign: 'center',
-          fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700,
-          letterSpacing: '0.04em', color: 'var(--ink-soft)',
+          fontSize: 'var(--text-sm)', fontWeight: 700, lineHeight: 1.35,
+          color: 'var(--ink-soft)',
         }}>
           {note}
         </p>

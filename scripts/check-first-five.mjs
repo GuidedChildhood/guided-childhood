@@ -41,6 +41,7 @@ check('nothing named means the setup page as before', firstConcern([], {}) === n
 // ── The words are never cut mid sentence ────────────────────────────────────
 const long = 'One two three. '.repeat(40)
 check('long words stop at a sentence', wordsForTonight(long).endsWith('.') && wordsForTonight(long).length <= 260)
+check('a gap to fill never reaches the short version', wordsForTonight('Phones charge in the kitchen. You have got [their thing tomorrow]. You get it back at breakfast.') === 'Phones charge in the kitchen. You get it back at breakfast.')
 check('a single long sentence is kept whole', wordsForTonight('word '.repeat(80).trim()).length > 260)
 
 // ── Day one against now ─────────────────────────────────────────────────────
@@ -61,7 +62,8 @@ const checkin = code('app/(dashboard)/dashboard/checkin/page.tsx')
 const home = code('app/(dashboard)/dashboard/page.tsx')
 const road = code('lib/pathway/daily-tasks.ts')
 const words = card.slice(card.indexOf("beat === 'words' && words"), card.indexOf("beat === 'ask' && ("))
-check('day one gives words and asks for no score', words.length > 0 && !/<Face|setBeat\('ask'\)/.test(words) && /onClick=\{tryIt\}/.test(words))
+check('day one gives words and asks for no score', words.length > 0 && !/<Face|setBeat\('ask'\)/.test(words) && /onClick=\{\(\) => tryIt\(\)\}/.test(words))
+check('a worry in their own words gets words from DiGi, never a cold question', /beat === 'words' && !words && digiHref/.test(card) && /digiHref=\{firstFive\.words \? null : digiPromptHref/.test(page))
 check('it gives what to say when the child pushes back', /words\.pushBack/.test(words) && /if_they_push_back/.test(page))
 check('it is shown once, then the page is the setup list', /owedFirstFive\(profile\) && !profile\?\.concerns_confirmed_at/.test(page) && /\/api\/checkin\/confirm/.test(card))
 check('the first check in is on the check in page, before the day one list', checkin.indexOf('start="ask"') > 0 && checkin.indexOf('start="ask"') < checkin.indexOf('<ConcernAcknowledge groups'))
@@ -72,7 +74,8 @@ check('the evening message asks the question it promised', /firstAsk\.has\(user\
 check('nothing of DiGi opens over Home', !/DigiWelcomeSheet|data-gc-hold/.test(home))
 check('the service card waits for the check in', /key === 'checkin' && t\.done\) && \(\s*<MissionWelcome/.test(home))
 check('the check in leads the path and set up is second', /else tasks\.unshift\(checkIn\)/.test(road) && /if \(setupIdx > 1\)/.test(road))
-check('except the first evening, when it is asked last', /if \(firstEvening\) tasks\.push\(checkIn\)/.test(road))
+check('except the first evening, when it is asked last', /if \(firstEvening\) \{\s*tasks\.push\(checkIn\)/.test(road))
+check('until then Home opens on the path, with the price under it', home.indexOf('{!pathFirst && trialClock}') > 0 && home.indexOf('{pathFirst && trialClock}') > home.indexOf('<TodayPathBig'))
 const plan = code('app/(marketing)/starter-pack/ResultScreen.tsx')
 const quiz = code('app/(marketing)/starter-pack/page.tsx')
 check('question three goes straight to the plan', /setStep\('result'\)/.test(quiz.slice(quiz.indexOf('function chooseNights'), quiz.indexOf('function selectAge'))) && !/'reassure'|'news'|'cost'/.test(quiz))

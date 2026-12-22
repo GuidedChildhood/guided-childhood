@@ -1,6 +1,6 @@
 import type { createClient } from '@/lib/supabase/server'
-import { resolveWorry } from './normalise'
-import { ONBOARDING_TO_SLUG, LABEL, COMMON_BASELINE_SLUGS, STARTER_SLUGS, BASELINE_SOURCE } from './worry-map'
+import { resolveOwn } from './normalise'
+import { ONBOARDING_TO_SLUG, LABEL, COMMON_BASELINE_SLUGS, STARTER_SLUGS, BASELINE_SOURCE, tappedLabel } from './worry-map'
 export { ONBOARDING_TO_SLUG, LABEL, COMMON_BASELINE_SLUGS, STARTER_SLUGS }
 
 type SupabaseClient = Awaited<ReturnType<typeof createClient>>
@@ -16,8 +16,6 @@ export type BaselineConcern = {
   child_id: string | null
 }
 
-const STARTER_COUNT = STARTER_SLUGS.length
-
 // The free text slug used to be built here, from the raw typed line. It lives
 // in lib/concerns/normalise now, alongside the matching that usually means we
 // never need it: worrySlug produces the same shape lib/concerns/raise toSlug
@@ -26,14 +24,21 @@ const STARTER_COUNT = STARTER_SLUGS.length
 // same thing. scripts/check-focus-labels reads THIS file as plain text and
 // regexes two blocks out of it, which a value import does not disturb.
 
-/** The starters, minus any the chosen list already carries, up to the count. */
-function topUp(chosen: string[]): string[] {
-  const out = [...chosen]
-  for (const s of STARTER_SLUGS) {
-    if (out.length >= STARTER_COUNT) break
-    if (!out.includes(s)) out.push(s)
-  }
-  return out
+/**
+ * Two screens can open at once and both find a new child with no worries. The
+ * ledger takes one insert and refuses the other (concerns_user_child_slug_key),
+ * and the one refused used to answer "nothing to ask". It reads what the first
+ * one wrote instead (22 December 2026).
+ */
+async function alreadyThere(supabase: SupabaseClient, userId: string, childId: string): Promise<BaselineConcern[]> {
+  const { data } = await supabase
+    .from('concerns')
+    .select('id, slug, label, times_flagged, last_flagged_at, child_id')
+    .eq('user_id', userId)
+    .eq('child_id', childId)
+    .eq('source', BASELINE_SOURCE)
+    .order('created_at', { ascending: true })
+  return (data ?? []) as BaselineConcern[]
 }
 
 /**
@@ -72,10 +77,13 @@ export async function seedBaselineConcerns(
     challenges?: string[] | null
     challenge_other?: string | null
   }
-  const named = [
-    ...(Array.isArray(answers.challenges) ? answers.challenges : []),
-    ...(answers.challenge ? [answers.challenge] : []),
-  ]
+  // `challenge` is the PATHWAY key for their first worry (challengeFor), not a
+  // worry of its own. Read as one, it added a second row nobody had ticked:
+  // Group chats brought Asking for a phone, Spending in games brought Controller
+  // fights (22 December 2026). It counts only where it is all there is.
+  const named = Array.isArray(answers.challenges) && answers.challenges.length
+    ? answers.challenges
+    : answers.challenge ? [answers.challenge] : []
 
   const mapped = Array.from(new Set(
     named.map(c => ONBOARDING_TO_SLUG[String(c)]).filter(Boolean)
@@ -117,9 +125,8 @@ export async function seedBaselineConcerns(
   // nobody has written anything for. Where the words are genuinely their own it
   // keeps them, tidied and never corrected, and builds the slug from the tidied
   // form. See lib/concerns/normalise.
-  const own = resolveWorry(answers.challenge_other ?? '')
-  const ownWords = own.label
-  const ownSlug = own.slug
+  const own = resolveOwn(answers.challenge_other)
+  const ownLabel = new Map(own.map(o => [o.slug, o.label]))
 
   // ── AN UNMAPPED ANSWER MUST NEVER MEAN NO CHECK IN ────────────────────────
   //
@@ -137,12 +144,14 @@ export async function seedBaselineConcerns(
   // The four are a fair thing to ask anybody with a screen in the house, and a
   // parent who finds one irrelevant answers "going great" once and it rests. An
   // approximate question they can answer beats a perfect one they never see.
-  // What was chosen at sign up, topped up from the two starters to two. A
-  // parent who chose two sees exactly those two; one who chose one sees it
-  // plus a starter; one whose answer has no slug sees the two starters.
+  // Exactly what was chosen at sign up, and nothing they did not (22 December
+  // 2026). One tick used to be topped up to two, so a parent who said "Group
+  // chats" was asked about bedtime on their first evening. The two starters are
+  // for an answer with no slug.
   // Their own words go FIRST, because a parent who typed something rather than
   // tapping a tile has told us the thing they came here about.
-  const slugs = ownSlug ? [ownSlug, ...mapped.filter(m => m !== ownSlug)] : topUp(mapped)
+  const chosen = [...ownLabel.keys(), ...mapped.filter(m => !ownLabel.has(m))]
+  const slugs = chosen.length ? chosen : [...STARTER_SLUGS]
   if (slugs.length === 0) return []
 
   // ── PER CHILD, NOT PER FAMILY (2 September 2026) ─────────────────────────
@@ -206,14 +215,14 @@ export async function seedBaselineConcerns(
       slug,
       // Their own words are the label when it is their own row, so the check in
       // asks about "getting off the Switch at teatime" rather than a slug.
-      label: slug === ownSlug ? ownWords : LABEL[slug] ?? slug,
+      label: ownLabel.get(slug) ?? tappedLabel(slug),
       status: 'open',
       times_flagged: 1,
       last_flagged_at: now,
     })))
     .select('id, slug, label, times_flagged, last_flagged_at, child_id')
 
-  if (error) return []
+  if (error) return alreadyThere(supabase, userId, child.id as string)
   return (inserted ?? []) as BaselineConcern[]
 }
 
@@ -241,16 +250,15 @@ export async function seedBaselineConcerns(
  * who already has a worry of their own.
  */
 /** What this child's first check in asks about: their parent's answers where
- *  there are any, the stock openers where there are not. Capped at three, in
- *  the order the parent ranked them, because Justin's own rule on the first
- *  check in still holds: "just don't want too many on first check in until we
- *  know issues." */
+ *  there are any, the stock openers where there are not. All of them, in
+ *  the order they were ticked: the check in already asks three a day (DAILY_CAP
+ *  in lib/checkin/today), so a fourth tick waits its turn. Cut to three here it
+ *  was thrown away for good. */
 function pickSlugs(worrySlugs?: string[]): string[] {
   const named = (worrySlugs ?? [])
     .map(s => String(s).trim())
     .filter(Boolean)
     .filter((s, i, all) => all.indexOf(s) === i)
-    .slice(0, 3)
   return named.length ? named : [...STARTER_SLUGS]
 }
 
@@ -322,11 +330,9 @@ export async function seedChildBaseline(
   // so a parent who tapped three tiles and then typed a fourth thing must not
   // silently lose one of the three they tapped. Four is the ceiling because
   // the tiles are capped at three and there is only ever one typed line.
-  const own = resolveWorry(ownWords ?? '')
-  const tapped = pickSlugs(worrySlugs)
-  const slugs = own.slug
-    ? [own.slug, ...tapped.filter(sl => sl !== own.slug)]
-    : tapped
+  const own = new Map(resolveOwn(ownWords).map(o => [o.slug, o.label]))
+  const tapped = own.size && !(worrySlugs ?? []).length ? [] : pickSlugs(worrySlugs)
+  const slugs = [...own.keys(), ...tapped.filter(sl => !own.has(sl))]
 
   const { data: inserted, error } = await supabase
     .from('concerns')
@@ -335,13 +341,13 @@ export async function seedChildBaseline(
       child_id: childId,
       source: BASELINE_SOURCE,
       slug,
-      label: slug === own.slug ? own.label : LABEL[slug] ?? slug,
+      label: own.get(slug) ?? tappedLabel(slug),
       status: 'open',
       times_flagged: 1,
       last_flagged_at: now,
     })))
     .select('id, slug, label, times_flagged, last_flagged_at, child_id')
 
-  if (error) return []
+  if (error) return alreadyThere(supabase, userId, childId)
   return (inserted ?? []) as BaselineConcern[]
 }

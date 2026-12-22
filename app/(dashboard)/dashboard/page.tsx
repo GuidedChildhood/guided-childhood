@@ -1208,6 +1208,26 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
     </div>
   )
 
+  // ── UNTIL THE FIRST CHECK IN, THE PATH IS THE FIRST THING ON HOME ─────────
+  // (22 December 2026.) A parent two minutes old met a price, "nothing waiting"
+  // and "your child has no time ready" before their path. Same cards, under it,
+  // until they have checked in once. Never once the free days have ended: then
+  // the clock is the news.
+  const pathFirst = !firstCheckinAt && !trialEnded
+  const trialClock = (showTrial || trialEnded) && !hasOpenAccess(profile) ? (
+        <TrialCountdown
+          trialEndsAt={(profile?.trial_ends_at as string | null) ?? null}
+          ended={trialEnded}
+          trialDays={TRIAL_DAYS}
+          planChoice={(profile?.plan_choice as string | null) ?? null}
+          tier={(profile?.subscription_tier as string | null) ?? null}
+          jobsTicked={(jtRes.data ?? []).filter(t => (t as { status?: string }).status === 'approved').length}
+          streakCount={streak.count}
+          keepsLine={trialKeepsLine}
+          firstDaysLine={trialFirstDays}
+        />
+  ) : null
+
   return (
     <div style={{ maxWidth: '640px', margin: '0 auto', padding: '24px 20px' }}>
       {/* Its day at the top, or a school deadline actually waiting. */}
@@ -1236,19 +1256,7 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
       {/* On the founding parents test there is no countdown and no limit to
           explain, only the day it ends. */}
       {hasOpenAccess(profile) && !hasPaidPlan(profile) && <FoundingParentsLine until={profile!.open_access_until as string} />}
-      {(showTrial || trialEnded) && !hasOpenAccess(profile) && (
-        <TrialCountdown
-          trialEndsAt={(profile?.trial_ends_at as string | null) ?? null}
-          ended={trialEnded}
-          trialDays={TRIAL_DAYS}
-          planChoice={(profile?.plan_choice as string | null) ?? null}
-          tier={(profile?.subscription_tier as string | null) ?? null}
-          jobsTicked={(jtRes.data ?? []).filter(t => (t as { status?: string }).status === 'approved').length}
-          streakCount={streak.count}
-          keepsLine={trialKeepsLine}
-          firstDaysLine={trialFirstDays}
-        />
-      )}
+      {!pathFirst && trialClock}
 
       {/* ── THE FIRST SCREEN ────────────────────────────────────────────────
           Two things, in this order, and then everything else.
@@ -1274,11 +1282,12 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
           Only ever one; approvals outrank the due check in. The quiet day
           stays a sentence, not a gap. */}
       <HomeLive
+        quiet={pathFirst}
         childName={child?.name ?? null}
       />
 
       {/* Screen time, one tap from Home (7 December 2026). */}
-      {child?.id && <ParentScreenTimeButton childId={child.id} />}
+      {!pathFirst && child?.id && <ParentScreenTimeButton childId={child.id} />}
 
       {/* DiGi's word. The knock on the door while an insight is unread, right
           under whoever is waiting and above the road, because it is the one
@@ -1338,7 +1347,7 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
       {/* Good news first: what they earned this week and why, with the
           passport doors on the first one (14 September 2026). */}
       {homeSlot === 'stickerNews' && <StickerNewsCard news={stickerNews} childName={child?.name ?? null} childId={child?.id ?? null} />}
-      <ChildDayStrip state={childDay} childName={child?.name ?? null} onApp={hasKidLink} />
+      {!pathFirst && <ChildDayStrip state={childDay} childName={child?.name ?? null} onApp={hasKidLink} />}
 
       {/* THE PROMISE, SAID ONCE INSIDE THE APP (Justin, 15 November 2026: "clear
           somewhere they just need to follow pathway and we drive it from
@@ -1350,6 +1359,8 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
         </p>
       )}
       <TodayPathBig tasks={todayLoop} dailyMinutes={(profile?.daily_minutes as number | null) ?? 10} childName={child?.name ?? undefined} streakCount={streak.count} streakAliveToday={streak.aliveToday} bonus={friendToday} childId={child?.id ?? null} firstDay={firstDay} />
+      {pathFirst && child?.id && <ParentScreenTimeButton childId={child.id} />}
+      {pathFirst && trialClock}
 
       {/* The fix of the week: the success help, one device problem for this
           age with the exact words that solve it, under the road. */}

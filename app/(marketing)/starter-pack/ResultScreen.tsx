@@ -25,6 +25,7 @@ import ShareStage from '@/components/starter/ShareStage'
 import CourseOffer from '@/components/starter/CourseOffer'
 import { courseForAge } from '@/lib/courses/registry'
 import { needsHelpFirst } from '@/lib/concerns/risk'
+import { ownLines } from '@/lib/concerns/normalise'
 import MethodIcon, { METHOD, type MethodId } from '@/components/starter/MethodIcon'
 import { termTimeDailyMinutes, termTimeBaseMinutes } from '@/lib/quests/screen-balance'
 import { MockJars } from './Mocks'
@@ -322,7 +323,8 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
   // worry and then watched a mock of OUR app call it "Something else" three
   // times has been shown the product forgetting them, on the screen where they
   // decide whether to pay.
-  const ownFirst = (worryOther ?? '').trim()
+  const ownAll = ownLines(worryOther)
+  const ownFirst = ownAll[0] ?? ''
   const concern = (worry === CATCH_ALL_ID && ownFirst)
     ? ownFirst
     : (worry ? worryLabel(worry) : '') || 'what you told us'
@@ -332,19 +334,18 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
   // Their own words wherever they gave them. The catch all used to be filtered
   // out of the roll call entirely, which meant the ONE worry a parent cared
   // enough about to type was the one worry this page never mentioned.
-  const own = ownFirst
+  const own = (worryOther ?? '').trim()
   // What they typed decides whether this page sells or helps. See
   // lib/concerns/risk for why the gate is deliberately crude.
   const helpFirst = needsHelpFirst(own)
   const told = (worries ?? [])
-    .map(w => (w === CATCH_ALL_ID ? own : worryLabel(w)))
+    .flatMap(w => (w === CATCH_ALL_ID ? ownAll : [worryLabel(w)]))
     .filter(Boolean)
   const kid = childName && childName.length > 1 ? childName : ''
   const they = kid || 'your child'
   const sums = nights ? argumentSums(nights, ageYears ?? null) : null
   const headline = helpFirst ? (kid ? `${kid}’s plan is ready.` : 'Your plan is ready.')
-    : sums ? `About ${sums.perYear.toLocaleString('en-GB')} screen arguments a year.`
-    : 'What we do to help, and why'
+    : 'Calmer evenings, one step at a time'
   const ages = stage.ageBand === '16+' ? '16 and up' : stage.ageBand.replace('-', ' to ')
   // The term time pair, so the number on this page is the number the app will
   // set and the fridge sheet will print. Term time rather than holiday relaxed:
@@ -356,7 +357,7 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
   const lower = (t: string) => t.charAt(0).toLowerCase() + t.slice(1)
   // Where the button goes, in its own words (22 December 2026). It named the
   // saving of a plan, and the parent wants to be inside.
-  const joinLabel = onJoin ? 'Open the app, free' : needsConfirm ? 'Check your email' : 'Finish setting up'
+  const joinLabel = onJoin ? 'Start free' : needsConfirm ? 'Check your email' : 'Finish setting up'
 
   const rootRef = useRef<HTMLDivElement>(null)
   const [whole, setWhole] = useState(false)
@@ -491,20 +492,17 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
                is a thing the app does on the first day. The words in full, the
                Passport and the rest are one tap below. */
             <>
+              {/* The gain first and the cost second, as their own sum and never
+                  as their fault. Framed as a gain the message lands slightly
+                  better, and blame weakens it (the evidence is in
+                  plans/2026-12-22-onboarding-value-first-plan.md). */}
               {sums && nights ? (
-                <p style={{ margin: '0 0 22px', fontSize: 'var(--text-md)', lineHeight: 1.5, color: 'var(--ink)' }}>
-                  {sums.toSixteen != null
-                    ? <>If nothing changes, about <strong>{sums.toSixteen.toLocaleString('en-GB')}</strong> before {they} is 16.</>
-                    : 'That is most of the evenings you have together.'}
-                  <span style={{ display: 'block', marginTop: 4, fontSize: 'var(--text-sm)', color: 'var(--ink-soft)' }}>
-                    Your {nights} {nights === 1 ? 'night' : 'nights'} a week, over 52 weeks{sums.toSixteen != null ? ` and ${sums.yearsLeft} years` : ''}.
-                  </span>
+                <p style={{ margin: '0 0 24px', fontSize: 'var(--text-md)', lineHeight: 1.5, color: 'var(--ink)' }}>
+                  {nights} {nights === 1 ? 'night' : 'nights'} a week is about <strong>{sums.perYear.toLocaleString('en-GB')} arguments a year</strong>
+                  {sums.toSixteen != null ? <>. If nothing changes, about <strong>{sums.toSixteen.toLocaleString('en-GB')}</strong> before {they} is 16.</> : '.'} Here is what we do about it.
                 </p>
-              ) : null}
-              {sums && (
-                <h2 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-xl)', lineHeight: 1.2, color: 'var(--ink)', margin: '0 0 12px' }}>
-                  What we do about it, and why
-                </h2>
+              ) : (
+                <p style={{ margin: '0 0 24px', fontSize: 'var(--text-md)', lineHeight: 1.5, color: 'var(--ink)' }}>Here is what we do, and why.</p>
               )}
               <ol data-help style={{ listStyle: 'none', padding: 0, margin: 0, display: 'grid', gap: 16 }}>
                 {[
@@ -513,7 +511,7 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
                     : 'Written for their age and your worry, so you know what to say before it starts.'],
                   ['This week, the timer calls time', 'Jobs earn screen time, on a timer you both see. It says when time is up, so it is not always you.'],
                   ['Each evening, one tap', 'Tap how it went, and you see if it is getting better.'],
-                  ['Every step, they are ready', `Ten minutes at a time together, so ${they} is ready for a first phone, then social media at 16.`],
+                  ['Then, ready for what is next', `Ten minutes at a time together, so ${they} is ready for ${(ageYears ?? 8) < 11 ? 'a first phone, then social media at 16' : (ageYears ?? 8) < 16 ? 'social media at 16' : 'running it all without you'}.`],
                 ].map(([title, why], i) => (
                   <li key={i} style={{ display: 'grid', gridTemplateColumns: '28px minmax(0, 1fr)', gap: 12 }}>
                     <span aria-hidden style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-xl)', lineHeight: 1.15, color: 'var(--terracotta-dark)' }}>{i + 1}</span>

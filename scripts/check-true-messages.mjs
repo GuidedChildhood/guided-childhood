@@ -54,7 +54,7 @@ check('a family who never started lands on the first five minutes', /neverStarte
 check('seven days is seven days at the offer and at Stripe', ['app/(gate)/dashboard/choose/page.tsx', 'app/api/stripe/checkout/route.ts'].every(p => /promisedFreeDays\(/.test(code(p))))
 
 // ── The one question after the first words ──────────────────────────────────
-check('the evening question follows the words, before any price', /assign\('\/dashboard\/evening'\)/.test(code('components/setup/FirstFive.tsx')) && !/dashboard\/evening/.test(code('components/setup/FirstFive.tsx').split("beat === 'ask' && (")[1] ?? ''))
+check('the evening question follows the words, before any price', /to = '\/dashboard\/evening'/.test(code('components/setup/FirstFive.tsx')) && !/dashboard\/evening/.test(code('components/setup/FirstFive.tsx').split("beat === 'ask' && (")[1] ?? ''))
 
 if (failures) { console.error(`\n${failures} failed`); process.exit(1) }
 console.log('\ncheck-true-messages ok')

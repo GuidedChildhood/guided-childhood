@@ -55,10 +55,14 @@ export function owedFirstFive(profile: { onboarding_complete?: boolean | null; f
 
 /**
  * The words, short enough to read on a phone and never cut mid sentence. Whole
- * sentences up to the limit, and always at least the first one.
+ * sentences up to the limit, and always at least the first one. A sentence with
+ * a gap for the parent to fill ("[their thing tomorrow]") is left for the script
+ * page, which draws the gap: here it would read as a mistake.
  */
 export function wordsForTonight(sayThis: string, limit = 260): string {
-  const sentences = sayThis.replace(/\s+/g, ' ').trim().match(/[^.!?]+(?:[.!?]+["'\u201d\u2019)]*|$)\s*/g) ?? []
+  const all: string[] = sayThis.replace(/\s+/g, ' ').trim().match(/[^.!?]+(?:[.!?]+["'\u201d\u2019)]*|$)\s*/g) ?? []
+  const plain = all.filter(x => !x.includes('['))
+  const sentences = plain.length ? plain : all
   let out = ''
   for (const s of sentences) {
     if (out && (out + s).trim().length > limit) break

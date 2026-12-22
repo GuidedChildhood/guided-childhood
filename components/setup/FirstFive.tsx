@@ -32,15 +32,17 @@ const BUTTON: React.CSSProperties = {
   boxShadow: '0 5px 0 var(--terracotta-dark)', fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-md)',
 }
 
-export default function FirstFive({ concern, childName, words, start = 'words' }: {
+export default function FirstFive({ concern, childName, words, digiHref = null, start = 'words' }: {
   concern: { id: string; label: string }
   childName: string | null
   /** Null when no script answers this worry: the words beat is skipped rather than filled with a near miss. */
   words: { sayThis: string; pushBack: string | null } | null
+  /** For a worry in their own words that no script answers: DiGi, with the question already written. */
+  digiHref?: string | null
   /** Fixture only, so each beat can be looked at. */
   start?: Beat
 }) {
-  const [beat, setBeat] = useState<Beat>(start === 'words' && !words ? 'ask' : start)
+  const [beat, setBeat] = useState<Beat>(start === 'words' && !words && !digiHref ? 'ask' : start)
   const [band, setBand] = useState(0)
   const [busy, setBusy] = useState(false)
   const [failed, setFailed] = useState(false)
@@ -48,11 +50,11 @@ export default function FirstFive({ concern, childName, words, start = 'words' }
   // The words count as read, which puts the check in on the path for this
   // evening (lib/pathway/daily-tasks.ts). Best effort: a failed stamp shows
   // these words once more, and never holds a parent on the page.
-  async function tryIt() {
+  async function tryIt(to = '/dashboard/evening') {
     if (busy) return
     setBusy(true)
     await fetch('/api/checkin/confirm', { method: 'POST' }).catch(() => null)
-    window.location.assign('/dashboard/evening')
+    window.location.assign(to)
   }
 
   async function tap(n: number) {
@@ -88,9 +90,27 @@ export default function FirstFive({ concern, childName, words, start = 'words' }
               <p style={{ fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.6, margin: '0 0 22px', whiteSpace: 'pre-line' }}>{words.pushBack}</p>
             </>
           )}
-          <button type="button" style={{ ...BUTTON, opacity: busy ? 0.6 : 1 }} disabled={busy} onClick={tryIt}>
+          <button type="button" style={{ ...BUTTON, opacity: busy ? 0.6 : 1 }} disabled={busy} onClick={() => tryIt()}>
             I will try it tonight
           </button>
+        </>
+      )}
+
+      {beat === 'words' && !words && digiHref && (
+        <>
+          <h1 style={H1}>{concern.label}: get the words for tonight</h1>
+          <p style={{ fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.55, margin: '0 0 22px' }}>
+            This one is yours, so DiGi writes the words for {childName ?? 'your child'}. Your question is ready to send.
+          </p>
+          <button type="button" style={{ ...BUTTON, opacity: busy ? 0.6 : 1 }} disabled={busy} onClick={() => tryIt(digiHref)}>
+            Get my words
+          </button>
+          <p style={{ textAlign: 'center', margin: '18px 0 0' }}>
+            {/* No stamp: they have not had any words, so this waits for them. */}
+            <Link href="/dashboard" style={{ display: 'inline-flex', alignItems: 'center', minHeight: 44, fontSize: 'var(--text-base)', color: 'var(--ink-soft)', textDecoration: 'underline', textUnderlineOffset: '3px' }}>
+              Not now, take me to my path
+            </Link>
+          </p>
         </>
       )}
 

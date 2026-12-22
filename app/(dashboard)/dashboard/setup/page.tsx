@@ -1,3 +1,4 @@
+import { digiPromptHref } from '@/lib/digi/prompt-token'
 import { createClient } from '@/lib/supabase/server'
 import { sessionUser } from '@/lib/supabase/session'
 import { redirect } from 'next/navigation'
@@ -75,13 +76,14 @@ export default async function SetupPage() {
     }
   } catch { /* the steps still show; the card is a bonus */ }
 
-  if (firstFive?.words) {
+  if (firstFive) {
     const name = (child as { name?: string | null } | null)?.name?.trim() ?? ''
     return (
       <FirstFive
         concern={{ id: firstFive.concern.id, label: firstFive.concern.label.trim() }}
         childName={name && name.toLowerCase() !== 'your child' ? name : null}
         words={firstFive.words}
+        digiHref={firstFive.words ? null : digiPromptHref(user.id, `${firstFive.concern.label.trim()}. What do I say tonight?`, { child: (child as { id?: string } | null)?.id ?? null, mode: 'draft' })}
       />
     )
   }

@@ -1,5 +1,6 @@
 import type { SupabaseClient } from '@supabase/supabase-js'
-import { ONBOARDING_TO_SLUG, LABEL } from '@/lib/concerns/worry-map'
+import { ONBOARDING_TO_SLUG, LABEL, tappedLabel } from '@/lib/concerns/worry-map'
+import { ownLines } from '@/lib/concerns/normalise'
 import { getMovements, movementSentence } from '@/lib/working/movement'
 
 // ── WHAT THIS FAMILY KEEPS, FROM THEIR OWN ROWS ─────────────────────────────
@@ -67,12 +68,12 @@ async function count(q: PromiseLike<{ count: number | null; error: unknown }>): 
 /** The sign up answer, as the label every other screen already uses for it. */
 function namedAtSignUp(answers: unknown): string | null {
   const a = (answers ?? {}) as { challenge?: string | null; challenges?: string[] | null; challenge_other?: string | null }
-  const ids = [...(Array.isArray(a.challenges) ? a.challenges : []), ...(a.challenge ? [a.challenge] : [])]
+  const ids = Array.isArray(a.challenges) && a.challenges.length ? a.challenges : a.challenge ? [a.challenge] : []
   for (const id of ids) {
     const slug = ONBOARDING_TO_SLUG[String(id)]
-    if (slug && LABEL[slug]) return LABEL[slug]
+    if (slug && LABEL[slug]) return tappedLabel(slug)
   }
-  const other = typeof a.challenge_other === 'string' ? a.challenge_other.trim() : ''
+  const other = typeof a.challenge_other === 'string' ? ownLines(a.challenge_other)[0] ?? '' : ''
   return other && other.length <= 60 ? other : null
 }
 

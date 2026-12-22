@@ -23,6 +23,7 @@ import { track } from '@/components/Analytics'
 import { readUtm, VIA_PARAM, VIA_LINK } from '@/lib/video/utm'
 import { hasUtm } from '@gc/shared/utm'
 import { takeLandingUtm } from '@/lib/video/landing-utm'
+import { ownLines } from '@/lib/concerns/normalise'
 import WorryPicker from '@/components/onboarding/WorryPicker'
 import WhatWeAreNot from '@/components/marketing/WhatWeAreNot'
 import { WORRIES, CATCH_ALL_ID, challengeFor, toWorryIds, worryLabel } from '@/lib/onboarding/worries'
@@ -931,44 +932,6 @@ export default function StarterPackPage() {
   if (finishing) return <SavingPathway childName={childName} />
 
 
-  // The birth month, asked on the account step (14 November 2026). Lifted out
-  // of the screen so it can sit in either beat: see where it is drawn.
-  const birthMonthBox = (!dob || birthdayHere) ? (
-              <div style={{ marginBottom: '18px' }}>
-                <label htmlFor="birth-month" style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 600, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--ink-muted)', marginBottom: '6px' }}>
-                  {childName.trim() ? `Which month was ${childName.trim()} born?` : 'Which month were they born?'} Optional
-                </label>
-                {/* It was always optional (nothing here can refuse to go on) but
-                    nothing said so, and it is the first thing on the screen. */}
-                <p style={{ color: 'var(--ink-soft)', fontSize: 'var(--text-sm)', lineHeight: 1.55, margin: '0 0 10px' }}>
-                  Just the month, so lessons match their school year. You can skip it.
-                </p>
-                <div style={{ display: 'flex', gap: '10px' }}>
-                  <select
-                    id="birth-month"
-                    className="input"
-                    value={dobMonth ?? ''}
-                    onChange={e => { setBirthdayHere(true); setDobMonth(e.target.value ? Number(e.target.value) : null) }}
-                    style={{ flex: 1, minWidth: 0, fontSize: 'var(--text-md)' }}
-                  >
-                    <option value="">Month</option>
-                    {MONTHS.map((m, i) => <option key={m} value={i + 1}>{m}</option>)}
-                  </select>
-                  {ageYears == null && (
-                    <select
-                      className="input"
-                      aria-label="Birth year"
-                      value={dobYear ?? ''}
-                      onChange={e => { setBirthdayHere(true); setDobYear(e.target.value ? Number(e.target.value) : null) }}
-                      style={{ flex: 1, minWidth: 0, fontSize: 'var(--text-md)' }}
-                    >
-                      <option value="">Year</option>
-                      {BIRTH_YEARS.map(y => <option key={y} value={y}>{y}</option>)}
-                    </select>
-                  )}
-                </div>
-              </div>
-  ) : null
 
   return (
     <div style={{ minHeight: '100dvh', background: '#fff', display: 'flex', flexDirection: 'column' }}>
@@ -1011,11 +974,10 @@ export default function StarterPackPage() {
         {step !== 'q1' && progress > 0 && (
           <div style={{
             display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', gap: 12,
-            marginBottom: '36px', animation: 'stepIn 0.45s ease both',
+            marginBottom: '20px', animation: 'stepIn 0.45s ease both',
           }}>
             <span style={{
-              fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 700,
-              letterSpacing: '0.18em', textTransform: 'uppercase', color: 'var(--ink-muted)',
+              fontSize: 'var(--text-base)', fontWeight: 700, color: 'var(--ink-soft)',
             }}>
               {/* "Last step", not "Question 3 of 3" (27 November 2026): the save
                   screen comes after three questions, and repeating the third
@@ -1158,8 +1120,8 @@ export default function StarterPackPage() {
               {/* Two beats since 14 December 2026 (see emailKept above): the
                   email alone, then the password. Each line says only what its
                   own beat asks for. */}
-              {emailKept ? 'Then you are in. Your plan is saved.'
-                : 'Then you are in. We email you tonight’s words as well. Free for four days, no card.'}
+              {emailKept ? 'Then you are in.'
+                : 'Free for four days, no card. We email you tonight’s words too.'}
             </p>
 
             {/* Above the email, not below it. The Mobbin sweep of account
@@ -1170,17 +1132,9 @@ export default function StarterPackPage() {
 
                 Draws nothing at all until a provider is switched on, so this
                 screen is byte for byte what merged in PR 1036 until then. */}
-            {/* THE BIRTHDAY, ASKED HERE (14 November 2026). Question one is
-                their age now, one tap; the month is what turns that into a
-                real birthday and so a real school year (the 31 August cutoff,
-                lib/learning/term.ts). Above the providers so the one tap way in
-                carries it too. A select, not a box: nothing here can refuse to
-                go on (scripts/check-starter-order.mjs). Shown only while the
-                birthday is still missing. */}
-            {/* On the second beat for everyone (22 December 2026). Above the
-                providers it was the first thing on the screen: a question about
-                the child before anything had been saved for the parent. A
-                Google sign up is asked in setup instead. */}
+            {/* The birth month is asked in setup, for everyone (22 December
+                2026). Here it pushed Open the app off the bottom of a phone, for
+                a question nothing on this day needs the answer to. */}
             {!emailKept && (
               <ProviderButtons
                 redirectTo="/starter-pack?finish=1"
@@ -1190,7 +1144,7 @@ export default function StarterPackPage() {
 
             {!emailKept ? (
               <>
-                <label htmlFor="save-email" style={{ display: 'block', fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', fontWeight: 600, letterSpacing: '0.1em', textTransform: 'uppercase', color: 'var(--ink-muted)', marginBottom: '6px' }}>
+                <label htmlFor="save-email" style={{ display: 'block', fontSize: 'var(--text-base)', fontWeight: 700, color: 'var(--ink)', marginBottom: '6px' }}>
                   Your email
                 </label>
                 <input
@@ -1207,7 +1161,7 @@ export default function StarterPackPage() {
                 />
                 <label style={{ display: 'flex', alignItems: 'center', gap: '12px', minHeight: 44, marginBottom: '14px', fontSize: 'var(--text-base)', color: 'var(--ink)', lineHeight: 1.4, cursor: 'pointer' }}>
                   <input type="checkbox" checked={tips} onChange={e => setTips(e.target.checked)} style={{ width: 22, height: 22, flexShrink: 0, accentColor: 'var(--ink)' }} />
-                  <span>Send me one thing to try each week too</span>
+                  <span>Also send me one idea a week</span>
                 </label>
               </>
             ) : (
@@ -1247,7 +1201,6 @@ export default function StarterPackPage() {
                   onChange={e => { setName(e.target.value); try { localStorage.setItem('gc_starter_name', e.target.value.trim()) } catch {} }}
                   style={{ fontSize: 'var(--text-md)', marginBottom: '16px' }}
                 />
-                {birthMonthBox}
               </>
             )}
             {emailError && (
@@ -1265,11 +1218,8 @@ export default function StarterPackPage() {
             >
               {savingEmail ? 'One moment...' : emailKept ? 'Open the app' : 'Continue'}
             </button>
-            <p style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', color: 'var(--ink-muted)', textAlign: 'center', marginTop: '14px', letterSpacing: '0.05em', lineHeight: 1.6 }}>
-              No card. You can stop the emails any time.
-            </p>
-            <button onClick={() => setStep('result')} style={{ marginTop: '10px', width: '100%', background: 'none', border: 'none', cursor: 'pointer', fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', color: 'var(--ink-muted)', letterSpacing: '0.06em', padding: '8px 0' }}>
-              ← Back
+            <button onClick={() => setStep('result')} style={{ marginTop: '10px', width: '100%', background: 'none', border: 'none', cursor: 'pointer', font: 'inherit', fontSize: 'var(--text-base)', fontWeight: 700, color: 'var(--ink-soft)', minHeight: 44, padding: '8px 0' }}>
+              Back
             </button>
           </>
         )}
@@ -1359,7 +1309,7 @@ export default function StarterPackPage() {
                 going wrong. It now asks what they would like help with, and
                 says what each tick brings before they tick anything. */}
             <p style={{ color: 'var(--ink-soft)', fontSize: 'var(--text-base)', marginBottom: '20px', lineHeight: 1.55 }}>
-              Pick one or more. You can change it later.
+              These are the ones parents raise most. Pick any that sound like home, and add your own.
             </p>
 
             {/* ── THE ONE QUESTION, ASKED HERE ──────────────────────────────
@@ -1369,34 +1319,19 @@ export default function StarterPackPage() {
                 looking at on 9 September 2026 when he asked why the nine had
                 not arrived. There is one copy now: answer it here, and setup
                 shows it back rather than asking again. */}
-            <WorryPicker selected={picks} onToggle={toggleChallenge} primary={picks[0] ?? null} other={worryOther} onOther={setWorryOther} initial={6} />
+            <WorryPicker selected={picks} onToggle={toggleChallenge} primary={picks[0] ?? null} other={worryOther} onOther={setWorryOther} initial={6} age={ageYears} />
 
             {/* What the marker on the first tile means, in words, once. */}
             {picks.length > 1 && (
               <p style={{
-                marginTop: '14px', fontFamily: 'var(--font-mono)',
-                fontSize: 'var(--text-xs)', color: 'var(--ink-muted)',
-                lineHeight: 1.6, letterSpacing: '0.02em',
+                marginTop: '14px', fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.5,
               }}>
                 {/* Their words, not our label. A parent who has just typed
                     their worry and watched the tile take it should not read a
                     sentence underneath calling it "Something else" again. */}
-                We open on {picks[0] === CATCH_ALL_ID && worryOther.trim() ? worryOther.trim() : worryLabel(picks[0])} first. Untick it to start somewhere else.
+                We open on {picks[0] === CATCH_ALL_ID && worryOther.trim() ? ownLines(worryOther)[0] : worryLabel(picks[0])} first.
               </p>
             )}
-
-            {/* The other half of the promise, and the same words setup used to
-                say at this point: this list is not a one time form. Moments,
-                DiGi and Right now all raise a new worry the day it happens, so
-                nothing here has to be right first time. */}
-            <p style={{ marginTop: picks.length > 1 ? '10px' : '14px', color: 'var(--ink-muted)', fontSize: 'var(--text-sm)', lineHeight: 1.55 }}>
-              {/* Justin, 16 November 2026: this is only the start. Both halves
-                  are real: the age prompts (lib/push/flashpoint-heads-up.ts,
-                  the age up cron) raise the next ones, and DiGi, Moments and
-                  Right now write any new worry as a concern the day it comes
-                  up. */}
-              This is just the start. As your child grows we bring up the next ones for their age, like the first phone or group chats, and anything you mention to DiGi is added and tracked too.
-            </p>
 
             {/* The sage "you are choosing where to start" note stood here
                 until 9 September 2026. Its two jobs, that ticking one is not
@@ -1434,7 +1369,7 @@ export default function StarterPackPage() {
               }}
             >
               {picks.length === 0 ? (
-                'Tick what is going on'
+                'Pick one to go on'
               ) : (
                 <>
                   <span>Next</span>
@@ -1460,12 +1395,12 @@ export default function StarterPackPage() {
                 onClick={() => { tappedOnQ2(); setPicks(['wont_put_down']); setStep('nights') }}
                 style={{ marginTop: '10px', width: '100%', minHeight: 44, background: 'none', border: 'none', cursor: 'pointer', font: 'inherit', fontSize: 'var(--text-base)', fontWeight: 700, color: 'var(--ink)', textDecoration: 'underline', textUnderlineOffset: 3 }}
               >
-                Not sure yet? We will start on the most common one
+                Not sure yet
               </button>
             )}
             </div>
-            <button onClick={() => setStep('q1')} style={{ marginTop: '12px', background: 'none', border: 'none', cursor: 'pointer', fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', color: 'var(--ink-muted)', letterSpacing: '0.06em', padding: '8px 0', textAlign: 'left' }}>
-              ← Back
+            <button onClick={() => setStep('q1')} style={{ marginTop: '12px', background: 'none', border: 'none', cursor: 'pointer', font: 'inherit', fontSize: 'var(--text-base)', fontWeight: 700, color: 'var(--ink-soft)', minHeight: 44, padding: '8px 0', textAlign: 'left' }}>
+              Back
             </button>
           </>
         )}
@@ -1531,8 +1466,8 @@ export default function StarterPackPage() {
             >
               Not sure
             </button>
-            <button onClick={() => setStep('q2')} style={{ marginTop: '12px', background: 'none', border: 'none', cursor: 'pointer', fontFamily: 'var(--font-mono)', fontSize: 'var(--text-xs)', color: 'var(--ink-muted)', letterSpacing: '0.06em', padding: '8px 0', textAlign: 'left' }}>
-              ← Back
+            <button onClick={() => setStep('q2')} style={{ marginTop: '12px', background: 'none', border: 'none', cursor: 'pointer', font: 'inherit', fontSize: 'var(--text-base)', fontWeight: 700, color: 'var(--ink-soft)', minHeight: 44, padding: '8px 0', textAlign: 'left' }}>
+              Back
             </button>
           </>
         )}
