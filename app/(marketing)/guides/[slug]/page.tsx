@@ -1,3 +1,5 @@
+import NoteOffer from '@/components/marketing/NoteOffer'
+import { noteForGuide } from '@/lib/email/note-plan'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import type { CSSProperties } from 'react'
@@ -264,6 +266,8 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
           </ul>
         </nav>
       )}
+
+      <div style={{ marginTop: 40 }}><NoteOffer from="guide" show={noteForGuide(guide.issueKey)} /></div>
 
       {/* The page ends at the stage check (28 November 2026 quality pass):
           the related links sat after it, so the last thing on every guide

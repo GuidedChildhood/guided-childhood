@@ -146,7 +146,7 @@ export default function MagnetGate({
           style={{ width: 22, height: 22, flex: 'none', marginTop: 1, accentColor: 'var(--ink)' }}
         />
         <span style={{ fontSize: 'var(--text-base)', lineHeight: 1.5, color: 'var(--ink-soft)' }}>
-          {consentLabel ?? 'Send me a few emails with ideas like this too. Optional, and you can stop them any time.'}
+          {consentLabel ?? 'Also send me five short notes, one a week: something researchers found, and what to say at home. Optional, and you can stop them any time.'}
         </span>
       </label>
       {error && (

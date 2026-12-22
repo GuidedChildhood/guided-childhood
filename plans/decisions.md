@@ -498,3 +498,13 @@ up to six of their own, and one no script answers gets its words from DiGi. Unti
 the first check in, Home opens on the path with the countdown under it, which
 moves the 19 August "countdown on top" rule to after that. Reddit and Facebook
 could not be read, so the order rests on Mumsnet counts and UK surveys. PR 2130.
+## 2026-12-22, one note a week for parents who are interested but have not joined
+
+Justin: "build loops for emails to signups or anyone showing interest so we get
+them research info, encouragement to join free trials." Five emails, one a week,
+then silence: four checked findings chosen by the child's stage and the parent's
+worry, then a last one. They replace the generic day 1 nudge and the eight lead
+teasers. A sign up box on the home page, guides and scripts page starts them,
+because only 2 of 60 saved leads had ever said yes to emails. Members, stops,
+blanks and taster parents get none. Spam complaints and dead addresses now go
+on the shared stop list too. Look at the numbers on 31 January. PR 2135.

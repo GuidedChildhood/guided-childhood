@@ -1,3 +1,4 @@
+import NoteOffer from '@/components/marketing/NoteOffer'
 import HeroFilm from '@/components/marketing/HeroFilm'
 import type { Metadata, Viewport } from 'next'
 import Link from 'next/link'
@@ -895,6 +896,12 @@ export default function HomePage() {
         </div>
         </div>
       </section>
+
+      {/* For a parent who read to the end and isn't ready (22 December 2026):
+          under the last stage check button, never above it. */}
+      <div style={{ background: 'var(--cream)', padding: '8px clamp(16px, 5vw, 24px) 48px' }}>
+        <div className="wrap"><NoteOffer from="home" /></div>
+      </div>
 
       {/* ================================================================
           GUIDES · a quiet strip under the last stage check button, never

@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { createHmac, timingSafeEqual } from 'crypto'
 import { createAdminClient } from '@/lib/supabase/admin'
+import { suppressAddress } from '@/lib/email/address-guard'
 
 // Resend email events webhook. Resend POSTs delivery events here (sent,
 // delivered, bounced, complained). We care about the two that mean an address
@@ -12,8 +13,8 @@ import { createAdminClient } from '@/lib/supabase/admin'
 //
 // Suppression is honest and reversible: a member's email_opt_out flips true
 // (the same flag the unsubscribe link uses, so the lifecycle cron already
-// respects it), and a lead's nurtured_at is stamped so the nurture never
-// fires. No new table.
+// respects it), and the address goes on the shared stop list, which every
+// programme checks (lib/email/address-guard.ts). A fresh opt in lifts it.
 //
 // Auth: Resend signs every webhook per the svix spec (svix-id,
 // svix-timestamp, svix-signature over the raw body). Verified with HMAC
@@ -91,6 +92,9 @@ export async function POST(req: NextRequest) {
     try {
       await supabase.from('profiles').update({ email_opt_out: true }).ilike('email', email)
       await supabase.from('starter_leads').update({ nurtured_at: new Date().toISOString() }).eq('email', email).is('nurtured_at', null)
+      // The shared stop. nurtured_at only ever held back the old day 1 nudge, so
+      // a dead address would have gone on getting the weekly notes.
+      await suppressAddress(email, type)
       suppressed++
     } catch { /* best effort per address */ }
   }

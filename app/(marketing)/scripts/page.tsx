@@ -1,3 +1,4 @@
+import NoteOffer from '@/components/marketing/NoteOffer'
 import type { Metadata } from 'next'
 import type { CSSProperties } from 'react'
 import { pageMetadata } from '@/lib/seo/meta'
@@ -375,6 +376,8 @@ export default async function ScriptsPage() {
           <PrintBrandFooter />
         </div>
       </div>
+
+      <div style={{ maxWidth: '760px', margin: '40px auto 0', padding: '0 24px' }}><NoteOffer from="scripts" /></div>
 
       {/* ── Upsell ───────────────────────────────────── */}
       <section className="no-print" style={{ maxWidth: '760px', margin: '40px auto 0', padding: '0 24px 80px' }}>
