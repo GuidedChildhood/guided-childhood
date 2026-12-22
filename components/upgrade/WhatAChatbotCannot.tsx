@@ -143,7 +143,7 @@ export default function WhatAChatbotCannot({ variant = 'card', brief = false }: 
         fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-xl)',
         color: 'var(--ink)', lineHeight: 1.15, letterSpacing: '-0.01em', margin: '0 0 14px',
       }}>
-        What a free chatbot cannot do
+        {brief ? 'What this does that a free chatbot cannot' : 'What a free chatbot cannot do'}
       </h2>
       {/* One column in the 640 upgrade column, two side by side under the
           wider choose screen, from the same rule. */}
