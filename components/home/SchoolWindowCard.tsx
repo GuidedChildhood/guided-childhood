@@ -118,7 +118,7 @@ export default function SchoolWindowCard({ data }: { data: SchoolWindowData }) {
   return (
     <div id="school-window" style={{ scrollMarginTop: '72px', marginBottom: '22px' }}>
       <div style={{
-        background: 'linear-gradient(135deg, #FFF7EA 0%, #FCEAC0 100%)', border: 'var(--edge)', boxShadow: 'var(--lift)',
+        background: 'var(--terracotta-lt)', border: 'var(--edge)', boxShadow: 'var(--lift)',
         borderRadius: 'var(--radius-card)', padding: '18px 18px 16px',
       }}>
         <div style={{ display: 'flex', alignItems: 'baseline', justifyContent: 'space-between', gap: 8 }}>

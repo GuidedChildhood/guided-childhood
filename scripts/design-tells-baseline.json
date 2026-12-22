@@ -111,7 +111,8 @@
     "glass": 2,
     "dot-meta-line": 16,
     "tiny-text": 2,
-    "arrow-glyph": 1
+    "arrow-glyph": 1,
+    "soft-gradient": 1
   },
   "app/(dashboard)/dashboard/lessons/[id]/page.tsx": {
     "dot-meta-line": 6,
@@ -308,7 +309,7 @@
   },
   "app/(marketing)/digi-squad/page.tsx": {
     "glass": 1,
-    "dot-meta-line": 6,
+    "dot-meta-line": 4,
     "tiny-text": 1
   },
   "app/(marketing)/digitalwellbeing/page.tsx": {
@@ -357,10 +358,10 @@
   "app/(marketing)/pathway/page.tsx": {
     "glass": 1,
     "arrow-glyph": 3,
-    "light-weight": 2,
     "tiny-text": 14,
     "dot-meta-line": 3,
-    "crushed-tracking": 1
+    "crushed-tracking": 1,
+    "soft-gradient": 1
   },
   "app/(marketing)/privacy/page.tsx": {
     "arrow-glyph": 1
@@ -372,8 +373,7 @@
     "glass": 1,
     "arrow-glyph": 3,
     "dot-meta-line": 4,
-    "light-weight": 1,
-    "tiny-text": 8
+    "tiny-text": 7
   },
   "app/(marketing)/starter-pack/Mocks.tsx": {
     "dot-meta-line": 2,
@@ -486,7 +486,8 @@
     "dot-meta-line": 4,
     "purple-gradient": 1,
     "arrow-glyph": 3,
-    "layout-transition": 2
+    "layout-transition": 2,
+    "soft-gradient": 6
   },
   "app/k/[token]/adventures/[code]/page.tsx": {
     "emoji-icon": 1
@@ -530,7 +531,8 @@
   },
   "app/ref-application/page.tsx": {
     "emoji-icon": 1,
-    "dot-meta-line": 1
+    "dot-meta-line": 1,
+    "soft-gradient": 1
   },
   "app/ref-baseline-checkin/page.tsx": {
     "dot-meta-line": 2
@@ -583,7 +585,8 @@
     "dot-meta-line": 1
   },
   "app/verify/[code]/page.tsx": {
-    "dot-meta-line": 2
+    "dot-meta-line": 2,
+    "soft-gradient": 1
   },
   "components/UpdateBanner.tsx": {
     "arrow-glyph": 1
@@ -701,7 +704,8 @@
     "arrow-glyph": 1
   },
   "components/home/PassportPeek.tsx": {
-    "arrow-glyph": 1
+    "arrow-glyph": 1,
+    "soft-gradient": 1
   },
   "components/home/SchoolWindowCard.tsx": {
     "dot-meta-line": 1
@@ -731,23 +735,27 @@
     "tiny-text": 1
   },
   "components/kid/KidContract.tsx": {
-    "emoji-icon": 1
+    "emoji-icon": 1,
+    "soft-gradient": 1
   },
   "components/kid/KidDayDone.tsx": {
     "bouncy-ease": 3,
-    "emoji-icon": 1
+    "emoji-icon": 1,
+    "soft-gradient": 1
   },
   "components/kid/KidFiveADay.tsx": {
     "emoji-icon": 3,
     "dot-meta-line": 2
   },
   "components/kid/KidFriendArrival.tsx": {
-    "bouncy-ease": 3
+    "bouncy-ease": 3,
+    "soft-gradient": 7
   },
   "components/kid/KidFriendsParade.tsx": {
     "bouncy-ease": 2,
     "emoji-icon": 1,
-    "layout-transition": 1
+    "layout-transition": 1,
+    "soft-gradient": 3
   },
   "components/kid/KidGrownUpLink.tsx": {
     "emoji-icon": 3
@@ -792,7 +800,8 @@
   "components/kid/KidSquadIntro.tsx": {
     "dot-meta-line": 1,
     "emoji-icon": 3,
-    "layout-transition": 1
+    "layout-transition": 1,
+    "soft-gradient": 3
   },
   "components/kid/KidStepSheet.tsx": {
     "emoji-icon": 1,
@@ -801,12 +810,14 @@
   "components/kid/KidStickerLand.tsx": {
     "bouncy-ease": 4,
     "emoji-icon": 6,
-    "scale-from-zero": 3
+    "scale-from-zero": 3,
+    "soft-gradient": 1
   },
   "components/kid/KidStickers.tsx": {
     "bouncy-ease": 2,
     "emoji-icon": 4,
-    "scale-from-zero": 1
+    "scale-from-zero": 1,
+    "soft-gradient": 1
   },
   "components/kid/KidTermPreview.tsx": {
     "arrow-glyph": 1
@@ -844,7 +855,8 @@
   "components/lessons/CharacterIntro.tsx": {
     "edge-stripe": 1,
     "tiny-text": 1,
-    "dot-meta-line": 1
+    "dot-meta-line": 1,
+    "soft-gradient": 1
   },
   "components/lessons/DigiJuniorPause.tsx": {
     "dot-meta-line": 1,
@@ -860,10 +872,6 @@
     "dot-meta-line": 1,
     "edge-stripe": 1,
     "layout-transition": 1
-  },
-  "components/marketing/DigiGreeter.tsx": {
-    "bouncy-ease": 1,
-    "edge-stripe": 1
   },
   "components/marketing/FlipCards.tsx": {
     "tiny-text": 5
@@ -882,7 +890,8 @@
   "components/onboarding/WelcomeWalkthrough.tsx": {
     "dot-meta-line": 5,
     "bouncy-ease": 1,
-    "layout-transition": 2
+    "layout-transition": 2,
+    "soft-gradient": 1
   },
   "components/passport/Application.tsx": {
     "dot-meta-line": 1
@@ -925,7 +934,8 @@
     "tiny-text": 1,
     "arrow-glyph": 5,
     "glass": 1,
-    "transition-all": 1
+    "transition-all": 1,
+    "soft-gradient": 4
   },
   "components/pathway/PassportToDo.tsx": {
     "dot-meta-line": 1,
@@ -965,11 +975,13 @@
     "tiny-text": 1
   },
   "components/planet/MissionBoard.tsx": {
-    "emoji-icon": 1
+    "emoji-icon": 1,
+    "soft-gradient": 1
   },
   "components/planet/PlanetFriends.tsx": {
     "bouncy-ease": 1,
-    "emoji-icon": 6
+    "emoji-icon": 6,
+    "soft-gradient": 5
   },
   "components/planet/SelfBuilder.tsx": {
     "emoji-icon": 2
@@ -1036,7 +1048,8 @@
   "components/quest-games/FishingView.tsx": {
     "bouncy-ease": 2,
     "emoji-icon": 2,
-    "dot-meta-line": 1
+    "dot-meta-line": 1,
+    "soft-gradient": 1
   },
   "components/quest-games/QuestGamePlayer.tsx": {
     "emoji-icon": 2,
@@ -1189,7 +1202,8 @@
   },
   "shared/components/AnimatedIntro.tsx": {
     "bouncy-ease": 3,
-    "edge-stripe": 1
+    "edge-stripe": 1,
+    "soft-gradient": 2
   },
   "shared/components/DigiCharacter.tsx": {
     "bouncy-ease": 6
@@ -1204,7 +1218,8 @@
     "bouncy-ease": 2,
     "emoji-icon": 4,
     "arrow-glyph": 1,
-    "tiny-text": 1
+    "tiny-text": 1,
+    "soft-gradient": 1
   },
   "shared/components/PassportPage.tsx": {
     "bouncy-ease": 1,
@@ -1367,7 +1382,8 @@
   "schools/app/page.tsx": {
     "arrow-glyph": 1,
     "dot-meta-line": 6,
-    "emoji-icon": 2
+    "emoji-icon": 2,
+    "soft-gradient": 2
   },
   "schools/app/philosophy/page.tsx": {
     "dot-meta-line": 1
@@ -1443,7 +1459,8 @@
   "schools/components/home/HeroWall.tsx": {
     "bouncy-ease": 2,
     "emoji-icon": 1,
-    "tiny-text": 1
+    "tiny-text": 1,
+    "soft-gradient": 1
   },
   "schools/components/home/LessonOpens.tsx": {
     "dot-meta-line": 2,
@@ -1563,6 +1580,25 @@
     "outline-none": 1
   },
   "shared/tokens.css": {
-    "outline-none": 1
+    "outline-none": 1,
+    "soft-gradient": 1
+  },
+  "app/ref-ask-first/FixtureViews.tsx": {
+    "soft-gradient": 2
+  },
+  "components/marketing/PassportSection.tsx": {
+    "soft-gradient": 1
+  },
+  "components/passport/PassportCover.tsx": {
+    "soft-gradient": 2
+  },
+  "components/pathway/ChestSpark.tsx": {
+    "soft-gradient": 1
+  },
+  "components/pathway/StickerBadge.tsx": {
+    "soft-gradient": 1
+  },
+  "schools/app/loading.tsx": {
+    "soft-gradient": 1
   }
 }

@@ -241,8 +241,8 @@ export default function ScriptDepth({ sortOrder, initial, childName, childPhone,
 
           {note ? (
             <p style={{
-              fontSize: 'var(--text-lg)', color: '#1B2A4A', lineHeight: 1.6, marginBottom: '14px',
-              fontStyle: 'italic', background: '#DCE7FB',
+              fontSize: 'var(--text-lg)', color: 'var(--ink)', lineHeight: 1.6, marginBottom: '14px',
+              fontStyle: 'italic', background: 'var(--terracotta-lt)',
               borderRadius: '18px 18px 18px 6px', padding: '14px 16px',
             }}>
               {note}

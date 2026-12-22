@@ -68,7 +68,7 @@ for (const [i, sh] of C.shots.entries()) {
     }
   }
   const bezel = sh.bezel ? `<div class="bezel" style="width:${SW + 28}px;height:${SH + 28}px"></div>` : ''
-  html += `<div id="${id}" class="shot${sh.ground === 'white' ? ' white' : ''}">` +
+  html += `<div id="${id}" class="shot${sh.ground === 'white' ? ' white' : ''}${sh.dark ? ' dark' : ''}"${sh.bg ? ` style="background:${sh.bg}"` : ''}>` +
     (sh.src ? `<div id="${id}-cam" class="cam">${sh.tilt ? `<div id="${id}-tilt" class="tilt" style="width:${SW + 28}px;height:${SH + 28}px">` : ''}${bezel}<div class="screenbox${sh.bezel ? ' framed' : ''}" style="width:${SW}px;height:${(sh.clipH || sh.srcH || SH) - (sh.cropTop || 0)}px"><div class="crop" style="transform:translateY(${-(sh.cropTop || 0)}px)">${screen}${(sh.inScreen || []).map((o, j) => `<div id="${id}-in${j}" class="inscreen ${o.cls || ''}" style="left:${o.x}px;top:${o.y}px;width:${o.w}px;height:${o.h}px"></div>`).join('')}</div></div>${sh.tilt ? `<div id="${id}-sheen" class="sheen"></div></div>` : ''}</div>` : '')
   for (const [j, o] of (sh.overlays || []).entries()) {
     const style = `left:${o.x ?? 90}px;top:${o.y}px;width:${o.w ?? W - 180}px;text-align:${o.align || 'center'}`
@@ -88,6 +88,9 @@ for (const [i, sh] of C.shots.entries()) {
     else if (o.kind === 'inputs') html += `<div id="${id}-o${j}" class="ov inputs" style="top:${o.y ?? 330}px"><div class="in-eye">${esc(o.eyebrow)}</div><div class="in-title">${esc(o.title)}</div>${o.rows.map((r, k) => `<div class="in-row" id="${id}-o${j}-r${k}"><span class="in-k">${esc(r.k)}</span><span class="in-v">${esc(r.v)}</span></div>`).join('')}${o.note ? `<div class="in-note" id="${id}-o${j}-n">${esc(o.note)}</div>` : ''}${o.sub ? `<div class="in-sub" id="${id}-o${j}-s">${esc(o.sub)}</div>` : ''}</div>`
     // The science card: one verified study whose ages match the film's child.
     else if (o.kind === 'science') html += `<div id="${id}-o${j}" class="ov science" style="top:${o.y ?? 380}px"><div class="sc-eye">${esc(o.eyebrow)}</div><div class="sc-claim">${esc(o.claim)}</div><div class="sc-rule" id="${id}-o${j}-rule"></div><div class="sc-cite">${esc(o.cite)}</div>${o.note ? `<div class="sc-note">${esc(o.note)}</div>` : ''}</div>`
+    // A plain list for the flat look (22 December 2026, the search films): a title, then rows, each with a
+    // short verdict that lands on its own beat (OFF, LOCKED, 12). A film caption, never drawn as an app screen.
+    else if (o.kind === 'rows') html += `<div id="${id}-o${j}" class="ov rows" style="top:${o.y ?? 330}px"><div class="rw-title">${esc(o.title)}</div>${o.rows.map((r, k) => `<div class="rw" id="${id}-o${j}-r${k}">${r.n ? `<span class="rw-n">${esc(r.n)}</span>` : ''}<span class="rw-t">${esc(r.t)}</span>${r.m ? `<span class="rw-m m-${r.c || 'ink'}" id="${id}-o${j}-m${k}">${esc(r.m)}</span>` : ''}</div>`).join('')}</div>`
     else if (o.kind === 'flow') {
       // How DiGi works, as one beat (24 November 2026): what it draws on flows into DiGi along sparking lines, and a plan comes out.
       // Every chip is a real input (digi/00-how-digi-works.md): the research base, this family's own results, what families in the same situation rated, and the safety rails.
@@ -117,7 +120,7 @@ for (const [i, sh] of C.shots.entries()) {
     else if (o.kind === 'lower') html += `<div id="${id}-o${j}" class="ov lower">${esc(o.text)}</div>`
     // A soft fade of the page's own ground behind the rail, so cut off text above it does not show.
     else if (o.kind === 'veil') html += `<div id="${id}-o${j}" class="ov veil" style="height:${o.h || 260}px;background:linear-gradient(${o.color || '#F9F8F6'} 0,${o.color || '#F9F8F6'} 72%,transparent)"></div>`
-    else html += `<div id="${id}-o${j}" class="ov ${o.kind || 'line'}" style="${style}">${o.kind === 'hook' ? esc(o.text).split(' ').map((w) => `<span class="hw">${w}</span>`).join(' ') : esc(o.text)}</div>`
+    else html += `<div id="${id}-o${j}" class="ov ${o.kind || 'line'}" style="${style}${o.size ? `;font-size:${o.size}px` : ''}">${o.kind === 'hook' ? esc(o.text).split(' ').map((w) => `<span class="hw">${w}</span>`).join(' ') : esc(o.text)}</div>`
   }
   html += `</div>\n`
 
@@ -182,6 +185,15 @@ for (const [i, sh] of C.shots.entries()) {
       const nw = String(o.text).split(' ').length
       fromTo(`${sel} .sweep`, { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: 'power2.inOut', stagger: 0.15 }, t0 + nw * (o.pace ?? 0.11) + 0.15)
       if (o.t1 != null) to(sel, { opacity: 0, y: -8, duration: 0.3 }, t1 - 0.3)
+      continue
+    }
+    if (o.kind === 'rows') {
+      // The title and any row without its own time are there from the first frame, so a film can open on one.
+      set(sel, { opacity: 1 }, t0)
+      o.rows.forEach((r, k) => {
+        if (r.at) { fromTo(`${sel}-r${k}`, { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.35, ease: 'power3.out' }, t0 + r.at); SFX.push({ name: 'sfx-tap', at: t0 + r.at, vol: 0.12 }) }
+        if (r.m) { fromTo(`${sel}-m${k}`, { opacity: 0, scale: 1.25 }, { opacity: 1, scale: 1, duration: 0.22, ease: 'power3.out' }, t0 + (r.mAt ?? (r.at || 0) + 0.5)); SFX.push({ name: 'sfx-land', at: t0 + (r.mAt ?? (r.at || 0) + 0.5), vol: 0.2 }) }
+      })
       continue
     }
     if (o.kind === 'inputs') {
@@ -449,6 +461,29 @@ html,body{width:${OW}px;height:${OH}px;overflow:hidden;background:#FDF6DE}
 .badge-pill{position:relative;margin-top:-14px;background:#fff;border-radius:100px;width:620px;height:84px;box-shadow:0 12px 34px rgba(26,26,46,.14);font-size:38px;line-height:84px;color:#3A3A52;font-weight:700;text-align:left}
 .badge-pill b{position:absolute;left:40px;font-weight:900;color:#1A1A2E}
 .badge-s{position:absolute;left:150px;right:30px;white-space:nowrap;opacity:0}
+/* The flat look (22 December 2026, Justin: "the colouring looks really AI"): solid brand colour, no glow,
+   no floating shadow, type set left. Only for a cut that says "look": "flat". */
+.flat .ground{background:#F9F8F6}
+.flat .screenbox{box-shadow:none}
+.flat .band{text-shadow:none;letter-spacing:-.03em;line-height:.98}
+.flat .capwrap{align-items:flex-start;text-align:left}
+.flat .capwrap::before{background:#F9F8F6;top:-44px}
+.flat .capwrap.bare::before{display:none}
+.flat .cap{background:#1A1A2E;color:#fff;border:0;border-radius:16px;box-shadow:none;padding:28px 38px;font-size:68px}
+.flat .cw .sweep{display:none}.flat .chl b{color:#EDC35F}
+.flat .sc-claim{font-size:124px;line-height:1.02;letter-spacing:-.03em}
+.flat .sc-eye{font-size:38px}.flat .sc-rule{display:none}.flat .sc-cite{margin-top:44px;font-size:38px}
+.flat .sc-eye,.flat .shot .eyebrow{color:#1A1A2E}
+.flat .dark .band,.flat .dark .sc-claim{color:#fff}
+.flat .dark .sc-eye{color:#EDC35F}.flat .dark .eyebrow,.flat .dark .sc-cite{color:#D9D4C7}
+.rows{left:80px;width:920px;text-align:left}
+.rw-title{font-weight:900;font-size:124px;line-height:.98;letter-spacing:-.03em;color:#1A1A2E;margin-bottom:64px}
+.rw{display:flex;align-items:center;justify-content:space-between;gap:30px;padding:38px 0;border-top:5px solid #1A1A2E}
+.rw-t{flex:1;font-weight:800;font-size:62px;line-height:1.08;letter-spacing:-.01em;color:#1A1A2E}
+.rw-n{flex:none;width:70px;font-weight:900;font-size:84px;line-height:1;color:#1A1A2E}
+.rw-m{flex:none;font-family:plexMono,monospace;font-weight:600;font-size:38px;letter-spacing:.06em;color:#fff;background:#1A1A2E;border-radius:12px;padding:16px 22px}
+.rw-m.m-green{background:#236F52}.rw-m.m-red{background:#991B1B}.rw-m.m-gold{background:#EDC35F;color:#1A1A2E}
+.dark .rw{border-color:#D9D4C7}.dark .rw-title,.dark .rw-t,.dark .rw-n{color:#fff}
 .eyebrow{font-family:plexMono,monospace;font-weight:600;font-size:32px;letter-spacing:.14em;text-transform:uppercase;color:#7A5A0E}
 .hook{font-weight:900;font-size:104px;line-height:1.02;letter-spacing:-.03em}
 .hook .hw{display:inline-block;opacity:0}
@@ -469,7 +504,7 @@ html,body{width:${OW}px;height:${OH}px;overflow:hidden;background:#FDF6DE}
 .logo{display:inline-flex;align-items:center;gap:30px}.logo .mark{display:inline-flex;align-items:center;justify-content:center;background:#EDC35F}.logo .bars{display:inline-flex;align-items:flex-end}.logo .word{font-weight:800;letter-spacing:-.02em;white-space:nowrap}
 ${STAGE ? STAGE.STAGE_CSS : ''}${C.css ? `/* The cut's own styles (C.css, 24 November 2026): a landscape layout or a longer end card line, without changing any other cut. */\n${C.css}\n` : ''}</style></head><body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="${at(TOTAL)}" data-width="${OW}" data-height="${OH}" data-fps="30">
-<div id="stage"><div class="ground${C.ground === 'white' ? ' paper' : ''}"></div>
+<div id="stage"${C.look === 'flat' ? ' class="flat"' : ''}><div class="ground${C.ground === 'white' ? ' paper' : ''}"></div>
 ${html}</div>
 ${audio}</div>
 <script>

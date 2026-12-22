@@ -418,7 +418,7 @@ body.gc-input-focused .gc-dash:has(.digi-chat) > main { padding-bottom: 0 !impor
 }
 
 .bubble-parent {
-  background: #DCE7FB;
+  background: var(--speech);
   padding: 11px 15px;
   border-radius: var(--radius-btn);
   border-bottom-right-radius: 4px;
@@ -426,7 +426,7 @@ body.gc-input-focused .gc-dash:has(.digi-chat) > main { padding-bottom: 0 !impor
   font-weight: 700;
   font-size: .85rem;
   line-height: 1.55;
-  color: #1B2A4A;
+  color: var(--speech-ink);
   max-width: 86%;
 }
 

@@ -90,6 +90,7 @@ with `--seed`, so only a new hit fails.
 | crushed-tracking | letter spacing tighter than -0.03em, or `tracking-tighter` | the squeezed startup headline; Nunito loses its round letters | -0.02em on display, -0.03em at most |
 | justified-text | `text-align: justify` | rivers of white down a 390 wide column | left aligned, ragged right |
 | pattern-ground | stripes or graph paper lines as a background | texture standing in for a decision | a flat cream or stage pastel ground |
+| soft-gradient | a colour fading into another behind a card or page | the washed look every generated site has; Justin called it on 22 December 2026 | one flat brand colour; colour that means something (green do, red do not, ink why) |
 | blur-blob | a filter blur of 24px or more, `blur-2xl`, `blur-3xl` | the glowing orb behind a hero | no orb; the real screen or the real art |
 | default-indigo | a flat Tailwind indigo, violet or purple class | the stock accent of generated sites | butter for the action; `--stage-5` where lavender means Stage 5 |
 | stock-font | Open Sans, Lato, Montserrat, Poppins, Instrument Serif, system-ui or Helvetica as the first family | the median face; fallbacks after Nunito are fine | `var(--font-body)` or `var(--font-display)` |

@@ -26,7 +26,7 @@ const STAGE_EVIDENCE_INDEX: Record<number, number> = {
 // the run up to 16 genuinely IS the serious stretch. It just does it in the
 // light now: Justin's call, and he is right that a dark slab in the middle of
 // a cream feed reads as a different app rather than an emphasised card.
-const HEAVY_SURFACE = 'linear-gradient(160deg, #FFF6E4 0%, var(--stage-4) 100%)'
+const HEAVY_SURFACE = 'var(--terracotta-lt)'
 
 export default function SocialMediaReadiness({
   stageId,

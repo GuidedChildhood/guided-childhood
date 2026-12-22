@@ -1560,10 +1560,10 @@ export default function DigiChat({
             return (
               <div key={i} data-role="user" style={{ display: 'flex', justifyContent: 'flex-end', marginBottom: '22px' }}>
                 <div style={{
-                  // The Good Inside blue: a soft periwinkle question pill with
-                  // dark ink text, so the parent's question reads clear at the
-                  // top with DiGi's answer flowing beneath it.
-                  maxWidth: '84%', background: '#DCE7FB', color: '#1B2A4A',
+                  // Solid ink with white words (--speech), so the parent's
+                  // question reads clear at the top with DiGi's answer flowing
+                  // beneath it. It was a pale blue pill until 22 December 2026.
+                  maxWidth: '84%', background: 'var(--speech)', color: 'var(--speech-ink)',
                   borderRadius: 'var(--radius-card)', padding: '14px 18px',
                   fontFamily: 'var(--font-display)', fontSize: 'var(--text-lg)', lineHeight: 1.45,
                   fontWeight: 800, whiteSpace: 'pre-wrap',
