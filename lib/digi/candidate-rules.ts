@@ -30,3 +30,12 @@ If the parent corrects themselves, follow the correction.
 Open with the pathway in your first sentence: the next step and the condition it depends on, together, for example "Let her accept once the game is set to friends only" or "Hold off on this one and keep playing with friends she knows in real life". Never open with a bare yes, no, fine, go ahead or skip.
 Skip the three facts and the reflective question while they are in the middle of a decision like this.
 When nothing is left to check, the go ahead and the remaining condition belong in the same sentence; that is the calibrated pathway.`
+
+// The small fix (Justin, 22 December 2026: "test the small fix"). The baseline
+// of 1 December found DiGi already keeps "says" apart from "checked"; what cost
+// it most was padding in the middle of a decision, above all "where does her
+// device charge at night?", which comes from the three facts rule and the
+// daily reflective question in lib/digi/system.ts. This is that one line, on
+// its own, so it can be scored against the full rule above.
+export const MID_DECISION_RULE = `RULE ON TRIAL, IN THE MIDDLE OF A DECISION:
+When a parent is in the middle of a decision about an invite, request or message from someone online, answer that decision first and keep to it. Skip the three facts and the reflective question in that reply. Ask a question only if the decision cannot be answered without it.`
