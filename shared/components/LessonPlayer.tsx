@@ -645,7 +645,7 @@ function PostPhoto({ picture, projector, gap }: {
         position: 'relative', height: room(projector, 'clamp(150px, 27vh, 320px)', '210px'),
         aspectRatio: '1 / 1', margin: '0 auto',
         borderRadius: 'var(--radius-tile)', overflow: 'hidden',
-        background: `radial-gradient(circle at 50% 44%, #fff 0%, ${c.soft} 72%)`,
+        background: c.soft,
         border: `1px solid ${c.accent}33`,
         display: 'flex', alignItems: 'center', justifyContent: 'center',
       }}>

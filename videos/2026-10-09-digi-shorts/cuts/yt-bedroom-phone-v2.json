@@ -1,5 +1,6 @@
 {
  "name": "yt-bedroom-phone-v2",
+ "look": "flat",
  "music": {
   "file": "music-leberch.mp3",
   "mediaStart": 105,
@@ -9,19 +10,19 @@
     0.18
    ],
    [
-    20.400000000000002,
+    25.200000000000003,
     0.18
    ],
    [
-    20.900000000000002,
+    25.700000000000003,
     0.26
    ],
    [
-    22.6,
+    27.000000000000004,
     0.26
    ],
    [
-    23.8,
+    28.200000000000003,
     0
    ]
   ]
@@ -29,66 +30,103 @@
  "shots": [
   {
    "id": "hook",
-   "dur": 4.8,
+   "dur": 4.4,
+   "bg": "#2E2818",
+   "dark": true,
    "fadeIn": 0,
    "overlays": [
     {
      "kind": "band",
      "text": "\"You don't trust me.\"",
-     "y": 430,
+     "y": 330,
      "t0": 0,
-     "instant": true
+     "align": "left",
+     "instant": true,
+     "size": 168
     },
     {
-     "kind": "pill",
-     "text": "She's 14 and wants her phone in her room at night.",
-     "y": 690,
-     "t0": 0,
-     "typed": 0.12,
-     "typedFrom": 2,
-     "instant": true
+     "kind": "band",
+     "text": "She's 14. She wants her phone in her room at night.",
+     "y": 930,
+     "t0": 0.5,
+     "align": "left",
+     "size": 72
     },
     {
      "kind": "eyebrow",
-     "text": "An example family. Real app screens, example replies.",
+     "text": "Example family. Real app screens.",
      "y": 1440,
      "t0": 0,
-     "instant": true
+     "instant": true,
+     "align": "left",
+     "size": 26
     }
    ],
    "sfx": [
     {
      "name": "sfx-tap",
-     "at": 0.2,
+     "at": 0.5,
      "vol": 0.15
     }
    ]
   },
   {
+   "id": "cost",
+   "dur": 7.0,
+   "bg": "#EDC35F",
+   "dark": false,
+   "fadeIn": 0.12,
+   "overlays": [
+    {
+     "kind": "science",
+     "y": 400,
+     "t0": 0.05,
+     "eyebrow": "What it costs",
+     "claim": "A phone at bedtime is linked to about double the odds of too little sleep.",
+     "cite": "Carter and others, 2016. 20 studies, 125,198 children."
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.05,
+     "vol": 0.22
+    }
+   ]
+  },
+  {
    "id": "say",
-   "dur": 6.8,
-   "src": "rec/three-c-deck.mp4",
+   "dur": 6.0,
+   "src": "stills/deck-417-say.png",
    "srcH": 1000,
-   "mediaStart": 2.0,
-   "fadeIn": 0.15,
+   "fadeIn": 0.12,
    "cam": [
     {
      "t": 0,
-     "S": 3.0,
+     "S": 2.75,
      "fx": 195,
-     "fy": 560,
+     "fy": 420,
      "py": 760
     }
    ],
    "inScreen": [
     {
      "cls": "underline",
-     "x": 47,
-     "y": 547,
-     "w": 252,
+     "x": 59,
+     "y": 593,
+     "w": 235,
+     "h": 3,
+     "t0": 1.0,
+     "t1": 6.0
+    },
+    {
+     "cls": "underline",
+     "x": 59,
+     "y": 618,
+     "w": 48,
      "h": 3,
      "t0": 1.4,
-     "t1": 6.8
+     "t1": 6.0
     }
    ],
    "overlays": [
@@ -99,9 +137,9 @@
     },
     {
      "kind": "caption",
-     "text": "The reason is *sleep*.",
-     "y": 1395,
-     "t0": 1.2
+     "text": "So say it. The reason is *sleep*.",
+     "y": 1385,
+     "t0": 0.9
     }
    ],
    "sfx": [
@@ -113,69 +151,11 @@
    ]
   },
   {
-   "id": "trial",
-   "dur": 4.2,
-   "src": "rec/three-c-chat.mp4",
-   "mediaStart": 12.6,
-   "ground": "white",
-   "fadeIn": 0.15,
-   "cam": [
-    {
-     "t": 0,
-     "S": 2.8,
-     "fx": 195,
-     "fy": 225,
-     "py": 760
-    }
-   ],
-   "overlays": [
-    {
-     "kind": "veil",
-     "h": 300,
-     "t0": 0
-    },
-    {
-     "kind": "caption",
-     "text": "Try it for two *weeks*.",
-     "y": 1395,
-     "t0": 0.4
-    }
-   ]
-  },
-  {
    "id": "tonight",
-   "dur": 8.0,
+   "dur": 4.4,
    "src": "stills/bedroom-tonight.png",
    "ground": "white",
-   "fadeIn": 0.15,
-   "overlays": [
-    {
-     "kind": "veil",
-     "h": 300,
-     "t0": 0
-    },
-    {
-     "kind": "caption",
-     "text": "Your phone sleeps there *too*.",
-     "y": 1395,
-     "t0": 0.4,
-     "t1": 4.6
-    },
-    {
-     "kind": "caption",
-     "text": "What stage is your child? *guidedchildhood.com*",
-     "y": 1365,
-     "t0": 4.6,
-     "pace": 0.05
-    }
-   ],
-   "sfx": [
-    {
-     "name": "sfx-land",
-     "at": 4.6,
-     "vol": 0.25
-    }
-   ],
+   "fadeIn": 0.12,
    "cam": [
     {
      "t": 0,
@@ -183,6 +163,51 @@
      "fx": 195,
      "fy": 300,
      "py": 800
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "veil",
+     "h": 300,
+     "t0": 0
+    },
+    {
+     "kind": "caption",
+     "text": "Your phone goes there *too*.",
+     "y": 1385,
+     "t0": 0.4
+    }
+   ]
+  },
+  {
+   "id": "gain",
+   "dur": 6.4,
+   "bg": "#F9F8F6",
+   "dark": false,
+   "fadeIn": 0.12,
+   "overlays": [
+    {
+     "kind": "science",
+     "y": 400,
+     "t0": 0.05,
+     "eyebrow": "What you get",
+     "claim": "No phone by the bed at 1am. Hers or yours.",
+     "cite": ""
+    },
+    {
+     "kind": "caption",
+     "text": "What stage is your child? *guidedchildhood.com*",
+     "y": 1240,
+     "t0": 3.4,
+     "pace": 0.05,
+     "bare": true
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.05,
+     "vol": 0.22
     }
    ]
   }

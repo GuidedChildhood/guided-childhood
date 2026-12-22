@@ -285,3 +285,13 @@ Planet Friends pack, and `cuts/make-answer.py`. PR 2104.
 
 - No family who joined after 15 November could reach the offer on day one: it waited for a first score, and since 17 September the day one check in page takes none by design. A new parent now gets the words for their first worry, one tap on that worry alone, then the two doors. The tracker page still asks for nothing on day one, so the 17 September rule stands.
 - Justin turned down a 14 day trial: "we need to know quickly if this is a paid service". The before and after says day 4, and the trial card on Home shows day one against now, slips included. How we judge it: of the first 20 real parents who see the offer, 3 or more with a card in past day 4 means people pay; none means the offer or the product is wrong, not the traffic.
+
+## 2026-12-22, the AI look goes, in the films and in the app
+
+- Justin: "the colouring looks really AI", then "fix the AI look and apply to app also".
+- Cause: pale blue and mint washes, and soft fades from one pale colour to the next. The child's screens never had them and look right, so the parent side now follows those.
+- Script cards: green for do, red for do not, ink for why, white bodies (this replaces the Good Inside pastels). Parent's chat words: solid ink (`--speech`). Dashboard, lesson, DiGi squad and pathway fades: flat.
+- `design-tells` has a new rule, `soft-gradient`, so no new fade gets in.
+- Left alone: the home page film (he approved its pastel cover on 16 December), the Passport cover, the child's own wallpapers, the green done ticks.
+- Films now show the cost of getting it wrong and what you get. PR 2104.
+

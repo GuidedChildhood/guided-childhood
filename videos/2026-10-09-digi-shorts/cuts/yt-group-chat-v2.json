@@ -1,5 +1,6 @@
 {
  "name": "yt-group-chat-v2",
+ "look": "flat",
  "music": {
   "file": "music-leberch.mp3",
   "mediaStart": 60,
@@ -9,19 +10,19 @@
     0.18
    ],
    [
-    21.200000000000003,
+    24.0,
     0.18
    ],
    [
-    21.700000000000003,
+    24.5,
     0.26
    ],
    [
-    23.400000000000002,
+    25.8,
     0.26
    ],
    [
-    24.6,
+    27.0,
     0
    ]
   ]
@@ -29,19 +30,20 @@
  "shots": [
   {
    "id": "hook",
-   "dur": 5.8,
+   "dur": 5.2,
+   "bg": "#F9F8F6",
    "src": "stills/groupchat-not-this.png",
    "srcH": 1000,
-   "cropTop": 246,
-   "clipH": 537,
+   "cropTop": 171,
+   "clipH": 450,
    "fadeIn": 0,
    "cam": [
     {
      "t": 0,
-     "S": 2.9,
+     "S": 2.76,
      "fx": 195,
-     "fy": 146,
-     "py": 900
+     "fy": 138,
+     "py": 1000
     }
    ],
    "overlays": [
@@ -50,51 +52,78 @@
      "text": "Taken out of the Year 6 group chat?",
      "y": 300,
      "t0": 0,
-     "instant": true
+     "align": "left",
+     "instant": true,
+     "size": 104
     },
     {
      "kind": "eyebrow",
-     "text": "An example family. Real app screens, example replies.",
+     "text": "Example family. Real app screens.",
      "y": 1440,
      "t0": 0,
-     "instant": true
+     "instant": true,
+     "align": "left",
+     "size": 26
+    }
+   ]
+  },
+  {
+   "id": "cost",
+   "dur": 5.0,
+   "bg": "#2E2818",
+   "dark": true,
+   "fadeIn": 0.12,
+   "overlays": [
+    {
+     "kind": "science",
+     "y": 400,
+     "t0": 0.05,
+     "eyebrow": "What he hears",
+     "claim": "That it's his fault. And next time, he may not tell you.",
+     "cite": ""
+    }
+   ],
+   "sfx": [
+    {
+     "name": "sfx-land",
+     "at": 0.05,
+     "vol": 0.22
     }
    ]
   },
   {
    "id": "say",
-   "dur": 6.8,
-   "src": "rec/three-b-deck.mp4",
+   "dur": 6.2,
+   "src": "stills/deck-9611-say.png",
    "srcH": 1000,
-   "mediaStart": 2.0,
-   "fadeIn": 0.15,
+   "fadeIn": 0.12,
    "cam": [
     {
      "t": 0,
-     "S": 3.0,
+     "S": 2.75,
      "fx": 195,
-     "fy": 560,
+     "fy": 420,
      "py": 760
     }
    ],
    "inScreen": [
     {
      "cls": "underline",
-     "x": 47,
+     "x": 59,
      "y": 454,
-     "w": 262,
+     "w": 253,
      "h": 3,
-     "t0": 1.4,
-     "t1": 6.8
+     "t0": 1.0,
+     "t1": 6.2
     },
     {
      "cls": "underline",
-     "x": 47,
-     "y": 485,
-     "w": 258,
+     "x": 59,
+     "y": 478,
+     "w": 247,
      "h": 3,
-     "t0": 1.9,
-     "t1": 6.8
+     "t0": 1.5,
+     "t1": 6.2
     }
    ],
    "overlays": [
@@ -106,8 +135,8 @@
     {
      "kind": "caption",
      "text": "Tell him it was meant to hurt, and it *did*.",
-     "y": 1395,
-     "t0": 1.2
+     "y": 1385,
+     "t0": 0.9
     }
    ],
    "sfx": [
@@ -121,16 +150,15 @@
   {
    "id": "record",
    "dur": 4.2,
-   "src": "rec/three-b-chat.mp4",
-   "mediaStart": 12.6,
-   "ground": "white",
-   "fadeIn": 0.15,
+   "src": "stills/deck-9611-tonight.png",
+   "srcH": 1000,
+   "fadeIn": 0.12,
    "cam": [
     {
      "t": 0,
-     "S": 2.8,
+     "S": 2.75,
      "fx": 195,
-     "fy": 175,
+     "fy": 338,
      "py": 760
     }
    ],
@@ -143,52 +171,40 @@
     {
      "kind": "caption",
      "text": "Then screenshot it, with the *date*.",
-     "y": 1395,
+     "y": 1385,
      "t0": 0.4
     }
    ]
   },
   {
-   "id": "tonight",
-   "dur": 7.800000000000001,
-   "src": "stills/groupchat-tonight.png",
-   "ground": "white",
-   "fadeIn": 0.15,
+   "id": "gain",
+   "dur": 6.4,
+   "bg": "#EDC35F",
+   "dark": false,
+   "fadeIn": 0.12,
    "overlays": [
     {
-     "kind": "veil",
-     "h": 300,
-     "t0": 0
-    },
-    {
-     "kind": "caption",
-     "text": "And mute it for *tonight*.",
-     "y": 1395,
-     "t0": 0.4,
-     "t1": 4.4
+     "kind": "science",
+     "y": 400,
+     "t0": 0.05,
+     "eyebrow": "What you get",
+     "claim": "He's heard you're on his side. School gets dates.",
+     "cite": ""
     },
     {
      "kind": "caption",
      "text": "What stage is your child? *guidedchildhood.com*",
-     "y": 1365,
-     "t0": 4.4,
-     "pace": 0.05
+     "y": 1240,
+     "t0": 3.4,
+     "pace": 0.05,
+     "bare": true
     }
    ],
    "sfx": [
     {
      "name": "sfx-land",
-     "at": 4.4,
-     "vol": 0.25
-    }
-   ],
-   "cam": [
-    {
-     "t": 0,
-     "S": 2.8,
-     "fx": 195,
-     "fy": 225,
-     "py": 800
+     "at": 0.05,
+     "vol": 0.22
     }
    ]
   }

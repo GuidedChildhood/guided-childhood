@@ -133,3 +133,23 @@ Read aloud: PASS
 Verdict: CHANGES MADE. The other eight films: BACK TO WRITER
 Not checked: nobody has listened to the sound yet
 ```
+
+## Second pass, 22 December: colour, cost and benefit
+
+Justin on the first remake: "the colouring looks really AI, should we show the
+cost of getting this wrong and what the fix actually benefits". Right on both.
+
+- **Colour.** The cream glow, soft shadows and pale blue boxes are gone. Flat
+  butter, espresso, cream and ink, type set left (`"look": "flat"` in the cut).
+- **Five beats now:** the moment, the cost, what to say, what to do, what you get.
+- **Screens.** The script cards are the app's new ones, so the films go out
+  only after the app change in PR 2104 is live.
+
+| Film | The cost | What you get | Where the line comes from |
+|---|---|---|---|
+| Group chat | It lands as his fault, and next time he may not tell you | He has heard you are on his side, and school gets dates | The guide's "avoid" and "why" sections, script 9611 |
+| Bedroom phone | A phone at bedtime is linked to about double the odds of too little sleep | No phone by the bed at 1am, hers or yours | Carter and others 2016, 20 studies, 125,198 children; script 417 |
+| Robux | If the answer changes with your mood, asking again is always worth a try | She asks, and you both already know the answer | The guide's "avoid" section, script 9651 |
+
+A cost is said plainly, never as a scare, and a benefit is what the parent has
+done, never a promise about the child. Nobody has listened to the sound yet.

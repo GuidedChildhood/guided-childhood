@@ -68,7 +68,7 @@ for (const [i, sh] of C.shots.entries()) {
     }
   }
   const bezel = sh.bezel ? `<div class="bezel" style="width:${SW + 28}px;height:${SH + 28}px"></div>` : ''
-  html += `<div id="${id}" class="shot${sh.ground === 'white' ? ' white' : ''}">` +
+  html += `<div id="${id}" class="shot${sh.ground === 'white' ? ' white' : ''}${sh.dark ? ' dark' : ''}"${sh.bg ? ` style="background:${sh.bg}"` : ''}>` +
     (sh.src ? `<div id="${id}-cam" class="cam">${sh.tilt ? `<div id="${id}-tilt" class="tilt" style="width:${SW + 28}px;height:${SH + 28}px">` : ''}${bezel}<div class="screenbox${sh.bezel ? ' framed' : ''}" style="width:${SW}px;height:${(sh.clipH || sh.srcH || SH) - (sh.cropTop || 0)}px"><div class="crop" style="transform:translateY(${-(sh.cropTop || 0)}px)">${screen}${(sh.inScreen || []).map((o, j) => `<div id="${id}-in${j}" class="inscreen ${o.cls || ''}" style="left:${o.x}px;top:${o.y}px;width:${o.w}px;height:${o.h}px"></div>`).join('')}</div></div>${sh.tilt ? `<div id="${id}-sheen" class="sheen"></div></div>` : ''}</div>` : '')
   for (const [j, o] of (sh.overlays || []).entries()) {
     const style = `left:${o.x ?? 90}px;top:${o.y}px;width:${o.w ?? W - 180}px;text-align:${o.align || 'center'}`
@@ -117,7 +117,7 @@ for (const [i, sh] of C.shots.entries()) {
     else if (o.kind === 'lower') html += `<div id="${id}-o${j}" class="ov lower">${esc(o.text)}</div>`
     // A soft fade of the page's own ground behind the rail, so cut off text above it does not show.
     else if (o.kind === 'veil') html += `<div id="${id}-o${j}" class="ov veil" style="height:${o.h || 260}px;background:linear-gradient(${o.color || '#F9F8F6'} 0,${o.color || '#F9F8F6'} 72%,transparent)"></div>`
-    else html += `<div id="${id}-o${j}" class="ov ${o.kind || 'line'}" style="${style}">${o.kind === 'hook' ? esc(o.text).split(' ').map((w) => `<span class="hw">${w}</span>`).join(' ') : esc(o.text)}</div>`
+    else html += `<div id="${id}-o${j}" class="ov ${o.kind || 'line'}" style="${style}${o.size ? `;font-size:${o.size}px` : ''}">${o.kind === 'hook' ? esc(o.text).split(' ').map((w) => `<span class="hw">${w}</span>`).join(' ') : esc(o.text)}</div>`
   }
   html += `</div>\n`
 
@@ -449,6 +449,21 @@ html,body{width:${OW}px;height:${OH}px;overflow:hidden;background:#FDF6DE}
 .badge-pill{position:relative;margin-top:-14px;background:#fff;border-radius:100px;width:620px;height:84px;box-shadow:0 12px 34px rgba(26,26,46,.14);font-size:38px;line-height:84px;color:#3A3A52;font-weight:700;text-align:left}
 .badge-pill b{position:absolute;left:40px;font-weight:900;color:#1A1A2E}
 .badge-s{position:absolute;left:150px;right:30px;white-space:nowrap;opacity:0}
+/* The flat look (22 December 2026, Justin: "the colouring looks really AI"): solid brand colour, no glow,
+   no floating shadow, type set left. Only for a cut that says "look": "flat". */
+.flat .ground{background:#F9F8F6}
+.flat .screenbox{box-shadow:none}
+.flat .band{text-shadow:none;letter-spacing:-.03em;line-height:.98}
+.flat .capwrap{align-items:flex-start;text-align:left}
+.flat .capwrap::before{background:#F9F8F6;top:-44px}
+.flat .capwrap.bare::before{display:none}
+.flat .cap{background:#1A1A2E;color:#fff;border:0;border-radius:16px;box-shadow:none;padding:28px 38px;font-size:68px}
+.flat .cw .sweep{display:none}.flat .chl b{color:#EDC35F}
+.flat .sc-claim{font-size:124px;line-height:1.02;letter-spacing:-.03em}
+.flat .sc-eye{font-size:38px}.flat .sc-rule{display:none}.flat .sc-cite{margin-top:44px;font-size:38px}
+.flat .sc-eye,.flat .shot .eyebrow{color:#1A1A2E}
+.flat .dark .band,.flat .dark .sc-claim{color:#fff}
+.flat .dark .sc-eye{color:#EDC35F}.flat .dark .eyebrow,.flat .dark .sc-cite{color:#D9D4C7}
 .eyebrow{font-family:plexMono,monospace;font-weight:600;font-size:32px;letter-spacing:.14em;text-transform:uppercase;color:#7A5A0E}
 .hook{font-weight:900;font-size:104px;line-height:1.02;letter-spacing:-.03em}
 .hook .hw{display:inline-block;opacity:0}
@@ -469,7 +484,7 @@ html,body{width:${OW}px;height:${OH}px;overflow:hidden;background:#FDF6DE}
 .logo{display:inline-flex;align-items:center;gap:30px}.logo .mark{display:inline-flex;align-items:center;justify-content:center;background:#EDC35F}.logo .bars{display:inline-flex;align-items:flex-end}.logo .word{font-weight:800;letter-spacing:-.02em;white-space:nowrap}
 ${STAGE ? STAGE.STAGE_CSS : ''}${C.css ? `/* The cut's own styles (C.css, 24 November 2026): a landscape layout or a longer end card line, without changing any other cut. */\n${C.css}\n` : ''}</style></head><body>
 <div id="root" data-composition-id="main" data-start="0" data-duration="${at(TOTAL)}" data-width="${OW}" data-height="${OH}" data-fps="30">
-<div id="stage"><div class="ground${C.ground === 'white' ? ' paper' : ''}"></div>
+<div id="stage"${C.look === 'flat' ? ' class="flat"' : ''}><div class="ground${C.ground === 'white' ? ' paper' : ''}"></div>
 ${html}</div>
 ${audio}</div>
 <script>

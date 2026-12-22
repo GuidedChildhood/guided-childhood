@@ -212,6 +212,16 @@ export const RULES = [
     test: l => (l.match(/repeating-(?:linear|radial)-gradient\(|linear-gradient\([^)]*\b1px,\s*transparent\s+1px/gi) || []).length,
   },
   {
+    // 22 December 2026, Justin on the films and then the app: "the colouring
+    // looks really AI". A soft fade from one pale colour to the next behind a
+    // card was the largest single cause. A fade to transparent has a job (it
+    // hides a scroll edge) and is not counted. Drawn objects that already had
+    // one, like the Passport cover, sit in the baseline.
+    id: 'soft-gradient',
+    what: 'a colour fade used as a card or page ground (use one flat brand colour)',
+    test: l => /transparent|mask/i.test(l) ? 0 : (l.match(/(?<!repeating-)(?:linear|radial|conic)-gradient\(/gi) || []).length,
+  },
+  {
     id: 'blur-blob',
     what: 'a heavily blurred blob or orb used as ambient decoration (filter blur of 24px or more)',
     test: l => {
