@@ -26,7 +26,10 @@ export function FoundingParentsOffer({ u, k, e }: { u: string; k: string; e?: st
       </ol>
 
       <h2 style={h2}>What happens at the end</h2>
-      <p style={para}>The app closes and everything you set up is saved. If you want to stay, the founder rate is £7.99 a month while places last.</p>
+      <p style={para}>The app closes and everything you set up is saved.{' '}
+        {/* Hidden inside the Google Play app, which may carry no price (lib/play/app.ts). */}
+        <span data-pay>If you want to stay, the founder rate is £7.99 a month while places last.</span>
+      </p>
 
       {e && <p role="alert" style={{ ...para, fontWeight: 700, marginTop: 20 }}>That did not work, and nothing was used up. Please try the button again in a minute.</p>}
 
