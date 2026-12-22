@@ -286,3 +286,17 @@ Justin asked to record every comment and reply to learn from and build posts fro
 - 97 edits (69 scripts) on abuse, self harm, health, consent or the law need a named clinician or safeguarding lead first: `plans/script-review-2026-12-22/for-specialists.md`.
 - A shared child note carried a test child's name. It is gone, and the generator is now told never to use one.
 - Found on the way: no script has an embedding, so nothing can match scripts by meaning yet.
+
+## 22 December 2026, Claude books the posts, and settings tutorials start
+
+- Justin: "Please do all upload work". Claude now books cleared posts in
+  Metricool itself. It never moves, edits or replaces a booking that exists.
+- Tutorials: one saveable film per app or device, made from the checked setup
+  steps (`npm run setup-tutorials`), 30 in five batches. Menu names as our own
+  cards, never a drawn copy of another app's screen.
+- App alert: we ask which apps a child uses, or read a screenshot the parent
+  sends. We do not read the child's phone. Apple hides app names and it is not
+  how we work. Not built yet.
+- TikTok's Family Pairing button is now "Continue as guardian". Our step, the
+  app page and the clip are corrected.
+- Plan: `plans/2026-12-22-settings-tutorials-and-app-alerts-plan.md`.
