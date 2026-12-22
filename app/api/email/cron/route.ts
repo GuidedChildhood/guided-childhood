@@ -23,7 +23,8 @@ import { FOUNDER_CAP } from '@/lib/stripe'
 import { askUrl } from '@/lib/asks/stalled'
 import { comebackUrl, COMEBACK_KEY } from '@/lib/comeback'
 import { getFamilyHandover, offerableChildren, childrenAwaitingApp } from '@/lib/handover/settled'
-import { worryScripts, type EmailConcern, type EmailScript } from '@/lib/email/worry-script'
+import { scriptsOpenTo } from '@/lib/scripts/openable'
+import { worryPath, worryScripts, type EmailConcern, type EmailScript } from '@/lib/email/worry-script'
 
 export const dynamic = 'force-dynamic'
 export const maxDuration = 60
@@ -142,7 +143,7 @@ async function handler(req: NextRequest) {
     try {
       const [{ data: cs }, { data: sc }] = await Promise.all([
         supabase.from('concerns').select('user_id, slug, label, status, times_flagged').in('user_id', newIds),
-        supabase.from('scripts').select('sort_order, title, situation, category, stage_id, say_this'),
+        supabase.from('scripts').select('id, sort_order, title, situation, category, stage_id, say_this, starter_set'),
       ])
       for (const c of (cs ?? []) as (EmailConcern & { user_id: string })[]) {
         concernsByParent.set(c.user_id, [...(concernsByParent.get(c.user_id) ?? []), c])
@@ -498,9 +499,13 @@ async function handler(req: NextRequest) {
     // welcome in an established parent's inbox on the next run.
     // The script for each worry they ticked: the welcome opens with the first,
     // day 2 with the second (lib/email/worry-script.ts).
-    const worries = child?.age_band
+    const picked = child?.age_band
       ? worryScripts(concernsByParent.get(profile.id) ?? [], SCRIPT_STAGES[stage.id - 1] ?? null, emailScripts)
       : worryScripts(concernsByParent.get(profile.id) ?? [], null, emailScripts)
+    const worries = picked.map(w => ({ ...w, ...worryPath(w, scriptsOpenTo(profile)) }))
+    // The day 3 question is answered on the script's own page, so it only goes
+    // to a parent that page will open for. Anyone else keeps the tour on day 3.
+    const tryable = worries[0]?.inApp ? worries[0] : null
 
     if (days <= 2 && !alreadySent(profile.id, 'welcome')) {
       await deliver(profile.id, profile.email, 'welcome', welcomeEmail({ parentName: greetName, childName, unsubscribe, worry: worries[0] ?? null }), 'welcome', trialKind)
@@ -536,17 +541,17 @@ async function handler(req: NextRequest) {
     // Day 3 asks whether the welcome's words were tried (habit review, 28
     // November 2026). A parent with a worry script hears that first and the
     // tour moves to day 5; a parent without one keeps the tour on day 3.
-    if (worries[0] && days >= 3 && !alreadySent(profile.id, 'day3-tried')) {
-      await deliver(profile.id, profile.email, 'day3-tried', triedTheWordsEmail({ worry: worries[0], unsubscribe }), 'day3', trialKind)
+    if (tryable && days >= 3 && !alreadySent(profile.id, 'day3-tried')) {
+      await deliver(profile.id, profile.email, 'day3-tried', triedTheWordsEmail({ worry: tryable, unsubscribe }), 'day3', trialKind)
     }
 
-    if (days >= (worries[0] ? 5 : 3) && !alreadySent(profile.id, 'day3-tour')) {
+    if (days >= (tryable ? 5 : 3) && !alreadySent(profile.id, 'day3-tour')) {
       // With a worry script the tour has given its day 3 slot to the question
       // above, so it arrives on day 5, after the free days, as a programme
       // email under the weekly floor. The trial clock still carries six.
       await deliver(profile.id, profile.email, 'day3-tour', day3TourEmail({
         parentName: name, childName, unsubscribe,
-      }), 'day3', worries[0] ? 'programme' : trialKind)
+      }), 'day3', tryable ? 'programme' : trialKind)
     }
 
     if (days >= 4 && !alreadySent(profile.id, 'day4-digi')) {
