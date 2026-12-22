@@ -214,7 +214,7 @@ export default function DigiSquadPage() {
             <Link href="/starter-pack" className="btn btn-ink">
               Start my pathway free
             </Link>
-            <Link href="/join" className="btn btn-outline" style={{ color: '#fff', borderColor: 'rgba(255,255,255,.45)' }}>
+            <Link href="/#pricing" className="btn btn-outline" style={{ color: '#fff', borderColor: 'rgba(255,255,255,.45)' }}>
               Full membership
             </Link>
           </div>
@@ -225,7 +225,7 @@ export default function DigiSquadPage() {
       <footer style={{ padding: '32px 24px', borderTop: '1px solid var(--border)', display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '12px' }}>
         <Link href="/" style={{ fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: '.88rem', color: 'var(--ink)', textDecoration: 'none' }}>Guided Childhood</Link>
         <div style={{ display: 'flex', gap: '20px', flexWrap: 'wrap' }}>
-          {[['Home', '/'], ['For schools', 'https://schools.guidedchildhood.com'], ['Join', '/join'], ['Ban workarounds', '/ban-workarounds']].map(([label, href]) => (
+          {[['Home', '/'], ['For schools', 'https://schools.guidedchildhood.com'], ['Pricing', '/#pricing'], ['Ban workarounds', '/ban-workarounds']].map(([label, href]) => (
             <Link key={label} href={href} style={{ fontFamily: 'var(--font-body)', fontSize: '.78rem', color: 'var(--ink-muted)', textDecoration: 'none' }}>{label}</Link>
           ))}
         </div>

@@ -61,7 +61,7 @@ export function GET() {
     link('/agreement', 'The family agreement', 'one page of screen rules a family signs together'),
     link('/evidence', 'The evidence', 'the research stance the product is built on'),
     link('/ban-workarounds', 'Under 16 ban workarounds', 'what children try and how to lock accounts down'),
-    link('/join', 'Plans and prices', 'what is included and what it costs'),
+    link('/#pricing', 'Plans and prices', 'what is included and what it costs'),
     '',
     '## Guides',
     '',

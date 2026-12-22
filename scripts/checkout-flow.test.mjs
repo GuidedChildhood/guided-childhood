@@ -28,7 +28,7 @@ process.env.STRIPE_WEBHOOK_SECRET = 'whsec_dummy'
 process.env.NEXT_PUBLIC_APP_URL = process.env.NEXT_PUBLIC_APP_URL || 'https://app.guidedchildhood.com'
 
 const PRICES = { founder: 'price_founder', standard: 'price_standard', annual: 'price_annual' }
-const state = { founders: 0, sessions: [], customers: [], profileUpdates: [], adminUpdates: [] }
+const state = { comeback: async () => false, founders: 0, sessions: [], customers: [], profileUpdates: [], adminUpdates: [] }
 
 mock.module('@/lib/stripe', {
   namedExports: {
@@ -76,6 +76,7 @@ mock.module('next/server.js', {
   },
 })
 
+mock.module('@/lib/comeback-db', { namedExports: { comebackDb: () => ({ used: state.comeback }) } })
 mock.module('@/lib/config/trial',{ namedExports: { getTrialConfig: async () => ({ days: 4 }) } })
 mock.module('@/lib/referrals/server', {
   namedExports: { referralForCheckout: async () => null, recordReferralStart: async () => {} },
@@ -89,6 +90,7 @@ const checkout = await import('../app/api/stripe/checkout/route.ts')
 const webhook = await import('../app/api/stripe/webhook/route.ts')
 
 beforeEach(() => {
+  state.comeback = async () => false
   state.founders = 0
   state.sessions.length = 0
   state.customers.length = 0
@@ -119,6 +121,19 @@ for (const tier of ['founder', 'standard', 'annual']) {
     assert.equal(state.customers.length, 1, 'a parent with no customer gets one')
   })
 }
+
+test('a parent on the free week back keeps the seven days, not the usual four', async () => {
+  state.comeback = async () => true
+  await checkout.POST(form({ tier: 'standard', from: 'choose' }))
+  assert.equal(state.sessions[0].subscription_data.trial_period_days, 7)
+})
+
+test('a failed free week lookup never stops the payment', async () => {
+  state.comeback = async () => { throw new Error('No Supabase service key configured') }
+  const res = await checkout.POST(form({ tier: 'standard', from: 'choose' }))
+  assert.equal(res.headers.get('location'), 'https://checkout.stripe.test/s/1')
+  assert.equal(state.sessions[0].subscription_data.trial_period_days, 4)
+})
 
 test('the 51st founder is refused before Stripe is called', async () => {
   state.founders = 50

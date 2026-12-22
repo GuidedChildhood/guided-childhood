@@ -47,3 +47,17 @@ export function lifecycleState(p: {
   }
   return 'unknown'
 }
+
+/**
+ * When the free days end, in the words a parent would use, by the UK date.
+ *
+ * trialDaysLeft rounds up, so a trial ending at eleven tonight reads as 1 and
+ * the morning's push and email both said "tomorrow" about a door that shut the
+ * same evening (22 December 2026).
+ */
+export function trialEndsWord(trialEndsAt: string | null, now: Date = new Date()): string {
+  if (!trialEndsAt) return 'soon'
+  const day = (d: Date) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London' }).format(d)
+  const n = Math.round((Date.parse(day(new Date(trialEndsAt))) - Date.parse(day(now))) / 86400000)
+  return n <= 0 ? 'today' : n === 1 ? 'tomorrow' : `in ${n} days`
+}

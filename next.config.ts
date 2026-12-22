@@ -23,6 +23,9 @@ const nextConfig: NextConfig = {
       // The child's app has a public page (5 November 2026); /app is the
       // short name a parent might type from an email or a poster.
       { source: '/app', destination: '/kids-app', permanent: false },
+      // One place for prices (22 December 2026): the old sales page folded into
+      // the home page. Old emails and posts still link here, so it stays.
+      { source: '/join', destination: '/#pricing', permanent: true },
       { source: '/star-quest', destination: '/kids-app', permanent: false },
       // One age page per band (10 December 2026): every other app age page
       // moves for good to its band's page, or to the app's hub when the app is
