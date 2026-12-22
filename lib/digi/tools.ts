@@ -2,6 +2,7 @@ import type Anthropic from '@anthropic-ai/sdk'
 import type { createClient } from '@/lib/supabase/server'
 import { searchKnowledge } from '@/lib/digi/brain'
 import { cleanTrigger, isTimeBand } from '@/lib/digi/outcomes'
+import { lookUpCurriculum } from '@/lib/digi/digital-curriculum'
 
 type SupabaseClient = Awaited<ReturnType<typeof createClient>>
 
@@ -17,6 +18,7 @@ type SupabaseClient = Awaited<ReturnType<typeof createClient>>
 // mind when the next one is added:
 //
 //   search_knowledge     read, public corpus, no side effect at all
+//   school_curriculum    read, published curriculum lines, no side effect at all
 //   get_child_history    read, this family only, no side effect
 //   save_memory          writes, but only to this family's own memory
 //   schedule_followup    writes, and the parent hears about it later
@@ -238,6 +240,26 @@ export const LOG_MOMENT_TOOL: Anthropic.Tool = {
   },
 }
 
+export const SCHOOL_CURRICULUM_TOOL: Anthropic.Tool = {
+  name: 'school_curriculum',
+  description:
+    'Look up what the national curriculum in England covers on online safety, computing, media literacy and AI, for any year group. Use it when a parent asks what school teaches about the digital world and the lines in your context are missing or are for a different year, or when a second child is in another year. It returns what is in force and what is only a draft, kept apart. It does not cover maths, English or other subjects.',
+  input_schema: {
+    type: 'object',
+    properties: {
+      topic: {
+        type: 'string',
+        description: 'The subject in a few plain words, for example "AI chatbots", "fake news and deepfakes", "bullying in group chats", "coding".',
+      },
+      year_group: {
+        type: 'integer',
+        description: 'The school year, 1 to 11, or 0 for Reception. Leave it out when you do not know it and the age range is used.',
+      },
+    },
+    required: ['topic'],
+  },
+}
+
 // A server side tool: Anthropic runs the search and hands the model the results
 // inside the same turn, so unlike the four above there is nothing for us to
 // execute. max_uses is low on purpose. This exists to answer "is this new app
@@ -251,6 +273,7 @@ export const WEB_SEARCH_TOOL = {
 
 export const DIGI_TOOLS = [
   SEARCH_KNOWLEDGE_TOOL,
+  SCHOOL_CURRICULUM_TOOL,
   GET_CHILD_HISTORY_TOOL,
   SAVE_MEMORY_TOOL,
   SCHEDULE_FOLLOWUP_TOOL,
@@ -261,7 +284,7 @@ export const DIGI_TOOLS = [
 
 /** The names we execute ourselves. web_search runs at Anthropic's end. */
 export const CLIENT_TOOL_NAMES = new Set([
-  'search_knowledge', 'get_child_history', 'save_memory', 'schedule_followup',
+  'search_knowledge', 'school_curriculum', 'get_child_history', 'save_memory', 'schedule_followup',
   'set_reminder', 'log_moment',
 ])
 
@@ -271,6 +294,7 @@ export const TOOL_RULES = `
 
 WHAT YOU CAN DO, NOT JUST SAY:
 - search_knowledge: the findings already in your context were chosen by matching the parent's words, which works when the question is the search and fails when the real question is underneath it. If what you were handed does not fit what they mean, search in your own words before you answer.
+- school_curriculum: what schools in England have to teach about being online, computing and AI, for any year. Use it when a parent asks what school covers and the lines you were given do not fit. Keep what is in force and what is only a draft apart, always.
 - get_child_history: you have a summary of this family. Pull the detail when the specifics would make the answer better, especially to place something in time.
 - save_memory: when something is said that will still matter in a month, keep it. One sentence, and only if you would want it read back in six weeks.
 - schedule_followup: when your answer gives the family something concrete to try, book the check in as part of the advice. Suggesting without following up leaves the parent carrying the job of reporting back, and asking how it went is the half they cannot do for themselves. Tell them you are doing it.
@@ -278,7 +302,7 @@ WHAT YOU CAN DO, NOT JUST SAY:
 - log_moment: when the parent tells you an everyday flashpoint really happened today, or how a try went in one, file it against its moment card. Never force a match.
 - A WORRY TOLD TO YOU GOES ON THE TRACKER. When a parent tells you what is hard right now, each ongoing worry is saved with save_memory, kind concern, with concern_slug and concern_label. That puts it on their daily check in, where they score it each day until they mark it sorted. Tell them once, in plain words, that it is on their check in now. Then give one method to try for it, and book the follow up with worry set to that same label, so what they try is recorded against it. One method at a time, never a list of five. A passing grumble is not a worry; a pattern they want to change is.
 - web_search: two uses and no others.
-  (1) THE LIVE WORLD. A named app, game, platform, device, or a change in UK law or guidance, where being out of date would make you wrong.
+  (1) THE LIVE WORLD. A named app, game, platform, device or AI tool, what it can do now, or a change in UK law, school guidance or the curriculum, where being out of date would make you wrong.
   (2) A NAMED RESEARCHER'S PUBLISHED WORK, when you want a specific figure, a paper title or a year that you are not certain of. Looking up what Orben actually found is a factual question about a real person's real papers, and the answer is on a university or journal page. Prefer this to stating a number from memory, always.
   NEVER use it for general parenting advice, for how children work, or to settle what a family should do. That comes from the research bank and your own knowledge, because the open web is where the worst parenting advice lives and a search result is not evidence just because it is recent.
 
@@ -296,6 +320,11 @@ export async function runDigiTool(ctx: ToolContext, name: string, input: unknown
   try {
     switch (name) {
       case 'search_knowledge': return await doSearchKnowledge(ctx, arg)
+      case 'school_curriculum': return lookUpCurriculum(
+        typeof arg.topic === 'string' ? arg.topic : '',
+        typeof arg.year_group === 'number' ? arg.year_group : null,
+        ctx.ageBand,
+      )
       case 'get_child_history': return await doChildHistory(ctx, arg)
       case 'save_memory': return await doSaveMemory(ctx, arg)
       case 'schedule_followup': return await doScheduleFollowup(ctx, arg)
