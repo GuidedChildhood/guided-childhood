@@ -25,7 +25,7 @@ export const DPA: LegalDoc = {
   slug: 'dpa',
   eyebrow: 'Data processing agreement',
   title: 'Data processing agreement',
-  description: `The short agreement a school's DPO can file: what personal data passes between the school and ${COMPANY.name}, in what role, on what terms, with Article 28 clauses held in reserve. Pupil data: none.`,
+  description: `What personal data passes between a school and ${COMPANY.name}, in what role and on what terms, for a DPO to file. Pupil data: none.`,
   version: LEGAL_VERSION,
   dated: LEGAL_DATED,
   plain: [
