@@ -27,6 +27,14 @@ gains one line: cited and named counts against last week. Then update
 `content/seo/link-targets.md` with what landed and the next three outreach
 emails for Justin, each drafted and passed through founder-voice-review.
 
+**Three additions from 22 December 2026** (Justin: "Yes"), borrowed as ideas from
+two public search skills on GitHub; no outside code was installed. The scout now
+also asks comparison, trust and cost questions, and flags any wrong answer about
+us. It adds a weekly row to `content/seo/brand-presence.md`: who else mentions
+us, on YouTube, forums, LinkedIn, press and directories. The question miner
+writes `content/seo/threads-to-answer.md`, up to five threads Justin could answer
+himself. Part 4 of the plan names one of them. Claude never drafts the reply.
+
 **Questions parents repeat, every Monday too** (Justin, 29 November 2026;
 plans/2026-11-29-seo-transcript-weighed.md). Run the question miner
 (`.claude/agents/seo-question-miner.md`) and save its report as

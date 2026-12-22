@@ -306,7 +306,7 @@ function SignalMeter({ config }: { config: { actions?: SignalAction[]; caption?:
       </p>
       <div role="meter" aria-label="Signal strength" aria-valuemin={0} aria-valuemax={max} aria-valuenow={signal}
         style={{ height: '22px', borderRadius: 'var(--radius-pill)', background: 'var(--border)', overflow: 'hidden', maxWidth: '440px', margin: '0 auto 18px' }}>
-        <div ref={barRef} style={{ height: '100%', width: '0%', borderRadius: 'var(--radius-pill)', background: 'linear-gradient(90deg, var(--terracotta), var(--coral, #D4600A))' }} />
+        <div ref={barRef} style={{ height: '100%', width: '0%', borderRadius: 'var(--radius-pill)', background: 'var(--terracotta)' }} />
       </div>
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(140px, 1fr))', gap: '10px', maxWidth: '440px', margin: '0 auto' }}>
         {actions.map(a => (
@@ -671,7 +671,7 @@ function ClassTally({ config, kidMode = false }: { kidMode?: boolean; config: { 
                   <span style={{ fontFamily: 'var(--font-mono)', fontSize: 'var(--text-sm)', fontWeight: 700, color: 'var(--ink-muted)' }}>{counts[i]}</span>
                 </div>
                 <div style={{ height: '12px', borderRadius: 'var(--radius-pill)', background: 'var(--border)', overflow: 'hidden' }}>
-                  <div style={{ height: '100%', width: `${pct}%`, borderRadius: 'var(--radius-pill)', background: 'linear-gradient(90deg, var(--terracotta), var(--coral, #D4600A))', transition: 'width 0.45s cubic-bezier(0.22,1,0.36,1)' }} />
+                  <div style={{ height: '100%', width: `${pct}%`, borderRadius: 'var(--radius-pill)', background: 'var(--terracotta)', transition: 'width 0.45s cubic-bezier(0.22,1,0.36,1)' }} />
                 </div>
               </div>
               <button onClick={() => bump(i, 1)} aria-label={`One more for ${opt}`} style={{ width: '44px', height: '44px', borderRadius: 'var(--radius-tile)', border: 'none', background: 'var(--terracotta)', fontWeight: 900, fontSize: 'var(--text-xl)', cursor: 'pointer', color: 'var(--ink)', boxShadow: '0 3px 0 var(--terracotta-dark, #C99A28)', flexShrink: 0 }}>+</button>
