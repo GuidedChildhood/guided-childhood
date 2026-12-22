@@ -2,7 +2,7 @@
 
 Nine reviewers read all 343 scripts. Nine sceptics then tried to refute every edit. Average score 6.3 out of 10, where a script scores its weakest part: does it solve the problem, is the evidence honest, would a parent say it, is there one thing to do tonight.
 
-- **130 everyday edits, 107 scripts:** `supabase/migrations/436_script_words_review.sql`. Not live until Justin approves and it is applied.
+- **130 everyday edits, 107 scripts:** `supabase/migrations/436_script_words_review.sql`. Approved by Justin and applied to the live database on 22 December 2026.
 - **97 edits, 69 scripts:** `for-specialists.md`. They wait for a clinician or safeguarding lead.
 - The JSON files hold every before, after, reason and source.
 

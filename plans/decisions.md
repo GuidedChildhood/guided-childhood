@@ -269,3 +269,11 @@ Justin asked to record every comment and reply to learn from and build posts fro
 
 - No family who joined after 15 November could reach the offer on day one: it waited for a first score, and since 17 September the day one check in page takes none by design. A new parent now gets the words for their first worry, one tap on that worry alone, then the two doors. The tracker page still asks for nothing on day one, so the 17 September rule stands.
 - Justin turned down a 14 day trial: "we need to know quickly if this is a paid service". The before and after says day 4, and the trial card on Home shows day one against now, slips included. How we judge it: of the first 20 real parents who see the offer, 3 or more with a card in past day 4 means people pay; none means the offer or the product is wrong, not the traffic.
+
+## 22 December 2026: 130 script edits live, 97 wait for a specialist
+
+- All 343 scripts were read by nine reviewers and every edit challenged by nine sceptics. Average 6.3 out of 10, scored on the weakest part.
+- Justin approved the 130 everyday edits (107 scripts). Migration 436 is applied, checked word for word.
+- 97 edits (69 scripts) on abuse, self harm, health, consent or the law need a named clinician or safeguarding lead first: `plans/script-review-2026-12-22/for-specialists.md`.
+- A shared child note carried a test child's name. It is gone, and the generator is now told never to use one.
+- Found on the way: no script has an embedding, so nothing can match scripts by meaning yet.
