@@ -300,3 +300,8 @@ Planet Friends pack, and `cuts/make-answer.py`. PR 2104.
 ## 22 December 2026: three homework scripts open to trials (migration 439, applied)
 
 - Justin said yes to opening 1346, 108 and 1108 to families on a trial. Every Moment tile now has words a trial can open at every age. No wording changed.
+
+## 22 December 2026: the lock on the paid columns is back (migration 440, not applied yet)
+
+- Migration 205 (18 August) gave parents write access to their whole profile and undid the lock from migration 175, so a signed in parent could set themselves to paid from a browser console. The one paid account has a Stripe record, so nobody has.
+- Now a trigger names the columns a parent may not change, so new ordinary columns still save. A guard fails if it is ever dropped.
