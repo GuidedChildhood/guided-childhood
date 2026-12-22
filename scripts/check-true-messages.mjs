@@ -21,12 +21,13 @@ const code = p => readFileSync(p, 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').repla
 const u = 'https://x/unsub'
 
 // ── The founder rate is only mentioned where it is on offer ─────────────────
-check('a no card family is not offered it', founderStillOffered({ plan_choice: 'free' }) === false)
-check('a family who has not chosen still is', founderStillOffered({ plan_choice: null }) === true)
+check('a no card family is offered it, before and after the lapse', founderStillOffered({ subscription_status: 'free' }) === true)
+check('a paying family is not', founderStillOffered({ subscription_status: 'active' }) === false && founderStillOffered({ subscription_status: 'past_due' }) === false)
+check('a family who has not chosen still is', founderStillOffered({ subscription_status: null }) === true)
 check('the upgrade page and the messages read one rule', ['app/(dashboard)/dashboard/upgrade/page.tsx', 'app/api/cron/trial-pushes/route.ts', 'app/api/email/cron/route.ts'].every(p => /founderStillOffered\(/.test(code(p))))
 for (const comebackUrl of ['https://x/c', null]) {
   const m = winBackLastEmail({ childName: 'Teo', remaining: null, comebackUrl, unsubscribe: u })
-  check(`win back 3 says nothing of founders to them (${comebackUrl ? 'week open' : 'week used'})`, !/founding|founder (rate|place)|7\.99/i.test(m.subject + m.html))
+  check(`win back 3 says nothing of founders once places are gone (${comebackUrl ? 'week open' : 'week used'})`, !/founding|founder (rate|place)|7\.99/i.test(m.subject + m.html))
 }
 
 // ── When it ends, by the UK date ────────────────────────────────────────────

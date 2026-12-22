@@ -300,6 +300,7 @@ Planet Friends pack, and `cuts/make-answer.py`. PR 2104.
 ## 22 December 2026: the emails and alerts say only what the app then does
 
 - Three expert reviews of the win back track. Fixed: founder rate promised to parents who are refused it, "tomorrow" on the last day, praise for things a parent never did, daily alerts to a shut app, late onboarding to lapsed families, and the free week landing on a full Home. A new parent is asked once, after the plan choice, "Shall I ask how tonight went?". Plan and the five open questions: plans/2026-12-22-email-app-winback-plan.md. Nothing was sent.
+- Justin's four answers: a founding parents test for drifted families (14 days with everything open, a call, an honest yes or no); the founder rate is open again to every unpaid family while places last, which reverses 14 August; the weekly email is written by hand three times before anything is automated; parents stay in Resend with smart groups, Mailchimp is for schools only. PR 2114 carries the founder rate.
 ## 22 December 2026: three homework scripts open to trials (migration 439, applied)
 
 - Justin said yes to opening 1346, 108 and 1108 to families on a trial. Every Moment tile now has words a trial can open at every age. No wording changed.
