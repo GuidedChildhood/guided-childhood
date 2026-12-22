@@ -73,6 +73,7 @@ export default function TrialCountdown({
   jobsTicked = 0,
   streakCount = 0,
   keepsLine = null,
+  firstDaysLine = null,
 }: {
   /** ISO timestamp of the trial's real end. Null only when ended is true. */
   trialEndsAt: string | null
@@ -97,6 +98,8 @@ export default function TrialCountdown({
    * path. This is the ask repeating at the moment THE-STORY section 9 names.
    */
   keepsLine?: string | null
+  /** Day one against now in the parent's own words, on either path (lib/working/first-days.ts). */
+  firstDaysLine?: string | null
 }) {
   // Ticks once a minute inside the last day. null means more than a day out,
   // so the banner speaks in days and nothing re-renders on a clock.
@@ -134,6 +137,12 @@ export default function TrialCountdown({
 
   // Their own record, in one line, above the price. Never on the founder
   // path, where there is nothing left to ask for.
+  // A reading, not an ask, so it shows to a founder with a card on file too.
+  const firstDays = (color: string) => firstDaysLine ? (
+    <p style={{ fontSize: 'var(--text-base)', color, fontWeight: 700, lineHeight: 1.5, margin: '6px 0 0' }}>
+      {firstDaysLine}
+    </p>
+  ) : null
   const keeps = (color: string, margin = '6px 0 0') => keepsLine && !isFounderPath ? (
     <p style={{ fontSize: 'var(--text-base)', color, fontWeight: 700, lineHeight: 1.5, margin }}>
       {keepsLine}
@@ -155,6 +164,7 @@ export default function TrialCountdown({
               access ends in" on the card this one replaces. */}
           Your {trialDays} free days are over
         </div>
+        {firstDays('var(--white)')}
         {keeps('#fff', '6px 0 8px')}
         <p style={{ fontSize: 'var(--text-base)', color: 'rgba(255,255,255,0.8)', lineHeight: 1.55, margin: '0 0 12px' }}>
           {evidence
@@ -187,6 +197,7 @@ export default function TrialCountdown({
             </Link>
           )}
         </div>
+        {firstDays('var(--ink)')}
         {keeps('var(--ink)')}
         <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.5, margin: '6px 0 0' }}>
           {evidence ? `${evidence[0].toUpperCase()}${evidence.slice(1)} so far. ` : ''}
@@ -225,7 +236,8 @@ export default function TrialCountdown({
           </Link>
         )}
       </div>
-      {keeps('var(--ink)')}
+      {firstDays('var(--ink)')}
+        {keeps('var(--ink)')}
       {/* The price and the cap belong here rather than only at the end. A
           parent deciding on day one cannot decide on nothing, and the founder
           rate is the one offer in the product with a real deadline attached to

@@ -596,13 +596,13 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
                 <p style={{ ...BODY, fontSize: 'var(--text-base)', color: 'var(--ink)', margin: '6px 0 0' }}>{nights === 1 ? 'night' : 'nights'} a week end in an argument</p>
               </div>
               <div style={{ background: 'var(--butter-lt)', border: 'var(--edge)', borderRadius: 'var(--radius-card)', boxShadow: 'var(--lift)', padding: '16px 16px 18px' }}>
-                <div style={{ ...EYEBROW, color: 'var(--ink-soft)', marginBottom: 6 }}>Day 14</div>
+                <div style={{ ...EYEBROW, color: 'var(--ink-soft)', marginBottom: 6 }}>Day 4</div>
                 <p style={{ margin: 0, fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-2xl)', lineHeight: 1, color: 'var(--ink)' }}>?</p>
                 <p style={{ ...BODY, fontSize: 'var(--text-base)', color: 'var(--ink)', margin: '6px 0 0' }}>yours to fill in, one tap a day</p>
               </div>
             </div>
             <p className="wow-fu" style={{ ...BODY, fontSize: 'var(--text-base)', margin: '14px 0 0' }}>
-              Your first check in sets the starting point. After that you tap how each day went, and every later day is measured against that first one.
+              Your first check in sets the starting point. Tap how each day went, and you see day one next to where you are before the free days end.
             </p>
           </section>
         </div>
