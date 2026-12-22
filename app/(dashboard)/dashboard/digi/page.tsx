@@ -62,7 +62,7 @@ export default async function DigiPage({ searchParams }: { searchParams: Promise
   const today = new Date().toISOString().split('T')[0]
 
   const [profileResult, childResult, convResult, feedbackResult, memoryResult] = await Promise.all([
-    supabase.from('profiles').select('subscription_status, trial_ends_at').eq('id', user.id).single(),
+    supabase.from('profiles').select('subscription_status, trial_ends_at, open_access_until').eq('id', user.id).single(),
     // In the same wave as before: getChildren returns a promise like any
     // other read, so honouring ?child= costs no extra round trip.
     getChildren<{ id: string; name: string | null; age_band: string | null; is_primary: boolean | null }>(
