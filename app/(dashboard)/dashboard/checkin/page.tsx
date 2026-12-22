@@ -6,6 +6,10 @@ import ConcernCheckIn from '@/components/daily/ConcernCheckIn'
 import ConcernAcknowledge from '@/components/daily/ConcernAcknowledge'
 import AddMomentHere from '@/components/daily/AddMomentHere'
 import { getTodayCheckIn } from '@/lib/checkin/today'
+import { londonDateOf } from '@/lib/push/evening'
+import { londonToday } from '@/lib/pathway/today'
+import FirstFive from '@/components/setup/FirstFive'
+import { firstConcern, owedFirstFive, type FirstConcern } from '@/lib/setup/first-five'
 
 export const dynamic = 'force-dynamic'
 
@@ -49,6 +53,38 @@ export default async function CheckInPage({
   if (!user) redirect('/login')
 
   const { rows, baseline, queue, childId, childName, acknowledge, tracking } = await getTodayCheckIn(supabase, user.id, childParam)
+
+  // ── THE FIRST CHECK IN: DID THE WORDS WORK? (22 December 2026) ───────────
+  //
+  // A new parent is given words and asked how they went, on the one worry they
+  // named first. Every door here (the path, the evening message, DiGi) leads to
+  // the same place, so the question lives on this page. A parent who has not
+  // been given the words yet is sent to them: never asked first.
+  const { data: me } = await supabase.from('profiles').select('onboarding_complete, first_checkin_at, plan_choice, onboarding_answers, created_at').eq('id', user.id).maybeSingle()
+  if (owedFirstFive(me)) {
+    const [{ data: mine }, { data: kids }] = await Promise.all([
+      supabase.from('concerns').select('id, slug, label, status, times_flagged, child_id').eq('user_id', user.id),
+      supabase.from('children').select('id, name').eq('parent_id', user.id),
+    ])
+    const concern = firstConcern((mine ?? []) as FirstConcern[], me?.onboarding_answers)
+    if (concern) {
+      const { data: seen } = await supabase.from('profiles').select('concerns_confirmed_at').eq('id', user.id).maybeSingle()
+      // Only on the day they join. A worry with no script behind it has no words
+      // to be given, and that parent still gets their check in from tomorrow.
+      const joinedToday = Boolean(me?.created_at) && londonDateOf(me!.created_at as string) === londonToday()
+      if (!seen?.concerns_confirmed_at && joinedToday) redirect('/dashboard/setup')
+      const whose = (mine ?? []).find(c => c.id === concern.id)?.child_id
+      const name = ((kids ?? []).find(k => k.id === whose) ?? (kids ?? [])[0])?.name?.trim() ?? ''
+      return (
+        <FirstFive
+          concern={{ id: concern.id, label: concern.label.trim() }}
+          childName={name && name.toLowerCase() !== 'your child' ? name : null}
+          words={null}
+          start="ask"
+        />
+      )
+    }
+  }
 
   // ── DAY ONE IS ITS OWN SCREEN, AND IT RETURNS EARLY ──────────────────────
   //

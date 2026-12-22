@@ -47,8 +47,6 @@ const kidPage = read('app/k/[token]/page.tsx')
 const kidScreen = read('app/k/[token]/KidQuestScreen.tsx')
 const activeRoute = read('app/api/quests/time/active/route.ts')
 const parentCard = read('components/quests/ParentDeviceTime.tsx')
-const sheet = read('components/digi/DigiWelcomeSheet.tsx')
-const home = read('app/(dashboard)/dashboard/page.tsx')
 
 // ── A: the family job choice at add time ────────────────────────────────────
 if (!/Make it a family job/.test(composer) || !/setFamilyJob\(v => !v\)/.test(composer)) problems.push('A: the composer has no family job chip')
@@ -112,12 +110,6 @@ if (!/Nearly at today's guide/.test(kidCard) || !/minutes of today's guide left/
 else ok.push("E: the child's card says what is left, nearly there, and what jobs could earn")
 if (!/Nearly at today's guide/.test(parentCard) || !/min of today's guide left/.test(parentCard) || !/still to do could earn more/.test(parentCard) || !/jobsLeft=\{kid\.jobsLeft\?\.count/.test(parentCard)) problems.push("E: the parent's guide line does not speak under the guide")
 else ok.push("E: the parent's guide line says what is left, nearly there, and the jobs that could earn more")
-
-// ── F: DiGi's first hello ───────────────────────────────────────────────────
-if (!/Lovely to meet you/.test(sheet)) problems.push('F: DiGi has no first hello')
-else if (!/if \(count === 0 && newFamily\) setFirstHello\(true\)/.test(sheet)) problems.push('F: the first hello is not gated on a new family AND a first greeting')
-else if (!/newFamily=\{accountAgeDays <= 7\}/.test(home)) problems.push('F: Home does not tell the sheet the account is new')
-else ok.push('F: DiGi says hello on the first greeting of a new family, and welcome back after')
 
 // ── G: something else, and hello@ hears about it ────────────────────────────
 //

@@ -16,7 +16,7 @@ export default async function RefFirstFive({ searchParams }: { searchParams: Pro
       <FirstFive
         concern={{ id: 'fixture', label: 'Coming off screens' }}
         childName="Teo"
-        words={nowords ? null : { sayThis: 'Time is up in five minutes. You can finish what you are doing, then you turn it off yourself. I would rather you did it than me.' }}
+        words={nowords ? null : { sayThis: 'Time is up in five minutes. You can finish what you are doing, then you turn it off yourself. I would rather you did it than me.', pushBack: 'Teo may say it is not fair, or that everyone else gets longer. Stay where you are and keep it short: “I know. It is still time. Tell me about it while we turn it off.”' }}
         start={beat === 'ask' || beat === 'saved' ? beat : 'words'}
       />
     </main>

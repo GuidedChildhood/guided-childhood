@@ -162,8 +162,6 @@ export default function MissionWelcome({
     try {
       const stamp = new Date().toISOString().slice(0, 10)
       digiGreetingToday =
-        sessionStorage.getItem('gc_digi_welcome_session') !== null ||
-        localStorage.getItem('gc_digi_welcome_' + stamp) !== null ||
         localStorage.getItem('gc_digi_prompt_' + stamp) !== null
     } catch { /* private mode: fall through and greet, one hello beats none */ }
     if (digiGreetingToday) { openDecision = { cards: null, handover: false, dismissed: true }; return }

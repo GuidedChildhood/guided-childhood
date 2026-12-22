@@ -483,6 +483,37 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
               <span key={i} className="wow-word" style={{ display: 'inline-block', whiteSpace: 'pre' }}>{word}{i < arr.length - 1 ? ' ' : ''}</span>
             ))}
           </h1>
+          {!helpFirst && (
+          /* ── THE WORDS, FOR THE WORRY THEY TICKED (22 December 2026) ──
+              Question one promises them, and every parent of a ten year
+              old was getting the bedroom phone script whatever they had
+              ticked. Now the worry picks the script (lib/starter/
+              worry-words.ts). It is the first thing under the headline:
+              question one promises it, and three ticks and a save button
+              used to come before it. The stage's own script stays as
+              the fallback, named for what it is. */
+          <section style={{ margin: '0 0 26px' }} aria-labelledby="ready-talk" data-words={words ? 'worry' : 'stage'}>
+            <h2 id="ready-talk" className="wow-fu" style={H2}>{words ? 'Say this tonight' : stage.script.title}</h2>
+            <div className="wow-fu" style={{ background: 'var(--white)', border: '2.5px solid var(--ink)', borderRadius: 'var(--radius-card)', overflow: 'hidden' }}>
+              <div style={{ padding: 'clamp(16px, 4vw, 22px)', borderBottom: '1.5px solid var(--border)' }}>
+                {!words && <div style={{ ...EYEBROW, marginBottom: 8 }}>Say this</div>}
+                <p style={{ margin: 0, fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 'var(--text-md)', lineHeight: 1.6, color: 'var(--ink)', whiteSpace: 'pre-line' }}>
+                  <WithGaps text={words ? words.sayThis : stage.script.sayThis} />
+                  {!words && stage.script.theirReason && <> <WithGaps text={stage.script.theirReason} /></>}
+                </p>
+              </div>
+              <div style={{ padding: 'clamp(16px, 4vw, 22px)', background: 'var(--cream)' }}>
+                <div style={{ ...EYEBROW, color: 'var(--danger)', marginBottom: 8 }}>Not this</div>
+                <p style={{ ...BODY, whiteSpace: 'pre-line' }}>{words ? words.notThis : stage.script.notThis}</p>
+              </div>
+            </div>
+            {(words ? words.sayThis : `${stage.script.sayThis} ${stage.script.theirReason ?? ''}`).includes('[') && (
+              <p style={{ ...BODY, fontSize: 'var(--text-base)', color: 'var(--ink)', margin: '14px 0 0' }}>
+                Fill the gap with something about {they}, not children in general. A reason that belongs to them is much harder to argue with.
+              </p>
+            )}
+          </section>
+          )}
           <p className="wow-fu" style={{ ...LEAD, fontSize: 'var(--text-lg)', color: 'var(--ink)', margin: 0 }}>
             {helpFirst
               ? 'You told us what is going wrong. Please read the box below first.'
@@ -526,34 +557,6 @@ export default function ResultScreen({ stage, accent, challenge, worry, worries,
                   </li>
                 ))}
               </ul>
-              {/* ── THE WORDS, FOR THE WORRY THEY TICKED (22 December 2026) ──
-                  Question one promises them, and every parent of a ten year
-                  old was getting the bedroom phone script whatever they had
-                  ticked. Now the worry picks the script (lib/starter/
-                  worry-words.ts) and it comes before the Passport, because it
-                  is the thing they came for. The stage's own script stays as
-                  the fallback, named for what it is. */}
-              <section style={{ marginTop: 28 }} aria-labelledby="ready-talk" data-words={words ? 'worry' : 'stage'}>
-                <h2 id="ready-talk" className="wow-fu" style={H2}>{words ? 'What to say about it' : stage.script.title}</h2>
-                <div className="wow-fu" style={{ background: 'var(--white)', border: '2.5px solid var(--ink)', borderRadius: 'var(--radius-card)', overflow: 'hidden' }}>
-                  <div style={{ padding: 'clamp(16px, 4vw, 22px)', borderBottom: '1.5px solid var(--border)' }}>
-                    <div style={{ ...EYEBROW, marginBottom: 8 }}>Say this</div>
-                    <p style={{ margin: 0, fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 'var(--text-md)', lineHeight: 1.6, color: 'var(--ink)', whiteSpace: 'pre-line' }}>
-                      <WithGaps text={words ? words.sayThis : stage.script.sayThis} />
-                      {!words && stage.script.theirReason && <> <WithGaps text={stage.script.theirReason} /></>}
-                    </p>
-                  </div>
-                  <div style={{ padding: 'clamp(16px, 4vw, 22px)', background: 'var(--cream)' }}>
-                    <div style={{ ...EYEBROW, color: 'var(--danger)', marginBottom: 8 }}>Not this</div>
-                    <p style={{ ...BODY, whiteSpace: 'pre-line' }}>{words ? words.notThis : stage.script.notThis}</p>
-                  </div>
-                </div>
-                {(words ? words.sayThis : `${stage.script.sayThis} ${stage.script.theirReason ?? ''}`).includes('[') && (
-                  <p style={{ ...BODY, fontSize: 'var(--text-base)', color: 'var(--ink)', margin: '14px 0 0' }}>
-                    Fill the gap with something about {they}, not children in general. A reason that belongs to them is much harder to argue with.
-                  </p>
-                )}
-              </section>
               {/* ── THE PASSPORT OPENS (Justin, 12 December 2026) ────────────
                   "A burgundy opening animation of passport with each character
                   stamped in page and ticks of what achieved." The app's own

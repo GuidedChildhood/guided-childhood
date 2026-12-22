@@ -5,12 +5,16 @@ import Link from 'next/link'
 import Face from '@/components/daily/CheckFace'
 import { BANDS } from '@/components/daily/ConcernCheckIn'
 
-// Tonight's words, one tap, then the offer. Why, and which rule it leaves
-// alone, is in lib/setup/first-five.ts.
+// Two moments, one component. DAY ONE is only given: the words for the first
+// worry and what to say when the child pushes back. THE FIRST CHECK IN comes
+// once they have had an evening to try it: one tap, then the offer. Why, and
+// which rule it leaves alone, is in lib/setup/first-five.ts.
 //
-// One thing on the screen at a time, with one button. A phone shows the whole
-// of each beat without a scroll, which is the lesson of question two's lost
-// button on the stage check (19 December 2026).
+// Until 22 December 2026 the tap came straight after the words. Justin: "I'm a
+// little worried that check in asks things as they jump in, as this does not
+// entice sign ups with value."
+//
+// One thing on the screen at a time, with one button.
 
 type Beat = 'words' | 'ask' | 'saved'
 
@@ -32,7 +36,7 @@ export default function FirstFive({ concern, childName, words, start = 'words' }
   concern: { id: string; label: string }
   childName: string | null
   /** Null when no script answers this worry: the words beat is skipped rather than filled with a near miss. */
-  words: { sayThis: string } | null
+  words: { sayThis: string; pushBack: string | null } | null
   /** Fixture only, so each beat can be looked at. */
   start?: Beat
 }) {
@@ -40,6 +44,16 @@ export default function FirstFive({ concern, childName, words, start = 'words' }
   const [band, setBand] = useState(0)
   const [busy, setBusy] = useState(false)
   const [failed, setFailed] = useState(false)
+
+  // The words count as read, which puts the check in on the path for this
+  // evening (lib/pathway/daily-tasks.ts). Best effort: a failed stamp shows
+  // these words once more, and never holds a parent on the page.
+  async function tryIt() {
+    if (busy) return
+    setBusy(true)
+    await fetch('/api/checkin/confirm', { method: 'POST' }).catch(() => null)
+    window.location.assign('/dashboard/evening')
+  }
 
   async function tap(n: number) {
     if (busy) return
@@ -60,31 +74,33 @@ export default function FirstFive({ concern, childName, words, start = 'words' }
     <div style={{ maxWidth: 480, margin: '0 auto', padding: '24px 20px 40px' }}>
       {beat === 'words' && words && (
         <>
-          <p style={EYEBROW}>Start here, for tonight</p>
-          <h1 style={H1}>{concern.label}: what to say</h1>
-          <div style={{ background: 'var(--butter-lt)', border: 'var(--edge)', borderRadius: 'var(--radius-card)', boxShadow: 'var(--lift)', padding: '18px', marginBottom: 14 }}>
-            <p style={{ ...EYEBROW, color: 'var(--ink-soft)' }}>Say this</p>
+          <h1 style={H1}>{concern.label}: say this tonight</h1>
+          <div style={{ background: 'var(--butter-lt)', border: 'var(--edge)', borderRadius: 'var(--radius-card)', boxShadow: 'var(--lift)', padding: '18px', marginBottom: 20 }}>
             <p style={{ margin: 0, fontFamily: 'var(--font-display)', fontWeight: 700, fontSize: 'var(--text-md)', lineHeight: 1.55, color: 'var(--ink)' }}>
               &ldquo;{words.sayThis}&rdquo;
             </p>
           </div>
-          <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.55, margin: '0 0 18px' }}>
-            Read it once now, then say it your own way tonight.
-          </p>
-          <button type="button" style={BUTTON} onClick={() => { setBeat('ask'); window.scrollTo({ top: 0 }) }}>
-            Next, one quick question
+          {words.pushBack && (
+            <>
+              <h2 style={{ fontFamily: 'var(--font-display)', fontWeight: 900, fontSize: 'var(--text-lg)', color: 'var(--ink)', margin: '0 0 8px' }}>
+                If {childName ?? 'they'} push{childName ? 'es' : ''} back
+              </h2>
+              <p style={{ fontSize: 'var(--text-md)', color: 'var(--ink)', lineHeight: 1.6, margin: '0 0 22px', whiteSpace: 'pre-line' }}>{words.pushBack}</p>
+            </>
+          )}
+          <button type="button" style={{ ...BUTTON, opacity: busy ? 0.6 : 1 }} disabled={busy} onClick={tryIt}>
+            I will try it tonight
           </button>
         </>
       )}
 
       {beat === 'ask' && (
         <>
-          <p style={EYEBROW}>One tap</p>
-          <h1 style={H1}>{concern.label}. How has it been{childName ? ` with ${childName}` : ''} this week?</h1>
+          <h1 style={H1}>{concern.label}. How did it go{childName ? ` with ${childName}` : ''}?</h1>
           <p style={{ fontSize: 'var(--text-base)', color: 'var(--ink-soft)', lineHeight: 1.55, margin: '0 0 20px' }}>
-            No right answer. This is your starting point, and every later day is measured against it.
+            One tap. If you have not tried the words yet, say how it is now. This is your starting point, and every later day sits next to it.
           </p>
-          <div role="group" aria-label="How has it been this week" style={{ display: 'grid', gridTemplateColumns: 'repeat(5, minmax(0, 1fr))', gap: 4 }}>
+          <div role="group" aria-label="How did it go" style={{ display: 'grid', gridTemplateColumns: 'repeat(5, minmax(0, 1fr))', gap: 4 }}>
             {BANDS.map((b, i) => (
               <button
                 key={b.score} type="button" onClick={() => tap(i + 1)} disabled={busy} aria-label={b.label}
@@ -107,7 +123,7 @@ export default function FirstFive({ concern, childName, words, start = 'words' }
           )}
           <p style={{ textAlign: 'center', margin: '26px 0 0' }}>
             <Link href="/dashboard" style={{ display: 'inline-flex', alignItems: 'center', minHeight: 44, fontSize: 'var(--text-base)', color: 'var(--ink-soft)', textDecoration: 'underline', textUnderlineOffset: '3px' }}>
-              Not now, just look around
+              Not now, take me to my path
             </Link>
           </p>
         </>
@@ -129,7 +145,7 @@ export default function FirstFive({ concern, childName, words, start = 'words' }
           </p>
           {/* A full page load on purpose: the middleware decides whether the
               choice is still owed, and it reads the stamp this tap just made. */}
-          <a href="/dashboard/choose?from=/dashboard/evening" style={{ ...BUTTON, display: 'flex', alignItems: 'center', justifyContent: 'center', textDecoration: 'none', boxSizing: 'border-box' }}>
+          <a href="/dashboard/choose?from=/dashboard" style={{ ...BUTTON, display: 'flex', alignItems: 'center', justifyContent: 'center', textDecoration: 'none', boxSizing: 'border-box' }}>
             Choose how to carry on
           </a>
         </>

@@ -58,7 +58,6 @@ import SocialMediaHeadsUp from '@/components/pathway/SocialMediaHeadsUp'
 import PhoneHeadsUp from '@/components/pathway/PhoneHeadsUp'
 import SetupUnlockToast from '@/components/setup/SetupUnlockToast'
 import MonthlyShopSheet from '@/components/shop/MonthlyShopSheet'
-import DigiWelcomeSheet, { SETUP_SEEN_KEY } from '@/components/digi/DigiWelcomeSheet'
 import TodayPathBig from '@/components/daily/TodayPathBig'
 import ChildDayStrip from '@/components/daily/ChildDayStrip'
 import StickerNewsCard from '@/components/home/StickerNewsCard'
@@ -250,10 +249,6 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
     child?.id && !href.includes('child=')
       ? `${href.includes('#') ? href.replace('#', `${href.includes('?') ? '&' : '?'}child=${child.id}#`) : `${href}${href.includes('?') ? '&' : '?'}child=${child.id}`}`
       : href
-
-  const welcomeChildren = allKids
-    .filter(k => k.name)
-    .map(k => ({ name: k.name as string, ageBand: (k.age_band as string | null) ?? null }))
 
   // ── THE THIRD WAVE, WHICH USED TO BE THREE SEPARATE WAITS ──────────────────
   //
@@ -642,21 +637,6 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
     ? (setupSteps.find(s => !setupFlags[s.key])?.key ?? null)
     : null
   const setupComplete = currentSetupStep === null
-
-  // ── WHAT DiGi DRIVES WHILE SETUP IS UNFINISHED ──────────────────────────
-  //
-  // Justin, 10 September 2026: DiGi should say "let's set up", drive the steps,
-  // and hand over to the day routines once they are done. Everything needed was
-  // already on this page: the steps, which are done, and which is current. It
-  // simply was not handed to DiGi, so a new family met a warm greeting that
-  // pointed at the daily loop while four unfinished steps sat elsewhere.
-  const setupDoneCount = setupSteps.filter(s => setupFlags[s.key]).length
-  const digiSetup = setupComplete
-    ? null
-    : (() => {
-        const next = setupSteps.find(s => !setupFlags[s.key])
-        return next ? { label: next.title, href: next.href, doneCount: setupDoneCount, total: setupSteps.length } : null
-      })()
 
   // Is the child phone handover still an open question for this family? Four
   // gates, all of them server side. Old enough to have a phone at all, no link
@@ -1422,57 +1402,25 @@ export default async function DashboardPage({ searchParams }: { searchParams: Pr
           preview: weekBrief.preview,
         } : null}
       />
-      {/* The pre welcome hold: parser blocking on purpose, mirroring the
-          sheet's own gate for the first two visits. When DiGi is about to
-          greet, a cream cover (globals.css) hides Home until the sheet is on
-          screen, so the page never flashes under the greeting. The sheet
-          removes the attribute the moment it shows; the timeout is the
-          safety net. Settled families (count 2 plus) get no hold, because
-          their greeting deliberately arrives minutes later. */}
-      <script dangerouslySetInnerHTML={{ __html:
-        `(function(){try{if(sessionStorage.getItem('gc_digi_welcome_session'))return;var t=new Date().toISOString().slice(0,10);` +
-        // The same setup exception the sheet applies. Without it the sheet
-        // arrives after a finished step with no cover and Home flashes
-        // underneath it, which is the one thing the cover exists to stop.
-        `var m=${JSON.stringify(digiSetup ? String(digiSetup.doneCount) : null)};var moved=m!==null&&localStorage.getItem(${JSON.stringify(SETUP_SEEN_KEY)})!==m;` +
-        `if(!moved){if(localStorage.getItem('gc_digi_welcome_'+t))return;if(localStorage.getItem('gc_digi_prompt_'+t))return;if(Number(localStorage.getItem('gc_welcome_count')||'0')>=2)return;}` +
-        `document.documentElement.setAttribute('data-gc-hold','parent');setTimeout(function(){document.documentElement.removeAttribute('data-gc-hold')},3000)}catch(e){}})();`,
-      }} />
-      {/* DiGi comes up first, once a day, greeting the family by name */}
-      <DigiWelcomeSheet
-        childrenInfo={welcomeChildren}
-        newFamily={accountAgeDays <= 7}
-        guide={{
-          stageNum: stage.id,
-          stageName: stage.name,
-          childName: (child?.name && child.name !== 'Your child') ? child.name : 'your child',
-          // DiGi's walk ends on today, one thing. While the child has never
-          // opened their app, that IS the one thing: nothing else on the loop
-          // pays off as much as the side of the product they cannot see yet.
-          // Once they are in, it goes back to the normal daily loop.
-          // Always the daily loop, never the handover. This used to jump to
-          // Share the QR code whenever the child had not opened their app,
-          // which is exactly the case where the Today card's child app row is
-          // already on screen saying it, and where HomeRows was saying it a
-          // third time. The handover stays out of the one next thing because
-          // that row owns it; this is that rule actually applied.
-          nextTask: (() => { const t = todayLoop.find(x => !x.done && x.key !== 'done'); return t ? { label: t.label, href: t.href } : null })(),
-          // Setup first while there is any of it left, the day after that.
-          setup: digiSetup,
-          strands: literacyStrands,
-        }}
-      />
+      {/* NOTHING OPENS OVER HOME BEFORE THE CHECK IN (22 December 2026).
+          Justin: "not sure DiGi should pop up first it should be check in then
+          into rest of pathway, Duolingo part." DiGi's greeting sheet used to
+          slide up here on the first open of the day and is gone; DiGi is on the
+          path, in the tab bar and in every script. The service card below waits
+          for today's check in for the same reason. */}
       {/* Welcome back, one beat, gone. Each open introduces a different thing
           the platform does, and what we do with what you tell it, so a parent
           meets the whole product across a fortnight of quick hellos instead of
           a tour nobody sits through. Anything not set up yet leads. */}
-      <MissionWelcome
-        firstName={firstName}
-        flags={setupFlags}
-        phoneAge={phoneAge}
-        handoverSettled={handoverSettled}
-        handoverChild={handoverChild}
-      />
+      {todayLoop.some(t => t.key === 'checkin' && t.done) && (
+        <MissionWelcome
+          firstName={firstName}
+          flags={setupFlags}
+          phoneAge={phoneAge}
+          handoverSettled={handoverSettled}
+          handoverChild={handoverChild}
+        />
+      )}
 
       {/* Year 6 into Year 7. The one card that earns a place near the top
           without being asked for: it happens once, and what a family decides in

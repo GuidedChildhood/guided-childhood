@@ -414,3 +414,9 @@ Planet Friends pack, and `cuts/make-answer.py`. PR 2104.
 
 - Migration 205 (18 August) gave parents write access to their whole profile and undid the lock from migration 175, so a signed in parent could set themselves to paid from a browser console. The one paid account has a Stripe record, so nobody has.
 - Now a trigger names the columns a parent may not change, so new ordinary columns still save. A guard fails if it is ever dropped.
+
+## 22 December 2026: onboarding gives before it asks
+
+- Justin's two answers: the first check in is that evening ("How did it go?"), and the offer follows it. A new parent now gets the words on the plan screen first, then what to say if the child pushes back, then one skippable question about the evening message, then Home.
+- DiGi's sheet over Home is gone, and the check in leads the path with set up second. Both replace earlier rules (10 September, 17 August). Day one is the exception: tonight's words lead, ticked, and the check in is last.
+- Plan, what it is judged on and the risk: plans/2026-12-22-onboarding-value-first-plan.md.

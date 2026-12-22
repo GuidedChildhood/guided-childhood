@@ -12,9 +12,15 @@ import { ONBOARDING_TO_SLUG } from '@/lib/concerns/worry-map'
 // the stamp, and no family who joined after 15 November was ever shown the
 // offer. They landed on a list of setup jobs instead, and most left there.
 //
+// THE SAME DAY, CHANGED. Justin: "I'm a little worried that check in asks
+// things as they jump in, as this does not entice sign ups with value." So day
+// one gives the words and what to say if the child pushes back, and asks for
+// nothing but whether to send the evening message. The one tap is that
+// evening, "How did it go?", on /dashboard/checkin, and the offer follows it.
+//
 // BOTH RULES HOLD. The tracker page still asks for nothing on day one. This
-// asks about ONE worry, the first they named, after they have been given the
-// words for it. One considered answer is a baseline; seven in a row was not.
+// asks about ONE worry, the first they named, once they have had the words for
+// an evening. One considered answer is a baseline; seven in a row was not.
 
 export type FirstConcern = { id: string; slug: string | null; label: string; status?: string | null; times_flagged?: number | null }
 

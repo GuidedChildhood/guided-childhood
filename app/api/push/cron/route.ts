@@ -6,7 +6,8 @@ import { sendPush } from '@/lib/push/send'
 import { createAdminClient } from '@/lib/supabase/admin'
 import { getDailyStreak } from '@/lib/pathway/streak'
 import { londonToday, londonDayStart } from '@/lib/pathway/today'
-import { dueNow, eveningLine, reminderTargetMinutes, ukMinutesOf, quietNightNumber, eveningHeldForQuiet, londonDateOf, EVENING_QUIET_NIGHTS, REMINDER_EARLIEST, REMINDER_LATEST, DUE_WINDOW } from '@/lib/push/evening'
+import { owedFirstFive } from '@/lib/setup/first-five'
+import { HOW_DID_IT_GO, dueNow, eveningLine, reminderTargetMinutes, ukMinutesOf, quietNightNumber, eveningHeldForQuiet, londonDateOf, EVENING_QUIET_NIGHTS, REMINDER_EARLIEST, REMINDER_LATEST, DUE_WINDOW } from '@/lib/push/evening'
 import { familyTargets, windowPushFor, ukDayNumber, schoolDayNumber, bandGroup, DEFAULT_MORNING_TARGET, DEFAULT_HOME_TARGET, type SchoolWindow } from '@/lib/home/school-window'
 import { DEFAULT_REGION, isRegion } from '@/lib/learning/region'
 import type { Region } from '@/lib/learning/holidays'
@@ -250,7 +251,7 @@ async function runEveningPass(nowMinutes: number) {
   const dayStart = londonDayStart()
   const fortnightAgo = addDays(today, -14)
   const [profilesRes, finishesRes, sessionsRes, momentsRes, ticksRes, feedbackRes, childrenRes] = await Promise.all([
-    admin.from('profiles').select('id, email, reminder_minutes, created_at, subscription_status, trial_ends_at, school_link').in('id', users),
+    admin.from('profiles').select('id, email, reminder_minutes, created_at, subscription_status, trial_ends_at, school_link, onboarding_complete, first_checkin_at, plan_choice').in('id', users),
     admin.from('daily_sessions').select('user_id, completed_at').in('user_id', users).gte('session_date', fortnightAgo).not('completed_at', 'is', null),
     admin.from('daily_sessions').select('user_id').in('user_id', users).eq('session_date', today).not('completed_at', 'is', null),
     admin.from('moment_completions').select('user_id').in('user_id', users).eq('completed_on', today),
@@ -264,6 +265,7 @@ async function runEveningPass(nowMinutes: number) {
     chosen.set(p.id as string, (p.reminder_minutes as number | null) ?? null)
     if (p.created_at) joinedOn.set(p.id as string, String(p.created_at).slice(0, 10))
   }
+  const firstAsk = new Set((profilesRes.data ?? []).filter(p => owedFirstFive(p)).map(p => p.id as string))
   const finishes = new Map<string, number[]>()
   for (const r of finishesRes.data ?? []) {
     const m = ukMinutesOf(r.completed_at as string)
@@ -305,7 +307,9 @@ async function runEveningPass(nowMinutes: number) {
     // The streak read reuses the app's own function on the admin client: the
     // same supabase-js API, a different type name.
     const streakCount = isDone ? 0 : (await getDailyStreak(admin as unknown as Parameters<typeof getDailyStreak>[0], user)).count
-    const line = eveningLine({ done: isDone, streakCount, childName: childName.get(user) ?? null })
+    // A parent who has been given their first words is asked how they went
+    // (22 December 2026): the promise made on /dashboard/evening, kept.
+    const line = firstAsk.has(user) ? HOW_DID_IT_GO : eveningLine({ done: isDone, streakCount, childName: childName.get(user) ?? null })
     const r = await sendPush({ title: line.title, body: line.body, url: line.url, userId: user, slot: 'evening', nudge: true })
     sent += r.sent
     failed += r.failed

@@ -622,11 +622,6 @@ jobs:
       # typed worries are one of our own in their words, so they are matched
       # back to it; the rest keep their words, tidied and never corrected.
       - run: node --experimental-strip-types scripts/check-worry-normalise.mjs
-      # DiGi drives setup while there is any of it left, then hands over to the
-      # day. Home knew the steps and DiGi knew how to point at one thing, and
-      # the two had never been introduced, so a new family met a warm greeting
-      # aimed at the daily loop while four steps sat on a page they had to find.
-      - run: node scripts/check-digi-drives-setup.mjs
       # The three questions come first and the account comes last. Every advert
       # we run says "Three questions. No sign up." and for two months the second
       # screen of the funnel asked for a name, an email and a password. Nothing
@@ -858,6 +853,9 @@ jobs:
       # paying member, a double tap grants one week, a failed write gives the
       # chance back, and its token is not the stop or ask token.
       - run: npm run comeback-test
+      # A new parent's path: words first, how it went last, then the check in
+      # leads every day after with set up second.
+      - run: npm run first-days-road-test
       # The words a parent reads on the site, in the app and in the emails do
       # not read as machine written either (Justin, 25 November 2026: "remove
       # AI phrases from everything we do"). It rides here because it reads the
