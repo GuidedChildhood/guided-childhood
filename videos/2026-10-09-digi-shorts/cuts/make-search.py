@@ -31,7 +31,7 @@ FILMS = {
     hook(4.4, ESPRESSO, 'You turned Roblox chat off.', 960, "There's one that switch can't reach.", CHECKED, dark=True),
     rows('three', 7.8, CREAM, 'Roblox has three.', [dict(t='Experience chat', at=0.5, m='OFF', c='green'), dict(t='Direct chat', at=1.6, m='OFF', c='green'), dict(t="Chat a game's maker added", at=2.9, m='NOT COVERED', c='red', mAt=3.9)]),
     card('cost', 4.6, GOLD, 'What that costs you', "You think it's off. She thinks you know."),
-    screen('say', 5.0, 'deck-204-say', 440, [line(60, 480, 230, 1.0)], 'So ask *who*.'),
+    screen('say', 7.0, 'deck-204-say', 600, [line(60, 480, 230, 1.0), line(282, 774, 45, 3.6), line(60, 799, 96, 3.8)], 'So ask *who*.'),
     screen('tonight', 4.6, 'deck-204-tonight', 345, [], 'Her game. You, *playing*.'),
     gain("You've seen who's in there. And she showed you.", CREAM)]),
   'yt-fortnite-ten': dict(start=40, shots=[
@@ -45,8 +45,8 @@ FILMS = {
     hook(4.6, CREAM, 'One sad video. Watched twice.', 1110, 'Now TikTok thinks she wants more.', EXAMPLE, size=176),
     card('cost', 4.8, ESPRESSO, 'What she may think', 'That the feed knows something about her.', dark=True),
     screen('say', 5.6, 'deck-9604-say', 720, [line(123, 819, 148, 1.0), line(60, 844, 145, 1.4)], 'TikTok got you *wrong*.', py=800),
-    rows('do', 9.0, GOLD, 'Two minutes, together.', [dict(n='1', t='Press and hold three sad ones. Not interested.', at=0.4), dict(n='2', t='Search two things she loves.', at=2.8), dict(n='3', t='Still sad? Refresh the feed. It starts again.', at=4.8)]),
-    gain("She can steer it now. And you've seen it.", CREAM)]),
+    rows('do', 9.0, GOLD, 'Do this together.', [dict(n='1', t='A sad one comes up? Not interested.', at=0.4), dict(n='2', t='Search two things she loves.', at=2.6), dict(n='3', t='Look again next week. Feeds can drift back.', at=4.6)]),
+    gain("She knows how to steer it. And you've seen it.", CREAM)]),
   'yt-pinterest-age': dict(start=125, shots=[
     hook(4.0, GOLD, 'Pinterest is 13 and over.', 960, "There's a second rule.", CHECKED, size=176),
     card('rule', 5.6, CREAM, 'In its own terms', 'Until 18, she needs your permission.', cite='Pinterest terms, November 2026.'),

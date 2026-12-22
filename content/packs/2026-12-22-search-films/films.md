@@ -70,19 +70,19 @@ Checked at Epic Games and PEGI in December 2026.
 
 ### yt-tiktok-feed
 
-**Title:** TikTok only shows her sad videos? Reset the feed in two minutes
+**Title:** TikTok only shows her sad videos? How to steer the feed back
 
 **Description:**
 
 TikTok builds the feed from what she watches, so stopping on a sad video can bring more of them. She didn't ask for it, and it doesn't say anything about her.
 
-Sit together. Press and hold three of the sad ones and tap Not interested. Search for two things she loves. If it's still bad, TikTok has a refresh that starts the feed again as if she'd just signed up.
+Sit together. When a sad one comes up, press and hold and tap Not interested. You don't have to watch it. Search for two things she loves. It may not work straight away and feeds can drift back, so look again together next week.
 
 TikTok's own minimum age is 13. Every setting: https://www.guidedchildhood.com/is-tiktok-safe
 
 What stage is your child? Three questions, no sign up: https://www.guidedchildhood.com/starter-pack?utm_source=youtube&utm_medium=social&utm_campaign=search-films&utm_content=yt-tiktok-feed
 
-If she's struggling and wants to talk to someone, Childline is free on 0800 1111.
+If the videos are about self harm or suicide, report them in the app and ask her how she's been feeling. If you're worried, ring NHS 111 and choose the mental health option, or 999 if her life is at risk. She can ring Childline free on 0800 1111, day or night.
 
 ### yt-pinterest-age
 
@@ -157,8 +157,8 @@ What stage is your child? Three questions, no sign up: https://www.guidedchildho
 | Mon 11 Jan | yt-ai-voice | -6318422927057072371 |
 
 The first AI homework film (30 December, draft) covers the same question. If v2
-goes out, that one stays a draft. `config/content-engine.json` still lists
-original YouTube Shorts as stopped, so a yes from Justin changes that too.
+goes out, that one stays a draft. Justin said yes to all seven on 22 December
+2026, so `config/content-engine.json` now allows approved search films.
 
 ## Facts, read at source on 22 December 2026
 
@@ -180,8 +180,9 @@ here, so nobody has read it at source.
 **Shelf life.** The minimum age lines change if Parliament approves the under 16
 rules planned for 26 May 2027. Pinterest and TikTok need another look then.
 
-**Still to fix in the app.** Script 9604 says a TikTok feed "shifts within a
-day". No source was found for that, so it stays out of the film.
+**Fixed in the app.** Script 9604 no longer says a feed "shifts within a day"
+(migration 438). The TikTok and Roblox films were remade the same day to show
+the new words of scripts 9604 and 204.
 
 ```
 VOICE REVIEW, 22 December 2026, Claude

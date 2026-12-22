@@ -133,24 +133,24 @@
    "overlays": [
     {
      "kind": "rows",
-     "title": "Two minutes, together.",
+     "title": "Do this together.",
      "y": 330,
      "t0": 0,
      "rows": [
       {
        "n": "1",
-       "t": "Press and hold three sad ones. Not interested.",
+       "t": "A sad one comes up? Not interested.",
        "at": 0.4
       },
       {
        "n": "2",
        "t": "Search two things she loves.",
-       "at": 2.8
+       "at": 2.6
       },
       {
        "n": "3",
-       "t": "Still sad? Refresh the feed. It starts again.",
-       "at": 4.8
+       "t": "Look again next week. Feeds can drift back.",
+       "at": 4.6
       }
      ]
     }
@@ -168,7 +168,7 @@
      "y": 400,
      "t0": 0.05,
      "eyebrow": "What you get",
-     "claim": "She can steer it now. And you've seen it.",
+     "claim": "She knows how to steer it. And you've seen it.",
      "cite": ""
     },
     {
