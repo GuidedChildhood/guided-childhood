@@ -37,6 +37,11 @@ export const UK_ROUTES = {
     forWho: 'Anyone', does: 'A child is in danger right now, or someone is planning to meet them.', hours: 'Any hour',
     checkedAt: 'nationalcrimeagency.gov.uk sextortion page: "Call 101 or 999 if there is an immediate risk of harm"',
   },
+  nhs111: {
+    key: 'nhs111', use: 'urgent mental health help', name: 'NHS 111, mental health option', label: '111', href: 'tel:111',
+    forWho: 'Anyone', does: 'Urgent mental health help for you or your child. Call 111 and choose the mental health option. If a life is at risk, call 999.',
+    checkedAt: 'nhs.uk/nhs-services/mental-health-services/where-to-get-urgent-help-for-mental-health, read 22 December 2026 ("call 111 and select the mental health option"; it gives no hours, so none are given here)',
+  },
   police: {
     key: 'police', use: 'threats or blackmail, not an emergency', name: 'Police, non emergency', label: '101', href: 'tel:101',
     forWho: 'Anyone', does: 'Report a crime that is not an emergency, such as threats or blackmail that have stopped.', hours: 'Any hour',

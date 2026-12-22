@@ -27,6 +27,9 @@ export const metadata: Metadata = pageMetadata({
 // questions went to the model and that a child had nowhere to type. What each
 // sends and keeps is read from those routes; scripts/check-child-has-no-model
 // holds the code to it, so if either route changes, this section changes too.
+// Bumped 22 December 2026: the promise button (migration 442). A child can say
+// they need to show something with no reason given, a parent's promise shows in
+// the child's app, and the 30 day clear out now runs on its own.
 // Bumped 22 December 2026: the apps a parent tells us their child uses
 // (child_apps, migration 443), and the second use of the birthday, which is
 // the day a child reaches an app's own minimum age (lib/apps-in-use).
@@ -67,7 +70,7 @@ export default function PrivacyPage() {
 
       <h2 style={H2}>Your child’s information</h2>
       <p style={P}>
-        Children do not have accounts and never log in. When you share a quest link with your child it is a private code that opens only their quests, with no way back to your account or anyone else’s. We hold the minimum about a child, a first name and an age band, plus a birthday, interests and the apps they use if you chose to add them, and only ever because you chose to add them. You are always in control of it and can remove it at any time. If your child uses Ask before you tap in their app and taps Tell my grown up, we keep which of the six worries they chose and when, so we can let you know. Nothing they read there is kept, only you can see it, and it is deleted after 30 days. There is nowhere to type unless you turn on Tell me what is happening for that child, which is explained just below.
+        Children do not have accounts and never log in. When you share a quest link with your child it is a private code that opens only their quests, with no way back to your account or anyone else’s. We hold the minimum about a child, a first name and an age band, plus a birthday, interests and the apps they use if you chose to add them, and only ever because you chose to add them. You are always in control of it and can remove it at any time. If your child uses Ask before you tap in their app and taps Tell my grown up, we keep which of the six worries they chose and when, so we can let you know. If they tap I need to show you something, we keep that they tapped it and when, never why, and when it was opened, and their app tells them whether it has been opened. Nothing they read there is kept, only people signed in to your account can see it, and it is deleted after 30 days. If you make your child a promise there, we keep which promise and when you made it, their app shows it to them with your first name, and you can take it back at any time. There is nowhere to type unless you turn on Tell me what is happening for that child, which is explained just below.
       </p>
 
       <h2 style={H2}>The two times your child’s app uses AI</h2>

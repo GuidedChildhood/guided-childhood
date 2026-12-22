@@ -37,6 +37,7 @@ for (const open of [
   '/dashboard/admin',
   '/dashboard/admin/health',
   '/dashboard/email-check',
+  '/dashboard/show/11111111-1111-1111-1111-111111111111',
 ]) {
   check(`${open} is reachable without paying`, !needsMembership(open))
 }

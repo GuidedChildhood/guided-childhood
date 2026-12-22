@@ -29,9 +29,20 @@
 // Pure: imports only the routes, so the tests run with no install
 // (lib/kid/ask-before-tap.test.ts).
 import { UK_ROUTES } from '@/lib/digi/uk-routes'
+import { SHOW_KEY } from '@/lib/kid/show-grown-up'
 
 export const SITUATION_KEYS = ['scam', 'photo', 'stranger', 'mean', 'upset', 'download'] as const
 export type SituationKey = (typeof SITUATION_KEYS)[number]
+
+// "I need to show you something" (22 December 2026) sends the same kind of alert
+// with no worry named. It is NOT one of the six: it has no reviewed answer row,
+// and the box's classifier must never pick it. So it is its own key.
+export const ALERT_KEYS = [...SITUATION_KEYS, SHOW_KEY] as const
+export type AlertKey = (typeof ALERT_KEYS)[number]
+
+export function isAlertKey(k: unknown): k is AlertKey {
+  return typeof k === 'string' && (ALERT_KEYS as readonly string[]).includes(k)
+}
 
 export const STAGE_SLUGS = ['foundation', 'builder', 'explorer', 'shaper', 'independent'] as const
 export type StageSlug = (typeof STAGE_SLUGS)[number]
@@ -143,8 +154,9 @@ export function helpLinesFor(key: SituationKey, stage: string): HelpLine[] {
 
 /** What the parent is told, in their words. Never the child's words, which are
  *  never kept: only which of the six they chose. */
-/** Said wherever a parent is told about a photo worry that came from the box. */
-export const PHOTO_ASK_FIRST = 'Ask what it is before you look. If it is a naked picture of a child, do not look at it, copy it or send it.'
+/** Said wherever a parent is told about a photo worry that came from the box.
+ *  The promise button's parent screen says it too, in the same words. */
+export const PHOTO_ASK_FIRST = 'Ask what it is before you look. If it is a naked picture of a child, do not look at it, copy it, save it or send it.'
 
 export const PARENT_LINE: Record<SituationKey, string> = {
   scam: 'They wanted to check whether something is a scam.',
@@ -193,5 +205,6 @@ export function parentPush(key: SituationKey, childName: string | null, via: 'ta
 export const ALERT_DEDUPE_MINUTES = 10
 /** How long the parent's Home and bell show an alert. */
 export const ALERT_SHOW_HOURS = 72
-/** Rows older than this are deleted on the next alert from the family. */
+/** Rows older than this are deleted, daily (app/api/cron/show-alerts) and on the
+ *  next alert from the family. */
 export const ALERT_KEEP_DAYS = 30

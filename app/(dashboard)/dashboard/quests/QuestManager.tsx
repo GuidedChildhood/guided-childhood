@@ -1,5 +1,6 @@
 'use client'
 
+import ShowPromise from '@/components/settings/ShowPromise'
 import FoldSection from '@/components/dashboard/FoldSection'
 import { currentChildId } from '@/lib/children/current'
 import BirthdayFields, { bandFrom, dobFrom } from '@/components/children/BirthdayFields'
@@ -1509,6 +1510,11 @@ export default function QuestManager() {
           {/* Share to this child: the QR leads, the fastest hand over there
               is. Point their device at it and their app opens, no typing. */}
           {link && <ChildLinkShare token={link.token} childName={child.name} ageBand={child.age_band} useMode={child.use_mode} onSetMode={setUseMode} />}
+          {/* The promise a child reads in the app being handed over here, so it
+              is offered at the hand over and not only in Settings. */}
+          <div style={{ marginBottom: '16px' }}>
+            <ShowPromise key={child.id} childId={child.id} childName={child.name} />
+          </div>
 
           {/* Hand it over */}
           <div style={{ ...card, background: 'var(--tint-blue)', border: 'var(--edge)' }}>

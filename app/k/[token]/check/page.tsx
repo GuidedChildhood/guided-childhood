@@ -6,6 +6,8 @@ import { getStageFromAgeBand, type AgeBand } from '@/lib/content/stages'
 import { characterForStage } from '@/lib/content/stage-characters'
 import { resolveTheme } from '@/lib/kid/theme'
 import { isSituationKey, stepsWithRule, helpLinesFor } from '@/lib/kid/ask-before-tap'
+import { showStateOf } from '@/lib/kid/show-grown-up'
+import { showReady, standingPromise, latestShow, parentNameOf } from '@/lib/kid/show-grown-up-server'
 import { askBoxFlagOn, askBoxEnabled } from '@/lib/kid/ask-box'
 
 // Ask before you tap (DiGi feature F, approved by Justin 30 November 2026).
@@ -60,6 +62,16 @@ export default async function KidAskBeforeTapPage({ params }: { params: Promise<
     askBox = !gateErr && askBoxEnabled(true, gate?.ask_box_on)
   }
 
+  // "I need to show you something" (migration 442): the parent's promise if one
+  // stands, and whether the last one they sent has been opened.
+  const [ready, promise, sentShow, parentName] = await Promise.all([
+    showReady(supabase),
+    standingPromise(supabase, link.child_id as string),
+    latestShow(supabase, link.child_id as string),
+    parentNameOf(supabase, link.user_id as string).catch(() => null),
+  ])
+  const showState = showStateOf(sentShow, new Date())
+
   const answers: TapAnswer[] = (rows ?? [])
     .filter(r => isSituationKey(r.situation_key))
     .map(r => {
@@ -83,6 +95,8 @@ export default async function KidAskBeforeTapPage({ params }: { params: Promise<
         friend={friend ? { name: friend.name, img: friend.cutout } : { name: 'DiGi', img: '/digi-squad/DiGi-star-3d.png' }}
         answers={answers}
         askBox={askBox}
+        show={ready ? { stage: stageSlug, parentName, promise, state: showState, sentAt: sentShow?.created_at ?? null } : null}
+        initialShow={showState === 'saved' || showState === 'unopened'}
         theme={{ bg: theme.bg, ink: theme.ink, inkSoft: theme.inkSoft, inkMuted: theme.inkMuted, panel: theme.panel, panelBorder: theme.panelBorder, shadow: theme.shadow }}
       />
     </KidScreenChrome>
